@@ -10,5 +10,5 @@ programmes = ["fascicle-inventory"]
 question = "Operative readback of the Benes/permutation-network records: using only the inventory, attempt to route a permutation and derive the 2d-1 delta-swap masks; where a step must be reconstructed, return to pf1a pp.13-15, Fig.12, exercises and answers on (71) to recover the source-supplied bridge (routing procedure, switch-to-mask conversion, worked example settings, base case), condense it into the records with standing, and leave residual gaps named."
 draws_on = ["docs/journal/2026-12-04-benes-and-operative-extraction.md@879be2221361b6ee711f414d72f176e2a3c730e0"]
 base = "879be2221361b6ee711f414d72f176e2a3c730e0"
-released = false
+released = true
 checkpoint = "inventory/benes-operative-readback"
