@@ -11,4 +11,4 @@ question = "Condense Section 7.2.2.1 (Dancing links; pre-fascicle 5c, 2019 alpha
 draws_on = ["d49fb92c7250f70d84fa4f9fa97570edc608059a:research/inventory/prefascicles-5-7", "d49fb92c7250f70d84fa4f9fa97570edc608059a:inventory/units/pf5c", "fascicle-inventory--concepts-backtracking"]
 checkpoint = "inventory/concepts-dancing-links"
 base = "d49fb92c7250f70d84fa4f9fa97570edc608059a"
-released = false
+released = true
