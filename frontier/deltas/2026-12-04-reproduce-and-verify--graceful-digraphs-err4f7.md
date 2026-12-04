@@ -1,0 +1,12 @@
+claim: reproduce-and-verify--graceful-digraphs-err4f7
+by: claude-code
+outcome: done
+evidence: research/verify/graceful-digraphs-err4f7/{README.md,findings.tsv,SHA256SUMS,code/,data_b1/,data_b2.txt,data_b2_exempt.txt,data_claim_a.txt,authorities/oeis-A000273.json}; pf7a pp.24-26 (fasc7a.ps.gz, digest matches registry)
+
+**What was asked:** take one, preferring production engineering and validation. inventory-validator and source-drift-check were already held by siblings, so this is an independent check of the corrected counts in err4f7 heads 24-25 (v4f7 pp.25-26).
+**What I found:** Head 24 **agrees**. Two methods give an equivalence class of exactly 1872 labelings for Fig. 109(b), and all 7488 graceful labelings mod 13 split into 4 classes of 1872. The old 156 = 13x12 is the class without the 12 automorphisms and antiautomorphisms, which explains the erratum. Head 25 is **definitional**. Two independent methods, nauty generation plus a C backtracking search and label-side generation plus our own class counting with no nauty, agree for every arc count m = 0..30 and both reproduce A000273(6) = 1540944. They give 844164 graceful digraphs, the corrected value exactly, when isolated vertices need no label. They give 844114 under the literal p.24 definition (every vertex labeled in 0..m). The gap of 50 is exactly the digraphs with 0-4 arcs. Under the rule frozen before computing, the verdict is "disagrees". Read with pf7a p.26's convention of adding isolated vertices "if necessary", it is a wording point, not a counting error. The old 844161 matches neither reading.
+**What changed:** new research/verify/graceful-digraphs-err4f7/ only. No inventory records changed. Per the programme, nothing is "corrected".
+**What's next:** the errata-resolution rows for err4f7 heads 24-25 can cite this investigation when err4f7 is resolved. The B1/B2 tools count graceful digraphs for n <= 6 in minutes, so the n = 5 and n = 7 counts are a cheap extension (n = 7 needs a 42-bit B2 variant) and could be offered to OEIS (outward action: needs_louis first). Other err4f7 numeric heads remain open targets.
+**Caveats:** labeling (b) is read from the pf7a (44) arrays, not the v4f7 print. We did not see v4f7's wording, so if it changed the definition the "definitional" reading may already be moot. The explanations of 156 and of the 50 are ours.
+**Incidents:** none
+**Utility:** 2 | two published corrections independently checked, plus a precise statement of which reading the corrected count assumes.

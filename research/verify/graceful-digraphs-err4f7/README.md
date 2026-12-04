@@ -47,3 +47,43 @@ disagrees (both methods agree with each other on a different value; recorded as 
 both values, never "corrected" in the inventory; any report to Knuth goes to needs_louis), or
 infeasible within budget. If the two methods disagree with each other, find the bug; that is not a
 verdict. Budget: at most 2 CPU-hours and 4 GB RAM in total on this container; no other sources.
+
+## Results (appended 2026-12-04, after computing; the rule above is unchanged)
+
+Code in `code/`, outputs in `data_*`, digests in `SHA256SUMS`. Total CPU about 17 minutes
+(A: 3 s; B2: 2 x 1 min; B1: 14 min across 4 cores, after an abandoned single-stream run of
+about 22 minutes that produced no output). Tools: gcc, Python 3, nauty from Ubuntu
+(`nauty-geng`, `nauty-directg`), Ghostscript for rendering the pinned PostScript.
+
+**A: agrees.** A1 and A2 both give a class of exactly **1872** labelings for Fig. 109(b). The
+digraph has 6 automorphisms and 6 antiautomorphisms. All 7488 graceful labelings of Fig. 109(a)
+mod 13 fall into 4 classes of 1872 each, so the group of order 13 x 12 x 12 = 1872 acts freely.
+Under (i) and (ii) alone the class has 13 x 12 = **156** labelings, the uncorrected value. That
+matches the pf7a text, which omitted the symmetries (iii) from the count. This explanation of
+the erratum is ours; it is consistent with the numbers but not stated by Knuth.
+
+**B: depends on how isolated vertices are read.** The two methods agree for every arc count
+m = 0..30 (`data_b1/e<m>.txt`, `data_b2.txt`, `data_b2_exempt.txt`). Both reproduce the control
+total 1540944 = A000273(6) (`authorities/oeis-A000273.json`, SHA-256 in `SHA256SUMS`).
+
+| reading | graceful six-vertex digraphs |
+|---|---|
+| frozen primary: all six vertices labeled distinctly in 0..m | **844114** |
+| secondary: isolated vertices need no label | **844164** |
+
+The two readings differ only for m <= 4, where the strict reading allows no labeling because
+it needs 6 distinct labels in 0..m. With isolated vertices exempt, 1 + 1 + 3 + 9 + 36 = 50
+digraphs with 0..4 arcs are graceful (the empty digraph counts vacuously). For m >= 5 the
+readings agree on every arc count.
+
+Verdict under the frozen rule: **disagrees** (844114 against 844164; 844161 matches neither).
+Interpretation: the corrected value is reproduced exactly under the secondary reading. pf7a p.26
+says isolated vertices are added "if necessary" so that the vertex set becomes {0..m}, which
+suggests Knuth treats isolated vertices as free. So the difference is very likely definitional,
+not a counting error: the p.24 definition read literally excludes the 50 small digraphs that
+the count includes. We record both values and correct nothing. We do not recommend a report to
+Knuth as an error. At most it is a wording point, and any outward report would still be Louis's
+decision. The old 844161 is 3 below the secondary value. We have no located explanation for that
+difference and do not offer one.
+
+No OEIS sequence contains 844164, 844161 or 844114 (OEIS search, 2026-12-04, returned null for each).
