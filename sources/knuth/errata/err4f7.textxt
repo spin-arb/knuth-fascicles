@@ -1,0 +1,3347 @@
+% CHANGES TO FASCICLE V4F7 OF THE ART OF COMPUTER PROGRAMMING
+%
+% Copyright (C) 2025, 2026 by Donald E. Knuth
+% This file may be freely copied provided that no modifications are made.
+% All other rights are reserved.
+%
+% Three levels of changes to the books are distinguished here:
+%
+% "\bugonpage" introduces the correction of an error;
+% "\amendpage" introduces new material for future editions;
+% "\improvepage" introduces ameliorations of lesser importance.
+%
+% (Changes introduced by \improvepage do not appear in the hardcopy listing.)
+%
+% Also, "\planforpage" introduces some of the author's half-baked intentions.
+%
+
+% NOTE: TO PUT THE INDEX ON A SEPARATE PAGE, RUN THIS WITH THE COMMAND LINE
+%   tex "\let\indexeject+ \input err4f5"
+
+\newif\ifall % \alltrue means show the trivial items too
+\relax % hook
+
+\def\vertical{|}
+\def\inref#1 #{\expandafter\def\csname\vertical#1\endcsname}
+\catcode`|=\active
+\let|\inref \input \jobname.ref
+\catcode`|=12
+
+\input taocpmac % use the format for TAOCP, with modifications below
+
+\def\becomes{\ifmmode\ \hbox\fi{\manfnt y}\ } % wiggly arrow indicates a change
+
+\def\bugonpage#1.#2 #3 (#4) {
+  \medbreak\defaultpointsize
+  \line{\kern-5pt\llap{\manfnt x}% print a black triangle in left margin
+   {\bf Page #2}\enspace #3
+   \leaders\hrule\hfill\ \eightrm\date#4.}
+  \nobreak\smallskip\iftrue\noindent}
+\def\bugoverall#1.#2 #3 (#4) {
+  \medbreak\defaultpointsize
+  \line{\kern-5pt\llap{\manfnt x}% print a black triangle in left margin
+   {\bf Important Changes Throughout!}\enspace
+   \leaders\hrule\hfill\ \eightrm\date#4.}
+  \nobreak\smallskip\iftrue\noindent}
+\def\amendpage#1.#2 #3 (#4) {
+  \medbreak\defaultpointsize
+  \line{\kern-5pt{\bf Page #2}\enspace #3
+   \leaders\hrule\hfill\ \eightrm\date#4.}
+  \nobreak\smallskip\iftrue\noindent}
+\def\improvepage#1.#2 #3 (#4) {\ifall
+  \medbreak\ninepoint
+  \line{\kern-6pt{\sl Page #2\enspace #3\/}
+   \leaders\hrule\hfill\ \eightrm\date#4.}
+  \nobreak\smallskip\noindent}
+\def\planforpage#1.#2 #3 (#4) {
+  \medbreak\defaultpointsize
+  \line{\kern-5pt{\bf Page #2}\enspace #3
+   \leaders\hbox to 5pt{\hss.\hss}\hfill\ \eightrm\date#4.}
+  \nobreak\smallskip\begingroup\let\endchange=\endgroup\sl\noindent}
+\let\endchange=\fi
+\def\nl{\par\noindent}
+\def\nlh{\par\noindent\hangit}
+\def\hangit{\hangindent2em}
+\def\cutpar{{\parfillskip=0pt\par}}
+
+\def\date#1.#2.#3.{% convert "yy.mm.dd." to "dd Mon 19yy"
+  #3
+  \ifcase#2\or Jan\or Feb\or Mar\or Apr\or May\or Jun\or
+               Jul\or Aug\or Sep\or Oct\or Nov\or Dec\fi
+  \ \ifnum #1<97 \hundred#1\else19#1\fi}
+\def\hundred{20} % the "century" for dates before '97
+
+\def\ex #1. [#2]{\ninepoint
+  \textindent{\bf#1.}[{\it#2\/}]\kern6pt}
+\def\EX #1. [#2]{\ninepoint
+  \textindent{\llap{\manfnt x}\bf#1.}[{\it#2\/}]\kern6pt}
+
+\def\foottext#1{\medskip
+        \hrule height\ruleht width5pc \kern-\ruleht \kern3pt \eightpoint
+        \smallskip\textindent{#1}}
+\def\volheadline#1{\line{\hss\cleaders\hbox{\raise3pt\hbox{\manfnt\char'36}}\hfill
+       \titlefont\ #1\ \cleaders\hbox{\raise3pt\hbox{\manfnt\char'36}}\hfill\hss}}
+\def\refin#1 {\let|\inref \input #1.ref \let|\crossref}
+
+\let\defaultpointsize=\tenpoint
+
+%%%%%%%%%%%%%% opening remarks %%%%%%%%%%%%%%%%%%%%%%%%
+
+\def\lhead{INTRODUCTION}
+\let\rhead=\lhead
+\titlepage
+\volheadline{THE ART OF COMPUTER PROGRAMMING}
+\bigskip
+\volheadline{ERRATA TO VOLUME 4 FASCICLE 7}
+\bigskip
+
+\noindent This document is a transcript of the notes that I have been making
+in my personal copy of {\sl The Art of Computer Programming}, Volume~4,
+Fascicle~7, since it was first printed in 2025.
+
+\ifall Four levels of updates\dash---``errors,'' ``amendments,'' ``plans,''
+   and ``improvements''\dash---appear, indicated by four
+\else Three levels of updates\dash---``errors,'' ``amendments,'' and
+   ``plans''\dash---appear, indicated by three \fi
+different typographic conventions:
+\begingroup\def\hundred{17}
+
+\bugonpage 0.666 line 1 (76.07.04)
+Technical or typographical errors (aka bugs) are the most critical items, so
+they are flagged with a `\thinspace{\manfnt x}\thinspace' preceding the page
+number. The date on which I first was told about the bug is shown; this is the
+effective date on which I paid the finder's fee. The necessary
+corrections are indicated in
+a straightforward way. If,~for example, the book says
+`$n$' where it should have said `$n+1$', the change is shown thus:
+\smallskip
+$n$ \becomes $n+1$
+\endchange
+
+\amendpage 0.666 line 2 (89.07.14)
+Amendments to the text appear in the same format as bugs, but without
+the~`\thinspace{\manfnt x}\thinspace'. These are things I wish I had known
+about or thought of when I wrote the original text, so I added them later.
+The date is the date I drafted the new text.
+\endchange
+
+\def\hundred{19}
+
+\planforpage 0.666 line 3 (17.11.20)
+Plans for the future represent a third kind of item. In such notes I~sketched
+my intentions about things that I wasn't ready to flesh out further when
+I~wrote them down. You can identify these items because they're written in
+slanted type, and preceded by a bunch of dots
+`\hbox to 6em{\leaders\hbox to 5pt{\hss.\hss}\hfill}' leading to the date on
+which I recorded the plan in my files.
+\endchange
+
+\improvepage 0.666 line 4 (38.01.10)
+The fourth and final category\dash---indicated by page and line number in
+smaller, slanted type\dash---consists of minor corrections or improvements
+that most readers don't want to know about, because they are so trivial.
+You wouldn't even
+be seeing these items if you hadn't specifically chosen to print the complete
+errata list in all its gory details.
+Are you sure you wanted to do that?
+\endchange
+
+\endgroup
+\ifall\else\medskip\ninepoint
+My personal file of updates also includes a fourth category of items, not
+shown in this list. They are miscellaneous minor corrections or improvements
+that most readers don't want to know about, because they are so trivial.
+If you really want to see all of the gory details,
+you can download the full list from Internet webpage
+$$\.{http://www-cs-faculty.stanford.edu/\char`\~knuth/taocp.html}$$
+by selecting the ``long form'' of the errata.
+\fi
+
+\medskip
+\tenpoint
+\beginconstruction
+The ultimate, glorious, future editions of Volumes 1--5 are works in progress.
+Please let me know of any improvements that you think I ought to make.
+Send your comments either by snail mail to D.~E. Knuth, Computer
+Science, CoDa Building room W208, 489 Jane Stanford Way,
+Stanford University, Stanford CA~94305-5008 USA,
+or by email to
+{\tt taocp{\char`\@}cs.stanford.edu}. (Use email for book suggestions
+only, please\dash---all
+other correspondence is returned unread to the sender, or discarded,
+because I have no time to
+read ordinary email.) Although I'm working full time on
+Volume~4 these days, I~will try to reply to all such messages
+within a year of receipt. Current news about {\sl The Art of Computer
+Programming\/} is posted on
+$$\.{http://www-cs-faculty.stanford.edu/\char`~knuth/taocp.html}$$
+and updated regularly.
+\par\endconstruction
+\rightline{\dash---Don Knuth, January 2025}
+
+\bigskip
+\bigskip
+{\quoteformat
+In spite of my respect for you, I am not convinced by all of your changes.
+\author ERNEST ANSERMET, letter to Igor Stravinsky (28 November 1929)
+% Stravinsky in Pictures and Documents, by Stravinsky and Craft (1978) p529
+
+\bigskip
+For the first time in many years, I've pulled out a copy
+and read a few chapters to see how much my voice may have
+changed over time. I confess to wincing every so often at a
+poorly chosen word, a mangled sentence, .\thinspace.\thinspace.
+I cannot honestly say, however, that the voice in this book is not mine.
+\author BARACK OBAMA, {\sl Dreams From My Father\/} (2004)
+% preface to the 2004 edition, page ix
+\vfill\eject
+}
+
+\def\today{\number\day\space\ifcase\month\or
+  January\or February\or March\or April\or May\or June\or
+  July\or August\or September\or October\or November\or December\fi
+  \space\number\year}
+
+%%%%%%%%%%%%%%% CHANGES FOR VOLUME 4 FASCICLE 7 %%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\def\lhead{CHANGES TO V4F7: CONSTRAINT SATISFACTION}
+\def\rhead{CHANGES TO V4F7: CONSTRAINT SATISFACTION}
+\titlepage
+\volheadline{CONSTRAINT SATISFACTION}   % the fascicle title
+\bigskip
+\rightline{Copyright \copyright\ 2025, 2026
+Addison\with Wesley}
+\rightline{Last updated \today}
+\bigskip
+%\rightline{\sl Most of these corrections have already been made in
+%                  recent printings.}
+%\medskip
+%\noindent Important note: The changes below include nearly every difference
+%between the paperback fascicle and the first printing of Volume 4C,
+%first published in Umbruary 202x.
+% All subsequent changes can be found in the errata list for that volume.
+
+\smallskip
+\let\defaultpointsize=\tenpoint
+
+\amendpage 4f7.v new sentence amidst the acknowledgments (26.09.08)
+Shisheng Li added many improvements in 2026.
+\endchange
+
+\amendpage 4f7.vi line 5 (26.10.05)
+\.{fasc12a.ps.gz} \becomes \.{fasc12a.pdf}
+\endchange
+
+\amendpage 4f7.viii line 13 (26.07.24)
+exercise 7.4.1.2--50 \becomes exercise 7.4.1.2--60
+\endchange
+
+\improvepage 4f7.viii line $-11$ (26.01.31)
+$w$, \.{ROOT}, and \.{SINK} \becomes $w$, and \.{SINK}
+\endchange
+
+\improvepage 4f7.viii line $-4$ (26.01.31)
+$v\gets w$, $\.{PARENT($v$)}\gets\.{SENT}$, and $\.{ROOT}\gets v$ \becomes
+$v\gets w$ and $\.{PARENT($v$)}\gets\.{SENT}$
+\endchange
+
+\improvepage 4f7.ix lines 3 and 4 (26.01.31)
+\.{ROOT} \becomes $w$
+\endchange
+
+\amendpage 4f7.ix line 20 (26.10.05)
+\.{fasc14a.ps.gz} \becomes \.{fasc14a.pdf}
+\endchange
+
+\amendpage 4f7.ix near the bottom (26.09.04)
+line $-9$: for $1\le b\le N$ \becomes for $0\le b\le N$\nl
+line $-6$: \.{STACK[$l$]}, for $0\le l<M$ \becomes
+           \.{BOY[$l$]}, for $1\le l\le\min(M,N)$
+\endchange
+
+\amendpage 4f7.x line 3 (26.09.04)
+of \.{GTIP}, \.{BTIP} \becomes
+of \.{GLINK}, \.{GTIP}, \.{BTIP}
+\endchange
+
+\amendpage 4f7.x in line 13 and step H12 (26.09.04)
+\.{STACK} \becomes \.{BOY}
+\endchange
+
+\amendpage 4f7.xi in steps H15, H16, H17 (26.09.04)
+\.{STACK} \becomes \.{BOY}\qquad (six changes)
+\endchange
+
+\amendpage 4f7.xiii new contents item (26.06.24)
+\ninepoint
+\def\0 #1 |#2|{\line{{#1}\leaders\hbox to
+1em{\hfil.\hfil}\hfil\hbox to 1.7em{\hfil#2}}}%
+\0 {\tenssbx Breaking News} |283|
+\endchange
+
+\bugonpage 4f7.3 replacement for lines $-10$ thru $-4$ (26.08.20)
+Sometimes a $k$-ary relation is {\it{constant}}, meaning that it
+is satisfied by only a single $k$-tuple. One interesting example is
+the structure $S=(V,E,\{ab\})$, where $(V,E)$ is a graph with
+special vertices $a$ and~$b$. Then a homomorphism $h$ from $S$ to the
+relational structure $S'=(\{0,1\},{=},{\ne})$ will tell us that
+$u\adj v$ implies $h(u)=h(v)$, and also that $h(a)\ne h(b)$.
+Hence every vertex~$v$ {reachable} from~$a$ will have $h(v)=h(a)$,
+and we can conclude that $b$ is unreachable. Conversely, if $a$ and~$b$
+belong to different {components},
+such a homomorphism can easily be found.\tighten
+\endchange
+
+\improvepage 4f7.10 line $-15$ (25.04.28)
+between adjacent faces \becomes between the adjacent faces
+\endchange
+
+\bugonpage 4f7.13 line 5 after {\eq(22)} (26.09.04)
+$\rm\{ab,ac,ba,bc,\ldots,sr\}$ becomes
+$\rm\{ab,ac,ba,bd,\ldots,sr\}$
+\endchange
+
+\bugonpage 4f7.15 lines 3 and 4 after {\eq(30)} (26.09.05)
+Those three planes always intersect in a single point, {\mc
+ABC}, because no two of them are parallel.  \becomes\nl
+Those three planes, no two parallel, have pairwise intersection
+lines that aren't parallel; hence lines {\mc AB}, {\mc BC}, and {\mc CA}
+must intersect in a single point, {\mc ABC}.
+\endchange
+
+\improvepage 4f7.17 line $-18$ (26.01.10)
+by including isolated \becomes by appending isolated
+\endchange
+
+\bugonpage 4f7.21 replacement for {\eq(40)} (26.09.13)
+\noindent$$x_{11}<x_{21}<\cdots<x_{n1};\quad x_{11}<x_{1r}, \
+x_{11}<x_{2r}, \ \ldots, \ x_{11}<x_{nr}.\eqno(40)$$
+\endchange
+
+\bugonpage 4f7.22 line $-15$ (26.09.13)
+$\vert x_{ij}-x_{i((j-1)\mod r)}\vert$ \becomes
+$\vert x_{ij}-x_{i((j\mod r)+1)}\vert$
+\endchange
+
+\bugonpage 4f7.25 line $-6$ (26.09.06)
+156 different labelings \becomes 1872 different labelings
+\endchange
+
+\bugonpage 4f7.26 line $-11$ (26.10.22)
+844161 of the 1540944 \becomes
+844164 of the 1540944
+\endchange
+
+\bugonpage 4f7.29 line 4 above {\eq(50)} (26.09.13)
+a  subgraph of
+$K_{26}\sqprod K_{26}\sqprod K_{26}\sqprod K_{26}\sqprod K_{26}$;
+and that graph has \becomes\nl
+an induced subgraph of
+$K_{26}\sqprod K_{26}\sqprod K_{26}\sqprod K_{26}\sqprod K_{26}$,
+which has
+\endchange
+
+\bugonpage 4f7.36 two wrong-way phrases (26.08.20)
+line 7: map $v$ to $s$ \becomes map $s$ to $v$\nl
+line 22: with $u\mapsto s$ and $v\mapsto t$ \becomes
+         with $s\mapsto u$ and $t\mapsto v$
+\endchange
+
+\bugonpage 4f7.36 line $-8$ (26.09.05)
+17 other targets \becomes 20 other targets
+\endchange
+
+\amendpage 4f7.37 3rd-from-last paragraph (25.12.27)
+1--13], \becomes 1--13, and several years later in
+{\sl Artificial Intelligence\/ \bf352} (2026), 104474 (22 pages),
+\endchange
+
+\bugonpage 4f7.41 line 17 (26.09.05)
+quadruple $u_0u_1v_0v_1$ \becomes quadruple $u_2u_1v_2v_1$
+\endchange
+
+\improvepage 4f7.42 lines $-6$ and $-5$ (26.09.05)
+So the running times for \smash{$\widehat S_9^{@(3)}$} go down: \becomes
+Most of \smash{$\widehat S_9^{@(3)}$}'s running times improve:
+\endchange
+
+\bugonpage 4f7.43 line 9 (26.09.13)
+eighth major deduction was `$(0112)_2$' \becomes
+eighth major deduction was `$(0112_2)$'
+\endchange
+
+\bugonpage 4f7.44 line $-16$ (26.09.05)
+249 M$\mu$ \becomes 240 M$\mu$
+\endchange
+
+\bugonpage 4f7.45 bottom line (26.09.14)
+$\approx10^{17}$ nodes \becomes $\approx10^{27}$ nodes
+\endchange
+
+\bugonpage 4f7.48 replacement for lines 8--10 (26.03.05)
+We need $4+4+2$ preclusion clauses to rule out their inadmissible
+pairs. That leaves the seven tuples of $R$, and also $\{011,021\}$; so
+two more preclusion clauses,\tighten
+$$\advance\abovedisplayskip-1.5pt
+  \advance\belowdisplayskip-1.5pt
+(\bar u_0\lor\bar v_1\lor\bar w_1)\;\land\;(\bar u_0\lor\bar v_2\lor\bar w_1),
+\eqno(86)$$
+\endchange
+
+\improvepage 4f7.50 line $-12$ (26.01.03)
+called a {\it binding}. \becomes
+called a {\it binding}. It's ``active'' if $v$ is active.
+\endchange
+
+\bugonpage 4f7.54 line 7 (26.09.13)
+193,021,021 nodes \becomes 193,032,021 nodes
+\endchange
+
+\improvepage 4f7.54 line $-9$ (26.09.13)
+secondary items of $o\cup o'$ \becomes secondary items of $o$ and $o'$.
+\endchange
+
+\bugonpage 4f7.55 line 13 (26.10.22)
+exercise~95 \becomes exercise~100
+\endchange
+
+\bugonpage 4f7.55 line $-5$ (26.03.05)
+$\{0,1,2,3,4\}$ \becomes $\{0,1,2,3\}$
+\endchange
+
+\amendpage 4f7.56 more uptodate URL for line $-8$ (26.09.05)
+\.{xcsp.org/assets/instances/Rlfap.tgz} \becomes\nl
+\.{www.cril.univ-artois.fr/\char`\~lecoutre/seriesSiteXCSP/Rlfap.tgz}
+\endchange
+
+\amendpage 4f7.63 near the top (26.09.13)
+lines 3 and 4: See exercises 313 and 317. \becomes
+See exercises 313, 315, and 317.\nl
+line 7: become empty \becomes become empty at a dangerous time
+\endchange
+
+\improvepage 4f7.68 at the left of {\eq(123)} (26.09.13)
+$\.{FR($i$)}\;=\;$ \becomes\quad
+$\.{FR($i$)}\;\gets\;$
+\endchange
+
+\amendpage 4f7.69 lines $-13$ and $-11$, numerical adjustments (26.09.06)
+7.2 meganodes \becomes 7.1 meganodes\nl
+64-fold \becomes 65-fold\nl
+6.1 T$\mu$ to 7.3 T$\mu$ \becomes 6.1 T$\mu$ to 8.2 T$\mu$
+\endchange
+
+\bugonpage 4f7.72 line $-12$ (26.10.22)
+$\.{SS[$s$]}$ for $0\le s<T_0$ \becomes $\.{SS[$s$]}$ for $0\le s\le T_0$
+\endchange
+
+\bugonpage 4f7.73 replacements for two `best FC' entries in {\eq(130)} (26.09.06)
+\eightpoint
+K\quad{\mc WTD}, 2.7 G$\mu$, 6.5 M$\nu$\nl
+R\quad{\mc MRV}$^\dagger\!$, 0.8 G$\mu$, 1.8 M$\nu$
+\endchange
+
+\amendpage 4f7.73 at the end of the footnote (26.09.06)
+\eightpoint the corresponding heuristics in Algorithm B (see \eq(120))
+\becomes heuristics that modify Algorithm B, as in \eq(125)
+\endchange
+
+\bugonpage 4f7.74 near the middle (26.09.13)
+line 12: Problems L, M, S \becomes Problems L, Q, S\nl
+line 15: Problems C, R,~W \becomes Problems C and W\nl
+line 19: Problems D, O, R,~Y \becomes Problems D, O, W,~Y
+\endchange
+
+\bugonpage 4f7.78 line 16 (26.09.13)
+a small as possible \becomes as small as possible
+\endchange
+
+\improvepage 4f7.79 line 4 (25.01.01)
+no-three-in-a-line \becomes no three in a line
+\endchange
+
+\bugonpage 4f7.82 the line before {\eq(140)} (26.09.13)
+\sl element of $D_{v_t}$ \becomes
+element of $D_{v_t}$ such that $(v_t,a'_t)$ is not in a bad component
+\endchange
+
+\bugonpage 4f7.82 three lines after {\eq(140)} (26.09.05)
+connection or a two-fan \becomes correspondence or a two-fan
+\endchange
+
+\improvepage 4f7.84 line 5 (26.09.18)
+``blow up,'' \becomes explode,
+\endchange
+
+\bugonpage 4f7.85 in Theorem R (26.09.18)
+\sl path consistent will \becomes
+path consistent and deleting all rows and columns that are entirely zero will
+\endchange
+
+\amendpage 4f7.85 replacement for paragraph following the proof of Theorem R (26.09.18)
+\def\\#1#2#3#4#5#6#7#8#9{\smash{$\vcenter{\fiverm\baselineskip4pt
+    \lineskiplimit0pt
+  \hbox{#1#2#3}\hbox{#4#5#6}\hbox{#7#8#9}}$}}%
+\indent Consider, for example, the {\mc CSP} on the ternary domain $\{0,1,2\}$
+that has three variables $\{u,v,w\}$
+and binary constraints, with the matrix
+\\100011011~for $R_{uv}$,
+\\001111100~for $R_{uw}$, and
+\\111100100~for $R_{vw}$. Each of these constraints is CRC.
+{Domain consistency} is initially present, but {path consistency} is not;
+for example, we can't have the pair $12$ in $R_{uw}$ because $(u,w)=(1,2)$
+wipes out the choices for $v$. The path consistent matrices turn out to be
+\\001100100 for $R_{uw}$ and $R_{vw}$; $R_{uv}$ is unchanged.
+Lemma~R applies after we remove 1 from the domain of~$w$, and delete
+the middle column from $R_{uw}$ and $R_{vw}$.
+\endchange
+
+\bugonpage 4f7.86 line $-3$ of the footnote (26.03.05)
+\eightpoint the language ML \becomes the language CPL
+\endchange
+
+\bugonpage 4f7.89 line 2 (26.01.10)
+that fact that \becomes the fact that
+\endchange
+
+\bugonpage 4f7.91 line 2 before {\eq(161)} (26.09.13)
+of which there are $k\cdot d!$ \becomes
+of which there are $k\cdot d!$ when $d>2$.
+\endchange
+
+\bugonpage 4f7.92 line $-5$ (26.09.13)
+\def\psw{{}^{\scriptscriptstyle\swarrow}}%
+\def\pne{\?{}^{\scriptscriptstyle\nearrow}}%
+$X\pne\!\psw=\{x\in X\mid x@R\,y$ for all $y\in X\pne\}$ \becomes
+$X\pne\!\psw=\{x\in A\mid x@R\,y$ for all $y\in X\pne\}$
+\endchange
+
+\bugonpage 4f7.100 line 2 (26.08.20)
+uniform polymorphism \becomes unanimity polymorphism
+\endchange
+
+\bugonpage 4f7.104 just after the proof of Lemma M (26.09.05)
+for use in Theorem M \becomes for use in Algorithm M
+\endchange
+
+\amendpage 4f7.104 new definition in the lines following that correction (26.09.30)
+And as before, we consider $R'$ to be \dots\ need not be lexographic.) \becomes
+And as before, we call that subset
+{\it{compact}\/} if it satisfies a local condition
+that keeps it from getting too large to be handled in polynomial time.
+
+A very simple local condition actually suffices: We shall say that
+a Maltsev stub is ``compact'' if it has no more tuples than forkings.
+Such a set can readily be constructed by contributing one or two
+suitable tuples at a time. Indeed, two new forkings
+typically have the forms $(i,a,a')$ and $(i,a',a)$,
+although other cases can arise. (Exercise 469 has the details.)
+\endchange
+
+\bugonpage 4f7.105 replacement for {\eq(202)} (26.09.04)
+\noindent$$\openup-.3\jot\displaylines{
+\enspace P'_3\;=\;\{
+300023300,
+300033003,
+302100333,
+302103233,
+302113130,
+310331123,
+\hfill\cr\hfill
+310332023,
+312212110,
+323333001,
+331101311,
+333021222\}.
+\quad\eq(202)\cr}$$
+\endchange
+
+\improvepage 4f7.108 line $-10$ (26.01.10)
+``$\rho$'' stands for \becomes ``$\rho$'' suggests
+\endchange
+
+\amendpage 4f7.109 a few lines from the bottom (26.10.14)
+for each (variable, value) pair. \becomes
+for each (variable, value) pair instead of lists of supported
+values, thereby simplifying the implementation.
+\endchange
+
+\bugonpage 4f7.110 line $-8$ (26.10.22)
+[{\sl Kibernetika\/ \bf5},\thinspace3 (1969), 1--11;
+ {\bf5},\thinspace5 (1969), 1--10] \becomes\nl
+[{\sl Kibernetika\/ \bf5},\thinspace3 (1969), 1--10; {\bf5},\thinspace5 (1969), 1--9]
+\endchange
+
+\amendpage 4f7.111 new sentence to follow line 26 (26.09.30)
+with the author during 2024. \becomes
+with the author during 2024. The definition
+of compact Maltsev stub used above was proposed by
+Shisheng {Li} in 2026.
+\endchange
+
+\bugonpage 4f7.112 three corrections in line $-19$ (26.08.20)
+$[1\dts4]$ \becomes $[1\dts6]$\qquad
+$[1\dts1]$ \becomes $[1\dts3]$\qquad
+$[3\dts4]$ \becomes $[4\dts6]$
+\endchange
+
+\let\defaultpointsize=\ninepoint % get ready for exercise and answer pages
+
+\amendpage 4f7.113 in exercise {12(d)} (26.05.09)
+$G_k(z)$ \becomes ${\cal G}_k(z)$ \quad[twice]
+\endchange
+
+\amendpage 4f7.114 new rating for exercise 21 (26.09.09)
+[{\it 21\/}] \becomes [{\it 22\/}]
+\endchange
+
+\bugonpage 4f7.114 line 4 of exercise 22 (25.01.18)
+$(15,20,10,12,6)$ \becomes $(12,20,15,10,6)$
+\endchange
+
+\amendpage 4f7.115 new rating for exercise 28 (25.09.11)
+[{\it M27\/}] \becomes [{\it M37\/}]
+\endchange
+
+\amendpage 4f7.115 new rating for exercise 29 (25.09.11)
+[{\it 24\/}] \becomes [{\it 34\/}]
+\endchange
+
+\bugonpage 4f7.116 near beginning of exercise 39 (26.09.22)
+smaller than the distance from $v_0$ to any other vertex of~$X$ \becomes
+smaller than the distance from $v_0$ to any face of~$X$ that
+doesn't contain~$v_0$
+\endchange
+
+\bugonpage 4f7.117 last line of exercise 47 (26.10.22)
+\ninepoint $W\rm(c,b,a)$ or $Y\rm(a,b,c)$ \becomes
+           $W\rm(c,b,a)$ or $Y\rm(c,b,a)$
+\endchange
+
+\improvepage 4f7.119 in exercise 62 (26.09.09)
+line 2: $30=5\cdot6$ \becomes $30=6\cdot5$\nl
+line 3: $25=5\cdot5$ \becomes $25=1+2+3+4+5+4+3+2+1$
+\endchange
+
+\amendpage 4f7.120 first line of exercise 74 (26.09.06)
+Consider $n$ points \becomes Consider $2m$ points
+\endchange
+
+\amendpage 4f7.120 in exercise 78 (26.09.06)
+line 1: [{\it21\/}] \becomes [{\it22\/}]\nl
+line 4: (a)~$r=2$? (b)~$r=3$? \becomes (a)~$n=6$? (b)~$n>6$?
+\endchange
+
+\bugonpage 4f7.122 first line of exercise {104(f)} (26.09.04)
+$k\ge m/2$ \becomes $m>k\ge m/2$
+\endchange
+
+\amendpage 4f7.122 new rating for exercise 106 (26.10.10)
+[{\it HM46\/}] \becomes [{\it HM43\/}]
+\endchange
+
+\bugonpage 4f7.122 in exercise 109 (26.09.22)
+line 1: [{\it M23\/}] Prove that the $n$-cube \becomes
+                   [{\it M25\/}] Prove that the $n$-cube $G$\nl
+line 6: (See 7.2.1.1--\eq(4).)
+  Assume that $a_{2^n+r}=a_{2^n}+a_r$ for $0\le r<2^n$. \becomes\nl
+        (See 7.2.1.1--\eq(9).)
+  Assume that $a_{2^e+r}=a_{2^e}+a_r$ for $0\le r<2^e$.
+\endchange
+
+\improvepage 4f7.123 line 3 (26.09.22)
+$12-a_0-a_1,11-2a_1,11-a_1-a_0$ \becomes
+$12-a_0-a_1,11-a_1-a_0,11-2a_1$
+\endchange
+
+\bugonpage 4f7.126 second line of exercise {137(d)} (26.10.22)
+$k(k-1)$ differences $(a_j-a_k)\mod v$ for $j\ne k$ \becomes
+$k(k-1)$ differences $(a_i-a_j)\mod v$ for $i\ne j$
+\endchange
+
+\amendpage 4f7.128 new rating for exercise 154 (26.06.23)
+[{\it 18\/}] \becomes [{\it 19\/}]
+\endchange
+
+\bugonpage 4f7.130 line 2 of exercise 163 (26.09.13)
+integers. Let  \becomes integers and $m>2$. Let
+\endchange
+
+\bugonpage 4f7.130 replacement for exercises 168 and 169 (26.09.13)
+\begingroup \advance\parindent by 4pt % for them BIG answer numbers
+\ex168. [20] If $G$ is a graph with $n$ vertices and $m$ edges, and
+no isolated vertices,
+let $\widehat G$ be the {directed acyclic graph} with $m+n$ vertices
+and $2m$ arcs obtained by replacing each edge $u\adj v$ by
+$u\dadj uv\radj v$. Prove or disprove that
+$G\emb H$ $\iff$ $\widehat G\emb\widehat H$.\tighten\par
+\medskip
+\ex169. [20] Continuing exercise 168, prove or disprove that
+$G\stremb H$ $\iff$ $\widehat G\stremb\widehat H$.\tighten\par
+\endgroup
+\endchange
+
+\amendpage 4f7.131 replacement for exercise 173 (26.09.05)
+\EX173. [22] The reduced target graph $\widehat H$ obtained from
+{\.{BRAIN83}}(250) has 14 vertices in the left brain and 8 vertices
+in the right brain, with only two edges between them. Why does that almost make
+$G\emb\widehat H$ impossible, when $G$ is {Chv\'atal's graph} \eq(52)?
+\endchange
+
+\bugonpage 4f7.131 last two lines of exercise 175 (26.09.13)
+$j+\adj(j+1)-$, \dots\ Thus \eq(52) is the case\becomes
+$j+\adj(j+1)-$, $j+\adj(j+2)-$,
+$j+\adj(j+k/6)+$, $j-\adj(j+k/6)-$ for $0\le j<k/3$,
+working modulo $k/3$. (The last two cases are actually for $0\le j<k/6$. Thus
+\eq(52) is Chv\'atal's graph
+\endchange
+
+\bugonpage 4f7.131 last sentence of exercise 185 (26.09.13)
+$x_i$, $y_j$, and $\bot$ belong to different {strong components} of~$T$
+\becomes\nl
+the {strong component} of $T$ that contains~$y_j$ does not
+contain either $x_i$ or~$\bot$.
+\endchange
+
+\amendpage 4f7.132 replacement for exercise 193 (26.09.06)
+\ex193. [M19] Explain informally the meaning of the {supplemental label}
+$d^S_G$ when $S$ is the path $P_{k+1}$ of length~$k$, placing the designated
+vertex~$s$ at one end. Can the degree of vertex~$v$ in $G^{\le2}$
+be expressed in terms of $d^{P_2}_G(v)$ and $d^{P_3}_G(v)$?
+\endchange
+
+\bugonpage 4f7.132 replacement for exercise 196 line 2 (26.09.13)
+\def\\#1{\vcenter{\epsfbox{\figdir/v4c.189#1}}}%
+(i)~$S=\\3$ and $k=1$; (ii)~$S=\\2$ and $k=2$.
+\endchange
+
+\amendpage 4f7.133 new rating for exercise 201 (26.09.24)
+[{\it 22\/}] \becomes [{\it 24\/}]
+\endchange
+
+\amendpage 4f7.133 new rating for exercise 205 (26.10.24)
+[{\it 22\/}] \becomes [{\it 24\/}]
+\endchange
+
+\amendpage 4f7.134 new rating for exercise 213 (26.09.24)
+[{\it34\/}] \becomes [{\it30\/}]
+\endchange
+
+\amendpage 4f7.135 reshuffling of exercises (26.09.24)
+Delete exercise 215 (which was about the ``feedback vertex set problem'').
+Renumber 214 (about empirical tests of Matula's algorithm) to 215.
+Break off exercise 213(f) into a new exercise 214, rated [{\it33}\/].
+(These changes also affect pages 205 and 206 in obvious ways.)
+\endchange
+
+\amendpage 4f7.135 line 4 of exercise 223 (26.09.10)
+assuming that vertex \becomes assuming that $n>1$ and that vertex
+\endchange
+
+\amendpage 4f7.136 new rating for exercise 227 (26.07.04)
+\bf\hbox to 1.5em{\hfil227}. [{\it 40\/}] \ \becomes
+\quad\llap{\manfnt x\hskip3pt}\hbox to 1.5em{\hfil227}. [{\it 40\/}]
+\endchange
+
+\amendpage 4f7.136 new rating for exercise 231 (26.09.08)
+[{\it M46\/}] \becomes [{\it M30\/}]
+\endchange
+
+\amendpage 4f7.136 new sentence at end of exercise 237 (26.09.13)
+(Assume that $d>2$.)
+\endchange
+
+\bugonpage 4f7.137 at end of exercise {238(b)} (26.09.13)
+$s_{n+1}^{(d)}$ \becomes $s_n^{(d)}$
+\endchange
+
+\amendpage 4f7.140 replacement for exercise 278 (26.10.02)
+\begingroup \advance\parindent by 4pt % for them BIG answer numbers
+\ex278. [M35] Let $T(d,d')$ be the expected cost of the improved algorithm
+in exercise 277(b), assuming random $d\times d'$ matrices of density~$p$.
+Prove that $T(d,d')=T(d',d)$.
+\endgroup
+\endchange
+
+\bugonpage 4f7.140 last line of exercise 279 (26.09.13)
+exercise 268 \becomes exercise 269
+\endchange
+
+\amendpage 4f7.140 append new paragraph to exercise 280 (26.09.14)
+\item{d)} Relate $c_{2,n}$ to the number of ``{thin BDDs}'' with $n-2$ branches
+(exercise 7.1.4--174).\tighten
+\endchange
+
+\amendpage 4f7.141 last line of exercise 290 (26.09.05)
+until reaching \becomes until just before reaching
+\endchange
+
+\amendpage 4f7.141 new rating for exercise 293 (26.09.26)
+[{\it 24\/}] \becomes [{\it 29\/}]
+\endchange
+
+\bugonpage 4f7.143 line 5 (26.09.05)
+$a_{t+1}$, and we could \becomes $a_{l+1}$, and we could
+\endchange
+
+\bugonpage 4f7.145 line 14 of exercise 339 (26.04.15)
+can accompanied \becomes can be accompanied
+\endchange
+
+\bugonpage 4f7.145 line 19 of exercise 339 (26.09.13)
+$\.{SIZE($23$)}\gets2$ \becomes
+           $\.{SIZE($24$)}\gets2$ % because ITEM[3] (x) is now 24 not 23
+\endchange
+
+\bugonpage 4f7.145 line 3 of exercise 344 (26.09.06)
+on the trigger stack of $o'$ \becomes on the fixit stack of $o'$
+\endchange
+
+\amendpage 4f7.148 new rating for exercise 381 (26.09.27)
+\bf\hbox to 1.5em{\hfil381}. [{\it M24\/}] \ \becomes
+\quad\llap{\manfnt x\hskip3pt}\hbox to 1.5em{\hfil381}. [{\it M24\/}]
+\endchange
+
+\amendpage 4f7.148 new rating for exercise 383 (26.09.27)
+\bf\llap{\manfnt x\hskip3pt}\hbox to 1.5em{\hfil383}. [{\it 40\/}]
+                  \ \becomes\ \hbox to 1.5em{\hfil383}. [{\it 41\/}]
+\endchange
+
+\bugonpage 4f7.149 line 2 of exercise 396 (26.09.13)
+is a $n$-ary relation \becomes is an $n$-ary relation 
+\endchange
+
+\amendpage 4f7.150 in exercise 401 (26.09.06)
+all polymorphisms \becomes all ternary polymorphisms
+\endchange
+
+\improvepage 4f7.150 in exercise 404 (26.09.28)
+Construct \becomes Regarding \eq(153), construct
+\endchange
+
+\improvepage 4f7.150 in exercise 405 (26.09.28)
+Construct \becomes Regarding \eq(155), construct
+\endchange
+
+\bugonpage 4f7.154 in exercise 461 (26.08.20)
+unary operations \becomes unary relations
+\endchange
+
+\amendpage 4f7.157 new exercise (26.10.13)
+\ex487. [28] (Johan {de Ruiter}, 2026.) The $6\times6$ {fillomino puzzle}
+$$\catcode`\.\active \chardef.=32
+\vcenter{\eightpoint\eighttt\halign{&\kern1pt#\cr
+6&.&9&.&.&.\cr
+.&9&.&.&9&.\cr
+.&.&.&9&.&9\cr
+6&.&6&.&.&.\cr
+.&6&.&.&6&.\cr
+.&.&.&6&.&9\cr}}$$
+is unchanged when it is rotated $180^\circ$, because
+{\eighttt6}s become {\eighttt9}s and vice versa.
+Construct a similar $8\times8$ puzzle.
+\endchange
+
+\amendpage 4f7.157 new exercise (26.10.17)
+\ex488. [32] (Johan {de Ruiter}, 2026.) Construct a fillomino puzzle
+whose clues are the first 32 digits of $\pi$.
+\endchange
+
+\bugonpage 4f7.158 last line of answer {2(b)} (26.09.10)
+the {\mc CSP} has~48 \becomes the {\mc CSP} has~45
+\endchange
+
+\amendpage 4f7.159 in answer 12 (26.10.22)
+line 1 of part (a): Let $T$ be the matrix \becomes Let $w=z^B$ and $T={}$\nl
+lines 1 and 3 of part (d): $G_k(z)$ \becomes ${\cal G}_k(z)$ \quad[twice]\nl
+\def\\{\raise1pt\hbox{\fiverm-\kern-1pt-}}%
+lines 3 and 4 of part (d): $\hat a=({w-w\\\over2z})@a/\sqrt v$,
+$\hat b=({w\\-w\over2z})@b/\sqrt v$ \becomes\nl\qquad\qquad
+$\hat a=({w\\-w\over2z})@a/\sqrt v$,
+$\hat b=({w-w\\\over2z})@b/\sqrt v$
+\endchange
+
+\bugonpage 4f7.159 replacement for first paragraph of answer 13 (26.08.20)
+\ans13. With only 17 constraints like \eq(12), there are 2624 solutions,
+only four of which satisfy \eq(14). For example, the lexicographically
+smallest solution has $x_1=x_6=x_7=\.A$, $x_2=x_3=x8=\.C$,
+$x_4=\.E$, $x_5=\.G$.
+And the second model, with only 7 constraints like~\eq(15), has 20,358 solutions
+without the all-different constraint; we can, for instance,
+set $\.A\gets\.C\gets\.E\gets\.G\gets1$ and
+    $\.B\gets\.D\gets\.F\gets\.H\gets8$.
+\endchange
+
+\amendpage 4f7.161 line $-3$ of answer 20 (26.10.24)
+could be secondary \becomes should be secondary
+\endchange
+
+\bugonpage 4f7.161 last line of answer 20 (26.09.05)
+\def\\#1{\hbox{\mc#1}}%
+`2 \\B $u_{10}$ $u_{20}$ $u_{03}$ $u_{13}$ $u_{23}$' \becomes
+`2 \\B $u_{00}$ $u_{10}$ $u_{20}$ $u_{12}$ $u_{22}$'
+\endchange
+
+\bugonpage 4f7.161 next-to-last line of answer 21 (26.09.05)
+`2 \\B $u_{10}$ $u_{20}$ $v_{41}$ $v_{71}$ $v_{72}$ $u_{03}$ $u_{13}$ $u_{23}$'
+\becomes
+`2 \\B $u_{00}$ $u_{10}$ $u_{20}$ $v_{11}$ $v_{21}$ $u_{12}$ $u_{22}$ $v_{13}$'
+\endchange
+
+\bugonpage 4f7.162 replacement for last seven lines of answer 27 (25.09.11)
+\noindent edge in common.
+A~milder violation occurs when $a>b=c>d$, because six faces
+meet at vertex $(1,1,b)$. Four faces meet at that vertex when
+$a>b=d>c$.\par
+But the other cases are fine: {\it Case 1}, $a=b=c\ge d$.
+{\it Case 2}, $a=b>\max(c,d)$.
+{\it Case 3}, $a>b=c=d$.
+{\it Case 4}, $a>b>\max(c,d)$.
+\def\TVP/{{\mc 3VP}}%
+When we take symmetry into account, these cases contribute respectively
+$\bigl({10\choose1}+4{10\choose2},4{10\choose2}+8{10\choose3},4{10\choose2},
+8{10\choose3}+16{10\choose4}\bigr)$ valid \TVP/s, a total of 5830.\par
+(And the $B^4$ histoscapes of $2\times2$ matrices with $a_{ij}<B$
+yield ${2\over3}B^4+O(B^3)$ \TVP/s.)\tighten
+\endchange
+
+\improvepage 4f7.162 line 2 after step Q3 (25.09.11)
+$(x_0,\ldots,x_n)$ such that $x_q=0$ \becomes
+$(x_0,\ldots,x_{q-1},x_{q+1},\ldots,x_n)$
+\endchange
+
+\amendpage 4f7.163 replacement for final three lines of answer 28 (25.09.12)
+\indent About 2.3 teramems of computation yield the
+desired number of $8\times8$ matrices:
+573,350,756,580,609,962,448,490,328,484,980,268,982,588,520,613,841,558.~(Those
+%Altogether 5.73351e+53 3VPs (1547765555361 mems). % double precision fp, 8GB
+%Altogether 573350756580609962 448490328484980268 982588520613841558 3VPs (2298896513170 mems). % 196-bit numbers, 24GB
+``{mems}'' were however longer than usual, because
+24 gigabytes of memory were needed.)\tighten
+\endchange
+
+\bugonpage 4f7.163 in anwer 29 (26.09.13)
+line 7: sum of at most~$n$ \becomes sum of at most~$t$\nl
+line 10: final $(m-i+1)n-j-1$ \becomes final $(m-i+1)n-j+1$
+\endchange
+
+\amendpage 4f7.163 replacement for main display and the rest of answer 29 (25.09.14)
+\noindent
+$$\let\quad=\enspace\pmatrix{
+0&6&4&4&8&4&5&5\cr
+1&3&0&4&5&4&4&1\cr
+6&8&6&8&9&7&5&5\cr
+3&5&2&1&3&1&0&4\cr
+8&6&4&9&6&5&0&1\cr
+5&4&4&9&9&8&9&6\cr
+5&0&3&5&7&1&3&4\cr
+9&0&1&5&5&2&6&6\cr}
+\hskip6em
+\def\epsfsize#1#2{.23#1}
+\vcenter{\epsfbox{\figdir/3d-to-2d.5}}
+$$
+Incidentally, this histoscape has 204 vertices and 104 face polygons. Only
+89 of the vertices are visible in this particular view, and only
+49 of the faces are at least partly visible. There are
+37 {\mc T} {junctions},
+26 {\mc V} junctions,
+41 {\mc W} junctions, and
+22 {\mc Y} junctions. When {half edges} are forced at the {boundary},
+the {line labeling} problem has 16 solutions, because of
+four independent ambiguities in the interior ``canyons''; all but six
+labels are forced.\tighten
+\endchange
+
+\bugonpage 4f7.163 bottom line (25.09.12)
+$(2m+1)\times(2n+1)\times(2t+1)$ \becomes
+$(2m+1)\times(2n+1)\times(2t-1)$
+\endchange
+
+\bugonpage 4f7.164 replacement for lines 2--10 (25.09.12)
+Second, mark all the ``visible'' faces of cubies, by doing the following
+\def\ibar{\bar\imath}\def\jbar{\bar\jmath}\def\kbar{\bar k}%
+three operations for all $(i,j,k)$ with $\ibar\jbar\kbar=111$ and $b_{ijk}=1$:
+If $b_{(i\pm2)jk}=0$, set $b_{(i\pm1)jk}\gets1$;
+if $b_{i(j\pm2)k}=0$, set $b_{i(j\pm1)k}\gets1$;
+if $b_{ij(k\pm2)}=0$, set $b_{ij(k\pm1)}\gets1$.
+(We assume that $b_{ijk}=0$ whenever $i<0$ or $j<0$ or $k<0$ or $i>2m$
+or $j>2n$ or $k>2t-2$.)\par
+Third, mark all the ``visible'' edges, by doing the analogous three operations for
+all $(i,j,k)$ with $\ibar+\jbar+\kbar=2$ and $b_{ijk}=1$:
+If $\ibar=1$ and $b_{(i\pm2)jk}=0$, set $b_{(i\pm1)jk}\gets1$;
+if $\jbar=1$ and $b_{i(j\pm2)k}=0$, set $b_{i(j\pm1)k}\gets1$;
+if $\bar k=1$ and $b_{ij(k\pm2)}=0$, set $b_{ij(k\pm1)}\gets1$.\par
+Fourth, mark all the vertices, by doing those same three operations
+for all $(i,j,k)$ with $\ibar+\jbar+\kbar=1$.\par
+\endchange
+
+\improvepage 4f7.164 last line of answer 30 (25.09.12)
+square torus \becomes square doughnut
+\endchange
+
+\bugonpage 4f7.164 line 5 of answer 31 (25.06.07)
+True \becomes False
+\endchange
+
+\bugonpage 4f7.164 replacement for most of answer 32, continuing to page 165 (26.09.21)
+But this time we need counts \dots \ works beautifully. \becomes\nl
+But this time we need counts for
+each of the $t\falling{n+1}$ choices of {\it distinct\/} elements
+with $0\le x_{t-n-1},\ldots,x_{t-1}<t$, where $t=in+j$
+when starting subroutine~$(i,j)$ and $t=in+j+1$ when finishing.
+(For example, when $m=n=5$, the number of finished counts is only
+$13\falling6=1235520$ when $(i,j)=(2,2)$, but it rises to
+$25\falling6=127512000$ during the last round when $(i,j)=(4,4)$.)\par
+Two ideas make it possible to represent these numerous counts efficiently
+in memory. Every valid partial solution $x_0\ldots x_{t-1}$ at the beginning
+of subroutine~$(i,j)$ can be represented by a sequence $y_1\ldots y_t$,
+where $y_j$ is the number of elements that precede $x_{j-1}$ in the solution
+and are also less than~$x_{j-1}$. Clearly $0\le y_j<j$ for $1\le j\le t$.
+We want to count the partial solutions whose final $n+1$ elements
+$x_{t-n-1}\ldots x_{t-1}$ have given values; and that's the same as
+counting the partial solutions with given values of $y_{t-n}\ldots y_t$.
+For example, if $n=3$ and $t=8$, the final four elements $x_4x_5x_6x_7$
+will be 3142 if and only if $y_5y_6y_7y_8=1132$. 
+Or, going the other way, if $y_5y_6y_7y_8=3142$, then
+$x_4x_5x_6x_7$ must have been 6152. Notice that there are
+$t\falling{n+1}$ possibilities for $y_{t-n}\ldots y_t$.\par
+Every permutation $x_0\ldots x_{t-1}$ of $\{0,\ldots,t-1\}$ yields
+$t+1$ permutations $x'_0\ldots x'_t$ of $\{0,\ldots,t\}$, if
+we choose $x'_t$ arbitrarily
+and then set $x'_j\gets x_j+\[x_j\ge x'_t]$.
+The representations $y'_1\ldots y'_{t+1}$ of those $t+1$ permutations
+are, fortunately, quite simple: We have $y'_j=y_j$ for $1\le j\le t$, and
+$y'_{t+1}=x'_t$. Thus, in our example when $t=8$ and $n=3$, the
+$t+1=9$ values $y'_6y'_7y'_8y'_9$ that are derived from $y_5y_6y_7y_8$
+during round~8 for input to round~9 will simply be
+$y_6y_7y_80$, 
+$y_6y_7y_81$, \dots,
+$y_6y_7y_88$.
+\endchange
+
+\bugonpage 4f7.165 in answer {33(c)} (26.09.13)
+line 5: $V(z)-2/\bigl(\mu^2(\mu^2-z^2)\bigr)$ \becomes $V(z)-2/(\mu^2-z^2)$\nl
+line 6: $O(1/(2\mu)^{2n})$ \becomes $O\bigl(2^{-n}\!/(2\mu)^{2n}\bigr)$
+\endchange
+
+\amendpage 4f7.166 in answer 37 (26.10.23)
+13 signed realizations \becomes 14 signed realizations\nl
+more than four? \becomes more than six?
+\endchange
+
+\bugonpage 4f7.166 line 5 of answer 38 (26.03.08)
+85--120 \becomes 149--176
+\endchange
+
+\bugonpage 4f7.166 line 8 of answer 38 (26.10.22)
+use $(o_1o_2o_3)_8$ \becomes use $(o_1o_2o_3)_2$
+\endchange
+
+\bugonpage 4f7.167 replacement for answer {39(b)} (26.09.13)
+\indent (b) For example, if $\theta$ is the angle at edge $v_0\adj v_1$, where
+$v_0=(0,0,0)$, we have
+$(v_1\?\times v_2)\cdot(v_1\?\times v_3)=
+\pm\,\Vert v_1\?\times v_2\Vert@\Vert v_1\?\times v_3\Vert\cos\theta$.
+Choose `$-$' if interior angle $v_1v_0v_2$ or interior angle $v_1v_0v_3$
+exceeds $180^\circ$.
+Choose $0<\theta<180^\circ$ if edge $v_0\adj v_1$ is concave,
+otherwise $180^\circ\!<\theta<360^\circ$.
+\endchange
+
+\bugonpage 4f7.167 in answer 40 (26.09.13)
+for some $(\alpha,\beta,\gamma)\ne(0,0,0)$; \dots\ must not have
+$\alpha\beta'=\alpha'\beta$. \becomes\nl
+for some $(\alpha,\beta,\gamma)\ne(0,0,0)$.
+Noncollinear edges must not have both $\alpha\beta'=\alpha'\beta$
+and $(x'_0-x_0)\beta=(y'_0-y_0)\alpha$.\par
+\endchange
+
+\amendpage 4f7.168 last line of answer 43 (26.10.22)
+exercise 56 \becomes exercises 272--274
+\endchange
+
+\bugonpage 4f7.168 in answer {47(b)} (26.09.13)
+When $p=4$, we must not have $\sigma_0\ne\sigma_1\ne\sigma_2\ne\sigma_3$.
+\becomes\nl
+When $p=4$, at least three of $\{\sigma_0,\sigma_1,\sigma_2,\sigma_3\}$
+must be equal.
+\endchange
+
+\amendpage 4f7.168 append to last line of answer 47 (26.10.23)
+But {\it not\/} $W\rm(a,b,c)$ or $Y\rm(a,b,c)$.
+\endchange
+
+\bugonpage 4f7.168 last line of answer 44 (26.09.06)
+there will be $t+6v$ \becomes there will be $4t+6v$
+\endchange
+
+\bugonpage 4f7.169 last paragraph of answer 50 (26.11.06)
+This free-boundary-testing algorithm \becomes
+If no inner line has both endpoints on the boundary cycle,
+this free-boundary-testing algorithm
+\endchange
+
+\bugonpage 4f7.170 in answer 55 (26.08.20)
+first line of part (c): Thus $M$ \becomes Thus $M$ or $XMX$\nl
+last three lines: $n$ \becomes $q$\quad (five changes)
+\endchange
+
+\bugonpage 4f7.170 line 8 of answer {55(c)} (26.11.06)
+${}={\rm trace}( A          B^{p_3+1}\ldots B^{p_{m-1}+p_2+4})$ \becomes
+${}={\rm trace}( A          B^{p_3+3}\ldots B^{p_{m-1}+p_2+4})$
+\endchange
+
+\bugonpage 4f7.171 line 2 of answer 58 (26.09.06)
+$w_k=W(v_k,u_{k+1},v_k)$ \becomes $w_k=W(v_{k+1},u_{k-1},v_k)$
+\endchange
+
+\bugonpage 4f7.171 in answer 59 (25.09.15)
+line 2: only 90\% squashed:
+$\vcenter{\def\epsfsize#1#2{.2#1}\epsfbox{\figdir/3d-to-2d.38}}$. \becomes
+% Guenter Rote didn't like that one ... see his letter of 2025.05.24!
+ only 80\% squashed:
+$\vcenter{\epsfbox{\figdir/v4c.4059}}\,$.\nl
+lines 5 and 6: It does not \dots~David''\dash---so HC \becomes\nl
+He aligned the cubes in
+a more symmetrical way, so that the blank region in the middle forms
+a ``{star of David}''; thus the HC
+\endchange
+
+\bugonpage 4f7.172 line $-4$ of answer 61 (26.09.13)
+$-5i-6j-2z+2y)$ in barycentric \becomes
+$-5i-6j-2x+2y)$ in barycentric
+\endchange
+
+\amendpage 4f7.172 in answer 62 (26.09.13)
+line 7: solutions with $x_j$ \becomes solutions with $x_i$\nl
+lines 10--11: $c_{n+1}(0,1)=11c_n(0,0)+12c_n(0,1)+10c_n(1,0)+9c_n(1,1)$ \becomes
+\nl\phantom{lines 10--11: }$c_{n+1}(0,1)=9c_n(0,0)+12c_n(0,1)+10c_n(1,0)+11c_n(1,1)$
+\endchange
+
+\bugonpage 4f7.172 line 3 of answer 63 (26.09.13)
+will corresponds to \becomes will correspond to
+\endchange
+
+\bugonpage 4f7.172 in the chart at bottom of page (26.10.22)
+third column: $\rm m\in B \atop m\succ C$ \becomes $\rm m\in C \atop m\prec B$
+\qquad and
+fourth column: $\rm m\in C \atop m\succ B$ \becomes $\rm m\in B \atop m\prec C$
+\endchange
+
+\bugonpage 4f7.174 last line of answer 68 (25.06.07)
+$1\adj(m-1)$ \becomes $0\adj(m-1)$
+\endchange
+
+\bugonpage 4f7.174 line 9 of answer 73 (26.09.13)
+In step P1, set $p\gets0$ and \becomes
+In step P1, set $p\gets1$ and set
+\endchange
+
+\bugonpage 4f7.175 near the top (26.09.13)
+line 3: jump to the second sentence of step~P5 \becomes
+jump to step~P5\nl
+lines 5--6: Set $z\gets2$,
+$s\gets1$, $\beta_1\gets\alpha_1$, $o_1\gets0$, $\.{LOC($\alpha_1$)}\gets z$.
+\becomes
+Set $s\gets1$, $\beta_1\gets\alpha_1$, $o_1\gets0$,
+$\.{LOC($\alpha_1$)}\gets 2$, $z\gets3$.
+\endchange
+
+\amendpage 4f7.175 replacement for answer 74 (26.09.06)
+\ans74. (a) By making small perturbations, we may assume that the points
+$p_1\ldots p_{2m}=(x_1,0)\ldots(x_{2m},0)$ have {\it distinct\/} $x$'s.
+We can also assume that $x_1>x_2<x_3>\cdots<x_{2m-1}>x_{2m}$.
+For if $x_k$ lies between $x_{k-1}$ and~$x_{k+1}$, we get a longer path
+by changing $p_1\ldots p_{2m}$ to $p_1\ldots p_{k-1}p_{k+1}\ldots p_{2m}p_k$.
+The path length $(x_1-x_2)+(x_3-x_2)+\cdots+(x_{2m-1}-x_{2m})=
+2\sum_{k=1}^m x_{2k-1}-2\sum_{k=1}^m x_{2k}-x_1+x_{2m}$ is therefore
+maximized when $x_{2k}<x_{2m}<x_1<x_{2k+1}$ for $1\le k<m$.\par
+Similarly, the {longest {\it cycle\/}} $(p_1\ldots p_{2m})$
+has length $2\!\sum\!T-2\!\sum\!S$, when the sets $S$ and $T$ are
+respectively the $m$ smallest $x$'s and the $m$ largest $x$'s.\par
+(b) A graceful permutation with $p_{2m}=p_1+m$ yields a cycle $(p_1\ldots p_{2m})$
+of length $1+\cdots+(2m{-}1)+(p_{2m}{-}p_1)=2m^2$, which is maximum because
+$\sum\!T-\sum\!S=m^2$.\par
+(c) The path length is $2\!\sum\!T-p_{2m}-2\!\sum\!S+p_1=
+1+\cdots+(2m{-}1)=2m^2-m$.
+\endchange
+
+\bugonpage 4f7.176 line 2 {(which is now line $-2$ of page 175)} (26.09.04)
+$(d,m-2d+2)$-set \becomes $(d,m-2d)$-set
+\endchange
+
+\bugonpage 4f7.176 lines 3--6 of answer 78 (26.09.06)
+(v)~$x_{11}=5$. \dots\ to level 7.] \becomes
+(v)~$x_{11}=5$;
+(vi)~$x_{51}=3$, $x_{61}=m-2$.\tighten\par
+(b) Now there's also (vii)~$x_{61}=3$, $x_{71}=m@@{-}@@2$.
+[All of these cases will take us through level 6 to level 7, except that
+(vi) takes us to level~8.]\par
+\endchange
+
+\bugonpage 4f7.176 line $-2$ of answer 80 (26.10.13)
+on level 16 \becomes on level 15
+\endchange
+
+\amendpage 4f7.176 replacement for answer 81 (26.10.10)
+\ans81. For example, the numbers are 1, 177, 12754, 164273 for $n=1$, 2, 3,~4;
+and an instance of $K_6\sqprod P_4$ is exhibited in Fig.~\fig108/.
+But $n$ cannot be very large (see page 283).
+\endchange
+
+\amendpage 4f7.177 append new sentence to answer 85 (26.08.20)
+[Well, when $n=r=3$ we can also transpose the matrix, because $K_3=C_3$.]
+\endchange
+
+\bugonpage 4f7.177 the display on line 2 {(which now is line $-1$ of page 176)} (26.09.06)
+22 21 \hbox to1em{\hfil0\hfil} 27 13 \becomes
+23 21 \hbox to1em{\hfil0\hfil} 27 13\nl
+39 36 \hbox to1em{\hfil2\hfil} 34 \hbox to1em{\hfil7\hfil} 25 32 \becomes
+38 36 \hbox to1em{\hfil2\hfil} 34 \hbox to1em{\hfil7\hfil} 25 32
+\endchange
+
+\bugonpage 4f7.177 in answer 89 (26.09.06)
+(But every \dots\ Theorem S.) \becomes
+(But almost every graph with four edges
+and $\le5$ vertices {\it is\/} graceful; see the list following
+Theorem~S. The sole exception is $K_3\oplus K_2$.)
+\endchange
+
+\bugonpage 4f7.178 last lines of answer 92 (26.09.06)
+\vadjust{\vskip2pt}%
+become $6\over6$, $6840\over6840$, \dots\ ($\approx.0392\cdot16!$) \becomes\nl
+become
+$6\over6$,
+$2930\over2930$,
+$398152\over398216$,
+$14001650\over14019440$,
+\vadjust{\vskip2pt}%
+$170699068\over172194428$,
+$870686444\over901875052$,
+$2007559248\over2224038856$,
+$2052771274\over2633327232$,
+$802464422\over1405365422$,
+$73141564\over263014588$;
+7614236170 altogether
+($\approx.000364\cdot16!$)
+\endchange
+
+\bugonpage 4f7.178 in answer 93 (26.09.16)
+As of 2024, \dots\ $(243,18)$.) \becomes
+As of 2026, the most tantalizing unknown cases are
+$(m,r)=(200,16)$ and $(243,18)$; Shisheng {Li} has
+proved that the case $(192,16)$ is impossible.)
+\endchange
+
+\bugonpage 4f7.178 in answer 94 (26.09.06)
+line 8: 14, 19. Missing \becomes 14, 18. Missing\nl
+line 9: $3C_3\oplus C_7$ \becomes $4C_3\oplus C_4$, $3C_3\oplus C_7$
+\endchange
+
+\bugonpage 4f7.178 last line of answer 94 (26.09.10)
+(311, 1547, 3208, 3510, 3651, 3532, 3241, 1554, 292) \becomes
+(292, 1554, 3241, 3532, 3651, 3510, 3208, 1547, 311) 
+\endchange
+
+\bugonpage 4f7.179 in second-last paragraph of answer 95 (26.10.22)
+{\sl J\'anos Bolyai\/ \bf18} (1976), 697--703 \becomes
+{\sl J\'anos Bolyai\/ \bf18} (1978), 697--703
+\endchange
+
+\amendpage 4f7.179 last lines of answer 95 (26.09.05)
+The one for labels $\{0, 1, 2, 3, 5, 6, 7, 10, 11, 14, 15, 16, 18, 21\}$ \becomes
+\nl\hskip5em
+The one for labels $\{0, 3, 5, 6, 7, 10, 11, 14, 15, 16, 18, 19, 20, 21\}$\nl
+and illustration $(*{**}*)$ becomes
+$$\vcenter{\epsfbox{\figdir/v4c.64}}$$
+\endchange
+
+\bugonpage 4f7.180 near the end of answer 97 (26.09.13)
+line $-5$: $K_1\adj G'_{14}$, $2K_1\adj G_9$ \becomes
+\vadjust{\vskip-6pt}%
+$K_1\adj G_{15}$ $K_2\adj G_9$\nl
+line $-3$: $G'_{14}$ in the array of graphs should be replaced
+by $G_{15}$, which is $\vcenter{\epsfbox{\figdir/v4c.75}}\,$.
+\endchange
+
+\bugonpage 4f7.181 in answer 100 (26.09.13)
+line 12: $\id{lt}[k]=-1$ and $\id{lu}[k]$ is undefined \becomes
+         $\id{lu}[k]=-1$ and $\id{lt}[k]$ is undefined\nl
+line 17: we set $v\gets\id{lv}[j]$ \becomes
+         we set $v\gets\id{lt}[j]$\nl
+line 18: all $v\adj w$ with $\id{lt}[w]<0$ \becomes
+         all $v\adj w$ with $\id{vt}[w]<0$
+\endchange
+
+\bugonpage 4f7.181 replacement for the illustration in answer {101(a)} (26.09.14)
+$\def\epsfsize#1#2{.4#1}
+\vcenter{\epsfbox{\figdir/v4c.419}}$
+\endchange
+
+\amendpage 4f7.182 replacement for answer 106 (26.10.10)
+\ans106. (This function $\tau(n)$ was
+introduced by A.~{Kotzig}, who computed it by hand for $n\le6$ in 1984.)
+For $n=1$, 2, \dots, we have $\tau(n)=1$, 2, 4, 12, 40, 164, 752, 4020,
+\dots\ . See page 283 for the outline of a proof that
+$\ln(\tau(n)/n!)=n\ln{2\over\pi}+O(\log n)^4$.
+\endchange
+
+\bugonpage 4f7.183 replacement for answer {109(a)} (26.09.22)
+\ans109. (a) Let $\Delta=2^{n-1}\!+2^{n-2}$. If $0\alpha=g(2k)$ has
+even {parity}, then $l(0\alpha)=a_k$ and $l(\alpha\oplus\Delta)=
+a_{k+2^{n-2}}=a_k+a_{2^{n-2}}$, because $g(2k+2^{n-1})=g(2k)\oplus\Delta$.
+If $0\beta=g(2k+1)$ has odd parity, then $l(0\beta)=m-k-a_k$ and
+$l(\beta\oplus\Delta)=m-k-2^{n-2}-a_{k+2^{n-2}}=
+l(0\beta)-2^{n-2}-a_{2^{n-2}}$. So every edge label $l(0\beta)-l(0\alpha)$
+has a corresponding edge label $l(\beta\oplus\Delta)-l(\alpha\oplus\Delta)$
+that is $2^{n-2}+2a_{2^{n-2}}$ smaller:
+$L_1=L_0-2^{n-2}-2a_{2^{n-2}}$.
+\endchange
+
+\bugonpage 4f7.183 line 7 of answer 111 (26.09.04)
+$5\adj7\adj0$ \becomes $5\adj7\adj6\adj0$
+\endchange
+
+\bugonpage 4f7.184 in answer 114 (26.09.13)
+line 5: Rotate by $90^\circ$ \becomes
+ Rotate by~$45^\circ$ and shrink by $\sqrt2$\nl
+line 10: upper left or lower right \becomes lower left or upper right
+\endchange
+
+\amendpage 4f7.184 line 3 of answer 115 (25.12.28)
+$m_{s+t+1}$ \becomes $m=m_{s+t+1}$
+\endchange
+
+\amendpage 4f7.185 line 1 of answer 116 (26.09.13)
+applies to P, Q, V, W, and Z \becomes
+applies to P, Q, S, V, W, and Z
+\endchange
+
+\bugonpage 4f7.186 line 3 of answer 120 (26.09.13)
+holders of arc labels \becomes holders of vertex labels
+\endchange
+
+\bugonpage 4f7.188 in answer 127 (26.09.04)
+line 2: 123(c) yields respectively (46, 48, 14 \becomes
+        123(a) yields respectively (46, 24, 14\nl
+line 3: $d=4$ \becomes $d\in\{2,4\}$
+\endchange
+
+\bugonpage 4f7.188 reverse all arcs in the diagram for answer 128 (26.10.22)
+\noindent$$\def\epsfsize#1#2{.7#1}\vcenter{\epsfbox{\figdir/v4c.92}}$$
+\endchange
+
+\bugonpage 4f7.189 line 8 of answer 137 (26.09.13)
+${\rm C}^{\prime T}=\rm B$ \becomes
+${\rm C}^{\prime T}=\rm B'$
+\endchange
+
+\bugonpage 4f7.189 last lines of answer 137 (26.11.06)
+no other cyclic \dots\ for $n\le10^{10}$ \becomes
+no cyclic difference sets with $\lambda=2$ exist for $9<n\le10^{10}$, except
+perhaps when $n$ is 47433, 86013, 890196, 1120521, 1767189, or 937097469
+\endchange
+
+\bugonpage 4f7.189 in answer 138 (26.10.26)
+line 3: (1013, 26, 4, 1) \becomes (1015, 24, 4, 1) \nl
+line 4: only $2K_2$, $L_{3,4}$, $K_6$, \becomes
+only $2K_2$, $2K_2\oplus P_3$, $K_6$,
+\endchange
+
+\bugonpage 4f7.190 deleting an erroneous comment in answer 142 (26.09.13)
+that 43 copies of $K_7$ \dots\ \ On the other hand, 29 copies \becomes
+that 29 copies
+\endchange
+
+\bugonpage 4f7.191 line 1 of answer 151 (26.06.23)
+${n_1\choose2}+{n_2\choose2}+\cdots+{n_r\choose2}$ \becomes\nl
+$n_1n_2\ldots n_r(n_1+n_2+\cdots+n_r-r)/2$; it's $(n_1+n_2+\cdots+n_r-r)$-regular
+\endchange
+
+\bugonpage 4f7.191 line 1 (26.09.13)
+$\pi\losup{(p^3-2)v}\}$ \becomes $\pi\losup{(p^e-2)v}\}$
+\endchange
+
+\bugonpage 4f7.191 line 5 of answer 151 (26.04.15)
+$j=k$ \becomes $j=k$ and $y_j\ne z_j$
+\endchange
+
+\amendpage 4f7.192 replacement for the last paragraph of answer 155 (26.06.24)
+\indent (See page 284 for further information.)
+\endchange
+
+\bugonpage 4f7.193 line 7 (26.08.20)
+$t'=x_{ih}$ \becomes $t'=x_{hk}$
+\endchange
+
+\bugonpage 4f7.193 line $-3$ of answer 157 (26.08.20)
+$\{u,v\}\cup\{u'',v''\}$ \becomes $\{u\losub k,v\losub k\}\cap\{u''_k,v''_k\}$
+\endchange
+
+\bugonpage 4f7.193 replacement for answer 159{(b)} (26.09.05)
+\indent(b) There are essentially only five other possibilities:
+$$\catcode`\!\active \def!{{*}}
+\openup-.5\jot\displaylines{
+l(0)=0000,\ l(1)=1000,\ l(2)=110!,\ l(3)=!!11,\ l(4)=0001;\cr
+l(0)=0000,\ l(1)=100!,\ l(2)=11!!,\ l(3)=01!1,\ l(4)=001!;\cr
+l(0)=0000,\ l(1)=1!00,\ l(2)=!101,\ l(3)=011!,\ l(4)=001!;\cr
+l(0)=0000,\ l(1)=1!0!,\ l(2)=0101,\ l(3)=011!,\ l(4)=001!;\cr
+l(0)=000!,\ l(1)=100!,\ l(2)=1!10,\ l(3)=!111,\ l(4)=010!.\cr
+}$$\par
+\endchange
+
+\bugonpage 4f7.194 in answer {159(f)} (26.11.06)
+first line: Change `?'\ to (`$*$',$\,$`0') \becomes 
+Change `?'\ to (`0',`$*$')\nl
+line 9: transitions `10' before the 0 at $x_p$ \becomes
+        transitions `01' before the 0 at $x_p$
+\endchange
+
+\bugonpage 4f7.194 first line of answer 164 (26.08.20)
+$6n+{n\choose 2}$ edges \becomes $6n+2{n\choose2}$ edges
+\endchange
+
+\bugonpage 4f7.195 last line of answer 164 (26.08.20)
+$6n+{n\choose 2}$ edges \becomes $6n+2{n\choose2}$ edges
+\endchange
+
+\amendpage 4f7.196 line 1 of answer 168 (26.09.13)
+(a,\thinspace b) Both equivalences are easily proved. \becomes
+The proof is easy.
+\endchange
+
+\bugonpage 4f7.196 replacement for answer 169 (26.09.13)
+\ans169. $\Longrightarrow$ is clear; but $\Longleftarrow$ fails when
+$G=P_3$ and $H=K_3$.
+\endchange
+
+\amendpage 4f7.196 in answer 172 (26.09.14)
+change $\delta$ to $\epsilon$ everywhere (nine changes)
+\endchange
+
+\amendpage 4f7.196 last line of answer 173 (26.09.05)
+(But \eq(52) remains connected when any two edges are cut.) \becomes\nl
+(See page 284 for further information.)
+\endchange
+
+\bugonpage 4f7.197 line 2 of answer 181 (26.09.05)
+one of $4\cdot 9$ \becomes one of $4\cdot 3$
+\endchange
+
+\bugonpage 4f7.197 in answer 182 (26.09.05)
+$P_3\sqprod P_0$ \becomes $P_3\sqprod P_1$
+\endchange
+
+\bugonpage 4f7.197 in answer 184 (26.09.13)
+$\vcenter{\epsfbox{\figdir/v4c.144}}\stremb\;\.{USA}$\quad \becomes
+$\vcenter{\epsfbox{\figdir/v4c.144}}\emb\;\.{USA}$
+\endchange
+
+\bugonpage 4f7.197 line $-2$ of answer 185 (26.10.22)
+$x_i\in T$ \becomes $x_i\dadj y_{j_i}\in T$
+\endchange
+
+\bugonpage 4f7.198 line 1 of answer {186(e)} (26.09.13)
+disjoint subsets of $\{1,\ldots,n\}$ \becomes
+disjoint subsets of $\{1,\ldots,m\}$
+\endchange
+
+\bugonpage 4f7.198 last line of answer {186(g)} (26.10.22)
+singleton domain. \becomes
+singleton domain or when $j$ doesn't belong to any domain.
+\endchange
+
+\bugonpage 4f7.198 line $-9$ of answer 186 (26.08.20)
+$x_i\dadj y_j$ \becomes $x_i\dadj x_j$
+\endchange
+
+\bugonpage 4f7.199 first line of answer 190 (26.09.13)
+$8\cdot1$, $32\cdot1$, 0 \becomes
+$8\cdot1$, $16\cdot2$, 0 
+\endchange
+
+\amendpage 4f7.199 at end of answer 193 (26.09.06)
+is $d^{P_2}_G(v)+\[d^{P_3}_G(v)>0]$ \becomes
+can have any value between
+$d^{P_2}_G(v)\,$ and $\,d^{P_2}_G(v)+d^{P_3}_G(v)$, inclusive
+\endchange
+
+\bugonpage 4f7.199 in answer 194 (26.09.10)
+(vi)~(0, 0, 0, 2, 4, 4, 2, 2)\becomes
+(vi)~(0, 0, 0, 2, 4, 4, 2, 0)
+\endchange
+
+\bugonpage 4f7.200 in answer 200 (26.08.20)
+map $v\mapsto s$ \becomes map $s\mapsto v$\nl
+$w\mapsto s$ \becomes $t\mapsto w$
+\endchange
+
+\bugonpage 4f7.200 in answer {201(b)} (26.09.13)
+line 3: Initially $t_j=u_j=j$ \becomes Initially $s_0=0$ and $t_j=u_j=j$\nl
+line 4: $l\gets l+1$, $k'\gets t_l$ \becomes
+  $l\gets l+1$, $s_l\gets\max(s_{l-1},l)$, $k'\gets t_l$\nl
+lines 7--8: No changes to the $t$ and $u$ arrays
+need to be made when backtracking. \becomes\nl
+\phantom{lines 7--8: }%
+Backtracking must sometimes unswap to restore the proper state
+\endchange
+
+\bugonpage 4f7.200 in answer 203 (26.09.13)
+line 8: $u\adj v$ in~$H^S$ \becomes $u\adj v$ in~$G^S$\nl
+line 18: $v\dadj u$ in~$H^S$ \becomes $v\dadj u$ in~$G^S$
+\endchange
+
+\bugonpage 4f7.201 in answer 205{(a)} (26.09.06)
+line 2: (2, 13, 16, 3) \becomes (2, 13, 15, 4, 3)\nl
+line 3: $(4,7)$, $(6,6)$ \becomes $(4,7)$, $(5,6)$, $(6,6)$
+line 7: 16 each. \becomes 16 each.
+[N.~Beluhov has generalized (v) to leapers in
+\arXiv:2503.18700 [math.CO] (2025), 12~pages.]
+\endchange
+
+\bugonpage 4f7.201 replacement for answer {205(a) and 205(b)} (26.10.22)
+\indent
+(b) Every extremal solution is shown in (vii)--(xiii) of Fig.~$\!$\fig A--14/.\par
+(c) Cases (xiv) and (xv) are two of three essentially different
+solutions for $n=20$.\par
+\endchange
+
+\bugonpage 4f7.201 replacement for beginning of answer {205(f)} (26.09.13)
+(f) Case (xviii) is one of three essentially different embeddings for
+$n=2$, and it's the only strict embedding among those three.
+\endchange
+
+\bugonpage 4f7.202 lines $-11$ and $-10$ (26.09.14)
+In this case the optimum solutions for $13\le n\le 16$ all occur when
+$p_1p_2p_3p_4$ is the zigzag path shown as `{\bf1}~1~1~1'; \becomes
+In this case the zigzag path shown as `{\bf1}~1~1~1' gives
+an optimum solution for $13\le t\le 16$;
+\endchange
+
+\bugonpage 4f7.202 replacement for Fig.\ A--14{(xiv)} (26.10.22)
+\noindent$$\vcenter{\epsfbox{\figdir/v4c.5014}}$$
+\endchange
+
+\bugonpage 4f7.203 replacement for middle top grid of Fig.\ A--15 (26.09.14)
+$\catcode`\+\active \def+{\fivebf\unskip}
+\vcenter{\hbox{\vrule\vbox{\hrule\kern2pt\fiverm\baselineskip=6pt
+           \hbox{\kern1pt\vbox{\halign{&\hbox to8.5pt{\hss#\hss}\cr
+   &   &   &   & 14&   &   & 11&   &   &  4&   &   &  1&   \cr
+   &   &+14& 16&   &+11& 13&   &+ 4& 10&   &+ 1&  3&   &   \cr
+   &+16& 18& 14&+13& 15& 11&+10& 12&  4&+ 3&5  &  1&   &  2\cr
++18&   & 16&+15& 17& 13&+12& 30& 10&+ 5&  9&  3&+ 2&6  &   \cr
+   & 18&+17& 19& 15&+30& 28& 12&+ 9& 31&  5&+ 6&  8&  2&   \cr
+   &+19& 21& 17&+28& 26& 30&+31& 29&  9&+ 8& 32&  6&   &  7\cr
++21&   & 19&+26& 20& 28&+29& 27& 31&+32& 36&  8&+ 7& 33&   \cr
+   & 21&+20& 22& 26&+27& 25& 29&+36&   & 32&+33& 35&  7&   \cr
+   &+22& 52& 20&+25& 23& 27&   & 44& 36&+35& 37& 33&   & 34\cr
++52&   & 22&+23& 51& 25&+44& 24&   &+37& 43& 35&+34& 38&   \cr
+   & 52&+51& 53& 23&+24& 48& 44&+43& 45& 37&+38& 40& 34&   \cr
+   &+53& 55& 51&+48& 50& 24&+45& 47& 43&+40& 42& 38&   & 39\cr
++55&   & 53&+50& 54& 48&+47& 49& 45&+42& 46& 40&+39& 41&   \cr
+   & 55&+54&   & 50&+49&   & 47&+46&   & 42&+41&   & 39&   \cr
+   &   &   & 54&   &   & 49&   &   & 46&   &   & 41&   &   \cr
+}}\kern1pt}\kern2pt\hrule}\vrule}}$
+\endchange
+
+\bugonpage 4f7.203 just before the four displayed solutions in answer 207 (26.09.14)
+exactly $4\cdot23$ solutions, like the fourth, satisfy (ii) but not~(iii).
+And $32\cdot991$ have {central symmetry}: \becomes
+exactly $8\cdot22$ solutions, like the fourth, satisfy (ii) but not~(iii).
+And $32\cdot999$ have {central symmetry}:
+\endchange
+
+\bugonpage 4f7.204 line 1 (26.09.04)
+171569126 \becomes 171569216
+\endchange
+
+\bugonpage 4f7.204 line $-3$ of answer 210 (26.08.20)
+$1+1+2+2+2$ \becomes $1+2+2+2+2$
+\endchange
+
+\amendpage 4f7.205 line $-2$ of answer 211 (26.09.07)
+F.~{Stappers} and J.~{Trimble}, have respectively 45 and 77 edges.
+\becomes \nl
+S.~{Li} and J.~{Trimble},
+have respectively 41 and 77 edges. (See page 285.)
+\endchange
+
+\amendpage 4f7.205 line 7 of answer 212 (26.09.13)
+Given a digraph \becomes Given an acyclic digraph
+\endchange
+
+\bugonpage 4f7.205 replacement for answer 213{(a)} (26.08.27)
+\ans213. (a) The answer is unique, except for automorphisms of $S$ and $T$:
+\hangindent-70pt\hangafter0
+{\parfillskip=0pt\hfil
+ \smash{\lower46pt\rlap{\enspace
+   \def\epsfsize#1#2{.56#1}\epsfbox{\figdir/v4c.122}}}\tighten\par}
+\nobreak\vskip5\baselineskip
+\endchange
+
+\bugonpage 4f7.206 in the first two lines of the \.{sol} matrix (25.12.28)
+\font\smalltt=cmtt8 scaled 700
+$\scriptscriptstyle u$ \becomes {\smalltt UERT}\nl
+$\scriptscriptstyle v$ \becomes {\smalltt VERT}
+\endchange
+
+\bugonpage 4f7.206 line 3 of answer 214 (26.09.05)
+$S=K_{1,12}$ \becomes $S=K_{1,11}$
+\endchange
+
+\bugonpage 4f7.207 replacement for last paragraph of answer 223 (26.09.05)
+\indent
+To go from the representation of triangle $\alpha$ to its three vertices
+$\alpha0$, $\alpha1$, or $\alpha2$,
+add respectively $(-1,1,-1)$, $(-1,-1,1)$, or $(1,-1,-1)$.
+The corner points are $0\ldots00\mapsto(-2^{n-1},2^n,-2^{n-1})$;
+$1\ldots 11\mapsto(-2^{n-1},0,2^{n-1})$; and
+$2\ldots 22\mapsto(2^{n-1},0,-2^{n-1})$.\par
+\endchange
+
+%\bugonpage 4f7.208 line 4 of answer 227 (26.07.02)
+%written $11\adj00$ \becomes written $11\adj10$
+%\endchange
+
+\amendpage 4f7.208 replacement for answer 227 (26.07.04)
+\ans227. (Solution by Filip {Stappers} and Shisheng {Li}.) Each of the $2^{3^n}$
+spanning subgraphs $G$ of $S_n^{@(3)}$ can be assigned one of 8 types
+$T=t_0t_1t_2$,
+where $t_j=[$some 3-coloring of~$G$ makes $c(j)=c((j+1)\mod3)$] % \[
+and $c(j)$ denotes the color of corner~$j$. Let $A_n(T)$ be the set of smallest
+spanning subgraphs of type~$T$. The problem is to find $A_n(011)$.\par
+As a warmup, the reader is invited to deduce that, if any edge of~$S_n^{@(3)}$
+is removed, there's a 3-coloring for which $\vert\{c_0,c_1,c_2\}\vert=2$.\par
+The recursive constructions on page~285 imply that $A_n(011)$
+contains exactly $2^{n-1}$ subgraphs, each obtained by
+removing exactly $2^{n-1}\!+1$ edges.
+\endchange
+
+\amendpage 4f7.209 replacement for answer 231 (26.09.08)
+\ans231. No; in fact, a linear refutation exists. See page 285.
+\endchange
+
+\amendpage 4f7.209 replacement for answer 233 (26.09.25)
+\ans233. We can remove the nine edges
+$a_0\adj b_1$,
+$e_0\adj d_1$,
+$f_0\adj c_1$,
+$a_1\adj b_1$,
+$b_1\adj c_1$,
+$b_1\adj d_1$,
+$c_1\adj d_1$,
+$c_1\adj e_1$,
+$d_1\adj f_1$.
+In September 2026, S.~{Li} and A.~{Windsor} independently proved
+that $L(J_q)$ minus any 10 edges is 3-colorable, for all odd $q>3$.
+\endchange
+
+\bugonpage 4f7.209 line 9 of answer 240 (26.08.20)
+with $j$ external nodes \becomes with $d$ external nodes
+\endchange
+
+\bugonpage 4f7.210 line 4 (26.09.05)
+$(\bar u_j\lor v_1\lor\cdots\lor v_{j-1}\lor v_{j+1}\lor\cdots\lor v_{d-1})$
+\becomes
+$(\bar u_j\lor v_0\lor\cdots\lor v_{j-1}\lor v_{j+1}\lor\cdots\lor v_{d-1})$
+\endchange
+
+\bugonpage 4f7.210 in answer 241 (226.09.13)
+line $-3$: $(u\losup3\lor v\losup3\lor w\losup3)$ \becomes
+           $(u\losup2\lor v\losup2\lor w\losup2)$\nl
+line $-2$: $\{33,34,51\}$ \becomes $\{32,34,51\}$\nl
+line $-1$: $\{33,42\}$ \becomes $\{33,42,51\}$
+\endchange
+
+\bugonpage 4f7.211 line 12 of answer 247 (26.09.04)
+105~M$\mu$ when $n=8$ \becomes 10~M$\mu$ when $n=8$ 
+\endchange
+
+\bugonpage 4f7.212 last line of answer 254 (26.09.05)
+The reduced encoding without \becomes
+The direct  encoding without
+\endchange
+
+\bugonpage 4f7.212 line 5 of answer 255 (26.09.13)
+with $(\bar u_c\?\lor\bar u_b)$ \becomes
+with $(\bar v_c\?\lor\bar v_b)$
+\endchange
+
+\amendpage 4f7.214 line 5 of answer 267 (26.09.13)
+$c$ is unary or $q=1$ after \becomes
+$\.{STAMP($c$)}=0$ or $q=1$, after
+\endchange
+
+\bugonpage 4f7.214 in answer 268 (26.09.13)
+lines 8--9: A stack \dots\ domains. \becomes
+A stack $S_0$, $S_1$, \dots\ holds bindings that have been removed from
+their current domains. The original size of variable $v$'s domain is denoted by
+$\vert D_v\vert$; the current size is \.{D($v$)}.\nl
+line 10: Also set \becomes Set $\.{D($v$)}\gets\vert D_v\vert$ for all
+variables~$v$. Also set\nl
+line 17: $s\gets s+1$. \becomes
+$s\gets s+1$, $\.{D($v$)}\gets\.{D($v$)}-1$, and
+terminate with unsatisfiability if $\.{D($v$)}=0$.
+\endchange
+
+\bugonpage 4f7.215 in step H5 (26.09.13)
+Set $\.{IN($\beta$)}\gets0$ and \dots \ $s\gets s+1$. \becomes
+Set $\.{IN($\beta$)}\gets0$,
+$S_s\gets\beta$, $s\gets s+1$, $\.{D($w$)}\gets\.{D($w$)}-1$, and
+terminate with unsatisfiability if $\.{D($w$)}=0$.
+\endchange
+
+\bugonpage 4f7.216 lines 7--9 of answer 272 (26.09.13)
+After 48 domain values \dots\ The final \becomes
+After 34 domain values are immediately ruled out,
+17 further deductions by the Horn-core method of exercise 268 lead to
+consistent domains. (For example,
+$\rm\overline{a{@=@}3}\Rightarrow\overline{b{@=@}3}$;
+$\rm\overline{i{@=@}3}\Rightarrow\overline{j{@=@}1}$.)
+The final
+\endchange
+
+\bugonpage 4f7.217 line 7 (26.09.06)
+$S=\sum_{j=0}^{d'-1}(1-pq^j)^d\!/p$ \becomes
+$S=\sum_{j=0}^{d'-1}\bigl(1-(1-pq^j)^d\bigr)/p$
+\endchange
+
+\amendpage 4f7.217 replacement for answer {277(b)} (26.10.02)
+(b) Do the inner loop only for values of $j$ with $s'_j=0$.
+Then, if that loop ends with $s_i=0$, do another loop on~$j$, but
+only for values of~$j$ with $m_{ij}=0$ (equivalently $s'_j=1$).\tighten\par
+[This algorithm is due to
+M.~R.~C. {van Dongen}; see Fig.\ 7.3 in his Ph.D. thesis (Cork:\ National
+Univ.\ of Ireland, 2002). It doesn't change the expected number of probes
+in Pass~1; but it increases the expected number of column supports that are
+found on that pass.]
+\endchange
+
+\bugonpage 4f7.217 last column of {`mean cost (a)' in answer 277(c)} (26.09.06)
+210 \becomes 220
+\endchange
+
+\amendpage 4f7.217 replacement for answer 278 (26.10.02)
+\ans278. It's best to rewrite the algorithm from scratch, changing the order
+of operations in order to illustrate its hidden symmetry.
+The new formulation appears on page 285.\par
+Marc {van Dongen} has observed that an optimum algorithm for this
+problem, among all methods that access the entries $r_{ij}$ in any
+order whatsoever, will query
+$r_{ij}$ only when either (i)~both $s\losub i$ and $s'_j$ are
+unknown, or (ii)~one of them is known but not the other. Every optimum
+algorithm can be assumed to make all of its type~(i) queries first, because
+(ii) followed by~(i) is never better than (i)~followed by~(ii).
+In October 2024, he announced that a delicate
+analysis proves that Algorithm L on page 285 does indeed
+minimize the expected cost. [To appear.] 
+\endchange
+
+\bugonpage 4f7.217 line 3 of answer {279(e)} (26.09.13)
+answer 268 \becomes answer 269
+\endchange
+
+\amendpage 4f7.218 append new paragraph to end of answer 280 (26.09.14)
+\indent (d) An interesting one-to-many correspondence is discussed on
+page 286.
+\endchange
+
+\amendpage 4f7.218 replacement for answer 281 (26.09.14)
+\ans281. Observing that $C_{m,n}\le C_{2,n}\le C_{m,n}+m$,
+Svante {Janson}
+[{\sl Random Structures \& Algorithms\/ \bf64} (2024), 768--803]
+ has proved the asymptotic formula $C_{m,n}\sim{3\over8}\sqrt{\pi^3n}$
+for fixed $m\ge2$ as $n\to\infty$.
+He has also obtained formulas for the higher moments.
+\endchange
+
+\bugonpage 4f7.218 replacement for answer 282 (26.09.13)
+\ans282. \begingroup\advance\thickmuskip-2mu
+Let $y_k=(x_{(k+1)\mod n}-x_k)\mod d$ for $0\le k<n$. 
+Then $(y_0+\cdots+y_{n-1})\mod d=\nobreak0$. Each binary string $y$ with
+$\nu y=dk$ has $d$ choices of $x_0$, so the answer is
+$d\sum_k{n\choose dk}$.\tighten\par\endgroup
+\endchange
+
+\bugonpage 4f7.218 line 2 of answer 283 (26.09.13)
+$D_{j+1}=\{x_j,x_{j+1}\}$ \becomes
+$D_{j+1}=\{x_j,x_j+1\}$
+\endchange
+
+\amendpage 4f7.220 line 16 (26.09.13)
+And there's a sharper bound $\max(N-C^+,s)$, \becomes
+In fact we have $d\le \max(N-C^+,s)$ in every solution,
+\endchange
+
+\amendpage 4f7.220 replacement for opening paragraphs of answer 293 and its gallery (26.09.13)
+
+\ans293. We save a factor of roughly 8 by removing {symmetry}. Each potential
+puzzle with $k$ clues leads to $k$ potential puzzles with one fewer clue,
+until we reach invalid cases that are matched by more than one fillomino
+pattern\dash---including patterns that have labels greater than~5.\tighten\par
+All told we obtain 966010 nonisomorphic minimal $4\times4$ puzzles with the
+stated solutions, of which (964667, 1333, 10, 0) have (1, 2, 4, 8)-fold
+symmetry. Exactly (1124, 56682, 384050, 391450, 107848, 20818, 3551, 430, 57)
+of them have (4, 5, \dots, 12) clues.\tighten\par
+\bigskip
+\begingroup\catcode`\.\active \chardef.=32
+\def\\#1/#2/#3/#4/#5/{\vbox{\halign{\hfil##\hfil\cr
+        \vbox{\eightpoint\eighttt\halign{&\kern1pt##\cr#2\cr#3\cr#4\cr#5\cr}}\cr
+        \rm(#1)\cr}}}
+\line{\kern-5pt
+      \\i/4&.&.&./.&.&.&4/1&.&.&./.&.&.&3/ \hfil
+     \\ii/4&.&.&./.&.&.&4/1&.&.&./.&.&.&2/ \hfil
+    \\iii/4&.&.&./.&.&.&4/2&.&.&./.&.&.&2/ \hfil
+     \\iv/4&.&.&./.&.&.&4/2&.&.&./.&.&.&5/ \hfil
+      \\v/.&.&.&1/.&1&5&./.&5&1&./1&.&.&./ \hfil
+     \\vi/.&.&.&3/.&.&3&./.&3&.&./3&.&3&./ \hfil
+    \\vii/.&.&5&./.&5&.&5/5&.&5&./5&.&5&./ \hfil
+   \\viii/1&.&3&3/5&5&.&./.&5&4&4/5&5&4&4/ \hfil
+     \\ix/.&1&.&1/2&.&4&./.&5&.&4/5&.&5&./ \hfil
+      \\x/.&3&.&2/4&.&4&./.&2&.&4/4&.&4&./ \hfil
+     \\xi/.&.&2&./3&.&.&1/.&.&.&4/.&2&.&./ \hfil
+    \\xii/.&.&4&1/2&.&.&./.&3&.&./3&.&.&2/ \hfil
+ \\xiii/1&.&.&./4&.&4&./.&1&3&./1&2&.&1/\kern-5pt}    
+\endgroup
+\endchange
+
+\amendpage 4f7.221 append new sentence at end of answer 293 (26.09.13)
+\noindent
+Example (xiii) is a case the {author} overlooked when first
+attempting this exercise.\tighten
+\endchange
+
+\bugonpage 4f7.221 line $-2$ (26.06.25)
+$m-i+j+\delta$ \becomes $m+\[m\,{\rm odd}]-i+j+\delta$
+\endchange
+
+\bugonpage 4f7.222 line 3 (26.06.26)
+$m=4$, $n=7$, and $\delta=0$ we have \becomes
+$m=4$ and $n=7$ we have this:
+\endchange
+
+\bugonpage 4f7.222 line $-6$ (26.06.26)
+Polyominoes without \becomes ``Reasonable'' polyominoes without
+\endchange
+
+\amendpage 4f7.223 replacement for lines 2--6 (26.06.25)
+\noindent
+$$\def\\#1{\vcenter{\baselineskip9pt\seventt\halign{##\hfil\cr#1}}}
+\def\|{\phantom0}
+\def\1#1{\hbox{\eightpoint($d{=}#1$)\ }}
+\kern-15pt
+\11\\{15\cr555\cr151\cr}\,;\quad
+\12\\{122\cr244\cr244\cr}\,;\quad
+\14\\{22\cr44\cr144\cr}\,;\quad
+\19\\{199\cr9999922\cr2299\cr}\,;\quad
+\1{11}\\{\|bbb1\cr bbbbb333\cr\|bbb1\cr}\,;\quad
+\1{14}\\{\|eeee1\cr eeeeee4444\cr\|eeee1\cr}\,;
+\kern-15pt
+$$
+$$\def\\#1{\vcenter{\baselineskip9pt\seventt\halign{##\hfil\cr#1}}}
+\def\|{\phantom0}
+\def\1#1{\hbox{\eightpoint($d{=}#1$)\ }}
+\13\\{\|\|\|3322\cr4443133\cr4332313\cr3132334\cr3313444\cr\|\|331\cr}\,\,;\quad
+\1{16}\\{\|ggg1\cr ggggg5\cr ggggg5555\cr\|ggg1\cr}\,;\quad
+\1{19}\\{jjjjj2\cr\|jjjj2\cr\|jjjjj1\cr\|\|jjjjj55555\cr}\,;\quad
+\1{22}\\{mmmmm2\cr\|mmmm2\cr\|mmmmm7\cr\|\|mmmm7\cr\|\|mmmm77777\cr}\,.
+$$
+(These constructions for $d\in\{14,19,22\}$ are due to Filip {Stappers},
+and Shisheng {Li} contributed $d=4$. The case $d=3$ is George {Sicherman}'s
+solution to a related problem; see
+\.{https://erich-friedman.github.io/mathmagic/0316.html}.)
+If $d\ge3$,
+the efficient packing of {Aztec rectangles} and their halos also gives
+\endchange
+% I now also omit the unnecessary "1<b_{2k-2}"
+
+\amendpage 4f7.223 replacement for answer 297 (26.10.17)
+\vskip6pt
+\ans297. Thomas {Snyder} invented this challenging problem and posted 
+his ingenious construction online at Grandmaster Puzzles (23 May 2014),
+remarking that he needed ``quite a bit of exploration around a good seed.''
+In 2026, Johan {de Ruiter} found the amazing example shown,
+with {symmetrically placed} clues.
+(See Appendix~E for solutions.)\tighten
+{\hangindent-6pc\hangafter0
+\parfillskip=0pt\hfil
+\catcode`\.=\active \chardef.=32
+\rlap{\qquad\smash{\vbox{\baselineskip=7pt\seventt\halign{&\kern1pt#\cr
+7&.&.&4&.&.&.&.&6\cr
+.&1&.&.&.&.&3&9&.\cr
+.&5&.&6&9&.&.&.&.\cr
+.&.&.&.&.&.&6&.&7\cr
+.&.&7&.&6&.&4&.&.\cr
+5&.&3&.&.&.&.&.&.\cr
+.&.&.&.&8&2&.&4&.\cr
+.&8&5&.&.&.&.&2&.\cr
+1&.&.&.&.&3&.&.&5\cr
+}}}}\par}
+\endchange
+
+\amendpage 4f7.223 last two lines of answer 296 (26.06.25)
+change the lower bounds for $d=3$ and $d=4$ from $1\over2$ and $8\over15$
+to $18\over35$ and $4\over7$; also replace the last line by:
+Furthermore, many values of $\delta_d$ are now known exactly
+(see page 287)!
+\endchange
+
+\bugonpage 4f7.223 line $-2$ of answer 299 (26.06.13)
+`$\big\vert_0@{x\atop0,0}@{y\atop0,0}@\big\vert_5@{y\atop1,1}@
+{x\atop8,1}@\big\vert_7@{y\atop5,5}$' \becomes
+`$\big\vert_0@{x\atop0,0}@{y\atop0,0}@\big\vert_1@{y\atop1,1}@
+{x\atop8,1}@\big\vert_5@{y\atop5,5}$'
+\endchange
+
+\bugonpage 4f7.224 line 11 of answer 305 (26.09.13)
+For each $j$ with $\.{SIZE}_j>1$, and each $a=\.{DOM$_{j\!}$[$k$]}$
+for $0\le k<\.{SIZE}_j$,
+\becomes\nl
+For each $j$, and for each $a=\.{DOM$_{j\!}$[$k$]}$ with $0\le k<\.{SIZE}_j$,
+\endchange
+
+\amendpage 4f7.225 line 3 of {answer 306(e)} (26.09.09)
+empirical results for small~$m$ suggest that $\max X\approx .54m^2$ \becomes
+it turns out that $\max X={6\over11}m^2+O(m)$.
+\endchange
+
+\bugonpage 4f7.225 in step G3 of Algorithm G (26.09.05)
+ Set $k\gets M_{ja}$ \becomes Set $k\gets s_t$.
+\endchange
+
+\amendpage 4f7.225 last four lines of answer {306(f)} (26.07.06)
+By exercise \dots\ analytically?] \becomes
+Since the average of $l_t$ is $\approx885$, backmarking can be expected
+to save considerable recomputation.\par
+The precise asymptotic behavior
+of $\sum(l_t-s_t)$ and~$\sum r_t$ as $m\to\infty$ can be deduced from
+generating functions that have been discovered by Shisheng {Li};
+see page~287.\par
+\endchange
+
+\bugonpage 4f7.226 at the end of step I3 (26.09.13)
+and $s\gets\.{ACTIVE}@$. \becomes
+and $s\gets\.{ACTIVE}+1$.
+\endchange
+
+\bugonpage 4f7.227 last line of answer 320 (26.09.13)
+$\.{POS($i'$)}\ge \.{POS($i$)}$ \becomes $i'\ge i$
+\endchange
+
+\bugonpage 4f7.228 last line of step B1 (26.09.05)
+$l\gets s\gets t\gets f\gets0$ \becomes
+$l\gets s\gets t\gets f\gets\.{LS[$0$]}\gets0$
+\endchange
+
+\bugonpage 4f7.229 line 13 of answer 326 (26.09.13)
+$r_1$, $r_5$, $c_4$, $c_6$ have \becomes
+$r_2$, $r_6$, $c_5$, $c_7$ have
+\endchange
+
+\bugonpage 4f7.229 last line of answer 326 (26.10.22)
+In fact, $r_5$ acquires \becomes
+In fact, $r_6$ acquires
+\endchange
+
+\bugonpage 4f7.230 line 11 of answer 331 (26.09.05)
+increase \.{WT(ITEM[$i$])} before \becomes
+increase \.{WT(ITEM[$k$])} before
+\endchange
+
+\bugonpage 4f7.230 lines $-3$ and $-2$ of answer 331 (26.09.13)
+by setting \dots\ in step C8$^+$. \becomes
+by setting $\.{TRY($i$)}\gets\.{TRY($i$)}+1$,
+$\.{FR($i$)}\gets\.{FR($i$)}+(1.0-\.{FR($i$)})/\.{TRY($i$)}$
+in step~C7$^+$ before going to C11$^+\!$; also
+$\.{TRY($i$)}\gets\.{TRY($i$)}+1$,
+$\.{FR($i$)}\gets\.{FR($i$)}-\.{FR($i$)}/\.{TRY($i$)}$
+in step~C8$^+$.
+\endchange
+
+\bugonpage 4f7.231 in answer 338 (26.09.13)
+$o''={}$`\.q~\.s', \dots\ $S[o',\.s]=o''$. \becomes
+$o''={}$`\.q~\.s',
+$o'''={}$`\.r~\.s',
+$S[o,\.r]=S[o,\.s]=o'''$,
+$S[o',\.s]=o''$,
+$S[o'',\.r]=o'$.
+\endchange
+
+\bugonpage 4f7.233 last line of answer 345 (26.09.05)
+option `1~2' has no support with respect to item~2 \becomes
+option `2' has no support with respect to item~1
+\endchange
+
+\improvepage 4f7.234 line 13 of answer 348 (26.09.13)
+omit the comma in
+`$\,i'\!j'$ \#$k'$ $x_{i'j'}{:}k'$ $y_{k'}{:}i'\!j'$,
+                       $x_{i''j''}{:}k''$ $y_{k''}{:}i''\!j''\,$'
+\endchange
+
+\bugonpage 4f7.235 in step F3 (25.03.26)
+$s$ \becomes $s'$\qquad(five changes)
+\endchange
+
+\bugonpage 4f7.236 in answer 353 (25.03.26)
+$s$ \becomes $s'$\qquad(three changes)
+\endchange
+
+\improvepage 4f7.237 line 10 of answer 357 (26.09.13)
+omit the comma in
+`$r_i$ $c_j$ $a_{i+j}$, $b_{i-j}$'
+\endchange
+
+\bugonpage 4f7.238 line 9 of answer 363 (26.09.13)
+$S(x^{(i)},y^{[j]})$ \becomes $S(y^{[j]},x^{(i)})$
+\endchange
+
+\bugonpage 4f7.239 line 8 of answer 365 (26.09.13)
+maximum such that $x'=x-3(j-i)$ \becomes
+minimum such that $x'=x-3(i-j)$
+\endchange
+
+\bugonpage 4f7.239 line 11 of answer 365 (26.09.27)
+The case $i>j$ is similar. \becomes
+The case $i<j$ is similar.
+\endchange
+
+\bugonpage 4f7.239 line 1 of answer 366 (26.04.15)
+value what \becomes value that
+\endchange
+
+\bugonpage 4f7.241 replacement for answer 383 (26.09.13)
+\ans383. Unfortunately the following idea fails: ``Choose at every branch the
+{median} of an active variable's current domain;
+if there's no solution with that median value, assume that all
+solutions lie on the same side of the incorrect value.''
+\endchange
+
+\bugonpage 4f7.242 line 4 (26.09.13)
+generating function $Q(m,n)$ \becomes generating function $Q(w,z)$
+\endchange
+
+\bugonpage 4f7.243 line $-3$ of answer 387 (26.10.22)
+{OEIS} A001263, A008409, A324009 \becomes
+{OEIS} A001263, A008459, A324009
+\endchange
+
+\bugonpage 4f7.243 line 3 of answer 388 (26.09.13)
+\def\ouX{\,\overline{\underline{\!X\!}}\,}%
+and $\ouX^i_0(m)$ \becomes
+and $\ouX^i_0(n)$
+\endchange
+
+\amendpage 4f7.244 in answer 390 (26.09.04)
+line 2: 165534, 468732 \becomes 165534, 3648460, 468732\nl
+line 3: 234, 333 \becomes 234, 244, 333
+\endchange
+
+\bugonpage 4f7.244 in answer 392 (26.09.13)
+line 2: $R\bigl((x_1-a_1)\mod d,\ldots,(x_m-a_m)\mod d\bigr)$ \becomes\nl
+\phantom{line 2: }$R\bigl((x_1+a_1)\mod d,\ldots,(x_m+a_m)\mod d\bigr)$\nl
+line 9: Thus $k<m$ \becomes Thus $k\le m$\nl
+line $-1$: $\widehat R\bigl((x_1+3)\mod36,(x_2+1)\mod36,
+(x_3+4)\mod36,(x_4+1)\mod36\bigr)$ \ \becomes\nl
+\phantom{line $-1$: }$\widehat R\bigl((x_1-3)\mod36,(x_2-1)\mod36,
+(x_3-4)\mod36,(x_4-1)\mod36\bigr)$
+\endchange
+
+\amendpage 4f7.246 two paragraphs in answer 401 become one (26.09.19)
+In fact, \dots\ $[yxy]=y$. \becomes
+In fact, exactly one of them must be~1. Assume, for example, that $[@001]=1$;
+then we have $[112]=2$, $[221]=1$, \dots, $[xxy]=y$.
+Consequently $[xyz]=z$ in general:
+For if $[xyz]=w\ne z$, $[ttw]=w$ is a contradiction when $t\notin\{x,y\}$.
+\endchange
+
+\amendpage 4f7.247 replacement for the final paragraph of answer 401 (26.09.19)
+\indent[When $d>3$, essentially the same argument finds every $d$-ary polymorphism of
+`$x\ne y$' on $\{0,1,\ldots,d-1\}$.
+Furthermore, we can prove that all of the {\it idempotent\/} $k$-ary
+polymorphisms for $k\ne d$ are projections too.
+ For example, when $d=3$ and $k=4$,
+we must prove that $[0001]=[0010]=[0100]=[1000]=0$ is impossible:
+It would imply that $[0122]\ne[1000]=0$ and $[0122]\ne[1011]=1$, hence
+$[0122]=2$; similarly $[2210]=2$, a contradiction.
+We must also prove that $[0001]=[0010]=1$ is impossible:
+It would show that $[xxyz]$ is neither always~$x$, nor always~$y$,
+or always~$z$, contradicting the fact that $[xxyz]$ is an
+idempotent ternary polymorphism.]
+\endchange
+
+\improvepage 4f7.247 in answer 402 (26.09.27)
+lines 2 and 3: $\alpha\band\beta=\alpha\ne\beta$ \becomes
+$\alpha\band\beta=\alpha$ and $\alpha\ne\beta$\nl
+line 6: Option 110 of~$R$ is redundant in all but the last of them. \becomes
+\endchange
+
+\bugonpage 4f7.247 line $-2$ of answer 405 (26.09.05)
+that thirteen variables can \becomes that eleven variables can
+\endchange
+
+\bugonpage 4f7.247 in answer 406 (26.09.13)
+[This formula \dots\ $\beta$.] \becomes
+[Only $[0101][1010][1111]\in R$ and
+                      $[1111][1111][1100]\in R$ are needed;
+we can discard the other 623 constraints of $I_4(\{R\})$!]
+\endchange
+
+\bugonpage 4f7.248 last line of answer 410 (26.09.10)
+$\{00,01,03,41\}$ \becomes $\{00,01,03,40\}$
+\endchange
+
+\bugonpage 4f7.248 in answer 412 (26.09.05)
+lines 5 and 6: $z_m$ \becomes $z_{m-1}$ \quad(two changes)\nl
+line 9: $R^{(m+1)}=R^{(m)}\circ R$, so that $R^{(m+1)}$ is the $m$-fold
+\becomes\nl\qquad\qquad
+$R^{(m)}=R^{(m-1)}\circ R$, so that $R^{(m)}$ is the $m$-fold
+\endchange
+
+\amendpage 4f7.248 append a new sentence at the end of answer 413 (26.09.13)
+The equality relation isn't potent (unless $d=1$).
+\endchange
+
+\bugonpage 4f7.249 in answer {417(c)} (26.09.13)
+lines 3 and 4: let's write \dots $=\{M'\mid M\equiv M'\}$. \becomes
+let's write $E(M)=\{M'\mid M'=0$ or $M'$ is a rational multiple of~$M$.\nl
+line 6: if and only if $M\equiv M'$ \becomes if and only if $E(M)=E(M')$.\nl
+line $-1$: $\bigr)$, where \dots\ $1\bigr\}$. \becomes 
+           $\bigr)\bigr\}$, where \dots\ 1.
+\endchange
+
+\bugonpage 4f7.249 in answer {417(e)} (26.09.05)
+$X\pne=\{y\mid\sup X<y\}$; $Y\psw=\{x\mid x<\inf Y\}$. \becomes
+$X\pne=\{y\mid x<y$ for all $x\in X\}$; and $Y\psw$ is similar.\nl
+$\bigcup_{\alpha\,{\rm real}}\{(-\infty\dts\alpha)\cap A\}$ \becomes
+$\bigcup_{\alpha\,{\rm real}}\{(-\infty\dts\alpha)\cap A\}\cup
+\bigcup_{\alpha\,{\rm rational}}\{(-\infty\dts\alpha]\cap A\}$,
+because the sup might not be attained\nl
+$\bigcup_{\alpha\,{\rm real}}\{(\alpha\dts\infty)\cap A\}$ \becomes
+$\bigcup_{\alpha\,{\rm real}}\{(\alpha\dts\infty)\cap A\}\cup
+ \bigcup_{\alpha\,{\rm rational}}\{[\alpha\dts\infty)\cap A\}$
+\endchange
+
+\bugonpage 4f7.249 replacement for final paragraph of answer 417 (26.09.05)
+\indent See page 289 for the denouement.
+\endchange
+
+\bugonpage 4f7.250 line $-2$ of answer 421 (26.09.13)
+terminate if $m=n$. Otherwise set $m\gets m+1$ and \becomes
+set $m\gets m+1$. Terminate if $m=n$; otherwise
+\endchange
+
+\bugonpage 4f7.251 in answer {425(a)} (26.10.22)
+$t\bigl($ \becomes $\mu_d\bigl($\qquad [twice]
+\endchange
+
+\bugonpage 4f7.252 in answer 428 (26.10.22)
+Exactly 1918040 \becomes
+Exactly 928767 of the 1918040 clones of ternary NU operations
+\endchange
+
+\amendpage 4f7.252 line 6 of answer 429 (26.09.13)
+$\pi_k$. Since $g$ \becomes
+$\pi_k$. We clearly have $P\subseteq R$, because $O$ is a clone. And since~$g$
+\endchange
+
+\bugonpage 4f7.252 replacement for answer 435 (26.09.06)
+\ans435. There are six solutions $\sigma=(a@a'b@@b'\?c@c')$ with $a<a'$, $b<b'$,
+$c<c'$: 
+132546,
+134526,
+152346,
+153624,
+351426,
+351624.
+\endchange
+
+\bugonpage 4f7.252 replacement for answer {432(a)} (26.09.13)
+(a) $D\otimes\ldots\otimes D$, with $m$ $D$'s;
+\endchange
+
+\bugonpage 4f7.252 line 3 of answer 436 (26.09.13)
+(iv) products \becomes (iv)~coordinate permutations of products
+\endchange
+
+\bugonpage 4f7.253 in the third paragraph of answer 439 (26.09.13)
+Those 60 \dots\ The other 47 \becomes
+Those 60 include, of course, all of the intractable relations,
+of which there are thirteen\dash---namely `$\ne$', six that are equivalent
+to the ``{shortcut}'' relation of \eq(159), and six that have
+five off-diagonal~1s [see J.~{Bang-Jensen}, P.~{Hell}, and
+G.~{MacGillivray}, {\sl SIAM J. Discrete Math.\ \bf1} (1988), 281--298].
+The other 47
+\endchange
+
+\bugonpage 4f7.254 line 9 of answer 444 (26.09.13)
+$s\le k-s$ \becomes $s\le k+1-s$.
+\endchange
+
+\bugonpage 4f7.256 last line of answer 451 (26.09.13)
+$t(x,x,x,y,y,y,y,y,y)$ \becomes $t(x,x,x,x,x,x,y,y,y)$
+\endchange
+
+\bugonpage 4f7.256 line 4 of answer 454 (26.10.22)
+Consider the $k$-ary Boolean relation $x_1\ldots x_k\ne0\ldots0$. \becomes\nl
+Consider the $(k{-}1)$-ary Boolean relation $x_1\ldots x_{k-1}\ne0\ldots0$.
+\endchange
+
+\improvepage 4f7.257 last line of answer 463 (26.09.13)
+$\tau_m=\tau$ \becomes $\tau_m\gets\tau$
+\endchange
+
+\bugonpage 4f7.257 in answer 467 (26.09.13)
+line 1: $\tau=t_1\ldots t_m\in R'$ \becomes
+$\tau=t_1\ldots t_m\in\langle R'\rangle_{\!f}$\nl
+lines $-2$ and $-1$: $S$ remains compact, \dots\ at least 2. \becomes
+The partial stub $S$ remains compact,
+because every single insertion adds at least one forking,
+and every double one adds at least two.
+\endchange
+
+\bugonpage 4f7.258 line 8 (26.04.15)
+On other hand \becomes On the other hand
+\endchange
+
+\bugonpage 4f7.258 line 12 (25.12.12)
+$022123122,
+321210032,
+323323302,
+331112112,
+333021222,
+333021222$ \becomes\nl
+$321210032,
+323323302,
+331112112,
+333021222$
+\endchange
+
+\amendpage 4f7.258 in Algorithm M (26.09.29)
+step M1: $0^ja^{n-j}$ for $0<a<d$ and $0\le j<n$ \ \becomes\
+$0^{n-j}\?a^j$ for $0<a<d$ and $1\le j\le n$\nl
+step M5: for the $n$-ary \ \becomes\
+for the first $q$ levels of the $n$-ary\nl
+last line of M7: a tuple of~$T_0$ \ \becomes\ a tuple of~$\langle S'\rangle$
+\endchange
+
+\bugonpage 4f7.259 prepend a new sentence to answer 475 (26.09.13)
+(Work separately on each connected component of variables
+and constraints.)
+\endchange
+
+\bugonpage 4f7.260 replacement for the big displayed rule in answer 482 (26.09.13)
+$$q(j,k)\mapsto\bigl(v_k\gets a^*?\ (a<v_{k-j}?\ \#{:}\ a=v_{k-j}?\ q(j,k+1){:}\
+ q(k,k+1)){:}\ q(j,k)\bigr).$$
+\endchange
+
+\bugonpage 4f7.261 in answer {483(e)} (26.09.13)
+$a_{n'}=b_{n'}=c_{n'}=d_{n'}=n'-1$ \becomes
+$a_{n'}=\bar b_{n'}=c_{n'}=\bar d_{n'}=n'-1$
+\endchange
+
+\bugonpage 4f7.261 line $-3$ of answer {483(f)} (26.09.13)
+$s_1(j)\mapsto\hbox{not $\overline{j{-}1}n'$}$ \becomes
+$s_1(j)\mapsto\hbox{not $(j{-}1)@n'$}$
+\endchange
+
+\amendpage 4f7.261 new answer (26.10.13)
+\ans487. See page 289.
+\endchange
+
+\amendpage 4f7.262 new entry for this index (26.10.02)
+Algorithm 7.2.2.3L, 285.
+\endchange
+
+\amendpage 4f7.263 a new answer to puzzles from answers (26.07.01)
+\noindent$$
+\def\\#1{\vcenter{\baselineskip9pt\seventt\halign{##\hfil\cr#1}}}
+\def\|{\phantom0}
+\def\1#1{\hbox{\eightpoint($d{=}#1$)\ }}
+\1{10}\\{\|\|\|\|\|a1\cr\|\|\|\|aaa2\cr\|22aaaa2\cr1aa1aa1a\cr aaaa22aaa\cr aaa1aa2aa\cr1a1aaa2aaa\cr\|2aaa1\|\|a\cr\|2aa1\cr}
+\quad
+\1{19}\\{\|\|jj\cr\|jjjj\cr jjjjjj\cr1jjjj2jjj\cr\|1jjj2jjjj\cr\|\|333jjjjjj22\cr\|\|\|\|\|1jjjj1\cr\|\|\|\|\|\|1jj1\cr}
+\quad\hbox{(see answer 296)}
+$$
+\endchange
+
+\amendpage 4f7.263 replacement for former answer to answer 297 (26.10.17)
+$$\vcenter{\baselineskip=7pt\seventt\halign{&\kern1pt#\cr
+7&4&4&4&9&9&9&9&6\cr
+7&1&5&4&9&3&3&9&6\cr
+7&5&5&6&9&3&6&6&6\cr
+7&5&5&6&9&9&6&7&7\cr
+7&7&7&6&6&6&4&7&7\cr
+5&3&3&3&6&2&4&7&7\cr
+5&5&5&8&8&2&4&4&7\cr
+8&8&5&8&3&5&5&2&2\cr
+1&8&8&8&3&3&5&5&5\cr
+}}\quad
+\vcenter{\baselineskip=7pt\seventt\halign{&\kern1pt#\cr
+7&2&9&4&3&1&5&8&6\cr
+6&1&8&2&5&7&3&9&4\cr
+3&5&4&6&9&8&1&7&2\cr
+8&4&1&3&2&9&6&5&7\cr
+2&9&7&1&6&5&4&3&8\cr
+5&6&3&8&7&4&2&1&9\cr
+9&3&6&5&8&2&7&4&1\cr
+4&8&5&7&1&6&9&2&3\cr
+1&7&2&9&4&3&8&6&5\cr
+}}
+\qquad
+\vcenter{\baselineskip=7pt\seventt\halign{&\kern1pt#\cr
+5&1&6&3&3&3&2&7&7\cr
+5&5&6&4&2&6&2&7&1\cr
+5&5&6&4&2&6&7&7&7\cr
+8&6&6&4&4&6&6&6&7\cr
+8&6&9&9&9&9&6&5&5\cr
+8&9&9&7&7&9&9&5&5\cr
+8&8&9&7&8&8&8&8&5\cr
+3&8&8&7&8&4&4&8&8\cr
+3&3&8&7&7&7&4&4&8\cr
+}}\quad
+\vcenter{\baselineskip=7pt\seventt\halign{&\kern1pt#\cr
+9&1&4&3&7&5&2&8&6\cr
+7&8&3&4&2&6&5&9&1\cr
+5&2&6&8&1&9&7&3&4\cr
+1&3&5&2&4&8&9&6&7\cr
+4&6&2&7&9&1&3&5&8\cr
+8&9&7&6&5&3&4&1&2\cr
+6&4&9&1&3&2&8&7&5\cr
+3&7&1&5&8&4&6&2&9\cr
+2&5&8&9&6&7&1&4&3\cr
+}}\quad \hbox{(see answers 297 and 488)}$$
+\endchange
+
+\amendpage 4f7.263 another new answer to puzzles from answers (26.10.10)
+\noindent$$\vcenter{\baselineskip=7pt\seventt\halign{&\kern1pt#\cr
+6&6&9&6&6&6&6&6\cr
+6&6&9&9&9&9&9&6\cr
+9&6&9&6&6&6&9&9\cr
+9&6&1&6&6&9&6&6\cr
+9&9&9&6&9&9&9&6\cr
+6&6&9&9&6&9&6&6\cr
+6&6&9&6&6&9&9&6\cr
+6&6&9&6&6&6&9&9\cr}}\qquad \hbox{(see answer 487)}$$
+\endchange
+
+\amendpage 4f7.263 another new answer to puzzles from answers (26.10.17)
+\noindent$$
+\vcenter{\baselineskip=7pt\seventt\halign{&\kern1pt#\cr
+3&3&1&4&4&1&9&9&9&9\cr
+3&5&5&5&4&4&9&9&2&9\cr
+6&6&6&5&5&3&3&3&2&9\cr
+6&5&6&6&8&9&9&9&3&9\cr
+2&5&3&3&8&7&7&9&3&3\cr
+2&5&3&8&8&6&7&9&2&5\cr
+4&5&8&8&6&6&7&9&2&5\cr
+4&5&8&6&6&4&7&9&3&5\cr
+4&3&8&6&4&4&7&9&3&5\cr
+4&3&3&2&2&4&7&9&3&5\cr
+}}\quad
+\vcenter{\baselineskip=7pt\seventt\halign{&\kern1pt#\cr
+1&3&3&3&7&1&9\cr
+7&7&7&7&7&9&9\cr
+7&9&9&3&3&9&1\cr
+3&9&9&3&9&9&9\cr
+3&9&1&9&9&7&7\cr
+3&9&9&7&7&7&3\cr
+9&9&7&7&1&3&3\cr
+}}\quad \hbox{(see answer 488)}
+$$
+\endchange
+
+\expandafter\ifx\csname indexeject\endcsname\relax\else\vfill\eject\fi
+\amendpage 4f7.264 and following (25.01.01)
+Miscellaneous changes to the existing index of Volume~4 Fascicle~7
+are collected here,
+including corrections and amendments to the old entries as well as new entries
+that are occasioned by the new material. Thus, the lines of the full index
+that have changed serve also as an index to the present document. However,
+when a correction or amendment has caused an old index entry to be deleted,
+the deletion is usually not indicated.
+
+The index and glossary now occupies pages 264--282 instead of pages 264--281.
+
+\input exotic
+\begindoublecolumns
+\begingroup
+\indexformat
+\gdef\Uni1.08:{\bitmap24:1.08:}
+\hangindent2em
+Active variables and bindings, 50, 138. % 2nd
+Alexeev, Vladislav Igorevich ({\rus Alekseev, Vladislav Igorevich}), 171. % 2nd
+Algebraic number, 249, 289. % 2nd
+Analysis of algorithms, 22--23, 113, 114, 118--120, 122--125, 136--140, 142--144, 150, 283--289. % 2nd
+Aztec rectangles, 221--223, 287. % 2nd
+Bang-Jensen, J{\o}rgen, 253. % 2nd
+BDD: A reduced, ordered, binary decision diagram, 140, 204, 244, 245. % 2nd
+Becket, Ralph William Allen Jude, 112. % 2nd
+Beluhov, Nikolai Ivanov ({\rus Belukhov, Nikolai0 Ivanov}), 186, 201, 203, 204, 221, 222. % 2nd
+Berge, Claude Jacques, 198. % 2nd
+Bernoulli numbers ($B_n$), 287. % 2nd
+Bipartite matching, ix, 33--34, 37, 131--132, 135, 283, 286. % 2nd
+Catalan, Eug\`ene Charles, numbers, 225, 287--289. % 2nd
+Central symmetry ($180^\circ$ symmetry), 10, 157, 203, 223, 244, 261.
+Chebyshev (= Tschebyscheff), Pafnutii Lvovich ({\rus Chebyshevp2, Pafnut{\char12}i0 Lp1vovichp2} = {\rus Chebyshe0v, Pafnutii0 Lp1vovich}), polynomials, 283. % 2nd
+\sub Stirling numbers, 283. % 2nd
+Claude (a large language model from Anthropic), 283, 286. % 2nd
+Cliques, 3, 20, 29, 38, 65, 159, 204, 211, 282. % 2nd
+Compact Maltsev stubs, 104, 111, 154--155. % 2nd
+Compact stub for an NU polymorphism, 101--103, 111, 154. % 2nd
+Complement symmetry, 177. % 2nd
+Computer vision, iv, 9--16, 107--108, 158. % 2nd
+Conjugates of an algebraic number, 249, 289. % 2nd
+Continued fractions, 288. % 2nd
+Core of a graph, 32. % 2nd
+CPL language, 86. % 2nd
+de Ruiter, Johan, 157, 223. % 2nd
+Domain consistency, versus Forward consistency, 51--56, 74--76, 138, 140, 289. % 2nd
+Duval, Jean-Pierre Alphonse, 260. % 2nd
+Edge coloring, 282. % 2nd
+Exponential sums, 283. % 2nd
+``Fail early'' strategy, 68, 157. % 2nd
+Fillomino puzzles, iv, 56, 74, 141, 157. % 2nd
+Fischer, Julien Siegfried, 112. % 2nd
+Forests, vi, 38, 104, 128, 130, 287. % 2nd
+Forward consistency, versus Domain consistency, 51--56, 74--76, 138, 140, 289. % 2nd
+Gallery of fillomino puzzles, 220. % 2nd
+Gallery of knight's grids, 202--203. % 2nd
+Gawronski, Wolfgang, 284. % 2nd
+General position, 11, 117, 172. % 2nd
+Generating functions, 5, 113--115, 149, 165, 208, 241, 243, 244, 287--289. % 2nd
+Genocchi, Angelo, numbers, 286--287. % 2nd
+Gerdjikov, Stefan Vladimirov ({\rus Gerdzhikov, Stefan Vladimirov}), 222. % 2nd
+GPT-6 (a large language model from OpenAI), 283. % 2nd
+Halo of a polyomino, 222--223, 287. % 2nd
+Hamming, Richard Wesley, embedding, 128, 282. % 2nd
+Hell, Pavol, 159, 253. % 2nd
+Horn, Alfred, clauses, 49, 148, 216. % 2nd
+Idempotent operators, 97, 98, 148, 246--247, 253--255. % 2nd
+IJCAI: {\it International Joint Conference on Artificial Intelligence\/} (1969--). % 2nd; there was no good reason for indexing page 225
+Irreducible polynomials, 289. % 2nd
+Japanese arrow puzzles, 289. % 2nd
+KC graphs ($K_n\cprod C_r$), 22, 121, 176, 283. % 2nd
+Kissat solver, 43, 211, 285. % 2nd
+Klav\v{z}ar, Sandi, 207, 209, 284. % 2nd
+Knuth, Donald Ervin (\GC75:75:-3:62% G2463
+<0000001f0000000000000000001ff8000000000000000007ff000000000000000003ff80%
+ 00000000000000007f8000000000000000007f8000000000000000003f8000003c000000%
+ 00003f8000007e00000000001f800000ff00000000000f800001ff00ffffffffffffffff%
+ ff80ffffffffffffffffffc07fffffffffffffffffe03800000000000000000000000000%
+ 00000000000000000000000070000000000078000000f800000000007f000001fc000000%
+ 00007ffffffffe00000000007fffffffff00000000003ffffffffe00000000003f000000%
+ fc00000000003f000000fc00000000003f000000fc00000000003f000000fc0000000000%
+ 3f000000fc00000000003f000000fc00000000003f000000fc00000000003f000000fc00%
+ 000000003ffffffffc00000000003ffffffffc00000000003ffffffffc00000000003f00%
+ 0000fc00000000003f000000fc00000000003f000000fc00000001c03e0000000003c000%
+ 01e03e0000000007e00001f800000000000ff00001fffffffffffffff00001ffffffffff%
+ fffff80001f8000000000007f80001f8000000000007e00001f8000000000007e00001f8%
+ 000000000007e00001f801c000078007e00001f801e00007e007e00001f801f8000ff007%
+ e00001f801fffffff007e00001f801fffffff007e00001f801ffffffc007e00001f801f8%
+ 000fc007e00001f801f8000fc007e00001f801f8000fc007e00001f801f8000fc007e000%
+ 01f801f8000fc007e00001f801f8000fc007e00001f801f8000fc007e00001f801f8000f%
+ c007e00001f801f8000fc007e00001f801ffffffc007e00001f801ffffffc007e00001f8%
+ 01ffffffc007e00001f801f8000fc007e00001f801f0000fc007e00001f801f0000f0007%
+ e00001f801f000000007e00001f8000000000007e00001f800000000ffcfe00001f80000%
+ 00007fffc00001f8000000000fffc00001f80000000000ffc00001f800000000007f8000%
+ 01f800000000003f800001f000000000001f000001f00000000000100000>%% Unicode char "9ad8
+\GC73:74:-4:61% G2134
+<00006000001c000000000000f000001f000000000000f800001fc00000000001fc00001f%
+ e00000000001fe00001fe00000000003fe00001fc00000000003f800001fc00000000007%
+ f000001f800070000007e000003f0000f800000fc000003f0001fc00001f8000007e0003%
+ fe00001f07ffffffffffff00003e03ffffffffffff80007c0100007c0000000000f80000%
+ 00780000000000f0000000780000000001e0000000700000000003c03838007000070000%
+ 07807c3c00f0000f80001f007f3f00e0001f80003e00ffbfffffffffc0007c00ffbfffff%
+ ffffe000f801ff1fffffffffe000c001fe1f03e0780f80000003fe1f03e0780f80000003%
+ fc1f03e0780f80000007f81f03e0780f80000007f01f03e0780f8000000fe01f03e0780f%
+ 8000000fc01f03e0780fc000001f801f03e0780fc000003f001f03e0780fc000003fe01f%
+ 03e0780fc000007fe01f03e0780fc00000ffe01f03e0780fc00000ffc01fffffffffc000%
+ 01ffc01fffffffffc00001ff803fffffffffc00001ff803f0000000f800003df803f0000%
+ 000f8000079f803f0000000038000f9f803f000000007c001f1f800000000000fe003e1f%
+ 800000000001ff007c1fbfffffffffffff80f81f9fffffffffffff80e01f880000000000%
+ 0000801f8000003000000000001f8000001c00000000001f8000f01e00000000001f8000%
+ fc0f001e0000001f8000ff0f801f0000001f8060ff07c00f8000001f8060ff07e00fe000%
+ 001f8060fe03e007f000001f8060fc03e003f800001f8060fc03f003fc00001f80e0fc03%
+ f0c1fe00001f81e0fc03f0c0ff00001f81e0fc03e0e0ff00001f83e0fc01e0e07f00001f%
+ 83e0fc0000e07f00001f87e0fc0000e03f00001f9fe0fc0001f03f00001fbfe0fc0001f0%
+ 1f00001fbfe0fc0003f01f00001f9fe0fe0003f81800001f9fc0fffffff80000001f8380%
+ fffffff80000001f80007ffffff80000001f80003ffffff00000001f80001ffffff00000%
+ 001f8000000000000000001f0000000000000000>%% Unicode char "5fb7
+\GC71:74:-3:61% G3641
+<000000000003800000000000000003f00000000300000003fc00000003c0000003fc0000%
+ 0003e0000003f800000007f0000003f800000007f0000003f000000007e0000003f00000%
+ 0007e0000003f000000007c0000003f00000000fc0000003f00000000f80000003f00000%
+ 001f00000003e00000001f00000003e000e0003e00038003e001f0003e00c3e003e001f8%
+ 007c00e1f803e003fc007800f1fffffffffe00f801f9fffffffffe00f001fdf003e003fc%
+ 01e003fff003e003f801e007fff003e003f001c007fdf003e003f003800ff9f003e003f0%
+ 03001ff1f003e003f00f003fe1f003e003f01e01ffc1f003e003f0ffffff81f003e003f0%
+ ffffff01f003e003f07ffcfe01f007e003f07ff0fc01f007c003f03fc1f801f007c003f0%
+ 3c01f001f007e003f00003e001f00ff003f00003c001f00ff803f00007c001f00ffc03f0%
+ 000f8001f00f9e03f0001f0001f01f9f83f0001e0001f01f0fc3f0003e0001f01f07e3f0%
+ 007c0001f03e07e3f000f80001f03e03f3f001f00001f03c03f3f007e00ff9f07c03fbf0%
+ 0fc3fff9f07803fbf01fffffc1f0f801fbf01fffff01f0f001fbf00ffff001f1f001fbf0%
+ 0ffc0001f1e001fbf007f00001f3c000fbf007c00001f30000fbf002000001f600007bf0%
+ 00000001f4000003f000000001f4000003f000000001f0000003f000000001f0000003f0%
+ 000003fff0000003f00001fffff0000003f000fffff1f0000003f07fffffe1f0000003f0%
+ 7ffffc01f0000003f07fffe001f0000003f03fff8001f0000003f03ff00001f0000003f0%
+ 3f800001f0000007f01e000001f0003c07f010000001f0000ffff000000001f00003fff0%
+ 00000001f000007ff000000001f000003ff000000001f000001ff000000001f000001fc0%
+ 00000003f000000f80000000000000000e00>%% Unicode char "7eb3
+), i, v, 38, 43, 55, 61, 75, 111, 146, 163, 165, 166, 177, 179--182, 206, 208, 220, 221, 225, 227, 229, 232, 242, 283. % 2nd
+KP graphs ($K_n\cprod P_r$), 20--22, 120, 121, 123, 176, 283. % 2nd
+$L_{m,n}$ (lollipop graphs), 180, 204. % 2nd
+Latin squares, 154, 209, 289. % 2nd
+Leaper, 201, 204, 261. % 2nd
+Legendre (= Le Gendre), Adrien Marie, Stirling numbers, 284. % 2nd
+Li, Shisheng (\GC76:78:-3:63% G3278
+<000000003c0000000000000000003f0000000000000000003f8000000000000000003fe0%
+ 00000000000000003fe000000000000000003fe000000000000000003fe0000000000000%
+ 00003f0000000000000000003f0000000000000000003f0000007000000000003f000000%
+ f800000000003f000001fc00000000003f000003fe00ffffffffffffffffff007fffffff%
+ ffffffffff801fffffffffffffffff8004000007ff38000000000000000fff3c00000000%
+ 0000001fff1e000000000000003fff1e000000000000003fbf0f000000000000007f3f0f%
+ 80000000000000ff3f07c0000000000001fe3f07f0000000000001fc3f03f80000000000%
+ 03f83f01fc000000000007f03f00ff00000000000fe03f007fc0000000001fc03f007fe0%
+ 000000003f003f003ff800000000fe003f001ffe00000001fc003f000fffc0000003f800%
+ 3f0007fff0000007e0003f0001ffffe0000fc0003e001efffff0003f00003e003f3fffc0%
+ 007e000000007f9fff8001f8ffffffffffc3fe0003f07fffffffffe0f8000fc03fffffff%
+ ffe010001f8008000003ffe000007e0000000007ff800000f8000000000fff000000f000%
+ 0000000ffc00000040000000001fe0000000000000000f3f80000000000000000ffe0000%
+ 0000000000000ffc00000000000000000ff800000000000000000ff80000000000000000%
+ 0fe000003800000000000fc000007c00000000000fc00000fe00000000000fc00001ff00%
+ 7fffffffffffffffff807fffffffffffffffffc01fffffffffffffffffc0060000000fc0%
+ 00000000000000000fc000000000000000000fc000000000000000000fc0000000000000%
+ 00000fc000000000000000000fc000000000000000000fc000000000000000000fc00000%
+ 0000000000000fc000000000000000000fc000000000000000000fc00000000000000000%
+ 0fc000000000000000000fc0000000000000003fffc0000000000000003fffc000000000%
+ 0000000fffc00000000000000003ffc00000000000000000ffc000000000000000007f80%
+ 00000000000000003f0000000000000000003c0000000000>%% Unicode char "674e
+\GC80:75:0:61% G4232
+<00000000000000f0000000000000780000fc0000000000007e0000fe0000000000007fc0%
+ 00ff8000000000007fc000fe0000000000007f8000fc0000000000007f0000fc00000007%
+ e0007f0000fc00000007fc007f0000fc00000007fc007f0000fc00000003fc007f0000fc%
+ 00000003fc007f0000fc00000003fc007f0000fc00000003f8007f0000fc00000003f000%
+ 7f0000fc00000003f0007f0000fc00000003f0007f0000fc00000003f0007f0000fc0000%
+ 0003f0007f0000fc00000003f0007f0000fc00e00003f0007f0000fc01f00003f0007f00%
+ 00fc03f80003f0007f0000fc07f80003f0007f0000fc0ffcfffffffffffffffffffe7fff%
+ ffffffffffffffff3fffffffffffffffffff1003f0007f0000fc00000003f0007f0000fc%
+ 00000003f0007f0000fc00000003f0007f0000fc00000003f0007f0000fc00000003f000%
+ 7f0000fc00000003f0007f0000fc00000003f0007f0000fc00000003f0007f0000fc0000%
+ 0003f0007f0000fc00000003f0007f0000fc00000003f0007f0000fc00000003f0007f00%
+ 00fc00000003f0007f0000fc00000003f0007f0000fc00000003f0007f0000fc00000003%
+ f0007f0000fc00000003f0007f0000fc00000003f0007f0000fc00000003f0007f0000fc%
+ 00000003f0007f0000fc00000003f0007f0000fc00000003f0007f0000fc00000003f000%
+ 7f0000fc00000003f0007ffffffc00000003f0007ffffffc00000003f0007ffffffc0000%
+ 0003f0007f0000fc00000003f0007f0000fc00000003f0007f0000fc00000003f0007f00%
+ 00fe00000003f0007f0000fe00000003f0007f0000fe00000003f0007e0000fe00000003%
+ f0007e0000fc00000003f000000000fc00000003f0000000000001c00003f00000000000%
+ 03e00003f0000000000007f00003f000000000000ff8001ff000000000001ffc007fffff%
+ fffffffffffe007fffffffffffffffff007fffffffffffffffff001fe000000000000000%
+ 000fc0000000000000000007800000000000000000030000000000000000>%% Unicode "4e16
+\GC78:77:-1:62% G4204
+<000000000000380000000000000000003e0000000000000000003f80000001c000e00000%
+ 3fe0000001e001f800003fe0000001f803fc00003fe0000001f807fe00003fe0000001ff%
+ fffe00003fc0000001fffffc00003f00000001f803f807003f00000001f803f007c03f00%
+ 000001f803f007f03f00000001f803f007f03f00000001f803f00ff03f00000001f803f0%
+ 0fe03f00000001f803f00fe03f00000001f803f00fe03f00000001f803f00fc03f000000%
+ 01f803f00fc03f00000001f803f00fc03f00000001f803f00f803f00000001f803f01f80%
+ 3f000e0001f803f01f803f001f0001f803f01f003f003f8001f803f01f003f007fc001ff%
+ fff01fffffffffe001fffff01ffffffffff001fffff03ffffffffff001f803f03e003f00%
+ 000001f803f07c003f00000001f803f07c003f00000001f803f07c003f00000001f803f0%
+ f8003f00000001f803f0f8003f00000001f803f0f0003f00000001f803f1f0003f000000%
+ 01f803f1e0003f00000001f803f3e0003f00000001f803f3c0003f00000001f803f78000%
+ 3f00000001f803f700003f00000001f803f600003f00000001fffff400003f00380001ff%
+ fff400003f007c0001fffff000003f00fe0001f803f000003f01ff0001f803f01fffffff%
+ ff8001f803f00fffffffff8001f803f007003f00000001f803f000003f00000001f803f0%
+ 00003f00000001f803f000003f00000001f803f000003f00000001f803f000003f000000%
+ 01f803f000003f00000001f003f000003f00000001f003f000003f00000001e003f00000%
+ 3f00000003e003f000003f00000003e003f000003f00000003c003f000003f00000003c0%
+ 03f000003f00000003c003f000003f000000078003f000003f000000078003f000003f00%
+ 0000070003f000003f0000000f0007f000003f0000000f0787f000003f0003c01e07fff0%
+ 00003f0007e01e03fff000003f000ff03c00fff7fffffffffff838007ff3fffffffffffc%
+ 70001fe1fffffffffffc70000fc0400000000000e0000f80000000000000c0000f000000%
+ 0000000080000000000000000000>%% Unicode char "80dc
+), v, 178, 208, 209, 223, 225, 283--289. % 2nd
+Littlejohn, Lance Lee, 284. % 2nd
+Lollipop graphs ($L_{m,n})$, 180, 204. % 2nd
+Luce, Christopher Timothy, 289. % 2nd
+MacGillivray, Gary, 253. % 2nd
+Matching, bipartite, ix, 33--34, 37, 131--132, 135, 283, 286. % 2nd
+Mellin, Robert Hjalmar, transforms, 289. % 2nd
+Minimal non-Hamming graphs, 128, 193, 284. % 2nd
+Montanari, Ugo Giovanni Erasmo, 107, 155, 213. % 2nd
+Multivalued encoding, 40--42, 44, 207--212, 285. % 2nd
+Mycielski, Jan Stanis{\l}aw, graph $M_4$, 65, 135. % 2nd
+Nested parentheses, 143, 156, 287. % 2nd
+Neuschel, Frank Thorsten, 284. % 2nd
+No-three-in-line, 79, 146. % 2nd
+Not equality ($\ne$), \see Nonequality relation. % 2nd
+OEIS\regtm: The On-Line Encyclopedia of Integer Sequences\regtm\ ({\tt oeis\period org}), 177, 178, 181, 182, 184, 188, 191, 219, 237, 241, 243, 245, 252, 283. % 2nd
+Ore, \O ystein Mikaelsson, 93. % 2nd
+Pascal, Blaise, triangle, 243. % 2nd
+Permanents, 283. % 2nd
+Peterin, Iztok, 284. % 2nd
+Pi ($\pi$), as source of ``random'' data, 18, 59, 60, 74, 76, 90, 91, 100, 116, 121, 124, 141, 150, 157, 164. % 2nd
+Pinched Sierpi\'nski gasket graph, xiv, 42--44, 135--136. % 2nd
+Planar graphs, 11, 117, 172, 173, 177, 284. % 2nd
+Polarized BDD, 286. % 2nd
+Prefix encoding, 40--41, 45, 135, 136, 207--211. % 2nd
+Principal ideals, 289. % 2nd
+$q$-nomial coefficients $\bigl({n\choose k}\!\!@{\phantom{n}\atop q}\?\bigr)$, 197, 217, 286.\breathe % 2nd
+Quarterturn symmetry, \see $\,90^\circ$-rotational symmetry. % 2nd
+Rainbow maps, 283--284. % 2nd
+Recurrence, 140, 149, 165, 176, 177, 208, 219, 286--288. % 2nd
+Sicherman, George Leprechaun, v, 223. % 2nd
+Square doughnut, 164. % 2nd
+Squarefree polynomials, 289. % 2nd
+Stappers, Filip Jan Jos, v, 43, 77, 146, 177, 186, 188, 189, 205, 208, 223, 244, 261, 283--284, 286. % 2nd
+Stuckey, Peter James, v, 112. % 2nd
+Thin BDDs, 140. % 2nd
+Totally complex polynomial, 289. % 2nd
+Tramu, Jacques Jean-Marie, 75. % 2nd
+Treewidth, 79, 196, 285. % 2nd
+Unary operations, 94. % 2nd
+Unary relations, 2, 154. % 2nd
+Vision, computer, iv, 9--16, 107--108, 158. % 2nd
+Whitty, Robin Wallingford, numbers, 283--284. % 2nd
+Windsor, Aaron Andrew, 183, 209. % 2nd
+{\mc XCC} problem: Exact covering with colors, iii, 1, 17, 38, 76, 117, 120, 125, 138, 140, 144, 146, 149, 160, 166, 182, 205, 246. % 2nd
+\vfill
+
+\enddoublecolumns
+\endgroup
+\endchange
+
+\vfill\eject
+
+\let\defaultpointsize=\ninepoint
+\amendpage 4f7.283 a new section following the index (26.06.24)
+\bigskip
+\rightline{\titlefont BREAKING NEWS}
+\tenpoint
+\bigskip\noindent
+{\tencsc Additional} information, learned since the
+first printing of this fascicle in February 2025, is shown here
+together with the number of the corresponding exercise.\tighten
+\endchange
+
+\amendpage 4f7.283 a supplementary answer for the breaking news section (26.10.10)
+\ans81. Shisheng {Li} has found an elegant proof that
+$K_n\sqprod P_4$ isn't graceful when $n\ge11$:\break
+There are $m=2n^2+n$ edges, of which $2n^2-2n$ belong to the columns.
+Let the vertex labels be $x_{jk}$ for $1\le j\le n$ and $1\le k\le4$,
+and let $P_k=\smash{\sum_{j=1}^n e^{-2i\theta x_{\?jk}}}$.
+Then $0\le\sum_{k=1}^4\smash{\vert P_k\vert^2}=4n-1\?+\sum_{t=-m}^m\cos 2t\theta
+-2\sum_{t=1}^{3n}\cos2r_t\theta\le10n-1\?+U_{2m}(\cos\theta)$,
+where $\{r_1,\ldots,r_{3n}\}$ are the row edges and $U_{2m}$
+is a {Chebyshev polynomial}. The minimum of $U_{2m}(x)$ for $\vert x\vert\le1$
+is approximately $(2m+1){\sin\alpha\over\alpha}\approx-.217(2m+1)$,
+where $\alpha\approx4.49$ is the smallest positive root of
+$\alpha=\tan\alpha$. For $n\ge11$ we get a contradiction,
+% -0.217233628211221657408279325562 ; 4.49340945790906417530
+$0\le-1.137$.\par
+\breathe
+A similar method proves that $K_n\sqprod P_5$ is ungraceful
+when $n\ge12$; both $K_n\sqprod P_r$ and $K_n\sqprod C_r$ are
+ungraceful for all $n\ge13$ and $r\ge3$. The {author}'s online note
+``Coups de gr\^aceful graphs'' (2020) has further info about
+{KP and KC graphs}.
+\endchange
+
+\amendpage 4f7.283 and 284 more for the breaking news section (26.10.21)
+\advance\parindent by 4pt
+\ans106. Filip {Stappers}, {Claude},
+and {GPT-6} Astra have proved that
+$\tau(n)\le W_n\le n^\kappa\tau(n)$, where
+$\kappa=-\int_0^\infty\ln(1-(u/\sinh u)^2)\,du/\pi^2\approx 0.4214$ and
+$W_n$ is the $n$th {Whitty number}. That sequence
+[R.~W. Whitty, {\sl Discrete Math.\ \bf308} (2008), 674--683;
+{OEIS} A134983] begins for $n=1$, 2, \dots, with
+1, 2, 4, 12, 40, 168, 784, 4272, \dots; and it counts
+{\it {rainbow maps}\/}\dash---a generalization of graceful tree labelings:
+A rainbow map of order~$n$ is a function $f(k)$ for $0<k<n$
+such that $0\le f(k)\le n$ and $\vert f(k)-k\vert$ takes
+each value in $\{1,\ldots,n{-}1\}$ just once. In the digraph
+on $\{0,\ldots,n\}$ whose arcs are $0\dadj n$ and $k\dadj f(k)$
+for $0<k<n$, $f$ is a graceful tree labeling if and only if
+there are no cycles.\tighten\par
+The proof begins with several interesting ways to compute $W_n$. First,
+$W_n=\per A^{(n)}$ is the {permanent} of the $(n{-}1)\times(n{-}1)$
+matrix whose entries $A^{(n)}_{vd}=\[d\le v]+\[d\le n-v]$ are indexed
+by vertices~$v$ and distances~$d$; this permanent counts the relevant
+{matchings} between $k$ and $\vert f(k)-k\vert$.
+\def\\#1#2#3#4#5#6#7#8#9{\smash{$\vcenter{\fiverm\baselineskip4pt
+    \lineskiplimit0pt
+  \hbox{#1#2#3}\hbox{#4#5#6}\hbox{#7#8#9}}$}}%
+For example, $W_4=\per A^{(4)}=\per\bigl(\hbox{\\211220211}\bigr)=12$.\par
+Let $\rho(k)=\min(k,n-k)$ and $\bar k=n-k$.
+Every rank $k<\half n$ contains two vertices and two distances,
+namely $k$ and $\bar k$. There's a neat way to evaluate the permanent
+by choosing parts of the matching in increasing order of rank as follows,
+for $k=1$, 2, \dots:
+(i)~match distance $\bar k$ to a vertex~$v$ of rank $\le k$;
+(ii)~optionally match distance $k$ to a vertex~$v'$ of rank $\le k$;
+(iii)~match 0, 1, or 2 vertices of rank~$k$ to distances $<k$.
+Step~(i) is of type~A if $\rho(v)<k$, otherwise type~B.
+Step~(ii), if taken, is similarly of subtype~a or~b.
+Step~(iii) is of subtype 0, 1, or~2. Altogether 13 types are possible,
+namely (A0, A1, A2, Aa0, Aa1, Aa2, Ab0, Ab1, B0, B1, Ba0, Ba1, Bb0).
+If $n=7$, for example, the rainbow map $f(1)\ldots f(6)=744021$,
+which matches $123456\swap621435$, makes choices of type
+B0 when $k=1$ (namely $1\swap\bar1$);
+Ab0 when $k=2$ (namely $\bar1\swap\bar2$, $2\swap2$);
+Ba1 when $k=3$ (namely $\bar3\swap\bar3$, $\bar2\swap3$, $3\swap1$).\tighten\par
+Let $s$ be the number of unmatched vertices of rank~$<k$ when we begin round~$k$;
+then $s$ is also the number of unmatched distances~$<k$. The 13 types
+of steps change state $s$ to state
+$s+(1$, 0, $-1$, 0, $-1$, $-2$, 0, $-1$, 1, 0, 0, $-1$, 0),
+respectively; and they can be performed in exactly
+($s$,
+$4s^2$,
+$4s^2(s{-}1)$,
+$s(s{-}1)$,
+$4s^2(s{-}1)$,
+$4s^2(s{-}1)^2$,
+$4s$,
+$8s^2$,
+2,
+$4s$,
+$2s$,
+$4s^2$,
+4) ways. Therefore the state in round~$k$ changes from $s$ to
+$(s{+}1, s, s{-}1, s{-}2)$ with the respective multiplicities
+$(s+2,5s^2+9s+4,8s^3+4s^2,4s^4-8s^3+4s^2)$.\tighten\par
+If $t^{(k)}_s$ is the number of ways to reach state~$s$ after
+$k$ rounds, then $t^{(0)}_s=\[s=0]$;
+$(t^{(1)}_0\!,t^{(1)}_1)=(4,2)$;
+$(t^{(2)}_0\!,t^{(2)}_1\!,t^{(2)}_2)=(40,44,6)$; \dots; etc.
+This gives us a way to compute $W_n$ with $O(n^2)$ additions and
+multiplications, since
+$W_{2r+1}=t^{(r)}_0$; $W_{2r+2}=2t^{(r)}_0\!+2t^{(r)}_1$.\tighten\par
+And now a miracle happens, involving ``{Legendre\with Stirling numbers}.''
+\def\1#1#2{{#1\brace#2}_{\!L}}%
+\def\0#1#2{{#1\brace#2}_C}%
+Define $\1nk$ by the recurrence
+$\10k\!=\[k=0]$; $\1nk\!=\1{n-1}{k-1}\!+k(k{+}1)\1{n-1}k$. It follows that
+$$\Bigl\{{n\atop k}\Bigr\}_{\!\!L}=
+{1\over(2k)!}\sum_j(-1)^j\Bigl({2k\atop j}\Bigr)
+(k{-}j)^n(k{-}j{+}1)^n;\quad
+\sum_{n=k}^\infty\Bigl\{{n\atop k}\Bigr\}_{\!\!L}\!z^n\!=\prod_{j=1}^k{z\over
+1-j(j{+}1)z}.$$
+Similarly, ``{Chebyshev\with Stirling numbers}'' $\0nk$ are obtained by
+replacing `+1' in those formulas by `+0' in three places.
+Here's a table of small values:
+$$\vcenter{\halign{\hfil$#$:\ &&\hfil$\,#\,$\hfil\cr
+n&\1n0&\1n1&\1n2&\1n3\cr
+\noalign{\vskip2pt}
+0&1&0&0&0\cr
+1&0&1&0&0\cr
+2&0&2&1&0\cr
+3&0&4&8&1\cr}}
+\hskip8em
+\vcenter{\halign{\hfil$#$:\ &&\hfil$\,#\,$\hfil\cr
+n&\0n0&\0n1&\0n2&\0n3\cr
+\noalign{\vskip2pt}
+0&1&0&0&0\cr
+1&0&1&0&0\cr
+2&0&1&1&0\cr
+3&0&1&5&1\cr}}
+$$
+They are related by the formula
+\vadjust{\breathe}%
+$\1nk=\sum_j{n\choose2j}\0{n-j}k@$. (See W. {Gawronski},
+L.~L. {Littlejohn}, and T.~{Neuschel}, {\sl European J. Combinatorics\/
+\bf49} (2015), 218--231.)\par
+The miracle is that the polynomial $p_r(y)=\sum_{s=0}^r s!\,t^{(r)}_s(y-2)^s$
+is equal to $\sum_{j=0}^r(-1)^{r+j}j!\,(j+1)!\,\smash{\1rj y^j}$,
+by induction on~$r$(!). Hence $W_{2r+1}=p_r(2)$ and 
+$W_{2r+2}=2p_r(2)+2p'_r(2)$. Furthermore, if
+$q_r(y)=\sum_{j=0}^r(-1)^{r+j}j!\,(j+1)!\,\smash{\0rj@ y^j}$ is the
+analogous polynomial that uses $\0rj$ in place of $\1rj$, the double
+generating function
+$Q(y,z)=\sum_{r=0}^\infty q_r(y)z^{2r}\!/(2r)!$ turns out to be equal to
+$F({1,2\atop1/2}\mid y\sin^2{z\over2})$, a hypergeometric series with
+a rich theory. In particular, $Q(2,z)$ has dominant singularities at
+$z=\pm{\pi\over2}$, since $2\sin^2{z\over2}=1-\cos z$; and the asymptotic
+behavior of its coefficients is known to be that of
+${3\over4}\pi\bigl(({\pi\over2}-z)^{-5/2}+
+                   ({\pi\over2}+z)^{-5/2}\bigr)$. It follows that
+$q_r(2)/(2r)!\sim(2/\pi)^{2r+2}(4r)^{3/2}$. Finally, because
+$p_r(y)=\sum_j(-1)^j{r\choose2j}q_{r-j}(y)$, careful analysis
+yields $W_n/n!\sim{4\sqrt n\over\pi}(2/\pi)^n$.\par
+(Deep breath.) And much more is true. Stappers's paper [to appear]
+proves, for example, that $W_n/\tau(n)\ge n^{\kappa-1/6+o(1)}$,
+and conjectures that $\lim_{n\to\infty} W_n/(n^{\kappa-1/6}\tau(n))$
+is constant.
+\endchange
+
+\smallskip
+\amendpage 4f7.284 another part of the breaking news section (26.06.24)
+\ans155. If we knew only those results, we'd be tempted
+to conjecture falsely that $P(1,1,5)$ and $P(3,3,3)$ are {\mc MNH}. But 
+all such hopes are shattered by
+$$\def\\#1{\,\vcenter{\epsfbox{\figdir/v4c.11#1}}\,}
+{\cal M}_9=\Bigl\{\\3,\\4,\\5,\\6,\\7,\\8\Bigr\};$$
+tied-path graphs are now absent.\par
+S. {Li} has computed
+${\cal M}_{10}$ and ${\cal M}_{11}$, finding that
+$\vert@{\cal M}_{10}\vert=13$ and $\vert@{\cal M}_{11}\vert=41$.
+Each of those sets includes exactly one non{planar} graph,
+exhibited here.
+S.~{Klav\v{z}ar} and I.~{Peterin} [{\sl J.~Graph Theory\/ \bf49} (2005),
+302--312] proved that a connected graph has a {Hamming embedding}
+if and only if its edges can be colored in such a way that
+(i)~all edges of a {clique} have the same color; and
+(ii)~for every pair of vertices with $u\nadj v$, there are two distinct
+colors such that every induced path between $u$ and~$v$ contains
+at least one edge of each color.
+{\hangindent-6pc\hangafter-3
+\def\\#1{\epsfbox{\figdir/v4c.32#1}}\parfillskip=0pt\hfil
+ \smash{\raise 49pt\llap{\\0\quad\\1\kern-2pt}}\tighten\par}
+\endchange
+
+\amendpage 4f7.284 more for that new section (26.09.05)
+\ans173. (Solution by S. {Li}.) Notice now that
+\eq(52) remains connected when
+any two edges are cut. Therefore it must be embedded entirely within
+the 14~vertices of the left brain.\par
+Those vertices are (45, 48, 49, 50, 51, 52, 53, 57, 58, 59, 75, 76, 77, 78),
+with respective degrees (4, 6, 8, 5, 10, 4, 4, 6, 4, 5, 5, 3, 8, 10) after
+we remove the two edges that cross to the right. Hence vertex~76 can't
+be used. And if any of the degree-4 vertices are used, we must also
+use all four of their neighbors.\par
+The vicinity of vertices 52, 58, and 59, shown here,
+proves that neither 52 nor~58 can be used: Otherwise the embedding would
+contain a triangle, with an edge from 59 to 51 or 57, because four edges
+must touch~59.
+{\hangindent-3.5pc\hangafter0\parfillskip=0pt\hfil
+\smash{\raise 0pt\rlap{\quad\epsfbox{\figdir/v4c.1280}}}\tighten\par}
+\endchange
+
+\amendpage 4f7.285 more for that new section (26.09.07)
+\ans211. Li's 6-universal graph, found with {Kissat},
+has vertices $\{0,1,\ldots,13\}$ and a complete subgraph on $\{0,1,2,3,4,5\}$,
+together with the edges
+$1\adj7$,
+$1\adj8$,
+$1\adj11$,
+$1\adj12$,
+$1\adj13$,
+$2\adj8$,
+$3\adj7$,
+$3\adj8$,
+$3\adj10$,
+$4\adj7$,
+$4\adj8$,
+$4\adj10$,
+$4\adj11$,
+$5\adj7$,
+$5\adj9$,
+$5\adj13$,
+$7\adj10$,
+$7\adj12$,
+$8\adj9$,
+$8\adj10$,
+$9\adj11$,
+$9\adj13$,
+$10\adj11$,
+$10\adj12$,
+$10\adj13$,
+$11\adj12$.
+There are no automorphisms.
+\endchange
+
+\amendpage 4f7.285 more for that new section (26.07.04)
+\ans227. When $n>0$ we have
+$S_{n+1}^{@(3)}={\rm paste}(S_n^{@(3)},S_n^{@(3)},S_n^{@(3)})$,
+where paste($S,S',S''$) is the result of pasting $0S$, $1S'$, and $2S''$
+together. (Here `$0S$' prefixes 0 to the name of
+each vertex of~$S$.) We have $A_n(000)=\{\smash{S_n^{@(3)}}\}$.
+And starting with
+$A_1(100)=\{\vcenter{\epsfbox{\figdir/v4c.525}}\}^{\vphantom{)}}$,
+$A_1(010)=\{\vcenter{\epsfbox{\figdir/v4c.526}}\}$,
+$A_1(001)=\{\vcenter{\epsfbox{\figdir/v4c.527}}\}$,
+$A_1(011)=\{\vcenter{\epsfbox{\figdir/v4c.528}}\}$,
+one can~prove that, for $n>0$,
+$$\eqalign{
+A_{n+1}(100)&=\{{\rm paste}(A_n(001),A_n(010),A_n(000))\};\cr
+A_{n+1}(010)&=\{{\rm paste}(A_n(000),A_n(100),A_n(001))\};\cr
+A_{n+1}(001)&=\{{\rm paste}(A_n(100),A_n(000),A_n(010))\};\cr
+A_{n+1}(011)&=\{{\rm paste}(A_n(000),A_n(100),A_n(011))\}\cup{}\cr
+          &\qquad   \{{\rm paste}(A_n(100),A_n(000),A_n(011))\}.\cr}$$
+
+For example, one of the eight subgraphs in $A_4(011)$ omits the edges
+$1000\adj1001$,
+$1021\adj1022$,
+$1110\adj1111$,
+$1122\adj1120$,
+$2102\adj2100$,
+$2111\adj2112$,
+$2210\adj2211$,
+$2221\adj2222$, and
+$2222\adj2220$.
+\endchange
+
+\amendpage 4f7.285 more for that new section (26.09.08)
+\ans231. (Solution by S. {Li}.)
+\begingroup\let\LOR=\lor \def\lor{\!\LOR} % \lor always follows a subscript!
+Use the {multivalued encoding} with clauses $(v_0\lor v_1\lor v_2)$
+for each vertex~$v$ and
+$(\bar u_0\lor\bar v_0)\land(\bar u_1\lor\bar v_1)\land(\bar u_2\lor\bar v_2)$
+for each edge $u\adj v$.
+There are $\Theta(3^n)$ variables and $\Theta(3^n)$ clauses;
+we shall prove unsatisfiability with $\Theta(3^n)$ resolution steps.\par
+The basic idea is to prove that the corners of each subgasket have
+distinct colors. Thus we want to prove, via resolution, that if $\{00,01,02\}$ and
+$\{01,11,12\}$ and $\{02,12,22\}$ have distinct colors, the colors of
+$\{00,11,22\}$ must also be distinct.\par
+Here, for example, is a proof that 00 and 11 don't both have color~0,
+namely that we have $(\overline{00}_0\lor\overline{11}_0)$:
+$(\overline{00}_0\lor\overline{01}_0)\res(01_0\lor01_1\lor01_2)=
+ (\overline{00}_0\lor01_1\lor01_2)$; % q1
+$(\overline{00}_0\lor01_1\lor01_2)\res(\overline{01}_1\lor\overline{02}_1)=
+ (\overline{00}_0\lor01_2\lor\overline{02}_1)$; % q2
+$(\overline{00}_0\lor\overline{02}_0)\res(02_0\lor02_1\lor02_2)=
+ (\overline{00}_0\lor02_1\lor02_2)$; % q3
+$(\overline{00}_0\lor01_2\lor\overline{02}_1)\res(\overline{00}_0\lor02_1\lor02_2)=
+ (\overline{00}_0\lor01_2\lor02_2)$; % q4
+$(\overline{00}_0\lor01_2\lor02_2)\res(\overline{02}_2\lor\overline{12}_2)=
+ (\overline{00}_0\lor01_2\lor\overline{12}_2)$; % q5
+$(\overline{00}_0\lor01_2\lor\overline{12}_2)\res(\overline{01}_2\lor\overline{12}_2)=
+ (\overline{00}_0\lor\overline{12}_2)$. % q6
+Similarly,
+$(\overline{00}_0\lor\overline{12}_1)$. % q6'
+Furthermore,
+$(\overline{00}_0\lor\overline{12}_2)\res(12_0\lor12_1\lor12_2)=
+ (\overline{00}_0\lor12_0\lor12_1)$; % q7
+$(\overline{00}_0\lor12_0\lor12_1)\res(\overline{00}_0\lor\overline{12}_1)=
+ (\overline{00}_0\lor12_0)$; % q8
+$(\overline{00}_0\lor12_0)\res(\overline{11}_0\lor\overline{12}_0)=
+ (\overline{00}_0\lor\overline{11}_0)$; QED.\par
+(Exercise 227 gives $\Theta(3^n)$ as a lower bound.
+Viewed from a higher perspective, a lower bound that's exponential in the
+number of variables won't be provable when
+coloring a graph such as $\widehat S_n^{(d)}$ or $\overline S{}_n^{@(d)}$,
+which has bounded {treewidth}.)\par
+\endgroup
+\endchange
+
+\amendpage 4f7.285 and 286 more for that new section (26.10.04)
+\ans278. \pageref|extra278|(The following reformulation is based on
+ideas of S.~{Li}.) Instead of the matrix~$m$, we shall use two arrays
+$\id{jmate}[i]$ for $0\le i<d$ and $\id{imate}[j]$ for $0\le j<d'$,
+initially~$\infty$.
+\algindentset{L3}
+\algstep L1. [Sequential matching.] For $0\le i<d$ do this: For $0\le j<d'$,
+if $\id{imate}[j]=\infty$ and $r_{ij}=1$, set
+$\id{imate}[j]\gets i$, $\id{jmate}[i]\gets j$, $s_i\gets s'_j\gets1$, and
+break out of the loop on~$j$.\tighten
+\algstep L2. [Finish the rows.] For $0\le i<d$ with $\id{jmate}[i]=\infty$
+do this: For $0\le j<d'$, if $\id{imate}[j]<i$ and $r_{ij}=1$,
+set $s_i\gets1$ and exit the loop on~$j$.\tighten
+\algstep L3. [Finish the columns.] For $0\le j<d'$ with $\id{imate}[j]=\infty$
+do this: For $0\le i<d$, if $\id{jmate}[i]<j$ and $r_{ij}=1$,
+set $s'_j\gets1$ and exit the loop on~$i$.\quad\slug\tighten
+\smallskip
+The purpose of steps L2 and L3 is to determine whether the rows and columns
+that were {\it not\/} matched in step~L1 have supports. Each row and each
+column can be handled separately, and in any order, without affecting the
+result or the expected cost.
+(Steps L1 and L2 are the former ``Pass 1''; step L3 is the former ``Pass 2.'')\par
+% The next material is FILLER --- interesting but droppable
+\breathe Notice that step L1 inspects $r_{ij}$ if and only if
+$i\le\id{imate}[j]$ and $j\le\id{jmate}[i]$. Also
+$$\vbox{\vskip-6pt
+\centerline{L2 inspects $r_{ij}$ $@@\;\iff\;$
+$i>\id{imate}[j]$, $\id{jmate}[i]=\infty$, and
+$\bigl(t<j\,\land\,\id{imate}[t]<i\,@@\Rightarrow\,r_{it}=0\bigr)$.}
+\smallskip
+\centerline{L3 inspects $r_{ij}$ $\;\iff\;$
+$j>\id{jmate}[i]$, $\id{imate}[j]=\infty$, and
+$\bigl(t<i\,\land\,\id{jmate}[t]<j\,\Rightarrow\,r_{tj}=0\bigr)$.}
+}$$\par
+The {matching} between rows and columns that's constructed by step~L1
+deserves to be studied closely because its properties aren't immediately obvious.
+For example, suppose $d=7$ and $d'=8$. The matching with
+$\bigl(\id{jmate}[0],\ldots,\id{jmate}[6]\bigr)=(3,1,\infty,6,2,7,\infty)$ is
+obtained if and only the $r$ matrix is
+$$\pmatrix{0&0&0&1&*&*&*&*\cr
+           0&1&*&*&*&*&*&*\cr
+           0&*&0&*&0&0&0&0\cr
+           0&*&0&*&0&0&1&*\cr
+           0&*&1&*&*&*&*&*\cr
+           0&*&*&*&0&0&*&1\cr
+           0&*&*&*&0&0&*&*\cr
+},\eqno($\dag$)$$
+where `$*$' denotes an entry that has not been examined. Although step L1
+treats rows and columns differently, it turns out that the exact
+same matching is found dually by\tighten
+\algstep \kern-5ptL1$'$. [Sequential matching.] For $0\le j<d'$ do this: For $0\le i<d$,
+if $\id{jmate}[i]=\infty$ and $r_{ij}=1$, set
+$\id{jmate}[i]\gets j$, $\id{imate}[j]\gets i$, $s'_j\gets s_i\gets1$, and
+break out of the loop on~$i$.\tighten
+\smallbreak\noindent And exactly the same entries are probed! This
+phenomenon, discovered by Filip {Stappers} (see exercise 7.5.1--19),
+can be proved by writing $b_{ij}$ for [$i$ is matched to~$j$] and
+noting that $b_{ij}=r_{ij}\land\lnot b_{i1}\land\cdots\land\lnot b_{i(j-1)}
+              \land\lnot b_{1j}\land\cdots\land\lnot b_{(i-1)j}$.
+Therefore the cost $T_1(d,d')$ of step~L1 is symmetrical between $d$ and $d'\!$.
+And clearly $T_2(d,d')=T_3(d',d)$.
+It follows that $T(d,d')$, which equals $T_1(d,d')+T_2(d,d')+T_3(d,d')$,
+also equals $T(d'd)$.\par
+To complete this study, let's analyze that expected cost.
+The probability that the input matrix has the form $(\dag)$ is clearly
+$p^5q^{21}$, because there are 5 ones and 21 zeros.
+The probability $P(d,d'\!,m)$ that the matching of step L1 has size~$m$ can
+be shown to be
+$\smash{q\losup{(d-m)(d'\?-m)}(1{-}q)\ldots(1{-}q^m)
+  {d\choose m}{}_q{d'\choose m}{}_q}$,
+\vadjust{\breathe}%
+using {$q$-nomial coefficients}, because it satisfies the {recurrence}
+$P(d,d'\!,m)=q\losup{@d'\!\?-m}P(d-1,d'\!,m)+
+p(1+q+\cdots+q\losup{@d'\!\?-m})@P(d-1,d'\!,m-1)$,
+with $P(0,d'\!,m)=\[m=0]$. (This proof and what follows is due to
+{Claude} Opus 5.5. See answer 7.2.1.5--29(b) for
+a related problem.)\par
+If step L1 finds a matching of size~$M$ and makes $S$ probes, let the
+results of those probes be $X_1$, $X_2$, \dots, $X_{dd'}$, where
+$X_k=0$ for $k>S$. If $k\le S$, the $k$th probe $X_k$ is a yet-unseen
+entry $r_{ij}$ whose value is~1 with probability~$p$. Hence
+$$\E(M)\;=\;\E\Bigl(\sum_{k=1}^{\,\,dd'}X_k\[k\le S]\Bigr)\;=\;
+       p\E\Bigl(\sum_{k=1}^{\,\,dd'}\; \[k\le S]\Bigr)\;=\;p@\E S.$$
+It follows that $T_1(d,d')=\sum_{m\ge1}m@P(d,d',m)/p$.
+And we know from answer 277(a) that $T_1(d,d')+T_2(d,d')=
+\smash{(1-q\losup{d'})@d/p}$.
+So we know $T_2(d,d')$, which is $T_3(d',d)$.\par
+\endchange
+
+\amendpage 4f7.286 and 287 more for that new section (26.09.14)
+\ans280. \pageref|extra280|Say that a BDD is {\it {polarized}\/} if
+$\.{LO($p$)}<\.{HI($p$)}$ at all branch nodes~$p$. 
+Every chain problem with $m=2$ and with all variables connected to~$x_n$
+\def\topsink/{$\ninepoint\sq(\lower1pt\hbox{$\top$})$}%
+\def\botsink/{$\ninepoint\sq(\bot)$}%
+corresponds to a unique polarized thin BDD if we let $x_1\swap\hbox{\botsink/}$,
+$x_2\swap\hbox{\topsink/}$, and $x_i\swap
+{\unitlength=1pt\,\beginpicture(31,7)(-9.5,-1.5)
+   \put(5.5,1){\oval(31,10)}
+   \endpicture
+   \kern-31pt
+   \hbox to31pt{\eightpoint\hss$n{+}1{-}i$\hss}\,}$ for $2<i\le n$.
+Exercise 7.1.4--174 shows that there are $D_{2n+1}$
+thin BDDs with $n$ branches, where $D_{2n+1}$ is a {Genocchi number};
+and exactly $D_{2n+1}/2^n$ of them are polarized. Consequently
+$c_{2,n}=D_{2n-3}/(2^{n-2}q_{2,n})$.\tighten\par
+\goodbreak
+Shisheng {Li} has deduced the asymptotic formulas
+$$c_{2,n}={2^{2n+1}n^{3/2}\over \pi^{2n-1/2}}
+  \Bigl(1+{\pi^2\!-\!18\over16n}+O(n^{-2})\Bigr);\quad
+{c_{2,n}\over c_{m,n}}=1+{\pi^2\over n^2}\Bigl({m\atop 3}\Bigr)+O(n^{-3})$$
+for fixed $m\ge2$ as $n\to\infty$, using the {Genocchi}\with {Bernoulli}
+number relation
+$D_{2n-3}=2(-1)^n\sum_{k=0}^{n-1}{n-1\choose k}(2^{n+k}-1)B_{n+k}$
+and the {generating function}
+$\sum_nf_m(n-1,1)z^n=z^m\sum_{r=2}^m(-1)^{m-r}{m\choose r}W_r(z)$,
+where $W_r(z)=\sum_{s=0}^\infty\prod_{j=r}^{r+s}\bigl({j\choose2}z/
+(1+{j\choose 2}z)\bigr)$.
+\endchange
+
+\amendpage 4f7.287 more for that new section (26.07.01)
+\ans296. Shisheng {Li} found a nice proof that
+$\delta_1={3\over8}$: Call 1s ``red'' and non-1s ``green.''
+Suppose $m$ independent red cells are in a large $n\times n$ square.
+The green cells form polyominoes, each of size~$\ge5$, except at the
+boundary of the square. A polyomino~$P$ of size $s$ has a boundary of
+size $b(P)=4s-2a$, where $a$ is the number of edges between adjacent cells.
+$P$ is connected; hence $a\ge s-1$, and $b(P)\le 2s+2$, which is
+at most ${12\over5}s$ when $s\ge5$. So the number of edges between
+red and green cells is $4m\le{12\over5}(n^2-m)$, except for corrections
+at the boundary of the square.
+Consequently $m\le{3\over8}n^2+O(n)$.\par
+He also has proved that $\delta_2={4\over9}$, saying that 2s are ``black'' and
+non-2s are ``white'': When $m$ independent dominoes are in a large $n\times n$
+square, there are $m$ edges where black meets black, $6m+O(n)$ edges where
+black meets white, and $W=2n^2-7m+O(n)$ other edges, where white meets white.
+Put a mark on each white-white edge if it's adjacent to a black-black edge;
+then $W=W_0+W_1+W_2$, where $W_k$ edges are marked $k$~times. The black-black
+edges lead to $2m=W_1+2W_2+O(n)$ marks. We have $W_2\le W_0$, because
+it's possible to map every doubly marked edge into a distinct
+{\it unmarked\/} white-white edge. Hence $2n^2-7m\ge 2m+O(n)$,
+and we've proved that $\delta_2\le{4\over9}$.\tighten\par
+\vfill\eject % TEMPORARY?
+Furthermore, {Li} discovered that a general class of
+heptagons, illustrated here with $(p,q,r,s)=(4,3,2,1)$, can be used to
+tile the plane with tiny {halos}\dash---achieving what once was thought
+possible only with {Aztec rectangles}. In fact, these heptagons actually
+yield the greatly improved lower bounds $\delta_d\ge d/(d+\lceil h_d\rceil)$
+for all $d\ge3$, thereby establishing the {\it exact\/} values
+of $\delta_d$ whenever $h_d$ is an integer! [See
+\def\\{\hskip0pt plus.01em minus.05em}%
+{\tt https:\break/\\\kern-.1em/\\cs\\.\\stanford\\.\\edu/\\\char`\~knuth/%
+ fillomino-densities.pdf}.]
+{\hangindent-105pt\hangafter0
+\parfillskip=0pt\hfil
+\smash{\lower40pt\rlap{\enspace\epsfbox{\figdir/v4c.519}\kern-20pt}}\par}
+{\hangindent-105pt\hangafter-2
+He also found optimum constructions for $d=9$, $d=14$, and $d=19$,
+and proved that $\delta_6\ge{18\over29}$, $\delta_{10}\ge{40\over59}$.
+For example,
+$$
+\def\\#1{\vcenter{\baselineskip9pt\seventt\halign{##\hfil\cr#1}}}
+\def\|{\phantom0}
+\def\1#1{\hbox{\eightpoint($d{=}#1$)\ }}
+\1{6}\\{\|\|\|\|\|61\cr\|66266622\cr6662661\cr\|61622\cr\|\|66661\cr\|\|\|\|61\cr}
+\qquad
+\1{9}\\{\|\|\|9\cr\|\|999\cr1999299\cr\|1992999\cr\|\|229991\cr\|\|\|\|191\cr}
+\qquad\quad
+\1{14}\\{\|\|\|e\cr\|\|eee\cr1eeeee\cr\|1eee2ee\cr\|\|1ee2eee\cr
+  \|\|\|22eeeee\cr\|\|\|\|\|1eee1\cr\|\|\|\|\|\|1e1\cr}
+\hskip10em
+$$
+Readers may enjoy matching his constructions when $d\in\{10,19\}$
+(see Appendix~E).}\tighten
+\endchange
+
+\amendpage 4f7.287, 288, and 289, more for that new section (26.07.09)
+\ans306. Let $C(z)=\sum_m C_mz^m={1-\sqrt{1-4z}\over2z}$
+be the {generating function} for
+$C_m={1\over m+1}{2m\choose m}$; we know that
+the {Catalan number~$C_m$} enumerates the sequences that
+contain $m$ pairs of nested parentheses as well as the forests with $m$~nodes.
+Every $(m+1)$-node forest~$F$ corresponds to a sequence $\pi_F$ of the
+form $(\pi_{F'})\pi_{F''}$, where $F'$ and $F''$ are forests that have
+$k$ and $m-k$ nodes, for some~$k$, in accordance with the well-known
+{recurrence} $C_{m+1}=\sum_{k=0}^m C_kC_{m-k}$. The empty forest corresponds to
+the empty sequence. Let $l(F)=\sum_{t=0}^{2m}l_t$, $s(F)=\sum_{t=0}^{2m}s_t$,
+and $r(F)=\sum_{t=0}^{2m\vphantom(}r_t$. We wish to deduce the generating functions
+$L(z)=\sum_F l(F)z^{\vert F\vert}$,
+$S(z)=\sum_F s(F)z^{\vert F\vert}$, and
+$R(z)=\sum_F r(F)z^{\vert F\vert}$, where the sums are over all forests and
+$\vert F\vert$ denotes the number of nodes.\tighten\par
+The $l$-sequence for $F$ is obtained by simply adding~1 to each $l_t$ in
+the corresponding sequence for~$F'$.
+(For example, the levels for $\pi_F=(()())()()(())$
+are 012121010101210, because the levels for $\pi_{F'}=()()$ are 01010
+and the levels for $\pi_{F''}=()()(())$ are 010101210.) Thus
+$l(F)=l(F')+2k+1+l(F'')$. It follows that
+$L_{m+1}=[z^{m+1}]\,L(z)$ is equal to $\sum_{k=0}^m
+\bigl((L_k+(2k+1)@C_k)@C_{m-k}+C_kL_{m-k}\bigr)$.
+To exploit this, notice that we have
+$\sum_k(2k+1)@C_kz^k=C(z)+2zC'(z)$, and $L_0=0$; hence
+$L(z)=z\bigl((L(z)+C(z)+2zC'(z))@C(z)+C(z)L(z)\bigr)$. The solution
+is $L(z)=1/(1-4z)-C(z)-2zC'(z)$, and we conclude that $L_m=4^m-(2m+1)@C_m$.\par
+The $r$-sequence for $F$ also obeys a simple recursion. But we obtain
+it from a dual representation, $\pi_F=\pi_{F'}(\pi_{F''})$, in which the
+{\it final\/} tree of the forest is singled out instead of the initial tree.
+If $F'$ is empty, we get the $r$~sequence for~$F$ by enclosing the
+$r$~sequence for~$F''$ between 0 and~1. (After processing a nonempty forest,
+we always have $r=1$, $p_1=1$; and $q_1$ is the deepest level reached so far.)
+Otherwise we add 1 to each element of the $r$~sequence for~$F''$, append the
+result to the $r$~sequence for~$F'$, and append~1.
+(For example, the $r$~sequence for
+$\pi_F=    (()())()()(())$ is 000111111111121, because the $r$~sequence for
+$\pi_{F'}= (()())()()$ is  00011111111 and the $r$~sequence for
+$\pi_{F''}=()$ is 001.)\tighten\par
+So $R_{m+1}=[z^{m+1}]\,R(z)$ is equal to $(R_m+C_m)+
+\sum_{k=1}^m\bigl(R_kC_{m-k}+C_k(R_{m-k}+2(m-k+1)@C_{m-k})\bigr)$; and we have
+$R(z)=z\bigl((R(z)+C(z))+R(z)@C(z)+
+(C(z)-\nobreak1)\cdot\bigl(R(z)+2C(z)+2zC'(z)\bigr)\bigr)$.
+The solution is $R(z)=zC(z)/(1-4z)$, hence we conclude that
+$R_m=(4^m-(m+1)@C_m)/2$.\par
+The remaining function $S(z)$ is considerably more complex, but we can
+tackle it by analyzing the ``gap'' function $G(z)=L(z)-S(z)$ instead.
+Indeed, we'll analyze the more detailed functions
+$G[\theta](z)=\sum_F g[\theta](F)z^{\vert F\vert}$ for $\theta=1$, 2, \dots,
+where $g[\theta](F)$ is the number of steps where $l_t-s_t\ge\theta$.
+Then we'll have $G(z)=\sum_{\theta=1}^\infty G[\theta](z)$.\par
+Another sequence of functions $B[\theta](z)=\sum_F b[\theta](F)z^{\vert F\vert}$
+is the key to recursions for  $G[\theta](z)$. Here
+$b[\theta](F)$ is the number of times $F$ reaches level~$\theta$ before
+its first backward step at that level, namely the number of steps with
+$l_t=\theta$ and $s_t=0$. (If, for example,
+$\pi_F=(((())()(())()))$, we have $b[\theta](F)=(2,2,5,2,1,0,\ldots{})$
+for $\theta=(0,1,2,3,4,5,\ldots{})$,
+because $s_t=0$ for $t\in\{0,1,2,3,4,5,6,8,12,14,15,16\}$.)\par
+Writing $\pi_F=(\pi_{F'})\pi_{F''}$, we have
+$g[\theta](F)=g[\theta](F')+b[\theta](F)+g[\theta](F'')-b[\theta](F'')$,
+for all $\theta\ge1$. Converting to generating functions, this recurrence becomes
+$G[\theta](z)=
+zG[\theta](z)@C(z)+B[\theta](z)+zC(z)(G[\theta](z)-B[\theta](z))$; 
+hence $G[\theta](z)/B[\theta](z)$ is simply $(1-zC(z))/(1-2zC(z))=1/(2-C(z))$,
+and it remains to determine~$B[\theta](z)$.\par
+We have $B[0](z)@{=}@C(z)^2$. And for $\theta\?\ge\?1$,
+$b[\theta](F)=b[\theta-1](F')+\[h{+}1<\theta]@b[\theta](F'')$,
+where $h$ is the maximum level in~$F'$.
+Consequently
+$B[\theta](z)=z\bigl(B[\theta-1](z)@C(z)+C[\theta@{-}@2](z)B[\theta](z)\bigr)$,
+where $C[\theta](z)$ is the generating function for forests whose trees all
+have height~$\le\theta$. Clearly $C[-1](z)=0$; and
+$C[\theta](z)=1/(1-zC[\theta-1](z))$ for all $\theta\ge0$.\par
+(Deep breath.) That {continued fraction} can be successively unwound to give
+$C[\theta](z)@@{=}@@p_\theta(z)/p_{\theta+1}(z)$, where 
+$p_\theta(z)@@{=}@@\sum_{k=0}^{@\theta}\!{\theta-k\choose k}(-z)^k$. This ratio of
+polynomials can be expressed in many ways; for our purposes the best is
+$C[\theta](z)=C(z)(D(z)^{\theta+1}-\nobreak1)/\allowbreak
+(D(z)^{\theta+2}-1)$, where
+$D(z)=C(z)-1=zC(z)^2$. It follows by induction on~$\theta$ that
+$B[\theta](z)=zB[\theta-1](z)@C(z)/(1-zC[\theta-2](z))=
+(1-D(z))D(z)^{\theta+1}\!/(z(1-D^{\theta+1}))$.\tighten\par
+Finally $G[\theta](z)=B[\theta](z)/(2-C(z))$ turns out to be
+remarkably simple, namely $D(z)^{\theta+1}\!/(z(1-D(z)^{\theta+1}))$. And our
+long-sought generating function turns out to be
+$$L(z)-S(z)=G(z)=\sum_{\theta=1}^\infty G[\theta](z)=
+{1\over z}\sum_{k=2}^\infty{D^k\over 1-D^k},\qquad D(z)=C(z)-1.$$\par
+One interesting corollary is that the gap tends to be zero about half the
+time. More precisely, the average number of steps when the
+gap is zero (when $l_t=s_t$ and $0\le t\le2m$) is exactly $m+1$, because
+$[z^m]\,G[1](z)=mC_m$ counts the nonzero gaps.\par
+The average gap size $G_m/((2m@{+}@1)@C_m)$, where
+$G_m=[z^m]\,G(z)$, can be shown to equal $\half H_m+(\gamma-1)+O(\log m)/m$,
+using {Mellin transforms}. [See Shisheng {Li}, to appear.]
+Many beautiful patterns lurk in this analysis!
+\endchange
+
+\amendpage 4f7.289 more for that new section (26.09.05)
+\ans417. (Continuing the answer to (f).) 
+The closed subsets of~$A$ are therefore $A$ itself and the finite sets
+of algebraic numbers that are closed under taking real conjugates.\par\breathe
+Closures in $B$ can be tricky: For instance, the
+closure of $x^2(x^2+1)(x^4-x^2+1)$ turns out to be all integer polynomial
+multiples of~$x$. In general, the closure of a nonzero integer polynomial~$y(x)$
+is obtained by
+factoring it into {irreducible polynomials}, removing duplicate
+factors, and removing any {totally complex} factors
+(factors that have no real roots). If $r(x)$ is the result, the closure
+of $y(x)$ is the {principal ideal} of~$r(x)$, namely the set $r(x)B$.\par
+So the closed subsets of~$B$ are $\{0\}$ together with the
+principal ideals of all {squarefree polynomials} that have
+no totally complex factors. (The polynomial $f(x)$ is squarefree
+if and only if $\gcd(f(x),f'(x))=1$.)
+\endchange
+
+\amendpage 4f7.289 more for that new section (26.10.13)
+\ans487. Here's the answer to the $6\times6$.
+The following $8\times8$ puzzle is solved by
+Algorithm~S in 93 M$\mu$, compared to 59~G$\mu$ by Algorithm~C$^+$.
+$$\advance\abovedisplayskip-8pt
+\catcode`\.\active \chardef.=32
+\vcenter{\eightpoint\eighttt\halign{&\kern1pt#\cr
+6&9&9&9&1&9\cr
+6&9&9&1&9&9\cr
+6&9&9&9&1&9\cr
+6&9&6&6&9&9\cr
+6&6&1&6&6&9\cr
+2&2&6&6&9&9\cr}}\hskip8em
+\vcenter{\eightpoint\eighttt\halign{&\kern1pt#\cr
+6&.&9&.&.&6&.&.\cr
+.&.&.&.&.&.&.&.\cr
+9&.&.&.&6&.&.&9\cr
+.&6&.&6&.&.&.&.\cr
+.&.&.&.&9&.&9&.\cr
+6&.&.&9&.&.&.&6\cr
+.&.&.&.&.&.&.&.\cr
+.&.&9&.&.&6&.&9\cr}}$$
+\endchange
+
+\amendpage 4f7.289 still more for that new section (26.10.17)
+\ans488. This one is a {\it huge\/} win for Algorithm S
+and {domain consistency}
+(291 M$\mu$ versus 6~T$\mu$!).
+As a bonus, here's a {latin square} fillomino, and another solution
+to exercise 297.\tighten
+$$
+\catcode`\.\active \chardef.=32
+\vcenter{\eightpoint\eighttt\halign{&\kern1pt#\cr
+3&.&1&4&.&1&.&.&.&.\cr
+.&5&.&.&.&.&.&9&2&.\cr
+.&6&.&.&5&.&3&.&.&.\cr
+.&5&.&.&8&.&.&.&.&9\cr
+.&.&.&.&.&7&.&9&.&3\cr
+2&.&3&.&8&.&.&.&.&.\cr
+4&.&.&.&.&6&.&.&2&.\cr
+.&.&.&6&.&4&.&.&3&.\cr
+.&3&8&.&.&.&.&.&3&.\cr
+.&.&.&.&2&.&7&9&.&5\cr
+}}\hskip5em
+\vcenter{\eightpoint\eighttt\halign{&\kern1pt#\cr
+1&.&3&.&7&.&9\cr
+.&.&.&.&.&.&.\cr
+7&.&9&.&3&.&1\cr
+.&.&.&.&.&.&.\cr
+3&.&1&.&9&.&7\cr
+.&.&.&.&.&.&.\cr
+9&.&7&.&1&.&3\cr
+}}\hskip5em
+\vcenter{\eightpoint\eighttt\halign{&\kern1pt#\cr
+.&1&.&3&.&.&2&.&.\cr
+.&.&.&4&2&.&.&.&1\cr
+5&.&6&.&.&.&7&.&.\cr
+.&.&.&.&.&.&.&6&7\cr
+.&6&.&.&9&.&.&5&.\cr
+8&9&.&.&.&.&.&.&.\cr
+.&.&9&.&.&.&8&.&5\cr
+3&.&.&.&8&4&.&.&.\cr
+.&.&8&.&.&7&.&4&.\cr
+}}$$
+\endchange
+
+\amendpage 4f7.289 new quote at bottom of page (26.09.16)
+\rightline{\def\epsfsize#1#2{.48#1}%
+$\vcenter{\epsfbox{\figdir/v4b.3441}}$\qquad
+$\vcenter{\epsfbox{\figdir/v4b.3443}}$\qquad
+$\vcenter{\epsfbox{\figdir/v4b.3445}}$
+}
+\medskip
+\quoteformat{
+\author CHRISTOPHER {LUCE}, email to taocp (3:14pm, 15 September 2026)
+%that's 3:14 15/9/26
+}
+\endchange
+\bye
+
+[The next printing will be the 2nd.]
+
+not listed above:
+page viii, slightly better wording on lines 16--17
+page 21, slightly better wording on bottom line
+page 28, line -10, Gallian's survey index 20 pages not 19
+page 32, I've reworded the sortof-joke on lines 21--22
+page 33, 5 lines before (56), Hmm -> Hmmm
+the change to page 37 affects also pages 38 and 39
+page 44, line -8, not as much space between lines
+page 78, comma missing in line for problem \cal H
+page 81 just before (137), two fan -> two-fan
+page 148, exercise 376(a), transitive). -> transitive.)
+page 158, answer 1, BCU0D -> BCUOD
+page 158, answer 2(a), "the other" -> "another"
+page 166, line 5 of answer 38, "(Berlin, 1773)"
+page 168, I sorted the set in answer 43(a)
+page 179, I displayed two formulas in order to fill a sparse page
+page 181, line -3 of answer 100, [see...] -> (see...)
+page 184, line 5 of answer 113(a), Theorem S). -> Theorem S.)
+the change to page 193 affects page 192
+page 198, line 14, added a closing `)' after D(I_0).
+page 201, better wording on bottom line (which moves to page 202)
+pages 205 and 206 are affected by the exercise reshuffle on page 135
+page 207, reformatted line 3 of answer 223
+page 216, line 4 of answer 273, insert missing `)'
+page 219, line 13, comma to period before In other words
+page 220, add missing `]' at end of answer 292
+page 226, line -3, Hmm -> Hmmm
+page 232, step A4, the `i' in `MARK(i)' should be italic
+page 233, step O7+, `$A$' should be typewriter type
+page 241, colon ends line -14
+page 251, line 7, New Jersey, 1941
+page 255, line 2 of answer 450, have -> has
+page 256, line 3 of answer 452, missing comma
+page 258, last line of answer 472 has a spurious space
+page 261, colon ends line -12
+page 264, Alekseev leaves the index (we now have Alexseev, a different guy)
+page 268, Erik Demaine leaves the index
+page 269, feedback vertex set problem leaves the index
+page 270, Gonzales-Morris leaves the index
+page 274, ML language leaves the index
+I've changed a dozen or so instances of \max\{...\} to \max(...), also \min
+
+ARTICLES "TO APPEAR" THAT ARE STILL PENDING:
+van Dongen's proof (see answer 278)

@@ -1,0 +1,231 @@
+# The inventory: a faceted map of TAOCP's fascicles
+
+This directory is the shared product: which parts of *The Art of Computer Programming* treat which
+things, how those things relate, where each sits in the established classifications, and what every
+one of Knuth's errata changed. It is written as plain, reviewable records (TOML and TSV), so the
+first phase of the project is knowledge work, not software. Every format here is designed so that
+later software (validation, export to RDF/SKOS/JSON-LD, search, prerequisite graphs) can consume it
+without a migration.
+
+The record formats below are the **current schema**. Changing them is ordinary work in the
+`ontology-design` programme (`frontier/claims/ontology-design.toml`): propose, use, and integrate,
+keeping old records readable or migrating them in the same contribution.
+
+## Why faceted, and why a custom layer
+
+No single classification is fine enough. MSC2020 classifies research *subjects*: dancing links,
+Algorithm X, the exact cover problem and Knuth's "dancing cells" all fall under 68R05
+(combinatorics in computer science) or 05B40 (packing and covering). ACM CCS 2012 places them under
+"Mathematics of computing → Combinatorics" and "Theory of computation → Design and analysis of
+algorithms". Wikipedia and Wikidata cover the famous concepts and miss most of Knuth's own (the
+"Gray stream", "dancing cells", "Algorithm 7.2.2.1C's color controls", individual exercises that
+are research results in their own right). OEIS indexes integer sequences, and TAOCP is one of its
+most-cited books, but only for the counting side of the material.
+
+So the inventory has three layers, and an assertion always says which layer it belongs to:
+
+1. **Locators** (`units/`): Knuth's own structure. Work, section, page span per edition and
+   printing, named algorithms, programs, theorems, exercises, figures, tables. Exact and
+   checkable against the source. These are facts about the text.
+2. **Concepts** (`concepts/`): the custom semantic layer. One record per algorithm, data
+   structure, problem, mathematical object, theorem, technique, notation, machine or program,
+   with typed relations to other concepts and to the locators where it is defined and used.
+3. **Facets** (inside concept records, and `vocabularies/`): mappings to external
+   vocabularies (MSC2020, ACM CCS 2012, OEIS, Wikidata, Wikipedia, nLab, MathWorld, zbMATH,
+   NIST DADS, Knuth's own programs page). These are *mappings with evidence and a match
+   strength*, never bare tags.
+
+The errata (`errata/`) form a fourth, cross-cutting record set: every dated change Knuth has
+published, located in the units and linked to the concepts it affects.
+
+## Identifiers
+
+Identifiers are lowercase, stable and never reused. A renamed concept keeps its id and gains an
+alias; a merged concept leaves its record with `merged_into`.
+
+| thing | id form | examples |
+|---|---|---|
+| work | `v1`, `v1f1`, `v2`, `v3`, `v4a`, `v4b`, `v4f0` … `v4f7`, `pf8a`, `pf9b` | `v4f5` = Volume 4 Fascicle 5 (2019) |
+| unit (section) | `<work>:<section>` | `v4f5:7.2.2.1`, `v4b:7.2.2.1`, `v1f1:1.3.1´` (MMIX's primed sections) |
+| item in a unit | `<unit>:alg-<L>`, `:prog-<L>`, `:thm-<L>`, `:lemma-<L>`, `:cor-<L>`, `:ex-<n>`, `:ans-<n>`, `:fig-<n>`, `:table-<n>`, `:eq-<n>` | `v4b:7.2.2.1:alg-X` (Algorithm X), `v4b:7.2.2.1:ex-12` |
+| page | `<work>:p<page>[:l<line>]` (roman numerals as printed) | `v4f7:p23:l-11` (11th line from the bottom) |
+| concept | kebab-case noun phrase | `dancing-links`, `exact-cover-problem`, `algorithm-7-2-2-1x` |
+| erratum | `<errata-source>:<n>` (ordinal in file order) plus its printed key | `err4f7.textxt:57` = `4f7.23 line -11 (26.01.31)` |
+
+Knuth's own names are primary keys wherever he gives them: "Algorithm 7.2.2.1X" is
+`algorithm-7-2-2-1x` with label "Algorithm X (exact cover via dancing links)". A fascicle section
+and the corresponding hardcover section are **different units** joined by an `incorporated_into`
+relation (Fascicles 0–4 became Volume 4A in 2011, 5–6 became 4B in 2022, 7 is the start of 4C),
+because pages, exercise numbers and wording changed between them, and errata are keyed to one or
+the other.
+
+## Unit records: `units/<work>/<section>.toml`
+
+```toml
+id = "v4f5:7.2.2.1"
+work = "v4f5"
+section = "7.2.2.1"
+title = "Dancing links"
+parent = "v4f5:7.2.2"
+pages = "64-158"                 # as printed in this work; "unknown" until established
+editions = ["v4f5 2019 1st printing"]
+incorporated_into = "v4b:7.2.2.1"
+algorithms = [                    # Knuth's named items, in order
+  { id = "v4f5:7.2.2.1:alg-X", label = "Exact cover via dancing links", page = "unknown" },
+]
+programs = []                     # MMIX programs, and CWEB programs on Knuth's site (DLX1 ...)
+theorems = []
+exercises = { count = "unknown", ranges = [] }
+defines = ["dancing-links", "algorithm-7-2-2-1x"]   # concepts introduced or defined here
+uses = ["doubly-linked-list", "backtracking"]       # concepts relied on, not defined
+cross_refs = ["v4f5:7.2.2"]       # Knuth's own "see Section ..." references
+standing = "observed"             # observed | provisional | conjecture | unknown (see below)
+evidence = ["sources/registry.tsv:err4f5.textxt", "pf-text-or-owned-copy:locator"]
+notes = """Own words, a few sentences at most."""
+```
+
+## Concept records: `concepts/<id>.toml`
+
+```toml
+id = "dancing-links"
+label = "Dancing links"
+aliases = ["DLX", "Knuth's dancing links technique"]
+type = "technique"           # algorithm | data-structure | problem | mathematical-object |
+                             # theorem | technique | notation | sequence | machine | program |
+                             # puzzle | historical-note
+summary = """One or two sentences in our own words."""
+defined_in = ["v4f5:7.2.2.1"]
+occurs_in = ["v4b:7.2.2.1", "v4f7:7.2.2.3"]
+relations = [
+  { rel = "implements", to = "reversible-deletion", standing = "observed", evidence = "v4b:7.2.2.1" },
+  { rel = "applied-to", to = "exact-cover-problem", standing = "observed", evidence = "v4b:7.2.2.1" },
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "classification judgement" },
+  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "classification judgement" },
+  { scheme = "acm-ccs-2012", code = "<CCS concept id>", match = "broadMatch", standing = "unknown", evidence = "look up in the pinned CCS SKOS file" },
+  { scheme = "wikidata", code = "<QID>", match = "exactMatch", standing = "unknown", evidence = "look up; Wikidata also carries MSC (P3285), OEIS (P829) and ACM CCS (P2179) crosswalk properties, to verify" },
+  { scheme = "wikipedia", code = "en:Dancing_Links", match = "exactMatch", standing = "provisional", evidence = "" },
+]
+merged_into = ""
+```
+
+(68R05 is MSC2020's "Combinatorics in computer science" and 68P05 its "Data structures"; the
+example's other codes are placeholders. Verify every code against its pinned authority before
+recording it as `observed`.)
+
+### Relations: the custom vocabulary
+
+Relations are directed, typed and individually evidenced. Keep the vocabulary small; extend it in
+the `ontology-design` programme when a real distinction is being lost.
+
+| relation | from → to | meaning |
+|---|---|---|
+| `defines` / `uses` | unit → concept | introduced or defined here / relied on here |
+| `requires` | concept → concept | understanding A needs B (prerequisite) |
+| `generalises` / `specialises` | concept → concept | A is a strict generalisation of B |
+| `variant-of` | algorithm → algorithm | same problem, materially changed method (Algorithm C is a variant of X) |
+| `implements` | algorithm/program → technique or data structure | uses the technique as its mechanism |
+| `solves` | algorithm → problem | computes the problem's answer |
+| `applied-to` | technique → problem | the technique is used on the problem |
+| `reduces-to` | problem → problem | an encoding of A as B is given (SAT encodings in 7.2.2.2) |
+| `proves` | theorem → statement concept | the theorem establishes the statement |
+| `analyses` | unit/theorem → algorithm | running time, memory or behaviour analysis |
+| `counts` | concept → sequence (OEIS) | the sequence enumerates instances of the concept |
+| `exemplifies` | puzzle/example → concept | an instance used to teach the concept |
+| `attributed-to` / `named-after` | concept → person | history and naming, from Knuth's historical notes |
+| `incorporated-into` | unit → unit | fascicle section to hardcover section |
+| `corrects` | erratum → unit item | the erratum changes that item (see errata) |
+
+External mappings use the **SKOS mapping properties** (`exactMatch`, `closeMatch`, `broadMatch`,
+`narrowMatch`, `relatedMatch`) as their `match`, so the inventory never claims that an MSC code *is*
+a concept: "dancing links `broadMatch` MSC 68R05" says the MSC class is broader. This is what lets
+hundreds of distinct concepts share one MSC code without information loss, and it exports directly
+to SKOS.
+
+### Standing: what kind of assertion this is
+
+Every record and every relation or facet carries `standing`, the frontier's distinction applied to
+knowledge:
+
+- `observed`: read in a pinned primary source (Knuth's text or errata, the authority's own file
+  for an external code), with the locator in `evidence`;
+- `provisional`: a classification judgement or secondary source not yet checked by a second
+  reader;
+- `conjecture`: plausible, unverified (for example a guessed page from a neighbouring erratum);
+- `unknown`: explicitly not established. Unknown is never "none".
+
+A second participant may raise `provisional` to `observed` only by checking the primary source,
+and records who did so in its delta, not in the record.
+
+## Errata records: `errata/<errata-source>/<page-range>.tsv`
+
+Knuth's errata TeX files (`sources/knuth/errata/*.textxt`, vendored unmodified, as their headers
+permit) mark four kinds of change:
+
+| macro | Knuth's meaning | our `kind` |
+|---|---|---|
+| `\bugonpage` | correction of an error (a paid bug) | `bug` |
+| `\amendpage` | new material for future editions | `amendment` |
+| `\improvepage` | lesser amelioration (absent from the printed list) | `improvement` |
+| `\planforpage` | the author's "half-baked intentions" | `plan` |
+
+Each entry starts `\<macro> <work>.<page> <location> (<yy.mm.dd>)`, for example
+`\bugonpage 4f7.23 line $-11$ (26.01.31)`. The date is when Knuth was first told (the effective
+date of the reward cheque); two-digit years before about 60 are 20xx. The first entry of each file
+is a worked example on page 0.666 (dated 76.07.04): it is not an erratum.
+
+One TSV row per entry, header:
+
+```
+id	printed_key	kind	date	work	page	location	unit	item	nature	concepts	incorporated	standing	summary
+```
+
+- `id`: `<file>:<ordinal>`; `printed_key`: the entry's own head line, verbatim;
+- `unit` / `item`: the located section and item (`v4f7:7.2.2.3:ex-41`), or `unknown`;
+- `nature`: what changed, from a small vocabulary refined in `errata-resolution`:
+  `typo`, `math`, `algorithm`, `program`, `exercise`, `answer`, `new-exercise`, `history`,
+  `bibliography`, `index`, `cross-ref`, `notation`, `wording`, `figure`, `table`, `new-text`;
+- `concepts`: concept ids it affects (comma-separated);
+- `incorporated`: where the change landed if known (`v4b 1st printing`, `later printing`,
+  `pending`, `unknown`); fascicle errata 0–4 were folded into Volume 4A and 5–6 into 4B;
+- `summary`: what the change does, in our own words, one sentence. Short fragments of Knuth's
+  wording are fine where the change cannot otherwise be identified; never transcribe the entry.
+
+**Resolved** means: located (unit and item, or a stated reason it cannot be), classified (kind and
+nature), linked (concepts, or explicitly none) and summarised, with `standing = observed` for the
+location. A second reader's check upgrades a page range's rows; the delta says which rows.
+
+## Copyright and sources
+
+`sources/registry.tsv` pins every primary source by URL, size, SHA-256, server `Last-Modified` and
+retrieval date. Knuth's errata TeX files state that they "may be freely copied provided that no
+modifications are made", so they are vendored unmodified in `sources/knuth/errata/` and must never
+be edited. The fascicles and volumes themselves are copyrighted books: records hold locators,
+names, our own short summaries and brief quotations where needed for identification, never
+transcriptions of text, exercises or answers. Pre-fascicle PostScript and the PostScript errata
+lists are pinned, not vendored: fetch them into the gitignored `sources/cache/` and check the
+digest. A source whose live digest no longer matches its pin is newer material (Knuth updates the
+live errata files), not an error: pin the new version as a new row, keep the old one, and re-check
+records that relied on it.
+
+## Layout
+
+```
+inventory/
+  README.md            this schema
+  units/<work>/        one TOML per section (and work-level records <work>/_work.toml)
+  concepts/            one TOML per concept
+  errata/<source>/     TSV rows per page range of one errata source
+  vocabularies/        pinned extracts and notes for MSC2020, ACM CCS 2012, OEIS, ...
+sources/
+  registry.tsv         pinned primary sources
+  knuth/errata/        Knuth's errata TeX files, unmodified
+  cache/               fetched, digest-checked, gitignored
+research/<programme>/<investigation>/   each investigation's own working record and findings.tsv
+```
+
+`inventory/units/`, `inventory/concepts/`, `inventory/errata/` and `inventory/vocabularies/` are the
+programmes' canonical shared paths: an investigation reserves a specific file or subdirectory there
+by declaring it with `--path` (`frontier/CAPABILITIES.md`), so two participants never write the same
+record at once.
