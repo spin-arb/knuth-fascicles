@@ -87,6 +87,41 @@ evidence = ["sources/registry.tsv:err4f5.textxt", "pf-text-or-owned-copy:locator
 notes = """Own words, a few sentences at most."""
 ```
 
+### Exercise semantics: `units/<work>/<section>.exercise-semantics.tsv` (optional)
+
+The located table `<section>.exercises.tsv` says where each exercise and answer is; this optional
+sidecar says what each one is *about*. One row per located exercise (same `item`), so the located
+rows stay untouched and the semantic layer carries its own standing. A section without the
+sidecar is not yet semantically inventoried; nothing else changes. Header:
+
+```
+item	task	problem	result	links	attribution	errata	at	standing	evidence
+```
+
+- `task`: what the exercise asks, comma-separated from `prove`, `derive` (a formula, generating
+  function or identity), `compute` (a specific value), `estimate` (asymptotics), `design` (an
+  algorithm), `analyse` (an algorithm's cost), `construct` (a bijection or object),
+  `characterise`, `decide` (true or false), `open` (a research problem);
+- `problem` / `result`: the question and what the answer establishes, in our own words with
+  formulas and values stated as facts (the same rule as `content`: never a transcription).
+  `result = unknown` where no answer is printed; a result the source states incorrectly is given
+  correctly with the erratum or check that establishes it;
+- `links`: `rel:target` pairs separated by `; `. Relations: `concerns` (the object or problem the
+  exercise is about), `uses` (a concept, result or item the answer relies on), `establishes` (a
+  result the exercise proves or completes), `extends` (it generalises the target), `refers` (a
+  plain cross-reference). A target is a concept id; `term:<kebab-case>` for a named notion with no
+  concept record yet (so the sidecars also rank which concepts are missing); an item locator of the
+  same unit (`pf3b:7.2.1.4:ex-3`, `:eq-20`, `:fig-32`); or `printed:<reference as printed>`. A
+  leading `~` marks the link as a reading judgement (`provisional`); unmarked links are read in
+  the cited pages;
+- `attribution`: people and years the exercise or answer credits, or `none`;
+- `errata`: ids of erratum rows (`err4f3.textxt:161`) whose heads name this exercise or its answer
+  in the corresponding printed fascicle, or `none`; for a pre-fascicle this correspondence rests on
+  the draft-to-print page alignment and is provisional unless the row's `result` says it was
+  checked;
+- `at`: `<work>:p<page>` of the exercise, then `; answer <work>:p<page>` when one is printed;
+- `standing` / `evidence`: as for every record.
+
 ## Concept records: `concepts/<id>.toml`
 
 ```toml

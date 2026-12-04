@@ -1,0 +1,2 @@
+source	url	retrieved	sha256	used_for
+wikidata	https://query.wikidata.org/sparql (query: wikidata-majorization.rq)	2026-12-04	c9dad604f7423dd5c69887ae1bd8b043b15d5da723eb7a57cc486461cab5ee6e	items, descriptions, enwiki sitelinks and MSC (P3285, none present) for majorization, dominance order, Muirhead's inequality, Gale-Ryser theorem
