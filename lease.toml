@@ -1,0 +1,14 @@
+id = "ontology-design--exercise-semantics"
+holder = "claude-code"
+instance = "b8b22ba95c7e264c"
+session = "47130292e813"
+claimed_at = "2026-12-04T15:30:52+00:00"
+expires = "2026-12-04T19:30:52+00:00"
+owned_paths = ["research/ontology/exercise-semantics/", "research/inventory/exercise-semantics/", "inventory/README.md", "inventory/units/pf3b/7.2.1.4.exercise-semantics.tsv"]
+mechanisms = ["schema:exercise-semantics", "semantics:pf3b:7.2.1.4"]
+programmes = ["ontology-design", "fascicle-inventory"]
+question = "Can an exercise be recorded semantically (what problem it poses, which concepts, techniques and results it concerns, with evidenced typed links) by a minimal schema addition that leaves every existing record valid, and does that form survive complete application to every exercise of one located section (pf3b 7.2.1.4, 72 exercises)?"
+draws_on = ["inventory/units/pf3b/7.2.1.4.exercises.tsv@1824a8d9c658d7c6b84c830743273c6cadce1c41", "docs/journal/2026-12-04-semantic-deepening/README.md@1824a8d9c658d7c6b84c830743273c6cadce1c41"]
+checkpoint = "claude/exercise-semantics"
+base = "1824a8d9c658d7c6b84c830743273c6cadce1c41"
+released = false
