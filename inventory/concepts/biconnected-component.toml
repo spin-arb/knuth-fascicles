@@ -1,0 +1,20 @@
+id = "biconnected-component"
+label = "Biconnected component (bicomponent)"
+aliases = ["bicomponent", "block (graph theory)", "2-connected component"]
+type = "mathematical-object"
+summary = """Named in pre-fascicle 12a only as the subject of a planned major algorithm, Algorithm 7.4.1.2B, the Hopcroft-Tarjan method for bicomponents; the subsection 'Biconnected components' has a heading and an epigraph but no text yet, and no definition is given. The historical notes credit Hopcroft and Tarjan's discovery of Algorithm B with revealing how useful depth-first search is for graph algorithms. External mappings are therefore presumptive until the definition appears."""
+defined_in = []
+occurs_in = ["pf12a:7.4.1.2"]
+relations = [
+  { rel = "attributed-to", to = "person:john-hopcroft", standing = "observed", evidence = "pf12a:7.4.1.2 p.15 (sources/registry.tsv:fasc12a.ps.gz): 'the Hopcroft-Tarjan [algorithm] for bicomponents'" },
+  { rel = "attributed-to", to = "person:robert-e-tarjan", standing = "observed", evidence = "pf12a:7.4.1.2 p.15 (sources/registry.tsv:fasc12a.ps.gz)" }
+]
+facets = [
+  { scheme = "wikidata", code = "Q25439959", match = "exactMatch", standing = "provisional", evidence = "Wikidata Q25439959 rev 2476350979 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'biconnected component', description 'maximal biconnected subgraph'; Knuth gives no definition yet; the identification rests on the name" },
+  { scheme = "wikipedia", code = "en:Biconnected_component", match = "exactMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q25439959 (rev 2476350979), title resolved by the Wikipedia API on 2026-12-04" },
+  { scheme = "mathworld", code = "Block", match = "closeMatch", standing = "provisional", evidence = "https://mathworld.wolfram.com/Block.html read 2026-12-04 (page description): graph block, a maximal connected subgraph without a cut vertex" },
+  { scheme = "nist-dads", code = "biconnectedComponent", match = "exactMatch", standing = "provisional", evidence = "https://xlinux.nist.gov/dads/HTML/biconnectedComponent.html read 2026-12-04 (Definition): maximal set of edges whose induced subgraph cannot be disconnected by deleting a vertex" },
+  { scheme = "msc2020", code = "05C40", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: person:john-hopcroft, person:robert-e-tarjan

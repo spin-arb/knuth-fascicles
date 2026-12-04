@@ -1,0 +1,18 @@
+id = "augmenting-path"
+label = "Augmenting paths"
+aliases = ["alternating path (augmenting)", "SAP (shortest augmenting path)", "Berge's lemma"]
+type = "technique"
+summary = """Given a matching M', an augmenting path joins two vertices left free by M' and alternates between edges outside and inside M'; exchanging its edges gives a matching with one more edge. Berge's observation: the union of two matchings breaks into isolated points, even cycles and alternating paths, so if a maximum matching has s edges and M' has s' there are at least s - s' vertex-disjoint augmenting paths; hence M' is maximum exactly when none exists. Hopcroft and Karp work with shortest augmenting paths (SAPs), all found at once as the top-to-bottom paths of a layered dag built breadth-first from the free girls."""
+defined_in = ["pf14a:7.5.1"]
+occurs_in = []
+relations = [
+  { rel = "applied-to", to = "bipartite-matching", standing = "observed", evidence = "pf14a:7.5.1 p.1 (sources/registry.tsv:fasc14a.ps.gz)" },
+  { rel = "attributed-to", to = "person:claude-berge", standing = "observed", evidence = "pf14a:7.5.1 p.1 (sources/registry.tsv:fasc14a.ps.gz): Berge, PNAS 43 (1957)" }
+]
+facets = [
+  { scheme = "wikidata", code = "Q552367", match = "relatedMatch", standing = "observed", evidence = "Wikidata Q552367 rev 2454571347 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'Berge's lemma', description 'theorem in graph theory'; Berge's lemma is the theorem that a matching is maximum iff it has no augmenting path; the item is the theorem, this record the technique" },
+  { scheme = "wikipedia", code = "en:Berge's_theorem", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q552367 (rev 2454571347), title resolved by the Wikipedia API on 2026-12-04" },
+  { scheme = "msc2020", code = "05C70", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: person:claude-berge

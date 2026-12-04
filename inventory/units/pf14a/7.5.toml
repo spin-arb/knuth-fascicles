@@ -19,7 +19,7 @@ theorems = [
 figures = []
 tables = []
 exercises = { count = 0, ranges = [] }  # none printed at this level
-defines = []  # concept records for this draft not yet written (see the investigation findings)
+defines = []  # concept records: research/inventory/concepts-graph-traversal-matching; heading only: nothing defined at this level
 uses = []
 cross_refs = []
 standing = "observed"

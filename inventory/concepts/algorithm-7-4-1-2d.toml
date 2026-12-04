@@ -1,0 +1,17 @@
+id = "algorithm-7-4-1-2d"
+label = "Algorithm 7.4.1.2D (Depth-first search)"
+aliases = []
+type = "algorithm"
+summary = """Given a Stanford GraphBase digraph, builds the depth-first spanning forest (PARENT, with the sentinel SENT marking roots) and assigns preorder and postorder ranks PRE and POST, moving only along arcs: step D7 descends to a newly discovered vertex, D4 and D8 retreat to the parent and resume its saved arc pointer ARC, and D6 skips arcs to vertices already seen. Roots are tried in decreasing vertex order. Every vertex and arc is examined once. It is the skeleton that Algorithm 7.4.1.2T extends to strong components."""
+defined_in = ["pf12a:7.4.1.2:alg-D"]
+occurs_in = []
+relations = [
+  { rel = "implements", to = "depth-first-search", standing = "observed", evidence = "pf12a:7.4.1.2 p.4 (sources/registry.tsv:fasc12a.ps.gz)" },
+  { rel = "solves", to = "graph-search", standing = "observed", evidence = "pf12a:7.4.1.2 p.4 (sources/registry.tsv:fasc12a.ps.gz): traverses g and constructs an oriented spanning forest" }
+]
+facets = [
+  { scheme = "wikidata", code = "Q816319", match = "closeMatch", standing = "provisional", evidence = "Wikidata Q816319 rev 2576314042 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'depth-first search', description 'algorithm for traversing or searching tree or graph data structures'; the item is the technique; this is Knuth's formulation of it" },
+  { scheme = "msc2020", code = "05C85", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

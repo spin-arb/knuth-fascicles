@@ -1,0 +1,23 @@
+id = "algorithm-7-5-1h"
+label = "Algorithm 7.5.1H (Maximum bipartite matching)"
+aliases = ["Hopcroft-Karp algorithm", "Hopcroft–Karp algorithm"]
+type = "algorithm"
+summary = """Hopcroft and Karp's method, SICOMP 2 (1973). Start from any maximal matching (H1), then repeat rounds: build breadth-first, from the free girls, a layered dag whose paths from the special top node to the bottom node are exactly the current shortest augmenting paths (H2-H10); then dismantle it depth-first, augmenting along vertex-disjoint SAPs and deleting their vertices, which provably loses no other augmenting path of that length (H11-H17; exercise 5). Stop when a round finds none. Input: sparse edge nodes (GTIP, BTIP, GNEXT, BNEXT); output: the GMATE and BMATE tables. On termination the data certify optimality: girls in the final dag plus boys outside it form a maximum independent set. Time O((M+N+E) sqrt(s)) (Corollary 7.5.1K), and in practice close to O(E) because long SAPs are rare (Motwani); empirically better with fewer girls than boys (Stappers). Dinitz's max-flow algorithm, as improved by Even and Itai, is essentially equivalent when a maximum flow is a maximum bipartite matching."""
+defined_in = ["pf14a:7.5.1:alg-H"]
+occurs_in = []
+relations = [
+  { rel = "solves", to = "bipartite-matching", standing = "observed", evidence = "pf14a:7.5.1 p.4 (sources/registry.tsv:fasc14a.ps.gz)" },
+  { rel = "implements", to = "augmenting-path", standing = "observed", evidence = "pf14a:7.5.1 p.2 (sources/registry.tsv:fasc14a.ps.gz)-5" },
+  { rel = "attributed-to", to = "person:john-hopcroft", standing = "observed", evidence = "pf14a:7.5.1 p.2 (sources/registry.tsv:fasc14a.ps.gz); exercise 6 (p.8) calls it Hopcroft and Karp's Algorithm H" },
+  { rel = "attributed-to", to = "person:richard-m-karp", standing = "observed", evidence = "pf14a:7.5.1 p.2 (sources/registry.tsv:fasc14a.ps.gz)" }
+]
+facets = [
+  { scheme = "wikidata", code = "Q1516988", match = "exactMatch", standing = "observed", evidence = "Wikidata Q1516988 rev 2569406193 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'Hopcroft–Karp algorithm', description 'algorithm for maximum cardinality matching in bipartite graphs'" },
+  { scheme = "wikipedia", code = "en:Hopcroft–Karp_algorithm", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q1516988 (rev 2569406193), title resolved by the Wikipedia API on 2026-12-04" },
+  { scheme = "wikidata", code = "Q730933", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Q730933 rev 2569275136 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'Dinic's algorithm', description 'algorithm for computing the maximal flow of a network'; pf14a:7.5.1 p.7 (sources/registry.tsv:fasc14a.ps.gz): Dinitz's algorithm (with Even and Itai's improvements) essentially equivalent in the matching case; our mapping" },
+  { scheme = "msc2020", code = "05C70", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)" },
+  { scheme = "msc2020", code = "05C85", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)" },
+  { scheme = "msc2020", code = "68R10", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: person:john-hopcroft, person:richard-m-karp

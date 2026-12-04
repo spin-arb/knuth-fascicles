@@ -1,0 +1,17 @@
+id = "corollary-7-4-1-2s"
+label = "Corollary 7.4.1.2S (strong components as forest pieces)"
+aliases = []
+type = "theorem"
+summary = """Let v_j be the preorder-first vertex of the j-th strong component, numbering the components so that POST(v_1) < ... < POST(v_s). Then component C_j consists of the descendants of v_j in the depth-first forest that are not descendants of v_1, ..., v_(j-1). Equivalently, deleting the forest arcs that enter v_1, ..., v_s cuts the forest into pieces that are exactly the strong components."""
+defined_in = ["pf12a:7.4.1.2:cor-S"]
+occurs_in = []
+relations = [
+  { rel = "requires", to = "lemma-7-4-1-2s", standing = "observed", evidence = "pf12a:7.4.1.2 p.9 (sources/registry.tsv:fasc12a.ps.gz): stated directly after the proof of Lemma S, as its corollary" },
+  { rel = "requires", to = "strong-component", standing = "observed", evidence = "pf12a:7.4.1.2 p.9 (sources/registry.tsv:fasc12a.ps.gz)" },
+  { rel = "requires", to = "connected-component", standing = "observed", evidence = "pf12a:7.4.1.2 p.9 (sources/registry.tsv:fasc12a.ps.gz): the parenthetical restatement in terms of connected components" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C40", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

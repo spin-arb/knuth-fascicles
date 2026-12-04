@@ -1,0 +1,15 @@
+id = "lemma-7-4-1-2w"
+label = "Lemma 7.4.1.2W (weak connectivity by cuts)"
+aliases = []
+type = "theorem"
+summary = """A nonempty digraph is weakly connected exactly when its vertices cannot be split into two nonempty parts L and R such that every vertex of R is reachable from every vertex of L while no vertex of L is reachable from any vertex of R. (The second condition alone characterizes ordinary connectedness of undirected graphs.) Consequence noted in the text: a weak component with more than one vertex has at least two sources and two sinks. Proved in exercise 84, among alternative definitions in exercises 80-85."""
+defined_in = ["pf12a:7.4.1.2:lemma-W"]
+occurs_in = []
+relations = [
+  { rel = "requires", to = "weak-component", standing = "observed", evidence = "pf12a:7.4.1.2 p.12 (sources/registry.tsv:fasc12a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C40", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

@@ -1,0 +1,462 @@
+{
+ "Q816319": {
+  "id": "Q816319",
+  "lastrevid": 2576314042,
+  "modified": "2026-11-30T10:28:57Z",
+  "label": "depth-first search",
+  "description": "algorithm for traversing or searching tree or graph data structures",
+  "enwiki": "Depth-first search",
+  "P31": [
+   "Q4443425"
+  ],
+  "P279": [
+   "Q907955"
+  ],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [
+   "Depth-FirstTraversal"
+  ],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": []
+ },
+ "Q2003238": {
+  "id": "Q2003238",
+  "lastrevid": 2541428628,
+  "modified": "2026-09-07T01:48:37Z",
+  "label": "strongly connected component",
+  "description": "subgraph of a directed graph containing paths in both directions between each pair of vertices",
+  "enwiki": "Strongly connected component",
+  "P31": [],
+  "P279": [
+   "Q1137726",
+   "Q2997928"
+  ],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [
+   "StronglyConnectedComponent"
+  ],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": []
+ },
+ "Q1972285": {
+  "id": "Q1972285",
+  "lastrevid": 2569474036,
+  "modified": "2026-11-15T01:32:25Z",
+  "label": "Tarjan's strongly connected components algorithm",
+  "description": "graph theory algorithm",
+  "enwiki": "Tarjan's strongly connected components algorithm",
+  "P31": [
+   "Q8366",
+   "Q30503704"
+  ],
+  "P279": [],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [
+   "10010917"
+  ],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": [
+   "Q92638"
+  ]
+ },
+ "Q2997928": {
+  "id": "Q2997928",
+  "lastrevid": 2538172054,
+  "modified": "2026-08-30T12:27:17Z",
+  "label": "connected component of a graph",
+  "description": "maximal subgraph of a given node-link graph within which every two vertices may be connected by a path",
+  "enwiki": "Component (graph theory)",
+  "P31": [],
+  "P279": [
+   "Q230655",
+   "Q7631151"
+  ],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": []
+ },
+ "Q1259393": {
+  "id": "Q1259393",
+  "lastrevid": 2575457396,
+  "modified": "2026-11-27T10:30:12Z",
+  "label": "disjoint-set data structure",
+  "description": "data structure that keeps track of a set of elements partitioned into a number of disjoint (nonoverlapping) subsets",
+  "enwiki": "Disjoint-set data structure",
+  "P31": [
+   "Q175263"
+  ],
+  "P279": [
+   "Q223655"
+  ],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": []
+ },
+ "Q25439959": {
+  "id": "Q25439959",
+  "lastrevid": 2476350979,
+  "modified": "2026-03-30T10:44:06Z",
+  "label": "biconnected component",
+  "description": "maximal biconnected subgraph",
+  "enwiki": "Biconnected component",
+  "P31": [],
+  "P279": [
+   "Q7631151",
+   "Q4390447"
+  ],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [
+   "Block"
+  ],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": []
+ },
+ "Q1065144": {
+  "id": "Q1065144",
+  "lastrevid": 2548945871,
+  "modified": "2026-09-24T02:32:04Z",
+  "label": "matching",
+  "description": "set of edges without common vertices",
+  "enwiki": "Matching (graph theory)",
+  "P31": [],
+  "P279": [
+   "Q36161"
+  ],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [
+   "Matching"
+  ],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": []
+ },
+ "Q65088751": {
+  "id": "Q65088751",
+  "lastrevid": 2461590346,
+  "modified": "2026-02-07T18:39:19Z",
+  "label": "maximum cardinality matching",
+  "description": "a graph theory problem",
+  "enwiki": "Maximum-cardinality matching",
+  "P31": [
+   "Q3435924"
+  ],
+  "P279": [
+   "Q130504053"
+  ],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": []
+ },
+ "Q1516988": {
+  "id": "Q1516988",
+  "lastrevid": 2569406193,
+  "modified": "2026-11-14T22:54:37Z",
+  "label": "Hopcroft–Karp algorithm",
+  "description": "algorithm for maximum cardinality matching in bipartite graphs",
+  "enwiki": "Hopcroft–Karp algorithm",
+  "P31": [
+   "Q8366",
+   "Q30503704"
+  ],
+  "P279": [],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [
+   "Q62874",
+   "Q92612",
+   "Q64853097"
+  ],
+  "named_after_P138": [
+   "Q62874",
+   "Q92612"
+  ]
+ },
+ "Q536640": {
+  "id": "Q536640",
+  "lastrevid": 2396181860,
+  "modified": "2025-08-24T23:38:07Z",
+  "label": "Hall's marriage theorem",
+  "description": "theorem that a finite bipartite graph has a perfect matching iff any subset of vertices from one group has a neighbourhood of equal or greater size",
+  "enwiki": "Hall's marriage theorem",
+  "P31": [
+   "Q65943"
+  ],
+  "P279": [],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [
+   "HallsTheorem"
+  ],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": [
+   "Q948396"
+  ]
+ },
+ "Q907955": {
+  "id": "Q907955",
+  "lastrevid": 2484891731,
+  "modified": "2026-04-26T17:03:51Z",
+  "label": "graph traversal",
+  "description": "checking and/or changing each vertex in a graph",
+  "enwiki": "Graph traversal",
+  "P31": [],
+  "P279": [
+   "Q755673"
+  ],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": []
+ },
+ "Q552367": {
+  "id": "Q552367",
+  "lastrevid": 2454571347,
+  "modified": "2026-01-13T15:26:38Z",
+  "label": "Berge's lemma",
+  "description": "theorem in graph theory",
+  "enwiki": "Berge's theorem",
+  "P31": [
+   "Q65943"
+  ],
+  "P279": [],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": [
+   "Q551830"
+  ]
+ },
+ "Q730933": {
+  "id": "Q730933",
+  "lastrevid": 2569275136,
+  "modified": "2026-11-14T16:53:02Z",
+  "label": "Dinic's algorithm",
+  "description": "algorithm for computing the maximal flow of a network",
+  "enwiki": "Dinic's algorithm",
+  "P31": [
+   "Q8366",
+   "Q30503704"
+  ],
+  "P279": [],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": []
+ },
+ "Q174733": {
+  "id": "Q174733",
+  "lastrevid": 2549957289,
+  "modified": "2026-09-27T09:40:58Z",
+  "label": "bipartite graph",
+  "description": "graph whose vertices can be divided into two disjoint and independent sets",
+  "enwiki": "Bipartite graph",
+  "P31": [
+   "Q131934988"
+  ],
+  "P279": [
+   "Q138066860",
+   "Q1718082",
+   "Q7840044",
+   "Q28455773",
+   "Q30694209"
+  ],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [
+   "bipartite graph"
+  ],
+  "MathWorld_P2812": [
+   "BipartiteGraph",
+   "BicolorableGraph"
+  ],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": []
+ },
+ "Q1361526": {
+  "id": "Q1361526",
+  "lastrevid": 2534816986,
+  "modified": "2026-08-22T13:05:16Z",
+  "label": "reachability",
+  "description": "whether one vertex can be reached from another in a graph",
+  "enwiki": "Reachability",
+  "P31": [
+   "Q130901"
+  ],
+  "P279": [],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": []
+ },
+ "Q110612946": {
+  "id": "Q110612946",
+  "lastrevid": 1567649210,
+  "modified": "2022-01-24T21:57:58Z",
+  "label": "Weak component",
+  "description": "partition of vertices of a directed graph",
+  "enwiki": "Weak component",
+  "P31": [],
+  "P279": [],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": []
+ },
+ "Q72897900": {
+  "id": "Q72897900",
+  "lastrevid": 2547421778,
+  "modified": "2026-09-18T13:07:17Z",
+  "label": "graph connectivity measure",
+  "description": "any measure of how connected a graph is",
+  "enwiki": "Connectivity (graph theory)",
+  "P31": [],
+  "P279": [
+   "Q722659"
+  ],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": []
+ },
+ "Q1060343": {
+  "id": "Q1060343",
+  "lastrevid": 2413256233,
+  "modified": "2025-10-06T12:17:08Z",
+  "label": "independent set",
+  "description": "set of vertices in a graph, no two of which are adjacent",
+  "enwiki": "Independent set (graph theory)",
+  "P31": [],
+  "P279": [
+   "Q24743362",
+   "Q3033506"
+  ],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [
+   "IndependentVertexSet"
+  ],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": []
+ },
+ "Q679367": {
+  "id": "Q679367",
+  "lastrevid": 2524004522,
+  "modified": "2026-07-28T16:45:42Z",
+  "label": "Latin square",
+  "description": "square array with symbols that each occur once per row and column",
+  "enwiki": "Latin square",
+  "P31": [],
+  "P279": [
+   "Q78155709",
+   "Q6496545"
+  ],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [
+   "Latin square"
+  ],
+  "MathWorld_P2812": [
+   "LatinSquare"
+  ],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [
+   "Q12619596"
+  ],
+  "named_after_P138": []
+ },
+ "Q753127": {
+  "id": "Q753127",
+  "lastrevid": 2476388158,
+  "modified": "2026-03-30T13:18:15Z",
+  "label": "topological sorting",
+  "description": "an ordering of the vertices of the directed graph for which each edge is directed from earlier to later in the ordering",
+  "enwiki": "Topological sorting",
+  "P31": [
+   "Q3435924"
+  ],
+  "P279": [
+   "Q2303697"
+  ],
+  "MSC_P3285": [],
+  "ACMCCS_P2179": [],
+  "OEIS_P829": [],
+  "nLab_P4215": [],
+  "MathWorld_P2812": [
+   "TopologicalSort"
+  ],
+  "NIST_DADS_P6589": [],
+  "discoverer_P61": [],
+  "named_after_P138": []
+ }
+}

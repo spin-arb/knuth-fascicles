@@ -22,7 +22,7 @@ theorems = [
 figures = []
 tables = []
 exercises = { count = 18, ranges = ["1-19"], numbering_gaps = 1, recommended = 9, research_level = ["16 [46]"], dummies_not_counted = [99, 999], sidecar = "inventory/units/pf14a/7.5.1.exercises.tsv" }
-defines = []  # concept records for this draft not yet written (see the investigation findings)
+defines = ["bipartite-matching", "augmenting-path", "algorithm-7-5-1h", "theorem-7-5-1h", "corollary-7-5-1k"]  # concept records: research/inventory/concepts-graph-traversal-matching; the marriage theorem is announced in a placeholder paragraph (p.6), not yet stated as an item; see halls-marriage-theorem's occurs_in
 uses = []
 cross_refs = ["section 7.3", "theorem 7.5.1E", "theorem 7.5.1H", "theorem 7.5.1L"]
 standing = "observed"

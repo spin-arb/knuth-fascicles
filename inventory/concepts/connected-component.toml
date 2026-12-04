@@ -1,0 +1,17 @@
+id = "connected-component"
+label = "Connected component (of a graph)"
+aliases = ["component", "connected components"]
+type = "mathematical-object"
+summary = """Vertex w is reachable from v when w = v or some path runs from v to w; reachability is an equivalence relation and its classes are the connected components. A graph is connected when it is nonempty and has a single component (the empty graph is deliberately not connected, as 1 is not prime). Equivalently, every split of the vertices into two nonempty parts is crossed by an edge. When edges arrive one at a time as individual equivalences, Algorithm 2.3.3E already computes the components, which is the starting point of the union-find algorithms of 7.4.1.1."""
+defined_in = ["pf12a:7.4.1.1"]
+occurs_in = ["pf12a:7.4.1.2"]
+relations = [
+
+]
+facets = [
+  { scheme = "wikidata", code = "Q2997928", match = "exactMatch", standing = "observed", evidence = "Wikidata Q2997928 rev 2538172054 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'connected component of a graph', description 'maximal subgraph of a given node-link graph within which every two vertices may be connected by a path'" },
+  { scheme = "wikipedia", code = "en:Component_(graph_theory)", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q2997928 (rev 2538172054), title resolved by the Wikipedia API on 2026-12-04" },
+  { scheme = "msc2020", code = "05C40", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

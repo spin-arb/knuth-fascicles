@@ -21,8 +21,8 @@ theorems = [
 figures = []
 tables = []
 exercises = { count = 1, ranges = ["1-1"], numbering_gaps = 0, recommended = 0, research_level = [], dummies_not_counted = [99, 999], sidecar = "inventory/units/pf12a/7.4.1.1.exercises.tsv" }
-defines = []  # concept records for this draft not yet written (see the investigation findings)
-uses = []
+defines = ["connected-component"]  # concept records: research/inventory/concepts-graph-traversal-matching; union-find is the section's announced subject, not yet written; Algorithm 2.3.3E is relied on
+uses = ["union-find"]
 cross_refs = ["algorithm 2.3.3E"]
 standing = "observed"
 evidence = ["sources/registry.tsv:fasc12a.ps.gz", "research/inventory/prefascicles-8b-9c-12a-14a/LOG.md"]
