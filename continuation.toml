@@ -1,0 +1,11 @@
+action = "site-unknown-locator"
+by = "codex"
+claim = "fascicle-inventory--v2-gcd-condensation"
+critical = false
+declared_at = 1796426977
+dep = "merged:44@1cbfd30f7b436e36145cd607def7654e5a89e44c"
+independent = false
+key = "fascicle-inventory--v2-gcd-condensation--site-unknown-locator"
+next = "Fetch the merged site locator repair, rebase PR46 without changing unknown locators, run exact-head checks and integrate the gcd inventory."
+priority = 1
+state = "waiting"
