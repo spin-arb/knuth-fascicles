@@ -47,7 +47,7 @@ alias; a merged concept leaves its record with `merged_into`.
 |---|---|---|
 | work | `v1`, `v1f1`, `v2`, `v3`, `v4a`, `v4b`, `v4f0` … `v4f7`, `pf8a`, `pf9b` | `v4f5` = Volume 4 Fascicle 5 (2019) |
 | unit (section) | `<work>:<section>` | `v4f5:7.2.2.1`, `v4b:7.2.2.1`, `v1f1:1.3.1´` (MMIX's primed sections) |
-| item in a unit | `<unit>:alg-<L>`, `:prog-<L>`, `:thm-<L>`, `:lemma-<L>`, `:cor-<L>`, `:ex-<n>`, `:ans-<n>`, `:fig-<n>`, `:table-<n>`, `:eq-<n>` | `v4b:7.2.2.1:alg-X` (Algorithm X), `v4b:7.2.2.1:ex-12` |
+| item in a unit | `<unit>:alg-<L>`, `:prog-<L>`, `:thm-<L>`, `:lemma-<L>`, `:cor-<L>`, `:ex-<n>`, `:ans-<n>`, `:fig-<n>`, `:table-<n>`, `:eq-<n>`; also Knuth's lettered `:def-<L>`, `:law-<L>`, `:sub-<L>` (subroutine), `:corout-<L>` (coroutine) | `v4b:7.2.2.1:alg-X` (Algorithm X), `v4b:7.2.2.1:ex-12` |
 | page | `<work>:p<page>[:l<line>]` (roman numerals as printed) | `v4f7:p23:l-11` (11th line from the bottom) |
 | concept | kebab-case noun phrase | `dancing-links`, `exact-cover-problem`, `algorithm-7-2-2-1x` |
 | erratum | `<errata-source>:<n>` (ordinal in file order) plus its printed key | `err4f7.textxt:57` = `4f7.23 line -11 (26.01.31)` |
@@ -73,12 +73,15 @@ incorporated_into = "v4b:7.2.2.1"
 algorithms = [                    # Knuth's named items, in order
   { id = "v4f5:7.2.2.1:alg-X", label = "Exact cover via dancing links", page = "unknown" },
 ]
-programs = []                     # MMIX programs, and CWEB programs on Knuth's site (DLX1 ...)
+programs = []                     # MMIX programs ({ id = ... }), and CWEB programs on Knuth's site
+                                  # ({ program = "DLX1", url_path = ... }, no in-text letter)
 theorems = []
 exercises = { count = "unknown", ranges = [] }
 defines = ["dancing-links", "algorithm-7-2-2-1x"]   # concepts introduced or defined here
 uses = ["doubly-linked-list", "backtracking"]       # concepts relied on, not defined
-cross_refs = ["v4f5:7.2.2"]       # Knuth's own "see Section ..." references
+cross_refs = ["v4f5:7.2.2"]       # Knuth's own "see Section ..." references: a locator, or as
+                                  # printed ("section 7.2.1.6", "exercise 4.1-31") when the
+                                  # target edition is not determined
 standing = "observed"             # observed | provisional | conjecture | unknown (see below)
 evidence = ["sources/registry.tsv:err4f5.textxt", "pf-text-or-owned-copy:locator"]
 notes = """Own words, a few sentences at most."""
@@ -246,6 +249,14 @@ lists are pinned, not vendored: fetch them into the gitignored `sources/cache/` 
 digest. A source whose live digest no longer matches its pin is newer material (Knuth updates the
 live errata files), not an error: pin the new version as a new row, keep the old one, and re-check
 records that relied on it.
+
+## Mechanical validation
+
+`python3 software/validate/validate.py` checks every record here against this schema (parsing,
+required fields, closed vocabularies, id/path agreement, locator forms, and references to unit and
+concept records) and fails on any problem not listed in `software/validate/baseline.tsv`, the
+known debt in integrated records. Run it before integrating records.
+When this schema changes, change the validator and its tests with it.
 
 ## Layout
 
