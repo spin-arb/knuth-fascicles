@@ -342,6 +342,10 @@ Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/v
 
 These records list the algorithms, programs and theorems that Knuth's *Index to Algorithms and Theorems* names for each section; the sections' titles, page spans and remaining contents are not yet recorded.
 
+## Concepts recorded here
+
+- [Weighted binary search tree optimization](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-binary-search-tree/)
+
 ## Errata
 
 | Source | Title | Entries (heads counted) |
@@ -360,12 +364,14 @@ No structured errata rows yet: Knuth's corrections to this work are not yet loca
 | Source | Kind | Title |
 |---|---|---|
 | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-3-appc-ps-gz) | index | [Index to Algorithms and Theorems in Volume 3](https://www-cs-faculty.stanford.edu/~knuth/3-appc.ps.gz) |
+| [erickson-dynamic-programming-2019.pdf](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-erickson-dynamic-programming-2019-pdf) | text-secondary | [Jeff Erickson Algorithms: Chapter 3 Dynamic Programming](https://raw.githubusercontent.com/jeffgerickson/algorithms/9d4f235ac54e094594e7db6332e20489ba8e830b/Chapters/03-dynprog.pdf) |
+| [cp-knuth-optimization.md](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-cp-knuth-optimization-md) | text-secondary | [CP-Algorithms: Knuth optimization](https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/dynamic_programming/knuth-optimization.md) |
 
 ## Declared coverage
 
 - **Inventoried**: unknown (26 sections have item lists from the Appendix C index sheet: 159 items with pages; section count, titles and spans not established)
 - **Errata resolved**: 0% (no errata rows yet)
-- **State**: item lists only (index sheet)
+- **State**: item lists; 3 provisional weighted-search prerequisite concepts, anchored by the p.711 pessimal-tree erratum; exact optimum-tree section attachment unknown
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/coverage/).
 
@@ -12869,7 +12875,7 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 
 # Concepts
 
-> The inventory's 363 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
+> The inventory's 366 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/
 
@@ -13067,6 +13073,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Hidden weighted bit function h_n](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/hidden-weighted-bit-function/) | mathematical-object | pf1b | 2 | MSC2020, Wikidata, Wikipedia |
 | [Implication digraph of 2SAT clauses](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/implication-digraph/) | mathematical-object | pf6a | 4 | MSC2020 |
 | [Initialization and separation of lagged-generator streams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/lagged-generator-stream-separation/) | technique | v2 | 2 | – |
+| [Interval dynamic programming for optimum binary search trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-bst-dynamic-programming/) | algorithm | – | 3 | MSC2020 |
 | [Knight's tour](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/knights-tour/) | puzzle | pf8a | 5 | MSC2020, Wikipedia |
 | [Kreweras lattice of forests (noncrossing partitions)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/kreweras-lattice/) | mathematical-object | pf4a | 2 | MSC2020, Wikidata, Wikipedia |
 | [Langford pairs](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/langford-pairs/) | problem | pf5b | 4 | MSC2020, OEIS, Wikidata |
@@ -13095,6 +13102,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Minimum-cost exact cover (and min-cost XCC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/min-cost-exact-cover/) | problem | pf5c | 3 | MSC2020 |
 | [MMIX MOR and MXOR (8x8 Boolean matrix multiplication)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/mor-mxor-instructions/) | machine | pf1a | 4 | MSC2020 |
 | [Monotone Boolean functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/monotone-boolean-function/) | mathematical-object | pf4a | 3 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
+| [Monotone roots and the quadratic optimum-search-tree bound](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-bst-monotone-roots/) | theorem | – | 3 | MSC2020 |
 | [Monotone-function function mu_n](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/monotone-function-function/) | mathematical-object | pf1b | 1 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Monotonic Gray path](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/monotonic-gray-code/) | mathematical-object | v4f2 pf2a | 1 | MSC2020, Wikipedia |
 | [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/backtrack-cost-estimation/) | technique | pf5b pf9c | 7 | MSC2020, Wikidata |
@@ -13234,6 +13242,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Walsh functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/walsh-function/) | mathematical-object | v4f2 pf2a | 1 | MSC2020, Wikidata, Wikipedia |
 | [Watched literals (lazy clause data structure)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/watched-literals/) | data-structure | pf6a | 7 | ACM CCS 2012, MSC2020 |
 | [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/weak-component/) | mathematical-object | pf12a | 3 | MSC2020, MathWorld, Wikidata, Wikipedia |
+| [Weighted binary search tree optimization](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-binary-search-tree/) | problem | v3 | 2 | MSC2020 |
 | [Word rectangles](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/word-rectangle/) | puzzle | pf5b | 3 | MSC2020, Wikipedia |
 | [Worm walk (depth sequence) of a forest](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/worm-walk/) | mathematical-object | pf4a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Zead](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/zead/) | mathematical-object | pf1b | 2 | MSC2020 |
@@ -24854,6 +24863,85 @@ No external classifications recorded yet.
 
 ---
 
+# Interval dynamic programming for optimum binary search trees
+
+> Compute the best search tree for every contiguous key interval, retaining a minimizing root to reconstruct an optimum tree. Monotone-root bounds restrict the candidate roots and reduce cubic time to quadratic time.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-bst-dynamic-programming/
+
+Concept `optimum-bst-dynamic-programming`, type algorithm.
+
+# Interval dynamic programming for optimum binary search trees
+
+Compute the best search tree for every contiguous key interval, retaining a minimizing root to reconstruct an optimum tree. Monotone-root bounds restrict the candidate roots and reduce cubic time to quadratic time.
+
+- **Record**: `optimum-bst-dynamic-programming` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/optimum-bst-dynamic-programming.toml))
+- **Type**: algorithm
+- **Aliases**: cubic optimum BST algorithm, quadratic optimum BST algorithm
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** (`unknown`; provisional): Input: sorted distinct keys x1,...,xn and nonnegative successful-search weights wi. Output: the minimum weighted comparison count and an ordered binary tree attaining it. Costs use the root-at-depth-zero convention of weighted binary search tree optimization.
+  Evidence: [erickson-dynamic-programming-2019.pdf](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-erickson-dynamic-programming-2019-pdf), section 3.9, printed pp.117-120 (PDF pp.21-24)
+
+### How it works
+
+- **method** (`unknown`; provisional): Fill empty intervals first, then process increasing interval length. Equivalently process rows from bottom to top and columns left to right, or columns left to right and rows bottom to top. Precompute interval weights using W(i,j)=W(i,j-1)+wj, or obtain them from prefix-sum differences.
+  Evidence: [erickson-dynamic-programming-2019.pdf](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-erickson-dynamic-programming-2019-pdf), section 3.9, printed pp.117-120 (PDF pp.21-24) pp.118-120; prefix-sum form is an equivalent representation
+- **method** (`unknown`; provisional): With consistently chosen monotone roots, initialize the singleton roots and, for length at least two, scan only r=R(i,j-1),...,R(i+1,j). Scan upward and replace the best root on equal cost to retain the largest minimizer. The bounds and cost accounting are in the linked monotone-root record.
+  Evidence: [cp-knuth-optimization.md](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-cp-knuth-optimization-md), Conditions / Algorithm / Complexity / On practice / Proof of correctness; largest-minimizer convention and successful-search specialization checked by [`research/inventory/v3-optimum-bst/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v3-optimum-bst/check.py) and check-results.json (independent finite computation)
+- **construction** (`unknown`; provisional): Reconstruct recursively: an empty interval produces no node; otherwise create xr for r=R(i,j), attach the trees for \[i,r-1\] and \[r+1,j\], and return that node. Exactly n key nodes are created. Keeping the root table avoids repeating the optimization.
+  Evidence: [erickson-dynamic-programming-2019.pdf](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-erickson-dynamic-programming-2019-pdf), section 3.9, printed pp.117-120 (PDF pp.21-24) minimizing-root recurrence; explicit reconstruction is a direct derivation
+- **invariant** (`unknown`; provisional): Before E(i,j) is filled, every candidate subtree cost E(i,r-1) and E(r+1,j) has already been computed exactly. Stored roots point to strictly shorter intervals, including the two possibly empty intervals.
+  Evidence: [erickson-dynamic-programming-2019.pdf](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-erickson-dynamic-programming-2019-pdf), section 3.9, printed pp.117-120 (PDF pp.21-24) dependency diagram and evaluation orders p.119
+
+### Results
+
+- **formula** (`unknown`; provisional): Let E(i,j) be optimum cost for keys i through j, with E(i,i-1)=0. Let W(i,j)=sum_{k=i}^j wk. For i\<=j, E(i,j)=W(i,j)+min_{i\<=r\<=j}(E(i,r-1)+E(r+1,j)). Record a minimizing r as R(i,j). In particular E(i,i)=wi and R(i,i)=i.
+  Evidence: [erickson-dynamic-programming-2019.pdf](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-erickson-dynamic-programming-2019-pdf), section 3.9, printed pp.117-120 (PDF pp.21-24) p.118
+- **proof** (`unknown`; provisional): Fix a root r. Every search makes one comparison at r, contributing W(i,j); the remaining comparisons occur in its two disjoint key intervals. Replacing a nonoptimal subtree by an optimal one improves the whole tree. Conversely any root and two feasible subtrees form a feasible ordered tree, so minimizing over roots is exact.
+  Evidence: [erickson-dynamic-programming-2019.pdf](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-erickson-dynamic-programming-2019-pdf), section 3.9, printed pp.117-120 (PDF pp.21-24) recurrence p.118; direct optimal-substructure argument
+
+### Cost and measurements
+
+- **cost** (`unknown`; provisional): There are n(n+1)/2 nonempty states. The unrestricted root scans perform sum_{l=1}^n l\*(n-l+1)=n(n+1)(n+2)/6 candidate evaluations. Stored costs and roots use O(n^2) cells. The bound counts unit-cost exact arithmetic; it is not a bit-complexity claim.
+  Evidence: [erickson-dynamic-programming-2019.pdf](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-erickson-dynamic-programming-2019-pdf), section 3.9, printed pp.117-120 (PDF pp.21-24) O(n^3) time/O(n^2) space p.120; exact candidate sum is a direct derivation
+
+### Limitations
+
+- **limitation** (`unknown`; provisional): These sources support the mathematical algorithm, but no byte-pinned source consulted here identifies it with TAOCP Algorithm 6.2.2K or gives its printed pages. defined_in and occurs_in therefore remain empty; this is a provisional prerequisite record.
+  Evidence: [erickson-dynamic-programming-2019.pdf](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-erickson-dynamic-programming-2019-pdf), section 3.9, printed pp.117-120 (PDF pp.21-24); [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-3-appc-ps-gz) gives only an unidentified Algorithm K locator
+
+## Where it is treated
+
+No locations recorded yet.
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → solves | [Weighted binary search tree optimization](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-binary-search-tree/) | (provisional) | [erickson-dynamic-programming-2019.pdf](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-erickson-dynamic-programming-2019-pdf), section 3.9, printed pp.117-120 (PDF pp.21-24) |
+| → uses | [Monotone roots and the quadratic optimum-search-tree bound](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-bst-monotone-roots/) | (provisional) | [cp-knuth-optimization.md](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-cp-knuth-optimization-md), Conditions / Algorithm / Complexity / On practice / Proof of correctness |
+| ← analysed by | [Monotone roots and the quadratic optimum-search-tree bound](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-bst-monotone-roots/) | (provisional) | [cp-knuth-optimization.md](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-cp-knuth-optimization-md), Conditions / Algorithm / Complexity / On practice / Proof of correctness |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/classifications/msc2020/) | [`68P10`](https://zbmath.org/classification/?q=cc%3A68P10) | related | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv); label verified in the pinned authority extract; mapping is a judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/classifications/msc2020/) | [`68W40`](https://zbmath.org/classification/?q=cc%3A68W40) | related | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv); label verified in the pinned authority extract; mapping is a judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
+
+
+---
+
 # Knight's tour
 
 > A Hamiltonian path or cycle in the graph of knight moves on a board; 7.2.2.4 treats its history, heuristics and censuses.
@@ -26661,6 +26749,85 @@ Outgoing relations (→) are recorded in this concept's record; incoming ones (�
 | [OEIS](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/classifications/oeis/) | [`A000372`](https://oeis.org/A000372) | related | (provisional) | entry name 'Dedekind numbers or Dedekind's problem: number of monotone Boolean functions of n variables, number of antichains of sub' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
 | [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/classifications/wikidata/) | [`Q5249753`](https://www.wikidata.org/wiki/Q5249753) | related | (provisional) | Wikidata item for the English Wikipedia article 'Dedekind number' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/classifications/wikipedia/) | `en:Dedekind number` | related | (provisional) | article title confirmed as a sitelink of Q5249753 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
+
+
+---
+
+# Monotone roots and the quadratic optimum-search-tree bound
+
+> Adjacent interval optima bound the next optimum root, so the total number of candidate roots telescopes to O(n^2). The general sufficient-condition theorem uses interval monotonicity and the quadrangle inequality.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-bst-monotone-roots/
+
+Concept `optimum-bst-monotone-roots`, type theorem.
+
+# Monotone roots and the quadratic optimum-search-tree bound
+
+Adjacent interval optima bound the next optimum root, so the total number of candidate roots telescopes to O(n^2). The general sufficient-condition theorem uses interval monotonicity and the quadrangle inequality.
+
+- **Record**: `optimum-bst-monotone-roots` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/optimum-bst-monotone-roots.toml))
+- **Type**: theorem
+- **Aliases**: Knuth optimization, Knuth-Yao speedup
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **assumption** (`unknown`; provisional): The speedup needs the root inequalities, not merely an interval recurrence. In the general split recurrence D(i,j)=min_{i\<=k\<j}(D(i,k)+D(k+1,j)+C(i,j)), sufficient conditions are D(i,i)=0, C(b,c)\<=C(a,d), and C(a,c)+C(b,d)\<=C(a,d)+C(b,c) for a\<=b\<=c\<=d.
+  Evidence: [cp-knuth-optimization.md](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-cp-knuth-optimization-md), Conditions / Algorithm / Complexity / On practice / Proof of correctness Conditions and Proof of correctness (base-cost assumption stated in the proof)
+
+### Results
+
+- **theorem** (`unknown`; provisional): For optimum binary search tree interval costs with nonnegative key weights, choose R(i,j) consistently as the largest minimizing root. Then R(i,j-1)\<=R(i,j)\<=R(i+1,j) for i\<j. This is a secondary-source assertion, with independent finite checks; the consulted textbook item sheet does not establish its TAOCP theorem number.
+  Evidence: [cp-knuth-optimization.md](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-cp-knuth-optimization-md), Conditions / Algorithm / Complexity / On practice / Proof of correctness Conditions defines the largest minimizer; On practice explicitly names the optimum-BST application; [`research/inventory/v3-optimum-bst/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v3-optimum-bst/check.py) and check-results.json (independent finite computation)
+- **proof** (`unknown`; provisional): For that general split recurrence, induction on interval span passes the quadrangle inequality from C to D. Applying it to two candidate splits p\<=q shows that if q is at least as good as p on \[i,j-1\], extending the right endpoint cannot make p strictly better. Choosing the largest minimizer yields the lower root bound; the symmetric argument yields the upper bound.
+  Evidence: [cp-knuth-optimization.md](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-cp-knuth-optimization-md), Conditions / Algorithm / Complexity / On practice / Proof of correctness Proof of correctness; this paragraph concerns the general split recurrence
+- **proof** (`unknown`; provisional): For the successful-search recurrence, E(a,c)+E(b,d)\<=E(a,d)+E(b,c) when a\<=b\<=c+1\<=d+1. At an empty overlap, pruning an optimum tree to the two key intervals cannot increase cost. Otherwise induct on the outer interval, choosing roots of the outer and inner intervals; the four relative-root cases reduce to shorter quadrangle inequalities and interval-weight monotonicity or cancellation.
+  Evidence: [`research/inventory/v3-optimum-bst/monotonicity-proof.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v3-optimum-bst/monotonicity-proof.md), Quadrangle inequality; independent derivation, not Knuth’s printed proof
+- **proof** (`unknown`; provisional): Let B_r(i,j)=E(i,r-1)+E(r+1,j). The quadrangle inequality makes B_p-B_q nondecreasing when the right endpoint is extended for p\<q, yielding the lower root bound. Extending left gives the symmetric comparison; for p greater than the largest old optimum q, the old cost difference is strictly positive, excluding p and yielding the upper bound. Hence the largest-root convention handles zero-weight ties as well.
+  Evidence: [`research/inventory/v3-optimum-bst/monotonicity-proof.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v3-optimum-bst/monotonicity-proof.md), Largest roots are monotone; independent derivation
+
+### Cost and measurements
+
+- **cost** (`unknown`; provisional): For fixed length l\>=2, put m=n-l+1. The number of candidates is sum_{i=1}^m (R(i+1,i+l-1)-R(i,i+l-2)+1) = R(m+1,n)-R(1,l-1)+m = O(n). Interior terms cancel because both root terms lie on the previous interval-length diagonal. Summing the n length layers gives O(n^2) arithmetic operations.
+  Evidence: [cp-knuth-optimization.md](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-cp-knuth-optimization-md), Conditions / Algorithm / Complexity / On practice / Proof of correctness Complexity; the displayed per-diagonal indexing is a direct derivation
+
+### Examples
+
+- **example** (`unknown`; provisional): When all weights vanish, every root minimizes the cost. Unrelated tie choices can break monotonicity: on three keys, choosing R(1,2)=2 and R(1,3)=1 violates the lower bound. A fixed largest-root rule gives R(i,j)=j and avoids this ambiguity.
+  Evidence: [`research/inventory/v3-optimum-bst/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v3-optimum-bst/check.py) and check-results.json (independent finite computation); direct zero-cost counterexample to arbitrary tie selection
+
+### Limitations
+
+- **limitation** (`unknown`; provisional): The general split recurrence retains both sides of a split, whereas a binary-search-tree recurrence removes its root key. Their indices and base cases are not interchangeable. The source names optimum BSTs as an application but does not supply the full specialization proof; the two preceding statements provide an independently derived specialization, without identifying it with the printed TAOCP proof.
+  Evidence: [cp-knuth-optimization.md](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-cp-knuth-optimization-md), Conditions / Algorithm / Complexity / On practice / Proof of correctness On practice; [`research/inventory/v3-optimum-bst/monotonicity-proof.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v3-optimum-bst/monotonicity-proof.md)
+- **limitation** (`unknown`; provisional): The executable oracle checked all 1,093 weight vectors with n=0..6 and wi in {0,1,2}: 107,725 complete-tree scores and 19,956 interval roots. Cubic and restricted dynamic programs agreed everywhere. This finite check does not prove the theorem for arbitrary real weights or arbitrary n.
+  Evidence: [`research/inventory/v3-optimum-bst/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v3-optimum-bst/check.py) and check-results.json (independent finite computation)
+
+## Where it is treated
+
+No locations recorded yet.
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → analyses | [Interval dynamic programming for optimum binary search trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-bst-dynamic-programming/) | (provisional) | [cp-knuth-optimization.md](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-cp-knuth-optimization-md), Conditions / Algorithm / Complexity / On practice / Proof of correctness |
+| → applied-to | [Weighted binary search tree optimization](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-binary-search-tree/) | (provisional) | [cp-knuth-optimization.md](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-cp-knuth-optimization-md), Conditions / Algorithm / Complexity / On practice / Proof of correctness |
+| ← uses (from) | [Interval dynamic programming for optimum binary search trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-bst-dynamic-programming/) | (provisional) | [cp-knuth-optimization.md](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-cp-knuth-optimization-md), Conditions / Algorithm / Complexity / On practice / Proof of correctness |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/classifications/msc2020/) | [`68W40`](https://zbmath.org/classification/?q=cc%3A68W40) | related | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv); label verified in the pinned authority extract; mapping is a judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/classifications/msc2020/) | [`68P10`](https://zbmath.org/classification/?q=cc%3A68P10) | related | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv); label verified in the pinned authority extract; mapping is a judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
 
@@ -35265,6 +35432,79 @@ A provisional mapping is a classification judgement not yet checked against the 
 
 ---
 
+# Weighted binary search tree optimization
+
+> Choose the shape of an ordered binary search tree to minimize weighted successful-search cost. The same objective can be maximized; Knuth’s Volume 3 erratum reports that a maximum is attained by a chain.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-binary-search-tree/
+
+Concept `optimum-binary-search-tree`, type problem.
+
+# Weighted binary search tree optimization
+
+Choose the shape of an ordered binary search tree to minimize weighted successful-search cost. The same objective can be maximized; Knuth’s Volume 3 erratum reports that a maximum is attained by a chain.
+
+- **Record**: `optimum-binary-search-tree` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/optimum-binary-search-tree.toml))
+- **Type**: problem
+- **Aliases**: optimum binary search tree, optimal BST, pessimal binary search tree
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** (`unknown`; provisional): Let x1 \< ... \< xn be distinct keys with nonnegative frequencies w1,...,wn. A search compares with the root and continues into the ordered left or right subtree until equality. With the root at depth zero, C(T)=sum_i wi\*(depth_T(xi)+1); minimizing C minimizes the total number of comparisons for the specified successful searches.
+  Evidence: [erickson-dynamic-programming-2019.pdf](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-erickson-dynamic-programming-2019-pdf), section 3.9, printed pp.117-120 (PDF pp.21-24); the explicit depth expression is the equivalent cost model derived from the recurrence
+- **assumption** (`unknown`; provisional): The tree and frequencies are static, and each visited key costs one comparison. Weights need not sum to one. If W=sum_i wi \> 0, average successful-search cost is C/W; with W=0 every tree has cost zero and an average conditioned on a successful search is undefined.
+  Evidence: [erickson-dynamic-programming-2019.pdf](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-erickson-dynamic-programming-2019-pdf), section 3.9, printed pp.117-120 (PDF pp.21-24); normalization and the zero-weight boundary are direct derivations
+
+### Results
+
+- **theorem** ([v3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/v3/) p. 711; observed): For the maximum-cost successful-search problem, some degenerate binary search tree is worst. Knuth credits Douglas A. Hamilton and reports that exercise 6.1-14 yields an O(n log n) construction. The replacement answer’s particular instance has THIS at the root, THE at the bottom, and average 22.907 comparisons.
+  Evidence: sources/knuth/errata/err3.textxt, page 711 replacement answer 29 dated 2023-11-11; source digest 1f91ba761727086e81681e5f8b747753cf786fe31911d6b9ce0b20e8a947a5cb
+- **formula** ([v3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/v3/) p. 711; provisional): Conditional on the chain theorem, maximum cost obeys M(i,j)=sum_{k=i}^j wk + max(M(i+1,j), M(i,j-1)), with M(i,i-1)=0: a chain’s root must be one of the interval’s endpoints. This gives an O(n^2) reference computation, not the O(n log n) method cited by Knuth.
+  Evidence: [`research/inventory/v3-optimum-bst/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v3-optimum-bst/check.py) and check-results.json (independent finite computation); own derivation from the preceding observed theorem
+
+### Examples
+
+- **example** (`unknown`; provisional): For ordered key frequencies (4,3,4), the optimum has the middle key at the root and cost 3+2\*4+2\*4=19. A most-frequent-root rule must choose an endpoint; even its best continuation costs 21. Thus choosing a heaviest key as root is not an exact algorithm.
+  Evidence: [`research/inventory/v3-optimum-bst/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v3-optimum-bst/check.py) and check-results.json (independent finite computation); direct enumeration of the five three-key trees
+
+### Limitations
+
+- **limitation** (`unknown`; provisional): This slice does not include unsuccessful searches. Nonzero gap probabilities change the objective and empty-subtree boundary values; the successful-only recurrence cannot be used unchanged for that problem.
+  Evidence: [erickson-dynamic-programming-2019.pdf](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-erickson-dynamic-programming-2019-pdf), section 3.9, printed pp.117-120 (PDF pp.21-24) (input contains only key frequencies); model-domain distinction
+- **limitation** ([v3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/v3/) p. 711; provisional): The free erratum identifies answer 29 and page 711 but does not identify its section, state the original weights, or supply Hamilton’s proof or the exercise 6.1-14 algorithm. No exact optimum-tree textbook page, Algorithm K identity, theorem letter or exercise correspondence is inferred.
+  Evidence: sources/knuth/errata/err3.textxt p.711; [`inventory/units/v3/6.2.2.toml`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v3/6.2.2.toml) only establishes the index-sheet item list
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| occurs | `v3:p711` (no unit record yet) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| ← solved by | [Interval dynamic programming for optimum binary search trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-bst-dynamic-programming/) | (provisional) | [erickson-dynamic-programming-2019.pdf](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-erickson-dynamic-programming-2019-pdf), section 3.9, printed pp.117-120 (PDF pp.21-24) |
+| ← approached by | [Monotone roots and the quadratic optimum-search-tree bound](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-bst-monotone-roots/) | (provisional) | [cp-knuth-optimization.md](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-cp-knuth-optimization-md), Conditions / Algorithm / Complexity / On practice / Proof of correctness |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/classifications/msc2020/) | [`68P05`](https://zbmath.org/classification/?q=cc%3A68P05) | related | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv); label verified in the pinned authority extract; mapping is a judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/classifications/msc2020/) | [`68P10`](https://zbmath.org/classification/?q=cc%3A68P10) | related | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv); label verified in the pinned authority extract; mapping is a judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
+
+
+---
+
 # Word rectangles
 
 > An m x n array of letters whose n rows are n-letter words and whose m columns are m-letter words from given dictionaries; Section 7.2.2's example of backtracking with very large domains (each column chosen from thousands of words), solved by testing row prefixes in a trie.
@@ -35710,7 +35950,7 @@ External vocabularies give overlapping views of the same concepts. They are not 
 
 | Scheme | What it is | Mappings | Codes | Standing |
 |---|---|---|---|---|
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/classifications/msc2020/) | Mathematics Subject Classification 2020, the subject classification of zbMATH Open and MathSciNet: a hierarchy of research subjects. | 537 | 105 | 503 provisional, 34 observed |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/classifications/msc2020/) | Mathematics Subject Classification 2020, the subject classification of zbMATH Open and MathSciNet: a hierarchy of research subjects. | 543 | 105 | 509 provisional, 34 observed |
 | [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/classifications/acm-ccs-2012/) | ACM Computing Classification System (2012): a poly-hierarchical SKOS thesaurus of computing topics. | 107 | 37 | 107 provisional |
 | [OEIS](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/classifications/oeis/) | On-Line Encyclopedia of Integer Sequences: an index of integer sequences, not of subjects. | 64 | 56 | 36 provisional, 28 observed |
 | [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/classifications/wikidata/) | Wikidata: an entity graph; an item is a thing, not a category. | 139 | 129 | 100 provisional, 39 observed |
@@ -36487,6 +36727,7 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68P05](https://zbmat
 | [Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/union-find/) | algorithm | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68P05 Data structures |
 | [Unique table](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/unique-table/) | data-structure | broader external class | (provisional) | code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Watched literals (lazy clause data structure)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/watched-literals/) | data-structure | broader external class | (provisional) | code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Weighted binary search tree optimization](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-binary-search-tree/) | problem | related | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv); label verified in the pinned authority extract; mapping is a judgement |
 | [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/zero-suppressed-decision-diagram/) | data-structure | broader external class | (provisional) | code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
 ## 68P10
@@ -36496,8 +36737,11 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68P10](https://zbmat
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Algorithm U (Unique table lookup)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/algorithm-7-1-4u/) | algorithm | related | (provisional) | code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Interval dynamic programming for optimum binary search trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-bst-dynamic-programming/) | algorithm | related | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv); label verified in the pinned authority extract; mapping is a judgement |
+| [Monotone roots and the quadratic optimum-search-tree bound](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-bst-monotone-roots/) | theorem | related | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv); label verified in the pinned authority extract; mapping is a judgement |
 | [Range minimum query problem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/range-minimum-query/) | problem | related | (provisional) | code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Unique table](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/unique-table/) | data-structure | related | (provisional) | code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Weighted binary search tree optimization](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-binary-search-tree/) | problem | related | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv); label verified in the pinned authority extract; mapping is a judgement |
 | [Zero-byte test (Mycroft)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/zero-byte-test/) | technique | related | (provisional) | code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
 ## 68P20
@@ -36846,7 +37090,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68W40](https://zbmat
 | [Algorithm R (Reduction to a BDD)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/algorithm-7-1-4r/) | algorithm | related | (provisional) | code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Algorithm S (Breadth-first synthesis of BDDs)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/algorithm-7-1-4s/) | algorithm | related | (provisional) | code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Corollary 7.5.1K (running time of Algorithm H)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/corollary-7-5-1k/) | theorem | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68W40 Analysis of algorithms |
+| [Interval dynamic programming for optimum binary search trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-bst-dynamic-programming/) | algorithm | related | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv); label verified in the pinned authority extract; mapping is a judgement |
 | [Lemma 7.2.2.1D (dominant nodes of a direct-sum search tree)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/lemma-7-2-2-1d/) | theorem | broader external class | (provisional) | code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement |
+| [Monotone roots and the quadratic optimum-search-tree bound](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-bst-monotone-roots/) | theorem | related | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv); label verified in the pinned authority extract; mapping is a judgement |
 | [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/backtrack-cost-estimation/) | technique | related | (observed) | MSC2020 'Analysis of algorithms'; code and label verified in authorities.tsv (msc2020); match strength is our judgement |
 | [Progress reports and the completion estimate of a backtrack search](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/progress-report/) | technique | related | (provisional) | code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement |
 | [Theorem 7.2.1.4H (cost bound for Algorithm H)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/theorem-7-2-1-4h/) | theorem | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
@@ -40905,10 +41151,10 @@ Counts of records actually present, per work, beside each work's declared covera
 
 ## Concepts and classifications
 
-- **Concept records**: 363
-- **Typed relations**: 685 (628 observed, 57 provisional)
+- **Concept records**: 366
+- **Typed relations**: 689 (628 observed, 61 provisional)
 - **Relation targets without a record**: 45
-- **External mappings**: 1013 (871 provisional, 142 observed)
+- **External mappings**: 1019 (877 provisional, 142 observed)
 - **Concepts with no external mapping**: 21
 - **Section records with concept links**: 20 of 116
 
@@ -41009,6 +41255,8 @@ Every primary source is pinned in [`sources/registry.tsv`](https://github.com/sp
 | `fasc4b.ps.gz` | text | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/pf4b/) | [Pre-Fascicle 4b: a draft of Section 7.2.1.7, History of combinatorial generation (older pre-fascicle draft)](https://www-cs-faculty.stanford.edu/~knuth/fasc4b.ps.gz) | Sat, 29 Oct 2005 00:26:20 GMT | `95204027eb53…` | – |
 | `testu01-uknuth.c` | program | [v2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/v2/) | [TestU01 historical copies of Knuth random generators (2002)](https://github.com/umontreal-simul/TestU01-2009/blob/57e98bf33880daedc930739c81e39b89a8d24dba/testu01/uknuth.c) | unknown | `f0d76a4b6056…` | – |
 | `testu01-uknuth.tex` | documentation | [v2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/v2/) | [TestU01 uknuth generator contracts](https://github.com/umontreal-simul/TestU01-2009/blob/57e98bf33880daedc930739c81e39b89a8d24dba/testu01/uknuth.tex) | unknown | `977cd9d4fbd0…` | – |
+| `erickson-dynamic-programming-2019.pdf` | text-secondary | [v3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/v3/) | [Jeff Erickson Algorithms: Chapter 3 Dynamic Programming](https://raw.githubusercontent.com/jeffgerickson/algorithms/9d4f235ac54e094594e7db6332e20489ba8e830b/Chapters/03-dynprog.pdf) | unknown | `d6cde639507e…` | – |
+| `cp-knuth-optimization.md` | text-secondary | [v3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/v3/) | [CP-Algorithms: Knuth optimization](https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/dynamic_programming/knuth-optimization.md) | unknown | `1e3c0124443f…` | – |
 | `apache-arithmetic-utils-509c72c` | source-code | [v2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/v2/) | [Apache Commons Numbers ArithmeticUtils (gcd methods explicitly cite TAOCP 4.5.2 Algorithm B)](https://github.com/apache/commons-numbers/blob/509c72c405c911039b77b5050636ad7784eb039d/commons-numbers-core/src/main/java/org/apache/commons/numbers/core/ArithmeticUtils.java) | unknown (Git object) | `c76b71f15f2d…` | – |
 
 

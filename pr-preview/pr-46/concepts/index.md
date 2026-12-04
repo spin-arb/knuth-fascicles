@@ -1,6 +1,6 @@
 # Concepts
 
-> The inventory's 363 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
+> The inventory's 366 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/
 
@@ -198,6 +198,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Hidden weighted bit function h_n](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/hidden-weighted-bit-function/) | mathematical-object | pf1b | 2 | MSC2020, Wikidata, Wikipedia |
 | [Implication digraph of 2SAT clauses](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/implication-digraph/) | mathematical-object | pf6a | 4 | MSC2020 |
 | [Initialization and separation of lagged-generator streams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/lagged-generator-stream-separation/) | technique | v2 | 2 | – |
+| [Interval dynamic programming for optimum binary search trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-bst-dynamic-programming/) | algorithm | – | 3 | MSC2020 |
 | [Knight's tour](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/knights-tour/) | puzzle | pf8a | 5 | MSC2020, Wikipedia |
 | [Kreweras lattice of forests (noncrossing partitions)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/kreweras-lattice/) | mathematical-object | pf4a | 2 | MSC2020, Wikidata, Wikipedia |
 | [Langford pairs](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/langford-pairs/) | problem | pf5b | 4 | MSC2020, OEIS, Wikidata |
@@ -226,6 +227,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Minimum-cost exact cover (and min-cost XCC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/min-cost-exact-cover/) | problem | pf5c | 3 | MSC2020 |
 | [MMIX MOR and MXOR (8x8 Boolean matrix multiplication)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/mor-mxor-instructions/) | machine | pf1a | 4 | MSC2020 |
 | [Monotone Boolean functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/monotone-boolean-function/) | mathematical-object | pf4a | 3 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
+| [Monotone roots and the quadratic optimum-search-tree bound](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-bst-monotone-roots/) | theorem | – | 3 | MSC2020 |
 | [Monotone-function function mu_n](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/monotone-function-function/) | mathematical-object | pf1b | 1 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Monotonic Gray path](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/monotonic-gray-code/) | mathematical-object | v4f2 pf2a | 1 | MSC2020, Wikipedia |
 | [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/backtrack-cost-estimation/) | technique | pf5b pf9c | 7 | MSC2020, Wikidata |
@@ -365,6 +367,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Walsh functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/walsh-function/) | mathematical-object | v4f2 pf2a | 1 | MSC2020, Wikidata, Wikipedia |
 | [Watched literals (lazy clause data structure)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/watched-literals/) | data-structure | pf6a | 7 | ACM CCS 2012, MSC2020 |
 | [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/weak-component/) | mathematical-object | pf12a | 3 | MSC2020, MathWorld, Wikidata, Wikipedia |
+| [Weighted binary search tree optimization](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-binary-search-tree/) | problem | v3 | 2 | MSC2020 |
 | [Word rectangles](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/word-rectangle/) | puzzle | pf5b | 3 | MSC2020, Wikipedia |
 | [Worm walk (depth sequence) of a forest](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/worm-walk/) | mathematical-object | pf4a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Zead](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/zead/) | mathematical-object | pf1b | 2 | MSC2020 |

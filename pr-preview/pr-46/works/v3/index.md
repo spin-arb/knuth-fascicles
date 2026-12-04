@@ -42,6 +42,10 @@ Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/v
 
 These records list the algorithms, programs and theorems that Knuth's *Index to Algorithms and Theorems* names for each section; the sections' titles, page spans and remaining contents are not yet recorded.
 
+## Concepts recorded here
+
+- [Weighted binary search tree optimization](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/concepts/optimum-binary-search-tree/)
+
 ## Errata
 
 | Source | Title | Entries (heads counted) |
@@ -60,11 +64,13 @@ No structured errata rows yet: Knuth's corrections to this work are not yet loca
 | Source | Kind | Title |
 |---|---|---|
 | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-3-appc-ps-gz) | index | [Index to Algorithms and Theorems in Volume 3](https://www-cs-faculty.stanford.edu/~knuth/3-appc.ps.gz) |
+| [erickson-dynamic-programming-2019.pdf](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-erickson-dynamic-programming-2019-pdf) | text-secondary | [Jeff Erickson Algorithms: Chapter 3 Dynamic Programming](https://raw.githubusercontent.com/jeffgerickson/algorithms/9d4f235ac54e094594e7db6332e20489ba8e830b/Chapters/03-dynprog.pdf) |
+| [cp-knuth-optimization.md](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-cp-knuth-optimization-md) | text-secondary | [CP-Algorithms: Knuth optimization](https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/dynamic_programming/knuth-optimization.md) |
 
 ## Declared coverage
 
 - **Inventoried**: unknown (26 sections have item lists from the Appendix C index sheet: 159 items with pages; section count, titles and spans not established)
 - **Errata resolved**: 0% (no errata rows yet)
-- **State**: item lists only (index sheet)
+- **State**: item lists; 3 provisional weighted-search prerequisite concepts, anchored by the p.711 pessimal-tree erratum; exact optimum-tree section attachment unknown
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/coverage/).
