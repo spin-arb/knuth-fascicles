@@ -1,0 +1,14 @@
+id = "fascicle-inventory--concepts-backtracking"
+holder = "claude-code"
+instance = "7c928c6d6fe2e73c"
+session = "2d5b3e76b20e"
+claimed_at = "2026-12-04T11:43:24+00:00"
+expires = "2026-12-04T17:43:24+00:00"
+owned_paths = ["research/inventory/concepts-backtracking/", "research/ontology/concepts-backtracking/", "inventory/README.md", "inventory/concepts/backtracking.toml", "inventory/concepts/algorithm-7-2-2b.toml", "inventory/concepts/algorithm-7-2-2w.toml", "inventory/concepts/algorithm-7-2-2l.toml", "inventory/concepts/algorithm-7-2-2c.toml", "inventory/concepts/algorithm-7-2-2e.toml", "inventory/concepts/theorem-7-2-2e.toml", "inventory/concepts/n-queens-problem.toml", "inventory/concepts/langford-pairs.toml", "inventory/concepts/commafree-code.toml", "inventory/concepts/word-rectangle.toml", "inventory/concepts/backtrack-cost-estimation.toml", "inventory/concepts/dynamic-variable-ordering.toml", "inventory/concepts/reversible-memory-stack.toml", "inventory/concepts/backtrack-tree.toml"]
+mechanisms = ["concepts:7.2.2"]
+programmes = ["fascicle-inventory", "ontology-design"]
+question = "Condense the mathematical content of Section 7.2.2 (Backtrack programming, pf5b alpha-test draft) into locally intelligible concept records: each algorithm, theorem, estimator, data-structure technique and benchmark problem with its exact contract, invariants, assumptions, complexity and counts as printed, page-located, with standing, relations and MSC2020/ACM CCS/OEIS/Wikidata mappings; plus an additive optional schema field for such content."
+draws_on = ["fascicle-inventory--prefascicles-5-7@3025538ecd7e0e1155954a1d7b21d6336defb230"]
+checkpoint = "inventory/concepts-backtracking"
+base = "d49fb92c7250f70d84fa4f9fa97570edc608059a"
+released = false
