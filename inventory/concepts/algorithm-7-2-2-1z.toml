@@ -1,0 +1,18 @@
+id = "algorithm-7-2-2-1z"
+label = "Algorithm 7.2.2.1Z (dancing with ZDDs)"
+aliases = []
+type = "algorithm"
+summary = """Named on Knuth's programs page as dancing with ZDDs; his implementation is DLX6. Section and page in Volume 4B unknown from the free sources."""
+defined_in = ["v4b:7.2.2.1"]
+occurs_in = []
+relations = [
+  { rel = "solves", to = "exact-cover-problem", standing = "observed", evidence = "programs.html entry DLX6 (sources/registry.tsv:programs.html)" },
+  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "programs.html entry DLX6 (sources/registry.tsv:programs.html)" },
+  { rel = "variant-of", to = "algorithm-7-2-2-1x", standing = "provisional", evidence = "programs.html entry DLX6 (sources/registry.tsv:programs.html): 'dancing with ZDDs'" },
+  { rel = "implements", to = "zero-suppressed-decision-diagram", standing = "observed", evidence = "programs.html entry DLX6 (sources/registry.tsv:programs.html)" }
+]
+facets = [
+
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

@@ -1,0 +1,16 @@
+id = "algorithm-7-2-2-8p"
+label = "Algorithm 7.2.2.8P (Perfect digital invariants)"
+aliases = []
+type = "algorithm"
+summary = """Search over digit multisets for perfect digital invariants (Knuth's related program BACK-PDI is on his programs page)."""
+defined_in = ["pf9b:7.2.2.8:alg-P"]
+occurs_in = []
+relations = [
+  { rel = "solves", to = "perfect-digital-invariant", standing = "observed", evidence = "pf9b:7.2.2.8 p.13 (sources/registry.tsv:fasc9b.ps.gz)" },
+  { rel = "implements", to = "backtracking", standing = "provisional", evidence = "pf9b p.12 margin index hints: backtrack algorithm" }
+]
+facets = [
+
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

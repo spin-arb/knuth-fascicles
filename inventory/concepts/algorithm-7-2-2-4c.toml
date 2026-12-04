@@ -1,0 +1,18 @@
+id = "algorithm-7-2-2-4c"
+label = "Algorithm 7.2.2.4C (CEGAR cuts)"
+aliases = []
+type = "algorithm"
+summary = """Finds Hamiltonian cycles with a SAT solver: solve a relaxation, find the short cycles in the answer, add clauses that cut them, repeat."""
+defined_in = ["pf8a:7.2.2.4:alg-C"]
+occurs_in = []
+relations = [
+  { rel = "implements", to = "cegar", standing = "observed", evidence = "pf8a:7.2.2.4 p.40 (sources/registry.tsv:fasc8a.ps.gz) algorithm title" },
+  { rel = "implements", to = "algorithm-7-2-2-2c", standing = "observed", evidence = "pf8a:7.2.2.4 p.47 (sources/registry.tsv:fasc8a.ps.gz) implemented as an extension of Algorithm 7.2.2.2C" },
+  { rel = "solves", to = "hamiltonian-cycle-problem", standing = "observed", evidence = "pf8a:7.2.2.4 p.40 (sources/registry.tsv:fasc8a.ps.gz)" },
+  { rel = "implements", to = "cycle-cover", standing = "provisional", evidence = "pf8a:7.2.2.4 p.38 (sources/registry.tsv:fasc8a.ps.gz) Fig. 127 shows cycle covers in the SAT-encodings subsection" }
+]
+facets = [
+
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

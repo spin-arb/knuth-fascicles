@@ -1,0 +1,54 @@
+id = "v2:3.5"
+work = "v2"
+section = "3.5"
+title = "unknown"  # the index sheet names items, not sections
+parent = "unknown"
+pages = "unknown"
+editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
+incorporated_into = ""
+algorithms = [
+  { id = "v2:3.5:alg-L", label = "Algorithm 3.5L", page = "173", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:alg-W", label = "Algorithm 3.5W", page = "164", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" }
+]
+programs = [
+
+]
+theorems = [
+  { id = "v2:3.5:def-A", label = "Definition 3.5A", page = "150", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:thm-A", label = "Theorem 3.5A", page = "152-153", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:def-B", label = "Definition 3.5B", page = "151", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:thm-B", label = "Theorem 3.5B", page = "153-154", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:def-C", label = "Definition 3.5C", page = "151", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:thm-C", label = "Theorem 3.5C", page = "155-158", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:def-D", label = "Definition 3.5D", page = "151", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:def-E", label = "Definition 3.5E", page = "155", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:lemma-E", label = "Lemma 3.5E", page = "156", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:thm-F", label = "Theorem 3.5F", page = "158", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:thm-G", label = "Theorem 3.5G", page = "174", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:thm-M", label = "Theorem 3.5M", page = "166-167", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:cor-P", label = "Corollary 3.5P", page = "154", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:def-P", label = "Definition 3.5P", page = "171", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:thm-P", label = "Theorem 3.5P", page = "175", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:lemma-P1", label = "Lemma 3.5P1", page = "171-172", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:lemma-P2", label = "Lemma 3.5P2", page = "172", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:lemma-P3", label = "Lemma 3.5P3", page = "172", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:lemma-P4", label = "Lemma 3.5P4", page = "172", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:def-Q1", label = "Definition 3.5Q1", page = "168", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:def-Q2", label = "Definition 3.5Q2", page = "168", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:def-R1", label = "Definition 3.5R1", page = "159", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:def-R2", label = "Definition 3.5R2", page = "159", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:def-R3", label = "Definition 3.5R3", page = "161", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:def-R4", label = "Definition 3.5R4", page = "161", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:def-R5", label = "Definition 3.5R5", page = "162", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:def-R6", label = "Definition 3.5R6", page = "163", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:cor-S", label = "Corollary 3.5S", page = "154", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:lemma-T", label = "Lemma 3.5T", page = "163", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.5:thm-W", label = "Theorem 3.5W", page = "164-165", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" }
+]
+exercises = { count = "unknown", ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "observed"
+evidence = ["sources/registry.tsv:2-appc.ps.gz"]
+notes = """Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source."""

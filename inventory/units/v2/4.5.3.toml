@@ -1,0 +1,28 @@
+id = "v2:4.5.3"
+work = "v2"
+section = "4.5.3"
+title = "unknown"  # the index sheet names items, not sections
+parent = "unknown"
+pages = "unknown"
+editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
+incorporated_into = ""
+algorithms = [
+  { id = "v2:4.5.3:alg-L", label = "Algorithm 4.5.3L", page = "375", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" }
+]
+programs = [
+
+]
+theorems = [
+  { id = "v2:4.5.3:thm-E", label = "Theorem 4.5.3E", page = "368", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:4.5.3:thm-F", label = "Theorem 4.5.3F", page = "360", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:4.5.3:cor-L", label = "Corollary 4.5.3L", page = "360", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:4.5.3:lemma-M", label = "Lemma 4.5.3M", page = "367", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:4.5.3:thm-W", label = "Theorem 4.5.3W", page = "366", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" }
+]
+exercises = { count = "unknown", ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "observed"
+evidence = ["sources/registry.tsv:2-appc.ps.gz"]
+notes = """Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source."""

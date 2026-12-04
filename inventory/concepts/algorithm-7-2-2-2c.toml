@@ -1,0 +1,15 @@
+id = "algorithm-7-2-2-2c"
+label = "Algorithm 7.2.2.2C (conflict-driven clause learning SAT solver)"
+aliases = []
+type = "algorithm"
+summary = """Named on Knuth's programs page as 'conflict-driven clause learning SAT solver'; his implementation is SAT13."""
+defined_in = ["v4b:7.2.2.2"]
+occurs_in = []
+relations = [
+  { rel = "solves", to = "satisfiability-problem", standing = "observed", evidence = "programs.html entry SAT13 (sources/registry.tsv:programs.html)" }
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Conflict-driven_clause_learning", match = "closeMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

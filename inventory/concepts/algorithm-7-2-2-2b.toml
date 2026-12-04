@@ -1,0 +1,15 @@
+id = "algorithm-7-2-2-2b"
+label = "Algorithm 7.2.2.2B (teeny tiny SAT solver)"
+aliases = []
+type = "algorithm"
+summary = """Named on Knuth's programs page as 'teeny tiny SAT solver'; his implementation is SAT0W."""
+defined_in = ["v4b:7.2.2.2"]
+occurs_in = []
+relations = [
+  { rel = "solves", to = "satisfiability-problem", standing = "observed", evidence = "programs.html entry SAT0W (sources/registry.tsv:programs.html)" }
+]
+facets = [
+
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

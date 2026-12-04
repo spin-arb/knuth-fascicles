@@ -1,0 +1,29 @@
+id = "v1:2.2.5"
+work = "v1"
+section = "2.2.5"
+title = "unknown"  # the index sheet names items, not sections
+parent = "unknown"
+pages = "unknown"
+editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
+incorporated_into = ""
+algorithms = [
+
+]
+programs = [
+  { id = "v1:2.2.5:prog-D", label = "Program 2.2.5D", page = "555", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.2.5:sub-D", label = "Subroutine 2.2.5D", page = "287", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.2.5:corout-E", label = "Coroutine 2.2.5E", page = "284-285", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.2.5:prog-E", label = "Program 2.2.5E", page = "293-295,554-555", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.2.5:corout-U", label = "Coroutine 2.2.5U", page = "283-284", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.2.5:prog-U", label = "Program 2.2.5U", page = "292-293", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" }
+]
+theorems = [
+
+]
+exercises = { count = "unknown", ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "observed"
+evidence = ["sources/registry.tsv:1-appc.ps.gz"]
+notes = """Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source."""

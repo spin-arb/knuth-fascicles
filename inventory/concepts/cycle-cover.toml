@@ -1,0 +1,15 @@
+id = "cycle-cover"
+label = "Cycle cover"
+aliases = []
+type = "mathematical-object"
+summary = """A set of disjoint cycles covering every vertex; a Hamiltonian cycle is a cycle cover with one cycle."""
+defined_in = []
+occurs_in = ["pf8a:7.2.2.4"]
+relations = [
+  { rel = "generalises", to = "hamiltonian-cycle-problem", standing = "provisional", evidence = "pf8a:7.2.2.4 p.38 (sources/registry.tsv:fasc8a.ps.gz) Fig. 127" }
+]
+facets = [
+
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

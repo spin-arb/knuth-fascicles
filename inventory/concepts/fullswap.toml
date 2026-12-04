@@ -1,0 +1,15 @@
+id = "fullswap"
+label = "Fullswap"
+aliases = []
+type = "mathematical-object"
+summary = """Knuth's term for a fixed-point-free involution (a permutation made only of 2-cycles), as in Enigma's reflector."""
+defined_in = ["pf9b:7.2.2.8"]
+occurs_in = []
+relations = [
+  { rel = "specialises", to = "involution", standing = "provisional", evidence = "pf9b p.1 margin index hints: fullswap; 2-cycles; derangement; involution; perfect matchings" }
+]
+facets = [
+
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: involution

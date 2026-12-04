@@ -1,0 +1,15 @@
+id = "binary-decision-diagram"
+label = "Binary decision diagram (BDD)"
+aliases = []
+type = "data-structure"
+summary = """Reduced ordered DAG representing a Boolean function; Section 7.1.4, where Knuth practised with his BDD14 package."""
+defined_in = ["v4a:7.1.4", "v4f1:7.1.4"]
+occurs_in = []
+relations = [
+
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Binary_decision_diagram", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

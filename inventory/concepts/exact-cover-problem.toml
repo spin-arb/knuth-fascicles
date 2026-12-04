@@ -1,0 +1,16 @@
+id = "exact-cover-problem"
+label = "Exact cover problem (XC)"
+aliases = ["XC"]
+type = "problem"
+summary = """Choose options so that every primary item is covered exactly once; with colours and multiplicities in Knuth's extensions."""
+defined_in = ["v4b:7.2.2.1"]
+occurs_in = ["pf9b:7.2.2.8"]
+relations = [
+  { rel = "reduces-to", to = "satisfiability-problem", standing = "provisional", evidence = "pf9b p.9 margin index hints: exact cover problem; XC problem; SAT solver" }
+]
+facets = [
+  { scheme = "msc2020", code = "05B40", match = "broadMatch", standing = "provisional", evidence = "classification judgement; verify against a pinned MSC2020 file" },
+  { scheme = "wikipedia", code = "en:Exact_cover", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

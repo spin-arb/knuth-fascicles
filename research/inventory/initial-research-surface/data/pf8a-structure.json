@@ -1,0 +1,11177 @@
+{
+ "work": "pf8a",
+ "section": "7.2.2.4",
+ "pdf_pages": 133,
+ "pages": [
+  {
+   "pdf_page": 1,
+   "page": "pdf1",
+   "head": "THE ART OF",
+   "region": "front"
+  },
+  {
+   "pdf_page": 2,
+   "page": "pdf2",
+   "head": "Internet page https://www-cs-faculty.stanford.edu/~knuth/taocp.html contains",
+   "region": "front"
+  },
+  {
+   "pdf_page": 3,
+   "page": "pdf3",
+   "head": "PREFACE",
+   "region": "front"
+  },
+  {
+   "pdf_page": 4,
+   "page": "iv",
+   "head": "iv PREFACE",
+   "region": "front"
+  },
+  {
+   "pdf_page": 5,
+   "page": "pdf5",
+   "head": "CONTENTS",
+   "region": "front"
+  },
+  {
+   "pdf_page": 6,
+   "page": "2026",
+   "head": "May 8, 2026",
+   "region": "front"
+  },
+  {
+   "pdf_page": 7,
+   "page": "1",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES 1",
+   "region": "front"
+  },
+  {
+   "pdf_page": 8,
+   "page": "2",
+   "head": "2 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 9,
+   "page": "3",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: IN ANTIQUITY 3",
+   "region": "front"
+  },
+  {
+   "pdf_page": 10,
+   "page": "4",
+   "head": "4 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 11,
+   "page": "5",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: IN ANTIQUITY 5",
+   "region": "front"
+  },
+  {
+   "pdf_page": 12,
+   "page": "6",
+   "head": "6 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 13,
+   "page": "7",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: A GREEDY HEURISTIC 7",
+   "region": "front"
+  },
+  {
+   "pdf_page": 14,
+   "page": "8",
+   "head": "8 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 15,
+   "page": "9",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: PATH FLIPPING 9",
+   "region": "front"
+  },
+  {
+   "pdf_page": 16,
+   "page": "10",
+   "head": "10 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 17,
+   "page": "11",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: SEARCHING FOR ALL 11",
+   "region": "front"
+  },
+  {
+   "pdf_page": 18,
+   "page": "12",
+   "head": "12 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 19,
+   "page": "13",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: SEARCHING FOR ALL 13",
+   "region": "front"
+  },
+  {
+   "pdf_page": 20,
+   "page": "14",
+   "head": "14 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 21,
+   "page": "15",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: SEARCHING FOR ALL 15",
+   "region": "front"
+  },
+  {
+   "pdf_page": 22,
+   "page": "16",
+   "head": "16 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 23,
+   "page": "17",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: SEARCHING FOR ALL 17",
+   "region": "front"
+  },
+  {
+   "pdf_page": 24,
+   "page": "18",
+   "head": "18 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 25,
+   "page": "19",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: A KNIGHT’S CENSUS 19",
+   "region": "front"
+  },
+  {
+   "pdf_page": 26,
+   "page": "20",
+   "head": "20 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 27,
+   "page": "21",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: DYNAMIC ENUMERATION 21",
+   "region": "front"
+  },
+  {
+   "pdf_page": 28,
+   "page": "22",
+   "head": "22 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 29,
+   "page": "23",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: DYNAMIC ENUMERATION 23",
+   "region": "front"
+  },
+  {
+   "pdf_page": 30,
+   "page": "24",
+   "head": "24 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 31,
+   "page": "25",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: DYNAMIC ENUMERATION 25",
+   "region": "front"
+  },
+  {
+   "pdf_page": 32,
+   "page": "26",
+   "head": "26 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 33,
+   "page": "27",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: DYNAMIC ENUMERATION 27",
+   "region": "front"
+  },
+  {
+   "pdf_page": 34,
+   "page": "28",
+   "head": "28 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 35,
+   "page": "29",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: DYNAMIC ENUMERATION 29",
+   "region": "front"
+  },
+  {
+   "pdf_page": 36,
+   "page": "30",
+   "head": "30 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 37,
+   "page": "31",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: (BI)DIRECTED GRAPHS 31",
+   "region": "front"
+  },
+  {
+   "pdf_page": 38,
+   "page": "32",
+   "head": "32 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 39,
+   "page": "33",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: (BI)DIRECTED GRAPHS 33",
+   "region": "front"
+  },
+  {
+   "pdf_page": 40,
+   "page": "34",
+   "head": "34 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 41,
+   "page": "35",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: (BI)DIRECTED GRAPHS 35",
+   "region": "front"
+  },
+  {
+   "pdf_page": 42,
+   "page": "36",
+   "head": "36 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 43,
+   "page": "37",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: SAT ENCODINGS 37",
+   "region": "front"
+  },
+  {
+   "pdf_page": 44,
+   "page": "38",
+   "head": "38 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 45,
+   "page": "39",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: SAT ENCODINGS 39",
+   "region": "front"
+  },
+  {
+   "pdf_page": 46,
+   "page": "40",
+   "head": "40 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 47,
+   "page": "41",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: SAT ENCODINGS 41",
+   "region": "front"
+  },
+  {
+   "pdf_page": 48,
+   "page": "42",
+   "head": "42 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 49,
+   "page": "43",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: HISTORY 43",
+   "region": "front"
+  },
+  {
+   "pdf_page": 50,
+   "page": "44",
+   "head": "44 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 51,
+   "page": "45",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: HISTORY 45",
+   "region": "front"
+  },
+  {
+   "pdf_page": 52,
+   "page": "46",
+   "head": "46 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "front"
+  },
+  {
+   "pdf_page": 53,
+   "page": "47",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: HISTORY 47",
+   "region": "front"
+  },
+  {
+   "pdf_page": 54,
+   "page": "pdf54",
+   "head": "[This is a page-ﬁller so that the exercises will begin on a right-hand page.]",
+   "region": "front"
+  },
+  {
+   "pdf_page": 55,
+   "page": "49",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: EXERCISES 49",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 56,
+   "page": "50",
+   "head": "50 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 57,
+   "page": "51",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: EXERCISES 51",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 58,
+   "page": "52",
+   "head": "52 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 59,
+   "page": "53",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: EXERCISES 53",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 60,
+   "page": "54",
+   "head": "54 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 61,
+   "page": "55",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: EXERCISES 55",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 62,
+   "page": "56",
+   "head": "56 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 63,
+   "page": "57",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: EXERCISES 57",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 64,
+   "page": "58",
+   "head": "58 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 65,
+   "page": "59",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: EXERCISES 59",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 66,
+   "page": "60",
+   "head": "60 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 67,
+   "page": "61",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: EXERCISES 61",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 68,
+   "page": "62",
+   "head": "62 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 69,
+   "page": "63",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: EXERCISES 63",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 70,
+   "page": "64",
+   "head": "64 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 71,
+   "page": "65",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: EXERCISES 65",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 72,
+   "page": "66",
+   "head": "66 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 73,
+   "page": "67",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: EXERCISES 67",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 74,
+   "page": "68",
+   "head": "68 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 75,
+   "page": "69",
+   "head": "7.2.2.4 HAMILTONIAN PATHS AND CYCLES: EXERCISES 69",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 76,
+   "page": "70",
+   "head": "70 COMBINATORIAL SEARCHING (F8A: 8 May 2026 @ 2141) 7.2.2.4",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 77,
+   "page": "pdf77",
+   "head": "[This is a page-ﬁller so that the answers will begin on a left-hand page.]",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 78,
+   "page": "72",
+   "head": "72 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 79,
+   "page": "73",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 73",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 80,
+   "page": "74",
+   "head": "74 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 81,
+   "page": "75",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 75",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 82,
+   "page": "76",
+   "head": "76 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 83,
+   "page": "77",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 77",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 84,
+   "page": "78",
+   "head": "78 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 85,
+   "page": "79",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 79",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 86,
+   "page": "80",
+   "head": "80 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 87,
+   "page": "81",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 81",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 88,
+   "page": "82",
+   "head": "82 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 89,
+   "page": "83",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 83",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 90,
+   "page": "84",
+   "head": "84 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 91,
+   "page": "85",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 85",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 92,
+   "page": "86",
+   "head": "86 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 93,
+   "page": "87",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 87",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 94,
+   "page": "88",
+   "head": "88 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 95,
+   "page": "89",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 89",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 96,
+   "page": "90",
+   "head": "90 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 97,
+   "page": "91",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 91",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 98,
+   "page": "92",
+   "head": "92 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 99,
+   "page": "93",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 93",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 100,
+   "page": "94",
+   "head": "94 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 101,
+   "page": "95",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 95",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 102,
+   "page": "96",
+   "head": "96 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 103,
+   "page": "97",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 97",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 104,
+   "page": "98",
+   "head": "98 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 105,
+   "page": "99",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 99",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 106,
+   "page": "100",
+   "head": "100 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 107,
+   "page": "101",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 101",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 108,
+   "page": "102",
+   "head": "102 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 109,
+   "page": "103",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 103",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 110,
+   "page": "104",
+   "head": "104 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 111,
+   "page": "105",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 105",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 112,
+   "page": "106",
+   "head": "106 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 113,
+   "page": "107",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 107",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 114,
+   "page": "108",
+   "head": "108 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 115,
+   "page": "109",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 109",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 116,
+   "page": "110",
+   "head": "110 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 117,
+   "page": "111",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 111",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 118,
+   "page": "112",
+   "head": "112 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 119,
+   "page": "113",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 113",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 120,
+   "page": "114",
+   "head": "114 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 121,
+   "page": "115",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 115",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 122,
+   "page": "116",
+   "head": "116 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 123,
+   "page": "117",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 117",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 124,
+   "page": "118",
+   "head": "118 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 125,
+   "page": "119",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 119",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 126,
+   "page": "120",
+   "head": "120 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 127,
+   "page": "121",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 121",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 128,
+   "page": "122",
+   "head": "122 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 129,
+   "page": "123",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 123",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 130,
+   "page": "124",
+   "head": "124 ANSWERS TO EXERCISES 7.2.2.4",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 131,
+   "page": "125",
+   "head": "7.2.2.4 ANSWERS TO EXERCISES 125",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 132,
+   "page": "pdf132",
+   "head": "APPENDIX E",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 133,
+   "page": "pdf133",
+   "head": "INDEX AND GLOSSARY",
+   "region": "index"
+  }
+ ],
+ "exercises": [
+  {
+   "n": 1,
+   "page": "49",
+   "recommended": false,
+   "rating": "15",
+   "level": 15,
+   "math": ""
+  },
+  {
+   "n": 2,
+   "page": "49",
+   "recommended": true,
+   "rating": "17",
+   "level": 17,
+   "math": ""
+  },
+  {
+   "n": 3,
+   "page": "49",
+   "recommended": false,
+   "rating": "M22",
+   "level": 22,
+   "math": "M"
+  },
+  {
+   "n": 4,
+   "page": "49",
+   "recommended": false,
+   "rating": "M30",
+   "level": 30,
+   "math": "M"
+  },
+  {
+   "n": 5,
+   "page": "49",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 6,
+   "page": "49",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 7,
+   "page": "49",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 8,
+   "page": "49",
+   "recommended": false,
+   "rating": "HM25",
+   "level": 25,
+   "math": "HM"
+  },
+  {
+   "n": 9,
+   "page": "49",
+   "recommended": true,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 10,
+   "page": "49",
+   "recommended": false,
+   "rating": "24",
+   "level": 24,
+   "math": ""
+  },
+  {
+   "n": 11,
+   "page": "49",
+   "recommended": true,
+   "rating": "M32",
+   "level": 32,
+   "math": "M"
+  },
+  {
+   "n": 14,
+   "page": "49",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 16,
+   "page": "50",
+   "recommended": false,
+   "rating": "29",
+   "level": 29,
+   "math": ""
+  },
+  {
+   "n": 18,
+   "page": "50",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 20,
+   "page": "50",
+   "recommended": true,
+   "rating": "M30",
+   "level": 30,
+   "math": "M"
+  },
+  {
+   "n": 21,
+   "page": "50",
+   "recommended": false,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 24,
+   "page": "50",
+   "recommended": false,
+   "rating": "M28",
+   "level": 28,
+   "math": "M"
+  },
+  {
+   "n": 27,
+   "page": "50",
+   "recommended": false,
+   "rating": "M23",
+   "level": 23,
+   "math": "M"
+  },
+  {
+   "n": 30,
+   "page": "51",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 33,
+   "page": "51",
+   "recommended": true,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 35,
+   "page": "51",
+   "recommended": false,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 36,
+   "page": "51",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 37,
+   "page": "51",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 38,
+   "page": "51",
+   "recommended": false,
+   "rating": "25",
+   "level": 25,
+   "math": ""
+  },
+  {
+   "n": 40,
+   "page": "51",
+   "recommended": false,
+   "rating": "25",
+   "level": 25,
+   "math": ""
+  },
+  {
+   "n": 41,
+   "page": "51",
+   "recommended": true,
+   "rating": "M32",
+   "level": 32,
+   "math": "M"
+  },
+  {
+   "n": 42,
+   "page": "51",
+   "recommended": false,
+   "rating": "30",
+   "level": 30,
+   "math": ""
+  },
+  {
+   "n": 44,
+   "page": "51",
+   "recommended": false,
+   "rating": "18",
+   "level": 18,
+   "math": ""
+  },
+  {
+   "n": 46,
+   "page": "51",
+   "recommended": false,
+   "rating": "19",
+   "level": 19,
+   "math": ""
+  },
+  {
+   "n": 50,
+   "page": "51",
+   "recommended": false,
+   "rating": "19",
+   "level": 19,
+   "math": ""
+  },
+  {
+   "n": 51,
+   "page": "52",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 52,
+   "page": "52",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 53,
+   "page": "52",
+   "recommended": true,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 55,
+   "page": "52",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 56,
+   "page": "52",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 57,
+   "page": "52",
+   "recommended": true,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 59,
+   "page": "52",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 60,
+   "page": "52",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 62,
+   "page": "52",
+   "recommended": false,
+   "rating": "16",
+   "level": 16,
+   "math": ""
+  },
+  {
+   "n": 63,
+   "page": "52",
+   "recommended": true,
+   "rating": "M30",
+   "level": 30,
+   "math": "M"
+  },
+  {
+   "n": 65,
+   "page": "52",
+   "recommended": true,
+   "rating": "25",
+   "level": 25,
+   "math": ""
+  },
+  {
+   "n": 70,
+   "page": "52",
+   "recommended": false,
+   "rating": "11",
+   "level": 11,
+   "math": ""
+  },
+  {
+   "n": 71,
+   "page": "52",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 73,
+   "page": "52",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 75,
+   "page": "52",
+   "recommended": false,
+   "rating": "M23",
+   "level": 23,
+   "math": "M"
+  },
+  {
+   "n": 77,
+   "page": "53",
+   "recommended": false,
+   "rating": "M26",
+   "level": 26,
+   "math": "M"
+  },
+  {
+   "n": 78,
+   "page": "53",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 79,
+   "page": "53",
+   "recommended": false,
+   "rating": "M32",
+   "level": 32,
+   "math": "M"
+  },
+  {
+   "n": 80,
+   "page": "53",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 81,
+   "page": "53",
+   "recommended": false,
+   "rating": "M27",
+   "level": 27,
+   "math": "M"
+  },
+  {
+   "n": 82,
+   "page": "53",
+   "recommended": false,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 83,
+   "page": "53",
+   "recommended": false,
+   "rating": "M30",
+   "level": 30,
+   "math": "M"
+  },
+  {
+   "n": 84,
+   "page": "54",
+   "recommended": false,
+   "rating": "M28",
+   "level": 28,
+   "math": "M"
+  },
+  {
+   "n": 85,
+   "page": "54",
+   "recommended": false,
+   "rating": "HM21",
+   "level": 21,
+   "math": "HM"
+  },
+  {
+   "n": 86,
+   "page": "54",
+   "recommended": true,
+   "rating": "HM25",
+   "level": 25,
+   "math": "HM"
+  },
+  {
+   "n": 88,
+   "page": "54",
+   "recommended": false,
+   "rating": "M27",
+   "level": 27,
+   "math": "M"
+  },
+  {
+   "n": 89,
+   "page": "54",
+   "recommended": true,
+   "rating": "M31",
+   "level": 31,
+   "math": "M"
+  },
+  {
+   "n": 90,
+   "page": "54",
+   "recommended": false,
+   "rating": "16",
+   "level": 16,
+   "math": ""
+  },
+  {
+   "n": 93,
+   "page": "54",
+   "recommended": false,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 95,
+   "page": "54",
+   "recommended": true,
+   "rating": "M28",
+   "level": 28,
+   "math": "M"
+  },
+  {
+   "n": 100,
+   "page": "54",
+   "recommended": true,
+   "rating": "HM30",
+   "level": 30,
+   "math": "HM"
+  },
+  {
+   "n": 103,
+   "page": "54",
+   "recommended": true,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 105,
+   "page": "55",
+   "recommended": false,
+   "rating": "M18",
+   "level": 18,
+   "math": "M"
+  },
+  {
+   "n": 106,
+   "page": "55",
+   "recommended": false,
+   "rating": "M26",
+   "level": 26,
+   "math": "M"
+  },
+  {
+   "n": 108,
+   "page": "55",
+   "recommended": true,
+   "rating": "24",
+   "level": 24,
+   "math": ""
+  },
+  {
+   "n": 109,
+   "page": "55",
+   "recommended": false,
+   "rating": "15",
+   "level": 15,
+   "math": ""
+  },
+  {
+   "n": 111,
+   "page": "55",
+   "recommended": false,
+   "rating": "23",
+   "level": 23,
+   "math": ""
+  },
+  {
+   "n": 112,
+   "page": "55",
+   "recommended": true,
+   "rating": "26",
+   "level": 26,
+   "math": ""
+  },
+  {
+   "n": 113,
+   "page": "55",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 115,
+   "page": "55",
+   "recommended": false,
+   "rating": "M23",
+   "level": 23,
+   "math": "M"
+  },
+  {
+   "n": 116,
+   "page": "55",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 117,
+   "page": "55",
+   "recommended": false,
+   "rating": "M22",
+   "level": 22,
+   "math": "M"
+  },
+  {
+   "n": 118,
+   "page": "55",
+   "recommended": false,
+   "rating": "M27",
+   "level": 27,
+   "math": "M"
+  },
+  {
+   "n": 119,
+   "page": "55",
+   "recommended": false,
+   "rating": "M24",
+   "level": 24,
+   "math": "M"
+  },
+  {
+   "n": 120,
+   "page": "55",
+   "recommended": false,
+   "rating": "M27",
+   "level": 27,
+   "math": "M"
+  },
+  {
+   "n": 122,
+   "page": "56",
+   "recommended": true,
+   "rating": "M27",
+   "level": 27,
+   "math": "M"
+  },
+  {
+   "n": 123,
+   "page": "56",
+   "recommended": false,
+   "rating": "M30",
+   "level": 30,
+   "math": "M"
+  },
+  {
+   "n": 124,
+   "page": "56",
+   "recommended": false,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 125,
+   "page": "56",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 127,
+   "page": "56",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 128,
+   "page": "56",
+   "recommended": true,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 129,
+   "page": "56",
+   "recommended": true,
+   "rating": "24",
+   "level": 24,
+   "math": ""
+  },
+  {
+   "n": 130,
+   "page": "56",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 133,
+   "page": "57",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 134,
+   "page": "57",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 135,
+   "page": "57",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 136,
+   "page": "57",
+   "recommended": true,
+   "rating": "23",
+   "level": 23,
+   "math": ""
+  },
+  {
+   "n": 137,
+   "page": "57",
+   "recommended": true,
+   "rating": "28",
+   "level": 28,
+   "math": ""
+  },
+  {
+   "n": 138,
+   "page": "57",
+   "recommended": false,
+   "rating": "24",
+   "level": 24,
+   "math": ""
+  },
+  {
+   "n": 139,
+   "page": "57",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 141,
+   "page": "57",
+   "recommended": false,
+   "rating": "16",
+   "level": 16,
+   "math": ""
+  },
+  {
+   "n": 142,
+   "page": "57",
+   "recommended": false,
+   "rating": "M22",
+   "level": 22,
+   "math": "M"
+  },
+  {
+   "n": 143,
+   "page": "57",
+   "recommended": false,
+   "rating": "16",
+   "level": 16,
+   "math": ""
+  },
+  {
+   "n": 144,
+   "page": "57",
+   "recommended": false,
+   "rating": "12",
+   "level": 12,
+   "math": ""
+  },
+  {
+   "n": 145,
+   "page": "57",
+   "recommended": false,
+   "rating": "15",
+   "level": 15,
+   "math": ""
+  },
+  {
+   "n": 146,
+   "page": "57",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 148,
+   "page": "57",
+   "recommended": false,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 149,
+   "page": "57",
+   "recommended": true,
+   "rating": "25",
+   "level": 25,
+   "math": ""
+  },
+  {
+   "n": 151,
+   "page": "57",
+   "recommended": false,
+   "rating": "25",
+   "level": 25,
+   "math": ""
+  },
+  {
+   "n": 152,
+   "page": "57",
+   "recommended": true,
+   "rating": "25",
+   "level": 25,
+   "math": ""
+  },
+  {
+   "n": 154,
+   "page": "58",
+   "recommended": false,
+   "rating": "19",
+   "level": 19,
+   "math": ""
+  },
+  {
+   "n": 155,
+   "page": "58",
+   "recommended": false,
+   "rating": "25",
+   "level": 25,
+   "math": ""
+  },
+  {
+   "n": 156,
+   "page": "58",
+   "recommended": false,
+   "rating": "24",
+   "level": 24,
+   "math": ""
+  },
+  {
+   "n": 157,
+   "page": "58",
+   "recommended": true,
+   "rating": "24",
+   "level": 24,
+   "math": ""
+  },
+  {
+   "n": 158,
+   "page": "58",
+   "recommended": true,
+   "rating": "29",
+   "level": 29,
+   "math": ""
+  },
+  {
+   "n": 159,
+   "page": "58",
+   "recommended": false,
+   "rating": "34",
+   "level": 34,
+   "math": ""
+  },
+  {
+   "n": 160,
+   "page": "58",
+   "recommended": false,
+   "rating": "39",
+   "level": 39,
+   "math": ""
+  },
+  {
+   "n": 161,
+   "page": "58",
+   "recommended": false,
+   "rating": "46",
+   "level": 46,
+   "math": ""
+  },
+  {
+   "n": 163,
+   "page": "58",
+   "recommended": true,
+   "rating": "40",
+   "level": 40,
+   "math": ""
+  },
+  {
+   "n": 164,
+   "page": "59",
+   "recommended": false,
+   "rating": "M30",
+   "level": 30,
+   "math": "M"
+  },
+  {
+   "n": 165,
+   "page": "59",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 170,
+   "page": "59",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 171,
+   "page": "59",
+   "recommended": false,
+   "rating": "10",
+   "level": 10,
+   "math": ""
+  },
+  {
+   "n": 172,
+   "page": "59",
+   "recommended": false,
+   "rating": "M15",
+   "level": 15,
+   "math": "M"
+  },
+  {
+   "n": 173,
+   "page": "59",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 174,
+   "page": "59",
+   "recommended": false,
+   "rating": "15",
+   "level": 15,
+   "math": ""
+  },
+  {
+   "n": 176,
+   "page": "59",
+   "recommended": true,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 177,
+   "page": "60",
+   "recommended": false,
+   "rating": "HM28",
+   "level": 28,
+   "math": "HM"
+  },
+  {
+   "n": 178,
+   "page": "60",
+   "recommended": false,
+   "rating": "18",
+   "level": 18,
+   "math": ""
+  },
+  {
+   "n": 179,
+   "page": "60",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 181,
+   "page": "60",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 183,
+   "page": "60",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 184,
+   "page": "60",
+   "recommended": false,
+   "rating": "M23",
+   "level": 23,
+   "math": "M"
+  },
+  {
+   "n": 185,
+   "page": "60",
+   "recommended": false,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 187,
+   "page": "60",
+   "recommended": false,
+   "rating": "24",
+   "level": 24,
+   "math": ""
+  },
+  {
+   "n": 189,
+   "page": "60",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 191,
+   "page": "60",
+   "recommended": true,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 192,
+   "page": "60",
+   "recommended": true,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 193,
+   "page": "60",
+   "recommended": true,
+   "rating": "30",
+   "level": 30,
+   "math": ""
+  },
+  {
+   "n": 195,
+   "page": "60",
+   "recommended": true,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 196,
+   "page": "60",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 197,
+   "page": "60",
+   "recommended": true,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 198,
+   "page": "60",
+   "recommended": false,
+   "rating": "24",
+   "level": 24,
+   "math": ""
+  },
+  {
+   "n": 199,
+   "page": "60",
+   "recommended": true,
+   "rating": "35",
+   "level": 35,
+   "math": ""
+  },
+  {
+   "n": 200,
+   "page": "61",
+   "recommended": false,
+   "rating": "23",
+   "level": 23,
+   "math": ""
+  },
+  {
+   "n": 201,
+   "page": "61",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 202,
+   "page": "61",
+   "recommended": true,
+   "rating": "25",
+   "level": 25,
+   "math": ""
+  },
+  {
+   "n": 203,
+   "page": "61",
+   "recommended": true,
+   "rating": "25",
+   "level": 25,
+   "math": ""
+  },
+  {
+   "n": 204,
+   "page": "61",
+   "recommended": true,
+   "rating": "26",
+   "level": 26,
+   "math": ""
+  },
+  {
+   "n": 205,
+   "page": "61",
+   "recommended": false,
+   "rating": "HM46",
+   "level": 46,
+   "math": "HM"
+  },
+  {
+   "n": 206,
+   "page": "61",
+   "recommended": true,
+   "rating": "30",
+   "level": 30,
+   "math": ""
+  },
+  {
+   "n": 207,
+   "page": "61",
+   "recommended": false,
+   "rating": "26",
+   "level": 26,
+   "math": ""
+  },
+  {
+   "n": 208,
+   "page": "61",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 209,
+   "page": "61",
+   "recommended": true,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 210,
+   "page": "61",
+   "recommended": false,
+   "rating": "HM46",
+   "level": 46,
+   "math": "HM"
+  },
+  {
+   "n": 211,
+   "page": "62",
+   "recommended": false,
+   "rating": "18",
+   "level": 18,
+   "math": ""
+  },
+  {
+   "n": 212,
+   "page": "62",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 213,
+   "page": "62",
+   "recommended": false,
+   "rating": "35",
+   "level": 35,
+   "math": ""
+  },
+  {
+   "n": 215,
+   "page": "62",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 216,
+   "page": "62",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 217,
+   "page": "62",
+   "recommended": true,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 218,
+   "page": "62",
+   "recommended": false,
+   "rating": "27",
+   "level": 27,
+   "math": ""
+  },
+  {
+   "n": 220,
+   "page": "62",
+   "recommended": false,
+   "rating": "32",
+   "level": 32,
+   "math": ""
+  },
+  {
+   "n": 221,
+   "page": "63",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 222,
+   "page": "63",
+   "recommended": false,
+   "rating": "24",
+   "level": 24,
+   "math": ""
+  },
+  {
+   "n": 223,
+   "page": "63",
+   "recommended": true,
+   "rating": "28",
+   "level": 28,
+   "math": ""
+  },
+  {
+   "n": 224,
+   "page": "63",
+   "recommended": true,
+   "rating": "M35",
+   "level": 35,
+   "math": "M"
+  },
+  {
+   "n": 225,
+   "page": "63",
+   "recommended": false,
+   "rating": "46",
+   "level": 46,
+   "math": ""
+  },
+  {
+   "n": 227,
+   "page": "63",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 228,
+   "page": "63",
+   "recommended": false,
+   "rating": "17",
+   "level": 17,
+   "math": ""
+  },
+  {
+   "n": 229,
+   "page": "63",
+   "recommended": false,
+   "rating": "33",
+   "level": 33,
+   "math": ""
+  },
+  {
+   "n": 230,
+   "page": "63",
+   "recommended": false,
+   "rating": "15",
+   "level": 15,
+   "math": ""
+  },
+  {
+   "n": 231,
+   "page": "64",
+   "recommended": false,
+   "rating": "37",
+   "level": 37,
+   "math": ""
+  },
+  {
+   "n": 232,
+   "page": "64",
+   "recommended": true,
+   "rating": "30",
+   "level": 30,
+   "math": ""
+  },
+  {
+   "n": 235,
+   "page": "64",
+   "recommended": false,
+   "rating": "M30",
+   "level": 30,
+   "math": "M"
+  },
+  {
+   "n": 236,
+   "page": "64",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 240,
+   "page": "64",
+   "recommended": false,
+   "rating": "05",
+   "level": 5,
+   "math": ""
+  },
+  {
+   "n": 241,
+   "page": "64",
+   "recommended": false,
+   "rating": "16",
+   "level": 16,
+   "math": ""
+  },
+  {
+   "n": 242,
+   "page": "64",
+   "recommended": true,
+   "rating": "M22",
+   "level": 22,
+   "math": "M"
+  },
+  {
+   "n": 243,
+   "page": "64",
+   "recommended": true,
+   "rating": "M22",
+   "level": 22,
+   "math": "M"
+  },
+  {
+   "n": 244,
+   "page": "64",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 245,
+   "page": "64",
+   "recommended": false,
+   "rating": "17",
+   "level": 17,
+   "math": ""
+  },
+  {
+   "n": 246,
+   "page": "64",
+   "recommended": true,
+   "rating": "25",
+   "level": 25,
+   "math": ""
+  },
+  {
+   "n": 247,
+   "page": "64",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 250,
+   "page": "64",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 251,
+   "page": "65",
+   "recommended": true,
+   "rating": "25",
+   "level": 25,
+   "math": ""
+  },
+  {
+   "n": 252,
+   "page": "65",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 253,
+   "page": "65",
+   "recommended": true,
+   "rating": "26",
+   "level": 26,
+   "math": ""
+  },
+  {
+   "n": 254,
+   "page": "65",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 256,
+   "page": "65",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 270,
+   "page": "65",
+   "recommended": true,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 271,
+   "page": "65",
+   "recommended": false,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 272,
+   "page": "65",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 275,
+   "page": "65",
+   "recommended": true,
+   "rating": "41",
+   "level": 41,
+   "math": ""
+  },
+  {
+   "n": 276,
+   "page": "65",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 277,
+   "page": "65",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 279,
+   "page": "66",
+   "recommended": false,
+   "rating": "27",
+   "level": 27,
+   "math": ""
+  },
+  {
+   "n": 281,
+   "page": "66",
+   "recommended": true,
+   "rating": "30",
+   "level": 30,
+   "math": ""
+  },
+  {
+   "n": 282,
+   "page": "66",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 283,
+   "page": "66",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 285,
+   "page": "66",
+   "recommended": true,
+   "rating": "M32",
+   "level": 32,
+   "math": "M"
+  },
+  {
+   "n": 286,
+   "page": "67",
+   "recommended": true,
+   "rating": "M26",
+   "level": 26,
+   "math": "M"
+  },
+  {
+   "n": 287,
+   "page": "68",
+   "recommended": true,
+   "rating": "HM37",
+   "level": 37,
+   "math": "HM"
+  },
+  {
+   "n": 290,
+   "page": "68",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 291,
+   "page": "68",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 292,
+   "page": "68",
+   "recommended": true,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 294,
+   "page": "68",
+   "recommended": false,
+   "rating": "15",
+   "level": 15,
+   "math": ""
+  },
+  {
+   "n": 296,
+   "page": "68",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 297,
+   "page": "68",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 298,
+   "page": "68",
+   "recommended": true,
+   "rating": "30",
+   "level": 30,
+   "math": ""
+  },
+  {
+   "n": 300,
+   "page": "68",
+   "recommended": true,
+   "rating": "M30",
+   "level": 30,
+   "math": "M"
+  },
+  {
+   "n": 302,
+   "page": "68",
+   "recommended": true,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 303,
+   "page": "68",
+   "recommended": false,
+   "rating": "24",
+   "level": 24,
+   "math": ""
+  },
+  {
+   "n": 340,
+   "page": "69",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 341,
+   "page": "69",
+   "recommended": true,
+   "rating": "27",
+   "level": 27,
+   "math": ""
+  },
+  {
+   "n": 343,
+   "page": "69",
+   "recommended": false,
+   "rating": "24",
+   "level": 24,
+   "math": ""
+  },
+  {
+   "n": 344,
+   "page": "69",
+   "recommended": true,
+   "rating": "24",
+   "level": 24,
+   "math": ""
+  },
+  {
+   "n": 350,
+   "page": "69",
+   "recommended": true,
+   "rating": "M27",
+   "level": 27,
+   "math": "M"
+  },
+  {
+   "n": 360,
+   "page": "69",
+   "recommended": true,
+   "rating": "25",
+   "level": 25,
+   "math": ""
+  },
+  {
+   "n": 361,
+   "page": "69",
+   "recommended": false,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 369,
+   "page": "69",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 370,
+   "page": "70",
+   "recommended": false,
+   "rating": "M30",
+   "level": 30,
+   "math": "M"
+  },
+  {
+   "n": 371,
+   "page": "70",
+   "recommended": true,
+   "rating": "M38",
+   "level": 38,
+   "math": "M"
+  },
+  {
+   "n": 372,
+   "page": "70",
+   "recommended": false,
+   "rating": "M29",
+   "level": 29,
+   "math": "M"
+  },
+  {
+   "n": 375,
+   "page": "70",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 999,
+   "page": "70",
+   "recommended": false,
+   "rating": "M00",
+   "level": 0,
+   "math": "M"
+  }
+ ],
+ "answers": [
+  {
+   "marker": "section-start",
+   "section": "7.2.2.4",
+   "page": "72"
+  },
+  {
+   "n": 1,
+   "page": "72"
+  },
+  {
+   "n": 2,
+   "page": "72"
+  },
+  {
+   "n": 3,
+   "page": "72"
+  },
+  {
+   "n": 4,
+   "page": "72"
+  },
+  {
+   "n": 5,
+   "page": "72"
+  },
+  {
+   "n": 9,
+   "page": "73"
+  },
+  {
+   "n": 10,
+   "page": "73"
+  },
+  {
+   "n": 11,
+   "page": "73"
+  },
+  {
+   "n": 14,
+   "page": "74"
+  },
+  {
+   "n": 16,
+   "page": "74"
+  },
+  {
+   "n": 18,
+   "page": "74"
+  },
+  {
+   "n": 20,
+   "page": "74"
+  },
+  {
+   "n": 21,
+   "page": "75"
+  },
+  {
+   "n": 24,
+   "page": "75"
+  },
+  {
+   "n": 27,
+   "page": "76"
+  },
+  {
+   "n": 30,
+   "page": "76"
+  },
+  {
+   "n": 33,
+   "page": "76"
+  },
+  {
+   "n": 35,
+   "page": "76"
+  },
+  {
+   "n": 36,
+   "page": "77"
+  },
+  {
+   "n": 37,
+   "page": "77"
+  },
+  {
+   "n": 38,
+   "page": "77"
+  },
+  {
+   "n": 40,
+   "page": "77"
+  },
+  {
+   "n": 41,
+   "page": "77"
+  },
+  {
+   "n": 42,
+   "page": "78"
+  },
+  {
+   "n": 44,
+   "page": "79"
+  },
+  {
+   "n": 46,
+   "page": "79"
+  },
+  {
+   "n": 50,
+   "page": "79"
+  },
+  {
+   "n": 51,
+   "page": "79"
+  },
+  {
+   "n": 52,
+   "page": "79"
+  },
+  {
+   "n": 53,
+   "page": "79"
+  },
+  {
+   "n": 55,
+   "page": "79"
+  },
+  {
+   "n": 56,
+   "page": "79"
+  },
+  {
+   "n": 57,
+   "page": "80"
+  },
+  {
+   "n": 59,
+   "page": "80"
+  },
+  {
+   "n": 60,
+   "page": "80"
+  },
+  {
+   "n": 62,
+   "page": "80"
+  },
+  {
+   "n": 63,
+   "page": "80"
+  },
+  {
+   "n": 65,
+   "page": "81"
+  },
+  {
+   "n": 70,
+   "page": "81"
+  },
+  {
+   "n": 71,
+   "page": "81"
+  },
+  {
+   "n": 73,
+   "page": "81"
+  },
+  {
+   "n": 75,
+   "page": "81"
+  },
+  {
+   "n": 77,
+   "page": "82"
+  },
+  {
+   "n": 78,
+   "page": "82"
+  },
+  {
+   "n": 79,
+   "page": "83"
+  },
+  {
+   "n": 80,
+   "page": "83"
+  },
+  {
+   "n": 81,
+   "page": "83"
+  },
+  {
+   "n": 168,
+   "page": "83"
+  },
+  {
+   "n": 82,
+   "page": "83"
+  },
+  {
+   "n": 83,
+   "page": "83"
+  },
+  {
+   "n": 84,
+   "page": "83"
+  },
+  {
+   "n": 85,
+   "page": "84"
+  },
+  {
+   "n": 86,
+   "page": "84"
+  },
+  {
+   "n": 88,
+   "page": "84"
+  },
+  {
+   "n": 89,
+   "page": "84"
+  },
+  {
+   "n": 90,
+   "page": "85"
+  },
+  {
+   "n": 93,
+   "page": "85"
+  },
+  {
+   "n": 95,
+   "page": "85"
+  },
+  {
+   "n": 100,
+   "page": "86"
+  },
+  {
+   "n": 103,
+   "page": "86"
+  },
+  {
+   "n": 105,
+   "page": "87"
+  },
+  {
+   "n": 106,
+   "page": "87"
+  },
+  {
+   "n": 108,
+   "page": "87"
+  },
+  {
+   "n": 109,
+   "page": "87"
+  },
+  {
+   "n": 111,
+   "page": "87"
+  },
+  {
+   "n": 112,
+   "page": "87"
+  },
+  {
+   "n": 113,
+   "page": "87"
+  },
+  {
+   "n": 115,
+   "page": "87"
+  },
+  {
+   "n": 117,
+   "page": "87"
+  },
+  {
+   "n": 118,
+   "page": "88"
+  },
+  {
+   "n": 119,
+   "page": "88"
+  },
+  {
+   "n": 120,
+   "page": "88"
+  },
+  {
+   "n": 122,
+   "page": "88"
+  },
+  {
+   "n": 123,
+   "page": "89"
+  },
+  {
+   "n": 124,
+   "page": "89"
+  },
+  {
+   "n": 125,
+   "page": "89"
+  },
+  {
+   "n": 127,
+   "page": "89"
+  },
+  {
+   "n": 128,
+   "page": "89"
+  },
+  {
+   "n": 129,
+   "page": "89"
+  },
+  {
+   "n": 130,
+   "page": "89"
+  },
+  {
+   "n": 133,
+   "page": "90"
+  },
+  {
+   "n": 134,
+   "page": "90"
+  },
+  {
+   "n": 135,
+   "page": "90"
+  },
+  {
+   "n": 136,
+   "page": "90"
+  },
+  {
+   "n": 137,
+   "page": "91"
+  },
+  {
+   "n": 138,
+   "page": "92"
+  },
+  {
+   "n": 139,
+   "page": "92"
+  },
+  {
+   "n": 141,
+   "page": "92"
+  },
+  {
+   "n": 142,
+   "page": "92"
+  },
+  {
+   "n": 143,
+   "page": "92"
+  },
+  {
+   "n": 144,
+   "page": "92"
+  },
+  {
+   "n": 145,
+   "page": "92"
+  },
+  {
+   "n": 146,
+   "page": "92"
+  },
+  {
+   "n": 148,
+   "page": "92"
+  },
+  {
+   "n": 149,
+   "page": "92"
+  },
+  {
+   "n": 151,
+   "page": "93"
+  },
+  {
+   "n": 152,
+   "page": "93"
+  },
+  {
+   "n": 154,
+   "page": "93"
+  },
+  {
+   "n": 155,
+   "page": "93"
+  },
+  {
+   "n": 156,
+   "page": "93"
+  },
+  {
+   "n": 157,
+   "page": "94"
+  },
+  {
+   "n": 158,
+   "page": "95"
+  },
+  {
+   "n": 159,
+   "page": "96"
+  },
+  {
+   "n": 160,
+   "page": "97"
+  },
+  {
+   "n": 161,
+   "page": "99"
+  },
+  {
+   "n": 163,
+   "page": "99"
+  },
+  {
+   "n": 164,
+   "page": "99"
+  },
+  {
+   "n": 165,
+   "page": "100"
+  },
+  {
+   "n": 170,
+   "page": "101"
+  },
+  {
+   "n": 171,
+   "page": "101"
+  },
+  {
+   "n": 172,
+   "page": "101"
+  },
+  {
+   "n": 173,
+   "page": "101"
+  },
+  {
+   "n": 174,
+   "page": "101"
+  },
+  {
+   "n": 176,
+   "page": "101"
+  },
+  {
+   "n": 177,
+   "page": "101"
+  },
+  {
+   "n": 178,
+   "page": "101"
+  },
+  {
+   "n": 179,
+   "page": "101"
+  },
+  {
+   "n": 181,
+   "page": "101"
+  },
+  {
+   "n": 183,
+   "page": "101"
+  },
+  {
+   "n": 184,
+   "page": "102"
+  },
+  {
+   "n": 185,
+   "page": "102"
+  },
+  {
+   "n": 187,
+   "page": "102"
+  },
+  {
+   "n": 189,
+   "page": "103"
+  },
+  {
+   "n": 191,
+   "page": "103"
+  },
+  {
+   "n": 192,
+   "page": "103"
+  },
+  {
+   "n": 193,
+   "page": "103"
+  },
+  {
+   "n": 195,
+   "page": "103"
+  },
+  {
+   "n": 196,
+   "page": "103"
+  },
+  {
+   "n": 197,
+   "page": "104"
+  },
+  {
+   "n": 198,
+   "page": "104"
+  },
+  {
+   "n": 199,
+   "page": "104"
+  },
+  {
+   "n": 200,
+   "page": "104"
+  },
+  {
+   "n": 201,
+   "page": "104"
+  },
+  {
+   "n": 202,
+   "page": "104"
+  },
+  {
+   "n": 203,
+   "page": "105"
+  },
+  {
+   "n": 204,
+   "page": "105"
+  },
+  {
+   "n": 205,
+   "page": "106"
+  },
+  {
+   "n": 206,
+   "page": "106"
+  },
+  {
+   "n": 207,
+   "page": "106"
+  },
+  {
+   "n": 208,
+   "page": "106"
+  },
+  {
+   "n": 209,
+   "page": "107"
+  },
+  {
+   "n": 210,
+   "page": "107"
+  },
+  {
+   "n": 211,
+   "page": "107"
+  },
+  {
+   "n": 212,
+   "page": "107"
+  },
+  {
+   "n": 213,
+   "page": "107"
+  },
+  {
+   "n": 215,
+   "page": "107"
+  },
+  {
+   "n": 216,
+   "page": "107"
+  },
+  {
+   "n": 217,
+   "page": "107"
+  },
+  {
+   "n": 218,
+   "page": "108"
+  },
+  {
+   "n": 220,
+   "page": "108"
+  },
+  {
+   "n": 221,
+   "page": "108"
+  },
+  {
+   "n": 222,
+   "page": "108"
+  },
+  {
+   "n": 223,
+   "page": "109"
+  },
+  {
+   "n": 224,
+   "page": "109"
+  },
+  {
+   "n": 225,
+   "page": "109"
+  },
+  {
+   "n": 227,
+   "page": "109"
+  },
+  {
+   "n": 228,
+   "page": "109"
+  },
+  {
+   "n": 229,
+   "page": "109"
+  },
+  {
+   "n": 230,
+   "page": "110"
+  },
+  {
+   "n": 231,
+   "page": "110"
+  },
+  {
+   "n": 232,
+   "page": "110"
+  },
+  {
+   "n": 235,
+   "page": "110"
+  },
+  {
+   "n": 236,
+   "page": "111"
+  },
+  {
+   "n": 240,
+   "page": "111"
+  },
+  {
+   "n": 241,
+   "page": "111"
+  },
+  {
+   "n": 242,
+   "page": "111"
+  },
+  {
+   "n": 243,
+   "page": "111"
+  },
+  {
+   "n": 244,
+   "page": "111"
+  },
+  {
+   "n": 245,
+   "page": "111"
+  },
+  {
+   "n": 246,
+   "page": "112"
+  },
+  {
+   "n": 247,
+   "page": "113"
+  },
+  {
+   "n": 250,
+   "page": "113"
+  },
+  {
+   "n": 251,
+   "page": "113"
+  },
+  {
+   "n": 252,
+   "page": "113"
+  },
+  {
+   "n": 253,
+   "page": "113"
+  },
+  {
+   "n": 254,
+   "page": "113"
+  },
+  {
+   "n": 256,
+   "page": "113"
+  },
+  {
+   "n": 270,
+   "page": "113"
+  },
+  {
+   "n": 271,
+   "page": "113"
+  },
+  {
+   "n": 272,
+   "page": "114"
+  },
+  {
+   "n": 275,
+   "page": "114"
+  },
+  {
+   "n": 276,
+   "page": "114"
+  },
+  {
+   "n": 277,
+   "page": "114"
+  },
+  {
+   "n": 279,
+   "page": "114"
+  },
+  {
+   "n": 281,
+   "page": "114"
+  },
+  {
+   "n": 282,
+   "page": "114"
+  },
+  {
+   "n": 283,
+   "page": "115"
+  },
+  {
+   "n": 285,
+   "page": "115"
+  },
+  {
+   "n": 286,
+   "page": "115"
+  },
+  {
+   "n": 287,
+   "page": "116"
+  },
+  {
+   "n": 290,
+   "page": "117"
+  },
+  {
+   "n": 291,
+   "page": "118"
+  },
+  {
+   "n": 292,
+   "page": "118"
+  },
+  {
+   "n": 294,
+   "page": "118"
+  },
+  {
+   "n": 296,
+   "page": "118"
+  },
+  {
+   "n": 297,
+   "page": "118"
+  },
+  {
+   "n": 298,
+   "page": "118"
+  },
+  {
+   "n": 300,
+   "page": "119"
+  },
+  {
+   "n": 302,
+   "page": "119"
+  },
+  {
+   "n": 303,
+   "page": "120"
+  },
+  {
+   "n": 340,
+   "page": "120"
+  },
+  {
+   "n": 341,
+   "page": "120"
+  },
+  {
+   "n": 343,
+   "page": "120"
+  },
+  {
+   "n": 344,
+   "page": "121"
+  },
+  {
+   "n": 249,
+   "page": "121"
+  },
+  {
+   "n": 350,
+   "page": "121"
+  },
+  {
+   "n": 360,
+   "page": "121"
+  },
+  {
+   "n": 361,
+   "page": "122"
+  },
+  {
+   "n": 369,
+   "page": "123"
+  },
+  {
+   "n": 370,
+   "page": "123"
+  },
+  {
+   "n": 371,
+   "page": "123"
+  },
+  {
+   "n": 372,
+   "page": "124"
+  },
+  {
+   "n": 375,
+   "page": "125"
+  },
+  {
+   "n": 999,
+   "page": "125"
+  }
+ ],
+ "algorithms": [
+  {
+   "label": "W",
+   "title": " Warnsdorf’s rule",
+   "page": "7",
+   "region": "front",
+   "steps": [
+    {
+     "step": "W1",
+     "name": "Initialize",
+     "page": "7"
+    },
+    {
+     "step": "W2",
+     "name": "Visit v",
+     "page": "7"
+    },
+    {
+     "step": "W3",
+     "name": "All arcs tested?",
+     "page": "7"
+    },
+    {
+     "step": "W4",
+     "name": "Decrease DEG( u )",
+     "page": "7"
+    },
+    {
+     "step": "W5",
+     "name": "Is DEG( u ) smallest?",
+     "page": "7"
+    },
+    {
+     "step": "W6",
+     "name": "Loop over arcs",
+     "page": "7"
+    },
+    {
+     "step": "W7",
+     "name": "Done?",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "label": "F",
+   "title": " Long paths by flipping",
+   "page": "10",
+   "region": "front",
+   "steps": [
+    {
+     "step": "F1",
+     "name": "Initialize for breadth-ﬁrst search",
+     "page": "10"
+    },
+    {
+     "step": "F2",
+     "name": "Done with distance d ?",
+     "page": "10"
+    },
+    {
+     "step": "F3",
+     "name": "Explore path p",
+     "page": "10"
+    },
+    {
+     "step": "F4",
+     "name": "Process a noncyclic path",
+     "page": "10"
+    },
+    {
+     "step": "F5",
+     "name": "Process a cyclic path",
+     "page": "10"
+    },
+    {
+     "step": "F6",
+     "name": "Advance d",
+     "page": "10"
+    }
+   ]
+  },
+  {
+   "label": "H",
+   "title": " All Hamiltonian cycles",
+   "page": "14",
+   "region": "front",
+   "steps": [
+    {
+     "step": "H1",
+     "name": "Initialize",
+     "page": "14"
+    },
+    {
+     "step": "H2",
+     "name": "Choose the root vertex",
+     "page": "14"
+    },
+    {
+     "step": "H3",
+     "name": "Force a root edge",
+     "page": "14"
+    },
+    {
+     "step": "H4",
+     "name": "Record the state",
+     "page": "14"
+    },
+    {
+     "step": "H5",
+     "name": "Choose an edge",
+     "page": "14"
+    },
+    {
+     "step": "H6",
+     "name": "Begin trigger loop",
+     "page": "14"
+    },
+    {
+     "step": "H7",
+     "name": "Clothe TRIG[ j",
+     "page": "15"
+    },
+    {
+     "step": "H8",
+     "name": "Take stock",
+     "page": "15"
+    },
+    {
+     "step": "H9",
+     "name": "End trigger loop?",
+     "page": "15"
+    },
+    {
+     "step": "H10",
+     "name": "Enter new level",
+     "page": "15"
+    },
+    {
+     "step": "H11",
+     "name": "Choose vertex for branching",
+     "page": "15"
+    },
+    {
+     "step": "H12",
+     "name": "Make CURV inner",
+     "page": "15"
+    },
+    {
+     "step": "H13",
+     "name": "Visit a solution",
+     "page": "15"
+    },
+    {
+     "step": "H14",
+     "name": "Back up",
+     "page": "15"
+    },
+    {
+     "step": "H15",
+     "name": "Undo changes",
+     "page": "15"
+    },
+    {
+     "step": "H16",
+     "name": "Advance at root level",
+     "page": "15"
+    }
+   ]
+  },
+  {
+   "label": "E",
+   "title": " Enumerate Hamiltonian cycles",
+   "page": "26",
+   "region": "front",
+   "steps": [
+    {
+     "step": "E1",
+     "name": "Initialize",
+     "page": "26"
+    },
+    {
+     "step": "E2",
+     "name": "Establish the trie for m − 1",
+     "page": "26"
+    },
+    {
+     "step": "E3",
+     "name": "Visit the ﬁrst ( m − 1)-class",
+     "page": "26"
+    },
+    {
+     "step": "E4",
+     "name": "Prepare to process a 1 . . . a q ′",
+     "page": "26"
+    },
+    {
+     "step": "E5",
+     "name": "Contribute when m is inner",
+     "page": "26"
+    },
+    {
+     "step": "E6",
+     "name": "Contribute when m is bare",
+     "page": "26"
+    },
+    {
+     "step": "E7",
+     "name": "Contribute when m is outer",
+     "page": "26"
+    },
+    {
+     "step": "E8",
+     "name": "Visit the next ( m − 1)-class",
+     "page": "26"
+    }
+   ]
+  },
+  {
+   "label": "B",
+   "title": " All directed or bidirected Hamiltonian cycles",
+   "page": "34",
+   "region": "front",
+   "steps": [
+    {
+     "step": "B1",
+     "name": "Initialize",
+     "page": "34"
+    },
+    {
+     "step": "B2",
+     "name": "Choose the root vertex",
+     "page": "34"
+    },
+    {
+     "step": "B3",
+     "name": "Force a root edge",
+     "page": "34"
+    },
+    {
+     "step": "B4",
+     "name": "Record the state",
+     "page": "35"
+    },
+    {
+     "step": "B5",
+     "name": "Choose an edge",
+     "page": "35"
+    },
+    {
+     "step": "B6",
+     "name": "Begin trigger loop",
+     "page": "35"
+    },
+    {
+     "step": "B7",
+     "name": "Clothe TRIG[ j",
+     "page": "35"
+    },
+    {
+     "step": "B8",
+     "name": "Take stock",
+     "page": "35"
+    },
+    {
+     "step": "B9",
+     "name": "End trigger loop?",
+     "page": "35"
+    },
+    {
+     "step": "B10",
+     "name": "Enter new level",
+     "page": "35"
+    },
+    {
+     "step": "B11",
+     "name": "Choose vertex for branching",
+     "page": "35"
+    },
+    {
+     "step": "B12",
+     "name": "Make CURV inner",
+     "page": "35"
+    },
+    {
+     "step": "B13",
+     "name": "Visit a solution",
+     "page": "35"
+    },
+    {
+     "step": "B14",
+     "name": "Back up",
+     "page": "35"
+    },
+    {
+     "step": "B15",
+     "name": "Undo changes",
+     "page": "35"
+    },
+    {
+     "step": "B16",
+     "name": "Advance at root level",
+     "page": "35"
+    }
+   ]
+  },
+  {
+   "label": "C",
+   "title": " CEGAR cuts",
+   "page": "40",
+   "region": "front",
+   "steps": [
+    {
+     "step": "C1",
+     "name": "Initialize",
+     "page": "40"
+    },
+    {
+     "step": "C2",
+     "name": "Create basic clauses",
+     "page": "40"
+    },
+    {
+     "step": "C3",
+     "name": "Solve",
+     "page": "40"
+    },
+    {
+     "step": "C4",
+     "name": "Find the cycles",
+     "page": "40"
+    },
+    {
+     "step": "C5",
+     "name": "Done?",
+     "page": "40"
+    },
+    {
+     "step": "C6",
+     "name": "Merge?",
+     "page": "40"
+    },
+    {
+     "step": "C7",
+     "name": "Done?",
+     "page": "40"
+    },
+    {
+     "step": "C8",
+     "name": "Add cut clauses",
+     "page": "40"
+    }
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "n": 121,
+   "page": "1",
+   "region": "front",
+   "caption_head": "The icosahedron and dodecahedron, whose vertices, edges, and faces deﬁne"
+  },
+  {
+   "n": 122,
+   "page": "2",
+   "region": "front",
+   "caption_head": "Alternative views of a dodecahedron’s vertices and edges."
+  },
+  {
+   "n": 123,
+   "page": "19",
+   "region": "front",
+   "caption_head": "The 28 possible wedges of a knight."
+  },
+  {
+   "n": 124,
+   "page": "21",
+   "region": "front",
+   "caption_head": "The thirteen topological types of knight’s cycles."
+  },
+  {
+   "n": 125,
+   "page": "24",
+   "region": "front",
+   "caption_head": "A trie with q = 4, having ∆ = 4"
+  },
+  {
+   "n": 126,
+   "page": "28",
+   "region": "front",
+   "caption_head": "The number of lieves, C m , in the tries"
+  },
+  {
+   "n": 127,
+   "page": "38",
+   "region": "front",
+   "caption_head": "An example graph and four of its cycle covers."
+  },
+  {
+   "n": 777,
+   "page": "43",
+   "region": "front",
+   "caption_head": "A pattern from the Old Stone Age. This detail"
+  }
+ ],
+ "tables": [
+  {
+   "n": 1,
+   "page": "16",
+   "region": "front"
+  }
+ ],
+ "refs": [
+  {
+   "kind": "section",
+   "target": "7.2.1.1",
+   "page": "8",
+   "region": "front"
+  },
+  {
+   "kind": "algorithm",
+   "target": "7.2.1.2P",
+   "page": "8",
+   "region": "front"
+  },
+  {
+   "kind": "algorithm",
+   "target": "7.2.1.6L",
+   "page": "8",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.2.3",
+   "page": "11",
+   "region": "front"
+  },
+  {
+   "kind": "exercise",
+   "target": "122-125",
+   "page": "17",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.1.1",
+   "page": "17",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.2.3",
+   "page": "17",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "7.1.4",
+   "page": "17",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "6.3",
+   "page": "24",
+   "region": "front"
+  },
+  {
+   "kind": "exercise",
+   "target": "7.2.1.1-17",
+   "page": "31",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.2.2",
+   "page": "37",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.2.2",
+   "page": "40",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.1.2",
+   "page": "41",
+   "region": "front"
+  },
+  {
+   "kind": "algorithm",
+   "target": "7.2.2.1X",
+   "page": "44",
+   "region": "front"
+  },
+  {
+   "kind": "algorithm",
+   "target": "7.2.2.2C",
+   "page": "47",
+   "region": "front"
+  },
+  {
+   "kind": "exercise",
+   "target": "7.2.2.2-517",
+   "page": "49",
+   "region": "exercises"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.1.2",
+   "page": "54",
+   "region": "exercises"
+  },
+  {
+   "kind": "exercise",
+   "target": "7.2.2.2-176",
+   "page": "54",
+   "region": "exercises"
+  },
+  {
+   "kind": "exercise",
+   "target": "134-137",
+   "page": "57",
+   "region": "exercises"
+  },
+  {
+   "kind": "theorem",
+   "target": "2.3.1A",
+   "page": "61",
+   "region": "exercises"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.1.1",
+   "page": "63",
+   "region": "exercises"
+  },
+  {
+   "kind": "algorithm",
+   "target": "7.2.2.1X",
+   "page": "65",
+   "region": "exercises"
+  },
+  {
+   "kind": "exercise",
+   "target": "7.2.1.6-106",
+   "page": "67",
+   "region": "exercises"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.2.2",
+   "page": "68",
+   "region": "exercises"
+  },
+  {
+   "kind": "exercise",
+   "target": "7.2.2.1-136",
+   "page": "72",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "1.2.8-19",
+   "page": "73",
+   "region": "answers"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.3",
+   "page": "74",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "7.1.4-226",
+   "page": "78",
+   "region": "answers"
+  },
+  {
+   "kind": "algorithm",
+   "target": "7.2.2B",
+   "page": "80",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "7-105",
+   "page": "83",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "7.2.1.6-29",
+   "page": "87",
+   "region": "answers"
+  },
+  {
+   "kind": "section",
+   "target": "5.1.4",
+   "page": "101",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "7.2.1.5-51",
+   "page": "101",
+   "region": "answers"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.1.1",
+   "page": "107",
+   "region": "answers"
+  },
+  {
+   "kind": "algorithm",
+   "target": "2.2.3T",
+   "page": "113",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "7.2.1.6-106",
+   "page": "116",
+   "region": "answers"
+  },
+  {
+   "kind": "algorithm",
+   "target": "7.2.2.1X",
+   "page": "120",
+   "region": "answers"
+  },
+  {
+   "kind": "algorithm",
+   "target": "7.2.2.1X",
+   "page": "120",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "7.2.1.3-106",
+   "page": "123",
+   "region": "answers"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.1.1",
+   "page": "124",
+   "region": "answers"
+  }
+ ],
+ "sidenotes": [
+  {
+   "page": "pdf1",
+   "y": 239,
+   "term": "Note to readers:"
+  },
+  {
+   "page": "pdf1",
+   "y": 247,
+   "term": "Please ignore these"
+  },
+  {
+   "page": "pdf1",
+   "y": 255,
+   "term": "sidenotes; they’re just"
+  },
+  {
+   "page": "pdf1",
+   "y": 263,
+   "term": "hints to myself for"
+  },
+  {
+   "page": "pdf1",
+   "y": 271,
+   "term": "preparing the index,"
+  },
+  {
+   "page": "pdf1",
+   "y": 279,
+   "term": "and they’re often flaky!"
+  },
+  {
+   "page": "pdf1",
+   "y": 295,
+   "term": "KNUTH"
+  },
+  {
+   "page": "pdf2",
+   "y": 239,
+   "term": "Internet"
+  },
+  {
+   "page": "pdf2",
+   "y": 247,
+   "term": "Stanford GraphBase"
+  },
+  {
+   "page": "pdf2",
+   "y": 254,
+   "term": "MMIX"
+  },
+  {
+   "page": "pdf3",
+   "y": 239,
+   "term": "BARRY"
+  },
+  {
+   "page": "pdf3",
+   "y": 247,
+   "term": "Internet"
+  },
+  {
+   "page": "iv",
+   "y": 239,
+   "term": "Beluhov"
+  },
+  {
+   "page": "iv",
+   "y": 248,
+   "term": "SSDIHAM"
+  },
+  {
+   "page": "iv",
+   "y": 255,
+   "term": "benchmark graphs"
+  },
+  {
+   "page": "iv",
+   "y": 263,
+   "term": "Jelliss"
+  },
+  {
+   "page": "iv",
+   "y": 271,
+   "term": "Lefebvre"
+  },
+  {
+   "page": "iv",
+   "y": 279,
+   "term": "Li"
+  },
+  {
+   "page": "iv",
+   "y": 287,
+   "term": "Stappers"
+  },
+  {
+   "page": "iv",
+   "y": 295,
+   "term": "Weigel"
+  },
+  {
+   "page": "iv",
+   "y": 303,
+   "term": "Wermuth"
+  },
+  {
+   "page": "iv",
+   "y": 311,
+   "term": "Krevl"
+  },
+  {
+   "page": "iv",
+   "y": 319,
+   "term": "Roberts"
+  },
+  {
+   "page": "iv",
+   "y": 327,
+   "term": "Stanford’s Infolab"
+  },
+  {
+   "page": "iv",
+   "y": 335,
+   "term": "Knuth"
+  },
+  {
+   "page": "iv",
+   "y": 343,
+   "term": "KNUTH"
+  },
+  {
+   "page": "iv",
+   "y": 351,
+   "term": "Ewing"
+  },
+  {
+   "page": "pdf5",
+   "y": 239,
+   "term": "GASARCH"
+  },
+  {
+   "page": "2026",
+   "y": 239,
+   "term": "pinched gasket"
+  },
+  {
+   "page": "1",
+   "y": 239,
+   "term": "Plato"
+  },
+  {
+   "page": "1",
+   "y": 247,
+   "term": "HAMILTON"
+  },
+  {
+   "page": "1",
+   "y": 255,
+   "term": "BERGHOLT"
+  },
+  {
+   "page": "1",
+   "y": 263,
+   "term": "EULER"
+  },
+  {
+   "page": "1",
+   "y": 271,
+   "term": "Hamilton"
+  },
+  {
+   "page": "1",
+   "y": 279,
+   "term": "quaternions"
+  },
+  {
+   "page": "1",
+   "y": 287,
+   "term": "Platonic solids"
+  },
+  {
+   "page": "1",
+   "y": 295,
+   "term": "icosahedron"
+  },
+  {
+   "page": "1",
+   "y": 303,
+   "term": "Icosian Game"
+  },
+  {
+   "page": "1",
+   "y": 311,
+   "term": "planar graph"
+  },
+  {
+   "page": "1",
+   "y": 319,
+   "term": "dual of a planar graph"
+  },
+  {
+   "page": "1",
+   "y": 327,
+   "term": "dodecahedron"
+  },
+  {
+   "page": "2",
+   "y": 239,
+   "term": "concentric rings"
+  },
+  {
+   "page": "2",
+   "y": 247,
+   "term": "Hamilton"
+  },
+  {
+   "page": "2",
+   "y": 255,
+   "term": "spanning cycle"
+  },
+  {
+   "page": "2",
+   "y": 263,
+   "term": "chords"
+  },
+  {
+   "page": "2",
+   "y": 271,
+   "term": "3-regular graph"
+  },
+  {
+   "page": "2",
+   "y": 279,
+   "term": "trivalent graphs"
+  },
+  {
+   "page": "2",
+   "y": 287,
+   "term": "cubic graph"
+  },
+  {
+   "page": "2",
+   "y": 295,
+   "term": "NP"
+  },
+  {
+   "page": "2",
+   "y": 303,
+   "term": "Ham paths, history of–"
+  },
+  {
+   "page": "2",
+   "y": 311,
+   "term": "Graeco-Roman icosahedra"
+  },
+  {
+   "page": "2",
+   "y": 319,
+   "term": "Greek alphabet"
+  },
+  {
+   "page": "2",
+   "y": 327,
+   "term": "Michon"
+  },
+  {
+   "page": "2",
+   "y": 335,
+   "term": "Louvre"
+  },
+  {
+   "page": "2",
+   "y": 343,
+   "term": "Perdrizet"
+  },
+  {
+   "page": "2",
+   "y": 350,
+   "term": "British Museum"
+  },
+  {
+   "page": "2",
+   "y": 359,
+   "term": "author"
+  },
+  {
+   "page": "3",
+   "y": 239,
+   "term": "alphabetic order"
+  },
+  {
+   "page": "3",
+   "y": 247,
+   "term": "Pi, as written in Greece"
+  },
+  {
+   "page": "3",
+   "y": 255,
+   "term": "University College London"
+  },
+  {
+   "page": "3",
+   "y": 263,
+   "term": "Petrie"
+  },
+  {
+   "page": "3",
+   "y": 271,
+   "term": "coincidence"
+  },
+  {
+   "page": "3",
+   "y": 279,
+   "term": "Hamilton"
+  },
+  {
+   "page": "3",
+   "y": 287,
+   "term": "reentrant knight’s tour, see closed"
+  },
+  {
+   "page": "3",
+   "y": 295,
+   "term": "Chaturanga"
+  },
+  {
+   "page": "3",
+   "y": 304,
+   "term": "Shat.ranj"
+  },
+  {
+   "page": "3",
+   "y": 311,
+   "term": "knights"
+  },
+  {
+   "page": "3",
+   "y": 319,
+   "term": "al-‘Adlı̄ ar-Rūmı̄"
+  },
+  {
+   "page": "3",
+   "y": 327,
+   "term": "Abū Zakarı̄yā Yah.yā"
+  },
+  {
+   "page": "3",
+   "y": 335,
+   "term": "knight’s tour"
+  },
+  {
+   "page": "3",
+   "y": 343,
+   "term": "Ibn Manı̄‘"
+  },
+  {
+   "page": "3",
+   "y": 350,
+   "term": "open versus closed tour"
+  },
+  {
+   "page": "3",
+   "y": 359,
+   "term": "closed versus open tour"
+  },
+  {
+   "page": "3",
+   "y": 366,
+   "term": "Murray"
+  },
+  {
+   "page": "4",
+   "y": 240,
+   "term": "Rudrat.a"
+  },
+  {
+   "page": "4",
+   "y": 247,
+   "term": "Ratnākara"
+  },
+  {
+   "page": "4",
+   "y": 255,
+   "term": "slokas"
+  },
+  {
+   "page": "4",
+   "y": 263,
+   "term": "fractured English"
+  },
+  {
+   "page": "5",
+   "y": 239,
+   "term": "poetic license"
+  },
+  {
+   "page": "5",
+   "y": 248,
+   "term": "Rudrat.a"
+  },
+  {
+   "page": "5",
+   "y": 255,
+   "term": "Ratnākara"
+  },
+  {
+   "page": "5",
+   "y": 263,
+   "term": "Bhoja"
+  },
+  {
+   "page": "5",
+   "y": 271,
+   "term": "Deśika"
+  },
+  {
+   "page": "5",
+   "y": 279,
+   "term": "Someshvara III"
+  },
+  {
+   "page": "5",
+   "y": 287,
+   "term": "nonsense verse"
+  },
+  {
+   "page": "5",
+   "y": 295,
+   "term": "doggerel"
+  },
+  {
+   "page": "5",
+   "y": 303,
+   "term": "Yah.yā ibn Ibrāhı̄m"
+  },
+  {
+   "page": "5",
+   "y": 311,
+   "term": "abjad numerals"
+  },
+  {
+   "page": "6",
+   "y": 239,
+   "term": "John Rylands Library"
+  },
+  {
+   "page": "6",
+   "y": 247,
+   "term": "Path diagrams"
+  },
+  {
+   "page": "6",
+   "y": 255,
+   "term": "dalla Volpe"
+  },
+  {
+   "page": "6",
+   "y": 263,
+   "term": "greedy"
+  },
+  {
+   "page": "6",
+   "y": 271,
+   "term": "heuristic"
+  },
+  {
+   "page": "6",
+   "y": 279,
+   "term": "greedy algorithms"
+  },
+  {
+   "page": "6",
+   "y": 287,
+   "term": "Warnsdorf–"
+  },
+  {
+   "page": "7",
+   "y": 239,
+   "term": "SGB format"
+  },
+  {
+   "page": "7",
+   "y": 247,
+   "term": "linear time"
+  },
+  {
+   "page": "7",
+   "y": 255,
+   "term": "greed"
+  },
+  {
+   "page": "7",
+   "y": 263,
+   "term": "seven deadly sins"
+  },
+  {
+   "page": "7",
+   "y": 271,
+   "term": "morality"
+  },
+  {
+   "page": "7",
+   "y": 279,
+   "term": "virtue"
+  },
+  {
+   "page": "8",
+   "y": 239,
+   "term": "de Jaenisch"
+  },
+  {
+   "page": "8",
+   "y": 247,
+   "term": "Hamilton"
+  },
+  {
+   "page": "8",
+   "y": 255,
+   "term": "dodecahedron graph"
+  },
+  {
+   "page": "8",
+   "y": 263,
+   "term": "3-regular"
+  },
+  {
+   "page": "8",
+   "y": 271,
+   "term": "n -cube"
+  },
+  {
+   "page": "8",
+   "y": 279,
+   "term": "Gray binary codes"
+  },
+  {
+   "page": "8",
+   "y": 289,
+   "term": "all perms"
+  },
+  {
+   "page": "8",
+   "y": 296,
+   "term": "permutations"
+  },
+  {
+   "page": "8",
+   "y": 304,
+   "term": "change ringing"
+  },
+  {
+   "page": "8",
+   "y": 313,
+   "term": "binary"
+  },
+  {
+   "page": "8",
+   "y": 320,
+   "term": "binary trees"
+  },
+  {
+   "page": "8",
+   "y": 329,
+   "term": "rotation"
+  },
+  {
+   "page": "8",
+   "y": 336,
+   "term": "NP-complete"
+  },
+  {
+   "page": "8",
+   "y": 344,
+   "term": "Pohl"
+  },
+  {
+   "page": "9",
+   "y": 239,
+   "term": "path flipping–"
+  },
+  {
+   "page": "9",
+   "y": 247,
+   "term": "flipping paths–"
+  },
+  {
+   "page": "9",
+   "y": 255,
+   "term": "path exchange, see path flipping"
+  },
+  {
+   "page": "9",
+   "y": 263,
+   "term": "Euler"
+  },
+  {
+   "page": "9",
+   "y": 271,
+   "term": "Bertrand"
+  },
+  {
+   "page": "9",
+   "y": 279,
+   "term": "breedy"
+  },
+  {
+   "page": "9",
+   "y": 287,
+   "term": "mutations"
+  },
+  {
+   "page": "9",
+   "y": 295,
+   "term": "genetic algorithms"
+  },
+  {
+   "page": "9",
+   "y": 303,
+   "term": "closed"
+  },
+  {
+   "page": "10",
+   "y": 239,
+   "term": "Euler"
+  },
+  {
+   "page": "10",
+   "y": 247,
+   "term": "breadth-first search"
+  },
+  {
+   "page": "10",
+   "y": 257,
+   "term": "update"
+  },
+  {
+   "page": "10",
+   "y": 264,
+   "term": "canonical form"
+  },
+  {
+   "page": "10",
+   "y": 272,
+   "term": "breadth-first search"
+  },
+  {
+   "page": "11",
+   "y": 239,
+   "term": "Warnsdorf"
+  },
+  {
+   "page": "11",
+   "y": 247,
+   "term": "permutations"
+  },
+  {
+   "page": "11",
+   "y": 255,
+   "term": "change ringing"
+  },
+  {
+   "page": "11",
+   "y": 263,
+   "term": "all Hamiltonian cycles"
+  },
+  {
+   "page": "11",
+   "y": 271,
+   "term": "all Hamiltonian paths"
+  },
+  {
+   "page": "11",
+   "y": 279,
+   "term": "backtracking"
+  },
+  {
+   "page": "11",
+   "y": 287,
+   "term": "XCC problem"
+  },
+  {
+   "page": "11",
+   "y": 295,
+   "term": "prime queen attacking problem"
+  },
+  {
+   "page": "11",
+   "y": 303,
+   "term": "knight graph"
+  },
+  {
+   "page": "12",
+   "y": 239,
+   "term": "binary branch: A choice between two possib"
+  },
+  {
+   "page": "12",
+   "y": 247,
+   "term": "outer vertices"
+  },
+  {
+   "page": "12",
+   "y": 255,
+   "term": "inner vertices"
+  },
+  {
+   "page": "12",
+   "y": 263,
+   "term": "bare vertices"
+  },
+  {
+   "page": "12",
+   "y": 271,
+   "term": "sparse-set representation"
+  },
+  {
+   "page": "12",
+   "y": 279,
+   "term": "data structures"
+  },
+  {
+   "page": "12",
+   "y": 287,
+   "term": "invariant relation"
+  },
+  {
+   "page": "12",
+   "y": 295,
+   "term": "adjacency matrix"
+  },
+  {
+   "page": "13",
+   "y": 239,
+   "term": "degree"
+  },
+  {
+   "page": "13",
+   "y": 247,
+   "term": "DEG( v )"
+  },
+  {
+   "page": "13",
+   "y": 256,
+   "term": "NAME( v )"
+  },
+  {
+   "page": "13",
+   "y": 265,
+   "term": "MATE( v )"
+  },
+  {
+   "page": "13",
+   "y": 274,
+   "term": "outer vertices"
+  },
+  {
+   "page": "13",
+   "y": 282,
+   "term": "bare"
+  },
+  {
+   "page": "13",
+   "y": 290,
+   "term": "inner vertex"
+  },
+  {
+   "page": "13",
+   "y": 298,
+   "term": "sparse-set representation"
+  },
+  {
+   "page": "13",
+   "y": 305,
+   "term": "visible"
+  },
+  {
+   "page": "13",
+   "y": 314,
+   "term": "invisible"
+  },
+  {
+   "page": "13",
+   "y": 323,
+   "term": "makeinner ( v )"
+  },
+  {
+   "page": "13",
+   "y": 331,
+   "term": "trigger list"
+  },
+  {
+   "page": "13",
+   "y": 339,
+   "term": "data structures"
+  },
+  {
+   "page": "13",
+   "y": 347,
+   "term": "doubly linked list"
+  },
+  {
+   "page": "13",
+   "y": 355,
+   "term": "LLINK[ v ]"
+  },
+  {
+   "page": "13",
+   "y": 364,
+   "term": "RLINK[ v ]"
+  },
+  {
+   "page": "13",
+   "y": 373,
+   "term": "list head"
+  },
+  {
+   "page": "13",
+   "y": 381,
+   "term": "outer vertices"
+  },
+  {
+   "page": "13",
+   "y": 389,
+   "term": "Insertion"
+  },
+  {
+   "page": "13",
+   "y": 397,
+   "term": "deletion"
+  },
+  {
+   "page": "14",
+   "y": 239,
+   "term": "stack with holes"
+  },
+  {
+   "page": "14",
+   "y": 247,
+   "term": "n -cycle"
+  },
+  {
+   "page": "15",
+   "y": 239,
+   "term": "data structures"
+  },
+  {
+   "page": "16",
+   "y": 239,
+   "term": "tripartite graph, complete"
+  },
+  {
+   "page": "16",
+   "y": 247,
+   "term": "benchmarks+"
+  },
+  {
+   "page": "16",
+   "y": 255,
+   "term": "unstructured"
+  },
+  {
+   "page": "16",
+   "y": 263,
+   "term": "Tolstoy"
+  },
+  {
+   "page": "16",
+   "y": 273,
+   "term": "book"
+  },
+  {
+   "page": "16",
+   "y": 280,
+   "term": "Stanford GraphBase"
+  },
+  {
+   "page": "16",
+   "y": 288,
+   "term": "SGB"
+  },
+  {
+   "page": "16",
+   "y": 296,
+   "term": "4-regular graph"
+  },
+  {
+   "page": "16",
+   "y": 304,
+   "term": "regular graph"
+  },
+  {
+   "page": "16",
+   "y": 313,
+   "term": "binary"
+  },
+  {
+   "page": "16",
+   "y": 320,
+   "term": "binary trees"
+  },
+  {
+   "page": "16",
+   "y": 329,
+   "term": "dodecahedron"
+  },
+  {
+   "page": "16",
+   "y": 336,
+   "term": "concentric rings"
+  },
+  {
+   "page": "16",
+   "y": 344,
+   "term": "Hamilton"
+  },
+  {
+   "page": "16",
+   "y": 352,
+   "term": "components"
+  },
+  {
+   "page": "16",
+   "y": 360,
+   "term": "tough"
+  },
+  {
+   "page": "16",
+   "y": 368,
+   "term": "SGB"
+  },
+  {
+   "page": "16",
+   "y": 377,
+   "term": "raman"
+  },
+  {
+   "page": "16",
+   "y": 384,
+   "term": "Ramanujan graph"
+  },
+  {
+   "page": "16",
+   "y": 392,
+   "term": "expander graph, see raman"
+  },
+  {
+   "page": "17",
+   "y": 239,
+   "term": "Fleischner"
+  },
+  {
+   "page": "17",
+   "y": 247,
+   "term": "unique Hamiltonian cycle"
+  },
+  {
+   "page": "17",
+   "y": 255,
+   "term": "giraffe"
+  },
+  {
+   "page": "17",
+   "y": 263,
+   "term": "knight"
+  },
+  {
+   "page": "17",
+   "y": 271,
+   "term": "leaper"
+  },
+  {
+   "page": "17",
+   "y": 277,
+   "term": "◦"
+  },
+  {
+   "page": "17",
+   "y": 280,
+   "term": "90 -rotational symmetry"
+  },
+  {
+   "page": "17",
+   "y": 288,
+   "term": "Kraı̈tchik"
+  },
+  {
+   "page": "17",
+   "y": 296,
+   "term": "Cossack cross"
+  },
+  {
+   "page": "17",
+   "y": 304,
+   "term": "cross"
+  },
+  {
+   "page": "17",
+   "y": 311,
+   "term": "Halin graphs"
+  },
+  {
+   "page": "17",
+   "y": 320,
+   "term": "grid graph"
+  },
+  {
+   "page": "17",
+   "y": 327,
+   "term": "bipartite graph"
+  },
+  {
+   "page": "17",
+   "y": 335,
+   "term": "5-cube"
+  },
+  {
+   "page": "17",
+   "y": 343,
+   "term": "Gray cycles"
+  },
+  {
+   "page": "17",
+   "y": 351,
+   "term": "random"
+  },
+  {
+   "page": "17",
+   "y": 361,
+   "term": "gunion"
+  },
+  {
+   "page": "17",
+   "y": 370,
+   "term": "random graph"
+  },
+  {
+   "page": "17",
+   "y": 379,
+   "term": "board"
+  },
+  {
+   "page": "17",
+   "y": 386,
+   "term": "Sierpiński tetrahedron"
+  },
+  {
+   "page": "17",
+   "y": 394,
+   "term": "unstructured"
+  },
+  {
+   "page": "17",
+   "y": 402,
+   "term": "ZDD"
+  },
+  {
+   "page": "18",
+   "y": 239,
+   "term": "census"
+  },
+  {
+   "page": "18",
+   "y": 247,
+   "term": "knight’s tours–"
+  },
+  {
+   "page": "18",
+   "y": 255,
+   "term": "author"
+  },
+  {
+   "page": "18",
+   "y": 263,
+   "term": "McKay"
+  },
+  {
+   "page": "18",
+   "y": 271,
+   "term": "closed knight’s tours"
+  },
+  {
+   "page": "18",
+   "y": 279,
+   "term": "rotation–"
+  },
+  {
+   "page": "18",
+   "y": 287,
+   "term": "reflection–"
+  },
+  {
+   "page": "18",
+   "y": 295,
+   "term": "equivalence classes"
+  },
+  {
+   "page": "18",
+   "y": 303,
+   "term": "bunches"
+  },
+  {
+   "page": "18",
+   "y": 311,
+   "term": "wedge"
+  },
+  {
+   "page": "18",
+   "y": 319,
+   "term": "al-‘Adlı̄"
+  },
+  {
+   "page": "19",
+   "y": 239,
+   "term": "top-bottom reflection"
+  },
+  {
+   "page": "19",
+   "y": 247,
+   "term": "multiplicity"
+  },
+  {
+   "page": "19",
+   "y": 255,
+   "term": "canonical"
+  },
+  {
+   "page": "19",
+   "y": 263,
+   "term": "ASCII"
+  },
+  {
+   "page": "19",
+   "y": 271,
+   "term": ", uppercase letters"
+  },
+  {
+   "page": "19",
+   "y": 314,
+   "term": ","
+  },
+  {
+   "page": "20",
+   "y": 239,
+   "term": "symmetry"
+  },
+  {
+   "page": "20",
+   "y": 247,
+   "term": "parallelism"
+  },
+  {
+   "page": "20",
+   "y": 255,
+   "term": "diverse knight’s tours+"
+  },
+  {
+   "page": "21",
+   "y": 239,
+   "term": "topological type"
+  },
+  {
+   "page": "21",
+   "y": 247,
+   "term": "dynamic enumeration–"
+  },
+  {
+   "page": "21",
+   "y": 255,
+   "term": "induced subgraph"
+  },
+  {
+   "page": "21",
+   "y": 263,
+   "term": "Hamilton"
+  },
+  {
+   "page": "21",
+   "y": 271,
+   "term": "dodecahedron"
+  },
+  {
+   "page": "22",
+   "y": 239,
+   "term": "m -config"
+  },
+  {
+   "page": "22",
+   "y": 247,
+   "term": "m -frontier"
+  },
+  {
+   "page": "22",
+   "y": 255,
+   "term": "outer"
+  },
+  {
+   "page": "22",
+   "y": 263,
+   "term": "inner"
+  },
+  {
+   "page": "22",
+   "y": 271,
+   "term": "bare"
+  },
+  {
+   "page": "22",
+   "y": 279,
+   "term": "m -class"
+  },
+  {
+   "page": "23",
+   "y": 239,
+   "term": "full disclosure"
+  },
+  {
+   "page": "23",
+   "y": 248,
+   "term": "extended frontier"
+  },
+  {
+   "page": "23",
+   "y": 256,
+   "term": "notation 7→ m"
+  },
+  {
+   "page": "24",
+   "y": 239,
+   "term": "tries"
+  },
+  {
+   "page": "24",
+   "y": 247,
+   "term": "lieves"
+  },
+  {
+   "page": "24",
+   "y": 255,
+   "term": "Lief: A leaf of a trie"
+  },
+  {
+   "page": "24",
+   "y": 263,
+   "term": "Lieves: The plural of “Lief.”"
+  },
+  {
+   "page": "24",
+   "y": 271,
+   "term": "prefix"
+  },
+  {
+   "page": "24",
+   "y": 279,
+   "term": "bignum"
+  },
+  {
+   "page": "24",
+   "y": 287,
+   "term": "Null pointers"
+  },
+  {
+   "page": "25",
+   "y": 239,
+   "term": "sparse-set data structure"
+  },
+  {
+   "page": "25",
+   "y": 246,
+   "term": "FR"
+  },
+  {
+   "page": "25",
+   "y": 254,
+   "term": "IFR"
+  },
+  {
+   "page": "25",
+   "y": 263,
+   "term": "0-origin and 1-origin indexing"
+  },
+  {
+   "page": "25",
+   "y": 270,
+   "term": "MATE table"
+  },
+  {
+   "page": "25",
+   "y": 278,
+   "term": "BMATE table"
+  },
+  {
+   "page": "25",
+   "y": 287,
+   "term": "basic mate table"
+  },
+  {
+   "page": "26",
+   "y": 238,
+   "term": "NBR"
+  },
+  {
+   "page": "26",
+   "y": 247,
+   "term": "bignum"
+  },
+  {
+   "page": "26",
+   "y": 255,
+   "term": "contribute()"
+  },
+  {
+   "page": "26",
+   "y": 263,
+   "term": "try"
+  },
+  {
+   "page": "27",
+   "y": 239,
+   "term": "complete graph"
+  },
+  {
+   "page": "27",
+   "y": 247,
+   "term": "OEIS"
+  },
+  {
+   "page": "27",
+   "y": 255,
+   "term": "bignum"
+  },
+  {
+   "page": "27",
+   "y": 263,
+   "term": "frontiers"
+  },
+  {
+   "page": "27",
+   "y": 271,
+   "term": "colexicographic order"
+  },
+  {
+   "page": "28",
+   "y": 239,
+   "term": "linear recurrence"
+  },
+  {
+   "page": "28",
+   "y": 247,
+   "term": "generating function"
+  },
+  {
+   "page": "28",
+   "y": 255,
+   "term": "growth ratio"
+  },
+  {
+   "page": "28",
+   "y": 263,
+   "term": "periodic knight’s tours"
+  },
+  {
+   "page": "29",
+   "y": 239,
+   "term": "memory+"
+  },
+  {
+   "page": "29",
+   "y": 247,
+   "term": "RAM"
+  },
+  {
+   "page": "29",
+   "y": 256,
+   "term": "Hamiltonian paths"
+  },
+  {
+   "page": "29",
+   "y": 265,
+   "term": "∞"
+  },
+  {
+   "page": "29",
+   "y": 272,
+   "term": "Hamilton"
+  },
+  {
+   "page": "29",
+   "y": 280,
+   "term": "OEIS"
+  },
+  {
+   "page": "29",
+   "y": 288,
+   "term": "open knight’s tours"
+  },
+  {
+   "page": "29",
+   "y": 296,
+   "term": "Chernov"
+  },
+  {
+   "page": "29",
+   "y": 304,
+   "term": "Stertenbrink"
+  },
+  {
+   "page": "29",
+   "y": 312,
+   "term": "growth ratio"
+  },
+  {
+   "page": "30",
+   "y": 239,
+   "term": "directed graphs–"
+  },
+  {
+   "page": "30",
+   "y": 247,
+   "term": "football scores"
+  },
+  {
+   "page": "30",
+   "y": 255,
+   "term": "Stanford GraphBase"
+  },
+  {
+   "page": "30",
+   "y": 263,
+   "term": "Ivy League"
+  },
+  {
+   "page": "30",
+   "y": 271,
+   "term": "4-cube"
+  },
+  {
+   "page": "31",
+   "y": 239,
+   "term": "4-cube"
+  },
+  {
+   "page": "31",
+   "y": 247,
+   "term": "torus"
+  },
+  {
+   "page": "31",
+   "y": 256,
+   "term": "knight graph"
+  },
+  {
+   "page": "31",
+   "y": 264,
+   "term": "counterclockwise"
+  },
+  {
+   "page": "31",
+   "y": 272,
+   "term": "anticlockwise: see counterclockwise"
+  },
+  {
+   "page": "31",
+   "y": 280,
+   "term": "pivot point"
+  },
+  {
+   "page": "31",
+   "y": 288,
+   "term": "whirling knight’s tours"
+  },
+  {
+   "page": "31",
+   "y": 296,
+   "term": "angular velocity"
+  },
+  {
+   "page": "31",
+   "y": 304,
+   "term": "chess pieces"
+  },
+  {
+   "page": "31",
+   "y": 312,
+   "term": "Whirling kings"
+  },
+  {
+   "page": "32",
+   "y": 239,
+   "term": "bidirected graph"
+  },
+  {
+   "page": "32",
+   "y": 247,
+   "term": "oriented signed graph, see bidirected"
+  },
+  {
+   "page": "32",
+   "y": 255,
+   "term": "bidirectional vs bidirected"
+  },
+  {
+   "page": "32",
+   "y": 263,
+   "term": "arrows"
+  },
+  {
+   "page": "32",
+   "y": 271,
+   "term": "angle brackets"
+  },
+  {
+   "page": "32",
+   "y": 279,
+   "term": "introverted edge"
+  },
+  {
+   "page": "32",
+   "y": 287,
+   "term": "extroverted edge"
+  },
+  {
+   "page": "32",
+   "y": 295,
+   "term": "bidirected walk"
+  },
+  {
+   "page": "32",
+   "y": 303,
+   "term": "trail"
+  },
+  {
+   "page": "32",
+   "y": 311,
+   "term": "simple"
+  },
+  {
+   "page": "32",
+   "y": 319,
+   "term": "bidirected cycle"
+  },
+  {
+   "page": "32",
+   "y": 327,
+   "term": "bidirected path"
+  },
+  {
+   "page": "33",
+   "y": 239,
+   "term": "grid"
+  },
+  {
+   "page": "33",
+   "y": 247,
+   "term": "knight graph"
+  },
+  {
+   "page": "33",
+   "y": 255,
+   "term": "wazir moves, see grid moves"
+  },
+  {
+   "page": "33",
+   "y": 263,
+   "term": "strictly alternating"
+  },
+  {
+   "page": "33",
+   "y": 271,
+   "term": "grid moves"
+  },
+  {
+   "page": "33",
+   "y": 279,
+   "term": "history"
+  },
+  {
+   "page": "33",
+   "y": 287,
+   "term": "Abū Bakr Muh.ammad ibn Yah.yā ibn al-‘Ab"
+  },
+  {
+   "page": "33",
+   "y": 295,
+   "term": "Murray"
+  },
+  {
+   "page": "33",
+   "y": 303,
+   "term": "Jelliss"
+  },
+  {
+   "page": "33",
+   "y": 311,
+   "term": "top-down reflection"
+  },
+  {
+   "page": "33",
+   "y": 319,
+   "term": "vertical symmetry"
+  },
+  {
+   "page": "33",
+   "y": 327,
+   "term": "alternating moves"
+  },
+  {
+   "page": "33",
+   "y": 335,
+   "term": "fers"
+  },
+  {
+   "page": "33",
+   "y": 343,
+   "term": "alfil"
+  },
+  {
+   "page": "33",
+   "y": 350,
+   "term": "Hamiltonian cycle of a bidigraph"
+  },
+  {
+   "page": "33",
+   "y": 359,
+   "term": "bidigraph: Short for bidirected graph"
+  },
+  {
+   "page": "33",
+   "y": 366,
+   "term": "Hamiltonian path of a bidigraph"
+  },
+  {
+   "page": "34",
+   "y": 239,
+   "term": "directed graphs"
+  },
+  {
+   "page": "34",
+   "y": 247,
+   "term": "Tarjan"
+  },
+  {
+   "page": "34",
+   "y": 255,
+   "term": "Karp"
+  },
+  {
+   "page": "34",
+   "y": 263,
+   "term": "Hamiltonian matching"
+  },
+  {
+   "page": "36",
+   "y": 239,
+   "term": "makeinner"
+  },
+  {
+   "page": "36",
+   "y": 247,
+   "term": "remarc"
+  },
+  {
+   "page": "36",
+   "y": 255,
+   "term": "activate"
+  },
+  {
+   "page": "36",
+   "y": 263,
+   "term": "deactivate"
+  },
+  {
+   "page": "36",
+   "y": 271,
+   "term": "makemates"
+  },
+  {
+   "page": "36",
+   "y": 279,
+   "term": "perfect matchings"
+  },
+  {
+   "page": "36",
+   "y": 287,
+   "term": "three-letter words"
+  },
+  {
+   "page": "36",
+   "y": 295,
+   "term": "SSDIHAM"
+  },
+  {
+   "page": "37",
+   "y": 239,
+   "term": "SAT–"
+  },
+  {
+   "page": "37",
+   "y": 247,
+   "term": "relaxing"
+  },
+  {
+   "page": "37",
+   "y": 255,
+   "term": "cycle cover"
+  },
+  {
+   "page": "37",
+   "y": 263,
+   "term": "counterexample-guided abstraction refineme"
+  },
+  {
+   "page": "37",
+   "y": 272,
+   "term": "CEGAR"
+  },
+  {
+   "page": "37",
+   "y": 279,
+   "term": "lazy clause generation"
+  },
+  {
+   "page": "37",
+   "y": 287,
+   "term": "asymmetry"
+  },
+  {
+   "page": "37",
+   "y": 295,
+   "term": "at-least-one"
+  },
+  {
+   "page": "38",
+   "y": 239,
+   "term": "at-most-one"
+  },
+  {
+   "page": "38",
+   "y": 247,
+   "term": "2-cycles"
+  },
+  {
+   "page": "39",
+   "y": 239,
+   "term": "merged"
+  },
+  {
+   "page": "39",
+   "y": 247,
+   "term": "SUCC[ v ]"
+  },
+  {
+   "page": "39",
+   "y": 256,
+   "term": "PRED[ v ]"
+  },
+  {
+   "page": "39",
+   "y": 265,
+   "term": "CID[ v ]"
+  },
+  {
+   "page": "39",
+   "y": 274,
+   "term": "sparse-set representation"
+  },
+  {
+   "page": "39",
+   "y": 282,
+   "term": "CYC[ 0 ]"
+  },
+  {
+   "page": "39",
+   "y": 291,
+   "term": "CLOC[ c ]"
+  },
+  {
+   "page": "39",
+   "y": 300,
+   "term": "HEAD[ c ]"
+  },
+  {
+   "page": "40",
+   "y": 239,
+   "term": "0-origin indexing"
+  },
+  {
+   "page": "40",
+   "y": 247,
+   "term": "sentinel"
+  },
+  {
+   "page": "40",
+   "y": 255,
+   "term": "adjacency matrix"
+  },
+  {
+   "page": "40",
+   "y": 263,
+   "term": "positive"
+  },
+  {
+   "page": "40",
+   "y": 271,
+   "term": "negative"
+  },
+  {
+   "page": "40",
+   "y": 279,
+   "term": "asymmetry clauses"
+  },
+  {
+   "page": "40",
+   "y": 287,
+   "term": "at-least-one clauses"
+  },
+  {
+   "page": "40",
+   "y": 295,
+   "term": "at-most-one clauses"
+  },
+  {
+   "page": "40",
+   "y": 303,
+   "term": "cycle cover"
+  },
+  {
+   "page": "40",
+   "y": 311,
+   "term": "randomization"
+  },
+  {
+   "page": "41",
+   "y": 239,
+   "term": "SGB graph"
+  },
+  {
+   "page": "41",
+   "y": 249,
+   "term": "all perms"
+  },
+  {
+   "page": "41",
+   "y": 256,
+   "term": "permutations"
+  },
+  {
+   "page": "41",
+   "y": 264,
+   "term": "adjacent interchanges"
+  },
+  {
+   "page": "41",
+   "y": 272,
+   "term": "change-ringing"
+  },
+  {
+   "page": "41",
+   "y": 280,
+   "term": "Warnsdorf’s rule"
+  },
+  {
+   "page": "41",
+   "y": 288,
+   "term": "Fleischner"
+  },
+  {
+   "page": "41",
+   "y": 296,
+   "term": "unique Hamiltonian cycle"
+  },
+  {
+   "page": "41",
+   "y": 304,
+   "term": "yottamems"
+  },
+  {
+   "page": "41",
+   "y": 312,
+   "term": "Grinberg"
+  },
+  {
+   "page": "41",
+   "y": 320,
+   "term": "petamems"
+  },
+  {
+   "page": "41",
+   "y": 328,
+   "term": "4-cycles"
+  },
+  {
+   "page": "41",
+   "y": 335,
+   "term": "Heule"
+  },
+  {
+   "page": "42",
+   "y": 239,
+   "term": "color coding–"
+  },
+  {
+   "page": "43",
+   "y": 239,
+   "term": "Historical notes"
+  },
+  {
+   "page": "43",
+   "y": 247,
+   "term": "grid graph"
+  },
+  {
+   "page": "43",
+   "y": 255,
+   "term": "Rudyns’kyj"
+  },
+  {
+   "page": "43",
+   "y": 263,
+   "term": "Vovk"
+  },
+  {
+   "page": "43",
+   "y": 271,
+   "term": "Ukraine"
+  },
+  {
+   "page": "43",
+   "y": 279,
+   "term": "Stone Age"
+  },
+  {
+   "page": "43",
+   "y": 287,
+   "term": "Paleolithic"
+  },
+  {
+   "page": "43",
+   "y": 295,
+   "term": "Mizyn (Cyrillic ‘Mi1zin’)"
+  },
+  {
+   "page": "43",
+   "y": 303,
+   "term": "meander friezes"
+  },
+  {
+   "page": "43",
+   "y": 311,
+   "term": "Greek pottery"
+  },
+  {
+   "page": "43",
+   "y": 319,
+   "term": "icosahedra"
+  },
+  {
+   "page": "43",
+   "y": 327,
+   "term": "knight’s tours"
+  },
+  {
+   "page": "43",
+   "y": 335,
+   "term": "all Hamiltonian cycles"
+  },
+  {
+   "page": "43",
+   "y": 343,
+   "term": "Roberts"
+  },
+  {
+   "page": "43",
+   "y": 350,
+   "term": "Flores"
+  },
+  {
+   "page": "43",
+   "y": 359,
+   "term": "directed graphs"
+  },
+  {
+   "page": "43",
+   "y": 367,
+   "term": "backtracking"
+  },
+  {
+   "page": "43",
+   "y": 375,
+   "term": "partial path"
+  },
+  {
+   "page": "43",
+   "y": 383,
+   "term": "Wells"
+  },
+  {
+   "page": "43",
+   "y": 392,
+   "term": "all Hamiltonian paths"
+  },
+  {
+   "page": "43",
+   "y": 401,
+   "term": "undirected graphs"
+  },
+  {
+   "page": "43",
+   "y": 409,
+   "term": "Selby"
+  },
+  {
+   "page": "43",
+   "y": 417,
+   "term": "Imperial College"
+  },
+  {
+   "page": "43",
+   "y": 425,
+   "term": "University of London"
+  },
+  {
+   "page": "43",
+   "y": 433,
+   "term": "edge-oriented approach"
+  },
+  {
+   "page": "43",
+   "y": 441,
+   "term": "link algorithm"
+  },
+  {
+   "page": "44",
+   "y": 239,
+   "term": "Christofides"
+  },
+  {
+   "page": "44",
+   "y": 247,
+   "term": "multi-path algorithm"
+  },
+  {
+   "page": "44",
+   "y": 255,
+   "term": "Martello"
+  },
+  {
+   "page": "44",
+   "y": 263,
+   "term": "MRV heuristic"
+  },
+  {
+   "page": "44",
+   "y": 271,
+   "term": "Warnsdorf’s rule"
+  },
+  {
+   "page": "44",
+   "y": 279,
+   "term": "Rubin"
+  },
+  {
+   "page": "44",
+   "y": 287,
+   "term": "Selby"
+  },
+  {
+   "page": "44",
+   "y": 295,
+   "term": "Wells"
+  },
+  {
+   "page": "44",
+   "y": 303,
+   "term": "Hakimi"
+  },
+  {
+   "page": "44",
+   "y": 311,
+   "term": "Kocay"
+  },
+  {
+   "page": "44",
+   "y": 319,
+   "term": "articulation point"
+  },
+  {
+   "page": "44",
+   "y": 327,
+   "term": "bipartite"
+  },
+  {
+   "page": "44",
+   "y": 335,
+   "term": "Chalaturnyk"
+  },
+  {
+   "page": "44",
+   "y": 343,
+   "term": "data structures"
+  },
+  {
+   "page": "44",
+   "y": 351,
+   "term": "Knuth"
+  },
+  {
+   "page": "44",
+   "y": 359,
+   "term": "HAMDANCE"
+  },
+  {
+   "page": "44",
+   "y": 367,
+   "term": "data structures"
+  },
+  {
+   "page": "44",
+   "y": 375,
+   "term": "dancing links"
+  },
+  {
+   "page": "45",
+   "y": 240,
+   "term": "SSHAM"
+  },
+  {
+   "page": "45",
+   "y": 247,
+   "term": "sparse-set"
+  },
+  {
+   "page": "45",
+   "y": 256,
+   "term": "SSBIDIHAM"
+  },
+  {
+   "page": "45",
+   "y": 263,
+   "term": "Duby"
+  },
+  {
+   "page": "45",
+   "y": 271,
+   "term": "Singmaster"
+  },
+  {
+   "page": "45",
+   "y": 279,
+   "term": "Löbbing"
+  },
+  {
+   "page": "45",
+   "y": 287,
+   "term": "Wegener"
+  },
+  {
+   "page": "45",
+   "y": 295,
+   "term": "BDD methods"
+  },
+  {
+   "page": "45",
+   "y": 303,
+   "term": "McKay"
+  },
+  {
+   "page": "45",
+   "y": 311,
+   "term": "Stertenbrink"
+  },
+  {
+   "page": "45",
+   "y": 319,
+   "term": "corner wedge"
+  },
+  {
+   "page": "45",
+   "y": 327,
+   "term": "Chalaturnyk"
+  },
+  {
+   "page": "45",
+   "y": 335,
+   "term": "Denef"
+  },
+  {
+   "page": "45",
+   "y": 343,
+   "term": "author"
+  },
+  {
+   "page": "45",
+   "y": 351,
+   "term": "transfer-matrix method"
+  },
+  {
+   "page": "45",
+   "y": 359,
+   "term": "dynamic programming"
+  },
+  {
+   "page": "45",
+   "y": 367,
+   "term": "grid graphs"
+  },
+  {
+   "page": "45",
+   "y": 375,
+   "term": "Stoyan"
+  },
+  {
+   "page": "45",
+   "y": 383,
+   "term": "Strehl"
+  },
+  {
+   "page": "45",
+   "y": 391,
+   "term": "Pettersson"
+  },
+  {
+   "page": "45",
+   "y": 399,
+   "term": "border structure, see marked involution"
+  },
+  {
+   "page": "45",
+   "y": 407,
+   "term": "Pönitz"
+  },
+  {
+   "page": "45",
+   "y": 415,
+   "term": "colorings"
+  },
+  {
+   "page": "45",
+   "y": 422,
+   "term": "independent sets"
+  },
+  {
+   "page": "45",
+   "y": 431,
+   "term": "acyclic orientations"
+  },
+  {
+   "page": "45",
+   "y": 438,
+   "term": "knight’s tours"
+  },
+  {
+   "page": "45",
+   "y": 446,
+   "term": "Elkies"
+  },
+  {
+   "page": "45",
+   "y": 454,
+   "term": "Knuth"
+  },
+  {
+   "page": "45",
+   "y": 462,
+   "term": "generating functions"
+  },
+  {
+   "page": "45",
+   "y": 470,
+   "term": "symmetry"
+  },
+  {
+   "page": "45",
+   "y": 478,
+   "term": "Euler"
+  },
+  {
+   "page": "45",
+   "y": 486,
+   "term": "de Ruiter"
+  },
+  {
+   "page": "46",
+   "y": 239,
+   "term": "OEIS"
+  },
+  {
+   "page": "46",
+   "y": 247,
+   "term": "Yang"
+  },
+  {
+   "page": "46",
+   "y": 255,
+   "term": "Du"
+  },
+  {
+   "page": "46",
+   "y": 263,
+   "term": "frontiers"
+  },
+  {
+   "page": "46",
+   "y": 271,
+   "term": "anti-frontiers"
+  },
+  {
+   "page": "46",
+   "y": 279,
+   "term": "equivalence classes"
+  },
+  {
+   "page": "46",
+   "y": 287,
+   "term": "mate tables"
+  },
+  {
+   "page": "46",
+   "y": 295,
+   "term": "tries"
+  },
+  {
+   "page": "46",
+   "y": 303,
+   "term": "rook’s tours"
+  },
+  {
+   "page": "46",
+   "y": 311,
+   "term": "grid graphs"
+  },
+  {
+   "page": "46",
+   "y": 319,
+   "term": "king’s tours"
+  },
+  {
+   "page": "46",
+   "y": 327,
+   "term": "triangular grid"
+  },
+  {
+   "page": "46",
+   "y": 336,
+   "term": "simplex"
+  },
+  {
+   "page": "46",
+   "y": 344,
+   "term": "OEIS"
+  },
+  {
+   "page": "46",
+   "y": 351,
+   "term": "Pönitz"
+  },
+  {
+   "page": "46",
+   "y": 359,
+   "term": "Whirling knight’s tours"
+  },
+  {
+   "page": "46",
+   "y": 367,
+   "term": "Bennett"
+  },
+  {
+   "page": "46",
+   "y": 375,
+   "term": "Jelliss"
+  },
+  {
+   "page": "46",
+   "y": 383,
+   "term": "Bidirected graphs"
+  },
+  {
+   "page": "46",
+   "y": 391,
+   "term": "Edmonds"
+  },
+  {
+   "page": "46",
+   "y": 399,
+   "term": "University of Michigan"
+  },
+  {
+   "page": "46",
+   "y": 407,
+   "term": "Kotzig"
+  },
+  {
+   "page": "46",
+   "y": 415,
+   "term": "perfect matching"
+  },
+  {
+   "page": "46",
+   "y": 423,
+   "term": "FHCP Challenge Set"
+  },
+  {
+   "page": "46",
+   "y": 431,
+   "term": "Haythorpe"
+  },
+  {
+   "page": "46",
+   "y": 439,
+   "term": "Flinders Hamiltonian Cycle Project"
+  },
+  {
+   "page": "46",
+   "y": 447,
+   "term": "Coudert"
+  },
+  {
+   "page": "46",
+   "y": 455,
+   "term": "Cohen"
+  },
+  {
+   "page": "47",
+   "y": 239,
+   "term": "Ohashi"
+  },
+  {
+   "page": "47",
+   "y": 247,
+   "term": "Soh"
+  },
+  {
+   "page": "47",
+   "y": 255,
+   "term": "Le Berre"
+  },
+  {
+   "page": "47",
+   "y": 263,
+   "term": "Nabeshima"
+  },
+  {
+   "page": "47",
+   "y": 271,
+   "term": "Banbara"
+  },
+  {
+   "page": "47",
+   "y": 279,
+   "term": "Inoue"
+  },
+  {
+   "page": "47",
+   "y": 287,
+   "term": "Tamura"
+  },
+  {
+   "page": "49",
+   "y": 239,
+   "term": "spanning"
+  },
+  {
+   "page": "49",
+   "y": 247,
+   "term": "Hamiltonian"
+  },
+  {
+   "page": "49",
+   "y": 255,
+   "term": "fourfold symmetry"
+  },
+  {
+   "page": "49",
+   "y": 263,
+   "term": "symmetry"
+  },
+  {
+   "page": "49",
+   "y": 271,
+   "term": "planar"
+  },
+  {
+   "page": "49",
+   "y": 279,
+   "term": "icosahedron"
+  },
+  {
+   "page": "49",
+   "y": 287,
+   "term": "concentric rings"
+  },
+  {
+   "page": "49",
+   "y": 295,
+   "term": "4-cube"
+  },
+  {
+   "page": "49",
+   "y": 303,
+   "term": "Gray binary code"
+  },
+  {
+   "page": "49",
+   "y": 311,
+   "term": "draw the graph"
+  },
+  {
+   "page": "49",
+   "y": 319,
+   "term": "unit-distance graph"
+  },
+  {
+   "page": "49",
+   "y": 327,
+   "term": "graph drawing"
+  },
+  {
+   "page": "49",
+   "y": 335,
+   "term": "dodecahedron"
+  },
+  {
+   "page": "49",
+   "y": 343,
+   "term": "Hamiltonian path"
+  },
+  {
+   "page": "49",
+   "y": 350,
+   "term": "generalized Petersen graph"
+  },
+  {
+   "page": "49",
+   "y": 359,
+   "term": "Petersen graph"
+  },
+  {
+   "page": "49",
+   "y": 367,
+   "term": "GP ( n, k )"
+  },
+  {
+   "page": "49",
+   "y": 375,
+   "term": "concentric-ring graph"
+  },
+  {
+   "page": "49",
+   "y": 383,
+   "term": "enumeration of Ham cycles"
+  },
+  {
+   "page": "49",
+   "y": 391,
+   "term": "one-in-three satisfiability problem"
+  },
+  {
+   "page": "49",
+   "y": 399,
+   "term": "NP-complete"
+  },
+  {
+   "page": "49",
+   "y": 407,
+   "term": "cubic graph"
+  },
+  {
+   "page": "49",
+   "y": 415,
+   "term": "satisfiable"
+  },
+  {
+   "page": "49",
+   "y": 423,
+   "term": "win"
+  },
+  {
+   "page": "49",
+   "y": 432,
+   "term": "K 2 , 1 , 1"
+  },
+  {
+   "page": "49",
+   "y": 440,
+   "term": "induced subgraph"
+  },
+  {
+   "page": "49",
+   "y": 447,
+   "term": "Wheatstone bridge"
+  },
+  {
+   "page": "49",
+   "y": 455,
+   "term": "literals"
+  },
+  {
+   "page": "49",
+   "y": 463,
+   "term": "clause gadget"
+  },
+  {
+   "page": "50",
+   "y": 239,
+   "term": "XOR gadget"
+  },
+  {
+   "page": "50",
+   "y": 247,
+   "term": "gadgets"
+  },
+  {
+   "page": "50",
+   "y": 255,
+   "term": "planar graph"
+  },
+  {
+   "page": "50",
+   "y": 263,
+   "term": "dual"
+  },
+  {
+   "page": "50",
+   "y": 271,
+   "term": "Kirkman"
+  },
+  {
+   "page": "50",
+   "y": 279,
+   "term": "planar graph"
+  },
+  {
+   "page": "50",
+   "y": 287,
+   "term": "faces"
+  },
+  {
+   "page": "50",
+   "y": 295,
+   "term": "dodecahedron"
+  },
+  {
+   "page": "50",
+   "y": 303,
+   "term": "cycle cover"
+  },
+  {
+   "page": "50",
+   "y": 311,
+   "term": "benchmarks"
+  },
+  {
+   "page": "50",
+   "y": 319,
+   "term": "perfectly Hamiltonian"
+  },
+  {
+   "page": "50",
+   "y": 327,
+   "term": "edge coloring"
+  },
+  {
+   "page": "50",
+   "y": 335,
+   "term": "decomposition, Hamiltonian"
+  },
+  {
+   "page": "50",
+   "y": 343,
+   "term": "cubic graphs"
+  },
+  {
+   "page": "50",
+   "y": 350,
+   "term": "Tutte gadget"
+  },
+  {
+   "page": "50",
+   "y": 359,
+   "term": "pentagonal prism"
+  },
+  {
+   "page": "50",
+   "y": 366,
+   "term": "generalized Petersen graphs"
+  },
+  {
+   "page": "50",
+   "y": 395,
+   "term": "c"
+  },
+  {
+   "page": "51",
+   "y": 239,
+   "term": "isomorphic"
+  },
+  {
+   "page": "51",
+   "y": 247,
+   "term": "Græco-Roman icosahedron"
+  },
+  {
+   "page": "51",
+   "y": 255,
+   "term": "British Museum"
+  },
+  {
+   "page": "51",
+   "y": 263,
+   "term": "Hamiltonian paths that aren’t cycles"
+  },
+  {
+   "page": "51",
+   "y": 271,
+   "term": "al-‘Adlı̄"
+  },
+  {
+   "page": "51",
+   "y": 279,
+   "term": "path diagrams"
+  },
+  {
+   "page": "51",
+   "y": 287,
+   "term": "weaves"
+  },
+  {
+   "page": "51",
+   "y": 295,
+   "term": "knot"
+  },
+  {
+   "page": "51",
+   "y": 303,
+   "term": "alternating knot diagrams"
+  },
+  {
+   "page": "51",
+   "y": 311,
+   "term": "Ibn Manı̄‘"
+  },
+  {
+   "page": "51",
+   "y": 320,
+   "term": "Rudrat.a"
+  },
+  {
+   "page": "51",
+   "y": 327,
+   "term": "sloka"
+  },
+  {
+   "page": "51",
+   "y": 335,
+   "term": "fractured English"
+  },
+  {
+   "page": "51",
+   "y": 343,
+   "term": "poem"
+  },
+  {
+   "page": "51",
+   "y": 350,
+   "term": "Chaturanga"
+  },
+  {
+   "page": "51",
+   "y": 359,
+   "term": "elephant"
+  },
+  {
+   "page": "51",
+   "y": 367,
+   "term": "( s, t ) -path: A path from vertex s to vertex"
+  },
+  {
+   "page": "51",
+   "y": 375,
+   "term": "elephant’s tours"
+  },
+  {
+   "page": "51",
+   "y": 383,
+   "term": "elephant digraph"
+  },
+  {
+   "page": "51",
+   "y": 391,
+   "term": "trunk moves"
+  },
+  {
+   "page": "51",
+   "y": 399,
+   "term": "quatrain"
+  },
+  {
+   "page": "51",
+   "y": 407,
+   "term": "nonsense verse"
+  },
+  {
+   "page": "51",
+   "y": 415,
+   "term": "Someshvara"
+  },
+  {
+   "page": "51",
+   "y": 423,
+   "term": "path diagrams"
+  },
+  {
+   "page": "51",
+   "y": 431,
+   "term": "Warnsdorf’s rule"
+  },
+  {
+   "page": "51",
+   "y": 536,
+   "term": "zXZ"
+  },
+  {
+   "page": "51",
+   "y": 547,
+   "term": "zXZ"
+  },
+  {
+   "page": "51",
+   "y": 559,
+   "term": "zXZ"
+  },
+  {
+   "page": "51",
+   "y": 570,
+   "term": "zXZ"
+  },
+  {
+   "page": "52",
+   "y": 239,
+   "term": "Randomize"
+  },
+  {
+   "page": "52",
+   "y": 247,
+   "term": "Ibn Manı̄‘"
+  },
+  {
+   "page": "52",
+   "y": 255,
+   "term": "al-‘Adlı̄"
+  },
+  {
+   "page": "52",
+   "y": 263,
+   "term": "Someshvara"
+  },
+  {
+   "page": "52",
+   "y": 271,
+   "term": "anti-Warnsdorf"
+  },
+  {
+   "page": "52",
+   "y": 280,
+   "term": "m × n knight graph: The SGB graph boar"
+  },
+  {
+   "page": "52",
+   "y": 288,
+   "term": "concentric-ring graphs"
+  },
+  {
+   "page": "52",
+   "y": 296,
+   "term": "generalized Petersen graphs"
+  },
+  {
+   "page": "52",
+   "y": 304,
+   "term": "Warnsdorf’s rule"
+  },
+  {
+   "page": "52",
+   "y": 312,
+   "term": "grid graph"
+  },
+  {
+   "page": "52",
+   "y": 320,
+   "term": "n -cube"
+  },
+  {
+   "page": "52",
+   "y": 329,
+   "term": "update ( u 1 , . . . , u t )"
+  },
+  {
+   "page": "52",
+   "y": 337,
+   "term": "Euler"
+  },
+  {
+   "page": "52",
+   "y": 344,
+   "term": "hash table"
+  },
+  {
+   "page": "52",
+   "y": 353,
+   "term": "linked lists"
+  },
+  {
+   "page": "52",
+   "y": 360,
+   "term": "null"
+  },
+  {
+   "page": "52",
+   "y": 368,
+   "term": "One-sided flips"
+  },
+  {
+   "page": "52",
+   "y": 376,
+   "term": "canonical form"
+  },
+  {
+   "page": "52",
+   "y": 384,
+   "term": "lollipop method, see one-sided flips"
+  },
+  {
+   "page": "52",
+   "y": 393,
+   "term": "cubic"
+  },
+  {
+   "page": "52",
+   "y": 401,
+   "term": "3-cube"
+  },
+  {
+   "page": "52",
+   "y": 409,
+   "term": "perfectly"
+  },
+  {
+   "page": "53",
+   "y": 239,
+   "term": "Cameron graph"
+  },
+  {
+   "page": "53",
+   "y": 247,
+   "term": "planar cubic graph"
+  },
+  {
+   "page": "53",
+   "y": 255,
+   "term": "involution: perm of order 2"
+  },
+  {
+   "page": "53",
+   "y": 263,
+   "term": "flips"
+  },
+  {
+   "page": "53",
+   "y": 271,
+   "term": "mate"
+  },
+  {
+   "page": "53",
+   "y": 279,
+   "term": "concentric-ring graphs"
+  },
+  {
+   "page": "53",
+   "y": 287,
+   "term": "generalized Petersen graphs"
+  },
+  {
+   "page": "53",
+   "y": 295,
+   "term": "Beluhov"
+  },
+  {
+   "page": "53",
+   "y": 303,
+   "term": "equivalent"
+  },
+  {
+   "page": "53",
+   "y": 311,
+   "term": "Forcibly Hamiltonian degrees"
+  },
+  {
+   "page": "53",
+   "y": 319,
+   "term": "degree seq of graph"
+  },
+  {
+   "page": "53",
+   "y": 327,
+   "term": "complete graph"
+  },
+  {
+   "page": "53",
+   "y": 335,
+   "term": "flips"
+  },
+  {
+   "page": "53",
+   "y": 343,
+   "term": "degree sequence"
+  },
+  {
+   "page": "53",
+   "y": 350,
+   "term": "Nash-Williams"
+  },
+  {
+   "page": "53",
+   "y": 359,
+   "term": "r -regular"
+  },
+  {
+   "page": "54",
+   "y": 239,
+   "term": "Erdős"
+  },
+  {
+   "page": "54",
+   "y": 247,
+   "term": "traceable"
+  },
+  {
+   "page": "54",
+   "y": 255,
+   "term": "nontraceable"
+  },
+  {
+   "page": "54",
+   "y": 263,
+   "term": "length"
+  },
+  {
+   "page": "54",
+   "y": 271,
+   "term": "knight graph"
+  },
+  {
+   "page": "54",
+   "y": 279,
+   "term": "circumference"
+  },
+  {
+   "page": "54",
+   "y": 287,
+   "term": "biconnected graph"
+  },
+  {
+   "page": "54",
+   "y": 295,
+   "term": "Moon"
+  },
+  {
+   "page": "54",
+   "y": 303,
+   "term": "Hamiltonian-connected"
+  },
+  {
+   "page": "54",
+   "y": 311,
+   "term": "Coxeter graph"
+  },
+  {
+   "page": "54",
+   "y": 319,
+   "term": "cubic graph"
+  },
+  {
+   "page": "54",
+   "y": 327,
+   "term": "automorphisms"
+  },
+  {
+   "page": "54",
+   "y": 335,
+   "term": "Sims table"
+  },
+  {
+   "page": "54",
+   "y": 343,
+   "term": "vertex-transitive graph"
+  },
+  {
+   "page": "54",
+   "y": 350,
+   "term": "edge-transitive graph"
+  },
+  {
+   "page": "54",
+   "y": 359,
+   "term": "hypohamiltonian graph"
+  },
+  {
+   "page": "54",
+   "y": 366,
+   "term": "cycle covers"
+  },
+  {
+   "page": "54",
+   "y": 374,
+   "term": "flower snark graph"
+  },
+  {
+   "page": "54",
+   "y": 382,
+   "term": "planar"
+  },
+  {
+   "page": "55",
+   "y": 239,
+   "term": "complete graph"
+  },
+  {
+   "page": "55",
+   "y": 248,
+   "term": "K n"
+  },
+  {
+   "page": "55",
+   "y": 255,
+   "term": "complete bipartite graph"
+  },
+  {
+   "page": "55",
+   "y": 264,
+   "term": "K m,n"
+  },
+  {
+   "page": "55",
+   "y": 272,
+   "term": "K l,m,n"
+  },
+  {
+   "page": "55",
+   "y": 280,
+   "term": "tripartite graph, complete"
+  },
+  {
+   "page": "55",
+   "y": 288,
+   "term": "3 × 10 knight graph"
+  },
+  {
+   "page": "55",
+   "y": 294,
+   "term": "MATE"
+  },
+  {
+   "page": "55",
+   "y": 302,
+   "term": "TRIG"
+  },
+  {
+   "page": "55",
+   "y": 310,
+   "term": "ACTIVE"
+  },
+  {
+   "page": "55",
+   "y": 318,
+   "term": "SAVE"
+  },
+  {
+   "page": "55",
+   "y": 327,
+   "term": "memory bounds"
+  },
+  {
+   "page": "55",
+   "y": 335,
+   "term": "unscramble"
+  },
+  {
+   "page": "55",
+   "y": 344,
+   "term": "complete graph K n"
+  },
+  {
+   "page": "55",
+   "y": 352,
+   "term": "binary"
+  },
+  {
+   "page": "55",
+   "y": 360,
+   "term": "Chvátal"
+  },
+  {
+   "page": "55",
+   "y": 368,
+   "term": "toughness"
+  },
+  {
+   "page": "55",
+   "y": 376,
+   "term": "disconnected"
+  },
+  {
+   "page": "55",
+   "y": 384,
+   "term": "cutsets: sets of vertices that disconnect a gr"
+  },
+  {
+   "page": "55",
+   "y": 392,
+   "term": "components"
+  },
+  {
+   "page": "55",
+   "y": 400,
+   "term": "complete graph"
+  },
+  {
+   "page": "55",
+   "y": 409,
+   "term": "K n"
+  },
+  {
+   "page": "55",
+   "y": 417,
+   "term": "K m,n"
+  },
+  {
+   "page": "55",
+   "y": 424,
+   "term": "Petersen graph"
+  },
+  {
+   "page": "55",
+   "y": 432,
+   "term": "rook graph K m K n"
+  },
+  {
+   "page": "55",
+   "y": 440,
+   "term": "SGB"
+  },
+  {
+   "page": "55",
+   "y": 449,
+   "term": "raman"
+  },
+  {
+   "page": "55",
+   "y": 456,
+   "term": "automorphisms"
+  },
+  {
+   "page": "56",
+   "y": 239,
+   "term": "Halin graph"
+  },
+  {
+   "page": "56",
+   "y": 247,
+   "term": "preorder"
+  },
+  {
+   "page": "56",
+   "y": 255,
+   "term": "regular q -gon"
+  },
+  {
+   "page": "56",
+   "y": 263,
+   "term": "nonintersecting chords"
+  },
+  {
+   "page": "56",
+   "y": 271,
+   "term": "chords"
+  },
+  {
+   "page": "56",
+   "y": 279,
+   "term": "planar"
+  },
+  {
+   "page": "56",
+   "y": 287,
+   "term": "isomorphic"
+  },
+  {
+   "page": "56",
+   "y": 295,
+   "term": "uniformly Hamiltonian"
+  },
+  {
+   "page": "56",
+   "y": 303,
+   "term": "Hamiltonian, uniformly"
+  },
+  {
+   "page": "56",
+   "y": 311,
+   "term": "nonintersecting chords"
+  },
+  {
+   "page": "56",
+   "y": 319,
+   "term": "pi, as random source"
+  },
+  {
+   "page": "56",
+   "y": 327,
+   "term": "regular 100-gon"
+  },
+  {
+   "page": "56",
+   "y": 335,
+   "term": "Halin graphs"
+  },
+  {
+   "page": "56",
+   "y": 343,
+   "term": "Hamiltonian path"
+  },
+  {
+   "page": "56",
+   "y": 350,
+   "term": "articulation point"
+  },
+  {
+   "page": "56",
+   "y": 359,
+   "term": "planar"
+  },
+  {
+   "page": "56",
+   "y": 366,
+   "term": "MRV heuristic"
+  },
+  {
+   "page": "56",
+   "y": 374,
+   "term": "branching"
+  },
+  {
+   "page": "56",
+   "y": 382,
+   "term": "benchmarks"
+  },
+  {
+   "page": "56",
+   "y": 390,
+   "term": "current graph"
+  },
+  {
+   "page": "56",
+   "y": 398,
+   "term": "visible vertices"
+  },
+  {
+   "page": "57",
+   "y": 239,
+   "term": "diagonal symmetry"
+  },
+  {
+   "page": "57",
+   "y": 247,
+   "term": "vertical symmetry"
+  },
+  {
+   "page": "57",
+   "y": 255,
+   "term": "axial symmetry"
+  },
+  {
+   "page": "57",
+   "y": 263,
+   "term": "Centrally symmetric"
+  },
+  {
+   "page": "57",
+   "y": 271,
+   "term": "giraffe tours"
+  },
+  {
+   "page": "57",
+   "y": 276,
+   "term": "◦"
+  },
+  {
+   "page": "57",
+   "y": 279,
+   "term": "symmetric under 90 rotation"
+  },
+  {
+   "page": "57",
+   "y": 287,
+   "term": "path diagrams"
+  },
+  {
+   "page": "57",
+   "y": 295,
+   "term": "knight’s tour"
+  },
+  {
+   "page": "57",
+   "y": 303,
+   "term": "bunch"
+  },
+  {
+   "page": "57",
+   "y": 311,
+   "term": "top-bottom reflection"
+  },
+  {
+   "page": "57",
+   "y": 319,
+   "term": "left-right reflection"
+  },
+  {
+   "page": "57",
+   "y": 327,
+   "term": "transpose"
+  },
+  {
+   "page": "57",
+   "y": 335,
+   "term": "Ratnākara"
+  },
+  {
+   "page": "57",
+   "y": 343,
+   "term": "canonical bunch"
+  },
+  {
+   "page": "57",
+   "y": 351,
+   "term": "bunch"
+  },
+  {
+   "page": "57",
+   "y": 359,
+   "term": "Burnside’s Lemma"
+  },
+  {
+   "page": "57",
+   "y": 367,
+   "term": "canonical bunches"
+  },
+  {
+   "page": "57",
+   "y": 375,
+   "term": "giraffe’s tour"
+  },
+  {
+   "page": "58",
+   "y": 239,
+   "term": "topological types"
+  },
+  {
+   "page": "58",
+   "y": 247,
+   "term": "al-‘Adlı̄"
+  },
+  {
+   "page": "58",
+   "y": 255,
+   "term": "knight graph"
+  },
+  {
+   "page": "58",
+   "y": 263,
+   "term": "equivalence classes"
+  },
+  {
+   "page": "58",
+   "y": 271,
+   "term": "rotation and/or reflection"
+  },
+  {
+   "page": "58",
+   "y": 279,
+   "term": "census"
+  },
+  {
+   "page": "58",
+   "y": 287,
+   "term": "diverse knight’s tours"
+  },
+  {
+   "page": "58",
+   "y": 295,
+   "term": "Jelliss"
+  },
+  {
+   "page": "58",
+   "y": 303,
+   "term": "angles of a knight move"
+  },
+  {
+   "page": "58",
+   "y": 311,
+   "term": "tarnished"
+  },
+  {
+   "page": "58",
+   "y": 319,
+   "term": "1:3 cuts"
+  },
+  {
+   "page": "58",
+   "y": 327,
+   "term": "1:2 cuts"
+  },
+  {
+   "page": "58",
+   "y": 335,
+   "term": "X cuts"
+  },
+  {
+   "page": "58",
+   "y": 343,
+   "term": "self-intersections"
+  },
+  {
+   "page": "58",
+   "y": 350,
+   "term": "Perpendicular cuts"
+  },
+  {
+   "page": "58",
+   "y": 359,
+   "term": "conjugate"
+  },
+  {
+   "page": "58",
+   "y": 366,
+   "term": "crossings, see intersections"
+  },
+  {
+   "page": "59",
+   "y": 239,
+   "term": "harlequinesque patterns"
+  },
+  {
+   "page": "59",
+   "y": 247,
+   "term": "eofill"
+  },
+  {
+   "page": "59",
+   "y": 255,
+   "term": "even-odd filling"
+  },
+  {
+   "page": "59",
+   "y": 263,
+   "term": "winding number"
+  },
+  {
+   "page": "59",
+   "y": 271,
+   "term": "swept area"
+  },
+  {
+   "page": "59",
+   "y": 279,
+   "term": "swept area"
+  },
+  {
+   "page": "59",
+   "y": 287,
+   "term": "Parmentier"
+  },
+  {
+   "page": "59",
+   "y": 295,
+   "term": "Hamilton’s graph"
+  },
+  {
+   "page": "59",
+   "y": 303,
+   "term": "1-configs"
+  },
+  {
+   "page": "59",
+   "y": 311,
+   "term": "m -configs"
+  },
+  {
+   "page": "59",
+   "y": 319,
+   "term": "dodecahedron graph"
+  },
+  {
+   "page": "59",
+   "y": 327,
+   "term": "m -classes"
+  },
+  {
+   "page": "59",
+   "y": 335,
+   "term": "involution"
+  },
+  {
+   "page": "59",
+   "y": 343,
+   "term": "marked involution"
+  },
+  {
+   "page": "59",
+   "y": 350,
+   "term": "recurrence relation"
+  },
+  {
+   "page": "60",
+   "y": 239,
+   "term": "asymptotic"
+  },
+  {
+   "page": "60",
+   "y": 247,
+   "term": "marked involutions"
+  },
+  {
+   "page": "60",
+   "y": 255,
+   "term": "involutions"
+  },
+  {
+   "page": "60",
+   "y": 262,
+   "term": "MATE table"
+  },
+  {
+   "page": "60",
+   "y": 271,
+   "term": "complete graph"
+  },
+  {
+   "page": "60",
+   "y": 279,
+   "term": "complete graph K n"
+  },
+  {
+   "page": "60",
+   "y": 287,
+   "term": "frontier"
+  },
+  {
+   "page": "60",
+   "y": 294,
+   "term": "FR"
+  },
+  {
+   "page": "60",
+   "y": 302,
+   "term": "IFR"
+  },
+  {
+   "page": "60",
+   "y": 310,
+   "term": "NBR"
+  },
+  {
+   "page": "60",
+   "y": 319,
+   "term": "traverse"
+  },
+  {
+   "page": "60",
+   "y": 327,
+   "term": "trie"
+  },
+  {
+   "page": "60",
+   "y": 335,
+   "term": "contribute()"
+  },
+  {
+   "page": "60",
+   "y": 342,
+   "term": "MATE table"
+  },
+  {
+   "page": "60",
+   "y": 351,
+   "term": "try( i, j )"
+  },
+  {
+   "page": "60",
+   "y": 359,
+   "term": "basic mate table"
+  },
+  {
+   "page": "60",
+   "y": 365,
+   "term": "BMATE table"
+  },
+  {
+   "page": "60",
+   "y": 375,
+   "term": "∆"
+  },
+  {
+   "page": "60",
+   "y": 383,
+   "term": "Stanford GraphBase"
+  },
+  {
+   "page": "60",
+   "y": 391,
+   "term": "m × n knight graph"
+  },
+  {
+   "page": "60",
+   "y": 399,
+   "term": "board graphs"
+  },
+  {
+   "page": "60",
+   "y": 407,
+   "term": "contribute()"
+  },
+  {
+   "page": "60",
+   "y": 416,
+   "term": "try ( i, j )"
+  },
+  {
+   "page": "60",
+   "y": 424,
+   "term": "lexicographically smallest"
+  },
+  {
+   "page": "60",
+   "y": 432,
+   "term": "knight graph"
+  },
+  {
+   "page": "60",
+   "y": 440,
+   "term": "frontier"
+  },
+  {
+   "page": "61",
+   "y": 239,
+   "term": "periodic knight’s tour"
+  },
+  {
+   "page": "61",
+   "y": 247,
+   "term": "preorder"
+  },
+  {
+   "page": "61",
+   "y": 255,
+   "term": "trie, compressed"
+  },
+  {
+   "page": "61",
+   "y": 263,
+   "term": "compression"
+  },
+  {
+   "page": "61",
+   "y": 271,
+   "term": "analysis of algorithms"
+  },
+  {
+   "page": "61",
+   "y": 279,
+   "term": "compact trie"
+  },
+  {
+   "page": "61",
+   "y": 287,
+   "term": "marked involutions"
+  },
+  {
+   "page": "61",
+   "y": 295,
+   "term": "octabyte"
+  },
+  {
+   "page": "61",
+   "y": 303,
+   "term": "data structures"
+  },
+  {
+   "page": "61",
+   "y": 311,
+   "term": "RAM"
+  },
+  {
+   "page": "61",
+   "y": 319,
+   "term": "Hamiltonian paths"
+  },
+  {
+   "page": "61",
+   "y": 327,
+   "term": "induced graph"
+  },
+  {
+   "page": "61",
+   "y": 335,
+   "term": "Petersen graph"
+  },
+  {
+   "page": "61",
+   "y": 343,
+   "term": "RAM"
+  },
+  {
+   "page": "61",
+   "y": 350,
+   "term": "memory, random access"
+  },
+  {
+   "page": "61",
+   "y": 359,
+   "term": "graph of knight moves"
+  },
+  {
+   "page": "61",
+   "y": 366,
+   "term": "generating function"
+  },
+  {
+   "page": "61",
+   "y": 374,
+   "term": "open"
+  },
+  {
+   "page": "62",
+   "y": 239,
+   "term": "tournament"
+  },
+  {
+   "page": "62",
+   "y": 247,
+   "term": "football scores"
+  },
+  {
+   "page": "62",
+   "y": 255,
+   "term": "Stanford GraphBase"
+  },
+  {
+   "page": "62",
+   "y": 263,
+   "term": "online"
+  },
+  {
+   "page": "62",
+   "y": 271,
+   "term": "orient the edges"
+  },
+  {
+   "page": "62",
+   "y": 279,
+   "term": "n -cube"
+  },
+  {
+   "page": "62",
+   "y": 287,
+   "term": "parity"
+  },
+  {
+   "page": "62",
+   "y": 295,
+   "term": "permutations"
+  },
+  {
+   "page": "62",
+   "y": 303,
+   "term": "Stappers"
+  },
+  {
+   "page": "62",
+   "y": 311,
+   "term": "Chess moves"
+  },
+  {
+   "page": "62",
+   "y": 319,
+   "term": "bishop"
+  },
+  {
+   "page": "62",
+   "y": 327,
+   "term": "king"
+  },
+  {
+   "page": "62",
+   "y": 335,
+   "term": "knight"
+  },
+  {
+   "page": "62",
+   "y": 343,
+   "term": "queen"
+  },
+  {
+   "page": "62",
+   "y": 350,
+   "term": "rook"
+  },
+  {
+   "page": "63",
+   "y": 239,
+   "term": "unique cycle"
+  },
+  {
+   "page": "63",
+   "y": 248,
+   "term": "NE ( m, n )"
+  },
+  {
+   "page": "63",
+   "y": 256,
+   "term": "m × n torus"
+  },
+  {
+   "page": "63",
+   "y": 264,
+   "term": "Shift and save or bump"
+  },
+  {
+   "page": "63",
+   "y": 273,
+   "term": "SB ( m, n )"
+  },
+  {
+   "page": "63",
+   "y": 281,
+   "term": "m -ary strings"
+  },
+  {
+   "page": "63",
+   "y": 289,
+   "term": "self-loops"
+  },
+  {
+   "page": "63",
+   "y": 297,
+   "term": "counterclockwise"
+  },
+  {
+   "page": "63",
+   "y": 305,
+   "term": "pivot point"
+  },
+  {
+   "page": "63",
+   "y": 313,
+   "term": "plumb-line"
+  },
+  {
+   "page": "63",
+   "y": 321,
+   "term": "symmetrical"
+  },
+  {
+   "page": "63",
+   "y": 329,
+   "term": "angular velocity"
+  },
+  {
+   "page": "63",
+   "y": 337,
+   "term": "whirling knight’s tour"
+  },
+  {
+   "page": "63",
+   "y": 344,
+   "term": "coils"
+  },
+  {
+   "page": "64",
+   "y": 239,
+   "term": "whirling king’s tour"
+  },
+  {
+   "page": "64",
+   "y": 247,
+   "term": "symmetries"
+  },
+  {
+   "page": "64",
+   "y": 255,
+   "term": "bidirected path"
+  },
+  {
+   "page": "64",
+   "y": 263,
+   "term": "trail"
+  },
+  {
+   "page": "64",
+   "y": 271,
+   "term": "bidirected graph"
+  },
+  {
+   "page": "64",
+   "y": 279,
+   "term": "complete bidirected graph"
+  },
+  {
+   "page": "64",
+   "y": 287,
+   "term": "extroverted edges"
+  },
+  {
+   "page": "64",
+   "y": 295,
+   "term": "fers"
+  },
+  {
+   "page": "64",
+   "y": 303,
+   "term": "alfil"
+  },
+  {
+   "page": "64",
+   "y": 311,
+   "term": "digraph"
+  },
+  {
+   "page": "64",
+   "y": 319,
+   "term": "directed graphs"
+  },
+  {
+   "page": "64",
+   "y": 327,
+   "term": "strictly alternating Hamiltonian cycles"
+  },
+  {
+   "page": "64",
+   "y": 335,
+   "term": "whirling"
+  },
+  {
+   "page": "64",
+   "y": 343,
+   "term": "counterclockwise"
+  },
+  {
+   "page": "64",
+   "y": 350,
+   "term": "Stanford GraphBase"
+  },
+  {
+   "page": "64",
+   "y": 359,
+   "term": "digraph, representation of"
+  },
+  {
+   "page": "64",
+   "y": 366,
+   "term": "linked list"
+  },
+  {
+   "page": "64",
+   "y": 374,
+   "term": "arc node"
+  },
+  {
+   "page": "64",
+   "y": 382,
+   "term": "TIP( a )"
+  },
+  {
+   "page": "64",
+   "y": 390,
+   "term": "NEXT( a )"
+  },
+  {
+   "page": "65",
+   "y": 239,
+   "term": "length l"
+  },
+  {
+   "page": "65",
+   "y": 246,
+   "term": "LEN( a )"
+  },
+  {
+   "page": "65",
+   "y": 255,
+   "term": "bidigraph, representation of"
+  },
+  {
+   "page": "65",
+   "y": 262,
+   "term": "LEN field"
+  },
+  {
+   "page": "65",
+   "y": 271,
+   "term": "Hamiltonian matching"
+  },
+  {
+   "page": "65",
+   "y": 279,
+   "term": "unscramble"
+  },
+  {
+   "page": "65",
+   "y": 287,
+   "term": "Hamiltonian path"
+  },
+  {
+   "page": "65",
+   "y": 295,
+   "term": "Hamiltonian paths of a bidigraph"
+  },
+  {
+   "page": "65",
+   "y": 303,
+   "term": "dynamic enumeration"
+  },
+  {
+   "page": "65",
+   "y": 311,
+   "term": "grid moves"
+  },
+  {
+   "page": "65",
+   "y": 320,
+   "term": "knight + wazir tour"
+  },
+  {
+   "page": "66",
+   "y": 239,
+   "term": "complemented brackets, see switching equiva"
+  },
+  {
+   "page": "66",
+   "y": 247,
+   "term": "switching equivalent"
+  },
+  {
+   "page": "66",
+   "y": 255,
+   "term": "canonical"
+  },
+  {
+   "page": "66",
+   "y": 263,
+   "term": "directed"
+  },
+  {
+   "page": "66",
+   "y": 271,
+   "term": "cyclic"
+  },
+  {
+   "page": "66",
+   "y": 279,
+   "term": "bireachable"
+  },
+  {
+   "page": "66",
+   "y": 287,
+   "term": "strongly connected"
+  },
+  {
+   "page": "66",
+   "y": 295,
+   "term": "equivalence relation"
+  },
+  {
+   "page": "66",
+   "y": 303,
+   "term": "Oriented grids"
+  },
+  {
+   "page": "66",
+   "y": 311,
+   "term": "balanced digraph"
+  },
+  {
+   "page": "66",
+   "y": 319,
+   "term": "always-turn"
+  },
+  {
+   "page": "66",
+   "y": 327,
+   "term": "maybe-turn"
+  },
+  {
+   "page": "66",
+   "y": 335,
+   "term": "parity"
+  },
+  {
+   "page": "67",
+   "y": 239,
+   "term": "Manhattan digrid"
+  },
+  {
+   "page": "67",
+   "y": 247,
+   "term": "digrids"
+  },
+  {
+   "page": "67",
+   "y": 257,
+   "term": "1̄"
+  },
+  {
+   "page": "67",
+   "y": 264,
+   "term": "trails"
+  },
+  {
+   "page": "67",
+   "y": 272,
+   "term": "paths"
+  },
+  {
+   "page": "67",
+   "y": 280,
+   "term": "Hamiltonian path"
+  },
+  {
+   "page": "67",
+   "y": 288,
+   "term": "infinite Hamiltonian path"
+  },
+  {
+   "page": "67",
+   "y": 296,
+   "term": "Eulerian trail"
+  },
+  {
+   "page": "67",
+   "y": 304,
+   "term": "grid"
+  },
+  {
+   "page": "67",
+   "y": 312,
+   "term": "torus"
+  },
+  {
+   "page": "67",
+   "y": 320,
+   "term": "skinny polyominoes"
+  },
+  {
+   "page": "67",
+   "y": 328,
+   "term": "polyominoes"
+  },
+  {
+   "page": "67",
+   "y": 336,
+   "term": "pi, as source"
+  },
+  {
+   "page": "67",
+   "y": 344,
+   "term": "spanning trees"
+  },
+  {
+   "page": "68",
+   "y": 239,
+   "term": "doubly periodic function"
+  },
+  {
+   "page": "68",
+   "y": 247,
+   "term": "asymptotically"
+  },
+  {
+   "page": "68",
+   "y": 255,
+   "term": "Catalan’s constant"
+  },
+  {
+   "page": "68",
+   "y": 263,
+   "term": "at-least-one"
+  },
+  {
+   "page": "68",
+   "y": 271,
+   "term": "at-most-one"
+  },
+  {
+   "page": "68",
+   "y": 280,
+   "term": "langford ( n )"
+  },
+  {
+   "page": "68",
+   "y": 288,
+   "term": "CEGAR cuts"
+  },
+  {
+   "page": "68",
+   "y": 296,
+   "term": "cycle cover"
+  },
+  {
+   "page": "68",
+   "y": 304,
+   "term": "merging"
+  },
+  {
+   "page": "68",
+   "y": 312,
+   "term": "mergeable"
+  },
+  {
+   "page": "68",
+   "y": 320,
+   "term": "complete k -partite graph"
+  },
+  {
+   "page": "68",
+   "y": 328,
+   "term": "grid graph"
+  },
+  {
+   "page": "68",
+   "y": 336,
+   "term": "triangular grid"
+  },
+  {
+   "page": "68",
+   "y": 344,
+   "term": "n -cube"
+  },
+  {
+   "page": "68",
+   "y": 352,
+   "term": "non-tough"
+  },
+  {
+   "page": "69",
+   "y": 239,
+   "term": "bipartite"
+  },
+  {
+   "page": "69",
+   "y": 247,
+   "term": "exact cover problem"
+  },
+  {
+   "page": "69",
+   "y": 255,
+   "term": "knight graph"
+  },
+  {
+   "page": "69",
+   "y": 263,
+   "term": "step matrix"
+  },
+  {
+   "page": "69",
+   "y": 268,
+   "term": "◦"
+  },
+  {
+   "page": "69",
+   "y": 272,
+   "term": "rotated 180"
+  },
+  {
+   "page": "69",
+   "y": 279,
+   "term": "near symmetry"
+  },
+  {
+   "page": "69",
+   "y": 287,
+   "term": "Bergholtian symmetry, partial"
+  },
+  {
+   "page": "69",
+   "y": 295,
+   "term": "Carpenter"
+  },
+  {
+   "page": "69",
+   "y": 303,
+   "term": "Sierpiński gasket graph"
+  },
+  {
+   "page": "69",
+   "y": 311,
+   "term": "meander frieze"
+  },
+  {
+   "page": "69",
+   "y": 319,
+   "term": "frieze"
+  },
+  {
+   "page": "69",
+   "y": 327,
+   "term": "Greek vases"
+  },
+  {
+   "page": "69",
+   "y": 335,
+   "term": "vases"
+  },
+  {
+   "page": "69",
+   "y": 343,
+   "term": "Geometric"
+  },
+  {
+   "page": "69",
+   "y": 351,
+   "term": "Dipylon Amphora"
+  },
+  {
+   "page": "69",
+   "y": 359,
+   "term": "margins"
+  },
+  {
+   "page": "69",
+   "y": 367,
+   "term": "parity"
+  },
+  {
+   "page": "69",
+   "y": 375,
+   "term": "reduced"
+  },
+  {
+   "page": "69",
+   "y": 383,
+   "term": "symmetric"
+  },
+  {
+   "page": "69",
+   "y": 391,
+   "term": "periodic"
+  },
+  {
+   "page": "69",
+   "y": 399,
+   "term": "automorphisms"
+  },
+  {
+   "page": "69",
+   "y": 407,
+   "term": "fourfold symmetry"
+  },
+  {
+   "page": "69",
+   "y": 415,
+   "term": "torus"
+  },
+  {
+   "page": "69",
+   "y": 423,
+   "term": "3D knight’s tours"
+  },
+  {
+   "page": "69",
+   "y": 431,
+   "term": "knight graph"
+  },
+  {
+   "page": "70",
+   "y": 239,
+   "term": "complement"
+  },
+  {
+   "page": "70",
+   "y": 247,
+   "term": "central symmetry"
+  },
+  {
+   "page": "70",
+   "y": 255,
+   "term": "fully symmetric"
+  },
+  {
+   "page": "70",
+   "y": 263,
+   "term": "Grabarchuk graph"
+  },
+  {
+   "page": "70",
+   "y": 271,
+   "term": "Euclidean distance"
+  },
+  {
+   "page": "70",
+   "y": 279,
+   "term": "unit-distance graph, 3D"
+  },
+  {
+   "page": "70",
+   "y": 287,
+   "term": "bipartite"
+  },
+  {
+   "page": "70",
+   "y": 295,
+   "term": "regular"
+  },
+  {
+   "page": "70",
+   "y": 303,
+   "term": "automorphisms"
+  },
+  {
+   "page": "70",
+   "y": 311,
+   "term": "Hamiltonian decomposition"
+  },
+  {
+   "page": "70",
+   "y": 319,
+   "term": "r -regular graph"
+  },
+  {
+   "page": "70",
+   "y": 327,
+   "term": "Hamilton decomposable"
+  },
+  {
+   "page": "70",
+   "y": 335,
+   "term": "K 2 n +1"
+  },
+  {
+   "page": "70",
+   "y": 343,
+   "term": "torus grid"
+  },
+  {
+   "page": "70",
+   "y": 351,
+   "term": "distributive law"
+  },
+  {
+   "page": "70",
+   "y": 359,
+   "term": "regular digraph"
+  },
+  {
+   "page": "70",
+   "y": 367,
+   "term": "symmetric digraph"
+  },
+  {
+   "page": "70",
+   "y": 375,
+   "term": "5-cube"
+  },
+  {
+   "page": "70",
+   "y": 383,
+   "term": "Wolf"
+  },
+  {
+   "page": "70",
+   "y": 390,
+   "term": "chessboard"
+  },
+  {
+   "page": "72",
+   "y": 239,
+   "term": "AUBREY"
+  },
+  {
+   "page": "72",
+   "y": 247,
+   "term": "Hamilton paths"
+  },
+  {
+   "page": "72",
+   "y": 255,
+   "term": "Rote"
+  },
+  {
+   "page": "72",
+   "y": 263,
+   "term": "inscribed cubes and tetrahedra"
+  },
+  {
+   "page": "72",
+   "y": 271,
+   "term": "Brückner"
+  },
+  {
+   "page": "72",
+   "y": 279,
+   "term": "historical notes"
+  },
+  {
+   "page": "72",
+   "y": 287,
+   "term": "Kowalewski"
+  },
+  {
+   "page": "72",
+   "y": 295,
+   "term": "Du Val"
+  },
+  {
+   "page": "72",
+   "y": 303,
+   "term": "threefold symmetries"
+  },
+  {
+   "page": "72",
+   "y": 311,
+   "term": "stereographic projection"
+  },
+  {
+   "page": "72",
+   "y": 319,
+   "term": "sphere"
+  },
+  {
+   "page": "73",
+   "y": 239,
+   "term": "complex plane"
+  },
+  {
+   "page": "73",
+   "y": 247,
+   "term": "golden ratio φ"
+  },
+  {
+   "page": "73",
+   "y": 255,
+   "term": "Gerbracht"
+  },
+  {
+   "page": "74",
+   "y": 239,
+   "term": "generating functions"
+  },
+  {
+   "page": "74",
+   "y": 247,
+   "term": "Lucas number"
+  },
+  {
+   "page": "74",
+   "y": 255,
+   "term": "Fibonacci numbers"
+  },
+  {
+   "page": "74",
+   "y": 263,
+   "term": "Schwenk"
+  },
+  {
+   "page": "74",
+   "y": 271,
+   "term": "planar"
+  },
+  {
+   "page": "74",
+   "y": 279,
+   "term": "triconnected"
+  },
+  {
+   "page": "74",
+   "y": 287,
+   "term": "Garey"
+  },
+  {
+   "page": "74",
+   "y": 295,
+   "term": "Johnson"
+  },
+  {
+   "page": "74",
+   "y": 303,
+   "term": "Tarjan"
+  },
+  {
+   "page": "74",
+   "y": 311,
+   "term": "isomorphic"
+  },
+  {
+   "page": "74",
+   "y": 319,
+   "term": "Petersen graph"
+  },
+  {
+   "page": "74",
+   "y": 327,
+   "term": "Giridhar"
+  },
+  {
+   "page": "74",
+   "y": 335,
+   "term": "Hamiltonian path"
+  },
+  {
+   "page": "75",
+   "y": 239,
+   "term": "Historical notes"
+  },
+  {
+   "page": "75",
+   "y": 247,
+   "term": "Hamilton"
+  },
+  {
+   "page": "75",
+   "y": 255,
+   "term": "Grinberg"
+  },
+  {
+   "page": "75",
+   "y": 263,
+   "term": "Faulkner"
+  },
+  {
+   "page": "75",
+   "y": 271,
+   "term": "Younger"
+  },
+  {
+   "page": "75",
+   "y": 279,
+   "term": "cyclically 5-connected"
+  },
+  {
+   "page": "75",
+   "y": 287,
+   "term": "automorphisms"
+  },
+  {
+   "page": "75",
+   "y": 295,
+   "term": "gadget"
+  },
+  {
+   "page": "75",
+   "y": 303,
+   "term": "Kirkman"
+  },
+  {
+   "page": "75",
+   "y": 311,
+   "term": "Faulkner"
+  },
+  {
+   "page": "75",
+   "y": 319,
+   "term": "Younger"
+  },
+  {
+   "page": "75",
+   "y": 327,
+   "term": "Grinberg"
+  },
+  {
+   "page": "75",
+   "y": 335,
+   "term": "3-cube"
+  },
+  {
+   "page": "75",
+   "y": 343,
+   "term": "Grinberg"
+  },
+  {
+   "page": "75",
+   "y": 350,
+   "term": "Historical notes"
+  },
+  {
+   "page": "75",
+   "y": 359,
+   "term": "r -regular graph"
+  },
+  {
+   "page": "75",
+   "y": 366,
+   "term": "“Star of David” graph"
+  },
+  {
+   "page": "76",
+   "y": 239,
+   "term": "P1F"
+  },
+  {
+   "page": "76",
+   "y": 247,
+   "term": "1-factors"
+  },
+  {
+   "page": "76",
+   "y": 255,
+   "term": "perfect matchings"
+  },
+  {
+   "page": "76",
+   "y": 263,
+   "term": "Kotzig"
+  },
+  {
+   "page": "76",
+   "y": 271,
+   "term": "Fiedler"
+  },
+  {
+   "page": "76",
+   "y": 279,
+   "term": "Labelle"
+  },
+  {
+   "page": "76",
+   "y": 287,
+   "term": "strongly H graphs, see perfectly H graphs"
+  },
+  {
+   "page": "76",
+   "y": 295,
+   "term": "Rosa"
+  },
+  {
+   "page": "76",
+   "y": 303,
+   "term": "Halin graphs"
+  },
+  {
+   "page": "76",
+   "y": 311,
+   "term": "generalized Petersen graphs"
+  },
+  {
+   "page": "76",
+   "y": 319,
+   "term": "Historical notes"
+  },
+  {
+   "page": "76",
+   "y": 327,
+   "term": "isthmus"
+  },
+  {
+   "page": "76",
+   "y": 335,
+   "term": "bridge"
+  },
+  {
+   "page": "76",
+   "y": 343,
+   "term": "cyclically 2-connected"
+  },
+  {
+   "page": "76",
+   "y": 351,
+   "term": "bridge, wheatstone"
+  },
+  {
+   "page": "76",
+   "y": 359,
+   "term": "Tait"
+  },
+  {
+   "page": "76",
+   "y": 367,
+   "term": "cyclically 3-connected"
+  },
+  {
+   "page": "76",
+   "y": 375,
+   "term": "Four Color Theorem"
+  },
+  {
+   "page": "76",
+   "y": 383,
+   "term": "Tutte"
+  },
+  {
+   "page": "76",
+   "y": 391,
+   "term": "Barnette"
+  },
+  {
+   "page": "76",
+   "y": 399,
+   "term": "Bosák"
+  },
+  {
+   "page": "76",
+   "y": 407,
+   "term": "Lederberg"
+  },
+  {
+   "page": "76",
+   "y": 415,
+   "term": "Holton"
+  },
+  {
+   "page": "76",
+   "y": 423,
+   "term": "McKay"
+  },
+  {
+   "page": "76",
+   "y": 431,
+   "term": "Kardoš"
+  },
+  {
+   "page": "76",
+   "y": 439,
+   "term": "fullerene graphs"
+  },
+  {
+   "page": "76",
+   "y": 447,
+   "term": "author"
+  },
+  {
+   "page": "76",
+   "y": 455,
+   "term": "3D-printed"
+  },
+  {
+   "page": "76",
+   "y": 463,
+   "term": "all Hamiltonian paths"
+  },
+  {
+   "page": "76",
+   "y": 471,
+   "term": "rank"
+  },
+  {
+   "page": "76",
+   "y": 479,
+   "term": "Tait"
+  },
+  {
+   "page": "77",
+   "y": 239,
+   "term": "Flye Sainte-Marie"
+  },
+  {
+   "page": "77",
+   "y": 247,
+   "term": "open"
+  },
+  {
+   "page": "77",
+   "y": 256,
+   "term": "Rudrat.a"
+  },
+  {
+   "page": "77",
+   "y": 263,
+   "term": "poetic license"
+  },
+  {
+   "page": "77",
+   "y": 271,
+   "term": "Murray"
+  },
+  {
+   "page": "77",
+   "y": 279,
+   "term": "silver general"
+  },
+  {
+   "page": "77",
+   "y": 287,
+   "term": "shōgi"
+  },
+  {
+   "page": "77",
+   "y": 295,
+   "term": "Japanese chess"
+  },
+  {
+   "page": "78",
+   "y": 239,
+   "term": "directed graphs"
+  },
+  {
+   "page": "78",
+   "y": 247,
+   "term": "ZDD"
+  },
+  {
+   "page": "78",
+   "y": 255,
+   "term": "oriented cycles"
+  },
+  {
+   "page": "78",
+   "y": 263,
+   "term": "generating function"
+  },
+  {
+   "page": "79",
+   "y": 240,
+   "term": "Rudrat.a"
+  },
+  {
+   "page": "79",
+   "y": 247,
+   "term": "open tour"
+  },
+  {
+   "page": "79",
+   "y": 255,
+   "term": "closed tours"
+  },
+  {
+   "page": "79",
+   "y": 263,
+   "term": "Ibn Manı̄‘"
+  },
+  {
+   "page": "79",
+   "y": 271,
+   "term": "Murthy"
+  },
+  {
+   "page": "79",
+   "y": 281,
+   "term": "Rudrat.a"
+  },
+  {
+   "page": "79",
+   "y": 287,
+   "term": "Ratnākara"
+  },
+  {
+   "page": "79",
+   "y": 295,
+   "term": "Deśika"
+  },
+  {
+   "page": "79",
+   "y": 303,
+   "term": "de Jaenisch"
+  },
+  {
+   "page": "79",
+   "y": 311,
+   "term": "von Warnsdorf"
+  },
+  {
+   "page": "80",
+   "y": 239,
+   "term": "backtrack algorithm"
+  },
+  {
+   "page": "80",
+   "y": 247,
+   "term": "convex triangular grid graphs"
+  },
+  {
+   "page": "80",
+   "y": 255,
+   "term": "SGB"
+  },
+  {
+   "page": "80",
+   "y": 264,
+   "term": "simplex"
+  },
+  {
+   "page": "80",
+   "y": 272,
+   "term": "dual"
+  },
+  {
+   "page": "80",
+   "y": 279,
+   "term": "triangular faces"
+  },
+  {
+   "page": "80",
+   "y": 287,
+   "term": "convex polygon"
+  },
+  {
+   "page": "80",
+   "y": 295,
+   "term": "Gray binary code"
+  },
+  {
+   "page": "80",
+   "y": 303,
+   "term": "delta sequence"
+  },
+  {
+   "page": "80",
+   "y": 311,
+   "term": "ruler function ρ"
+  },
+  {
+   "page": "81",
+   "y": 239,
+   "term": "Warnsdorf’s rule"
+  },
+  {
+   "page": "81",
+   "y": 247,
+   "term": "next-to-rightmost 1"
+  },
+  {
+   "page": "81",
+   "y": 255,
+   "term": "Warnsdorf paths"
+  },
+  {
+   "page": "81",
+   "y": 263,
+   "term": "Li"
+  },
+  {
+   "page": "81",
+   "y": 271,
+   "term": "author"
+  },
+  {
+   "page": "81",
+   "y": 279,
+   "term": "random 32-bit weight"
+  },
+  {
+   "page": "81",
+   "y": 287,
+   "term": "long hash code"
+  },
+  {
+   "page": "81",
+   "y": 295,
+   "term": "3-cube"
+  },
+  {
+   "page": "81",
+   "y": 303,
+   "term": "mates"
+  },
+  {
+   "page": "82",
+   "y": 239,
+   "term": "Historical notes"
+  },
+  {
+   "page": "82",
+   "y": 247,
+   "term": "Smith"
+  },
+  {
+   "page": "82",
+   "y": 255,
+   "term": "Tutte"
+  },
+  {
+   "page": "82",
+   "y": 263,
+   "term": "Thomason"
+  },
+  {
+   "page": "82",
+   "y": 271,
+   "term": "Cameron"
+  },
+  {
+   "page": "82",
+   "y": 279,
+   "term": "Krawczyk"
+  },
+  {
+   "page": "82",
+   "y": 287,
+   "term": "Stappers"
+  },
+  {
+   "page": "82",
+   "y": 295,
+   "term": "generating function"
+  },
+  {
+   "page": "82",
+   "y": 303,
+   "term": "Zhong"
+  },
+  {
+   "page": "83",
+   "y": 239,
+   "term": "Bondy"
+  },
+  {
+   "page": "83",
+   "y": 247,
+   "term": "Murty"
+  },
+  {
+   "page": "83",
+   "y": 255,
+   "term": "isolated vertices"
+  },
+  {
+   "page": "83",
+   "y": 263,
+   "term": "Chvátal"
+  },
+  {
+   "page": "83",
+   "y": 271,
+   "term": "Bondy"
+  },
+  {
+   "page": "83",
+   "y": 279,
+   "term": "flip"
+  },
+  {
+   "page": "83",
+   "y": 287,
+   "term": "degree sequence"
+  },
+  {
+   "page": "83",
+   "y": 295,
+   "term": "forcibly Hamiltonian"
+  },
+  {
+   "page": "83",
+   "y": 303,
+   "term": "graphical"
+  },
+  {
+   "page": "84",
+   "y": 239,
+   "term": "degree sequence"
+  },
+  {
+   "page": "84",
+   "y": 247,
+   "term": "components"
+  },
+  {
+   "page": "85",
+   "y": 239,
+   "term": "articulation point"
+  },
+  {
+   "page": "85",
+   "y": 247,
+   "term": "components"
+  },
+  {
+   "page": "85",
+   "y": 255,
+   "term": "articulation point"
+  },
+  {
+   "page": "85",
+   "y": 263,
+   "term": "bicomponent"
+  },
+  {
+   "page": "85",
+   "y": 271,
+   "term": "traceable"
+  },
+  {
+   "page": "85",
+   "y": 279,
+   "term": "Historical notes"
+  },
+  {
+   "page": "85",
+   "y": 287,
+   "term": "Erdős"
+  },
+  {
+   "page": "85",
+   "y": 295,
+   "term": "Gallai"
+  },
+  {
+   "page": "85",
+   "y": 303,
+   "term": "Faudree"
+  },
+  {
+   "page": "85",
+   "y": 311,
+   "term": "Schelp"
+  },
+  {
+   "page": "85",
+   "y": 319,
+   "term": "Woodall"
+  },
+  {
+   "page": "85",
+   "y": 327,
+   "term": "cubic graphs"
+  },
+  {
+   "page": "85",
+   "y": 335,
+   "term": "perfectly Hamiltonian"
+  },
+  {
+   "page": "85",
+   "y": 343,
+   "term": "Coxeter"
+  },
+  {
+   "page": "85",
+   "y": 350,
+   "term": "miracle"
+  },
+  {
+   "page": "86",
+   "y": 239,
+   "term": "Historical notes"
+  },
+  {
+   "page": "86",
+   "y": 247,
+   "term": "Tutte"
+  },
+  {
+   "page": "86",
+   "y": 255,
+   "term": "Coxeter"
+  },
+  {
+   "page": "86",
+   "y": 263,
+   "term": "fractional linear transformation"
+  },
+  {
+   "page": "86",
+   "y": 271,
+   "term": "Beluhov"
+  },
+  {
+   "page": "86",
+   "y": 279,
+   "term": "generating functions"
+  },
+  {
+   "page": "86",
+   "y": 287,
+   "term": "ternary sequences"
+  },
+  {
+   "page": "86",
+   "y": 295,
+   "term": "bipartite"
+  },
+  {
+   "page": "86",
+   "y": 303,
+   "term": "Historical notes"
+  },
+  {
+   "page": "86",
+   "y": 311,
+   "term": "Demoucron"
+  },
+  {
+   "page": "86",
+   "y": 319,
+   "term": "Malgrange"
+  },
+  {
+   "page": "86",
+   "y": 327,
+   "term": "Pertuiset"
+  },
+  {
+   "page": "86",
+   "y": 335,
+   "term": "Bader"
+  },
+  {
+   "page": "86",
+   "y": 343,
+   "term": "printed circuits"
+  },
+  {
+   "page": "86",
+   "y": 350,
+   "term": "blocks"
+  },
+  {
+   "page": "86",
+   "y": 359,
+   "term": "biconnected components"
+  },
+  {
+   "page": "87",
+   "y": 240,
+   "term": "K 5"
+  },
+  {
+   "page": "87",
+   "y": 248,
+   "term": "K 3 , 3"
+  },
+  {
+   "page": "87",
+   "y": 255,
+   "term": "2-colorable"
+  },
+  {
+   "page": "87",
+   "y": 263,
+   "term": "cyclic permutation"
+  },
+  {
+   "page": "87",
+   "y": 270,
+   "term": "NAME( v )"
+  },
+  {
+   "page": "87",
+   "y": 279,
+   "term": "purge( w, v )"
+  },
+  {
+   "page": "87",
+   "y": 287,
+   "term": "complete tree"
+  },
+  {
+   "page": "87",
+   "y": 295,
+   "term": "rotations"
+  },
+  {
+   "page": "87",
+   "y": 303,
+   "term": "binary trees"
+  },
+  {
+   "page": "87",
+   "y": 311,
+   "term": "associahedron"
+  },
+  {
+   "page": "87",
+   "y": 319,
+   "term": "“net” graph"
+  },
+  {
+   "page": "88",
+   "y": 239,
+   "term": "Bauer"
+  },
+  {
+   "page": "88",
+   "y": 247,
+   "term": "Broersma"
+  },
+  {
+   "page": "88",
+   "y": 255,
+   "term": "Veldman"
+  },
+  {
+   "page": "88",
+   "y": 263,
+   "term": "Chvátal"
+  },
+  {
+   "page": "88",
+   "y": 271,
+   "term": "gadget"
+  },
+  {
+   "page": "88",
+   "y": 279,
+   "term": "Fleischner"
+  },
+  {
+   "page": "88",
+   "y": 287,
+   "term": "Frucht graph"
+  },
+  {
+   "page": "88",
+   "y": 295,
+   "term": "automorphisms"
+  },
+  {
+   "page": "88",
+   "y": 303,
+   "term": "identity"
+  },
+  {
+   "page": "88",
+   "y": 311,
+   "term": "historical notes"
+  },
+  {
+   "page": "88",
+   "y": 319,
+   "term": "Halin"
+  },
+  {
+   "page": "89",
+   "y": 239,
+   "term": "Howroyd"
+  },
+  {
+   "page": "89",
+   "y": 247,
+   "term": "OEIS"
+  },
+  {
+   "page": "89",
+   "y": 255,
+   "term": "Skupień"
+  },
+  {
+   "page": "89",
+   "y": 263,
+   "term": "Holzmann"
+  },
+  {
+   "page": "89",
+   "y": 271,
+   "term": "Harary"
+  },
+  {
+   "page": "89",
+   "y": 279,
+   "term": "historical notes"
+  },
+  {
+   "page": "89",
+   "y": 287,
+   "term": "8 × 8 knight graph"
+  },
+  {
+   "page": "89",
+   "y": 295,
+   "term": "Kocay"
+  },
+  {
+   "page": "89",
+   "y": 303,
+   "term": "pruning the search"
+  },
+  {
+   "page": "89",
+   "y": 311,
+   "term": "articulation point"
+  },
+  {
+   "page": "89",
+   "y": 319,
+   "term": "Hopcroft"
+  },
+  {
+   "page": "89",
+   "y": 327,
+   "term": "Tarjan"
+  },
+  {
+   "page": "89",
+   "y": 335,
+   "term": "depth-first"
+  },
+  {
+   "page": "89",
+   "y": 343,
+   "term": "bicomponents"
+  },
+  {
+   "page": "89",
+   "y": 350,
+   "term": "Stanford GraphBase"
+  },
+  {
+   "page": "90",
+   "y": 239,
+   "term": "central symmetry"
+  },
+  {
+   "page": "90",
+   "y": 247,
+   "term": "Jelliss"
+  },
+  {
+   "page": "90",
+   "y": 255,
+   "term": "Bergholt"
+  },
+  {
+   "page": "90",
+   "y": 263,
+   "term": "Euler"
+  },
+  {
+   "page": "90",
+   "y": 271,
+   "term": "Hamiltonian paths"
+  },
+  {
+   "page": "91",
+   "y": 239,
+   "term": "multigraph"
+  },
+  {
+   "page": "91",
+   "y": 247,
+   "term": "de Jaenisch"
+  },
+  {
+   "page": "92",
+   "y": 239,
+   "term": "Vertical symmetry"
+  },
+  {
+   "page": "92",
+   "y": 247,
+   "term": "Eulerian symmetry"
+  },
+  {
+   "page": "92",
+   "y": 255,
+   "term": "Bergholtian symmetry"
+  },
+  {
+   "page": "92",
+   "y": 263,
+   "term": "dynamic enumeration"
+  },
+  {
+   "page": "92",
+   "y": 271,
+   "term": "self-loops"
+  },
+  {
+   "page": "92",
+   "y": 279,
+   "term": "transpose"
+  },
+  {
+   "page": "92",
+   "y": 287,
+   "term": "Marlow"
+  },
+  {
+   "page": "92",
+   "y": 295,
+   "term": "census"
+  },
+  {
+   "page": "92",
+   "y": 303,
+   "term": "central wedges"
+  },
+  {
+   "page": "92",
+   "y": 311,
+   "term": "canonical bunches"
+  },
+  {
+   "page": "93",
+   "y": 239,
+   "term": "Cossack cross"
+  },
+  {
+   "page": "93",
+   "y": 247,
+   "term": "multiplicities"
+  },
+  {
+   "page": "93",
+   "y": 255,
+   "term": "al-‘Adlı̄"
+  },
+  {
+   "page": "93",
+   "y": 263,
+   "term": "reflection"
+  },
+  {
+   "page": "93",
+   "y": 271,
+   "term": "lexicographically smallest"
+  },
+  {
+   "page": "93",
+   "y": 279,
+   "term": "canonical bunches"
+  },
+  {
+   "page": "93",
+   "y": 287,
+   "term": "al-‘Adlı̄"
+  },
+  {
+   "page": "93",
+   "y": 295,
+   "term": "reflection"
+  },
+  {
+   "page": "93",
+   "y": 303,
+   "term": "lexicographically smallest"
+  },
+  {
+   "page": "93",
+   "y": 311,
+   "term": "transposition"
+  },
+  {
+   "page": "93",
+   "y": 319,
+   "term": "reflection about a diagonal"
+  },
+  {
+   "page": "93",
+   "y": 327,
+   "term": "Jelliss"
+  },
+  {
+   "page": "94",
+   "y": 239,
+   "term": "k -fold symmetry"
+  },
+  {
+   "page": "94",
+   "y": 247,
+   "term": "Jelliss"
+  },
+  {
+   "page": "94",
+   "y": 255,
+   "term": "magician"
+  },
+  {
+   "page": "96",
+   "y": 239,
+   "term": "gallery of knight’s tours"
+  },
+  {
+   "page": "96",
+   "y": 247,
+   "term": "acute angles"
+  },
+  {
+   "page": "96",
+   "y": 255,
+   "term": "obtuse angles"
+  },
+  {
+   "page": "96",
+   "y": 263,
+   "term": "orthogonal angles"
+  },
+  {
+   "page": "96",
+   "y": 272,
+   "term": "diagonal angles"
+  },
+  {
+   "page": "96",
+   "y": 280,
+   "term": "axial angles"
+  },
+  {
+   "page": "96",
+   "y": 288,
+   "term": "lateral angles, see axial"
+  },
+  {
+   "page": "96",
+   "y": 296,
+   "term": "Historical notes"
+  },
+  {
+   "page": "96",
+   "y": 304,
+   "term": "Secker"
+  },
+  {
+   "page": "96",
+   "y": 312,
+   "term": "Onitiu"
+  },
+  {
+   "page": "96",
+   "y": 320,
+   "term": "Murray"
+  },
+  {
+   "page": "96",
+   "y": 328,
+   "term": "Stappers"
+  },
+  {
+   "page": "96",
+   "y": 336,
+   "term": "unique"
+  },
+  {
+   "page": "96",
+   "y": 344,
+   "term": "star"
+  },
+  {
+   "page": "96",
+   "y": 351,
+   "term": "history"
+  },
+  {
+   "page": "96",
+   "y": 359,
+   "term": "de Laisement"
+  },
+  {
+   "page": "96",
+   "y": 367,
+   "term": "Laisement"
+  },
+  {
+   "page": "96",
+   "y": 375,
+   "term": "de Jaenisch"
+  },
+  {
+   "page": "96",
+   "y": 383,
+   "term": "Hansson"
+  },
+  {
+   "page": "96",
+   "y": 391,
+   "term": "variance"
+  },
+  {
+   "page": "97",
+   "y": 239,
+   "term": "Jelliss"
+  },
+  {
+   "page": "97",
+   "y": 247,
+   "term": "author"
+  },
+  {
+   "page": "98",
+   "y": 239,
+   "term": "bitwise trick"
+  },
+  {
+   "page": "98",
+   "y": 247,
+   "term": "trick"
+  },
+  {
+   "page": "98",
+   "y": 255,
+   "term": "Stappers"
+  },
+  {
+   "page": "99",
+   "y": 239,
+   "term": "author"
+  },
+  {
+   "page": "99",
+   "y": 247,
+   "term": "author"
+  },
+  {
+   "page": "99",
+   "y": 255,
+   "term": "unique"
+  },
+  {
+   "page": "99",
+   "y": 263,
+   "term": "Beluhov"
+  },
+  {
+   "page": "99",
+   "y": 271,
+   "term": "Besa"
+  },
+  {
+   "page": "99",
+   "y": 279,
+   "term": "Johnson"
+  },
+  {
+   "page": "99",
+   "y": 287,
+   "term": "Mamano"
+  },
+  {
+   "page": "99",
+   "y": 295,
+   "term": "Osegueda"
+  },
+  {
+   "page": "99",
+   "y": 303,
+   "term": "Williams"
+  },
+  {
+   "page": "99",
+   "y": 311,
+   "term": "Jelliss"
+  },
+  {
+   "page": "99",
+   "y": 319,
+   "term": "mosaics"
+  },
+  {
+   "page": "99",
+   "y": 327,
+   "term": "author"
+  },
+  {
+   "page": "100",
+   "y": 239,
+   "term": "historical note"
+  },
+  {
+   "page": "100",
+   "y": 256,
+   "term": "XZz"
+  },
+  {
+   "page": "100",
+   "y": 267,
+   "term": "XZz"
+  },
+  {
+   "page": "100",
+   "y": 279,
+   "term": "XZz"
+  },
+  {
+   "page": "100",
+   "y": 290,
+   "term": "XZz"
+  },
+  {
+   "page": "100",
+   "y": 302,
+   "term": "XZz"
+  },
+  {
+   "page": "100",
+   "y": 313,
+   "term": "XZz"
+  },
+  {
+   "page": "100",
+   "y": 325,
+   "term": "XZz"
+  },
+  {
+   "page": "100",
+   "y": 336,
+   "term": "XZz"
+  },
+  {
+   "page": "100",
+   "y": 447,
+   "term": "XZz"
+  },
+  {
+   "page": "100",
+   "y": 459,
+   "term": "XZz"
+  },
+  {
+   "page": "100",
+   "y": 471,
+   "term": "XZz"
+  },
+  {
+   "page": "100",
+   "y": 482,
+   "term": "XZz"
+  },
+  {
+   "page": "100",
+   "y": 494,
+   "term": "XZz"
+  },
+  {
+   "page": "100",
+   "y": 505,
+   "term": "XZz"
+  },
+  {
+   "page": "100",
+   "y": 517,
+   "term": "XZz"
+  },
+  {
+   "page": "100",
+   "y": 528,
+   "term": "XZz"
+  },
+  {
+   "page": "101",
+   "y": 239,
+   "term": "wedges"
+  },
+  {
+   "page": "101",
+   "y": 247,
+   "term": "Pettersson"
+  },
+  {
+   "page": "101",
+   "y": 255,
+   "term": "border structure, see marked involution"
+  },
+  {
+   "page": "101",
+   "y": 263,
+   "term": "ranking"
+  },
+  {
+   "page": "101",
+   "y": 271,
+   "term": "unranking"
+  },
+  {
+   "page": "101",
+   "y": 279,
+   "term": "OEIS"
+  },
+  {
+   "page": "101",
+   "y": 287,
+   "term": "saddle point method"
+  },
+  {
+   "page": "101",
+   "y": 295,
+   "term": "notation 7→ m"
+  },
+  {
+   "page": "102",
+   "y": 239,
+   "term": "consecutive 1s"
+  },
+  {
+   "page": "102",
+   "y": 247,
+   "term": "Gessel"
+  },
+  {
+   "page": "102",
+   "y": 255,
+   "term": "sparse-set manipulations"
+  },
+  {
+   "page": "102",
+   "y": 263,
+   "term": "insertion sort"
+  },
+  {
+   "page": "103",
+   "y": 238,
+   "term": "BMATE"
+  },
+  {
+   "page": "103",
+   "y": 247,
+   "term": "overflow"
+  },
+  {
+   "page": "103",
+   "y": 255,
+   "term": "basic mate table"
+  },
+  {
+   "page": "103",
+   "y": 263,
+   "term": "OEIS"
+  },
+  {
+   "page": "104",
+   "y": 239,
+   "term": "parity"
+  },
+  {
+   "page": "104",
+   "y": 247,
+   "term": "Haanpää"
+  },
+  {
+   "page": "104",
+   "y": 255,
+   "term": "Östergård"
+  },
+  {
+   "page": "104",
+   "y": 263,
+   "term": "trie"
+  },
+  {
+   "page": "104",
+   "y": 271,
+   "term": "gluing together"
+  },
+  {
+   "page": "104",
+   "y": 276,
+   "term": "◦"
+  },
+  {
+   "page": "104",
+   "y": 280,
+   "term": "180 rotation"
+  },
+  {
+   "page": "104",
+   "y": 288,
+   "term": "canonical notation"
+  },
+  {
+   "page": "104",
+   "y": 296,
+   "term": "class names"
+  },
+  {
+   "page": "105",
+   "y": 239,
+   "term": "X cuts"
+  },
+  {
+   "page": "105",
+   "y": 247,
+   "term": "recursive procedure"
+  },
+  {
+   "page": "105",
+   "y": 255,
+   "term": "mini-sparse-set"
+  },
+  {
+   "page": "105",
+   "y": 263,
+   "term": "sparse-set"
+  },
+  {
+   "page": "106",
+   "y": 239,
+   "term": "online"
+  },
+  {
+   "page": "106",
+   "y": 247,
+   "term": "tetrabyte: A 4-byte (32-bit) quantity."
+  },
+  {
+   "page": "106",
+   "y": 255,
+   "term": "hash function"
+  },
+  {
+   "page": "106",
+   "y": 264,
+   "term": "∞"
+  },
+  {
+   "page": "106",
+   "y": 271,
+   "term": "bignum"
+  },
+  {
+   "page": "107",
+   "y": 239,
+   "term": "hypohamiltonian graph"
+  },
+  {
+   "page": "107",
+   "y": 247,
+   "term": "Holton"
+  },
+  {
+   "page": "107",
+   "y": 255,
+   "term": "Sheehan"
+  },
+  {
+   "page": "107",
+   "y": 263,
+   "term": "compression"
+  },
+  {
+   "page": "107",
+   "y": 271,
+   "term": "Camion"
+  },
+  {
+   "page": "107",
+   "y": 279,
+   "term": "Fischetti"
+  },
+  {
+   "page": "107",
+   "y": 287,
+   "term": "Salvagnin"
+  },
+  {
+   "page": "107",
+   "y": 295,
+   "term": "Ivy League"
+  },
+  {
+   "page": "107",
+   "y": 303,
+   "term": "Patriot League"
+  },
+  {
+   "page": "107",
+   "y": 311,
+   "term": "integer programming"
+  },
+  {
+   "page": "107",
+   "y": 319,
+   "term": "traveling salesrep problem"
+  },
+  {
+   "page": "107",
+   "y": 327,
+   "term": "Gray cycle"
+  },
+  {
+   "page": "108",
+   "y": 239,
+   "term": "plain changes"
+  },
+  {
+   "page": "108",
+   "y": 247,
+   "term": "Dillon"
+  },
+  {
+   "page": "108",
+   "y": 255,
+   "term": "Farrell"
+  },
+  {
+   "page": "108",
+   "y": 263,
+   "term": "Rodgers"
+  },
+  {
+   "page": "108",
+   "y": 271,
+   "term": "puzzle"
+  },
+  {
+   "page": "108",
+   "y": 279,
+   "term": "automorphisms"
+  },
+  {
+   "page": "108",
+   "y": 287,
+   "term": "OEIS"
+  },
+  {
+   "page": "109",
+   "y": 239,
+   "term": "de Bruijn cycle"
+  },
+  {
+   "page": "109",
+   "y": 247,
+   "term": "equivalence classes"
+  },
+  {
+   "page": "109",
+   "y": 255,
+   "term": "automorphisms"
+  },
+  {
+   "page": "109",
+   "y": 263,
+   "term": "Li"
+  },
+  {
+   "page": "109",
+   "y": 271,
+   "term": "even"
+  },
+  {
+   "page": "109",
+   "y": 279,
+   "term": "necklaces"
+  },
+  {
+   "page": "109",
+   "y": 287,
+   "term": "bracelets"
+  },
+  {
+   "page": "109",
+   "y": 295,
+   "term": "Burnside’s Lemma"
+  },
+  {
+   "page": "109",
+   "y": 303,
+   "term": "collinear"
+  },
+  {
+   "page": "110",
+   "y": 239,
+   "term": "reflection"
+  },
+  {
+   "page": "110",
+   "y": 247,
+   "term": "Beluhov"
+  },
+  {
+   "page": "110",
+   "y": 255,
+   "term": "integer programming problem"
+  },
+  {
+   "page": "110",
+   "y": 263,
+   "term": "cycle covers"
+  },
+  {
+   "page": "110",
+   "y": 271,
+   "term": "Li"
+  },
+  {
+   "page": "110",
+   "y": 276,
+   "term": "◦"
+  },
+  {
+   "page": "110",
+   "y": 279,
+   "term": "90 symmetry"
+  },
+  {
+   "page": "110",
+   "y": 287,
+   "term": "Beluhov"
+  },
+  {
+   "page": "110",
+   "y": 295,
+   "term": "Stappers"
+  },
+  {
+   "page": "110",
+   "y": 303,
+   "term": "braids"
+  },
+  {
+   "page": "110",
+   "y": 311,
+   "term": "Beluhov"
+  },
+  {
+   "page": "111",
+   "y": 239,
+   "term": "pi, as random source"
+  },
+  {
+   "page": "111",
+   "y": 247,
+   "term": "introverted edge"
+  },
+  {
+   "page": "111",
+   "y": 255,
+   "term": "Beluhov"
+  },
+  {
+   "page": "111",
+   "y": 263,
+   "term": "perfect matching"
+  },
+  {
+   "page": "111",
+   "y": 271,
+   "term": "introverted"
+  },
+  {
+   "page": "111",
+   "y": 279,
+   "term": "extroverted"
+  },
+  {
+   "page": "111",
+   "y": 297,
+   "term": "XZz"
+  },
+  {
+   "page": "111",
+   "y": 309,
+   "term": "XZz"
+  },
+  {
+   "page": "111",
+   "y": 320,
+   "term": "XZz"
+  },
+  {
+   "page": "111",
+   "y": 332,
+   "term": "XZz"
+  },
+  {
+   "page": "111",
+   "y": 343,
+   "term": "XZz"
+  },
+  {
+   "page": "111",
+   "y": 355,
+   "term": "XZz"
+  },
+  {
+   "page": "111",
+   "y": 366,
+   "term": "XZz"
+  },
+  {
+   "page": "111",
+   "y": 378,
+   "term": "XZz"
+  },
+  {
+   "page": "113",
+   "y": 239,
+   "term": "bidirected graph"
+  },
+  {
+   "page": "113",
+   "y": 247,
+   "term": "purge"
+  },
+  {
+   "page": "113",
+   "y": 255,
+   "term": "topological sorting"
+  },
+  {
+   "page": "113",
+   "y": 263,
+   "term": "theoretical"
+  },
+  {
+   "page": "113",
+   "y": 271,
+   "term": "practical"
+  },
+  {
+   "page": "114",
+   "y": 239,
+   "term": "Weigel"
+  },
+  {
+   "page": "114",
+   "y": 247,
+   "term": "outer vertex"
+  },
+  {
+   "page": "114",
+   "y": 255,
+   "term": "source"
+  },
+  {
+   "page": "114",
+   "y": 263,
+   "term": "sink"
+  },
+  {
+   "page": "114",
+   "y": 271,
+   "term": "online"
+  },
+  {
+   "page": "114",
+   "y": 279,
+   "term": "DYNABIDIHAM"
+  },
+  {
+   "page": "114",
+   "y": 287,
+   "term": "compression"
+  },
+  {
+   "page": "114",
+   "y": 295,
+   "term": "compaction"
+  },
+  {
+   "page": "114",
+   "y": 303,
+   "term": "DYNADIHAM"
+  },
+  {
+   "page": "114",
+   "y": 311,
+   "term": "directed"
+  },
+  {
+   "page": "114",
+   "y": 319,
+   "term": "OEIS"
+  },
+  {
+   "page": "114",
+   "y": 327,
+   "term": "growth ratio"
+  },
+  {
+   "page": "114",
+   "y": 335,
+   "term": "parity"
+  },
+  {
+   "page": "114",
+   "y": 343,
+   "term": "adjacency matrix"
+  },
+  {
+   "page": "114",
+   "y": 350,
+   "term": "lexicographic order"
+  },
+  {
+   "page": "114",
+   "y": 359,
+   "term": "online"
+  },
+  {
+   "page": "114",
+   "y": 366,
+   "term": "signed"
+  },
+  {
+   "page": "114",
+   "y": 374,
+   "term": "strong components"
+  },
+  {
+   "page": "114",
+   "y": 382,
+   "term": "linear time"
+  },
+  {
+   "page": "114",
+   "y": 390,
+   "term": "historical notes"
+  },
+  {
+   "page": "114",
+   "y": 398,
+   "term": "Kita"
+  },
+  {
+   "page": "114",
+   "y": 406,
+   "term": "Wiederrecht"
+  },
+  {
+   "page": "114",
+   "y": 414,
+   "term": "bidirected walk"
+  },
+  {
+   "page": "115",
+   "y": 239,
+   "term": "switch"
+  },
+  {
+   "page": "115",
+   "y": 247,
+   "term": "Kasteleyn"
+  },
+  {
+   "page": "115",
+   "y": 255,
+   "term": "infinite undirected grid"
+  },
+  {
+   "page": "116",
+   "y": 239,
+   "term": "Kasteleyn"
+  },
+  {
+   "page": "116",
+   "y": 247,
+   "term": "determinants"
+  },
+  {
+   "page": "116",
+   "y": 255,
+   "term": "unit square"
+  },
+  {
+   "page": "116",
+   "y": 263,
+   "term": "OEIS"
+  },
+  {
+   "page": "116",
+   "y": 271,
+   "term": "Janson"
+  },
+  {
+   "page": "117",
+   "y": 239,
+   "term": "Jacquet"
+  },
+  {
+   "page": "117",
+   "y": 247,
+   "term": "trigonometric identities+"
+  },
+  {
+   "page": "117",
+   "y": 255,
+   "term": "tangent half-angle transformation"
+  },
+  {
+   "page": "117",
+   "y": 263,
+   "term": "integration by parts"
+  },
+  {
+   "page": "117",
+   "y": 271,
+   "term": "contour integration"
+  },
+  {
+   "page": "117",
+   "y": 279,
+   "term": "Gamma function"
+  },
+  {
+   "page": "117",
+   "y": 287,
+   "term": "Adamchik"
+  },
+  {
+   "page": "117",
+   "y": 295,
+   "term": "Fisher"
+  },
+  {
+   "page": "117",
+   "y": 303,
+   "term": "Catalan"
+  },
+  {
+   "page": "117",
+   "y": 311,
+   "term": "historical notes"
+  },
+  {
+   "page": "117",
+   "y": 319,
+   "term": "complete graph"
+  },
+  {
+   "page": "118",
+   "y": 239,
+   "term": "author"
+  },
+  {
+   "page": "118",
+   "y": 247,
+   "term": "asymmetry clauses"
+  },
+  {
+   "page": "118",
+   "y": 255,
+   "term": "at-least-one clauses"
+  },
+  {
+   "page": "118",
+   "y": 263,
+   "term": "at-most-one clauses"
+  },
+  {
+   "page": "118",
+   "y": 271,
+   "term": "reverse a linked list"
+  },
+  {
+   "page": "119",
+   "y": 239,
+   "term": "parity"
+  },
+  {
+   "page": "119",
+   "y": 247,
+   "term": "Rivest"
+  },
+  {
+   "page": "119",
+   "y": 255,
+   "term": "associative block design"
+  },
+  {
+   "page": "119",
+   "y": 263,
+   "term": "close"
+  },
+  {
+   "page": "119",
+   "y": 271,
+   "term": "pigeonhole problem"
+  },
+  {
+   "page": "119",
+   "y": 279,
+   "term": "author"
+  },
+  {
+   "page": "120",
+   "y": 239,
+   "term": "cycle cover"
+  },
+  {
+   "page": "120",
+   "y": 247,
+   "term": "Merging"
+  },
+  {
+   "page": "120",
+   "y": 255,
+   "term": "disjoint oriented cycles"
+  },
+  {
+   "page": "121",
+   "y": 239,
+   "term": "Jelliss"
+  },
+  {
+   "page": "121",
+   "y": 247,
+   "term": "figured tours"
+  },
+  {
+   "page": "121",
+   "y": 255,
+   "term": "Hamiltonian paths"
+  },
+  {
+   "page": "121",
+   "y": 263,
+   "term": "Bradley"
+  },
+  {
+   "page": "121",
+   "y": 271,
+   "term": "Teguia"
+  },
+  {
+   "page": "121",
+   "y": 279,
+   "term": "Godbole"
+  },
+  {
+   "page": "121",
+   "y": 287,
+   "term": "pancyclic"
+  },
+  {
+   "page": "121",
+   "y": 295,
+   "term": "gallery of meander friezes"
+  },
+  {
+   "page": "121",
+   "y": 303,
+   "term": "2-cycle"
+  },
+  {
+   "page": "121",
+   "y": 311,
+   "term": "multigraph"
+  },
+  {
+   "page": "121",
+   "y": 319,
+   "term": "Historical notes"
+  },
+  {
+   "page": "122",
+   "y": 239,
+   "term": "Jones"
+  },
+  {
+   "page": "122",
+   "y": 247,
+   "term": "Chinese fretwork"
+  },
+  {
+   "page": "122",
+   "y": 255,
+   "term": "fretwork"
+  },
+  {
+   "page": "122",
+   "y": 263,
+   "term": "Coldstream"
+  },
+  {
+   "page": "122",
+   "y": 271,
+   "term": "Dipylon Master"
+  },
+  {
+   "page": "123",
+   "y": 239,
+   "term": "meander friezes"
+  },
+  {
+   "page": "123",
+   "y": 247,
+   "term": "Warnsdorf’s rule"
+  },
+  {
+   "page": "123",
+   "y": 255,
+   "term": "parity"
+  },
+  {
+   "page": "123",
+   "y": 263,
+   "term": "Vandermonde"
+  },
+  {
+   "page": "123",
+   "y": 271,
+   "term": "Historical remarks"
+  },
+  {
+   "page": "123",
+   "y": 279,
+   "term": "symmetries of the cube"
+  },
+  {
+   "page": "123",
+   "y": 287,
+   "term": "hyperoctahedral symmetries"
+  },
+  {
+   "page": "123",
+   "y": 295,
+   "term": "B 3"
+  },
+  {
+   "page": "123",
+   "y": 303,
+   "term": "Weisstein"
+  },
+  {
+   "page": "123",
+   "y": 311,
+   "term": "P1F"
+  },
+  {
+   "page": "123",
+   "y": 319,
+   "term": "perfectly"
+  },
+  {
+   "page": "123",
+   "y": 327,
+   "term": "Kotzig"
+  },
+  {
+   "page": "123",
+   "y": 335,
+   "term": "Sticky Chain"
+  },
+  {
+   "page": "123",
+   "y": 343,
+   "term": "Grabarchuk"
+  },
+  {
+   "page": "123",
+   "y": 351,
+   "term": "Walecki"
+  },
+  {
+   "page": "123",
+   "y": 359,
+   "term": "Lucas"
+  },
+  {
+   "page": "123",
+   "y": 367,
+   "term": "ultimate generalization"
+  },
+  {
+   "page": "123",
+   "y": 375,
+   "term": "Bryant"
+  },
+  {
+   "page": "123",
+   "y": 383,
+   "term": "Horsley"
+  },
+  {
+   "page": "123",
+   "y": 390,
+   "term": "Pettersson"
+  },
+  {
+   "page": "124",
+   "y": 239,
+   "term": "4-regular graph"
+  },
+  {
+   "page": "124",
+   "y": 247,
+   "term": "meanders"
+  },
+  {
+   "page": "124",
+   "y": 255,
+   "term": "Myers"
+  },
+  {
+   "page": "124",
+   "y": 263,
+   "term": "Kotzig"
+  },
+  {
+   "page": "124",
+   "y": 271,
+   "term": "Foregger"
+  },
+  {
+   "page": "124",
+   "y": 279,
+   "term": "historical notes"
+  },
+  {
+   "page": "124",
+   "y": 287,
+   "term": "Aubert"
+  },
+  {
+   "page": "124",
+   "y": 295,
+   "term": "Schneider"
+  },
+  {
+   "page": "124",
+   "y": 303,
+   "term": "modular Gray n -ary code"
+  },
+  {
+   "page": "124",
+   "y": 311,
+   "term": "Darijani"
+  },
+  {
+   "page": "124",
+   "y": 319,
+   "term": "Miraftab"
+  },
+  {
+   "page": "124",
+   "y": 327,
+   "term": "Morris"
+  },
+  {
+   "page": "124",
+   "y": 335,
+   "term": "exact cover problem"
+  },
+  {
+   "page": "125",
+   "y": 239,
+   "term": "Claude"
+  },
+  {
+   "page": "125",
+   "y": 247,
+   "term": "Stappers"
+  },
+  {
+   "page": "125",
+   "y": 255,
+   "term": "Aquino-Michaels"
+  },
+  {
+   "page": "125",
+   "y": 263,
+   "term": "Aubert"
+  },
+  {
+   "page": "125",
+   "y": 271,
+   "term": "Schneider"
+  },
+  {
+   "page": "125",
+   "y": 279,
+   "term": "cubic"
+  },
+  {
+   "page": "125",
+   "y": 287,
+   "term": "Stong"
+  },
+  {
+   "page": "125",
+   "y": 295,
+   "term": "directed n -cube"
+  },
+  {
+   "page": "125",
+   "y": 303,
+   "term": "n -cube"
+  },
+  {
+   "page": "125",
+   "y": 311,
+   "term": "probability distribution"
+  },
+  {
+   "page": "125",
+   "y": 319,
+   "term": "historical note"
+  },
+  {
+   "page": "125",
+   "y": 327,
+   "term": "parity"
+  },
+  {
+   "page": "pdf132",
+   "y": 239,
+   "term": "SONDHEIM"
+  },
+  {
+   "page": "pdf133",
+   "y": 239,
+   "term": "Florus, Lucius"
+  }
+ ],
+ "open_markers": [
+  {
+   "region": "answers",
+   "n": 24,
+   "page": "76",
+   "marker": "unsolved"
+  },
+  {
+   "region": "answers",
+   "n": 27,
+   "page": "76",
+   "marker": "conjectured"
+  },
+  {
+   "region": "answers",
+   "n": 27,
+   "page": "76",
+   "marker": "conjecture"
+  },
+  {
+   "region": "answers",
+   "n": 37,
+   "page": "77",
+   "marker": "are open"
+  },
+  {
+   "region": "answers",
+   "n": 158,
+   "page": "95",
+   "marker": "unknown"
+  },
+  {
+   "region": "answers",
+   "n": 160,
+   "page": "99",
+   "marker": "conjectured"
+  }
+ ]
+}

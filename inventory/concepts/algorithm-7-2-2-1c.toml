@@ -1,0 +1,17 @@
+id = "algorithm-7-2-2-1c"
+label = "Algorithm 7.2.2.1C (color-controlled covers)"
+aliases = []
+type = "algorithm"
+summary = """Named on Knuth's programs page as color-controlled covers; his implementation is DLX2. Section and page in Volume 4B unknown from the free sources."""
+defined_in = ["v4b:7.2.2.1"]
+occurs_in = []
+relations = [
+  { rel = "solves", to = "exact-cover-problem", standing = "observed", evidence = "programs.html entry DLX2 (sources/registry.tsv:programs.html)" },
+  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "programs.html entry DLX2 (sources/registry.tsv:programs.html)" },
+  { rel = "variant-of", to = "algorithm-7-2-2-1x", standing = "observed", evidence = "programs.html entry DLX2 (sources/registry.tsv:programs.html): extension to color-controlled covers" }
+]
+facets = [
+
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

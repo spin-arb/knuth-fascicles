@@ -1,0 +1,17 @@
+id = "algorithm-7-2-2-4h"
+label = "Algorithm 7.2.2.4H (All Hamiltonian cycles)"
+aliases = []
+type = "algorithm"
+summary = """Exhaustive search that visits every Hamiltonian cycle of a graph, maintaining forced edges with reversible sparse-set structures."""
+defined_in = ["pf8a:7.2.2.4:alg-H"]
+occurs_in = []
+relations = [
+  { rel = "solves", to = "hamiltonian-cycle-problem", standing = "observed", evidence = "pf8a:7.2.2.4 p.14 (sources/registry.tsv:fasc8a.ps.gz)" },
+  { rel = "implements", to = "sparse-set", standing = "observed", evidence = "programs.html entry SSHAM (sources/registry.tsv:programs.html); pf8a:7.2.2.4 p.iv (sources/registry.tsv:fasc8a.ps.gz) preface pairs H with SSHAM" },
+  { rel = "implements", to = "backtracking", standing = "observed", evidence = "pf8a:7.2.2.4 p.11 (sources/registry.tsv:fasc8a.ps.gz) subsection 'Searching exhaustively'" }
+]
+facets = [
+
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

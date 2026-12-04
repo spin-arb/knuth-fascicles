@@ -1,0 +1,19 @@
+id = "enigma-machine"
+label = "Enigma machine"
+aliases = []
+type = "machine"
+summary = """The rotor cipher machine; 7.2.2.8 models its rotors, reflector and plugboard as permutations and breaks a toy message."""
+defined_in = ["pf9b:7.2.2.8"]
+occurs_in = []
+relations = [
+  { rel = "requires", to = "fullswap", standing = "observed", evidence = "pf9b:7.2.2.8 p.1 (sources/registry.tsv:fasc9b.ps.gz)" },
+  { rel = "reduces-to", to = "exact-cover-problem", standing = "provisional", evidence = "pf9b p.9 margin index hints: exact cover problem; XC problem; SAT solver" },
+  { rel = "reduces-to", to = "satisfiability-problem", standing = "provisional", evidence = "pf9b p.9 margin index hints: SAT solver" },
+  { rel = "requires", to = "union-find", standing = "provisional", evidence = "pf9b p.7 margin index hints: equivalence algorithm; union-find algorithm" }
+]
+facets = [
+  { scheme = "msc2020", code = "94A60", match = "broadMatch", standing = "provisional", evidence = "classification judgement; verify against a pinned MSC2020 file" },
+  { scheme = "wikipedia", code = "en:Enigma_machine", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

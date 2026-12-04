@@ -1,0 +1,32 @@
+id = "v3:5.2"
+work = "v3"
+section = "5.2"
+title = "unknown"  # the index sheet names items, not sections
+parent = "unknown"
+pages = "unknown"
+editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
+incorporated_into = ""
+algorithms = [
+  { id = "v3:5.2:alg-B", label = "Algorithm 5.2B", page = "617", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
+  { id = "v3:5.2:alg-C", label = "Algorithm 5.2C", page = "76", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
+  { id = "v3:5.2:alg-D", label = "Algorithm 5.2D", page = "78", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
+  { id = "v3:5.2:alg-D′", label = "Algorithm 5.2D′", page = "618", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
+  { id = "v3:5.2:alg-M", label = "Algorithm 5.2M", page = "618", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
+  { id = "v3:5.2:alg-P", label = "Algorithm 5.2P", page = "616-617", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" }
+]
+programs = [
+  { id = "v3:5.2:prog-C", label = "Program 5.2C", page = "76-77", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
+  { id = "v3:5.2:prog-C", label = "Program 5.2C", page = "76-77,615", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
+  { id = "v3:5.2:prog-D", label = "Program 5.2D", page = "616", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
+  { id = "v3:5.2:prog-P", label = "Program 5.2P", page = "617", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" }
+]
+theorems = [
+
+]
+exercises = { count = "unknown", ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "observed"
+evidence = ["sources/registry.tsv:3-appc.ps.gz"]
+notes = """Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source."""

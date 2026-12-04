@@ -1,0 +1,16 @@
+id = "satisfiability-problem"
+label = "Satisfiability (SAT)"
+aliases = []
+type = "problem"
+summary = """Decide whether a Boolean formula in conjunctive normal form has a satisfying assignment; the subject of Section 7.2.2.2."""
+defined_in = ["v4b:7.2.2.2", "v4f6:7.2.2.2"]
+occurs_in = ["pf8a:7.2.2.4", "pf9b:7.2.2.8"]
+relations = [
+
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "broadMatch", standing = "provisional", evidence = "classification judgement; verify against a pinned MSC2020 file" },
+  { scheme = "wikipedia", code = "en:Boolean_satisfiability_problem", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

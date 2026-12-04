@@ -1,0 +1,16 @@
+id = "simpath"
+label = "SIMPATH (ZDDs of simple paths)"
+aliases = []
+type = "program"
+summary = """Knuth's program family that builds a ZDD of all simple paths (or cycles, Hamiltonian paths) of a graph."""
+defined_in = []
+occurs_in = []
+relations = [
+  { rel = "implements", to = "zero-suppressed-decision-diagram", standing = "observed", evidence = "programs.html entry SIMPATH (sources/registry.tsv:programs.html)" },
+  { rel = "applied-to", to = "hamiltonian-cycle-problem", standing = "observed", evidence = "programs.html entry SIMPATH (sources/registry.tsv:programs.html) change files for Hamiltonian paths" }
+]
+facets = [
+
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

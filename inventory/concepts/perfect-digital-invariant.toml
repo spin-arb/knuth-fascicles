@@ -1,0 +1,16 @@
+id = "perfect-digital-invariant"
+label = "Perfect digital invariant (PDI)"
+aliases = ["narcissistic number"]
+type = "sequence"
+summary = """A number equal to the sum of a fixed power of its digits (e.g. 153 in radix 10); 7.2.2.8 finds all of them by backtracking."""
+defined_in = ["pf9b:7.2.2.8"]
+occurs_in = ["pf9b:7.2.2.8:ex-38", "pf9b:7.2.2.8:ex-39", "pf9b:7.2.2.8:ex-40"]
+relations = [
+  { rel = "attributed-to", to = "person:henry-dudeney", standing = "observed", evidence = "pf9b:7.2.2.8 p.11 (sources/registry.tsv:fasc9b.ps.gz) subsection opens with Dudeney (1923)" }
+]
+facets = [
+  { scheme = "msc2020", code = "11A63", match = "broadMatch", standing = "provisional", evidence = "classification judgement; verify against a pinned MSC2020 file" },
+  { scheme = "wikipedia", code = "en:Perfect_digital_invariant", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: person:henry-dudeney

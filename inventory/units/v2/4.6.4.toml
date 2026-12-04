@@ -1,0 +1,35 @@
+id = "v2:4.6.4"
+work = "v2"
+section = "4.6.4"
+title = "unknown"  # the index sheet names items, not sections
+parent = "unknown"
+pages = "unknown"
+editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
+incorporated_into = ""
+algorithms = [
+  { id = "v2:4.6.4:alg-C", label = "Algorithm 4.6.4C", page = "713", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:4.6.4:alg-D", label = "Algorithm 4.6.4D", page = "489", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:4.6.4:alg-G", label = "Algorithm 4.6.4G", page = "698", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:4.6.4:alg-H", label = "Algorithm 4.6.4H", page = "489", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:4.6.4:alg-J", label = "Algorithm 4.6.4J", page = "698", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:4.6.4:alg-N", label = "Algorithm 4.6.4N", page = "713-714", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:4.6.4:alg-S", label = "Algorithm 4.6.4S", page = "489", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" }
+]
+programs = [
+
+]
+theorems = [
+  { id = "v2:4.6.4:thm-A", label = "Theorem 4.6.4A", page = "496", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:4.6.4:thm-C", label = "Theorem 4.6.4C", page = "497", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:4.6.4:thm-E", label = "Theorem 4.6.4E", page = "493-494", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:4.6.4:thm-M", label = "Theorem 4.6.4M", page = "495", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:4.6.4:lemma-T", label = "Lemma 4.6.4T", page = "508", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:4.6.4:thm-W", label = "Theorem 4.6.4W", page = "513", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" }
+]
+exercises = { count = "unknown", ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "observed"
+evidence = ["sources/registry.tsv:2-appc.ps.gz"]
+notes = """Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source."""

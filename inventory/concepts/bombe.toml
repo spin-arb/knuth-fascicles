@@ -1,0 +1,16 @@
+id = "bombe"
+label = "Bombe"
+aliases = []
+type = "machine"
+summary = """The electromechanical device used to search Enigma settings, discussed in the subsection 'The Bombes'."""
+defined_in = []
+occurs_in = ["pf9b:7.2.2.8"]
+relations = [
+  { rel = "applied-to", to = "enigma-machine", standing = "observed", evidence = "pf9b:7.2.2.8 p.6 (sources/registry.tsv:fasc9b.ps.gz)" },
+  { rel = "attributed-to", to = "person:alan-turing", standing = "provisional", evidence = "pf9b p.6 margin index hints: Bombe; involution; Turing; Welchman" }
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Bombe", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: person:alan-turing
