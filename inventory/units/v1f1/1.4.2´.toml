@@ -1,0 +1,27 @@
+id = "v1f1:1.4.2´"
+work = "v1f1"
+section = "1.4.2´"
+title = "Coroutines"
+parent = "v1f1:1.4´"
+pages = "66-73"
+exercise_pages = "72-73"
+answer_pages = "115-116"
+editions = ["v1f1 zeroth printing (revision 15), 15 Feb 2004 draft (fasc1.ps.gz)"]
+incorporated_into = "unknown"  # see _work.toml
+subsections = []
+algorithms = []
+programs = [
+  { id = "unknown", label = "Example of coroutines: two coroutines and a subroutine translating one character code into another", page = "68", lines = "01-72, pp.68-70", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.68" }
+]
+theorems = []  # no Theorem, Lemma or Corollary head in this section of the draft
+figures = [
+  { id = "v1f1:1.4.2´:fig-22", label = "Passes: (a) a four-pass algorithm, and (b) a one-pass algorithm", page = "71" }
+]
+tables = []
+exercises = { count = 7, ranges = ["1-7"], numbering_gaps = 0, recommended = 2, sets = [{ set = 1, page = "72", first = 1 }], sidecar = "inventory/units/v1f1/1.4.2´.exercises.tsv" }
+defines = []  # concept records not yet written for this work (see the investigation findings)
+uses = []
+cross_refs = ["chapter 10", "chapter 8", "section 1.4.1´", "section 2.2.5"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc1.ps.gz", "research/inventory/v1f1-mmix-draft/LOG.md"]
+notes = """Coroutine linkage on MMIX with a complete example program (lines 01-72) built from two coroutines and a subroutine, then multipass algorithms and their relation to coroutines (Fig. 22). Figure numbers 20 and 21 do not occur anywhere in the draft; the numbering goes from 19 to 22. The draft prints no answer head for exercise 7 (by the text extractor)."""

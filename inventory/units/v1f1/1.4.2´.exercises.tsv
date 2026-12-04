@@ -1,0 +1,8 @@
+item	n	set	page	rating	level	recommended	answer_page	standing	evidence
+v1f1:1.4.2´:ex-1	1	1	72	10	10	false	115	observed	sources/registry.tsv:fasc1.ps.gz p.72; answer p.115
+v1f1:1.4.2´:ex-2	2	1	72	20	20	true	116	observed	sources/registry.tsv:fasc1.ps.gz p.72; answer p.116
+v1f1:1.4.2´:ex-3	3	1	72	15	15	false	116	observed	sources/registry.tsv:fasc1.ps.gz p.72; answer p.116
+v1f1:1.4.2´:ex-4	4	1	72	20	20	false	116	observed	sources/registry.tsv:fasc1.ps.gz p.72; answer p.116
+v1f1:1.4.2´:ex-5	5	1	73	20	20	false	116	observed	sources/registry.tsv:fasc1.ps.gz p.73; answer p.116
+v1f1:1.4.2´:ex-6	6	1	73	20	20	false	116	observed	sources/registry.tsv:fasc1.ps.gz p.73; answer p.116
+v1f1:1.4.2´:ex-7	7	1	73	30	30	true	unknown	observed	sources/registry.tsv:fasc1.ps.gz p.73; no answer head found

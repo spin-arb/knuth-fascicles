@@ -1,0 +1,23 @@
+item	n	set	page	rating	level	recommended	answer_page	standing	evidence
+v1f1:1.4.3´:ex-1	1	1	91	20	20	false	116	observed	sources/registry.tsv:fasc1.ps.gz p.91; answer p.116
+v1f1:1.4.3´:ex-2	2	1	91	26	26	true	116	observed	sources/registry.tsv:fasc1.ps.gz p.91; answer p.116
+v1f1:1.4.3´:ex-3	3	1	91	23	23	false	117	observed	sources/registry.tsv:fasc1.ps.gz p.91; answer p.117
+v1f1:1.4.3´:ex-4	4	1	91	20	20	true	117	observed	sources/registry.tsv:fasc1.ps.gz p.91; answer p.117
+v1f1:1.4.3´:ex-5	5	1	91	20	20	true	117	observed	sources/registry.tsv:fasc1.ps.gz p.91; answer p.117
+v1f1:1.4.3´:ex-6	6	1	91	20	20	false	117	observed	sources/registry.tsv:fasc1.ps.gz p.91; answer p.117
+v1f1:1.4.3´:ex-7	7	1	91	21	21	false	118	observed	sources/registry.tsv:fasc1.ps.gz p.91; answer p.118
+v1f1:1.4.3´:ex-8	8	1	92	22	22	false	118	observed	sources/registry.tsv:fasc1.ps.gz p.92; answer p.118
+v1f1:1.4.3´:ex-9	9	1	92	23	23	false	118	observed	sources/registry.tsv:fasc1.ps.gz p.92; answer p.118
+v1f1:1.4.3´:ex-10	10	1	92	24	24	false	119	observed	sources/registry.tsv:fasc1.ps.gz p.92; answer p.119
+v1f1:1.4.3´:ex-11	11	1	92	25	25	false	120	observed	sources/registry.tsv:fasc1.ps.gz p.92; answer p.120
+v1f1:1.4.3´:ex-12	12	1	92	26	26	false	121	observed	sources/registry.tsv:fasc1.ps.gz p.92; answer p.121
+v1f1:1.4.3´:ex-13	13	1	92	27	27	false	122	observed	sources/registry.tsv:fasc1.ps.gz p.92; answer p.122
+v1f1:1.4.3´:ex-14	14	1	92	28	28	false	122	observed	sources/registry.tsv:fasc1.ps.gz p.92; answer p.122
+v1f1:1.4.3´:ex-15	15	1	92	25	25	true	123	observed	sources/registry.tsv:fasc1.ps.gz p.92; answer p.123
+v1f1:1.4.3´:ex-16	16	1	92	25	25	true	123	observed	sources/registry.tsv:fasc1.ps.gz p.92; answer p.123
+v1f1:1.4.3´:ex-17	17	1	92	25	25	true	124	observed	sources/registry.tsv:fasc1.ps.gz p.92; answer p.124
+v1f1:1.4.3´:ex-18	18	1	92	21	21	true	125	observed	sources/registry.tsv:fasc1.ps.gz p.92; answer p.125
+v1f1:1.4.3´:ex-19	19	1	92	14	14	false	125	observed	sources/registry.tsv:fasc1.ps.gz p.92; answer p.125
+v1f1:1.4.3´:ex-20	20	1	92	20	20	false	125	observed	sources/registry.tsv:fasc1.ps.gz p.92; answer p.125
+v1f1:1.4.3´:ex-21	21	1	93	20	20	true	125	observed	sources/registry.tsv:fasc1.ps.gz p.93; answer p.125
+v1f1:1.4.3´:ex-22	22	1	93	40	40	true	126	observed	sources/registry.tsv:fasc1.ps.gz p.93; answer p.126

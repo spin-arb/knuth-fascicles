@@ -1,0 +1,36 @@
+item	n	set	page	rating	level	recommended	answer_page	standing	evidence
+v1f1:1.3.2´:ex-1	1	1	43	05	5	false	99	observed	sources/registry.tsv:fasc1.ps.gz p.43; answer p.99
+v1f1:1.3.2´:ex-2	2	1	43	10	10	false	99	observed	sources/registry.tsv:fasc1.ps.gz p.43; answer p.99
+v1f1:1.3.2´:ex-3	3	1	43	23	23	true	99	observed	sources/registry.tsv:fasc1.ps.gz p.43; answer p.99
+v1f1:1.3.2´:ex-4	4	1	44	10	10	false	99	observed	sources/registry.tsv:fasc1.ps.gz p.44; answer p.99
+v1f1:1.3.2´:ex-5	5	1	44	11	11	false	99	observed	sources/registry.tsv:fasc1.ps.gz p.44; answer p.99
+v1f1:1.3.2´:ex-6	6	1	44	15	15	true	99	observed	sources/registry.tsv:fasc1.ps.gz p.44; answer p.99
+v1f1:1.3.2´:ex-7	7	1	44	05	5	false	99	observed	sources/registry.tsv:fasc1.ps.gz p.44; answer p.99
+v1f1:1.3.2´:ex-8	8	1	44	15	15	true	99	observed	sources/registry.tsv:fasc1.ps.gz p.44; answer p.99
+v1f1:1.3.2´:ex-9	9	1	44	10	10	false	99	observed	sources/registry.tsv:fasc1.ps.gz p.44; answer p.99
+v1f1:1.3.2´:ex-10	10	1	44	25	25	true	99	observed	sources/registry.tsv:fasc1.ps.gz p.44; answer p.99
+v1f1:1.3.2´:ex-11	11	1	44	HM20	20	false	100	observed	sources/registry.tsv:fasc1.ps.gz p.44; answer p.100
+v1f1:1.3.2´:ex-12	12	1	44	15	15	false	100	observed	sources/registry.tsv:fasc1.ps.gz p.44; answer p.100
+v1f1:1.3.2´:ex-13	13	1	44	20	20	false	100	observed	sources/registry.tsv:fasc1.ps.gz p.44; answer p.100
+v1f1:1.3.2´:ex-14	14	1	44	21	21	true	100	observed	sources/registry.tsv:fasc1.ps.gz p.44; answer p.100
+v1f1:1.3.2´:ex-15	15	1	44	22	22	true	101	observed	sources/registry.tsv:fasc1.ps.gz p.44; answer p.101
+v1f1:1.3.2´:ex-16	16	1	45	46	46	false	unknown	observed	sources/registry.tsv:fasc1.ps.gz p.45; no answer head found
+v1f1:1.3.2´:ex-17	17	2	46	25	25	true	101	observed	sources/registry.tsv:fasc1.ps.gz p.46; answer p.101
+v1f1:1.3.2´:ex-18	18	2	46	31	31	true	102	observed	sources/registry.tsv:fasc1.ps.gz p.46; answer p.102
+v1f1:1.3.2´:ex-19	19	2	46	M29	29	false	104	observed	sources/registry.tsv:fasc1.ps.gz p.46; answer p.104
+v1f1:1.3.2´:ex-20	20	2	46	HM42	42	false	104	observed	sources/registry.tsv:fasc1.ps.gz p.46; answer p.104
+v1f1:1.3.2´:ex-21	21	2	47	25	25	false	104	observed	sources/registry.tsv:fasc1.ps.gz p.47; answer p.104
+v1f1:1.3.2´:ex-22	22	2	47	M30	30	false	105	observed	sources/registry.tsv:fasc1.ps.gz p.47; answer p.105
+v1f1:1.3.2´:ex-23	23	2	47	25	25	false	105	observed	sources/registry.tsv:fasc1.ps.gz p.47; answer p.105
+v1f1:1.3.2´:ex-24	24	2	47	30	30	true	105	observed	sources/registry.tsv:fasc1.ps.gz p.47; answer p.105
+v1f1:1.3.2´:ex-25	25	2	47	26	26	false	106	observed	sources/registry.tsv:fasc1.ps.gz p.47; answer p.106
+v1f1:1.3.2´:ex-26	26	2	47	32	32	true	107	observed	sources/registry.tsv:fasc1.ps.gz p.47; answer p.107
+v1f1:1.3.2´:ex-27	27	2	47	26	26	false	109	observed	sources/registry.tsv:fasc1.ps.gz p.47; answer p.109
+v1f1:1.3.2´:ex-28	28	2	47	26	26	false	unknown	observed	sources/registry.tsv:fasc1.ps.gz p.47; no answer head found
+v1f1:1.3.2´:ex-29	29	2	48	30	30	false	109	observed	sources/registry.tsv:fasc1.ps.gz p.48; answer p.109
+v1f1:1.3.2´:ex-30	30	2	48	31	31	false	109	observed	sources/registry.tsv:fasc1.ps.gz p.48; answer p.109
+v1f1:1.3.2´:ex-31	31	2	49	HM30	30	false	110	observed	sources/registry.tsv:fasc1.ps.gz p.49; answer p.110
+v1f1:1.3.2´:ex-32	32	2	49	31	31	true	111	observed	sources/registry.tsv:fasc1.ps.gz p.49; answer p.111
+v1f1:1.3.2´:ex-33	33	2	49	M30	30	false	111	observed	sources/registry.tsv:fasc1.ps.gz p.49; answer p.111
+v1f1:1.3.2´:ex-34	34	2	50	33	33	true	111	observed	sources/registry.tsv:fasc1.ps.gz p.50; answer p.111
+v1f1:1.3.2´:ex-35	35	2	50	37	37	false	unknown	observed	sources/registry.tsv:fasc1.ps.gz p.50; no answer head found
