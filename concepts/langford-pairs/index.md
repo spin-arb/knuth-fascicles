@@ -19,6 +19,7 @@ Arrange two copies of each of 1..n in a row of 2n so that the two k's have exact
 | How | Section |
 |---|---|
 | occurs | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |
+| uses (unit record) | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
 
 ## Neighbourhood
 

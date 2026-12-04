@@ -19,6 +19,7 @@ In a bipartite graph every edge joins the two parts (equivalently, a binary rela
 | How | Section |
 |---|---|
 | defined | pf14a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5.1/) |
+| uses (unit record) | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
 
 ## Neighbourhood
 
@@ -27,6 +28,7 @@ In a bipartite graph every edge joins the two parts (equivalently, a binary rela
 | ← solved by | [Algorithm 7.5.1H (Maximum bipartite matching)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-5-1h/) | (observed) | pf14a:7.5.1 p.4 ([fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc14a-ps-gz)) |
 | ← approached by | [Augmenting paths](https://spin-arb.github.io/knuth-fascicles/concepts/augmenting-path/) | (observed) | pf14a:7.5.1 p.1 ([fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc14a-ps-gz)) |
 | ← required by | [Discrete dissections](https://spin-arb.github.io/knuth-fascicles/concepts/discrete-dissection/) | (provisional) | pf9b p.19 margin index hints: bipartite matching |
+| ← generalised by | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/) | (observed) | pf5c:7.2.2.1 p.39 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): 2D matching (2DM) is the X2C case with options 'X_j Y_k' |
 | ← required by | [Marriage theorem (Hall)](https://spin-arb.github.io/knuth-fascicles/concepts/halls-marriage-theorem/) | (observed) | pf14a:7.5.1 p.6 ([fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc14a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.

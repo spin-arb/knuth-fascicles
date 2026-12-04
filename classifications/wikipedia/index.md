@@ -150,13 +150,13 @@ Authority entry: [https://en.wikipedia.org/wiki/DPLL_algorithm](https://en.wikip
 |---|---|---|---|---|
 | [Algorithm 7.2.2.2D (Davis-Putnam SAT solver)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2d/) | algorithm | close match | (provisional) | title judgement; verify the article exists and matches |
 
-## en:Dancing_Links
+## en:Dancing_links
 
-Authority entry: [https://en.wikipedia.org/wiki/Dancing_Links](https://en.wikipedia.org/wiki/Dancing_Links)
+Authority entry: [https://en.wikipedia.org/wiki/Dancing_links](https://en.wikipedia.org/wiki/Dancing_links)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/) | technique | exact match | (provisional) | title judgement; verify the article exists and matches |
+| [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/) | technique | exact match | (observed) | enwiki sitelink 'Dancing links' of Wikidata Q2393251 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)) |
 
 ## en:De_Bruijn_sequence
 
@@ -204,7 +204,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Exact_cover](https://en.wikipedi
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/) | problem | exact match | (provisional) | title judgement; verify the article exists and matches |
+| [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/) | problem | exact match | (observed) | enwiki sitelink 'Exact cover' of Wikidata Q388260 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)) |
 
 ## en:Ferrers_diagram
 
@@ -303,6 +303,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Integer_partition](https://en.wi
 |---|---|---|---|---|
 | [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/) | mathematical-object | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); same notion |
 
+## en:Kernelization
+
+Authority entry: [https://en.wikipedia.org/wiki/Kernelization](https://en.wikipedia.org/wiki/Kernelization)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Preprocessing exact cover options (blocking and forcing)](https://spin-arb.github.io/knuth-fascicles/concepts/option-preprocessing/) | technique | broader external class | (observed) | enwiki sitelink 'Kernelization' of Wikidata Q1759539 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)) |
+
 ## en:Knight's_tour
 
 Authority entry: [https://en.wikipedia.org/wiki/Knight's_tour](https://en.wikipedia.org/wiki/Knight's_tour)
@@ -310,6 +318,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Knight's_tour](https://en.wikipe
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Knight's tour](https://spin-arb.github.io/knuth-fascicles/concepts/knights-tour/) | puzzle | exact match | (provisional) | title judgement; verify the article exists and matches |
+
+## en:Knuth's_Algorithm_X
+
+Authority entry: [https://en.wikipedia.org/wiki/Knuth's_Algorithm_X](https://en.wikipedia.org/wiki/Knuth's_Algorithm_X)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.2.1X (exact cover via dancing links)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x/) | algorithm | exact match | (observed) | enwiki sitelink 'Knuth's Algorithm X' of Wikidata Q6424025 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)) |
 
 ## en:Kruskal–Katona_theorem
 
@@ -376,6 +392,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Pentagonal_number_theorem](https
 |---|---|---|---|---|
 | [Euler's pentagonal number theorem](https://spin-arb.github.io/knuth-fascicles/concepts/pentagonal-number-theorem/) | theorem | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); same theorem |
 
+## en:Pentomino
+
+Authority entry: [https://en.wikipedia.org/wiki/Pentomino](https://en.wikipedia.org/wiki/Pentomino)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Pentominoes](https://spin-arb.github.io/knuth-fascicles/concepts/pentomino/) | puzzle | exact match | (observed) | enwiki sitelink 'Pentomino' of Wikidata Q247406 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)) |
+
 ## en:Perfect_digital_invariant
 
 Authority entry: [https://en.wikipedia.org/wiki/Perfect_digital_invariant](https://en.wikipedia.org/wiki/Perfect_digital_invariant)
@@ -392,6 +416,22 @@ Authority entry: [https://en.wikipedia.org/wiki/Permutation#Generation_in_lexico
 |---|---|---|---|---|
 | [Algorithm 7.2.1.2L (Lexicographic permutation generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2l/) | algorithm | close match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) article Permutation (Wikidata Q161519); section anchor not machine-checked |
 
+## en:Polycube
+
+Authority entry: [https://en.wikipedia.org/wiki/Polycube](https://en.wikipedia.org/wiki/Polycube)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/) | mathematical-object | exact match | (observed) | enwiki sitelink 'Polycube' of Wikidata Q1317394 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)) |
+
+## en:Polyomino
+
+Authority entry: [https://en.wikipedia.org/wiki/Polyomino](https://en.wikipedia.org/wiki/Polyomino)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Polyominoes (and their packing as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/) | mathematical-object | exact match | (observed) | enwiki sitelink 'Polyomino' of Wikidata Q1144819 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)) |
+
 ## en:Schreier–Sims_algorithm
 
 Authority entry: [https://en.wikipedia.org/wiki/Schreier–Sims_algorithm](https://en.wikipedia.org/wiki/Schreier–Sims_algorithm)
@@ -399,6 +439,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Schreier–Sims_algorithm](https
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Sims table](https://spin-arb.github.io/knuth-fascicles/concepts/sims-table/) | data-structure | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q7432874); builds the base and strong generating set a Sims table records |
+
+## en:Soma_cube
+
+Authority entry: [https://en.wikipedia.org/wiki/Soma_cube](https://en.wikipedia.org/wiki/Soma_cube)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/) | mathematical-object | narrower external class | (observed) | enwiki sitelink 'Soma cube' of Wikidata Q138865 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)) |
 
 ## en:Steinhaus–Johnson–Trotter_algorithm
 
@@ -432,6 +480,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Strongly_connected_component](ht
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Strong component](https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/) | mathematical-object | exact match | (observed) | enwiki sitelink of Wikidata Q2003238 (rev 2541428628), title resolved by the Wikipedia API on 2026-12-04 |
+
+## en:Sudoku
+
+Authority entry: [https://en.wikipedia.org/wiki/Sudoku](https://en.wikipedia.org/wiki/Sudoku)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/) | puzzle | close match | (observed) | enwiki sitelink 'Sudoku' of Wikidata Q44914 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)) |
 
 ## en:Superpermutation
 

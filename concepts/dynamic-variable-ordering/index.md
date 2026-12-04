@@ -19,6 +19,7 @@ Letting each node of a backtrack search decide which variable to branch on next 
 | How | Section |
 |---|---|
 | defined | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |
+| uses (unit record) | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
 
 ## Neighbourhood
 
@@ -27,6 +28,7 @@ Letting each node of a backtrack search decide which variable to branch on next 
 | → requires | [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/) | (observed) | pf5b:7.2.2 pp.10-11 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 | → applied-to | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (observed) | pf5b:7.2.2 pp.10-11 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 | ← implemented by | [Algorithm 7.2.2C (Four-letter commafree codes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2c/) | (observed) | pf5b:7.2.2 p.18 step C2 and exercise 44 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
+| ← specialised by | [MRV heuristic (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/concepts/mrv-heuristic/) | (provisional) | pf5c:7.2.2.1 exercise 9 (p.61) ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)) names MRV; pf5b:7.2.2 subsection 'Dynamic ordering of choices' p.10 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)); the link is our reading, target owned by fascicle-inventory--concepts-backtracking |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

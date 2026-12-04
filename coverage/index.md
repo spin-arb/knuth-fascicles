@@ -35,7 +35,7 @@ Counts of records actually present, per work, beside each work's declared covera
 | [pf4b](https://spin-arb.github.io/knuth-fascicles/works/pf4b/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |
 | [pf5a](https://spin-arb.github.io/knuth-fascicles/works/pf5a/) | Pre-fascicle | 1 | 0 | 0 | 131 | 0 | 0 | 100% of sections (1 of 1: unnumbered MPR unit with 5 run-in subsections; 131 exercises in a sidecar; no named algorithms or theorems printed) |
 | [pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) | Pre-fascicle | 1 | 10 | 6 | 79 | 1 | 0 | 100% of sections (1 of 1: 7.2.2 with 14 run-in subsections, 8 algorithms incl. 2 in answers and variant B*, Theorem/Corollary E, 79 exercises in a sidecar) |
-| [pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) | Pre-fascicle | 1 | 15 | 7 | 450 | 1 | 0 | 100% of sections (1 of 1: 7.2.2.1 with 19 run-in subsections, 12 algorithms (X C M P Z, 3 in exercises/answers, variants X$ C$ M$ P+), 3 theorems/lemmas, 450 exercises in a sidecar) |
+| [pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) | Pre-fascicle | 1 | 15 | 7 | 450 | 1 | 0 | 100% of sections (1 of 1: 7.2.2.1 with 19 run-in subsections, 12 algorithms (X C M P Z, 3 in exercises/answers, variants X$ C$ M$ P+), 3 theorems/lemmas, 450 exercises in a sidecar); concept layer: 26 records with 178 page-located content items (fascicle-inventory--concepts-dancing-links) |
 | [pf6a](https://spin-arb.github.io/knuth-fascicles/works/pf6a/) | Pre-fascicle | 1 | 39 | 30 | 526 | 1 | 0 | 100% of sections (1 of 1: 7.2.2.2 with 17 contents parts and 33 further run-in headings, 22 algorithms, 16 theorems/lemmas/corollaries, Program P', 526 exercises in a sidecar; checked against its own index of algorithms and theorems) |
 | [pf7a](https://spin-arb.github.io/knuth-fascicles/works/pf7a/) | Pre-fascicle | 3 | 41 | 22 | 486 | 0 | 0 | 100% of sections (1 of 1: 7.2.2.3 with 34 contents subsections, 20 algorithms, 14 theorems/lemmas/corollaries/definitions, 486 exercises in a sidecar; plus preface foretaste units 7.4.1.2 and 7.5.1; checked against its own index) |
 | [pf8a](https://spin-arb.github.io/knuth-fascicles/works/pf8a/) | Pre-fascicle | 1 | 7 | 8 | 216 | 1 | 0 | 100% of sections (1 of 1: 7.2.2.4 unit record with subsections, 7 algorithms, 8 programs, 8 figures, 215 exercises in a sidecar; defines/uses pending; second reading pending) |
@@ -47,11 +47,11 @@ Counts of records actually present, per work, beside each work's declared covera
 
 ## Concepts and classifications
 
-- **Concept records**: 156
-- **Typed relations**: 250 (217 observed, 33 provisional)
-- **Relation targets without a record**: 26
-- **External mappings**: 326 (210 provisional, 116 observed)
-- **Concepts with no external mapping**: 23
+- **Concept records**: 175
+- **Typed relations**: 316 (281 observed, 35 provisional)
+- **Relation targets without a record**: 45
+- **External mappings**: 387 (249 provisional, 138 observed)
+- **Concepts with no external mapping**: 18
 - **Section records with concept links**: 13 of 112
 
 Declared coverage is quoted from [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv), which inventory investigations maintain.

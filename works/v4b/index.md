@@ -24,9 +24,9 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 
 ## Concepts recorded here
 
-- [Algorithm 7.2.2.1C (color-controlled covers)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/)
+- [Algorithm 7.2.2.1C (exact covering with colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/)
 - [Algorithm 7.2.2.1C$ (min-cost covers)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c-dollar/)
-- [Algorithm 7.2.2.1M (general column sums)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1m/)
+- [Algorithm 7.2.2.1M (covering with multiplicities and colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1m/)
 - [Algorithm 7.2.2.1X (exact cover via dancing links)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x/)
 - [Algorithm 7.2.2.1Z (dancing with ZDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1z/)
 - [Algorithm 7.2.2.2A (very basic SAT solver)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2a/)

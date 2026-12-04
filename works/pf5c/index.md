@@ -26,11 +26,43 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 
 ## Concepts recorded here
 
-- [Algorithm 7.2.2.1C (color-controlled covers)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/)
+- [Algorithm 7.2.2.1C (exact covering with colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/)
 - [Algorithm 7.2.2.1C$ (min-cost covers)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c-dollar/)
-- [Algorithm 7.2.2.1M (general column sums)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1m/)
+- [Algorithm 7.2.2.1M (covering with multiplicities and colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1m/)
+- [Algorithm 7.2.2.1N (counting exact covers by bitwise dynamic programming)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1n/)
+- [Algorithm 7.2.2.1P (preprocessing for exact covering)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1p/)
 - [Algorithm 7.2.2.1X (exact cover via dancing links)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x/)
+- [Algorithm 7.2.2.1X$ (min-cost exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x-dollar/)
 - [Algorithm 7.2.2.1Z (dancing with ZDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1z/)
+- [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/)
+- [Bell numbers](https://spin-arb.github.io/knuth-fascicles/concepts/bell-number/)
+- [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/)
+- `constraint-satisfaction-problem` (no concept record yet)
+- [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/)
+- [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/)
+- [Dynamic ordering of choices (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/)
+- [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/)
+- [Factoring an exact cover problem](https://spin-arb.github.io/knuth-fascicles/concepts/factoring-an-exact-cover-problem/)
+- [Langford pairs](https://spin-arb.github.io/knuth-fascicles/concepts/langford-pairs/)
+- [Lemma 7.2.2.1D (dominant nodes of a direct-sum search tree)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-1d/)
+- [Exploiting local equivalence (bipairs)](https://spin-arb.github.io/knuth-fascicles/concepts/local-equivalence/)
+- [Multiple covering with colors (MCC)](https://spin-arb.github.io/knuth-fascicles/concepts/mcc-problem/)
+- [Minimum-cost exact cover (and min-cost XCC)](https://spin-arb.github.io/knuth-fascicles/concepts/min-cost-exact-cover/)
+- [MRV heuristic (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/concepts/mrv-heuristic/)
+- [n queens problem](https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/)
+- [Preprocessing exact cover options (blocking and forcing)](https://spin-arb.github.io/knuth-fascicles/concepts/option-preprocessing/)
+- [Pentominoes](https://spin-arb.github.io/knuth-fascicles/concepts/pentomino/)
+- [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/)
+- [Polyominoes (and their packing as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/)
+- [Primary and secondary items](https://spin-arb.github.io/knuth-fascicles/concepts/primary-and-secondary-items/)
+- [Progress reports and the completion estimate of a backtrack search](https://spin-arb.github.io/knuth-fascicles/concepts/progress-report/)
+- [Partition of a set](https://spin-arb.github.io/knuth-fascicles/concepts/set-partition/)
+- [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/)
+- [Theorem 7.2.2.1E (search-tree size of Algorithm X)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-1e/)
+- [Theorem 7.2.2.1S (strong solutions exist)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-1s/)
+- [Word rectangles](https://spin-arb.github.io/knuth-fascicles/concepts/word-rectangle/)
+- [Exact covering with colors (XCC)](https://spin-arb.github.io/knuth-fascicles/concepts/xcc-problem/)
+- [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/)
 
 ## Sources
 
@@ -40,8 +72,8 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 
 ## Declared coverage
 
-- **Inventoried**: 100% of sections (1 of 1: 7.2.2.1 with 19 run-in subsections, 12 algorithms (X C M P Z, 3 in exercises/answers, variants X$ C$ M$ P+), 3 theorems/lemmas, 450 exercises in a sidecar)
+- **Inventoried**: 100% of sections (1 of 1: 7.2.2.1 with 19 run-in subsections, 12 algorithms (X C M P Z, 3 in exercises/answers, variants X$ C$ M$ P+), 3 theorems/lemmas, 450 exercises in a sidecar); concept layer: 26 records with 178 page-located content items (fascicle-inventory--concepts-dancing-links)
 - **Errata resolved**: unknown (no errata source pinned for this pre-fascicle)
-- **State**: provisional record set (fascicle-inventory--prefascicles-5-7)
+- **State**: provisional record set (fascicle-inventory--prefascicles-5-7); concept layer done (fascicle-inventory--concepts-dancing-links)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).

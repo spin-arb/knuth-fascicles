@@ -19,13 +19,14 @@ BDD variant suited to families of sparse sets; Section 7.1.4.
 |---|---|
 | defined | `v4a:7.1.4` (no unit record yet) |
 | defined | `v4f1:7.1.4` (no unit record yet) |
+| uses (unit record) | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
 
 ## Neighbourhood
 
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
 | → variant-of | [Binary decision diagram (BDD)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-decision-diagram/) | (observed) | programs.html entry BDD15 ([programs.html](https://spin-arb.github.io/knuth-fascicles/sources/#src-programs-html)) (ZDD package for Section 7.1.4) |
-| ← implemented by | [Algorithm 7.2.2.1Z (dancing with ZDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1z/) | (observed) | programs.html entry DLX6 ([programs.html](https://spin-arb.github.io/knuth-fascicles/sources/#src-programs-html)) |
+| ← implemented by | [Algorithm 7.2.2.1Z (dancing with ZDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1z/) | (observed) | pf5c:7.2.2.1 pp.55-56 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)) |
 | ← implemented by | [SIMPATH (ZDDs of simple paths)](https://spin-arb.github.io/knuth-fascicles/concepts/simpath/) | (observed) | programs.html entry SIMPATH ([programs.html](https://spin-arb.github.io/knuth-fascicles/sources/#src-programs-html)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.

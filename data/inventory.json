@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "bb407c6376356f9da3424e39ecc4b1f752a72bea",
+ "generated_from": "ec7b0881a5fc02c5af0fea165ec6008275b4b72e",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -20088,13 +20088,46 @@
     "sidecar": "inventory/units/pf5c/7.2.2.1.exercises.tsv"
    },
    "defines": [
+    "dancing-links",
+    "exact-cover-problem",
+    "primary-and-secondary-items",
+    "xcc-problem",
+    "mcc-problem",
+    "min-cost-exact-cover",
     "algorithm-7-2-2-1x",
     "algorithm-7-2-2-1c",
     "algorithm-7-2-2-1m",
+    "algorithm-7-2-2-1p",
     "algorithm-7-2-2-1z",
-    "algorithm-7-2-2-1c-dollar"
+    "algorithm-7-2-2-1c-dollar",
+    "algorithm-7-2-2-1x-dollar",
+    "algorithm-7-2-2-1n",
+    "theorem-7-2-2-1e",
+    "lemma-7-2-2-1d",
+    "theorem-7-2-2-1s",
+    "mrv-heuristic",
+    "option-preprocessing",
+    "local-equivalence",
+    "factoring-an-exact-cover-problem",
+    "progress-report",
+    "sudoku",
+    "polyomino",
+    "pentomino",
+    "polycube"
    ],
-   "uses": [],
+   "uses": [
+    "backtracking",
+    "zero-suppressed-decision-diagram",
+    "langford-pairs",
+    "n-queens-problem",
+    "word-rectangle",
+    "dynamic-variable-ordering",
+    "set-partition",
+    "bell-number",
+    "bipartite-matching",
+    "de-bruijn-cycle",
+    "constraint-satisfaction-problem"
+   ],
    "cross_refs": [
     "algorithm 2.3.3E",
     "algorithm 3.4.2S",
@@ -20169,8 +20202,8 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
    "_comments": {
     "incorporated_into": "provisional; basis: preface p.iii: 'this portion of fascicle 5 previews Section 7.2.2.1', entitled 'Dancing links'.",
-    "defines": "existing concept records named by Knuth's identifier of an algorithm printed here",
-    "uses": "not yet linked"
+    "defines": "concepts introduced or given their operative definition here (research/inventory/concepts-dancing-links)",
+    "uses": "relied on, defined elsewhere (some records are on sibling checkpoints: concepts-backtracking, concepts-combinations-partitions, concepts-graph-traversal-matching)"
    },
    "exercise_rows": [
     {
@@ -50190,170 +50223,893 @@
   {
    "id": "algorithm-7-2-2-1c-dollar",
    "label": "Algorithm 7.2.2.1C$ (min-cost covers)",
-   "aliases": [],
+   "aliases": [
+    "Algorithm C$",
+    "DLX5 (Knuth's CWEB implementation)"
+   ],
    "type": "algorithm",
-   "summary": "Named on Knuth's programs page as min-cost covers; his implementation is DLX5. Section and page in Volume 4B unknown from the free sources.",
+   "summary": "Algorithm C$: Algorithm C with option costs, finding the K least-cost solutions by keeping a heap of the K best costs as a moving cutoff and never walking list entries too expensive to help.",
    "defined_in": [
+    "pf5c:7.2.2.1",
     "v4b:7.2.2.1"
    ],
    "occurs_in": [],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Input: an XCC problem with a nonnegative integer cost per option, and K. Output: K solutions of least total cost (ties allowed). Described as modifications C1$-C8$ of Algorithm C; the same changes turn X into X$ (p.49).",
+     "at": "pf5c:p52",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.52"
+    },
+    {
+     "kind": "method",
+     "text": "BEST[1..K] holds the K least costs so far, heap-ordered with BEST[floor(j/2)] >= BEST[j] (Eq. 5.2.3), initially infinite; the cutoff T = BEST[1]; a solution of cost c < T is sifted in as in Algorithm 5.2.3H, otherwise rejected.",
+     "at": "pf5c:p53",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.53"
+    },
+    {
+     "kind": "example",
+     "text": "Ten solutions found with costs 3,1,4,1,5,9,2,6,5,3: with K = 3 only those of cost 3,1,4,1,2 are accepted and the successive cutoffs are inf, inf, 4, 3, 3, 3, 2, 2, 2, 2 (p.53).",
+     "at": "pf5c:p52",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.52"
+    },
+    {
+     "kind": "invariant",
+     "text": "Step C1$ stores each option's cost in all its nodes (64 extra bits) and sorts every item list by cost: COST(x) <= COST(DLINK(x)) for non-header nodes.",
+     "at": "pf5c:p53",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.53"
+    },
+    {
+     "kind": "method",
+     "text": "Cover, purify, uncover and unpurify take a threshold theta and stop when COST(q) >= theta; uncover/unpurify then walk downward and unhide goes left to right (valid by exercise 2). At level l with partial cost C_l, C4$ covers i with theta_0 = T - C_l - COST(x_l), kept in TH0[l]; C5$ uses theta = T - C_l - COST(x_l), kept in TH[l], and goes to C7$ if theta <= 0.",
+     "at": "pf5c:p53",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.53"
+    },
+    {
+     "kind": "method",
+     "text": "C3$ jumps to C8$ if some primary item has no affordable option; otherwise it picks the item with fewest not-too-costly options, breaking ties by the most expensive cheapest option (exercise 248). Problem-specific lower bounds cut earlier: with one primary item per option, C_l plus the cheapest option of every active primary item must stay below T; queens bound rows and columns separately; the USA partition uses exercise 249.",
+     "at": "pf5c:p54",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.54"
+    },
+    {
+     "kind": "formula",
+     "text": "Cost preprocessing ('cover charge'): if every option containing primary item p costs at least c, subtracting c from all of them leaves the set of optimal solutions unchanged, since p is covered exactly once (exercise 247).",
+     "at": "pf5c:p54",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.54"
+    },
+    {
+     "kind": "data",
+     "text": "Prime squares (ten distinct 5-digit primes in the rows and columns of a 5 x 5 array, minimum product via costs floor(C ln p)): the K = 10 cheapest in 440 G-mems with preprocessing, 1270 without; the five costliest in 22 G-mems.",
+     "at": "pf5c:p50",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.50"
+    },
+    {
+     "kind": "data",
+     "text": "USA 48 contiguous states into eight connected 6-state parts with fewest cut edges: optimum exterior cost 72, i.e. 36 edges, in 3.2 G-mems (1046 M-mems after removing 4961 useless options); six 8-state parts: cost 54 in under 2 G-mems; equipopulated parts with cost x^2: 3.3 G-mems (pp.51-52).",
+     "at": "pf5c:p50",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.50"
+    }
+   ],
    "relations": [
     {
      "rel": "solves",
-     "to": "exact-cover-problem",
+     "to": "min-cost-exact-cover",
      "standing": "observed",
-     "evidence": "programs.html entry DLX5 (sources/registry.tsv:programs.html)"
-    },
-    {
-     "rel": "implements",
-     "to": "dancing-links",
-     "standing": "observed",
-     "evidence": "programs.html entry DLX5 (sources/registry.tsv:programs.html)"
+     "evidence": "pf5c:7.2.2.1 pp.49, 52 (sources/registry.tsv:fasc5c.ps.gz)"
     },
     {
      "rel": "variant-of",
      "to": "algorithm-7-2-2-1c",
      "standing": "observed",
-     "evidence": "programs.html entry DLX5 (sources/registry.tsv:programs.html): extension to min-cost covers"
+     "evidence": "pf5c:7.2.2.1 p.52 (sources/registry.tsv:fasc5c.ps.gz); programs.html entry DLX5 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv): extension to min-cost covers"
+    },
+    {
+     "rel": "implements",
+     "to": "dancing-links",
+     "standing": "observed",
+     "evidence": "programs.html entry DLX5 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv); pf5c:7.2.2.1 p.53 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "implements",
+     "to": "branch-and-bound",
+     "standing": "provisional",
+     "evidence": "pf5c:7.2.2.1 pp.53-54 (sources/registry.tsv:fasc5c.ps.gz): cutoff T with lower bounds; the name 'branch and bound' is our classification, not Knuth's word here"
+    },
+    {
+     "rel": "requires",
+     "to": "heap",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.53 (sources/registry.tsv:fasc5c.ps.gz): BEST table heap-ordered as in Eq. 5.2.3, sifted as in Algorithm 5.2.3H"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "90C27",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "90C57",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Polyhedral combinatorics, branch-and-bound, branch-and-cut' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c-dollar/"
   },
   {
    "id": "algorithm-7-2-2-1c",
-   "label": "Algorithm 7.2.2.1C (color-controlled covers)",
-   "aliases": [],
+   "label": "Algorithm 7.2.2.1C (exact covering with colors)",
+   "aliases": [
+    "Algorithm C",
+    "DLX2 (Knuth's CWEB implementation)"
+   ],
    "type": "algorithm",
-   "summary": "Named on Knuth's programs page as color-controlled covers; his implementation is DLX2. Section and page in Volume 4B unknown from the free sources.",
+   "summary": "Algorithm C: Algorithm X extended to colours, visiting every solution of an XCC problem by 'committing' coloured secondary items (purifying their lists) instead of covering them.",
    "defined_in": [
+    "pf5c:7.2.2.1",
     "v4b:7.2.2.1"
    ],
    "occurs_in": [],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Input: an XCC problem in the Table 2 layout (Table 1 plus a COLOR field: c > 0 for an explicit colour, 0 otherwise; header colours unused, spacer colours nonnegative). Output: every solution, as for Algorithm X.",
+     "at": "pf5c:p26",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.26"
+    },
+    {
+     "kind": "method",
+     "text": "Steps C1-C8 match X1-X8 except that C5 commits each other item of the chosen option and C6 uncommits in reverse. commit(p, j): cover'(j) if COLOR(p) = 0, purify(p) if COLOR(p) > 0. purify(p): for every node q in the list of item TOP(p), set COLOR(q) <- -1 if it has p's colour, else hide'(q). unpurify restores colour c or unhides, walking upward.",
+     "at": "pf5c:p26",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.26"
+    },
+    {
+     "kind": "method",
+     "text": "cover', hide', uncover', unhide' are the operations of Algorithm X except that hide'/unhide' skip nodes with COLOR < 0, so a list already purified is not purged again.",
+     "at": "pf5c:p26",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.26"
+    },
+    {
+     "kind": "invariant",
+     "text": "After committing, every secondary item fixed to colour c by a chosen option has only colour-c options left, marked COLOR = -1 (nodes already known correct, except hidden ones); uncoloured secondary items are covered outright.",
+     "at": "pf5c:p25",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.25"
+    },
+    {
+     "kind": "theorem",
+     "text": "Algorithm C is almost word-for-word identical to Algorithm X, and solves every XCC problem, hence every CSP (p.28).",
+     "at": "pf5c:p26",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.26"
+    },
+    {
+     "kind": "data",
+     "text": "MacMahon's 24 triangles in a hexagon with all-white boundary: all solutions in 5.2 G-mems once hexagon symmetry (fixing the all-white triangle) and colour symmetry (exercise 122) are removed.",
+     "at": "pf5c:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.27"
+    },
+    {
+     "kind": "history",
+     "text": "Knuth extended Algorithm X to Algorithm C in November 2000 while thinking about two-dimensional de Bruijn sequences; CWEB program DLX2 (2016) implements it.",
+     "at": "pf5c:p59",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.59; programs.html entry DLX2 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv)"
+    }
+   ],
    "relations": [
     {
      "rel": "solves",
-     "to": "exact-cover-problem",
+     "to": "xcc-problem",
      "standing": "observed",
-     "evidence": "programs.html entry DLX2 (sources/registry.tsv:programs.html)"
-    },
-    {
-     "rel": "implements",
-     "to": "dancing-links",
-     "standing": "observed",
-     "evidence": "programs.html entry DLX2 (sources/registry.tsv:programs.html)"
+     "evidence": "pf5c:7.2.2.1 p.26 (sources/registry.tsv:fasc5c.ps.gz)"
     },
     {
      "rel": "variant-of",
      "to": "algorithm-7-2-2-1x",
      "standing": "observed",
-     "evidence": "programs.html entry DLX2 (sources/registry.tsv:programs.html): extension to color-controlled covers"
+     "evidence": "pf5c:7.2.2.1 p.26 (sources/registry.tsv:fasc5c.ps.gz): almost word-for-word identical to Algorithm X"
+    },
+    {
+     "rel": "implements",
+     "to": "dancing-links",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.25-26 (sources/registry.tsv:fasc5c.ps.gz); programs.html entry DLX2 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "rel": "implements",
+     "to": "mrv-heuristic",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.26 step C3 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "solves",
+     "to": "exact-cover-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.24 (sources/registry.tsv:fasc5c.ps.gz): XC is a special case of XCC"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/"
   },
   {
    "id": "algorithm-7-2-2-1m",
-   "label": "Algorithm 7.2.2.1M (general column sums)",
-   "aliases": [],
+   "label": "Algorithm 7.2.2.1M (covering with multiplicities and colors)",
+   "aliases": [
+    "Algorithm M",
+    "DLX3 (Knuth's CWEB implementation)"
+   ],
    "type": "algorithm",
-   "summary": "Named on Knuth's programs page as general column sums; his implementation is DLX3. Section and page in Volume 4B unknown from the free sources.",
+   "summary": "Algorithm M: dancing links for MCC problems; each level picks only the first of the options an item will use, 'tweaking' skipped options out of the item's list instead of making a combinatorial branch.",
    "defined_in": [
+    "pf5c:7.2.2.1",
     "v4b:7.2.2.1"
    ],
    "occurs_in": [],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Input: an MCC problem; each primary item p gets SLACK(p) = v - u (fixed) and BOUND(p) = v (decremented as options are chosen) for its interval [u..v]. Output: every solution. Algorithms X and C are the case u = v = 1.",
+     "at": "pf5c:p33",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.33"
+    },
+    {
+     "kind": "method",
+     "text": "To choose k of an item's t options without a C(t,k)-way branch, each branch picks only the first option to be used; the item stays active and the residual problem asks for the rest from later options in its list (k = 3, t = 5: a 3-way branch on a, b, c).",
+     "at": "pf5c:p31",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.31"
+    },
+    {
+     "kind": "method",
+     "text": "tweak(x, p), for x = DLINK(p): hide'(x), unlink x from the top of p's list, LEN(p) <- LEN(p) - 1. untweak(l) restores every option tweaked at level l from FT[l], the first tweak of that level, walking the surviving DLINKs, resetting ULINKs, unhiding in the same order as hiding and adding back to LEN. For multiplicity 0..1 the item is covered by cover'(p) and tweak'/untweak' omit hide/unhide, untweak' ending with uncover'(p) (p.33).",
+     "at": "pf5c:p32",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.32"
+    },
+    {
+     "kind": "method",
+     "text": "M3 chooses i and goes to M9 if theta_i = 0; M4 decrements BOUND(i), covering i if it reaches 0, and records FT[l]; M5 gives up when LEN(i) <= BOUND(i) - SLACK(i), otherwise tweaks x_l, or, once i's options are exhausted with BOUND(i) != 0, deactivates i to explore solutions using no more of them; M6 decrements BOUND of the option's other primary items (covering at 0) and commits its secondary items; M7 reverses; M8 restores i by uncover or untweak; M9 reactivates a deactivated item.",
+     "at": "pf5c:p33",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.33"
+    },
+    {
+     "kind": "formula",
+     "text": "Branching degree (answer 166): theta_p = (LEN(p) + 1) monus (BOUND(p) monus SLACK(p)), where x monus y = max(x - y, 0); Knuth's MRV for M breaks ties by smaller SLACK, then larger LEN, and prefers the longer list when theta and SLACK = 0 tie.",
+     "at": "pf5c:p167",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.167"
+    },
+    {
+     "kind": "limitation",
+     "text": "With letter-counting items the plain MRV branches uselessly on binary counters; the nonsharp preference heuristic (exercise 10) is needed so that 1000-way branches on words come first.",
+     "at": "pf5c:p31",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.31"
+    },
+    {
+     "kind": "history",
+     "text": "A fixed-multiplicity special case dates from August 2004 (packing bricks into boxes); the current form from January 2017, after Wei-Hwa Huang's independent 2007 generalisation of Algorithm X. CWEB program DLX3 implements Algorithm 7.2.2.1M.",
+     "at": "pf5c:p59",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.59; programs.html entry DLX3 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv)"
+    },
+    {
+     "kind": "limitation",
+     "text": "An Algorithm M$ (min-cost) and ZDD output for MCC are named as desirable extensions, as are item weights in options (a matrix not of 0s and 1s).",
+     "at": "pf5c:p60",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.60"
+    }
+   ],
    "relations": [
     {
      "rel": "solves",
-     "to": "exact-cover-problem",
+     "to": "mcc-problem",
      "standing": "observed",
-     "evidence": "programs.html entry DLX3 (sources/registry.tsv:programs.html)"
-    },
-    {
-     "rel": "implements",
-     "to": "dancing-links",
-     "standing": "observed",
-     "evidence": "programs.html entry DLX3 (sources/registry.tsv:programs.html)"
+     "evidence": "pf5c:7.2.2.1 p.33 (sources/registry.tsv:fasc5c.ps.gz)"
     },
     {
      "rel": "variant-of",
      "to": "algorithm-7-2-2-1c",
      "standing": "observed",
-     "evidence": "programs.html entry DLX3 (sources/registry.tsv:programs.html): extension to general column sums"
-    }
-   ],
-   "facets": [],
-   "merged_into": "",
-   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1m/"
-  },
-  {
-   "id": "algorithm-7-2-2-1x",
-   "label": "Algorithm 7.2.2.1X (exact cover via dancing links)",
-   "aliases": [],
-   "type": "algorithm",
-   "summary": "Named on Knuth's programs page as exact cover via dancing links; his implementation is DLX1. Section and page in Volume 4B unknown from the free sources.",
-   "defined_in": [
-    "v4b:7.2.2.1"
-   ],
-   "occurs_in": [],
-   "relations": [
-    {
-     "rel": "solves",
-     "to": "exact-cover-problem",
-     "standing": "observed",
-     "evidence": "programs.html entry DLX1 (sources/registry.tsv:programs.html)"
+     "evidence": "pf5c:7.2.2.1 p.33 (sources/registry.tsv:fasc5c.ps.gz): extends Algorithms X and C"
     },
     {
      "rel": "implements",
      "to": "dancing-links",
      "standing": "observed",
-     "evidence": "programs.html entry DLX1 (sources/registry.tsv:programs.html)"
+     "evidence": "pf5c:7.2.2.1 pp.31-33 (sources/registry.tsv:fasc5c.ps.gz): tweak/untweak dance step; programs.html entry DLX3 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "rel": "implements",
+     "to": "mrv-heuristic",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.33 step M3 and exercise 166 (p.81, answer p.167) (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:wei-hwa-huang",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): independent 2007 generalisation of Algorithm X that preceded the current form"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1m/"
+  },
+  {
+   "id": "algorithm-7-2-2-1n",
+   "label": "Algorithm 7.2.2.1N (counting exact covers by bitwise dynamic programming)",
+   "aliases": [
+    "Algorithm N"
+   ],
+   "type": "algorithm",
+   "summary": "Algorithm N (exercise 40): count exact covers without listing them, by a dynamic program over n-bit item sets, merging partial covers that cover the same set; a bitwise alternative to dancing links.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Input: options as n-bit vectors r_1..r_m and a primary-item mask p. Output: the number of solutions. Knuth prints step labels N1-N4 but no title; the title used for this record is ours.",
+     "at": "pf5c:p63",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.63"
+    },
+    {
+     "kind": "method",
+     "text": "Keep a database of pairs (s_j, c_j), s_j a set of items, c_j the number of ways to cover exactly s_j with options seen so far, starting from (0, 1). For each r_k, for every pair with s_j & r_k = 0 insert (s_j + r_k, c_j), adding counts when the set is already present. The answer is the sum of c_j over pairs with s_j & p = p.",
+     "at": "pf5c:p64",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.64"
+    },
+    {
+     "kind": "method",
+     "text": "Improvement: with f_k = r_{k+1} | ... | r_m the OR of future options and u_k = r_k & not f_k (items seen for the last time), discard entries lacking a primary bit of u_k and fold entries on the secondary bits of u_k (answer 40, p.128).",
+     "at": "pf5c:p64",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.64"
+    },
+    {
+     "kind": "cost",
+     "text": "With the improvement the run ends with at most one entry, and the database never exceeds 2^{nu_k} entries, nu_k the size of the frontier <p_k r_k f_k> (bitwise median of the past OR p_k = r_1 | ... | r_{k-1}, r_k and f_k; cf. exercise 7.1.4-55).",
+     "at": "pf5c:p128",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.128"
+    },
+    {
+     "kind": "history",
+     "text": "For n queens as an exact cover problem this is the algorithm of I. Rivin, R. Zabih and J. Lamping, Information Processing Letters 41 (1992), 253-256, who proved the n queens frontier never exceeds 3n items.",
+     "at": "pf5c:p128",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.128"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "solves",
+     "to": "exact-cover-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 exercise 40, pp.63-64 (sources/registry.tsv:fasc5c.ps.gz): counts its solutions"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:i-rivin",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 answer 40, p.128 (sources/registry.tsv:fasc5c.ps.gz): printed as 'I. Rivin, R. Zabih, and J. Lamping' for the n queens case"
+    },
+    {
+     "rel": "implements",
+     "to": "bitwise-operations",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.63-64 (sources/registry.tsv:fasc5c.ps.gz): sets as n-bit vectors, AND/OR tests"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05A15",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Exact enumeration problems, generating functions' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorics in computer science' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1n/"
+  },
+  {
+   "id": "algorithm-7-2-2-1p",
+   "label": "Algorithm 7.2.2.1P (preprocessing for exact covering)",
+   "aliases": [
+    "Algorithm P"
+   ],
+   "type": "algorithm",
+   "summary": "Algorithm P: preprocess an XCC problem by repeatedly deleting options that block a primary item and items that a primary item forces, preserving the number of solutions.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Input: any item/option list acceptable to Algorithm X or C. Output: a problem with the same number of solutions, free of blocking and forcing; its solutions convert back to the original's. If a primary item has no options the problem collapses to an unsolvable one (P9).",
+     "at": "pf5c:p46",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.46"
+    },
+    {
+     "kind": "definition",
+     "text": "Option o blocks primary item p if covering o's first item and committing the others (as Algorithm C would) leaves p with no options; then o is useless. Primary item p forces item i if every option of p contains an uncoloured i; then i can be deleted. Examples: 'd e g' blocks a and a forces d in the 7-item problem; in Langford n = 3, '1 s4 s6' blocks s3, then '1 s1 s3' and '2 s2 s5' block s4.",
+     "at": "pf5c:p45",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.45"
+    },
+    {
+     "kind": "method",
+     "text": "Rounds over all items until no change: cover i with cover'' (hide'' records any primary item whose LEN falls to 0); if one is found, i is forced and is removed with its occurrences (P7, exercise 222); otherwise test each option starting in i's list for blocking (exercise 220) and delete the stacked blockers after uncovering (exercise 221).",
+     "at": "pf5c:p46",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.46"
+    },
+    {
+     "kind": "invariant",
+     "text": "The data structures are in a safe state at step P3, so a run can stop there under a time budget and output the partially reduced problem (P10).",
+     "at": "pf5c:p47",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.47"
+    },
+    {
+     "kind": "limitation",
+     "text": "Blocking and forcing are polynomial-time and incomplete: they miss the pentomino isolated-region argument and the Soma factoring; a complete preprocessor would recognise every problem with at most one solution, which is not expected.",
+     "at": "pf5c:p45",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.45"
+    },
+    {
+     "kind": "data",
+     "text": "Nothing to remove for Langford pairs (n > 5) or n queens (n > 3); MacMahon triangles: 576 of 1537 options removed in 20 M-mems, same search tree; 6 x 10 pentominoes: 235 of 2032 removed in 0.19 G-mems, total 3.71 versus 4.11 G-mems; one-sided pentominoes 6 x 15: 3308 -> 3157 options, 15.5 -> 13.1 T-mems for 260 M-mems.",
+     "at": "pf5c:p46",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.46"
+    },
+    {
+     "kind": "data",
+     "text": "Sudoku solutions symmetric about the main diagonal (exercise 114): 5410 -> 2426 options (585 -> 506 primaries), 30,286,432 solutions in 287 G-mems instead of 2162 (7.5x); prime squares: 83630 -> 62900 options (p.49).",
+     "at": "pf5c:p47",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.47"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "implements",
+     "to": "option-preprocessing",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.44-46 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "implements",
+     "to": "dancing-links",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.45 (sources/registry.tsv:fasc5c.ps.gz): uses the data structures of Algorithm C with cover''/hide''/uncover''"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68Q27",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Parameterized complexity, tractability and kernelization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; Knuth calls preprocessing 'kernelization' (p.44)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1p/"
+  },
+  {
+   "id": "algorithm-7-2-2-1x-dollar",
+   "label": "Algorithm 7.2.2.1X$ (min-cost exact cover)",
+   "aliases": [
+    "Algorithm X$"
+   ],
+   "type": "algorithm",
+   "summary": "Algorithm X$: the min-cost variant of Algorithm X, finding the K least-cost exact covers; its mechanism is that of Algorithm C$ without colours.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Given an exact cover problem with option costs and K, find the K least-cost solutions; Knuth describes only Algorithm C$, noting that the same changes convert X into X$ (pp.49, 52).",
+     "at": "pf5c:p48",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.48"
+    },
+    {
+     "kind": "construction",
+     "text": "Langford pairs as min-cost exact cover: option 'i s_j s_k' (a_j = a_k = i) gets cost i(j + k), so the cheapest solutions minimise sum_k k a_k (exercise 226).",
+     "at": "pf5c:p48",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.48"
+    },
+    {
+     "kind": "data",
+     "text": "Langford n = 16: minimum of sum k a_k is 3708, found and proved optimal in 60 G-mems (Algorithm X needs 2.2 T-mems to enumerate all solutions); K = 12500 in 70 G-mems yields all 12,016 optimal pairings and 484 of the next cost, 3720; minimum of sum k^2 a_k is 68880 (28 G-mems); minimum of sum k a_k^2 is 37552, attained by a unique pairing that also minimises the other two (10 G-mems; exercise 229).",
+     "at": "pf5c:p48",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.48"
+    },
+    {
+     "kind": "data",
+     "text": "16 queens with cost the Euclidean distance of each queen from the board centre: the minimum (Fig. 74(a), unique up to symmetry) in 3.7 G-mems and the maxima (Figs. 74(b), 74(c)) in 0.8 G-mems with K = 9.",
+     "at": "pf5c:p49",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.49"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "solves",
+     "to": "min-cost-exact-cover",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.48 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "variant-of",
+     "to": "algorithm-7-2-2-1x",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.48 (sources/registry.tsv:fasc5c.ps.gz): the min-cost variant of Algorithm X"
+    },
+    {
+     "rel": "specialises",
+     "to": "algorithm-7-2-2-1c-dollar",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.49 (sources/registry.tsv:fasc5c.ps.gz): the modifications converting X to X$ also convert C to C$"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "90C27",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x-dollar/"
+  },
+  {
+   "id": "algorithm-7-2-2-1x",
+   "label": "Algorithm 7.2.2.1X (exact cover via dancing links)",
+   "aliases": [
+    "Algorithm X",
+    "DLX1 (Knuth's CWEB implementation)"
+   ],
+   "type": "algorithm",
+   "summary": "Algorithm X: visit every solution of an exact cover problem by backtracking on the dancing-links representation, branching on an uncovered primary item and trying each option that covers it.",
+   "defined_in": [
+    "pf5c:7.2.2.1",
+    "v4b:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Input: items (primary in the active list) and options in the Table 1 layout. Output: every solution, visited as the options x_0..x_{l-1} chosen at levels 0..l-1; on termination all links are restored.",
+     "at": "pf5c:p5",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.5"
+    },
+    {
+     "kind": "method",
+     "text": "X2: if no primary item is active, visit. X3: choose an active item i (MRV of exercise 9 recommended). X4: cover(i), x_l <- first node of i. X5: cover the other items of x_l's option, left to right, and descend. X6: uncover them right to left, advance x_l down i's list. X7: when the list is exhausted, uncover(i). X8: leave the level.",
+     "at": "pf5c:p5",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.5"
+    },
+    {
+     "kind": "invariant",
+     "text": "On entry to level l the structure represents exactly the residual problem after choosing x_0..x_{l-1}: active items are the uncovered primary items and each item list holds exactly the compatible options.",
+     "at": "pf5c:p5",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.5"
+    },
+    {
+     "kind": "cost",
+     "text": "Running time is typically about 13 mems per update (a cover call or a LEN decrement in hide).",
+     "at": "pf5c:p37",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.37"
+    },
+    {
+     "kind": "data",
+     "text": "Langford pairs n = 16 with symmetry removed: 326,721,800 solutions in about 1.13 trillion mems, about 3460 mems per solution (the specialised Algorithm 7.2.2L with exercise 7.2.2-21 needs about 400 G-mems).",
+     "at": "pf5c:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.6"
+    },
+    {
+     "kind": "data",
+     "text": "16 queens: all 14,772,512 solutions in 76 G-mems with items in natural order, 40 G-mems in organ-pipe (centre-first) order, versus 9 G-mems for the bitwise Algorithm 7.2.2W.",
+     "at": "pf5c:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.8"
+    },
+    {
+     "kind": "cost",
+     "text": "Extreme problem (all 2^n - 1 options on n items, solutions = set partitions): x_n = 22 Bell(n) + 12 Gould(n) - (2n/3 - 1)3^n - (5/2)n 2^n - 12n - 5 - 12[n=1] - 18[n=0] updates, about 29.156 per solution asymptotically (22 + 12 times the Euler-Gompertz constant 0.59634...). Coefficient 2/3 confirmed by research/inventory/concepts-dancing-links/check_formulas.py.",
+     "at": "pf5c:p38",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.38"
+    },
+    {
+     "kind": "cost",
+     "text": "Perfect matching on K_{2q+1} (unsolvable): U(2q+1) = 1 + 2q + 4q^2 + 2q U(2q-1), fewer than 8.244 updates per leaf of 2^q q! leaves; on K_{2q}: U(2q) = 1 - 2q + 4q^2 + (2q-1)U(2q-2), fewer than 10.054 updates per matching.",
+     "at": "pf5c:p39",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.39"
+    },
+    {
+     "kind": "cost",
+     "text": "Bounded permutations (p_j <= a_j, a 2DM problem): about 12 updates per solution for a_j = min(j+1, n) (2^{n-1} solutions) and about 4e - 1 ~ 9.87 for a_j = min(2j, n) (exercise 196).",
+     "at": "pf5c:p39",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.39"
+    },
+    {
+     "kind": "limitation",
+     "text": "Without MRV (always i <- RLINK(0)) the order of items decides everything: 3 x 20 pentominoes need a 1.5-billion-node tree with cells in row order but 71,191 nodes as 20 x 3; tuned early programs (Fletcher 1965, de Bruijn) beat Algorithm X on small problems, MRV wins as problems grow.",
+     "at": "pf5c:p18",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.18"
+    },
+    {
+     "kind": "history",
+     "text": "General exact cover version published in Knuth's 2000 tribute to C. A. R. Hoare (reprinted with additions as Chapter 38 of the book Knuth cites as FGbook); the CWEB program DLX1 (2016, 2017) implements Algorithm 7.2.2.1X.",
+     "at": "pf5c:p59",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.59; programs.html entry DLX1 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "solves",
+     "to": "exact-cover-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.5 (sources/registry.tsv:fasc5c.ps.gz); programs.html entry DLX1 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "rel": "implements",
+     "to": "dancing-links",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.4-5 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "implements",
+     "to": "backtracking",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.5 (sources/registry.tsv:fasc5c.ps.gz): levels l with backtrack list x_0..x_T"
+    },
+    {
+     "rel": "implements",
+     "to": "mrv-heuristic",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.5 step X3 and exercise 9 (p.61, answer p.121) (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "variant-of",
+     "to": "algorithm-7-2-2b",
+     "standing": "provisional",
+     "evidence": "pf5c:7.2.2.1 pp.1-6 (sources/registry.tsv:fasc5c.ps.gz): a backtrack procedure in the framework of Section 7.2.2; Knuth compares it with Algorithms 7.2.2L and 7.2.2W but does not call it a variant of 7.2.2B"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:donald-e-knuth",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): general exact cover version in Knuth's 2000 tribute to Hoare"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05B40",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q6424025",
+     "match": "exactMatch",
+     "standing": "observed",
+     "evidence": "Wikidata Q6424025 rev 2570665542 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'Knuth's Algorithm X', description 'Algorithm for exact cover problem'"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Knuth's_Algorithm_X",
+     "match": "exactMatch",
+     "standing": "observed",
+     "evidence": "enwiki sitelink 'Knuth's Algorithm X' of Wikidata Q6424025 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x/"
   },
   {
    "id": "algorithm-7-2-2-1z",
    "label": "Algorithm 7.2.2.1Z (dancing with ZDDs)",
-   "aliases": [],
+   "aliases": [
+    "Algorithm Z",
+    "DLX6 (Knuth's CWEB implementation)"
+   ],
    "type": "algorithm",
-   "summary": "Named on Knuth's programs page as dancing with ZDDs; his implementation is DLX6. Section and page in Volume 4B unknown from the free sources.",
+   "summary": "Algorithm Z: Algorithm C turned into a ZDD constructor, memoising residual subproblems by signature so that repeated subproblems are solved once; outputs a ZDD of all solutions.",
    "defined_in": [
+    "pf5c:7.2.2.1",
     "v4b:7.2.2.1"
    ],
    "occurs_in": [],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Input: an XCC problem as for Algorithm C. Output: a free ZDD for the family of solutions, as branch instructions I_j = (not o_j ? l_j : h_j) built bottom-up with I_s the root; s = 1 and root 0 if there are no solutions. Exercise 253 makes it count solutions instead or as well.",
+     "at": "pf5c:p56",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.56"
+    },
+    {
+     "kind": "method",
+     "text": "A memo cache of signatures S[t] with subZDD roots Z[t]. Z2 computes the signature of the current residual problem; on a cache hit it reuses Z[t] without searching; otherwise it searches as in C and stores the new root in Z7. Without secondary items the signature is the bit vector of still-active items (exercise 254 handles secondary items). Steps Z5/Z6 use the uncoloured cover/hide/uncover/unhide.",
+     "at": "pf5c:p56",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.56"
+    },
+    {
+     "kind": "construction",
+     "text": "For a signature whose branch item i has successful options o_1..o_k with subZDDs zeta_1..zeta_k, the output is the chain 'o_k ? zeta_k : ... o_2 ? zeta_2 : o_1 ? zeta_1 : bottom': one visible node per successful signature (possibly many parents) and k - 1 invisible single-parent nodes.",
+     "at": "pf5c:p58",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.58"
+    },
+    {
+     "kind": "cost",
+     "text": "Perfect matchings of K_N, branching on the smallest uncovered item: C(N-l, l) signatures at level l, F_{N+1} cache entries in all; the ZDD for even N has sum_l (N-1-2l) C(N-l,l) + 2 nodes, about (N/sqrt5) F_{N+1}; time Theta(N^2 phi^N) versus Theta((N/e)^{N/2}) for Algorithm X. Values checked: 99 nodes for N = 8 (p.58), 10,228 for N = 16 (research/inventory/concepts-dancing-links/check_formulas.py).",
+     "at": "pf5c:p57",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.57"
+    },
+    {
+     "kind": "data",
+     "text": "K16 (2,027,025 matchings): Algorithm X about 360 M-mems and 6 KB; Algorithm Z about 2 M-mems, 2.5 MB, 10,228-node ZDD. K32 (191,898,783,962,510,625 matchings): X about 34 thousand peta-mems and 25 KB; Z about 16 G-mems, 85 MB, 48-meganode ZDD.",
+     "at": "pf5c:p57",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.57"
+    },
+    {
+     "kind": "limitation",
+     "text": "Little gain without repeated subproblems: Langford n = 14 (no solutions) 15 -> 11 G-mems; n = 16 counted in 450 versus 1153 G-mems but with 20 GB and a 500-million-node ZDD; not the method of choice for n queens or word packing (exercise 263). The output ZDD can far exceed the cache (p.57).",
+     "at": "pf5c:p58",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.58"
+    },
+    {
+     "kind": "history",
+     "text": "Dancing with ZDDs was introduced by M. Nishino, N. Yasuda, S. Minato and M. Nagata (AAAI 31, 2017, 868-874) for the all-primary case; CWEB program DLX6 (2019) implements Algorithm 7.2.2.1Z.",
+     "at": "pf5c:p59",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.59; programs.html entry DLX6 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv)"
+    }
+   ],
    "relations": [
     {
      "rel": "solves",
-     "to": "exact-cover-problem",
+     "to": "xcc-problem",
      "standing": "observed",
-     "evidence": "programs.html entry DLX6 (sources/registry.tsv:programs.html)"
-    },
-    {
-     "rel": "implements",
-     "to": "dancing-links",
-     "standing": "observed",
-     "evidence": "programs.html entry DLX6 (sources/registry.tsv:programs.html)"
+     "evidence": "pf5c:7.2.2.1 p.56 (sources/registry.tsv:fasc5c.ps.gz)"
     },
     {
      "rel": "variant-of",
-     "to": "algorithm-7-2-2-1x",
-     "standing": "provisional",
-     "evidence": "programs.html entry DLX6 (sources/registry.tsv:programs.html): 'dancing with ZDDs'"
+     "to": "algorithm-7-2-2-1c",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.56 (sources/registry.tsv:fasc5c.ps.gz): every step slightly different from the corresponding step of C; only Z2 substantially"
     },
     {
      "rel": "implements",
      "to": "zero-suppressed-decision-diagram",
      "standing": "observed",
-     "evidence": "programs.html entry DLX6 (sources/registry.tsv:programs.html)"
+     "evidence": "pf5c:7.2.2.1 pp.55-56 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "implements",
+     "to": "dancing-links",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.56 (sources/registry.tsv:fasc5c.ps.gz); programs.html entry DLX6 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:m-nishino",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): M. Nishino, N. Yasuda, S. Minato, M. Nagata, AAAI 31 (2017), 868-874"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68P05",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Data structures' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1z/"
   },
@@ -53110,45 +53866,156 @@
    "id": "dancing-links",
    "label": "Dancing links",
    "aliases": [
-    "DLX"
+    "DLX",
+    "dancing-links trick",
+    "reversible deletion from doubly linked lists"
    ],
    "type": "technique",
-   "summary": "Reversible deletion from doubly linked lists, letting a backtrack search undo its choices cheaply; the mechanism of Algorithm 7.2.2.1X.",
+   "summary": "Delete a node from a doubly linked list but leave its own links intact, so that the deletion can later be undone in O(1) exactly; Knuth's mechanism for undoing changes during backtracking, and the engine of Algorithms 7.2.2.1X, C, M, P and Z.",
    "defined_in": [
+    "pf5c:7.2.2.1",
     "v4b:7.2.2.1",
     "v4f5:7.2.2.1"
    ],
    "occurs_in": [
     "pf9b:7.2.2.8"
    ],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Delete X by RLINK(LLINK(X)) <- RLINK(X), LLINK(RLINK(X)) <- LLINK(X), leaving LLINK(X) and RLINK(X) unchanged (no recycling to AVAIL, no clearing to null); undo by RLINK(LLINK(X)) <- X, LLINK(RLINK(X)) <- X.",
+     "at": "pf5c:p1",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.1"
+    },
+    {
+     "kind": "invariant",
+     "text": "Undeleting in exactly the reverse order of deletion restores the original list, however tangled the deleted nodes' links have become (example: delete 3, 2, 4, 1 from a 4-element list; undelete 1, 4, 2, 3).",
+     "at": "pf5c:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.2"
+    },
+    {
+     "kind": "theorem",
+     "text": "Undeleting in the same order as deletion also restores the list (exercise 2(a)); Algorithm M's untweak and the min-cost variants' left-to-right unhiding rely on this.",
+     "at": "pf5c:p32",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.32"
+    },
+    {
+     "kind": "construction",
+     "text": "Exact cover layout: a horizontal circular list of items still to cover (LLINK/RLINK, header 0) and, for each item, a vertical circular list of its active option nodes (ULINK/DLINK), each node pointing to its item header via TOP; headers keep LEN, the list length.",
+     "at": "pf5c:p3",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.3"
+    },
+    {
+     "kind": "construction",
+     "text": "Option nodes are allocated sequentially with a spacer node between options (TOP <= 0); a spacer's ULINK is the first node of the preceding option and its DLINK the last node of the following one, so options can be traversed cyclically in both directions without horizontal links (Table 1 gives the full memory for the 7-item example).",
+     "at": "pf5c:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.4"
+    },
+    {
+     "kind": "method",
+     "text": "cover(i): for each node p down i's list hide(p), then unlink i from the item list. hide(p): for each other node q of p's option, unlink q from its vertical list and decrement LEN(TOP(q)). uncover/unhide do the same updates backwards, upward and right-to-left, in place without copying (p.5).",
+     "at": "pf5c:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.4"
+    },
+    {
+     "kind": "cost",
+     "text": "Each (un)deletion is O(1); Algorithm X's running time is typically about 13 mems per update (a cover call or a LEN decrement in hide).",
+     "at": "pf5c:p37",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.37"
+    },
+    {
+     "kind": "history",
+     "text": "The list trick is due to H. Hitotumatu and K. Noshita, Information Processing Letters 8 (1979), applied to n queens; Rohl's Algorithm 7.2.1.2X (1983) is a singly linked special case; Knuth's 2000 tribute to C. A. R. Hoare (Millennial Perspectives in Computer Science, 187-214) extended it to exact cover, with the original program DLX using four-way linked nodes.",
+     "at": "pf5c:p59",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.59"
+    }
+   ],
    "relations": [
     {
      "rel": "applied-to",
      "to": "exact-cover-problem",
      "standing": "observed",
-     "evidence": "programs.html entry DLX1 (sources/registry.tsv:programs.html)"
+     "evidence": "pf5c:7.2.2.1 pp.2-5 (sources/registry.tsv:fasc5c.ps.gz); also programs.html entry DLX1 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "xcc-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.24-26 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "mcc-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.31-34 (sources/registry.tsv:fasc5c.ps.gz)"
     },
     {
      "rel": "applied-to",
      "to": "discrete-dissection",
      "standing": "provisional",
      "evidence": "pf9b p.20 margin index hints: dancing links"
+    },
+    {
+     "rel": "requires",
+     "to": "doubly-linked-list",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.1 (sources/registry.tsv:fasc5c.ps.gz): builds on the deletion operation of Eq. 2.2.5"
+    },
+    {
+     "rel": "applied-to",
+     "to": "backtracking",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.1 (sources/registry.tsv:fasc5c.ps.gz): motivation is that backtrack algorithms must undo their changes"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:h-hitotumatu",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): Hitotumatu and Noshita, IPL 8 (1979)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:k-noshita",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz)"
     }
    ],
    "facets": [
     {
      "scheme": "msc2020",
      "code": "68P05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Data structures' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
      "match": "relatedMatch",
      "standing": "provisional",
-     "evidence": "classification judgement; verify against a pinned MSC2020 file"
+     "evidence": "code and label 'Combinatorics in computer science' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q2393251",
+     "match": "exactMatch",
+     "standing": "observed",
+     "evidence": "Wikidata Q2393251 rev 2572548392 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'Dancing Links', description 'a technique for reverting a deleted node from a circular doubly linked list'"
     },
     {
      "scheme": "wikipedia",
-     "code": "en:Dancing_Links",
+     "code": "en:Dancing_links",
      "match": "exactMatch",
-     "standing": "provisional",
-     "evidence": "title judgement; verify the article exists and matches"
+     "standing": "observed",
+     "evidence": "enwiki sitelink 'Dancing links' of Wikidata Q2393251 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
     }
    ],
    "merged_into": "",
@@ -53525,17 +54392,117 @@
    "id": "exact-cover-problem",
    "label": "Exact cover problem (XC)",
    "aliases": [
-    "XC"
+    "XC",
+    "exact covering",
+    "set partitioning (as a 0-1 matrix problem)",
+    "tiling (geometric exact cover)"
    ],
    "type": "problem",
-   "summary": "Choose options so that every primary item is covered exactly once; with colours and multiplicities in Knuth's extensions.",
+   "summary": "Choose options (sets of items) so that every primary item is covered exactly once and every secondary item at most once; equivalently, choose rows of a 0-1 matrix summing to 1 in every primary column. The central problem of Section 7.2.2.1.",
    "defined_in": [
+    "pf5c:7.2.2.1",
     "v4b:7.2.2.1"
    ],
    "occurs_in": [
     "pf9b:7.2.2.8"
    ],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Given an M x N 0-1 matrix, find all row subsets whose sum is exactly 1 in every column. In Knuth's terms each row is an option (a set of items) and the goal is disjoint options covering all items.",
+     "at": "pf5c:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.2"
+    },
+    {
+     "kind": "example",
+     "text": "Items a..g and options 'c e', 'a d g', 'b c f', 'a d f', 'b g', 'd e g' have the unique solution formed by options 1, 4 and 5.",
+     "at": "pf5c:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.2"
+    },
+    {
+     "kind": "definition",
+     "text": "Refined form: N items, N1 primary and N2 = N - N1 secondary; every option contains at least one primary item; a solution contains each primary item exactly once and each secondary item at most once. Purely secondary options are excluded since they would never be chosen.",
+     "at": "pf5c:p7",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.7"
+    },
+    {
+     "kind": "theorem",
+     "text": "Every tentative choice of an option leaves a residual exact cover problem on fewer items and options (obtained by deleting all options that meet the chosen one), which is why backtracking is natural.",
+     "at": "pf5c:p3",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.3"
+    },
+    {
+     "kind": "formula",
+     "text": "If x in {0,1}^M solves sum_i x_i a_ij = 1 for all j, then for any weights alpha_j and b_i = sum_j alpha_j a_ij, sum_i x_i b_i = alpha_1 + ... + alpha_N (the basis of factoring).",
+     "at": "pf5c:p19",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.19"
+    },
+    {
+     "kind": "definition",
+     "text": "Strict problem: no two options equal and no two items equal; any problem reduces to a strict one whose solutions determine the original's (exercise 179).",
+     "at": "pf5c:p34",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.34"
+    },
+    {
+     "kind": "construction",
+     "text": "Special cases by option size: every option of size 2 (X2C) is perfect matching in a graph; X3C, X4C likewise; sudoku is X4C. 2D matching (2DM) is X2C with options 'X_j Y_k' between two disjoint item sets (bipartite matching); sudoku is also 4DM (p.39).",
+     "at": "pf5c:p38",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.38"
+    },
+    {
+     "kind": "construction",
+     "text": "When the options are all 2^n - 1 nonempty subsets of n items (the 'extreme' problem), the solutions are the set partitions, counted by the Bell numbers.",
+     "at": "pf5c:p37",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.37"
+    },
+    {
+     "kind": "assumption",
+     "text": "Real inputs are very sparse, so problems are stored with one node per 1 in the matrix rather than as a bit array.",
+     "at": "pf5c:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.2"
+    },
+    {
+     "kind": "history",
+     "text": "First computer programs: J. F. Pierce, Management Science 15 (1968), and R. S. Garfinkel and G. L. Nemhauser, Operations Research 17 (1969), both for minimum-cost covers with bit-vector options and a fixed item order; operations research writes items as rows and options as columns.",
+     "at": "pf5c:p59",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.59"
+    }
+   ],
    "relations": [
+    {
+     "rel": "generalises",
+     "to": "perfect-matching-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.38 (sources/registry.tsv:fasc5c.ps.gz): X2C is perfect matching"
+    },
+    {
+     "rel": "generalises",
+     "to": "bipartite-matching",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.39 (sources/registry.tsv:fasc5c.ps.gz): 2D matching (2DM) is the X2C case with options 'X_j Y_k'"
+    },
+    {
+     "rel": "specialises",
+     "to": "xcc-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.24 (sources/registry.tsv:fasc5c.ps.gz): ordinary exact cover is a special case of XCC"
+    },
+    {
+     "rel": "requires",
+     "to": "primary-and-secondary-items",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.7 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
     {
      "rel": "reduces-to",
      "to": "satisfiability-problem",
@@ -53549,18 +54516,144 @@
      "code": "05B40",
      "match": "broadMatch",
      "standing": "provisional",
-     "evidence": "classification judgement; verify against a pinned MSC2020 file"
+     "evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "90C09",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Boolean programming' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; the 0-1 equation view of p.19"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q388260",
+     "match": "closeMatch",
+     "standing": "observed",
+     "evidence": "Wikidata Q388260 rev 1941414171 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'exact cover', description 'disjoint family of sets, drawn from a larger collection, with the same union...'; the item describes the covering family rather than the search problem"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Exact_cover",
      "match": "exactMatch",
-     "standing": "provisional",
-     "evidence": "title judgement; verify the article exists and matches"
+     "standing": "observed",
+     "evidence": "enwiki sitelink 'Exact cover' of Wikidata Q388260 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
     }
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+  },
+  {
+   "id": "factoring-an-exact-cover-problem",
+   "label": "Factoring an exact cover problem",
+   "aliases": [
+    "factoring",
+    "factorization (of exact cover)",
+    "coloring arguments",
+    "weighted column sums"
+   ],
+   "type": "technique",
+   "summary": "Derive necessary conditions from weighted column sums of the exact cover matrix (every solution must hit each weighted total exactly), then prune options or add constraints; colouring arguments are special cases.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "formula",
+     "text": "If x solves the exact cover equations sum_i x_i a_ij = 1, then sum_i x_i b_i = alpha_1 + ... + alpha_N for b_i = sum_j alpha_j a_ij and any weights alpha.",
+     "at": "pf5c:p19",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.19"
+    },
+    {
+     "kind": "example",
+     "text": "All weights 1 on the 7-item problem: option sizes are 2 or 3 and must total 7, so exactly two size-2 options (rows 1 and 5) are used.",
+     "at": "pf5c:p19",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.19"
+    },
+    {
+     "kind": "example",
+     "text": "21 straight trominoes and a monomino on a chessboard: weighting cells with (i - j) mod 3 = 0, then (i + j) mod 3 = 1, forces the monomino to (2,2), (2,5), (5,2) or (5,5) (Golomb's 1954 colouring, a special case).",
+     "at": "pf5c:p20",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.20"
+    },
+    {
+     "kind": "example",
+     "text": "A pentomino placement isolating 27 cells is useless: residual options meet those cells in 0 or 5 places, so 27 cannot be reached.",
+     "at": "pf5c:p20",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.20"
+    },
+    {
+     "kind": "example",
+     "text": "Six 1 x 2 x 2 cuboids in a 3 x 3 x 3 box: counting vertex, edge, face and centre cubies gives a + b = 6, a <= 8, 2a + b <= 12, a + 2b <= 6, b <= 1, hence a = 6, b = 0: one cuboid per face (Slothouber and Graatsma, Cubics, 1970).",
+     "at": "pf5c:p21",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.21"
+    },
+    {
+     "kind": "example",
+     "text": "Soma cube: vertex counts force piece 2 onto a vertex and piece 3 along an edge; black-cubie (vertex + face) counts fix pieces 1 and 7; 200 of 688 options go, and 13 new primary items with six options encoding 'five of pieces 1, 2, 4, 5, 6, 7 take their maximum corners' cut 407 to 108 M-mems for 11,520 solutions (p.22; M. J. T. Guy, R. K. Guy, J. H. Conway, 1961).",
+     "at": "pf5c:p21",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.21"
+    },
+    {
+     "kind": "limitation",
+     "text": "Factoring can prune drastically where preprocessing cannot; Knuth names it among the directions still to develop for XCC solving (exercise 343).",
+     "at": "pf5c:p60",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.60"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "applied-to",
+     "to": "exact-cover-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.19-22 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "polycube",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.20-22 (sources/registry.tsv:fasc5c.ps.gz): cuboid packing and Soma cube"
+    },
+    {
+     "rel": "applied-to",
+     "to": "polyomino",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.20 (sources/registry.tsv:fasc5c.ps.gz): trominoes and monomino on the chessboard; isolated pentomino region"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05B40",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05B45",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorial aspects of tessellation and tiling problems' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/factoring-an-exact-cover-problem/"
   },
   {
    "id": "ferrers-diagram",
@@ -54234,6 +55327,103 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/langford-pairs/"
   },
   {
+   "id": "lemma-7-2-2-1d",
+   "label": "Lemma 7.2.2.1D (dominant nodes of a direct-sum search tree)",
+   "aliases": [
+    "Lemma D",
+    "focus lemma"
+   ],
+   "type": "theorem",
+   "summary": "Lemma D: in the MRV search tree of two independent exact cover problems, every node pairs nodes of the two separate trees, at least one of which is dominant; so MRV stays focused when trees have few dominant nodes.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Search tree T of an exact cover problem: a solution leaf when no items remain, otherwise a node with subtrees T_1..T_d for the d options of the item chosen in X3 (with MRV, the minimum active list length, leftmost on ties).",
+     "at": "pf5c:p40",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.40"
+    },
+    {
+     "kind": "formula",
+     "text": "For independent problems A, A' (direct sum A + A'), the MRV tree T + T' depends only on T and T': a solution leaf is an identity, and otherwise, with root degrees d and d', T + T' branches as T (subtrees T_k + T') if d <= d' and as T' (subtrees T + T'_k) if d > d'.",
+     "at": "pf5c:p41",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.41"
+    },
+    {
+     "kind": "definition",
+     "text": "deg(alpha) is the number of children, or infinity at a solution; alpha is dominant if its degree exceeds the degree of every proper ancestor (the root and every solution are dominant).",
+     "at": "pf5c:p41",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.41"
+    },
+    {
+     "kind": "theorem",
+     "text": "Every node of T + T' corresponds to an ordered pair (alpha, alpha') of nodes of T and T', with parent (parent(alpha), alpha') or (alpha, parent(alpha')); alpha or alpha' is dominant in its tree, or both. Proof: exercise 205.",
+     "at": "pf5c:p41",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.41"
+    },
+    {
+     "kind": "example",
+     "text": "Loss of focus: n copies of an unsolvable 7-item, 13-option 2DM problem give 10 * 2^n - 1 nodes rather than 19; n copies of an 11-option problem with one solution give 8 * 2^n - 7 nodes rather than 8n + 1.",
+     "at": "pf5c:p40",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.40"
+    },
+    {
+     "kind": "data",
+     "text": "Langford-pair and n-queens trees are minimally dominant (only the root and the solutions dominate), so MRV keeps such searches well focused.",
+     "at": "pf5c:p41",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.41"
+    },
+    {
+     "kind": "method",
+     "text": "Remedies for poor focus: the sharp preference heuristic (exercise 10), an experimental recency weighting (exercise 207, no spectacular successes yet), and bipairs (local equivalence, p.43).",
+     "at": "pf5c:p42",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.42"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "analyses",
+     "to": "mrv-heuristic",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.40-41 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "analyses",
+     "to": "algorithm-7-2-2-1x",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.40-41 (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68W40",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68T20",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-1d/"
+  },
+  {
    "id": "lemma-7-4-1-2s",
    "label": "Lemma 7.4.1.2S (structure of the unsettled vertices)",
    "aliases": [],
@@ -54312,6 +55502,91 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2w/"
   },
   {
+   "id": "local-equivalence",
+   "label": "Exploiting local equivalence (bipairs)",
+   "aliases": [
+    "bipair",
+    "bipairs",
+    "local equivalence",
+    "strong exact covering"
+   ],
+   "type": "technique",
+   "summary": "When two pairs of disjoint options cover the same items (a bipair), every solution using one pair has a twin using the other; forbidding one half of each bipair, chosen consistently, removes redundant search without losing solvability.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "example",
+     "text": "Y-pentomino tiling of a 15 x 15 square (Fig. 73): each 'H' of two tiles can be reflected, so the pictured solution stands for 2^4 = 16 solutions.",
+     "at": "pf5c:p42",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.42"
+    },
+    {
+     "kind": "method",
+     "text": "To exclude solutions containing both alpha' and beta' of a bipair, add a new secondary item to options alpha' and beta'.",
+     "at": "pf5c:p43",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.43"
+    },
+    {
+     "kind": "method",
+     "text": "Consistent choice: order the options and always keep the half containing min(alpha, beta, alpha', beta') (canonical bipairs; Theorem 7.2.2.1S); exercise 212 orders primary items instead.",
+     "at": "pf5c:p44",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.44"
+    },
+    {
+     "kind": "formula",
+     "text": "In a perfect matching problem every bipair ('t u', 'v w'; 't w', 'u v') is a 4-cycle t-u-v-w-t of the graph.",
+     "at": "pf5c:p43",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.43"
+    },
+    {
+     "kind": "data",
+     "text": "Y-pentomino 15 x 15: 212 incongruent tilings in 92 G-mems; forbidding one form of each H and of its 90-degree rotation (exercise 208) gives 16 solutions in 26 G-mems that represent all 212.",
+     "at": "pf5c:p42",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.42"
+    },
+    {
+     "kind": "limitation",
+     "text": "ZDD output (Algorithm Z) captures this and more general repetition by merging identical residual problems.",
+     "at": "pf5c:p55",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.55"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "applied-to",
+     "to": "exact-cover-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.42-44 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "primary-and-secondary-items",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.43 (sources/registry.tsv:fasc5c.ps.gz): a new secondary item excludes one half of a bipair"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05B40",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/local-equivalence/"
+  },
+  {
    "id": "loopless-generation",
    "label": "Loopless generation",
    "aliases": [
@@ -54356,6 +55631,189 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/loopless-generation/"
+  },
+  {
+   "id": "mcc-problem",
+   "label": "Multiple covering with colors (MCC)",
+   "aliases": [
+    "MCC",
+    "covering with multiplicities and colors",
+    "exact cover with multiplicities"
+   ],
+   "type": "problem",
+   "summary": "Multiple covering with colors: each primary item must be covered a number of times within a prescribed interval [u..v], with colour-consistent secondary items. It contains XCC (u = v = 1) and the classical set cover problem.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "N items, N1 primary; primary item j has interval [u_j .. v_j], 0 <= u_j <= v_j, v_j > 0; M options with at least one primary item each, secondary items coloured as in XCC. Find all option sets in which each primary item j occurs between u_j and v_j times and each secondary item has at most one colour. In matrix terms: row subsets whose column sums lie in given intervals.",
+     "at": "pf5c:p29",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.29"
+    },
+    {
+     "kind": "theorem",
+     "text": "u_j = v_j = 1 gives XCC; u_j = 1, v_j = M with no secondary items gives the classical (not necessarily exact) cover problem of Section 7.2.2.6.",
+     "at": "pf5c:p29",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.29"
+    },
+    {
+     "kind": "construction",
+     "text": "Wainwright's partridge puzzle: items #k with multiplicity k (k squares of side k) and N^2 cells, N = 1 + ... + n; options '#k' plus the k^2 cells of a k x k placement, (N+1-k)^2 of them for each k.",
+     "at": "pf5c:p28",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.28"
+    },
+    {
+     "kind": "data",
+     "text": "Partridge puzzle: no perfect packing for n = 6 or 7, thousands for n = 8; giving #1, #2, #3 multiplicities [0..13], [0..2], [0..3] makes n = 5 unsolvable, proving at least 13 cells stay empty (p.29).",
+     "at": "pf5c:p28",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.28"
+    },
+    {
+     "kind": "construction",
+     "text": "Queen domination: primary items ij with multiplicity [1..m] and # with multiplicity m; one option per queen placement listing # and the cells it attacks (including its own).",
+     "at": "pf5c:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.30"
+    },
+    {
+     "kind": "data",
+     "text": "All 4860 ways for 5 queens to dominate the 8 x 8 board, in 13 G-mems; edits of options and multiplicities give 284 (no edge queens), 880 (none near the middle), 200 (all on black), 3248 ([1..4] everywhere), 96 ([1..3]) and other counts.",
+     "at": "pf5c:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.30"
+    },
+    {
+     "kind": "construction",
+     "text": "Word rectangles with few letters: primary items for rows and columns, letter counters #A..#Z with options '#A A:0' and '#A A:1 #', and # of multiplicity 8; six 4 x 5 rectangles use only eight distinct letters.",
+     "at": "pf5c:p31",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.31"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "generalises",
+     "to": "xcc-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.29 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "generalises",
+     "to": "set-cover-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.29 (sources/registry.tsv:fasc5c.ps.gz): u_j = 1, v_j = M without secondary items is the cover problem of 7.2.2.6"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05B40",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "90C10",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Integer programming' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; column sums in intervals"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/mcc-problem/"
+  },
+  {
+   "id": "min-cost-exact-cover",
+   "label": "Minimum-cost exact cover (and min-cost XCC)",
+   "aliases": [
+    "min-cost exact cover",
+    "weighted exact cover",
+    "set partitioning problem (operations research)"
+   ],
+   "type": "problem",
+   "summary": "Exact cover (or XCC) with a nonnegative cost per option, asking for the minimum-cost solution or the K cheapest; objectives such as products, cut sizes and balance are encoded as additive option costs.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Every option has a nonnegative cost; seek solutions of minimum total cost, or the K least-cost solutions, ideally without examining most expensive ones (integer costs for Algorithms X$ and C$).",
+     "at": "pf5c:p47",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.47"
+    },
+    {
+     "kind": "construction",
+     "text": "Products become sums: to minimise a product of primes give option p the cost floor(C ln p), with C large enough to make truncation negligible but small enough to avoid overflow.",
+     "at": "pf5c:p49",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.49"
+    },
+    {
+     "kind": "construction",
+     "text": "Graph partition into connected parts with fewest cut edges: give each part (an option) its exterior cost, the number of edges leaving it; every cut edge is counted twice, so the cut size is half the total cost.",
+     "at": "pf5c:p50",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.50"
+    },
+    {
+     "kind": "construction",
+     "text": "Balanced parts: cost x^2 for a part of population x minimises the sum of squared deviations from P/8 when exactly eight parts are used (exercise 243); choosing the population window [L..U) with L > P/9 and U <= P/7 forces eight parts (p.51).",
+     "at": "pf5c:p52",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.52"
+    },
+    {
+     "kind": "formula",
+     "text": "Cover charge: if every option containing primary item p costs at least c, subtracting c from each leaves the optimal solutions unchanged, since p is covered exactly once.",
+     "at": "pf5c:p54",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.54"
+    },
+    {
+     "kind": "history",
+     "text": "The earliest exact cover programs (J. F. Pierce 1968; R. S. Garfinkel and G. L. Nemhauser 1969) were minimum-cost solvers.",
+     "at": "pf5c:p59",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.59"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "generalises",
+     "to": "exact-cover-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.47 (sources/registry.tsv:fasc5c.ps.gz): costs added to options"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "90C27",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "90C09",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Boolean programming' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/min-cost-exact-cover/"
   },
   {
    "id": "mixed-radix-gray-code",
@@ -54453,6 +55911,105 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/monotonic-gray-code/"
+  },
+  {
+   "id": "mrv-heuristic",
+   "label": "MRV heuristic (minimum remaining values)",
+   "aliases": [
+    "MRV",
+    "minimum remaining values",
+    "branch on the item with fewest options",
+    "sharp preference heuristic (variant)",
+    "nonsharp preference heuristic (variant)"
+   ],
+   "type": "technique",
+   "summary": "MRV (minimum remaining values): branch on the active primary item with the fewest remaining options; Knuth's default choice rule in Algorithms X, C, M and their variants.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Exercise 9: in step X3 choose an active item i with minimum LEN(i), and the first such item on ties; answer 9 (p.121) does this in one pass over the active list, optionally exiting at once on LEN = 0.",
+     "at": "pf5c:p61",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.61"
+    },
+    {
+     "kind": "method",
+     "text": "Sharp preference (exercise 10): an item whose name does not start with '#' is chosen only if its LEN <= 1 or no other choice exists (answer: add M to its score); nonsharp preference is the mirror image (answer 10, p.121).",
+     "at": "pf5c:p61",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.61"
+    },
+    {
+     "kind": "formula",
+     "text": "For multiplicities (answer 166): score theta_p = (LEN(p) + 1) monus (BOUND(p) monus SLACK(p)); ties go to smaller SLACK, then larger LEN.",
+     "at": "pf5c:p167",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.167"
+    },
+    {
+     "kind": "method",
+     "text": "For min-cost search (C$): fewest not-too-costly options, ties broken by the most expensive cheapest option, to reach cutoffs sooner.",
+     "at": "pf5c:p54",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.54"
+    },
+    {
+     "kind": "data",
+     "text": "The order of the active list matters through the tie rule: 16 queens takes 76 G-mems with items in natural order and 40 G-mems in organ-pipe (centre-first) order.",
+     "at": "pf5c:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.8"
+    },
+    {
+     "kind": "example",
+     "text": "In sudoku, length-1 item lists are exactly naked singles (cell items) and hidden singles (row, column and box items), so MRV makes Algorithm X take every such forced move automatically.",
+     "at": "pf5c:p13",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.13"
+    },
+    {
+     "kind": "limitation",
+     "text": "MRV can lose focus when the input splits into independent parts (Lemma 7.2.2.1D); and without MRV, pentomino trees range from 71,191 to 1.5 billion nodes depending on cell order (p.18).",
+     "at": "pf5c:p40",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.40"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "specialises",
+     "to": "dynamic-variable-ordering",
+     "standing": "provisional",
+     "evidence": "pf5c:7.2.2.1 exercise 9 (p.61) (sources/registry.tsv:fasc5c.ps.gz) names MRV; pf5b:7.2.2 subsection 'Dynamic ordering of choices' p.10 (sources/registry.tsv:fasc5b.ps.gz); the link is our reading, target owned by fascicle-inventory--concepts-backtracking"
+    },
+    {
+     "rel": "applied-to",
+     "to": "exact-cover-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.5 step X3 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "mcc-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.33 step M3 and exercise 166 (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68T20",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/mrv-heuristic/"
   },
   {
    "id": "multiset-combination",
@@ -54705,6 +56262,98 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/near-perfect-combination-scheme/"
   },
   {
+   "id": "option-preprocessing",
+   "label": "Preprocessing exact cover options (blocking and forcing)",
+   "aliases": [
+    "kernelization (of exact cover problems)",
+    "blocking",
+    "forcing",
+    "preprocessing the options"
+   ],
+   "type": "technique",
+   "summary": "Reduce an exact cover problem before searching, by deleting options that block a primary item and items forced by a primary item (Knuth's instance of kernelization), keeping the solution count.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Preprocessing transforms a combinatorial problem into an equivalent, hopefully simpler one (often called kernelization); here it keeps the number of solutions and lets solutions be converted back.",
+     "at": "pf5c:p44",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.44"
+    },
+    {
+     "kind": "method",
+     "text": "Blocking: delete an option if choosing it would leave some primary item with no options. Forcing: delete item i if some primary item has an uncoloured i in every one of its options.",
+     "at": "pf5c:p45",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.45"
+    },
+    {
+     "kind": "limitation",
+     "text": "Polynomial-time and incomplete: misses area/parity arguments (a pentomino placement isolating 27 cells) and the Soma factoring; a perfect preprocessor would recognise problems with at most one solution, so one must stop somewhere.",
+     "at": "pf5c:p45",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.45"
+    },
+    {
+     "kind": "limitation",
+     "text": "A mixed bag: large wins on diagonally symmetric sudoku (7.5x) and prime squares, little or nothing on Langford pairs, queens or MacMahon triangles; it can be time-boxed, and could be applied to subproblems during search.",
+     "at": "pf5c:p47",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.47"
+    },
+    {
+     "kind": "example",
+     "text": "Problem-specific removal of useless options: 4961 of 11505 connected 6-state sets cannot occur in any partition of the USA graph (e.g. one cutting the map into 11 and 31 states), detected by exercise 242.",
+     "at": "pf5c:p51",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.51"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "applied-to",
+     "to": "xcc-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.44-47 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "exact-cover-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.44-47 (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68Q27",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Parameterized complexity, tractability and kernelization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1759539",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "Wikidata Q1759539 rev 2573981617 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'kernelization', description 'technique for designing efficient algorithms that achieve their efficiency by a preprocessing stage...'; Knuth names the paradigm kernelization (p.44)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Kernelization",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "enwiki sitelink 'Kernelization' of Wikidata Q1759539 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/option-preprocessing/"
+  },
+  {
    "id": "partition-function",
    "label": "Partition numbers p(n)",
    "aliases": [
@@ -54900,6 +56549,110 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/pentagonal-number-theorem/"
   },
   {
+   "id": "pentomino",
+   "label": "Pentominoes",
+   "aliases": [
+    "the twelve pentominoes",
+    "Conway's pentomino names O-Z",
+    "Golomb's pentomino names F I L N P T U V W X Y Z"
+   ],
+   "type": "puzzle",
+   "summary": "The twelve pentominoes, Knuth's running benchmark for exact cover: named O..Z in Conway's scheme, packed into 6 x 10, 5 x 12, 4 x 15 and 3 x 20 boxes.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Names: T U V W X Y Z in both systems; Golomb's F I L P N ('Filipino') versus Conway's O P Q R S, giving twelve consecutive letters O..Z, used by Knuth because it suits programs.",
+     "at": "pf5c:p16",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.16"
+    },
+    {
+     "kind": "construction",
+     "text": "3 x 20 packing: 12 + 60 = 72 items and 1236 options, piece counts 48, 220, 136, 144, 136, 72, 110, 72, 72, 18, 136, 72 for O..Z (cells written in extended hexadecimal 00..2j).",
+     "at": "pf5c:p16",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.16"
+    },
+    {
+     "kind": "data",
+     "text": "3 x 20: 8 solutions (Hansson's two, with reflections) in 146 M-mems; restricting V to its Gamma orientation, 2 solutions in 103 M-mems; also removing placements that isolate a non-multiple of 5 cells, 716 options and a 1243-node tree in 4.5 M-mems; with X in the left half and Z unflipped instead, 1128 nodes in 4.0 M-mems.",
+     "at": "pf5c:p17",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.17"
+    },
+    {
+     "kind": "data",
+     "text": "6 x 10: 2339 solutions in 4.11 G-mems, or 3.71 G-mems including preprocessing; one-sided pentominoes in 6 x 15: 15.5 T-mems, 13.1 T-mems after preprocessing.",
+     "at": "pf5c:p46",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.46"
+    },
+    {
+     "kind": "history",
+     "text": "Golomb posed 3 x 20 in 1954 without an answer; Frans Hansson had published a solution in The Problemist: Fairy Chess Supplement (1935, problem 1844), noting the only other one.",
+     "at": "pf5c:p16",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.16"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "exemplifies",
+     "to": "exact-cover-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.16-18 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "exemplifies",
+     "to": "polyomino",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.15 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "named-after",
+     "to": "person:solomon-w-golomb",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.15 (sources/registry.tsv:fasc5c.ps.gz): Golomb's terms and his trademark letter"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05B50",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "00A08",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Recreational mathematics' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q247406",
+     "match": "exactMatch",
+     "standing": "observed",
+     "evidence": "Wikidata Q247406 rev 2555638403 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'pentomino', description 'a polygon in the plane made of 5 equal-sized squares connected edge-to-edge...'"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Pentomino",
+     "match": "exactMatch",
+     "standing": "observed",
+     "evidence": "enwiki sitelink 'Pentomino' of Wikidata Q247406 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/pentomino/"
+  },
+  {
    "id": "perfect-digital-invariant",
    "label": "Perfect digital invariant (PDI)",
    "aliases": [
@@ -54995,6 +56748,336 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/plain-changes/"
   },
   {
+   "id": "polycube",
+   "label": "Polycubes (and the Soma cube)",
+   "aliases": [
+    "monocube",
+    "dicube",
+    "tricube",
+    "tetracube",
+    "pentacube",
+    "Soma cube",
+    "Soma pieces"
+   ],
+   "type": "mathematical-object",
+   "summary": "Solids of unit cubes joined face to face; packing them (Soma cube, bricks in boxes) is 3D exact cover with 24 rotations per piece, and the showcase for factoring.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "A polycube is a solid formed by one or more 1 x 1 x 1 cubies joined face to face (monocubes, dicubes, tricubes, tetracubes, pentacubes; not 'n-cubes'). From four cubies on a piece can be chiral (different from its mirror image), and placements use only the 24 rotations (exercise 324).",
+     "at": "pf5c:p18",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.18"
+    },
+    {
+     "kind": "definition",
+     "text": "Soma (Piet Hein, 1933): the seven smallest non-cuboid polycubes, the bent tricube and six tetracubes (ell, tee, skew, L-twist, R-twist, claw), which pack a 3 x 3 x 3 cube; the twists are chiral.",
+     "at": "pf5c:p18",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.18"
+    },
+    {
+     "kind": "construction",
+     "text": "Soma as exact cover: 34 items (pieces 1..7 and cubies 000..222) and 688 options (144 for the bent piece).",
+     "at": "pf5c:p19",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.19"
+    },
+    {
+     "kind": "data",
+     "text": "All 11,520 Soma solutions in 407 M-mems; fixing the ell piece's orientation (six placements, 138 options removed) gives the 480 canonical solutions (240 mirror pairs) in 20 M-mems.",
+     "at": "pf5c:p19",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.19"
+    },
+    {
+     "kind": "data",
+     "text": "After factoring (488 options plus 6 corner options): 11,520 solutions in 108 M-mems; with piece 3 fixed and piece 7 kept off k = 2, 455 options give the 240 essentially distinct solutions in 2 M-mems.",
+     "at": "pf5c:p22",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.22"
+    },
+    {
+     "kind": "history",
+     "text": "Martin Gardner's 1958 Scientific American column made Soma popular; Parker Brothers sold over two million sets; Hein's UK patent 420,349 (1934).",
+     "at": "pf5c:p19",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.19"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "exemplifies",
+     "to": "exact-cover-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.18-22 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:piet-hein",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.18-19 (sources/registry.tsv:fasc5c.ps.gz): Soma, 1933; UK patent 420,349 (1934)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "oeis",
+     "code": "A000162",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "oeis.org entry JSON fetched 2026-12-04: 'Number of 3-dimensional polyominoes (or polycubes) with n cells', data 1, 1, 2, 8, 29, ...; chiral pairs counted separately, consistent with p.18"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05B50",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "52C22",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Tilings in n dimensions (aspects of discrete geometry)' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1317394",
+     "match": "exactMatch",
+     "standing": "observed",
+     "evidence": "Wikidata Q1317394 rev 2563908534 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'polycube', description 'shape made from cubes joined together'"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Polycube",
+     "match": "exactMatch",
+     "standing": "observed",
+     "evidence": "enwiki sitelink 'Polycube' of Wikidata Q1317394 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q138865",
+     "match": "narrowMatch",
+     "standing": "observed",
+     "evidence": "Wikidata Q138865 rev 2505894162 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'Soma cube', description 'mechanical puzzle'; the Soma cube is treated within this record"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Soma_cube",
+     "match": "narrowMatch",
+     "standing": "observed",
+     "evidence": "enwiki sitelink 'Soma cube' of Wikidata Q138865 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/polycube/"
+  },
+  {
+   "id": "polyomino",
+   "label": "Polyominoes (and their packing as exact cover)",
+   "aliases": [
+    "n-omino",
+    "monomino",
+    "domino",
+    "tromino",
+    "tetromino",
+    "pentomino",
+    "hexomino"
+   ],
+   "type": "mathematical-object",
+   "summary": "Rookwise-connected sets of n unit squares (Golomb's n-ominoes); packing them is the classic geometric exact cover problem, with one item per piece and per cell and one option per placement.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "An n-omino is a rookwise-connected region of n square cells (S. W. Golomb, AMM 61 (1954), 675-682); monominoes, dominoes, trominoes, tetrominoes, pentominoes, hexominoes for n = 1..6, polyominoes in general.",
+     "at": "pf5c:p15",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.15"
+    },
+    {
+     "kind": "data",
+     "text": "Shapes counted with mirror images identified (pieces may be flipped): one domino, two trominoes (straight, bent), five tetrominoes, twelve pentominoes (p.15).",
+     "at": "pf5c:p15",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.15"
+    },
+    {
+     "kind": "construction",
+     "text": "Packing as exact cover: one primary item per piece and per board cell; one option per placement of a piece in any rotation or reflection, listing the piece and its cells (generated as in exercise 266).",
+     "at": "pf5c:p16",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.16"
+    },
+    {
+     "kind": "method",
+     "text": "Symmetry of the board is removed by restricting the placements of one piece; placements isolating a region whose area is not a multiple of the piece size can be discarded beforehand.",
+     "at": "pf5c:p17",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.17"
+    },
+    {
+     "kind": "limitation",
+     "text": "Early programs (J. G. Fletcher, CACM 1965; N. G. de Bruijn) generated placements on the fly and always filled the first empty cell; the cell order then decides between 71,191 and 1.5 billion nodes for 3 x 20; MRV eventually wins on larger problems.",
+     "at": "pf5c:p18",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.18"
+    },
+    {
+     "kind": "data",
+     "text": "45 Y pentominoes tile a 15 x 15 square (first found by J. Haselgrove, 1973, when only even-area rectangles were known); 212 incongruent tilings.",
+     "at": "pf5c:p42",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.42"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "exemplifies",
+     "to": "exact-cover-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.15-18 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "named-after",
+     "to": "person:solomon-w-golomb",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.15 (sources/registry.tsv:fasc5c.ps.gz): Golomb's suggestion, AMM 61 (1954)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "oeis",
+     "code": "A000105",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "oeis.org entry JSON fetched 2026-12-04: 'Number of free polyominoes (or square animals) with n cells', data 1, 1, 1, 2, 5, 12, 35, ... agrees with the counts 1, 2, 5, 12 for n = 2..5 on pp.15-16"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05B50",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); the class is named for this object but classifies research on it, so broadMatch; a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05B45",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorial aspects of tessellation and tiling problems' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1144819",
+     "match": "exactMatch",
+     "standing": "observed",
+     "evidence": "Wikidata Q1144819 rev 2535912279 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'polyomino', description 'polyform whose cells are squares'"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Polyomino",
+     "match": "exactMatch",
+     "standing": "observed",
+     "evidence": "enwiki sitelink 'Polyomino' of Wikidata Q1144819 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/"
+  },
+  {
+   "id": "primary-and-secondary-items",
+   "label": "Primary and secondary items",
+   "aliases": [
+    "required and elective items",
+    "primary items",
+    "secondary items"
+   ],
+   "type": "technique",
+   "summary": "Splitting the items of an exact cover problem into primary (covered exactly once) and secondary (covered at most once) items; replaces slack options and is the hook for colours, symmetry breaking and many encodings.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Primary items must be covered exactly once, secondary items at most once; implemented by putting only primary items in the active list in step X1 (answer to exercise 8), so the solver never branches on a secondary item while choices still hide every option sharing any item.",
+     "at": "pf5c:p7",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.7"
+    },
+    {
+     "kind": "example",
+     "text": "n queens: items r_i, c_j (exactly one queen per row and column) and diagonals a_s, b_d (at most one). With slack options 'a_s', 'b_d' it needs n^2 + 4n - 2 binary variables (p.7); declaring the 4n - 2 diagonal items secondary removes the slack options entirely.",
+     "at": "pf5c:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.6"
+    },
+    {
+     "kind": "construction",
+     "text": "Pairwise ordering gadget: alpha_j = 'a x_0 ... x_{j-1}' and beta_j = 'b x_j' for 0 <= j < m, with a, b primary and x's secondary, have exactly C(m+1,2) solutions, alpha_j with beta_k for j <= k, since alpha_j knocks out beta_0..beta_{j-1}; this enforces an order constraint used for symmetry breaking (exercises 22-23). Exercise 20 achieves the same with O(m log m) entries.",
+     "at": "pf5c:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.8"
+    },
+    {
+     "kind": "example",
+     "text": "Promoting secondary items to primary restricts solutions: requiring queens on the 2 + 4l longest diagonals (16 queens, l = 4: 18048 solutions in 2.7 G-mems with organ-pipe order).",
+     "at": "pf5c:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.8"
+    },
+    {
+     "kind": "definition",
+     "text": "With colours, primary items are 'required' and secondary items 'elective'; an uncoloured secondary occurrence carries a colour unique to its option, so the at-most-once rule is the special case of colour consistency.",
+     "at": "pf5c:p24",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.24"
+    },
+    {
+     "kind": "data",
+     "text": "Choosing which items are primary matters enormously: sudoku puzzle (b) with only cell items primary grows from an 89-node to a 41,877-node tree; 3 x 20 pentominoes with cells secondary needs 1,086,521,921 nodes (p.17).",
+     "at": "pf5c:p13",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.13"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "applied-to",
+     "to": "exact-cover-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.7 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "n-queens-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.6-8 (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05B40",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/primary-and-secondary-items/"
+  },
+  {
    "id": "prime-string",
    "label": "Prime string",
    "aliases": [
@@ -55047,6 +57130,70 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/prime-string/"
+  },
+  {
+   "id": "progress-report",
+   "label": "Progress reports and the completion estimate of a backtrack search",
+   "aliases": [
+    "progress report",
+    "completion ratio",
+    "ratio of completion"
+   ],
+   "type": "technique",
+   "summary": "Periodic reports during a long backtrack search, with a one-number estimate of the fraction of the search tree already explored computed from the branch positions on the current path.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "method",
+     "text": "At each node entry (step X2), if elapsed mems T >= Theta (initially Delta), print a report and set Theta <- Theta + Delta; Delta = infinity gives none, Delta = 0 one per node; Knuth uses Delta = 10 G-mems.",
+     "at": "pf5c:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.9"
+    },
+    {
+     "kind": "method",
+     "text": "Long form: per level, the option tried as 'k of t' (exercise 12 prints an option from any node). Short form: one line of two-character codes giving branch k of t at each level, which advance like an odometer.",
+     "at": "pf5c:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.9"
+    },
+    {
+     "kind": "formula",
+     "text": "Estimated fraction done at level l, trying choice c_k of t_k at each level k: (c_0 - 1)/t_0 + (c_1 - 1)/(t_0 t_1) + ... + (c_l - 1)/(t_0 ... t_l) + 1/(2 t_0 ... t_l), assuming the tree is uniform below each node.",
+     "at": "pf5c:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.9"
+    },
+    {
+     "kind": "data",
+     "text": "16 queens: reports .19048, .43074, .68205, .90370 at 10, 20, 30 and 40 G-mems; the run ends with 14,772,512 solutions after 62,296 + 45,565,990,457 mems and 193,032,021 nodes.",
+     "at": "pf5c:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.9"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "applied-to",
+     "to": "backtracking",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.9 (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68W40",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/progress-report/"
   },
   {
    "id": "random-set-partition",
@@ -55778,6 +57925,153 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/"
   },
   {
+   "id": "sudoku",
+   "label": "Sudoku (as exact cover)",
+   "aliases": [
+    "sudoku square",
+    "Number Place",
+    "Su Doku",
+    "jigsaw sudoku (variant)",
+    "gerechte design (prehistory)"
+   ],
+   "type": "puzzle",
+   "summary": "Sudoku as an exact cover problem: 729 options over 324 items (cell, row-digit, column-digit, box-digit); Algorithm X with MRV performs the human 'naked single' and 'hidden single' deductions automatically.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "A sudoku square is a 9 x 9 array, divided into 3 x 3 boxes, filled with 1..9 so that every row, column and box contains each digit exactly once (equivalently at least once, or at most once); a puzzle asks to complete a partial square.",
+     "at": "pf5c:p10",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.10"
+    },
+    {
+     "kind": "construction",
+     "text": "With rows, columns and boxes numbered 0..8: options 'p_ij r_ik c_jk b_xk' for 0 <= i, j < 9, 1 <= k <= 9, x = 3 floor(i/3) + floor(j/3); 729 options, 324 items; option (i,j,k) is chosen iff s_ij = k. Clues remove their items and every option meeting them (p.11).",
+     "at": "pf5c:p10",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.10"
+    },
+    {
+     "kind": "theorem",
+     "text": "Sudoku is an X4C problem (every option has 4 items) and a 4DM problem (p.39).",
+     "at": "pf5c:p38",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.38"
+    },
+    {
+     "kind": "example",
+     "text": "Length-1 item lists are forced moves: a cell item with one option is a naked single, a row/column/box item with one option a hidden single; puzzle (a), with 32 clues, is solved by naked singles alone if cell items come first.",
+     "at": "pf5c:p11",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.11"
+    },
+    {
+     "kind": "data",
+     "text": "Puzzle (b), 17 clues: 307 options, an 89-node search tree, about 250 kilomems to initialise and 50 more to solve; with only the cell items primary the tree has 41,877 nodes. Among several dozen published puzzles, about 70% needed no branching, 10% more than 100 nodes, none more than 282.",
+     "at": "pf5c:p13",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.13"
+    },
+    {
+     "kind": "data",
+     "text": "Every uniquely solvable puzzle has at least 17 clues (G. McGuire, B. Tugemann, G. Civario, Experimental Mathematics 23 (2014), 190-217, about 3.6 seconds per square); there are exactly 5,472,730,538 nonisomorphic sudoku squares (established in Section 7.2.3).",
+     "at": "pf5c:p12",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.12"
+    },
+    {
+     "kind": "construction",
+     "text": "Jigsaw (geometric, polyomino, squiggly) sudoku: the same options with x(i,j) an irregular region map; invented by J. Mark Thompson (GAMES World of Puzzles, 1996, as 'Latin Squares').",
+     "at": "pf5c:p14",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.14"
+    },
+    {
+     "kind": "history",
+     "text": "Howard Garns's 'Number Place' (Dell Pencil Puzzles & Word Games #16, May 1979); named Su Doku by Nikoli in 1984; Walter Behrens's 1956 'gerechte' latin squares for crop trials contain the earliest known published sudoku solution (pp.14-15).",
+     "at": "pf5c:p10",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.10"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "exemplifies",
+     "to": "exact-cover-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.10-13 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "exemplifies",
+     "to": "mrv-heuristic",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.13 (sources/registry.tsv:fasc5c.ps.gz): forced moves arise from length-1 lists"
+    },
+    {
+     "rel": "counts",
+     "to": "oeis:A109741",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.12 (5,472,730,538 nonisomorphic squares); OEIS A109741 'Number of inequivalent (completed) n^2 X n^2 sudokus', term a(3) = 5472730538 (oeis.org JSON, 2026-12-04)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:howard-garns",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.10 (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "oeis",
+     "code": "A109741",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "oeis.org entry JSON fetched 2026-12-04: 'Number of inequivalent (completed) n^2 X n^2 sudokus (or Sudokus)', data 1, 1, 2, 5472730538 agrees with p.12"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A107739",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "oeis.org entry JSON fetched 2026-12-04: 'Number of (completed) sudokus (or Sudokus) of size n^2 X n^2' (total count; not printed in pf5c pp.1-60)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05B15",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Orthogonal arrays, Latin squares, Room squares' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "00A08",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Recreational mathematics' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q44914",
+     "match": "closeMatch",
+     "standing": "observed",
+     "evidence": "Wikidata Q44914 rev 2558013907 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'sudoku', description 'logic-based number-placement puzzle'; the puzzle in general, this record its exact cover formulation"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Sudoku",
+     "match": "closeMatch",
+     "standing": "observed",
+     "evidence": "enwiki sitelink 'Sudoku' of Wikidata Q44914 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/"
+  },
+  {
    "id": "theorem-7-2-1-3k",
    "label": "Theorem 7.2.1.3K (Kruskal-Katona theorem)",
    "aliases": [
@@ -56201,6 +58495,193 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4s/"
+  },
+  {
+   "id": "theorem-7-2-2-1e",
+   "label": "Theorem 7.2.2.1E (search-tree size of Algorithm X)",
+   "aliases": [
+    "Theorem E (Eppstein)",
+    "doomsday function bound"
+   ],
+   "type": "theorem",
+   "summary": "Theorem E (Eppstein): Algorithm X with MRV on a strict n-option exact cover problem explores O(4^{n/5}) search-tree nodes, and Omega(7^{n/8}) can occur.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "The search tree of a strict exact cover problem with n options has O(4^{n/5}) = O(1.31951^n) nodes; it may have Omega(7^{n/8}) = Omega(1.27537^n).",
+     "at": "pf5c:p36",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.36"
+    },
+    {
+     "kind": "assumption",
+     "text": "Strict: no two options equal and no two items equal (any problem reduces to a strict one, exercise 179). Step X3 uses the MRV heuristic. Nodes are counted, not updates.",
+     "at": "pf5c:p34",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.34"
+    },
+    {
+     "kind": "theorem",
+     "text": "Structure of a t-way branch on item i with options o_1..o_t: every item lies in at least t options; with s_p the number of options meeting o_p, sorted s_1 <= ... <= s_t, there is a unique t' in [0..t] with s_p = t + p - 1 for p <= t'; for t' > 0 the options take the nested forms o_1 = 'i_1', o_2 = 'i_1 i_2', ... (exercise 180).",
+     "at": "pf5c:p35",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.35"
+    },
+    {
+     "kind": "formula",
+     "text": "Doomsday function: D(0) = D(1) = 1, D(n) = -infinity for n < 0, and D(n) = max{d(n,t,t') : 1 <= t < n, 0 <= t' <= t} for n >= 2, with d(n,t,0) = 1 + t D(n-t-1) and d(n,t,t') = t' + t' D(n-t-t'+1) + (t-t') D(n-t-t'-1) for t' >= 1 (a term with zero multiplicity contributes 0). Every strict n-option problem's tree has at most D(n) nodes (p.36).",
+     "at": "pf5c:p35",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.35"
+    },
+    {
+     "kind": "data",
+     "text": "D(0..21) = 1, 1, 2, 4, 5, 6, 10, 13, 17, 22, 31, 41, 53, 69, 94, 125, 165, 213, 283, 377, 501, 661; for n >= 19 the maximum is attained only at t = 4, t' = 0, so D(n) = 1 + 4 D(n-5). Reproduced by research/inventory/concepts-dancing-links/check_formulas.py (which also confirms uniqueness of t = 4 for 19 <= n <= 39).",
+     "at": "pf5c:p36",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.36"
+    },
+    {
+     "kind": "formula",
+     "text": "Answer 181: D(5n + r) = 4^n c_r - 1/3 for n >= 3, 0 <= r < 5, with (c_0, ..., c_4) = (188, 248, 320, 425, 566)/96.",
+     "at": "pf5c:p172",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.172"
+    },
+    {
+     "kind": "construction",
+     "text": "Lower bound (exercise 182, D. Eppstein 2008): a strict problem with 8 options whose tree has 16 nodes and 7 solutions; n disjoint copies give 7^n solutions in a tree of (5 * 7^n - 3)/2 nodes, with branching factor never above 3.",
+     "at": "pf5c:p172",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.172"
+    },
+    {
+     "kind": "limitation",
+     "text": "The exact growth rate, lim sup of (max tree size over strict n-option problems)^{1/n}, is posed as research problem 183 (rated 46).",
+     "at": "pf5c:p83",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.83"
+    },
+    {
+     "kind": "history",
+     "text": "Presented to Knuth by David Eppstein as a birthday greeting (blog post 11011110.github.io/blog/2008/01/10/analyzing-algorithm-x.html).",
+     "at": "pf5c:p36",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.36"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "analyses",
+     "to": "algorithm-7-2-2-1x",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 pp.34-36 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "mrv-heuristic",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.34 (sources/registry.tsv:fasc5c.ps.gz): D(n) bounds the tree when step X3 uses MRV"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:david-eppstein",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.36 and exercise 182 (p.83) (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68W40",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-1e/"
+  },
+  {
+   "id": "theorem-7-2-2-1s",
+   "label": "Theorem 7.2.2.1S (strong solutions exist)",
+   "aliases": [
+    "Theorem S",
+    "bipair theorem"
+   ],
+   "type": "theorem",
+   "summary": "Theorem S: if an exact cover problem has a solution, it has one that avoids, for every canonical bipair, the half not containing the smallest option; so half of each bipair can be forbidden safely.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "A bipair (alpha, beta; alpha', beta') is four distinct options with alpha, beta disjoint, alpha', beta' disjoint and alpha + beta = alpha' + beta' as 0-1 vectors; solutions with alpha and beta correspond to solutions with alpha' and beta'.",
+     "at": "pf5c:p43",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.43"
+    },
+    {
+     "kind": "definition",
+     "text": "Fix any order of the options; a bipair is canonical if alpha < beta, alpha < alpha' and alpha' < beta'. An exact cover is strong for a set of canonical bipairs if it never contains both alpha' and beta' of one of them.",
+     "at": "pf5c:p44",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.44"
+    },
+    {
+     "kind": "theorem",
+     "text": "If an exact cover problem has a solution, it has a strong solution.",
+     "at": "pf5c:p44",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.44"
+    },
+    {
+     "kind": "proof",
+     "text": "Write a solution as x_1..x_M; if it contains alpha', beta' of a canonical bipair, swapping them for alpha, beta gives another solution whose vector is lexicographically greater; repeat until strong.",
+     "at": "pf5c:p44",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.44"
+    },
+    {
+     "kind": "limitation",
+     "text": "Arbitrary choices among overlapping bipairs can remove every solution: forbidding six careless halves in K_{3,3} perfect matching leaves no solutions.",
+     "at": "pf5c:p43",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.43"
+    },
+    {
+     "kind": "data",
+     "text": "Perfect matching in K_{2q+1}: Omega(2^q q!) mems for Algorithm X; with Theorem S in natural option order, Theta(q^4) mems using Theta(q^3) of the Theta(q^4) bipairs; with a cleverer order Theta(q^2) mems and a search tree of 2q + 1 nodes, optimal (exercise 215).",
+     "at": "pf5c:p44",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.44"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "proves",
+     "to": "local-equivalence",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.44 (sources/registry.tsv:fasc5c.ps.gz): Theorem S justifies excluding one half of each canonical bipair"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05B40",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-1s/"
   },
   {
    "id": "theorem-7-2-2e",
@@ -56774,6 +59255,116 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/word-rectangle/"
+  },
+  {
+   "id": "xcc-problem",
+   "label": "Exact covering with colors (XCC)",
+   "aliases": [
+    "XCC",
+    "exact cover with colors",
+    "color-controlled covering"
+   ],
+   "type": "problem",
+   "summary": "Exact covering with colors: an exact cover problem whose secondary items carry colours in each option, so several chosen options may share a secondary item provided they agree on its colour. It contains ordinary exact cover and every constraint satisfaction problem.",
+   "defined_in": [
+    "pf5c:7.2.2.1"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "N1 primary and N - N1 secondary items; M options, each with at least one primary item; a colour is assigned to the secondary items of each option ('x:c'; no colon means a colour unique to that option). Find all option sets in which every primary item occurs exactly once and every secondary item is assigned at most one colour.",
+     "at": "pf5c:p24",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.24"
+    },
+    {
+     "kind": "theorem",
+     "text": "Ordinary exact cover with secondary items is the special case with no explicit colours.",
+     "at": "pf5c:p24",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.24"
+    },
+    {
+     "kind": "theorem",
+     "text": "XCC is the case u_j = v_j = 1 of the MCC problem.",
+     "at": "pf5c:p29",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.29"
+    },
+    {
+     "kind": "construction",
+     "text": "Every constraint satisfaction problem is an XCC problem (exercise 100): one primary item per constraint, one secondary item per variable, and one option per tuple the constraint allows, colouring each variable with its value. Answer 100 (p.142) encodes 0 <= x1 <= ... <= x5 <= 2 with x1 + x3 + x5 = 3, which has five solutions.",
+     "at": "pf5c:p28",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.28"
+    },
+    {
+     "kind": "example",
+     "text": "Word-search construction (Fig. 71): one primary item per word and one secondary item per cell coloured by its letter; 27 names, 184 letters packed into 135 cells of a 15 x 15 array.",
+     "at": "pf5c:p23",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.23"
+    },
+    {
+     "kind": "example",
+     "text": "Applications named: word rectangles, de Bruijn cycles and their 2D analogues, tetrad tiles, MacMahon's 24 four-coloured triangles in a hexagon (solutions counted 72 times by symmetry; an extension of Algorithm C divides out d! colour symmetries, exercise 122), sudoku and jigsaw sudoku (p.14).",
+     "at": "pf5c:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.27"
+    },
+    {
+     "kind": "history",
+     "text": "Knuth's summary: the colour codes are the section's most important 'takeaway', a significant generalisation of classical exact cover with an extraordinary number of applications.",
+     "at": "pf5c:p58",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz p.58"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "generalises",
+     "to": "exact-cover-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.24 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "specialises",
+     "to": "mcc-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.29 (sources/registry.tsv:fasc5c.ps.gz): every XCC problem is the case u_j = v_j = 1"
+    },
+    {
+     "rel": "generalises",
+     "to": "constraint-satisfaction-problem",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.28 and exercise 100 (p.70, answer p.142) (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "primary-and-secondary-items",
+     "standing": "observed",
+     "evidence": "pf5c:7.2.2.1 p.24 (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05B40",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/xcc-problem/"
   },
   {
    "id": "zero-suppressed-decision-diagram",

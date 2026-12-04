@@ -19,6 +19,7 @@ The number of partitions of an n-element set, written varpi_n (pf3b p.28); compu
 | How | Section |
 |---|---|
 | defined | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/) |
+| uses (unit record) | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
 
 ## Neighbourhood
 

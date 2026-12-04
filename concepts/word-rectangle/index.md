@@ -19,6 +19,7 @@ An m x n array of letters whose n rows are n-letter words and whose m columns ar
 | How | Section |
 |---|---|
 | defined | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |
+| uses (unit record) | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
 
 ## Neighbourhood
 

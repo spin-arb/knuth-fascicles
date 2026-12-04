@@ -30,6 +30,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q110612946](https://www.wikidata
 |---|---|---|---|---|
 | [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/concepts/weak-component/) | mathematical-object | exact match | (observed) | Wikidata Q110612946 rev 1567649210 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Weak component', description 'partition of vertices of a directed graph' |
 
+## Q1144819
+
+Authority entry: [https://www.wikidata.org/wiki/Q1144819](https://www.wikidata.org/wiki/Q1144819)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Polyominoes (and their packing as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/) | mathematical-object | exact match | (observed) | Wikidata Q1144819 rev 2535912279 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'polyomino', description 'polyform whose cells are squares' |
+
 ## Q1182161
 
 Authority entry: [https://www.wikidata.org/wiki/Q1182161](https://www.wikidata.org/wiki/Q1182161)
@@ -46,6 +54,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q1259393](https://www.wikidata.o
 |---|---|---|---|---|
 | [Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/concepts/union-find/) | algorithm | close match | (observed) | Wikidata Q1259393 rev 2575457396 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'disjoint-set data structure', description 'data structure that keeps track of a set of elements partitioned into a number of disjoint (nonoverlapping) subsets'; the item is the data structure; Knuth's record is the family of algorithms operating on it |
 
+## Q1317394
+
+Authority entry: [https://www.wikidata.org/wiki/Q1317394](https://www.wikidata.org/wiki/Q1317394)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/) | mathematical-object | exact match | (observed) | Wikidata Q1317394 rev 2563908534 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'polycube', description 'shape made from cubes joined together' |
+
 ## Q1332573
 
 Authority entry: [https://www.wikidata.org/wiki/Q1332573](https://www.wikidata.org/wiki/Q1332573)
@@ -53,6 +69,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q1332573](https://www.wikidata.o
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Alphametic](https://spin-arb.github.io/knuth-fascicles/concepts/alphametic/) | puzzle | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Verbal_arithmetic; title and scope judgement |
+
+## Q138865
+
+Authority entry: [https://www.wikidata.org/wiki/Q138865](https://www.wikidata.org/wiki/Q138865)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/) | mathematical-object | narrower external class | (observed) | Wikidata Q138865 rev 2505894162 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'Soma cube', description 'mechanical puzzle'; the Soma cube is treated within this record |
 
 ## Q1516988
 
@@ -86,6 +110,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q16769588](https://www.wikidata.
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | mathematical-object | exact match | (provisional) | Wikidata search API 2026-12-04: 'comma-free code', 'block code in which no concatenation of two codewords...' ([`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv)); entity not pinned |
+
+## Q1759539
+
+Authority entry: [https://www.wikidata.org/wiki/Q1759539](https://www.wikidata.org/wiki/Q1759539)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Preprocessing exact cover options (blocking and forcing)](https://spin-arb.github.io/knuth-fascicles/concepts/option-preprocessing/) | technique | broader external class | (observed) | Wikidata Q1759539 rev 2573981617 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'kernelization', description 'technique for designing efficient algorithms that achieve their efficiency by a preprocessing stage...'; Knuth names the paradigm kernelization (p.44) |
 
 ## Q1878827
 
@@ -142,6 +174,22 @@ Authority entry: [https://www.wikidata.org/wiki/Q202805](https://www.wikidata.or
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/) | mathematical-object | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); label 'combination', described as a selection where order does not matter |
+
+## Q2393251
+
+Authority entry: [https://www.wikidata.org/wiki/Q2393251](https://www.wikidata.org/wiki/Q2393251)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/) | technique | exact match | (observed) | Wikidata Q2393251 rev 2572548392 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'Dancing Links', description 'a technique for reverting a deleted node from a circular doubly linked list' |
+
+## Q247406
+
+Authority entry: [https://www.wikidata.org/wiki/Q247406](https://www.wikidata.org/wiki/Q247406)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Pentominoes](https://spin-arb.github.io/knuth-fascicles/concepts/pentomino/) | puzzle | exact match | (observed) | Wikidata Q247406 rev 2555638403 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'pentomino', description 'a polygon in the plane made of 5 equal-sized squares connected edge-to-edge...' |
 
 ## Q25439959
 
@@ -215,6 +263,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q381060](https://www.wikidata.or
 |---|---|---|---|---|
 | [Partition of a set](https://spin-arb.github.io/knuth-fascicles/concepts/set-partition/) | mathematical-object | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'partition of a set' |
 
+## Q388260
+
+Authority entry: [https://www.wikidata.org/wiki/Q388260](https://www.wikidata.org/wiki/Q388260)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/) | problem | close match | (observed) | Wikidata Q388260 rev 1941414171 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'exact cover', description 'disjoint family of sets, drawn from a larger collection, with the same union...'; the item describes the covering family rather than the search problem |
+
 ## Q3998567
 
 Authority entry: [https://www.wikidata.org/wiki/Q3998567](https://www.wikidata.org/wiki/Q3998567)
@@ -222,6 +278,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q3998567](https://www.wikidata.o
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Bell numbers](https://spin-arb.github.io/knuth-fascicles/concepts/bell-number/) | sequence | related | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Bell triangle, the same array as Peirce's triangle (12) |
+
+## Q44914
+
+Authority entry: [https://www.wikidata.org/wiki/Q44914](https://www.wikidata.org/wiki/Q44914)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/) | puzzle | close match | (observed) | Wikidata Q44914 rev 2558013907 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'sudoku', description 'logic-based number-placement puzzle'; the puzzle in general, this record its exact cover formulation |
 
 ## Q4925248
 
@@ -263,6 +327,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q552367](https://www.wikidata.or
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Augmenting paths](https://spin-arb.github.io/knuth-fascicles/concepts/augmenting-path/) | technique | related | (observed) | Wikidata Q552367 rev 2454571347 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Berge's lemma', description 'theorem in graph theory'; Berge's lemma is the theorem that a matching is maximum iff it has no augmenting path; the item is the theorem, this record the technique |
+
+## Q6424025
+
+Authority entry: [https://www.wikidata.org/wiki/Q6424025](https://www.wikidata.org/wiki/Q6424025)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.2.1X (exact cover via dancing links)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x/) | algorithm | exact match | (observed) | Wikidata Q6424025 rev 2570665542 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'Knuth's Algorithm X', description 'Algorithm for exact cover problem' |
 
 ## Q65088751
 

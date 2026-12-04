@@ -15,6 +15,14 @@ Authority entry: [https://oeis.org/A000041](https://oeis.org/A000041)
 | [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/) | sequence | exact match | (observed) | oeis.org A000041 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); data 1,1,2,3,5,7,11,... and citation of Section 7.2.1.4 |
 | [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/) | mathematical-object | related | (observed) | oeis.org A000041 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); the partition numbers count this object; the entry cites Section 7.2.1.4 |
 
+## A000105
+
+Authority entry: [https://oeis.org/A000105](https://oeis.org/A000105)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Polyominoes (and their packing as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/) | mathematical-object | related | (observed) | oeis.org entry JSON fetched 2026-12-04: 'Number of free polyominoes (or square animals) with n cells', data 1, 1, 1, 2, 5, 12, 35, ... agrees with the counts 1, 2, 5, 12 for n = 2..5 on pp.15-16 |
+
 ## A000110
 
 Authority entry: [https://oeis.org/A000110](https://oeis.org/A000110)
@@ -23,6 +31,14 @@ Authority entry: [https://oeis.org/A000110](https://oeis.org/A000110)
 |---|---|---|---|---|
 | [Bell numbers](https://spin-arb.github.io/knuth-fascicles/concepts/bell-number/) | sequence | exact match | (observed) | oeis.org A000110 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); data 1,1,2,5,15,52,203,877,4140,21147,115975,...; the 15 partitions of a 4-set and Kramp's 115975 agree with pf3b pp.26-29 |
 | [Partition of a set](https://spin-arb.github.io/knuth-fascicles/concepts/set-partition/) | mathematical-object | related | (observed) | oeis.org A000110 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Bell numbers count set partitions; entry cites Section 7.2.1.5 |
+
+## A000162
+
+Authority entry: [https://oeis.org/A000162](https://oeis.org/A000162)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/) | mathematical-object | related | (observed) | oeis.org entry JSON fetched 2026-12-04: 'Number of 3-dimensional polyominoes (or polycubes) with n cells', data 1, 1, 2, 8, 29, ...; chiral pairs counted separately, consistent with p.18 |
 
 ## A000170
 
@@ -151,6 +167,22 @@ Authority entry: [https://oeis.org/A095988](https://oeis.org/A095988)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Gray codes for integer partitions](https://spin-arb.github.io/knuth-fascicles/concepts/partition-gray-code/) | mathematical-object | related | (observed) | oeis.org A095988 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); number of Gray codes for partitions of n; data 52, 652, 298896, 2291100484 for n = 7..10 agree with pf3b p.15 |
+
+## A107739
+
+Authority entry: [https://oeis.org/A107739](https://oeis.org/A107739)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/) | puzzle | related | (observed) | oeis.org entry JSON fetched 2026-12-04: 'Number of (completed) sudokus (or Sudokus) of size n^2 X n^2' (total count; not printed in pf5c pp.1-60) |
+
+## A109741
+
+Authority entry: [https://oeis.org/A109741](https://oeis.org/A109741)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/) | puzzle | related | (observed) | oeis.org entry JSON fetched 2026-12-04: 'Number of inequivalent (completed) n^2 X n^2 sudokus (or Sudokus)', data 1, 1, 2, 5472730538 agrees with p.12 |
 
 ## A123572
 

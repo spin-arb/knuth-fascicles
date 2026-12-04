@@ -1279,32 +1279,47 @@
    "skos:notation": "algorithm-7-2-2-1c-dollar",
    "skos:prefLabel": "Algorithm 7.2.2.1C$ (min-cost covers)",
    "kf:type": "algorithm",
-   "skos:scopeNote": "Named on Knuth's programs page as min-cost covers; his implementation is DLX5. Section and page in Volume 4B unknown from the free sources.",
+   "skos:altLabel": [
+    "Algorithm C$",
+    "DLX5 (Knuth's CWEB implementation)"
+   ],
+   "skos:scopeNote": "Algorithm C$: Algorithm C with option costs, finding the K least-cost solutions by keeping a heap of the K best costs as a moving cutoff and never walking list entries too expensive to help.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
+    "pf5c:7.2.2.1",
     "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "90C27",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "90C57",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Polyhedral combinatorics, branch-and-bound, branch-and-cut' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
      "kf:relation": "solves",
      "kf:target": {
-      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/min-cost-exact-cover/"
      },
      "kf:standing": "observed",
-     "kf:evidence": "programs.html entry DLX5 (sources/registry.tsv:programs.html)"
-    },
-    {
-     "@type": "kf:Relation",
-     "kf:relation": "implements",
-     "kf:target": {
-      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/"
-     },
-     "kf:standing": "observed",
-     "kf:evidence": "programs.html entry DLX5 (sources/registry.tsv:programs.html)"
+     "kf:evidence": "pf5c:7.2.2.1 pp.49, 52 (sources/registry.tsv:fasc5c.ps.gz)"
     },
     {
      "@type": "kf:Relation",
@@ -1313,7 +1328,34 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/"
      },
      "kf:standing": "observed",
-     "kf:evidence": "programs.html entry DLX5 (sources/registry.tsv:programs.html): extension to min-cost covers"
+     "kf:evidence": "pf5c:7.2.2.1 p.52 (sources/registry.tsv:fasc5c.ps.gz); programs.html entry DLX5 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv): extension to min-cost covers"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry DLX5 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv); pf5c:7.2.2.1 p.53 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/branch-and-bound/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf5c:7.2.2.1 pp.53-54 (sources/registry.tsv:fasc5c.ps.gz): cutoff T with lower bounds; the name 'branch and bound' is our classification, not Knuth's word here"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/heap/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.53 (sources/registry.tsv:fasc5c.ps.gz): BEST table heap-ordered as in Eq. 5.2.3, sifted as in Algorithm 5.2.3H"
     }
    ]
   },
@@ -1324,34 +1366,41 @@
     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
    },
    "skos:notation": "algorithm-7-2-2-1c",
-   "skos:prefLabel": "Algorithm 7.2.2.1C (color-controlled covers)",
+   "skos:prefLabel": "Algorithm 7.2.2.1C (exact covering with colors)",
    "kf:type": "algorithm",
-   "skos:scopeNote": "Named on Knuth's programs page as color-controlled covers; his implementation is DLX2. Section and page in Volume 4B unknown from the free sources.",
+   "skos:altLabel": [
+    "Algorithm C",
+    "DLX2 (Knuth's CWEB implementation)"
+   ],
+   "skos:scopeNote": "Algorithm C: Algorithm X extended to colours, visiting every solution of an XCC problem by 'committing' coloured secondary items (purifying their lists) instead of covering them.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
+    "pf5c:7.2.2.1",
     "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
      "kf:relation": "solves",
      "kf:target": {
-      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/xcc-problem/"
      },
      "kf:standing": "observed",
-     "kf:evidence": "programs.html entry DLX2 (sources/registry.tsv:programs.html)"
-    },
-    {
-     "@type": "kf:Relation",
-     "kf:relation": "implements",
-     "kf:target": {
-      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/"
-     },
-     "kf:standing": "observed",
-     "kf:evidence": "programs.html entry DLX2 (sources/registry.tsv:programs.html)"
+     "kf:evidence": "pf5c:7.2.2.1 p.26 (sources/registry.tsv:fasc5c.ps.gz)"
     },
     {
      "@type": "kf:Relation",
@@ -1360,7 +1409,34 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x/"
      },
      "kf:standing": "observed",
-     "kf:evidence": "programs.html entry DLX2 (sources/registry.tsv:programs.html): extension to color-controlled covers"
+     "kf:evidence": "pf5c:7.2.2.1 p.26 (sources/registry.tsv:fasc5c.ps.gz): almost word-for-word identical to Algorithm X"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.25-26 (sources/registry.tsv:fasc5c.ps.gz); programs.html entry DLX2 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mrv-heuristic/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.26 step C3 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.24 (sources/registry.tsv:fasc5c.ps.gz): XC is a special case of XCC"
     }
    ]
   },
@@ -1371,34 +1447,41 @@
     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
    },
    "skos:notation": "algorithm-7-2-2-1m",
-   "skos:prefLabel": "Algorithm 7.2.2.1M (general column sums)",
+   "skos:prefLabel": "Algorithm 7.2.2.1M (covering with multiplicities and colors)",
    "kf:type": "algorithm",
-   "skos:scopeNote": "Named on Knuth's programs page as general column sums; his implementation is DLX3. Section and page in Volume 4B unknown from the free sources.",
+   "skos:altLabel": [
+    "Algorithm M",
+    "DLX3 (Knuth's CWEB implementation)"
+   ],
+   "skos:scopeNote": "Algorithm M: dancing links for MCC problems; each level picks only the first of the options an item will use, 'tweaking' skipped options out of the item's list instead of making a combinatorial branch.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
+    "pf5c:7.2.2.1",
     "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
      "kf:relation": "solves",
      "kf:target": {
-      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mcc-problem/"
      },
      "kf:standing": "observed",
-     "kf:evidence": "programs.html entry DLX3 (sources/registry.tsv:programs.html)"
-    },
-    {
-     "@type": "kf:Relation",
-     "kf:relation": "implements",
-     "kf:target": {
-      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/"
-     },
-     "kf:standing": "observed",
-     "kf:evidence": "programs.html entry DLX3 (sources/registry.tsv:programs.html)"
+     "kf:evidence": "pf5c:7.2.2.1 p.33 (sources/registry.tsv:fasc5c.ps.gz)"
     },
     {
      "@type": "kf:Relation",
@@ -1407,7 +1490,221 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/"
      },
      "kf:standing": "observed",
-     "kf:evidence": "programs.html entry DLX3 (sources/registry.tsv:programs.html): extension to general column sums"
+     "kf:evidence": "pf5c:7.2.2.1 p.33 (sources/registry.tsv:fasc5c.ps.gz): extends Algorithms X and C"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.31-33 (sources/registry.tsv:fasc5c.ps.gz): tweak/untweak dance step; programs.html entry DLX3 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mrv-heuristic/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.33 step M3 and exercise 166 (p.81, answer p.167) (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:wei-hwa-huang/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): independent 2007 generalisation of Algorithm X that preceded the current form"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1n/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-1n",
+   "skos:prefLabel": "Algorithm 7.2.2.1N (counting exact covers by bitwise dynamic programming)",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "Algorithm N"
+   ],
+   "skos:scopeNote": "Algorithm N (exercise 40): count exact covers without listing them, by a dynamic program over n-bit item sets, merging partial covers that cover the same set; a bitwise alternative to dancing links.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A15",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorics in computer science' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 exercise 40, pp.63-64 (sources/registry.tsv:fasc5c.ps.gz): counts its solutions"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:i-rivin/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 answer 40, p.128 (sources/registry.tsv:fasc5c.ps.gz): printed as 'I. Rivin, R. Zabih, and J. Lamping' for the n queens case"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-operations/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.63-64 (sources/registry.tsv:fasc5c.ps.gz): sets as n-bit vectors, AND/OR tests"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1p/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-1p",
+   "skos:prefLabel": "Algorithm 7.2.2.1P (preprocessing for exact covering)",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "Algorithm P"
+   ],
+   "skos:scopeNote": "Algorithm P: preprocess an XCC problem by repeatedly deleting options that block a primary item and items that a primary item forces, preserving the number of solutions.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q27",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Parameterized complexity, tractability and kernelization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; Knuth calls preprocessing 'kernelization' (p.44)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/option-preprocessing/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.44-46 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.45 (sources/registry.tsv:fasc5c.ps.gz): uses the data structures of Algorithm C with cover''/hide''/uncover''"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x-dollar/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-1x-dollar",
+   "skos:prefLabel": "Algorithm 7.2.2.1X$ (min-cost exact cover)",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "Algorithm X$"
+   ],
+   "skos:scopeNote": "Algorithm X$: the min-cost variant of Algorithm X, finding the K least-cost exact covers; its mechanism is that of Algorithm C$ without colours.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "90C27",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/min-cost-exact-cover/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.48 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.48 (sources/registry.tsv:fasc5c.ps.gz): the min-cost variant of Algorithm X"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c-dollar/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.49 (sources/registry.tsv:fasc5c.ps.gz): the modifications converting X to X$ also convert C to C$"
     }
    ]
   },
@@ -1420,14 +1717,58 @@
    "skos:notation": "algorithm-7-2-2-1x",
    "skos:prefLabel": "Algorithm 7.2.2.1X (exact cover via dancing links)",
    "kf:type": "algorithm",
-   "skos:scopeNote": "Named on Knuth's programs page as exact cover via dancing links; his implementation is DLX1. Section and page in Volume 4B unknown from the free sources.",
+   "skos:altLabel": [
+    "Algorithm X",
+    "DLX1 (Knuth's CWEB implementation)"
+   ],
+   "skos:scopeNote": "Algorithm X: visit every solution of an exact cover problem by backtracking on the dancing-links representation, branching on an uncovered primary item and trying each option that covers it.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
+    "pf5c:7.2.2.1",
     "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:exactMatch": [
+    "wikidata:Q6424025",
+    "wikipedia:en:Knuth's_Algorithm_X"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B40",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q6424025",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q6424025 rev 2570665542 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'Knuth's Algorithm X', description 'Algorithm for exact cover problem'"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Knuth's_Algorithm_X",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink 'Knuth's Algorithm X' of Wikidata Q6424025 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
@@ -1436,7 +1777,7 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
      },
      "kf:standing": "observed",
-     "kf:evidence": "programs.html entry DLX1 (sources/registry.tsv:programs.html)"
+     "kf:evidence": "pf5c:7.2.2.1 p.5 (sources/registry.tsv:fasc5c.ps.gz); programs.html entry DLX1 (sources/registry.tsv:programs.html)"
     },
     {
      "@type": "kf:Relation",
@@ -1445,7 +1786,43 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/"
      },
      "kf:standing": "observed",
-     "kf:evidence": "programs.html entry DLX1 (sources/registry.tsv:programs.html)"
+     "kf:evidence": "pf5c:7.2.2.1 pp.4-5 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.5 (sources/registry.tsv:fasc5c.ps.gz): levels l with backtrack list x_0..x_T"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mrv-heuristic/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.5 step X3 and exercise 9 (p.61, answer p.121) (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf5c:7.2.2.1 pp.1-6 (sources/registry.tsv:fasc5c.ps.gz): a backtrack procedure in the framework of Section 7.2.2; Knuth compares it with Algorithms 7.2.2L and 7.2.2W but does not call it a variant of 7.2.2B"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:donald-e-knuth/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): general exact cover version in Knuth's 2000 tribute to Hoare"
     }
    ]
   },
@@ -1458,41 +1835,56 @@
    "skos:notation": "algorithm-7-2-2-1z",
    "skos:prefLabel": "Algorithm 7.2.2.1Z (dancing with ZDDs)",
    "kf:type": "algorithm",
-   "skos:scopeNote": "Named on Knuth's programs page as dancing with ZDDs; his implementation is DLX6. Section and page in Volume 4B unknown from the free sources.",
+   "skos:altLabel": [
+    "Algorithm Z",
+    "DLX6 (Knuth's CWEB implementation)"
+   ],
+   "skos:scopeNote": "Algorithm Z: Algorithm C turned into a ZDD constructor, memoising residual subproblems by signature so that repeated subproblems are solved once; outputs a ZDD of all solutions.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
+    "pf5c:7.2.2.1",
     "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Data structures' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
      "kf:relation": "solves",
      "kf:target": {
-      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/xcc-problem/"
      },
      "kf:standing": "observed",
-     "kf:evidence": "programs.html entry DLX6 (sources/registry.tsv:programs.html)"
-    },
-    {
-     "@type": "kf:Relation",
-     "kf:relation": "implements",
-     "kf:target": {
-      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/"
-     },
-     "kf:standing": "observed",
-     "kf:evidence": "programs.html entry DLX6 (sources/registry.tsv:programs.html)"
+     "kf:evidence": "pf5c:7.2.2.1 p.56 (sources/registry.tsv:fasc5c.ps.gz)"
     },
     {
      "@type": "kf:Relation",
      "kf:relation": "variant-of",
      "kf:target": {
-      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x/"
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/"
      },
-     "kf:standing": "provisional",
-     "kf:evidence": "programs.html entry DLX6 (sources/registry.tsv:programs.html): 'dancing with ZDDs'"
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.56 (sources/registry.tsv:fasc5c.ps.gz): every step slightly different from the corresponding step of C; only Z2 substantially"
     },
     {
      "@type": "kf:Relation",
@@ -1501,7 +1893,25 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/"
      },
      "kf:standing": "observed",
-     "kf:evidence": "programs.html entry DLX6 (sources/registry.tsv:programs.html)"
+     "kf:evidence": "pf5c:7.2.2.1 pp.55-56 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.56 (sources/registry.tsv:fasc5c.ps.gz); programs.html entry DLX6 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:m-nishino/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): M. Nishino, N. Yasuda, S. Minato, M. Nagata, AAAI 31 (2017), 868-874"
     }
    ]
   },
@@ -4550,36 +4960,60 @@
    "skos:prefLabel": "Dancing links",
    "kf:type": "technique",
    "skos:altLabel": [
-    "DLX"
+    "DLX",
+    "dancing-links trick",
+    "reversible deletion from doubly linked lists"
    ],
-   "skos:scopeNote": "Reversible deletion from doubly linked lists, letting a backtrack search undo its choices cheaply; the mechanism of Algorithm 7.2.2.1X.",
+   "skos:scopeNote": "Delete a node from a doubly linked list but leave its own links intact, so that the deletion can later be undone in O(1) exactly; Knuth's mechanism for undoing changes during backtracking, and the engine of Algorithms 7.2.2.1X, C, M, P and Z.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4b/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f5/"
    ],
    "kf:definedInRecord": [
+    "pf5c:7.2.2.1",
     "v4b:7.2.2.1",
     "v4f5:7.2.2.1"
    ],
    "kf:occursInRecord": [
     "pf9b:7.2.2.8"
    ],
+   "skos:exactMatch": [
+    "wikidata:Q2393251",
+    "wikipedia:en:Dancing_links"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68P05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Data structures' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+     "kf:evidence": "code and label 'Combinatorics in computer science' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2393251",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q2393251 rev 2572548392 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'Dancing Links', description 'a technique for reverting a deleted node from a circular doubly linked list'"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
-     "kf:code": "en:Dancing_Links",
+     "kf:code": "en:Dancing_links",
      "kf:match": "skos:exactMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "title judgement; verify the article exists and matches"
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink 'Dancing links' of Wikidata Q2393251 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
     }
    ],
    "kf:relation": [
@@ -4590,7 +5024,25 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
      },
      "kf:standing": "observed",
-     "kf:evidence": "programs.html entry DLX1 (sources/registry.tsv:programs.html)"
+     "kf:evidence": "pf5c:7.2.2.1 pp.2-5 (sources/registry.tsv:fasc5c.ps.gz); also programs.html entry DLX1 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/xcc-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.24-26 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mcc-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.31-34 (sources/registry.tsv:fasc5c.ps.gz)"
     },
     {
      "@type": "kf:Relation",
@@ -4600,6 +5052,42 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "pf9b p.20 margin index hints: dancing links"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/doubly-linked-list/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.1 (sources/registry.tsv:fasc5c.ps.gz): builds on the deletion operation of Eq. 2.2.5"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.1 (sources/registry.tsv:fasc5c.ps.gz): motivation is that backtrack algorithms must undo their changes"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:h-hitotumatu/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): Hitotumatu and Noshita, IPL 8 (1979)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:k-noshita/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz)"
     }
    ]
   },
@@ -5040,17 +5528,28 @@
    "skos:prefLabel": "Exact cover problem (XC)",
    "kf:type": "problem",
    "skos:altLabel": [
-    "XC"
+    "XC",
+    "exact covering",
+    "set partitioning (as a 0-1 matrix problem)",
+    "tiling (geometric exact cover)"
    ],
-   "skos:scopeNote": "Choose options so that every primary item is covered exactly once; with colours and multiplicities in Knuth's extensions.",
+   "skos:scopeNote": "Choose options (sets of items) so that every primary item is covered exactly once and every secondary item at most once; equivalently, choose rows of a 0-1 matrix summing to 1 in every primary column. The central problem of Section 7.2.2.1.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
+    "pf5c:7.2.2.1",
     "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [
     "pf9b:7.2.2.8"
+   ],
+   "skos:closeMatch": [
+    "wikidata:Q388260"
+   ],
+   "skos:exactMatch": [
+    "wikipedia:en:Exact_cover"
    ],
    "kf:mapping": [
     {
@@ -5059,18 +5558,78 @@
      "kf:code": "05B40",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "90C09",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Boolean programming' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; the 0-1 equation view of p.19"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q388260",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q388260 rev 1941414171 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'exact cover', description 'disjoint family of sets, drawn from a larger collection, with the same union...'; the item describes the covering family rather than the search problem"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Exact_cover",
      "kf:match": "skos:exactMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "title judgement; verify the article exists and matches"
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink 'Exact cover' of Wikidata Q388260 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
     }
    ],
    "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/perfect-matching-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.38 (sources/registry.tsv:fasc5c.ps.gz): X2C is perfect matching"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.39 (sources/registry.tsv:fasc5c.ps.gz): 2D matching (2DM) is the X2C case with options 'X_j Y_k'"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/xcc-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.24 (sources/registry.tsv:fasc5c.ps.gz): ordinary exact cover is a special case of XCC"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/primary-and-secondary-items/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.7 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
     {
      "@type": "kf:Relation",
      "kf:relation": "reduces-to",
@@ -5079,6 +5638,77 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "pf9b p.9 margin index hints: exact cover problem; XC problem; SAT solver"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/factoring-an-exact-cover-problem/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "factoring-an-exact-cover-problem",
+   "skos:prefLabel": "Factoring an exact cover problem",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "factoring",
+    "factorization (of exact cover)",
+    "coloring arguments",
+    "weighted column sums"
+   ],
+   "skos:scopeNote": "Derive necessary conditions from weighted column sums of the exact cover matrix (every solution must hit each weighted total exactly), then prune options or add constraints; colouring arguments are special cases.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B45",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of tessellation and tiling problems' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.19-22 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/polycube/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.20-22 (sources/registry.tsv:fasc5c.ps.gz): cuboid packing and Soma cube"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.20 (sources/registry.tsv:fasc5c.ps.gz): trominoes and monomino on the chessboard; isolated pentomino region"
     }
    ]
   },
@@ -5900,6 +6530,66 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-1d/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "lemma-7-2-2-1d",
+   "skos:prefLabel": "Lemma 7.2.2.1D (dominant nodes of a direct-sum search tree)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Lemma D",
+    "focus lemma"
+   ],
+   "skos:scopeNote": "Lemma D: in the MRV search tree of two independent exact cover problems, every node pairs nodes of the two separate trees, at least one of which is dominant; so MRV stays focused when trees have few dominant nodes.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68T20",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mrv-heuristic/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.40-41 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.40-41 (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2s/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -6005,6 +6695,60 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/local-equivalence/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "local-equivalence",
+   "skos:prefLabel": "Exploiting local equivalence (bipairs)",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "bipair",
+    "bipairs",
+    "local equivalence",
+    "strong exact covering"
+   ],
+   "skos:scopeNote": "When two pairs of disjoint options cover the same items (a bipair), every solution using one pair has a twin using the other; forbidding one half of each bipair, chosen consistently, removes redundant search without losing solvability.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.42-44 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/primary-and-secondary-items/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.43 (sources/registry.tsv:fasc5c.ps.gz): a new secondary item excludes one half of a bipair"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/loopless-generation/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -6056,6 +6800,119 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mcc-problem/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "mcc-problem",
+   "skos:prefLabel": "Multiple covering with colors (MCC)",
+   "kf:type": "problem",
+   "skos:altLabel": [
+    "MCC",
+    "covering with multiplicities and colors",
+    "exact cover with multiplicities"
+   ],
+   "skos:scopeNote": "Multiple covering with colors: each primary item must be covered a number of times within a prescribed interval [u..v], with colour-consistent secondary items. It contains XCC (u = v = 1) and the classical set cover problem.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "90C10",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Integer programming' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; column sums in intervals"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/xcc-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.29 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/set-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.29 (sources/registry.tsv:fasc5c.ps.gz): u_j = 1, v_j = M without secondary items is the cover problem of 7.2.2.6"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/min-cost-exact-cover/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "min-cost-exact-cover",
+   "skos:prefLabel": "Minimum-cost exact cover (and min-cost XCC)",
+   "kf:type": "problem",
+   "skos:altLabel": [
+    "min-cost exact cover",
+    "weighted exact cover",
+    "set partitioning problem (operations research)"
+   ],
+   "skos:scopeNote": "Exact cover (or XCC) with a nonnegative cost per option, asking for the minimum-cost solution or the K cheapest; objectives such as products, cut sizes and balance are encoded as additive option costs.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "90C27",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "90C09",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Boolean programming' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.47 (sources/registry.tsv:fasc5c.ps.gz): costs added to options"
     }
    ]
   },
@@ -6179,6 +7036,70 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf2a p.15 = v4f2 p.15 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): the most important Gray paths that are not cycles"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mrv-heuristic/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "mrv-heuristic",
+   "skos:prefLabel": "MRV heuristic (minimum remaining values)",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "MRV",
+    "minimum remaining values",
+    "branch on the item with fewest options",
+    "sharp preference heuristic (variant)",
+    "nonsharp preference heuristic (variant)"
+   ],
+   "skos:scopeNote": "MRV (minimum remaining values): branch on the active primary item with the fewest remaining options; Knuth's default choice rule in Algorithms X, C, M and their variants.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68T20",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf5c:7.2.2.1 exercise 9 (p.61) (sources/registry.tsv:fasc5c.ps.gz) names MRV; pf5b:7.2.2 subsection 'Dynamic ordering of choices' p.10 (sources/registry.tsv:fasc5b.ps.gz); the link is our reading, target owned by fascicle-inventory--concepts-backtracking"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.5 step X3 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mcc-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.33 step M3 and exercise 166 (sources/registry.tsv:fasc5c.ps.gz)"
     }
    ]
   },
@@ -6463,6 +7384,80 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/option-preprocessing/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "option-preprocessing",
+   "skos:prefLabel": "Preprocessing exact cover options (blocking and forcing)",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "kernelization (of exact cover problems)",
+    "blocking",
+    "forcing",
+    "preprocessing the options"
+   ],
+   "skos:scopeNote": "Reduce an exact cover problem before searching, by deleting options that block a primary item and items forced by a primary item (Knuth's instance of kernelization), keeping the solution count.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "wikidata:Q1759539",
+    "wikipedia:en:Kernelization"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q27",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Parameterized complexity, tractability and kernelization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1759539",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q1759539 rev 2573981617 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'kernelization', description 'technique for designing efficient algorithms that achieve their efficiency by a preprocessing stage...'; Knuth names the paradigm kernelization (p.44)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Kernelization",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink 'Kernelization' of Wikidata Q1759539 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/xcc-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.44-47 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.44-47 (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -6726,6 +7721,96 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/pentomino/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "pentomino",
+   "skos:prefLabel": "Pentominoes",
+   "kf:type": "puzzle",
+   "skos:altLabel": [
+    "the twelve pentominoes",
+    "Conway's pentomino names O-Z",
+    "Golomb's pentomino names F I L N P T U V W X Y Z"
+   ],
+   "skos:scopeNote": "The twelve pentominoes, Knuth's running benchmark for exact cover: named O..Z in Conway's scheme, packed into 6 x 10, 5 x 12, 4 x 15 and 3 x 20 boxes.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "skos:exactMatch": [
+    "wikidata:Q247406",
+    "wikipedia:en:Pentomino"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B50",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "00A08",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Recreational mathematics' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q247406",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q247406 rev 2555638403 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'pentomino', description 'a polygon in the plane made of 5 equal-sized squares connected edge-to-edge...'"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Pentomino",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink 'Pentomino' of Wikidata Q247406 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "exemplifies",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.16-18 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "exemplifies",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.15 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "named-after",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:solomon-w-golomb/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.15 (sources/registry.tsv:fasc5c.ps.gz): Golomb's terms and his trademark letter"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/perfect-digital-invariant/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -6843,6 +7928,271 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/polycube/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "polycube",
+   "skos:prefLabel": "Polycubes (and the Soma cube)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "monocube",
+    "dicube",
+    "tricube",
+    "tetracube",
+    "pentacube",
+    "Soma cube",
+    "Soma pieces"
+   ],
+   "skos:scopeNote": "Solids of unit cubes joined face to face; packing them (Soma cube, bricks in boxes) is 3D exact cover with 24 rotations per piece, and the showcase for factoring.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "oeis:A000162"
+   ],
+   "skos:exactMatch": [
+    "wikidata:Q1317394",
+    "wikipedia:en:Polycube"
+   ],
+   "skos:narrowMatch": [
+    "wikidata:Q138865",
+    "wikipedia:en:Soma_cube"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A000162",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "oeis.org entry JSON fetched 2026-12-04: 'Number of 3-dimensional polyominoes (or polycubes) with n cells', data 1, 1, 2, 8, 29, ...; chiral pairs counted separately, consistent with p.18"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B50",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "52C22",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Tilings in n dimensions (aspects of discrete geometry)' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1317394",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q1317394 rev 2563908534 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'polycube', description 'shape made from cubes joined together'"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Polycube",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink 'Polycube' of Wikidata Q1317394 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q138865",
+     "kf:match": "skos:narrowMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q138865 rev 2505894162 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'Soma cube', description 'mechanical puzzle'; the Soma cube is treated within this record"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Soma_cube",
+     "kf:match": "skos:narrowMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink 'Soma cube' of Wikidata Q138865 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "exemplifies",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.18-22 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:piet-hein/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.18-19 (sources/registry.tsv:fasc5c.ps.gz): Soma, 1933; UK patent 420,349 (1934)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "polyomino",
+   "skos:prefLabel": "Polyominoes (and their packing as exact cover)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "n-omino",
+    "monomino",
+    "domino",
+    "tromino",
+    "tetromino",
+    "pentomino",
+    "hexomino"
+   ],
+   "skos:scopeNote": "Rookwise-connected sets of n unit squares (Golomb's n-ominoes); packing them is the classic geometric exact cover problem, with one item per piece and per cell and one option per placement.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "oeis:A000105"
+   ],
+   "skos:exactMatch": [
+    "wikidata:Q1144819",
+    "wikipedia:en:Polyomino"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A000105",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "oeis.org entry JSON fetched 2026-12-04: 'Number of free polyominoes (or square animals) with n cells', data 1, 1, 1, 2, 5, 12, 35, ... agrees with the counts 1, 2, 5, 12 for n = 2..5 on pp.15-16"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B50",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); the class is named for this object but classifies research on it, so broadMatch; a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B45",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of tessellation and tiling problems' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1144819",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q1144819 rev 2535912279 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'polyomino', description 'polyform whose cells are squares'"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Polyomino",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink 'Polyomino' of Wikidata Q1144819 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "exemplifies",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.15-18 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "named-after",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:solomon-w-golomb/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.15 (sources/registry.tsv:fasc5c.ps.gz): Golomb's suggestion, AMM 61 (1954)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/primary-and-secondary-items/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "primary-and-secondary-items",
+   "skos:prefLabel": "Primary and secondary items",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "required and elective items",
+    "primary items",
+    "secondary items"
+   ],
+   "skos:scopeNote": "Splitting the items of an exact cover problem into primary (covered exactly once) and secondary (covered at most once) items; replaces slack options and is the hook for colours, symmetry breaking and many encodings.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.7 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.6-8 (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/prime-string/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -6909,6 +8259,50 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R15 'Combinatorics on words'; the match is a classification judgement"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/progress-report/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "progress-report",
+   "skos:prefLabel": "Progress reports and the completion estimate of a backtrack search",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "progress report",
+    "completion ratio",
+    "ratio of completion"
+   ],
+   "skos:scopeNote": "Periodic reports during a long backtrack search, with a one-number estimate of the fraction of the search tree already explored computed from the branch positions on the current path.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W40",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.9 (sources/registry.tsv:fasc5c.ps.gz)"
     }
    ]
   },
@@ -7806,6 +9200,127 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "sudoku",
+   "skos:prefLabel": "Sudoku (as exact cover)",
+   "kf:type": "puzzle",
+   "skos:altLabel": [
+    "sudoku square",
+    "Number Place",
+    "Su Doku",
+    "jigsaw sudoku (variant)",
+    "gerechte design (prehistory)"
+   ],
+   "skos:scopeNote": "Sudoku as an exact cover problem: 729 options over 324 items (cell, row-digit, column-digit, box-digit); Algorithm X with MRV performs the human 'naked single' and 'hidden single' deductions automatically.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "oeis:A109741",
+    "oeis:A107739"
+   ],
+   "skos:closeMatch": [
+    "wikidata:Q44914",
+    "wikipedia:en:Sudoku"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A109741",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "oeis.org entry JSON fetched 2026-12-04: 'Number of inequivalent (completed) n^2 X n^2 sudokus (or Sudokus)', data 1, 1, 2, 5472730538 agrees with p.12"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A107739",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "oeis.org entry JSON fetched 2026-12-04: 'Number of (completed) sudokus (or Sudokus) of size n^2 X n^2' (total count; not printed in pf5c pp.1-60)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B15",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Orthogonal arrays, Latin squares, Room squares' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "00A08",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Recreational mathematics' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q44914",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q44914 rev 2558013907 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'sudoku', description 'logic-based number-placement puzzle'; the puzzle in general, this record its exact cover formulation"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Sudoku",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink 'Sudoku' of Wikidata Q44914 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "exemplifies",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.10-13 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "exemplifies",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mrv-heuristic/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.13 (sources/registry.tsv:fasc5c.ps.gz): forced moves arise from length-1 lists"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "counts",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/oeis:A109741/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.12 (5,472,730,538 nonisomorphic squares); OEIS A109741 'Number of inequivalent (completed) n^2 X n^2 sudokus', term a(3) = 5472730538 (oeis.org JSON, 2026-12-04)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:howard-garns/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.10 (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3k/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -8366,6 +9881,110 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf3b p.17"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-1e/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "theorem-7-2-2-1e",
+   "skos:prefLabel": "Theorem 7.2.2.1E (search-tree size of Algorithm X)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Theorem E (Eppstein)",
+    "doomsday function bound"
+   ],
+   "skos:scopeNote": "Theorem E (Eppstein): Algorithm X with MRV on a strict n-option exact cover problem explores O(4^{n/5}) search-tree nodes, and Omega(7^{n/8}) can occur.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 pp.34-36 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mrv-heuristic/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.34 (sources/registry.tsv:fasc5c.ps.gz): D(n) bounds the tree when step X3 uses MRV"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:david-eppstein/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.36 and exercise 182 (p.83) (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-1s/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "theorem-7-2-2-1s",
+   "skos:prefLabel": "Theorem 7.2.2.1S (strong solutions exist)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Theorem S",
+    "bipair theorem"
+   ],
+   "skos:scopeNote": "Theorem S: if an exact cover problem has a solution, it has one that avoids, for every canonical bipair, the half not containing the smallest option; so half of each bipair can be forbidden safely.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "proves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/local-equivalence/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.44 (sources/registry.tsv:fasc5c.ps.gz): Theorem S justifies excluding one half of each canonical bipair"
     }
    ]
   },
@@ -9007,6 +10626,85 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf5b:7.2.2 pp.8-9 (sources/registry.tsv:fasc5b.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/xcc-problem/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "xcc-problem",
+   "skos:prefLabel": "Exact covering with colors (XCC)",
+   "kf:type": "problem",
+   "skos:altLabel": [
+    "XCC",
+    "exact cover with colors",
+    "color-controlled covering"
+   ],
+   "skos:scopeNote": "Exact covering with colors: an exact cover problem whose secondary items carry colours in each option, so several chosen options may share a secondary item provided they agree on its colour. It contains ordinary exact cover and every constraint satisfaction problem.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.24 (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mcc-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.29 (sources/registry.tsv:fasc5c.ps.gz): every XCC problem is the case u_j = v_j = 1"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/constraint-satisfaction-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.28 and exercise 100 (p.70, answer p.142) (sources/registry.tsv:fasc5c.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/primary-and-secondary-items/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.24 (sources/registry.tsv:fasc5c.ps.gz)"
     }
    ]
   },
