@@ -117,7 +117,10 @@ def main():
         for item in c["content"]:
             kind, page, text = item[:3]
             check = item[3] if len(item) > 3 else None
+            err = item[4] if len(item) > 4 else None
             ev = f"{SRC} p.{page}" + (f"; {V} (line '{check}')" if check else "")
+            if err:
+                ev += f"; sources/knuth/errata/err4f1.textxt line {err[0]} (page 4f1.{err[1]})"
             items.append("  { " + ", ".join([f"kind = {q(kind)}", f"text = {q(text)}", f"at = {q(f'pf1b:p{page}')}",
                                               f"standing = {q('observed')}", f"evidence = {q(ev)}"]) + " }")
         lines.append(",\n".join(items))

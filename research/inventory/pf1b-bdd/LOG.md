@@ -125,3 +125,22 @@ used as facets, since no record here is about cycle kernels.
 (not a declared path of this investigation); 5 of the 23 codes used here are new to it: 03B05, 16Y60, 62N05, 90B25, 90C39. Errata:
 err4f1 is keyed to the printed Fascicle 1 (2009), whose pages differ from this draft; not aligned.
 Exercises beyond those read have no concept-level content.
+
+## Attempt 3: err4f1 cross-check of recorded statements (16:55-17:10Z)
+
+While re-reading the jump-down example on a page image (p.41: the second multiplexer's data inputs
+are complemented, and the draft calls the new size approximately (1/2)B(f)^2), the vendored errata
+for the printed Fascicle 1 (`sources/knuth/errata/err4f1.textxt`) were searched for 7.1.4 entries
+(pages 4f1.74-4f1.126 of the main text). Nine change statements recorded from the 2008 draft;
+each affected content item now states the draft's version and Knuth's later correction, with the
+errata line and 4f1 page in its evidence: symmetric-function bound C(n+2,2) -> C(n+1,2)+2
+(line 386); Algorithm C's ck as 'paths to TRUE' -> ways to reach TRUE choosing x_l..x_n (375);
+'connectivity' -> 'connectedness' function (382); (67)-(70) rewritten without a(x) (390, 440);
+Theorem K's (99) split into row and column sets, spliced vector a solution of P_m^pi (444, 448);
+Algorithm J's moving variable called x(j-1) or xj (475); z-profile inequalities (123)-(126) with
+q'_k counting nonzero subtables and the bounds Z <= (n/2)(B+1)+1, B <= (n/2)(Z+1)+2 (489);
+Minato's paper year 1999 -> 1997 (524). Not corrected there: the jump-down approximation. With
+B(f) about 4n the two sizes stated give a ratio near B(f)^2/8, not B(f)^2/2 (our arithmetic,
+recorded in findings, not in the record); whether the printed fascicle differs is unknown here.
+This is a partial alignment of err4f1 with the draft (the items this investigation records), not
+an errata resolution of err4f1.
