@@ -1,0 +1,27 @@
+# Mechanical schema check of inventory/ records (software/validate/, claim inventory-validator).
+# Runs on every PR, not only those touching inventory/, so its check is never merely missing; it
+# takes seconds. It fails on any problem not listed in software/validate/baseline.tsv.
+name: inventory
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, ready_for_review]
+  push:
+    branches: [master]
+    paths: ["inventory/**", "software/validate/**", ".github/workflows/inventory.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: validate inventory records
+        run: python3 software/validate/validate.py
+      - name: validator tests
+        run: python3 software/validate/test_validate.py

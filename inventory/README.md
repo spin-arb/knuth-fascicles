@@ -255,7 +255,7 @@ records that relied on it.
 `python3 software/validate/validate.py` checks every record here against this schema (parsing,
 required fields, closed vocabularies, id/path agreement, locator forms, and references to unit and
 concept records) and fails on any problem not listed in `software/validate/baseline.tsv`, the
-known debt in integrated records. Run it before integrating records.
+known debt in integrated records. Run it before integrating records; CI runs it on every PR (the `inventory` check).
 When this schema changes, change the validator and its tests with it.
 
 ## Layout

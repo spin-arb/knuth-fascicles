@@ -10,7 +10,7 @@ The common execution contract is [README.md](README.md). This runbook retains th
 - **Green means every check at the exact head.** Check Actions and legacy commit statuses with
   `python3 .github/coordination/coord.py checks --pr N --sha SHA`. This repository's checks are
   `frontier` (`frontier.py check` on every PR, plus the regression suites when the machinery
-  changes) and `no AI attribution`. A missing, skipped, pending, stale or failed check never
+  changes), `inventory` (`software/validate/validate.py` and its tests) and `no AI attribution`. A missing, skipped, pending, stale or failed check never
   counts as green.
 - **When not to wait for CI** (carried over from mibz2's standing rule, Louis 18 November 2026:
   "not to introduce process latency by waiting on CI jobs that cannot possibly change an
