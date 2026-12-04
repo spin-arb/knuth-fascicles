@@ -9,3 +9,6 @@ key = "fascicle-inventory--v2-gcd-condensation--site-locator-merged"
 next = "Supersedes the site-unknown-locator pin after PR44 rebased; fetch its merged repair, rebase PR46, run exact-head checks and integrate."
 priority = 1
 state = "waiting"
+waiter_holder = "codex"
+waiter_session = "ce2377545c42"
+waiter_until = 1796428150
