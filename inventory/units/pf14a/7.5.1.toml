@@ -1,0 +1,30 @@
+id = "pf14a:7.5.1"
+work = "pf14a"
+section = "7.5.1"
+title = "Bipartite matching"
+parent = "pf14a:7.5"
+pages = "0-10"
+exercise_pages = "8-10"
+answer_pages = "11-14"
+editions = ["pf14a zeroth printing (revision -88), 18 Sep 2026"]
+incorporated_into = "unknown"  # a pre-fascicle precedes its hardcover volume; not yet incorporated
+subsections = [{ title = "Historical remarks", page = "7" }, { title = "Exercises", page = "8" }]
+algorithms = [
+  { id = "pf14a:7.5.1:alg-H", label = "Algorithm H (Maximum bipartite matching)", page = "4", steps = "H1, H2, H3, H4, H5, H6, H7, H8, H9, H10, H11, H12, H13, H14, H15, H16, H17", standing = "observed", evidence = "sources/registry.tsv:fasc14a.ps.gz p.4" }
+]
+programs = [
+
+]
+theorems = [
+  { id = "pf14a:7.5.1:thm-H", label = "Theorem H", page = "5", standing = "observed", evidence = "sources/registry.tsv:fasc14a.ps.gz p.5" },
+  { id = "pf14a:7.5.1:cor-K", label = "Corollary K", page = "5", standing = "observed", evidence = "sources/registry.tsv:fasc14a.ps.gz p.5" }
+]
+figures = []
+tables = []
+exercises = { count = 18, ranges = ["1-19"], numbering_gaps = 1, recommended = 9, research_level = ["16 [46]"], dummies_not_counted = [99, 999], sidecar = "inventory/units/pf14a/7.5.1.exercises.tsv" }
+defines = []  # concept records for this draft not yet written (see the investigation findings)
+uses = []
+cross_refs = ["section 7.3", "theorem 7.5.1E", "theorem 7.5.1H", "theorem 7.5.1L"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc14a.ps.gz", "research/inventory/prefascicles-8b-9c-12a-14a/LOG.md"]
+notes = """Maximum bipartite matching, built around Algorithm H (17 steps: steps H2-H10 build a layered dag, H11-H17 find paths in it and augment), Theorem H and Corollary K on its result and running time, and historical remarks. The historical remarks also name Theorems 7.5.1H, 7.5.1E and 7.5.1L as labels for classical results (no separate heads); how that 7.5.1H relates to the Theorem H head on p.5 is not settled here. Exercise 6 (p.8) refers to it as Hopcroft and Karp's Algorithm H. Knuth's programs page lists a CWEB program HOPCROFT-KARP for maximum-cardinality bipartite matching; this draft does not cite it, so no implements relation is recorded. Dummy exercises 99 and 999 not counted."""

@@ -1,0 +1,79 @@
+item	n	page	rating	level	recommended	answer_page	research_level	knuth_lists	standing	evidence
+pf12a:7.4.1.2:ex-1	1	17	16	16	false	25	false		observed	sources/registry.tsv:fasc12a.ps.gz p.17; answer p.25
+pf12a:7.4.1.2:ex-3	3	17	18	18	false	25	false		observed	sources/registry.tsv:fasc12a.ps.gz p.17; answer p.25
+pf12a:7.4.1.2:ex-5	5	17	M20	20	false	25	false		observed	sources/registry.tsv:fasc12a.ps.gz p.17; answer p.25
+pf12a:7.4.1.2:ex-7	7	17	20	20	true	25	false		observed	sources/registry.tsv:fasc12a.ps.gz p.17; answer p.25
+pf12a:7.4.1.2:ex-8	8	17	17	17	false	25	false		observed	sources/registry.tsv:fasc12a.ps.gz p.17; answer p.25
+pf12a:7.4.1.2:ex-10	10	17	M20	20	false	25	false		observed	sources/registry.tsv:fasc12a.ps.gz p.17; answer p.25
+pf12a:7.4.1.2:ex-12	12	17	18	18	false	25	false		observed	sources/registry.tsv:fasc12a.ps.gz p.17; answer p.25
+pf12a:7.4.1.2:ex-13	13	17	16	16	false	25	false		observed	sources/registry.tsv:fasc12a.ps.gz p.17; answer p.25
+pf12a:7.4.1.2:ex-15	15	17	M20	20	true	25	false		observed	sources/registry.tsv:fasc12a.ps.gz p.17; answer p.25
+pf12a:7.4.1.2:ex-16	16	17	20	20	false	25	false		observed	sources/registry.tsv:fasc12a.ps.gz p.17; answer p.25
+pf12a:7.4.1.2:ex-18	18	17	20	20	false	26	false		observed	sources/registry.tsv:fasc12a.ps.gz p.17; answer p.26
+pf12a:7.4.1.2:ex-19	19	17	M21	21	true	26	false		observed	sources/registry.tsv:fasc12a.ps.gz p.17; answer p.26
+pf12a:7.4.1.2:ex-20	20	17	20	20	false	26	false		observed	sources/registry.tsv:fasc12a.ps.gz p.17; answer p.26
+pf12a:7.4.1.2:ex-21	21	17	21	21	true	26	false		observed	sources/registry.tsv:fasc12a.ps.gz p.17; answer p.26
+pf12a:7.4.1.2:ex-22	22	17	20	20	false	26	false		observed	sources/registry.tsv:fasc12a.ps.gz p.17; answer p.26
+pf12a:7.4.1.2:ex-24	24	18	20	20	true	26	false	credit-wanted	observed	sources/registry.tsv:fasc12a.ps.gz p.18; answer p.26
+pf12a:7.4.1.2:ex-25	25	18	M23	23	true	26	false		observed	sources/registry.tsv:fasc12a.ps.gz p.18; answer p.26
+pf12a:7.4.1.2:ex-26	26	18	22	22	false	26	false		observed	sources/registry.tsv:fasc12a.ps.gz p.18; answer p.26
+pf12a:7.4.1.2:ex-27	27	18	24	24	false	27	false		observed	sources/registry.tsv:fasc12a.ps.gz p.18; answer p.27
+pf12a:7.4.1.2:ex-28	28	18	M21	21	true	27	false		observed	sources/registry.tsv:fasc12a.ps.gz p.18; answer p.27
+pf12a:7.4.1.2:ex-30	30	18	21	21	true	27	false		observed	sources/registry.tsv:fasc12a.ps.gz p.18; answer p.27
+pf12a:7.4.1.2:ex-31	31	18	M22	22	false	27	false		observed	sources/registry.tsv:fasc12a.ps.gz p.18; answer p.27
+pf12a:7.4.1.2:ex-32	32	18	22	22	false	27	false	credit-wanted	observed	sources/registry.tsv:fasc12a.ps.gz p.18; answer p.27
+pf12a:7.4.1.2:ex-33	33	18	22	22	false	28	false	credit-wanted	observed	sources/registry.tsv:fasc12a.ps.gz p.18; answer p.28
+pf12a:7.4.1.2:ex-34	34	19	HM27	27	true	28	false	credit-wanted	observed	sources/registry.tsv:fasc12a.ps.gz p.19; answer p.28
+pf12a:7.4.1.2:ex-35	35	19	HM21	21	false	28	false		observed	sources/registry.tsv:fasc12a.ps.gz p.19; answer p.28
+pf12a:7.4.1.2:ex-36	36	19	M22	22	false	28	false		observed	sources/registry.tsv:fasc12a.ps.gz p.19; answer p.28
+pf12a:7.4.1.2:ex-37	37	19	HM30	30	true	29	false	credit-wanted	observed	sources/registry.tsv:fasc12a.ps.gz p.19; answer p.29
+pf12a:7.4.1.2:ex-38	38	19	HM23	23	false	29	false	credit-wanted	observed	sources/registry.tsv:fasc12a.ps.gz p.19; answer p.29
+pf12a:7.4.1.2:ex-39	39	19	HM23	23	false	29	false	credit-wanted	observed	sources/registry.tsv:fasc12a.ps.gz p.19; answer p.29
+pf12a:7.4.1.2:ex-40	40	20	M28	28	false	30	false		observed	sources/registry.tsv:fasc12a.ps.gz p.20; answer p.30
+pf12a:7.4.1.2:ex-41	41	20	HM37	37	false	30	false		observed	sources/registry.tsv:fasc12a.ps.gz p.20; answer p.30
+pf12a:7.4.1.2:ex-42	42	20	HM30	30	false	30	false		observed	sources/registry.tsv:fasc12a.ps.gz p.20; answer p.30
+pf12a:7.4.1.2:ex-43	43	20	HM40	40	true	30	false		observed	sources/registry.tsv:fasc12a.ps.gz p.20; answer p.30
+pf12a:7.4.1.2:ex-44	44	20	HM31	31	true	31	false		observed	sources/registry.tsv:fasc12a.ps.gz p.20; answer p.31
+pf12a:7.4.1.2:ex-45	45	20	HM42	42	true	32	false		observed	sources/registry.tsv:fasc12a.ps.gz p.20; answer p.32
+pf12a:7.4.1.2:ex-46	46	20	HM41	41	false	32	false		observed	sources/registry.tsv:fasc12a.ps.gz p.20; answer p.32
+pf12a:7.4.1.2:ex-47	47	20	HM46	46	false	33	true	research-level	observed	sources/registry.tsv:fasc12a.ps.gz p.20; answer p.33
+pf12a:7.4.1.2:ex-48	48	21	HM41	41	false	33	false		observed	sources/registry.tsv:fasc12a.ps.gz p.21; answer p.33
+pf12a:7.4.1.2:ex-49	49	21	15	15	false	33	false		observed	sources/registry.tsv:fasc12a.ps.gz p.21; answer p.33
+pf12a:7.4.1.2:ex-50	50	21	M20	20	false	33	false		observed	sources/registry.tsv:fasc12a.ps.gz p.21; answer p.33
+pf12a:7.4.1.2:ex-51	51	21	22	22	true	33	false		observed	sources/registry.tsv:fasc12a.ps.gz p.21; answer p.33
+pf12a:7.4.1.2:ex-53	53	21	20	20	false	34	false		observed	sources/registry.tsv:fasc12a.ps.gz p.21; answer p.34
+pf12a:7.4.1.2:ex-54	54	21	21	21	true	34	false		observed	sources/registry.tsv:fasc12a.ps.gz p.21; answer p.34
+pf12a:7.4.1.2:ex-55	55	21	20	20	false	34	false		observed	sources/registry.tsv:fasc12a.ps.gz p.21; answer p.34
+pf12a:7.4.1.2:ex-57	57	21	21	21	false	34	false		observed	sources/registry.tsv:fasc12a.ps.gz p.21; answer p.34
+pf12a:7.4.1.2:ex-58	58	21	20	20	false	34	false		observed	sources/registry.tsv:fasc12a.ps.gz p.21; answer p.34
+pf12a:7.4.1.2:ex-60	60	21	M25	25	true	34	false		observed	sources/registry.tsv:fasc12a.ps.gz p.21; answer p.34
+pf12a:7.4.1.2:ex-61	61	21	18	18	false	34	false	credit-wanted	observed	sources/registry.tsv:fasc12a.ps.gz p.21; answer p.34
+pf12a:7.4.1.2:ex-62	62	21	20	20	false	34	false		observed	sources/registry.tsv:fasc12a.ps.gz p.21; answer p.34
+pf12a:7.4.1.2:ex-63	63	21	M24	24	false	34	false		observed	sources/registry.tsv:fasc12a.ps.gz p.21; answer p.34
+pf12a:7.4.1.2:ex-64	64	21	20	20	false	35	false		observed	sources/registry.tsv:fasc12a.ps.gz p.21; answer p.35
+pf12a:7.4.1.2:ex-65	65	21	25	25	true	35	false		observed	sources/registry.tsv:fasc12a.ps.gz p.21; answer p.35
+pf12a:7.4.1.2:ex-66	66	21	30	30	true	35	false	credit-wanted	observed	sources/registry.tsv:fasc12a.ps.gz p.21; answer p.35
+pf12a:7.4.1.2:ex-68	68	22	M30	30	true	35	false		observed	sources/registry.tsv:fasc12a.ps.gz p.22; answer p.35
+pf12a:7.4.1.2:ex-71	71	22	22	22	true	37	false		observed	sources/registry.tsv:fasc12a.ps.gz p.22; answer p.37
+pf12a:7.4.1.2:ex-75	75	22	22	22	false	37	false	unsolved-in-answer	observed	sources/registry.tsv:fasc12a.ps.gz p.22; answer p.37
+pf12a:7.4.1.2:ex-78	78	22	M21	21	false	37	false		observed	sources/registry.tsv:fasc12a.ps.gz p.22; answer p.37
+pf12a:7.4.1.2:ex-80	80	22	M20	20	true	37	false	credit-wanted	observed	sources/registry.tsv:fasc12a.ps.gz p.22; answer p.37
+pf12a:7.4.1.2:ex-81	81	22	M21	21	false	38	false		observed	sources/registry.tsv:fasc12a.ps.gz p.22; answer p.38
+pf12a:7.4.1.2:ex-82	82	22	M20	20	false	38	false		observed	sources/registry.tsv:fasc12a.ps.gz p.22; answer p.38
+pf12a:7.4.1.2:ex-83	83	22	M22	22	false	38	false		observed	sources/registry.tsv:fasc12a.ps.gz p.22; answer p.38
+pf12a:7.4.1.2:ex-84	84	22	M21	21	false	38	false	credit-wanted	observed	sources/registry.tsv:fasc12a.ps.gz p.22; answer p.38
+pf12a:7.4.1.2:ex-85	85	22	M27	27	true	38	false	credit-wanted	observed	sources/registry.tsv:fasc12a.ps.gz p.22; answer p.38
+pf12a:7.4.1.2:ex-86	86	22	16	16	false	38	false		observed	sources/registry.tsv:fasc12a.ps.gz p.22; answer p.38
+pf12a:7.4.1.2:ex-88	88	22	M22	22	false	38	false		observed	sources/registry.tsv:fasc12a.ps.gz p.22; answer p.38
+pf12a:7.4.1.2:ex-89	89	23	21	21	false	38	false		observed	sources/registry.tsv:fasc12a.ps.gz p.23; answer p.38
+pf12a:7.4.1.2:ex-90	90	23	25	25	true	38	false		observed	sources/registry.tsv:fasc12a.ps.gz p.23; answer p.38
+pf12a:7.4.1.2:ex-92	92	23	20	20	false	39	false	credit-wanted	observed	sources/registry.tsv:fasc12a.ps.gz p.23; answer p.39
+pf12a:7.4.1.2:ex-93	93	23	22	22	true	39	false	credit-wanted	observed	sources/registry.tsv:fasc12a.ps.gz p.23; answer p.39
+pf12a:7.4.1.2:ex-95	95	23	25	25	false	39	false	credit-wanted	observed	sources/registry.tsv:fasc12a.ps.gz p.23; answer p.39
+pf12a:7.4.1.2:ex-96	96	23	M29	29	true	39	false	credit-wanted	observed	sources/registry.tsv:fasc12a.ps.gz p.23; answer p.39
+pf12a:7.4.1.2:ex-98	98	23	M33	33	true	40	false	credit-wanted	observed	sources/registry.tsv:fasc12a.ps.gz p.23; answer p.40
+pf12a:7.4.1.2:ex-100	100	23	M21	21	false	40	false		observed	sources/registry.tsv:fasc12a.ps.gz p.23; answer p.40
+pf12a:7.4.1.2:ex-101	101	24	M30	30	true	40	false		observed	sources/registry.tsv:fasc12a.ps.gz p.24; answer p.40
+pf12a:7.4.1.2:ex-102	102	24	21	21	false	41	false		observed	sources/registry.tsv:fasc12a.ps.gz p.24; answer p.41
+pf12a:7.4.1.2:ex-103	103	24	25	25	true	41	false		observed	sources/registry.tsv:fasc12a.ps.gz p.24; answer p.41
+pf12a:7.4.1.2:ex-104	104	24	M10	10	false	41	false		observed	sources/registry.tsv:fasc12a.ps.gz p.24; answer p.41

@@ -1,0 +1,12 @@
+claim: fascicle-inventory--prefascicles-8b-9c-12a-14a
+by: claude-code
+outcome: done
+evidence: branch inventory/prefascicles-8b-9c-12a-14a; research/inventory/prefascicles-8b-9c-12a-14a/{README.md,LOG.md,findings.tsv,tools/}; inventory/units/{pf8b,pf9c,pf12a,pf14a}/; sources/registry.tsv
+
+**What was asked:** pin and inventory the current pre-fascicles Knuth serves that the registry lacked (8b, 9c, 12a, 14a), and pin any older Volume 4 drafts still served.
+**What I found:** four drafts with 8 sections: 7.2.2.5 Cliques (a stub: the pi graph and one exercise), 7.2.2.9 Estimating backtrack costs (Algorithms P and C, Theorem V and Corollary V, Figs. 400-406, 29 exercises), 7.4 / 7.4.1 / 7.4.1.1 Union-find (barely started, 1 exercise) / 7.4.1.2 Depth-first search (Algorithms Q, D, T, W, Theorems D and T, Lemmas S and W, Corollary S, Fig. 600, 78 exercises, programs TARJAN-STRONG and TARJAN-STRONG-AND-WEAK), 7.5 / 7.5.1 Bipartite matching (Algorithm H, 17 steps, called Hopcroft and Karp's in exercise 6; Theorem H, Corollary K; 18 exercises). 126 real exercises in all, every one with an answer page; Knuth's dummy exercises 99 and 999 excluded. Knuth also still serves free drafts of every section of Volume 4 Fascicles 0-4 (pre-fascicles 0a-4b, 2004-2008); all 15 files are now pinned. Accuracy: 21/21 sampled assertions agree on rendered page images; exercise sets agree with the older extractor wherever both found a head (130/130), and the new reader finds 5 more.
+**What changed:** inventory/units/pf8b, pf9c, pf12a, pf14a (8 unit records, 5 sidecars); research/inventory/prefascicles-8b-9c-12a-14a/ (2 tools, 9 findings); sources/registry.tsv (+15 pins); surface rows pf8b, pf9c, pf12a, pf14a.
+**What's next:** inventory pre-fascicles 0a-4b (Volume 4 Fascicles 0-4 material) with tools/prefascicle2.py and test their pages against err4f0-err4f4 heads as research/inventory/v1f1-mmix-draft did for v1f1; repair pf8a/pf9b sidecars (dummy 999 rows; possible undercounts from the older reader: findings.tsv); concept-seed candidates in findings.tsv.
+**Caveats:** pages are each draft's own and Knuth revises these files; 9c's preface lists are empty placeholders and 12a/14a's end with ". . .". Run-in heads come from a calibrated bold font (none in pf8b).
+**Incidents:** none
+**Utility:** 3 | four more current sections located, and free full text found for the whole of Volume 4 Fascicles 0-4, which the inventory treated as unavailable.

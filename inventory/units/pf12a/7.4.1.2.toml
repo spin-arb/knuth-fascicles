@@ -1,0 +1,37 @@
+id = "pf12a:7.4.1.2"
+work = "pf12a"
+section = "7.4.1.2"
+title = "Depth-first search"
+parent = "pf12a:7.4.1"
+pages = "3-24"
+exercise_pages = "17-24"
+answer_pages = "25-41"
+editions = ["pf12a zeroth printing (revision -76), 18 Sep 2026"]
+incorporated_into = "unknown"  # a pre-fascicle precedes its hardcover volume; not yet incorporated
+subsections = [{ title = "Strong components", page = "6" }, { title = "Weak components", page = "11" }, { title = "Biconnected components", page = "15" }, { title = "Historical notes", page = "16" }, { title = "Exercises", page = "17" }]
+algorithms = [
+  { id = "pf12a:7.4.1.2:alg-Q", label = "Algorithm Q (Quick digraph search)", page = "3", steps = "Q1, Q2, Q3, Q4, Q5, Q6", standing = "observed", evidence = "sources/registry.tsv:fasc12a.ps.gz p.3" },
+  { id = "pf12a:7.4.1.2:alg-D", label = "Algorithm D (Depth-first search)", page = "4", steps = "D1, D2, D3, D4, D5, D6, D7, D8", standing = "observed", evidence = "sources/registry.tsv:fasc12a.ps.gz p.4" },
+  { id = "pf12a:7.4.1.2:alg-T", label = "Algorithm T (Strong components)", page = "10", steps = "T1, T2, T3, T4, T5, T6, T7, T8, T9", standing = "observed", evidence = "sources/registry.tsv:fasc12a.ps.gz p.10" },
+  { id = "pf12a:7.4.1.2:alg-W", label = "Algorithm W (Weak components)", page = "14", steps = "W1, W2, W3, W4, W5, W6, W7, W8", standing = "observed", evidence = "sources/registry.tsv:fasc12a.ps.gz p.14" }
+]
+programs = [
+  { program = "TARJAN-STRONG", url_path = "programs/tarjan-strong.w", implements = "pf12a:7.4.1.2:alg-T and pf12a:7.4.1.2:alg-W (jointly, as the preface states)", standing = "observed", evidence = "sources/registry.tsv:fasc12a.ps.gz preface p.iv" },
+  { program = "TARJAN-STRONG-AND-WEAK", url_path = "programs/tarjan-strong-and-weak.w", implements = "pf12a:7.4.1.2:alg-T and pf12a:7.4.1.2:alg-W (jointly, as the preface states)", standing = "observed", evidence = "sources/registry.tsv:fasc12a.ps.gz preface p.iv" }
+]
+theorems = [
+  { id = "pf12a:7.4.1.2:thm-D", label = "Theorem D", page = "6", standing = "observed", evidence = "sources/registry.tsv:fasc12a.ps.gz p.6" },
+  { id = "pf12a:7.4.1.2:lemma-S", label = "Lemma S", page = "8", standing = "observed", evidence = "sources/registry.tsv:fasc12a.ps.gz p.8" },
+  { id = "pf12a:7.4.1.2:cor-S", label = "Corollary S", page = "9", standing = "observed", evidence = "sources/registry.tsv:fasc12a.ps.gz p.9" },
+  { id = "pf12a:7.4.1.2:thm-T", label = "Theorem T", page = "9", standing = "observed", evidence = "sources/registry.tsv:fasc12a.ps.gz p.9" },
+  { id = "pf12a:7.4.1.2:lemma-W", label = "Lemma W", page = "12", standing = "observed", evidence = "sources/registry.tsv:fasc12a.ps.gz p.12" }
+]
+figures = [{ id = "pf12a:7.4.1.2:fig-600", page = "12" }]
+tables = []
+exercises = { count = 78, ranges = ["1-104"], numbering_gaps = 26, recommended = 28, research_level = ["47 [HM46]"], dummies_not_counted = [999], sidecar = "inventory/units/pf12a/7.4.1.2.exercises.tsv" }
+defines = []  # concept records for this draft not yet written (see the investigation findings)
+uses = []
+cross_refs = ["algorithm 2.2.3T", "algorithm 7.4.1.2B", "exercise 2.3.4.2-26", "section 5.3.1", "section 7.2.1.6", "section 7.3", "theorem 2.3.4.2G"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc12a.ps.gz", "research/inventory/prefascicles-8b-9c-12a-14a/LOG.md"]
+notes = """Searching digraphs: a quick digraph search (Algorithm Q), depth-first search (Algorithm D), strong components (Algorithm T), weak components (Algorithm W), then biconnected components and historical notes. Knuth's text also cites an Algorithm 7.4.1.2B (for bicomponents), which has no head in this draft. The preface names two CWEB programs as experimental implementations of Algorithms 7.4.1.2T and 7.4.1.2W (which program implements which is not stated separately). Exercise numbers 1-104 have 26 numbers absent (not yet written). Dummy exercise 999 not counted."""

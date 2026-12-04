@@ -1,0 +1,29 @@
+id = "pf12a:7.4.1.1"
+work = "pf12a"
+section = "7.4.1.1"
+title = "Union-find algorithms"
+parent = "pf12a:7.4.1"
+pages = "1-2"
+exercise_pages = "2"
+answer_pages = "25"
+editions = ["pf12a zeroth printing (revision -76), 18 Sep 2026"]
+incorporated_into = "unknown"  # a pre-fascicle precedes its hardcover volume; not yet incorporated
+subsections = []
+algorithms = [
+
+]
+programs = [
+
+]
+theorems = [
+
+]
+figures = []
+tables = []
+exercises = { count = 1, ranges = ["1-1"], numbering_gaps = 0, recommended = 0, research_level = [], dummies_not_counted = [99, 999], sidecar = "inventory/units/pf12a/7.4.1.1.exercises.tsv" }
+defines = []  # concept records for this draft not yet written (see the investigation findings)
+uses = []
+cross_refs = ["algorithm 2.3.3E"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc12a.ps.gz", "research/inventory/prefascicles-8b-9c-12a-14a/LOG.md"]
+notes = """Barely started in this draft (the preface says so): a short opening and one exercise, with Knuth's dummy exercises 99 and 999 (not counted)."""

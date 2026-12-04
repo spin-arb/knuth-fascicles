@@ -1,0 +1,27 @@
+id = "pf14a:7.5"
+work = "pf14a"
+section = "7.5"
+title = "Graphs and optimization"
+parent = "pf14a"
+pages = "0"
+editions = ["pf14a zeroth printing (revision -88), 18 Sep 2026"]
+incorporated_into = "unknown"  # a pre-fascicle precedes its hardcover volume; not yet incorporated
+subsections = []
+algorithms = [
+
+]
+programs = [
+
+]
+theorems = [
+
+]
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }  # none printed at this level
+defines = []  # concept records for this draft not yet written (see the investigation findings)
+uses = []
+cross_refs = []
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc14a.ps.gz", "research/inventory/prefascicles-8b-9c-12a-14a/LOG.md"]
+notes = """Chapter-level heading for Section 7.5 (printed in capitals) on the page numbered 0; 7.5.1 begins on the same page."""

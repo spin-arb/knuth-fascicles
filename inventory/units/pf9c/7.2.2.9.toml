@@ -1,0 +1,31 @@
+id = "pf9c:7.2.2.9"
+work = "pf9c"
+section = "7.2.2.9"
+title = "Estimating backtrack costs"
+parent = "pf9c:7.2.2"
+pages = "1-15"
+exercise_pages = "13-15"
+answer_pages = "16-21"
+editions = ["pf9c zeroth printing (revision -88), 31 Oct 2026"]
+incorporated_into = "unknown"  # a pre-fascicle precedes its hardcover volume; not yet incorporated
+subsections = [{ title = "Stratified trees", page = "5" }, { title = "*Theoretical considerations (starred)", page = "9" }, { title = "Exercises", page = "13" }]
+algorithms = [
+  { id = "pf9c:7.2.2.9:alg-P", label = "Algorithm P (Path sampling)", page = "2", steps = "P1, P2, P3, P4", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz p.2" },
+  { id = "pf9c:7.2.2.9:alg-C", label = "Algorithm C (Chen subset sampling)", page = "7", steps = "C1, C2, C3, C4, C5", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz p.7" }
+]
+programs = [
+
+]
+theorems = [
+  { id = "pf9c:7.2.2.9:thm-V", label = "Theorem V", page = "12", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz p.12" },
+  { id = "pf9c:7.2.2.9:cor-V", label = "Corollary V", page = "12", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz p.12" }
+]
+figures = [{ id = "pf9c:7.2.2.9:fig-400", page = "1" }, { id = "pf9c:7.2.2.9:fig-401", page = "4" }, { id = "pf9c:7.2.2.9:fig-402", page = "5" }, { id = "pf9c:7.2.2.9:fig-403", page = "6" }, { id = "pf9c:7.2.2.9:fig-404", page = "8" }, { id = "pf9c:7.2.2.9:fig-405", page = "9" }, { id = "pf9c:7.2.2.9:fig-406", page = "9" }]
+tables = []
+exercises = { count = 29, ranges = ["1-37"], numbering_gaps = 8, recommended = 9, research_level = [], dummies_not_counted = [99, 999], sidecar = "inventory/units/pf9c/7.2.2.9.exercises.tsv" }
+defines = []  # concept records for this draft not yet written (see the investigation findings)
+uses = []
+cross_refs = ["algorithm 7.2.2E", "exercise 2.3.4.4-6", "exercise MPR-138", "exercise MPR-48", "section 7.2.2", "section 7.2.2.5"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc9c.ps.gz", "research/inventory/prefascicles-8b-9c-12a-14a/LOG.md"]
+notes = """Estimating the size and cost of a backtrack tree by random sampling: path sampling (Algorithm P) and Chen's stratified subset sampling (Algorithm C), stratified trees, then a starred theoretical part with Theorem V and its corollary. Figures 400-406 (403 is also cited in the exercises). The preface's lists of research problems, unsolved questions and wanted credits are empty placeholders in this printing. Dummy exercises 99 and 999 are not counted."""

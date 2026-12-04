@@ -1,0 +1,27 @@
+id = "pf12a:7.4"
+work = "pf12a"
+section = "7.4"
+title = "Graph algorithms"
+parent = "pf12a"
+pages = "1"
+editions = ["pf12a zeroth printing (revision -76), 18 Sep 2026"]
+incorporated_into = "unknown"  # a pre-fascicle precedes its hardcover volume; not yet incorporated
+subsections = []
+algorithms = [
+
+]
+programs = [
+
+]
+theorems = [
+
+]
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }  # none printed at this level
+defines = []  # concept records for this draft not yet written (see the investigation findings)
+uses = []
+cross_refs = []
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc12a.ps.gz", "research/inventory/prefascicles-8b-9c-12a-14a/LOG.md"]
+notes = """Chapter-level heading for Section 7.4 (printed in capitals); 7.4.1 and 7.4.1.1 begin on the same page. No exercises at this level."""
