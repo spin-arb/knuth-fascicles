@@ -1,0 +1,4 @@
+kind	statement	evidence	assumptions
+observation	The May 2026 replacement for Volume 2 Theorem B permits trial-quotient error three in odd radices and changes D3 for h=b+2.	sources/registry.tsv:err2.textxt, 2.271–272 (26.05.14); inventory/concepts/theorem-4-3-1b.toml	one quotient digit; normalized divisor
+counterexample	The literal v_1 equality restriction fails for b=3,n=3,u=45,v=16: q=2,h=5,v_1=2; the leading digit v_2=1 satisfies the intended condition.	research/inventory/v2-division-estimates/check.py; check-result.json; LOG.md	leading-digit repair is provisional, not a published erratum
+operation	Both normalized quotient estimates and a directly derived correction loop pass 627601 exact divisions; proofs establish general bounds beyond the finite grid.	research/inventory/v2-division-estimates/check.py; check-result.json; LOG.md	all n=2 cases in radices 2..11; all n=3 cases in radices 2..7; no whole-algorithm complexity claim

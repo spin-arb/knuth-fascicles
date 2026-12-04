@@ -1,0 +1,23 @@
+id = "floating-point-rounding"
+label = "Floating-point rounding and relative error"
+aliases = ["round-to-nearest error", "unit roundoff"]
+type = "mathematical-object"
+summary = "The Volume 2 p.234 correction bounds a nearest-rounding error using the smaller of the exact and rounded magnitudes. The model and consequences below explicitly exclude range failures and separate source statements from derivations."
+standing = "provisional"
+# The p.232/p.234 source locators are observed; section placement is inferred.
+defined_in = ["v2:4.2.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Use integer radix b>=2 and precision p>=1. A positive normalized p-digit value has the form m*b^(e-p+1), with integers e and b^(p-1)<=m<b^p. Include negatives and zero. Within the binade [b^e,b^(e+1)), spacing is b^(e-p+1); epsilon0=b^(1-p) is a relative precision parameter, not the same absolute spacing at every exponent.", at = "v2:p234", standing = "provisional", evidence = "research/inventory/v2-stable-statistics/derivations.md §5; model making the correction locally explicit" },
+  { kind = "assumption", text = "For the bound below, round(x) is a nearest representable value; ties may choose either neighbour. Use the normalized model away from overflow and underflow, or an unbounded exponent model. Subnormal underflow is not covered by the relative bound.", at = "v2:p234", standing = "provisional", evidence = "research/inventory/v2-stable-statistics/derivations.md §5; explicit sufficient hypotheses for sources/registry.tsv:err2.textxt; bug 2.234 (2026-05-15), replacement following equation (37)" },
+  { kind = "formula", text = "The corrected statement sets epsilon0=b^(1-p) and gives |x-round(x)|=|rho(x)| <= (epsilon0/2)*min(|x|,|round(x)|).", at = "v2:p234", standing = "observed", evidence = "sources/registry.tsv:err2.textxt; bug 2.234 (2026-05-15), replacement following equation (37)" },
+  { kind = "proof", text = "For adjacent positive representable values a<c, their gap is at most epsilon0*a. The worst error relative to the smaller of x and its chosen rounded neighbour occurs at their midpoint, where the error is (c-a)/2<=epsilon0*a/2. Reflection handles negative x; zero is exact. This also covers exponent-boundary neighbours.", at = "v2:p234", standing = "provisional", evidence = "research/inventory/v2-stable-statistics/derivations.md §5; derivation, not a transcription of Knuth’s proof" },
+  { kind = "theorem", text = "Put u=epsilon0/2. For x!=0 in this model, round(x)=x*(1+delta) with |delta|<=u. For a nonzero rounded result r, the inverse representation x=r*(1+eta) also satisfies |eta|<=u. Both follow from the minimum in the corrected bound.", at = "v2:p234", standing = "provisional", evidence = "research/inventory/v2-stable-statistics/derivations.md §6, derived from sources/registry.tsv:err2.textxt; bug 2.234 (2026-05-15), replacement following equation (37)" },
+  { kind = "formula", text = "If each exact intermediate result stays in the rounding model, a sequence of n multiplications or divisions introduces a factor product(i=1..n)(1+delta_i) or its reciprocals. For a product of factors alone, |product(1+delta_i)-1| <= (1+u)^n-1 <= n*u/(1-n*u) when n*u<1; the last expression is a sufficient bound, not an exact error.", at = "v2:p234", standing = "provisional", evidence = "research/inventory/v2-stable-statistics/derivations.md §6; elementary consequence; reciprocal factors require their own accounting" },
+  { kind = "limitation", text = "A small error bound for each final rounding does not protect an ill-conditioned expression from earlier errors. In a-b, perturbations of size at most u*|a| and u*|b| can already contribute u*(|a|+|b|) absolute error before the subtraction is rounded, giving a large relative effect when |a-b| is small.", at = "v2:p234", standing = "provisional", evidence = "research/inventory/v2-stable-statistics/derivations.md §7; independently derived error propagation" },
+  { kind = "example", text = "With binary radix and precision p=53, epsilon0=2^-52 and u=2^-53. This supplies the normal-range nearest-rounding model used in the binary64 variance experiment; it does not extend that relative model to every subnormal result.", at = "v2:p234", standing = "provisional", evidence = "research/inventory/v2-stable-statistics/derivations.md §5; substitution in sources/registry.tsv:err2.textxt; bug 2.234 (2026-05-15), replacement following equation (37)" },
+]
+relations = [
+]
+facets = []
+merged_into = ""

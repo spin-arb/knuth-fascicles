@@ -1,0 +1,24 @@
+id = "two-leading-digit-quotient-estimate"
+label = "Two-leading-digit quotient estimate"
+aliases = []
+type = "technique"
+summary = "Using three dividend digits and two divisor digits tightens a normalized one-digit quotient estimate to an error of at most one."
+defined_in = [
+  "v2:4.3.1",
+]
+occurs_in = []
+content = [
+  { kind = "formula", text = "Under b>=2, n>=2, 0<=u<b*v and v_{n-1}>=floor(b/2), set H=floor((u_n*b^2+u_{n-1}*b+u_{n-2})/(v_{n-1}*b+v_{n-2})). Then H-1<=q<=H, where q=floor(u/v).", at = "v2:p271", standing = "observed", evidence = "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)" },
+  { kind = "proof", text = "Let C=b^(n-2) and d=floor(v/C). Then d*C<=v<(d+1)*C and H=floor(u/(d*C)), giving q<=H<q+1+(q+1)/d. Since d>=b*floor(b/2)>=b and q+1<=b, H<q+2; therefore H<=q+1.", at = "v2:p271", standing = "provisional", evidence = "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py" },
+  { kind = "method", text = "Compute R=u-H*v. If R<0, replace (H,R) by (H-1,R+v); otherwise keep it. At most one correction yields the exact quotient and remainder under the stated hypotheses.", at = "v2:p271", standing = "provisional", evidence = "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py" },
+  { kind = "example", text = "For the radix-3 example u=45 and v=16, H=floor(15/5)=3, while q=2. Thus the error-one bound is attained; one correction changes remainder -3 to 13.", at = "v2:p271", standing = "provisional", evidence = "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py" },
+  { kind = "limitation", text = "This tighter estimate needs an additional leading dividend and divisor digit. The errata do not provide a machine-cost comparison with the one-leading-digit method; no speed advantage is asserted.", at = "v2:p271", standing = "observed", evidence = "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)" },
+]
+relations = [
+  { rel = "variant-of", to = "leading-digit-quotient-estimate", standing = "observed", evidence = "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)" },
+  { rel = "applied-to", to = "multiple-precision-division", standing = "provisional", evidence = "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)" },
+]
+facets = [
+  { scheme = "msc2020", code = "11A63", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv: 'Radix representation; digital problems'; subject match is editorial" },
+]
+merged_into = ""
