@@ -1,0 +1,51 @@
+# Loopless generation
+
+> Generating each combinatorial object from its predecessor with a bounded number of operations, no inner loop (after Ehrlich; Bitner, Ehrlich and Reingold 1976); 7.2.1.1 develops loopless generators for Gray binary code, mixed-radix Gray codes and subforests.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/concepts/loopless-generation/
+
+Concept `loopless-generation`, type technique.
+
+# Loopless generation
+
+Generating each combinatorial object from its predecessor with a bounded number of operations, no inner loop (after Ehrlich; Bitner, Ehrlich and Reingold 1976); 7.2.1.1 develops loopless generators for Gray binary code, mixed-radix Gray codes and subforests.
+
+- **Record**: `loopless-generation` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/loopless-generation.toml))
+- **Type**: technique
+- **Aliases**: loopless algorithm
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | `v4f2:7.2.1.1` (no unit record yet); same section number recorded in [pf2a §7.2.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/works/pf2a/7.2.1.1/) |
+| defined | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/works/pf2a/7.2.1.1/) |
+| occurs | `pf2a:7.2.1.1:alg-L` (no unit record yet) |
+| occurs | `pf2a:7.2.1.1:alg-H` (no unit record yet) |
+| occurs | `pf2a:7.2.1.1:alg-K` (no unit record yet) |
+| occurs | `v4f2:7.2.1.1:ans-15` (no unit record yet) |
+| occurs | `v4f2:7.2.1.1:ans-91` (no unit record yet) |
+| uses (unit record) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/works/pf4a/7.2.1.6/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| ← implemented by | [Algorithm 7.2.1.1H (Loopless reflected mixed-radix Gray generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/concepts/algorithm-7-2-1-1h/) | (observed) | pf2a p.20 = v4f2 p.20 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) |
+| ← implemented by | [Algorithm 7.2.1.1K (Loopless reflected subforest generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/concepts/algorithm-7-2-1-1k/) | (observed) | pf2a p.21 = v4f2 p.21 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) |
+| ← implemented by | [Algorithm 7.2.1.1L (Loopless Gray binary generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/concepts/algorithm-7-2-1-1l/) | (observed) | pf2a p.9 = v4f2 p.9 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) (Bitner, Ehrlich and Reingold) and p.10 |
+| ← implemented by | [Algorithm 7.2.1.6Q (Prepostorder successor in a triply linked forest)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/concepts/algorithm-7-2-1-6q/) | (observed) | pf4a p.30: bounded steps between stops ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/sources/#src-fasc4a-ps-gz)) |
+| ← required by | [Focus pointers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/concepts/focus-pointers/) | (provisional) | pf2a p.10 = v4f2 p.10 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) |
+| ← approached by | [Prepostorder and postpreorder traversal](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/concepts/prepostorder/) | (observed) | pf4a p.30 Algorithm Q ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/sources/#src-fasc4a-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/classifications/wikipedia/) | [`en:Loopless_algorithm`](https://en.wikipedia.org/wiki/Loopless_algorithm) | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q6675889); title and scope judgement |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/classifications/wikidata/) | [`Q6675889`](https://www.wikidata.org/wiki/Q6675889) | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Loopless_algorithm; title and scope judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-40/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
