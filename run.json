@@ -5,11 +5,11 @@
   "custodian": "b3fc9641416d4336",
   "custody_deadline": "2026-12-04T17:28:56Z",
   "mode": "swarm",
-  "reason": "pref swarm 2: shared preference: deepen and interconnect the existing mathematical inventory, especially semantic inventorying of located exercises (#28); 15:35Z sweep: 2 running, none archivable; native archives=0; verified terminal retirements=0; outstanding custody=2; next check 15:41Z; deadline 17:29Z",
+  "reason": "pref swarm 2: shared preference: deepen and interconnect the existing mathematical inventory, especially semantic inventorying of located exercises (#28); 15:41Z sweep: 2 idle awaiting their own PRs' CI (#32, #33), not completed, none archivable; native archives=0; verified terminal retirements=0; outstanding custody=2; next check ~15:47Z; deadline 17:29Z",
   "requested": 2,
   "started": 2,
   "started_at": "2026-12-04T15:28:56Z",
   "state": "active",
   "unarchived": 2,
-  "updated_at": "2026-12-04T15:35:38Z"
+  "updated_at": "2026-12-04T15:41:33Z"
 }
