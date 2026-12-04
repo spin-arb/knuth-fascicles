@@ -1,0 +1,35 @@
+id = "majorization"
+label = "Majorization of partitions"
+aliases = ["dominance order", "alpha majorizes beta", "alpha >= beta (majorization)"]
+type = "mathematical-object"
+summary = """The partial order on partitions of n in which alpha majorizes beta when every prefix sum of alpha is at least the corresponding prefix sum of beta; it forms a lattice (Fig. 32 draws it for n = 12) and underlies the Gale-Ryser and Muirhead theorems. In pf3b it is introduced and developed entirely in exercises 54-58 and their answers (pp.22-24, 59-62)."""
+defined_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4:ex-54", "pf3b:7.2.1.4:ex-55", "pf3b:7.2.1.4:ex-56", "pf3b:7.2.1.4:ex-57", "pf3b:7.2.1.4:ex-58", "pf3b:7.2.1.4:ex-63", "pf3b:7.2.1.4:fig-32"]
+relations = [
+  { rel = "requires", to = "integer-partition", standing = "observed", evidence = "pf3b p.22, exercise 54: defined on partitions alpha = a1 a2 ..." },
+  { rel = "requires", to = "conjugate-partition", standing = "observed", evidence = "pf3b p.59, answer 54(b),(d): conjugation reverses the order and gives the join" }
+]
+content = [
+  { kind = "definition", text = "alpha = a1 a2 ... majorizes beta = b1 b2 ... (partitions of the same n) when a1 + ... + ak >= b1 + ... + bk for all k >= 0.", at = "pf3b:p22", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.22 (exercise 54)" },
+  { kind = "theorem", text = "Majorization implies lexicographic order, and alpha majorizes beta iff beta^T majorizes alpha^T.", at = "pf3b:p59", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.59 (answer 54(a),(b))" },
+  { kind = "construction", text = "Meet: c_k = min(a1+...+ak, b1+...+bk) - (c1+...+c_(k-1)) is a partition and the greatest lower bound; join = (alpha^T meet beta^T)^T, because the analogous max recurrence can fail. The meet has max(l,m) parts and the join min(l,m) parts for alpha, beta with l and m parts.", at = "pf3b:p59", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.59 (answer 54(c)-(e)); reference T. Brylawski (1973)" },
+  { kind = "limitation", text = "Distinct parts are preserved by the meet but not by the join: (17 16 5 4 3 2) join (17 9 8 7 6) = (17 16 5 5 4), although the join preserves them throughout Fig. 32 (n = 12).", at = "pf3b:p59", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.59 (answer 54(f)); checked on the rendered page image" },
+  { kind = "theorem", text = "alpha covers beta iff beta arises from alpha by moving one dot from row l to row l+1 (b_k = a_k - [k=l] + [k=l+1]) or the conjugates are so related; on rim bit strings these are the rewrites 01 1^q 10 -> 10 1^q 01 and 01 0^q 10 -> 10 0^q 01.", at = "pf3b:p59", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz pp.22, 59-60 (exercise 55(a),(b) and answer)" },
+  { kind = "theorem", text = "A partition is minimal for the elementary dot-move relation iff its conjugate has distinct parts; every descending chain of such moves from alpha ends at the same minimal partition, with the same length.", at = "pf3b:p60", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz pp.22, 60 (exercise 55(d),(e) and answer)" },
+  { kind = "data", text = "The shortest chain of covers from n down to 1^n has length 2n - 4 for n >= 3; the longest has a closed form in n2, n1 where n = C(n2,2) + C(n1,1) (C. Greene and D. J. Kleitman, 1986).", at = "pf3b:p60", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.60 (answer 55(h))" },
+  { kind = "construction", text = "All partitions in an interval lambda <= alpha <= mu can be generated in colex order, maintaining alpha and alpha^T and using the meet of answer 54(c); partitions with m parts and largest part at most l form such an interval.", at = "pf3b:p60", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz pp.23, 60-61 (exercise 56 and answer)" },
+  { kind = "theorem", text = "Gale-Ryser: a 0-1 matrix with row-sum partition rho and column-sum partition kappa exists iff kappa^T majorizes rho.", at = "pf3b:p61", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz pp.24, 61 (exercise 57 and answer)" },
+  { kind = "theorem", text = "Muirhead: the symmetric mean of x^alpha is at least that of x^beta for all nonnegative x iff alpha majorizes beta; the arithmetic-geometric mean inequality is a special case.", at = "pf3b:p61", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz pp.24, 61 (exercise 58 and answer)" },
+  { kind = "history", text = "Earliest known appearance in R. F. Muirhead (1903); equivalent forms by M. O. Lorenz (1905, inequality of wealth) and I. Schur (1923); named by Hardy, Littlewood and Polya (1929).", at = "pf3b:p61", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz pp.61-62 (answer 58, historical notes)" },
+  { kind = "limitation", text = "Which majorization intervals admit a Gray code is left as a research problem (rated 47).", at = "pf3b:p24", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.24 (exercise 63)" },
+]
+facets = [
+  { scheme = "wikidata", code = "Q5290288", match = "exactMatch", standing = "observed", evidence = "Wikidata SPARQL (research/inventory/concept-majorization/data/authority-pins.tsv): item 'dominance order', described as a partial order on the partitions of a positive integer" },
+  { scheme = "wikidata", code = "Q1994695", match = "broadMatch", standing = "observed", evidence = "Wikidata SPARQL (research/inventory/concept-majorization/data/authority-pins.tsv): item 'majorization', a preorder on real vectors, of which the partition order is the integer case" },
+  { scheme = "wikipedia", code = "en:Dominance_order", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink of Q5290288 (research/inventory/concept-majorization/data/authority-pins.tsv)" },
+  { scheme = "wikipedia", code = "en:Majorization", match = "broadMatch", standing = "observed", evidence = "enwiki sitelink of Q1994695 (research/inventory/concept-majorization/data/authority-pins.tsv)" },
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv: code exists with this label; classification judgement" },
+  { scheme = "msc2020", code = "06A07", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv: code exists with this label; classification judgement (a lattice on partitions)" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: term:gale-ryser-theorem, term:muirhead-inequality (see pf3b 7.2.1.4.exercise-semantics.tsv)

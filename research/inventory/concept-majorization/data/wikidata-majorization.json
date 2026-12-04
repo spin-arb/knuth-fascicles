@@ -1,0 +1,84 @@
+{
+  "head" : {
+    "vars" : [ "item", "label", "desc", "msc", "enwiki" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q930173"
+      },
+      "enwiki" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Muirhead%27s_inequality"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "theorem"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Muirhead's inequality"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1994695"
+      },
+      "enwiki" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Majorization"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "preorder on vectors of real numbers"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "majorization"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5290288"
+      },
+      "enwiki" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Dominance_order"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "discrete math concept, partial order on the set of partitions of a positive integer"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "dominance order"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17015268"
+      },
+      "enwiki" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Gale%E2%80%93Ryser_theorem"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Theorem in graph theory"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gale–Ryser theorem"
+      }
+    } ]
+  }
+}

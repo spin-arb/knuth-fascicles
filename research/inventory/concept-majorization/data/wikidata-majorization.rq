@@ -1,0 +1,7 @@
+SELECT ?item ?label ?desc ?msc ?enwiki WHERE {
+  VALUES ?label { "majorization"@en "dominance order"@en "Muirhead's inequality"@en "Gale–Ryser theorem"@en }
+  ?item rdfs:label ?label .
+  OPTIONAL { ?item schema:description ?desc FILTER(lang(?desc)="en") }
+  OPTIONAL { ?item wdt:P3285 ?msc }
+  OPTIONAL { ?enwiki schema:about ?item; schema:isPartOf <https://en.wikipedia.org/> }
+}
