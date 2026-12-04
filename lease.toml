@@ -10,4 +10,4 @@ programmes = ["fascicle-inventory"]
 question = "Operative readback of the de Bruijn neighbourhood of 7.2.1.1 (prime strings, Theorems P and Q, Algorithm F, the prime-concatenation de Bruijn construction, Algorithms R and D, shift-register Algorithms S and A): attempt to construct an m-ary de Bruijn cycle and enumerate prime strings from the inventory alone, record each missing bridge, recover what pf2a pp.22-30 and the corresponding exercises and answers supply, condense it into the records as located content with standing, and name residual gaps precisely."
 checkpoint = "inventory/debruijn-operative"
 base = "879be2221361b6ee711f414d72f176e2a3c730e0"
-released = false
+released = true
