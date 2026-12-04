@@ -39,6 +39,8 @@ CASES = [
     ("'BDIF t,l,x'", "'BDIF t,l,x'"),  # quoted material is left as written
     ("2^n - 1", "−"),  # minus between an atom and a number
     ("3 x 20 pentominoes", "3 × 20"),
+    ("2^floor(n/5)", r"\(2^{\operatorname{floor} (n/5)}\)"),  # a function word takes its argument
+    ("2^n(n+1)", r"\(2^{n}\)</span>(<i"),  # a single-letter exponent does not
     ("1960s", "1960s"),
     ("i.e. e.g. p.5", "i.e. e.g. p.5"),
 ]
