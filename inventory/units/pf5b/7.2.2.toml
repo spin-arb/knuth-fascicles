@@ -53,8 +53,8 @@ tables = [
   { id = "pf5b:7.2.2:table-666", page = "33" }
 ]
 exercises = { count = 79, ranges = ["1-79"], numbering_gaps = 0, recommended = 24, research_level = ["15 [HM47]", "48 [M42]", "69 [40]", "70 [HM40]"], sidecar = "inventory/units/pf5b/7.2.2.exercises.tsv" }
-defines = ["algorithm-7-2-2b"]  # existing concept records named by Knuth's identifier of an algorithm printed here
-uses = []  # not yet linked
+defines = ["algorithm-7-2-2b", "algorithm-7-2-2c", "algorithm-7-2-2e", "algorithm-7-2-2l", "algorithm-7-2-2w", "theorem-7-2-2e", "backtracking", "backtrack-tree", "backtrack-cost-estimation", "dynamic-variable-ordering", "reversible-memory-stack", "n-queens-problem", "word-rectangle", "commafree-code"]  # every concept record whose defined_in names this unit or one of its items
+uses = ["langford-pairs", "combination", "integer-partition", "restricted-growth-string", "binomial-tree", "depth-first-search", "bitwise-boolean-operations", "satisfiability-problem", "algorithm-7-2-2-2c", "zero-suppressed-decision-diagram", "exact-cover-problem", "polyomino"]  # relied on, not defined here: text pp.6, 21, 25 and exercises 1, 10, 46, 59, 65, 76 with their answers (research/inventory/exercise-content-7-2-2/exercises.tsv)
 cross_refs = ["algorithm 7.2.1.1F", "algorithm 7.2.1.2X", "exercise 1.2.10-22", "exercise 1.2.6-67", "exercise 7.1.4-209", "exercise 7.1.4-225", "exercise 7.2.1.4-68", "section 1.2", "section 2.2.2", "section 2.2.6", "section 2.3", "section 3.4.1", "section 6.3", "section 7.1.4", "section 7.2.1", "section 7.2.1.1", "section 7.2.2.1", "section 7.2.2.9", "section 7.2.3", "theorem 7.2.1.3L"]
 standing = "observed"
 evidence = ["sources/registry.tsv:fasc5b.ps.gz", "rendering and extraction method: research/inventory/prefascicles-5-7/LOG.md"]
