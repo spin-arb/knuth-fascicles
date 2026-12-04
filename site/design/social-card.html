@@ -1,0 +1,33 @@
+<!doctype html>
+<!-- The link-preview card (site/assets/social.png, 1200x630), drawn from type and the site's
+     palette only: no cover artwork. Render: python3 site/design/render_card.py -->
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@600&display=swap">
+<style>
+html,body{margin:0;width:1200px;height:630px;background:#f8f6e8;color:#1f1c17;font-family:"Source Serif 4",Georgia,serif}
+.wrap{position:absolute;inset:0;padding:70px 84px;display:flex;flex-direction:column}
+.series{font:600 22px "Source Sans 3",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#6f685a}
+h1{font-weight:600;font-size:76px;line-height:1.05;margin:26px 0 18px}
+p{font-size:30px;line-height:1.35;color:#4d473c;max-width:880px;margin:0}
+.shelf{position:absolute;right:84px;bottom:150px;display:flex;gap:14px;align-items:flex-end}
+.b{width:64px;height:92px;border:1.5px solid;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:40px;background:#fbfaf0}
+.f{background:#f5efc9}.d{background:transparent;border-style:dashed;color:transparent;-webkit-text-stroke:1.5px #00634d}
+.band{position:absolute;left:0;right:0;bottom:0;height:14px;display:flex}
+.band i{flex:1}
+.foot{margin-top:auto;font:600 20px "Source Sans 3",sans-serif;color:#6f685a;letter-spacing:.04em}
+</style></head><body><div class="wrap">
+<div class="series">The Art of Computer Programming</div>
+<h1>An evidenced inventory</h1>
+<p>Volumes, fascicles and drafts; sections, algorithms, theorems and exercises located; concepts, classifications, lineage and errata.</p>
+<div class="foot">spin-arb.github.io/knuth-fascicles · an independent reference</div>
+</div>
+<div class="shelf">
+<div class="b" style="color:#5c5d55;border-color:#5c5d55">1</div>
+<div class="b f" style="color:#003768;border-color:#003768">1</div>
+<div class="b" style="color:#70384c;border-color:#70384c">2</div>
+<div class="b" style="color:#8a5532;border-color:#8a5532">3</div>
+<div class="b f" style="color:#00634d;border-color:#00634d">5</div>
+<div class="b d" style="border-color:#00634d">5c</div>
+</div>
+<div class="band"><i style="background:#5c5d55"></i><i style="background:#70384c"></i><i style="background:#8a5532"></i><i style="background:#00634d"></i><i style="background:#1f2a4a"></i></div>
+</body></html>

@@ -1,0 +1,12 @@
+claim: public-site
+by: claude-code
+outcome: partial
+evidence: site/ (generator, assets, checks), zensical.toml, .github/workflows/site.yml; site/design/cover-colours.md; this PR
+
+**What was asked:** Louis's commission (docs/journal/2026-12-04-site-design/): a faceted scholarly reference site for TAOCP generated from the records, built with Zensical on mibz2's practices, with a book-derived palette verified from covers, deployed on GitHub Pages.
+**What I found:** The records support a full first release: 20 works' pages (with 13 not-yet-inventoried works shown as such), 112 section pages, 22 exercise pages (2712 exercises, locators only), 48 concept pages with local relation diagrams, classification, lineage, errata, coverage, sources, find, about and data pages (233 in all). Cover evidence (publisher images and Knuth's photograph, sampled): cream/pale-yellow grounds; colour follows the volume, not the fascicle (Vol 1 slate, 2 maroon, 3 terracotta, 4 green; every Vol 4 fascicle numeral the same green #00634D; V1F1 navy #003768); boxed sets navy and gold. The "differently coloured fascicle numerals" recollection is only partly right: volumes carry colour in text and spine label, not a numeral.
+**What changed:** New site/ (build.py, kfsite/ loader, pages, refs, emit, machine; assets; overrides; tests: find.test.mjs 28 locator queries, check_site.py, look.py), zensical.toml template, site workflow (generate, strict build, checks, Chromium look, gh-pages deploy, PR previews). No inventory record or schema changed.
+**What's next:** After merge: confirm the first production run pushed gh-pages, that Pages serves it (an owner-only setting if not automatic: Settings > Pages > Deploy from a branch > gh-pages / root), then verify the live pages and close the claim in a follow-up delta.
+**Caveats:** Verified locally only: strict build clean, 0 link/anchor/llms/sitemap problems, 28/28 locator queries, 18 pages x desktop/phone x paper/boxed-set themes with no console errors, failed requests or phone overflow; KaTeX typesets (records hold no formulas yet, so the About page demonstrates the `\( \)` convention). Hex values are approximations from images. Concept edges and facets are rendered with their recorded standing; almost all facets are provisional.
+**Incidents:** none
+**Utility:** 3 | the inventory becomes readable without TOML, and every merged record publishes itself.
