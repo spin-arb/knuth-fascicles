@@ -250,6 +250,13 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v2/
 
 These records list the algorithms, programs and theorems that Knuth's *Index to Algorithms and Theorems* names for each section; the sections' titles, page spans and remaining contents are not yet recorded.
 
+## Concepts recorded here
+
+- [Leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/)
+- [Multiple-precision division: one quotient digit](https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/)
+- [Theorem B (normalized trial-quotient error)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/)
+- [Two-leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/)
+
 ## Errata
 
 | Source | Title | Entries (heads counted) |
@@ -4859,9 +4866,9 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.3.1. I
 - **Parent**: `unknown` (no unit record yet)
 - **Title note**: the index sheet names items, not sections
 - **Standing**: (observed)
-- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz)
+- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz); [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt) (2.271–272 replacements, 26.05.14)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. The May 2026 errata add the bounded quotient-estimation content linked in defines; this is not full section coverage. The old index locates Theorem B on p.272, while the replacement is headed p.271. Its v_1 versus v_{n-1} ambiguity is documented in theorem-4-3-1b, not silently corrected.
 
 ## Algorithms
 
@@ -4892,6 +4899,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|---|---|---|
 | [Theorem A](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/#thm-A) | – | 271 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 | [Theorem B](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/#thm-B) | – | 272 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
+
+## Concepts
+
+- **Defines**: [Multiple-precision division: one quotient digit](https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/), [Leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/), [Theorem B (normalized trial-quotient error)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/), [Two-leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/)
 
 ## Cited from
 
@@ -12805,7 +12816,7 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 
 # Concepts
 
-> The inventory's 352 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
+> The inventory's 356 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/concepts/
 
@@ -13001,6 +13012,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Knight's tour](https://spin-arb.github.io/knuth-fascicles/concepts/knights-tour/) | puzzle | pf8a | 5 | MSC2020, Wikipedia |
 | [Kreweras lattice of forests (noncrossing partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/kreweras-lattice/) | mathematical-object | pf4a | 2 | MSC2020, Wikidata, Wikipedia |
 | [Langford pairs](https://spin-arb.github.io/knuth-fascicles/concepts/langford-pairs/) | problem | pf5b | 4 | MSC2020, OEIS, Wikidata |
+| [Leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/) | technique | v2 | 5 | MSC2020 |
 | [Lemma 7.1.3A (bit dependence through shifts)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-3a/) | theorem | pf1a | 5 | MSC2020 |
 | [Lemma 7.1.3B (few output patterns when input windows are zero)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-3b/) | theorem | pf1a | 5 | ACM CCS 2012, MSC2020 |
 | [Lemma 7.2.2.1D (dominant nodes of a direct-sum search tree)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-1d/) | theorem | pf5c | 2 | MSC2020 |
@@ -13031,6 +13043,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Moody-Hollis bitwise maximal-clique algorithm](https://spin-arb.github.io/knuth-fascicles/concepts/moody-hollis-maximal-cliques/) | algorithm | pf1a | 1 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [MRV heuristic (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/concepts/mrv-heuristic/) | technique | pf5c | 9 | MSC2020 |
 | [Multiple covering with colors (MCC)](https://spin-arb.github.io/knuth-fascicles/concepts/mcc-problem/) | problem | pf5c | 6 | MSC2020 |
+| [Multiple-precision division: one quotient digit](https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/) | problem | v2 | 4 | MSC2020 |
 | [n queens problem](https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/) | problem | pf5b | 7 | MSC2020, OEIS, Wikipedia |
 | [Natural correspondence between forests and binary trees](https://spin-arb.github.io/knuth-fascicles/concepts/forest-binary-tree-correspondence/) | technique | pf4a | 5 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Navigation pile](https://spin-arb.github.io/knuth-fascicles/concepts/navigation-pile/) | data-structure | pf1a | 2 | ACM CCS 2012, MSC2020 |
@@ -13140,6 +13153,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Theorem 7.5.1H (shortest augmenting paths are good augmenters)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-5-1h/) | theorem | pf14a | 3 | MSC2020 |
 | [Theorem A (Amano-Maruoka upper bound for the middle bit)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4a/) | theorem | pf1b | 2 | MSC2020 |
 | [Theorem B (Bryant: hidden weighted bit needs exponential BDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4b/) | theorem | pf1b | 2 | MSC2020 |
+| [Theorem B (normalized trial-quotient error)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/) | theorem | v2 | 2 | MSC2020 |
 | [Theorem J+ (jump-up at most doubles a BDD base)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4j-plus/) | theorem | pf1b | 1 | MSC2020 |
 | [Theorem J- (jump-down can square a BDD base)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4j-minus/) | theorem | pf1b | 2 | MSC2020 |
 | [Theorem K (permutation-matrix function needs large BDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4k/) | theorem | pf1b | 1 | MSC2020 |
@@ -13151,6 +13165,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Theorem Y (any product bit with one constant operand has small BDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4y/) | theorem | pf1b | 3 | MSC2020 |
 | [Top-down BDD synthesis with memoization (AND(f, g) and its kin)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-synthesis-recursion/) | technique | pf1b | 6 | ACM CCS 2012, MSC2020 |
 | [Transfer-matrix method](https://spin-arb.github.io/knuth-fascicles/concepts/transfer-matrix-method/) | technique | pf8a | 2 | MSC2020, Wikipedia |
+| [Two-leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/) | technique | v2 | 3 | MSC2020 |
 | [Uniformly random binary trees and forests: shape](https://spin-arb.github.io/knuth-fascicles/concepts/random-binary-tree/) | mathematical-object | pf4a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/concepts/union-find/) | algorithm | pf9b pf12a | 3 | MSC2020, Wikidata, Wikipedia |
 | [Unique table](https://spin-arb.github.io/knuth-fascicles/concepts/unique-table/) | data-structure | pf1b | 5 | MSC2020, Wikidata, Wikipedia |
@@ -24628,6 +24643,80 @@ A provisional mapping is a classification judgement not yet checked against the 
 
 ---
 
+# Leading-digit quotient estimate
+
+> Dividing the top two dividend digits by the top divisor digit gives an upper estimate of one quotient digit. Under normalization the overestimate is at most three, with a sharper bound for even radices.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/
+
+Concept `leading-digit-quotient-estimate`, type technique.
+
+# Leading-digit quotient estimate
+
+Dividing the top two dividend digits by the top divisor digit gives an upper estimate of one quotient digit. Under normalization the overestimate is at most three, with a sharper bound for even radices.
+
+- **Record**: `leading-digit-quotient-estimate` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/leading-digit-quotient-estimate.toml))
+- **Type**: technique
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### How it works
+
+- **method** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 272; observed): The 2026 correction to D3 first handles b odd and h=b+2 by setting h=b-1; the previous test is used in the other cases.
+  Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.272 step D3 (26.05.14)
+
+### Results
+
+- **theorem** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): The estimate never undershoots: q\<=h. This requires only a\>0, not normalization.
+  Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
+- **formula** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; observed): For b\>=2, n\>=2, n-digit v\>0 and 0\<=u\<b\*v, let a=v_{n-1} and q=floor(u/v). The estimate is h=floor((u_n\*b+u_{n-1})/a)=floor(u/(a\*b^(n-1))).
+  Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14)
+- **proof** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): Put B=b^(n-1). Since a\*B\<=v, dividing u by a\*B cannot produce a smaller integer quotient than dividing u by v. The nested floor identity floor(floor(u/B)/a)=floor(u/(a\*B)) identifies this quotient with h.
+  Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
+- **proof** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 272; provisional): The exceptional D3 replacement is exact: if h=b+2, h\<=q+3 and q\<=b-1 force q=b-1.
+  Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
+
+### Cost and measurements
+
+- **cost** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 272; provisional): Under normalization h-q\<=3, so the directly derived subtract-and-correct loop requires at most three decrements; when b is even the bound is two. These are correction counts, not a whole-division running-time claim.
+  Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
+
+### Limitations
+
+- **limitation** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): Without normalization the constant error bound fails. In radix 10, u=189 and v=19 give q=9 but h=floor(18/1)=18, an overestimate of nine.
+  Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | v2 [§4.3.1](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → applied-to | [Multiple-precision division: one quotient digit](https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/) | (provisional) | [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14) |
+| → requires | [Theorem B (normalized trial-quotient error)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/) | (observed) | [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14) |
+| ← uses (from) | [Multiple-precision division: one quotient digit](https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/) | (provisional) | [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14) |
+| ← analysed by | [Theorem B (normalized trial-quotient error)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/) | (observed) | [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14) |
+| ← has variant | [Two-leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/) | (observed) | [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`11A63`](https://zbmath.org/classification/?q=cc%3A11A63) | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) 'Radix representation; digital problems'; subject match is editorial |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
+
+
+---
+
 # Lemma 7.1.3A (bit dependence through shifts)
 
 > In a 2-adic or broadword chain an output bit can depend on input bit q only if q <= p + max S_i, so high bits reach low bits only through right shifts.
@@ -26594,6 +26683,72 @@ Outgoing relations (→) are recorded in this concept's record; incoming ones (�
 |---|---|---|---|---|
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05B40`](https://zbmath.org/classification/?q=cc%3A05B40) | broader external class | (provisional) | code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement |
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`90C10`](https://zbmath.org/classification/?q=cc%3A90C10) | related | (provisional) | code and label 'Integer programming' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; column sums in intervals |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
+
+
+---
+
+# Multiple-precision division: one quotient digit
+
+> Division of a radix-b partial dividend by an n-digit divisor reduces to estimating and correcting one quotient digit. The contract here is the bounded digit step underlying the 2026 corrections, not a complete reconstruction of Algorithm D.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/
+
+Concept `multiple-precision-division`, type problem.
+
+# Multiple-precision division: one quotient digit
+
+Division of a radix-b partial dividend by an n-digit divisor reduces to estimating and correcting one quotient digit. The contract here is the bounded digit step underlying the 2026 corrections, not a complete reconstruction of Algorithm D.
+
+- **Record**: `multiple-precision-division` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/multiple-precision-division.toml))
+- **Type**: problem
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): Let b\>=2 and n\>=2 be integers. Write v=sum(v_i\*b^i,i=0..n-1), with 0\<=v_i\<b and v_{n-1}\>0; write u=sum(u_i\*b^i,i=0..n), with radix-b digits. Require 0\<=u\<b\*v. The exact quotient digit q=floor(u/v) lies in 0..b-1, and the remainder r=u-q\*v satisfies 0\<=r\<v.
+  Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
+- **assumption** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; observed): Normalized divisors satisfy a=v_{n-1}\>=floor(b/2). This is the hypothesis used for the uniform trial-quotient error bound; it does not require b to be even.
+  Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14)
+
+### How it works
+
+- **method** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 272; provisional): Given an upper estimate h\>=q, cap it at b-1 and form R=u-h\*v. While R\<0, decrease h by one and increase R by v. On termination h=q and R=r. This is a directly derived correction scheme, not the complete published Algorithm D.
+  Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
+- **invariant** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 272; provisional): The correction loop maintains u=h\*v+R and h\>=q. Its exit condition R\>=0 forces h=q: a larger h would make R\<0. The initial overestimate bound therefore bounds the number of corrections.
+  Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
+
+### Limitations
+
+- **limitation** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 272; observed): The freely available correction gives the exceptional change to D3, but does not supply every step, normalization operation, or whole-division complexity. Those details are not asserted here.
+  Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.272 step D3 (26.05.14)
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | v2 [§4.3.1](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → uses | [Leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/) | (provisional) | [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14) |
+| → uses | [Two-leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/) | (provisional) | [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14) |
+| ← approached by | [Leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/) | (provisional) | [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14) |
+| ← approached by | [Two-leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/) | (provisional) | [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`11A63`](https://zbmath.org/classification/?q=cc%3A11A63) | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) 'Radix representation; digital problems'; subject match is editorial |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
 
@@ -33299,6 +33454,75 @@ A provisional mapping is a classification judgement not yet checked against the 
 
 ---
 
+# Theorem B (normalized trial-quotient error)
+
+> The May 2026 replacement bounds the leading-digit trial quotient by q+3. Error three requires odd radix and an extreme quotient digit; a printed subscript ambiguity is retained and resolved only provisionally.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/
+
+Concept `theorem-4-3-1b`, type theorem.
+
+# Theorem B (normalized trial-quotient error)
+
+The May 2026 replacement bounds the leading-digit trial quotient by q+3. Error three requires odd radix and an extreme quotient digit; a printed subscript ambiguity is retained and resolved only provisionally.
+
+- **Record**: `theorem-4-3-1b` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/theorem-4-3-1b.toml))
+- **Type**: theorem
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; observed): Assume b\>=2, n\>=2, 0\<=u\<b\*v, q=floor(u/v), a=v_{n-1}\>=floor(b/2), and h=floor(u/(a\*b^(n-1))). Then h\<=q+3.
+  Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14)
+- **theorem** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): If b is even then h\<=q+2. More generally, equality h=q+3 can occur only when b is odd, q=b-1, and the leading divisor digit a=(b-1)/2. The source prints v_1 in the last condition; the leading-digit interpretation is a provisional repair.
+  Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14); [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
+- **proof** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): Let B=b^(n-1). Since u\<(q+1)\*v and v\<(a+1)\*B, h\<=u/(a\*B)\<q+1+(q+1)/a. With q+1\<=b and a\>=floor(b/2), the right side is \<=q+4, hence the integer h is \<=q+3. For even b, or for odd b with q\<b-1 or a\>floor(b/2), it is \<=q+3, giving h\<=q+2.
+  Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14); [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
+
+### Examples
+
+- **example** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): The bound three is attained: b=3, n=3, u=45=(1200)_3 and v=16=(121)_3 yield q=2, remainder 13 and h=floor(5/1)=5=q+3. The leading digit is v_2=1 while v_1=2; thus the source condition literally naming v_1 is false for this example.
+  Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
+
+### Limitations
+
+- **limitation** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; observed): The errata theorem and parts of its proof alternate between v_{n-1} and v_1. They agree for two-digit divisors but not in general. This record does not silently promote the repaired subscript to an observed source assertion.
+  Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14)
+
+### History
+
+- **history** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; observed): The replacement credits N. Kaludjerovic (2026). The old Appendix C index locates Theorem B at p.272; the new replacement is headed p.271, so both locations are retained with their distinct source contexts.
+  Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14)
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | v2 [§4.3.1](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → analyses | [Leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/) | (observed) | [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14) |
+| ← required by | [Leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/) | (observed) | [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`11A63`](https://zbmath.org/classification/?q=cc%3A11A63) | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) 'Radix representation; digital problems'; subject match is editorial |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
+
+
+---
+
 # Theorem J+ (jump-up at most doubles a BDD base)
 
 > Moving one variable to the top of the order (k - 1 adjacent swaps) leaves a BDD base of m functions with fewer than m + 2B nodes, no worse than a single swap.
@@ -33938,6 +34162,74 @@ Outgoing relations (→) are recorded in this concept's record; incoming ones (�
 |---|---|---|---|---|
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05A15`](https://zbmath.org/classification/?q=cc%3A05A15) | broader external class | (provisional) | classification judgement; verify against a pinned MSC2020 file |
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Transfer-matrix_method`](https://en.wikipedia.org/wiki/Transfer-matrix_method) | close match | (provisional) | title judgement; verify the article exists and matches |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
+
+
+---
+
+# Two-leading-digit quotient estimate
+
+> Using three dividend digits and two divisor digits tightens a normalized one-digit quotient estimate to an error of at most one.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/
+
+Concept `two-leading-digit-quotient-estimate`, type technique.
+
+# Two-leading-digit quotient estimate
+
+Using three dividend digits and two divisor digits tightens a normalized one-digit quotient estimate to an error of at most one.
+
+- **Record**: `two-leading-digit-quotient-estimate` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/two-leading-digit-quotient-estimate.toml))
+- **Type**: technique
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### How it works
+
+- **method** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): Compute R=u-H\*v. If R\<0, replace (H,R) by (H-1,R+v); otherwise keep it. At most one correction yields the exact quotient and remainder under the stated hypotheses.
+  Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
+
+### Results
+
+- **formula** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; observed): Under b\>=2, n\>=2, 0\<=u\<b\*v and v_{n-1}\>=floor(b/2), set H=floor((u_n\*b^2+u_{n-1}\*b+u_{n-2})/(v_{n-1}\*b+v_{n-2})). Then H-1\<=q\<=H, where q=floor(u/v).
+  Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14)
+- **proof** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): Let C=b^(n-2) and d=floor(v/C). Then d\*C\<=v\<(d+1)\*C and H=floor(u/(d\*C)), giving q\<=H\<q+1+(q+1)/d. Since d\>=b\*floor(b/2)\>=b and q+1\<=b, H\<q+2; therefore H\<=q+1.
+  Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
+
+### Examples
+
+- **example** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): For the radix-3 example u=45 and v=16, H=floor(15/5)=3, while q=2. Thus the error-one bound is attained; one correction changes remainder -3 to 13.
+  Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
+
+### Limitations
+
+- **limitation** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; observed): This tighter estimate needs an additional leading dividend and divisor digit. The errata do not provide a machine-cost comparison with the one-leading-digit method; no speed advantage is asserted.
+  Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14)
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | v2 [§4.3.1](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → variant-of | [Leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/) | (observed) | [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14) |
+| → applied-to | [Multiple-precision division: one quotient digit](https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/) | (provisional) | [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14) |
+| ← uses (from) | [Multiple-precision division: one quotient digit](https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/) | (provisional) | [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`11A63`](https://zbmath.org/classification/?q=cc%3A11A63) | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) 'Radix representation; digital problems'; subject match is editorial |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
 
@@ -34852,7 +35144,7 @@ External vocabularies give overlapping views of the same concepts. They are not 
 
 | Scheme | What it is | Mappings | Codes | Standing |
 |---|---|---|---|---|
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | Mathematics Subject Classification 2020, the subject classification of zbMATH Open and MathSciNet: a hierarchy of research subjects. | 532 | 105 | 498 provisional, 34 observed |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | Mathematics Subject Classification 2020, the subject classification of zbMATH Open and MathSciNet: a hierarchy of research subjects. | 536 | 105 | 502 provisional, 34 observed |
 | [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/) | ACM Computing Classification System (2012): a poly-hierarchical SKOS thesaurus of computing topics. | 107 | 37 | 107 provisional |
 | [OEIS](https://spin-arb.github.io/knuth-fascicles/classifications/oeis/) | On-Line Encyclopedia of Integer Sequences: an index of integer sequences, not of subjects. | 64 | 56 | 36 provisional, 28 observed |
 | [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | Wikidata: an entity graph; an item is a thing, not a category. | 139 | 129 | 100 provisional, 39 observed |
@@ -35360,8 +35652,12 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A11A63](https://zbmat
 |---|---|---|---|---|
 | [Binary logarithm lambda x = floor(lg x)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/) | mathematical-object | related | (provisional) | code and label 'Radix representation; digital problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/concepts/combinatorial-number-system/) | notation | related | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement (a radix-like representation of integers) |
+| [Leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/) | technique | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) 'Radix representation; digital problems'; subject match is editorial |
+| [Multiple-precision division: one quotient digit](https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/) | problem | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) 'Radix representation; digital problems'; subject match is editorial |
 | [Perfect digital invariant (PDI)](https://spin-arb.github.io/knuth-fascicles/concepts/perfect-digital-invariant/) | sequence | broader external class | (provisional) | classification judgement; verify against a pinned MSC2020 file |
 | [Ruler function rho x](https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/) | mathematical-object | related | (provisional) | code and label 'Radix representation; digital problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Theorem B (normalized trial-quotient error)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/) | theorem | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) 'Radix representation; digital problems'; subject match is editorial |
+| [Two-leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/) | technique | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) 'Radix representation; digital problems'; subject match is editorial |
 
 ## 11A67
 
@@ -40005,7 +40301,7 @@ Counts of records actually present, per work, beside each work's declared covera
 |---|---|---|---|---|---|---|---|---|
 | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | Volume | 28 (0 titled) | 137 | 0 | 0 | 0 | 0 | unknown (28 sections have item lists from the Appendix C index sheet: 137 items with pages; section count, titles and spans not established) |
 | [v1f1](https://spin-arb.github.io/knuth-fascicles/works/v1f1/) | Fascicle | 8 | 7 | 11 | 138 | 0 | 0 | 100% of sections in the free 2004 draft (8 of 8: 1.3´, 1.3.1´-1.3.3´, 1.4´, 1.4.1´-1.4.3´ unit records; 3 algorithms/methods, 3 lettered programs, 2 listings, 8 figures, 3 tables, 138 exercises in sidecars; defines/uses pending); pages are the 2004 draft's, agreeing with the 2005-and-later printing on all 38 errata locators tested |
-| [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | Volume | 26 (0 titled) | 188 | 0 | 0 | 0 | 0 | unknown (26 sections have item lists from the Appendix C index sheet: 188 items with pages; section count, titles and spans not established) |
+| [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | Volume | 26 (0 titled) | 188 | 0 | 0 | 1 | 0 | unknown (26 sections have item lists from the Appendix C index sheet: 188 items with pages; section count, titles and spans not established) |
 | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | Volume | 26 (0 titled) | 159 | 0 | 0 | 0 | 0 | unknown (26 sections have item lists from the Appendix C index sheet: 159 items with pages; section count, titles and spans not established) |
 | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | Volume | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | Volume | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
@@ -40042,12 +40338,12 @@ Counts of records actually present, per work, beside each work's declared covera
 
 ## Concepts and classifications
 
-- **Concept records**: 352
-- **Typed relations**: 673 (625 observed, 48 provisional)
+- **Concept records**: 356
+- **Typed relations**: 680 (628 observed, 52 provisional)
 - **Relation targets without a record**: 45
-- **External mappings**: 1008 (866 provisional, 142 observed)
+- **External mappings**: 1012 (870 provisional, 142 observed)
 - **Concepts with no external mapping**: 15
-- **Section records with concept links**: 16 of 115
+- **Section records with concept links**: 17 of 115
 
 Declared coverage is quoted from [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv), which inventory investigations maintain.
 

@@ -12,9 +12,9 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.3.1. I
 - **Parent**: `unknown` (no unit record yet)
 - **Title note**: the index sheet names items, not sections
 - **Standing**: (observed)
-- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz)
+- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz); [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt) (2.271–272 replacements, 26.05.14)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. The May 2026 errata add the bounded quotient-estimation content linked in defines; this is not full section coverage. The old index locates Theorem B on p.272, while the replacement is headed p.271. Its v_1 versus v_{n-1} ambiguity is documented in theorem-4-3-1b, not silently corrected.
 
 ## Algorithms
 
@@ -45,6 +45,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|---|---|---|
 | [Theorem A](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/#thm-A) | – | 271 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 | [Theorem B](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/#thm-B) | – | 272 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
+
+## Concepts
+
+- **Defines**: [Multiple-precision division: one quotient digit](https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/), [Leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/), [Theorem B (normalized trial-quotient error)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/), [Two-leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/)
 
 ## Cited from
 

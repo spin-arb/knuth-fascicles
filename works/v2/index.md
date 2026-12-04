@@ -42,6 +42,13 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v2/
 
 These records list the algorithms, programs and theorems that Knuth's *Index to Algorithms and Theorems* names for each section; the sections' titles, page spans and remaining contents are not yet recorded.
 
+## Concepts recorded here
+
+- [Leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/)
+- [Multiple-precision division: one quotient digit](https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/)
+- [Theorem B (normalized trial-quotient error)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/)
+- [Two-leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/)
+
 ## Errata
 
 | Source | Title | Entries (heads counted) |

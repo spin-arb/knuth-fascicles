@@ -18374,6 +18374,119 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "leading-digit-quotient-estimate",
+   "skos:prefLabel": "Leading-digit quotient estimate",
+   "kf:type": "technique",
+   "skos:scopeNote": "Dividing the top two dividend digits by the top divisor digit gives an upper estimate of one quotient digit. Under normalization the overestimate is at most three, with a sharper bound for even radices.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/"
+   ],
+   "kf:definedInRecord": [
+    "v2:4.3.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11A63",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv: 'Radix representation; digital problems'; subject match is editorial"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "For b>=2, n>=2, n-digit v>0 and 0<=u<b*v, let a=v_{n-1} and q=floor(u/v). The estimate is h=floor((u_n*b+u_{n-1})/a)=floor(u/(a*b^(n-1))).",
+     "kf:at": "v2:p271",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "The estimate never undershoots: q<=h. This requires only a>0, not normalization.",
+     "kf:at": "v2:p271",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "Put B=b^(n-1). Since a*B<=v, dividing u by a*B cannot produce a smaller integer quotient than dividing u by v. The nested floor identity floor(floor(u/B)/a)=floor(u/(a*B)) identifies this quotient with h.",
+     "kf:at": "v2:p271",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/#cost-1",
+     "@type": "kf:Statement",
+     "kf:kind": "cost",
+     "kf:text": "Under normalization h-q<=3, so the directly derived subtract-and-correct loop requires at most three decrements; when b is even the bound is two. These are correction counts, not a whole-division running-time claim.",
+     "kf:at": "v2:p272",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "The 2026 correction to D3 first handles b odd and h=b+2 by setting h=b-1; the previous test is used in the other cases.",
+     "kf:at": "v2:p272",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.272 step D3 (26.05.14)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/#proof-2",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "The exceptional D3 replacement is exact: if h=b+2, h<=q+3 and q<=b-1 force q=b-1.",
+     "kf:at": "v2:p272",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Without normalization the constant error bound fails. In radix 10, u=189 and v=19 give q=9 but h=floor(18/1)=18, an overestimate of nine.",
+     "kf:at": "v2:p271",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-3a/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -21081,6 +21194,101 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf5c:7.2.2.1 p.33 step M3 and exercise 166 (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "multiple-precision-division",
+   "skos:prefLabel": "Multiple-precision division: one quotient digit",
+   "kf:type": "problem",
+   "skos:scopeNote": "Division of a radix-b partial dividend by an n-digit divisor reduces to estimating and correcting one quotient digit. The contract here is the bounded digit step underlying the 2026 corrections, not a complete reconstruction of Algorithm D.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/"
+   ],
+   "kf:definedInRecord": [
+    "v2:4.3.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11A63",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv: 'Radix representation; digital problems'; subject match is editorial"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Let b>=2 and n>=2 be integers. Write v=sum(v_i*b^i,i=0..n-1), with 0<=v_i<b and v_{n-1}>0; write u=sum(u_i*b^i,i=0..n), with radix-b digits. Require 0<=u<b*v. The exact quotient digit q=floor(u/v) lies in 0..b-1, and the remainder r=u-q*v satisfies 0<=r<v.",
+     "kf:at": "v2:p271",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/#assumption-1",
+     "@type": "kf:Statement",
+     "kf:kind": "assumption",
+     "kf:text": "Normalized divisors satisfy a=v_{n-1}>=floor(b/2). This is the hypothesis used for the uniform trial-quotient error bound; it does not require b to be even.",
+     "kf:at": "v2:p271",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Given an upper estimate h>=q, cap it at b-1 and form R=u-h*v. While R<0, decrease h by one and increase R by v. On termination h=q and R=r. This is a directly derived correction scheme, not the complete published Algorithm D.",
+     "kf:at": "v2:p272",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/#invariant-1",
+     "@type": "kf:Statement",
+     "kf:kind": "invariant",
+     "kf:text": "The correction loop maintains u=h*v+R and h>=q. Its exit condition R>=0 forces h=q: a larger h would make R<0. The initial overestimate bound therefore bounds the number of corrections.",
+     "kf:at": "v2:p272",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "The freely available correction gives the exceptional change to D3, but does not supply every step, normalization operation, or whole-division complexity. Those details are not asserted here.",
+     "kf:at": "v2:p272",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.272 step D3 (26.05.14)"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "uses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "uses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
     }
    ]
   },
@@ -29593,6 +29801,101 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "theorem-4-3-1b",
+   "skos:prefLabel": "Theorem B (normalized trial-quotient error)",
+   "kf:type": "theorem",
+   "skos:scopeNote": "The May 2026 replacement bounds the leading-digit trial quotient by q+3. Error three requires odd radix and an extreme quotient digit; a printed subscript ambiguity is retained and resolved only provisionally.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/"
+   ],
+   "kf:definedInRecord": [
+    "v2:4.3.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11A63",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv: 'Radix representation; digital problems'; subject match is editorial"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Assume b>=2, n>=2, 0<=u<b*v, q=floor(u/v), a=v_{n-1}>=floor(b/2), and h=floor(u/(a*b^(n-1))). Then h<=q+3.",
+     "kf:at": "v2:p271",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/#theorem-2",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "If b is even then h<=q+2. More generally, equality h=q+3 can occur only when b is odd, q=b-1, and the leading divisor digit a=(b-1)/2. The source prints v_1 in the last condition; the leading-digit interpretation is a provisional repair.",
+     "kf:at": "v2:p271",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14); research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "Let B=b^(n-1). Since u<(q+1)*v and v<(a+1)*B, h<=u/(a*B)<q+1+(q+1)/a. With q+1<=b and a>=floor(b/2), the right side is <=q+4, hence the integer h is <=q+3. For even b, or for odd b with q<b-1 or a>floor(b/2), it is <=q+3, giving h<=q+2.",
+     "kf:at": "v2:p271",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14); research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "The bound three is attained: b=3, n=3, u=45=(1200)_3 and v=16=(121)_3 yield q=2, remainder 13 and h=floor(5/1)=5=q+3. The leading digit is v_2=1 while v_1=2; thus the source condition literally naming v_1 is false for this example.",
+     "kf:at": "v2:p271",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "The errata theorem and parts of its proof alternate between v_{n-1} and v_1. They agree for two-digit divisors but not in general. This record does not silently promote the repaired subscript to an observed source assertion.",
+     "kf:at": "v2:p271",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "The replacement credits N. Kaludjerovic (2026). The old Appendix C index locates Theorem B at p.272; the new replacement is headed p.271, so both locations are retained with their distinct source contexts.",
+     "kf:at": "v2:p271",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3p-prime/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -32927,6 +33230,101 @@
      "kf:at": "pf1a:p52",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.52"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "two-leading-digit-quotient-estimate",
+   "skos:prefLabel": "Two-leading-digit quotient estimate",
+   "kf:type": "technique",
+   "skos:scopeNote": "Using three dividend digits and two divisor digits tightens a normalized one-digit quotient estimate to an error of at most one.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/"
+   ],
+   "kf:definedInRecord": [
+    "v2:4.3.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11A63",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv: 'Radix representation; digital problems'; subject match is editorial"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Under b>=2, n>=2, 0<=u<b*v and v_{n-1}>=floor(b/2), set H=floor((u_n*b^2+u_{n-1}*b+u_{n-2})/(v_{n-1}*b+v_{n-2})). Then H-1<=q<=H, where q=floor(u/v).",
+     "kf:at": "v2:p271",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "Let C=b^(n-2) and d=floor(v/C). Then d*C<=v<(d+1)*C and H=floor(u/(d*C)), giving q<=H<q+1+(q+1)/d. Since d>=b*floor(b/2)>=b and q+1<=b, H<q+2; therefore H<=q+1.",
+     "kf:at": "v2:p271",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Compute R=u-H*v. If R<0, replace (H,R) by (H-1,R+v); otherwise keep it. At most one correction yields the exact quotient and remainder under the stated hypotheses.",
+     "kf:at": "v2:p271",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "For the radix-3 example u=45 and v=16, H=floor(15/5)=3, while q=2. Thus the error-one bound is attained; one correction changes remainder -3 to 13.",
+     "kf:at": "v2:p271",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "This tighter estimate needs an additional leading dividend and divisor digit. The errata do not provide a machine-cost comparison with the one-leading-digit method; no speed advantage is asserted.",
+     "kf:at": "v2:p271",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
     }
    ]
   },
