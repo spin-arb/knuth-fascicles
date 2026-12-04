@@ -1,0 +1,83 @@
+item	n	page	rating	level	recommended	answer_page	research_level	knuth_lists	standing	evidence
+pf3b:7.2.1.5:ex-1	1	41	20	20	false	65	false		observed	sources/registry.tsv:fasc3b.ps.gz p.41; answer p.65
+pf3b:7.2.1.5:ex-2	2	42	22	22	true	65	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.42; answer p.65
+pf3b:7.2.1.5:ex-3	3	42	M23	23	false	65	false		observed	sources/registry.tsv:fasc3b.ps.gz p.42; answer p.65
+pf3b:7.2.1.5:ex-4	4	42	21	21	true	66	false		observed	sources/registry.tsv:fasc3b.ps.gz p.42; answer p.66
+pf3b:7.2.1.5:ex-5	5	42	22	22	false	66	false		observed	sources/registry.tsv:fasc3b.ps.gz p.42; answer p.66
+pf3b:7.2.1.5:ex-6	6	42	25	25	true	66	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.42; answer p.66
+pf3b:7.2.1.5:ex-7	7	42	M20	20	false	66	false		observed	sources/registry.tsv:fasc3b.ps.gz p.42; answer p.66
+pf3b:7.2.1.5:ex-8	8	42	20	20	false	66	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.42; answer p.66
+pf3b:7.2.1.5:ex-9	9	42	M20	20	false	66	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.42; answer p.66
+pf3b:7.2.1.5:ex-10	10	42	25	25	false	66	false		observed	sources/registry.tsv:fasc3b.ps.gz p.42; answer p.66
+pf3b:7.2.1.5:ex-11	11	42	28	28	true	67	false		observed	sources/registry.tsv:fasc3b.ps.gz p.42; answer p.67
+pf3b:7.2.1.5:ex-12	12	42	M31	31	false	67	false		observed	sources/registry.tsv:fasc3b.ps.gz p.42; answer p.67
+pf3b:7.2.1.5:ex-13	13	43	M28	28	false	67	false		observed	sources/registry.tsv:fasc3b.ps.gz p.43; answer p.67
+pf3b:7.2.1.5:ex-14	14	43	23	23	false	68	false		observed	sources/registry.tsv:fasc3b.ps.gz p.43; answer p.68
+pf3b:7.2.1.5:ex-15	15	43	M21	21	false	68	false		observed	sources/registry.tsv:fasc3b.ps.gz p.43; answer p.68
+pf3b:7.2.1.5:ex-16	16	43	16	16	false	68	false		observed	sources/registry.tsv:fasc3b.ps.gz p.43; answer p.68
+pf3b:7.2.1.5:ex-17	17	43	26	26	false	68	false		observed	sources/registry.tsv:fasc3b.ps.gz p.43; answer p.68
+pf3b:7.2.1.5:ex-18	18	43	M46	46	false	69	true	research-level	observed	sources/registry.tsv:fasc3b.ps.gz p.43; answer p.69
+pf3b:7.2.1.5:ex-19	19	43	28	28	false	69	false		observed	sources/registry.tsv:fasc3b.ps.gz p.43; answer p.69
+pf3b:7.2.1.5:ex-20	20	44	17	17	false	69	false		observed	sources/registry.tsv:fasc3b.ps.gz p.44; answer p.69
+pf3b:7.2.1.5:ex-21	21	44	M27	27	false	69	false		observed	sources/registry.tsv:fasc3b.ps.gz p.44; answer p.69
+pf3b:7.2.1.5:ex-22	22	44	M23	23	false	69	false		observed	sources/registry.tsv:fasc3b.ps.gz p.44; answer p.69
+pf3b:7.2.1.5:ex-23	23	44	HM30	30	false	69	false		observed	sources/registry.tsv:fasc3b.ps.gz p.44; answer p.69
+pf3b:7.2.1.5:ex-24	24	44	HM35	35	false	70	false		observed	sources/registry.tsv:fasc3b.ps.gz p.44; answer p.70
+pf3b:7.2.1.5:ex-25	25	44	M27	27	false	70	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.44; answer p.70
+pf3b:7.2.1.5:ex-26	26	44	M22	22	true	70	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.44; answer p.70
+pf3b:7.2.1.5:ex-27	27	44	M35	35	true	71	false		observed	sources/registry.tsv:fasc3b.ps.gz p.44; answer p.71
+pf3b:7.2.1.5:ex-28	28	44	M25	25	true	72	false		observed	sources/registry.tsv:fasc3b.ps.gz p.44; answer p.72
+pf3b:7.2.1.5:ex-29	29	45	M26	26	false	73	false		observed	sources/registry.tsv:fasc3b.ps.gz p.45; answer p.73
+pf3b:7.2.1.5:ex-30	30	46	HM30	30	false	73	false		observed	sources/registry.tsv:fasc3b.ps.gz p.46; answer p.73
+pf3b:7.2.1.5:ex-31	31	46	HM23	23	false	74	false		observed	sources/registry.tsv:fasc3b.ps.gz p.46; answer p.74
+pf3b:7.2.1.5:ex-32	32	46	M22	22	false	74	false		observed	sources/registry.tsv:fasc3b.ps.gz p.46; answer p.74
+pf3b:7.2.1.5:ex-33	33	46	M21	21	false	74	false		observed	sources/registry.tsv:fasc3b.ps.gz p.46; answer p.74
+pf3b:7.2.1.5:ex-34	34	46	14	14	false	74	false		observed	sources/registry.tsv:fasc3b.ps.gz p.46; answer p.74
+pf3b:7.2.1.5:ex-35	35	46	M21	21	false	75	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.46; answer p.75
+pf3b:7.2.1.5:ex-36	36	46	M22	22	false	75	false		observed	sources/registry.tsv:fasc3b.ps.gz p.46; answer p.75
+pf3b:7.2.1.5:ex-37	37	47	M18	18	false	75	false		observed	sources/registry.tsv:fasc3b.ps.gz p.47; answer p.75
+pf3b:7.2.1.5:ex-38	38	47	M30	30	true	75	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.47; answer p.75
+pf3b:7.2.1.5:ex-39	39	47	HM16	16	false	75	false		observed	sources/registry.tsv:fasc3b.ps.gz p.47; answer p.75
+pf3b:7.2.1.5:ex-40	40	47	HM20	20	false	75	false		observed	sources/registry.tsv:fasc3b.ps.gz p.47; answer p.75
+pf3b:7.2.1.5:ex-41	41	47	HM21	21	false	75	false		observed	sources/registry.tsv:fasc3b.ps.gz p.47; answer p.75
+pf3b:7.2.1.5:ex-42	42	47	HM23	23	false	76	false		observed	sources/registry.tsv:fasc3b.ps.gz p.47; answer p.76
+pf3b:7.2.1.5:ex-43	43	47	HM22	22	false	76	false		observed	sources/registry.tsv:fasc3b.ps.gz p.47; answer p.76
+pf3b:7.2.1.5:ex-44	44	47	HM22	22	false	76	false		observed	sources/registry.tsv:fasc3b.ps.gz p.47; answer p.76
+pf3b:7.2.1.5:ex-45	45	47	HM23	23	true	76	false		observed	sources/registry.tsv:fasc3b.ps.gz p.47; answer p.76
+pf3b:7.2.1.5:ex-46	46	48	HM25	25	false	76	false		observed	sources/registry.tsv:fasc3b.ps.gz p.48; answer p.76
+pf3b:7.2.1.5:ex-47	47	48	M21	21	false	77	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.48; answer p.77
+pf3b:7.2.1.5:ex-48	48	48	HM25	25	false	77	false		observed	sources/registry.tsv:fasc3b.ps.gz p.48; answer p.77
+pf3b:7.2.1.5:ex-49	49	48	HM35	35	true	77	false		observed	sources/registry.tsv:fasc3b.ps.gz p.48; answer p.77
+pf3b:7.2.1.5:ex-50	50	48	HM21	21	true	77	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.48; answer p.77
+pf3b:7.2.1.5:ex-51	51	48	HM27	27	false	78	false		observed	sources/registry.tsv:fasc3b.ps.gz p.48; answer p.78
+pf3b:7.2.1.5:ex-52	52	48	HM22	22	false	78	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.48; answer p.78
+pf3b:7.2.1.5:ex-53	53	48	HM30	30	true	79	false		observed	sources/registry.tsv:fasc3b.ps.gz p.48; answer p.79
+pf3b:7.2.1.5:ex-54	54	48	HM20	20	false	79	false		observed	sources/registry.tsv:fasc3b.ps.gz p.48; answer p.79
+pf3b:7.2.1.5:ex-55	55	48	HM20	20	false	79	false		observed	sources/registry.tsv:fasc3b.ps.gz p.48; answer p.79
+pf3b:7.2.1.5:ex-56	56	48	HM26	26	true	79	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.48; answer p.79
+pf3b:7.2.1.5:ex-57	57	48	HM22	22	false	80	false		observed	sources/registry.tsv:fasc3b.ps.gz p.48; answer p.80
+pf3b:7.2.1.5:ex-58	58	48	HM31	31	false	80	false		observed	sources/registry.tsv:fasc3b.ps.gz p.48; answer p.80
+pf3b:7.2.1.5:ex-59	59	49	HM23	23	true	80	false		observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.80
+pf3b:7.2.1.5:ex-60	60	49	HM25	25	false	80	false		observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.80
+pf3b:7.2.1.5:ex-61	61	49	HM26	26	false	81	false		observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.81
+pf3b:7.2.1.5:ex-62	62	49	HM40	40	false	81	false		observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.81
+pf3b:7.2.1.5:ex-63	63	49	M35	35	true	81	false		observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.81
+pf3b:7.2.1.5:ex-64	64	49	HM21	21	false	81	false		observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.81
+pf3b:7.2.1.5:ex-65	65	49	HM22	22	true	82	false		observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.82
+pf3b:7.2.1.5:ex-66	66	49	M46	46	false	82	true	research-level	observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.82
+pf3b:7.2.1.5:ex-67	67	49	HM20	20	false	82	false		observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.82
+pf3b:7.2.1.5:ex-68	68	49	20	20	false	82	false		observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.82
+pf3b:7.2.1.5:ex-69	69	49	21	21	true	82	false		observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.82
+pf3b:7.2.1.5:ex-70	70	49	M22	22	true	82	false		observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.82
+pf3b:7.2.1.5:ex-71	71	49	M20	20	false	82	false		observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.82
+pf3b:7.2.1.5:ex-72	72	49	M26	26	false	82	false		observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.82
+pf3b:7.2.1.5:ex-73	73	49	M32	32	true	83	false		observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.83
+pf3b:7.2.1.5:ex-74	74	49	M46	46	false	unknown	true	research-level	observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.unknown
+pf3b:7.2.1.5:ex-75	75	49	HM41	41	false	83	false		observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.83
+pf3b:7.2.1.5:ex-76	76	49	HM36	36	false	83	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.83
+pf3b:7.2.1.5:ex-77	77	49	HM46	46	false	unknown	true	research-level	observed	sources/registry.tsv:fasc3b.ps.gz p.49; answer p.unknown
+pf3b:7.2.1.5:ex-78	78	50	20	20	false	83	false		observed	sources/registry.tsv:fasc3b.ps.gz p.50; answer p.83
+pf3b:7.2.1.5:ex-79	79	50	22	22	false	83	false		observed	sources/registry.tsv:fasc3b.ps.gz p.50; answer p.83
+pf3b:7.2.1.5:ex-80	80	50	M28	28	false	84	false		observed	sources/registry.tsv:fasc3b.ps.gz p.50; answer p.84
+pf3b:7.2.1.5:ex-81	81	50	29	29	false	84	false		observed	sources/registry.tsv:fasc3b.ps.gz p.50; answer p.84
+pf3b:7.2.1.5:ex-82	82	50	22	22	false	84	false		observed	sources/registry.tsv:fasc3b.ps.gz p.50; answer p.84
