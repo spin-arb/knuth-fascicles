@@ -1,15 +1,15 @@
 {
-  "archived": null,
+  "archived": 0,
   "attempts": 0,
   "blocked": null,
   "custodian": "21126f5b50b91ee9",
   "custody_deadline": "2026-12-04T17:47:53Z",
   "mode": "swarm",
-  "reason": "pref swarm 2 (owner bound 2 < target 8): shared preference: operative mathematical extraction (owner instruction verbatim in #37, docs/journal/2026-12-04-operative-extraction-preference/README.md); 2 native siblings created (session_0187sPR7EXdRWzod3uhNXGPh, session_0187sPR5aHxqtxvajrQcZNWA), 0 refusals; native archives=0; verified terminal retirements=0; outstanding custody=2; custody check armed ~5 min; deadline 17:48Z",
+  "reason": "pref swarm 2 (owner bound 2): shared preference: operative mathematical extraction (#37); 15:54Z sweep: both running with own holds (benes-operative-readback; debruijn-operative-readback); native archives=0; verified terminal retirements=0; outstanding custody=2; next check ~16:00Z; deadline 17:48Z",
   "requested": 2,
   "started": 2,
   "started_at": "2026-12-04T15:47:53Z",
   "state": "active",
-  "unarchived": null,
-  "updated_at": "2026-12-04T15:48:39Z"
+  "unarchived": 2,
+  "updated_at": "2026-12-04T15:54:50Z"
 }
