@@ -1,0 +1,17 @@
+id = "basic-ram"
+label = "Basic RAM (abstract reduced-instruction-set computer)"
+aliases = ["basic n-bit RAM", "word RAM model (as defined in 7.1.3)"]
+type = "machine"
+summary = """Model (pf1a p.26, eq. (105)): n-bit registers r1..rl and memory M[0..2^m - 1]; instructions ri = rj + rk, ri = rj - rk, ri = rj op rk for any bitwise Boolean op, ri = rj shifted by rk (rk read as a signed two's-complement amount), ri = constant, ri = M[rj mod 2^m], M[rj mod 2^m] = ri; branch if ri <= rj as unsigned. State: registers, memory and program counter; the program may start with precomputed tables in memory; input x in r1, output f(x) in r1. Q(x, t) is the state after t instructions; the question is the least t with r1 = f(x) for all x < 2^n.
+Unlike chains it has branches, variable shifts and table lookup, yet lower bounds survive: Theorems R' and P', via an 'omniscient observer' that converts runs into broadword chains (exercises 124-125)."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+relations = [
+  { rel = "generalises", to = "broadword-chain", standing = "observed", evidence = "pf1a p.26 (goes beyond chains: branches, tables) (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q06", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003753.10010622", match = "relatedMatch", standing = "provisional", evidence = "concept 'Theory of computation → Models of computation → Abstract machines' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""
+standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

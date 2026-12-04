@@ -74,3 +74,54 @@ Corollary W p.24; Lemma B, Theorem R, Corollary L, Theorem P p.25; Corollary M, 
 p.26; Theorem P′ p.27 (bold "Theorem R"/"Theorem P" on pp.26-27 are R′ and P′, whose prime is
 a separate glyph). Figures 11-19 (13 at p.35 and 19 at p.48 from the layout text; 14-18 from
 captions); Tables 1-2 pp.6-7. Equations (1)-(183) indexed by page.
+
+### Attempt 2 (2026-12-04 ~12:10-12:40Z): read the main text, unit record, authorities
+
+Read the whole main text (pp.1-51) page by page in the raw rendering, checking formulas whose
+operators the text layer drops (bars, shifts, minus signs) against rendered page images at
+110-220 dpi (pp.3, 20, 25, 33): eqs. (16)-(18), (90)-(91), Lemma B, Theorems R and P.
+Read the exercise statements and answers that ground exercise-level concepts (8-10, 20, 61,
+110, 132, 149, 150, 168, 179, 195). Unit record and sidecar written by `tools/build_unit.py`
+from the extractor outputs plus hand-located constants (run-in heads, theorem pages, owners of
+answer-region algorithms, Figs. 13 and 19, cross-references), each read on its printed page.
+
+Authorities. MSC2020 and ACM CCS 2012 files fetched and digested (above); OEIS entry names read
+for A000120, A000523, A000695, A001511, A003987, A006519, A007814, A030101, A051775, A053644,
+A215022, A215023 (and A001045, A005836, A039004, A215024 read but not used). Wikidata
+(wbsearchentities, Special:ItemByTitle) and the Wikipedia API answered 429 twice with a
+descriptive generic user agent; a Wikidata EntityData request by QID answered 200, but without
+search no QID can be established without guessing. No Wikidata/Wikipedia facet recorded.
+
+### Attempt 3 (2026-12-04 ~12:40-13:15Z): concept layer
+
+65 concept records written by `tools/write_concepts.py` from `tools/concept_data.py` (the
+condensations are authored there as data; the TOML files are generated, then checked). The
+writer refuses to write unless every MSC code is in the pinned CSV, every CCS code is an
+rdf:about of the pinned SKOS file, every OEIS number has a fetched entry, every relation target
+exists, and every "exercise N p.P"/"answer N p.P" citation matches the sidecar. First run caught
+one wrong page (exercise 20 is on p.54, not p.53); fixed. A backslash in a summary broke TOML
+parsing on the first write; the writer now escapes it and round-trips every file through tomllib.
+
+Where the text layer had lost an operator and no image check was made (Fredman-Willard (95)
+internals, Algorithm B step B4's exact test, the CRC loop's shift directions in (183), the
+pentagrid y-increments of (153), the byte comparison auxiliary z of (93)), the record describes
+the step's role and cites the equation instead of asserting a formula.
+
+Records per kind: 4 main-text algorithms (B, R, V, T), 10 lemmas/theorems/corollaries (A, I, W,
+B, R, L, P, M, R′, P′), 51 further concepts (by type over all 65: technique 18,
+mathematical-object 15, algorithm 11, theorem 10, data-structure 3, problem 3, notation 2,
+machine 2, puzzle 1). 119 typed relations, every target an existing record (two pre-existing
+records are targets and were not edited: de-bruijn-cycle, rookwise-connectivity); 127 facets
+(MSC2020 93, ACM CCS 22, OEIS 12), all `provisional` (code and label observed in the pinned
+authority, match strength a judgement).
+
+### Accuracy check (frozen rule: >= 20 seeded assertions)
+
+`tools/accuracy_check.py` re-reads recorded locators in the independent `pdftotext -layout`
+text of the repaired copy. Seed 20261204, 25 of a population of 482 (217 exercise heads with
+rating, 215 answer pages, 14 named items, 36 equation locators cited by concept records):
+**25/25 agree**. Whole population (seed 1, all 482): 471 agree automatically; the 11 others are
+checker artifacts, each confirmed by hand on the stated page: the seven answer-region
+algorithms (K, M, Q, S, C, I, N) are untitled, and their step labels "K1. [" etc. are on the
+recorded first pages; equations (4), (76), (156) share their layout line with margin index
+notes; answer 171 is printed without a space after its number on p.99. Net: 482/482.

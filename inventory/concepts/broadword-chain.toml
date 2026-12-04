@@ -1,0 +1,19 @@
+id = "broadword-chain"
+label = "2-adic chains and n-bit broadword chains"
+aliases = ["2-adic chain", "broadword chain of width n", "shift sets", "bounds B_i"]
+type = "mathematical-object"
+summary = """A 2-adic chain is a sequence (x0, x1, ..., xr) of 2-adic integers in which each x_i (i > 0) is x_j op x_k, c op x_k or x_j op c for earlier elements and constants, op among +, -, &, |, ^, the other bitwise Boolean operators, left and right shifts (pf1a p.23, eq. (99)); shift amounts must be positive constants, since variable shifts would make every 0-1 function of x computable in two steps ((c >> x) & 1). An n-bit broadword chain has the same rules with all values taken mod 2^n; information lost at the left makes it subtly different (exercise 113). Both compute f(x) = x_r from x0 = x; the question is the shortest chain for f.
+Shift sets and bounds (eq. (100)): S0 = {0}, B0 = 1; a binary step takes S_i = S_j U S_k and B_i = M_i B_j B_k with M_i = 2 for + and -, 1 otherwise; a step with a constant keeps one operand's S and multiplies B by M_i; shifting by c translates S_i by -c or +c and keeps B. Example (eq. (101)): a 7-step 8-bit chain computing floor(x/10) for 0 <= x < 160 (exercise 4.4-9) with its S and B columns.
+These quantities drive Lemma A, Lemma B and the lower bounds. mn-bit chains simulate m n-bit chains in parallel (exercise 114)."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+relations = [
+  { rel = "requires", to = "bitwise-boolean-operations", standing = "observed", evidence = "pf1a p.23 eq. (99) (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q06", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68Q17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003777.10003781", match = "relatedMatch", standing = "provisional", evidence = "concept 'Theory of computation → Computational complexity and cryptography → Circuit complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""
+standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

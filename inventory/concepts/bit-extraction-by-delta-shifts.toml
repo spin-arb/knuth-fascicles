@@ -1,0 +1,18 @@
+id = "bit-extraction-by-delta-shifts"
+label = "Bit extraction (compress) by delta-shifts"
+aliases = ["compress", "delta-shift", "bit gather", "Steele's extraction"]
+type = "technique"
+summary = """Problem (pf1a p.16, eq. (78)): given a 2^d-bit word z and a mask chi with s 1s at positions j_{s-1} > ... > j_0, form y = (z_{j_{s-1}} ... z_{j_0})_2, the selected bits packed at the right in order.
+Delta-shift with mask theta (eq. (79)): x = x ^ ((x ^ (x >> delta)) & theta) copies bit x_{j+delta} into x_j wherever theta_j = 1. Steele: there are masks theta_0..theta_{d-1} such that 2^k-shifts for k = 0..d-1 with final y = x (eq. (80)); a bit that must travel l = (l_{d-1}..l_0)_2 places to the right moves in exactly the stages k with l_k = 1, and travelling bits never collide (exercise 69). Masks can be computed from chi in O(d^2) steps (exercise 70). Data only moves right, so shifts replace the swaps of (71).
+Worked example d = 3, chi = (10110010)_2 (p.17). The case chi = mu0 is extraction of y from x zip y."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+relations = [
+  { rel = "generalises", to = "perfect-shuffle", standing = "observed", evidence = "pf1a p.16 (unshuffle as special case) (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "requires", to = "bitwise-boolean-operations", standing = "observed", evidence = "pf1a p.16 eq. (79) (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W01", match = "broadMatch", standing = "provisional", evidence = "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""
+standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

@@ -1,0 +1,21 @@
+id = "bitwise-boolean-operations"
+label = "Bitwise Boolean operations on integers"
+aliases = ["bitwise and/or/xor", "bitwise operations"]
+type = "mathematical-object"
+summary = """AND, OR and XOR of integers defined position by position: z = x & y iff z_k = x_k AND y_k for every k >= 0, likewise | and ^ (pf1a p.2, eqs. (1)-(3)); x AND/OR as min/max are kept for later. Negative integers are infinite-precision two's complement (-5 = (...1111011)_2), so the operators are total on all 2-adic integers.
+Algebra (p.3, eqs. (4)-(14)): every identity of Boolean values from Section 7.1.1 holds bit by bit: commutative, associative, & and | distribute over each other and & over ^, absorption, (x & y) ^ (x | y) = x ^ y, identities with 0 and with -1 = (...111)_2 (which replaces the 1 of 7.1.1), complement ~x with x & ~x = 0, x | ~x = -1, De Morgan.
+Containment (eq. (15)): x is contained in y iff x & y = x iff x | y = y iff x & ~y = 0 (subset order on bit sets).
+Bridges to arithmetic (eqs. (16)-(18)): -x = ~x + 1; -x = ~(x - 1); ~(x - y) = ~x + y, so subtraction reduces to complement and addition. Shifts (eqs. (19)-(21)): x << k = floor(2^k x), x >> k = floor(2^-k x) for any integer k, and a negative shift reverses direction; shifts distribute over &, |, ^.
+Operative use: any identity provable per bit transfers to whole words, so an n-bit register performs n Boolean evaluations per instruction."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+relations = [
+  { rel = "requires", to = "two-adic-integers", standing = "observed", evidence = "pf1a p.2 (operators defined on 2-adic numbers) (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68W01", match = "broadMatch", standing = "provisional", evidence = "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010147.10010148.10010149.10010160", match = "relatedMatch", standing = "provisional", evidence = "concept 'Computing methodologies → Symbolic and algebraic manipulation → Symbolic and algebraic algorithms → Boolean algebra algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""
+standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

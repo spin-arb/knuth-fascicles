@@ -1,0 +1,22 @@
+id = "algorithm-7-1-3v"
+label = "Algorithm 7.1.3V (Nearest common ancestors, Schieber-Vishkin)"
+aliases = ["Algorithm V (7.1.3)", "Schieber-Vishkin algorithm"]
+type = "algorithm"
+summary = """Contract (pf1a p.34-35): after preprocessing an oriented forest of n vertices, return the nearest common ancestor z of any two vertices x, y in O(1) bitwise steps, or the dummy Lambda if they lie in different trees.
+Preprocessed tables (p.33-34, exercise 149 / Algorithm S in answer 149, O(n) time): pi v = preorder rank (1..n); beta v = the sideways-heap node that is the nearest common ancestor in S of {pi u : u a descendant of v}; alpha v = sum of 2^(rho beta w) over the ancestors w of v (eq. (140)); tau j = the vertex at the tail end of the forest path that maps into heap node j; lambda j for j <= n. Key facts: u -> v implies beta u is a descendant of beta v in S; vertices with equal beta form a path.
+Steps: V1 common height h = lambda(beta y & -beta x) (or with x, y exchanged), by (138). V2 true height: k = alpha x & alpha y & -(1 << h), h = rho k. V3 j = ((beta x >> h) | 1) << h, which is beta z. V4 find x^, y^, the lowest ancestors of x and y lying in heap node j, using alpha and tau (x^ = x if beta x = j). V5 z = whichever of x^, y^ has the smaller preorder rank. Correctness in exercise 152; also answers range minimum queries via a Cartesian tree (exercise 150)."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+relations = [
+  { rel = "solves", to = "nearest-common-ancestor-problem", standing = "observed", evidence = "pf1a p.34 (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "implements", to = "sideways-heap", standing = "observed", evidence = "pf1a p.33-35 (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "implements", to = "ruler-function", standing = "observed", evidence = "pf1a p.35 step V2 (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "implements", to = "binary-logarithm-function", standing = "observed", evidence = "pf1a p.35 step V1 (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "solves", to = "range-minimum-query", standing = "observed", evidence = "pf1a exercise 150 p.64; answer 150 (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C85", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003809.10010031", match = "relatedMatch", standing = "provisional", evidence = "concept 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""
+standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

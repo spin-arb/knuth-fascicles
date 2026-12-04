@@ -1,0 +1,18 @@
+id = "bit-mapping-by-cyclic-delta-shifts"
+label = "Arbitrary bit mappings by cyclic delta-shifts (Chung-Wong)"
+aliases = ["cyclic delta-shift", "Chung-Wong bit mapping"]
+type = "technique"
+summary = """Transform x into x^phi = (x_{(2^d-1)phi} ... x_{0 phi})_2 for any of the (2^d)^(2^d) functions phi on bit positions, not only permutations (pf1a p.17, eq. (82)), in O(d) steps (K. M. Chung and C. K. Wong 1980).
+Method: let c_l = number of j with j phi = l. Cyclic delta-shifts x = x ^ ((x ^ (x >> delta) ^ (x << (2^d - delta))) & theta) (eq. (83)), done for delta = 2^k, k = 0..d-1, with suitable masks, produce x' holding exactly c_l copies of each x_l; then a general permutation (71) rearranges x' into x^phi. Mask theta_0 comes from balancing: sum c_l = 2^d; if the even-indexed and odd-indexed totals differ, cyclically shift into a run of positions starting at an even l with c_l = 0 until both totals are 2^(d-1); then recurse on even and odd positions separately (exercise 74).
+Worked example d = 3 with counts (1,2,0,2,0,2,0,1) (p.17). On MMIX at most 96 cycles for 64 bits; impressive for 256-bit registers."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+relations = [
+  { rel = "generalises", to = "bit-permutation-by-delta-swaps", standing = "observed", evidence = "pf1a p.17 (mappings, not only permutations) (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "requires", to = "bit-permutation-by-delta-swaps", standing = "observed", evidence = "pf1a p.17 (final permutation step uses (71)) (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W01", match = "broadMatch", standing = "provisional", evidence = "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""
+standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

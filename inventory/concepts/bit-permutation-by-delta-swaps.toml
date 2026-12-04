@@ -1,0 +1,20 @@
+id = "bit-permutation-by-delta-swaps"
+label = "Arbitrary bit permutation by 2d-1 delta-swaps"
+aliases = ["Benes bit permutation", "eq. 7.1.3-(71)"]
+type = "technique"
+summary = """Statement (pf1a p.13, eq. (71)): for every permutation of the 2^d bits of a register there are masks theta_0..theta_{d-1} and theta^_{d-2}..theta^_0 such that delta-swaps at distances 2^0, 2^1, ..., 2^(d-1), ..., 2^1, 2^0 with those masks produce it; for 64 bits, 11 swaps.
+Proof and construction: the recursive permutation network of Fig. 12 (Duguid-Le Corre, Benes) routed at each level by following the even cycles of the input-pair/output-pair graph (pp.14-15); crossbar settings become mask bits; an all-zero mask lets its stage be skipped; positions where input equals output can be kept inactive, so the 64-bit method also serves a 60-bit register.
+Special cases beat it: transposing an 8x8 bit matrix needs nine swaps by (71) (exercise 52) but three (distances 7, 14, 28) suffice (p.15); a perfect shuffle needs d-1 swaps (exercise 53). Exercise 61 [46] (no answer printed) asks whether deciding realizability with at least one zero mask in this recursive method is NP-hard."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+relations = [
+  { rel = "implements", to = "delta-swap", standing = "observed", evidence = "pf1a p.13 eq. (71) (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "implements", to = "permutation-network", standing = "observed", evidence = "pf1a p.13-15 Fig. 12 (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "requires", to = "magic-masks", standing = "provisional", evidence = "judgement: masks have the same distance structure; text uses general masks" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003627", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""
+standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

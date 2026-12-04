@@ -1,0 +1,16 @@
+id = "scattered-accumulator"
+label = "Scattered accumulator arithmetic"
+aliases = ["masked addition", "addition in scattered fields"]
+type = "technique"
+summary = """View z as y's bits scattered at the 1-positions of a mask chi among unrelated 'alien' bits x (pf1a p.18). Addition modulo 2^s of y and y' scattered by the same mask: ((z & chi) + (z' | ~chi)) & chi (eq. (86)): the 1s of ~chi let carries jump the gaps exactly as if the scattered bits were adjacent, and the final AND restores the gaps; x is untouched if one merges back with z & ~chi.
+Generalises the submask successor (84) and subcube successor (85) (adding 1 inside the accumulator), and makes the sheep-and-goats untangling unnecessary for such arithmetic (p.18-19)."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+relations = [
+  { rel = "generalises", to = "submask-enumeration", standing = "observed", evidence = "pf1a p.18-19 eqs. (84)-(86) (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W01", match = "broadMatch", standing = "provisional", evidence = "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""
+standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

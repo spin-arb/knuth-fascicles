@@ -1,0 +1,19 @@
+id = "pentagrid"
+label = "Pentagrid (right-angled pentagon tiling of the hyperbolic plane)"
+aliases = ["{5,4} tiling", "hyperbolic pentagrid", "cells in the hyperbolic plane"]
+type = "mathematical-object"
+summary = """The hyperbolic plane (Poincare disk view: lines are arcs meeting the rim at right angles; distance d(z, z') = ln(|1 - conj(z) z'| + |z - z'|) - ln(|1 - conj(z) z'| - |z - z'|)) is tiled by regular pentagons with 90-degree corners, each made of ten 36-45-90 triangles, four pentagons meeting at each vertex; the edge lines are pairwise ultraparallel or perpendicular, a grid in which each cell has five neighbours (pf1a p.35-37, Figs. 13-14).
+Navigation (Margenstern; Herrmann and Margenstern 2003) with negaFibonacci codes: neighbours n, s, e, w, o of a cell with code alpha are alpha^n = alpha >> 2, alpha^s = alpha << 2, alpha^e = (alpha^s)+ (successor), alpha^w = (alpha^s)- (predecessor) (eq. (150)); the 'other' neighbour is alpha^o = (alpha^n)+ if alpha is odd, (alpha^w)- if even (eq. (151)). Labelling any cell 0 with a clockwise n, e, s, w, o orientation gives consistent labels everywhere (exercise 160), e.g. the neighbourhood of 1000 (eq. (152)).
+Codes are not unique (0^n = 0^s = 0, 1^w = 1^o = 1), so full names are pairs (alpha, y), each move adding to y a small increment delta(alpha) that depends only on the direction and on alpha (eq. (153), illustrated in (154)). Ignoring y gives a 'hyperbolic cylinder', a 5-regular multigraph on negaFibonacci codes (p.39)."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+relations = [
+  { rel = "requires", to = "negafibonacci-number-system", standing = "observed", evidence = "pf1a p.38 eqs. (150)-(151) (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "52C20", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Tilings in \\(2\\) dimensions (aspects of discrete geometry)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "51M10", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Hyperbolic and elliptic geometries (general) and generalizations' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05B45", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of tessellation and tiling problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""
+standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

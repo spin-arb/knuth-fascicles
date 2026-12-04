@@ -1,0 +1,19 @@
+id = "zero-byte-test"
+label = "Zero-byte test (Mycroft)"
+aliases = ["haszero", "Mycroft's trick", "find zero byte"]
+type = "technique"
+summary = """Decide whether any byte of a word is zero, e.g. to find the end of a 0-terminated string 8 bytes at a time (pf1a p.20). With h = #80...80 and l = #01...01: t = h & (x - l) & ~x is zero iff every byte is nonzero (eq. (90), Mycroft 1987, three operations): for x_j != 0, (x_j - 1) & ~x_j = 2^(rho x_j) - 1 < #80; for the rightmost zero byte the subtraction yields #ff there. rho t = 8j + 7 locates the rightmost zero byte, but t does not determine the leftmost (exercise 94).
+Exact flags t_j = 128[x_j = 0] in four operations: t = h & ~(x | ((x | h) - l)) (eq. (91)); then lambda t = 8j + 7 gives the leftmost zero byte. Variants: search for byte value c by testing x ^ (cc...c)_256; replace l by c*l (c <= 128) to flag bytes less than c; byte-difference mask '*' substitution example 'beaching'/'belching' (eq. (92)). MMIX 'BDIF t,l,x' does it in one instruction since 1 monus x_j = [x_j = 0]."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+relations = [
+  { rel = "specialises", to = "swar", standing = "observed", evidence = "pf1a p.20 (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "requires", to = "ruler-function", standing = "observed", evidence = "pf1a p.20 (rho t = 8j + 7) (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "requires", to = "binary-logarithm-function", standing = "observed", evidence = "pf1a p.20 (lambda t = 8j + 7) (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W01", match = "broadMatch", standing = "provisional", evidence = "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68P10", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""
+standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md
