@@ -26,7 +26,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-3
 
 ## Concepts recorded here
 
-- [Algorithm 7.2.2.2C (conflict-driven clause learning SAT solver)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2c/)
+- [Algorithm 7.2.2.2C (Satisfiability by CDCL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2c/)
 - [Algorithm 7.2.2B (Basic backtrack)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2b/)
 - [Algorithm 7.2.2C (Four-letter commafree codes)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2c/)
 - [Algorithm 7.2.2E (Estimated cost of backtrack)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2e/)

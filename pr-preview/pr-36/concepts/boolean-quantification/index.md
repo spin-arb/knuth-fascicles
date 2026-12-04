@@ -36,11 +36,13 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **cost** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/7.1.4/), p. 28 (draft pagination); observed): Highly variable: up to order B(f)^(2^m) when the quantified variables are near the root (only O(B(f)^2) for m = 1), but O(B(f)) when they are near the sinks (exercise 97).
   Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc1b-ps-gz) p.28
+- **data** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/7.1.4/), p. 30 (draft pagination); observed): For the USA graph: B(a) = 286, B(ADJ) = 7260 on 98 variables, B(EXISTS y ADJ) = 842, B(ISO) = 77, exactly three isolated kernels, about 4 megamems and 1.6 MB in all.
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc1b-ps-gz) p.30
 
 ### Examples
 
-- **example** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/7.1.4/), p. 29 (draft pagination); observed): Kernel graph: IND(x) = NOT OR over edges (xu AND xv), KER(x) = IND(x) AND AND over v (xv OR OR over neighbours u of xu) (eq. (67)); a(x) = \[nu(x) = 2\] AND NOT IND(x); ADJ(x, y) = a(x XOR y) AND KER(x) AND KER(y) (eqs. (68)-(69)); isolated kernels ISO(x) = KER(x) AND NOT EXISTS y ADJ(x, y) (eq. (70)). Interleaving x and y keeps B(a(x XOR y)) \<= 3B(a). For the USA graph: B(a) = 286, B(ADJ) = 7260 on 98 variables, B(EXISTS y ADJ) = 842, B(ISO) = 77, exactly three isolated kernels, about 4 megamems and 1.6 MB.
-  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc1b-ps-gz) p.29
+- **example** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/7.1.4/), p. 29 (draft pagination); observed): Kernel graph: IND(x) = NOT OR over edges (xu AND xv), KER(x) = IND(x) AND AND over v (xv OR OR over neighbours u of xu) (eq. (67)); a(x) = \[nu(x) = 2\] AND NOT IND(x); ADJ(x, y) = a(x XOR y) AND KER(x) AND KER(y) (eqs. (68)-(69)); isolated kernels ISO(x) = KER(x) AND NOT EXISTS y ADJ(x, y) (eq. (70)). Interleaving x and y keeps B(a(x XOR y)) \<= 3B(a). Knuth's errata for the printed Fascicle 1 drop a(x): ADJ(x, y) = \[nu(x XOR y) = 2\] AND KER(x) AND KER(y), with f(x XOR y) at most 3 times B(f) in zipper order.
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc1b-ps-gz) p.29; sources/knuth/errata/err4f1.textxt line 390 (page 4f1.99)
 
 ## Where it is treated
 

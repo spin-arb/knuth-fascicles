@@ -25,6 +25,7 @@ The number of partitions of an n-set into exactly m blocks; pf3b pp.34-36 estima
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
 | → specialises | [Bell numbers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/bell-number/) | (observed) | pf3b p.34: summing over m gives varpi_n |
+| ← required by | [Random k-SAT](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/random-k-sat/) | (observed) | pf6a p.50 eq. (77) ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc6a-ps-gz)) |
 | ← counted by | [Partition of a set](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/set-partition/) | (observed) | pf3b p.34: partitions with exactly m blocks |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.

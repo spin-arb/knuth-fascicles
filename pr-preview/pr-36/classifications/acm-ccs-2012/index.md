@@ -78,6 +78,24 @@ ACM Computing Classification System (2012): a poly-hierarchical SKOS thesaurus o
 |---|---|---|---|---|
 | [2-adic chains and n-bit broadword chains](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/broadword-chain/) | mathematical-object | related | (provisional) | concept 'Theory of computation → Computational complexity and cryptography → Circuit complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
 
+## 10003752.10003777.10003785
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Certificate of unsatisfiability (reverse unit propagation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/rup-certificate/) | mathematical-object | related | (provisional) | concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Lemma 7.2.2.2B (Ben-Sasson-Wigderson: wide refutations imply long ones)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/lemma-7-2-2-2b/) | theorem | broader external class | (provisional) | concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Resolution refutation (proof of unsatisfiability by resolution)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/resolution-refutation/) | mathematical-object | broader external class | (provisional) | concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Theorem 7.2.2.2B (restricted pigeonhole axioms need refutation width m/6000)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/theorem-7-2-2-2b/) | theorem | broader external class | (provisional) | concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Theorem 7.2.2.2G (learned clauses form a certificate of unsatisfiability)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/theorem-7-2-2-2g/) | theorem | related | (provisional) | concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Theorem 7.2.2.2R (refutation trees for 'no maximal element' need 2^(m-1) - 1 steps)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/theorem-7-2-2-2r/) | theorem | broader external class | (provisional) | concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+
+## 10003752.10003790.10003794
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Resolution (inference rule on clauses)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/resolution-rule/) | technique | broader external class | (provisional) | concept 'Theory of computation → Logic → Automated reasoning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/satisfiability-problem/) | problem | broader external class | (provisional) | concept 'Theory of computation → Logic → Automated reasoning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+
 ## 10003752.10003809.10010031
 
 | Concept | Type | Match | Standing | Evidence |
@@ -100,6 +118,16 @@ ACM Computing Classification System (2012): a poly-hierarchical SKOS thesaurus o
 |---|---|---|---|---|
 | [SWAR: SIMD within a register](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/swar/) | technique | related | (provisional) | concept 'Theory of computation → Design and analysis of algorithms → Parallel algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
 
+## 10003752.10003809.10011254.10011255
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.2.2A (Satisfiability by backtracking)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2a/) | algorithm | broader external class | (provisional) | concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2B (Satisfiability by watching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2b/) | algorithm | broader external class | (provisional) | concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2D (Satisfiability by cyclic DPLL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2d/) | algorithm | broader external class | (provisional) | concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2L (Satisfiability by DPLL with lookahead)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2l/) | algorithm | broader external class | (provisional) | concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [DPLL algorithm (SAT by partial assignment and backtracking)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/dpll-procedure/) | technique | broader external class | (provisional) | concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+
 ## 10003752.10003809.10011254.10011258
 
 | Concept | Type | Match | Standing | Evidence |
@@ -107,11 +135,24 @@ ACM Computing Classification System (2012): a poly-hierarchical SKOS thesaurus o
 | [Algorithm B (Solutions of maximum weight)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-1-4b/) | algorithm | related | (provisional) | concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Dynamic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
 | [Top-down BDD synthesis with memoization (AND(f, g) and its kin)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/bdd-synthesis-recursion/) | technique | related | (provisional) | concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Dynamic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
 
+## 10003752.10010061
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Random k-SAT](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/random-k-sat/) | mathematical-object | broader external class | (provisional) | concept 'Theory of computation → Randomness, geometry and discrete structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Satisfiability threshold (phase transition of random k-SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/sat-threshold/) | mathematical-object | broader external class | (provisional) | concept 'Theory of computation → Randomness, geometry and discrete structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+
 ## 10003752.10010070.10010099.10010100
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Nim (game)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/nim/) | puzzle | related | (provisional) | concept 'Theory of computation → Theory and algorithms for application domains → Algorithmic game theory and mechanism design → Algorithmic game theory' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+
+## 10010147.10010148.10010149.10010159
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Resolution (inference rule on clauses)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/resolution-rule/) | technique | related | (provisional) | concept 'Computing methodologies → Symbolic and algebraic manipulation → Symbolic and algebraic algorithms → Theorem proving algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
 
 ## 10010147.10010148.10010149.10010160
 
@@ -128,6 +169,14 @@ ACM Computing Classification System (2012): a poly-hierarchical SKOS thesaurus o
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Binary decision diagram (BDD)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/binary-decision-diagram/) | data-structure | broader external class | (provisional) | concept 'Computing methodologies → Symbolic and algebraic manipulation → Representation of mathematical objects → Representation of Boolean functions' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+
+## 10010147.10010178.10010205.10010206
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.2.2X (Lookahead for Algorithm L)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2x/) | algorithm | related | (provisional) | concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2Y (Double lookahead for Algorithm X)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2y/) | algorithm | related | (provisional) | concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Lookahead (for SAT branching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/lookahead-sat-solving/) | technique | related | (provisional) | concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
 
 ## 10010147.10010371.10010372.10010373
 
@@ -160,6 +209,26 @@ ACM Computing Classification System (2012): a poly-hierarchical SKOS thesaurus o
 |---|---|---|---|---|
 | [Algorithm J (Sifting a variable)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-1-4j/) | algorithm | related | (provisional) | concept 'Hardware → Electronic design automation → Logic synthesis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
 | [Swapping adjacent levels of a BDD base (Rudell's swap in place)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/bdd-level-swap/) | technique | related | (provisional) | concept 'Hardware → Electronic design automation → Logic synthesis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+
+## 10010583.10010717.10010721.10010727
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.2.2A (Satisfiability by backtracking)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2a/) | algorithm | broader external class | (provisional) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2B (Satisfiability by watching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2b/) | algorithm | broader external class | (provisional) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2C (Satisfiability by CDCL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2c/) | algorithm | broader external class | (provisional) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2D (Satisfiability by cyclic DPLL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2d/) | algorithm | broader external class | (provisional) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2I (Satisfiability by clause learning; Cook's Method I)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2i/) | algorithm | broader external class | (provisional) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2L (Satisfiability by DPLL with lookahead)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2l/) | algorithm | broader external class | (provisional) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2X (Lookahead for Algorithm L)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2x/) | algorithm | related | (provisional) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Clause learning (conflict analysis)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/clause-learning/) | technique | related | (provisional) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Conflict-driven clause learning (CDCL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/conflict-driven-clause-learning/) | technique | broader external class | (provisional) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [DPLL algorithm (SAT by partial assignment and backtracking)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/dpll-procedure/) | technique | broader external class | (provisional) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Literal flushing and restarts in CDCL](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/sat-restarts/) | technique | related | (provisional) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Purging learned clauses](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/clause-purging/) | technique | related | (provisional) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/satisfiability-problem/) | problem | broader external class | (provisional) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Unit propagation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/unit-propagation/) | technique | related | (provisional) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Watched literals (lazy clause data structure)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/watched-literals/) | data-structure | related | (provisional) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
 
 ## 10010917
 

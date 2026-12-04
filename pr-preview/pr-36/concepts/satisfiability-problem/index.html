@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Decide whether a Boolean formula in conjunctive normal form has a satisfying assignment; the subject of Section 7.2.2.2.">
+        <meta name="description" content="Decide whether a set of clauses (a Boolean formula in conjunctive normal form) has a satisfying assignment; the subject of Section 7.2.2.2.">
       
       
         <meta name="author" content="knuth-fascicles">
@@ -19,7 +19,7 @@
         <link rel="prev" href="../ruler-function/">
       
       
-        <link rel="next" href="../shift-and-save-or-bump-digraph/">
+        <link rel="next" href="../sat-threshold/">
       
       
         
@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=58afd0d8e840">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=87f4bc062c77">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -78,7 +78,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TAOCP inventory">
   <meta property="og:title" content="Satisfiability (SAT)">
-  <meta property="og:description" content="Decide whether a Boolean formula in conjunctive normal form has a satisfying assignment; the subject of Section 7.2.2.2.">
+  <meta property="og:description" content="Decide whether a set of clauses (a Boolean formula in conjunctive normal form) has a satisfying assignment; the subject of Section 7.2.2.2.">
   <meta property="og:url" content="https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/satisfiability-problem/">
   <meta property="og:image" content="https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/assets/social.png">
   <meta property="og:image:type" content="image/png">
@@ -87,7 +87,7 @@
   <meta property="og:image:alt" content="The Art of Computer Programming: an inventory">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Satisfiability (SAT)">
-  <meta name="twitter:description" content="Decide whether a Boolean formula in conjunctive normal form has a satisfying assignment; the subject of Section 7.2.2.2.">
+  <meta name="twitter:description" content="Decide whether a set of clauses (a Boolean formula in conjunctive normal form) has a satisfying assignment; the subject of Section 7.2.2.2.">
   <meta name="twitter:image" content="https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/assets/social.png">
 
   </head>
@@ -265,6 +265,58 @@
       
         
           
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
         
       
         
@@ -7660,6 +7712,58 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -7783,6 +7887,33 @@
     
   
   2^m-way multiplexer M_m
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../two-sat/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  2SAT
 
     
   </span>
@@ -8862,7 +8993,7 @@
   <span class="md-ellipsis">
     
   
-  Algorithm 7.2.2.2A (very basic SAT solver)
+  Algorithm 7.2.2.2A (Satisfiability by backtracking)
 
     
   </span>
@@ -8889,7 +9020,7 @@
   <span class="md-ellipsis">
     
   
-  Algorithm 7.2.2.2B (teeny tiny SAT solver)
+  Algorithm 7.2.2.2B (Satisfiability by watching)
 
     
   </span>
@@ -8916,7 +9047,7 @@
   <span class="md-ellipsis">
     
   
-  Algorithm 7.2.2.2C (conflict-driven clause learning SAT solver)
+  Algorithm 7.2.2.2C (Satisfiability by CDCL)
 
     
   </span>
@@ -8943,7 +9074,34 @@
   <span class="md-ellipsis">
     
   
-  Algorithm 7.2.2.2D (Davis-Putnam SAT solver)
+  Algorithm 7.2.2.2D (Satisfiability by cyclic DPLL)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithm-7-2-2-2i/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm 7.2.2.2I (Satisfiability by clause learning; Cook's Method I)
 
     
   </span>
@@ -8970,7 +9128,7 @@
   <span class="md-ellipsis">
     
   
-  Algorithm 7.2.2.2L (lookahead 3SAT solver)
+  Algorithm 7.2.2.2L (Satisfiability by DPLL with lookahead)
 
     
   </span>
@@ -9025,6 +9183,60 @@
     
   
   Algorithm 7.2.2.2W (WalkSAT)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithm-7-2-2-2x/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm 7.2.2.2X (Lookahead for Algorithm L)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithm-7-2-2-2y/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm 7.2.2.2Y (Double lookahead for Algorithm X)
 
     
   </span>
@@ -9800,6 +10012,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../autarky/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Autarky
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../backtracking/" class="md-nav__link">
         
   
@@ -10394,6 +10633,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../rup-certificate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Certificate of unsatisfiability (reverse unit propagation)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../chases-sequence/" class="md-nav__link">
         
   
@@ -10402,6 +10668,33 @@
     
   
   Chase's sequence C_st
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../clause-learning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Clause learning (conflict analysis)
 
     
   </span>
@@ -10537,6 +10830,33 @@
     
   
   Commafree codes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../conflict-driven-clause-learning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Conflict-driven clause learning (CDCL)
 
     
   </span>
@@ -11131,6 +11451,33 @@
     
   
   Discrete dissections
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dpll-procedure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  DPLL algorithm (SAT by partial assignment and backtracking)
 
     
   </span>
@@ -11798,6 +12145,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../implication-digraph/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Implication digraph of 2SAT clauses
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../knights-tour/" class="md-nav__link">
         
   
@@ -11933,6 +12307,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../lemma-7-2-2-2b/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Lemma 7.2.2.2B (Ben-Sasson-Wigderson: wide refutations imply long ones)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../lemma-7-4-1-2s/" class="md-nav__link">
         
   
@@ -12022,6 +12423,87 @@
     
   
   Linear Boolean programming problem
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../literal-block-distance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literal block distance (signature of a learned clause)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sat-restarts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Literal flushing and restarts in CDCL
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lookahead-sat-solving/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Lookahead (for SAT branching)
 
     
   </span>
@@ -13283,6 +13765,60 @@
   
   
     <li class="md-nav__item">
+      <a href="../pure-literal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Pure literal
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../clause-purging/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Purging learned clauses
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../quasi-bdd/" class="md-nav__link">
         
   
@@ -13291,6 +13827,33 @@
     
   
   Quasi-BDD (QDD)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../random-k-sat/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Random k-SAT
 
     
   </span>
@@ -13453,6 +14016,60 @@
     
   
   Reliability polynomial (multilinear representation)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../resolution-rule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Resolution (inference rule on clauses)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../resolution-refutation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Resolution refutation (proof of unsatisfiability by resolution)
 
     
   </span>
@@ -13689,6 +14306,67 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-results" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Results
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-limitations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Limitations
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -13725,6 +14403,33 @@
   
 </nav>
       
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sat-threshold/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Satisfiability threshold (phase transition of random k-SAT)
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -14736,6 +15441,114 @@
   
   
     <li class="md-nav__item">
+      <a href="../theorem-7-2-2-2b/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem 7.2.2.2B (restricted pigeonhole axioms need refutation width m/6000)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theorem-7-2-2-2c/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem 7.2.2.2C (the 2SAT threshold is 1)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theorem-7-2-2-2g/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem 7.2.2.2G (learned clauses form a certificate of unsatisfiability)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theorem-7-2-2-2r/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem 7.2.2.2R (refutation trees for 'no maximal element' need 2^(m-1) - 1 steps)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../theorem-7-2-2e/" class="md-nav__link">
         
   
@@ -15249,6 +16062,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../unit-propagation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Unit propagation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../universal-cycle-of-permutations/" class="md-nav__link">
         
   
@@ -15284,6 +16124,33 @@
     
   
   Walsh functions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../watched-literals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Watched literals (lazy clause data structure)
 
     
   </span>
@@ -16145,6 +17012,67 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-results" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Results
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-limitations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Limitations
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -16209,24 +17137,39 @@
 
 <h1>Satisfiability (SAT)</h1>
 
-<p class="kf-summary">Decide whether a Boolean formula in conjunctive normal form has a satisfying assignment; the subject of Section 7.2.2.2.</p>
+<p class="kf-summary">Decide whether a set of clauses (a Boolean formula in conjunctive normal form) has a satisfying assignment; the subject of Section 7.2.2.2.</p>
 
 <p class="kf-cite"><button type="button" class="kf-copy" data-copy="Satisfiability (SAT). knuth-fascicles inventory concept satisfiability-problem: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/satisfiability-problem/">Copy citation</button></p>
 
-<dl class="kf-meta"><dt>Record</dt><dd><code>satisfiability-problem</code> (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/satisfiability-problem.toml" rel="noopener">TOML</a>)</dd><dt>Type</dt><dd>problem</dd></dl>
+<dl class="kf-meta"><dt>Record</dt><dd><code>satisfiability-problem</code> (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/satisfiability-problem.toml" rel="noopener">TOML</a>)</dd><dt>Type</dt><dd>problem</dd><dt>Aliases</dt><dd>Satisfiability, SAT</dd></dl>
+
+<h2 id="content">Content<a class="headerlink" href="#content" title="Permanent link">&para;</a></h2>
+<p class="kf-aside">Statements in the inventory&#x27;s own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.</p>
+
+<h3 id="content-what">What it is<a class="headerlink" href="#content-what" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--definition" id="definition-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-1" title="Link to this statement">definition</a> Conditioning: for a set of clauses F and a literal <i class="kf-v">l</i>, F|<i class="kf-v">l</i> ('F given l') deletes every clause containing <i class="kf-v">l</i> and deletes ~<i class="kf-v">l</i> from every clause containing ~<i class="kf-v">l</i>. It commutes: F|<i class="kf-v">l</i>|<i class="kf-v">l</i>' = F|<i class="kf-v">l</i>'|<i class="kf-v">l</i> when <i class="kf-v">l</i>' ≠ ~<i class="kf-v">l</i>; for a set L = {l1,…,lk} of strictly distinct literals, F|L = F|l1|…|lk.</p><p class="kf-stmt__src"><a href="../../works/pf6a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf6a</span></a> <a href="../../works/pf6a/7.2.2.2/">§7.2.2.2</a>, p. 27 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a> p.27</span></p></div><div class="kf-stmt kf-stmt--definition" id="definition-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-2" title="Link to this statement">definition</a> A partial assignment fixes some variables and leaves the rest unknown; it is consistent with F if no clause has all its literals false. Solvers keep the partial assignment consistent and try to extend it to a consistent total assignment.</p><p class="kf-stmt__src"><a href="../../works/pf6a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf6a</span></a> <a href="../../works/pf6a/7.2.2.2/">§7.2.2.2</a>, p. 30 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a> p.30</span></p></div><div class="kf-stmt kf-stmt--assumption" id="assumption-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#assumption-1" title="Link to this statement">assumption</a> 3SAT is the 'poster child' of NP-completeness: every problem in NP (yes/no questions of size N whose affirmative answers are checkable in <span class="arithmatex" data-src="N^O">\(N^{O}\)</span>(1) steps) can be recast as an equivalent 3SAT instance without great growth (to be shown in Section 7.9).</p><p class="kf-stmt__src"><a href="../../works/pf6a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf6a</span></a> <a href="../../works/pf6a/7.2.2.2/">§7.2.2.2</a>, p. 27 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a> p.27</span></p></div></div>
+
+<h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--construction" id="construction-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#construction-1" title="Link to this statement">construction</a> Standard internal encoding used by all the algorithms of the section: variable xk has literals 2<i class="kf-v">k</i> (xk) and 2<i class="kf-v">k</i>+1 (~xk), so ~<i class="kf-v">l</i> = <i class="kf-v">l</i> XOR 1 and |<i class="kf-v">l</i>| = <i class="kf-v">l</i> &gt;&gt; 1; with variables x1…xn the 2<i class="kf-v">n</i> literals occupy 2 ≤ <i class="kf-v">l</i> ≤ 2<i class="kf-v">n</i>+1 (eq. (57)).</p><p class="kf-stmt__src"><a href="../../works/pf6a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf6a</span></a> <a href="../../works/pf6a/7.2.2.2/">§7.2.2.2</a>, p. 28 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a> p.28</span></p></div></div>
+
+<h3 id="content-results">Results<a class="headerlink" href="#content-results" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--theorem" id="theorem-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-1" title="Link to this statement">theorem</a> F is satisfiable iff F|L is the empty set of clauses for some set L of strictly distinct literals; such an L satisfies every clause of F. An instance containing the empty clause is unsatisfiable; the empty instance is trivially satisfiable.</p><p class="kf-stmt__src"><a href="../../works/pf6a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf6a</span></a> <a href="../../works/pf6a/7.2.2.2/">§7.2.2.2</a>, p. 27 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a> p.27</span></p></div></div>
+
+<h3 id="content-limitations">Limitations<a class="headerlink" href="#content-limitations" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--limitation" id="limitation-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#limitation-1" title="Link to this statement">limitation</a> Unsatisfiable instances are the better benchmarks: on satisfiable ones performance varies wildly because a solution may be hit by luck. The unsatisfiable family langford(4<i class="kf-v">k</i>+1), easy to refute by a parity argument (beginning of Chapter 7), is very hard for SAT solvers.</p><p class="kf-stmt__src"><a href="../../works/pf6a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf6a</span></a> <a href="../../works/pf6a/7.2.2.2/">§7.2.2.2</a>, p. 35 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a> p.35</span></p></div></div>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><code>v4b:7.2.2.2</code> (no unit record yet); same section number recorded in <a href="../../works/pf6a/7.2.2.2/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf6a</span> §7.2.2.2</a></td></tr><tr><td>defined</td><td><code>v4f6:7.2.2.2</code> (no unit record yet); same section number recorded in <a href="../../works/pf6a/7.2.2.2/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf6a</span> §7.2.2.2</a></td></tr><tr><td>occurs</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf8a</span> <a href="../../works/pf8a/7.2.2.4/">§7.2.2.4 Hamiltonian paths and cycles</a></td></tr><tr><td>occurs</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf9b</span> <a href="../../works/pf9b/7.2.2.8/">§7.2.2.8 A potpourri of puzzles</a></td></tr><tr><td>uses (unit record)</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span> <a href="../../works/pf5b/7.2.2/">§7.2.2 Backtrack programming</a></td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf6a</span> <a href="../../works/pf6a/7.2.2.2/">§7.2.2.2 Satisfiability</a></td></tr><tr><td>defined</td><td><code>v4b:7.2.2.2</code> (no unit record yet); same section number recorded in <a href="../../works/pf6a/7.2.2.2/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf6a</span> §7.2.2.2</a></td></tr><tr><td>defined</td><td><code>v4f6:7.2.2.2</code> (no unit record yet); same section number recorded in <a href="../../works/pf6a/7.2.2.2/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf6a</span> §7.2.2.2</a></td></tr><tr><td>occurs</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf8a</span> <a href="../../works/pf8a/7.2.2.4/">§7.2.2.4 Hamiltonian paths and cycles</a></td></tr><tr><td>occurs</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf9b</span> <a href="../../works/pf9b/7.2.2.8/">§7.2.2.8 A potpourri of puzzles</a></td></tr><tr><td>uses (unit record)</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span> <a href="../../works/pf5b/7.2.2/">§7.2.2 Backtrack programming</a></td></tr></tbody></table></div>
 
 <h2 id="neighbourhood">Neighbourhood<a class="headerlink" href="#neighbourhood" title="Permanent link">&para;</a></h2>
-<figure class="kf-atlas"><svg viewBox="0 0 760 420" role="img" aria-labelledby="atlas-t atlas-d" xmlns="http://www.w3.org/2000/svg"><title id="atlas-t">Local neighbourhood of Satisfiability (SAT)</title><desc id="atlas-d">14 recorded relations and locations around Satisfiability (SAT); the same relations are listed in the table below.</desc><defs><marker id="kf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="kf-atlas__arrow"/></marker></defs><line x1="380" y1="42" x2="380" y2="192" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="113" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../algorithm-7-2-2-2a/"><title>Algorithm 7.2.2.2A (very basic SAT solver) (solves, observed)</title><rect x="316" y="15" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="32" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.2A</text></a><line x1="484" y1="59" x2="410" y2="194" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="447" y="122" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../algorithm-7-2-2-2b/"><title>Algorithm 7.2.2.2B (teeny tiny SAT solver) (solves, observed)</title><rect x="446" y="33" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="510" y="50" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.2B</text></a><line x1="568" y1="105" x2="435" y2="199" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="501" y="148" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../algorithm-7-2-2-2c/"><title>Algorithm 7.2.2.2C (conflict-driven clause learning SAT solver) (solves, observed)</title><rect x="551" y="84" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="615" y="101" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.2C</text></a><line x1="614" y1="173" x2="448" y2="206" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="531" y="185" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../algorithm-7-2-2-2d/"><title>Algorithm 7.2.2.2D (Davis-Putnam SAT solver) (solves, observed)</title><rect x="608" y="157" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="672" y="174" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.2D</text></a><line x1="614" y1="247" x2="448" y2="214" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="531" y="227" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../algorithm-7-2-2-2l/"><title>Algorithm 7.2.2.2L (lookahead 3SAT solver) (solves, observed)</title><rect x="608" y="237" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="672" y="254" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.2L</text></a><line x1="568" y1="315" x2="435" y2="221" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="501" y="264" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../algorithm-7-2-2-2s/"><title>Algorithm 7.2.2.2S (survey propagation SAT solver) (solves, observed)</title><rect x="551" y="310" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="615" y="327" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.2S</text></a><line x1="484" y1="361" x2="410" y2="226" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="447" y="290" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../algorithm-7-2-2-2w/"><title>Algorithm 7.2.2.2W (WalkSAT) (solves, observed)</title><rect x="446" y="361" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="510" y="378" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.2W</text></a><line x1="380" y1="378" x2="380" y2="228" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="299" class="kf-atlas__rel" text-anchor="middle">reduces-to</text><a href="../commafree-code/"><title>Commafree codes (reduces-to, observed)</title><rect x="316" y="379" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="396" text-anchor="middle" class="kf-atlas__label">Commafree codes</text></a><line x1="276" y1="361" x2="350" y2="226" class="kf-atlas__edge kf-atlas__edge--provisional" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="313" y="290" class="kf-atlas__rel" text-anchor="middle">reduces-to</text><a href="../enigma-machine/"><title>Enigma machine (reduces-to, provisional)</title><rect x="186" y="361" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="250" y="378" text-anchor="middle" class="kf-atlas__label">Enigma machine</text></a><line x1="192" y1="315" x2="325" y2="221" class="kf-atlas__edge kf-atlas__edge--provisional" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="259" y="264" class="kf-atlas__rel" text-anchor="middle">reduces-to</text><a href="../exact-cover-problem/"><title>Exact cover problem (XC) (reduces-to, provisional)</title><rect x="81" y="310" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="145" y="327" text-anchor="middle" class="kf-atlas__label">Exact cover problem (XC)</text></a><line x1="146" y1="247" x2="312" y2="214" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="229" y="227" class="kf-atlas__rel" text-anchor="middle">reduces-to</text><a href="../hamiltonian-cycle-problem/"><title>Hamiltonian path and cycle problems (reduces-to, observed)</title><rect x="24" y="237" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="88" y="254" text-anchor="middle" class="kf-atlas__label">Hamiltonian path and c…</text></a><line x1="312" y1="206" x2="146" y2="173" class="kf-atlas__edge kf-atlas__edge--unknown" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="229" y="185" class="kf-atlas__rel" text-anchor="middle">defined in</text><g class="kf-atlas__missing"><title>v4b §7.2.2.2: no record yet</title><rect x="24" y="157" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="88" y="174" text-anchor="middle" class="kf-atlas__label">v4b §7.2.2.2</text></g><line x1="325" y1="199" x2="192" y2="105" class="kf-atlas__edge kf-atlas__edge--unknown" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="259" y="148" class="kf-atlas__rel" text-anchor="middle">defined in</text><g class="kf-atlas__missing"><title>v4f6 §7.2.2.2: no record yet</title><rect x="81" y="84" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="145" y="101" text-anchor="middle" class="kf-atlas__label">v4f6 §7.2.2.2</text></g><line x1="350" y1="194" x2="276" y2="59" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="313" y="122" class="kf-atlas__rel" text-anchor="middle">occurs in</text><a href="../../works/pf8a/7.2.2.4/"><title>pf8a §7.2.2.4 (occurs in, observed)</title><rect x="186" y="33" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="250" y="50" text-anchor="middle" class="kf-atlas__label">pf8a §7.2.2.4</text></a><rect x="300" y="192" width="160" height="36" rx="18" class="kf-atlas__centre"/><text x="380" y="215" text-anchor="middle" class="kf-atlas__clabel">Satisfiability (SAT)</text></svg><figcaption>Recorded relations only, labelled by type; arrows point from subject to object; dashed edges are provisional; square nodes are sections. Select a node to go to its record.</figcaption></figure>
+<figure class="kf-atlas"><svg viewBox="0 0 760 420" role="img" aria-labelledby="atlas-t atlas-d" xmlns="http://www.w3.org/2000/svg"><title id="atlas-t">Local neighbourhood of Satisfiability (SAT)</title><desc id="atlas-d">14 recorded relations and locations around Satisfiability (SAT); the same relations are listed in the table below.</desc><defs><marker id="kf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="kf-atlas__arrow"/></marker></defs><line x1="380" y1="192" x2="380" y2="42" class="kf-atlas__edge kf-atlas__edge--provisional" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="380" y="113" class="kf-atlas__rel" text-anchor="middle">reduces-to</text><a href="../exact-cover-problem/"><title>Exact cover problem (XC) (reduces-to, provisional)</title><rect x="316" y="15" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="32" text-anchor="middle" class="kf-atlas__label">Exact cover problem (XC)</text></a><line x1="484" y1="59" x2="410" y2="194" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="447" y="122" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../algorithm-7-2-2-2a/"><title>Algorithm 7.2.2.2A (Satisfiability by backtracking) (solves, observed)</title><rect x="446" y="33" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="510" y="50" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.2A</text></a><line x1="568" y1="105" x2="435" y2="199" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="501" y="148" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../algorithm-7-2-2-2b/"><title>Algorithm 7.2.2.2B (Satisfiability by watching) (solves, observed)</title><rect x="551" y="84" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="615" y="101" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.2B</text></a><line x1="614" y1="173" x2="448" y2="206" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="531" y="185" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../algorithm-7-2-2-2c/"><title>Algorithm 7.2.2.2C (Satisfiability by CDCL) (solves, observed)</title><rect x="608" y="157" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="672" y="174" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.2C</text></a><line x1="614" y1="247" x2="448" y2="214" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="531" y="227" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../algorithm-7-2-2-2d/"><title>Algorithm 7.2.2.2D (Satisfiability by cyclic DPLL) (solves, observed)</title><rect x="608" y="237" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="672" y="254" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.2D</text></a><line x1="568" y1="315" x2="435" y2="221" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="501" y="264" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../algorithm-7-2-2-2i/"><title>Algorithm 7.2.2.2I (Satisfiability by clause learning; Cook&#x27;s Method I) (solves, observed)</title><rect x="551" y="310" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="615" y="327" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.2I</text></a><line x1="484" y1="361" x2="410" y2="226" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="447" y="290" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../algorithm-7-2-2-2l/"><title>Algorithm 7.2.2.2L (Satisfiability by DPLL with lookahead) (solves, observed)</title><rect x="446" y="361" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="510" y="378" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.2L</text></a><line x1="380" y1="378" x2="380" y2="228" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="299" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../algorithm-7-2-2-2s/"><title>Algorithm 7.2.2.2S (survey propagation SAT solver) (solves, observed)</title><rect x="316" y="379" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="396" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.2S</text></a><line x1="276" y1="361" x2="350" y2="226" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="313" y="290" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../algorithm-7-2-2-2w/"><title>Algorithm 7.2.2.2W (WalkSAT) (solves, observed)</title><rect x="186" y="361" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="250" y="378" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.2W</text></a><line x1="192" y1="315" x2="325" y2="221" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="259" y="264" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../autarky/"><title>Autarky (applied-to, observed)</title><rect x="81" y="310" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="145" y="327" text-anchor="middle" class="kf-atlas__label">Autarky</text></a><line x1="146" y1="247" x2="312" y2="214" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="229" y="227" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../clause-learning/"><title>Clause learning (conflict analysis) (applied-to, observed)</title><rect x="24" y="237" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="88" y="254" text-anchor="middle" class="kf-atlas__label">Clause learning (confl…</text></a><line x1="146" y1="173" x2="312" y2="206" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="229" y="185" class="kf-atlas__rel" text-anchor="middle">reduces-to</text><a href="../commafree-code/"><title>Commafree codes (reduces-to, observed)</title><rect x="24" y="157" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="88" y="174" text-anchor="middle" class="kf-atlas__label">Commafree codes</text></a><line x1="192" y1="105" x2="325" y2="199" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="259" y="148" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../conflict-driven-clause-learning/"><title>Conflict-driven clause learning (CDCL) (applied-to, observed)</title><rect x="81" y="84" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="145" y="101" text-anchor="middle" class="kf-atlas__label">Conflict-driven clause…</text></a><line x1="276" y1="59" x2="350" y2="194" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="313" y="122" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../dpll-procedure/"><title>DPLL algorithm (SAT by partial assignment and backtracking) (applied-to, observed)</title><rect x="186" y="33" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="250" y="50" text-anchor="middle" class="kf-atlas__label">DPLL algorithm (SAT by…</text></a><rect x="300" y="192" width="160" height="36" rx="18" class="kf-atlas__centre"/><text x="380" y="215" text-anchor="middle" class="kf-atlas__clabel">Satisfiability (SAT)</text></svg><figcaption>Recorded relations only, labelled by type; arrows point from subject to object; dashed edges are provisional; square nodes are sections. Select a node to go to its record.</figcaption></figure>
 
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>← solved by</td><td><a href="../algorithm-7-2-2-2a/">Algorithm 7.2.2.2A (very basic SAT solver)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry SAT0 (<a href="../../sources/#src-programs-html">programs.html</a>)</td></tr><tr><td>← solved by</td><td><a href="../algorithm-7-2-2-2b/">Algorithm 7.2.2.2B (teeny tiny SAT solver)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry SAT0W (<a href="../../sources/#src-programs-html">programs.html</a>)</td></tr><tr><td>← solved by</td><td><a href="../algorithm-7-2-2-2c/">Algorithm 7.2.2.2C (conflict-driven clause learning SAT solver)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry SAT13 (<a href="../../sources/#src-programs-html">programs.html</a>)</td></tr><tr><td>← solved by</td><td><a href="../algorithm-7-2-2-2d/">Algorithm 7.2.2.2D (Davis-Putnam SAT solver)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry SAT10 (<a href="../../sources/#src-programs-html">programs.html</a>)</td></tr><tr><td>← solved by</td><td><a href="../algorithm-7-2-2-2l/">Algorithm 7.2.2.2L (lookahead 3SAT solver)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry SAT11 (<a href="../../sources/#src-programs-html">programs.html</a>)</td></tr><tr><td>← solved by</td><td><a href="../algorithm-7-2-2-2s/">Algorithm 7.2.2.2S (survey propagation SAT solver)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry SAT9 (<a href="../../sources/#src-programs-html">programs.html</a>)</td></tr><tr><td>← solved by</td><td><a href="../algorithm-7-2-2-2w/">Algorithm 7.2.2.2W (WalkSAT)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry SAT8 (<a href="../../sources/#src-programs-html">programs.html</a>)</td></tr><tr><td>← reduced from</td><td><a href="../commafree-code/">Commafree codes</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 exercise 46, answer p.43: the one-word-per-class question is encoded in CNF and given to Algorithm 7.2.2.2C (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← reduced from</td><td><a href="../enigma-machine/">Enigma machine</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf9b p.9 margin index hints: SAT solver</td></tr><tr><td>← reduced from</td><td><a href="../exact-cover-problem/">Exact cover problem (XC)</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf9b p.9 margin index hints: exact cover problem; XC problem; SAT solver</td></tr><tr><td>← reduced from</td><td><a href="../hamiltonian-cycle-problem/">Hamiltonian path and cycle problems</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf8a:7.2.2.4 p.37 (<a href="../../sources/#src-fasc8a-ps-gz">fasc8a.ps.gz</a>) subsection &#x27;SAT encodings&#x27;</td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>→ reduces-to</td><td><a href="../exact-cover-problem/">Exact cover problem (XC)</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> judgement: listed as an application of SAT encodings (pf6a p.5, &#x27;Exact covering&#x27;); direction recorded as exact cover encoded in SAT</td></tr><tr><td>← solved by</td><td><a href="../algorithm-7-2-2-2a/">Algorithm 7.2.2.2A (Satisfiability by backtracking)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.28 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← solved by</td><td><a href="../algorithm-7-2-2-2b/">Algorithm 7.2.2.2B (Satisfiability by watching)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.31 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← solved by</td><td><a href="../algorithm-7-2-2-2c/">Algorithm 7.2.2.2C (Satisfiability by CDCL)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.68 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← solved by</td><td><a href="../algorithm-7-2-2-2d/">Algorithm 7.2.2.2D (Satisfiability by cyclic DPLL)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.33 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← solved by</td><td><a href="../algorithm-7-2-2-2i/">Algorithm 7.2.2.2I (Satisfiability by clause learning; Cook&#x27;s Method I)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.61 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← solved by</td><td><a href="../algorithm-7-2-2-2l/">Algorithm 7.2.2.2L (Satisfiability by DPLL with lookahead)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.38 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← solved by</td><td><a href="../algorithm-7-2-2-2s/">Algorithm 7.2.2.2S (survey propagation SAT solver)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry SAT9 (<a href="../../sources/#src-programs-html">programs.html</a>)</td></tr><tr><td>← solved by</td><td><a href="../algorithm-7-2-2-2w/">Algorithm 7.2.2.2W (WalkSAT)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry SAT8 (<a href="../../sources/#src-programs-html">programs.html</a>)</td></tr><tr><td>← approached by</td><td><a href="../autarky/">Autarky</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.44 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← approached by</td><td><a href="../clause-learning/">Clause learning (conflict analysis)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.62-63 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← reduced from</td><td><a href="../commafree-code/">Commafree codes</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 exercise 46, answer p.43: the one-word-per-class question is encoded in CNF and given to Algorithm 7.2.2.2C (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← approached by</td><td><a href="../conflict-driven-clause-learning/">Conflict-driven clause learning (CDCL)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.62 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← approached by</td><td><a href="../dpll-procedure/">DPLL algorithm (SAT by partial assignment and backtracking)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.32 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← reduced from</td><td><a href="../enigma-machine/">Enigma machine</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf9b p.9 margin index hints: SAT solver</td></tr><tr><td>← reduced from</td><td><a href="../exact-cover-problem/">Exact cover problem (XC)</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf9b p.9 margin index hints: exact cover problem; XC problem; SAT solver</td></tr><tr><td>← reduced from</td><td><a href="../hamiltonian-cycle-problem/">Hamiltonian path and cycle problems</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf8a:7.2.2.4 p.37 (<a href="../../sources/#src-fasc8a-ps-gz">fasc8a.ps.gz</a>) subsection &#x27;SAT encodings&#x27;</td></tr><tr><td>← approached by</td><td><a href="../lookahead-sat-solving/">Lookahead (for SAT branching)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.39-40 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← specialised by</td><td><a href="../random-k-sat/">Random k-SAT</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.47 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← analysed by</td><td><a href="../resolution-refutation/">Resolution refutation (proof of unsatisfiability by resolution)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a pp.55-59 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← approached by</td><td><a href="../resolution-rule/">Resolution (inference rule on clauses)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.60 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← approached by</td><td><a href="../rup-certificate/">Certificate of unsatisfiability (reverse unit propagation)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.69 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← analysed by</td><td><a href="../sat-threshold/">Satisfiability threshold (phase transition of random k-SAT)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.51 (hardness near the threshold) (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← specialised by</td><td><a href="../two-sat/">2SAT</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.51 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← approached by</td><td><a href="../unit-propagation/">Unit propagation</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.31 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr><tr><td>← approached by</td><td><a href="../watched-literals/">Watched literals (lazy clause data structure)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf6a p.30 (<a href="../../sources/#src-fasc6a-ps-gz">fasc6a.ps.gz</a>)</td></tr></tbody></table></div>
 
 <p class="kf-aside">Outgoing relations (→) are recorded in this concept&#x27;s record; incoming ones (←) in the other concept&#x27;s. Dashed lines in the diagram are provisional.</p>
 
 <h2 id="classifications">Classifications<a class="headerlink" href="#classifications" title="Permanent link">&para;</a></h2>
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-facets"><thead><tr><th scope="col" class="kf-id">Scheme</th><th scope="col" class="kf-id">Code</th><th scope="col">Match</th><th scope="col">Standing</th></tr></thead><tbody><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A68R07" rel="noopener"><code>68R07</code></a></td><td>broader external class</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> classification judgement; verify against a pinned MSC2020 file</td></tr><tr><td class="kf-id"><a href="../../classifications/wikipedia/">Wikipedia</a></td><td class="kf-id"><a href="https://en.wikipedia.org/wiki/Boolean_satisfiability_problem" rel="noopener"><code>en:Boolean_satisfiability_problem</code></a></td><td>exact match</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> title judgement; verify the article exists and matches</td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-facets"><thead><tr><th scope="col" class="kf-id">Scheme</th><th scope="col" class="kf-id">Code</th><th scope="col">Match</th><th scope="col">Standing</th></tr></thead><tbody><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A68R07" rel="noopener"><code>68R07</code></a></td><td>exact match</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> code and label &#x27;Computational aspects of satisfiability&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A03B05" rel="noopener"><code>03B05</code></a></td><td>related</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> code and label &#x27;Classical propositional logic&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/acm-ccs-2012/">ACM CCS 2012</a></td><td class="kf-id"><code>10010583.10010717.10010721.10010727</code></td><td>broader external class</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> concept &#x27;Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving&#x27; read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/acm-ccs-2012/">ACM CCS 2012</a></td><td class="kf-id"><code>10003752.10003790.10003794</code></td><td>broader external class</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> concept &#x27;Theory of computation → Logic → Automated reasoning&#x27; read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/wikipedia/">Wikipedia</a></td><td class="kf-id"><a href="https://en.wikipedia.org/wiki/Boolean_satisfiability_problem" rel="noopener"><code>en:Boolean_satisfiability_problem</code></a></td><td>exact match</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> title judgement; verify the article exists and matches</td></tr></tbody></table></div>
 
 <p class="kf-aside">A provisional mapping is a classification judgement not yet checked against the authority&#x27;s pinned file; its link is offered for checking, not as a verified entry.</p>
 
@@ -16288,13 +17231,13 @@
         
         
           
-          <a href="../shift-and-save-or-bump-digraph/" class="md-footer__link md-footer__link--next" aria-label="Next: SB(m, n), shift and save or bump">
+          <a href="../sat-threshold/" class="md-footer__link md-footer__link--next" aria-label="Next: Satisfiability threshold (phase transition of random k-SAT)">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                SB(m, n), shift and save or bump
+                Satisfiability threshold (phase transition of random k-SAT)
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -16357,13 +17300,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=58afd0d8e840"></script>
+        <script src="../../assets/javascripts/find-core.js?v=87f4bc062c77"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=58afd0d8e840"></script>
+        <script src="../../assets/javascripts/kf.js?v=87f4bc062c77"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=58afd0d8e840"></script>
+        <script src="../../assets/javascripts/katex.js?v=87f4bc062c77"></script>
       
     
   </body>

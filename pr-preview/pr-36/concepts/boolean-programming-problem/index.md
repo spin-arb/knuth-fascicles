@@ -32,8 +32,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 ### History
 
-- **history** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/7.1.4/), p. 56 (draft pagination); observed): K. Maghout (1959) expressed maximal independent and minimal dominating sets as prime implicants of monotone functions; R. Fortet (1959) Boolean approaches including 2-bit 4-colouring; P. Camion (1960) integer programming as Boolean algebra; Hammer and Rudeanu, Boolean Methods in Operations Research (1968); the approach stalled until BDDs. Lin and Somenzi (ICCAD 1990) introduced the all-nonnegative-weights case of Algorithm B; Minato (1999) converted linear inequalities to BDDs.
-  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc1b-ps-gz) p.56
+- **history** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/7.1.4/), p. 56 (draft pagination); observed): K. Maghout (1959) expressed maximal independent and minimal dominating sets as prime implicants of monotone functions; R. Fortet (1959) Boolean approaches including 2-bit 4-colouring; P. Camion (1960) integer programming as Boolean algebra; Hammer and Rudeanu, Boolean Methods in Operations Research (1968); the approach stalled until BDDs. Lin and Somenzi (ICCAD 1990) introduced the all-nonnegative-weights case of Algorithm B; Minato converted linear inequalities between integer variables to BDDs (the draft cites Formal Methods in System Design 10 (1999); Knuth's errata for the printed Fascicle 1 change the year to 1997).
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc1b-ps-gz) p.56; sources/knuth/errata/err4f1.textxt line 524 (page 4f1.126)
 
 ## Where it is treated
 

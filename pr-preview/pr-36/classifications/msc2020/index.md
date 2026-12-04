@@ -27,7 +27,18 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A03B05](https://zbmat
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Autarky](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/autarky/) | mathematical-object | related | (provisional) | code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Boolean quantifiers and the Boolean difference on BDDs](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/boolean-quantification/) | technique | related | (provisional) | code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Resolution (inference rule on clauses)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/resolution-rule/) | technique | related | (provisional) | code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/satisfiability-problem/) | problem | related | (provisional) | code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+
+## 03B35
+
+Authority entry: [https://zbmath.org/classification/?q=cc%3A03B35](https://zbmath.org/classification/?q=cc%3A03B35)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Resolution (inference rule on clauses)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/resolution-rule/) | technique | related | (provisional) | code and label 'Mechanization of proofs and logical operations' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
 ## 03B50
 
@@ -36,6 +47,19 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A03B50](https://zbmat
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Łukasiewicz three-valued logic (bitwise encoding)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/lukasiewicz-three-valued-logic/) | mathematical-object | broader external class | (provisional) | code and label 'Many-valued logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+
+## 03F20
+
+Authority entry: [https://zbmath.org/classification/?q=cc%3A03F20](https://zbmath.org/classification/?q=cc%3A03F20)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Certificate of unsatisfiability (reverse unit propagation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/rup-certificate/) | mathematical-object | related | (provisional) | code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Lemma 7.2.2.2B (Ben-Sasson-Wigderson: wide refutations imply long ones)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/lemma-7-2-2-2b/) | theorem | broader external class | (provisional) | code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Resolution refutation (proof of unsatisfiability by resolution)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/resolution-refutation/) | mathematical-object | broader external class | (provisional) | code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Theorem 7.2.2.2B (restricted pigeonhole axioms need refutation width m/6000)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/theorem-7-2-2-2b/) | theorem | broader external class | (provisional) | code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Theorem 7.2.2.2G (learned clauses form a certificate of unsatisfiability)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/theorem-7-2-2-2g/) | theorem | related | (provisional) | code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Theorem 7.2.2.2R (refutation trees for 'no maximal element' need 2^(m-1) - 1 steps)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/theorem-7-2-2-2r/) | theorem | broader external class | (provisional) | code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
 ## 05A05
 
@@ -190,6 +214,7 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05C20](https://zbmat
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Implication digraph of 2SAT clauses](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/implication-digraph/) | mathematical-object | related | (provisional) | code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Strong component](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/strong-component/) | mathematical-object | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C20 Directed graphs (digraphs), tournaments |
 | [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/weak-component/) | mathematical-object | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C20 Directed graphs (digraphs), tournaments |
 
@@ -260,7 +285,16 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05C70](https://zbmat
 | [Augmenting paths](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/augmenting-path/) | technique | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.) |
 | [Marriage theorem (Hall)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/halls-marriage-theorem/) | theorem | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.) |
 | [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/bipartite-matching/) | problem | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.) |
+| [Theorem 7.2.2.2B (restricted pigeonhole axioms need refutation width m/6000)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/theorem-7-2-2-2b/) | theorem | related | (provisional) | code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Theorem 7.5.1H (shortest augmenting paths are good augmenters)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/theorem-7-5-1h/) | theorem | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.) |
+
+## 05C80
+
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05C80](https://zbmath.org/classification/?q=cc%3A05C80)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem 7.2.2.2C (the 2SAT threshold is 1)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/theorem-7-2-2-2c/) | theorem | related | (provisional) | code and label 'Random graphs (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
 ## 05C85
 
@@ -513,7 +547,10 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A60C05](https://zbmat
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Random k-SAT](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/random-k-sat/) | mathematical-object | related | (provisional) | code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Random set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/random-set-partition/) | mathematical-object | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
+| [Satisfiability threshold (phase transition of random k-SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/sat-threshold/) | mathematical-object | related | (provisional) | code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Theorem 7.2.2.2C (the 2SAT threshold is 1)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/theorem-7-2-2-2c/) | theorem | related | (provisional) | code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
 ## 62N05
 
@@ -583,6 +620,7 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68P05](https://zbmat
 | [Top-down BDD synthesis with memoization (AND(f, g) and its kin)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/bdd-synthesis-recursion/) | technique | related | (provisional) | code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/union-find/) | algorithm | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68P05 Data structures |
 | [Unique table](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/unique-table/) | data-structure | broader external class | (provisional) | code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Watched literals (lazy clause data structure)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/watched-literals/) | data-structure | broader external class | (provisional) | code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/zero-suppressed-decision-diagram/) | data-structure | broader external class | (provisional) | code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
 ## 68P10
@@ -648,6 +686,7 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q25](https://zbmat
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [2SAT](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/two-sat/) | problem | related | (provisional) | code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Algorithm 7.1.3B (Binary logarithm, Brodal)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-1-3b/) | algorithm | related | (provisional) | code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Broadword computing](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/broadword-computing/) | technique | related | (provisional) | code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Fredman-Willard constant-step binary logarithm](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/fredman-willard-msb/) | algorithm | related | (provisional) | code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
@@ -675,6 +714,16 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q80](https://zbmat
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [3x3 cellular automaton on a bitmap](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/cellular-automaton-3x3/) | mathematical-object | broader external class | (provisional) | code and label 'Cellular automata (computational aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+
+## 68Q87
+
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q87](https://zbmath.org/classification/?q=cc%3A68Q87)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Random k-SAT](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/random-k-sat/) | mathematical-object | broader external class | (provisional) | code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Satisfiability threshold (phase transition of random k-SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/sat-threshold/) | mathematical-object | close match | (provisional) | code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Theorem 7.2.2.2C (the 2SAT threshold is 1)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/theorem-7-2-2-2c/) | theorem | broader external class | (provisional) | code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
 ## 68R05
 
@@ -741,7 +790,30 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68R07](https://zbmat
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/satisfiability-problem/) | problem | broader external class | (provisional) | classification judgement; verify against a pinned MSC2020 file |
+| [2SAT](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/two-sat/) | problem | broader external class | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2A (Satisfiability by backtracking)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2a/) | algorithm | broader external class | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2B (Satisfiability by watching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2b/) | algorithm | broader external class | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2C (Satisfiability by CDCL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2c/) | algorithm | broader external class | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2D (Satisfiability by cyclic DPLL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2d/) | algorithm | broader external class | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2I (Satisfiability by clause learning; Cook's Method I)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2i/) | algorithm | broader external class | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2L (Satisfiability by DPLL with lookahead)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2l/) | algorithm | broader external class | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2X (Lookahead for Algorithm L)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2x/) | algorithm | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2Y (Double lookahead for Algorithm X)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2y/) | algorithm | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Autarky](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/autarky/) | mathematical-object | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Certificate of unsatisfiability (reverse unit propagation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/rup-certificate/) | mathematical-object | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Clause learning (conflict analysis)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/clause-learning/) | technique | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Conflict-driven clause learning (CDCL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/conflict-driven-clause-learning/) | technique | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [DPLL algorithm (SAT by partial assignment and backtracking)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/dpll-procedure/) | technique | broader external class | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Literal block distance (signature of a learned clause)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/literal-block-distance/) | mathematical-object | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Literal flushing and restarts in CDCL](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/sat-restarts/) | technique | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Lookahead (for SAT branching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/lookahead-sat-solving/) | technique | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Pure literal](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/pure-literal/) | mathematical-object | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Purging learned clauses](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/clause-purging/) | technique | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Random k-SAT](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/random-k-sat/) | mathematical-object | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/satisfiability-problem/) | problem | exact match | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Theorem 7.2.2.2G (learned clauses form a certificate of unsatisfiability)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/theorem-7-2-2-2g/) | theorem | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Unit propagation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/unit-propagation/) | technique | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Watched literals (lazy clause data structure)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/watched-literals/) | data-structure | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
 ## 68R10
 
@@ -753,6 +825,7 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68R10](https://zbmat
 | [Algorithm 7.5.1H (Maximum bipartite matching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-5-1h/) | algorithm | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science |
 | [Depth-first search](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/depth-first-search/) | technique | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science |
 | [Digraph search (visiting every vertex and arc)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/graph-search/) | problem | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science |
+| [Implication digraph of 2SAT clauses](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/implication-digraph/) | mathematical-object | related | (provisional) | code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/bipartite-matching/) | problem | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science |
 
 ## 68R15
@@ -774,10 +847,14 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68T20](https://zbmat
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Algorithm 7.2.2.2L (Satisfiability by DPLL with lookahead)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2l/) | algorithm | related | (provisional) | code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.2.2X (Lookahead for Algorithm L)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2x/) | algorithm | related | (provisional) | code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Algorithm 7.2.2B (Basic backtrack)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2b/) | algorithm | broader external class | (observed) | MSC2020 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)'; code and label verified in [`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv) (msc2020); match strength is our judgement |
 | [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/backtracking/) | technique | related | (observed) | MSC2020 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)'; code and label verified in [`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv) (msc2020); match strength is our judgement |
+| [DPLL algorithm (SAT by partial assignment and backtracking)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/dpll-procedure/) | technique | related | (provisional) | code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Dynamic ordering of choices (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/dynamic-variable-ordering/) | technique | broader external class | (observed) | MSC2020 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)'; code and label verified in [`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv) (msc2020); match strength is our judgement |
 | [Lemma 7.2.2.1D (dominant nodes of a direct-sum search tree)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/lemma-7-2-2-1d/) | theorem | related | (provisional) | code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' verified in the pinned MSC_2020.csv; placement is a classification judgement |
+| [Lookahead (for SAT branching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/lookahead-sat-solving/) | technique | broader external class | (provisional) | code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [MRV heuristic (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/mrv-heuristic/) | technique | broader external class | (provisional) | code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement |
 
 ## 68T45
@@ -815,6 +892,17 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68U10](https://zbmat
 | [Levialdi shrinking transformation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/levialdi-shrinking/) | algorithm | related | (provisional) | code and label 'Computing methodologies for image processing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Pixel algebra on bitmaps (one-pixel shifts and custering)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/pixel-algebra/) | technique | related | (provisional) | code and label 'Computing methodologies for image processing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Surroundedness tree of a bitmap's components](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/surroundedness-tree/) | mathematical-object | related | (provisional) | code and label 'Computing methodologies for image processing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+
+## 68V15
+
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68V15](https://zbmath.org/classification/?q=cc%3A68V15)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.2.2I (Satisfiability by clause learning; Cook's Method I)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2i/) | algorithm | related | (provisional) | code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Clause learning (conflict analysis)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/clause-learning/) | technique | related | (provisional) | code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Resolution (inference rule on clauses)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/resolution-rule/) | technique | broader external class | (provisional) | code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Resolution refutation (proof of unsatisfiability by resolution)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/resolution-refutation/) | mathematical-object | related | (provisional) | code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
 ## 68W01
 
@@ -860,6 +948,7 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68W40](https://zbmat
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Algorithm 7.2.2.2A (Satisfiability by backtracking)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2a/) | algorithm | related | (provisional) | code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Algorithm J (Sifting a variable)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-1-4j/) | algorithm | related | (provisional) | code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Algorithm R (Reduction to a BDD)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-1-4r/) | algorithm | related | (provisional) | code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Algorithm S (Breadth-first synthesis of BDDs)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-1-4s/) | algorithm | related | (provisional) | code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |

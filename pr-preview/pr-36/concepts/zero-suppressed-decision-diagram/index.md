@@ -36,8 +36,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 ### Results
 
-- **theorem** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/7.1.4/), p. 48 (draft pagination); observed): qk \>= zk, qk \<= 1 + z0 + ... + z(k-1), qk \<= zk + ... + zn, Z(f) \>= 2qk - 1 (eqs. (123)-(125)); hence Z(f) \<= ((n+1)/2)(B(f)+1) and B(f) \<= ((n+1)/2)(Z(f)+1) (eq. (126)).
-  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc1b-ps-gz) p.48
+- **theorem** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/7.1.4/), p. 48 (draft pagination); observed): As printed in the draft: qk \>= zk, qk \<= 1 + z0 + ... + z(k-1), qk \<= zk + ... + zn, Z(f) \>= 2qk - 1 (eqs. (123)-(125)), hence Z(f) \<= ((n+1)/2)(B(f)+1) and B(f) \<= ((n+1)/2)(Z(f)+1) (eq. (126)). Knuth's errata for the printed Fascicle 1 replace these: q'k, counting only nonzero subtables of order n-k, satisfies q'k \>= zk (k \< n), q'k \<= 1 + z0 + ... + z(k-1), q'k \<= zk + ... + zn, Z(f) \>= 2q'k - 1, whence Z(f) \<= (n/2)(B(f)+1) + 1 and B(f) \<= (n/2)(Z(f)+1) + 2.
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc1b-ps-gz) p.48; sources/knuth/errata/err4f1.textxt line 489 (page 4f1.118)
 
 ### Cost and measurements
 

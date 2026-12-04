@@ -26,7 +26,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 ### Examples
 
-- **example** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/7.1.4/), p. 41 (draft pagination); observed): f = x1 ? M_m(x2..x(m+1), x(2m+2)..xn) : M_m(x(m+2)..x(2m+1), x(2m+2)..xn), n = 1 + 2m + 2^m (eq. (103)): a jump-down of 2m levels turns B(f) = 4n - 8m - 3 into 2n^2 - 8m(n - m) - 2(n - 2m) + 1, about B(f)^2/8.
+- **example** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/7.1.4/), p. 41 (draft pagination); observed): f = x1 ? M_m(x2..x(m+1); x(2m+2)..xn) : M_m(x(m+2)..x(2m+1); NOT x(2m+2)..NOT xn), n = 1 + 2m + 2^m (eq. (103), complements read on the page image): a jump-down of 2m levels turns B(f) = 4n - 8m - 3 into B(f^pi) = 2n^2 - 8m(n - m) - 2(n - 2m) + 1, which the draft calls approximately (1/2)B(f)^2.
   Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc1b-ps-gz) p.41
 
 ### History

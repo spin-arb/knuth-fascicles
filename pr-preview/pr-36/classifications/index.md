@@ -8,8 +8,8 @@ External vocabularies give overlapping views of the same concepts. They are not 
 
 | Scheme | What it is | Mappings | Codes | Standing |
 |---|---|---|---|---|
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/classifications/msc2020/) | Mathematics Subject Classification 2020, the subject classification of zbMATH Open and MathSciNet: a hierarchy of research subjects. | 394 | 86 | 360 provisional, 34 observed |
-| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/classifications/acm-ccs-2012/) | ACM Computing Classification System (2012): a poly-hierarchical SKOS thesaurus of computing topics. | 41 | 24 | 41 provisional |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/classifications/msc2020/) | Mathematics Subject Classification 2020, the subject classification of zbMATH Open and MathSciNet: a hierarchy of research subjects. | 448 | 91 | 414 provisional, 34 observed |
+| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/classifications/acm-ccs-2012/) | ACM Computing Classification System (2012): a poly-hierarchical SKOS thesaurus of computing topics. | 75 | 31 | 75 provisional |
 | [OEIS](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/classifications/oeis/) | On-Line Encyclopedia of Integer Sequences: an index of integer sequences, not of subjects. | 51 | 46 | 28 observed, 23 provisional |
 | [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/classifications/wikidata/) | Wikidata: an entity graph; an item is a thing, not a category. | 110 | 102 | 71 provisional, 39 observed |
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/classifications/wikipedia/) | Wikipedia: an encyclopedia article that treats the concept. | 127 | 120 | 94 provisional, 33 observed |

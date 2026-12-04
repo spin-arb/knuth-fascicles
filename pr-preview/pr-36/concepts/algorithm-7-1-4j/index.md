@@ -27,6 +27,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **method** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/7.1.4/), p. 41 (draft pagination); observed): Sift towards the nearer end first (up if k \<= n/2, else down), recording the minimum size s; then go back past the start to the other end; finally return to the position where S = s (steps J1-J7).
   Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc1b-ps-gz) p.41
+- **invariant** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/7.1.4/), p. 42 (draft pagination); observed): During the swaps the original variable xk occupies the moving position; the draft says it is the variable currently called xj, and Knuth's errata for the printed Fascicle 1 correct this to 'currently called either x(j-1) or xj'.
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc1b-ps-gz) p.42; sources/knuth/errata/err4f1.textxt line 475 (page 4f1.112)
 
 ### Cost and measurements
 

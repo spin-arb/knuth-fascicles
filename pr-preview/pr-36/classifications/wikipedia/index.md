@@ -228,7 +228,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Conflict-driven_clause_learning]
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Algorithm 7.2.2.2C (conflict-driven clause learning SAT solver)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2c/) | algorithm | close match | (provisional) | title judgement; verify the article exists and matches |
+| [Algorithm 7.2.2.2C (Satisfiability by CDCL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2c/) | algorithm | close match | (provisional) | title judgement; verify the article exists and matches |
 
 ## en:Connected-component_labeling
 
@@ -268,7 +268,7 @@ Authority entry: [https://en.wikipedia.org/wiki/DPLL_algorithm](https://en.wikip
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Algorithm 7.2.2.2D (Davis-Putnam SAT solver)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2d/) | algorithm | close match | (provisional) | title judgement; verify the article exists and matches |
+| [Algorithm 7.2.2.2D (Satisfiability by cyclic DPLL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/concepts/algorithm-7-2-2-2d/) | algorithm | close match | (provisional) | title judgement; verify the article exists and matches |
 
 ## en:Dancing_links
 

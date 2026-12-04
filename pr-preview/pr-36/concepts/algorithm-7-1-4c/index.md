@@ -29,8 +29,8 @@ Statements in the inventory's own words and notation, each located on a page of 
   Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc1b-ps-gz) p.6
 - **method** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/7.1.4/), p. 9 (draft pagination); observed): Extensions: weight generating function by number of 1s (exercise 25; P3xP3 connected spanning subgraphs G(z) = 192z^8 + 164z^9 + 62z^10 + 12z^11 + z^12, eq. (19)); reliability polynomial (exercise 26).
   Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc1b-ps-gz) p.9; recomputed by [`research/inventory/pf1b-bdd/tools/verify_numbers.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/tools/verify_numbers.py) (line 'G(z) coefficients z^8..z^12')
-- **invariant** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/7.1.4/), p. 5 (draft pagination); observed): 0 \<= ck \< 2^(n+1-vk) for 2 \<= k \< s, best possible (eq. (11)); ck is also the number of paths from node k to TRUE in the C6 examples (13): 18 independent sets, 5 kernels.
-  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc1b-ps-gz) p.5; recomputed by [`research/inventory/pf1b-bdd/tools/verify_numbers.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/tools/verify_numbers.py) (line 'independent sets of C6')
+- **invariant** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/7.1.4/), p. 5 (draft pagination); observed): 0 \<= ck \< 2^(n+1-vk) for 2 \<= k \< s, and the bound is best possible (eq. (11)).
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc1b-ps-gz) p.5
 
 ### Results
 
@@ -41,6 +41,11 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **cost** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/7.1.4/), p. 4 (draft pagination); observed): B(f) additions of n-bit numbers, O(n B(f)); multiprecision may be needed, or run modulo several single-precision primes and combine by the Chinese remainder algorithm (Eq. 4.3.2-(24)); floating point usually suffices (p.5).
   Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc1b-ps-gz) p.4
+
+### Examples
+
+- **example** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/works/pf1b/7.1.4/), p. 6 (draft pagination); observed): Decorating the C6 BDDs (13) bottom-up gives 18 independent sets and 5 kernels. The draft calls ck the number of paths from node k to TRUE; Knuth's errata for the printed Fascicle 1 correct this to the number of ways to reach TRUE from node k by choosing values for xl..xn, where l is the node's label (skipped variables count twice).
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-36/sources/#src-fasc1b-ps-gz) p.6; recomputed by [`research/inventory/pf1b-bdd/tools/verify_numbers.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/tools/verify_numbers.py) (line 'independent sets of C6'); sources/knuth/errata/err4f1.textxt line 375 (page 4f1.76)
 
 ## Where it is treated
 
