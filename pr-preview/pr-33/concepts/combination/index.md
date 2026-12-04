@@ -1,0 +1,50 @@
+# Combination ((s,t)-combination)
+
+> A choice of t of n things, written (s,t)-combination with s = n - t to stress the symmetry (pf3a p.1); the text treats it in at least eight equivalent guises: bit strings with s 0s and t 1s, index lists c_t...c_1, dual lists, multicombinations, two kinds of compositions and lattice paths, all tabula
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-33/concepts/combination/
+
+Concept `combination`, type mathematical-object.
+
+# Combination ((s,t)-combination)
+
+A choice of t of n things, written (s,t)-combination with s = n - t to stress the symmetry (pf3a p.1); the text treats it in at least eight equivalent guises: bit strings with s 0s and t 1s, index lists c_t...c_1, dual lists, multicombinations, two kinds of compositions and lattice paths, all tabulated for s = t = 3 in Table 1 (pp.2-3).
+
+- **Record**: `combination` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/combination.toml))
+- **Type**: mathematical-object
+- **Aliases**: t-combination of n things, (s,t)-combination, k-subset
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-33/works/pf3a/7.2.1.3/) |
+| occurs | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-33/works/pf3b/7.2.1.4/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → specialises | `multiset-permutation` (no concept record yet) | (observed) | pf3a p.4: (s,t)-combinations as bit strings are the permutations of the multiset {s*0, t*1} |
+| → specialises | [Combination of a multiset (multicombination)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-33/concepts/multiset-combination/) | (observed) | pf3a p.16: combinations of a multiset generalise those of a set |
+| ← required by | [Algorithm 7.2.1.3L (Lexicographic combinations)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-33/concepts/algorithm-7-2-1-3l/) | (observed) | pf3a p.4 |
+| ← required by | [Binomial tree T_n](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-33/concepts/binomial-tree/) | (observed) | pf3a p.6: level-t paths of T_n are the t-combinations |
+| ← required by | [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-33/concepts/combinatorial-number-system/) | (observed) | pf3a p.6: the representation is read off a t-combination |
+| ← generalised by | [Combination of a multiset (multicombination)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-33/concepts/multiset-combination/) | (observed) | pf3a p.16 |
+| ← required by | [Near-perfect (and homogeneous, perfect) schemes for combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-33/concepts/near-perfect-combination-scheme/) | (observed) | pf3a pp.9-15 |
+| ← required by | [Revolving-door Gray code for combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-33/concepts/revolving-door-gray-code/) | (observed) | pf3a p.8 |
+| ← required by | [Shadow (and upper shadow) of a set of combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-33/concepts/shadow/) | (observed) | pf3a p.18 |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-33/classifications/wikidata/) | [`Q202805`](https://www.wikidata.org/wiki/Q202805) | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); label 'combination', described as a selection where order does not matter |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-33/classifications/wikipedia/) | [`en:Combination`](https://en.wikipedia.org/wiki/Combination) | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); article on the same notion |
+| [OEIS](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-33/classifications/oeis/) | [`A007318`](https://oeis.org/A007318) | related | (observed) | oeis.org A007318 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Pascal's triangle; pf3a p.1 counts the t-combinations of n by the binomial coefficient |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-33/classifications/msc2020/) | [`05A10`](https://zbmath.org/classification/?q=cc%3A05A10) | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement (binomial coefficients and combinatorial functions) |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-33/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement (generation of combinations as combinatorics in computer science) |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
