@@ -1,0 +1,17 @@
+assertion	evidence	verdict
+Sorted keys and successful-key frequencies are the input	Erickson section 3.9 printed pp.117-118, PDF pp.21-22 rendered and read	agree
+Empty intervals have zero cost	Erickson p.118 recurrence	agree
+Each root combines two disjoint key intervals	Erickson p.118 recurrence	agree
+Each nonempty interval adds the total key frequency	Erickson p.118 recurrence	agree
+Interval weights admit a right-extension recurrence	Erickson p.118	agree
+Each table state depends on states left of or below it	Erickson p.119	agree
+Increasing-length and the two directional table orders are valid	Erickson pp.119-120	agree
+Cubic time and quadratic memory for unrestricted recurrence	Erickson p.120	agree
+General split optimization chooses largest minimizing split	CP-Algorithms Conditions; implementation replaces on equal cost	agree
+Two root inequalities constrain the candidate interval	CP-Algorithms Conditions and Algorithm	agree
+Quadratic aggregate count uses telescoping	CP-Algorithms Complexity; per-diagonal formula independently reindexed	agree with derivation explicit
+General split proof requires quadrangle and interval-monotonicity conditions	CP-Algorithms Conditions and Proof of correctness	agree
+BST is named as an application but its specialized proof is not supplied	CP-Algorithms On practice	agree; specialized proof marked gap
+Some pessimal successful-search tree is degenerate	Vendored err3.textxt p.711 replacement answer 29	agree, attributed to Hamilton
+Pessimal construction O(n log n) is cited via exercise 6.1-14	Vendored err3.textxt p.711 replacement answer 29	agree; algorithm itself remains unknown
+THIS root, THE bottom, average 22.907	Vendored err3.textxt p.711 replacement answer 29	agree; original frequency vector remains unknown
