@@ -1,0 +1,99 @@
+# Satisfiability (SAT)
+
+> Decide whether a set of clauses (a Boolean formula in conjunctive normal form) has a satisfying assignment; the subject of Section 7.2.2.2.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/satisfiability-problem/
+
+Concept `satisfiability-problem`, type problem.
+
+# Satisfiability (SAT)
+
+Decide whether a set of clauses (a Boolean formula in conjunctive normal form) has a satisfying assignment; the subject of Section 7.2.2.2.
+
+- **Record**: `satisfiability-problem` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/satisfiability-problem.toml))
+- **Type**: problem
+- **Aliases**: Satisfiability, SAT
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf6a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf6a/7.2.2.2/), p. 27 (draft pagination); observed): Conditioning: for a set of clauses F and a literal l, F|l ('F given l') deletes every clause containing l and deletes ~l from every clause containing ~l. It commutes: F|l|l' = F|l'|l when l' != ~l; for a set L = {l1,...,lk} of strictly distinct literals, F|L = F|l1|...|lk.
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz) p.27
+- **definition** ([pf6a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf6a/7.2.2.2/), p. 30 (draft pagination); observed): A partial assignment fixes some variables and leaves the rest unknown; it is consistent with F if no clause has all its literals false. Solvers keep the partial assignment consistent and try to extend it to a consistent total assignment.
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz) p.30
+- **assumption** ([pf6a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf6a/7.2.2.2/), p. 27 (draft pagination); observed): 3SAT is the 'poster child' of NP-completeness: every problem in NP (yes/no questions of size N whose affirmative answers are checkable in N^O(1) steps) can be recast as an equivalent 3SAT instance without great growth (to be shown in Section 7.9).
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz) p.27
+
+### How it works
+
+- **construction** ([pf6a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf6a/7.2.2.2/), p. 28 (draft pagination); observed): Standard internal encoding used by all the algorithms of the section: variable xk has literals 2k (xk) and 2k+1 (~xk), so ~l = l XOR 1 and |l| = l \>\> 1; with variables x1...xn the 2n literals occupy 2 \<= l \<= 2n+1 (eq. (57)).
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz) p.28
+
+### Results
+
+- **theorem** ([pf6a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf6a/7.2.2.2/), p. 27 (draft pagination); observed): F is satisfiable iff F|L is the empty set of clauses for some set L of strictly distinct literals; such an L satisfies every clause of F. An instance containing the empty clause is unsatisfiable; the empty instance is trivially satisfiable.
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz) p.27
+
+### Limitations
+
+- **limitation** ([pf6a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf6a/7.2.2.2/), p. 35 (draft pagination); observed): Unsatisfiable instances are the better benchmarks: on satisfiable ones performance varies wildly because a solution may be hit by luck. The unsatisfiable family langford(4k+1), easy to refute by a parity argument (beginning of Chapter 7), is very hard for SAT solvers.
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz) p.35
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf6a/7.2.2.2/) |
+| defined | `v4b:7.2.2.2` (no unit record yet); same section number recorded in [pf6a §7.2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf6a/7.2.2.2/) |
+| defined | `v4f6:7.2.2.2` (no unit record yet); same section number recorded in [pf6a §7.2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf6a/7.2.2.2/) |
+| occurs | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf8a/7.2.2.4/) |
+| occurs | pf9b [§7.2.2.8 A potpourri of puzzles](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf9b/7.2.2.8/) |
+| uses (unit record) | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/works/pf5b/7.2.2/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → reduces-to | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/exact-cover-problem/) | (provisional) | judgement: listed as an application of SAT encodings (pf6a p.5, 'Exact covering'); direction recorded as exact cover encoded in SAT |
+| ← solved by | [Algorithm 7.2.2.2A (Satisfiability by backtracking)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/algorithm-7-2-2-2a/) | (observed) | pf6a p.28 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← solved by | [Algorithm 7.2.2.2B (Satisfiability by watching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/algorithm-7-2-2-2b/) | (observed) | pf6a p.31 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← solved by | [Algorithm 7.2.2.2C (Satisfiability by CDCL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/algorithm-7-2-2-2c/) | (observed) | pf6a p.68 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← solved by | [Algorithm 7.2.2.2D (Satisfiability by cyclic DPLL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/algorithm-7-2-2-2d/) | (observed) | pf6a p.33 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← solved by | [Algorithm 7.2.2.2I (Satisfiability by clause learning; Cook's Method I)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/algorithm-7-2-2-2i/) | (observed) | pf6a p.61 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← solved by | [Algorithm 7.2.2.2L (Satisfiability by DPLL with lookahead)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/algorithm-7-2-2-2l/) | (observed) | pf6a p.38 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← solved by | [Algorithm 7.2.2.2S (survey propagation SAT solver)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/algorithm-7-2-2-2s/) | (observed) | programs.html entry SAT9 ([programs.html](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-programs-html)) |
+| ← solved by | [Algorithm 7.2.2.2W (WalkSAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/algorithm-7-2-2-2w/) | (observed) | programs.html entry SAT8 ([programs.html](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-programs-html)) |
+| ← approached by | [Autarky](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/autarky/) | (observed) | pf6a p.44 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← approached by | [Clause learning (conflict analysis)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/clause-learning/) | (observed) | pf6a p.62-63 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← reduced from | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/commafree-code/) | (observed) | pf5b:7.2.2 exercise 46, answer p.43: the one-word-per-class question is encoded in CNF and given to Algorithm 7.2.2.2C ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc5b-ps-gz)) |
+| ← approached by | [Conflict-driven clause learning (CDCL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/conflict-driven-clause-learning/) | (observed) | pf6a p.62 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← approached by | [DPLL algorithm (SAT by partial assignment and backtracking)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/dpll-procedure/) | (observed) | pf6a p.32 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← reduced from | [Enigma machine](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/enigma-machine/) | (provisional) | pf9b p.9 margin index hints: SAT solver |
+| ← reduced from | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/exact-cover-problem/) | (provisional) | pf9b p.9 margin index hints: exact cover problem; XC problem; SAT solver |
+| ← reduced from | [Hamiltonian path and cycle problems](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/hamiltonian-cycle-problem/) | (observed) | pf8a:7.2.2.4 p.37 ([fasc8a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc8a-ps-gz)) subsection 'SAT encodings' |
+| ← approached by | [Lookahead (for SAT branching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/lookahead-sat-solving/) | (observed) | pf6a p.39-40 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← specialised by | [Random k-SAT](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/random-k-sat/) | (observed) | pf6a p.47 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← analysed by | [Resolution refutation (proof of unsatisfiability by resolution)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/resolution-refutation/) | (observed) | pf6a pp.55-59 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← approached by | [Resolution (inference rule on clauses)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/resolution-rule/) | (observed) | pf6a p.60 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← approached by | [Certificate of unsatisfiability (reverse unit propagation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/rup-certificate/) | (observed) | pf6a p.69 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← analysed by | [Satisfiability threshold (phase transition of random k-SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/sat-threshold/) | (observed) | pf6a p.51 (hardness near the threshold) ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← specialised by | [2SAT](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/two-sat/) | (observed) | pf6a p.51 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← approached by | [Unit propagation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/unit-propagation/) | (observed) | pf6a p.31 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+| ← approached by | [Watched literals (lazy clause data structure)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/concepts/watched-literals/) | (observed) | pf6a p.30 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/sources/#src-fasc6a-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/classifications/msc2020/) | [`68R07`](https://zbmath.org/classification/?q=cc%3A68R07) | exact match | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/classifications/msc2020/) | [`03B05`](https://zbmath.org/classification/?q=cc%3A03B05) | related | (provisional) | code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/classifications/acm-ccs-2012/) | `10010583.10010717.10010721.10010727` | broader external class | (provisional) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/classifications/acm-ccs-2012/) | `10003752.10003790.10003794` | broader external class | (provisional) | concept 'Theory of computation → Logic → Automated reasoning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-38/classifications/wikipedia/) | [`en:Boolean_satisfiability_problem`](https://en.wikipedia.org/wiki/Boolean_satisfiability_problem) | exact match | (provisional) | title judgement; verify the article exists and matches |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
