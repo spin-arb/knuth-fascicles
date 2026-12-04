@@ -5,11 +5,11 @@
   "custodian": "ac75d3c8ed4bb05f",
   "custody_deadline": "2026-12-04T05:21:28Z",
   "mode": "swarm",
-  "reason": "03:33Z checkpoint: both peers working on disjoint holds; native archives=0; verified terminal retirements=0; outstanding custody=2",
+  "reason": "03:39Z checkpoint: both peers working; native archives=0; verified terminal retirements=0; outstanding custody=2",
   "requested": 2,
   "started": 2,
   "started_at": "2026-12-04T03:21:28Z",
   "state": "active",
   "unarchived": 2,
-  "updated_at": "2026-12-04T03:33:42Z"
+  "updated_at": "2026-12-04T03:39:37Z"
 }
