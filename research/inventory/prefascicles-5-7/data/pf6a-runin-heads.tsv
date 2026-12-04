@@ -1,0 +1,46 @@
+pdf_page	page	region	heading	section_number
+12	4	front	A simple example.	
+13	5	front	Exact covering.	
+14	6	front	Coloring a graph.	
+16	8	front	Factoring integers.	
+18	10	front	Fault testing.	
+22	14	front	Learning a Boolean function.	
+24	16	front	Bounded model checking.	
+28	20	front	Applications to mutual exclusion.	
+32	24	front	Digital tomography.	
+34	26	front	examples—summary. [spacing unrecovered]	
+35	27	front	Backtrackingfor. [spacing unrecovered]	
+38	30	front	Lazy data structures.	
+39	31	front	Forced moves from unit clauses.	
+42	34	front	Comparison of the algorithms.	
+43	35	front	*Speeding up by working harder.	
+47	39	front	*Speeding up by looking ahead.	
+53	45	front	*Looking even further ahead.	
+55	47	front	Randomsatisfiability. [spacing unrecovered]	
+59	51	front	Analysisofrandom. [spacing unrecovered]	
+62	54	front	Resolution.	
+65	57	front	*Lower bounds for general resolution.	
+68	60	front	solvingviaresolution. [spacing unrecovered]	
+70	62	front	Conflictdrivenclauselearning. [spacing unrecovered]	
+77	69	front	Certificatesofunsatisfiability. [spacing unrecovered]	
+79	71	front	*Purging unhelpful clauses.	
+83	75	front	*Flushing literals and restarting.	
+85	77	front	Monte Carlo methods.	
+89	81	front	The Local Lemma.	
+91	83	front	Traces and pieces.	
+93	85	front	Arithmetic on traces.	
+95	87	front	*Traces and the Local Lemma.	
+98	90	front	*Message passing.	
+103	95	front	*Preprocessing of clauses.	
+104	96	front	Transformation 1. Unit conditioning.	
+104	96	front	Transformation 2. Subsumption.	
+104	96	front	Transformation 3. Self-subsumption.	
+104	96	front	Transformation 4. Downhill resolution.	
+105	97	front	Encoding constraints into clauses.	
+111	103	front	Unit propagation and forcing.	
+113	105	front	Symmetry breaking.	
+115	107	front	Satisfiability-preservingmaps. [spacing unrecovered]	
+121	113	front	One hundred test cases.	
+132	124	front	Tuning up the parameters.	
+136	128	front	Exploiting parallelism.	
+137	129	front	A brief history.	

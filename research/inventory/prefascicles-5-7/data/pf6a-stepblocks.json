@@ -1,0 +1,803 @@
+[
+ {
+  "label": "A",
+  "first_page": "28",
+  "last_page": "29",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Choose",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Remove \u0016",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Deactivate l's clauses",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Try again",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Backtrack",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Reactivate l's clauses",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Unremove \u0016",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "B",
+  "first_page": "31",
+  "last_page": "31",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Rejoice or choose",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Remove \u0016",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Advance",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Try again",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Backtrack",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "D",
+  "first_page": "33",
+  "last_page": "34",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Success?",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Look for unit clauses",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Two-way branch",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Move on",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Update watches",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Backtrack",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Failure?",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "L",
+  "first_page": "38",
+  "last_page": "39",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "New node",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Choose l",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Try l",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Accept near truths",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Choose a nearly true L",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Promote L to real truth",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Consider u _ v",
+    "star": false
+   },
+   {
+    "n": 9,
+    "name": "Exploit u _ v",
+    "star": false
+   },
+   {
+    "n": 10,
+    "name": "Accept real truths",
+    "star": false
+   },
+   {
+    "n": 11,
+    "name": "Unﬁx near truths",
+    "star": false
+   },
+   {
+    "n": 12,
+    "name": "Unﬁx real truths",
+    "star": false
+   },
+   {
+    "n": 13,
+    "name": "DowndateBIMPs",
+    "star": false
+   },
+   {
+    "n": 14,
+    "name": "Try again?",
+    "star": false
+   },
+   {
+    "n": 15,
+    "name": "Backtrack",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "X",
+  "first_page": "44",
+  "last_page": "45",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Satisﬁed?",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Compile rough heuristics",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Preselect candidates",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Nest the candidates",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Prepare to explore",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Choose l for lookahead",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Move to next",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Compute sharper heuristic",
+    "star": false
+   },
+   {
+    "n": 9,
+    "name": "Exploitanautarky",
+    "star": false
+   },
+   {
+    "n": 10,
+    "name": "Optionally look deeper",
+    "star": false
+   },
+   {
+    "n": 11,
+    "name": "Exploit necessary assignments",
+    "star": false
+   },
+   {
+    "n": 12,
+    "name": "Force l",
+    "star": false
+   },
+   {
+    "n": 13,
+    "name": "Recover from conﬂict",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "Y",
+  "first_page": "46",
+  "last_page": "46",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Filter",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Choose l for double look",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Move to next",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Look ahead",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Finish",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Make ^",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Recover from conﬂict",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "I",
+  "first_page": "61",
+  "last_page": "61",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Advance",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Find falsiﬁed Ci",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Find falsiﬁed Cj",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Resolve",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "C",
+  "first_page": "68",
+  "last_page": "68",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Level complete?",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Advance G",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Does c force a unit?",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "New level?",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Makeadecision",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Resolve a conﬂict",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Backjump",
+    "star": false
+   },
+   {
+    "n": 9,
+    "name": "Learn",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "P",
+  "first_page": "77",
+  "last_page": "77",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Success?",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Done?",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Flip one bit",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "W",
+  "first_page": "79",
+  "last_page": "80",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Done?",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Choose j",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Choose l",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Flip l",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "M",
+  "first_page": "83",
+  "last_page": "83",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Choose j",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Resample for Aj",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "S",
+  "first_page": "93",
+  "last_page": "93",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Done?",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Reinforce",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Test pseudo-satisﬁability",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Compute the \u0019's",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Update the surveys",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Loop on i",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Reduce the problem",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "R",
+  "first_page": "146",
+  "last_page": "146",
+  "region": "exercises",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Check easy cases",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Check autarkies",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Recurse",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "E",
+  "first_page": "176",
+  "last_page": "176",
+  "region": "exercises",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Propagate",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Satisﬁed?",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Lookahead and propagate",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "F",
+  "first_page": "205",
+  "last_page": "205",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 2,
+    "name": "Advance d"
+   }
+  ],
+  "complete_from_1": false
+ },
+ {
+  "label": "F",
+  "first_page": "205",
+  "last_page": "205",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 3,
+    "name": "Done?"
+   }
+  ],
+  "complete_from_1": false
+ },
+ {
+  "label": "F",
+  "first_page": "205",
+  "last_page": "205",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 4,
+    "name": "Try for smaller"
+   }
+  ],
+  "complete_from_1": false
+ },
+ {
+  "label": "A",
+  "first_page": "208",
+  "last_page": "208",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 3,
+    "name": "Remove \u0016"
+   }
+  ],
+  "complete_from_1": false
+ },
+ {
+  "label": "A",
+  "first_page": "208",
+  "last_page": "208",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 4,
+    "name": "Deactivate l's clauses"
+   }
+  ],
+  "complete_from_1": false
+ },
+ {
+  "label": "A",
+  "first_page": "208",
+  "last_page": "208",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 7,
+    "name": "Reactivate l's clauses"
+   }
+  ],
+  "complete_from_1": false
+ },
+ {
+  "label": "A",
+  "first_page": "208",
+  "last_page": "208",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 8,
+    "name": "Unremove \u0016"
+   }
+  ],
+  "complete_from_1": false
+ },
+ {
+  "label": "K",
+  "first_page": "216",
+  "last_page": "217",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Done?",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Find ﬀ, ﬁ",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Newtonize",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "W",
+  "first_page": "242",
+  "last_page": "242",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 4,
+    "name": "Choose l"
+   }
+  ],
+  "complete_from_1": false
+ },
+ {
+  "label": "W",
+  "first_page": "242",
+  "last_page": "242",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 5,
+    "name": "Flip l"
+   }
+  ],
+  "complete_from_1": false
+ },
+ {
+  "label": "T",
+  "first_page": "249",
+  "last_page": "250",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Visit",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Find k",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Advance xk",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Is xk valid?",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Reset xk+1 :::xn",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ }
+]

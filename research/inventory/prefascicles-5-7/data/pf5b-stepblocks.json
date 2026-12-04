@@ -1,0 +1,279 @@
+[
+ {
+  "label": "B",
+  "first_page": "2",
+  "last_page": "2",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Enter level l",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Try xl",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Try again",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Backtrack",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "B*",
+  "first_page": "4",
+  "last_page": "4",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": true
+   },
+   {
+    "n": 2,
+    "name": "Enter level l",
+    "star": true
+   },
+   {
+    "n": 3,
+    "name": "Try t",
+    "star": true
+   },
+   {
+    "n": 4,
+    "name": "Try again",
+    "star": true
+   },
+   {
+    "n": 5,
+    "name": "Backtrack",
+    "star": true
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "W",
+  "first_page": "5",
+  "last_page": "5",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Enter level l",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Try to advance",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Backtrack",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "L",
+  "first_page": "7",
+  "last_page": "7",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Enter level l",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Try xl = k",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Try again",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Backtrack",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "C",
+  "first_page": "17",
+  "last_page": "18",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Enter level l",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Try the candidate",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Make the move",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Try again",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Backtrack",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "E",
+  "first_page": "21",
+  "last_page": "21",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Enter level l",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Test x",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Try again",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Choose and try",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "O",
+  "first_page": "41",
+  "last_page": "41",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Begin a round",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Find the next factor",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Retain a boundary",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Done with round?",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "R",
+  "first_page": "52",
+  "last_page": "52",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Enter level l",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Advance a",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Done with level?",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Try a",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Backtrack",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ }
+]

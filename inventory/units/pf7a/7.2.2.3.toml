@@ -1,0 +1,122 @@
+id = "pf7a:7.2.2.3"
+work = "pf7a"
+section = "7.2.2.3"
+title = "Constraint satisfaction"
+parent = "pf7a:7.2.2"
+pages = "1-112"
+exercise_pages = "113-157"
+answer_pages = "158-261"
+editions = ["pf7a alpha-test pre-fascicle dated December 5, 2024 (title page)"]
+incorporated_into = "v4f7:7.2.2.3"  # provisional; basis: preface p.iii: 'this portion of fascicle 7 previews Section 7.2.2.3', the first section of Volume 4C.
+subsections = [
+  { title = "Related models", page = "2", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "*Statistical mechanics", page = "4", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "A simple example", page = "6", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "Automating automobiles", page = "7", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "Line labeling in computer vision", page = "9", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "Graph labeling", page = "16", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "*Graceful digraphs", page = "24", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "Graph embedding", page = "28", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "*Supplemental labels and graphs", page = "35", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "Special cases of subgraph isomorphism", page = "37", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "Solving a CSP", page = "38", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "Translating CSP to SAT", page = "39", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "SAT encodings of general relations", page = "46", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "Consistency", page = "48", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "Efficiency", page = "54", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "Representing the domains", page = "56", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "*Dancing cells", page = "61", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "*Dynamic variable ordering heuristics", page = "65", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "*Maintaining XCC supports", page = "69", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "Performance on benchmarks", page = "73", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "*Sparse-set methods for MCC problems", page = "76", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "Tractable families of CSPs", page = "79", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "Implicational constraints", page = "80", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "Max-closed constraints", page = "82", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "CRC constraints", page = "84", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "Polymorphisms", page = "86", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "The indicator problem", page = "87", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "NP-complete families of CSPs", page = "90", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "*Polarities and clones", page = "92", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "*The dichotomy theorem", page = "96", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "*Exploiting a polymorphism", page = "99", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "*Visiting all solutions", page = "106", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "A brief history", page = "107", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "For further reading", page = "111", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" },
+  { title = "Exercises", page = "113", level = 1, evidence = "sources/registry.tsv:fasc7a.ps.gz contents p.xii-xiii" }
+]
+algorithms = [
+  { id = "pf7a:7.2.2.3:alg-D", label = "Algorithm D (Domain ﬁltering)", page = "52-53", steps = "D1, D2, D3, D4, D5, D6", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.52-53" },
+  { id = "pf7a:7.2.2.3:alg-C", label = "Algorithm C (Exact covering with colors)", page = "63-64", steps = "C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.63-64" },
+  { id = "pf7a:7.2.2.3:alg-S", label = "Algorithm S (XCC with supports)", page = "72-73", steps = "S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.72-73" },
+  { id = "pf7a:7.2.2.3:alg-N", label = "Algorithm N (Near unanimity CSP solver)", page = "102", steps = "N1, N2, N3, N4, N5", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.102" },
+  { id = "pf7a:7.2.2.3:alg-V", label = "Algorithm V (Visiting every solution to a CSP)", page = "106", steps = "V1, V2, V3, V4", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.106" },
+  { id = "pf7a:7.2.2.3:alg-Q", label = "Algorithm Q", page = "162", steps = "Q1, Q2, Q3", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.162" },
+  { id = "pf7a:7.2.2.3:alg-P", label = "Algorithm P", page = "174", steps = "P1, P2, P3, P4, P5", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.174" },
+  { id = "pf7a:7.2.2.3:alg-H", label = "Algorithm H", page = "214-215", steps = "H1, H2, H3, H4, H5, H6", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.214-215" },
+  { id = "pf7a:7.2.2.3:alg-R", label = "Algorithm R", page = "224", steps = "R1, R2, R3, R4, R5, R6, R7", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.224" },
+  { id = "pf7a:7.2.2.3:alg-G", label = "Algorithm G", page = "225", steps = "G1, G2, G3, G4, G5, G6, G7", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.225" },
+  { id = "pf7a:7.2.2.3:alg-I", label = "Algorithm I", page = "225-226", steps = "I1, I2, I3, I4, I5", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.225-226" },
+  { id = "pf7a:7.2.2.3:alg-B", label = "Algorithm B", page = "227-228", steps = "B1, B2, B3, B4, B5, B6, B7, B8, B9, B10, B11, B12, B13, B14, B15, B16", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.227-228" },
+  { id = "pf7a:7.2.2.3:alg-O", label = "Algorithm O", page = "231", steps = "O1, O2, O3, O4, O5, O6, O7, O8, O9, O10, O11, O12", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.231" },
+  { id = "pf7a:7.2.2.3:alg-E", label = "Algorithm E", page = "232", steps = "E1, E2, E3, E4, E5, E6, E7, E8, E9", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.232" },
+  { id = "pf7a:7.2.2.3:alg-A", label = "Algorithm A", page = "232", steps = "A1, A2, A3, A4, A5, A6, A7, A8", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.232" },
+  { id = "pf7a:7.2.2.3:alg-J", label = "Algorithm J", page = "233-234", steps = "J1, J2, J3, J4, J5, J6, J7, J8", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.233-234" },
+  { id = "pf7a:7.2.2.3:alg-F", label = "Algorithm F", page = "235-236", steps = "F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, F13, F14, F15, F16, F17, F18", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.235-236" },
+  { id = "pf7a:7.2.2.3:alg-M", label = "Algorithm M", page = "258", steps = "M1, M2, M3, M4, M5, M6, M7", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.258" },
+  { id = "pf7a:7.2.2.3:alg-C+", label = "Algorithm C+", page = "227", steps = "unknown", region = "answers", note = "untitled (listed in the draft's Index to Algorithms and Theorems)", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.262 (Index to Algorithms and Theorems)" },
+  { id = "pf7a:7.2.2.3:alg-O+", label = "Algorithm O+", page = "233", steps = "unknown", region = "answers", note = "untitled (listed in the draft's Index to Algorithms and Theorems)", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.262 (Index to Algorithms and Theorems)" }
+]
+programs = [
+
+]
+theorems = [
+  { id = "pf7a:7.2.2.3:lemma-O", label = "Lemma O", page = "22", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.22" },
+  { id = "pf7a:7.2.2.3:cor-E", label = "Corollary E", page = "22", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.22" },
+  { id = "pf7a:7.2.2.3:thm-S", label = "Theorem S", page = "23", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.23" },
+  { id = "pf7a:7.2.2.3:thm-H", label = "Theorem H", page = "26", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.26" },
+  { id = "pf7a:7.2.2.3:thm-M", label = "Theorem M", page = "28", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.28" },
+  { id = "pf7a:7.2.2.3:def-V", label = "Definition V", page = "50", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.50" },
+  { id = "pf7a:7.2.2.3:thm-I", label = "Theorem I", page = "80", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.80" },
+  { id = "pf7a:7.2.2.3:lemma-R", label = "Lemma R", page = "84", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.84" },
+  { id = "pf7a:7.2.2.3:thm-R", label = "Theorem R", page = "85", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.85" },
+  { id = "pf7a:7.2.2.3:thm-F", label = "Theorem F", page = "91", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.91" },
+  { id = "pf7a:7.2.2.3:thm-P", label = "Theorem P", page = "93", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.93" },
+  { id = "pf7a:7.2.2.3:thm-D", label = "Theorem D", page = "97", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.97" },
+  { id = "pf7a:7.2.2.3:lemma-N", label = "Lemma N", page = "99", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.99" },
+  { id = "pf7a:7.2.2.3:lemma-M", label = "Lemma M", page = "104", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.104" }
+]
+figures = [
+  { id = "pf7a:7.2.2.3:fig-100", page = "7", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-101", page = "9", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-102", page = "10", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-103", page = "10", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-104", page = "11", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-105", page = "17", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-106", page = "18", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-108", page = "22", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-109", page = "25", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-110", page = "27", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-111", page = "31", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-112", page = "35", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-113", page = "41", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-114", page = "45", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-115", page = "51", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-117", page = "57", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-118", page = "60", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-119", page = "80", region = "front" },
+  { id = "pf7a:7.2.2.3:fig-120", page = "104", region = "front" }
+]
+tables = [
+  { id = "pf7a:7.2.2.3:table-1", page = "12" },
+  { id = "pf7a:7.2.2.3:table-2", page = "40" },
+  { id = "pf7a:7.2.2.3:table-3", page = "61" }
+]
+exercises = { count = 486, ranges = ["1-486"], numbering_gaps = 0, recommended = 146, research_level = ["37 [HM46]", "48 [M46]", "66 [HM46]", "81 [46]", "84 [46]", "96 [46]", "97 [40]", "106 [HM46]", "119 [M46]", "134 [41]", "138 [46]", "147 [46]", "206 [40]", "208 [40]", "227 [40]", "231 [M46]", "233 [40]", "278 [M41]", "281 [HM41]", "296 [HM40]", "297 [41]", "352 [41]", "383 [40]", "428 [HM40]", "474 [M48]", "476 [M46]", "486 [40]"], sidecar = "inventory/units/pf7a/7.2.2.3.exercises.tsv" }
+defines = []  # existing concept records named by Knuth's identifier of an algorithm printed here
+uses = []  # not yet linked
+cross_refs = ["algorithm 2.3.3E", "algorithm 4.6.2N", "algorithm 5.2.2Q", "algorithm 5.2.5R", "algorithm 5.2D", "algorithm 7.1.1C", "algorithm 7.2.1.6W", "algorithm 7.2.2.1C", "algorithm 7.2.2.1M", "algorithm 7.2.2.1P", "algorithm 7.2.2.1X", "algorithm 7.2.2.2C", "algorithm 7.2.2.2C'", "algorithm 7.2.2.2L", "algorithm 7.2.2.2S", "algorithm 7.2.2.2W", "algorithm 7.2.2B", "algorithm 7.2.2E", "algorithm 7.2.2W", "algorithm 7.4.1.2T", "algorithm 7.5.1H", "section 2.2.5", "section 2.3.2", "section 4.7", "section 5.1.1", "section 5.4.2", "section 6.3", "section 7.1.1", "section 7.1.3", "section 7.2.1.1", "section 7.2.1.5", "section 7.2.2", "section 7.2.2.1", "section 7.2.2.2", "section 7.2.2.4", "section 7.2.2.5", "section 7.2.3", "section 7.4.1.1", "section 7.4.1.2", "section 7.5.1", "section 7.5.5", "section 7.7", "theorem 2.3.4.1A", "theorem 7.1.1H", "theorem 7.1.1P", "theorem 7.1.1Q", "theorem 7.2.2.2B", "theorem 7.2.2.2F", "theorem 7.2.2.2R", "theorem 7.4.1.2S", "theorem 7.4.1.2T", "theorem 7.5.1H", "theorem 7.5.1K"]
+toc_locates = [{ section = "7", at = "4A.1" }, { section = "7.2", at = "4A.281" }, { section = "7.2.1", at = "4A.281" }, { section = "7.2.2", at = "4B.30" }, { section = "7.2.2.1", at = "4B.65" }, { section = "7.2.2.2", at = "4B.185" }]  # from this work's contents page (p.xii-xiii); '0' is Knuth's placeholder
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc7a.ps.gz", "rendering and extraction method: research/inventory/prefascicles-5-7/LOG.md"]
+notes = """Located from the freely available alpha-test pre-fascicle on Knuth's site; every page is this draft's own pagination, not the published fascicle's. Algorithms stated inside exercises or answers carry region and are located by their step lists; titles are recorded only where Knuth prints one."""

@@ -1,0 +1,359 @@
+[
+ {
+  "label": "X",
+  "first_page": "5",
+  "last_page": "5",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Enter level l",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Choose i",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Cover i",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Try xl",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Try again",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Backtrack",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Leave level l",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "C",
+  "first_page": "26",
+  "last_page": "26",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Enter level l",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Choose i",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Cover i",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Try xl",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Try again",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Backtrack",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Leave level l",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "M",
+  "first_page": "33",
+  "last_page": "34",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Enter level l",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Choose i",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Prepare to branch on i",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Possibly tweak xl",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Try xl",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Try again",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Restore i",
+    "star": false
+   },
+   {
+    "n": 9,
+    "name": "Leave level l",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "P",
+  "first_page": "46",
+  "last_page": "46",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Begin a round",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Is item i active?",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Cover i",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Try x",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Try again",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Remove item i",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Loop on i",
+    "star": false
+   },
+   {
+    "n": 9,
+    "name": "Collapse",
+    "star": false
+   },
+   {
+    "n": 10,
+    "name": "Finish",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "Z",
+  "first_page": "56",
+  "last_page": "56",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Enter level l",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Choose i",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Cover i",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Try xl",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Try again",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Backtrack",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Leave level l",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "N",
+  "first_page": "64",
+  "last_page": "64",
+  "region": "exercises",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Done?",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Append rk where possible",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Loop on k",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "I",
+  "first_page": "121",
+  "last_page": "121",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Read the ﬁrst line",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Finish the horizontal list",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Prepare for options",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Read an option",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Finish an option",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "G",
+  "first_page": "127",
+  "last_page": "127",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Try for qn ≤ n",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Found?",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Make qn > n",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Make qn ≤ n",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ }
+]

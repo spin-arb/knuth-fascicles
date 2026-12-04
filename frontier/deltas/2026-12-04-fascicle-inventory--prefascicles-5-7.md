@@ -1,0 +1,12 @@
+claim: fascicle-inventory--prefascicles-5-7
+by: claude-code
+outcome: done
+evidence: branch inventory/prefascicles-5-7; research/inventory/prefascicles-5-7/{README.md,LOG.md,findings.tsv,data/,tools/}; inventory/units/{pf5a,pf5b,pf5c,pf6a,pf7a}/; sources/registry.tsv (5 pins)
+
+**What was asked:** the fascicles 0-7 were recorded as not freely available; Knuth's site still serves their alpha-test drafts. Pin and inventory 5a, 5b, 5c, 6a, 7a (drafts of MPR and 7.2.2-7.2.2.3) section by section.
+**What I found:** five drafts, all complete in their own pagination: pf5a MPR (pp.1-12, 5 run-in subsections, 131 exercises, no named algorithms), pf5b 7.2.2 (1-27, 14 subsections, 8 algorithms incl. B* and two in answers, Theorem/Corollary E, 79 exercises), pf5c 7.2.2.1 (1-60, 19 subsections, X C M P Z plus N/I/G in exercises/answers and variants X$ C$ M$ P+, 3 theorem-like items, 450 exercises), pf6a 7.2.2.2 (1-132, 17 contents parts + 33 run-in headings, 22 algorithms, 16 theorem-like items, Program P', 526 exercises), pf7a 7.2.2.3 (1-112, 34 subsections, 20 algorithms, 14 theorem-like items, 486 exercises) plus preface foretastes of 7.4.1.2 and 7.5.1. Every main-text item in 6a/7a matches the drafts' own Index to Algorithms and Theorems; 6a's Algorithm Y is printed but missing from that index. Preface research lists equal the 46+ ratings exactly. Knuth also serves 0a-4b, 8b, 9c and names a pre-fascicle 12a (unpinned).
+**What changed:** 7 unit records and 5 exercise sidecars; 5 registry pins; surface rows pf5a-pf7a added, v4f5-v4f7 state notes the drafts; five tools (PostScript bold-run reader, run-in heading locator, step-block locator, word-level exercise-head scanner, record builder) plus an accuracy checker; 12 findings.
+**What's next:** concept records for 7.2.2.1/7.2.2.2 algorithms still say their location is unknown (now located in draft pagination); pin and inventory pre-fascicles 0a-4b (4A material), 8b, 9c, 12a; test draft-to-print correspondence with the v4f5-v4f7 errata page keys.
+**Caveats:** draft pagination only; incorporated_into (v4f5/v4f6/v4f7) is provisional. 6a/7a text needs a glyph-name repair of a derived copy (documented). Algorithms stated in answers have no titles unless Knuth prints one; 4 in 6a and 2 in 7a come from the index without step lists.
+**Incidents:** none
+**Utility:** 3 | the whole of 7.2.2-7.2.2.3 (the core of Volume 4B and Fascicle 7) now has located, checked unit records, and a much larger free source base is identified.
