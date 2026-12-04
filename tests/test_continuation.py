@@ -1012,6 +1012,13 @@ class TestContinuationHardening(unittest.TestCase):
                 cont.GitRefStore = lambda repo=work, remote="origin": orig_cls(
                     repo=work, remote=remote
                 )
+                # Hermetic: this test covers --hours bounds and manual resume, not quiet/drain
+                # (covered elsewhere). Pin the rest state open instead of reading the real
+                # checkout's origin/master, which need not carry a frontier (knuth-fascicles'
+                # installing PR did not).
+                orig_frontier = cont._frontier
+                cont._frontier = lambda: type("OpenRest", (), {
+                    "rest_state": staticmethod(lambda: ("open", None, ""))})
                 try:
                     import io
                     from contextlib import redirect_stderr, redirect_stdout
@@ -1022,6 +1029,7 @@ class TestContinuationHardening(unittest.TestCase):
                     return rc, out.getvalue(), err.getvalue()
                 finally:
                     cont.GitRefStore = orig_cls
+                    cont._frontier = orig_frontier
 
             rc_neg, _, err_neg = run_cli(
                 "resume", "good--ci", "--session", "s1", "--by", "peer", "--hours", "-5", "--manual"

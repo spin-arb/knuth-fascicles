@@ -7616,8 +7616,6 @@ class TestBlogCardAdmissionShaped(unittest.TestCase):
         self.assertIn("pending consolidation PR #81", str(cm.exception))
 
 
-if __name__ == "__main__":
-    unittest.main()
 
 
 class TestConfigValidation(unittest.TestCase):
@@ -8721,3 +8719,7 @@ def _load_conditions_module():
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod
+
+
+if __name__ == "__main__":
+    unittest.main()

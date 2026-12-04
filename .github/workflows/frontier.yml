@@ -35,15 +35,50 @@ jobs:
         with:
           python-version: "3.13"
       - run: python3 frontier/tools/frontier.py check --pr-event "$GITHUB_EVENT_PATH"
-      - name: Frontier regression tests when the mechanism changes
+
+  # The regression suites, when the mechanism changes. The two long suites run as parallel
+  # shards (tests/shard.py deals every test to exactly one shard; tests/test_shards.py keeps this
+  # matrix covering every suite), so wall time is the slowest shard, not the sum. Every test runs.
+  suites:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { suite: frontier, shard: 0, of: 4 }
+          - { suite: frontier, shard: 1, of: 4 }
+          - { suite: frontier, shard: 2, of: 4 }
+          - { suite: frontier, shard: 3, of: 4 }
+          - { suite: swarm, shard: 0, of: 2 }
+          - { suite: swarm, shard: 1, of: 2 }
+          - { suite: rest, shard: 0, of: 1 }
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - run: git fetch --no-tags origin +refs/heads/master:refs/remotes/origin/master
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: ${{ matrix.suite }} ${{ matrix.shard }}/${{ matrix.of }}
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          SUITE: ${{ matrix.suite }}
+          SHARD: ${{ matrix.shard }}
+          OF: ${{ matrix.of }}
         run: |
           set -euo pipefail
-          for t in frontier swarm continuation pressure_relief convergence ledger ci_checks experiment_lifecycle workstation_receipts transfer; do
-            if ! git diff --quiet "$BASE_SHA" HEAD -- frontier/tools/ frontier/config.toml frontier/flux/ frontier/convergence/ "tests/test_$t.py" .github/workflows/frontier.yml; then
-              python3 "tests/test_$t.py"
-            fi
+          git config --global user.name "Frontier CI"
+          git config --global user.email "frontier-ci@example.invalid"
+          MECH="frontier/tools/ frontier/config.toml frontier/flux/ frontier/convergence/ tests/shard.py .github/workflows/frontier.yml"
+          changed() { ! git diff --quiet "$BASE_SHA" HEAD -- $MECH "$@"; }
+          if [ "$SUITE" != rest ]; then
+            if changed "tests/test_$SUITE.py"; then python3 tests/shard.py "$SUITE" "$SHARD" "$OF"; else echo "test_$SUITE: inputs unchanged"; fi
+            exit 0
+          fi
+          for t in continuation pressure_relief convergence ledger ci_checks experiment_lifecycle workstation_receipts transfer shards; do
+            if changed "tests/test_$t.py"; then python3 "tests/test_$t.py"; fi
           done
           if ! git diff --quiet "$BASE_SHA" HEAD -- .github/coordination/ .github/workflows/frontier.yml; then
             (cd .github/coordination && python3 -m unittest test_coord)
