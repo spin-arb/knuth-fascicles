@@ -13,6 +13,40 @@ Given a coroutine that outputs an m-ary de Bruijn cycle of length m^n, a corouti
 - **Record**: `algorithm-7-2-1-1r` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/algorithm-7-2-1-1r.toml))
 - **Type**: algorithm
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), p. 24 (draft pagination); observed): Input: a coroutine f() emitting, repeatedly, the digits of an m-ary de Bruijn cycle of order n that begins with n zeros (n \>= 2). Output: a coroutine emitting an m-ary de Bruijn cycle of order n+1, again beginning with n+1 zeros, so R can be stacked. Private state x (initially 0), y, t; t's initial value is never read before being set.
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.24 Algorithm R; initial-t remark from execution by [`research/inventory/debruijn-operative-readback/tools/readback.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/debruijn-operative-readback/tools/readback.py)
+
+### How it works
+
+- **method** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), p. 24 (draft pagination); observed): Idea: treat f's digits y as the differences of the new cycle: emit x, take the next y, set x = (x + y) mod m (a modular m-ary Gray-code integration, exercise 78). Bookkeeping: t counts the current run of consecutive y = 1; when the run reaches length n while x != 0, that y is skipped (fetch another y without changing x); while x != 0 and t \>= n the output step reuses the current y without invoking f. In effect the difference sequence is b = a^m 1^m with a the base cycle less one 1 (answer 93), lengthening m^n to m^(n+1).
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.24 steps R1-R5 (outline in own words); answer 93 p.58; relations lost in text extraction confirmed on the page image
+
+### Results
+
+- **proof** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1, answers](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/exercises/), p. 58 (draft pagination); observed): Proof idea (answer 93): an (n+1)-window x0...xn of the output determines its n differences y_j = (x_(j+1) - x_j) mod m, which occur in b at m positions k spaced (m^n - 1) apart (or, for 1^n, in a special range); the m choices give m different x0 because the digit sum of a is m-1 (mod m) when n \>= 2, so every (n+1)-tuple occurs exactly once.
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.58 answer 93
+
+### Examples
+
+- **example** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), p. 24 (draft pagination); observed): m = 3, n = 2, f emitting the 9-cycle 001102122 (57): the outputs x begin 000110102220120020211122121, a 27-cycle; the printed y and t traces are 001021220011110212200102122 and 001001000012340010000100100.
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.24 (57); x reproduced by [`research/inventory/debruijn-operative-readback/tools/readback.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/debruijn-operative-readback/tools/readback.py)
+
+### Limitations
+
+- **limitation** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1, answers](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/exercises/), p. 58 (draft pagination); observed): Requires n \>= 2; for n = 1 it also works exactly when m mod 4 != 2 (answer 93), e.g. fails for m = 2, 6, 10.
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.58 answer 93; boundary checked for m=2..10 by [`research/inventory/debruijn-operative-readback/tools/readback.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/debruijn-operative-readback/tools/readback.py)
+
+### History
+
+- **history** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), p. 25 (draft pagination); observed): Binary case: A. Lempel, IEEE Trans. C-19 (1970), 1204-1209.
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.25
+
 ## Where it is treated
 
 | How | Section |

@@ -14,6 +14,38 @@ Definition P: a nonempty string lexicographically smaller than each of its prope
 - **Type**: mathematical-object
 - **Aliases**: Lyndon word, standard sequence
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), p. 25 (draft pagination); observed): Strings over a linearly ordered alphabet, compared lexicographically (a proper prefix is smaller than the whole). A string is prime iff it is nonempty and strictly smaller than every proper suffix. Example: 01101 is not prime (01 is smaller), 01102 is. Same objects as Lyndon's 'standard sequences' (Lyndon words).
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.25-26
+- **definition** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), p. 26 (draft pagination); observed): n-extension of a nonempty string l with |l| = k: the first n letters of l l l ..., i.e. l^(floor(n/k)) followed by the prefix of l of length n mod k (10-extension of 123 is 1231231231). Definition Q: a preprime string is a nonempty prefix of some prime (over some alphabet).
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.26
+
+### How it works
+
+- **method** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1, answers](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/exercises/), p. 62 (draft pagination); observed): Finding the first prime factor in one left-to-right pass (Duval 1983, answer 106 steps B4-B5): keep j = length of the current candidate prime and scan k = 2, 3, ...; compare a_k with a_(k-j): if a_(k-j) \> a_k stop (a1...a_(k-1) is the (k-1)-extension of the prime a1...aj); if a_(k-j) \< a_k set j = k (the whole prefix so far is prime); if equal, continue. Repeating on the remainder after removing the floor((k-1)/j) copies of the prime yields the full nonincreasing factorization in linear time.
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.62 answer 106; exercised on all ternary 7-strings and ex.101(e) by [`research/inventory/debruijn-operative-readback/tools/readback.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/debruijn-operative-readback/tools/readback.py)
+
+### Results
+
+- **theorem** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), p. 26 (draft pagination); observed): Theorem P (Chen-Fox-Lyndon 1958): a nonempty string strictly smaller than all of its nontrivial cyclic shifts is prime. Proof idea: if l = ab with a, b nonempty and b \<= l \< ba, then l = b g with g \< a of the same length as a; then also l \< gb would force g \< a \< ab \< gb, impossible for equal-length g, a.
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.26
+- **theorem** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), p. 37 (draft pagination); observed): Unique factorization (exercise 101): if l and l' are prime and l \< l', then l l' is prime; hence every string factors as l1 l2 ... lt with each lj prime and l1 \>= l2 \>= ... \>= lt, and the factorization is unique, since lt must be the lexicographically smallest nonempty suffix. l1 is the longest prime prefix (101(d), true). Example 101(e): the 40 digits 3141592653589793238462643383279502884197 factor as 3 | 1415926535897932384626433832795 | 02884197.
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.37 ex.101, answer p.61; example reproduced by [`research/inventory/debruijn-operative-readback/tools/readback.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/debruijn-operative-readback/tools/readback.py)
+- **theorem** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), p. 26 (draft pagination); observed): Theorem Q: a string of length n \> 0 is preprime iff it is the n-extension of a prime of length k \<= n, and that prime is unique; so preprimes of length n correspond one-to-one to primes of length \<= n. Proof route (exercise 105): (a) raising the last letter of a preprime gives a prime; (b) a preprime is the n-extension of its first prime factor l1 (exercise 101); (c) uniqueness, since two such primes would force a contradiction in lexicographic order.
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.26 Thm Q; ex.105 p.38, answer p.61
+- **formula** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), p. 26 (draft pagination); observed): Counting: every length-n string and its cyclic shifts form a class of d distinct strings, d | n, whose least period block is exactly one prime of length d; hence sum over d|n of d\*L_m(d) = m^n (59), and by Moebius inversion L_m(n) = (1/n) sum over d|n of mu(d) m^(n/d) (60). Equivalent generating-function form from unique factorization: 1/(1 - m z) = prod over n\>=1 of (1 - z^n)^(-L_m(n)) (answer 102). Special case n = p prime gives m + p L_m(p) = m^p, i.e. Fermat's m^p = m (mod p) (answer 103).
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.26 eqs.(59),(60); answers 102-103 p.61; checked by [`research/inventory/debruijn-operative-readback/tools/readback.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/debruijn-operative-readback/tools/readback.py)
+
+### Cost and measurements
+
+- **data** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1, answers](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/exercises/), p. 61 (draft pagination); observed): Exercise 104: of the 5757 five-letter Stanford GraphBase words, 1274 are prime and 4483 are not; the smallest nonprime is abaca and the largest prime rutty.
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.61 answer 104
+
 ## Where it is treated
 
 | How | Section |

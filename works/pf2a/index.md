@@ -28,6 +28,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 
 ## Concepts recorded here
 
+- [Algorithm 7.2.1.1A (Almost-linear bit-shift generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1a/)
 - [Algorithm 7.2.1.1D (Doubly recursive de Bruijn cycle generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1d/)
 - [Algorithm 7.2.1.1F (Prime and preprime string generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1f/)
 - [Algorithm 7.2.1.1G (Gray binary generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1g/)
@@ -36,6 +37,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [Algorithm 7.2.1.1L (Loopless Gray binary generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1l/)
 - [Algorithm 7.2.1.1M (Mixed-radix generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1m/)
 - [Algorithm 7.2.1.1R (Recursive de Bruijn cycle generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1r/)
+- [Algorithm 7.2.1.1S (Generic shift register generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1s/)
 - [Balanced Gray cycle](https://spin-arb.github.io/knuth-fascicles/concepts/balanced-gray-code/)
 - [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/)
 - [Focus pointers](https://spin-arb.github.io/knuth-fascicles/concepts/focus-pointers/)

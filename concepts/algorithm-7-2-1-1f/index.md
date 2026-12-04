@@ -14,6 +14,34 @@ Visits all m-ary preprime strings of length n in lexicographic order, identifyin
 - **Type**: algorithm
 - **Aliases**: Fredricksen-Maiorana algorithm
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), p. 27 (draft pagination); observed): Input m \>= 2 and n \>= 1. Visits every m-ary n-tuple a1...an that is preprime, in increasing lexicographic order, each with the index j such that a1...an is the n-extension of the prime a1...aj (Theorem Q); the primes a1...aj visited are exactly all m-ary primes of length \<= n, in increasing order. Count visited: P_m(n) = L_m(1) + ... + L_m(n) (answer 107).
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.27; answer 107 p.62
+
+### How it works
+
+- **method** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), p. 27 (draft pagination); observed): Start from the all-zero n-tuple with j = 1 (a sentinel a0 below every digit stops the scan). After each visit: scan from the right for the last position j with a_j \< m-1; if none, stop; otherwise increase a_j by one (a1...aj is now prime, exercise 105(a)) and refill positions j+1..n periodically by a_k = a_(k-j), giving the n-extension of the new prime. Theorem Q guarantees the result is the next preprime.
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.27 steps F1-F5 (outline in own words); executed by [`research/inventory/debruijn-operative-readback/tools/readback.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/debruijn-operative-readback/tools/readback.py)
+- **method** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1, answers](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/exercises/), p. 62 (draft pagination); observed): Decreasing order (exercise 106, answer steps B1-B5; renamed E1-E5 by err4f2.textxt:110): start from (m-1)...(m-1) with j = 1; after each visit stop if a_j = 0, else decrease a_j by one, set every later position to m-1, and recompute j as the length of the first prime factor by Duval's scan (see prime-string). It visits Algorithm F's (string, j) pairs in exactly reverse order.
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.62 answer 106; reverse order checked for m=2..4, n=1..6 by [`research/inventory/debruijn-operative-readback/tools/readback.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/debruijn-operative-readback/tools/readback.py)
+- **invariant** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), p. 27 (draft pagination); observed): At every visit a1...aj is prime and a1...an is its n-extension; the visited strings increase strictly. After a1 rises from 0 to 1 the remainder of the run is the (m-1)-ary run shifted up by 1 in every position.
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.27
+
+### Cost and measurements
+
+- **cost** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), p. 28 (draft pagination); observed): Ruskey-Savage-Wang (1992), exercise 107: P_m(n) ~ m^(n+1)/((m-1)n); the work is dominated by the scans in F3 and the refill in F5, n-j per visit, average about 1/(m-1); total about m^(n+1)/((m-1)^2 n), so producing the de Bruijn cycle (62) costs O(m^n), less than outputting its m^n digits.
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.28; answer 107 p.62
+
+### Examples
+
+- **example** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), p. 27 (draft pagination); observed): m = 3, n = 4: 32 preprimes are visited (61), starting 0000 (j=1), 0001 (j=4), 0002 (j=4), 0010 (j=3), 0011 (j=4), 0012 (j=4), ...; the table in (61) is printed column-major, with the prime prefix marked.
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.27 (61); reproduced by [`research/inventory/debruijn-operative-readback/tools/readback.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/debruijn-operative-readback/tools/readback.py)
+
 ## Where it is treated
 
 | How | Section |
