@@ -1,15 +1,15 @@
 {
-  "archived": null,
+  "archived": 0,
   "attempts": 0,
-  "blocked": null,
+  "blocked": 0,
   "custodian": "8e01aa3313f5dacd",
   "custody_deadline": "2026-12-04T17:22:57Z",
   "mode": "swarm",
-  "reason": "started",
+  "reason": "pref swarm 1 (owner bound 1 < target 8): shared preference: expose the concept records' structured mathematical content on the public reference website (owner instruction recorded verbatim in #27, public-site reopened); 1 native sibling created, 0 refusals; custody check armed ~5 min; deadline 17:23Z",
   "requested": 1,
-  "started": null,
+  "started": 1,
   "started_at": "2026-12-04T15:22:57Z",
-  "state": "launching",
-  "unarchived": null,
-  "updated_at": "2026-12-04T15:22:57Z"
+  "state": "active",
+  "unarchived": 1,
+  "updated_at": "2026-12-04T15:24:08Z"
 }
