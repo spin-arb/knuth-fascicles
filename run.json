@@ -1,15 +1,15 @@
 {
-  "archived": 1,
+  "archived": 3,
   "attempts": 0,
   "blocked": 0,
   "custodian": "56bde996ab1d778b",
   "custody_deadline": "2026-12-04T17:27:22Z",
   "mode": "swarm",
-  "reason": "15:53Z sweep: 865797-1 natively archived (completed; #22 integrated, 7.2.2.2 SAT pp.27-77 condensed as 32 records in #34; hold released; unpushed_work false); 2 running (7.2.1.6 trees PR #35 in CI; 7.1.4 BDDs); native archives=1; verified terminal retirements=0; outstanding custody=2; next check armed ~5 min; deadline 17:27Z",
+  "reason": "pref swarm 3 complete: #22 integrated; 7.2.2.2 SAT pp.27-77 32 records (#34); 7.2.1.6 trees 40 records (#35) + Algorithm S operative, readback 61/61 (#38); 7.1.4 BDDs 45 records, 51 values recomputed, 9 err4f1 corrections (#36); all peer holds released, unpushed_work false; incidents none; native archives=3; verified terminal retirements=0; outstanding custody=0; closed 16:00Z before 17:27Z deadline",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-04T15:27:22Z",
-  "state": "active",
-  "unarchived": 2,
-  "updated_at": "2026-12-04T15:53:00Z"
+  "state": "stopped",
+  "unarchived": 0,
+  "updated_at": "2026-12-04T16:00:04Z"
 }
