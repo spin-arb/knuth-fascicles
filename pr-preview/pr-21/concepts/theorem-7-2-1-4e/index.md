@@ -1,0 +1,38 @@
+# Theorem 7.2.1.4E (Erdos-Lehner distribution of the number of parts)
+
+> With C = pi/sqrt(6), the fraction of partitions of n with at most m = sqrt(n) ln n/(2C) + x sqrt(n) parts tends to the double-exponential distribution F(x) = exp(-e^(-Cx)/C); so almost all partitions have about sqrt(n) ln n/(2C) parts (equivalently, largest part). Discovered by P. Erdos and J. Lehne
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-21/concepts/theorem-7-2-1-4e/
+
+Concept `theorem-7-2-1-4e`, type theorem.
+
+# Theorem 7.2.1.4E (Erdos-Lehner distribution of the number of parts)
+
+With C = pi/sqrt(6), the fraction of partitions of n with at most m = sqrt(n) ln n/(2C) + x sqrt(n) parts tends to the double-exponential distribution F(x) = exp(-e^(-Cx)/C); so almost all partitions have about sqrt(n) ln n/(2C) parts (equivalently, largest part). Discovered by P. Erdos and J. Lehner (1941); proved by inclusion-exclusion with bracketing partial sums (pf3b pp.10-11, Fig. 29).
+
+- **Record**: `theorem-7-2-1-4e` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/theorem-7-2-1-4e.toml))
+- **Type**: theorem
+- **Aliases**: Erdos-Lehner theorem
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-21/works/pf3b/7.2.1.4/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Partitions of n into m parts](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-21/concepts/partition-into-m-parts/) | (observed) | pf3b pp.9-10 |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-21/classifications/msc2020/) | [`05A16`](https://zbmath.org/classification/?q=cc%3A05A16) | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-21/classifications/msc2020/) | [`11P82`](https://zbmath.org/classification/?q=cc%3A11P82) | related | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
