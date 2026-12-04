@@ -143,3 +143,27 @@ mechanisms likewise.
 
 Re-checks: build.py checks pass; validate.py 0 problems; accuracy_check.py seed 20261204
 25/25 (population 324), whole population 323/324 automatically with the same Algorithm Z artifact.
+
+### Attempt 5 (~15:52-16:05Z by the session clock): Algorithm S made operative
+
+PR #35 merged (squash 5d4710f2) with Algorithm S listed as not operative from the records alone.
+Same lease, follow-up branch `claude/pf4a-trees-operative`. Re-read steps S1-S9 and the arc
+representation on page images of pp.24-25 and answers 92-96 (pp.67-68), then added six statements
+to `algorithm-7-2-1-6s`: the arc representation with the (48) example, and the state, descend
+(contraction), visit-and-ascend (uncontraction), delete-or-backtrack and initial-tree/bridge-test
+phases, organised by role in our own words rather than step by step. 183 content statements.
+
+Readback: `tools/readback.py` gained an Algorithm S written from those statements. On graph (48)
+(built both from an edge list and from the arc table printed on p.24), K4, K5, C10, P10, the 3x3
+and 4x4 grids and a multigraph with a doubled edge it visits exactly the known number of spanning
+trees (8, 16, 125, 10, 1, 192, 100352, 5; brute force agrees up to 9 vertices; 100352 is Table 5's
+4x4 grid count), consecutive trees share n-2 edges (revolving door), and the arc structure is
+exactly restored at termination (answer 93). On the printed table of (48) the order is prt, prs,
+qrs, qrt, qst, pqt, pqs, pst; the text's list pqs, pqt, pts, ptr, prs, rsq, rqt, qts illustrates
+Smith's recursion from the near tree {p,q} ("might be"), not Algorithm S's run from a depth-first
+tree, so the two are not expected to agree. 61/61 checks; reader guesses now 7 (arc numbering and
+list order for S, the outline-level DFS of answer 94, set comparison of trees). The reader read the
+pages again while writing the statements, so this is not an independent readback.
+
+Re-checks: build.py checks pass (only algorithm-7-2-1-6s.toml changed); validate.py 0 problems;
+accuracy_check.py seed 20261204 25/25.
