@@ -1,0 +1,19 @@
+id = "progress-report"
+label = "Progress reports and the completion estimate of a backtrack search"
+aliases = ["progress report", "completion ratio", "ratio of completion"]
+type = "technique"
+summary = """Mechanism (pf5c p.9). Amend step X2: on entering a node, if accumulated time T (in mems) has passed a threshold Theta, initially Delta, print a report and set Theta <- Theta + Delta (Delta = infinity: never; Delta = 0: every node). Knuth uses Delta = 10 G-mems. The long form lists, per level, the option being tried as 'k of t' (exercise 12 prints an option from any of its nodes); the short form prints one line of two-character codes, one per level (branch k of t), so the position in the tree reads like an odometer.
+
+Completion estimate. At level l, trying choice c_k of t_k at each level k <= l, the fraction of the tree already examined is estimated as (c_0 - 1)/t_0 + (c_1 - 1)/(t_0 t_1) + ... + (c_l - 1)/(t_0 t_1 ... t_l) + 1/(2 t_0 t_1 ... t_l), i.e. the tree is assumed uniform below each node. Example: the 16 queens run reports .19048, .43074, .68205, .90370 at 10, 20, 30, 40 G-mems and finishes at about 45.6 G-mems (p.9).
+
+Relation. A cheap, deterministic progress gauge, distinct from the Monte Carlo cost estimates of Section 7.2.2 (Algorithm 7.2.2E), which sample random paths before searching."""
+defined_in = ["pf5c:7.2.2.1"]
+occurs_in = []
+relations = [
+  { rel = "applied-to", to = "backtracking", standing = "observed", evidence = "pf5c:7.2.2.1 p.9 (sources/registry.tsv:fasc5c.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

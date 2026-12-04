@@ -1,0 +1,9 @@
+SELECT ?item ?itemLabel ?desc ?rev ?mod ?enwiki ?msc ?oeis ?ccs WHERE {
+  { VALUES ?item { wd:Q44914 wd:Q138865 wd:Q247406 wd:Q388260 wd:Q1144819 wd:Q1317394 wd:Q1759539 wd:Q6424025 wd:Q17018254 } }
+  UNION { ?a schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?t . VALUES ?t { "Dancing links"@en "DLX"@en "Dancing Links (algorithm)"@en "Mathematics of Sudoku"@en "Jigsaw sudoku"@en "Gerechte design"@en "Eight queens puzzle"@en "Langford pairing"@en } }
+  ?item schema:version ?rev ; schema:dateModified ?mod .
+  OPTIONAL { ?item schema:description ?desc FILTER(lang(?desc)="en") }
+  OPTIONAL { ?e schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?enwiki }
+  OPTIONAL { ?item wdt:P3285 ?msc } OPTIONAL { ?item wdt:P829 ?oeis } OPTIONAL { ?item wdt:P2179 ?ccs }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

@@ -1,0 +1,24 @@
+id = "polycube"
+label = "Polycubes (and the Soma cube)"
+aliases = ["monocube", "dicube", "tricube", "tetracube", "pentacube", "Soma cube", "Soma pieces"]
+type = "mathematical-object"
+summary = """Definition (pf5c p.18). A polycube is a solid made of one or more unit cubes ('cubies') joined face to face; Knuth avoids 'n-cube' for an n-cubie piece. From four cubies on, a piece can differ from its mirror image (chiral, Kelvin's 1893 word) and cannot be flipped in 3D, so placements use the 24 rotations only (generated as in exercise 324). Cuboids (l x m x n bricks) are the simplest polycubes.
+
+Soma (pp.18-19, 21-22). Piet Hein's seven smallest non-cuboid polycubes (bent tricube; ell, tee, skew, L-twist, R-twist and claw tetracubes; the twists are chiral) pack a 3 x 3 x 3 cube. Exact cover: 34 items (7 pieces, 27 cubies 000..222), 688 options; Algorithm X finds all 11,520 solutions in 407 M-mems. Fixing the ell piece's orientation (six placements, removing 138 options) leaves the 480 canonical solutions (240 mirror pairs) in 20 M-mems. Factoring by vertex/edge/face/centre cubie counts and a black/white colouring removes 200 options; adding 13 primary items and 6 options to encode which five pieces take their maximum corners gives 108 M-mems for 11,520 solutions; with further symmetry restrictions, 455 options give the 240 essentially distinct solutions in 2 M-mems (Guy, Guy and Conway 1961, as in Winning Ways). Cuboid packing: six 1 x 2 x 2 bricks fit a 3 x 3 x 3 box essentially uniquely, one per face (p.21)."""
+defined_in = ["pf5c:7.2.2.1"]
+occurs_in = []
+relations = [
+  { rel = "exemplifies", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 pp.18-22 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "attributed-to", to = "person:piet-hein", standing = "observed", evidence = "pf5c:7.2.2.1 pp.18-19 (sources/registry.tsv:fasc5c.ps.gz): Soma, 1933; UK patent 420,349 (1934)" }
+]
+facets = [
+  { scheme = "oeis", code = "A000162", match = "relatedMatch", standing = "observed", evidence = "oeis.org entry JSON fetched 2026-12-04: 'Number of 3-dimensional polyominoes (or polycubes) with n cells', data 1, 1, 2, 8, 29, ...; chiral pairs counted separately, consistent with p.18" },
+  { scheme = "msc2020", code = "05B50", match = "broadMatch", standing = "provisional", evidence = "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "msc2020", code = "52C22", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Tilings in n dimensions (aspects of discrete geometry)' verified in the pinned MSC_2020.csv; placement is a classification judgement" },
+  { scheme = "wikidata", code = "Q1317394", match = "exactMatch", standing = "observed", evidence = "Wikidata Q1317394 rev 2563908534 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'polycube', description 'shape made from cubes joined together'" },
+  { scheme = "wikipedia", code = "en:Polycube", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink 'Polycube' of Wikidata Q1317394 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))" },
+  { scheme = "wikidata", code = "Q138865", match = "narrowMatch", standing = "observed", evidence = "Wikidata Q138865 rev 2505894162 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'Soma cube', description 'mechanical puzzle'; the Soma cube is treated within this record" },
+  { scheme = "wikipedia", code = "en:Soma_cube", match = "narrowMatch", standing = "observed", evidence = "enwiki sitelink 'Soma cube' of Wikidata Q138865 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: person:piet-hein

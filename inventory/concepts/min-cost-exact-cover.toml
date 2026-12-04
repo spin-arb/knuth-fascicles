@@ -1,0 +1,20 @@
+id = "min-cost-exact-cover"
+label = "Minimum-cost exact cover (and min-cost XCC)"
+aliases = ["min-cost exact cover", "weighted exact cover", "set partitioning problem (operations research)"]
+type = "problem"
+summary = """Contract (pf5c pp.47-49). Every option of an XC or XCC problem has a nonnegative (integer, for the algorithms) cost; find a solution of minimum total cost, or more generally K solutions of least cost (ties counted). Encodings turn objectives into additive option costs: a product of primes becomes a sum of floor(C ln p) (p.49); a graph partition minimising cut edges uses each part's exterior cost, since every cut edge is counted twice (p.50); balancing populations uses cost x^2 per part, minimising the sum of squared deviations when the number of parts is fixed (p.52).
+
+Facts used by the solvers. If every option containing primary item p costs at least c, subtracting c from all of them leaves the set of optimal solutions unchanged, because p is covered exactly once (a 'cover charge', p.54). With item lists sorted by cost, any extension of a partial solution costs at least the partial cost plus the cheapest remaining option of each still-active primary item when each option has exactly one primary item (p.54).
+
+History (p.59). The first exact cover programs (J. F. Pierce, Management Science 1968; R. S. Garfinkel and G. L. Nemhauser, Operations Research 1969) already sought minimum-cost covers; operations research writes items as rows and options as columns. Solvers here: Algorithms 7.2.2.1X$ and C$; an M$ for multiplicities is called for (p.60)."""
+defined_in = ["pf5c:7.2.2.1"]
+occurs_in = []
+relations = [
+  { rel = "generalises", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.47 (sources/registry.tsv:fasc5c.ps.gz): costs added to options" }
+]
+facets = [
+  { scheme = "msc2020", code = "90C27", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "msc2020", code = "90C09", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean programming' verified in the pinned MSC_2020.csv; placement is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

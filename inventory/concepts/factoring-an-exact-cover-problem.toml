@@ -1,0 +1,22 @@
+id = "factoring-an-exact-cover-problem"
+label = "Factoring an exact cover problem"
+aliases = ["factoring", "factorization (of exact cover)", "coloring arguments", "weighted column sums"]
+type = "technique"
+summary = """Principle (pf5c p.19). If 0-1 vector x solves sum_i x_i a_ij = 1 for all columns j, then for any weights alpha_1..alpha_n the row weights b_i = sum_j alpha_j a_ij satisfy sum_i x_i b_i = alpha_1 + ... + alpha_n. Choosing weights (often 0-1 indicators of a class of items) gives necessary conditions that prune options or prove impossibility. Golomb's chessboard colouring arguments are special cases (p.20).
+
+Worked examples. (1) The 7-item toy problem with all weights 1: row sums are 2 or 3 and must total 7, so exactly two rows of sum 2 are used, forcing options 1 and 5 (p.19). (2) 21 straight trominoes plus a monomino on 8 x 8: weighting cells with (i - j) mod 3 = 0 and then (i + j) mod 3 = 1 forces the monomino to (2,2), (2,5), (5,2) or (5,5) (p.20). (3) A pentomino placement that isolates 27 cells: residual row sums over those cells are 0 or 5, so 27 is unreachable (p.20). (4) Six 1 x 2 x 2 cuboids in a 3 x 3 x 3 box: counting vertex/edge/face/centre cubies gives a + b = 6, a <= 8, 2a + b <= 12, a + 2b <= 6, b <= 1, hence b = 0, a = 6: each cuboid on a different face (p.21; Slothouber and Graatsma). (5) Soma cube: vertex counts force pieces 2 and 3 to corners/edges; black-cubie (vertex + face) counts force pieces 1 and 7; 200 of 688 options vanish, and 13 new primary items with six extra options encode 'five of six pieces take their maximum corners', cutting 407 to 108 M-mems for all 11,520 solutions (pp.21-22; M. J. T. Guy, R. K. Guy and J. H. Conway, 1961).
+
+Status. Factoring can prune drastically where blocking/forcing preprocessing cannot (p.45), and Knuth lists it as an open direction for better XCC solving (p.60)."""
+defined_in = ["pf5c:7.2.2.1"]
+occurs_in = []
+relations = [
+  { rel = "applied-to", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 pp.19-22 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "applied-to", to = "polycube", standing = "observed", evidence = "pf5c:7.2.2.1 pp.20-22 (sources/registry.tsv:fasc5c.ps.gz): cuboid packing and Soma cube" },
+  { rel = "applied-to", to = "polyomino", standing = "observed", evidence = "pf5c:7.2.2.1 p.20 (sources/registry.tsv:fasc5c.ps.gz): trominoes and monomino on the chessboard; isolated pentomino region" }
+]
+facets = [
+  { scheme = "msc2020", code = "05B40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "msc2020", code = "05B45", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of tessellation and tiling problems' verified in the pinned MSC_2020.csv; placement is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

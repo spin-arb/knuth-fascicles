@@ -84,3 +84,55 @@ recompute what the text prints:
 - Pairwise ordering (p.8): "m2+1" in the text layer is C(m+1,2); 10 alpha-entries for m=4.
 
 Outcome: all garbled formulas used in records are pinned by reproduction; none is guessed.
+
+### Attempt 2 (2026-12-04 ~12:40-14:10Z): write the records
+
+26 concept records written or rewritten (listed as `defines` on inventory/units/pf5c/7.2.2.1.toml),
+each `summary` organised as contract / mechanism / invariants / stated costs / history with
+page locators. Schema unchanged: the sibling `concepts-backtracking` holds inventory/README.md and
+plans an additive field for such content; until it lands, the operative content lives in
+`summary` (rendered by the site), labelled so it can be split mechanically into that field.
+
+Decisions taken here:
+- Relation directions follow the README table: `exemplifies` runs from the example (puzzle) to the
+  concept, so 'Langford pairs / n queens are exact cover instances' cannot be asserted from this
+  investigation's records (the 7.2.2 sibling owns langford-pairs and n-queens-problem); they are
+  recorded in findings.tsv as leads instead.
+- Persons: ids use the name as printed (initials where the draft gives initials); two slips
+  that expanded initials into guessed given names were caught and corrected before checkpoint.
+- MSC2020: concept narrower than class -> broadMatch (the convention of the sibling's
+  inventory/vocabularies/msc2020/README.md); every code checked in the pinned CSV.
+- Programs page: DLX1/2/3/5/6 = 7.2.2.1X/C/M/C$/Z read from research/inventory/initial-research-
+  surface/data/programs-oracle.tsv (pinned programs.html); DLX-PRE is not said to be Algorithm P,
+  so no relation.
+- Shell-expansion incident: two `$NN` cost amounts in unquoted heredocs were expanded by bash
+  (e.g. '$72' -> '2'); caught on read-back and fixed; later records written with quoted heredocs.
+
+Wikidata: wbsearchentities/wbgetentities and the Wikipedia API answered 429 for every request
+from this container (swarm load). The SPARQL endpoint answered; query and result are saved in
+data/ (wikidata-query.rq, wikidata-sparql-2026-12-04.json) with each item's revision id, and the
+enwiki titles come from the items' sitelinks there. No Wikidata item for the 9 QIDs carries
+P3285 (MSC), P829 (OEIS) or P2179 (ACM CCS), so no crosswalk could be inherited. ACM CCS not
+attempted (the sibling found dl.acm.org/ccs refusing with 403).
+
+OEIS: A000105, A000162, A107739, A109741 used as facets (entry JSON read 2026-12-04, data agree
+with the draft); A014552, A000170, A000110, A040027, A073003, A001147, A000045 read and agree
+with the draft's numbers (Langford n=16: 326,721,800; 16 queens: 14,772,512; Bell; Gould;
+Euler-Gompertz 0.59634736...; 15!!, 31!!; Fibonacci) but their concepts are owned elsewhere or
+absent, so they are leads in findings.tsv. The doomsday sequence D(n) has no OEIS entry
+(search for 1,2,4,5,6,10,13,17,22,31,41,53,69,94 returned nothing).
+
+### Accuracy check (frozen rule: >= 15 seeded random assertions)
+
+Seed 20261204 over sentences of the 26 summaries. First draw (filter: contains a digit and a
+page reference) gave 18 sentences, 8 of them heading fragments ('Statement (p.41).'); the
+factual ones (required/elective p.24; XCC = MCC with u=v=1 p.29; Hansson 1935 p.16; 212 tilings,
+92 vs 26 G-mems p.42; Haselgrove 1973 p.42; Table 1 layout p.4; 2+4l diagonals p.8) all agree.
+Refined draw (filter frozen before drawing: >= 60 characters and a digit outside page
+references), 18 sentences, each re-read in the page text: MRV 76/40 G-mems (p.8); spacer links
+(p.4); prime squares 440/1270/22 G-mems (pp.49-50); CSP encoding and five solutions (answer 100,
+p.142); November 2000 (p.59); 29.156 (p.38); MCC interval conditions (p.29); K3,3 (p.43); 27
+cells (p.20); exercise 40 rating 21 (pp.63-64); 8.244 (p.39); 2+2+3 forcing options 1 and 5
+(p.19); pentomino 146/103/4.5/4.0 M-mems and 6x10 2339 (pp.17, 46); theta_0 and TH0 (p.53);
+2000 tribute (p.59); option generation by exercise 266 (pp.16, 19); 2+4l (p.8); sudoku
+definition (p.10). Result: 18/18 agree.

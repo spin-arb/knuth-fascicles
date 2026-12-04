@@ -1,0 +1,24 @@
+id = "polyomino"
+label = "Polyominoes (and their packing as exact cover)"
+aliases = ["n-omino", "monomino", "domino", "tromino", "tetromino", "pentomino", "hexomino"]
+type = "mathematical-object"
+summary = """Definition (pf5c p.15). An n-omino is a rookwise-connected region of n unit squares (S. W. Golomb, AMM 61 (1954)); polyomino when n is unspecified. There is one domino, two trominoes (straight and bent), five tetrominoes and twelve pentominoes, counting mirror images as the same shape (they can be flipped over) (pp.15-16).
+
+Packing as exact cover (pp.16-17). Items: one per piece name (each used once) and one per board cell; options: every placement of every piece (all rotations and reflections, generated as in exercise 266), listing the piece name and the covered cells. Symmetry of the board is removed by restricting one asymmetric piece's placements. Useless placements are those that isolate a region whose area is not a multiple of the piece size; they can be removed in advance (an instance of factoring, p.20).
+
+Lessons stated. Which items are primary changes the work by orders of magnitude (p.17). Without MRV, the order of cells decides between a 1.5-billion-node and a 71,191-node tree for 3 x 20 versus 20 x 3 (p.18). Early programs (J. G. Fletcher 1965; N. G. de Bruijn) generated placements on the fly and branched on the first empty cell; they beat Algorithm X on small problems, but MRV wins as problems grow (p.18). Golomb's colouring arguments are special cases of factoring (p.20). Y pentominoes: 45 of them tile a 15 x 15 square (J. Haselgrove, 1973), 212 incongruent tilings (p.42)."""
+defined_in = ["pf5c:7.2.2.1"]
+occurs_in = []
+relations = [
+  { rel = "exemplifies", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 pp.15-18 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "named-after", to = "person:solomon-w-golomb", standing = "observed", evidence = "pf5c:7.2.2.1 p.15 (sources/registry.tsv:fasc5c.ps.gz): Golomb's suggestion, AMM 61 (1954)" }
+]
+facets = [
+  { scheme = "oeis", code = "A000105", match = "relatedMatch", standing = "observed", evidence = "oeis.org entry JSON fetched 2026-12-04: 'Number of free polyominoes (or square animals) with n cells', data 1, 1, 1, 2, 5, 12, 35, ... agrees with the counts 1, 2, 5, 12 for n = 2..5 on pp.15-16" },
+  { scheme = "msc2020", code = "05B50", match = "broadMatch", standing = "provisional", evidence = "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); the class is named for this object but classifies research on it, so broadMatch; a classification judgement" },
+  { scheme = "msc2020", code = "05B45", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of tessellation and tiling problems' verified in the pinned MSC_2020.csv; placement is a classification judgement" },
+  { scheme = "wikidata", code = "Q1144819", match = "exactMatch", standing = "observed", evidence = "Wikidata Q1144819 rev 2535912279 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'polyomino', description 'polyform whose cells are squares'" },
+  { scheme = "wikipedia", code = "en:Polyomino", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink 'Polyomino' of Wikidata Q1144819 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: person:solomon-w-golomb
