@@ -1,0 +1,78 @@
+# §mpr Mathematical Preliminaries Redux · pf5a
+
+> Section mpr, Mathematical Preliminaries Redux, in Pre-fascicle 5a (pf5a) of The Art of Computer Programming: 131 exercises, with sources and standing.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/works/pf5a/mpr/
+
+Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 5a (draft), §mpr, pp. 1-12. Inventory record pf5a:mpr: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/works/pf5a/mpr/
+
+- **Record**: `pf5a:mpr` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/pf5a/mpr.toml))
+- **Pages**: pp. 1–12 (draft pagination)
+- **Exercises**: pp. 12–26 (draft pagination)
+- **Answers**: pp. 27–50 (opening page unnumbered; next folio 28) (draft pagination)
+- **Edition**: pf5a alpha-test pre-fascicle dated September 11, 2019 (title page)
+- **Incorporated into**: `v4f5:mpr` (no unit record yet) — provisional; basis: preface p.iii: material 'that I plan to include at the beginning of Volume 4B'; p.v: Volume 4B 'begins with a special section entitled Mathematical Preliminaries Redux', abbreviated MPR. The fascicle-5 identifier is by date and title match (provisional).
+- **Standing**: (observed)
+- **Evidence**: [fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/sources/#src-fasc5a-ps-gz); rendering and extraction method: [`research/inventory/prefascicles-5-7/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-5-7/LOG.md)
+
+Located from the freely available alpha-test pre-fascicle on Knuth's site; every page is this draft's own pagination, not the published fascicle's. An unnumbered section; Knuth's abbreviation for it is MPR (p.v). The section id 'mpr' is ours. Algorithms stated inside exercises or answers carry region and are located by their step lists; titles are recorded only where Knuth prints one.
+
+## Subsections
+
+| Page | Heading | Evidence |
+|---|---|---|
+| 3 | Inequalities  | [fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/sources/#src-fasc5a-ps-gz) run-in heading p.3 |
+| 6 | Martingales  | [fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/sources/#src-fasc5a-ps-gz) run-in heading p.6 |
+| 8 | Tail inequalities from martingales  | [fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/sources/#src-fasc5a-ps-gz) run-in heading p.8 |
+| 9 | Applications  | [fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/sources/#src-fasc5a-ps-gz) run-in heading p.9 |
+| 11 | Statements that are almost sure, or even quite sure  | [fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/sources/#src-fasc5a-ps-gz) run-in heading p.11 |
+| 12 | Exercises  | [fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/sources/#src-fasc5a-ps-gz) exercises begin p.12 |
+
+## Exercises
+
+- **Count**: 131
+- **Ranges**: 1-131
+- **Recommended (Knuth's ▸ marks)**: 44
+- **Numbering gaps**: 0
+
+Every exercise is listed with its page, rating and answer page on [the exercises page](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/works/pf5a/mpr/exercises/).
+
+## Knuth's cross-references
+
+| Reference as printed | Inventoried candidates (by edition) |
+|---|---|
+| algorithm 3.4.1P | v2 [Algorithm P](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/works/v2/3.4.1/#alg-P) in §3.4.1 |
+| exercise 1.2.10-21 | not inventoried |
+| exercise 1.2.10-22 | not inventoried |
+| exercise 1.2.11.2-9 | not inventoried |
+| exercise 1.2.3-30 | not inventoried |
+| exercise 1.2.3-31 | not inventoried |
+| exercise 1.2.3-37 | not inventoried |
+| exercise 1.2.3-46 | not inventoried |
+| exercise 1.2.6-47 | not inventoried |
+| exercise 1.2.6-48 | not inventoried |
+| exercise 2.5-39 | not inventoried |
+| exercise 3.3.2-10 | not inventoried |
+| exercise 3.4.1-17 | not inventoried |
+| exercise 4.6.1-16 | not inventoried |
+| exercise 6.2.2-36 | not inventoried |
+| exercise 6.2.2-6 | not inventoried |
+| exercise 7.1.1-12 | not inventoried |
+| exercise 7.1.4-25 | pf1b [Exercise 25](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/works/pf1b/7.1.4/exercises/#ex-25) in §7.1.4 |
+| exercise 7.2.1.5-63 | pf3b [Exercise 63](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/works/pf3b/7.2.1.5/exercises/#ex-63) in §7.2.1.5 |
+| exercise 7.2.1.6-36 | pf4a [Exercise 36](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/works/pf4a/7.2.1.6/exercises/#ex-36) in §7.2.1.6 |
+| section 1.2 | not inventoried |
+| section 1.2.10 | v1 [§1.2.10](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/works/v1/1.2.10/) |
+| section 1.2.5 | not inventoried |
+| section 3.3.2 | v2 [§3.3.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/works/v2/3.3.2/) |
+| section 3.4.1 | v2 [§3.4.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/works/v2/3.4.1/) |
+| section 5.1.3 | not inventoried |
+| section 6.4 | v3 [§6.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/works/v3/6.4/) |
+| section 7.1.4 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/works/pf1b/7.1.4/) |
+| section 7.2.1.5 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-41/works/pf3b/7.2.1.5/) |
+| section 7.5.3 | not inventoried |
+| section 7.6 | not inventoried |
+
+Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.
+
+[pf5a contents](@works/pf5a/#contents)
