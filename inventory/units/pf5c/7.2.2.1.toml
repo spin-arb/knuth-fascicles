@@ -1,0 +1,72 @@
+id = "pf5c:7.2.2.1"
+work = "pf5c"
+section = "7.2.2.1"
+title = "Dancing links"
+parent = "pf5c:7.2.2"
+pages = "1-60"
+exercise_pages = "60-119"
+answer_pages = "120-255"
+editions = ["pf5c alpha-test pre-fascicle dated September 11, 2019 (title page)"]
+incorporated_into = "v4f5:7.2.2.1"  # provisional; basis: preface p.iii: 'this portion of fascicle 5 previews Section 7.2.2.1', entitled 'Dancing links'.
+subsections = [
+  { title = "Exact cover problems", page = "2", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.2" },
+  { title = "Secondary items", page = "6", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.6" },
+  { title = "Progress reports", page = "9", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.9" },
+  { title = "Sudoku", page = "10", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.10" },
+  { title = "Polyominoes", page = "15", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.15" },
+  { title = "Polycubes", page = "18", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.18" },
+  { title = "Factoring an exact cover problem", page = "19", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.19" },
+  { title = "Introducing multiplicity", page = "28", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.28" },
+  { title = "*A new dance step", page = "31", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.31" },
+  { title = "*Analysis of Algorithm X", page = "34", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.34" },
+  { title = "*Analysis of matching problems", page = "38", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.38" },
+  { title = "*Maintaining a decent focus", page = "40", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.40" },
+  { title = "Exploiting local equivalence", page = "42", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.42" },
+  { title = "*Preprocessing the options", page = "44", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.44" },
+  { title = "Minimum-cost solutions", page = "47", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.47" },
+  { title = "*Implementing the min-cost cutoffs", page = "52", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.52" },
+  { title = "*Dancing with ZDDs", page = "55", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.55" },
+  { title = "Summary", page = "58", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.58" },
+  { title = "Historical notes", page = "59", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz run-in heading p.59" },
+  { title = "Exercises", page = "60", level = 1, evidence = "sources/registry.tsv:fasc5c.ps.gz exercises begin p.60" }
+]
+algorithms = [
+  { id = "pf5c:7.2.2.1:alg-X", label = "Algorithm X (Exact cover via dancing links)", page = "5", steps = "X1, X2, X3, X4, X5, X6, X7, X8", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.5" },
+  { id = "pf5c:7.2.2.1:alg-C", label = "Algorithm C (Exact covering with colors)", page = "26", steps = "C1, C2, C3, C4, C5, C6, C7, C8", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.26" },
+  { id = "pf5c:7.2.2.1:alg-M", label = "Algorithm M (Covering with multiplicities and colors)", page = "33-34", steps = "M1, M2, M3, M4, M5, M6, M7, M8, M9", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.33-34" },
+  { id = "pf5c:7.2.2.1:alg-P", label = "Algorithm P (Preprocessing for exact covering)", page = "46", steps = "P1, P2, P3, P4, P5, P6, P7, P8, P9, P10", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.46" },
+  { id = "pf5c:7.2.2.1:alg-Z", label = "Algorithm Z (Dancing with ZDDs)", page = "56", steps = "Z1, Z2, Z3, Z4, Z5, Z6, Z7, Z8", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.56" },
+  { id = "pf5c:7.2.2.1:alg-N", label = "Algorithm N", page = "64", steps = "N1, N2, N3, N4", region = "exercises", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.64" },
+  { id = "pf5c:7.2.2.1:alg-I", label = "Algorithm I", page = "121", steps = "I1, I2, I3, I4, I5", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.121" },
+  { id = "pf5c:7.2.2.1:alg-G", label = "Algorithm G", page = "127", steps = "G1, G2, G3, G4, G5", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.127" },
+  { id = "pf5c:7.2.2.1:alg-X$", label = "Algorithm X$", page = "48", steps = "unknown", note = "variant named in the text; no step list of its own located", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.48 (first mention)" },
+  { id = "pf5c:7.2.2.1:alg-C$", label = "Algorithm C$", page = "49", steps = "unknown", note = "variant named in the text; no step list of its own located", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.49 (first mention)" },
+  { id = "pf5c:7.2.2.1:alg-M$", label = "Algorithm M$", page = "60", steps = "unknown", note = "variant named in the text; no step list of its own located", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.60 (first mention)" },
+  { id = "pf5c:7.2.2.1:alg-P+", label = "Algorithm P+", page = "235", steps = "unknown", region = "answers", note = "variant named in the text; no step list of its own located", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.235 (first mention)" }
+]
+programs = [
+
+]
+theorems = [
+  { id = "pf5c:7.2.2.1:thm-E", label = "Theorem E", page = "36", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.36" },
+  { id = "pf5c:7.2.2.1:lemma-D", label = "Lemma D", page = "41", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.41" },
+  { id = "pf5c:7.2.2.1:thm-S", label = "Theorem S", page = "44", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.44" }
+]
+figures = [
+  { id = "pf5c:7.2.2.1:fig-71", page = "23", region = "front" },
+  { id = "pf5c:7.2.2.1:fig-72", page = "24", region = "front" },
+  { id = "pf5c:7.2.2.1:fig-73", page = "42", region = "front" },
+  { id = "pf5c:7.2.2.1:fig-74", page = "48", region = "front" },
+  { id = "pf5c:7.2.2.1:fig-75", page = "101", region = "exercises" }
+]
+tables = [
+  { id = "pf5c:7.2.2.1:table-1", page = "4" },
+  { id = "pf5c:7.2.2.1:table-2", page = "25" }
+]
+exercises = { count = 450, ranges = ["1-450"], numbering_gaps = 0, recommended = 148, research_level = ["37 [M46]", "52 [40]", "56 [47]", "73 [46]", "91 [40]", "132 [40]", "183 [46]", "190 [HM46]", "236 [M41]", "279 [40]", "295 [41]", "296 [41]", "331 [M40]", "343 [40]", "348 [M41]", "351 [M46]", "357 [M40]", "358 [HM41]", "417 [M46]", "449 [40]"], sidecar = "inventory/units/pf5c/7.2.2.1.exercises.tsv" }
+defines = ["algorithm-7-2-2-1x", "algorithm-7-2-2-1c", "algorithm-7-2-2-1m", "algorithm-7-2-2-1z", "algorithm-7-2-2-1c-dollar"]  # existing concept records named by Knuth's identifier of an algorithm printed here
+uses = []  # not yet linked
+cross_refs = ["algorithm 2.3.3E", "algorithm 3.4.2S", "algorithm 5.2.3H", "algorithm 6.2.2T", "algorithm 7.1.3R", "algorithm 7.1.4R", "algorithm 7.2.1.2L", "algorithm 7.2.1.2X", "algorithm 7.2.1.5M", "algorithm 7.2.1.6P", "algorithm 7.2.2.2C", "algorithm 7.2.2.2D", "algorithm 7.2.2B", "algorithm 7.2.2E", "algorithm 7.2.2L", "algorithm 7.2.2W", "exercise 1.2.1-8", "exercise 1.2.8-16", "exercise 4.5.3-42", "exercise 4.6.1-16", "exercise 5.1.1-10", "exercise 5.1.4-36", "exercise 5.2.4-12", "exercise 6.2.2-5", "exercise 7.1.3-8", "exercise 7.1.4-215", "exercise 7.1.4-234", "exercise 7.1.4-236", "exercise 7.1.4-241", "exercise 7.1.4-55", "exercise 7.2.1.1-109", "exercise 7.2.1.5-29", "exercise 7.2.1.6-104", "exercise 7.2.1.7-28", "exercise 7.2.2-11", "exercise 7.2.2-16", "exercise 7.2.2-21", "exercise 7.2.2-28", "exercise 7.2.2-6", "exercise 7.2.2-68", "exercise 7.2.2-75", "exercise 7.2.2-76", "exercise 7.2.2-78", "section 1.2", "section 2.3.4.3", "section 5.1.4", "section 6.2.2", "section 7.1.3", "section 7.1.4", "section 7.2.1", "section 7.2.1.1", "section 7.2.1.4", "section 7.2.1.5", "section 7.2.1.7", "section 7.2.2", "section 7.2.2.2", "section 7.2.2.6", "section 7.2.3", "section 7.4.1", "section 7.5.3", "section 7.5.5", "theorem 7.1.1S", "theorem 7.2.2E"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc5c.ps.gz", "rendering and extraction method: research/inventory/prefascicles-5-7/LOG.md"]
+notes = """Located from the freely available alpha-test pre-fascicle on Knuth's site; every page is this draft's own pagination, not the published fascicle's. Algorithms stated inside exercises or answers carry region and are located by their step lists; titles are recorded only where Knuth prints one."""

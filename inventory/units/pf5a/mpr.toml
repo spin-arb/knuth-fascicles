@@ -1,0 +1,40 @@
+id = "pf5a:mpr"
+work = "pf5a"
+section = "mpr"
+title = "Mathematical Preliminaries Redux"
+parent = ""
+pages = "1-12"
+exercise_pages = "12-26"
+answer_pages = "27-50 (opening page unnumbered; next folio 28)"
+editions = ["pf5a alpha-test pre-fascicle dated September 11, 2019 (title page)"]
+incorporated_into = "v4f5:mpr"  # provisional; basis: preface p.iii: material 'that I plan to include at the beginning of Volume 4B'; p.v: Volume 4B 'begins with a special section entitled Mathematical Preliminaries Redux', abbreviated MPR. The fascicle-5 identifier is by date and title match (provisional).
+subsections = [
+  { title = "Inequalities", page = "3", level = 1, evidence = "sources/registry.tsv:fasc5a.ps.gz run-in heading p.3" },
+  { title = "Martingales", page = "6", level = 1, evidence = "sources/registry.tsv:fasc5a.ps.gz run-in heading p.6" },
+  { title = "Tail inequalities from martingales", page = "8", level = 1, evidence = "sources/registry.tsv:fasc5a.ps.gz run-in heading p.8" },
+  { title = "Applications", page = "9", level = 1, evidence = "sources/registry.tsv:fasc5a.ps.gz run-in heading p.9" },
+  { title = "Statements that are almost sure, or even quite sure", page = "11", level = 1, evidence = "sources/registry.tsv:fasc5a.ps.gz run-in heading p.11" },
+  { title = "Exercises", page = "12", level = 1, evidence = "sources/registry.tsv:fasc5a.ps.gz exercises begin p.12" }
+]
+algorithms = [
+
+]
+programs = [
+
+]
+theorems = [
+
+]
+figures = [
+
+]
+tables = [
+
+]
+exercises = { count = 131, ranges = ["1-131"], numbering_gaps = 0, recommended = 44, research_level = [], sidecar = "inventory/units/pf5a/mpr.exercises.tsv" }
+defines = []  # existing concept records named by Knuth's identifier of an algorithm printed here
+uses = []  # not yet linked
+cross_refs = ["algorithm 3.4.1P", "exercise 1.2.10-21", "exercise 1.2.10-22", "exercise 1.2.11.2-9", "exercise 1.2.3-30", "exercise 1.2.3-31", "exercise 1.2.3-37", "exercise 1.2.3-46", "exercise 1.2.6-47", "exercise 1.2.6-48", "exercise 2.5-39", "exercise 3.3.2-10", "exercise 3.4.1-17", "exercise 4.6.1-16", "exercise 6.2.2-36", "exercise 6.2.2-6", "exercise 7.1.1-12", "exercise 7.1.4-25", "exercise 7.2.1.5-63", "exercise 7.2.1.6-36", "section 1.2", "section 1.2.10", "section 1.2.5", "section 3.3.2", "section 3.4.1", "section 5.1.3", "section 6.4", "section 7.1.4", "section 7.2.1.5", "section 7.5.3", "section 7.6"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc5a.ps.gz", "rendering and extraction method: research/inventory/prefascicles-5-7/LOG.md"]
+notes = """Located from the freely available alpha-test pre-fascicle on Knuth's site; every page is this draft's own pagination, not the published fascicle's. An unnumbered section; Knuth's abbreviation for it is MPR (p.v). The section id 'mpr' is ours. Algorithms stated inside exercises or answers carry region and are located by their step lists; titles are recorded only where Knuth prints one."""

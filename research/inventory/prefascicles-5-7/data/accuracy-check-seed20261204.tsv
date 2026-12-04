@@ -1,0 +1,31 @@
+AGREE	pf7a	exercise	ex 311 p.143 [25] rec=False ans=225	answer head on p.225: True
+AGREE	pf6a	exercise	ex 345 p.163 [M30] rec=False ans=251	answer head on p.251: True
+AGREE	pf5a	exercise	ex 17 p.14 [15] rec=True ans=29	answer head on p.29: True
+AGREE	pf6a	exercise	ex 63 p.137 [20] rec=True ans=195	answer head on p.195: True
+AGREE	pf5b	exercise	ex 39 p.30 [18] rec=False ans=42	answer head on p.42: True
+AGREE	pf5c	exercise	ex 209 p.86 [20] rec=False ans=176	answer head on p.176: True
+AGREE	pf7a	exercise	ex 391 p.149 [M25] rec=True ans=244	answer head on p.244: True
+AGREE	pf5c	exercise	ex 144 p.78 [24] rec=False ans=159	answer head on p.159: True
+AGREE	pf5b	exercise	ex 75 p.34 [30] rec=True ans=51	answer head on p.51: True
+AGREE	pf6a	exercise	ex 422 p.174 [11] rec=False ans=269	answer head on p.269: True
+AGREE	pf6a	exercise	ex 488 p.180 [24] rec=True ans=282	answer head on p.282: True
+AGREE	pf5c	exercise	ex 208 p.86 [21] rec=True ans=176	answer head on p.176: True
+AGREE	pf6a	exercise	ex 102 p.141 [22] rec=False ans=204	answer head on p.204: True
+AGREE	pf5c	exercise	ex 151 p.79 [30] rec=True ans=163	answer head on p.163: True
+AGREE	pf6a	exercise	ex 470 p.178 [M22] rec=True ans=277	answer head on p.277: True
+AGREE	pf7a	algorithm	Algorithm I p.225-226	header or first step on page
+AGREE	pf6a	algorithm	Algorithm I (Satisﬁability by clause lea p.61	header or first step on page
+AGREE	pf5b	algorithm	Algorithm W (Walker’s backtrack) p.5	header or first step on page
+AGREE	pf6a	algorithm	Algorithm P (Satisﬁability by random wal p.77	header or first step on page
+AGREE	pf7a	algorithm	Algorithm G p.225	header or first step on page
+AGREE	pf5c	theorem	Theorem S p.44	label at line start
+AGREE	pf7a	theorem	Theorem S p.23	label at line start
+AGREE	pf6a	theorem	Corollary W p.79	label at line start
+AGREE	pf7a	theorem	Theorem H p.26	label at line start
+AGREE	pf5b	theorem	Theorem E p.20	label at line start
+AGREE	pf6a	subsection	subsection 'Analysis of random 2SAT' p.51	heading text on page
+AGREE	pf6a	subsection	subsection 'SAT solving via resolution' p.60	heading text on page
+AGREE	pf6a	subsection	subsection 'Monte Carlo methods' p.77	heading text on page
+AGREE	pf6a	subsection	subsection 'Lazy data structures' p.30	heading text on page
+AGREE	pf5c	subsection	subsection 'Factoring an exact cover problem' p.19	heading text on page
+30/30 agree (seed 20261204)

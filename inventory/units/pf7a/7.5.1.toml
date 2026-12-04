@@ -1,0 +1,23 @@
+id = "pf7a:7.5.1"
+work = "pf7a"
+section = "7.5.1"
+title = "Bipartite matching"  # planned title; p.ix: 'Section 7.5.1 (“Bipartite matching”), according to present plans'
+parent = "pf7a:7.5"
+pages = "ix-xi"  # preface pages of pf7a
+editions = ["pf7a alpha-test pre-fascicle dated December 5, 2024 (title page)"]
+incorporated_into = "unknown"  # a foretaste printed in the preface of a draft of 7.2.2.3
+algorithms = [
+  { id = "pf7a:7.5.1:alg-H", label = "Algorithm H (Maximum bipartite matching)", page = "x-xi", steps = "see step list", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.x-xi; Index to Algorithms and Theorems p.262" }
+]
+programs = []
+theorems = [
+  { id = "pf7a:7.5.1:thm-H", label = "Theorem H", page = "xi", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.xi; Index to Algorithms and Theorems p.262" },
+  { id = "pf7a:7.5.1:cor-K", label = "Corollary K", page = "xi", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.xi; Index to Algorithms and Theorems p.262" }
+]
+exercises = { count = "unknown", ranges = [] }
+defines = []
+uses = []
+cross_refs = ["section 7.2.2.3"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc7a.ps.gz", "rendering and extraction method: research/inventory/prefascicles-5-7/LOG.md"]
+notes = """Not the section itself: an excerpt Knuth prints in the preface of pre-fascicle 7a ("A foretaste of Section 7.5.1") because 7.2.2.3 refers forward to it. Pages are roman preface pages of pf7a. """

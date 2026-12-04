@@ -1,0 +1,150 @@
+id = "pf6a:7.2.2.2"
+work = "pf6a"
+section = "7.2.2.2"
+title = "Satisfiability"
+parent = "pf6a:7.2.2"
+pages = "1-132"
+exercise_pages = "133-184"
+answer_pages = "185-291"
+editions = ["pf6a alpha-test pre-fascicle dated September 23, 2015 (title page)"]
+incorporated_into = "v4f6:7.2.2.2"  # provisional; basis: preface p.iii: 'this long pre-fascicle contains Section 7.2.2.2'; contents p.viii. The fascicle-6 identifier is by section number and date (provisional).
+subsections = [
+  { title = "Example applications", page = "4", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" },
+  { title = "A simple example", page = "4", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.4" },
+  { title = "Exact covering", page = "5", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.5" },
+  { title = "Coloring a graph", page = "6", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.6" },
+  { title = "Factoring integers", page = "8", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.8" },
+  { title = "Fault testing", page = "10", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.10" },
+  { title = "Learning a Boolean function", page = "14", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.14" },
+  { title = "Bounded model checking", page = "16", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.16" },
+  { title = "Applications to mutual exclusion", page = "20", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.20" },
+  { title = "Digital tomography", page = "24", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.24" },
+  { title = "SAT examples—summary", page = "26", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.26" },
+  { title = "Backtracking algorithms", page = "27", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" },
+  { title = "Backtracking for SAT", page = "27", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.27" },
+  { title = "Lazy data structures", page = "30", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.30" },
+  { title = "Forced moves from unit clauses", page = "31", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.31" },
+  { title = "Comparison of the algorithms", page = "34", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.34" },
+  { title = "*Speeding up by working harder", page = "35", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.35" },
+  { title = "*Speeding up by looking ahead", page = "39", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.39" },
+  { title = "*Looking even further ahead", page = "45", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.45" },
+  { title = "Random clauses", page = "47", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" },
+  { title = "Random satisfiability", page = "47", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.47" },
+  { title = "Analysis of random 2SAT", page = "51", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.51" },
+  { title = "Resolution of clauses", page = "54", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" },
+  { title = "Resolution", page = "54", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.54" },
+  { title = "*Lower bounds for general resolution", page = "57", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.57" },
+  { title = "Clause-learning algorithms", page = "60", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" },
+  { title = "SAT solving via resolution", page = "60", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.60" },
+  { title = "Conflict driven clause learning", page = "62", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.62" },
+  { title = "Certificates of unsatisfiability", page = "69", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.69" },
+  { title = "*Purging unhelpful clauses", page = "71", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.71" },
+  { title = "*Flushing literals and restarting", page = "75", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.75" },
+  { title = "Monte Carlo algorithms", page = "77", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" },
+  { title = "Monte Carlo methods", page = "77", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.77" },
+  { title = "The Local Lemma", page = "81", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" },
+  { title = "Traces and pieces", page = "83", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.83" },
+  { title = "Arithmetic on traces", page = "85", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.85" },
+  { title = "*Traces and the Local Lemma", page = "87", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.87" },
+  { title = "*Message-passing algorithms", page = "90", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" },
+  { title = "*Message passing", page = "90", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.90" },
+  { title = "*Preprocessing of clauses", page = "95", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" },
+  { title = "Encoding constraints into clauses", page = "97", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" },
+  { title = "Unit propagation and forcing", page = "103", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" },
+  { title = "Symmetry breaking", page = "105", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" },
+  { title = "Satisfiability-preserving maps", page = "107", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" },
+  { title = "One hundred test cases", page = "113", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" },
+  { title = "Tuning the parameters", page = "124", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" },
+  { title = "Tuning up the parameters", page = "124", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.124" },
+  { title = "Exploiting parallelism", page = "128", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" },
+  { title = "History", page = "129", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" },
+  { title = "A brief history", page = "129", level = 2, evidence = "sources/registry.tsv:fasc6a.ps.gz run-in heading p.129" },
+  { title = "Exercises", page = "133", level = 1, evidence = "sources/registry.tsv:fasc6a.ps.gz contents p.viii" }
+]
+algorithms = [
+  { id = "pf6a:7.2.2.2:alg-A", label = "Algorithm A (Satisﬁability by backtracking)", page = "28-29", steps = "A1, A2, A3, A4, A5, A6, A7, A8", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.28-29" },
+  { id = "pf6a:7.2.2.2:alg-B", label = "Algorithm B (Satisﬁability by watching)", page = "31", steps = "B1, B2, B3, B4, B5, B6", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.31" },
+  { id = "pf6a:7.2.2.2:alg-D", label = "Algorithm D (Satisﬁability by cyclic DPLL)", page = "33-34", steps = "D1, D2, D3, D4, D5, D6, D7, D8", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.33-34" },
+  { id = "pf6a:7.2.2.2:alg-L", label = "Algorithm L (Satisﬁability by DPLL with lookahead)", page = "38-39", steps = "L1, L2, L3, L4, L5, L6, L7, L8, L9, L10, L11, L12, L13, L14, L15", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.38-39" },
+  { id = "pf6a:7.2.2.2:alg-X", label = "Algorithm X (Lookahead for Algorithm L)", page = "44-45", steps = "X1, X2, X3, X4, X5, X6, X7, X8, X9, X10, X11, X12, X13", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.44-45" },
+  { id = "pf6a:7.2.2.2:alg-Y", label = "Algorithm Y (Double lookahead for Algorithm X)", page = "46", steps = "Y1, Y2, Y3, Y4, Y5, Y6, Y7, Y8", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.46" },
+  { id = "pf6a:7.2.2.2:alg-I", label = "Algorithm I (Satisﬁability by clause learning)", page = "61", steps = "I1, I2, I3, I4, I5", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.61" },
+  { id = "pf6a:7.2.2.2:alg-C", label = "Algorithm C (Satisﬁability by CDCL)", page = "68", steps = "C1, C2, C3, C4, C5, C6, C7, C8, C9", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.68" },
+  { id = "pf6a:7.2.2.2:alg-P", label = "Algorithm P (Satisﬁability by random walk)", page = "77", steps = "P1, P2, P3, P4", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.77" },
+  { id = "pf6a:7.2.2.2:alg-W", label = "Algorithm W (WalkSAT)", page = "79-80", steps = "W1, W2, W3, W4, W5", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.79-80" },
+  { id = "pf6a:7.2.2.2:alg-M", label = "Algorithm M (Local resampling)", page = "82-83", steps = "M1, M2, M3", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82-83" },
+  { id = "pf6a:7.2.2.2:alg-S", label = "Algorithm S (Survey propagation)", page = "93", steps = "S1, S2, S3, S4, S5, S6, S7, S8", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.93" },
+  { id = "pf6a:7.2.2.2:alg-R", label = "Algorithm R", page = "146", steps = "R1, R2, R3", region = "exercises", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.146" },
+  { id = "pf6a:7.2.2.2:alg-E", label = "Algorithm E", page = "176", steps = "E1, E2, E3", region = "exercises", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.176" },
+  { id = "pf6a:7.2.2.2:alg-K", label = "Algorithm K", page = "216-217", steps = "K1, K2, K3, K4", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.216-217" },
+  { id = "pf6a:7.2.2.2:alg-T", label = "Algorithm T", page = "249-250", steps = "T1, T2, T3, T4, T5, T6", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.249-250" },
+  { id = "pf6a:7.2.2.2:alg-A′", label = "Algorithm A′", page = "208-209", steps = "unknown", region = "answers", note = "untitled (listed in the draft's Index to Algorithms and Theorems)", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.292 (Index to Algorithms and Theorems)" },
+  { id = "pf6a:7.2.2.2:alg-F", label = "Algorithm F", page = "205", steps = "unknown", region = "answers", note = "untitled (listed in the draft's Index to Algorithms and Theorems)", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.292 (Index to Algorithms and Theorems)" },
+  { id = "pf6a:7.2.2.2:alg-L′", label = "Algorithm L′", page = "212", steps = "unknown", region = "answers", note = "untitled (listed in the draft's Index to Algorithms and Theorems)", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.292 (Index to Algorithms and Theorems)" },
+  { id = "pf6a:7.2.2.2:alg-P′", label = "Algorithm P′", page = "241", steps = "unknown", region = "answers", note = "untitled (listed in the draft's Index to Algorithms and Theorems)", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.292 (Index to Algorithms and Theorems)" },
+  { id = "pf6a:7.2.2.2:alg-L+", label = "Algorithm L+", page = "39", steps = "unknown", note = "variant named in the text; no step list of its own located", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.39 (first mention)" },
+  { id = "pf6a:7.2.2.2:alg-C′", label = "Algorithm C′", page = "169", steps = "unknown", region = "exercises", note = "variant named in the text; no step list of its own located", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.169 (first mention)" }
+]
+programs = [
+  { id = "pf6a:7.2.2.2:prog-P′", label = "Program P′", page = "242", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.292 (Index to Algorithms and Theorems)" }
+]
+theorems = [
+  { id = "pf6a:7.2.2.2:thm-C", label = "Theorem C", page = "52", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.52" },
+  { id = "pf6a:7.2.2.2:thm-R", label = "Theorem R", page = "56", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.56" },
+  { id = "pf6a:7.2.2.2:lemma-B", label = "Lemma B", page = "58", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.58" },
+  { id = "pf6a:7.2.2.2:thm-B", label = "Theorem B", page = "59", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.59" },
+  { id = "pf6a:7.2.2.2:thm-G", label = "Theorem G", page = "70", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.70" },
+  { id = "pf6a:7.2.2.2:thm-U", label = "Theorem U", page = "78", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.78" },
+  { id = "pf6a:7.2.2.2:cor-W", label = "Corollary W", page = "79", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.79" },
+  { id = "pf6a:7.2.2.2:lemma-L", label = "Lemma L", page = "82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" },
+  { id = "pf6a:7.2.2.2:thm-L", label = "Theorem L", page = "82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" },
+  { id = "pf6a:7.2.2.2:thm-J", label = "Theorem J", page = "82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" },
+  { id = "pf6a:7.2.2.2:thm-M", label = "Theorem M", page = "83", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.83" },
+  { id = "pf6a:7.2.2.2:thm-F", label = "Theorem F", page = "86", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.86" },
+  { id = "pf6a:7.2.2.2:thm-S", label = "Theorem S", page = "87", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.87" },
+  { id = "pf6a:7.2.2.2:thm-K", label = "Theorem K", page = "90", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.90" },
+  { id = "pf6a:7.2.2.2:thm-E", label = "Theorem E", page = "111", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.111" },
+  { id = "pf6a:7.2.2.2:cor-E", label = "Corollary E", page = "113", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.113" }
+]
+figures = [
+  { id = "pf6a:7.2.2.2:fig-33", page = "7", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-34", page = "10", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-35", page = "17", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-36", page = "25", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-37", page = "25", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-38", page = "29", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-39", page = "33", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-40", page = "47", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-41", page = "48", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-42", page = "48", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-43", page = "49", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-44", page = "49", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-45", page = "50", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-46", page = "51", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-47", page = "52", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-48", page = "55", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-49", page = "69", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-51", page = "91", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-52", page = "117", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-53", page = "119", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-54", page = "121", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-55", page = "127", region = "front" },
+  { id = "pf6a:7.2.2.2:fig-56", page = "128", region = "front" }
+]
+tables = [
+  { id = "pf6a:7.2.2.2:table-1", page = "11" },
+  { id = "pf6a:7.2.2.2:table-2", page = "15" },
+  { id = "pf6a:7.2.2.2:table-3", page = "65" },
+  { id = "pf6a:7.2.2.2:table-4", page = "76" },
+  { id = "pf6a:7.2.2.2:table-5", page = "107" },
+  { id = "pf6a:7.2.2.2:table-6", page = "114" },
+  { id = "pf6a:7.2.2.2:table-7", page = "122" }
+]
+exercises = { count = 526, ranges = ["1-526"], numbering_gaps = 0, recommended = 163, research_level = ["5 [M46]", "20 [40]", "39 [M46]", "51 [40]", "76 [41]", "111 [40]", "112 [46]", "173 [40]", "193 [HM48]", "194 [HM49]", "223 [HM40]", "236 [48]", "283 [HM46]", "412 [40]", "516 [M49]", "525 [40]"], sidecar = "inventory/units/pf6a/7.2.2.2.exercises.tsv" }
+defines = ["algorithm-7-2-2-2a", "algorithm-7-2-2-2b", "algorithm-7-2-2-2d", "algorithm-7-2-2-2l", "algorithm-7-2-2-2c", "algorithm-7-2-2-2w", "algorithm-7-2-2-2s"]  # existing concept records named by Knuth's identifier of an algorithm printed here
+uses = []  # not yet linked
+cross_refs = ["algorithm 2.5R", "algorithm 7.1.1C", "algorithm 7.2.1.2V", "algorithm 7.2.1.3R", "algorithm 7.2.2.1D", "section 1.2.1", "section 1.3.3", "section 4.5.4", "section 5.2.3", "section 5.3.4", "section 6.4", "section 6.5", "section 7.1", "section 7.1.1", "section 7.1.2", "section 7.1.3", "section 7.2", "section 7.2.1", "section 7.2.1.2", "section 7.2.1.4", "section 7.2.1.5", "section 7.2.1.6", "section 7.2.2", "section 7.2.2.1", "section 7.2.3", "section 7.4.1", "section 7.4.2", "section 7.4.3", "section 7.5.1", "section 7.9", "theorem 5.1.2B", "theorem 5.3.4Z", "theorem 7.1.1K", "theorem 7.5.1L", "theorem 7.5.1M"]
+toc_locates = [{ section = "7", at = "0" }, { section = "7.2", at = "0" }, { section = "7.2.1", at = "0" }, { section = "7.2.2", at = "0" }, { section = "7.2.2.1", at = "0" }]  # from this work's contents page (p.viii); '0' is Knuth's placeholder
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc6a.ps.gz", "rendering and extraction method: research/inventory/prefascicles-5-7/LOG.md"]
+notes = """Located from the freely available alpha-test pre-fascicle on Knuth's site; every page is this draft's own pagination, not the published fascicle's. Preface lists (pp.iii-vi) end with '. . .' and are partial by Knuth's own statement. Algorithms stated inside exercises or answers carry region and are located by their step lists; titles are recorded only where Knuth prints one."""

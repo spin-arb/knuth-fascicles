@@ -1,0 +1,61 @@
+id = "pf5b:7.2.2"
+work = "pf5b"
+section = "7.2.2"
+title = "Backtrack programming"
+parent = "pf5b:7.2"
+pages = "1-27"
+exercise_pages = "27-35"
+answer_pages = "36-53"
+editions = ["pf5b alpha-test pre-fascicle dated September 11, 2019 (title page)"]
+incorporated_into = "v4f5:7.2.2"  # provisional; basis: preface p.iii: 'this portion of fascicle 5 previews the opening pages of Section 7.2.2', entitled 'Backtrack programming'.
+subsections = [
+  { title = "Data structures", page = "4", level = 1, evidence = "sources/registry.tsv:fasc5b.ps.gz run-in heading p.4" },
+  { title = "Walker’s method", page = "5", level = 1, evidence = "sources/registry.tsv:fasc5b.ps.gz run-in heading p.5" },
+  { title = "Permutations and Langford pairs", page = "6", level = 1, evidence = "sources/registry.tsv:fasc5b.ps.gz run-in heading p.6" },
+  { title = "Word rectangles", page = "8", level = 1, evidence = "sources/registry.tsv:fasc5b.ps.gz run-in heading p.8" },
+  { title = "Commafree codes", page = "9", level = 1, evidence = "sources/registry.tsv:fasc5b.ps.gz run-in heading p.9" },
+  { title = "Dynamic ordering of choices", page = "10", level = 1, evidence = "sources/registry.tsv:fasc5b.ps.gz run-in heading p.10" },
+  { title = "Sequential allocation redux", page = "11", level = 1, evidence = "sources/registry.tsv:fasc5b.ps.gz run-in heading p.11" },
+  { title = "Lists for the commafree problem", page = "13", level = 1, evidence = "sources/registry.tsv:fasc5b.ps.gz run-in heading p.13" },
+  { title = "A general mechanism for doing and undoing", page = "15", level = 1, evidence = "sources/registry.tsv:fasc5b.ps.gz run-in heading p.15" },
+  { title = "Backtracking through commafree codes", page = "16", level = 1, evidence = "sources/registry.tsv:fasc5b.ps.gz run-in heading p.16" },
+  { title = "Running time estimates", page = "18", level = 1, evidence = "sources/registry.tsv:fasc5b.ps.gz run-in heading p.18" },
+  { title = "*Estimating the number of solutions", page = "21", level = 1, evidence = "sources/registry.tsv:fasc5b.ps.gz run-in heading p.21" },
+  { title = "Factoring the problem", page = "24", level = 1, evidence = "sources/registry.tsv:fasc5b.ps.gz run-in heading p.24" },
+  { title = "Historical notes", page = "25", level = 1, evidence = "sources/registry.tsv:fasc5b.ps.gz run-in heading p.25" },
+  { title = "Exercises", page = "27", level = 1, evidence = "sources/registry.tsv:fasc5b.ps.gz exercises begin p.27" }
+]
+algorithms = [
+  { id = "pf5b:7.2.2:alg-B", label = "Algorithm B (Basic backtrack)", page = "2", steps = "B1, B2, B3, B4, B5", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.2" },
+  { id = "pf5b:7.2.2:alg-B*", label = "Algorithm B*", page = "4", steps = "B1*, B2*, B3*, B4*, B5*", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.4" },
+  { id = "pf5b:7.2.2:alg-W", label = "Algorithm W (Walker’s backtrack)", page = "5", steps = "W1, W2, W3, W4", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.5" },
+  { id = "pf5b:7.2.2:alg-L", label = "Algorithm L (Langford pairs)", page = "7", steps = "L1, L2, L3, L4, L5", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.7" },
+  { id = "pf5b:7.2.2:alg-C", label = "Algorithm C (Four-letter commafree codes)", page = "17-18", steps = "C1, C2, C3, C4, C5, C6", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.17-18" },
+  { id = "pf5b:7.2.2:alg-E", label = "Algorithm E (Estimated cost of backtrack)", page = "21", steps = "E1, E2, E3, E4, E5", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.21" },
+  { id = "pf5b:7.2.2:alg-O", label = "Algorithm O", page = "41", steps = "O1, O2, O3, O4, O5", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.41" },
+  { id = "pf5b:7.2.2:alg-R", label = "Algorithm R", page = "52", steps = "R1, R2, R3, R4, R5, R6", region = "answers", note = "untitled (stated within an exercise or answer)", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.52" }
+]
+programs = [
+
+]
+theorems = [
+  { id = "pf5b:7.2.2:thm-E", label = "Theorem E", page = "20", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.20" },
+  { id = "pf5b:7.2.2:cor-E", label = "Corollary E", page = "20", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.20" }
+]
+figures = [
+  { id = "pf5b:7.2.2:fig-68", page = "4", region = "front" },
+  { id = "pf5b:7.2.2:fig-69", page = "19", region = "front" },
+  { id = "pf5b:7.2.2:fig-70", page = "23", region = "front" }
+]
+tables = [
+  { id = "pf5b:7.2.2:table-1", page = "14" },
+  { id = "pf5b:7.2.2:table-2", page = "15" },
+  { id = "pf5b:7.2.2:table-666", page = "33" }
+]
+exercises = { count = 79, ranges = ["1-79"], numbering_gaps = 0, recommended = 24, research_level = ["15 [HM47]", "48 [M42]", "69 [40]", "70 [HM40]"], sidecar = "inventory/units/pf5b/7.2.2.exercises.tsv" }
+defines = ["algorithm-7-2-2b"]  # existing concept records named by Knuth's identifier of an algorithm printed here
+uses = []  # not yet linked
+cross_refs = ["algorithm 7.2.1.1F", "algorithm 7.2.1.2X", "exercise 1.2.10-22", "exercise 1.2.6-67", "exercise 7.1.4-209", "exercise 7.1.4-225", "exercise 7.2.1.4-68", "section 1.2", "section 2.2.2", "section 2.2.6", "section 2.3", "section 3.4.1", "section 6.3", "section 7.1.4", "section 7.2.1", "section 7.2.1.1", "section 7.2.2.1", "section 7.2.2.9", "section 7.2.3", "theorem 7.2.1.3L"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc5b.ps.gz", "rendering and extraction method: research/inventory/prefascicles-5-7/LOG.md"]
+notes = """Located from the freely available alpha-test pre-fascicle on Knuth's site; every page is this draft's own pagination, not the published fascicle's. Preface lists (pp.iii-v) end with '. . .' and are partial by Knuth's own statement. Algorithms stated inside exercises or answers carry region and are located by their step lists; titles are recorded only where Knuth prints one."""

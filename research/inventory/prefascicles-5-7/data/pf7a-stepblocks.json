@@ -1,0 +1,1052 @@
+[
+ {
+  "label": "T",
+  "first_page": "viii",
+  "last_page": "ix",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Done?",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Begin to explore from v",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Done with v?",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Visit the next arc, v !u",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "If u is new, move to it",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Finish with v",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "New strong component",
+    "star": false
+   },
+   {
+    "n": 9,
+    "name": "Tree done?",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "H",
+  "first_page": "x",
+  "last_page": "xi",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Prime the pump",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Start building the dag",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Begin level l+1",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Process a g 2 Gl",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Let b be a suitor for g",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Is b new?",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Loop on b",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Enter b into Bl+1",
+    "star": false
+   },
+   {
+    "n": 9,
+    "name": "Is b free?",
+    "star": false
+   },
+   {
+    "n": 10,
+    "name": "Is the dag complete?",
+    "star": false
+   },
+   {
+    "n": 11,
+    "name": "Start to ﬁnd a SAP",
+    "star": false
+   },
+   {
+    "n": 12,
+    "name": "Enter level l",
+    "star": false
+   },
+   {
+    "n": 13,
+    "name": "Advance",
+    "star": false
+   },
+   {
+    "n": 14,
+    "name": "SAP complete?",
+    "star": false
+   },
+   {
+    "n": 15,
+    "name": "Resume higher level",
+    "star": false
+   },
+   {
+    "n": 16,
+    "name": "Prepare to augment",
+    "star": false
+   },
+   {
+    "n": 17,
+    "name": "Augment",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "D",
+  "first_page": "53",
+  "last_page": "53",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Queue empty?",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Loop over constraints",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Loop over variables",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Certify c",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Revise w",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "C",
+  "first_page": "63",
+  "last_page": "64",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Choose i",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Deactivate i",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Hide i",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Trail the sizes",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Try SET[j",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Hide SET[j",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Advance to the next level",
+    "star": false
+   },
+   {
+    "n": 9,
+    "name": "Visit a solution",
+    "star": false
+   },
+   {
+    "n": 10,
+    "name": "Leave level l",
+    "star": false
+   },
+   {
+    "n": 11,
+    "name": "Try again?",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "S",
+  "first_page": "72",
+  "last_page": "73",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Enter new stage",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Enter new level",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Choose i",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Trail the sizes",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Try SET[i",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Try again",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Visit a solution",
+    "star": false
+   },
+   {
+    "n": 9,
+    "name": "Back up",
+    "star": false
+   },
+   {
+    "n": 10,
+    "name": "Untrail the sizes",
+    "star": false
+   },
+   {
+    "n": 11,
+    "name": "Remove xl",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "N",
+  "first_page": "102",
+  "last_page": "102",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Get new constraint",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Prepare to constrain",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Satisﬁable?",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Contribute \u0005\u001b",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "V",
+  "first_page": "106",
+  "last_page": "106",
+  "region": "front",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Solution found?",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Done?",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Advance",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "Q",
+  "first_page": "162",
+  "last_page": "162",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Iterate on rows",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Iterate on columns",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Sum",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "P",
+  "first_page": "174",
+  "last_page": "174",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Enter level l",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Try LO[n l",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Try again",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Backtrack",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "H",
+  "first_page": "214",
+  "last_page": "215",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Prepare to loop",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Done with loop?",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Done with c?",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Remove binding ﬁ",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Loop on c",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "R",
+  "first_page": "224",
+  "last_page": "224",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Done?",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Try k = D[i",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Done?",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Try k = D[j",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Swap",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Terminate",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "G",
+  "first_page": "225",
+  "last_page": "225",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Begin step t",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Advance a",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Begin further tests",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Check relations with xk",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Loop on k",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Finish forward step",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Finish backward step",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "I",
+  "first_page": "225",
+  "last_page": "226",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Read the ﬁrst line",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Read an option",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Initialize ITEM",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Expand SET",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Adjust NODE",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "B",
+  "first_page": "228",
+  "last_page": "228",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Not forced?",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Choose i",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Forced?",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Trail the sizes",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Try i's ﬁrst option",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Deactivate ITM(x)",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Advance x",
+    "star": false
+   },
+   {
+    "n": 9,
+    "name": "Enter new stage",
+    "star": false
+   },
+   {
+    "n": 10,
+    "name": "Enter new level",
+    "star": false
+   },
+   {
+    "n": 11,
+    "name": "Hide incompatible options",
+    "star": false
+   },
+   {
+    "n": 12,
+    "name": "Visit siblings of x0",
+    "star": false
+   },
+   {
+    "n": 13,
+    "name": "Hide option x00",
+    "star": false
+   },
+   {
+    "n": 14,
+    "name": "Visit a solution",
+    "star": false
+   },
+   {
+    "n": 15,
+    "name": "Back up",
+    "star": false
+   },
+   {
+    "n": 16,
+    "name": "Purge xl",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "O",
+  "first_page": "231",
+  "last_page": "231",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Move to left spacer",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Hide o from ITM(x)",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Loop on x",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Begin trigger loop",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Loop done?",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Is o0 active?",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Is i0 active?",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Keep trigger",
+    "star": false
+   },
+   {
+    "n": 9,
+    "name": "Trigger becomes ﬁxit",
+    "star": false
+   },
+   {
+    "n": 10,
+    "name": "Success",
+    "star": false
+   },
+   {
+    "n": 11,
+    "name": "Clear the queue",
+    "star": false
+   },
+   {
+    "n": 12,
+    "name": "Failure",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "E",
+  "first_page": "232",
+  "last_page": "232",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Done?",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Is o active?",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Mark o's items",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Begin ﬁxit loop",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Loop done?",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Find a support",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Record the support",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Prepare to purge",
+    "star": false
+   },
+   {
+    "n": 9,
+    "name": "Purge o",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "A",
+  "first_page": "232",
+  "last_page": "232",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Begin option loop",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Mark o's items",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Begin item loop",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Find a support",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Record the support",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Item loop done?",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Option loop done?",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Empty the queue",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "J",
+  "first_page": "233",
+  "last_page": "234",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Begin loop",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Is i inactive?",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Deactivate i",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Loop done?",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Begin another loop",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Block ITEM[p",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Loop done?",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Deactivate o",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "F",
+  "first_page": "235",
+  "last_page": "236",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Not forced?",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Choose i",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Forced?",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Trail the sizes",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Try i's ﬁrst option",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Commit ITM(x)",
+    "star": false
+   },
+   {
+    "n": 8,
+    "name": "Cover i",
+    "star": false
+   },
+   {
+    "n": 9,
+    "name": "Hide option x",
+    "star": false
+   },
+   {
+    "n": 10,
+    "name": "Advance x",
+    "star": false
+   },
+   {
+    "n": 11,
+    "name": "Enter new stage",
+    "star": false
+   },
+   {
+    "n": 12,
+    "name": "Enter new level",
+    "star": false
+   },
+   {
+    "n": 13,
+    "name": "Hide incompatible options",
+    "star": false
+   },
+   {
+    "n": 14,
+    "name": "Visit siblings of x0",
+    "star": false
+   },
+   {
+    "n": 15,
+    "name": "Hide option x00",
+    "star": false
+   },
+   {
+    "n": 16,
+    "name": "Visit a solution",
+    "star": false
+   },
+   {
+    "n": 17,
+    "name": "Back up",
+    "star": false
+   },
+   {
+    "n": 18,
+    "name": "Purge xl",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ },
+ {
+  "label": "M",
+  "first_page": "258",
+  "last_page": "258",
+  "region": "answers",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Initialize",
+    "star": false
+   },
+   {
+    "n": 2,
+    "name": "Get new constraint",
+    "star": false
+   },
+   {
+    "n": 3,
+    "name": "Initialize q",
+    "star": false
+   },
+   {
+    "n": 4,
+    "name": "Prepare to constrain",
+    "star": false
+   },
+   {
+    "n": 5,
+    "name": "Satisﬁable?",
+    "star": false
+   },
+   {
+    "n": 6,
+    "name": "Loop on q",
+    "star": false
+   },
+   {
+    "n": 7,
+    "name": "Contribute (i;a;a0)?",
+    "star": false
+   }
+  ],
+  "complete_from_1": true
+ }
+]

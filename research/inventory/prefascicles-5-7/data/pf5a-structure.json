@@ -1,0 +1,5074 @@
+{
+ "work": "pf5a",
+ "section": "x",
+ "pdf_pages": 61,
+ "pages": [
+  {
+   "pdf_page": 1,
+   "page": "pdf1",
+   "head": "THE ART OF",
+   "region": "front"
+  },
+  {
+   "pdf_page": 2,
+   "page": "pdf2",
+   "head": "Internet page http://www-cs-faculty.stanford.edu/~knuth/taocp.html contains",
+   "region": "front"
+  },
+  {
+   "pdf_page": 3,
+   "page": "pdf3",
+   "head": "PREFACE",
+   "region": "front"
+  },
+  {
+   "pdf_page": 4,
+   "page": "iv",
+   "head": "iv PREFACE",
+   "region": "front"
+  },
+  {
+   "pdf_page": 5,
+   "page": "pdf5",
+   "head": "Part of the Preface to Volume 4B",
+   "region": "front"
+  },
+  {
+   "pdf_page": 6,
+   "page": "pdf6",
+   "head": "Here mine aduice, shall be to those Artificers that will profite in this,",
+   "region": "front"
+  },
+  {
+   "pdf_page": 7,
+   "page": "pdf7",
+   "head": "MATHEMATICAL PRELIMINARIES REDUX",
+   "region": "front"
+  },
+  {
+   "pdf_page": 8,
+   "page": "2",
+   "head": "2 MATHEMATICAL PRELIMINARIES REDUX",
+   "region": "front"
+  },
+  {
+   "pdf_page": 9,
+   "page": "3",
+   "head": "MATHEMATICAL PRELIMINARIES REDUX 3",
+   "region": "front"
+  },
+  {
+   "pdf_page": 10,
+   "page": "4",
+   "head": "4 MATHEMATICAL PRELIMINARIES REDUX",
+   "region": "front"
+  },
+  {
+   "pdf_page": 11,
+   "page": "5",
+   "head": "MATHEMATICAL PRELIMINARIES REDUX 5",
+   "region": "front"
+  },
+  {
+   "pdf_page": 12,
+   "page": "6",
+   "head": "6 MATHEMATICAL PRELIMINARIES REDUX",
+   "region": "front"
+  },
+  {
+   "pdf_page": 13,
+   "page": "7",
+   "head": "MATHEMATICAL PRELIMINARIES REDUX 7",
+   "region": "front"
+  },
+  {
+   "pdf_page": 14,
+   "page": "8",
+   "head": "8 MATHEMATICAL PRELIMINARIES REDUX",
+   "region": "front"
+  },
+  {
+   "pdf_page": 15,
+   "page": "9",
+   "head": "MATHEMATICAL PRELIMINARIES REDUX 9",
+   "region": "front"
+  },
+  {
+   "pdf_page": 16,
+   "page": "10",
+   "head": "10 MATHEMATICAL PRELIMINARIES REDUX",
+   "region": "front"
+  },
+  {
+   "pdf_page": 17,
+   "page": "11",
+   "head": "MATHEMATICAL PRELIMINARIES REDUX 11",
+   "region": "front"
+  },
+  {
+   "pdf_page": 18,
+   "page": "12",
+   "head": "12 MATHEMATICAL PRELIMINARIES REDUX",
+   "region": "front"
+  },
+  {
+   "pdf_page": 19,
+   "page": "13",
+   "head": "MATHEMATICAL PRELIMINARIES REDUX 13",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 20,
+   "page": "14",
+   "head": "14 MATHEMATICAL PRELIMINARIES REDUX",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 21,
+   "page": "15",
+   "head": "MATHEMATICAL PRELIMINARIES REDUX 15",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 22,
+   "page": "16",
+   "head": "16 MATHEMATICAL PRELIMINARIES REDUX",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 23,
+   "page": "17",
+   "head": "MATHEMATICAL PRELIMINARIES REDUX 17",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 24,
+   "page": "18",
+   "head": "18 MATHEMATICAL PRELIMINARIES REDUX",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 25,
+   "page": "19",
+   "head": "MATHEMATICAL PRELIMINARIES REDUX 19",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 26,
+   "page": "20",
+   "head": "20 MATHEMATICAL PRELIMINARIES REDUX",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 27,
+   "page": "21",
+   "head": "MATHEMATICAL PRELIMINARIES REDUX 21",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 28,
+   "page": "22",
+   "head": "22 MATHEMATICAL PRELIMINARIES REDUX",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 29,
+   "page": "23",
+   "head": "MATHEMATICAL PRELIMINARIES REDUX 23",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 30,
+   "page": "24",
+   "head": "24 MATHEMATICAL PRELIMINARIES REDUX",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 31,
+   "page": "25",
+   "head": "MATHEMATICAL PRELIMINARIES REDUX 25",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 32,
+   "page": "26",
+   "head": "26 MATHEMATICAL PRELIMINARIES REDUX",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 33,
+   "page": "pdf33",
+   "head": "ANSWERS TO EXERCISES",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 34,
+   "page": "28",
+   "head": "28 ANSWERS TO EXERCISES MPR",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 35,
+   "page": "29",
+   "head": "MPR ANSWERS TO EXERCISES 29",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 36,
+   "page": "30",
+   "head": "30 ANSWERS TO EXERCISES MPR",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 37,
+   "page": "31",
+   "head": "MPR ANSWERS TO EXERCISES 31",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 38,
+   "page": "32",
+   "head": "32 ANSWERS TO EXERCISES MPR",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 39,
+   "page": "33",
+   "head": "MPR ANSWERS TO EXERCISES 33",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 40,
+   "page": "34",
+   "head": "34 ANSWERS TO EXERCISES MPR",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 41,
+   "page": "35",
+   "head": "MPR ANSWERS TO EXERCISES 35",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 42,
+   "page": "36",
+   "head": "36 ANSWERS TO EXERCISES MPR",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 43,
+   "page": "37",
+   "head": "MPR ANSWERS TO EXERCISES 37",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 44,
+   "page": "38",
+   "head": "38 ANSWERS TO EXERCISES MPR",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 45,
+   "page": "39",
+   "head": "MPR ANSWERS TO EXERCISES 39",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 46,
+   "page": "40",
+   "head": "40 ANSWERS TO EXERCISES MPR",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 47,
+   "page": "41",
+   "head": "MPR ANSWERS TO EXERCISES 41",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 48,
+   "page": "42",
+   "head": "42 ANSWERS TO EXERCISES MPR",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 49,
+   "page": "43",
+   "head": "MPR ANSWERS TO EXERCISES 43",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 50,
+   "page": "44",
+   "head": "44 ANSWERS TO EXERCISES MPR",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 51,
+   "page": "45",
+   "head": "MPR ANSWERS TO EXERCISES 45",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 52,
+   "page": "46",
+   "head": "46 ANSWERS TO EXERCISES MPR",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 53,
+   "page": "47",
+   "head": "MPR ANSWERS TO EXERCISES 47",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 54,
+   "page": "48",
+   "head": "48 ANSWERS TO EXERCISES MPR",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 55,
+   "page": "49",
+   "head": "MPR ANSWERS TO EXERCISES 49",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 56,
+   "page": "50",
+   "head": "50 ANSWERS TO EXERCISES MPR",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 57,
+   "page": "pdf57",
+   "head": "INDEX AND GLOSSARY",
+   "region": "index"
+  },
+  {
+   "pdf_page": 58,
+   "page": "52",
+   "head": "52 INDEX AND GLOSSARY",
+   "region": "index"
+  },
+  {
+   "pdf_page": 59,
+   "page": "53",
+   "head": "INDEX AND GLOSSARY 53",
+   "region": "index"
+  },
+  {
+   "pdf_page": 60,
+   "page": "54",
+   "head": "54 INDEX AND GLOSSARY",
+   "region": "index"
+  },
+  {
+   "pdf_page": 61,
+   "page": "55",
+   "head": "INDEX AND GLOSSARY 55",
+   "region": "index"
+  }
+ ],
+ "exercises": [
+  {
+   "n": 1,
+   "page": "12",
+   "recommended": false,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 2,
+   "page": "12",
+   "recommended": false,
+   "rating": "M32",
+   "level": 32,
+   "math": "M"
+  },
+  {
+   "n": 3,
+   "page": "12",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 4,
+   "page": "12",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 5,
+   "page": "13",
+   "recommended": true,
+   "rating": "HM22",
+   "level": 22,
+   "math": "HM"
+  },
+  {
+   "n": 6,
+   "page": "13",
+   "recommended": true,
+   "rating": "M22",
+   "level": 22,
+   "math": "M"
+  },
+  {
+   "n": 7,
+   "page": "13",
+   "recommended": false,
+   "rating": "M30",
+   "level": 30,
+   "math": "M"
+  },
+  {
+   "n": 8,
+   "page": "13",
+   "recommended": true,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 9,
+   "page": "13",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 10,
+   "page": "13",
+   "recommended": true,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 11,
+   "page": "13",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 12,
+   "page": "13",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 13,
+   "page": "13",
+   "recommended": false,
+   "rating": "15",
+   "level": 15,
+   "math": ""
+  },
+  {
+   "n": 14,
+   "page": "14",
+   "recommended": false,
+   "rating": "10",
+   "level": 10,
+   "math": ""
+  },
+  {
+   "n": 15,
+   "page": "14",
+   "recommended": false,
+   "rating": "12",
+   "level": 12,
+   "math": ""
+  },
+  {
+   "n": 16,
+   "page": "14",
+   "recommended": false,
+   "rating": "M15",
+   "level": 15,
+   "math": "M"
+  },
+  {
+   "n": 17,
+   "page": "14",
+   "recommended": true,
+   "rating": "15",
+   "level": 15,
+   "math": ""
+  },
+  {
+   "n": 18,
+   "page": "14",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 19,
+   "page": "14",
+   "recommended": true,
+   "rating": "HM28",
+   "level": 28,
+   "math": "HM"
+  },
+  {
+   "n": 20,
+   "page": "14",
+   "recommended": false,
+   "rating": "M18",
+   "level": 18,
+   "math": "M"
+  },
+  {
+   "n": 21,
+   "page": "14",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 22,
+   "page": "14",
+   "recommended": true,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 23,
+   "page": "14",
+   "recommended": true,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 24,
+   "page": "14",
+   "recommended": true,
+   "rating": "HM27",
+   "level": 27,
+   "math": "HM"
+  },
+  {
+   "n": 25,
+   "page": "14",
+   "recommended": false,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 26,
+   "page": "14",
+   "recommended": false,
+   "rating": "M27",
+   "level": 27,
+   "math": "M"
+  },
+  {
+   "n": 28,
+   "page": "15",
+   "recommended": false,
+   "rating": "HM28",
+   "level": 28,
+   "math": "HM"
+  },
+  {
+   "n": 29,
+   "page": "15",
+   "recommended": false,
+   "rating": "HM29",
+   "level": 29,
+   "math": "HM"
+  },
+  {
+   "n": 30,
+   "page": "15",
+   "recommended": false,
+   "rating": "HM34",
+   "level": 34,
+   "math": "HM"
+  },
+  {
+   "n": 31,
+   "page": "15",
+   "recommended": true,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 32,
+   "page": "15",
+   "recommended": false,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 33,
+   "page": "15",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 34,
+   "page": "15",
+   "recommended": false,
+   "rating": "M17",
+   "level": 17,
+   "math": "M"
+  },
+  {
+   "n": 35,
+   "page": "15",
+   "recommended": true,
+   "rating": "M22",
+   "level": 22,
+   "math": "M"
+  },
+  {
+   "n": 36,
+   "page": "15",
+   "recommended": false,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 37,
+   "page": "15",
+   "recommended": true,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 38,
+   "page": "15",
+   "recommended": false,
+   "rating": "M26",
+   "level": 26,
+   "math": "M"
+  },
+  {
+   "n": 39,
+   "page": "15",
+   "recommended": true,
+   "rating": "HM21",
+   "level": 21,
+   "math": "HM"
+  },
+  {
+   "n": 40,
+   "page": "15",
+   "recommended": false,
+   "rating": "M16",
+   "level": 16,
+   "math": "M"
+  },
+  {
+   "n": 41,
+   "page": "16",
+   "recommended": false,
+   "rating": "HM21",
+   "level": 21,
+   "math": "HM"
+  },
+  {
+   "n": 42,
+   "page": "16",
+   "recommended": false,
+   "rating": "HM21",
+   "level": 21,
+   "math": "HM"
+  },
+  {
+   "n": 43,
+   "page": "16",
+   "recommended": true,
+   "rating": "M18",
+   "level": 18,
+   "math": "M"
+  },
+  {
+   "n": 44,
+   "page": "16",
+   "recommended": true,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 45,
+   "page": "16",
+   "recommended": false,
+   "rating": "M18",
+   "level": 18,
+   "math": "M"
+  },
+  {
+   "n": 46,
+   "page": "16",
+   "recommended": false,
+   "rating": "M15",
+   "level": 15,
+   "math": "M"
+  },
+  {
+   "n": 47,
+   "page": "16",
+   "recommended": false,
+   "rating": "M15",
+   "level": 15,
+   "math": "M"
+  },
+  {
+   "n": 48,
+   "page": "16",
+   "recommended": true,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 49,
+   "page": "16",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 50,
+   "page": "16",
+   "recommended": true,
+   "rating": "M27",
+   "level": 27,
+   "math": "M"
+  },
+  {
+   "n": 51,
+   "page": "16",
+   "recommended": true,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 52,
+   "page": "16",
+   "recommended": false,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 53,
+   "page": "16",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 54,
+   "page": "16",
+   "recommended": true,
+   "rating": "M22",
+   "level": 22,
+   "math": "M"
+  },
+  {
+   "n": 55,
+   "page": "16",
+   "recommended": false,
+   "rating": "23",
+   "level": 23,
+   "math": ""
+  },
+  {
+   "n": 56,
+   "page": "16",
+   "recommended": false,
+   "rating": "HM20",
+   "level": 20,
+   "math": "HM"
+  },
+  {
+   "n": 57,
+   "page": "16",
+   "recommended": true,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 58,
+   "page": "17",
+   "recommended": false,
+   "rating": "M22",
+   "level": 22,
+   "math": "M"
+  },
+  {
+   "n": 59,
+   "page": "17",
+   "recommended": true,
+   "rating": "HM30",
+   "level": 30,
+   "math": "HM"
+  },
+  {
+   "n": 60,
+   "page": "17",
+   "recommended": true,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 61,
+   "page": "17",
+   "recommended": true,
+   "rating": "M28",
+   "level": 28,
+   "math": "M"
+  },
+  {
+   "n": 62,
+   "page": "18",
+   "recommended": true,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 63,
+   "page": "18",
+   "recommended": false,
+   "rating": "M17",
+   "level": 17,
+   "math": "M"
+  },
+  {
+   "n": 64,
+   "page": "18",
+   "recommended": true,
+   "rating": "M22",
+   "level": 22,
+   "math": "M"
+  },
+  {
+   "n": 65,
+   "page": "18",
+   "recommended": false,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 66,
+   "page": "18",
+   "recommended": true,
+   "rating": "M22",
+   "level": 22,
+   "math": "M"
+  },
+  {
+   "n": 67,
+   "page": "18",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 68,
+   "page": "18",
+   "recommended": false,
+   "rating": "HM23",
+   "level": 23,
+   "math": "HM"
+  },
+  {
+   "n": 69,
+   "page": "18",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 70,
+   "page": "19",
+   "recommended": false,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 71,
+   "page": "19",
+   "recommended": false,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 72,
+   "page": "19",
+   "recommended": false,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 73,
+   "page": "19",
+   "recommended": false,
+   "rating": "M24",
+   "level": 24,
+   "math": "M"
+  },
+  {
+   "n": 74,
+   "page": "19",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 75,
+   "page": "19",
+   "recommended": false,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 76,
+   "page": "19",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 77,
+   "page": "19",
+   "recommended": false,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 78,
+   "page": "19",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 79,
+   "page": "19",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 80,
+   "page": "19",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 81,
+   "page": "19",
+   "recommended": false,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 82,
+   "page": "19",
+   "recommended": true,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 83,
+   "page": "20",
+   "recommended": true,
+   "rating": "HM22",
+   "level": 22,
+   "math": "HM"
+  },
+  {
+   "n": 84,
+   "page": "20",
+   "recommended": false,
+   "rating": "HM21",
+   "level": 21,
+   "math": "HM"
+  },
+  {
+   "n": 85,
+   "page": "20",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 86,
+   "page": "20",
+   "recommended": true,
+   "rating": "M22",
+   "level": 22,
+   "math": "M"
+  },
+  {
+   "n": 87,
+   "page": "20",
+   "recommended": false,
+   "rating": "M18",
+   "level": 18,
+   "math": "M"
+  },
+  {
+   "n": 88,
+   "page": "20",
+   "recommended": true,
+   "rating": "HM30",
+   "level": 30,
+   "math": "HM"
+  },
+  {
+   "n": 89,
+   "page": "20",
+   "recommended": false,
+   "rating": "M17",
+   "level": 17,
+   "math": "M"
+  },
+  {
+   "n": 90,
+   "page": "20",
+   "recommended": false,
+   "rating": "HM25",
+   "level": 25,
+   "math": "HM"
+  },
+  {
+   "n": 91,
+   "page": "20",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 92,
+   "page": "20",
+   "recommended": true,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 93,
+   "page": "20",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 94,
+   "page": "20",
+   "recommended": true,
+   "rating": "M22",
+   "level": 22,
+   "math": "M"
+  },
+  {
+   "n": 95,
+   "page": "20",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 96,
+   "page": "20",
+   "recommended": false,
+   "rating": "HM22",
+   "level": 22,
+   "math": "HM"
+  },
+  {
+   "n": 97,
+   "page": "20",
+   "recommended": true,
+   "rating": "HM21",
+   "level": 21,
+   "math": "HM"
+  },
+  {
+   "n": 98,
+   "page": "21",
+   "recommended": true,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 99,
+   "page": "21",
+   "recommended": false,
+   "rating": "HM30",
+   "level": 30,
+   "math": "HM"
+  },
+  {
+   "n": 100,
+   "page": "21",
+   "recommended": false,
+   "rating": "HM17",
+   "level": 17,
+   "math": "HM"
+  },
+  {
+   "n": 101,
+   "page": "21",
+   "recommended": false,
+   "rating": "HM22",
+   "level": 22,
+   "math": "HM"
+  },
+  {
+   "n": 102,
+   "page": "21",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 103,
+   "page": "21",
+   "recommended": true,
+   "rating": "M30",
+   "level": 30,
+   "math": "M"
+  },
+  {
+   "n": 104,
+   "page": "21",
+   "recommended": false,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 105,
+   "page": "22",
+   "recommended": true,
+   "rating": "M30",
+   "level": 30,
+   "math": "M"
+  },
+  {
+   "n": 106,
+   "page": "22",
+   "recommended": false,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 107,
+   "page": "22",
+   "recommended": true,
+   "rating": "M22",
+   "level": 22,
+   "math": "M"
+  },
+  {
+   "n": 108,
+   "page": "22",
+   "recommended": false,
+   "rating": "HM21",
+   "level": 21,
+   "math": "HM"
+  },
+  {
+   "n": 109,
+   "page": "22",
+   "recommended": false,
+   "rating": "M27",
+   "level": 27,
+   "math": "M"
+  },
+  {
+   "n": 110,
+   "page": "22",
+   "recommended": false,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 111,
+   "page": "23",
+   "recommended": true,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 112,
+   "page": "23",
+   "recommended": false,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 113,
+   "page": "23",
+   "recommended": false,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 114,
+   "page": "23",
+   "recommended": true,
+   "rating": "M28",
+   "level": 28,
+   "math": "M"
+  },
+  {
+   "n": 115,
+   "page": "23",
+   "recommended": false,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 116,
+   "page": "24",
+   "recommended": false,
+   "rating": "HM25",
+   "level": 25,
+   "math": "HM"
+  },
+  {
+   "n": 118,
+   "page": "24",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 119,
+   "page": "24",
+   "recommended": false,
+   "rating": "HM24",
+   "level": 24,
+   "math": "HM"
+  },
+  {
+   "n": 120,
+   "page": "24",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 121,
+   "page": "24",
+   "recommended": true,
+   "rating": "M26",
+   "level": 26,
+   "math": "M"
+  },
+  {
+   "n": 122,
+   "page": "24",
+   "recommended": false,
+   "rating": "HM24",
+   "level": 24,
+   "math": "HM"
+  },
+  {
+   "n": 123,
+   "page": "25",
+   "recommended": true,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 124,
+   "page": "25",
+   "recommended": false,
+   "rating": "HM22",
+   "level": 22,
+   "math": "HM"
+  },
+  {
+   "n": 125,
+   "page": "25",
+   "recommended": true,
+   "rating": "M28",
+   "level": 28,
+   "math": "M"
+  },
+  {
+   "n": 126,
+   "page": "25",
+   "recommended": false,
+   "rating": "HM22",
+   "level": 22,
+   "math": "HM"
+  },
+  {
+   "n": 127,
+   "page": "25",
+   "recommended": false,
+   "rating": "HM30",
+   "level": 30,
+   "math": "HM"
+  },
+  {
+   "n": 128,
+   "page": "25",
+   "recommended": true,
+   "rating": "HM26",
+   "level": 26,
+   "math": "HM"
+  },
+  {
+   "n": 129,
+   "page": "26",
+   "recommended": false,
+   "rating": "HM28",
+   "level": 28,
+   "math": "HM"
+  },
+  {
+   "n": 130,
+   "page": "26",
+   "recommended": false,
+   "rating": "HM30",
+   "level": 30,
+   "math": "HM"
+  },
+  {
+   "n": 131,
+   "page": "26",
+   "recommended": false,
+   "rating": "HM30",
+   "level": 30,
+   "math": "HM"
+  }
+ ],
+ "answers": [
+  {
+   "n": 1,
+   "page": "pdf33"
+  },
+  {
+   "n": 2,
+   "page": "pdf33"
+  },
+  {
+   "n": 3,
+   "page": "28"
+  },
+  {
+   "n": 4,
+   "page": "28"
+  },
+  {
+   "n": 5,
+   "page": "28"
+  },
+  {
+   "n": 6,
+   "page": "28"
+  },
+  {
+   "n": 7,
+   "page": "28"
+  },
+  {
+   "n": 8,
+   "page": "29"
+  },
+  {
+   "n": 9,
+   "page": "29"
+  },
+  {
+   "n": 10,
+   "page": "29"
+  },
+  {
+   "n": 11,
+   "page": "29"
+  },
+  {
+   "n": 12,
+   "page": "29"
+  },
+  {
+   "n": 13,
+   "page": "29"
+  },
+  {
+   "n": 14,
+   "page": "29"
+  },
+  {
+   "n": 15,
+   "page": "29"
+  },
+  {
+   "n": 16,
+   "page": "29"
+  },
+  {
+   "n": 17,
+   "page": "29"
+  },
+  {
+   "n": 18,
+   "page": "29"
+  },
+  {
+   "n": 19,
+   "page": "29"
+  },
+  {
+   "n": 20,
+   "page": "30"
+  },
+  {
+   "n": 21,
+   "page": "30"
+  },
+  {
+   "n": 22,
+   "page": "30"
+  },
+  {
+   "n": 23,
+   "page": "30"
+  },
+  {
+   "n": 24,
+   "page": "30"
+  },
+  {
+   "n": 25,
+   "page": "31"
+  },
+  {
+   "n": 26,
+   "page": "31"
+  },
+  {
+   "n": 27,
+   "page": "31"
+  },
+  {
+   "n": 28,
+   "page": "31"
+  },
+  {
+   "n": 29,
+   "page": "31"
+  },
+  {
+   "n": 30,
+   "page": "32"
+  },
+  {
+   "n": 31,
+   "page": "32"
+  },
+  {
+   "n": 32,
+   "page": "32"
+  },
+  {
+   "n": 33,
+   "page": "33"
+  },
+  {
+   "n": 34,
+   "page": "33"
+  },
+  {
+   "n": 35,
+   "page": "33"
+  },
+  {
+   "n": 36,
+   "page": "33"
+  },
+  {
+   "n": 37,
+   "page": "33"
+  },
+  {
+   "n": 38,
+   "page": "33"
+  },
+  {
+   "n": 39,
+   "page": "33"
+  },
+  {
+   "n": 40,
+   "page": "33"
+  },
+  {
+   "n": 41,
+   "page": "33"
+  },
+  {
+   "n": 42,
+   "page": "34"
+  },
+  {
+   "n": 43,
+   "page": "34"
+  },
+  {
+   "n": 44,
+   "page": "34"
+  },
+  {
+   "n": 45,
+   "page": "34"
+  },
+  {
+   "n": 46,
+   "page": "34"
+  },
+  {
+   "n": 47,
+   "page": "34"
+  },
+  {
+   "n": 48,
+   "page": "34"
+  },
+  {
+   "n": 49,
+   "page": "34"
+  },
+  {
+   "n": 50,
+   "page": "34"
+  },
+  {
+   "n": 51,
+   "page": "34"
+  },
+  {
+   "n": 52,
+   "page": "34"
+  },
+  {
+   "n": 53,
+   "page": "35"
+  },
+  {
+   "n": 54,
+   "page": "35"
+  },
+  {
+   "n": 55,
+   "page": "35"
+  },
+  {
+   "n": 56,
+   "page": "35"
+  },
+  {
+   "n": 57,
+   "page": "35"
+  },
+  {
+   "n": 58,
+   "page": "35"
+  },
+  {
+   "n": 59,
+   "page": "35"
+  },
+  {
+   "n": 60,
+   "page": "35"
+  },
+  {
+   "n": 61,
+   "page": "36"
+  },
+  {
+   "n": 62,
+   "page": "36"
+  },
+  {
+   "n": 63,
+   "page": "36"
+  },
+  {
+   "n": 64,
+   "page": "36"
+  },
+  {
+   "n": 65,
+   "page": "37"
+  },
+  {
+   "n": 66,
+   "page": "37"
+  },
+  {
+   "n": 67,
+   "page": "37"
+  },
+  {
+   "n": 68,
+   "page": "37"
+  },
+  {
+   "n": 69,
+   "page": "37"
+  },
+  {
+   "n": 70,
+   "page": "37"
+  },
+  {
+   "n": 71,
+   "page": "38"
+  },
+  {
+   "n": 72,
+   "page": "38"
+  },
+  {
+   "n": 73,
+   "page": "38"
+  },
+  {
+   "n": 74,
+   "page": "38"
+  },
+  {
+   "n": 75,
+   "page": "38"
+  },
+  {
+   "n": 76,
+   "page": "38"
+  },
+  {
+   "n": 77,
+   "page": "38"
+  },
+  {
+   "n": 78,
+   "page": "38"
+  },
+  {
+   "n": 79,
+   "page": "38"
+  },
+  {
+   "n": 80,
+   "page": "38"
+  },
+  {
+   "n": 81,
+   "page": "39"
+  },
+  {
+   "n": 82,
+   "page": "39"
+  },
+  {
+   "n": 83,
+   "page": "39"
+  },
+  {
+   "n": 84,
+   "page": "39"
+  },
+  {
+   "n": 85,
+   "page": "39"
+  },
+  {
+   "n": 86,
+   "page": "39"
+  },
+  {
+   "n": 87,
+   "page": "39"
+  },
+  {
+   "n": 88,
+   "page": "39"
+  },
+  {
+   "n": 89,
+   "page": "40"
+  },
+  {
+   "n": 90,
+   "page": "40"
+  },
+  {
+   "n": 91,
+   "page": "40"
+  },
+  {
+   "n": 92,
+   "page": "40"
+  },
+  {
+   "n": 93,
+   "page": "40"
+  },
+  {
+   "n": 94,
+   "page": "40"
+  },
+  {
+   "n": 95,
+   "page": "40"
+  },
+  {
+   "n": 96,
+   "page": "41"
+  },
+  {
+   "n": 97,
+   "page": "41"
+  },
+  {
+   "n": 98,
+   "page": "41"
+  },
+  {
+   "n": 99,
+   "page": "41"
+  },
+  {
+   "n": 100,
+   "page": "41"
+  },
+  {
+   "n": 101,
+   "page": "41"
+  },
+  {
+   "n": 102,
+   "page": "41"
+  },
+  {
+   "n": 103,
+   "page": "42"
+  },
+  {
+   "n": 104,
+   "page": "42"
+  },
+  {
+   "n": 105,
+   "page": "42"
+  },
+  {
+   "n": 106,
+   "page": "43"
+  },
+  {
+   "n": 107,
+   "page": "43"
+  },
+  {
+   "n": 108,
+   "page": "43"
+  },
+  {
+   "n": 109,
+   "page": "43"
+  },
+  {
+   "n": 110,
+   "page": "43"
+  },
+  {
+   "n": 111,
+   "page": "43"
+  },
+  {
+   "n": 112,
+   "page": "44"
+  },
+  {
+   "n": 113,
+   "page": "44"
+  },
+  {
+   "n": 114,
+   "page": "45"
+  },
+  {
+   "n": 115,
+   "page": "45"
+  },
+  {
+   "n": 116,
+   "page": "45"
+  },
+  {
+   "n": 117,
+   "page": "45"
+  },
+  {
+   "n": 118,
+   "page": "46"
+  },
+  {
+   "n": 119,
+   "page": "46"
+  },
+  {
+   "n": 120,
+   "page": "46"
+  },
+  {
+   "n": 121,
+   "page": "46"
+  },
+  {
+   "n": 122,
+   "page": "47"
+  },
+  {
+   "n": 123,
+   "page": "47"
+  },
+  {
+   "n": 124,
+   "page": "47"
+  },
+  {
+   "n": 125,
+   "page": "47"
+  },
+  {
+   "n": 126,
+   "page": "48"
+  },
+  {
+   "n": 127,
+   "page": "48"
+  },
+  {
+   "n": 128,
+   "page": "48"
+  },
+  {
+   "n": 129,
+   "page": "49"
+  },
+  {
+   "n": 130,
+   "page": "49"
+  },
+  {
+   "n": 131,
+   "page": "50"
+  }
+ ],
+ "algorithms": [],
+ "figures": [],
+ "tables": [],
+ "refs": [
+  {
+   "kind": "section",
+   "target": "1.2",
+   "page": "pdf5",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "1.2.10",
+   "page": "2",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "3.3.2",
+   "page": "2",
+   "region": "front"
+  },
+  {
+   "kind": "exercise",
+   "target": "6.2.2-36",
+   "page": "4",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "7.1.4",
+   "page": "5",
+   "region": "front"
+  },
+  {
+   "kind": "exercise",
+   "target": "2.5-39",
+   "page": "11",
+   "region": "front"
+  },
+  {
+   "kind": "exercise",
+   "target": "1.2.10-21",
+   "page": "12",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.1.5",
+   "page": "15",
+   "region": "exercises"
+  },
+  {
+   "kind": "section",
+   "target": "1.2.5",
+   "page": "18",
+   "region": "exercises"
+  },
+  {
+   "kind": "exercise",
+   "target": "7.2.1.6-36",
+   "page": "20",
+   "region": "exercises"
+  },
+  {
+   "kind": "section",
+   "target": "7.5.3",
+   "page": "22",
+   "region": "exercises"
+  },
+  {
+   "kind": "exercise",
+   "target": "4.6.1-16",
+   "page": "23",
+   "region": "exercises"
+  },
+  {
+   "kind": "exercise",
+   "target": "6.2.2-6",
+   "page": "24",
+   "region": "exercises"
+  },
+  {
+   "kind": "exercise",
+   "target": "3.3.2-10",
+   "page": "26",
+   "region": "exercises"
+  },
+  {
+   "kind": "exercise",
+   "target": "1.2.3-37",
+   "page": "29",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "7.2.1.5-63",
+   "page": "31",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "7.1.1-12",
+   "page": "32",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "6.2.2-36",
+   "page": "34",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "7.1.4-25",
+   "page": "35",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "1.2.3-31",
+   "page": "36",
+   "region": "answers"
+  },
+  {
+   "kind": "section",
+   "target": "7.6",
+   "page": "36",
+   "region": "answers"
+  },
+  {
+   "kind": "section",
+   "target": "5.1.3",
+   "page": "38",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "1.2.10-22",
+   "page": "40",
+   "region": "answers"
+  },
+  {
+   "kind": "section",
+   "target": "6.4",
+   "page": "44",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "1.2.6-48",
+   "page": "44",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "4.6.1-16",
+   "page": "45",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "1.2.3-30",
+   "page": "47",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "1.2.3-46",
+   "page": "47",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "1.2.11.2-9",
+   "page": "48",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "3.4.1-17",
+   "page": "48",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "1.2.6-47",
+   "page": "49",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "1.2.10-22",
+   "page": "49",
+   "region": "answers"
+  },
+  {
+   "kind": "algorithm",
+   "target": "3.4.1P",
+   "page": "49",
+   "region": "answers"
+  },
+  {
+   "kind": "section",
+   "target": "3.4.1",
+   "page": "49",
+   "region": "answers"
+  }
+ ],
+ "sidenotes": [
+  {
+   "page": "pdf1",
+   "y": 110,
+   "term": "Note to readers:"
+  },
+  {
+   "page": "pdf1",
+   "y": 118,
+   "term": "Please ignore these"
+  },
+  {
+   "page": "pdf1",
+   "y": 126,
+   "term": "sidenotes; they’re just"
+  },
+  {
+   "page": "pdf1",
+   "y": 134,
+   "term": "hints to myself for"
+  },
+  {
+   "page": "pdf1",
+   "y": 142,
+   "term": "preparing the index,"
+  },
+  {
+   "page": "pdf1",
+   "y": 150,
+   "term": "and they’re often ﬂaky!"
+  },
+  {
+   "page": "pdf1",
+   "y": 165,
+   "term": "KNUTH"
+  },
+  {
+   "page": "pdf2",
+   "y": 110,
+   "term": "Internet"
+  },
+  {
+   "page": "pdf2",
+   "y": 118,
+   "term": "Stanford GraphBase"
+  },
+  {
+   "page": "pdf2",
+   "y": 125,
+   "term": "MMIX"
+  },
+  {
+   "page": "pdf3",
+   "y": 110,
+   "term": "Knuth"
+  },
+  {
+   "page": "pdf3",
+   "y": 118,
+   "term": "STROSS"
+  },
+  {
+   "page": "pdf3",
+   "y": 126,
+   "term": "Internet"
+  },
+  {
+   "page": "iv",
+   "y": 110,
+   "term": "Diaconis"
+  },
+  {
+   "page": "iv",
+   "y": 118,
+   "term": "Etesami"
+  },
+  {
+   "page": "iv",
+   "y": 126,
+   "term": "Janson"
+  },
+  {
+   "page": "iv",
+   "y": 134,
+   "term": "Ross"
+  },
+  {
+   "page": "iv",
+   "y": 142,
+   "term": "Schulte-Geers"
+  },
+  {
+   "page": "iv",
+   "y": 150,
+   "term": "Knuth"
+  },
+  {
+   "page": "pdf5",
+   "y": 111,
+   "term": "MPR"
+  },
+  {
+   "page": "pdf6",
+   "y": 110,
+   "term": "DIGGES"
+  },
+  {
+   "page": "pdf6",
+   "y": 118,
+   "term": "VICIOUS"
+  },
+  {
+   "page": "pdf7",
+   "y": 110,
+   "term": "discrete probabilities"
+  },
+  {
+   "page": "pdf7",
+   "y": 118,
+   "term": "atomic events"
+  },
+  {
+   "page": "pdf7",
+   "y": 126,
+   "term": "probability space"
+  },
+  {
+   "page": "pdf7",
+   "y": 134,
+   "term": "shuﬄe"
+  },
+  {
+   "page": "pdf7",
+   "y": 142,
+   "term": "playing cards"
+  },
+  {
+   "page": "pdf7",
+   "y": 150,
+   "term": "event"
+  },
+  {
+   "page": "pdf7",
+   "y": 158,
+   "term": "random variable"
+  },
+  {
+   "page": "pdf7",
+   "y": 165,
+   "term": "independent"
+  },
+  {
+   "page": "pdf7",
+   "y": 174,
+   "term": "random variables"
+  },
+  {
+   "page": "pdf7",
+   "y": 182,
+   "term": "k -wise independent"
+  },
+  {
+   "page": "pdf7",
+   "y": 190,
+   "term": "pairwise independent random variables"
+  },
+  {
+   "page": "pdf7",
+   "y": 198,
+   "term": "conditional probability"
+  },
+  {
+   "page": "2",
+   "y": 113,
+   "term": "notation B"
+  },
+  {
+   "page": "2",
+   "y": 120,
+   "term": "probability spaces"
+  },
+  {
+   "page": "2",
+   "y": 129,
+   "term": "independent"
+  },
+  {
+   "page": "2",
+   "y": 136,
+   "term": "Bracket notation"
+  },
+  {
+   "page": "2",
+   "y": 144,
+   "term": "expected value"
+  },
+  {
+   "page": "2",
+   "y": 152,
+   "term": "absolutely convergent"
+  },
+  {
+   "page": "2",
+   "y": 160,
+   "term": "binary random variable"
+  },
+  {
+   "page": "2",
+   "y": 168,
+   "term": "covariance"
+  },
+  {
+   "page": "2",
+   "y": 176,
+   "term": "variance"
+  },
+  {
+   "page": "2",
+   "y": 184,
+   "term": "conditional expectation+"
+  },
+  {
+   "page": "3",
+   "y": 110,
+   "term": "binary random variables"
+  },
+  {
+   "page": "3",
+   "y": 118,
+   "term": "probability estimates–"
+  },
+  {
+   "page": "4",
+   "y": 110,
+   "term": "tail inequalities"
+  },
+  {
+   "page": "4",
+   "y": 118,
+   "term": "Markov’s inequality"
+  },
+  {
+   "page": "4",
+   "y": 126,
+   "term": "Bienaymé"
+  },
+  {
+   "page": "4",
+   "y": 134,
+   "term": "Chebyshev"
+  },
+  {
+   "page": "4",
+   "y": 142,
+   "term": "Jensen’s inequality"
+  },
+  {
+   "page": "4",
+   "y": 150,
+   "term": "convex"
+  },
+  {
+   "page": "4",
+   "y": 158,
+   "term": "concave"
+  },
+  {
+   "page": "4",
+   "y": 165,
+   "term": "ﬁrst moment principle"
+  },
+  {
+   "page": "4",
+   "y": 174,
+   "term": "second moment principle"
+  },
+  {
+   "page": "5",
+   "y": 110,
+   "term": "Markov’s inequality"
+  },
+  {
+   "page": "5",
+   "y": 118,
+   "term": "binary"
+  },
+  {
+   "page": "5",
+   "y": 126,
+   "term": "Ross"
+  },
+  {
+   "page": "5",
+   "y": 134,
+   "term": "conditional expectation inequality"
+  },
+  {
+   "page": "5",
+   "y": 142,
+   "term": "reliability polynomial"
+  },
+  {
+   "page": "5",
+   "y": 150,
+   "term": "monotone Boolean function"
+  },
+  {
+   "page": "5",
+   "y": 158,
+   "term": "BDD"
+  },
+  {
+   "page": "5",
+   "y": 165,
+   "term": "prime implicants"
+  },
+  {
+   "page": "5",
+   "y": 174,
+   "term": "FKG inequality"
+  },
+  {
+   "page": "6",
+   "y": 110,
+   "term": "martingales–"
+  },
+  {
+   "page": "6",
+   "y": 118,
+   "term": "Doob"
+  },
+  {
+   "page": "6",
+   "y": 126,
+   "term": "Pólya"
+  },
+  {
+   "page": "6",
+   "y": 134,
+   "term": "urn model"
+  },
+  {
+   "page": "6",
+   "y": 142,
+   "term": "Eggenberger"
+  },
+  {
+   "page": "6",
+   "y": 150,
+   "term": "Pólya"
+  },
+  {
+   "page": "6",
+   "y": 158,
+   "term": "martingale with respect to the sequence"
+  },
+  {
+   "page": "7",
+   "y": 110,
+   "term": "fair with respect to the sequence"
+  },
+  {
+   "page": "7",
+   "y": 118,
+   "term": "martingale diﬀerences, see fair sequences"
+  },
+  {
+   "page": "7",
+   "y": 126,
+   "term": "fair"
+  },
+  {
+   "page": "7",
+   "y": 134,
+   "term": "independent"
+  },
+  {
+   "page": "7",
+   "y": 142,
+   "term": "stopping rule"
+  },
+  {
+   "page": "8",
+   "y": 110,
+   "term": "Ace Now"
+  },
+  {
+   "page": "8",
+   "y": 118,
+   "term": "optional stopping principle"
+  },
+  {
+   "page": "8",
+   "y": 126,
+   "term": "playing cards"
+  },
+  {
+   "page": "8",
+   "y": 134,
+   "term": "Tail inequalities"
+  },
+  {
+   "page": "8",
+   "y": 142,
+   "term": "large deviations, see tail inequalities"
+  },
+  {
+   "page": "8",
+   "y": 150,
+   "term": "submartingale"
+  },
+  {
+   "page": "8",
+   "y": 158,
+   "term": "supermartingale"
+  },
+  {
+   "page": "8",
+   "y": 165,
+   "term": "convex function"
+  },
+  {
+   "page": "8",
+   "y": 174,
+   "term": "stopping rule"
+  },
+  {
+   "page": "8",
+   "y": 181,
+   "term": "maximal inequality"
+  },
+  {
+   "page": "9",
+   "y": 110,
+   "term": "Kolmogorov’s inequality"
+  },
+  {
+   "page": "9",
+   "y": 118,
+   "term": "independent"
+  },
+  {
+   "page": "9",
+   "y": 126,
+   "term": "Chebyshev’s inequality"
+  },
+  {
+   "page": "9",
+   "y": 134,
+   "term": "Hoeﬀding–Azuma inequality"
+  },
+  {
+   "page": "9",
+   "y": 142,
+   "term": "Hoeﬀding"
+  },
+  {
+   "page": "9",
+   "y": 150,
+   "term": "Azuma"
+  },
+  {
+   "page": "9",
+   "y": 158,
+   "term": "Hoeﬀding–Azuma inequality"
+  },
+  {
+   "page": "9",
+   "y": 165,
+   "term": "Doob martingales"
+  },
+  {
+   "page": "9",
+   "y": 174,
+   "term": "Doob"
+  },
+  {
+   "page": "9",
+   "y": 181,
+   "term": "analysis of algorithms"
+  },
+  {
+   "page": "9",
+   "y": 189,
+   "term": "random bits"
+  },
+  {
+   "page": "9",
+   "y": 197,
+   "term": "hashing"
+  },
+  {
+   "page": "10",
+   "y": 110,
+   "term": "fair sequence"
+  },
+  {
+   "page": "10",
+   "y": 118,
+   "term": "method of bounded diﬀerences"
+  },
+  {
+   "page": "10",
+   "y": 126,
+   "term": "Lipschitz condition"
+  },
+  {
+   "page": "10",
+   "y": 134,
+   "term": "McDiarmid"
+  },
+  {
+   "page": "11",
+   "y": 110,
+   "term": "bin-packing problem"
+  },
+  {
+   "page": "11",
+   "y": 118,
+   "term": "NP-complete"
+  },
+  {
+   "page": "11",
+   "y": 126,
+   "term": "Garey"
+  },
+  {
+   "page": "11",
+   "y": 134,
+   "term": "Johnson"
+  },
+  {
+   "page": "11",
+   "y": 142,
+   "term": "subadditive law"
+  },
+  {
+   "page": "11",
+   "y": 150,
+   "term": "JAMES"
+  },
+  {
+   "page": "11",
+   "y": 158,
+   "term": "–martingales"
+  },
+  {
+   "page": "11",
+   "y": 165,
+   "term": "almost surely"
+  },
+  {
+   "page": "11",
+   "y": 174,
+   "term": "a.s."
+  },
+  {
+   "page": "11",
+   "y": 181,
+   "term": "coin tosses"
+  },
+  {
+   "page": "12",
+   "y": 110,
+   "term": "superpolynomially small"
+  },
+  {
+   "page": "12",
+   "y": 118,
+   "term": "quite surely"
+  },
+  {
+   "page": "12",
+   "y": 126,
+   "term": "q.s."
+  },
+  {
+   "page": "12",
+   "y": 134,
+   "term": "asymptotic"
+  },
+  {
+   "page": "12",
+   "y": 142,
+   "term": "Nontransitive dice"
+  },
+  {
+   "page": "12",
+   "y": 150,
+   "term": "dice"
+  },
+  {
+   "page": "12",
+   "y": 158,
+   "term": "Fibonacci dice"
+  },
+  {
+   "page": "12",
+   "y": 165,
+   "term": "phi"
+  },
+  {
+   "page": "12",
+   "y": 174,
+   "term": "Lake Wobegon dice"
+  },
+  {
+   "page": "12",
+   "y": 181,
+   "term": "Bingo"
+  },
+  {
+   "page": "12",
+   "y": 189,
+   "term": "NanoBingo"
+  },
+  {
+   "page": "13",
+   "y": 110,
+   "term": "Cover"
+  },
+  {
+   "page": "13",
+   "y": 118,
+   "term": "games"
+  },
+  {
+   "page": "13",
+   "y": 126,
+   "term": "joint distribution"
+  },
+  {
+   "page": "13",
+   "y": 134,
+   "term": "pairwise independent"
+  },
+  {
+   "page": "13",
+   "y": 142,
+   "term": "k -wise independent"
+  },
+  {
+   "page": "13",
+   "y": 150,
+   "term": "Schulte-Geers"
+  },
+  {
+   "page": "13",
+   "y": 158,
+   "term": "parity"
+  },
+  {
+   "page": "13",
+   "y": 166,
+   "term": "sideways sum"
+  },
+  {
+   "page": "14",
+   "y": 110,
+   "term": "Bayes"
+  },
+  {
+   "page": "14",
+   "y": 118,
+   "term": "chain rule"
+  },
+  {
+   "page": "14",
+   "y": 126,
+   "term": "conditional probability"
+  },
+  {
+   "page": "14",
+   "y": 134,
+   "term": "playing card"
+  },
+  {
+   "page": "14",
+   "y": 142,
+   "term": "binary notation"
+  },
+  {
+   "page": "14",
+   "y": 150,
+   "term": "pi"
+  },
+  {
+   "page": "14",
+   "y": 158,
+   "term": "union inequality"
+  },
+  {
+   "page": "14",
+   "y": 165,
+   "term": "binary random variable"
+  },
+  {
+   "page": "14",
+   "y": 174,
+   "term": "cumulative binomial distribution"
+  },
+  {
+   "page": "14",
+   "y": 181,
+   "term": "negative binomial distribution, cumulative"
+  },
+  {
+   "page": "14",
+   "y": 189,
+   "term": "Beta distribution"
+  },
+  {
+   "page": "14",
+   "y": 197,
+   "term": "incomplete beta function"
+  },
+  {
+   "page": "14",
+   "y": 205,
+   "term": "median"
+  },
+  {
+   "page": "14",
+   "y": 213,
+   "term": "multivariate Bernoulli distribution"
+  },
+  {
+   "page": "14",
+   "y": 221,
+   "term": "binomial distribution"
+  },
+  {
+   "page": "14",
+   "y": 229,
+   "term": "log-concave sequences"
+  },
+  {
+   "page": "15",
+   "y": 110,
+   "term": "generalized"
+  },
+  {
+   "page": "15",
+   "y": 118,
+   "term": "Hoeﬀding"
+  },
+  {
+   "page": "15",
+   "y": 126,
+   "term": "convex"
+  },
+  {
+   "page": "15",
+   "y": 134,
+   "term": "Samuels"
+  },
+  {
+   "page": "15",
+   "y": 142,
+   "term": "reliability polynomial"
+  },
+  {
+   "page": "15",
+   "y": 150,
+   "term": "integer multilinear representation of a Boolean fu"
+  },
+  {
+   "page": "15",
+   "y": 158,
+   "term": "probability generating function"
+  },
+  {
+   "page": "15",
+   "y": 165,
+   "term": "generating function"
+  },
+  {
+   "page": "15",
+   "y": 174,
+   "term": "random permutation"
+  },
+  {
+   "page": "15",
+   "y": 181,
+   "term": "restricted growth string"
+  },
+  {
+   "page": "15",
+   "y": 189,
+   "term": "Poisson distribution"
+  },
+  {
+   "page": "15",
+   "y": 197,
+   "term": "chicks"
+  },
+  {
+   "page": "15",
+   "y": 205,
+   "term": "tail inequality"
+  },
+  {
+   "page": "16",
+   "y": 110,
+   "term": "convex"
+  },
+  {
+   "page": "16",
+   "y": 118,
+   "term": "Jensen’s inequality"
+  },
+  {
+   "page": "16",
+   "y": 126,
+   "term": "ﬁrst moment principle"
+  },
+  {
+   "page": "16",
+   "y": 134,
+   "term": "Markov’s inequality"
+  },
+  {
+   "page": "16",
+   "y": 142,
+   "term": "Chebyshev’s inequality"
+  },
+  {
+   "page": "16",
+   "y": 150,
+   "term": "second moment principle"
+  },
+  {
+   "page": "16",
+   "y": 158,
+   "term": "one-sided estimate"
+  },
+  {
+   "page": "16",
+   "y": 165,
+   "term": "Jensen’s inequality"
+  },
+  {
+   "page": "16",
+   "y": 174,
+   "term": "conditional expectation inequality"
+  },
+  {
+   "page": "16",
+   "y": 181,
+   "term": "reliability polynomial"
+  },
+  {
+   "page": "16",
+   "y": 189,
+   "term": "Symmetric Boolean function"
+  },
+  {
+   "page": "16",
+   "y": 198,
+   "term": "S ≥ m"
+  },
+  {
+   "page": "16",
+   "y": 206,
+   "term": "random graph"
+  },
+  {
+   "page": "16",
+   "y": 214,
+   "term": "clique"
+  },
+  {
+   "page": "16",
+   "y": 222,
+   "term": "triangles (3-cliques)"
+  },
+  {
+   "page": "16",
+   "y": 230,
+   "term": "second moment principle"
+  },
+  {
+   "page": "16",
+   "y": 238,
+   "term": "ﬁrst moment principle"
+  },
+  {
+   "page": "16",
+   "y": 246,
+   "term": "asymptotically"
+  },
+  {
+   "page": "16",
+   "y": 254,
+   "term": "conditional expectation inequality"
+  },
+  {
+   "page": "16",
+   "y": 262,
+   "term": "second moment principle"
+  },
+  {
+   "page": "17",
+   "y": 110,
+   "term": "k -clique"
+  },
+  {
+   "page": "17",
+   "y": 118,
+   "term": "four functions theorem"
+  },
+  {
+   "page": "17",
+   "y": 126,
+   "term": "family of sets"
+  },
+  {
+   "page": "17",
+   "y": 134,
+   "term": "join of families ( F ⊔ G )"
+  },
+  {
+   "page": "17",
+   "y": 142,
+   "term": "meet of families ( F ⊓ G )"
+  },
+  {
+   "page": "17",
+   "y": 150,
+   "term": "multivariate total positivity, see FKG inequality"
+  },
+  {
+   "page": "17",
+   "y": 158,
+   "term": "Fortuin"
+  },
+  {
+   "page": "17",
+   "y": 166,
+   "term": "Kasteleyn"
+  },
+  {
+   "page": "17",
+   "y": 174,
+   "term": "Ginibre"
+  },
+  {
+   "page": "17",
+   "y": 182,
+   "term": "positively correlated"
+  },
+  {
+   "page": "17",
+   "y": 190,
+   "term": "correlation inequalities"
+  },
+  {
+   "page": "17",
+   "y": 198,
+   "term": "covariance"
+  },
+  {
+   "page": "17",
+   "y": 206,
+   "term": "nonnegatively correlated"
+  },
+  {
+   "page": "17",
+   "y": 214,
+   "term": "supported"
+  },
+  {
+   "page": "18",
+   "y": 110,
+   "term": "Bernoulli, James, distribution"
+  },
+  {
+   "page": "18",
+   "y": 118,
+   "term": "random graph"
+  },
+  {
+   "page": "18",
+   "y": 126,
+   "term": "negatively correlated"
+  },
+  {
+   "page": "18",
+   "y": 134,
+   "term": "subsequence"
+  },
+  {
+   "page": "18",
+   "y": 142,
+   "term": "Quick"
+  },
+  {
+   "page": "19",
+   "y": 110,
+   "term": "Pólya’s urn model"
+  },
+  {
+   "page": "19",
+   "y": 118,
+   "term": "Pólya"
+  },
+  {
+   "page": "19",
+   "y": 126,
+   "term": "Friedman’s urn"
+  },
+  {
+   "page": "19",
+   "y": 134,
+   "term": "multiplicatively fair"
+  },
+  {
+   "page": "19",
+   "y": 142,
+   "term": "De Moivre’s martingale"
+  },
+  {
+   "page": "19",
+   "y": 150,
+   "term": "coin tosses"
+  },
+  {
+   "page": "19",
+   "y": 158,
+   "term": "fair sequence"
+  },
+  {
+   "page": "19",
+   "y": 165,
+   "term": "Fibonacci martingale"
+  },
+  {
+   "page": "19",
+   "y": 174,
+   "term": "Ace Now"
+  },
+  {
+   "page": "20",
+   "y": 110,
+   "term": "stopping rule"
+  },
+  {
+   "page": "20",
+   "y": 118,
+   "term": "Wald’s equation"
+  },
+  {
+   "page": "20",
+   "y": 126,
+   "term": "convex function"
+  },
+  {
+   "page": "20",
+   "y": 134,
+   "term": "submartingale"
+  },
+  {
+   "page": "20",
+   "y": 142,
+   "term": "Pólya’s urn"
+  },
+  {
+   "page": "20",
+   "y": 150,
+   "term": "stopping rule"
+  },
+  {
+   "page": "20",
+   "y": 158,
+   "term": "maximal inequality"
+  },
+  {
+   "page": "20",
+   "y": 165,
+   "term": "Pólya’s urn"
+  },
+  {
+   "page": "20",
+   "y": 174,
+   "term": "Bernoulli distribution"
+  },
+  {
+   "page": "20",
+   "y": 181,
+   "term": "dot product"
+  },
+  {
+   "page": "20",
+   "y": 189,
+   "term": "Hoeﬀding–Azuma inequality"
+  },
+  {
+   "page": "20",
+   "y": 197,
+   "term": "Taylor’s formula"
+  },
+  {
+   "page": "20",
+   "y": 205,
+   "term": "Doob martingale"
+  },
+  {
+   "page": "20",
+   "y": 213,
+   "term": "Pólya’s urn"
+  },
+  {
+   "page": "20",
+   "y": 221,
+   "term": "hashing"
+  },
+  {
+   "page": "20",
+   "y": 229,
+   "term": "independent"
+  },
+  {
+   "page": "20",
+   "y": 237,
+   "term": "Pólya’s urn"
+  },
+  {
+   "page": "20",
+   "y": 245,
+   "term": "coin"
+  },
+  {
+   "page": "20",
+   "y": 253,
+   "term": "a.s."
+  },
+  {
+   "page": "20",
+   "y": 261,
+   "term": "q.s."
+  },
+  {
+   "page": "20",
+   "y": 269,
+   "term": "hashed"
+  },
+  {
+   "page": "21",
+   "y": 110,
+   "term": "loop"
+  },
+  {
+   "page": "21",
+   "y": 118,
+   "term": "analysis of algorithms"
+  },
+  {
+   "page": "21",
+   "y": 126,
+   "term": "randomized algorithm"
+  },
+  {
+   "page": "21",
+   "y": 134,
+   "term": "geometrically distributed"
+  },
+  {
+   "page": "21",
+   "y": 142,
+   "term": "tail inequalities"
+  },
+  {
+   "page": "21",
+   "y": 150,
+   "term": "Larrie, Cora Mae"
+  },
+  {
+   "page": "21",
+   "y": 158,
+   "term": "coupons"
+  },
+  {
+   "page": "21",
+   "y": 165,
+   "term": "a.s."
+  },
+  {
+   "page": "21",
+   "y": 174,
+   "term": "q.s."
+  },
+  {
+   "page": "21",
+   "y": 181,
+   "term": "monus"
+  },
+  {
+   "page": "21",
+   "y": 189,
+   "term": "saturating addition/subtraction"
+  },
+  {
+   "page": "21",
+   "y": 197,
+   "term": "coalescing random walk"
+  },
+  {
+   "page": "21",
+   "y": 205,
+   "term": "analysis of algorithms"
+  },
+  {
+   "page": "21",
+   "y": 213,
+   "term": "forward versus backward"
+  },
+  {
+   "page": "21",
+   "y": 221,
+   "term": "backward versus forward"
+  },
+  {
+   "page": "22",
+   "y": 110,
+   "term": "Random walk"
+  },
+  {
+   "page": "22",
+   "y": 118,
+   "term": "n -cycle"
+  },
+  {
+   "page": "22",
+   "y": 126,
+   "term": "generating function"
+  },
+  {
+   "page": "22",
+   "y": 134,
+   "term": "generating function"
+  },
+  {
+   "page": "22",
+   "y": 142,
+   "term": "analysis of algs"
+  },
+  {
+   "page": "22",
+   "y": 150,
+   "term": "Coupling"
+  },
+  {
+   "page": "22",
+   "y": 158,
+   "term": "partially ordered set"
+  },
+  {
+   "page": "22",
+   "y": 165,
+   "term": "row sums"
+  },
+  {
+   "page": "22",
+   "y": 174,
+   "term": "column sums"
+  },
+  {
+   "page": "22",
+   "y": 181,
+   "term": "ﬂow in a network"
+  },
+  {
+   "page": "22",
+   "y": 189,
+   "term": "max-ﬂow min-cut theorem"
+  },
+  {
+   "page": "23",
+   "y": 110,
+   "term": "minwise independent"
+  },
+  {
+   "page": "23",
+   "y": 118,
+   "term": "sketch"
+  },
+  {
+   "page": "23",
+   "y": 126,
+   "term": "least common multiple"
+  },
+  {
+   "page": "23",
+   "y": 134,
+   "term": "combinatorial nullstellensatz"
+  },
+  {
+   "page": "23",
+   "y": 142,
+   "term": "Nullstellensatz, combinatorial"
+  },
+  {
+   "page": "23",
+   "y": 150,
+   "term": "polynomial"
+  },
+  {
+   "page": "23",
+   "y": 158,
+   "term": "degree"
+  },
+  {
+   "page": "23",
+   "y": 165,
+   "term": "grid"
+  },
+  {
+   "page": "23",
+   "y": 174,
+   "term": "covered"
+  },
+  {
+   "page": "23",
+   "y": 181,
+   "term": "diagonal lines"
+  },
+  {
+   "page": "24",
+   "y": 110,
+   "term": "multigraph"
+  },
+  {
+   "page": "24",
+   "y": 118,
+   "term": "regular"
+  },
+  {
+   "page": "24",
+   "y": 126,
+   "term": "loop"
+  },
+  {
+   "page": "24",
+   "y": 134,
+   "term": "binomial distribution"
+  },
+  {
+   "page": "24",
+   "y": 142,
+   "term": "second moment principle"
+  },
+  {
+   "page": "24",
+   "y": 150,
+   "term": "Paley"
+  },
+  {
+   "page": "24",
+   "y": 158,
+   "term": "Zygmund"
+  },
+  {
+   "page": "24",
+   "y": 165,
+   "term": "median"
+  },
+  {
+   "page": "24",
+   "y": 174,
+   "term": "uniformly distributed"
+  },
+  {
+   "page": "24",
+   "y": 181,
+   "term": "binary search trees"
+  },
+  {
+   "page": "24",
+   "y": 189,
+   "term": "uniform deviates"
+  },
+  {
+   "page": "24",
+   "y": 197,
+   "term": "martingale"
+  },
+  {
+   "page": "24",
+   "y": 205,
+   "term": "generating function"
+  },
+  {
+   "page": "24",
+   "y": 213,
+   "term": "Density, relative"
+  },
+  {
+   "page": "24",
+   "y": 221,
+   "term": "Entropy, relative"
+  },
+  {
+   "page": "24",
+   "y": 229,
+   "term": "Kullback"
+  },
+  {
+   "page": "24",
+   "y": 237,
+   "term": "Leibler"
+  },
+  {
+   "page": "24",
+   "y": 245,
+   "term": "die"
+  },
+  {
+   "page": "24",
+   "y": 253,
+   "term": "uniform distribution"
+  },
+  {
+   "page": "24",
+   "y": 261,
+   "term": "“loaded” die"
+  },
+  {
+   "page": "24",
+   "y": 269,
+   "term": "entropy"
+  },
+  {
+   "page": "24",
+   "y": 277,
+   "term": "joint distribution"
+  },
+  {
+   "page": "24",
+   "y": 285,
+   "term": "joint entropy"
+  },
+  {
+   "page": "24",
+   "y": 293,
+   "term": "mutual information"
+  },
+  {
+   "page": "24",
+   "y": 301,
+   "term": "geometric distribution"
+  },
+  {
+   "page": "24",
+   "y": 309,
+   "term": "Poisson distribution"
+  },
+  {
+   "page": "24",
+   "y": 317,
+   "term": "binomial distribution"
+  },
+  {
+   "page": "25",
+   "y": 110,
+   "term": "a priori"
+  },
+  {
+   "page": "25",
+   "y": 118,
+   "term": "information gained"
+  },
+  {
+   "page": "25",
+   "y": 126,
+   "term": "Importance sampling"
+  },
+  {
+   "page": "25",
+   "y": 134,
+   "term": "internal zeros"
+  },
+  {
+   "page": "25",
+   "y": 142,
+   "term": "log-convex"
+  },
+  {
+   "page": "25",
+   "y": 150,
+   "term": "log-concave"
+  },
+  {
+   "page": "25",
+   "y": 158,
+   "term": "left shift"
+  },
+  {
+   "page": "25",
+   "y": 165,
+   "term": "right shift"
+  },
+  {
+   "page": "25",
+   "y": 174,
+   "term": "binomial convolutions"
+  },
+  {
+   "page": "25",
+   "y": 181,
+   "term": "convolution of sequences"
+  },
+  {
+   "page": "25",
+   "y": 189,
+   "term": "binary random variables"
+  },
+  {
+   "page": "25",
+   "y": 197,
+   "term": "binary vector"
+  },
+  {
+   "page": "25",
+   "y": 205,
+   "term": "sparse"
+  },
+  {
+   "page": "25",
+   "y": 213,
+   "term": "sideways sum"
+  },
+  {
+   "page": "25",
+   "y": 221,
+   "term": "entropy"
+  },
+  {
+   "page": "25",
+   "y": 229,
+   "term": "q.s."
+  },
+  {
+   "page": "25",
+   "y": 237,
+   "term": "contention resolution"
+  },
+  {
+   "page": "25",
+   "y": 245,
+   "term": "shared resource"
+  },
+  {
+   "page": "25",
+   "y": 253,
+   "term": "protocol, randomized"
+  },
+  {
+   "page": "26",
+   "y": 110,
+   "term": "asymptotic"
+  },
+  {
+   "page": "26",
+   "y": 118,
+   "term": "a.s."
+  },
+  {
+   "page": "26",
+   "y": 126,
+   "term": "rational summation"
+  },
+  {
+   "page": "26",
+   "y": 134,
+   "term": "Summation of rational functions"
+  },
+  {
+   "page": "26",
+   "y": 142,
+   "term": "Residue theorem"
+  },
+  {
+   "page": "26",
+   "y": 150,
+   "term": "heavy tails"
+  },
+  {
+   "page": "26",
+   "y": 158,
+   "term": "Cauchy distribution"
+  },
+  {
+   "page": "26",
+   "y": 165,
+   "term": "uniform deviate"
+  },
+  {
+   "page": "26",
+   "y": 174,
+   "term": "dot product"
+  },
+  {
+   "page": "26",
+   "y": 181,
+   "term": "characteristic function"
+  },
+  {
+   "page": "26",
+   "y": 189,
+   "term": "iCauchy distribution"
+  },
+  {
+   "page": "26",
+   "y": 197,
+   "term": "DARWIN"
+  },
+  {
+   "page": "26",
+   "y": 205,
+   "term": "von Mengden"
+  },
+  {
+   "page": "pdf33",
+   "y": 110,
+   "term": "CHESTERTON"
+  },
+  {
+   "page": "pdf33",
+   "y": 118,
+   "term": "Brown"
+  },
+  {
+   "page": "pdf33",
+   "y": 126,
+   "term": "Savage"
+  },
+  {
+   "page": "pdf33",
+   "y": 134,
+   "term": "Buhler"
+  },
+  {
+   "page": "pdf33",
+   "y": 142,
+   "term": "Graham"
+  },
+  {
+   "page": "pdf33",
+   "y": 150,
+   "term": "Hales"
+  },
+  {
+   "page": "28",
+   "y": 110,
+   "term": "Chebyshev polynomial"
+  },
+  {
+   "page": "28",
+   "y": 118,
+   "term": "Usiskin"
+  },
+  {
+   "page": "28",
+   "y": 126,
+   "term": "Trybu la"
+  },
+  {
+   "page": "28",
+   "y": 134,
+   "term": "Moraleda"
+  },
+  {
+   "page": "28",
+   "y": 142,
+   "term": "Stork"
+  },
+  {
+   "page": "28",
+   "y": 150,
+   "term": "quite surely"
+  },
+  {
+   "page": "29",
+   "y": 110,
+   "term": "Vandermonde’s matrix"
+  },
+  {
+   "page": "29",
+   "y": 118,
+   "term": "Cover"
+  },
+  {
+   "page": "29",
+   "y": 126,
+   "term": "positively correlated"
+  },
+  {
+   "page": "29",
+   "y": 134,
+   "term": "Georgiadis"
+  },
+  {
+   "page": "29",
+   "y": 142,
+   "term": "chain rule"
+  },
+  {
+   "page": "29",
+   "y": 150,
+   "term": "Davis"
+  },
+  {
+   "page": "29",
+   "y": 158,
+   "term": "Bhatia"
+  },
+  {
+   "page": "29",
+   "y": 165,
+   "term": "magic masks"
+  },
+  {
+   "page": "29",
+   "y": 174,
+   "term": "Lukacs"
+  },
+  {
+   "page": "29",
+   "y": 181,
+   "term": "parity number"
+  },
+  {
+   "page": "29",
+   "y": 189,
+   "term": "Gosper"
+  },
+  {
+   "page": "29",
+   "y": 197,
+   "term": "Schroeppel"
+  },
+  {
+   "page": "29",
+   "y": 205,
+   "term": "HAKMEM"
+  },
+  {
+   "page": "29",
+   "y": 213,
+   "term": "transcendental"
+  },
+  {
+   "page": "29",
+   "y": 221,
+   "term": "Mahler"
+  },
+  {
+   "page": "29",
+   "y": 229,
+   "term": "Thue–Morse constant"
+  },
+  {
+   "page": "30",
+   "y": 110,
+   "term": "Euler’s constant"
+  },
+  {
+   "page": "30",
+   "y": 118,
+   "term": "negatively correlated"
+  },
+  {
+   "page": "30",
+   "y": 126,
+   "term": "Pearson"
+  },
+  {
+   "page": "31",
+   "y": 110,
+   "term": "Neumann"
+  },
+  {
+   "page": "31",
+   "y": 118,
+   "term": "Lord"
+  },
+  {
+   "page": "31",
+   "y": 126,
+   "term": "Newton"
+  },
+  {
+   "page": "31",
+   "y": 134,
+   "term": "Sylvester"
+  },
+  {
+   "page": "31",
+   "y": 142,
+   "term": "Pitman"
+  },
+  {
+   "page": "32",
+   "y": 110,
+   "term": "Elton"
+  },
+  {
+   "page": "32",
+   "y": 118,
+   "term": "Schulte-Geers"
+  },
+  {
+   "page": "32",
+   "y": 126,
+   "term": "Samuels"
+  },
+  {
+   "page": "32",
+   "y": 134,
+   "term": "arithmetic–geometric mean inequality"
+  },
+  {
+   "page": "32",
+   "y": 142,
+   "term": "Winkler"
+  },
+  {
+   "page": "32",
+   "y": 150,
+   "term": "gumball machine problem"
+  },
+  {
+   "page": "32",
+   "y": 158,
+   "term": "Elton"
+  },
+  {
+   "page": "32",
+   "y": 165,
+   "term": "Feige"
+  },
+  {
+   "page": "32",
+   "y": 174,
+   "term": "minterms"
+  },
+  {
+   "page": "32",
+   "y": 181,
+   "term": "inclusion-exclusion"
+  },
+  {
+   "page": "33",
+   "y": 110,
+   "term": "martingale"
+  },
+  {
+   "page": "33",
+   "y": 118,
+   "term": "set partitions"
+  },
+  {
+   "page": "33",
+   "y": 126,
+   "term": "generating function"
+  },
+  {
+   "page": "33",
+   "y": 134,
+   "term": "binomial distribution"
+  },
+  {
+   "page": "33",
+   "y": 142,
+   "term": "Grimmett"
+  },
+  {
+   "page": "33",
+   "y": 150,
+   "term": "Stirzaker"
+  },
+  {
+   "page": "33",
+   "y": 158,
+   "term": "concave"
+  },
+  {
+   "page": "34",
+   "y": 110,
+   "term": "power series"
+  },
+  {
+   "page": "34",
+   "y": 118,
+   "term": "convex combination"
+  },
+  {
+   "page": "34",
+   "y": 126,
+   "term": "Jensen"
+  },
+  {
+   "page": "34",
+   "y": 134,
+   "term": "Ross"
+  },
+  {
+   "page": "34",
+   "y": 142,
+   "term": "Boyd"
+  },
+  {
+   "page": "34",
+   "y": 150,
+   "term": "Vandenberghe"
+  },
+  {
+   "page": "34",
+   "y": 158,
+   "term": "Jensen’s inequality"
+  },
+  {
+   "page": "34",
+   "y": 165,
+   "term": "convex"
+  },
+  {
+   "page": "34",
+   "y": 174,
+   "term": "Chebyshev"
+  },
+  {
+   "page": "34",
+   "y": 181,
+   "term": "Cantelli’s inequality"
+  },
+  {
+   "page": "34",
+   "y": 189,
+   "term": "second moment principle"
+  },
+  {
+   "page": "34",
+   "y": 197,
+   "term": "Aldous"
+  },
+  {
+   "page": "34",
+   "y": 205,
+   "term": "dual of a Boolean function"
+  },
+  {
+   "page": "35",
+   "y": 110,
+   "term": "prime implicants"
+  },
+  {
+   "page": "35",
+   "y": 118,
+   "term": "BDD"
+  },
+  {
+   "page": "35",
+   "y": 126,
+   "term": "Boolean function"
+  },
+  {
+   "page": "35",
+   "y": 134,
+   "term": "generating function"
+  },
+  {
+   "page": "35",
+   "y": 142,
+   "term": "inclusion and exclusion"
+  },
+  {
+   "page": "35",
+   "y": 150,
+   "term": "bracketing"
+  },
+  {
+   "page": "35",
+   "y": 158,
+   "term": "enveloping series"
+  },
+  {
+   "page": "35",
+   "y": 165,
+   "term": "Erdős"
+  },
+  {
+   "page": "35",
+   "y": 174,
+   "term": "Rényi"
+  },
+  {
+   "page": "35",
+   "y": 181,
+   "term": "conditional expectation inequality"
+  },
+  {
+   "page": "35",
+   "y": 189,
+   "term": "Ahlswede"
+  },
+  {
+   "page": "35",
+   "y": 197,
+   "term": "Daykin"
+  },
+  {
+   "page": "35",
+   "y": 205,
+   "term": "sideways addition"
+  },
+  {
+   "page": "35",
+   "y": 213,
+   "term": "Björner"
+  },
+  {
+   "page": "35",
+   "y": 221,
+   "term": "Christoﬁdes"
+  },
+  {
+   "page": "35",
+   "y": 230,
+   "term": "℘"
+  },
+  {
+   "page": "36",
+   "y": 110,
+   "term": "sets, represented as integers"
+  },
+  {
+   "page": "36",
+   "y": 118,
+   "term": "Poisson trials"
+  },
+  {
+   "page": "36",
+   "y": 126,
+   "term": "Poisson distribution"
+  },
+  {
+   "page": "36",
+   "y": 134,
+   "term": "Chebyshev’s monotonic inequality"
+  },
+  {
+   "page": "36",
+   "y": 142,
+   "term": "submodular set function"
+  },
+  {
+   "page": "36",
+   "y": 150,
+   "term": "FKG"
+  },
+  {
+   "page": "36",
+   "y": 158,
+   "term": "Boolean function"
+  },
+  {
+   "page": "36",
+   "y": 165,
+   "term": "monotone"
+  },
+  {
+   "page": "36",
+   "y": 174,
+   "term": "conditional probability"
+  },
+  {
+   "page": "36",
+   "y": 181,
+   "term": "covariance"
+  },
+  {
+   "page": "36",
+   "y": 189,
+   "term": "conditional prob"
+  },
+  {
+   "page": "37",
+   "y": 110,
+   "term": "Casanova"
+  },
+  {
+   "page": "37",
+   "y": 118,
+   "term": "Bernoulli"
+  },
+  {
+   "page": "37",
+   "y": 126,
+   "term": "de Montmort"
+  },
+  {
+   "page": "37",
+   "y": 134,
+   "term": "Bernoulli"
+  },
+  {
+   "page": "37",
+   "y": 142,
+   "term": "St. Petersburg paradox"
+  },
+  {
+   "page": "37",
+   "y": 150,
+   "term": "paradox"
+  },
+  {
+   "page": "37",
+   "y": 158,
+   "term": "Catalan number"
+  },
+  {
+   "page": "37",
+   "y": 165,
+   "term": "recurrence"
+  },
+  {
+   "page": "37",
+   "y": 174,
+   "term": "inﬁnite mean"
+  },
+  {
+   "page": "37",
+   "y": 181,
+   "term": "generating function"
+  },
+  {
+   "page": "37",
+   "y": 189,
+   "term": "Feller"
+  },
+  {
+   "page": "37",
+   "y": 197,
+   "term": "inverses"
+  },
+  {
+   "page": "38",
+   "y": 110,
+   "term": "compositions"
+  },
+  {
+   "page": "38",
+   "y": 118,
+   "term": "Blackwell"
+  },
+  {
+   "page": "38",
+   "y": 126,
+   "term": "Kendall"
+  },
+  {
+   "page": "38",
+   "y": 134,
+   "term": "correlated"
+  },
+  {
+   "page": "38",
+   "y": 142,
+   "term": "exchangeable random variables"
+  },
+  {
+   "page": "38",
+   "y": 150,
+   "term": "Kallenberg"
+  },
+  {
+   "page": "38",
+   "y": 158,
+   "term": "Eulerian number"
+  },
+  {
+   "page": "38",
+   "y": 165,
+   "term": "runs"
+  },
+  {
+   "page": "38",
+   "y": 174,
+   "term": "fair with respect to"
+  },
+  {
+   "page": "38",
+   "y": 181,
+   "term": "de Moivre"
+  },
+  {
+   "page": "38",
+   "y": 189,
+   "term": "independent"
+  },
+  {
+   "page": "39",
+   "y": 110,
+   "term": "totally uncorrelated"
+  },
+  {
+   "page": "39",
+   "y": 118,
+   "term": "uncorrelated"
+  },
+  {
+   "page": "39",
+   "y": 126,
+   "term": "Fibonacci numbers"
+  },
+  {
+   "page": "39",
+   "y": 134,
+   "term": "MacQueen"
+  },
+  {
+   "page": "39",
+   "y": 142,
+   "term": "Pólya’s urn"
+  },
+  {
+   "page": "39",
+   "y": 150,
+   "term": "optional stopping principle"
+  },
+  {
+   "page": "39",
+   "y": 158,
+   "term": "Connelly"
+  },
+  {
+   "page": "39",
+   "y": 165,
+   "term": "Say Red"
+  },
+  {
+   "page": "39",
+   "y": 174,
+   "term": "Janson"
+  },
+  {
+   "page": "39",
+   "y": 181,
+   "term": "Wald"
+  },
+  {
+   "page": "39",
+   "y": 189,
+   "term": "Jensen’s inequality"
+  },
+  {
+   "page": "39",
+   "y": 197,
+   "term": "Gilat"
+  },
+  {
+   "page": "39",
+   "y": 205,
+   "term": "nonnegative submartingale"
+  },
+  {
+   "page": "39",
+   "y": 213,
+   "term": "Doob"
+  },
+  {
+   "page": "39",
+   "y": 221,
+   "term": "Markov’s inequality"
+  },
+  {
+   "page": "39",
+   "y": 229,
+   "term": "harmonic numbers, fractional"
+  },
+  {
+   "page": "40",
+   "y": 110,
+   "term": "t -ary ballot numbers"
+  },
+  {
+   "page": "40",
+   "y": 118,
+   "term": "measure theory"
+  },
+  {
+   "page": "40",
+   "y": 126,
+   "term": "Schulte-Geers"
+  },
+  {
+   "page": "40",
+   "y": 134,
+   "term": "Stadje"
+  },
+  {
+   "page": "40",
+   "y": 142,
+   "term": "Markov’s inequality"
+  },
+  {
+   "page": "40",
+   "y": 150,
+   "term": "convex"
+  },
+  {
+   "page": "40",
+   "y": 158,
+   "term": "geometric mean"
+  },
+  {
+   "page": "40",
+   "y": 165,
+   "term": "arithmetic mean"
+  },
+  {
+   "page": "40",
+   "y": 174,
+   "term": "a.s."
+  },
+  {
+   "page": "41",
+   "y": 110,
+   "term": "probability generating function"
+  },
+  {
+   "page": "41",
+   "y": 118,
+   "term": "Knuth"
+  },
+  {
+   "page": "41",
+   "y": 126,
+   "term": "Motwani"
+  },
+  {
+   "page": "41",
+   "y": 134,
+   "term": "Pittel"
+  },
+  {
+   "page": "41",
+   "y": 142,
+   "term": "Karp"
+  },
+  {
+   "page": "41",
+   "y": 150,
+   "term": "Upfal"
+  },
+  {
+   "page": "41",
+   "y": 158,
+   "term": "Wigderson"
+  },
+  {
+   "page": "41",
+   "y": 165,
+   "term": "Motwani"
+  },
+  {
+   "page": "41",
+   "y": 174,
+   "term": "Raghavan"
+  },
+  {
+   "page": "41",
+   "y": 181,
+   "term": "Janson"
+  },
+  {
+   "page": "41",
+   "y": 189,
+   "term": "supermartingale"
+  },
+  {
+   "page": "41",
+   "y": 197,
+   "term": "Janson"
+  },
+  {
+   "page": "41",
+   "y": 205,
+   "term": "superpolynomially small"
+  },
+  {
+   "page": "42",
+   "y": 110,
+   "term": "recurrence"
+  },
+  {
+   "page": "42",
+   "y": 118,
+   "term": "generating functions"
+  },
+  {
+   "page": "42",
+   "y": 126,
+   "term": "commutative"
+  },
+  {
+   "page": "42",
+   "y": 134,
+   "term": "random number generator"
+  },
+  {
+   "page": "42",
+   "y": 142,
+   "term": "coupling from the past"
+  },
+  {
+   "page": "42",
+   "y": 150,
+   "term": "monotone Monte Carlo"
+  },
+  {
+   "page": "42",
+   "y": 158,
+   "term": "Monte Carlo"
+  },
+  {
+   "page": "42",
+   "y": 165,
+   "term": "generation of random objects"
+  },
+  {
+   "page": "42",
+   "y": 174,
+   "term": "Propp"
+  },
+  {
+   "page": "42",
+   "y": 181,
+   "term": "Wilson"
+  },
+  {
+   "page": "42",
+   "y": 189,
+   "term": "Chebyshev polynomials"
+  },
+  {
+   "page": "43",
+   "y": 110,
+   "term": "random walk on the t -cycle"
+  },
+  {
+   "page": "43",
+   "y": 118,
+   "term": "order ideals"
+  },
+  {
+   "page": "43",
+   "y": 126,
+   "term": "Nawrotzki"
+  },
+  {
+   "page": "43",
+   "y": 134,
+   "term": "Strassen"
+  },
+  {
+   "page": "43",
+   "y": 142,
+   "term": "Doeblin"
+  },
+  {
+   "page": "43",
+   "y": 150,
+   "term": "Dobrushin"
+  },
+  {
+   "page": "43",
+   "y": 158,
+   "term": "Jaccard index"
+  },
+  {
+   "page": "43",
+   "y": 165,
+   "term": "Jaccard"
+  },
+  {
+   "page": "44",
+   "y": 110,
+   "term": "web pages"
+  },
+  {
+   "page": "44",
+   "y": 118,
+   "term": "Broder"
+  },
+  {
+   "page": "44",
+   "y": 126,
+   "term": "minhash"
+  },
+  {
+   "page": "44",
+   "y": 134,
+   "term": "Charikar"
+  },
+  {
+   "page": "44",
+   "y": 142,
+   "term": "Frieze"
+  },
+  {
+   "page": "44",
+   "y": 150,
+   "term": "Mitzenmacher"
+  },
+  {
+   "page": "44",
+   "y": 158,
+   "term": "Mulmuley"
+  },
+  {
+   "page": "44",
+   "y": 165,
+   "term": "uniform probing"
+  },
+  {
+   "page": "44",
+   "y": 174,
+   "term": "Takei"
+  },
+  {
+   "page": "44",
+   "y": 181,
+   "term": "Itoh"
+  },
+  {
+   "page": "44",
+   "y": 189,
+   "term": "Shinozaki"
+  },
+  {
+   "page": "45",
+   "y": 110,
+   "term": "inclusion and exclusion"
+  },
+  {
+   "page": "45",
+   "y": 118,
+   "term": "Broder"
+  },
+  {
+   "page": "45",
+   "y": 126,
+   "term": "Mitzenmacher"
+  },
+  {
+   "page": "45",
+   "y": 134,
+   "term": "Chebyshev"
+  },
+  {
+   "page": "45",
+   "y": 142,
+   "term": "de la Vallée Poussin"
+  },
+  {
+   "page": "45",
+   "y": 150,
+   "term": "Alon"
+  },
+  {
+   "page": "45",
+   "y": 158,
+   "term": "Bollobás"
+  },
+  {
+   "page": "45",
+   "y": 165,
+   "term": "Alon"
+  },
+  {
+   "page": "45",
+   "y": 174,
+   "term": "Friedland"
+  },
+  {
+   "page": "45",
+   "y": 181,
+   "term": "Kalai"
+  },
+  {
+   "page": "45",
+   "y": 189,
+   "term": "Janson"
+  },
+  {
+   "page": "45",
+   "y": 197,
+   "term": "Knuth"
+  },
+  {
+   "page": "46",
+   "y": 110,
+   "term": "Paley"
+  },
+  {
+   "page": "46",
+   "y": 118,
+   "term": "Zygmund"
+  },
+  {
+   "page": "46",
+   "y": 126,
+   "term": "Terpai"
+  },
+  {
+   "page": "46",
+   "y": 134,
+   "term": "conditional distribution"
+  },
+  {
+   "page": "46",
+   "y": 142,
+   "term": "Volkov"
+  },
+  {
+   "page": "46",
+   "y": 150,
+   "term": "Jabbour-Hattab"
+  },
+  {
+   "page": "46",
+   "y": 158,
+   "term": "Jensen’s inequality"
+  },
+  {
+   "page": "46",
+   "y": 166,
+   "term": "strictly convex"
+  },
+  {
+   "page": "46",
+   "y": 174,
+   "term": "uniform distribution"
+  },
+  {
+   "page": "47",
+   "y": 110,
+   "term": "trading tails"
+  },
+  {
+   "page": "47",
+   "y": 118,
+   "term": "Kullback"
+  },
+  {
+   "page": "47",
+   "y": 126,
+   "term": "Leibler"
+  },
+  {
+   "page": "47",
+   "y": 134,
+   "term": "Cauchy–Schwarz inequality"
+  },
+  {
+   "page": "47",
+   "y": 142,
+   "term": "variance"
+  },
+  {
+   "page": "47",
+   "y": 150,
+   "term": "Markov’s inequality"
+  },
+  {
+   "page": "47",
+   "y": 158,
+   "term": "Chatterjee"
+  },
+  {
+   "page": "47",
+   "y": 165,
+   "term": "Diaconis"
+  },
+  {
+   "page": "47",
+   "y": 174,
+   "term": "internal zeros"
+  },
+  {
+   "page": "47",
+   "y": 181,
+   "term": "Liu"
+  },
+  {
+   "page": "47",
+   "y": 189,
+   "term": "Wang"
+  },
+  {
+   "page": "47",
+   "y": 197,
+   "term": "Davenport"
+  },
+  {
+   "page": "47",
+   "y": 205,
+   "term": "Pólya"
+  },
+  {
+   "page": "47",
+   "y": 213,
+   "term": "Binet"
+  },
+  {
+   "page": "47",
+   "y": 221,
+   "term": "Cauchy"
+  },
+  {
+   "page": "48",
+   "y": 110,
+   "term": "Binet"
+  },
+  {
+   "page": "48",
+   "y": 118,
+   "term": "Cauchy"
+  },
+  {
+   "page": "48",
+   "y": 126,
+   "term": "Walkup"
+  },
+  {
+   "page": "48",
+   "y": 134,
+   "term": "tail inequality"
+  },
+  {
+   "page": "48",
+   "y": 142,
+   "term": "exponentially small"
+  },
+  {
+   "page": "48",
+   "y": 150,
+   "term": "Guruswami"
+  },
+  {
+   "page": "48",
+   "y": 158,
+   "term": "Håstad"
+  },
+  {
+   "page": "48",
+   "y": 165,
+   "term": "Kopparty"
+  },
+  {
+   "page": "48",
+   "y": 174,
+   "term": "list-decodable codes"
+  },
+  {
+   "page": "48",
+   "y": 181,
+   "term": "binomial"
+  },
+  {
+   "page": "48",
+   "y": 189,
+   "term": "geometric distribution"
+  },
+  {
+   "page": "48",
+   "y": 197,
+   "term": "standard deviation"
+  },
+  {
+   "page": "48",
+   "y": 205,
+   "term": "coupon collector’s distribution"
+  },
+  {
+   "page": "48",
+   "y": 213,
+   "term": "probability generating function"
+  },
+  {
+   "page": "49",
+   "y": 110,
+   "term": "tail inequality"
+  },
+  {
+   "page": "49",
+   "y": 118,
+   "term": "coin"
+  },
+  {
+   "page": "49",
+   "y": 126,
+   "term": "binomial distribution"
+  },
+  {
+   "page": "49",
+   "y": 134,
+   "term": "Kleinberg"
+  },
+  {
+   "page": "49",
+   "y": 142,
+   "term": "Tardos"
+  },
+  {
+   "page": "49",
+   "y": 150,
+   "term": "Feige"
+  },
+  {
+   "page": "49",
+   "y": 158,
+   "term": "Vondrák"
+  },
+  {
+   "page": "49",
+   "y": 165,
+   "term": "residue"
+  },
+  {
+   "page": "49",
+   "y": 174,
+   "term": "partial fractions"
+  },
+  {
+   "page": "49",
+   "y": 181,
+   "term": "median"
+  },
+  {
+   "page": "49",
+   "y": 189,
+   "term": "normal deviates"
+  },
+  {
+   "page": "49",
+   "y": 197,
+   "term": "Student’s t distribution"
+  },
+  {
+   "page": "49",
+   "y": 205,
+   "term": "residue theorem"
+  },
+  {
+   "page": "50",
+   "y": 110,
+   "term": "convex combination"
+  },
+  {
+   "page": "50",
+   "y": 118,
+   "term": "average"
+  },
+  {
+   "page": "50",
+   "y": 126,
+   "term": "law of large numbers"
+  },
+  {
+   "page": "50",
+   "y": 134,
+   "term": "Poisson"
+  },
+  {
+   "page": "50",
+   "y": 142,
+   "term": "Cauchy"
+  },
+  {
+   "page": "50",
+   "y": 150,
+   "term": "Cauchy"
+  },
+  {
+   "page": "50",
+   "y": 158,
+   "term": "l 1 norm k . . . k 1"
+  },
+  {
+   "page": "50",
+   "y": 167,
+   "term": "dimension reduction"
+  },
+  {
+   "page": "50",
+   "y": 174,
+   "term": "data streams"
+  },
+  {
+   "page": "50",
+   "y": 182,
+   "term": "Indyk"
+  },
+  {
+   "page": "pdf57",
+   "y": 110,
+   "term": "GOLDSMITH"
+  }
+ ],
+ "open_markers": [
+  {
+   "region": "exercises",
+   "n": 123,
+   "page": "25",
+   "marker": "we don’t know"
+  },
+  {
+   "region": "answers",
+   "n": 19,
+   "page": "30",
+   "marker": "nobody knows"
+  },
+  {
+   "region": "answers",
+   "n": 30,
+   "page": "32",
+   "marker": "conjectured"
+  }
+ ]
+}

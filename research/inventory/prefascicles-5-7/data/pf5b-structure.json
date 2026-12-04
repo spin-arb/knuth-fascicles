@@ -1,0 +1,4549 @@
+{
+ "work": "pf5b",
+ "section": "x",
+ "pdf_pages": 63,
+ "pages": [
+  {
+   "pdf_page": 1,
+   "page": "pdf1",
+   "head": "THE ART OF",
+   "region": "front"
+  },
+  {
+   "pdf_page": 2,
+   "page": "pdf2",
+   "head": "Internet page http://www-cs-faculty.stanford.edu/~knuth/taocp.html contains",
+   "region": "front"
+  },
+  {
+   "pdf_page": 3,
+   "page": "pdf3",
+   "head": "PREFACE",
+   "region": "front"
+  },
+  {
+   "pdf_page": 4,
+   "page": "iv",
+   "head": "iv PREFACE",
+   "region": "front"
+  },
+  {
+   "pdf_page": 5,
+   "page": "pdf5",
+   "head": "Part of the Preface to Volume 4B",
+   "region": "front"
+  },
+  {
+   "pdf_page": 6,
+   "page": "pdf6",
+   "head": "MATHEMATICAL PRELIMINARIES REDUX",
+   "region": "front"
+  },
+  {
+   "pdf_page": 7,
+   "page": "2",
+   "head": "2 COMBINATORIAL SEARCHING (F5B: 11 Sep 2019 @ 2031)",
+   "region": "front"
+  },
+  {
+   "pdf_page": 8,
+   "page": "3",
+   "head": "7.2.2 BACKTRACK PROGRAMMING 3",
+   "region": "front"
+  },
+  {
+   "pdf_page": 9,
+   "page": "4",
+   "head": "4 COMBINATORIAL SEARCHING (F5B: 11 Sep 2019 @ 2031) 7.2.2",
+   "region": "front"
+  },
+  {
+   "pdf_page": 10,
+   "page": "5",
+   "head": "7.2.2 BACKTRACK PROGRAMMING 5",
+   "region": "front"
+  },
+  {
+   "pdf_page": 11,
+   "page": "6",
+   "head": "6 COMBINATORIAL SEARCHING (F5B: 11 Sep 2019 @ 2031) 7.2.2",
+   "region": "front"
+  },
+  {
+   "pdf_page": 12,
+   "page": "7",
+   "head": "7.2.2 BACKTRACK PROGRAMMING 7",
+   "region": "front"
+  },
+  {
+   "pdf_page": 13,
+   "page": "8",
+   "head": "8 COMBINATORIAL SEARCHING (F5B: 11 Sep 2019 @ 2031) 7.2.2",
+   "region": "front"
+  },
+  {
+   "pdf_page": 14,
+   "page": "9",
+   "head": "7.2.2 BACKTRACK PROGRAMMING 9",
+   "region": "front"
+  },
+  {
+   "pdf_page": 15,
+   "page": "10",
+   "head": "10 COMBINATORIAL SEARCHING (F5B: 11 Sep 2019 @ 2031) 7.2.2",
+   "region": "front"
+  },
+  {
+   "pdf_page": 16,
+   "page": "11",
+   "head": "7.2.2 BACKTRACK PROGRAMMING 11",
+   "region": "front"
+  },
+  {
+   "pdf_page": 17,
+   "page": "12",
+   "head": "12 COMBINATORIAL SEARCHING (F5B: 11 Sep 2019 @ 2031) 7.2.2",
+   "region": "front"
+  },
+  {
+   "pdf_page": 18,
+   "page": "13",
+   "head": "7.2.2 BACKTRACK PROGRAMMING 13",
+   "region": "front"
+  },
+  {
+   "pdf_page": 19,
+   "page": "14",
+   "head": "14 COMBINATORIAL SEARCHING (F5B: 11 Sep 2019 @ 2031) 7.2.2",
+   "region": "front"
+  },
+  {
+   "pdf_page": 20,
+   "page": "15",
+   "head": "7.2.2 BACKTRACK PROGRAMMING 15",
+   "region": "front"
+  },
+  {
+   "pdf_page": 21,
+   "page": "16",
+   "head": "16 COMBINATORIAL SEARCHING (F5B: 11 Sep 2019 @ 2031) 7.2.2",
+   "region": "front"
+  },
+  {
+   "pdf_page": 22,
+   "page": "17",
+   "head": "7.2.2 BACKTRACK PROGRAMMING 17",
+   "region": "front"
+  },
+  {
+   "pdf_page": 23,
+   "page": "18",
+   "head": "18 COMBINATORIAL SEARCHING (F5B: 11 Sep 2019 @ 2031) 7.2.2",
+   "region": "front"
+  },
+  {
+   "pdf_page": 24,
+   "page": "19",
+   "head": "7.2.2 BACKTRACK PROGRAMMING 19",
+   "region": "front"
+  },
+  {
+   "pdf_page": 25,
+   "page": "20",
+   "head": "20 COMBINATORIAL SEARCHING (F5B: 11 Sep 2019 @ 2031) 7.2.2",
+   "region": "front"
+  },
+  {
+   "pdf_page": 26,
+   "page": "21",
+   "head": "7.2.2 BACKTRACK PROGRAMMING 21",
+   "region": "front"
+  },
+  {
+   "pdf_page": 27,
+   "page": "22",
+   "head": "22 COMBINATORIAL SEARCHING (F5B: 11 Sep 2019 @ 2031) 7.2.2",
+   "region": "front"
+  },
+  {
+   "pdf_page": 28,
+   "page": "23",
+   "head": "7.2.2 BACKTRACK PROGRAMMING 23",
+   "region": "front"
+  },
+  {
+   "pdf_page": 29,
+   "page": "24",
+   "head": "24 COMBINATORIAL SEARCHING (F5B: 11 Sep 2019 @ 2031) 7.2.2",
+   "region": "front"
+  },
+  {
+   "pdf_page": 30,
+   "page": "25",
+   "head": "7.2.2 BACKTRACK PROGRAMMING 25",
+   "region": "front"
+  },
+  {
+   "pdf_page": 31,
+   "page": "26",
+   "head": "26 COMBINATORIAL SEARCHING (F5B: 11 Sep 2019 @ 2031) 7.2.2",
+   "region": "front"
+  },
+  {
+   "pdf_page": 32,
+   "page": "27",
+   "head": "7.2.2 BACKTRACK PROGRAMMING 27",
+   "region": "front"
+  },
+  {
+   "pdf_page": 33,
+   "page": "28",
+   "head": "28 COMBINATORIAL SEARCHING (F5B: 11 Sep 2019 @ 2031) 7.2.2",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 34,
+   "page": "29",
+   "head": "7.2.2 BACKTRACK PROGRAMMING 29",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 35,
+   "page": "30",
+   "head": "30 COMBINATORIAL SEARCHING (F5B: 11 Sep 2019 @ 2031) 7.2.2",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 36,
+   "page": "31",
+   "head": "7.2.2 BACKTRACK PROGRAMMING 31",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 37,
+   "page": "32",
+   "head": "32 COMBINATORIAL SEARCHING (F5B: 11 Sep 2019 @ 2031) 7.2.2",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 38,
+   "page": "33",
+   "head": "7.2.2 BACKTRACK PROGRAMMING 33",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 39,
+   "page": "34",
+   "head": "34 COMBINATORIAL SEARCHING (F5B: 11 Sep 2019 @ 2031) 7.2.2",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 40,
+   "page": "35",
+   "head": "7.2.2 BACKTRACK PROGRAMMING 35",
+   "region": "exercises"
+  },
+  {
+   "pdf_page": 41,
+   "page": "36",
+   "head": "36 ANSWERS TO EXERCISES 7.2.2",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 42,
+   "page": "37",
+   "head": "7.2.2 ANSWERS TO EXERCISES 37",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 43,
+   "page": "38",
+   "head": "38 ANSWERS TO EXERCISES 7.2.2",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 44,
+   "page": "39",
+   "head": "7.2.2 ANSWERS TO EXERCISES 39",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 45,
+   "page": "40",
+   "head": "40 ANSWERS TO EXERCISES 7.2.2",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 46,
+   "page": "41",
+   "head": "7.2.2 ANSWERS TO EXERCISES 41",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 47,
+   "page": "42",
+   "head": "42 ANSWERS TO EXERCISES 7.2.2",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 48,
+   "page": "43",
+   "head": "7.2.2 ANSWERS TO EXERCISES 43",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 49,
+   "page": "44",
+   "head": "44 ANSWERS TO EXERCISES 7.2.2",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 50,
+   "page": "45",
+   "head": "7.2.2 ANSWERS TO EXERCISES 45",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 51,
+   "page": "46",
+   "head": "46 ANSWERS TO EXERCISES 7.2.2",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 52,
+   "page": "47",
+   "head": "7.2.2 ANSWERS TO EXERCISES 47",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 53,
+   "page": "48",
+   "head": "48 ANSWERS TO EXERCISES 7.2.2",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 54,
+   "page": "49",
+   "head": "7.2.2 ANSWERS TO EXERCISES 49",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 55,
+   "page": "50",
+   "head": "50 ANSWERS TO EXERCISES 7.2.2",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 56,
+   "page": "51",
+   "head": "7.2.2 ANSWERS TO EXERCISES 51",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 57,
+   "page": "52",
+   "head": "52 ANSWERS TO EXERCISES 7.2.2",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 58,
+   "page": "53",
+   "head": "7.2.2 ANSWERS TO EXERCISES 53",
+   "region": "answers"
+  },
+  {
+   "pdf_page": 59,
+   "page": "pdf59",
+   "head": "INDEX AND GLOSSARY",
+   "region": "index"
+  },
+  {
+   "pdf_page": 60,
+   "page": "55",
+   "head": "INDEX AND GLOSSARY 55",
+   "region": "index"
+  },
+  {
+   "pdf_page": 61,
+   "page": "56",
+   "head": "56 INDEX AND GLOSSARY",
+   "region": "index"
+  },
+  {
+   "pdf_page": 62,
+   "page": "57",
+   "head": "INDEX AND GLOSSARY 57",
+   "region": "index"
+  },
+  {
+   "pdf_page": 63,
+   "page": "58",
+   "head": "58 INDEX AND GLOSSARY",
+   "region": "index"
+  }
+ ],
+ "exercises": [
+  {
+   "n": 1,
+   "page": "27",
+   "recommended": true,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 2,
+   "page": "27",
+   "recommended": false,
+   "rating": "10",
+   "level": 10,
+   "math": ""
+  },
+  {
+   "n": 3,
+   "page": "27",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 4,
+   "page": "27",
+   "recommended": false,
+   "rating": "16",
+   "level": 16,
+   "math": ""
+  },
+  {
+   "n": 5,
+   "page": "27",
+   "recommended": true,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 6,
+   "page": "27",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 7,
+   "page": "27",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 8,
+   "page": "27",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 9,
+   "page": "27",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 10,
+   "page": "27",
+   "recommended": true,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 11,
+   "page": "27",
+   "recommended": false,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 12,
+   "page": "27",
+   "recommended": false,
+   "rating": "M28",
+   "level": 28,
+   "math": "M"
+  },
+  {
+   "n": 13,
+   "page": "27",
+   "recommended": false,
+   "rating": "M30",
+   "level": 30,
+   "math": "M"
+  },
+  {
+   "n": 15,
+   "page": "27",
+   "recommended": false,
+   "rating": "HM47",
+   "level": 47,
+   "math": "HM"
+  },
+  {
+   "n": 16,
+   "page": "27",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 17,
+   "page": "27",
+   "recommended": false,
+   "rating": "15",
+   "level": 15,
+   "math": ""
+  },
+  {
+   "n": 18,
+   "page": "28",
+   "recommended": false,
+   "rating": "17",
+   "level": 17,
+   "math": ""
+  },
+  {
+   "n": 19,
+   "page": "28",
+   "recommended": false,
+   "rating": "M19",
+   "level": 19,
+   "math": "M"
+  },
+  {
+   "n": 20,
+   "page": "28",
+   "recommended": true,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 22,
+   "page": "28",
+   "recommended": false,
+   "rating": "M26",
+   "level": 26,
+   "math": "M"
+  },
+  {
+   "n": 23,
+   "page": "28",
+   "recommended": false,
+   "rating": "17",
+   "level": 17,
+   "math": ""
+  },
+  {
+   "n": 24,
+   "page": "28",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 25,
+   "page": "28",
+   "recommended": true,
+   "rating": "25",
+   "level": 25,
+   "math": ""
+  },
+  {
+   "n": 26,
+   "page": "28",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 27,
+   "page": "28",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 28,
+   "page": "28",
+   "recommended": true,
+   "rating": "23",
+   "level": 23,
+   "math": ""
+  },
+  {
+   "n": 29,
+   "page": "28",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 30,
+   "page": "28",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 31,
+   "page": "28",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 32,
+   "page": "28",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 33,
+   "page": "28",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 34,
+   "page": "29",
+   "recommended": false,
+   "rating": "15",
+   "level": 15,
+   "math": ""
+  },
+  {
+   "n": 35,
+   "page": "29",
+   "recommended": true,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 36,
+   "page": "29",
+   "recommended": false,
+   "rating": "M22",
+   "level": 22,
+   "math": "M"
+  },
+  {
+   "n": 37,
+   "page": "29",
+   "recommended": true,
+   "rating": "M30",
+   "level": 30,
+   "math": "M"
+  },
+  {
+   "n": 38,
+   "page": "30",
+   "recommended": false,
+   "rating": "HM28",
+   "level": 28,
+   "math": "HM"
+  },
+  {
+   "n": 40,
+   "page": "30",
+   "recommended": true,
+   "rating": "15",
+   "level": 15,
+   "math": ""
+  },
+  {
+   "n": 41,
+   "page": "30",
+   "recommended": false,
+   "rating": "17",
+   "level": 17,
+   "math": ""
+  },
+  {
+   "n": 42,
+   "page": "30",
+   "recommended": false,
+   "rating": "18",
+   "level": 18,
+   "math": ""
+  },
+  {
+   "n": 43,
+   "page": "30",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 44,
+   "page": "30",
+   "recommended": true,
+   "rating": "25",
+   "level": 25,
+   "math": ""
+  },
+  {
+   "n": 45,
+   "page": "30",
+   "recommended": true,
+   "rating": "28",
+   "level": 28,
+   "math": ""
+  },
+  {
+   "n": 46,
+   "page": "30",
+   "recommended": false,
+   "rating": "M30",
+   "level": 30,
+   "math": "M"
+  },
+  {
+   "n": 47,
+   "page": "30",
+   "recommended": false,
+   "rating": "HM29",
+   "level": 29,
+   "math": "HM"
+  },
+  {
+   "n": 48,
+   "page": "30",
+   "recommended": false,
+   "rating": "M42",
+   "level": 42,
+   "math": "M"
+  },
+  {
+   "n": 49,
+   "page": "30",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 50,
+   "page": "30",
+   "recommended": false,
+   "rating": "M15",
+   "level": 15,
+   "math": "M"
+  },
+  {
+   "n": 51,
+   "page": "30",
+   "recommended": false,
+   "rating": "M22",
+   "level": 22,
+   "math": "M"
+  },
+  {
+   "n": 52,
+   "page": "30",
+   "recommended": true,
+   "rating": "HM25",
+   "level": 25,
+   "math": "HM"
+  },
+  {
+   "n": 53,
+   "page": "30",
+   "recommended": true,
+   "rating": "M30",
+   "level": 30,
+   "math": "M"
+  },
+  {
+   "n": 54,
+   "page": "31",
+   "recommended": false,
+   "rating": "M21",
+   "level": 21,
+   "math": "M"
+  },
+  {
+   "n": 55,
+   "page": "31",
+   "recommended": false,
+   "rating": "M20",
+   "level": 20,
+   "math": "M"
+  },
+  {
+   "n": 56,
+   "page": "31",
+   "recommended": true,
+   "rating": "M25",
+   "level": 25,
+   "math": "M"
+  },
+  {
+   "n": 57,
+   "page": "31",
+   "recommended": false,
+   "rating": "HM21",
+   "level": 21,
+   "math": "HM"
+  },
+  {
+   "n": 58,
+   "page": "31",
+   "recommended": false,
+   "rating": "27",
+   "level": 27,
+   "math": ""
+  },
+  {
+   "n": 59,
+   "page": "31",
+   "recommended": false,
+   "rating": "26",
+   "level": 26,
+   "math": ""
+  },
+  {
+   "n": 60,
+   "page": "31",
+   "recommended": true,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 61,
+   "page": "31",
+   "recommended": false,
+   "rating": "HM26",
+   "level": 26,
+   "math": "HM"
+  },
+  {
+   "n": 62,
+   "page": "31",
+   "recommended": true,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 63,
+   "page": "31",
+   "recommended": false,
+   "rating": "20",
+   "level": 20,
+   "math": ""
+  },
+  {
+   "n": 64,
+   "page": "31",
+   "recommended": false,
+   "rating": "24",
+   "level": 24,
+   "math": ""
+  },
+  {
+   "n": 65,
+   "page": "32",
+   "recommended": false,
+   "rating": "25",
+   "level": 25,
+   "math": ""
+  },
+  {
+   "n": 66,
+   "page": "32",
+   "recommended": true,
+   "rating": "23",
+   "level": 23,
+   "math": ""
+  },
+  {
+   "n": 67,
+   "page": "32",
+   "recommended": true,
+   "rating": "26",
+   "level": 26,
+   "math": ""
+  },
+  {
+   "n": 68,
+   "page": "32",
+   "recommended": true,
+   "rating": "28",
+   "level": 28,
+   "math": ""
+  },
+  {
+   "n": 69,
+   "page": "32",
+   "recommended": false,
+   "rating": "40",
+   "level": 40,
+   "math": ""
+  },
+  {
+   "n": 70,
+   "page": "32",
+   "recommended": false,
+   "rating": "HM40",
+   "level": 40,
+   "math": "HM"
+  },
+  {
+   "n": 71,
+   "page": "33",
+   "recommended": true,
+   "rating": "M29",
+   "level": 29,
+   "math": "M"
+  },
+  {
+   "n": 72,
+   "page": "33",
+   "recommended": false,
+   "rating": "HM28",
+   "level": 28,
+   "math": "HM"
+  },
+  {
+   "n": 73,
+   "page": "34",
+   "recommended": true,
+   "rating": "30",
+   "level": 30,
+   "math": ""
+  },
+  {
+   "n": 74,
+   "page": "34",
+   "recommended": false,
+   "rating": "21",
+   "level": 21,
+   "math": ""
+  },
+  {
+   "n": 75,
+   "page": "34",
+   "recommended": true,
+   "rating": "30",
+   "level": 30,
+   "math": ""
+  },
+  {
+   "n": 76,
+   "page": "34",
+   "recommended": false,
+   "rating": "23",
+   "level": 23,
+   "math": ""
+  },
+  {
+   "n": 77,
+   "page": "34",
+   "recommended": false,
+   "rating": "M22",
+   "level": 22,
+   "math": "M"
+  },
+  {
+   "n": 78,
+   "page": "35",
+   "recommended": false,
+   "rating": "22",
+   "level": 22,
+   "math": ""
+  },
+  {
+   "n": 79,
+   "page": "35",
+   "recommended": true,
+   "rating": "M30",
+   "level": 30,
+   "math": "M"
+  }
+ ],
+ "answers": [
+  {
+   "marker": "section-start",
+   "section": "7.2.2",
+   "page": "36"
+  },
+  {
+   "n": 1,
+   "page": "36"
+  },
+  {
+   "n": 2,
+   "page": "36"
+  },
+  {
+   "n": 3,
+   "page": "36"
+  },
+  {
+   "n": 4,
+   "page": "36"
+  },
+  {
+   "n": 5,
+   "page": "36"
+  },
+  {
+   "n": 6,
+   "page": "36"
+  },
+  {
+   "n": 7,
+   "page": "36"
+  },
+  {
+   "n": 8,
+   "page": "36"
+  },
+  {
+   "n": 9,
+   "page": "36"
+  },
+  {
+   "n": 10,
+   "page": "36"
+  },
+  {
+   "n": 11,
+   "page": "36"
+  },
+  {
+   "n": 12,
+   "page": "37"
+  },
+  {
+   "n": 13,
+   "page": "37"
+  },
+  {
+   "n": 14,
+   "page": "37"
+  },
+  {
+   "n": 15,
+   "page": "37"
+  },
+  {
+   "n": 16,
+   "page": "37"
+  },
+  {
+   "n": 17,
+   "page": "37"
+  },
+  {
+   "n": 18,
+   "page": "37"
+  },
+  {
+   "n": 19,
+   "page": "37"
+  },
+  {
+   "n": 20,
+   "page": "38"
+  },
+  {
+   "n": 21,
+   "page": "38"
+  },
+  {
+   "n": 22,
+   "page": "38"
+  },
+  {
+   "n": 23,
+   "page": "38"
+  },
+  {
+   "n": 24,
+   "page": "38"
+  },
+  {
+   "n": 25,
+   "page": "38"
+  },
+  {
+   "n": 26,
+   "page": "39"
+  },
+  {
+   "n": 27,
+   "page": "39"
+  },
+  {
+   "n": 28,
+   "page": "39"
+  },
+  {
+   "n": 29,
+   "page": "39"
+  },
+  {
+   "n": 30,
+   "page": "39"
+  },
+  {
+   "n": 31,
+   "page": "39"
+  },
+  {
+   "n": 32,
+   "page": "40"
+  },
+  {
+   "n": 33,
+   "page": "40"
+  },
+  {
+   "n": 34,
+   "page": "41"
+  },
+  {
+   "n": 35,
+   "page": "41"
+  },
+  {
+   "n": 36,
+   "page": "41"
+  },
+  {
+   "n": 37,
+   "page": "41"
+  },
+  {
+   "n": 38,
+   "page": "42"
+  },
+  {
+   "n": 39,
+   "page": "42"
+  },
+  {
+   "n": 40,
+   "page": "42"
+  },
+  {
+   "n": 41,
+   "page": "42"
+  },
+  {
+   "n": 42,
+   "page": "42"
+  },
+  {
+   "n": 43,
+   "page": "42"
+  },
+  {
+   "n": 44,
+   "page": "42"
+  },
+  {
+   "n": 45,
+   "page": "42"
+  },
+  {
+   "n": 46,
+   "page": "43"
+  },
+  {
+   "n": 47,
+   "page": "43"
+  },
+  {
+   "n": 48,
+   "page": "44"
+  },
+  {
+   "n": 49,
+   "page": "44"
+  },
+  {
+   "n": 50,
+   "page": "44"
+  },
+  {
+   "n": 51,
+   "page": "44"
+  },
+  {
+   "n": 52,
+   "page": "44"
+  },
+  {
+   "n": 53,
+   "page": "44"
+  },
+  {
+   "n": 54,
+   "page": "45"
+  },
+  {
+   "n": 55,
+   "page": "45"
+  },
+  {
+   "n": 56,
+   "page": "45"
+  },
+  {
+   "n": 57,
+   "page": "45"
+  },
+  {
+   "n": 58,
+   "page": "45"
+  },
+  {
+   "n": 59,
+   "page": "46"
+  },
+  {
+   "n": 60,
+   "page": "46"
+  },
+  {
+   "n": 61,
+   "page": "46"
+  },
+  {
+   "n": 62,
+   "page": "47"
+  },
+  {
+   "n": 63,
+   "page": "47"
+  },
+  {
+   "n": 64,
+   "page": "47"
+  },
+  {
+   "n": 65,
+   "page": "47"
+  },
+  {
+   "n": 66,
+   "page": "47"
+  },
+  {
+   "n": 24,
+   "page": "48"
+  },
+  {
+   "n": 67,
+   "page": "48"
+  },
+  {
+   "n": 68,
+   "page": "48"
+  },
+  {
+   "n": 69,
+   "page": "49"
+  },
+  {
+   "n": 70,
+   "page": "49"
+  },
+  {
+   "n": 71,
+   "page": "49"
+  },
+  {
+   "n": 72,
+   "page": "50"
+  },
+  {
+   "n": 1,
+   "page": "50"
+  },
+  {
+   "n": 2,
+   "page": "50"
+  },
+  {
+   "n": 73,
+   "page": "51"
+  },
+  {
+   "n": 74,
+   "page": "51"
+  },
+  {
+   "n": 75,
+   "page": "51"
+  },
+  {
+   "n": 76,
+   "page": "52"
+  },
+  {
+   "n": 77,
+   "page": "52"
+  },
+  {
+   "n": 78,
+   "page": "52"
+  },
+  {
+   "n": 79,
+   "page": "52"
+  }
+ ],
+ "algorithms": [
+  {
+   "label": "B",
+   "title": " Basic backtrack",
+   "page": "2",
+   "region": "front",
+   "steps": [
+    {
+     "step": "B1",
+     "name": "Initialize",
+     "page": "2"
+    },
+    {
+     "step": "B2",
+     "name": "Enter level l",
+     "page": "2"
+    },
+    {
+     "step": "B3",
+     "name": "Try x l",
+     "page": "2"
+    },
+    {
+     "step": "B4",
+     "name": "Try again",
+     "page": "2"
+    },
+    {
+     "step": "B5",
+     "name": "Backtrack",
+     "page": "2"
+    }
+   ]
+  },
+  {
+   "label": "W",
+   "title": " Walker’s backtrack",
+   "page": "5",
+   "region": "front",
+   "steps": [
+    {
+     "step": "W1",
+     "name": "Initialize",
+     "page": "5"
+    },
+    {
+     "step": "W2",
+     "name": "Enter level l",
+     "page": "5"
+    },
+    {
+     "step": "W3",
+     "name": "Try to advance",
+     "page": "5"
+    },
+    {
+     "step": "W4",
+     "name": "Backtrack",
+     "page": "5"
+    }
+   ]
+  },
+  {
+   "label": "L",
+   "title": " Langford pairs",
+   "page": "7",
+   "region": "front",
+   "steps": [
+    {
+     "step": "L1",
+     "name": "Initialize",
+     "page": "7"
+    },
+    {
+     "step": "L2",
+     "name": "Enter level l",
+     "page": "7"
+    },
+    {
+     "step": "L3",
+     "name": "Try x l = k",
+     "page": "7"
+    },
+    {
+     "step": "L4",
+     "name": "Try again",
+     "page": "7"
+    },
+    {
+     "step": "L5",
+     "name": "Backtrack",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "label": "C",
+   "title": " Four-letter commafree codes",
+   "page": "17",
+   "region": "front",
+   "steps": [
+    {
+     "step": "C1",
+     "name": "Initialize",
+     "page": "17"
+    },
+    {
+     "step": "C2",
+     "name": "Enter level l",
+     "page": "18"
+    },
+    {
+     "step": "C3",
+     "name": "Try the candidate",
+     "page": "18"
+    },
+    {
+     "step": "C4",
+     "name": "Make the move",
+     "page": "18"
+    },
+    {
+     "step": "C5",
+     "name": "Try again",
+     "page": "18"
+    },
+    {
+     "step": "C6",
+     "name": "Backtrack",
+     "page": "18"
+    }
+   ]
+  },
+  {
+   "label": "E",
+   "title": " Estimated cost of backtrack",
+   "page": "21",
+   "region": "front",
+   "steps": [
+    {
+     "step": "E1",
+     "name": "Initialize",
+     "page": "21"
+    },
+    {
+     "step": "E2",
+     "name": "Enter level l",
+     "page": "21"
+    },
+    {
+     "step": "E3",
+     "name": "Test x",
+     "page": "21"
+    },
+    {
+     "step": "E4",
+     "name": "Try again",
+     "page": "21"
+    },
+    {
+     "step": "E5",
+     "name": "Choose and try",
+     "page": "21"
+    }
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "n": 68,
+   "page": "4",
+   "region": "front",
+   "caption_head": "The problem of placing eight nonattacking queens has this backtrack"
+  },
+  {
+   "n": 69,
+   "page": "19",
+   "region": "front",
+   "caption_head": "Four random attempts to solve the 8 queens problem. Such"
+  },
+  {
+   "n": 70,
+   "page": "23",
+   "region": "front",
+   "caption_head": "Estimates of the number of king paths, based on up"
+  }
+ ],
+ "tables": [
+  {
+   "n": 1,
+   "page": "14",
+   "region": "front"
+  },
+  {
+   "n": 2,
+   "page": "15",
+   "region": "front"
+  },
+  {
+   "n": 666,
+   "page": "33",
+   "region": "exercises"
+  }
+ ],
+ "refs": [
+  {
+   "kind": "section",
+   "target": "7.2.2",
+   "page": "pdf3",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "1.2",
+   "page": "pdf5",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.2",
+   "page": "pdf6",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.1",
+   "page": "pdf6",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.1",
+   "page": "2",
+   "region": "front"
+  },
+  {
+   "kind": "algorithm",
+   "target": "7.2.1.2X",
+   "page": "6",
+   "region": "front"
+  },
+  {
+   "kind": "algorithm",
+   "target": "7.2.1.2X",
+   "page": "6",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.2.1",
+   "page": "7",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "6.3",
+   "page": "8",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.1.1",
+   "page": "10",
+   "region": "front"
+  },
+  {
+   "kind": "algorithm",
+   "target": "7.2.1.1F",
+   "page": "11",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "3.4.1",
+   "page": "19",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.2.9",
+   "page": "21",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "7.1.4",
+   "page": "23",
+   "region": "front"
+  },
+  {
+   "kind": "theorem",
+   "target": "7.2.1.3L",
+   "page": "26",
+   "region": "front"
+  },
+  {
+   "kind": "section",
+   "target": "2.2.6",
+   "page": "28",
+   "region": "exercises"
+  },
+  {
+   "kind": "section",
+   "target": "2.2.2",
+   "page": "30",
+   "region": "exercises"
+  },
+  {
+   "kind": "exercise",
+   "target": "7.1.4-225",
+   "page": "31",
+   "region": "exercises"
+  },
+  {
+   "kind": "section",
+   "target": "2.3",
+   "page": "36",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "7.2.1.4-68",
+   "page": "41",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "1.2.10-22",
+   "page": "44",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "1.2.6-67",
+   "page": "44",
+   "region": "answers"
+  },
+  {
+   "kind": "exercise",
+   "target": "7.1.4-209",
+   "page": "46",
+   "region": "answers"
+  },
+  {
+   "kind": "section",
+   "target": "7.2.3",
+   "page": "52",
+   "region": "answers"
+  }
+ ],
+ "sidenotes": [
+  {
+   "page": "pdf1",
+   "y": 239,
+   "term": "Note to readers:"
+  },
+  {
+   "page": "pdf1",
+   "y": 247,
+   "term": "Please ignore these"
+  },
+  {
+   "page": "pdf1",
+   "y": 255,
+   "term": "sidenotes; they’re just"
+  },
+  {
+   "page": "pdf1",
+   "y": 263,
+   "term": "hints to myself for"
+  },
+  {
+   "page": "pdf1",
+   "y": 271,
+   "term": "preparing the index,"
+  },
+  {
+   "page": "pdf1",
+   "y": 279,
+   "term": "and they’re often ﬂaky!"
+  },
+  {
+   "page": "pdf1",
+   "y": 295,
+   "term": "KNUTH"
+  },
+  {
+   "page": "pdf2",
+   "y": 239,
+   "term": "Internet"
+  },
+  {
+   "page": "pdf2",
+   "y": 247,
+   "term": "Stanford GraphBase"
+  },
+  {
+   "page": "pdf2",
+   "y": 254,
+   "term": "MMIX"
+  },
+  {
+   "page": "pdf3",
+   "y": 239,
+   "term": "CARROLL"
+  },
+  {
+   "page": "pdf3",
+   "y": 247,
+   "term": "Internet"
+  },
+  {
+   "page": "iv",
+   "y": 239,
+   "term": "stamping"
+  },
+  {
+   "page": "iv",
+   "y": 247,
+   "term": "Knuth"
+  },
+  {
+   "page": "pdf5",
+   "y": 240,
+   "term": "MPR"
+  },
+  {
+   "page": "pdf5",
+   "y": 247,
+   "term": "English words"
+  },
+  {
+   "page": "pdf5",
+   "y": 255,
+   "term": "Internet"
+  },
+  {
+   "page": "2",
+   "y": 239,
+   "term": "KING"
+  },
+  {
+   "page": "2",
+   "y": 247,
+   "term": "Lewis"
+  },
+  {
+   "page": "2",
+   "y": 255,
+   "term": "FREEMAN"
+  },
+  {
+   "page": "2",
+   "y": 263,
+   "term": "MASON"
+  },
+  {
+   "page": "2",
+   "y": 271,
+   "term": "Gardner ES"
+  },
+  {
+   "page": "2",
+   "y": 279,
+   "term": "backtrack"
+  },
+  {
+   "page": "2",
+   "y": 287,
+   "term": "Walker"
+  },
+  {
+   "page": "2",
+   "y": 295,
+   "term": "domain"
+  },
+  {
+   "page": "2",
+   "y": 303,
+   "term": "cutoﬀ"
+  },
+  {
+   "page": "2",
+   "y": 311,
+   "term": "properties: logical propositions (relations)"
+  },
+  {
+   "page": "2",
+   "y": 321,
+   "term": "P 0 ()"
+  },
+  {
+   "page": "2",
+   "y": 329,
+   "term": "lexicographically"
+  },
+  {
+   "page": "3",
+   "y": 239,
+   "term": "n queens–"
+  },
+  {
+   "page": "3",
+   "y": 247,
+   "term": "diagonal"
+  },
+  {
+   "page": "3",
+   "y": 255,
+   "term": "backtrack tree"
+  },
+  {
+   "page": "3",
+   "y": 263,
+   "term": "proﬁle"
+  },
+  {
+   "page": "4",
+   "y": 239,
+   "term": "data structures–"
+  },
+  {
+   "page": "4",
+   "y": 247,
+   "term": "mems"
+  },
+  {
+   "page": "4",
+   "y": 255,
+   "term": "downdating vs updating+"
+  },
+  {
+   "page": "4",
+   "y": 263,
+   "term": "undoes"
+  },
+  {
+   "page": "5",
+   "y": 239,
+   "term": "registers"
+  },
+  {
+   "page": "5",
+   "y": 247,
+   "term": "Walker"
+  },
+  {
+   "page": "5",
+   "y": 255,
+   "term": "cutoﬀ properties"
+  },
+  {
+   "page": "5",
+   "y": 263,
+   "term": "visits"
+  },
+  {
+   "page": "5",
+   "y": 271,
+   "term": "bitwise operations"
+  },
+  {
+   "page": "5",
+   "y": 279,
+   "term": "historical notes+"
+  },
+  {
+   "page": "5",
+   "y": 287,
+   "term": "Sprague"
+  },
+  {
+   "page": "6",
+   "y": 239,
+   "term": "Sprague"
+  },
+  {
+   "page": "6",
+   "y": 247,
+   "term": "Onnen"
+  },
+  {
+   "page": "6",
+   "y": 255,
+   "term": "Ahrens"
+  },
+  {
+   "page": "6",
+   "y": 263,
+   "term": "Walker"
+  },
+  {
+   "page": "6",
+   "y": 271,
+   "term": "SWAC computer"
+  },
+  {
+   "page": "6",
+   "y": 279,
+   "term": "UCLA"
+  },
+  {
+   "page": "6",
+   "y": 287,
+   "term": "Kennedy"
+  },
+  {
+   "page": "6",
+   "y": 295,
+   "term": "University of Tennessee"
+  },
+  {
+   "page": "6",
+   "y": 303,
+   "term": "IBM 1620"
+  },
+  {
+   "page": "6",
+   "y": 311,
+   "term": "Bunch"
+  },
+  {
+   "page": "6",
+   "y": 319,
+   "term": "University of Illinois"
+  },
+  {
+   "page": "6",
+   "y": 327,
+   "term": "IBM System 360-75"
+  },
+  {
+   "page": "6",
+   "y": 335,
+   "term": "Bitner"
+  },
+  {
+   "page": "6",
+   "y": 343,
+   "term": "Preußer"
+  },
+  {
+   "page": "6",
+   "y": 351,
+   "term": "Engelhardt"
+  },
+  {
+   "page": "6",
+   "y": 359,
+   "term": "distributed computation"
+  },
+  {
+   "page": "6",
+   "y": 367,
+   "term": "FPGA"
+  },
+  {
+   "page": "6",
+   "y": 375,
+   "term": "permutation"
+  },
+  {
+   "page": "6",
+   "y": 383,
+   "term": "data structures"
+  },
+  {
+   "page": "6",
+   "y": 391,
+   "term": "Langford pairs"
+  },
+  {
+   "page": "6",
+   "y": 399,
+   "term": "dual"
+  },
+  {
+   "page": "6",
+   "y": 407,
+   "term": "linked list"
+  },
+  {
+   "page": "7",
+   "y": 239,
+   "term": "undoes"
+  },
+  {
+   "page": "7",
+   "y": 247,
+   "term": "deletion operation"
+  },
+  {
+   "page": "7",
+   "y": 255,
+   "term": "dancing links"
+  },
+  {
+   "page": "7",
+   "y": 263,
+   "term": "search tree"
+  },
+  {
+   "page": "7",
+   "y": 271,
+   "term": "cutoﬀ principle"
+  },
+  {
+   "page": "8",
+   "y": 239,
+   "term": "break the symmetry"
+  },
+  {
+   "page": "8",
+   "y": 247,
+   "term": "dual"
+  },
+  {
+   "page": "8",
+   "y": 255,
+   "term": "word rectangles–"
+  },
+  {
+   "page": "8",
+   "y": 263,
+   "term": "footnote doesn’t show up here"
+  },
+  {
+   "page": "8",
+   "y": 271,
+   "term": "n -letter words"
+  },
+  {
+   "page": "8",
+   "y": 278,
+   "term": "WORDS"
+  },
+  {
+   "page": "8",
+   "y": 287,
+   "term": "5-letter words"
+  },
+  {
+   "page": "8",
+   "y": 295,
+   "term": "Stanford GraphBase"
+  },
+  {
+   "page": "8",
+   "y": 303,
+   "term": "trie"
+  },
+  {
+   "page": "9",
+   "y": 239,
+   "term": "teramems"
+  },
+  {
+   "page": "9",
+   "y": 247,
+   "term": "proﬁle"
+  },
+  {
+   "page": "9",
+   "y": 255,
+   "term": "search tree"
+  },
+  {
+   "page": "9",
+   "y": 263,
+   "term": "data structure"
+  },
+  {
+   "page": "9",
+   "y": 271,
+   "term": "commafree codes–"
+  },
+  {
+   "page": "9",
+   "y": 279,
+   "term": "4-letter codewords"
+  },
+  {
+   "page": "9",
+   "y": 287,
+   "term": "four-letter words"
+  },
+  {
+   "page": "9",
+   "y": 295,
+   "term": "coding theory"
+  },
+  {
+   "page": "9",
+   "y": 303,
+   "term": "concatenating"
+  },
+  {
+   "page": "9",
+   "y": 311,
+   "term": "codewords"
+  },
+  {
+   "page": "9",
+   "y": 319,
+   "term": "self-synchronizing block code"
+  },
+  {
+   "page": "9",
+   "y": 327,
+   "term": "block code"
+  },
+  {
+   "page": "9",
+   "y": 335,
+   "term": "Crick"
+  },
+  {
+   "page": "9",
+   "y": 343,
+   "term": "Griﬃth"
+  },
+  {
+   "page": "9",
+   "y": 350,
+   "term": "Orgel"
+  },
+  {
+   "page": "9",
+   "y": 359,
+   "term": "Golomb"
+  },
+  {
+   "page": "9",
+   "y": 366,
+   "term": "Gordon"
+  },
+  {
+   "page": "9",
+   "y": 374,
+   "term": "Welch"
+  },
+  {
+   "page": "10",
+   "y": 239,
+   "term": "periodic"
+  },
+  {
+   "page": "10",
+   "y": 247,
+   "term": "aperiodic"
+  },
+  {
+   "page": "10",
+   "y": 255,
+   "term": "cyclic shifts"
+  },
+  {
+   "page": "10",
+   "y": 263,
+   "term": "prime strings"
+  },
+  {
+   "page": "10",
+   "y": 271,
+   "term": "lookahead"
+  },
+  {
+   "page": "10",
+   "y": 279,
+   "term": "dynamic ordering–"
+  },
+  {
+   "page": "10",
+   "y": 287,
+   "term": "search rearrangement, see dynamic ordering"
+  },
+  {
+   "page": "10",
+   "y": 295,
+   "term": "cutoﬀ properties"
+  },
+  {
+   "page": "11",
+   "y": 239,
+   "term": "frame"
+  },
+  {
+   "page": "11",
+   "y": 247,
+   "term": "move"
+  },
+  {
+   "page": "11",
+   "y": 255,
+   "term": "sequential lists–"
+  },
+  {
+   "page": "11",
+   "y": 263,
+   "term": "downdating vs updating"
+  },
+  {
+   "page": "11",
+   "y": 271,
+   "term": "cache-friendly"
+  },
+  {
+   "page": "11",
+   "y": 279,
+   "term": "unordered sequential list"
+  },
+  {
+   "page": "11",
+   "y": 287,
+   "term": "cells of memory"
+  },
+  {
+   "page": "11",
+   "y": 294,
+   "term": "MEM , an array of “cells”–"
+  },
+  {
+   "page": "12",
+   "y": 239,
+   "term": "empty"
+  },
+  {
+   "page": "12",
+   "y": 247,
+   "term": "insert"
+  },
+  {
+   "page": "12",
+   "y": 255,
+   "term": "overﬂow"
+  },
+  {
+   "page": "12",
+   "y": 263,
+   "term": "inverse list"
+  },
+  {
+   "page": "12",
+   "y": 271,
+   "term": "inverse permutation"
+  },
+  {
+   "page": "12",
+   "y": 279,
+   "term": "active"
+  },
+  {
+   "page": "13",
+   "y": 239,
+   "term": "delete"
+  },
+  {
+   "page": "13",
+   "y": 247,
+   "term": "data structures"
+  },
+  {
+   "page": "13",
+   "y": 255,
+   "term": "periodic"
+  },
+  {
+   "page": "13",
+   "y": 263,
+   "term": "radix m"
+  },
+  {
+   "page": "14",
+   "y": 239,
+   "term": "reﬂection"
+  },
+  {
+   "page": "14",
+   "y": 247,
+   "term": "symmetry breaking"
+  },
+  {
+   "page": "14",
+   "y": 255,
+   "term": "closed"
+  },
+  {
+   "page": "15",
+   "y": 239,
+   "term": "undoing–"
+  },
+  {
+   "page": "15",
+   "y": 247,
+   "term": "Floyd"
+  },
+  {
+   "page": "15",
+   "y": 255,
+   "term": "compiler"
+  },
+  {
+   "page": "16",
+   "y": 238,
+   "term": "UNDO"
+  },
+  {
+   "page": "16",
+   "y": 247,
+   "term": "stack"
+  },
+  {
+   "page": "16",
+   "y": 255,
+   "term": "reversible-memory"
+  },
+  {
+   "page": "16",
+   "y": 263,
+   "term": "stamping"
+  },
+  {
+   "page": "16",
+   "y": 271,
+   "term": "fallback point"
+  },
+  {
+   "page": "16",
+   "y": 279,
+   "term": "bump"
+  },
+  {
+   "page": "16",
+   "y": 287,
+   "term": "overﬂow"
+  },
+  {
+   "page": "16",
+   "y": 295,
+   "term": "lookahead"
+  },
+  {
+   "page": "16",
+   "y": 303,
+   "term": "poison list"
+  },
+  {
+   "page": "17",
+   "y": 239,
+   "term": "inverse list"
+  },
+  {
+   "page": "17",
+   "y": 247,
+   "term": "Laxdal"
+  },
+  {
+   "page": "17",
+   "y": 255,
+   "term": "Jiggs"
+  },
+  {
+   "page": "17",
+   "y": 263,
+   "term": "stamping++"
+  },
+  {
+   "page": "18",
+   "y": 239,
+   "term": "Running time"
+  },
+  {
+   "page": "18",
+   "y": 247,
+   "term": "estimates of run time–"
+  },
+  {
+   "page": "18",
+   "y": 255,
+   "term": "Monte Carlo algorithm"
+  },
+  {
+   "page": "18",
+   "y": 263,
+   "term": "random sampling"
+  },
+  {
+   "page": "18",
+   "y": 271,
+   "term": "pencil-and-paper method"
+  },
+  {
+   "page": "18",
+   "y": 279,
+   "term": "cutoﬀ strategies"
+  },
+  {
+   "page": "18",
+   "y": 287,
+   "term": "data structures"
+  },
+  {
+   "page": "18",
+   "y": 295,
+   "term": "author"
+  },
+  {
+   "page": "19",
+   "y": 239,
+   "term": "search tree"
+  },
+  {
+   "page": "19",
+   "y": 247,
+   "term": "root node"
+  },
+  {
+   "page": "19",
+   "y": 255,
+   "term": "degree"
+  },
+  {
+   "page": "19",
+   "y": 263,
+   "term": "pi as source+"
+  },
+  {
+   "page": "19",
+   "y": 271,
+   "term": "rejection method"
+  },
+  {
+   "page": "19",
+   "y": 279,
+   "term": "e, as source"
+  },
+  {
+   "page": "19",
+   "y": 287,
+   "term": "phi, as source"
+  },
+  {
+   "page": "19",
+   "y": 295,
+   "term": "gamma, as source"
+  },
+  {
+   "page": "19",
+   "y": 303,
+   "term": "random variables"
+  },
+  {
+   "page": "19",
+   "y": 311,
+   "term": "cost function"
+  },
+  {
+   "page": "20",
+   "y": 239,
+   "term": "subtree"
+  },
+  {
+   "page": "20",
+   "y": 247,
+   "term": "size of the tree"
+  },
+  {
+   "page": "20",
+   "y": 255,
+   "term": "standard deviation"
+  },
+  {
+   "page": "21",
+   "y": 239,
+   "term": "binomial tree"
+  },
+  {
+   "page": "21",
+   "y": 247,
+   "term": "estimating solutions"
+  },
+  {
+   "page": "22",
+   "y": 239,
+   "term": "king"
+  },
+  {
+   "page": "22",
+   "y": 247,
+   "term": "chessboard"
+  },
+  {
+   "page": "22",
+   "y": 255,
+   "term": "simple paths"
+  },
+  {
+   "page": "22",
+   "y": 263,
+   "term": "paths, simple"
+  },
+  {
+   "page": "22",
+   "y": 271,
+   "term": "π for guidance"
+  },
+  {
+   "page": "22",
+   "y": 279,
+   "term": "statistics"
+  },
+  {
+   "page": "22",
+   "y": 287,
+   "term": "sample variance"
+  },
+  {
+   "page": "22",
+   "y": 295,
+   "term": "variance"
+  },
+  {
+   "page": "22",
+   "y": 303,
+   "term": "error bars"
+  },
+  {
+   "page": "22",
+   "y": 311,
+   "term": "discarded data"
+  },
+  {
+   "page": "22",
+   "y": 319,
+   "term": "Diaconis"
+  },
+  {
+   "page": "22",
+   "y": 327,
+   "term": "Chatterjee"
+  },
+  {
+   "page": "23",
+   "y": 234,
+   "term": "25"
+  },
+  {
+   "page": "23",
+   "y": 239,
+   "term": "ZDD"
+  },
+  {
+   "page": "23",
+   "y": 247,
+   "term": "Hamiltonian paths"
+  },
+  {
+   "page": "23",
+   "y": 255,
+   "term": "knight"
+  },
+  {
+   "page": "23",
+   "y": 258,
+   "term": "25"
+  },
+  {
+   "page": "23",
+   "y": 283,
+   "term": "25"
+  },
+  {
+   "page": "24",
+   "y": 239,
+   "term": "factorization of problems–"
+  },
+  {
+   "page": "24",
+   "y": 248,
+   "term": "independent subproblems"
+  },
+  {
+   "page": "24",
+   "y": 256,
+   "term": "backtrack tree"
+  },
+  {
+   "page": "24",
+   "y": 264,
+   "term": "tree sizes"
+  },
+  {
+   "page": "24",
+   "y": 272,
+   "term": "dynamic ordering"
+  },
+  {
+   "page": "24",
+   "y": 280,
+   "term": "divide and conquer paradigm"
+  },
+  {
+   "page": "24",
+   "y": 288,
+   "term": "latin squares"
+  },
+  {
+   "page": "24",
+   "y": 296,
+   "term": "Parker"
+  },
+  {
+   "page": "24",
+   "y": 304,
+   "term": "homomorphic images"
+  },
+  {
+   "page": "24",
+   "y": 312,
+   "term": "lifted"
+  },
+  {
+   "page": "24",
+   "y": 320,
+   "term": "Schossow"
+  },
+  {
+   "page": "24",
+   "y": 328,
+   "term": "Patent"
+  },
+  {
+   "page": "24",
+   "y": 335,
+   "term": "Tantalizer, see Instant InsanityTM"
+  },
+  {
+   "page": "24",
+   "y": 344,
+   "term": "Armbruster"
+  },
+  {
+   "page": "24",
+   "y": 351,
+   "term": "Instant Insanity"
+  },
+  {
+   "page": "24",
+   "y": 359,
+   "term": "Carteblanche"
+  },
+  {
+   "page": "25",
+   "y": 239,
+   "term": "2-regular graph"
+  },
+  {
+   "page": "25",
+   "y": 247,
+   "term": "disjoint"
+  },
+  {
+   "page": "25",
+   "y": 255,
+   "term": "lifting"
+  },
+  {
+   "page": "25",
+   "y": 263,
+   "term": "relaxation"
+  },
+  {
+   "page": "25",
+   "y": 271,
+   "term": "Bernoulli"
+  },
+  {
+   "page": "25",
+   "y": 279,
+   "term": "Tot tibi"
+  },
+  {
+   "page": "25",
+   "y": 287,
+   "term": "depth-ﬁrst search"
+  },
+  {
+   "page": "25",
+   "y": 295,
+   "term": "Lucas"
+  },
+  {
+   "page": "25",
+   "y": 303,
+   "term": "Trémaux"
+  },
+  {
+   "page": "25",
+   "y": 311,
+   "term": "eight queens problem"
+  },
+  {
+   "page": "25",
+   "y": 319,
+   "term": "Bezzel"
+  },
+  {
+   "page": "25",
+   "y": 327,
+   "term": "Nauck"
+  },
+  {
+   "page": "25",
+   "y": 335,
+   "term": "Gauss"
+  },
+  {
+   "page": "25",
+   "y": 343,
+   "term": "Schumacher"
+  },
+  {
+   "page": "25",
+   "y": 350,
+   "term": "lexicographically"
+  },
+  {
+   "page": "25",
+   "y": 359,
+   "term": "Walker"
+  },
+  {
+   "page": "26",
+   "y": 239,
+   "term": "Golomb"
+  },
+  {
+   "page": "26",
+   "y": 247,
+   "term": "Baumert"
+  },
+  {
+   "page": "26",
+   "y": 255,
+   "term": "commafree codes"
+  },
+  {
+   "page": "26",
+   "y": 263,
+   "term": "optimization"
+  },
+  {
+   "page": "26",
+   "y": 271,
+   "term": "lookahead"
+  },
+  {
+   "page": "26",
+   "y": 279,
+   "term": "dynamic ordering"
+  },
+  {
+   "page": "26",
+   "y": 287,
+   "term": "minimum remaining values"
+  },
+  {
+   "page": "26",
+   "y": 295,
+   "term": "integer programming problems"
+  },
+  {
+   "page": "26",
+   "y": 303,
+   "term": "Balas"
+  },
+  {
+   "page": "26",
+   "y": 311,
+   "term": "Geoﬀrion"
+  },
+  {
+   "page": "26",
+   "y": 319,
+   "term": "implicit enumeration"
+  },
+  {
+   "page": "26",
+   "y": 327,
+   "term": "Wells"
+  },
+  {
+   "page": "26",
+   "y": 335,
+   "term": "Bitner"
+  },
+  {
+   "page": "26",
+   "y": 343,
+   "term": "Reingold"
+  },
+  {
+   "page": "26",
+   "y": 350,
+   "term": "Gaschnig"
+  },
+  {
+   "page": "26",
+   "y": 359,
+   "term": "backmarking"
+  },
+  {
+   "page": "26",
+   "y": 366,
+   "term": "backjumping"
+  },
+  {
+   "page": "26",
+   "y": 374,
+   "term": "Monte Carlo estimates"
+  },
+  {
+   "page": "26",
+   "y": 382,
+   "term": "Hall"
+  },
+  {
+   "page": "26",
+   "y": 390,
+   "term": "Knuth"
+  },
+  {
+   "page": "26",
+   "y": 398,
+   "term": "importance sampling"
+  },
+  {
+   "page": "26",
+   "y": 406,
+   "term": "Hammersley"
+  },
+  {
+   "page": "26",
+   "y": 414,
+   "term": "Handscomb"
+  },
+  {
+   "page": "26",
+   "y": 422,
+   "term": "self-avoiding walks"
+  },
+  {
+   "page": "26",
+   "y": 430,
+   "term": "king paths"
+  },
+  {
+   "page": "26",
+   "y": 438,
+   "term": "Rosenbluth"
+  },
+  {
+   "page": "26",
+   "y": 446,
+   "term": "Rosenbluth"
+  },
+  {
+   "page": "26",
+   "y": 454,
+   "term": "parallel programming"
+  },
+  {
+   "page": "26",
+   "y": 462,
+   "term": "search tree"
+  },
+  {
+   "page": "26",
+   "y": 470,
+   "term": "Lehmer"
+  },
+  {
+   "page": "26",
+   "y": 478,
+   "term": "load balancing"
+  },
+  {
+   "page": "26",
+   "y": 486,
+   "term": "Finkel"
+  },
+  {
+   "page": "26",
+   "y": 494,
+   "term": "Manber"
+  },
+  {
+   "page": "26",
+   "y": 502,
+   "term": "Alekhnovich"
+  },
+  {
+   "page": "26",
+   "y": 510,
+   "term": "Borodin"
+  },
+  {
+   "page": "26",
+   "y": 518,
+   "term": "Buresh-Oppenheim"
+  },
+  {
+   "page": "26",
+   "y": 526,
+   "term": "Impagliazzo"
+  },
+  {
+   "page": "26",
+   "y": 534,
+   "term": "Magen"
+  },
+  {
+   "page": "26",
+   "y": 542,
+   "term": "Pitassi"
+  },
+  {
+   "page": "26",
+   "y": 550,
+   "term": "priority branching trees"
+  },
+  {
+   "page": "27",
+   "y": 239,
+   "term": "n -tuples"
+  },
+  {
+   "page": "27",
+   "y": 247,
+   "term": "tuples"
+  },
+  {
+   "page": "27",
+   "y": 255,
+   "term": "permutations"
+  },
+  {
+   "page": "27",
+   "y": 263,
+   "term": "combinations"
+  },
+  {
+   "page": "27",
+   "y": 271,
+   "term": "integer partitions"
+  },
+  {
+   "page": "27",
+   "y": 279,
+   "term": "partitions"
+  },
+  {
+   "page": "27",
+   "y": 287,
+   "term": "set partitions"
+  },
+  {
+   "page": "27",
+   "y": 295,
+   "term": "nested parentheses"
+  },
+  {
+   "page": "27",
+   "y": 303,
+   "term": "parentheses"
+  },
+  {
+   "page": "27",
+   "y": 311,
+   "term": "domains"
+  },
+  {
+   "page": "27",
+   "y": 319,
+   "term": "cutoﬀ"
+  },
+  {
+   "page": "27",
+   "y": 327,
+   "term": "properties"
+  },
+  {
+   "page": "27",
+   "y": 335,
+   "term": "backtrack tree"
+  },
+  {
+   "page": "27",
+   "y": 343,
+   "term": "recursive"
+  },
+  {
+   "page": "27",
+   "y": 350,
+   "term": "global variables"
+  },
+  {
+   "page": "27",
+   "y": 359,
+   "term": "author"
+  },
+  {
+   "page": "27",
+   "y": 366,
+   "term": "recursion versus iteration"
+  },
+  {
+   "page": "27",
+   "y": 374,
+   "term": "Sprague"
+  },
+  {
+   "page": "27",
+   "y": 382,
+   "term": "bitwise operations"
+  },
+  {
+   "page": "27",
+   "y": 390,
+   "term": "Ahrens"
+  },
+  {
+   "page": "27",
+   "y": 398,
+   "term": "quarterturn symmetry"
+  },
+  {
+   "page": "27",
+   "y": 403,
+   "term": "◦"
+  },
+  {
+   "page": "27",
+   "y": 407,
+   "term": "Rotation by 90"
+  },
+  {
+   "page": "27",
+   "y": 415,
+   "term": "Wraparound queens"
+  },
+  {
+   "page": "27",
+   "y": 423,
+   "term": "broken diagonal, see wraparound"
+  },
+  {
+   "page": "27",
+   "y": 431,
+   "term": "torus"
+  },
+  {
+   "page": "27",
+   "y": 439,
+   "term": "n queens problem"
+  },
+  {
+   "page": "27",
+   "y": 447,
+   "term": "queen bees"
+  },
+  {
+   "page": "27",
+   "y": 455,
+   "term": "bees"
+  },
+  {
+   "page": "27",
+   "y": 463,
+   "term": "honeycomb"
+  },
+  {
+   "page": "27",
+   "y": 471,
+   "term": "hexagons"
+  },
+  {
+   "page": "27",
+   "y": 479,
+   "term": "Quick"
+  },
+  {
+   "page": "28",
+   "y": 239,
+   "term": "Langford pairs+"
+  },
+  {
+   "page": "28",
+   "y": 247,
+   "term": "domains"
+  },
+  {
+   "page": "28",
+   "y": 255,
+   "term": "dual"
+  },
+  {
+   "page": "28",
+   "y": 263,
+   "term": "loose Langford pairs"
+  },
+  {
+   "page": "28",
+   "y": 271,
+   "term": "word rectangle"
+  },
+  {
+   "page": "28",
+   "y": 279,
+   "term": "orthogonal lists"
+  },
+  {
+   "page": "28",
+   "y": 287,
+   "term": "trie"
+  },
+  {
+   "page": "28",
+   "y": 295,
+   "term": "word squares"
+  },
+  {
+   "page": "28",
+   "y": 303,
+   "term": "De Morgan"
+  },
+  {
+   "page": "28",
+   "y": 311,
+   "term": "Babbage"
+  },
+  {
+   "page": "28",
+   "y": 319,
+   "term": "OSPD4"
+  },
+  {
+   "page": "28",
+   "y": 327,
+   "term": "reverse dictionaries"
+  },
+  {
+   "page": "28",
+   "y": 335,
+   "term": "colex order"
+  },
+  {
+   "page": "29",
+   "y": 239,
+   "term": "commafree"
+  },
+  {
+   "page": "29",
+   "y": 247,
+   "term": "two-letter block code"
+  },
+  {
+   "page": "29",
+   "y": 255,
+   "term": "digraph"
+  },
+  {
+   "page": "29",
+   "y": 263,
+   "term": "commafree"
+  },
+  {
+   "page": "29",
+   "y": 271,
+   "term": "Eastman"
+  },
+  {
+   "page": "29",
+   "y": 279,
+   "term": "aperiodic words"
+  },
+  {
+   "page": "29",
+   "y": 287,
+   "term": "periodic sequence"
+  },
+  {
+   "page": "29",
+   "y": 295,
+   "term": "substrings"
+  },
+  {
+   "page": "29",
+   "y": 303,
+   "term": "boundary markers"
+  },
+  {
+   "page": "29",
+   "y": 311,
+   "term": "lexicographic comparison"
+  },
+  {
+   "page": "29",
+   "y": 319,
+   "term": "dips"
+  },
+  {
+   "page": "29",
+   "y": 327,
+   "term": "pi, as “random” data"
+  },
+  {
+   "page": "29",
+   "y": 335,
+   "term": "worst-case bound"
+  },
+  {
+   "page": "29",
+   "y": 343,
+   "term": "analysis of algs"
+  },
+  {
+   "page": "30",
+   "y": 239,
+   "term": "Eastman"
+  },
+  {
+   "page": "30",
+   "y": 247,
+   "term": "generating function"
+  },
+  {
+   "page": "30",
+   "y": 255,
+   "term": "analysis of algs"
+  },
+  {
+   "page": "30",
+   "y": 263,
+   "term": "data structures"
+  },
+  {
+   "page": "30",
+   "y": 271,
+   "term": "Sequential Allocation"
+  },
+  {
+   "page": "30",
+   "y": 279,
+   "term": "undoing scheme"
+  },
+  {
+   "page": "30",
+   "y": 287,
+   "term": "bumped"
+  },
+  {
+   "page": "30",
+   "y": 295,
+   "term": "stamp"
+  },
+  {
+   "page": "30",
+   "y": 303,
+   "term": "poison list"
+  },
+  {
+   "page": "30",
+   "y": 311,
+   "term": "nonisomorphic"
+  },
+  {
+   "page": "30",
+   "y": 319,
+   "term": "symmetries"
+  },
+  {
+   "page": "30",
+   "y": 327,
+   "term": "“random” bits"
+  },
+  {
+   "page": "30",
+   "y": 335,
+   "term": "Monte Carlo"
+  },
+  {
+   "page": "30",
+   "y": 343,
+   "term": "martingale"
+  },
+  {
+   "page": "30",
+   "y": 350,
+   "term": "coins"
+  },
+  {
+   "page": "30",
+   "y": 359,
+   "term": "Stirling cycle numbers"
+  },
+  {
+   "page": "30",
+   "y": 366,
+   "term": "q.s."
+  },
+  {
+   "page": "30",
+   "y": 374,
+   "term": "variance"
+  },
+  {
+   "page": "31",
+   "y": 239,
+   "term": "biased distribution"
+  },
+  {
+   "page": "31",
+   "y": 247,
+   "term": "commafree code"
+  },
+  {
+   "page": "31",
+   "y": 255,
+   "term": "lookahead"
+  },
+  {
+   "page": "31",
+   "y": 263,
+   "term": "dynamic ordering"
+  },
+  {
+   "page": "31",
+   "y": 271,
+   "term": "reversible memory"
+  },
+  {
+   "page": "31",
+   "y": 279,
+   "term": "simple paths"
+  },
+  {
+   "page": "31",
+   "y": 287,
+   "term": "random walks"
+  },
+  {
+   "page": "31",
+   "y": 295,
+   "term": "dynamic shortest distances"
+  },
+  {
+   "page": "31",
+   "y": 303,
+   "term": "shortest distances, dynamic"
+  },
+  {
+   "page": "31",
+   "y": 311,
+   "term": "ZDD"
+  },
+  {
+   "page": "31",
+   "y": 319,
+   "term": "corner-to-corner"
+  },
+  {
+   "page": "31",
+   "y": 327,
+   "term": "king paths"
+  },
+  {
+   "page": "31",
+   "y": 335,
+   "term": "chessboard"
+  },
+  {
+   "page": "31",
+   "y": 343,
+   "term": "biased random walks"
+  },
+  {
+   "page": "31",
+   "y": 350,
+   "term": "Cayley"
+  },
+  {
+   "page": "31",
+   "y": 359,
+   "term": "binary partitions"
+  },
+  {
+   "page": "31",
+   "y": 366,
+   "term": "partitions"
+  },
+  {
+   "page": "31",
+   "y": 374,
+   "term": "proﬁles"
+  },
+  {
+   "page": "31",
+   "y": 382,
+   "term": "height n"
+  },
+  {
+   "page": "31",
+   "y": 390,
+   "term": "Instant Insanity"
+  },
+  {
+   "page": "31",
+   "y": 398,
+   "term": "2-regular graphs"
+  },
+  {
+   "page": "31",
+   "y": 406,
+   "term": "factored"
+  },
+  {
+   "page": "31",
+   "y": 414,
+   "term": "speedy schizophrenia"
+  },
+  {
+   "page": "31",
+   "y": 422,
+   "term": "cubes"
+  },
+  {
+   "page": "31",
+   "y": 430,
+   "term": "uppercase letters"
+  },
+  {
+   "page": "31",
+   "y": 437,
+   "term": "LEXI-CUBES"
+  },
+  {
+   "page": "31",
+   "y": 446,
+   "term": "alphabet blocks"
+  },
+  {
+   "page": "31",
+   "y": 454,
+   "term": "Instant Insanity"
+  },
+  {
+   "page": "31",
+   "y": 462,
+   "term": "5-letter words"
+  },
+  {
+   "page": "32",
+   "y": 239,
+   "term": "NP-complete"
+  },
+  {
+   "page": "32",
+   "y": 247,
+   "term": "Fool’s Disk"
+  },
+  {
+   "page": "32",
+   "y": 255,
+   "term": "Royal Aquarium Thirteen Puzzle"
+  },
+  {
+   "page": "32",
+   "y": 263,
+   "term": "Le Nombre Treize, see Royal Aquarium Thir"
+  },
+  {
+   "page": "32",
+   "y": 271,
+   "term": "Hoﬀmann"
+  },
+  {
+   "page": "32",
+   "y": 279,
+   "term": "Factor"
+  },
+  {
+   "page": "32",
+   "y": 287,
+   "term": "de Ruiter"
+  },
+  {
+   "page": "32",
+   "y": 295,
+   "term": "pi day"
+  },
+  {
+   "page": "32",
+   "y": 303,
+   "term": "self-reference"
+  },
+  {
+   "page": "32",
+   "y": 312,
+   "term": "π"
+  },
+  {
+   "page": "32",
+   "y": 319,
+   "term": "Bousquet-Mélou"
+  },
+  {
+   "page": "32",
+   "y": 327,
+   "term": "self-avoiding paths"
+  },
+  {
+   "page": "32",
+   "y": 335,
+   "term": "variance"
+  },
+  {
+   "page": "33",
+   "y": 239,
+   "term": "Woods"
+  },
+  {
+   "page": "33",
+   "y": 247,
+   "term": "questionnaire"
+  },
+  {
+   "page": "33",
+   "y": 255,
+   "term": "paradoxical"
+  },
+  {
+   "page": "34",
+   "y": 239,
+   "term": "clueless"
+  },
+  {
+   "page": "34",
+   "y": 247,
+   "term": "anacrostic"
+  },
+  {
+   "page": "34",
+   "y": 255,
+   "term": "ﬁve-letter words"
+  },
+  {
+   "page": "34",
+   "y": 263,
+   "term": "WORDS(n)"
+  },
+  {
+   "page": "34",
+   "y": 271,
+   "term": "mystery text"
+  },
+  {
+   "page": "34",
+   "y": 279,
+   "term": "English words"
+  },
+  {
+   "page": "34",
+   "y": 287,
+   "term": "factorization"
+  },
+  {
+   "page": "34",
+   "y": 295,
+   "term": "Connected subsets"
+  },
+  {
+   "page": "34",
+   "y": 303,
+   "term": "canonical"
+  },
+  {
+   "page": "34",
+   "y": 311,
+   "term": "grid"
+  },
+  {
+   "page": "34",
+   "y": 319,
+   "term": "pentominoes"
+  },
+  {
+   "page": "34",
+   "y": 327,
+   "term": "SGB format"
+  },
+  {
+   "page": "34",
+   "y": 333,
+   "term": "ARCS"
+  },
+  {
+   "page": "34",
+   "y": 341,
+   "term": "TIP"
+  },
+  {
+   "page": "34",
+   "y": 349,
+   "term": "NEXT"
+  },
+  {
+   "page": "34",
+   "y": 359,
+   "term": "polyominoes"
+  },
+  {
+   "page": "34",
+   "y": 366,
+   "term": "v -reachable subset"
+  },
+  {
+   "page": "34",
+   "y": 374,
+   "term": "reachable subsets"
+  },
+  {
+   "page": "34",
+   "y": 382,
+   "term": "grid, oriented"
+  },
+  {
+   "page": "34",
+   "y": 390,
+   "term": "oriented grid"
+  },
+  {
+   "page": "35",
+   "y": 239,
+   "term": "dual oriented spanning tree"
+  },
+  {
+   "page": "35",
+   "y": 247,
+   "term": "oriented tree"
+  },
+  {
+   "page": "35",
+   "y": 255,
+   "term": "parent"
+  },
+  {
+   "page": "35",
+   "y": 263,
+   "term": "directed graph versus undirected"
+  },
+  {
+   "page": "35",
+   "y": 271,
+   "term": "undirected graph versus directed"
+  },
+  {
+   "page": "35",
+   "y": 279,
+   "term": "weighted graphs"
+  },
+  {
+   "page": "35",
+   "y": 287,
+   "term": "author"
+  },
+  {
+   "page": "35",
+   "y": 295,
+   "term": "wife"
+  },
+  {
+   "page": "35",
+   "y": 303,
+   "term": "pipe organ"
+  },
+  {
+   "page": "35",
+   "y": 311,
+   "term": "royalties, use of"
+  },
+  {
+   "page": "35",
+   "y": 319,
+   "term": "music"
+  },
+  {
+   "page": "35",
+   "y": 327,
+   "term": "organ"
+  },
+  {
+   "page": "35",
+   "y": 335,
+   "term": "playable sounds"
+  },
+  {
+   "page": "35",
+   "y": 343,
+   "term": "playable sound"
+  },
+  {
+   "page": "35",
+   "y": 350,
+   "term": "Bach"
+  },
+  {
+   "page": "36",
+   "y": 239,
+   "term": "restricted growth strings"
+  },
+  {
+   "page": "36",
+   "y": 247,
+   "term": "Dewey decimal notation"
+  },
+  {
+   "page": "36",
+   "y": 255,
+   "term": "reﬂection"
+  },
+  {
+   "page": "36",
+   "y": 263,
+   "term": "Schumacher"
+  },
+  {
+   "page": "36",
+   "y": 271,
+   "term": "Gauss"
+  },
+  {
+   "page": "36",
+   "y": 279,
+   "term": "symmetric"
+  },
+  {
+   "page": "36",
+   "y": 287,
+   "term": "inner loop"
+  },
+  {
+   "page": "36",
+   "y": 295,
+   "term": "backtracking, eﬃcient"
+  },
+  {
+   "page": "36",
+   "y": 303,
+   "term": "iteration versus recursion"
+  },
+  {
+   "page": "36",
+   "y": 311,
+   "term": "Preußer"
+  },
+  {
+   "page": "36",
+   "y": 319,
+   "term": "Engelhardt"
+  },
+  {
+   "page": "36",
+   "y": 327,
+   "term": "de Jaenisch"
+  },
+  {
+   "page": "36",
+   "y": 335,
+   "term": "mask"
+  },
+  {
+   "page": "37",
+   "y": 239,
+   "term": "Ahrens"
+  },
+  {
+   "page": "37",
+   "y": 247,
+   "term": "Pólya"
+  },
+  {
+   "page": "37",
+   "y": 255,
+   "term": "Hurwitz"
+  },
+  {
+   "page": "37",
+   "y": 263,
+   "term": "Lucas"
+  },
+  {
+   "page": "37",
+   "y": 271,
+   "term": "Franel"
+  },
+  {
+   "page": "37",
+   "y": 279,
+   "term": "Pauls"
+  },
+  {
+   "page": "37",
+   "y": 287,
+   "term": "tree"
+  },
+  {
+   "page": "37",
+   "y": 295,
+   "term": "breadth ﬁrst search"
+  },
+  {
+   "page": "37",
+   "y": 303,
+   "term": "Rivin"
+  },
+  {
+   "page": "37",
+   "y": 311,
+   "term": "Vardi"
+  },
+  {
+   "page": "37",
+   "y": 319,
+   "term": "Zimmermann"
+  },
+  {
+   "page": "37",
+   "y": 327,
+   "term": "semi-queens"
+  },
+  {
+   "page": "37",
+   "y": 335,
+   "term": "Cavenagh"
+  },
+  {
+   "page": "37",
+   "y": 343,
+   "term": "Wanless"
+  },
+  {
+   "page": "38",
+   "y": 239,
+   "term": "parity argument"
+  },
+  {
+   "page": "38",
+   "y": 247,
+   "term": "trie"
+  },
+  {
+   "page": "38",
+   "y": 255,
+   "term": "signature"
+  },
+  {
+   "page": "38",
+   "y": 263,
+   "term": "trie"
+  },
+  {
+   "page": "38",
+   "y": 271,
+   "term": "bitwise AND"
+  },
+  {
+   "page": "39",
+   "y": 239,
+   "term": "author"
+  },
+  {
+   "page": "39",
+   "y": 247,
+   "term": "McIlroy"
+  },
+  {
+   "page": "39",
+   "y": 255,
+   "term": "compressed trie"
+  },
+  {
+   "page": "39",
+   "y": 263,
+   "term": "trie, compressed"
+  },
+  {
+   "page": "39",
+   "y": 271,
+   "term": "poetic"
+  },
+  {
+   "page": "39",
+   "y": 279,
+   "term": "palindromes"
+  },
+  {
+   "page": "40",
+   "y": 239,
+   "term": "minimax"
+  },
+  {
+   "page": "40",
+   "y": 247,
+   "term": "fourfold symmetry"
+  },
+  {
+   "page": "40",
+   "y": 255,
+   "term": "palindromes"
+  },
+  {
+   "page": "40",
+   "y": 263,
+   "term": "Winthrop"
+  },
+  {
+   "page": "40",
+   "y": 271,
+   "term": "DE MORGAN"
+  },
+  {
+   "page": "40",
+   "y": 279,
+   "term": "Dudeney"
+  },
+  {
+   "page": "40",
+   "y": 287,
+   "term": "McIlroy"
+  },
+  {
+   "page": "40",
+   "y": 295,
+   "term": "double word squares"
+  },
+  {
+   "page": "40",
+   "y": 303,
+   "term": "word square, double"
+  },
+  {
+   "page": "40",
+   "y": 311,
+   "term": "history of word squares"
+  },
+  {
+   "page": "40",
+   "y": 319,
+   "term": "word cubes"
+  },
+  {
+   "page": "40",
+   "y": 327,
+   "term": "word squares, history"
+  },
+  {
+   "page": "40",
+   "y": 335,
+   "term": "Eckler"
+  },
+  {
+   "page": "41",
+   "y": 239,
+   "term": "saturating ternary addition"
+  },
+  {
+   "page": "41",
+   "y": 247,
+   "term": "superdip"
+  },
+  {
+   "page": "42",
+   "y": 239,
+   "term": "Eastman"
+  },
+  {
+   "page": "42",
+   "y": 247,
+   "term": "Scholtz"
+  },
+  {
+   "page": "42",
+   "y": 255,
+   "term": "aperiodic"
+  },
+  {
+   "page": "42",
+   "y": 263,
+   "term": "stacks"
+  },
+  {
+   "page": "42",
+   "y": 271,
+   "term": "queues"
+  },
+  {
+   "page": "42",
+   "y": 279,
+   "term": "memory constraints, historic"
+  },
+  {
+   "page": "42",
+   "y": 287,
+   "term": "unordered sets"
+  },
+  {
+   "page": "42",
+   "y": 295,
+   "term": "Linked lists"
+  },
+  {
+   "page": "42",
+   "y": 303,
+   "term": "deletion"
+  },
+  {
+   "page": "43",
+   "y": 239,
+   "term": "Niho"
+  },
+  {
+   "page": "43",
+   "y": 247,
+   "term": "CNF"
+  },
+  {
+   "page": "43",
+   "y": 255,
+   "term": "SAT solver"
+  },
+  {
+   "page": "43",
+   "y": 263,
+   "term": "unit clauses"
+  },
+  {
+   "page": "44",
+   "y": 239,
+   "term": "uniformly random"
+  },
+  {
+   "page": "44",
+   "y": 247,
+   "term": "reject"
+  },
+  {
+   "page": "44",
+   "y": 255,
+   "term": "Knuth"
+  },
+  {
+   "page": "44",
+   "y": 263,
+   "term": "Yao"
+  },
+  {
+   "page": "44",
+   "y": 271,
+   "term": "complexity of calculation"
+  },
+  {
+   "page": "44",
+   "y": 279,
+   "term": "computational complexity"
+  },
+  {
+   "page": "44",
+   "y": 287,
+   "term": "Traub"
+  },
+  {
+   "page": "44",
+   "y": 295,
+   "term": "proﬁle"
+  },
+  {
+   "page": "44",
+   "y": 303,
+   "term": "generating function"
+  },
+  {
+   "page": "44",
+   "y": 311,
+   "term": "tail inequality"
+  },
+  {
+   "page": "44",
+   "y": 319,
+   "term": "cumulative binomial distribution"
+  },
+  {
+   "page": "44",
+   "y": 327,
+   "term": "recursive formulas"
+  },
+  {
+   "page": "45",
+   "y": 239,
+   "term": "a posteriori"
+  },
+  {
+   "page": "45",
+   "y": 247,
+   "term": "cost function"
+  },
+  {
+   "page": "45",
+   "y": 255,
+   "term": "search tree"
+  },
+  {
+   "page": "45",
+   "y": 263,
+   "term": "poison list"
+  },
+  {
+   "page": "45",
+   "y": 271,
+   "term": "slack"
+  },
+  {
+   "page": "45",
+   "y": 279,
+   "term": "bias"
+  },
+  {
+   "page": "45",
+   "y": 287,
+   "term": "Kullback"
+  },
+  {
+   "page": "45",
+   "y": 295,
+   "term": "Leibler"
+  },
+  {
+   "page": "45",
+   "y": 303,
+   "term": "divergence"
+  },
+  {
+   "page": "45",
+   "y": 311,
+   "term": "queue"
+  },
+  {
+   "page": "46",
+   "y": 239,
+   "term": "generating function"
+  },
+  {
+   "page": "46",
+   "y": 247,
+   "term": "Venn diagram"
+  },
+  {
+   "page": "46",
+   "y": 255,
+   "term": "recurrence"
+  },
+  {
+   "page": "46",
+   "y": 521,
+   "term": "25"
+  },
+  {
+   "page": "46",
+   "y": 545,
+   "term": "25"
+  },
+  {
+   "page": "46",
+   "y": 569,
+   "term": "25"
+  },
+  {
+   "page": "47",
+   "y": 239,
+   "term": "Cook"
+  },
+  {
+   "page": "47",
+   "y": 247,
+   "term": "Kleber"
+  },
+  {
+   "page": "47",
+   "y": 255,
+   "term": "Mahler"
+  },
+  {
+   "page": "47",
+   "y": 263,
+   "term": "unique solution"
+  },
+  {
+   "page": "47",
+   "y": 271,
+   "term": "Gridgeman"
+  },
+  {
+   "page": "47",
+   "y": 279,
+   "term": "Robertson"
+  },
+  {
+   "page": "47",
+   "y": 287,
+   "term": "Munro"
+  },
+  {
+   "page": "47",
+   "y": 295,
+   "term": "exact cover problem"
+  },
+  {
+   "page": "47",
+   "y": 303,
+   "term": "invariant"
+  },
+  {
+   "page": "48",
+   "y": 239,
+   "term": "Ernst"
+  },
+  {
+   "page": "48",
+   "y": 247,
+   "term": "Goldstein"
+  },
+  {
+   "page": "48",
+   "y": 255,
+   "term": "Slocum"
+  },
+  {
+   "page": "48",
+   "y": 263,
+   "term": "Botermans"
+  },
+  {
+   "page": "48",
+   "y": 271,
+   "term": "Washington Monument Puzzle, see Fool’s D"
+  },
+  {
+   "page": "48",
+   "y": 279,
+   "term": "Rotating Century Puzzle, see Fool’s Disk"
+  },
+  {
+   "page": "48",
+   "y": 287,
+   "term": "Safe Combination Puzzle, see Fool’s Disk"
+  },
+  {
+   "page": "48",
+   "y": 295,
+   "term": "digraph"
+  },
+  {
+   "page": "48",
+   "y": 303,
+   "term": "stable"
+  },
+  {
+   "page": "48",
+   "y": 308,
+   "term": "+"
+  },
+  {
+   "page": "48",
+   "y": 312,
+   "term": "d ( v ) , the out-degree of v"
+  },
+  {
+   "page": "48",
+   "y": 320,
+   "term": "bitwise tricks"
+  },
+  {
+   "page": "48",
+   "y": 329,
+   "term": "ν ( n ) , the sideways sum"
+  },
+  {
+   "page": "48",
+   "y": 337,
+   "term": "sideways addition"
+  },
+  {
+   "page": "48",
+   "y": 345,
+   "term": "Japanese arrow puzzles"
+  },
+  {
+   "page": "48",
+   "y": 353,
+   "term": "Natsuhara"
+  },
+  {
+   "page": "49",
+   "y": 239,
+   "term": "student"
+  },
+  {
+   "page": "49",
+   "y": 247,
+   "term": "grader"
+  },
+  {
+   "page": "49",
+   "y": 255,
+   "term": "valid"
+  },
+  {
+   "page": "49",
+   "y": 263,
+   "term": "dynamic ordering"
+  },
+  {
+   "page": "49",
+   "y": 271,
+   "term": "propagation algorithm"
+  },
+  {
+   "page": "49",
+   "y": 279,
+   "term": "search tree"
+  },
+  {
+   "page": "49",
+   "y": 287,
+   "term": "author"
+  },
+  {
+   "page": "50",
+   "y": 239,
+   "term": "recursively"
+  },
+  {
+   "page": "50",
+   "y": 247,
+   "term": "quantiﬁed"
+  },
+  {
+   "page": "50",
+   "y": 255,
+   "term": "ﬁxed point"
+  },
+  {
+   "page": "50",
+   "y": 263,
+   "term": "indeterminate"
+  },
+  {
+   "page": "51",
+   "y": 239,
+   "term": "WOODS"
+  },
+  {
+   "page": "51",
+   "y": 247,
+   "term": "Golomb"
+  },
+  {
+   "page": "51",
+   "y": 255,
+   "term": "Baumert"
+  },
+  {
+   "page": "51",
+   "y": 263,
+   "term": "two-letter"
+  },
+  {
+   "page": "51",
+   "y": 271,
+   "term": "three-letter"
+  },
+  {
+   "page": "51",
+   "y": 279,
+   "term": "British National Corpus"
+  },
+  {
+   "page": "51",
+   "y": 287,
+   "term": "constraints"
+  },
+  {
+   "page": "51",
+   "y": 295,
+   "term": "author"
+  },
+  {
+   "page": "51",
+   "y": 303,
+   "term": "OSPD4"
+  },
+  {
+   "page": "51",
+   "y": 311,
+   "term": "double-crostics"
+  },
+  {
+   "page": "51",
+   "y": 319,
+   "term": "Kingsley"
+  },
+  {
+   "page": "51",
+   "y": 327,
+   "term": "Spiegelthal"
+  },
+  {
+   "page": "51",
+   "y": 335,
+   "term": "IBM 704"
+  },
+  {
+   "page": "51",
+   "y": 343,
+   "term": "utility ﬁeld"
+  },
+  {
+   "page": "51",
+   "y": 350,
+   "term": "tagged"
+  },
+  {
+   "page": "52",
+   "y": 239,
+   "term": "Λ the null pointer"
+  },
+  {
+   "page": "52",
+   "y": 247,
+   "term": "backtracking, variant structure"
+  },
+  {
+   "page": "52",
+   "y": 255,
+   "term": "n -omino placement"
+  },
+  {
+   "page": "52",
+   "y": 263,
+   "term": "monotone"
+  },
+  {
+   "page": "52",
+   "y": 271,
+   "term": "factored"
+  },
+  {
+   "page": "52",
+   "y": 279,
+   "term": "generating functions"
+  },
+  {
+   "page": "52",
+   "y": 287,
+   "term": "convolution"
+  },
+  {
+   "page": "53",
+   "y": 239,
+   "term": "generating functions"
+  },
+  {
+   "page": "pdf59",
+   "y": 239,
+   "term": "GOLDSMITH"
+  }
+ ],
+ "open_markers": [
+  {
+   "region": "answers",
+   "n": 46,
+   "page": "43",
+   "marker": "unknown"
+  },
+  {
+   "region": "answers",
+   "n": 48,
+   "page": "44",
+   "marker": "unknown"
+  },
+  {
+   "region": "answers",
+   "n": 48,
+   "page": "44",
+   "marker": "unsolved"
+  },
+  {
+   "region": "answers",
+   "n": 73,
+   "page": "51",
+   "marker": "unknown"
+  },
+  {
+   "region": "answers",
+   "n": 73,
+   "page": "51",
+   "marker": "unknown"
+  }
+ ]
+}

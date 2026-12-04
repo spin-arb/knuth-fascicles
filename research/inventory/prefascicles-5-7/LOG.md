@@ -78,3 +78,51 @@ algorithms 292); 7a 1-112, 113-157, 158-261 (contents xii-xiii agree). 6a and 7a
 "Index to Algorithms and Theorems" (6a p.292, 7a p.262), used as an independent oracle.
 7a's preface region also prints "foretastes" of Sections 7.4.1.2 (Algorithm T, pp.vi-ix) and
 7.5.1 (Algorithm H, pp.ix-xi).
+
+### Attempt 2 (2026-12-04, ~04:10-05:00Z): items, exercises, records
+
+Items. Titled algorithms from initial-research-surface's prefascicle.py; every step block
+(`tools/stepblocks.py`, maximal runs L1, L2, ... including starred steps B1*) for algorithms
+stated inside exercises and answers; theorem, lemma, corollary and definition labels from the
+bold runs; variants named only in the text (B*, X$, C$, M$, P+, L+, C', C+, O+) at their first
+mention. Oracle: the drafts' own Index to Algorithms and Theorems. pf6a (p.292): all 19 indexed
+7.2.2.2 algorithms recorded (15 by header or step block; A', F, L', P' from the index, their
+answers giving modifications rather than full step lists), all 16 theorems, lemmas and
+corollaries at the indexed page, Program P' from the index; Algorithm Y (p.46, Y1-Y8) is printed
+but absent from that index. pf7a (p.262): all 20 indexed 7.2.2.3 algorithms (18 by header or
+step block; C+ and O+ from the index), all 14 theorems, lemmas, corollaries and Definition V,
+and the 7 foretaste items of 7.4.1.2 and 7.5.1, at the indexed pages; Algorithm B's span is
+the index's 227-228 (its step list starts on 228).
+
+Failure 3 and repair. Line grouping (prefascicle.py) missed exercise heads whose rating bracket
+sits up to 2 pt off the number's baseline (57 in pf7a, 25 in pf6a) and those on the last text
+page when the exercises begin part-way down it (pf5b 1-14). Repair: `tools/ex_heads.py` word scan
+with a 3 pt tolerance plus a layout-text scan, merged per number (first located head; a
+recommended mark found by any method on the same page counts). Result: complete numbering
+1-131, 1-79, 1-450, 1-526, 1-486 (999 is Knuth's placeholder number and is excluded).
+Answers located for 129/131, 79/79, 444/450, 525/526, 478/486 (the rest: no answer head found,
+recorded as "none found").
+
+Failure 4 and repair. A preface mention of Algorithm T (the 7.4.1.2 foretaste) first leaked
+into 7.2.2.3's variant list; variant mentions are now taken from arabic-numbered pages only.
+
+Subsections. pf5a-pf5c have no contents page: run-in bold headings are the subsections. pf6a's
+contents page (viii) lists 17 parts plus Exercises (level 1); its 33 further run-in headings are
+level 2 (8 with small-caps words recovered from the text layer). pf7a's contents (xii-xiii)
+lists every run-in heading of the main text; the bold runs agree with all 34.
+
+Accuracy check (frozen rule: >= 20 seeded random assertions on an independent path). Seed
+20261204, 30 assertions stratified (15 exercises: page, rating, recommended mark, answer page;
+5 algorithms, 5 theorem-like labels, 5 subsection headings), each re-read on its printed page in
+the `pdftotext -layout` rendering (`tools/accuracy_check.py`; output in
+`data/accuracy-check-seed20261204.tsv`): 30/30 agree. A first run crashed at item 23 (a regex
+flag error in the checker, 22/22 agreeing so far) and was rerun stratified with the same seed.
+Visual check: pf7a p.113 rendered at 90 dpi shows recommended triangles on exercises 6, 8, 9,
+11, 13 and ratings 01 21 18 15 M05 M16 15 M25 25 20 M12 HM34 20, exactly the sidecar's rows.
+Preface cross-check: the research-problem lists equal the exercises rated 46+ exactly in all
+four drafts that have them.
+
+Budget used: about 1.75 of the 5 hours. Stopping because the frozen range is complete.
+Not done here (next steps, findings.tsv): concept records still say 7.2.2.1/7.2.2.2 locations
+are unknown; pre-fascicles 0a-4b, 8b, 9c and 12a are served but unpinned; draft-to-print
+correspondence of pages and exercise numbers is untested (errata for v4f5-v4f7 could test it).

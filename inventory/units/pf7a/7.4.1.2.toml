@@ -1,0 +1,24 @@
+id = "pf7a:7.4.1.2"
+work = "pf7a"
+section = "7.4.1.2"
+title = "Depth-first search"  # planned title; p.vi-vii: 'Section 7.4.1.2 (“Depth-first search”), according to present plans'
+parent = "pf7a:7.4.1"
+pages = "vi-ix"  # preface pages of pf7a
+editions = ["pf7a alpha-test pre-fascicle dated December 5, 2024 (title page)"]
+incorporated_into = "unknown"  # a foretaste printed in the preface of a draft of 7.2.2.3
+algorithms = [
+  { id = "pf7a:7.4.1.2:alg-T", label = "Algorithm T (Strong components)", page = "viii-ix", steps = "see step list", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.viii-ix; Index to Algorithms and Theorems p.262" }
+]
+programs = []
+theorems = [
+  { id = "pf7a:7.4.1.2:lemma-S", label = "Lemma S", page = "vii", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.vii; Index to Algorithms and Theorems p.262" },
+  { id = "pf7a:7.4.1.2:cor-S", label = "Corollary S", page = "vii", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.vii; Index to Algorithms and Theorems p.262" },
+  { id = "pf7a:7.4.1.2:thm-T", label = "Theorem T", page = "viii", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.viii; Index to Algorithms and Theorems p.262" }
+]
+exercises = { count = "unknown", ranges = [] }
+defines = []
+uses = []
+cross_refs = ["section 7.2.2.3"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc7a.ps.gz", "rendering and extraction method: research/inventory/prefascicles-5-7/LOG.md"]
+notes = """Not the section itself: an excerpt Knuth prints in the preface of pre-fascicle 7a ("A foretaste of Section 7.4.1.2") because 7.2.2.3 refers forward to it. Pages are roman preface pages of pf7a. Knuth adds that more details are in pre-fascicle 12a (fasc12a.ps.gz), not pinned here."""
