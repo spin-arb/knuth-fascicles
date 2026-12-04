@@ -1,0 +1,14 @@
+id = "errata-resolution--err4f2"
+holder = "claude-code"
+instance = "b1c49593ecbdb7ed"
+session = "90c7e362aa4e"
+claimed_at = "2026-12-04T11:25:44+00:00"
+expires = "2026-12-04T17:25:44+00:00"
+owned_paths = ["research/errata/err4f2/", "inventory/errata/err4f2.textxt/", "inventory/concepts/gray-binary-code.toml", "inventory/concepts/loopless-generation.toml", "inventory/concepts/focus-pointers.toml", "inventory/concepts/mixed-radix-gray-code.toml", "inventory/concepts/prime-string.toml", "inventory/concepts/plain-changes.toml", "inventory/concepts/de-bruijn-cycle.toml", "inventory/concepts/algorithm-7-2-1-1m.toml", "inventory/concepts/algorithm-7-2-1-1g.toml", "inventory/concepts/algorithm-7-2-1-1l.toml", "inventory/concepts/algorithm-7-2-1-1h.toml", "inventory/concepts/algorithm-7-2-1-1k.toml", "inventory/concepts/algorithm-7-2-1-1r.toml", "inventory/concepts/algorithm-7-2-1-1d.toml", "inventory/concepts/algorithm-7-2-1-1f.toml", "inventory/concepts/algorithm-7-2-1-1w.toml", "inventory/concepts/algorithm-7-2-1-2l.toml", "inventory/concepts/algorithm-7-2-1-2p.toml", "inventory/concepts/algorithm-7-2-1-2t.toml", "inventory/concepts/algorithm-7-2-1-2g.toml", "inventory/concepts/algorithm-7-2-1-2x.toml", "inventory/concepts/algorithm-7-2-1-2h.toml", "inventory/concepts/algorithm-7-2-1-2c.toml", "inventory/concepts/algorithm-7-2-1-2e.toml", "inventory/concepts/algorithm-7-2-1-2v.toml", "inventory/concepts/ehrlich-swap-method.toml", "inventory/concepts/topological-sort-generation.toml", "inventory/concepts/alphametic.toml"]
+mechanisms = ["errata:err4f2:p1-end"]
+programmes = ["errata-resolution"]
+question = "Resolve every entry of err4f2.textxt (Volume 4 Fascicle 2, generating tuples and permutations) into inventory/errata/err4f2.textxt/ rows: located in v4f2 units/items using the pf2a/pf2b page alignment, classified, linked to concept records written for the 7.2.1.1-7.2.1.2 algorithms and objects they affect (with evidenced relations and MSC2020/OEIS/Wikidata facets), summarised in own words; plus the incorporation into v4a where established."
+draws_on = ["research/inventory/prefascicles-2a-2b@d49fb92c7250f70d84fa4f9fa97570edc608059a", "inventory/units/pf2a@d49fb92c7250f70d84fa4f9fa97570edc608059a", "inventory/units/pf2b@d49fb92c7250f70d84fa4f9fa97570edc608059a"]
+checkpoint = "claude/err4f2-resolution"
+base = "d49fb92c7250f70d84fa4f9fa97570edc608059a"
+released = false
