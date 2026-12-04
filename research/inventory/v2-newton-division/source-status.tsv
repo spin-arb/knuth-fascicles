@@ -1,0 +1,4 @@
+id	url	version	locator	sha256	bytes	standing	status
+brent-rpb028	https://maths-people.anu.edu.au/~brent/pd/rpb028.pdf	1975; retyped with corrections 1999; URLs updated 2005	printed pp.2-4, PDF pages 2-4	unknown	unknown	provisional	Read through web extraction and page renderings 2026-12-04; raw byte fetch blocked; NOT admitted to sources/registry.tsv
+bernstein-multapps	https://library.slmath.org/books/Book44/files/10bern.pdf	2008-05-15; printed permanent ID 8758803e61822d485d54251b27b1a20d	section 6.6 printed p.341, PDF page 17	unknown	unknown	provisional	Read through web extraction 2026-12-04; no raw file digest; permanent ID is NOT asserted to be a SHA-256
+knuth-index-2	https://www-cs-faculty.stanford.edu/~knuth/2-appc.ps.gz	sources/registry.tsv:2-appc.ps.gz	v2:4.3.3:alg-R p.312	see registry	see registry	observed	Existing admitted index location; does not establish algorithm mathematics
