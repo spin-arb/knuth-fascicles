@@ -9,3 +9,6 @@ key = "fascicle-inventory--v2-lagged-generators--final-checks"
 next = "Verify both holds and exact head; merge with expected head and explicit squash text; verify merged head; release both holds and depart."
 priority = 1
 state = "waiting"
+waiter_holder = "codex"
+waiter_session = "209b7c434e03"
+waiter_until = 1796427825
