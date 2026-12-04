@@ -1,6 +1,6 @@
 # Concepts
 
-> The inventory's 356 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
+> The inventory's 358 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/concepts/
 
@@ -179,6 +179,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Family algebra (join, meet, delta of set families)](https://spin-arb.github.io/knuth-fascicles/concepts/family-algebra/) | notation | pf1b | 3 | MSC2020 |
 | [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/) | notation | pf3b | 2 | MSC2020, Wikidata, Wikipedia |
 | [Filling contours from horizontal edge vectors](https://spin-arb.github.io/knuth-fascicles/concepts/edge-parity-filling/) | technique | pf1a | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
+| [Floating-point rounding and relative error](https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/) | mathematical-object | v2 | 1 | – |
 | [Focus pointers](https://spin-arb.github.io/knuth-fascicles/concepts/focus-pointers/) | technique | v4f2 pf2a | 5 | MSC2020 |
 | [Fredman-Willard constant-step binary logarithm](https://spin-arb.github.io/knuth-fascicles/concepts/fredman-willard-msb/) | algorithm | pf1a | 2 | MSC2020 |
 | [Fullswap](https://spin-arb.github.io/knuth-fascicles/concepts/fullswap/) | mathematical-object | pf9b | 2 | – |
@@ -237,6 +238,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Nim (game)](https://spin-arb.github.io/knuth-fascicles/concepts/nim/) | puzzle | pf1a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Nim multiplication (Conway's field)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/) | mathematical-object | pf1a | 3 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Nim sum (bitwise exclusive or)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-sum/) | mathematical-object | pf1a | 5 | MSC2020, OEIS, Wikidata, Wikipedia |
+| [Online mean and variance](https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/) | technique | v2 | 1 | – |
 | [Oriented forests and trees (unordered rooted)](https://spin-arb.github.io/knuth-fascicles/concepts/oriented-forest/) | mathematical-object | pf4a | 2 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
 | [Packing and unpacking of fields ('fractional precision')](https://spin-arb.github.io/knuth-fascicles/concepts/packing-and-unpacking/) | technique | pf1a | 3 | MSC2020, Wikidata, Wikipedia |
 | [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/) | sequence | pf3b | 4 | MSC2020, OEIS, Wikidata, Wikipedia |

@@ -44,8 +44,10 @@ These records list the algorithms, programs and theorems that Knuth's *Index to 
 
 ## Concepts recorded here
 
+- [Floating-point rounding and relative error](https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/)
 - [Leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/)
 - [Multiple-precision division: one quotient digit](https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/)
+- [Online mean and variance](https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/)
 - [Theorem B (normalized trial-quotient error)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/)
 - [Two-leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/)
 
@@ -72,6 +74,6 @@ No structured errata rows yet: Knuth's corrections to this work are not yet loca
 
 - **Inventoried**: unknown (26 sections have item lists from the Appendix C index sheet: 188 items with pages; section count, titles and spans not established)
 - **Errata resolved**: 0% (no errata rows yet)
-- **State**: item lists only (index sheet)
+- **State**: item lists plus 2 mathematical concepts (online statistics and rounding; primary errata with explicitly provisional derivations)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).

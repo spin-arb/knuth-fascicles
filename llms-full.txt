@@ -252,8 +252,10 @@ These records list the algorithms, programs and theorems that Knuth's *Index to 
 
 ## Concepts recorded here
 
+- [Floating-point rounding and relative error](https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/)
 - [Leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/)
 - [Multiple-precision division: one quotient digit](https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/)
+- [Online mean and variance](https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/)
 - [Theorem B (normalized trial-quotient error)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/)
 - [Two-leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/)
 
@@ -280,7 +282,7 @@ No structured errata rows yet: Knuth's corrections to this work are not yet loca
 
 - **Inventoried**: unknown (26 sections have item lists from the Appendix C index sheet: 188 items with pages; section count, titles and spans not established)
 - **Errata resolved**: 0% (no errata rows yet)
-- **State**: item lists only (index sheet)
+- **State**: item lists plus 2 mathematical concepts (online statistics and rounding; primary errata with explicitly provisional derivations)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).
 
@@ -4772,9 +4774,9 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.2.2. I
 - **Parent**: `unknown` (no unit record yet)
 - **Title note**: the index sheet names items, not sections
 - **Standing**: (observed)
-- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz)
+- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz); [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt) (2.232 and 2.234)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+The concept links are provisional section placements based on subject and the neighbouring indexed theorems; the corrections establish pages, not section headings. They additionally condense the published corrections at pp.232 and 234; independently derived explanations in those records are provisional and do not establish unobserved book text. Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
 
 ## Theorems, lemmas and corollaries
 
@@ -4785,6 +4787,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Theorem C](https://spin-arb.github.io/knuth-fascicles/works/v2/4.2.2/#thm-C) | – | 236 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 | [Theorem D](https://spin-arb.github.io/knuth-fascicles/works/v2/4.2.2/#thm-D) | – | 237 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 | [Lemma T](https://spin-arb.github.io/knuth-fascicles/works/v2/4.2.2/#lemma-T) | – | 235 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
+
+## Concepts
+
+- **Defines**: [Online mean and variance](https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/), [Floating-point rounding and relative error](https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/)
 
 ← [§4.2.1](@works/v2/4.2.1/) · [v2 contents](@works/v2/#contents) · [§4.2.3](@works/v2/4.2.3/) →
 
@@ -12816,7 +12822,7 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 
 # Concepts
 
-> The inventory's 356 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
+> The inventory's 358 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/concepts/
 
@@ -12995,6 +13001,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Family algebra (join, meet, delta of set families)](https://spin-arb.github.io/knuth-fascicles/concepts/family-algebra/) | notation | pf1b | 3 | MSC2020 |
 | [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/) | notation | pf3b | 2 | MSC2020, Wikidata, Wikipedia |
 | [Filling contours from horizontal edge vectors](https://spin-arb.github.io/knuth-fascicles/concepts/edge-parity-filling/) | technique | pf1a | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
+| [Floating-point rounding and relative error](https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/) | mathematical-object | v2 | 1 | – |
 | [Focus pointers](https://spin-arb.github.io/knuth-fascicles/concepts/focus-pointers/) | technique | v4f2 pf2a | 5 | MSC2020 |
 | [Fredman-Willard constant-step binary logarithm](https://spin-arb.github.io/knuth-fascicles/concepts/fredman-willard-msb/) | algorithm | pf1a | 2 | MSC2020 |
 | [Fullswap](https://spin-arb.github.io/knuth-fascicles/concepts/fullswap/) | mathematical-object | pf9b | 2 | – |
@@ -13053,6 +13060,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Nim (game)](https://spin-arb.github.io/knuth-fascicles/concepts/nim/) | puzzle | pf1a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Nim multiplication (Conway's field)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/) | mathematical-object | pf1a | 3 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Nim sum (bitwise exclusive or)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-sum/) | mathematical-object | pf1a | 5 | MSC2020, OEIS, Wikidata, Wikipedia |
+| [Online mean and variance](https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/) | technique | v2 | 1 | – |
 | [Oriented forests and trees (unordered rooted)](https://spin-arb.github.io/knuth-fascicles/concepts/oriented-forest/) | mathematical-object | pf4a | 2 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
 | [Packing and unpacking of fields ('fractional precision')](https://spin-arb.github.io/knuth-fascicles/concepts/packing-and-unpacking/) | technique | pf1a | 3 | MSC2020, Wikidata, Wikipedia |
 | [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/) | sequence | pf3b | 4 | MSC2020, OEIS, Wikidata, Wikipedia |
@@ -23677,6 +23685,75 @@ A provisional mapping is a classification judgement not yet checked against the 
 
 ---
 
+# Floating-point rounding and relative error
+
+> The Volume 2 p.234 correction bounds a nearest-rounding error using the smaller of the exact and rounded magnitudes. The model and consequences below explicitly exclude range failures and separate source statements from derivations.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/
+
+Concept `floating-point-rounding`, type mathematical-object.
+
+# Floating-point rounding and relative error
+
+The Volume 2 p.234 correction bounds a nearest-rounding error using the smaller of the exact and rounded magnitudes. The model and consequences below explicitly exclude range failures and separate source statements from derivations.
+
+- **Record**: `floating-point-rounding` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/floating-point-rounding.toml))
+- **Type**: mathematical-object
+- **Aliases**: round-to-nearest error, unit roundoff
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 234; provisional): Use integer radix b\>=2 and precision p\>=1. A positive normalized p-digit value has the form m\*b^(e-p+1), with integers e and b^(p-1)\<=m\<b^p. Include negatives and zero. Within the binade \[b^e,b^(e+1)), spacing is b^(e-p+1); epsilon0=b^(1-p) is a relative precision parameter, not the same absolute spacing at every exponent.
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §5; model making the correction locally explicit
+- **assumption** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 234; provisional): For the bound below, round(x) is a nearest representable value; ties may choose either neighbour. Use the normalized model away from overflow and underflow, or an unbounded exponent model. Subnormal underflow is not covered by the relative bound.
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §5; explicit sufficient hypotheses for [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt); bug 2.234 (2026-05-15), replacement following equation (37)
+
+### Results
+
+- **theorem** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 234; provisional): Put u=epsilon0/2. For x!=0 in this model, round(x)=x\*(1+delta) with |delta|\<=u. For a nonzero rounded result r, the inverse representation x=r\*(1+eta) also satisfies |eta|\<=u. Both follow from the minimum in the corrected bound.
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §6, derived from [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt); bug 2.234 (2026-05-15), replacement following equation (37)
+- **formula** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 234; observed): The corrected statement sets epsilon0=b^(1-p) and gives |x-round(x)|=|rho(x)| \<= (epsilon0/2)\*min(|x|,|round(x)|).
+  Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt); bug 2.234 (2026-05-15), replacement following equation (37)
+- **formula** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 234; provisional): If each exact intermediate result stays in the rounding model, a sequence of n multiplications or divisions introduces a factor product(i=1..n)(1+delta_i) or its reciprocals. For a product of factors alone, |product(1+delta_i)-1| \<= (1+u)^n-1 \<= n\*u/(1-n\*u) when n\*u\<1; the last expression is a sufficient bound, not an exact error.
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §6; elementary consequence; reciprocal factors require their own accounting
+- **proof** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 234; provisional): For adjacent positive representable values a\<c, their gap is at most epsilon0\*a. The worst error relative to the smaller of x and its chosen rounded neighbour occurs at their midpoint, where the error is (c-a)/2\<=epsilon0\*a/2. Reflection handles negative x; zero is exact. This also covers exponent-boundary neighbours.
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §5; derivation, not a transcription of Knuth’s proof
+
+### Examples
+
+- **example** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 234; provisional): With binary radix and precision p=53, epsilon0=2^-52 and u=2^-53. This supplies the normal-range nearest-rounding model used in the binary64 variance experiment; it does not extend that relative model to every subnormal result.
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §5; substitution in [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt); bug 2.234 (2026-05-15), replacement following equation (37)
+
+### Limitations
+
+- **limitation** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 234; provisional): A small error bound for each final rounding does not protect an ill-conditioned expression from earlier errors. In a-b, perturbations of size at most u\*|a| and u\*|b| can already contribute u\*(|a|+|b|) absolute error before the subtraction is rounded, giving a large relative effect when |a-b| is small.
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §7; independently derived error propagation
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | v2 [§4.2.2](https://spin-arb.github.io/knuth-fascicles/works/v2/4.2.2/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| ← required by | [Online mean and variance](https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/) | (provisional) | Interpretive dependency: the rounded operations in [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt); amendment 2.232 (2024-09-23), equations (15)-(16) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+No external classifications recorded yet.
+
+
+---
+
 # Focus pointers
 
 > An array f_0..f_n by which a loopless Gray generator finds, in constant time, the next coordinate to change; the pointers encode the binary counter implicitly through invariant relations (pf2a p.10) and drive Algorithms L, H and K.
@@ -27323,6 +27400,94 @@ Outgoing relations (→) are recorded in this concept's record; incoming ones (�
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Nimber`](https://en.wikipedia.org/wiki/Nimber) | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
+
+
+---
+
+# Online mean and variance
+
+> Update a mean and a centered sum of squares after each sample without retaining earlier samples. Knuth’s 2024 correction gives the floating-point recurrence; exact identities, merge formulas and their proof below are separately marked as derivations.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/
+
+Concept `online-mean-and-variance`, type technique.
+
+# Online mean and variance
+
+Update a mean and a centered sum of squares after each sample without retaining earlier samples. Knuth’s 2024 correction gives the floating-point recurrence; exact identities, merge formulas and their proof below are separately marked as derivations.
+
+- **Record**: `online-mean-and-variance` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/online-mean-and-variance.toml))
+- **Type**: technique
+- **Aliases**: Welford recurrence, running centered sum of squares
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 232; provisional): For real samples x1,...,xk, let Mk=(x1+...+xk)/k and Sk=sum(i=1..k)(xi-Mk)^2. S is the unnormalised centered sum of squares, not the variance itself. Initialise M0=S0=0; the mean of the empty sample is not thereby defined.
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §1; interpretation of [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt); amendment 2.232 (2024-09-23), equations (15)-(16)
+- **contract** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 232; provisional): For a nonempty stream, maintain count k, mean Mk and Sk. Population variance is Sk/k for k\>=1; sample variance is Sk/(k-1) for k\>=2. The latter is unbiased for independent identically distributed samples with finite variance; no independence assumption is needed merely to compute the descriptive statistics.
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §1; n-1 denominator in [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt); amendment 2.232 (2024-09-23), equations (15)-(16)
+
+### How it works
+
+- **method** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 232; observed): Write fl for the rounding of one arithmetic operation. Starting from M0=S0=0, the corrected update is Mk=fl(M(k-1)+fl(fl(xk-M(k-1))/k)) and Sk=fl(S(k-1)+fl(fl(xk-M(k-1))\*fl(xk-Mk))). Retain the old mean for the first factor and use the new mean for the second. The reported standard deviation is sqrt(Sn/(n-1)).
+  Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt); amendment 2.232 (2024-09-23), equations (15)-(16)
+- **invariant** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 232; provisional): After k\>=1 exact updates, k\*Mk=sum(i=1..k)xi and Sk=sum(i=1..k)(xi-Mk)^2\>=0. The first update yields M1=x1 and S1=0. A division by zero occurs only if an implementation tries to form sample variance before k=2.
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §1; check_math.py prefix checks
+
+### Results
+
+- **formula** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 232; provisional): In exact arithmetic, with delta=xk-M(k-1), Mk=M(k-1)+delta/k and Sk=S(k-1)+(k-1)\*delta^2/k. Thus the corrected product of two deviations equals delta\*(xk-Mk); this equivalence need not survive different floating-point evaluation orders.
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §1, derived from [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt); amendment 2.232 (2024-09-23), equations (15)-(16)
+- **formula** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 232; provisional): For two nonempty disjoint blocks with counts n,m, means A,B and centered sums SA,SB, put delta=B-A. Their union has mean A+m\*delta/(n+m) and centered sum SA+SB+n\*m\*delta^2/(n+m). This is an exact merge identity; processing one singleton block recovers the sequential recurrence.
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §2; independently derived extension, not asserted to occur on p.232
+- **formula** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 232; provisional): For any fixed shift c, set yi=xi-c. Then Mn=c+sum(yi)/n and Sn=sum(yi^2)-(sum(yi))^2/n. Choosing c near the data can reduce the scale of the terms, but this identity alone is not a rounding-error guarantee.
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §3; alternative representation derived from the invariant
+- **proof** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 232; provisional): Shift the first k-1 residuals from their old mean by -delta/k. Their sum was zero, so the cross term vanishes and their squared norm increases by (k-1)\*delta^2/k^2. The new residual is (k-1)\*delta/k; adding its square gives the increment (k-1)\*delta^2/k.
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §1
+- **proof** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 232; provisional): Each block has zero sum of centered residuals. Shifting its center to the union mean therefore adds only its count times the squared center shift. The two additions simplify to n\*m\*(B-A)^2/(n+m).
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §2
+
+### Cost and measurements
+
+- **cost** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 232; provisional): A sequential implementation stores a count and two accumulated values and uses a constant number of arithmetic operations per sample: O(n) operations and O(1) auxiliary storage under unit-cost scalar arithmetic. It does not require storing the sample stream.
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §4; operation-count deduction from [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt); amendment 2.232 (2024-09-23), equations (15)-(16)
+
+### Examples
+
+- **example** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 232; provisional): For binary64 inputs 10^12+1, 10^12+2, 10^12+3, 10^12+4, the exact centered sum of squares is 5 and the corrected update returns 5.0 in the recorded Python run. Direct subtraction sum(xi^2)-(sum(xi))^2/4 returns 0.0; subtracting nearly equal large moments has erased the variation.
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §3; check-results.json, independently computed example
+
+### Limitations
+
+- **limitation** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 232; provisional): Exact nonnegativity and the algebraic merge law do not imply exact floating-point results or order independence. The update can overflow in xk-M(k-1) even when both operands are finite, and no formula can recover distinctions already rounded out of the input. No uniform forward-error bound for this recurrence is established by the cited correction.
+  Evidence: [`research/inventory/v2-stable-statistics/derivations.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/derivations.md) §4; scope of [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt); amendment 2.232 (2024-09-23), equations (15)-(16)
+
+### History
+
+- **history** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 232; observed): The replacement cites B. P. Welford, Technometrics 4 (1962), 419-420, and A. J. van Reeken, CACM 11 (1968), 149-150. These references identify the recurrence’s provenance; neither paper was independently inspected here.
+  Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt); amendment 2.232 (2024-09-23), equations (15)-(16)
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | v2 [§4.2.2](https://spin-arb.github.io/knuth-fascicles/works/v2/4.2.2/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Floating-point rounding and relative error](https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/) | (provisional) | Interpretive dependency: the rounded operations in [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt); amendment 2.232 (2024-09-23), equations (15)-(16) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+No external classifications recorded yet.
 
 
 ---
@@ -40301,7 +40466,7 @@ Counts of records actually present, per work, beside each work's declared covera
 |---|---|---|---|---|---|---|---|---|
 | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | Volume | 28 (0 titled) | 137 | 0 | 0 | 0 | 0 | unknown (28 sections have item lists from the Appendix C index sheet: 137 items with pages; section count, titles and spans not established) |
 | [v1f1](https://spin-arb.github.io/knuth-fascicles/works/v1f1/) | Fascicle | 8 | 7 | 11 | 138 | 0 | 0 | 100% of sections in the free 2004 draft (8 of 8: 1.3´, 1.3.1´-1.3.3´, 1.4´, 1.4.1´-1.4.3´ unit records; 3 algorithms/methods, 3 lettered programs, 2 listings, 8 figures, 3 tables, 138 exercises in sidecars; defines/uses pending); pages are the 2004 draft's, agreeing with the 2005-and-later printing on all 38 errata locators tested |
-| [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | Volume | 26 (0 titled) | 188 | 0 | 0 | 1 | 0 | unknown (26 sections have item lists from the Appendix C index sheet: 188 items with pages; section count, titles and spans not established) |
+| [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | Volume | 26 (0 titled) | 188 | 0 | 0 | 2 | 0 | unknown (26 sections have item lists from the Appendix C index sheet: 188 items with pages; section count, titles and spans not established) |
 | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | Volume | 26 (0 titled) | 159 | 0 | 0 | 0 | 0 | unknown (26 sections have item lists from the Appendix C index sheet: 159 items with pages; section count, titles and spans not established) |
 | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | Volume | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | Volume | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
@@ -40338,12 +40503,12 @@ Counts of records actually present, per work, beside each work's declared covera
 
 ## Concepts and classifications
 
-- **Concept records**: 356
-- **Typed relations**: 680 (628 observed, 52 provisional)
+- **Concept records**: 358
+- **Typed relations**: 681 (628 observed, 53 provisional)
 - **Relation targets without a record**: 45
 - **External mappings**: 1012 (870 provisional, 142 observed)
-- **Concepts with no external mapping**: 15
-- **Section records with concept links**: 17 of 115
+- **Concepts with no external mapping**: 17
+- **Section records with concept links**: 18 of 115
 
 Declared coverage is quoted from [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv), which inventory investigations maintain.
 
