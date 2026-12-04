@@ -11,4 +11,4 @@ question = "Can an exercise be recorded semantically (what problem it poses, whi
 draws_on = ["inventory/units/pf3b/7.2.1.4.exercises.tsv@1824a8d9c658d7c6b84c830743273c6cadce1c41", "docs/journal/2026-12-04-semantic-deepening/README.md@1824a8d9c658d7c6b84c830743273c6cadce1c41"]
 checkpoint = "claude/exercise-semantics"
 base = "1824a8d9c658d7c6b84c830743273c6cadce1c41"
-released = false
+released = true
