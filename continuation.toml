@@ -1,0 +1,11 @@
+action = "site-locator-fix"
+by = "codex"
+claim = "fascicle-inventory--v3-optimum-bst"
+critical = false
+declared_at = 1796427124
+dep = "merged:44@d2d4272b96656c30620c66fa1c9afe9091b8c523"
+independent = false
+key = "fascicle-inventory--v3-optimum-bst--site-locator-fix"
+next = "Rebase PR47 onto the integrated unknown-locator site-check repair, rerun the exact-head checks and merge PR47 under its live investigation hold."
+priority = 1
+state = "waiting"
