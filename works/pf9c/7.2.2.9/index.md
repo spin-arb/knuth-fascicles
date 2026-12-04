@@ -64,6 +64,12 @@ Estimating the size and cost of a backtrack tree by random sampling: path sampli
 
 Every exercise is listed with its page, rating and answer page on [the exercises page](https://spin-arb.github.io/knuth-fascicles/works/pf9c/7.2.2.9/exercises/).
 
+## Concepts
+
+- **Concept records locating it here**: [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-cost-estimation/)
+
+Basis of the list: concept records for this draft not yet written (see the investigation findings)
+
 ## Knuth's cross-references
 
 | Reference as printed | Inventoried candidates (by edition) |

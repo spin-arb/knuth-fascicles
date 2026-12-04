@@ -110,6 +110,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Combinatorial_number_system](htt
 |---|---|---|---|---|
 | [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/concepts/combinatorial-number-system/) | notation | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); article on the same representation |
 
+## en:Comma-free_code
+
+Authority entry: [https://en.wikipedia.org/wiki/Comma-free_code](https://en.wikipedia.org/wiki/Comma-free_code)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | mathematical-object | exact match | (provisional) | title judgement; verify the article exists and matches |
+
 ## en:Component_(graph_theory)
 
 Authority entry: [https://en.wikipedia.org/wiki/Component_(graph_theory)](https://en.wikipedia.org/wiki/Component_(graph_theory))
@@ -173,6 +181,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Disjoint-set_data_structure](htt
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/concepts/union-find/) | algorithm | close match | (observed) | enwiki sitelink of Wikidata Q1259393 (rev 2575457396), title resolved by the Wikipedia API on 2026-12-04 |
+
+## en:Eight_queens_puzzle
+
+Authority entry: [https://en.wikipedia.org/wiki/Eight_queens_puzzle](https://en.wikipedia.org/wiki/Eight_queens_puzzle)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [n queens problem](https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/) | problem | close match | (provisional) | title judgement; verify the article exists and matches |
 
 ## en:Enigma_machine
 
@@ -480,6 +496,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Weak_component](https://en.wikip
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/concepts/weak-component/) | mathematical-object | exact match | (observed) | enwiki sitelink of Wikidata Q110612946 (rev 1567649210), title resolved by the Wikipedia API on 2026-12-04; article lead (rev 1354582825, 2026-05-17) read 2026-12-04: partition of a digraph's vertices into subsets totally ordered by reachability, the finest such |
+
+## en:Word_square
+
+Authority entry: [https://en.wikipedia.org/wiki/Word_square](https://en.wikipedia.org/wiki/Word_square)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Word rectangles](https://spin-arb.github.io/knuth-fascicles/concepts/word-rectangle/) | puzzle | broader external class | (provisional) | title judgement (a word square is the square, symmetric special case); verify the article exists and matches |
 
 ## en:Zero-suppressed_decision_diagram
 

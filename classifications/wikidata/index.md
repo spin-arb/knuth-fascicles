@@ -62,6 +62,15 @@ Authority entry: [https://www.wikidata.org/wiki/Q1516988](https://www.wikidata.o
 |---|---|---|---|---|
 | [Algorithm 7.5.1H (Maximum bipartite matching)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-5-1h/) | algorithm | exact match | (observed) | Wikidata Q1516988 rev 2569406193 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Hopcroft–Karp algorithm', description 'algorithm for maximum cardinality matching in bipartite graphs' |
 
+## Q1539564
+
+Authority entry: [https://www.wikidata.org/wiki/Q1539564](https://www.wikidata.org/wiki/Q1539564)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-cost-estimation/) | technique | broader external class | (provisional) | Wikidata search API 2026-12-04: 'importance sampling' ([`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv)); entity not pinned |
+| [Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2e/) | theorem | broader external class | (provisional) | Wikidata search API 2026-12-04: 'importance sampling', 'distribution estimation technique'; Knuth calls the method a special case of importance sampling (pf5b p.26); entity not pinned |
+
 ## Q15846551
 
 Authority entry: [https://www.wikidata.org/wiki/Q15846551](https://www.wikidata.org/wiki/Q15846551)
@@ -69,6 +78,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q15846551](https://www.wikidata.
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/) | sequence | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'partition function', number of partitions of an integer, with OEIS ID (P829) A000041 |
+
+## Q16769588
+
+Authority entry: [https://www.wikidata.org/wiki/Q16769588](https://www.wikidata.org/wiki/Q16769588)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | mathematical-object | exact match | (provisional) | Wikidata search API 2026-12-04: 'comma-free code', 'block code in which no concatenation of two codewords...' ([`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv)); entity not pinned |
 
 ## Q1878827
 
@@ -166,6 +183,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q332772](https://www.wikidata.or
 |---|---|---|---|---|
 | [Gray binary code](https://spin-arb.github.io/knuth-fascicles/concepts/gray-binary-code/) | mathematical-object | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Gray_code; title and scope judgement |
 
+## Q3503249
+
+Authority entry: [https://www.wikidata.org/wiki/Q3503249](https://www.wikidata.org/wiki/Q3503249)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Langford pairs](https://spin-arb.github.io/knuth-fascicles/concepts/langford-pairs/) | problem | exact match | (provisional) | Wikidata search API 2026-12-04: label 'Langford pairing' ([`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv)); entity not pinned |
+
 ## Q3527102
 
 Authority entry: [https://www.wikidata.org/wiki/Q3527102](https://www.wikidata.org/wiki/Q3527102)
@@ -262,6 +287,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q730933](https://www.wikidata.or
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Algorithm 7.5.1H (Maximum bipartite matching)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-5-1h/) | algorithm | related | (provisional) | Wikidata Q730933 rev 2569275136 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Dinic's algorithm', description 'algorithm for computing the maximal flow of a network'; pf14a:7.5.1 p.7 ([fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc14a-ps-gz)): Dinitz's algorithm (with Even and Itai's improvements) essentially equivalent in the matching case; our mapping |
+
+## Q798554
+
+Authority entry: [https://www.wikidata.org/wiki/Q798554](https://www.wikidata.org/wiki/Q798554)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/) | technique | exact match | (provisional) | Wikidata search API 2026-12-04: label 'backtracking', description 'class of algorithm' ([`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv)); entity not pinned |
 
 ## Q816063
 

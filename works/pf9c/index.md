@@ -16,6 +16,10 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf9c/
 |---|---|---|---|---|---|---|
 | [§7.2.2.9](https://spin-arb.github.io/knuth-fascicles/works/pf9c/7.2.2.9/) | [Estimating backtrack costs](https://spin-arb.github.io/knuth-fascicles/works/pf9c/7.2.2.9/) | 1-15 | 2 | 2 | 29 | (observed) |
 
+## Concepts recorded here
+
+- [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-cost-estimation/)
+
 ## Sources
 
 | Source | Kind | Title |

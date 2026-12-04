@@ -36,7 +36,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [Algorithm 7.2.2.2L (lookahead 3SAT solver)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2l/)
 - [Algorithm 7.2.2.2S (survey propagation SAT solver)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2s/)
 - [Algorithm 7.2.2.2W (WalkSAT)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2w/)
-- [Algorithm 7.2.2B](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/)
+- [Algorithm 7.2.2B (Basic backtrack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/)
 - [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/)
 - [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/)
 - [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/)

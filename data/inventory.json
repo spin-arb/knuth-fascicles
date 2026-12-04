@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "04f5777676676dbb4b71dd025d230dc1212f2f7a",
+ "generated_from": "bb407c6376356f9da3424e39ecc4b1f752a72bea",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -50805,28 +50805,585 @@
   },
   {
    "id": "algorithm-7-2-2b",
-   "label": "Algorithm 7.2.2B",
-   "aliases": [],
+   "label": "Algorithm 7.2.2B (Basic backtrack)",
+   "aliases": [
+    "Algorithm B",
+    "basic backtrack"
+   ],
    "type": "algorithm",
-   "summary": "The generic backtrack algorithm of Section 7.2.2, cited by both pre-fascicles.",
+   "summary": "The generic lexicographic backtrack of Section 7.2.2: for domains Dk and monotone cutoff properties Pl, it visits every x1...xn with Pn true, trying each value of Dl in increasing order at level l, advancing when Pl holds and retreating (with downdating of auxiliary data) when Dl is exhausted.",
    "defined_in": [
-    "v4b:7.2.2"
+    "pf5b:7.2.2:alg-B",
+    "v4b:7.2.2",
+    "v4f5:7.2.2"
    ],
    "occurs_in": [
     "pf8a:7.2.2.4",
     "pf9b:7.2.2.8"
+   ],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Input: finite ordered integer domains D1..Dn and cutoff properties P0..Pn as in backtracking (P0 true; Pl+1 implies Pl). Output: visits every x1...xn in D1 x ... x Dn with Pn(x1..xn) true, each exactly once, in lexicographic order.",
+     "at": "pf5b:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.2"
+    },
+    {
+     "kind": "invariant",
+     "text": "On entering level l (step B2), Pl-1(x1,...,xl-1) holds.",
+     "at": "pf5b:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.2, step B2"
+    },
+    {
+     "kind": "method",
+     "text": "Five steps: initialise; enter level l (visit if l > n, else start xl at min Dl); try xl (if Pl holds, update auxiliary data and go deeper); try again (step xl to the next element of Dl); backtrack (go up a level, downdate what the corresponding try step updated, and continue trying there; stop at level 0).",
+     "at": "pf5b:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.2, steps B1-B5"
+    },
+    {
+     "kind": "cost",
+     "text": "Step B2 executes once per node of the backtrack tree; e.g. 17 times for 4 queens, 2057 times for 8 queens.",
+     "at": "pf5b:p3",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.3"
+    },
+    {
+     "kind": "construction",
+     "text": "Algorithm B* specialises B to n queens with three Boolean arrays: a(j) = 'some xk = j' (size n), b(j) = 'some xk + k - 1 = j' and c(j) = 'some xk - k + n = j' (size 2n-1 each); a trial column t at level l is legal iff a(t), b(t+l-1), c(t-l+n) are all 0; the move sets all three and the retreat clears them in reverse order.",
+     "at": "pf5b:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.4, steps B1*-B5*"
+    },
+    {
+     "kind": "cost",
+     "text": "For n = 16 queens (tree of 1,141,190,303 nodes): direct sequential comparisons cost about 112 billion mems (about 98 mems per node); Algorithm B* with arrays a, b, c costs about 34 billion mems (about 30 per node). With n <= 32 and 64-bit registers the bit vectors can live in registers, leaving about two memory accesses per node.",
+     "at": "pf5b:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.4-5"
+    },
+    {
+     "kind": "construction",
+     "text": "For m x n word rectangles, Algorithm B can keep, for each of the m rows, the trie node a(l,i) reached by the prefix formed by the first l columns; a candidate column word is legal iff every row prefix extends to a trie node (exercise 24).",
+     "at": "pf5b:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.9"
+    }
    ],
    "relations": [
     {
      "rel": "implements",
      "to": "backtracking",
      "standing": "observed",
-     "evidence": "pf8a:7.2.2.4 p.37 (sources/registry.tsv:fasc8a.ps.gz) cites Algorithm 7.2.2B"
+     "evidence": "pf5b:7.2.2 p.2 (sources/registry.tsv:fasc5b.ps.gz); pf8a:7.2.2.4 p.37 cites Algorithm 7.2.2B (sources/registry.tsv:fasc8a.ps.gz)"
+    },
+    {
+     "rel": "solves",
+     "to": "n-queens-problem",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.3-5, Algorithm B* (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "solves",
+     "to": "word-rectangle",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.8-9 and exercise 24 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "backtrack-tree",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.3: the tree is the trace of step B2 (sources/registry.tsv:fasc5b.ps.gz)"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Combinatorics in computer science'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68T20",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/"
+  },
+  {
+   "id": "algorithm-7-2-2c",
+   "label": "Algorithm 7.2.2C (Four-letter commafree codes)",
+   "aliases": [
+    "Algorithm C (Section 7.2.2)"
+   ],
+   "type": "algorithm",
+   "summary": "A backtrack that finds every commafree code of g four-letter words over an m-letter alphabet containing 0001 or 0010, branching on cyclic classes in dynamic order, colouring every word green (chosen), red (excluded) or blue (undecided), maintaining seven sequential prefix/suffix/class lists per word with inverse lists, a 'poison list' lookahead, and all state changes recorded on an UNDO stack with stamping.",
+   "defined_in": [
+    "pf5b:7.2.2:alg-C"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Input: alphabet size m <= 7 and goal g with L - m(m-1) <= g <= L, L = (m^4 - m^2)/4 (the number of aperiodic cyclic classes). Output: all commafree sets of g four-letter words that include 0001 or 0010 (the other two members of class [0001] are covered by left-right reflection).",
+     "at": "pf5b:p17",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.14, 17"
+    },
+    {
+     "kind": "definition",
+     "text": "Word states: GREEN (2) = tentatively a codeword; RED (0) = excluded, either incompatible with the green words or already fully explored as green; BLUE (1) = undecided. Initially all words are blue except the m^2 periodic words, which are permanently red. A word x = x1x2x3x4 is identified with alpha = (x1x2x3x4) in radix m.",
+     "at": "pf5b:p13",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.13"
+    },
+    {
+     "kind": "construction",
+     "text": "Each blue word sits in seven lists: P1, P2, P3 (blue words sharing its first 1, 2, 3 letters), S1, S2, S3 (sharing its last 1, 2, 3 letters) and CL (blue words in its cyclic class). The lists are unordered sequential lists in MEM at offsets 2m^4, 5m^4, ..., 20m^4, each with an inverse list (at offset - m^4 + alpha) and a TAIL cell (at offset + m^4 + key); the apparatus occupies 22m^4 cells (13,750 when m = 5). A list containing a green word is 'closed' (TAIL set to HEAD - 1) and no longer maintained.",
+     "at": "pf5b:p13",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.13-14, Tables 1-2"
+    },
+    {
+     "kind": "method",
+     "text": "Poison list lookahead: every green word x1x2x3x4 contributes the forbidden suffix/prefix pairs (*x1x2x3, x4***), (**x1x2, x3x4**), (***x1, x2x3x4*). An entry with green words on both sides means failure (backtrack); green on one side only turns all blue words on the other side red; an entry with an empty side is discarded. At most 3(m^4 - m^2)/4 entries; two cells each.",
+     "at": "pf5b:p16",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.16-17"
+    },
+    {
+     "kind": "method",
+     "text": "Because a full code of size L is impossible for m = 4, a class may be omitted: a move may be 'x < 0' (omit class c), allowed only while the slack s = L - g is positive and not at level 1. Free classes are kept as a sequential list FREE with inverse IFREE, deleted with the permutation-preserving delete so that retreat only increments the count. Level states (u, s, move) are saved in arrays U, S, X, C.",
+     "at": "pf5b:p18",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.17-18, steps C1-C6"
+    },
+    {
+     "kind": "assumption",
+     "text": "MEM holds M = floor(23.5 m^4) 16-bit cells; UNDO entries pack (address << 16) + value since addresses and values fit 16 bits; the UNDO stack's maximum size is hard to predict.",
+     "at": "pf5b:p17",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.16-17"
+    },
+    {
+     "kind": "cost",
+     "text": "m = 4: proving no solution for g = 60, 59, 58 takes 13, 177 and 2380 megamems; finding the 1152 solutions for g = 57 takes about 22,800 megamems. Search trees have roughly 14, 240, 3700 and 38,000 thousand nodes, most activity at levels 30 +- 10; the UNDO stack never exceeds 2804 entries and the poison list never more than 12.",
+     "at": "pf5b:p18",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.18"
+    },
+    {
+     "kind": "history",
+     "text": "Knuth developed Algorithm C after pencil-and-paper random trials (the Monte Carlo method of Algorithm 7.2.2E) suggested the prefix/suffix lists.",
+     "at": "pf5b:p18",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.18"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "solves",
+     "to": "commafree-code",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.17 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "implements",
+     "to": "backtracking",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.16-18 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "implements",
+     "to": "reversible-memory-stack",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.18 steps C3, C5 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "implements",
+     "to": "dynamic-variable-ordering",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.18 step C2 and exercise 44 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "implements",
+     "to": "sparse-set",
+     "standing": "provisional",
+     "evidence": "pf5b:7.2.2 pp.12-13, 18: sequential lists with inverse lists and permutation-preserving deletion, the structure the sparse-set record names (our identification; Knuth's term here is 'sequential allocation redux') (sources/registry.tsv:fasc5b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "94A45",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Prefix, length-variable, comma-free codes'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Combinatorics in computer science'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2c/"
+  },
+  {
+   "id": "algorithm-7-2-2e",
+   "label": "Algorithm 7.2.2E (Estimated cost of backtrack)",
+   "aliases": [
+    "Algorithm E",
+    "Knuth's estimator (algorithmic form)"
+   ],
+   "type": "algorithm",
+   "summary": "A single random root-to-leaf probe of a backtrack tree that returns S, an unbiased estimate of the tree's total cost: at each level it lists the d legal children, multiplies the running weight D by d, picks one child uniformly, and adds D times the next node's cost. It never backtracks.",
+   "defined_in": [
+    "pf5b:7.2.2:alg-E"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Input: domains Dk and cutoffs Pl as for Algorithm 7.2.2B, node costs c(x1...xl), and a source of uniform random integers. Output: a random S with E[S] = C(), the sum of c over all nodes of the backtrack tree.",
+     "at": "pf5b:p21",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.21"
+    },
+    {
+     "kind": "method",
+     "text": "Start with D = 1, S = 0 at level 1. At each level: add D * c(current node) to S; stop if l > n; otherwise collect all x in Dl with Pl(X1..Xl-1, x) into y0..yd-1; stop if d = 0; else set D <- D*d, Xl <- yI for uniform I in {0..d-1}, update, and descend. Auxiliary array y needs size >= max |Dk|.",
+     "at": "pf5b:p21",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.21, steps E1-E5"
+    },
+    {
+     "kind": "invariant",
+     "text": "At step E2, P(l-1)(X1,...,X(l-1)) holds and D = d1 d2 ... d(l-1), the reciprocal of the probability of having reached the current node.",
+     "at": "pf5b:p21",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.20-21"
+    },
+    {
+     "kind": "formula",
+     "text": "Counting solutions: if the probe never dead-ends (never d = 0 before a solution), the final D has expectation equal to the number of solutions, since each solution is reached with probability 1/D. Expectation of l*D at termination gives the total length of all solutions (any additive property can be estimated the same way).",
+     "at": "pf5b:p21",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.21, 23"
+    },
+    {
+     "kind": "example",
+     "text": "8 queens by hand, using random bits of pi, e, phi, gamma: four probes (Fig. 69) estimate the tree size as 2129, 2689, 1489, 2609 against the true 2057. Exactly 10, 20, 13 and 13 bits were consumed; non-power-of-two degrees use the rejection method of 3.4.1.",
+     "at": "pf5b:p19",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.18-20, Fig. 69"
+    },
+    {
+     "kind": "data",
+     "text": "Distribution of the tree-size estimate: 8 queens min 489, mean 2057, max 7409, standard deviation sqrt(1146640) ~ 1071; 16 queens min 2,597,105, mean 1,141,190,303, max 131,048,318,769, deviation ~ 1.234e9. Ten 16-queens probes averaged 1.195 billion; a thousand 64-queens probes suggest about 3e65 nodes.",
+     "at": "pf5b:p20",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.20 (exercise 53 for the 8-queens study)"
+    },
+    {
+     "kind": "example",
+     "text": "Corner-to-corner simple king paths on 8x8 (probe never moves so as to disconnect from the goal): a single probe gives D = 1^2 2^4 3^4 4^10 5^9 6^6 7^1 ~ 8.7e20; 10,000 probes settle near 5e25 with total length (2.66 +- .14)e27, average length ~ 53. Exact ZDD values: 50,819,542,770,311,581,606,906,543 paths, total length 2,700,911,171,651,251,701,712,099,831 (average ~ 53.15). Knight paths: estimated (8.6 +- 1.2)e19.",
+     "at": "pf5b:p22",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.22-23, Fig. 70"
+    },
+    {
+     "kind": "limitation",
+     "text": "Unbiased but possibly wildly dispersed: for Pl = 'x1 > ... > xl' on domains {1..n} the tree is the binomial tree Tn with 2^n nodes, yet S is almost always below e^((ln n)^2 ln ln n) and the probe's final level averages H(n+1); for n = 100, P(l >= 20 at termination) ~ 2.7e-9 while most nodes lie near level 51 (exercise 52). Quantities concentrated on rare deep paths, such as the number of maximum-length (63-move) king paths, 2,811,002,302,704,446,996,926, are not estimated well without additional heuristics.",
+     "at": "pf5b:p21",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.21, 23"
+    },
+    {
+     "kind": "method",
+     "text": "Stopping rule (Diaconis-Chatterjee, via exercise MPR-124): with N independent estimates D(1..N), monitor QN = max D(k) / (D(1) + ... + D(N)) and stop sampling when QN is small; the usual error bars MN +- sqrt(VN/N) with VN the sample variance are also reported.",
+     "at": "pf5b:p22",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.22-23"
+    },
+    {
+     "kind": "method",
+     "text": "Refinements: the child choice in step E5 need not be uniform (exercise 54; importance sampling); improved estimators are deferred to Section 7.2.2.9.",
+     "at": "pf5b:p21",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.21"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "solves",
+     "to": "backtrack-cost-estimation",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.21 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "theorem-7-2-2e",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.20-21: E[S] = C() is Theorem E (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "variant-of",
+     "to": "algorithm-7-2-2b",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.21: looks like Algorithm B but never backtracks (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:donald-e-knuth",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.26: Hall and Knuth (1965), Knuth Math. Comp. 29 (1975) 121-136 (sources/registry.tsv:fasc5b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "65C05",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Monte Carlo methods'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68W20",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Randomized algorithms'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A140518",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "a(8) = 50819542770311581606906543 equals the exact 8x8 king-path count of pf5b p.23; entry pinned in research/inventory/concepts-backtracking/authorities.tsv (oeis)"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2e/"
+  },
+  {
+   "id": "algorithm-7-2-2l",
+   "label": "Algorithm 7.2.2L (Langford pairs)",
+   "aliases": [
+    "Algorithm L"
+   ],
+   "type": "algorithm",
+   "summary": "A backtrack that visits all Langford pairings of order n in lexicographic order, keeping the still-unused values in a singly linked list p0 p1 ... pn and removing a value k by pj <- pk; on retreat the single assignment pj <- k restores it, because pk was untouched meanwhile. Knuth calls this the germ of dancing links.",
+   "defined_in": [
+    "pf5b:7.2.2:alg-L"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Visits, in lexicographic order, all sequences x1...x2n that are permutations of {1..n} union {-1..-n} with xj = k implying xj+k+1 = -k (Langford pairings of order n, with the second copy of k marked negative).",
+     "at": "pf5b:p7",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.6-7"
+    },
+    {
+     "kind": "invariant",
+     "text": "When choosing xl, if the positive values not yet in x1...xl-1 are k1 < ... < kt, then p0 = k1, p(k1) = k2, ..., p(kt-1) = kt, p(kt) = 0.",
+     "at": "pf5b:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.6"
+    },
+    {
+     "kind": "method",
+     "text": "At level l skip positions already holding a negative value; try each k in the list with l + k + 1 <= 2n and position l+k+1 empty; placing k writes xl = k, xl+k+1 = -k, remembers the list predecessor j in yl and deletes k by pj <- pk. Retreat clears both positions and reinserts k by pj <- k.",
+     "at": "pf5b:p7",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.7, steps L1-L5"
+    },
+    {
+     "kind": "invariant",
+     "text": "Undo correctness: between the deletion pj <- pk and its undo pj <- k, the cell pk is never changed, so restoring pj alone re-links k (the dancing-links principle).",
+     "at": "pf5b:p7",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.7"
+    },
+    {
+     "kind": "data",
+     "text": "Solutions appear at depth n of the search tree although each has 2n entries (negative entries are passed over, not chosen).",
+     "at": "pf5b:p7",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.7"
+    },
+    {
+     "kind": "limitation",
+     "text": "Without further cutoffs L makes false starts: value k can occupy position l only if l + k + 1 <= 2n, so if k is still unused when l reaches 2n - k - 1 it is forced; exercise 20 adds this cutoff.",
+     "at": "pf5b:p7",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.7"
+    },
+    {
+     "kind": "cost",
+     "text": "n = 17: plain Algorithm L has about 1.29 trillion nodes and 25.0 teramems (19.4 mems per node); with the forced-value cutoff of exercise 20, 330 billion nodes and 8.1 teramems (24.4 mems per node); additionally excluding duals (exercise 21), 160 billion nodes and 3.94 teramems (24.6 mems per node).",
+     "at": "pf5b:p7",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.7-8"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "solves",
+     "to": "langford-pairs",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.7 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "implements",
+     "to": "backtracking",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.6-7 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "implements",
+     "to": "dancing-links",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.7: the undo pj <- k is 'the germ of an idea called dancing links' (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "variant-of",
+     "to": "algorithm-7-2-1-2x",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.6: 'a Langford-inspired adaptation of Algorithm 7.2.1.2X' (sources/registry.tsv:fasc5b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05A05",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Permutations, words, matrices'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Combinatorics in computer science'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2l/"
+  },
+  {
+   "id": "algorithm-7-2-2w",
+   "label": "Algorithm 7.2.2W (Walker's backtrack)",
+   "aliases": [
+    "Algorithm W",
+    "Walker's method"
+   ],
+   "type": "algorithm",
+   "summary": "R. J. Walker's organisation of backtracking: on entering a node at level l it computes, all at once, the whole set Sl of values x in Dl for which Pl(x1,...,xl-1,x) holds, then repeatedly takes and removes the smallest element of Sl, instead of testing the elements of Dl one at a time.",
+   "defined_in": [
+    "pf5b:7.2.2:alg-W"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Same input and output as Algorithm 7.2.2B: visits every x1...xn with Pn(x1..xn) true, for domains Dk and monotone cutoffs Pl.",
+     "at": "pf5b:p5",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.5"
+    },
+    {
+     "kind": "definition",
+     "text": "Sl = { x in Dl : Pl(x1,...,xl-1,x) }, computed on entry to each node at level l.",
+     "at": "pf5b:p5",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.5"
+    },
+    {
+     "kind": "method",
+     "text": "Four steps: initialise; enter level l (visit if l > n, else compute Sl); if Sl is nonempty take xl = min Sl, update and go deeper; on retreat to level l, downdate, delete xl from Sl and try to advance again.",
+     "at": "pf5b:p5",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.5, steps W1-W4"
+    },
+    {
+     "kind": "assumption",
+     "text": "Pays off when some cutoff properties let all candidates at a level be filtered together rather than piecemeal for each x in Dl.",
+     "at": "pf5b:p5",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.5"
+    },
+    {
+     "kind": "formula",
+     "text": "For n queens: Sl = U minus Al minus Bl minus Cl with U = {1..n}, Al = {xj : 1 <= j < l}, Bl = {xj + j - l : 1 <= j < l}, Cl = {xj - j + l : 1 <= j < l}. With Al, Bl, Cl kept as n-bit vectors, passing to level l+1 is a few bitwise operations (shifting the diagonal vectors by one place) and nothing needs downdating on retreat (exercise 10).",
+     "at": "pf5b:p5",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.5"
+    },
+    {
+     "kind": "cost",
+     "text": "n = 16 queens: about 9.1 gigamems, about 8 mems per node (versus about 30 for Algorithm B* and 98 for naive comparisons).",
+     "at": "pf5b:p5",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.5"
+    },
+    {
+     "kind": "history",
+     "text": "Walker's 1950s programs; machine-oriented form in Proc. Symposia in Applied Math. 10 (1960), 91-94, which also noted extension to variable-length patterns. In 1960 Walker confirmed Q(n) for n <= 12 on the SWAC at UCLA with this method and computed Q(13).",
+     "at": "pf5b:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.5-6, 25-26"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "variant-of",
+     "to": "algorithm-7-2-2b",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.5: 'a variant of Algorithm B' (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "implements",
+     "to": "backtracking",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.5 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "solves",
+     "to": "n-queens-problem",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.5 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:robert-j-walker",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.5 (sources/registry.tsv:fasc5b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Combinatorics in computer science'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2w/"
   },
   {
    "id": "algorithm-7-4-1-2d",
@@ -51230,27 +51787,346 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/augmenting-path/"
   },
   {
+   "id": "backtrack-cost-estimation",
+   "label": "Monte Carlo estimation of backtrack cost",
+   "aliases": [
+    "estimating the size of a search tree",
+    "Knuth's estimator",
+    "estimating the number of solutions"
+   ],
+   "type": "technique",
+   "summary": "Estimating, before or instead of a full search, the total cost of a backtrack tree (its size, the number of solutions, or any additive property) by following random root-to-leaf paths and weighting each node's cost by the product of the branching degrees above it; unbiased by Theorem 7.2.2E, practical by hand or machine (Algorithm 7.2.2E), and a design aid for choosing cutoffs and data structures.",
+   "defined_in": [
+    "pf5b:7.2.2"
+   ],
+   "occurs_in": [
+    "pf9c:7.2.2.9"
+   ],
+   "content": [
+    {
+     "kind": "method",
+     "text": "Write down the root degree D1, choose X1 uniformly among the legal values, write down D2 for the resulting node, and so on until a node with degree 0 (or a solution). The tree-size estimate is 1 + D1 + D1D2 + ...; the cost estimate weights each node's cost c by the product of degrees above it.",
+     "at": "pf5b:p19",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.18-20"
+    },
+    {
+     "kind": "method",
+     "text": "Number of solutions: if the walk can be made never to dead-end (for king paths, never moving so as to cut the current square off from the goal), the product D of degrees along a completed walk has expectation equal to the number of solutions; averaging N independent D's converges almost surely.",
+     "at": "pf5b:p21",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.21-22"
+    },
+    {
+     "kind": "method",
+     "text": "Judging reliability: the sample-variance error bars MN +- sqrt(VN/N) can be misleading for heavy-tailed D; the Diaconis-Chatterjee quality statistic QN = max D(k) / sum D(k) is preferred, stopping when it becomes small (exercise MPR-124).",
+     "at": "pf5b:p22",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.22-23"
+    },
+    {
+     "kind": "data",
+     "text": "8x8 corner-to-corner king paths: among 10,000 estimates almost half were below 1e20, about 75% below 1e24, four above 1e28 (largest ~ 2.1e28 from a path of length 57; smallest 19,361,664 from length 10); the running mean nevertheless approaches ~ 5e25 while the exact count is ~ 5.08e25. Estimated proportions of paths through the centre / a given corner / both corners / all three: about 34%, 46%, 22%, 7% (true 38.96%, 50.32%, 25.32%, 9.86%).",
+     "at": "pf5b:p22",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.22-23"
+    },
+    {
+     "kind": "limitation",
+     "text": "Good for the order of magnitude when the tree is reasonably homogeneous (16 queens: standard deviation about equal to the mean); poor when cost is concentrated on rare deep branches (binomial tree; maximum-length king paths).",
+     "at": "pf5b:p20",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.20-23"
+    },
+    {
+     "kind": "method",
+     "text": "Use in parallel search: Monte Carlo subtree-size estimates allow load balancing of disjoint subtrees across machines (generalising Lehmer's 1964 split of a tree of known shape).",
+     "at": "pf5b:p26",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.26"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "analyses",
+     "to": "algorithm-7-2-2b",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.18-23: running-time estimates of backtrack programs set up as for Algorithm B (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "backtrack-tree",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.19-20 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "specialises",
+     "to": "importance-sampling",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.26: 'special cases of so-called importance sampling' (sources/registry.tsv:fasc5b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "65C05",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Monte Carlo methods'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68W20",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Randomized algorithms'; code and label verified in authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68W40",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Analysis of algorithms'; code and label verified in authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1539564",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata search API 2026-12-04: 'importance sampling' (research/inventory/concepts-backtracking/authorities.tsv); entity not pinned"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-cost-estimation/"
+  },
+  {
+   "id": "backtrack-tree",
+   "label": "Backtrack tree (search tree) and its profile",
+   "aliases": [
+    "search tree",
+    "profile of a backtrack tree"
+   ],
+   "type": "mathematical-object",
+   "summary": "The tree whose nodes are the prefixes x1...xl for which every cutoff Pk (k <= l) holds, with root the empty prefix and edges labelled by the value appended; its nodes are exactly the times a backtrack program enters a level, so its size and per-node cost determine the running time. The profile (p0, p1, ..., pn) counts nodes per level, and pn is the number of solutions.",
+   "defined_in": [
+    "pf5b:7.2.2"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Node at tree level l-1 <-> prefix x1...xl-1 entered in step B2 at algorithm level l; edge from level l-1 to l labelled xl. Profile pk = number of nodes at tree level k; the leaves at level n are the solutions.",
+     "at": "pf5b:p3",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.3"
+    },
+    {
+     "kind": "formula",
+     "text": "Subtree cost: C(x1..xl) = c(x1..xl) + sum over children y of C(x1..xl y); C() is the program's total cost, the quantity Theorem 7.2.2E estimates.",
+     "at": "pf5b:p20",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.20"
+    },
+    {
+     "kind": "data",
+     "text": "Typical shape: the profile peaks well before the bottom level (8 queens near level 5, 16 queens near level 12; commafree m = 4 at levels 30 +- 10).",
+     "at": "pf5b:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.4, 18"
+    },
+    {
+     "kind": "example",
+     "text": "For Pl = 'x1 > x2 > ... > xl' on domains {1..n} the backtrack tree is the binomial tree Tn of 7.2.1.3, with C(n,l) nodes on level l+1 and 2^n nodes in all.",
+     "at": "pf5b:p21",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.21"
+    },
+    {
+     "kind": "formula",
+     "text": "Factoring: if the property splits as G(x1..xk) AND H(xk+1..xn), the backtrack tree's size is essentially the product of the trees for G and H, whereas solving them separately costs the sum.",
+     "at": "pf5b:p24",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.24"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "backtracking",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.3 (sources/registry.tsv:fasc5b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "oeis",
+     "code": "A319283",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "number of nodes of the n-queens backtrack tree; pinned in research/inventory/concepts-backtracking/authorities.tsv (oeis)"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A319284",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "profiles of the n-queens backtrack tree; pinned in authorities.tsv (oeis)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Combinatorics in computer science'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-tree/"
+  },
+  {
    "id": "backtracking",
    "label": "Backtrack programming",
-   "aliases": [],
+   "aliases": [
+    "backtrack",
+    "backtrack search",
+    "Tatonniren (Gauss)"
+   ],
    "type": "technique",
-   "summary": "Depth-first search of partial solutions with undoing; Section 7.2.2 and the framework of 7.2.2.1-7.2.2.9.",
+   "summary": "Systematic generation of all sequences x1...xn satisfying a property Pn, by extending a partial sequence one component at a time and abandoning (cutting off) a prefix as soon as an intermediate property Pl fails, then undoing the last choice and trying the next. The search traverses the backtrack tree depth-first using memory proportional to its depth; Section 7.2.2 frames 7.2.2.1-7.2.2.9.",
    "defined_in": [
-    "v4b:7.2.2",
-    "v4f5:7.2.2"
+    "pf5b:7.2.2",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "occurs_in": [
     "pf8a:7.2.2.4",
     "pf9b:7.2.2.8"
    ],
-   "relations": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Problem form: find all x1x2...xn with Pn(x1,...,xn) true, each xk drawn from a given finite domain Dk of integers. Backtracking needs cutoff properties Pl(x1,...,xl), 0 <= l < n, with P0() true.",
+     "at": "pf5b:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.2"
+    },
+    {
+     "kind": "assumption",
+     "text": "Two requirements on the cutoffs: (monotonicity) Pl+1(x1,...,xl+1) implies Pl(x1,...,xl); (incrementality) Pl is cheap to test once Pl-1 is known to hold. Monotonicity is what makes it safe to discard every extension of a prefix whose Pl fails.",
+     "at": "pf5b:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.2 (two displayed conditions)"
+    },
+    {
+     "kind": "construction",
+     "text": "All the basic patterns of 7.2.1 (n-tuples, permutations, combinations, integer partitions, set partitions, nested parentheses) can be cast as domains Dk with cutoff properties Pl.",
+     "at": "pf5b:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.2, exercise 1 (p.27)"
+    },
+    {
+     "kind": "cost",
+     "text": "Memory is small (one partial sequence plus whatever state the cutoff tests keep) even when the number of solutions is huge; time is the sum of per-node costs over the backtrack tree, which can be estimated in advance by Monte Carlo (Algorithm 7.2.2E).",
+     "at": "pf5b:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.2, 18-21"
+    },
+    {
+     "kind": "method",
+     "text": "Downdating usually undoes the updates of the move being retracted in reverse order; independent updates can be undone in any order.",
+     "at": "pf5b:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.4-5"
+    },
+    {
+     "kind": "method",
+     "text": "Dynamic ordering: a node need not branch on x(l+1) next; each node may choose which variable to branch on (and the order of its values) from the current state, recording the chosen variable and value as a 'move' in a per-level frame. Branching on the variable with fewest remaining choices is the 'minimum remaining values' idea credited to Golomb and Baumert (1965).",
+     "at": "pf5b:p10",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.10-11, 26"
+    },
+    {
+     "kind": "method",
+     "text": "Lookahead: rule out values that a current choice already makes impossible, before they are tried, so failure is detected before a bad choice rather than after it (illustrated on commafree codes, where choosing one codeword excludes whole prefix/suffix families).",
+     "at": "pf5b:p10",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.10"
+    },
+    {
+     "kind": "method",
+     "text": "Factoring: if Pn = G(x1..xk) AND H(xk+1..xn) with no shared variables, the backtrack tree has size about the product of the two subtrees' sizes even with dynamic ordering; solving G and H separately costs only the sum. More generally, solutions of homomorphic-image subproblems (relaxations) may be combined and lifted to solutions of the whole.",
+     "at": "pf5b:p24",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.24-25"
+    },
+    {
+     "kind": "history",
+     "text": "Named 'backtrack' by R. J. Walker in the 1950s (Proc. Symp. Applied Math 10, 1960, 91-94, which gave Algorithm W in machine form). Gauss (letter to Schumacher, 27 Sep 1850) described finding all 8-queens solutions this way ('Tatonniren'); traces appear in James Bernoulli's 17th-century solution of 'Tot tibi sunt dotes'. Golomb and Baumert (JACM 12, 1965) formulated the general problem, lookahead and fewest-choices ordering; Balas (1965) and Geoffrion's 'implicit enumeration' (1967) applied it to integer programming; Gaschnig (1979) introduced backmarking and backjumping.",
+     "at": "pf5b:p25",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.25-26"
+    },
+    {
+     "kind": "history",
+     "text": "Backtrack trees traverse in depth-first order, the graph exploration that Lucas (1882) credited to Tremaux. Disjoint subtrees are independent, so backtracking parallelises with little communication (Lehmer 1964 load balancing; Finkel and Manber 1987). Alekhnovich et al. (Computational Complexity 20, 2011) define priority branching trees to prove lower bounds on what backtrack programs can do.",
+     "at": "pf5b:p25",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.25-26"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "backtrack-tree",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.3 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "n-queens-problem",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.3-6 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "langford-pairs",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.6-8 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "word-rectangle",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.8-9 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "commafree-code",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.9-18 (sources/registry.tsv:fasc5b.ps.gz)"
+    }
+   ],
    "facets": [
     {
      "scheme": "msc2020",
      "code": "68T20",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
      "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Combinatorics in computer science'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q798554",
+     "match": "exactMatch",
      "standing": "provisional",
-     "evidence": "classification judgement; verify against a pinned MSC2020 file"
+     "evidence": "Wikidata search API 2026-12-04: label 'backtracking', description 'class of algorithm' (research/inventory/concepts-backtracking/authorities.tsv); entity not pinned"
     },
     {
      "scheme": "wikipedia",
@@ -51932,6 +52808,97 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/combinatorial-number-system/"
   },
   {
+   "id": "commafree-code",
+   "label": "Commafree codes",
+   "aliases": [
+    "comma-free code",
+    "self-synchronizing block code"
+   ],
+   "type": "mathematical-object",
+   "summary": "A set of n-letter codewords such that in any concatenation of codewords no codeword occurs out of phase: equivalently, for codewords x1x2x3x4 and x5x6x7x8 none of the overlapping windows x2..x5, x3..x6, x4..x7 is a codeword. Section 7.2.2 uses the four-letter case as its main vehicle for lookahead, dynamic ordering, sequential lists and reversible memory.",
+   "defined_in": [
+    "pf5b:7.2.2"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Block length n = 4 over an m-letter alphabet: the code is commafree iff for any codewords x1x2x3x4 and x5x6x7x8, the words x2x3x4x5, x3x4x5x6, x4x5x6x7 are not codewords; equivalently any 7 consecutive letters of a coded message contain exactly one codeword among their four 4-letter windows.",
+     "at": "pf5b:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.9"
+    },
+    {
+     "kind": "theorem",
+     "text": "Codewords are aperiodic (a periodic word such as 'dodo' occurs inside two copies of itself), and at most one word from each cyclic class can be used (a cyclic shift of x occurs inside xx). Hence a four-letter commafree code has at most L = (m^4 - m^2)/4 words, one per aperiodic cyclic class.",
+     "at": "pf5b:p10",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.10"
+    },
+    {
+     "kind": "example",
+     "text": "m = 2: L = 3 and taking the least word of each class, {0001, 0011, 0111}, works (least rotations are the prime strings of 7.2.1.1). m = 3: L = 18 and the least-word choice fails: 1112 is excluded once 0001 and 0011 are chosen; no commafree code contains both 0001 and 0011 except when m = 2.",
+     "at": "pf5b:p10",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.10-11"
+    },
+    {
+     "kind": "data",
+     "text": "m = 4 (L = 60): no commafree code reaches 60, 59 or 58 words; there are 1152 codes of 57 words that contain 0001 or 0010 (Algorithm 7.2.2C). Lee Laxdal's early program had found that 60 is impossible, reportedly that at least three classes must be omitted, and several 57-word codes (Jiggs, Canad. J. Math. 15, 1963).",
+     "at": "pf5b:p17",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.17-18"
+    },
+    {
+     "kind": "history",
+     "text": "Introduced by Crick, Griffith and Orgel (PNAS 43, 1957) in a genetic-coding context; Golomb, Gordon and Welch (Canad. J. Math. 10, 1958) treated m-letter alphabets and n-letter words and found optimum codes for all m when n = 2, 3, 5, 7, ..., 15; optimum codes for all m are now known for every odd n (exercise 37). The case n = 4 remains far from resolved.",
+     "at": "pf5b:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.9"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "exemplifies",
+     "to": "backtracking",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.9-18 (sources/registry.tsv:fasc5b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "94A45",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Prefix, length-variable, comma-free codes'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "94B50",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Synchronization error-correcting codes'; code and label verified in authorities.tsv (msc2020); match strength is our judgement (Knuth's alias 'self-synchronizing block code')"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q16769588",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata search API 2026-12-04: 'comma-free code', 'block code in which no concatenation of two codewords...' (research/inventory/concepts-backtracking/authorities.tsv); entity not pinned"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Comma-free_code",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/"
+  },
+  {
    "id": "conjugate-partition",
    "label": "Conjugate of a partition",
    "aliases": [
@@ -52412,6 +53379,92 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/discrete-dissection/"
+  },
+  {
+   "id": "dynamic-variable-ordering",
+   "label": "Dynamic ordering of choices (minimum remaining values)",
+   "aliases": [
+    "dynamic ordering",
+    "search rearrangement",
+    "minimum remaining values",
+    "MRV",
+    "fewest remaining choices"
+   ],
+   "type": "technique",
+   "summary": "Letting each node of a backtrack search decide which variable to branch on next (and in what order to try its values) from the current state, rather than fixing the order x1, x2, ..., xn; the classic rule branches on a variable with the fewest remaining legal values, making forced moves (one value left) first.",
+   "defined_in": [
+    "pf5b:7.2.2"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Each node keeps a frame recording the variable it branches on and the value chosen, together a 'move'. Variables are named by what they represent (for commafree codes, one variable per cyclic class, x0001 ... x1222 when m = 3) rather than by position.",
+     "at": "pf5b:p11",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.10-11"
+    },
+    {
+     "kind": "method",
+     "text": "Branch on forced variables first, then on the variable with fewest remaining choices: in the m = 3 commafree example, after x0001 = 0001 and x0011 = 0011 five moves are forced, and branching on x0012 (two choices left) beats x0122 (three).",
+     "at": "pf5b:p11",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.11"
+    },
+    {
+     "kind": "method",
+     "text": "After a subtree is exhausted the ordering may change again: having explored every case with x0011 = 0011, the search need not try the next value of x0011, but must remember that 0011 is excluded until x0001 changes; branching next on x0012 <- 0012 immediately forces six further moves.",
+     "at": "pf5b:p11",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.11"
+    },
+    {
+     "kind": "assumption",
+     "text": "Planning must cost less than it saves: dynamic ordering pays only with data structures that answer 'how many candidates remain for this variable?' cheaply and are cheap to update and downdate (motivating the sequential lists and reversible memory of the same section).",
+     "at": "pf5b:p11",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.11"
+    },
+    {
+     "kind": "limitation",
+     "text": "Does not avoid the product blow-up of independent subproblems: with dynamic ordering the tree for G AND H is still essentially the product of the two trees (factor the problem instead).",
+     "at": "pf5b:p24",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.24"
+    },
+    {
+     "kind": "history",
+     "text": "Golomb and Baumert (JACM 12, 1965) introduced dynamic ordering by branching on variables with the fewest remaining choices.",
+     "at": "pf5b:p26",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.26"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "backtracking",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.10-11 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "commafree-code",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.10-11 (sources/registry.tsv:fasc5b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68T20",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/"
   },
   {
    "id": "enigma-machine",
@@ -53077,6 +54130,110 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/knights-tour/"
   },
   {
+   "id": "langford-pairs",
+   "label": "Langford pairs",
+   "aliases": [
+    "Langford pairing",
+    "Langford-Skolem problem"
+   ],
+   "type": "problem",
+   "summary": "Arrange two copies of each of 1..n in a row of 2n so that the two k's have exactly k entries between them. In 7.2.2 it is recast as a permutation problem on {1..n} union {-1..-n} and solved by Algorithm 7.2.2L, whose list-undo step is the germ of dancing links.",
+   "defined_in": [],
+   "occurs_in": [
+    "pf5b:7.2.2"
+   ],
+   "content": [
+    {
+     "kind": "history",
+     "text": "Section 7.2.2 says the problem was discussed at the very beginning of Chapter 7 (the Chapter 7 introduction, not among the pinned free sources here).",
+     "at": "pf5b:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.6"
+    },
+    {
+     "kind": "formula",
+     "text": "Permutation form: find permutations x1...x2n of {1..n} union {-1..-n} such that xj = k implies xj+k+1 = -k (1 <= j <= 2n, 1 <= k <= n); the negative entry marks the second copy.",
+     "at": "pf5b:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.6"
+    },
+    {
+     "kind": "definition",
+     "text": "Duality: if x1...x2n is a solution so is its dual -x^R = (-x2n)...(-x1); breaking this symmetry halves the search.",
+     "at": "pf5b:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.6, 8"
+    },
+    {
+     "kind": "example",
+     "text": "n = 4 has exactly two solutions, 2 3 4 -2 1 -3 -1 -4 and 4 1 3 -1 2 -4 -3 -2, which are duals of each other.",
+     "at": "pf5b:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.6"
+    },
+    {
+     "kind": "formula",
+     "text": "Forced placement: k can be placed at position l only if l + k + 1 <= 2n, so k must appear among x1..x(2n-k-1); e.g. for n = 4 the value 4 must lie in {x1, x2, x3}.",
+     "at": "pf5b:p7",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.7"
+    },
+    {
+     "kind": "data",
+     "text": "Search effort for n = 17 (Algorithm L and its refinements): 1.29 trillion nodes plain, 330 billion with forced placements, 160 billion with symmetry breaking.",
+     "at": "pf5b:p7",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.7-8"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "exemplifies",
+     "to": "backtracking",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.6-8 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "counts",
+     "to": "oeis:A014552",
+     "standing": "observed",
+     "evidence": "OEIS A014552 counts solutions up to reversal; pf5b counts both a solution and its dual (n=4: 2 = 2 x a(4)) (research/inventory/concepts-backtracking/authorities.tsv)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "oeis",
+     "code": "A014552",
+     "match": "closeMatch",
+     "standing": "observed",
+     "evidence": "A014552 counts Langford pairings up to reversal, a(4) = 1; Section 7.2.2 counts both members of a dual pair (two for n = 4); pinned in research/inventory/concepts-backtracking/authorities.tsv (oeis)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q3503249",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata search API 2026-12-04: label 'Langford pairing' (research/inventory/concepts-backtracking/authorities.tsv); entity not pinned"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05A05",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Permutations, words, matrices'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "00A08",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Recreational mathematics'; code and label verified in authorities.tsv (msc2020); match strength is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/langford-pairs/"
+  },
+  {
    "id": "lemma-7-4-1-2s",
    "label": "Lemma 7.4.1.2S (structure of the unsettled vertices)",
    "aliases": [],
@@ -53385,6 +54542,125 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/multiset-partition/"
+  },
+  {
+   "id": "n-queens-problem",
+   "label": "n queens problem",
+   "aliases": [
+    "eight queens problem",
+    "8 queens puzzle",
+    "Q(n)"
+   ],
+   "type": "problem",
+   "summary": "Place n queens on an n x n board with no two in the same row, column or diagonal; count or list the placements. Section 7.2.2's running example for backtracking, data structures, Walker's bitwise method and Monte Carlo tree-size estimation.",
+   "defined_in": [
+    "pf5b:7.2.2"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "formula",
+     "text": "Encoding: one queen per row, xk = column of the queen in row k, Dk = {1..n}; Pn(x1..xn) holds iff xj != xk and |xk - xj| != k - j for all 1 <= j < k <= n. Pl is the same restricted to k <= l, so testing Pl given Pl-1 needs only k = l. Equivalently the numbers xk, xk + k and xk - k are each distinct.",
+     "at": "pf5b:p3",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.3-4"
+    },
+    {
+     "kind": "data",
+     "text": "Q(n) for n = 0..16: 1, 1, 0, 0, 2, 10, 4, 40, 92, 352, 724, 2680, 14200, 73712, 365596, 2279184, 14772512. Q(27) = 234,907,967,154,122,528 (Preusser and Engelhardt, 2016).",
+     "at": "pf5b:p5",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.5-6; agrees with OEIS A000170 terms 0-16 (research/inventory/concepts-backtracking/authorities.tsv)"
+    },
+    {
+     "kind": "data",
+     "text": "Backtrack tree (Algorithm 7.2.2B order): n = 4 has 17 nodes, profile (1,4,6,4,2), solutions 2413 and 3142; n = 8 has 2057 nodes, profile (1,8,42,140,344,568,550,312,92), i.e. about 0.01% of the 8^8 = 16,777,216 sequences; n = 16 has 1,141,190,303 nodes with profile peaking near level 12.",
+     "at": "pf5b:p3",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.3-4; agree with OEIS A319283 a(4), a(8), a(16) and A319235 (research/inventory/concepts-backtracking/authorities.tsv)"
+    },
+    {
+     "kind": "cost",
+     "text": "n = 16 enumeration: about 98 mems per node with naive comparisons, 30 with Boolean arrays (Algorithm B*), 8 with Walker's bit vectors (Algorithm W, 9.1 gigamems).",
+     "at": "pf5b:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.4-5"
+    },
+    {
+     "kind": "history",
+     "text": "Proposed by Max Bezzel (1848) and Franz Nauck (1850). Gauss (27 Sep 1850, to Schumacher) described finding all solutions by backtracking and listed the 12 lexicographically first representatives under rotation and reflection: 15863724, 16837425, 24683175, 25713864, 25741863, 26174835, 26831475, 27368514, 27581463, 35281746, 35841726, 36258174. Q(n) for n <= 11 computed by hand in the 19th century (Sprague computed Q(11), 1899); Onnen Q(12) = 14,200 by hand (1910); Walker Q(13) (SWAC, 1960); Kennedy Q(14) (IBM 1620, 120 hours, 1963); Bunch Q(15) (1974); Bitner Q(16); Preusser and Engelhardt Q(27) on FPGA clusters over 383 days, 2,024,110,796 subproblems (2016).",
+     "at": "pf5b:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.5-6, 25"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "exemplifies",
+     "to": "backtracking",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.3-6 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "counts",
+     "to": "oeis:A000170",
+     "standing": "observed",
+     "evidence": "OEIS A000170 'Number of ways of placing n nonattacking queens on an n X n board', cites pre-fascicle 5B (research/inventory/concepts-backtracking/authorities.tsv)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "oeis",
+     "code": "A000170",
+     "match": "exactMatch",
+     "standing": "observed",
+     "evidence": "terms 0-16 agree with pf5b p.5; entry pinned in research/inventory/concepts-backtracking/authorities.tsv (oeis)"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A319283",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "number of nodes of the n-queens backtrack tree; a(4)=17, a(8)=2057, a(16)=1141190303 agree with pf5b pp.3-4; pinned in authorities.tsv (oeis)"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A319284",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "profiles of the n-queens backtrack tree (triangle); cites pre-fascicle 5B; pinned in authorities.tsv (oeis)"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A319235",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "profile of the 8-queens backtrack tree, 1,8,42,140,344,568,550,312,92, agrees with pf5b p.3; pinned in authorities.tsv (oeis)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "00A08",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Recreational mathematics'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05A15",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Exact enumeration problems, generating functions'; code and label verified in authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Eight_queens_puzzle",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/"
   },
   {
    "id": "near-perfect-combination-scheme",
@@ -53855,6 +55131,98 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/restricted-growth-string/"
+  },
+  {
+   "id": "reversible-memory-stack",
+   "label": "Reversible memory: UNDO stack with stamping",
+   "aliases": [
+    "reversible-memory technique",
+    "store/unstore",
+    "trail",
+    "stamping"
+   ],
+   "type": "technique",
+   "summary": "A general way to undo arbitrary state changes in backtracking when all mutable state lives in one array MEM: every assignment MEM[a] <- v first pushes (a, old MEM[a]) on an UNDO stack; returning to a remembered stack height u0 pops and restores. Stamping pushes each address at most once per round, making repeated assignments cheap.",
+   "defined_in": [
+    "pf5b:7.2.2"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "formula",
+     "text": "store(a, v): UNDO[u] <- (a, MEM[a]); MEM[a] <- v; u <- u + 1. unstore(u0): while u > u0, u <- u - 1, (a, v) <- UNDO[u], MEM[a] <- v. With 16-bit addresses and values a pair packs into one word as (a << 16) + MEM[a].",
+     "at": "pf5b:p16",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.15-16"
+    },
+    {
+     "kind": "invariant",
+     "text": "After unstore(u0), MEM is exactly as it was when the stack height was u0 (pairs are restored in reverse order of their pushing).",
+     "at": "pf5b:p16",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.16"
+    },
+    {
+     "kind": "formula",
+     "text": "Stamped store(a, v): if STAMP[a] != sigma, set STAMP[a] <- sigma and push (a, MEM[a]); then MEM[a] <- v. STAMP is initially 0 and sigma initially 1; at each fallback point (where u is remembered as some future u0) 'bump' sigma <- sigma + 1. Integer overflow of sigma needs care (exercise 43).",
+     "at": "pf5b:p16",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.16"
+    },
+    {
+     "kind": "cost",
+     "text": "Plain store plus unstore: 5 mems per assignment-and-undo. Stamped: 7 mems for the first assignment to an address in a round, 2 for each later one; stamping wins when repeated assignments to the same address outnumber one-time ones.",
+     "at": "pf5b:p16",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.16"
+    },
+    {
+     "kind": "assumption",
+     "text": "All changes of state are confined to a single MEM array; the UNDO stack size may need an overflow check when the number of assignments has no a priori bound.",
+     "at": "pf5b:p15",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.15-16"
+    },
+    {
+     "kind": "limitation",
+     "text": "Alternative rejected: copying the whole state at every node (more than 5000 cells for commafree m = 4) costs thousands of mems per node.",
+     "at": "pf5b:p15",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.15"
+    },
+    {
+     "kind": "history",
+     "text": "A simplification of R. W. Floyd's 'Nondeterministic algorithms' (JACM 14, 1967, 636-644), which needed a compiler generating forward and backward versions of every step; stamping is programming folklore.",
+     "at": "pf5b:p15",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.15-16"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "backtracking",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.15-16 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:robert-w-floyd",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.15 (sources/registry.tsv:fasc5b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68P05",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Data structures'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/reversible-memory-stack/"
   },
   {
    "id": "revolving-door-gray-code",
@@ -54835,6 +56203,118 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4s/"
   },
   {
+   "id": "theorem-7-2-2e",
+   "label": "Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)",
+   "aliases": [
+    "Theorem E (Section 7.2.2)",
+    "Corollary E (Section 7.2.2)",
+    "Knuth's tree-size estimator"
+   ],
+   "type": "theorem",
+   "summary": "The expected value of c() + D1(c(X1) + D2(c(X1X2) + D3(c(X1X2X3) + ...))), along a path chosen by picking a uniformly random child at each node (Dk the branching degrees met), equals the total cost of the backtrack tree; with every cost 1 it is the number of nodes, E(1 + D1 + D1D2 + ...).",
+   "defined_in": [
+    "pf5b:7.2.2:thm-E",
+    "pf5b:7.2.2:cor-E"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Nodes are prefixes x1...xl; c(x1...xl) is the cost at that node; C(x1...xl) is the subtree cost, with the recurrence C(x1..xl) = c(x1..xl) + sum over the d legal children y of C(x1..xl y). C() is the total cost.",
+     "at": "pf5b:p20",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.19-20"
+    },
+    {
+     "kind": "theorem",
+     "text": "Theorem E: if X1, X2, ... are chosen by moving from the root to a uniformly random child at each node until a leaf, with Dk the number of children of the node at depth k-1, then C() = E[ c() + D1(c(X1) + D2(c(X1X2) + D3(c(X1X2X3) + ...))) ].",
+     "at": "pf5b:p20",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.20"
+    },
+    {
+     "kind": "proof",
+     "text": "A node x1...xl whose ancestors have degrees d1, ..., dl is reached with probability 1/(d1...dl) and then contributes d1...dl c(x1...xl); so its expected contribution is exactly c(x1...xl), and linearity of expectation sums these over all nodes.",
+     "at": "pf5b:p20",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.20"
+    },
+    {
+     "kind": "theorem",
+     "text": "Corollary E (all costs 1): the number of nodes of the backtrack tree equals E(1 + D1 + D1D2 + D1D2D3 + ...) = E(1 + D1(1 + D2(1 + D3(1 + ...)))).",
+     "at": "pf5b:p20",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.20"
+    },
+    {
+     "kind": "example",
+     "text": "4-queens tree (17 nodes): six root-to-leaf paths with probabilities 1/8, 1/8, 1/4, 1/4, 1/8, 1/8; the first contributes c()/8 + c(1)/2 + c(13).",
+     "at": "pf5b:p20",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.20"
+    },
+    {
+     "kind": "assumption",
+     "text": "Uniform child choice at each node; the estimate is unbiased but its variance depends on how balanced the tree is (the binomial tree is an extreme case: see algorithm-7-2-2e).",
+     "at": "pf5b:p21",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.20-21"
+    },
+    {
+     "kind": "history",
+     "text": "First described briefly by M. Hall, Jr. and D. E. Knuth (AMM 72, no. 2 part 2, 1965, 21-28), in detail by Knuth (Math. Comp. 29, 1975, 121-136); a special case of importance sampling (Hammersley and Handscomb, Monte Carlo Methods, 1964, 57-59); random self-avoiding walks of this kind were inaugurated by M. N. and A. W. Rosenbluth (J. Chem. Phys. 23, 1955).",
+     "at": "pf5b:p26",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.26"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "proves",
+     "to": "backtrack-cost-estimation",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.20 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "analyses",
+     "to": "algorithm-7-2-2e",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.21: E[S] is the true cost (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "backtrack-tree",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.19-20 (sources/registry.tsv:fasc5b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "65C05",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Monte Carlo methods'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68W40",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Analysis of algorithms'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1539564",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata search API 2026-12-04: 'importance sampling', 'distribution estimation technique'; Knuth calls the method a special case of importance sampling (pf5b p.26); entity not pinned"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2e/"
+  },
+  {
    "id": "theorem-7-4-1-2d",
    "label": "Theorem 7.4.1.2D (classifying nontree arcs by PRE and POST)",
    "aliases": [],
@@ -55211,6 +56691,89 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/weak-component/"
+  },
+  {
+   "id": "word-rectangle",
+   "label": "Word rectangles",
+   "aliases": [
+    "m x n word rectangle"
+   ],
+   "type": "puzzle",
+   "summary": "An m x n array of letters whose n rows are n-letter words and whose m columns are m-letter words from given dictionaries; Section 7.2.2's example of backtracking with very large domains (each column chosen from thousands of words), solved by testing row prefixes in a trie.",
+   "defined_in": [
+    "pf5b:7.2.2"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "formula",
+     "text": "Encoding for 5 x 6: column l is the xl-th most common five-letter word, 1 <= xl <= 5757 (WORDS(5757) of the Stanford GraphBase), l = 1..6, so 5757^6 ~ 3.64e22 candidate sequences; Pl requires every row's first l letters to be a prefix of a six-letter word.",
+     "at": "pf5b:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.8-9"
+    },
+    {
+     "kind": "construction",
+     "text": "Row words live in a trie with one 26-entry node per legitimate l-letter prefix (0 <= l <= n); for n = 6 the trie holds 15,727 words in 23,667 nodes. Entries of a node at depth n-1 give the rank of the completed word rather than a child node.",
+     "at": "pf5b:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.8"
+    },
+    {
+     "kind": "data",
+     "text": "There are exactly 625,415 valid 5 x 6 word rectangles under these conventions; the search-tree profile is (1, 5757, 2458830, 360728099, 579940198, 29621728, 625415), so only 360,728,099 of the 5757^3 ~ 1.9e11 choices of x1x2x3 give valid six-letter-word prefixes.",
+     "at": "pf5b:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.9"
+    },
+    {
+     "kind": "cost",
+     "text": "Plain trie method (exercise 24) about 19 teramems. Indexing the five-letter words by letter-in-position lowers the average candidates per level to (5757.0, 1697.9, 844.1, 273.5, 153.5, 100.8) and the total to 1.15 teramems (exercise 25); exercise 28 is faster still.",
+     "at": "pf5b:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.9"
+    },
+    {
+     "kind": "assumption",
+     "text": "Dictionaries: five-letter words from the 5757 Stanford GraphBase words; other lengths from the Official Scrabble Players Dictionary, 4th ed. (2005), ranked by British National Corpus (2007) frequency. OSPD4 has 101, 1004, 4002, 8887, 15727, 23958, 29718, 29130, 22314, 16161, 11412 words of lengths 2..12.",
+     "at": "pf5b:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.8 footnote"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "exemplifies",
+     "to": "backtracking",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.8-9 (sources/registry.tsv:fasc5b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "00A08",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Recreational mathematics'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "MSC2020 'Combinatorics in computer science'; code and label verified in authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Word_square",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "title judgement (a word square is the square, symmetric special case); verify the article exists and matches"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/word-rectangle/"
   },
   {
    "id": "zero-suppressed-decision-diagram",

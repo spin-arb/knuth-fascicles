@@ -19,7 +19,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf9b/
 ## Concepts recorded here
 
 - [Algorithm 7.2.2.8P (Perfect digital invariants)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-8p/)
-- [Algorithm 7.2.2B](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/)
+- [Algorithm 7.2.2B (Basic backtrack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/)
 - [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/)
 - [Bombe](https://spin-arb.github.io/knuth-fascicles/concepts/bombe/)
 - [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/)

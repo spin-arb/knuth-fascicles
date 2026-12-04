@@ -26,6 +26,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 
 ## Concepts recorded here
 
+- [Algorithm 7.2.2B (Basic backtrack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/)
 - [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/)
 - [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/)
 

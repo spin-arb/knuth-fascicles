@@ -34,7 +34,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [Algorithm 7.2.2.4F (Long paths by flipping)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4f/)
 - [Algorithm 7.2.2.4H (All Hamiltonian cycles)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4h/)
 - [Algorithm 7.2.2.4W (Warnsdorf's rule)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4w/)
-- [Algorithm 7.2.2B](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/)
+- [Algorithm 7.2.2B (Basic backtrack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/)
 - [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/)
 - [Bidirected graph](https://spin-arb.github.io/knuth-fascicles/concepts/bidirected-graph/)
 - [Counterexample-guided abstraction refinement (CEGAR)](https://spin-arb.github.io/knuth-fascicles/concepts/cegar/)

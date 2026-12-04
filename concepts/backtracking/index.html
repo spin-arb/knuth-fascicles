@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Depth-first search of partial solutions with undoing; Section 7.2.2 and the framework of 7.2.2.1-7.2.2.9.">
+        <meta name="description" content="Systematic generation of all sequences x1...xn satisfying a property Pn, by extending a partial sequence one component at a time and abandoning (cutting off) a prefix as soon as an intermediate property Pl fails, then undoing the last choice and trying the next. The search traverses the backtrack tr">
       
       
         <meta name="author" content="knuth-fascicles">
@@ -19,7 +19,7 @@
         <link rel="prev" href="../augmenting-path/">
       
       
-        <link rel="next" href="../balanced-gray-code/">
+        <link rel="next" href="../backtrack-tree/">
       
       
         
@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=04f577767667">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=bb407c637635">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -78,7 +78,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TAOCP inventory">
   <meta property="og:title" content="Backtrack programming">
-  <meta property="og:description" content="Depth-first search of partial solutions with undoing; Section 7.2.2 and the framework of 7.2.2.1-7.2.2.9.">
+  <meta property="og:description" content="Systematic generation of all sequences x1...xn satisfying a property Pn, by extending a partial sequence one component at a time and abandoning (cutting off) a prefix as soon as an intermediate property Pl fails, then undoing the last choice and trying the next. The search traverses the backtrack tr">
   <meta property="og:url" content="https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/">
   <meta property="og:image" content="https://spin-arb.github.io/knuth-fascicles/assets/social.png">
   <meta property="og:image:type" content="image/png">
@@ -87,7 +87,7 @@
   <meta property="og:image:alt" content="The Art of Computer Programming: an inventory">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Backtrack programming">
-  <meta name="twitter:description" content="Depth-first search of partial solutions with undoing; Section 7.2.2 and the framework of 7.2.2.1-7.2.2.9.">
+  <meta name="twitter:description" content="Systematic generation of all sequences x1...xn satisfying a property Pn, by extending a partial sequence one component at a time and abandoning (cutting off) a prefix as soon as an intermediate property Pl fails, then undoing the last choice and trying the next. The search traverses the backtrack tr">
   <meta name="twitter:image" content="https://spin-arb.github.io/knuth-fascicles/assets/social.png">
 
   </head>
@@ -265,6 +265,32 @@
       
         
           
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
         
       
         
@@ -6998,6 +7024,32 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -8308,7 +8360,115 @@
   <span class="md-ellipsis">
     
   
-  Algorithm 7.2.2B
+  Algorithm 7.2.2B (Basic backtrack)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithm-7-2-2c/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm 7.2.2C (Four-letter commafree codes)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithm-7-2-2e/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm 7.2.2E (Estimated cost of backtrack)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithm-7-2-2l/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm 7.2.2L (Langford pairs)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithm-7-2-2w/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm 7.2.2W (Walker's backtrack)
 
     
   </span>
@@ -8608,6 +8768,33 @@
   
 </nav>
       
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../backtrack-tree/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Backtrack tree (search tree) and its profile
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -8952,6 +9139,33 @@
     
   
   Combinatorial number system
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../commafree-code/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Commafree codes
 
     
   </span>
@@ -9322,6 +9536,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../dynamic-variable-ordering/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Dynamic ordering of choices (minimum remaining values)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../enigma-machine/" class="md-nav__link">
         
   
@@ -9673,6 +9914,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../langford-pairs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Langford pairs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../lemma-7-4-1-2s/" class="md-nav__link">
         
   
@@ -9816,6 +10084,60 @@
     
   
   Monotonic Gray path
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../backtrack-cost-estimation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Monte Carlo estimation of backtrack cost
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../n-queens-problem/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  n queens problem
 
     
   </span>
@@ -10140,6 +10462,33 @@
     
   
   Restricted growth string
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reversible-memory-stack/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Reversible memory: UNDO stack with stamping
 
     
   </span>
@@ -10753,6 +11102,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../theorem-7-2-2e/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../theorem-7-4-1-2d/" class="md-nav__link">
         
   
@@ -10969,6 +11345,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../word-rectangle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Word rectangles
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../zero-suppressed-decision-diagram/" class="md-nav__link">
         
   
@@ -11163,14 +11566,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../classifications/acm-ccs-2012/" class="md-nav__link">
+      <a href="../../classifications/oeis/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-  ACM CCS 2012
+  OEIS
 
     
   </span>
@@ -11190,14 +11593,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../classifications/oeis/" class="md-nav__link">
+      <a href="../../classifications/acm-ccs-2012/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-  OEIS
+  ACM CCS 2012
 
     
   </span>
@@ -11740,24 +12143,24 @@
 
 <h1>Backtrack programming</h1>
 
-<p class="kf-summary">Depth-first search of partial solutions with undoing; Section 7.2.2 and the framework of 7.2.2.1-7.2.2.9.</p>
+<p class="kf-summary">Systematic generation of all sequences x1...xn satisfying a property Pn, by extending a partial sequence one component at a time and abandoning (cutting off) a prefix as soon as an intermediate property Pl fails, then undoing the last choice and trying the next. The search traverses the backtrack tree depth-first using memory proportional to its depth; Section 7.2.2 frames 7.2.2.1-7.2.2.9.</p>
 
 <p class="kf-cite"><button type="button" class="kf-copy" data-copy="Backtrack programming. knuth-fascicles inventory concept backtracking: https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/">Copy citation</button></p>
 
-<dl class="kf-meta"><dt>Record</dt><dd><code>backtracking</code> (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/backtracking.toml" rel="noopener">TOML</a>)</dd><dt>Type</dt><dd>technique</dd></dl>
+<dl class="kf-meta"><dt>Record</dt><dd><code>backtracking</code> (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/backtracking.toml" rel="noopener">TOML</a>)</dd><dt>Type</dt><dd>technique</dd><dt>Aliases</dt><dd>backtrack, backtrack search, Tatonniren (Gauss)</dd></dl>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><code>v4b:7.2.2</code> (no unit record yet); same section number recorded in <a href="../../works/pf5b/7.2.2/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span> §7.2.2</a></td></tr><tr><td>defined</td><td><code>v4f5:7.2.2</code> (no unit record yet); same section number recorded in <a href="../../works/pf5b/7.2.2/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span> §7.2.2</a></td></tr><tr><td>occurs</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf8a</span> <a href="../../works/pf8a/7.2.2.4/">§7.2.2.4 Hamiltonian paths and cycles</a></td></tr><tr><td>occurs</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf9b</span> <a href="../../works/pf9b/7.2.2.8/">§7.2.2.8 A potpourri of puzzles</a></td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span> <a href="../../works/pf5b/7.2.2/">§7.2.2 Backtrack programming</a></td></tr><tr><td>defined</td><td><code>v4f5:7.2.2</code> (no unit record yet); same section number recorded in <a href="../../works/pf5b/7.2.2/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span> §7.2.2</a></td></tr><tr><td>defined</td><td><code>v4b:7.2.2</code> (no unit record yet); same section number recorded in <a href="../../works/pf5b/7.2.2/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span> §7.2.2</a></td></tr><tr><td>occurs</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf8a</span> <a href="../../works/pf8a/7.2.2.4/">§7.2.2.4 Hamiltonian paths and cycles</a></td></tr><tr><td>occurs</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf9b</span> <a href="../../works/pf9b/7.2.2.8/">§7.2.2.8 A potpourri of puzzles</a></td></tr></tbody></table></div>
 
 <h2 id="neighbourhood">Neighbourhood<a class="headerlink" href="#neighbourhood" title="Permanent link">&para;</a></h2>
-<figure class="kf-atlas"><svg viewBox="0 0 760 420" role="img" aria-labelledby="atlas-t atlas-d" xmlns="http://www.w3.org/2000/svg"><title id="atlas-t">Local neighbourhood of Backtrack programming</title><desc id="atlas-d">10 recorded relations and locations around Backtrack programming; the same relations are listed in the table below.</desc><defs><marker id="kf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="kf-atlas__arrow"/></marker></defs><line x1="380" y1="42" x2="380" y2="192" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="113" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../algorithm-7-2-2-4h/"><title>Algorithm 7.2.2.4H (All Hamiltonian cycles) (implements, observed)</title><rect x="316" y="15" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="32" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.4H</text></a><line x1="521" y1="74" x2="421" y2="195" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="471" y="131" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../algorithm-7-2-2-4w/"><title>Algorithm 7.2.2.4W (Warnsdorf&#x27;s rule) (implements, observed)</title><rect x="492" y="50" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="556" y="67" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.4W</text></a><line x1="608" y1="158" x2="447" y2="204" class="kf-atlas__edge kf-atlas__edge--provisional" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="527" y="177" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../algorithm-7-2-2-8p/"><title>Algorithm 7.2.2.8P (Perfect digital invariants) (implements, provisional)</title><rect x="601" y="141" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="665" y="158" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.8P</text></a><line x1="608" y1="262" x2="447" y2="216" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="527" y="235" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../algorithm-7-2-2b/"><title>Algorithm 7.2.2B (implements, observed)</title><rect x="601" y="253" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="665" y="270" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2B</text></a><line x1="521" y1="346" x2="421" y2="225" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="471" y="281" class="kf-atlas__rel" text-anchor="middle">exemplifies</text><a href="../discrete-dissection/"><title>Discrete dissections (exemplifies, observed)</title><rect x="492" y="344" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="556" y="361" text-anchor="middle" class="kf-atlas__label">Discrete dissections</text></a><line x1="380" y1="378" x2="380" y2="228" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="299" class="kf-atlas__rel" text-anchor="middle">exemplifies</text><a href="../skeleton-multiplication-puzzle/"><title>Skeleton multiplication puzzles (exemplifies, observed)</title><rect x="316" y="379" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="396" text-anchor="middle" class="kf-atlas__label">Skeleton multiplicatio…</text></a><line x1="339" y1="225" x2="239" y2="346" class="kf-atlas__edge kf-atlas__edge--unknown" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="289" y="281" class="kf-atlas__rel" text-anchor="middle">defined in</text><g class="kf-atlas__missing"><title>v4b §7.2.2: no record yet</title><rect x="140" y="344" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="204" y="361" text-anchor="middle" class="kf-atlas__label">v4b §7.2.2</text></g><line x1="313" y1="216" x2="152" y2="262" class="kf-atlas__edge kf-atlas__edge--unknown" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="233" y="235" class="kf-atlas__rel" text-anchor="middle">defined in</text><g class="kf-atlas__missing"><title>v4f5 §7.2.2: no record yet</title><rect x="31" y="253" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="95" y="270" text-anchor="middle" class="kf-atlas__label">v4f5 §7.2.2</text></g><line x1="313" y1="204" x2="152" y2="158" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="233" y="177" class="kf-atlas__rel" text-anchor="middle">occurs in</text><a href="../../works/pf8a/7.2.2.4/"><title>pf8a §7.2.2.4 (occurs in, observed)</title><rect x="31" y="141" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="95" y="158" text-anchor="middle" class="kf-atlas__label">pf8a §7.2.2.4</text></a><line x1="339" y1="195" x2="239" y2="74" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="289" y="131" class="kf-atlas__rel" text-anchor="middle">occurs in</text><a href="../../works/pf9b/7.2.2.8/"><title>pf9b §7.2.2.8 (occurs in, observed)</title><rect x="140" y="50" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="204" y="67" text-anchor="middle" class="kf-atlas__label">pf9b §7.2.2.8</text></a><rect x="300" y="192" width="160" height="36" rx="18" class="kf-atlas__centre"/><text x="380" y="215" text-anchor="middle" class="kf-atlas__clabel">Backtrack programming</text></svg><figcaption>Recorded relations only, labelled by type; arrows point from subject to object; dashed edges are provisional; square nodes are sections. Select a node to go to its record.</figcaption></figure>
+<figure class="kf-atlas"><svg viewBox="0 0 760 420" role="img" aria-labelledby="atlas-t atlas-d" xmlns="http://www.w3.org/2000/svg"><title id="atlas-t">Local neighbourhood of Backtrack programming</title><desc id="atlas-d">14 recorded relations and locations around Backtrack programming; the same relations are listed in the table below.</desc><defs><marker id="kf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="kf-atlas__arrow"/></marker></defs><line x1="380" y1="192" x2="380" y2="42" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="113" class="kf-atlas__rel" text-anchor="middle">requires</text><a href="../backtrack-tree/"><title>Backtrack tree (search tree) and its profile (requires, observed)</title><rect x="316" y="15" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="32" text-anchor="middle" class="kf-atlas__label">Backtrack tree (search…</text></a><line x1="410" y1="194" x2="484" y2="59" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="447" y="122" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../n-queens-problem/"><title>n queens problem (applied-to, observed)</title><rect x="446" y="33" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="510" y="50" text-anchor="middle" class="kf-atlas__label">n queens problem</text></a><line x1="435" y1="199" x2="568" y2="105" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="501" y="148" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../langford-pairs/"><title>Langford pairs (applied-to, observed)</title><rect x="551" y="84" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="615" y="101" text-anchor="middle" class="kf-atlas__label">Langford pairs</text></a><line x1="448" y1="206" x2="614" y2="173" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="531" y="185" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../word-rectangle/"><title>Word rectangles (applied-to, observed)</title><rect x="608" y="157" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="672" y="174" text-anchor="middle" class="kf-atlas__label">Word rectangles</text></a><line x1="448" y1="214" x2="614" y2="247" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="531" y="227" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../commafree-code/"><title>Commafree codes (applied-to, observed)</title><rect x="608" y="237" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="672" y="254" text-anchor="middle" class="kf-atlas__label">Commafree codes</text></a><line x1="568" y1="315" x2="435" y2="221" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="501" y="264" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../algorithm-7-2-2-4h/"><title>Algorithm 7.2.2.4H (All Hamiltonian cycles) (implements, observed)</title><rect x="551" y="310" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="615" y="327" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.4H</text></a><line x1="484" y1="361" x2="410" y2="226" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="447" y="290" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../algorithm-7-2-2-4w/"><title>Algorithm 7.2.2.4W (Warnsdorf&#x27;s rule) (implements, observed)</title><rect x="446" y="361" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="510" y="378" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.4W</text></a><line x1="380" y1="378" x2="380" y2="228" class="kf-atlas__edge kf-atlas__edge--provisional" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="380" y="299" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../algorithm-7-2-2-8p/"><title>Algorithm 7.2.2.8P (Perfect digital invariants) (implements, provisional)</title><rect x="316" y="379" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="396" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.8P</text></a><line x1="276" y1="361" x2="350" y2="226" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="313" y="290" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../algorithm-7-2-2b/"><title>Algorithm 7.2.2B (Basic backtrack) (implements, observed)</title><rect x="186" y="361" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="250" y="378" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2B</text></a><line x1="192" y1="315" x2="325" y2="221" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="259" y="264" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../algorithm-7-2-2c/"><title>Algorithm 7.2.2C (Four-letter commafree codes) (implements, observed)</title><rect x="81" y="310" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="145" y="327" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2C</text></a><line x1="146" y1="247" x2="312" y2="214" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="229" y="227" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../algorithm-7-2-2l/"><title>Algorithm 7.2.2L (Langford pairs) (implements, observed)</title><rect x="24" y="237" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="88" y="254" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2L</text></a><line x1="146" y1="173" x2="312" y2="206" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="229" y="185" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../algorithm-7-2-2w/"><title>Algorithm 7.2.2W (Walker&#x27;s backtrack) (implements, observed)</title><rect x="24" y="157" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="88" y="174" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2W</text></a><line x1="192" y1="105" x2="325" y2="199" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="259" y="148" class="kf-atlas__rel" text-anchor="middle">requires</text><a href="../backtrack-tree/"><title>Backtrack tree (search tree) and its profile (requires, observed)</title><rect x="81" y="84" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="145" y="101" text-anchor="middle" class="kf-atlas__label">Backtrack tree (search…</text></a><line x1="276" y1="59" x2="350" y2="194" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="313" y="122" class="kf-atlas__rel" text-anchor="middle">exemplifies</text><a href="../commafree-code/"><title>Commafree codes (exemplifies, observed)</title><rect x="186" y="33" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="250" y="50" text-anchor="middle" class="kf-atlas__label">Commafree codes</text></a><rect x="300" y="192" width="160" height="36" rx="18" class="kf-atlas__centre"/><text x="380" y="215" text-anchor="middle" class="kf-atlas__clabel">Backtrack programming</text></svg><figcaption>Recorded relations only, labelled by type; arrows point from subject to object; dashed edges are provisional; square nodes are sections. Select a node to go to its record.</figcaption></figure>
 
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>← implemented by</td><td><a href="../algorithm-7-2-2-4h/">Algorithm 7.2.2.4H (All Hamiltonian cycles)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf8a:7.2.2.4 p.11 (<a href="../../sources/#src-fasc8a-ps-gz">fasc8a.ps.gz</a>) subsection &#x27;Searching exhaustively&#x27;</td></tr><tr><td>← implemented by</td><td><a href="../algorithm-7-2-2-4w/">Algorithm 7.2.2.4W (Warnsdorf&#x27;s rule)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry BACK-WARNSDORF (<a href="../../sources/#src-programs-html">programs.html</a>) and pf8a:7.2.2.4 p.iv (<a href="../../sources/#src-fasc8a-ps-gz">fasc8a.ps.gz</a>) preface pairs W with BACK-WARNSDORF</td></tr><tr><td>← implemented by</td><td><a href="../algorithm-7-2-2-8p/">Algorithm 7.2.2.8P (Perfect digital invariants)</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf9b p.12 margin index hints: backtrack algorithm</td></tr><tr><td>← implemented by</td><td><a href="../algorithm-7-2-2b/">Algorithm 7.2.2B</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf8a:7.2.2.4 p.37 (<a href="../../sources/#src-fasc8a-ps-gz">fasc8a.ps.gz</a>) cites Algorithm 7.2.2B</td></tr><tr><td>← exemplified by</td><td><a href="../discrete-dissection/">Discrete dissections</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry BACK-DISSECT (<a href="../../sources/#src-programs-html">programs.html</a>)</td></tr><tr><td>← exemplified by</td><td><a href="../skeleton-multiplication-puzzle/">Skeleton multiplication puzzles</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry BACK-SKELETON (<a href="../../sources/#src-programs-html">programs.html</a>); pf9b:7.2.2.8 p.14 (<a href="../../sources/#src-fasc9b-ps-gz">fasc9b.ps.gz</a>)</td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>→ requires</td><td><a href="../backtrack-tree/">Backtrack tree (search tree) and its profile</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 p.3 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>→ applied-to</td><td><a href="../n-queens-problem/">n queens problem</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.3-6 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>→ applied-to</td><td><a href="../langford-pairs/">Langford pairs</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.6-8 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>→ applied-to</td><td><a href="../word-rectangle/">Word rectangles</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.8-9 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>→ applied-to</td><td><a href="../commafree-code/">Commafree codes</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.9-18 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← implemented by</td><td><a href="../algorithm-7-2-2-4h/">Algorithm 7.2.2.4H (All Hamiltonian cycles)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf8a:7.2.2.4 p.11 (<a href="../../sources/#src-fasc8a-ps-gz">fasc8a.ps.gz</a>) subsection &#x27;Searching exhaustively&#x27;</td></tr><tr><td>← implemented by</td><td><a href="../algorithm-7-2-2-4w/">Algorithm 7.2.2.4W (Warnsdorf&#x27;s rule)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry BACK-WARNSDORF (<a href="../../sources/#src-programs-html">programs.html</a>) and pf8a:7.2.2.4 p.iv (<a href="../../sources/#src-fasc8a-ps-gz">fasc8a.ps.gz</a>) preface pairs W with BACK-WARNSDORF</td></tr><tr><td>← implemented by</td><td><a href="../algorithm-7-2-2-8p/">Algorithm 7.2.2.8P (Perfect digital invariants)</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf9b p.12 margin index hints: backtrack algorithm</td></tr><tr><td>← implemented by</td><td><a href="../algorithm-7-2-2b/">Algorithm 7.2.2B (Basic backtrack)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 p.2 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>); pf8a:7.2.2.4 p.37 cites Algorithm 7.2.2B (<a href="../../sources/#src-fasc8a-ps-gz">fasc8a.ps.gz</a>)</td></tr><tr><td>← implemented by</td><td><a href="../algorithm-7-2-2c/">Algorithm 7.2.2C (Four-letter commafree codes)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.16-18 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← implemented by</td><td><a href="../algorithm-7-2-2l/">Algorithm 7.2.2L (Langford pairs)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.6-7 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← implemented by</td><td><a href="../algorithm-7-2-2w/">Algorithm 7.2.2W (Walker&#x27;s backtrack)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 p.5 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← required by</td><td><a href="../backtrack-tree/">Backtrack tree (search tree) and its profile</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 p.3 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← exemplified by</td><td><a href="../commafree-code/">Commafree codes</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.9-18 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← exemplified by</td><td><a href="../discrete-dissection/">Discrete dissections</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry BACK-DISSECT (<a href="../../sources/#src-programs-html">programs.html</a>)</td></tr><tr><td>← required by</td><td><a href="../dynamic-variable-ordering/">Dynamic ordering of choices (minimum remaining values)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.10-11 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← exemplified by</td><td><a href="../langford-pairs/">Langford pairs</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.6-8 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← exemplified by</td><td><a href="../n-queens-problem/">n queens problem</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.3-6 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← required by</td><td><a href="../reversible-memory-stack/">Reversible memory: UNDO stack with stamping</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.15-16 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← exemplified by</td><td><a href="../skeleton-multiplication-puzzle/">Skeleton multiplication puzzles</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry BACK-SKELETON (<a href="../../sources/#src-programs-html">programs.html</a>); pf9b:7.2.2.8 p.14 (<a href="../../sources/#src-fasc9b-ps-gz">fasc9b.ps.gz</a>)</td></tr><tr><td>← exemplified by</td><td><a href="../word-rectangle/">Word rectangles</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.8-9 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr></tbody></table></div>
 
 <p class="kf-aside">Outgoing relations (→) are recorded in this concept&#x27;s record; incoming ones (←) in the other concept&#x27;s. Dashed lines in the diagram are provisional.</p>
 
 <h2 id="classifications">Classifications<a class="headerlink" href="#classifications" title="Permanent link">&para;</a></h2>
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-facets"><thead><tr><th scope="col" class="kf-id">Scheme</th><th scope="col" class="kf-id">Code</th><th scope="col">Match</th><th scope="col">Standing</th></tr></thead><tbody><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A68T20" rel="noopener"><code>68T20</code></a></td><td>broader external class</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> classification judgement; verify against a pinned MSC2020 file</td></tr><tr><td class="kf-id"><a href="../../classifications/wikipedia/">Wikipedia</a></td><td class="kf-id"><a href="https://en.wikipedia.org/wiki/Backtracking" rel="noopener"><code>en:Backtracking</code></a></td><td>exact match</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> title judgement; verify the article exists and matches</td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-facets"><thead><tr><th scope="col" class="kf-id">Scheme</th><th scope="col" class="kf-id">Code</th><th scope="col">Match</th><th scope="col">Standing</th></tr></thead><tbody><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A68T20" rel="noopener"><code>68T20</code></a></td><td>related</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> MSC2020 &#x27;Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)&#x27;; code and label verified in <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv" rel="noopener"><code>research/inventory/concepts-backtracking/authorities.tsv</code></a> (msc2020); match strength is our judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A68R05" rel="noopener"><code>68R05</code></a></td><td>broader external class</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> MSC2020 &#x27;Combinatorics in computer science&#x27;; code and label verified in <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv" rel="noopener"><code>research/inventory/concepts-backtracking/authorities.tsv</code></a> (msc2020); match strength is our judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/wikidata/">Wikidata</a></td><td class="kf-id"><a href="https://www.wikidata.org/wiki/Q798554" rel="noopener"><code>Q798554</code></a></td><td>exact match</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> Wikidata search API 2026-12-04: label &#x27;backtracking&#x27;, description &#x27;class of algorithm&#x27; (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv" rel="noopener"><code>research/inventory/concepts-backtracking/authorities.tsv</code></a>); entity not pinned</td></tr><tr><td class="kf-id"><a href="../../classifications/wikipedia/">Wikipedia</a></td><td class="kf-id"><a href="https://en.wikipedia.org/wiki/Backtracking" rel="noopener"><code>en:Backtracking</code></a></td><td>exact match</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> title judgement; verify the article exists and matches</td></tr></tbody></table></div>
 
 <p class="kf-aside">A provisional mapping is a classification judgement not yet checked against the authority&#x27;s pinned file; its link is offered for checking, not as a verified entry.</p>
 
@@ -11819,13 +12222,13 @@
         
         
           
-          <a href="../balanced-gray-code/" class="md-footer__link md-footer__link--next" aria-label="Next: Balanced Gray cycle">
+          <a href="../backtrack-tree/" class="md-footer__link md-footer__link--next" aria-label="Next: Backtrack tree (search tree) and its profile">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Balanced Gray cycle
+                Backtrack tree (search tree) and its profile
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -11888,13 +12291,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=04f577767667"></script>
+        <script src="../../assets/javascripts/find-core.js?v=bb407c637635"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=04f577767667"></script>
+        <script src="../../assets/javascripts/kf.js?v=bb407c637635"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=04f577767667"></script>
+        <script src="../../assets/javascripts/katex.js?v=bb407c637635"></script>
       
     
   </body>

@@ -88,7 +88,8 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 
 ## Concepts
 
-- **Defines**: [Algorithm 7.2.2B](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/)
+- **Defines**: [Algorithm 7.2.2B (Basic backtrack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/)
+- **Concept records locating it here**: [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-cost-estimation/), [Backtrack tree (search tree) and its profile](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-tree/), [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/), [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/), [Dynamic ordering of choices (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/), [Langford pairs](https://spin-arb.github.io/knuth-fascicles/concepts/langford-pairs/), [n queens problem](https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/), [Reversible memory: UNDO stack with stamping](https://spin-arb.github.io/knuth-fascicles/concepts/reversible-memory-stack/), [Word rectangles](https://spin-arb.github.io/knuth-fascicles/concepts/word-rectangle/)
 
 Basis of the list: existing concept records named by Knuth's identifier of an algorithm printed here
 
