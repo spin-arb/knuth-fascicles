@@ -76,3 +76,21 @@ bodies remain in ignored cache, not in Git. `source-pins.json` mirrors the appen
 registry rows. Full specialized monotonicity proof and exact book attachment are
 scoped unknowns, not source-completeness claims. The existing section item sheet
 and unknown volume coverage denominator remain unchanged.
+
+## Integration checkpoint: schema-valid unknown locators
+
+At PR47 head 81a417013ed0db0d845dbe08225e4a12d39857f1, inventory and frontier CI
+passed but reference-site job 145438778592 failed its final link/export check.
+Local strict build succeeded; `site/tests/check_site.py` reproduced exactly 20
+failures, all for these records' valid `at="unknown"` statements. The rendering
+contains `<code>unknown</code>` correctly; statements.test.py instead searched
+for the fabricated string `p. unknown`. This is class A, a discriminating checker
+failure, not permission to invent book pages or weaken source standing.
+
+Another live holder owns the narrow repair (`site-unknown-locator-check`, PR44).
+No overlapping code write or acquisition was made here. Continuation
+`fascicle-inventory--v3-optimum-bst--site-locator-fix` pins
+`merged:44@d2d4272b96656c30620c66fa1c9afe9091b8c523`; next action is rebase PR47,
+then rerun its exact-head validation and merge under the existing hold. Ordinary
+adjacent-row rebase contention in surface.tsv was resolved by retaining master's
+Volume 2 row and only this contribution's Volume 3 row.
