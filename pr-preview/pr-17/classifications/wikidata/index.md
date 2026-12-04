@@ -1,0 +1,188 @@
+# Wikidata
+
+> The inventory's concepts mapped to Wikidata, grouped by code, with match strength, standing and evidence for each mapping.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/classifications/wikidata/
+
+Wikidata: an entity graph; an item is a thing, not a category.
+
+## Q1065144
+
+Authority entry: [https://www.wikidata.org/wiki/Q1065144](https://www.wikidata.org/wiki/Q1065144)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/bipartite-matching/) | problem | broader external class | (observed) | Wikidata Q1065144 rev 2548945871 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'matching', description 'set of edges without common vertices'; matching as an edge set; Knuth's record is the optimisation problem |
+
+## Q110612946
+
+Authority entry: [https://www.wikidata.org/wiki/Q110612946](https://www.wikidata.org/wiki/Q110612946)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/weak-component/) | mathematical-object | exact match | (observed) | Wikidata Q110612946 rev 1567649210 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Weak component', description 'partition of vertices of a directed graph' |
+
+## Q1259393
+
+Authority entry: [https://www.wikidata.org/wiki/Q1259393](https://www.wikidata.org/wiki/Q1259393)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/union-find/) | algorithm | close match | (observed) | Wikidata Q1259393 rev 2575457396 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'disjoint-set data structure', description 'data structure that keeps track of a set of elements partitioned into a number of disjoint (nonoverlapping) subsets'; the item is the data structure; Knuth's record is the family of algorithms operating on it |
+
+## Q1332573
+
+Authority entry: [https://www.wikidata.org/wiki/Q1332573](https://www.wikidata.org/wiki/Q1332573)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Alphametic](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/alphametic/) | puzzle | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Verbal_arithmetic; title and scope judgement |
+
+## Q1516988
+
+Authority entry: [https://www.wikidata.org/wiki/Q1516988](https://www.wikidata.org/wiki/Q1516988)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.5.1H (Maximum bipartite matching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/algorithm-7-5-1h/) | algorithm | exact match | (observed) | Wikidata Q1516988 rev 2569406193 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Hopcroft–Karp algorithm', description 'algorithm for maximum cardinality matching in bipartite graphs' |
+
+## Q1878827
+
+Authority entry: [https://www.wikidata.org/wiki/Q1878827](https://www.wikidata.org/wiki/Q1878827)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Prime string](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/prime-string/) | mathematical-object | exact match | (observed) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Lyndon_word; pf2a p.26 = v4f2 p.26 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) equates prime strings with Lyndon words |
+
+## Q1934233
+
+Authority entry: [https://www.wikidata.org/wiki/Q1934233](https://www.wikidata.org/wiki/Q1934233)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Walsh functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/walsh-function/) | mathematical-object | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Walsh_function; title and scope judgement |
+
+## Q1953457
+
+Authority entry: [https://www.wikidata.org/wiki/Q1953457](https://www.wikidata.org/wiki/Q1953457)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/de-bruijn-cycle/) | mathematical-object | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:De_Bruijn_sequence; title and scope judgement |
+
+## Q1972285
+
+Authority entry: [https://www.wikidata.org/wiki/Q1972285](https://www.wikidata.org/wiki/Q1972285)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.4.1.2T (Strong components)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/algorithm-7-4-1-2t/) | algorithm | exact match | (observed) | Wikidata Q1972285 rev 2569474036 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Tarjan's strongly connected components algorithm', description 'graph theory algorithm' |
+
+## Q2003238
+
+Authority entry: [https://www.wikidata.org/wiki/Q2003238](https://www.wikidata.org/wiki/Q2003238)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Strong component](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/strong-component/) | mathematical-object | exact match | (observed) | Wikidata Q2003238 rev 2541428628 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'strongly connected component', description 'subgraph of a directed graph containing paths in both directions between each pair of vertices' |
+
+## Q25439959
+
+Authority entry: [https://www.wikidata.org/wiki/Q25439959](https://www.wikidata.org/wiki/Q25439959)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Biconnected component (bicomponent)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/biconnected-component/) | mathematical-object | exact match | (provisional) | Wikidata Q25439959 rev 2476350979 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'biconnected component', description 'maximal biconnected subgraph'; Knuth gives no definition yet; the identification rests on the name |
+
+## Q2997928
+
+Authority entry: [https://www.wikidata.org/wiki/Q2997928](https://www.wikidata.org/wiki/Q2997928)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Connected component (of a graph)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/connected-component/) | mathematical-object | exact match | (observed) | Wikidata Q2997928 rev 2538172054 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'connected component of a graph', description 'maximal subgraph of a given node-link graph within which every two vertices may be connected by a path' |
+
+## Q332772
+
+Authority entry: [https://www.wikidata.org/wiki/Q332772](https://www.wikidata.org/wiki/Q332772)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Gray binary code](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/gray-binary-code/) | mathematical-object | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Gray_code; title and scope judgement |
+
+## Q4925248
+
+Authority entry: [https://www.wikidata.org/wiki/Q4925248](https://www.wikidata.org/wiki/Q4925248)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.1.2P (Plain changes)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/algorithm-7-2-1-2p/) | algorithm | close match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Steinhaus–Johnson–Trotter_algorithm; title and scope judgement |
+| [Plain changes](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/plain-changes/) | technique | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Steinhaus–Johnson–Trotter_algorithm; title and scope judgement |
+
+## Q536640
+
+Authority entry: [https://www.wikidata.org/wiki/Q536640](https://www.wikidata.org/wiki/Q536640)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Marriage theorem (Hall)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/halls-marriage-theorem/) | theorem | exact match | (observed) | Wikidata Q536640 rev 2396181860 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Hall's marriage theorem', description 'theorem that a finite bipartite graph has a perfect matching iff any subset of vertices from one group has a neighbourhood of equal or greater size' |
+
+## Q552367
+
+Authority entry: [https://www.wikidata.org/wiki/Q552367](https://www.wikidata.org/wiki/Q552367)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Augmenting paths](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/augmenting-path/) | technique | related | (observed) | Wikidata Q552367 rev 2454571347 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Berge's lemma', description 'theorem in graph theory'; Berge's lemma is the theorem that a matching is maximum iff it has no augmenting path; the item is the theorem, this record the technique |
+
+## Q65088751
+
+Authority entry: [https://www.wikidata.org/wiki/Q65088751](https://www.wikidata.org/wiki/Q65088751)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/bipartite-matching/) | problem | broader external class | (observed) | Wikidata Q65088751 rev 2461590346 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'maximum cardinality matching', description 'a graph theory problem'; the item is maximum cardinality matching in general graphs; Knuth's problem is its bipartite case |
+
+## Q6675889
+
+Authority entry: [https://www.wikidata.org/wiki/Q6675889](https://www.wikidata.org/wiki/Q6675889)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Loopless generation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/loopless-generation/) | technique | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Loopless_algorithm; title and scope judgement |
+
+## Q730933
+
+Authority entry: [https://www.wikidata.org/wiki/Q730933](https://www.wikidata.org/wiki/Q730933)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.5.1H (Maximum bipartite matching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/algorithm-7-5-1h/) | algorithm | related | (provisional) | Wikidata Q730933 rev 2569275136 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Dinic's algorithm', description 'algorithm for computing the maximal flow of a network'; pf14a:7.5.1 p.7 ([fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/sources/#src-fasc14a-ps-gz)): Dinitz's algorithm (with Even and Itai's improvements) essentially equivalent in the matching case; our mapping |
+
+## Q816319
+
+Authority entry: [https://www.wikidata.org/wiki/Q816319](https://www.wikidata.org/wiki/Q816319)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.4.1.2D (Depth-first search)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/algorithm-7-4-1-2d/) | algorithm | close match | (provisional) | Wikidata Q816319 rev 2576314042 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'depth-first search', description 'algorithm for traversing or searching tree or graph data structures'; the item is the technique; this is Knuth's formulation of it |
+| [Depth-first search](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/depth-first-search/) | technique | exact match | (observed) | Wikidata Q816319 rev 2576314042 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'depth-first search', description 'algorithm for traversing or searching tree or graph data structures' |
+
+## Q859174
+
+Authority entry: [https://www.wikidata.org/wiki/Q859174](https://www.wikidata.org/wiki/Q859174)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Cayley graph](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/cayley-graph/) | mathematical-object | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Cayley_graph; title and scope judgement |
+
+## Q907955
+
+Authority entry: [https://www.wikidata.org/wiki/Q907955](https://www.wikidata.org/wiki/Q907955)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.4.1.2Q (Quick digraph search)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/algorithm-7-4-1-2q/) | algorithm | broader external class | (provisional) | Wikidata Q907955 rev 2484891731 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'graph traversal', description 'checking and/or changing each vertex in a graph'; graph traversal is broader; our judgement |
+| [Digraph search (visiting every vertex and arc)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-17/concepts/graph-search/) | problem | close match | (observed) | Wikidata Q907955 rev 2484891731 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'graph traversal', description 'checking and/or changing each vertex in a graph'; checking each vertex; Knuth's task also visits every arc |
+
+No label is shown for a code unless the inventory records one from the authority's pinned file; none is pinned yet.
