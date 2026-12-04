@@ -11,4 +11,4 @@ question = "What mathematics do pre-fascicle 5b's 79 exercises on Section 7.2.2 
 draws_on = ["research/inventory/concepts-backtracking@907c51e7c2ae8fcfa43d4bb897a029ba346fcff6", "ontology-design--exercise-semantics"]
 checkpoint = "claude/exercise-content-7-2-2"
 base = "907c51e7c2ae8fcfa43d4bb897a029ba346fcff6"
-released = false
+released = true
