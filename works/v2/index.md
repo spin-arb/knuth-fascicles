@@ -32,7 +32,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v2/
 | [§4.3.2](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.2/) | title not recorded | unknown | – | 2 | unknown | (observed) |
 | [§4.3.3](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.3/) | title not recorded | unknown | 2 | 2 | unknown | (observed) |
 | [§4.4](https://spin-arb.github.io/knuth-fascicles/works/v2/4.4/) | title not recorded | unknown | 1 | – | unknown | (observed) |
-| [§4.5.2](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.2/) | title not recorded | unknown | 8 | 1 | unknown | (observed) |
+| [§4.5.2](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.2/) | title not recorded | unknown | 8 | 1 | unknown | (provisional) |
 | [§4.5.3](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.3/) | title not recorded | unknown | 1 | 5 | unknown | (observed) |
 | [§4.5.4](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.4/) | title not recorded | unknown | 9 | 3 | unknown | (observed) |
 | [§4.6.1](https://spin-arb.github.io/knuth-fascicles/works/v2/4.6.1/) | title not recorded | unknown | 6 | 2 | unknown | (observed) |
@@ -45,7 +45,9 @@ These records list the algorithms, programs and theorems that Knuth's *Index to 
 
 ## Concepts recorded here
 
+- [Binary gcd algorithm](https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/)
 - [Floating-point rounding and relative error](https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/)
+- [Greatest common divisor](https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/)
 - [Initialization and separation of lagged-generator streams](https://spin-arb.github.io/knuth-fascicles/concepts/lagged-generator-stream-separation/)
 - [Leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/)
 - [Multiple-precision division: one quotient digit](https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/)
@@ -75,11 +77,12 @@ No structured errata rows yet: Knuth's corrections to this work are not yet loca
 | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) | index | [Index to Algorithms and Theorems in Volume 2](https://www-cs-faculty.stanford.edu/~knuth/2-appc.ps.gz) |
 | [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) | program | [TestU01 historical copies of Knuth random generators (2002)](https://github.com/umontreal-simul/TestU01-2009/blob/57e98bf33880daedc930739c81e39b89a8d24dba/testu01/uknuth.c) |
 | [testu01-uknuth.tex](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-tex) | documentation | [TestU01 uknuth generator contracts](https://github.com/umontreal-simul/TestU01-2009/blob/57e98bf33880daedc930739c81e39b89a8d24dba/testu01/uknuth.tex) |
+| [apache-arithmetic-utils-509c72c](https://spin-arb.github.io/knuth-fascicles/sources/#src-apache-arithmetic-utils-509c72c) | source-code | [Apache Commons Numbers ArithmeticUtils (gcd methods explicitly cite TAOCP 4.5.2 Algorithm B)](https://github.com/apache/commons-numbers/blob/509c72c405c911039b77b5050636ad7784eb039d/commons-numbers-core/src/main/java/org/apache/commons/numbers/core/ArithmeticUtils.java) |
 
 ## Declared coverage
 
 - **Inventoried**: unknown (26 sections have item lists from the Appendix C index sheet: 188 items with pages; section count, titles and spans not established); section 3.6 additionally has 3 provisional operative generator concepts (23 content assertions) from pinned historical author-code copies, without book-page completeness
 - **Errata resolved**: 0% (no errata rows yet)
-- **State**: item lists plus 2 mathematical concepts (online statistics and rounding; primary errata with explicitly provisional derivations); 3 provisional operative generator concepts
+- **State**: item lists plus 2 mathematical concepts (online statistics and rounding; primary errata with explicitly provisional derivations); 3 provisional operative generator concepts; 4.5.2 has two provisional gcd concepts with 19 mathematical content assertions from exact-pinned Apache implementation and checked derivations; full-text section/exercise coverage remains unknown
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).

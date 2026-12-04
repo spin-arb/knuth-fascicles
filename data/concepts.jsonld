@@ -11554,6 +11554,153 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "binary-gcd-algorithm",
+   "skos:prefLabel": "Binary gcd algorithm",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Gcd computation by removing powers of two and subtracting odd operands. Apache Commons Numbers explicitly identifies its signed-word implementation as a modification of TAOCP section 4.5.2 Algorithm B; the details below describe that implementation and derived mathematics, not a transcription of Knuth.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "v2:4.5.2:alg-B"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q25",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv:68Q25 (Analysis of algorithms and problem complexity); classification judgement for the invariant and bit-cost analysis"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#contract-1",
+     "@type": "kf:Statement",
+     "kf:kind": "contract",
+     "kf:text": "For w=32 or 64 and signed w-bit inputs p,q, return gcd(|p|,|q|) as a nonnegative signed w-bit integer, including zero for (0,0); raise overflow if the mathematical answer is 2^(w-1).",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 39-64, 111-141; implementation statement, not a located reading of Knuth"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "For positive magnitudes x,y, extract s=min(v2(x),v2(y)) and remove all powers of two from each operand; v2(z) is the exponent of 2 dividing nonzero z. While the resulting odd operands differ, replace the larger by the odd part of their positive difference. At equality return 2^s times either operand. Handle zero inputs before computing v2.",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 66-110; implementation statement, not a located reading of Knuth"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#invariant-1",
+     "@type": "kf:Statement",
+     "kf:kind": "invariant",
+     "kf:text": "In the odd-operand loop, a,b are strictly negative odd integers and 2^s*gcd(-a,-b)=gcd(|p|,|q|). The exponent s is constant. The mathematical answer may be held as its negative even when its positive form is unrepresentable.",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 66-109; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Use a=-|p| and b=-|q|. For nonzero a,b, compute s=min(ctz(a),ctz(b)) and arithmetic-shift each by its own trailing-zero count. In two’s-complement representation ctz(-z)=v2(z) for z>0, including z=2^(w-1).",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 68-84; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#method-2",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "For unequal negative odd a,b, let d=a-b. Simultaneously replace (a,b) by (-|d|,max(a,b)), then divide a by its largest power-of-two factor using arithmetic right shift. This is the negative-magnitude representation of odd subtraction; it uses no general division or remainder.",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 85-101, 170-191; implementation statement, not a located reading of Knuth"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "The gcd identities preserve the invariant. Equality implies gcd(-a,-b)=-a; restoring 2^s therefore gives the original gcd. A zero difference is handled before any trailing-zero shift, so zero never enters the odd-operand loop.",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 85-109, 170-199; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#proof-2",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "For positive unequal odd magnitudes x>y, the replaced operand z=(x-y)/2^v2(x-y) satisfies 0<z<x/2. Thus the product of the two positive operands decreases by more than a factor of two per iteration and cannot decrease indefinitely.",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 85-101; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#cost-1",
+     "@type": "kf:Statement",
+     "kf:kind": "cost",
+     "kf:text": "For nonzero inputs with magnitudes of at most n bits (n>=1), there are fewer than 2n odd-subtraction iterations: the initial positive product is below 2^(2n), and each iteration more than halves it. With linear-time n-bit subtraction, comparison and shifts, this gives O(n^2) bit operations and O(n) bits of state; fixed-word instruction costs are a different model.",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 78-104; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Taking the positive absolute value first can overflow on -2^(w-1). Keeping all magnitudes negative avoids that problem. Two negative odd loop operands lie between -2^(w-1)+1 and -1, so their difference and its negation fit signed w-bit arithmetic.",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 68-71, 86-98; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#limitation-2",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Let L=2^(w-1). A nonnegative result is unrepresentable exactly for input pairs (-L,0),(0,-L),(-L,-L). The test concerns the final gcd, not merely the presence of an input equal to -L; gcd(-L,2^(w-2))=2^(w-2) is representable.",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 45-54, 105-109, 120-139, 187-191; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "For magnitudes 1764 and 868, s=2 gives odd pair (441,217). Successive unordered pairs may be (7,217),(105,7),(49,7),(21,7),(7,7), yielding 4*7=28.",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 78-104; arithmetic example independently calculated; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#limitation-3",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "The integer and long overloads use different equality tests: int tests a!=b at the loop head; long tests a-b==0 inside the loop. The source attributes this to benchmark behavior. It supplies no machine-independent speed ranking or constant-time security guarantee.",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 92, 166-181; implementation statement, not a located reading of Knuth"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c lines 39-64 and 78-104"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -17564,6 +17711,87 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf2a p.15 = v4f2 p.15 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): a Gray cycle is a Hamiltonian cycle, a Gray code only a Hamiltonian path"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "greatest-common-divisor",
+   "skos:prefLabel": "Greatest common divisor",
+   "kf:type": "mathematical-object",
+   "skos:scopeNote": "Nonnegative common-divisor measure underlying the gcd algorithm family. The documented programming convention extends gcd(0,0) to zero.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "v2:4.5.2"
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "For integers p,q not both zero, gcd(p,q) is the largest positive integer dividing both; signs do not matter. The programming extension is gcd(0,0)=0.",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 39-64; implementation statement, not a located reading of Knuth"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "gcd(p,0)=gcd(0,p)=gcd(p,p)=|p|. Coprime means gcd(p,q)=1.",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 51-59; implementation statement, not a located reading of Knuth"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "For positive x,y and nonnegative i,j with x,y odd, gcd(2^i*x,2^j*y)=2^min(i,j)*gcd(x,y). More generally, removing a factor 2 from one operand preserves gcd when the other operand is odd.",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 78-104; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "Every common divisor of odd x,y is odd. After extracting 2^min(i,j), any remaining power of 2 in just one operand cannot divide the odd operand; the common odd divisors remain unchanged.",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 78-104; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/#theorem-2",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "For integers x,y, gcd(x,y)=gcd(x-y,y)=gcd(x,y-x). For unequal positive odd x,y, gcd(x,y)=gcd(|x-y|/2^k,min(x,y)), where k is the exponent of 2 dividing |x-y|.",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 85-100; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/#proof-2",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "A divisor divides x and y exactly when it divides x-y and y. Their odd common divisors also divide the odd part of x-y; exchanging operands preserves the set of divisors.",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 85-100; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/#formula-2",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "For nonzero integers p,q, lcm(p,q)=|(p/gcd(p,q))*q|; if either input is zero the implementation returns zero. Divide before multiplying to reduce intermediate overflow, but the final nonnegative result may still be unrepresentable.",
+     "kf:at": "unknown",
+     "kf:standing": "provisional",
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 194-259; implementation statement, not a located reading of Knuth"
     }
    ]
   },

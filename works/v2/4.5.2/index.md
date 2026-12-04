@@ -11,17 +11,17 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.5.2. I
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
 - **Parent**: `unknown` (no unit record yet)
 - **Title note**: the index sheet names items, not sections
-- **Standing**: (observed)
-- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz)
+- **Standing**: (provisional)
+- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz); [apache-arithmetic-utils-509c72c](https://spin-arb.github.io/knuth-fascicles/sources/#src-apache-arithmetic-utils-509c72c)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. The binary-gcd identification and concept links are provisional secondary evidence from Apache Commons Numbers, whose gcd documentation explicitly cites section 4.5.2 Algorithm B. Its implementation details are not asserted to occur on Knuth page 338; those concept content locators remain unknown. All other index item locators retain their observed standing.
 
 ## Algorithms
 
 | Item | Label | Page | Steps | Standing | Evidence |
 |---|---|---|---|---|---|
 | [Algorithm A](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.2/#alg-A) | – | 337 | – | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
-| [Algorithm B](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.2/#alg-B) | – | 338 | – | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
+| [Algorithm B](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.2/#alg-B) | Binary gcd (secondary identification of Algorithm 4.5.2B) | 338 | – | (provisional) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (observed Algorithm B page); [apache-arithmetic-utils-509c72c](https://spin-arb.github.io/knuth-fascicles/sources/#src-apache-arithmetic-utils-509c72c) lines 39-41 and 113-116 (secondary name correspondence) |
 | [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.2/#alg-C) | – | 341 | – | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 | [Algorithm E](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.2/#alg-E) | – | 336 | – | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 | [Algorithm K](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.2/#alg-K) | – | 356 | – | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
@@ -41,5 +41,9 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | Item | Label | Page | Standing | Evidence |
 |---|---|---|---|---|
 | [Theorem D](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.2/#thm-D) | – | 342 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
+
+## Concepts
+
+- **Uses**: [Greatest common divisor](https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/), [Binary gcd algorithm](https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/)
 
 ← [§4.4](@works/v2/4.4/) · [v2 contents](@works/v2/#contents) · [§4.5.3](@works/v2/4.5.3/) →
