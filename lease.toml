@@ -11,4 +11,4 @@ question = "Inventory pre-fascicles 2a (7.2.1.1 Generating all n-tuples) and 2b 
 draws_on = ["research/inventory/v1f1-mmix-draft@c9289c8623bc626b6e19a03860aca585ac04cbbd", "fascicle-inventory--prefascicles-8b-9c-12a-14a@d3b03b65555aa78977203b0e3db09ee4884214c8", "research/inventory/initial-research-surface@c9289c8623bc626b6e19a03860aca585ac04cbbd"]
 checkpoint = "inventory/prefascicles-2a-2b"
 base = "c9289c8623bc626b6e19a03860aca585ac04cbbd"
-released = false
+released = true
