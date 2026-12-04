@@ -1,0 +1,2238 @@
+% CHANGES TO VOLUME 4B OF THE ART OF COMPUTER PROGRAMMING
+%
+% Copyright (C) 2022, 2023, 2024, 2025, 2026 by Donald E. Knuth
+% This file may be freely copied provided that no modifications are made.
+% All other rights are reserved.
+%
+% Three levels of changes to the books are distinguished here:
+%
+% "\bugonpage" introduces the correction of an error;
+% "\amendpage" introduces new material for future editions;
+% "\improvepage" introduces ameliorations of lesser importance.
+%
+% (Changes introduced by \improvepage do not appear in the hardcopy listing.)
+%
+% Also, "\planforpage" introduces some of the author's half-baked intentions.
+%
+
+% NOTE: TO PUT THE INDEX ON A SEPARATE PAGE, RUN THIS WITH THE COMMAND LINE
+%   tex "\let\indexeject+ \input err4b"
+
+\newif\ifall % \alltrue means show the trivial items too
+\relax % hook
+
+\def\vertical{|}
+\def\inref#1 #{\expandafter\def\csname\vertical#1\endcsname}
+\catcode`|=\active
+\let|\inref \input \jobname.ref
+\catcode`|=12
+
+\input taocpmac % use the format for TAOCP, with modifications below
+
+\def\becomes{\ifmmode\ \hbox\fi{\manfnt y}\ } % wiggly arrow indicates a change
+
+\def\bugonpage#1.#2 #3 (#4) {
+  \medbreak\defaultpointsize
+  \line{\kern-5pt\llap{\manfnt x}% print a black triangle in left margin
+   {\bf Page #2}\enspace #3
+   \leaders\hrule\hfill\ \eightrm\date#4.}
+  \nobreak\smallskip\iftrue\noindent}
+\def\amendpage#1.#2 #3 (#4) {
+  \medbreak\defaultpointsize
+  \line{\kern-5pt{\bf Page #2}\enspace #3
+   \leaders\hrule\hfill\ \eightrm\date#4.}
+  \nobreak\smallskip\iftrue\noindent}
+\def\improvepage#1.#2 #3 (#4) {\ifall
+  \medbreak\ninepoint
+  \line{\kern-6pt{\sl Page #2\enspace #3\/}
+   \leaders\hrule\hfill\ \eightrm\date#4.}
+  \nobreak\smallskip\noindent}
+\def\planforpage#1.#2 #3 (#4) {
+  \medbreak\defaultpointsize
+  \line{\kern-5pt{\bf Page #2}\enspace #3
+   \leaders\hbox to 5pt{\hss.\hss}\hfill\ \eightrm\date#4.}
+  \nobreak\smallskip\begingroup\let\endchange=\endgroup\sl\noindent}
+\let\endchange=\fi
+\def\nl{\par\noindent}
+\def\nlh{\par\noindent\hangit}
+\def\hangit{\hangindent2em}
+\def\cutpar{{\parfillskip=0pt\par}}
+
+\def\date#1.#2.#3.{% convert "yy.mm.dd." to "dd Mon 19yy"
+  #3
+  \ifcase#2\or Jan\or Feb\or Mar\or Apr\or May\or Jun\or
+               Jul\or Aug\or Sep\or Oct\or Nov\or Dec\fi
+  \ \ifnum #1<97 \hundred#1\else19#1\fi}
+\def\hundred{20} % the "century" for dates before '97
+
+\def\ex #1. [#2]{\ninepoint
+  \textindent{\bf#1.}[{\it#2\/}]\kern6pt}
+\def\EX #1. [#2]{\ninepoint
+  \textindent{\llap{\manfnt x}\bf#1.}[{\it#2\/}]\kern6pt}
+
+\def\foottext#1{\medskip
+        \hrule height\ruleht width5pc \kern-\ruleht \kern3pt \eightpoint
+        \smallskip\textindent{#1}}
+\def\volheadline#1{\line{\cleaders\hbox{\raise3pt\hbox{\manfnt\char'36}}\hfill
+       \titlefont\ #1\ \cleaders\hbox{\raise3pt\hbox{\manfnt\char'36}}\hfill}}
+\def\refin#1 {\let|\inref \input #1.ref \let|\crossref}
+
+\let\defaultpointsize=\tenpoint
+
+%%%%%%%%%%%%%% opening remarks %%%%%%%%%%%%%%%%%%%%%%%%
+
+\def\lhead{INTRODUCTION}
+\let\rhead=\lhead
+\titlepage
+\volheadline{THE ART OF COMPUTER PROGRAMMING}
+\bigskip
+\volheadline{ERRATA TO VOLUME 4B}
+\bigskip
+
+\noindent This document is a transcript of the notes that I have been making
+in my personal copy of {\sl The Art of Computer Programming}, Volume~4B
+since it was first printed in 2022.
+
+\ifall Four levels of updates\dash---``errors,'' ``amendments,'' ``plans,''
+   and ``improvements''\dash---appear, indicated by four
+\else Three levels of updates\dash---``errors,'' ``amendments,'' and
+   ``plans''\dash---appear, indicated by three \fi
+different typographic conventions:
+\begingroup\def\hundred{17}
+
+\bugonpage 0.666 line 1 (76.07.04)
+Technical or typographical errors (aka bugs) are the most critical items, so
+they are flagged with a `\thinspace{\manfnt x}\thinspace' preceding the page
+number. The date on which I first was told about the bug is shown; this is the
+effective date on which I paid the finder's fee. The necessary
+corrections are indicated in
+a straightforward way. If,~for example, the book says
+`$n$' where it should have said `$n+1$', the change is shown thus:
+\smallskip
+$n$ \becomes $n+1$
+\endchange
+
+\amendpage 0.666 line 2 (89.07.14)
+Amendments to the text appear in the same format as bugs, but without
+the~`\thinspace{\manfnt x}\thinspace'. These are things I wish I had known
+about or thought of when I wrote the original text, so I added them later.
+The date is the date I drafted the new text.
+\endchange
+
+\def\hundred{19}
+
+\planforpage 0.666 line 3 (17.11.20)
+Plans for the future represent a third kind of item. In such notes I~sketched
+my intentions about things that I wasn't ready to flesh out further when
+I~wrote them down. You can identify these items because they're written in
+slanted type, and preceded by a bunch of dots
+`\hbox to 6em{\leaders\hbox to 5pt{\hss.\hss}\hfill}' leading to the date on
+which I recorded the plan in my files.
+\endchange
+
+\improvepage 0.666 line 4 (38.01.10)
+The fourth and final category\dash---indicated by page and line number in
+smaller, slanted type\dash---consists of minor corrections or improvements
+that most readers don't want to know about, because they are so trivial.
+You wouldn't even
+be seeing these items if you hadn't specifically chosen to print the complete
+errata list in all its gory details.
+Are you sure you wanted to do that?
+\endchange
+
+\endgroup
+\ifall\else\medskip\ninepoint
+My personal file of updates also includes a fourth category of items, not
+shown in this list. They are miscellaneous minor corrections or improvements
+that most readers don't want to know about, because they are so trivial.
+If you really want to see all of the gory details,
+you can download the full list from Internet webpage
+$$\.{http://www-cs-faculty.stanford.edu/\char`\~knuth/taocp.html}$$
+by selecting the ``long form'' of the errata.
+\fi
+
+\medskip
+\tenpoint
+
+\beginconstruction
+The ultimate, glorious, future editions of {\sl The Art of Computer
+Programming\/} are works in progress.
+Please let me know of any improvements that you think I ought to make.
+Send your comments either by snail mail to D.~E. Knuth, Computer
+Science, CoDa Building room W208, 489 Jane Stanford Way,
+Stanford University, Stanford CA~94305-5008 USA,
+or by email to
+{\tt taocp{\char`\@}cs.stanford.edu}. (Use email for book suggestions
+only, please\dash---all
+other correspondence is returned unread to the sender, or discarded,
+because I have no time to
+read ordinary email.) Although I'm working full time on
+Volume~4C these days, I~will try to reply to all such messages
+within a year of receipt. Current news is posted on
+$$\.{http://www-cs-faculty.stanford.edu/\char`~knuth/taocp.html}$$
+and updated regularly.
+\par\endconstruction
+\rightline{\dash---Don Knuth, July 2022}
+
+\bigskip
+\bigskip
+{\quoteformat
+Next to the promulgation of new truth,
+the best thing, I conceive, that a man can do,
+is the recantation of published error.
+\author JOSEPH LISTER (1878)
+% Trans. Pathol. Soc. Lond. 29 (1878), 425--467;
+% I saw it in Notes&Records 67(2013)228 in note 23 by R Richardson
+
+\bigskip\bigskip
+\vfill\eject
+}
+
+\def\today{\number\day\space\ifcase\month\or
+  January\or February\or March\or April\or May\or June\or
+  July\or August\or September\or October\or November\or December\fi
+  \space\number\year}
+
+%%%%%%%%%%%%%%% CHANGES FOR VOLUME 4B %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\def\lhead{CHANGES TO VOLUME 4B: COMBINATORIAL ALGORITHMS, PART 2}
+\let\rhead=\lhead
+\titlepage
+\volheadline{COMBINATORIAL ALGORITHMS, PART 2}
+\bigskip
+\rightline{Copyright \copyright\ 2022, 2023, 2024, 2025, 2026
+  Addison\with Wesley}
+\rightline{Last updated \today}
+\bigskip
+\rightline{\sl Most of these corrections have already been made in
+                  recent printings.}
+\smallskip
+\let\defaultpointsize=\tenpoint
+\def\bland{@\land@} % \land as wide as \xor
+\def\blor{@\lor@}
+\def\nbool#1{\mathbin{\mkern1.5mu\overline{\mkern-1.5mu#1\mkern-1.5mu}\mkern1.5mu}}
+\def\nimp{\?\nbool\supset\?}
+
+\bugonpage 4b.ix lines 10 and 11 (23.01.06)
+Mar-ijn \becomes Ma-rijn
+\endchange
+
+\improvepage 4b.x line $-3$ (23.11.24)
+For example, $\nu@10=2$, $\lambda@10=3$, $\rho@10=1$. \becomes\nl
+For example, $\nu@18=2$, $\lambda@18=4$, $\rho@18=1$.
+\endchange
+
+\improvepage 4b.xiv running head (23.04.09)
+[delete this page number and running head; put `xiv' at bottom, centered]
+\endchange
+
+\bugonpage 4b.xiv in the quote by Digges (24.04.27)
+{\eightss
+aduice \becomes aduise\nl
+thorow; \becomes thorow,}
+\endchange
+
+\amendpage 4b.xv replacement for lines 11--13 (22.11.26)
+\ninepoint\smallskip
+\def\0 #1 |#2|{\line{{#1}\leaders\hbox to
+1em{\hfil.\hfil}\hfil\hbox to 5.7em{\hfil#2}}}%
+\def\1 #1 #2 |#3|{\line{\hbox to 2.25em{#1\hfil}{#2}\leaders\hbox to
+1em{\hfil.\hfil}\hfil\hbox to 5.7em{\hfil#3}}}%
+\def\2 #1 #2 |#3|{\line{\hskip2.25em \hbox to
+2.95em{#1\hfil}{#2}\leaders \hbox to 1em{\hfil.\hfil}\hfil\hbox to 5.7em{\hfil#3}}}%
+\0 {\tenssbx Chapter 7\dash---Combinatorial Searching} |[4A.1\rlap]|
+\smallskip
+\1 7.2. Generating All Possibilities |[4A.281\rlap]|
+\2 7.2.1. Generating Basic Combinatorial Patterns |[4A.281\rlap]|
+\endchange
+
+\amendpage 4b.2 in {\eq(9)} (22.12.25)
+$(\E XY)$ \becomes $\E(XY)$
+\endchange
+
+\bugonpage 4b.4 line 11 (26.03.13)
+707--716 \becomes 707--714
+\endchange
+
+\amendpage 4b.21 append a new sentence to exercise 102 (26.04.04)
+(Here `a.s.'\ and `q.s.'\ refer to an implicit parameter $n$.)
+\endchange
+
+\bugonpage 4b.21 line 17 of exercise 103 (25.01.02)
+\ninepoint $X\gets{}$random bit \becomes $X_n\gets{}$random bit
+\endchange
+
+\bugonpage 4b.25 line 9 of exercise 124 (25.07.15)
+\ninepoint $\bigl\vert E(f)-E_n(f)\bigr\vert$ \becomes
+$\E\,\bigl\vert E_n(f)-E(f)\bigr\vert$
+\endchange
+
+\amendpage 4b.27 lines 3 and 4 of exercise 135 (22.12.05)
+\ninepoint
+either ($p_k<l$ and $p_{k+1}>l$ and $q_l>k$ and $q_{l+1}<k$) or
+       ($q_k<l$ and $q_{k+1}>l$ and $p_l>k$ and $p_{l+1}<k$). \becomes
+either ($q_k<l$ and $p_l>k$ and $p_{l+1}<k$ and $q_{k+1}>l$) or
+($q_{k+1}<l$ and $p_l<k$ and $p_{l+1}>k$ and $q_k>l$).
+\endchange
+
+\bugonpage 4b.33 in {\eq(5)} (25.01.10)
+holds$\}$ \becomes holds$\bigr\}$
+\endchange
+
+\improvepage 4b.33 in step W4 (22.11.27)
+[Append `(Otherwise stop.)', to match steps B5 and B5*.]
+\endchange
+
+\amendpage 4b.34 line 19 (24.11.18)
+found in 2016 \becomes found at T. U. Dresden in 2016
+\endchange
+
+\bugonpage 4b.37 line 17 (23.02.15)
+to run though \becomes to run through
+\endchange
+
+\bugonpage 4b.42 in the caption to Table 1 (22.11.27)
+\ninepoint \.{0000} \becomes \.{000}\nl
+\.{150f} \becomes \.{15f}\nl
+\.{MEM[40d]} \becomes \.{MEM[4d]}
+\endchange
+
+\bugonpage 4b.43 line 2 after Table 2 (22.11.27)
+\.{200} through \.{204} \becomes \.{20} through \.{24}
+\endchange
+
+\amendpage 4b.49 first line of step E5 (24.01.28)
+If $d=0$, terminate.
+Otherwise set $D\gets D\cdot d$ and $X_{@l}\gets y_I$, \becomes\nl
+Set $D\gets D\cdot d$, and terminate if $d=0$.
+Otherwise set $X_{@l}\gets y_I$,
+\endchange
+
+\amendpage 4b.49 replacement for the final six lines (24.01.28)
+\noindent know roughly how many there are;
+Algorithm E will tell us the approximate number.
+Indeed, the expected final value of~$D$ is exactly the
+total number of solutions, because every solution $X_1\ldots
+X_{@l}$ constructed by the algorithm is obtained with probability $1/D$,
+in a case where $D>0$.
+Note that there may be another criterion for successful termination
+in step~E2, even though $l$~might still be $\le n$.
+\endchange
+
+\bugonpage 4b.50 line $-2$ before the footnote (23.11.11)
+they defend \becomes they defined
+\endchange
+
+\amendpage 4b.55 new rating for exercise 15 (23.06.14)
+\ninepoint [{\it\HM42\/}] \becomes [{\it\HM44\/}]
+\endchange
+
+\bugonpage 4b.58 exercises 41 and 42 (22.11.27)
+\ninepoint
+\.{MEM[40d]} \becomes \.{MEM[4d]}\nl
+\.{MEM[904]} \becomes \.{MEM[94]}\nl
+\.{MEM[a0d]} \becomes \.{MEM[ad]}
+\endchange
+
+\amendpage 4b.59 new rating for exercise 58 (25.02.17)
+\ninepoint \hbox to\parindent{\bf58.\hfil}[{\it27\/}] \becomes
+\enspace{\manfnt x}\hskip3pt\hbox to\parindent{\bf58.\hfil}[{\it30\/}]
+\endchange
+
+\improvepage 4b.68 line 2 after Table 1 (22.12.16)
+to cover a given item~$i$: \becomes
+to cover the item whose number is~$i$:
+\endchange
+
+\amendpage 4b.69 line 2 of Algorithm X (24.11.17)
+described. \becomes
+described, together with global variables $N$, $Z$, $i$, $j$, $l$, and~$p$.
+\endchange
+
+\bugonpage 4b.88 line $-10$ (24.12.06)
+the color of any other option \becomes
+its color in any other option
+\endchange
+
+\improvepage 4b.90 near the top (22.09.30)
+line 2: like cover$(i)$ \becomes like cover$(i)$ in \eq(12)\nl
+line 3: like hide$(p)$ \becomes like hide$(p)$ in \eq(13)
+\endchange
+
+\bugonpage 4b.91 line $-6$ (22.12.17)
+only 5.2 G$\mu$ \becomes only 4.5 G$\mu$
+\endchange
+
+\amendpage 4b.95 the line after {\eq(66)} (26.01.10)
+to find them \becomes
+to find them, and to show that seven distinct letters is impossible,
+\endchange
+
+\bugonpage 4b.102 in {\eq(86)} (23.01.19)
+$60741+$ \becomes $60742-$
+\endchange
+
+\amendpage 4b.102 four lines after {\eq(86)} (23.08.03)
+average length $n$ \becomes average length $n/2$
+\endchange
+
+\bugonpage 4b.109 in {\eq(103)} (25.01.02)
+hide$''(i)$ \becomes hide$''(p)$
+\endchange
+
+\bugonpage 4b.109 in {\eq(105)} (25.01.02)
+unhide$(i)$ \becomes unhide$(p)$
+\endchange
+
+\bugonpage 4b.110 in step P3 (26.03.11)
+If $i=N$ \becomes If $i>N$
+\endchange
+
+\bugonpage 4b.110 line 1 of step P5 (23.01.02)
+of its option, go \becomes
+of its option, or if $\.{COLOR($x$)}\ne0$, go
+\endchange
+
+\bugonpage 4b.111 line 11 (22.12.14)
+30,286,432 solutions \becomes 30,258,432 solutions
+\endchange
+
+\improvepage 4b.112 the line before {\eq(108)} (23.07.03)
+remarkable pairing \becomes remarkable Langford pairing
+\endchange
+
+\improvepage 4b.126 in exercise 20 (26.04.03)
+\em Hint: \becomes
+(Option $\alpha_j$ should be compatible with option $\beta_k$ if
+and only if $0\le j\le k<m$.) \em Hint:
+\endchange
+
+\amendpage 4b.127 line 1 of exercise 33 (25.10.12)
+\ninepoint construct \becomes efficiently construct
+\endchange
+
+\improvepage 4b.135 lines 8 and 9 of exercise 103 (23.01.03)
+\ninepoint twelve-tone row \becomes {\it twelve-tone row}
+\endchange
+
+\amendpage 4b.135 in exercise 104 (25.09.15)
+\ninepoint line 2: whenever $k$ is not a multiple of~$p$ \becomes\nl
+line 3: (if $x_n$ is blank) \becomes
+(where $x_n$ is considered to be blank)
+\endchange
+
+\amendpage 4b.136 append a sentence to exercise 111 (23.03.30)
+\ninepoint (Crossword puzzle diagrams
+are black-and-white grids such as those in exercise 1.3.2--23.)
+\endchange
+
+\bugonpage 4b.138 line 8 of exercise 121 (23.01.07)
+\ninepoint (2, 3, 3, 57) \becomes (2, 2, 3, 57)
+\endchange
+
+\improvepage 4b.142 line 7 (23.02.13)
+\ninepoint the boundary of \becomes the boundary path of
+\endchange
+
+\improvepage 4b.145 line 3 of exercise 162 (23.11.04)
+eight of the possible \becomes eight of the ten possible
+\endchange
+
+\bugonpage 4b.145 line 4 of exercise 165 (25.01.02)
+Would it better \becomes Would it be better
+\endchange
+
+\amendpage 4b.145 new rating for exercise 171 (25.01.02)
+\EX171. [35]
+\endchange
+
+\amendpage 4b.145 and 146 in exercise 172 (23.01.03)
+\ninepoint [change `snake-in-the-box' to simply `snake', in five places]
+\endchange
+
+\amendpage 4b.146 new rating for exercise 175 (24.03.27)
+\ninepoint [{\it M21\/}] \becomes [{\it M22\/}]
+\endchange
+
+\bugonpage 4b.146 lines 2 and 4 of exercise 175 (24.03.27)
+\ninepoint $a_i$ \becomes $r_i$
+\endchange
+
+\bugonpage 4b.147 replacement for lines 3 and 4 of exercise 180 (26.02.15)
+\ninepoint\noindent
+$$\hbox{$o_p={}$`$i_1$ \dots~$i_p\!$', for $1\le p\le t'$;} \qquad
+  \hbox{$o_{@t'+q}={}$` \dots~$i_{t'}$ \dots', for $1\le q<t$.}$$
+Furthermore, $i_r\in o_{@t'+q}$ if and only if $1\le q<t+r-t'$,
+for $1\le r\le t'$.
+\endchange
+
+\amendpage 4b.159 new rating for exercise 300 (23.10.27)
+\ninepoint [{\it 23\/}] \becomes [{\it 24\/}]
+\endchange
+
+\bugonpage 4b.160 lines 2 and 3 of exercise {303(a)} (24.06.11)
+\ninepoint The area of each \dots\ corresponding tree. \becomes
+\endchange
+
+\amendpage 4b.160 new rating for exercise 305 (23.02.03)
+\ninepoint [{\it 25\/}] \becomes [{\it 28\/}]
+\endchange
+
+\amendpage 4b.161 new rating for exercise 306 (23.02.04)
+\ninepoint [{\it 30\/}] \becomes [{\it 32\/}]
+\endchange
+
+\amendpage 4b.161 in exercise 306 (23.01.03)
+\ninepoint [change `snake-in-the-box' to simply `snake', in two places]
+\endchange
+
+\improvepage 4b.166 line $-2$ of exercise 334 (25.06.04)
+\ninepoint non-isometric \becomes skew
+\endchange
+
+\amendpage 4b.172 new first paragraph for exercise 372{(b)} (22.12.06)
+\begingroup\advance\parindent by 4pt\advance\thickmuskip-1mu
+\ninepoint\item{b)} A {\it twintree\/} is a data structure whose nodes~$x$
+have four pointer fields, \.{L0($x$)}, \.{R0($x$)},
+\.{L1($x$)}, \.{R1($x$)}. It defines
+two binary trees $T_0$ and $T_1$ on the nodes, where
+$T_\theta$ is rooted at \.{ROOT$\theta$} and has child links
+$(\.{L$\theta$},\.{R$\theta$})$.
+These two trees satisfy inorder$(T_0)={\rm inorder}(T_1)=
+x_1\ldots x_n$;
+$\.{L0($x_k$)}=\Lambda$ $\iff$ $\.{L1($x_k$)}\ne\Lambda$,
+for $1<k\le n$;
+$\.{R0($x_k$)}=\Lambda$ $\iff$ $\.{R1($x_k$)}\ne\Lambda$,
+for $1\le k<n$.
+\par\endgroup
+\endchange
+
+\amendpage 4b.172 last line of exercise 372 (22.11.30)
+\ninepoint twin tree \becomes twintree
+\endchange
+
+\bugonpage 4b.175 in exercise 398 (23.04.07)
+\ninepoint entries in each of \becomes entries in some or all of\nl
+simply states its contents, without any operation; hence its solution
+is a no-brainer. \becomes without any operation, is a no-brainer, unless no
+clue has been specified for it.
+\endchange
+
+\amendpage 4b.176 in exercise 399 (23.04.07)
+\ninepoint [{\it22\/}] \becomes [{\it23}]\quad and\quad
+Algorithm C \becomes Algorithm X
+\endchange
+
+\improvepage 4b.177 in exercise 408 (23.02.06)
+\ninepoint only five clues \becomes at most five clues
+\endchange
+
+\amendpage 4b.178 in exercise 417 (24.01.01)
+such square puzzles \becomes such triples of square puzzles
+\endchange
+
+\amendpage 4b.181 line 3 (23.07.05)
+\ninepoint \em Hint: Use bitmaps. \becomes
+\em Hint: Work bitwise.
+\endchange
+
+\amendpage 4b.187 line $-8$ (23.06.19)
+deals only with clauses whose \becomes
+deals only with ``$k$-clauses,'' whose
+\endchange
+
+\improvepage 4b.192 top line (25.09.16)
+works well when \becomes works well even when
+\endchange
+
+\amendpage 4b.192 in {\eq(20)} (25.09.16)
+$1\le i@{+}@j\le t_k{+}1$ \becomes
+$1\le i@{+}@j\le   r{+}1$
+\endchange
+
+%\bugonpage 4b.192 second line after {\eq(21)} (23.11.11)
+%and $b^k_{r+1}$ \becomes and $b^k_{t_k+1}$
+%\endchange
+
+\bugonpage 4b.193 line $-12$ (26.03.13)
+{\bf34} (1964) \becomes
+{\bf34} (1965)
+\endchange
+
+\amendpage 4b.214 lines 26 and 27 (25.09.16)
+we can find another nonfalse literal \dots\ a clause of size~1. \becomes
+we can try to find another nonfalse literal to swap
+into its place.
+\endchange
+
+\amendpage 4b.214 bottom line (25.02.23)
+Moreover, our new \becomes
+Variable~$W_{l}$, if nonzero, will point to the
+first clause that watches literal~$l$.
+Our new
+\endchange
+
+\amendpage 4b.215 line $-7$ (25.09.16)
+unit clauses \becomes unit clauses, the clauses of size 1
+\endchange
+
+\improvepage 4b.247 lines $-19$, $-18$, $-17$ (25.09.16)
+$c$ \becomes $c'$ \qquad(in three places)
+\endchange
+
+\bugonpage 4b.252 bottom line (26.03.17)
+$R_{l'}\gets c$ \becomes $R_{\bar l'}\gets c$
+\endchange
+
+\improvepage 4b.266 in the statement of Theorem J (23.07.02)
+\def\calR{{\cal R}}%
+$(p,\ldots,p)\in\calR(G)$ \becomes{\sl
+the probability vector $(p,\ldots,p)$ is in $\calR(G)$}
+\endchange
+
+\improvepage 4b.280 line 19 (25.11.15)
+If every literal in $C$ except $\bar x$ appears \becomes
+If $C$ contains $\bar x$ and if every other literal in~$C$ appears
+\endchange
+
+\amendpage 4b.281 line 7 (23.06.19)
+is certifiable \becomes is certifiable (see \eq(119))
+\endchange
+
+\improvepage 4b.283 near the top middle (25.09.16)
+line 10: three distinct ways \becomes
+         three distinct ways (a, b, c)\nl
+line 13: (a) \becomes (i)\nl
+line 14: (b) \becomes (ii)\nl
+line 15: (c) \becomes (iii)\nl
+line 17: (d) \becomes (iv)
+\endchange
+
+\amendpage 4b.286 line 7 after {\eq(172)} (23.06.19)
+12-clause \becomes twelve-clause
+\endchange
+
+\bugonpage 4b.291 in Table 5, entry for {$Z(13,22)$} (26.03.17)
+\ninepoint 80 \becomes 70
+\endchange
+
+\bugonpage 4b.297 line 16 (26.03.13)
+{\bf5} (1998) \becomes
+{\bf5} (1996)
+\endchange
+
+\improvepage 4b.313 line $-18$ (23.02.28)
+$\buildrel.\over{..}$ \becomes
+$\buildrel{\hbox{\teni:}}\over{..}$
+\qquad[the top dot should be heavier, to match the bottom dots]
+\endchange
+
+\amendpage 4b.317 replacement for exercise 5 (23.05.18)
+\ninepoint
+\ex5. [\HM47] Determine the asymptotic behavior of $W(3,k)$ as $k\to\infty$.
+\endchange
+
+\improvepage 4b.320 the title of exercise 44 (24.11.16)
+\ninepoint (Maximum ones.) \becomes ({\it Maximum ones}.)
+\endchange
+
+\amendpage 4b.322 rewording of exercise 68 (26.02.26)
+\ninepoint\textindent{\bf68.}[{\it39\/}]\kern6pt
+Find a maximum-length mobile Life path on the chessboard
+in which 6 to 10 cells are always alive.
+\endchange
+
+\amendpage 4b.339 new rating for exercise 264 (26.03.26)
+\ninepoint [{\it 21\/}] \becomes [{\it 24\/}]
+\endchange
+
+\amendpage 4b.344 new rating for exercise 318 (24.02.02)
+\ninepoint [{\it\HM27\/}] \becomes [{\it\HM33\/}]
+\endchange
+
+\amendpage 4b.350 line 3 of exercise {363(g)} (24.02.10)
+strict Horn clauses \becomes definite Horn clauses
+\endchange
+
+\amendpage 4b.357 new rating for exercise 415 (25.09.16)
+\ninepoint [{\it M22\/}] \becomes [{\it M27\/}]
+\endchange
+
+\bugonpage 4b.364 line 8 of exercise 486 (23.07.29)
+Ten captures \becomes Eleven captures
+\endchange
+
+% ANSWERS BEGIN ON PAGE 370
+\let\defaultpointsize=\ninepoint % get ready for answer pages
+
+\amendpage 4b.370 new answer for Notes on the Exercises (23.11.24)
+\ans2. They help teach you how to ask good questions.
+\endchange
+
+\amendpage 4b.370 last line of MPR answer 1 (23.06.28)
+{\bf125} (2018), 387--399 \becomes
+{\bf125} (2018), 387--399;
+M.~Purcell, {\sl AMM\/ \bf130} (2023), 421--436
+\endchange
+
+\bugonpage 4b.372 last line of answer 18 (26.03.13)
+353--356 \becomes
+353--357
+\endchange
+
+\bugonpage 4b.378 line 3 of answer 51 (26.04.06)
+$\bar x_1\bar x_4+\bar x_2\bar x_4+\bar x_3\bar x_4+
+\bar x_2\bar x_5+\bar x_3\bar x_5$ \becomes
+$\bar x_1\bar x_4\lor\bar x_2\bar x_4\lor\bar x_3\bar x_4\lor
+\bar x_2\bar x_5\lor\bar x_3\bar x_5$
+\endchange
+
+\bugonpage 4b.385 line 2 of answer 100 (23.06.19)
+0). \becomes 0).)
+\endchange
+
+\bugonpage 4b.385 in answer 104 (26.03.03)
+line 1: $(q^2,2pq,p^2)$ \becomes $(q^2,pq,p^2)/(1-pq)$\nl
+line 2: $(p^2+pq^2,0,q^2+qp^2)$ \becomes $(q^2(1+p),0,p^2(1+q))/(1-pq)$
+\endchange
+
+\bugonpage 4b.394 last line of answer 133 (22.11.10)
+143--145 \becomes 145--147
+\endchange
+
+\bugonpage 4b.394 in answer 135 (22.11.10)
+line 19: the interesting recurrence \becomes
+an interesting recurrence for nonnegative $i$, $j$, $k$, $n$:\nl
+line 20: $B_1(i,j,k)$ \becomes $B_0(i,j,k)$\nl
+line 21: the solution \becomes the solution for $i+j\le n$
+\endchange
+
+\bugonpage 4b.395 line $-2$ of answer 135 (22.11.10)
+$b_1=1$ \becomes $b_0=1$
+\endchange
+
+\bugonpage 4b.396 line 2 of answer 140{(e)} (23.01.20)
+($**$) ($\epsilon$ \becomes ($**$) $\epsilon$
+\endchange
+
+\bugonpage 4b.397 line 3 (24.11.26)
+their Theorem 10 \becomes their Theorem 11
+\endchange
+
+\bugonpage 4b.397 line 2 of answer 144{(d)} (23.01.21)
+$X_1^+\cdots+X_n^+$ \becomes $X_1^++\cdots+X_n^+$
+\endchange
+
+\bugonpage 4b.398 last line of answer 10 (26.01.21)
+$a_l-a_{l-1}$ \becomes $a_{l+1}-a_l$
+\endchange
+
+\amendpage 4b.399 third line of answer 15 (25.07.04)
+[\arXiv:2107.13460 [math.CO] (2021), 51~pages] \becomes
+[{\sl Advances in Math.\ \bf427} (2023), 109127:1--83]
+\endchange
+
+\amendpage 4b.399 last line of answer 15 (23.05.09)
+[\arXiv:2112.03336 [math.CO] (2021), 14~pages]. \becomes
+[{\sl Optimization Letters\/ \bf17} (2023), 1229--1240].
+\endchange
+
+\amendpage 4b.406 append new line to answer 48 (23.02.18)
+See {\sl Journal of Automated Reasoning\/ \bf67} (2023), 12:1--12:10.
+\endchange
+
+\bugonpage 4b.407 in answer 58 (25.02.14)
+line 3: every path \becomes every shortest path\nl
+lines 12--13: Otherwise make $w$ \dots~if $u\ne\Lambda$. \becomes
+ Otherwise make $w$ a resource (see below), and
+set $u\gets\.{LINK($u$)}$; return to~$(*)$ if $u\ne\Lambda$,
+otherwise append \.S to \.R (see below) and set $d\gets d+1$.
+\endchange
+
+\amendpage 4b.408 replacement for line 10 (25.02.14)
+$\.{LINK($w$)}\gets\.S$,
+and $\.S\gets w$. (It works, although \.S does double duty!)
+\endchange
+
+\bugonpage 4b.410 line 10 (23.02.18)
+pages 28 \becomes page 28
+\endchange
+
+\amendpage 4b.411 replacement for answer 69 (23.03.14)
+\ans69. (The main point is that the 33rd digit of $\pi$ is zero.)
+On 14 March 2023,
+Germ\'an Gonz\'alez-Morris rose to this challenge by
+promulgating the puzzle shown here, which actually exhibits
+35 of the requested digits(!).
+(The answer can be found in Appendix E.)\hfil\break
+\indent Is it possible that there might also be a puzzle
+of this kind whose empty boxes are symmetrically located
+about the center, as they are in exercise 68?
+\hangindent-2.68in\hangafter0
+{\parfillskip=0pt\hfil
+ \rlap{\def\epsfsize#1#2{.54#1}\hskip6em\smash{\raise0pt\vbox{
+     \epsfbox{\figdir/v4b.3344}}}}\tighten\par}
+\endchange
+
+\bugonpage 4b.419 last line of answer 20 (26.01.05)
+$y_{j\band-2^{\lfloor\lg(j-k)\rfloor}}$ \becomes
+$y_{j\band-2^{\lfloor\lg(j\band{\sim}k)\rfloor}}$
+\endchange
+
+\bugonpage 4b.420 line 14 of answer 23 (24.11.16)
+(ratio $\approx3.68$) \becomes
+(ratio $\approx3.58$)
+\endchange
+
+\bugonpage 4b.421 in answer 30 (23.03.22)
+construction, but change `$C{\setminus}C_j$' to `$C$' if
+$T_j$ is a solution node. \becomes
+construction; but if $T$ is just a root node
+marked as a solution, let there be no rows and no columns.
+\endchange
+
+\amendpage 4b.422 replacement for answer 33 (25.12.20)
+\ans33. (Solution by N. {Posting}.) Add a new row at the bottom of $A$,
+all $1$s. This $(m+1)\times n$ matrix $A'$
+has one solution that chooses only the last row.
+All other solutions choose rows that solve~$A$.
+(Another construction, which adds a new column,
+can be used if the all-$1$s row is already present.)
+\endchange
+
+\bugonpage 4b.422 line 4 of answer 34 (25.01.02)
+$011\alpha_k$ if $k>t/2$ \becomes $001\alpha_k$ if $k>t/2$
+\endchange
+
+\amendpage 4b.431 and 432, replacement for answer 73 (23.08.10)
+\ans73. \def\\{\mkern.25mu/\mkern.25mu}From
+$06151146\\66611014\\56132144\\55326224\\53632022\\34300525\\33040054$
+we get 807,752 solutions, which is the current record. This array, found in
+2023 by Germ\'an Gonz\'alez-Morris based on previous work by Michael Keller,
+has the surprising property that {\it every\/}
+candidate placement occurs in at least 35,082 solutions!
+\endchange
+
+\amendpage 4b.432 append to answer 75 (24.02.13)
+``Gropes'' of a completely different kind were introduced into the theory of
+topological manifolds by J.~W. Cannon, {\sl Bull.\ Amer.\ Math.\
+Soc.\ \bf84} (1978), 832--866.
+\endchange
+
+\bugonpage 4b.438 in answer 98 (25.01.02)
+following options \dots\ That problem \becomes
+following $6m$ options:
+(i)~`$i1\ i2$',
+    `$i2\ i3$',
+    `$i3\ i1$';
+(ii)~`$ij\ x_k{:}\.1$' if $l_{ij}=x_k$,
+     `$ij\ x_k{:}\.0$' if $l_{ij}=\bar x_k$.
+That problem
+\endchange
+
+\amendpage 4b.440 line 1 (25.07.03)
+See Richard Stong in {\sl AMM}, to appear. \becomes
+See N. Hodges et al.\ in {\sl AMM \bf132} (2025), 94--96.
+\endchange
+
+\amendpage 4b.442 line 2 (22.12.19)
+found in 20 G$\mu$ \becomes
+found in 23 G$\mu$
+\endchange
+
+\bugonpage 4b.443 last line of answer 111 (23.11.04)
+591~G$\mu$ \becomes 550~G$\mu$
+\endchange
+
+\bugonpage 4b.443 first line of answer {112(c)} (23.04.08)
+140 ways \becomes 416 ways
+\endchange
+
+\bugonpage 4b.443 in the rightmost Torto of answer {112(c)} (23.04.08)
+\.{ETV} \becomes \.{YTE}
+\endchange
+
+\amendpage 4b.444 line 4 (23.01.07)
+225 G$\mu$  \becomes 202 G$\mu$
+\endchange
+
+\bugonpage 4b.444 line 5 (23.01.07)
+$\{\.C,\.E,\.T,\.R,\.U,\.Y\}$ \becomes
+$\{\.C,\.E,\.I,\.R,\.U,\.Y\}$
+\endchange
+
+\amendpage 4b.444 replacement for answer 114 (23.01.02)
+\ans114. (Solution improved by P. Weigel.)
+Besides the primary items $p_{ij}$, $r_{ik}$, $c_{jk}$, $b_{xk}$
+of~\eq(30), introduce $u_k$ and $v_l$ to define a permutation. Also introduce
+secondary items $\pi_k$ to record the permutation and $ij$ to record the
+value at cell $(i,j)$. The permutation is defined by 81 options
+`$u_k$ $v_l$ $\pi_k{:}l$' for $1\le k,l\le 9$. And there are $9^4=6561$
+other options, one for each cell $(i,j)$ of the board and each pair $(k,l)$
+of values before and after $\alpha$ is applied. If $(ij)\alpha=i'\?\?j'$,
+let $x'=3\lfloor i'\!/3\rfloor+\lfloor j'\!/3\rfloor$. Then option
+$(i,j,k,l)$ is normally `$p_{i'j'}$ $r_{i'l}$ $c_{j'l}$ $b_{x'l}$
+$ij{:}k$ $i'\?\?j'\?{:}l$ $\pi_k{:}l$'. However,
+if $i'=i$ and $j'=j$, that option is shortened to
+`$p_{ij}$ $r_{ik}$ $c_{jk}$ $b_{xk}$ $ij{:}k$ $\pi_k{:}k$', and
+omitted when $k\ne l$.
+The options $(i,j,k,l)$ are also omitted when $i=0$ and $k\ne j+1$,
+or $i'=0$ and $l\ne j'+1$, or $i>0$ and $k=j+1$, or $i'>0$ and $l=j'+1$,
+in order to force `\.{123456789}' on the top row.\par
+With that top row and with $\alpha={}$transposition, Algorithm C produces
+30,258,432 solutions in 171~gigamems.\ (Those solutions were first enumerated
+in 2005 by E.~Russell; see {\tt
+www.afjarvis.org.uk/sudoku/sudgroup.html}.)
+\endchange
+
+\amendpage 4b.444 line 1 of answer 115 (23.01.02)
+$b'_{yk}$ and $B'_{y'l}$ \becomes $b'_{yk}$
+\endchange
+
+\bugonpage 4b.446 new solution for answer {121(c)} (23.01.08)
+\indent(c) With $\delta RU$ in the middle, another solution has
+$C_{k-1}$, $D_{k-1}$, $A_{k-1}$, $B_{k-1}$ at the corners. With $\delta LD$,
+another solution has corners $B_{k-1}$, $A_{k-1}$, $D_{k-1}$, $C_{k-1}$.
+Both of those solutions work with $\delta LU$ and $\delta SU\?$;
+and $\delta SU$ also has 54 additional solutions, with $C_{k-2}$ in the
+upper left corner. They use
+$\delta\{\{L,P,S,T\}\{J,U\},RU\}$ in the middle of row $2^{k-2}$,
+and independently $\delta\{L,K,P,R,S,T\}U$ in the middle of row
+$3\cdot2^{k-2}$.
+\endchange
+
+\bugonpage 4b.446 line 4 of answer 123 (24.11.26)
+7.2.1.5--4 \becomes 7.2.1.5--\eq(4)
+\endchange
+
+\bugonpage 4b.450 lines 4 and 5 of answer 133 (23.01.16)
+We save a factor \dots\ another factor \becomes
+Remove options with non-\.a on the border; also
+limit \.{aaaa} to four border positions; and save another factor
+\endchange
+
+\amendpage 4b.451 simplifying the matrices in answer 136 (25.04.06)
+three reflection matrices and two orthogonal matrices,
+$\langle\,\rm display\,\rangle$ \becomes\nl
+a reflection matrix and two orthogonal matrices,
+$$D=\pmatrix{-1&0&0\cr 0&+1&0\cr 0&0&+1\cr}\!,\qquad
+P=\pmatrix{0&0&1\cr 1&0&0\cr 0&1&0\cr}\!,\qquad
+Q={1\over2}\pmatrix{1&-\phi&1/\phi\cr \phi&1/\phi&-1\cr1/\phi&1&\phi\cr}\!.$$
+\endchange
+
+\bugonpage 4b.455 line 11 (22.12.20)
+$q\equiv x$ (modulo~2) \becomes $q\equiv x/q$ (modulo~2)
+\endchange
+
+\bugonpage 4b.456 line $-3$ of answer 146 (26.03.13)
+{\sl Scientific American\/ \bf235},\thinspace3 \becomes
+{\sl Scientific American\/ \bf239},\thinspace3
+\endchange
+
+\bugonpage 4b.457 line 22 (26.04.07)
+(1893) \becomes (1892)
+\endchange
+
+\amendpage 4b.457 line 22 (23.06.19)
+8-cube \becomes eight-cube
+\endchange
+
+\amendpage 4b.459 line 13 of answer 151 (22.11.05)
+with Algorithm X \becomes with Algorithm X and exercise 413
+\endchange
+
+\amendpage 4b.460 line $-3$ (26.04.07)
+in 1981, and C.~H. {Jepsen} and S.~{Ahearn} \becomes
+in 1981; S.~T. {Ahearn} and C.~H. {Jepsen}
+\endchange
+
+\bugonpage 4b.462 line 3 of answer 162 (23.10.13)
+$r_{j+1}$ $c_{k+3}$ $a_{j+k+3}$ $b_{j-k-3}$ \becomes
+$r_{j+1}$ $c_{k+3}$ $a_{j+k+4}$ $b_{j-k-2}$
+\endchange
+
+\bugonpage 4b.462 in answer 162 (23.10.13)
+line 5: multiplicity. \becomes multiplcity, and we'll use the
+sharp preference heuristic.\nl
+line 8: 1.2 teramems. \becomes 150 megamems.\nl
+line 10: Only 35 G$\mu$ \becomes Less than 200 M$\mu$\nl
+line 13: 6 teramems \becomes 180 megamems\nl
+and in the largest displayed solution, put shading on the ${\cal Q}_5$.
+\endchange
+
+\bugonpage 4b.463 last line of answer 166 (24.11.26)
+\.{RLINK($p$)}.\becomes
+\.{RLINK($p$)}.]
+\endchange
+
+\bugonpage 4b.463 replacement for answer 171 (25.01.02)
+\ans171. Let there be ten primary items $v$, for $0\le v<10$; also fifteen
+primary items $\#uv$, for each edge $u\adj v$,
+where the edges are
+$0\adj1\adj2\adj3\adj4\adj0$,
+$0\adj5$,
+$1\adj6$,
+$2\adj7$,
+$3\adj8$,
+$4\adj9$, and
+$5\adj7\adj9\adj6\adj8\adj5$. Let there be $26\cdot10$ secondary items
+$\.a_v$ through~$\.z_v$, for $0\le v<10$; also $26\cdot30$ secondary items
+$\.a_{uv}$ through~$\.z_{uv}$, for $u\nadj v$; also a secondary item~$w$
+for each word in, say, \.{WORDS}(1000). There are 26 options,
+`$\#uv$ $\.a_u{:}1$ $\.a_v{:}1$' through
+`$\#uv$ $\.z_u{:}1$ $\.z_v{:}1$', for each edge.
+And there are 10 options for each
+word; for example, the option for \.{added} at vertex~0 is
+`0 $\.a_0{:}1$
+     $\.b_0{:}0$
+     $\.c_0{:}0$
+     $\.d_0{:}1$
+     $\.e_0{:}1$
+     $\.f_0{:}0$ \dots\
+     $\.z_0{:}0$
+     $\.a_{02}$
+     $\.a_{03}$
+     $\.a_{06}$
+     $\.a_{07}$
+     $\.a_{08}$
+     $\.a_{09}$
+     $\.d_{02}$ \dots\
+     $\.e_{09}$
+\.{added}'.\tighten\par
+Every solution will be obtained at least 120 times,
+because the Petersen graph has 120 automorphisms, and the \#$uv$ options
+might apply more than once. But symmetry can be
+broken by introducing additional secondary items for pairwise
+ordering, or by modifying Algorithm C to choose the labels of 0, 1,
+and 3 first (see exercise 122).\tighten\par
+There are two solutions in \.{WORDS}(834), namely
+\.{muddy}, \.{thumb}, \.{books}, \.{knock}, \.{ended}, \.{apply},
+\.{fifth}, \.{grass}, \.{civil}, (\.{refer} or \.{fewer}).
+\endchange
+
+\amendpage 4b.464 lines 5 and 6 of answer 172 (23.02.02)
+${}=2$. For the path \dots\ $=1$ \becomes
+${}=2$. We can safely omit options where
+$v_i\adj v_j$ and $a_i=a_j=1$; they force a triangle.
+For the path problem, the starting vertex should have $d$ options,
+with $a_1+\cdots+a_d=1$
+\endchange
+
+\amendpage 4b.464 line 4 of answer 172{(a)} (23.01.03)
+snake-in-the-box \becomes snake
+\endchange
+
+\amendpage 4b.464 in answer 172{(a)} (23.02.02)
+line 5: 6 T$\mu$ \becomes 270 G$\mu$\nl
+line 12: 13 M$\mu$ \becomes 54 M$\mu$\nl
+line 16: (Algorithm M \dots\ 625 G$\mu$ \becomes
+(If we force the first step downward,
+Algorithm~M finds the $7!^2=25401600$ solutions in 365~G$\mu$\nl
+line 21: in 17~G$\mu$, despite having 16788 options of total
+length 454380(!). \becomes
+in 9.4~G$\mu$, despite having 10422 options of total
+length 281934(!).
+\endchange
+
+\bugonpage 4b.464 replacement for most of the last paragraph (23.02.02)
+\indent
+Now let's \dots\ dual transposition. \becomes\nl\indent
+Now let's consider paths that start in cell $(0,1)$ and do not end in a corner.
+(i)~No such solutions have 32 kings (proved in 166 G$\mu$).
+(ii)~Knights, however, yield a big surprise:
+There's a unique path of length~33, doubly counted! (Found
+in 43~G$\mu$.) (iii)~Bishop paths can't have length~12 unless they start or
+end in a corner. (iv)~There are $N=(n-1)!^2-2(n-2)!^2$ solutions where the
+rook first moves down, and $N$ where it first moves sideways. Of these,
+$2(n-2)!^2$ end at $(1,n-1)$ and are equivalent to those ending at $(n-2,0)$;
+$(n-2)!^2$ end at $(n-1,n-2)$ and are double-counted by central symmetry;
+$(n-2)!^2-(n-2)!$ end at $(1,0)$ and are double-counted by transposition;
+$(n-2)!^2-(n-2)!$ end at $(n-2,n-1)$ and are double-counted by dual
+transposition. 
+\endchange
+
+\bugonpage 4b.465 line 1 (23.02.02)
+So there are \dots\ 47691936 \becomes
+So there are $2(n-1)!^2-9(n-2)!^2+2(n-2)!=46139040$
+\endchange
+
+\amendpage 4b.465 line 6 (23.02.02)
+fast, except that the kings need 6.3 T$\mu$. \becomes
+fast; kings need the max time (170~G$\mu$).
+\endchange
+
+\bugonpage 4b.465 line 5 of answer 172{(b)} (23.3.16)
+bishop has 36 \becomes bishop has 72
+\endchange
+
+\bugonpage 4b.465 lines 7 and 8 of answer 172{(b)} (23.01.03)
+under both horizontal and vertical reflection. Every rook snake-in-the-box
+\becomes
+under reflection about either diagonal. Every rook snake
+\endchange
+
+\bugonpage 4b.465 in Kautz reference on line $-6$ or $-7$ (26.03.13)
+177--180  \becomes 179--189
+\endchange
+
+\amendpage 4b.465 and 466, replacement for final paragraphs of answer 172 (23.09.08)
+Nikolai \dots\ [To appear.] \becomes\nl
+\indent The maximum length of an $n\times n$ snake king path when $n=100$
+was the topic
+of a math olympiad problem in 2008, posed by A. and M.~Chapovalov.
+Nikolai Beluhov has shown that such maximum
+paths can be characterized completely; they're related to spirals when $n$ is
+even, and to stamp-folding when $n$ is odd(!). When $n\ge6$ is even,
+exactly $2n+(n\mod4)/2$ such paths are distinct
+under symmetry, and they all start in a corner.
+Furthermore there are exactly six distinct
+snake king {\it cycles\/} of length $n^2\!/2-1$, when $n\ge8$
+is a multiple of~4.
+Beluhov has also proved that the longest
+snake paths and cycles of a {\it knight}, on an $m\times n$ board,
+have length $mn/2-O(m+n)$.
+[See {\sl Enumerative Combinatorics and Applications\/ \bf3:2} (2023),
+\#S2R16, 1--23.]
+\endchange
+
+\amendpage 4b.466 replacement for Fig.\ A--3 and the three previous lines (23.10.12)
+\indent
+(b,\thinspace c,\thinspace d) See Fig.\ \fig A--3/. The knight puzzles with
+labels $\ge6$, and the bishop puzzles with labels 0, 10, and 12,
+are due to N.~Beluhov; the others are mostly due to F.~Stappers
+(and are minimum if they have $<5$ clues).
+Solutions can be found in Appendix~E.\par
+$$\def\epsfsize#1#2{.3#1}
+\def\\#1#2{\epsfbox{\figdir/v4b.21#1#2}}
+\centerline{\\51\enspace\\52\enspace\\53\enspace\\54\enspace\\55\quad\\57}$$
+$$\def\epsfsize#1#2{.32#1}
+\def\\#1#2{\epsfbox{\figdir/v4b.21#1#2}}
+\centerline{\\31\enspace\\32\enspace\\33\enspace\\34\enspace\\35}$$
+$$\def\epsfsize#1#2{.32#1}
+\def\\#1#2{\epsfbox{\figdir/v4b.21#1#2}}
+\centerline{\\36\enspace\\37\enspace\\38\enspace\\39\enspace\\59}$$
+\endchange
+
+\amendpage 4b.467 in answer 175 (24.03.27)
+line 5: $a_i=a+1$ \becomes $r_i=r+1$\nl
+line 5: $2a+1$ \becomes $2r+1$\nl
+line 6: `$\#_{ai}$ $x_{ai}$', `$\#_{ai}$ $\alpha$' \becomes
+        `$\#_{ri}$ $x_{ri}$', `$\#_{ri}$ $\alpha$'
+\endchange
+
+\amendpage 4b.468 append to answer 185 (23.08.10)
+(See OEIS sequence A113547 for other interpretations of these numbers.)
+\endchange
+
+\amendpage 4b.482 lines $-5$ and $-4$ (26.04.07)
+\arXiv:math/9801068 [math.CO] (1995), 46~pages \becomes\nl
+\arXiv:9801068v2 [math.CO] (1995, 2026), 42~pages
+\endchange
+
+\bugonpage 4b.485 line 12 (23.11.01)
+essentially unity \becomes essential unity
+\endchange
+
+\bugonpage 4b.485 line 5 of answer 268 (25.01.02)
+upper left corner \becomes upper left quarter
+\endchange
+
+\bugonpage 4b.486 line 2 of answer 270 (25.01.02)
+upper left corner \becomes upper left quarter
+\endchange
+
+\bugonpage 4b.490 line $-3$ of answer 285 (26.03.13)
+{\sl New Scientist\/ \bf12} (1962) \becomes
+{\sl New Scientist\/ \bf12} (1961)
+\endchange
+
+\bugonpage 4b.493 line 2 (26.03.14)
+1803 ``really'' distinct \becomes
+1843 ``really'' distinct
+\endchange
+
+\bugonpage 4b.494 line 6 of answer 298 (25.01.02)
+upper left corner \becomes upper left quarter
+\endchange
+
+\bugonpage 4b.494 line 3 of answer 300 (25.01.02)
+upper left corner \becomes upper left quarter
+\endchange
+
+\amendpage 4b.497 lines 2 and 3 of answer 303{(d)} (25.10.12)
+$801\times4$ \becomes $4\cdot801$\nl
+$129\times4$ \becomes $4\cdot129$\nl
+$ 16\times4$ \becomes $4\cdot16 $
+\endchange
+
+\bugonpage 4b.497 replacement for answer 305{(a)} (23.02.04)
+\indent (a) Two cases: We can use a $5\times5$ box, and require that
+the small squares of each option are either
+$\{\.{34},\.{45}\}$,
+$\{\.{47},\.{56}\}$,
+$\{\.{76},\.{65}\}$, or
+$\{\.{63},\.{54}\}$; or a $6\times6$ box, with those small-square coordinates
+shifted by~\.{11}.
+For example, if we call the leftmost piece `\.0', its $5\times5$ options are
+`\.0 \.{35} \.{37} \.{34} \.{45}',
+`\.0 \.{57} \.{77} \.{47} \.{56}',
+`\.0 \.{53} \.{33} \.{63} \.{54}',
+`\.0 \.{75} \.{73} \.{76} \.{65}'.
+The $5\times5$ problem has $4\cdot183$ solutions, in groups of four that are
+related by $90^\circ$ rotation; the $6\times6$ problem, similarly, has
+$4\cdot209$ solutions. Reflection gives $4\cdot183+4\cdot209$ more.
+Here are some of the $8+5$ classes of
+equivalent solutions whose large squares form a symmetric shape; the
+last two of these look the same, but use different pieces(!):
+$$\def\\#1{\vcenter{\epsfbox{\figdir/v4b.331#1}}}
+  \def\|#1{\vcenter{\epsfbox{\figdir/v4b.334#1}}}
+\def\epsfsize#1#2{.7#1}
+\kern-20pt\\0\quad\\1\!\!\quad\\2\quad\\4\quad\\5\quad\|6\ \|7\ \|8\kern-20pt$$
+\endchange
+
+\amendpage 4b.498 and 499 in answer 306 (23.01.03)
+[change `snake-in-the-box' to simply `snake', in two places]
+\endchange
+
+\bugonpage 4b.498 and 499 in answer 306 (23.01.22)
+line 2: both even, and $0<x<2n$, $0<y<2m$. \becomes
+both even. But now we extend the ranges to $0\le x\le 2n$ and
+$0\le y\le 2m$, allowing small squares to cross the boundary.\nl
+in 3rd paragraph: Algorithm M finds \dots\ single 20-cycle. \becomes
+Algorithm M finds respectively (0, 0, $4\cdot10$, $8\cdot10$) solutions in those
+four cases. However, (0, 0, $4\cdot1$, $8\cdot8$) of those solutions are
+spurious, because their small squares form disjoint cycles instead of a single
+20-cycle.
+\endchange
+
+\bugonpage 4b.499 last line of answer 308 (23.02.13)
+3, 1, and 4 distinct \becomes 23, 7, and~8 distinct
+\endchange
+
+\bugonpage 4b.500 line 6 (22.12.21)
+168~G$\mu$ to 135~G$\mu$ \becomes 16.8~G$\mu$ to 13.5~G$\mu$
+\endchange
+
+\bugonpage 4b.502 line 1 of answer 315 (23.04.09)
+$(x,y)\mapsto(x+y,x_{\max}-x)$ \becomes
+$(x,y)\mapsto(x+y,-x)$
+\endchange
+
+\bugonpage 4b.503 in answer 319 (22.12.21)
+[The H-grid representation of the L tetrabolo should be
+$$\catcode`\*=\active \def*{$\cdot$}
+\def\\#1/{\vcenter{\seventt\baselineskip6pt
+              \halign{&\hbox to\baselineskip{\hss##\hss}\cr#1}}}
+\\*&*&*&*&L\cr L&L&*&*&L\cr *&*&L&L&*\cr *&*&L&L&*\cr/$$
+and the rightmost illustration in the two-layer tetrabolo packing
+displayed on line $-4$ should be flipped vertically.]
+\endchange
+
+\amendpage 4b.506 lines 3 and 4 (23.01.23)
+{\tt userpages.monmouth.com/\char`\~colonel/polycur.html} \becomes\nl
+{\tt sicherman.net/polycur.html}
+\endchange
+
+\amendpage 4b.506 replacement for four paragraphs in answer 325 (23.11.13)
+(a) The strong Somap has vertex degrees
+$7^1@6^7@5^{19}@4^{31}@3^{59}@2^{63}@1^{45}@0^{15}$; so an
+``average'' solution has $(1\?\cdot7+7\cdot6+\cdots+15\cdot0)/240\approx2.57$
+strong neighbors.
+\begingroup\font\tiny=cmr5 at 4pt
+\def\|{\vrule height3.2pt depth0pt width0pt}%
+\def\3#1#2#3{$\vcenter{\tiny\offinterlineskip
+    \hbox to.5em{\|\hss#1\hss}%
+    \hbox to.5em{\|\hss#2\hss}%
+    \hbox to.5em{\|\hss#3\hss}}$}%
+(The unique vertex of degree~7 has the level-by-level structure
+%#4328 BB5f GGG:LGO:LLY|WWO:RBO:RLY|WBO:BBY:RRY 
+\3355\3335\3342 \3166\3175\3442 \3176\3776\3422 from bottom to top.)
+% my Somap coordinates must be transposed diagonally because of my \3 macro
+This graph has two edges between
+%#4329 WW4e GGG:LGO:LLY|RWO:WWO:BLY|RRO:BRY:BBY 
+\3355\3335\3342 \3617\3115\3442 \3677\3667\3422 and
+%#4348 WW2f GGG:LGO:LLO|RWO:WWO:BLY|RRY:BRY:BBY 
+\3355\3335\3344 \3617\3115\3442 \3677\3667\3222, so it's actually
+a multigraph.
+The two-piece substructure
+$\vcenter{\epsfxsize=17pt\epsfbox{\figdir/v4b.3183}}$
+occurs only in the two solutions
+%#4159 YL4a GGG:OGR:ORR|OWY:OLY:BRY|WWL:BLL:BBY 
+\3344\3336\3366~\3447\3156\3222~\3177\3157\3552 and
+%#4160 LL4c GGG:OGR:ORR|OWY:OLL:BRL|WWY:BLY:BBY 
+\3344\3336\3366~\3447\3156\3255~\3177\3157\3222$@$.\par\breathe
+The full Somap has vertex degrees
+$21^2@18^1@16^9@15^{13}@14^{10}@13^{16}@12^{17}@11^{12}@10^{16}@9^{28}@8^{26}@
+\allowbreak7^{25}\allowbreak@6^{26}@5^{16}@4^{17}@3^{3}@2^{1}@1^{1}@0^{1}$,
+giving an average degree $\approx9.14$. (Its unique isolated vertex is
+%#4158 RR7d GGG:OGY:ORY|OLL:ORR:BRY|WWL:BWL:BBY 
+\3344\3336\3322~\3447\3566\3562~\3177\3117\3552$@$,
+and its only pendant vertex is
+%#4210 LR7g GGG:OGL:YYY|BLL:ORL:ORY|BBW:BWW:ORR 
+\3342\3332\3352 \3744\3566\3552 \3774\3716\3116$@$.
+It has 14 instances of repeated edges.)\tighten\par\breathe
+(b) The Somap has just two components, namely the isolated vertex and the
+239 others. The latter has just three bicomponents, namely the pendant
+vertex, its neighbor, and the 237 others. Its diameter is 8
+(or 21, if we use the edge lengths 2 and~3).\tighten\par
+% well I cheated, by using 100000 random trials of diameter-approx!
+% longest seems to be #4210 (LR7g)  to #4169 (BB4h)
+The strong Somap has a much sparser and more intricate structure.
+Besides the 15 isolated vertices, there are 25 components of
+sizes $\{8\times2,6\times3,4,3\times5,\allowbreak 2\times6,\allowbreak7,8,11,16,118\}$.
+Using the algorithm of Section 7.4.1.2, the large component breaks down into 
+nine bicomponents (seven of size~1, and another of size~2, not counting
+articulation points; the other of size 109);
+the 16-vertex component breaks into seven; and so on,
+totalling 58 bicomponents altogether for the nonisolated vertices.\tighten\par
+\endgroup % end of \def\3 and \font\tiny
+\endchange
+
+\amendpage 4b.509 in answer {335(b)} (26.03.03)
+George \becomes [See Rodolfo Marcelo {Kurchan},
+{\sl JRM\/ \bf25} (1993), 300; {\bf26} (1994), 311--312.]
+% Reid evidently found his solution after the nonunique sols reported in 1994
+% see email to me from Sicherman, 2026.03.03
+George
+\endchange
+
+\amendpage 4b.509 and 510, replacement for answer 336 (22.12.31)
+\begingroup\font\tiny=cmr5 at 4pt
+\def\|{\vrule height3.2pt depth0pt width0pt}%
+\def\3#1#2#3{$\vcenter{\tiny\offinterlineskip
+    \hbox to.5em{\|\hss#1\hss}%
+    \hbox to.5em{\|\hss#2\hss}%
+    \hbox to.5em{\|\hss#3\hss}}$}%
+\ans336. (Solution by P. Weigel.) We can model such a piece by three cubies
+and one dowel, where the dowel is not allowed to have the same coordinates
+as the solid cubie: Let there be 27 primary items $C(x,y,z)$ and
+27 secondary items $D(x,y,z)$, for $0\le x,y,z<3$, representing cubies and
+dowels. There are $2\cdot2\cdot2\cdot24=192$ options, obtained by
+translation and rotation of the prototype piece
+`$C(0,1,0)$ $C(1,1,0)$ $C(0,0,0)$ $D(0,0,0)$ $D(0,0,1)$'.
+(In other words, we consider the solid cubie to be essentially the same
+as a drilled cubie that's occupied by a dowel.)\par
+Algorithm X needs only 500 kilomems to discover 24 solutions, all of which
+are equivalent under rotation. One solution has the cubies in positions
+\3199\3117\3277 \3339\3288\3286 \3355\3445\3466 and their dowels in positions
+\3190\3090\3070 \3150\3228\3470 \3350\3368\3460$@$.\par
+\endgroup % end of \def\3 and \font\tiny
+Our model has a surprising corollary that was noted by
+Ronald Kint-Bruynseels, the designer of this remarkable puzzle:
+It's possible to drill two holes in each solid cubie, perpendicular to the
+dowel, without destroying the uniqueness of the solution.
+[{\sl Cubism For Fun\/ \bf75} (2008), 16--19; {\bf 77} (2008), 13--18.]
+\endchange
+
+\amendpage 4b.511 line 6 of answer 340{(b)} (25.10.12)
+$3940\times8$ \becomes $8\cdot3940$
+\endchange
+
+\bugonpage 4b.512 in answer 342 (22.12.15)
+line 6: 2.5 T$\mu$ \becomes 240 G$\mu$\nl
+line 8: 2075 sets \becomes 2074 sets
+\endchange
+
+\bugonpage 4b.512 line 8 of answer 343 (22.09.12)
+`y 212 311 312 412 512' \becomes
+`y 122 113 123 124 125'
+\endchange
+
+\bugonpage 4b.513 in answer 345's solution (22.12.17)
+{\tt nnnn} \becomes {\tt bbbb}
+\endchange
+
+\amendpage 4b.514 beginning of answer 347 (25.06.04)
+Fourteen proofs \dots\ [For \becomes
+Many proofs have been given by S. {Wagon}, {\sl AMM\/ \bf94}
+(1987), 601--617. [No simple necessary and sufficient conditions for
+$a\times b\times c$ packing $l\times m\times n$ are known. For
+\endchange
+
+\amendpage 4b.522 and 523 in answer 372{(b)} (22.11.30)
+twin tree \becomes twintree\quad (6 times)
+\endchange
+
+\bugonpage 4b.529 line 3 of answer 390 (23.06.09)
+exercise 389. \becomes
+exercise 389, except when $k$ is ruled out by a strong clue.
+\endchange
+
+\bugonpage 4b.529 replacement for third paragraph of answer 390 (23.06.09)
+For example, the options for cells $(0,0)$ and $(0,1)$ in puzzle 388(b) are
+%`$p_{00}$ $r_{02}$ $c_{02}$ $g_{12}$ $g_{13}$', % ruled out by strong 2
+`$p_{00}$ $r_{03}$ $c_{03}$ $g_{13}$',
+`$p_{00}$ $r_{04}$ $c_{04}$',
+`$p_{00}$ $r_{05}$ $c_{05}$';
+`$p_{01}$ $r_{01}$ $c_{11}$',
+`$p_{01}$ $r_{02}$ $c_{12}$',
+`$p_{01}$ $r_{03}$ $c_{13}$ $g_{12}$'.
+%`$p_{01}$ $r_{04}$ $c_{14}$ $g_{12}$ $g_{13}$'. % ruled out by strong 4
+(There's no option for $(i,j,k)=(0,0,2)$ or $(0,1,4)$.)
+Another option is
+`$p_{22}$ $r_{23}$ $c_{23}$ $g_{23}$ $g_{33}$ $g_{43}$ $g_{53}$'.\tighten
+\endchange
+
+\bugonpage a4b.532 in answer 398{(b)} (23.03.16)
+in the leftmost column, second row from bottom, \.3 \becomes \.2
+\endchange
+
+\amendpage 4b.532 replacement for the first paragraph of answer 399 (23.04.07)
+\ans399. (Solution by P. Weigel.)
+Let $r_{ik}$ and $c_{jk}$ be primary items for $0\le i,j<n$ and $1\le k\le n$.
+Also, if there are $w$ cages, introduce primary items $g_t$ for
+$1\le t\le w$. Furthermore, introduce primary items $p_{ij}$ for all
+cells $ij$ that belong to clueless cages. Every such $p_{ij}$ has
+$n$ options `$p_{ij}$ $r_{ik}$ $c_{jk}$', for $1\le k\le n$. Finally,
+let $C_t$ be the cells of the $t$th cage, and let there
+be an option
+$$\hbox{`$g_t$ $\bigcup\bigl\{r_{il(i_t,j_t)},\;
+                              c_{jl(i_t,j_t)}\bigr\}$'}$$
+for every feasible way to assign labels $l(i_t,j_t)$ to the cells of $C_t$.
+For example, there are two labelings that satisfy the clue `$15\times\!@$' in
+the third cage in puzzle 398(a), namely
+either $l(0,3)=3$ and $l(0,4)=5$ or
+       $l(0,3)=5$ and $l(0,4)=3$; the two options for $g_3$ are therefore
+`$g_3$ $r_{03}$ $c_{33}$ $r_{05}$ $c_{45}$' and
+`$g_3$ $r_{05}$ $c_{35}$ $r_{03}$ $c_{43}$'.
+The cage of that puzzle whose clue is `$9\times\!@$' has just one option:
+`$g_4$ $r_{13}$ $c_{03}$ $r_{11}$ $c_{11}$ $r_{23}$ $c_{13}$'.\par
+\endchange
+
+\amendpage 4b.533 at the beginning of answer 400 (23.04.07)
+The formulation \dots\ problems, and \becomes
+Algorithm X breezes through those 2048 problems almost instantaneously, and
+\endchange
+
+\amendpage 4b.533 in answer 401 (23.04.07)
+within the leftmost puzzle on line $-3$:\quad $2\div$ \becomes $2-$\quad and\quad
+$2-$ \becomes $3\div$\nl
+line $-2$: the most \becomes among the most\nl
+line $-1$: (134) \becomes (12)
+\endchange
+
+\amendpage 4b.533 replacement for answer 402 (23.04.07)
+\ans402. (The solution appears below, following answer 403.)
+The author constructed this puzzle by first designing the
+cages, then generating a dozen or so random latin squares via exercise~86
+until finding one that had a unique solution. Then the domino clues were
+permuted at random, ten times; the most difficult of those ten puzzles
+was selected.\tighten\par
+The construction of answer 399 gives an {\mc XC} problem with
+9186 options, 342 items, and 107388 total entries. There
+are respectively (720, 684, 744, 1310, 990, 360, 792, 708, 568, 1200, 606, 30)
+options for the pentominoes (O, P, \dots,~Z); preprocessing with
+Algorithm~P reduces those counts to
+(486, 231, 60, 957, 852, 186, 360, 572, 175, 765, 477, 22).
+Overall, the reduced problem has 5528 options, 324
+items, and 62914 total entries. The total time to find the solution and
+prove its uniqueness was 2.5~G$\mu$ for Algorithm~P and 11~G$\mu$ for
+Algorithm~X, with a search tree of 829 kilonodes.
+(Without preprocessing, Algorithm~X would have taken
+27.4~G$\mu$, and its search tree would have had 1.8 meganodes.
+Could a human being solve this puzzle by hand?)
+\endchange
+
+\amendpage 4b.533 replacement for answer 403 (23.04.07)
+\ans403. Filip Stappers has devised the stunning puzzle shown below,
+which matches $\pi$'s first 42 digits perfectly(!).
+The construction of answer 399
+fails spectacularly on this particular instance, because the monster cage
+for `$64+$' has 354,896,640 options. We can, however, work around that problem
+by simply treating row~4 as an additional cage without a clue, and
+subtracting $1+2+\cdots+9=45$ from the original
+cage total. (A latin square is determined by any $n-1$ of its rows.)
+Then Algorithm~X solves the problem handily, with a cost of only 292~M$\mu$
+(from 173875 options, 200 items, 2766956 total entries),
+and with a search tree of only 194 nodes.
+(See Appendix~E\null.)
+$$\vcenter{\def\epsfsize#1#2{.7#1}\epsfbox{\figdir/v4b.5875}}\qquad\qquad
+  \vcenter{\def\epsfsize#1#2{.9#1}\epsfbox{\figdir/v4b.4876}}$$
+\endchange
+
+\bugonpage 4b.534 in answer 404 (23.06.09)
+pairs of unlabeled vertices \dots\ For example, \becomes
+pairs of vertices $u\adj v$ such that
+$u=v_k$ or might be labeled~$k$ and $v=v_{k+1}$ or might be labeled~$k+1$.
+But we omit
+$-u$~$p_u{:}k$ $q_k{:}u$ if $u=v_k$; we omit
+$+v$ $p_v{:}k{+}1$ $q_{k+1}{:}v$ if $v=v_{k+1}$.
+For example,
+\endchange
+
+\bugonpage 4b.534 in answer 404 (23.02.13)
+line 16: `$s_3$ $+10$ $p_{10}{:}4$ $q_4{:}10$' \becomes
+         `$s_3$ $+11$ $p_{11}{:}4$ $q_4{:}11$'\nl
+line 17: `$s_4$ $-11$ $p_{11}{:}4$ $q_4{:}11$' \becomes
+         `$s_4$ $-10$ $p_{10}{:}4$ $q_4{:}10$'
+\endchange
+
+\amendpage 4b.535 replacement for answer 408 (23.02.04)
+\ans408. \vrule height9pt width0pt \vtop{\null\vskip-8pt
+\hbox{\def\\#1{\vcenter{\offinterlineskip\everycr{\noalign{\hrule}}
+  \halign{\strut\vrule##&&\hbox to11pt{\hss##\hss}&\vrule##\cr#1}}}%
+$\llap{(a)\quad}\ \\{
+    &  &&  &&  &&  &&  && 6&\cr
+    &28&&  &&  &&  &&  &&  &\cr
+    &  &&  &&  &&  &&  &&  &\cr
+    &  &&  &&  &&  &&  &&  &\cr
+    &  &&  &&  &&  &&  &&  &\cr
+    &11&&  &&  &&24&&  &&33&\cr
+}\;;\quad
+\hbox{(b)}\quad\\{
+    &  && 2&&  && 6&&  &&10&\cr
+    & 1&&  && 5&&  && 9&&  &\cr
+    &23&&21&&  &&  &&13&&  &\cr
+    &24&&  &&19&&17&&  &&14&\cr
+    &  &&25&&  &&30&&  &&36&\cr
+    &26&&  &&29&&  &&35&&  &\cr
+}\;.\ \quad \vcenter{\hsize=10pc\raggedright\noindent
+            This 19-clue puzzle is due\break
+            to~Germ\'an ^{Gonz\'alez-Morris}.\break
+            (See Appendix E for solu\-tions. Are
+            the numbers 5\break and 19
+            best possible for\break
+            $6\times6$ hidato?)}$}\medskip}
+\endchange
+
+\amendpage 4b.535 in answer 411 (23.08.28)
+Are {\it three\/} loops possible? \dots\ solution.] \becomes
+If $m+1$ and $n+1$ are relatively prime,
+N.~Beluhov [\arXiv:2308.08798 [math.CO] (2023), 28~pages]
+has proved that an $m\times n$ slitherlink diagram with
+all clues given cannot have more than one solution.
+He has also found $(4k+3)\times(4k+3)$ fully clued examples
+that are solvable with exactly
+{\it three\/} loops, for all $k>0$. It's currently unknown whether or not
+exactly {\it five\/} loops are possible.]
+\endchange
+
+\improvepage 4b.536 line $-5$ of answer 413 (23.08.31)
+we unclose the loop (and set $\.E\gets0$) if $i=\.E$;
+otherwise we zero the mates and set \becomes
+we set $\.E\gets0$ (to unclose the loop), if $i=\.E$; but if $i\ne\.E$,
+we set $\.{MATE($u$)}\gets\.{MATE($v$)}\gets0$ and
+\endchange
+
+\bugonpage 4b.539 in answer 422 (22.12.31)
+line 1: $(2m-1)(2n-1)$ \dots $y\le 2n-2$ \becomes
+$4mn$ pairs $xy$ for $0\le x<2m$ and $0\le y<2n$\nl
+lines 9 and 10: $N(i,j)=C(1,j)-10$, \dots\ Edges \becomes\nl
+$N(i,j)=C(i,j)-21$,
+$NN(i,j)=C(i,j)-41$,
+$W(i,j)=C(i,j)-12$,
+$WW(i,j)=C(i,j)-14$; $N(i,j)$ is the edge between cells $(i,j)$ and
+$(i-1,j)$. Edges
+\endchange
+
+\amendpage 4b.540 last lines of answer 425 (22.11.10)
+solutions for $k=5$ \dots\ 9, 10. \becomes
+solutions for $5\le k\le 10$, due to G.~J.~H. Goh, are also known.
+(See (xviii)--(xxiv) in Fig.~\fig A--5/;
+{\tt https://boonsuan.github.io/masyu.pdf}.)
+\endchange
+
+\amendpage 4b.547 replacements for two illustrations in the bottom line (25.10.12)
+$$\def\epsfsize#1#2{.7#1}
+\def\\#1#2{(#2)\;\vcenter{\epsfbox{\figdir/v4b.86#1}}}
+\centerline{$\\0\alpha\hfil
+\\1\gamma$}$$
+\endchange
+
+\amendpage 4b.548 replacement for copy after the display in answer 449 (23.10.22)
+\noindent
+Literary hitori nuggets longer than 80 characters were first reported by
+Gary McDonald in 2023:
+($7\times12=84$) ``he stood and carefully examined the sky, to ascertain the
+time of night from the altitudes of the stars.'' [Thomas Hardy,
+{\sl Far from the Madding Crowd\/} (1874)].
+($11\times8=88$) ``\thinspace`\dots But talk to me of poverty and wealth, and
+there indeed we touch upon realities.'
+`My De-ar, this is becoming Awful\dash---'\thinspace''
+[Charles Dickens, {\sl Our Mutual Friend\/} (1864)].
+($10\times10=100$) ``shall never forget his flying Henry's kite for him that
+very windy day last Easter\dash---and ever since his particular kindness''
+[Jane Austen, {\sl Emma\/} (1816)].
+\endchange
+
+\amendpage 4b.549 new answer (23.06.18)
+\ans5. The upper bound $W(3,k)=e^{O(\log k)^{11}}$ follows from (surprising)
+results of Z.~Kelley and R.~Meka, \arXiv:2302.05537 [math.NT], 79~pages.
+The (surprising) superpolynomial lower bound
+$W(3,k)=k^{\Omega(\log k/\log\log k)}$ was proved by B.~Green and
+Z.~Hunter in 
+{\sl Forum of Mathematics, Pi\/ \bf10} (2022), e18:1--51;
+{\sl Combinatorica\/ \bf42} (2022), 1231--1252.
+\endchange
+
+\bugonpage 4b.549 line 7 of answer 10 (24.05.11)
+Such a problem, ``not-all-equal {\mc SAT},'' is \becomes
+Such a problem is
+\endchange
+
+\bugonpage 4b.551 replacement for the opening lines of answer 17 (25.07.02)
+\ans17. Let {\id{mcgregor}($n$)} be the clauses \eq(15) and \eq(16) for the
+graph. For example, let the Boolean variable $v_{jkc}$ mean that vertex
+$(j,k)$ has color~$c$; then \eq(15) is the set of clauses
+$(v_{jk1}\!\lor v_{jk2}\!\lor v_{jk3}\!\lor v_{jk4})$, for
+$0\le j\le n$ and $0\le k<n$.
+Add clauses to enforce the {symmetric threshold function}
+$S_{\le r}(v_{001},\ldots,v_{n(n-1)1})$, using either \eq(18) and~\eq(19)
+or \eq(20) and~\eq(21). The
+resulting clauses are satisfiable if and only if $f(n)\le r$.
+Similarly, if $S_{\ge r}$ is substituted for $S_{\le r}$, the clauses are
+satisfiable if and only if $g(n)\ge r$.\par
+Additional unit clauses that specify
+the colors of the four clique vertices will speed up the computation:
+Four cases should be run, one with each clique vertex
+receiving color~1. If all four cases are unsatisfiable, we've proved
+that $f(n)>r$ or $g(n)<\nobreak r$, respectively.
+{Binary search} with different values of~$r$ will identify the optimum.\par
+\endchange
+
+\bugonpage 4b.552 line 3 of answer 19 (25.07.02)
+vertices $v_x$ \becomes variables $v_x$
+\endchange
+
+\bugonpage 4b.552 line 8 of answer 19 (24.05.24)
+(1, 3, 4, 8, 9, 13) \becomes
+(1, 3, 4, 7, 9, 13)
+\endchange
+
+\bugonpage 4b.554 line $-2$ of answer 31 (26.03.13)
+(2) {\bf11} (1936) \becomes {\bf11} (1936)
+\endchange
+
+\bugonpage 4b.555 line 1 of answer 35 (25.01.02)
+$\chi^*(G)\ge7/2$ \becomes $\chi^*(G)\le7/2$
+\endchange
+
+\bugonpage 4b.557 in answer 49 (26.03.17)
+line 2: $\bar a_2^2$, $\bar a_3^2$ \becomes $\bar a_3^2$\nl
+line 9: at least three of these five \becomes
+        at least two of those five
+\endchange
+
+\amendpage 4b.561 replacement for answer 68 (26.02.26)
+\ans68. (Solution by Ben {Chaffin}.) Exhaustive enumeration is feasible
+with {bitwise computations} (and without {\mc SAT}). The longest paths
+achievable with (6, 7, 8, 9, 10) live starting cells have
+(8, 9, 10, 11, 11) generations; starting patterns that achieve
+length~11 are shown. Roughly (69\%, 8\%, 10\%, 4\%, 13\%) of all
+starts end~up
+(too dead, too live, immobile, still, out-of-bounds), respectively.
+% "still" is a subset of "immobile", hence counted twice
+{\hangindent-25pt \hangafter 0 \parfillskip=0pt\hfil
+\def\\#1#2{\epsfxsize=19pt\epsfbox{\figdir/ch7b.34#1#2}}%
+\smash{\raise3pt\rlap{\quad\vbox{\\71\vskip4pt\\70}}}\par}
+\endchange
+
+\amendpage 4b.565 at end of answer 84 (24.01.10)
+There's no known way \dots\ for all $j\ge0$.] \becomes
+There's no known way to prove even the special cases that, say, $f^*(j,2j)=6j$
+for all $j\ge0$. There has, however, been a recent spectacular breakthrough:
+As of February 2024, Tomas Rokicki has verified equality for all
+cells $(i,j)$ with  $i\le6$ or $j\le6$.]
+\endchange
+
+\amendpage 4b.588 in final paragraph of answer 205 (24.07.22)
+delete `Is there a shorter solution?' at the beginning; add this at the end:\nl
+See T.~{Zhang}, T.~{Peitl}, and S.~{Szeider},
+\arXiv:2405.16149 [cs.DM] (2024), 25~pages.
+\endchange
+
+\bugonpage 4b.598 replacement for second paragraph of answer 263 (26.03.26)
+When step C7 is entered from C4, assuming that $d>0$,
+set $d'\gets r\gets 0$, $q\gets-1$, $s\gets s+3$, and do
+\id{blit}$(l_j)$ for $0\le j<k$. Also set
+$t\gets\max\bigl(\.{TLOC($\vert l_0\vert$)}, \dots,
+                 \.{TLOC($\vert l_{k-1}\vert$)}\bigr)$.
+Then, while $q>0$, set $l\gets L_t$, $t\gets t-1$;
+if $\.{S($\vert l\vert$)}=s$ then set $q\gets q-1$, and
+if $R_l\ne\Lambda$ let clause $R_l$ be $l_0l_1\ldots l_{k-1}$ and
+do \id{blit}($l_j$) for $1\le j<k$.
+Finally set $l'\gets L_t$, and while $\.{S($\vert l'\vert$)}\ne s$
+set $t\gets t-1$ and $l'\gets L_t$.\tighten\par
+\endchange
+
+\amendpage 4b.602 append new sentence to answer 283 (24.10.26)
+\em Note: Exercise 7.2.2.3--232 has further information.
+\endchange
+
+\improvepage 4b.610 line 1 of answer 313 (25.01.02)
+If $l$ is flipped \becomes If $l$ changes to 1
+\endchange
+
+\bugonpage 4b.610 replacement for the last line of answer 313 (25.01.04)
+\noindent
+From 0110 the algorithm goes ``uphill'' to either 1110 or 0111.
+\endchange
+
+\bugonpage 4b.611 line 6 of answer 318 (24.02.02)
+$g_n-g_{n+1}=p/g_n^t-p/g_{n+1}^t>0$ when $g_{n+1}<g_n$ \becomes
+$g_n-g_{n+1}=p/g_n^t-p/g_{n-1}^t>0$ when $g_n<g_{n-1}$
+\endchange
+
+\bugonpage 4b.621 top line (25.11.15)
+$C\losub1$, \dots,~$C\losub a$, $C'_1$, \dots,~$C'_b$ \becomes
+$C\losub1$, \dots,~$C\losub p$, $C'_1$, \dots,~$C'_q$
+\endchange
+
+\bugonpage 4b.624 last line of answer 379 (22.09.13)
+property. The erp rule \dots\ sufficient. \becomes
+property.
+\endchange
+
+\improvepage 4b.626 last line of answer 388 (25.11.15)
+embedded in~$G$? \becomes
+embedded in~$G$, where $G$ has $n$ vertices?
+\endchange
+
+\bugonpage 4b.627 line 5 of answer 392 (24.11.20)
+Serhiy~A. Grabarchuk \becomes
+Serhiy~O. Grabarchuk
+\endchange
+
+\bugonpage 4b.632 in answer 410 (22.10.08)
+line 4: $(c_0z_0)_2\ge x_0+x_1$ \becomes
+        $(c_0z_0)_2\ge x_0+x_2$\nl
+line 8: $z_i\ge v\xor s$, $q_i\ge v\land s$ \becomes
+        $z_i\ge v\xor s_i$, $q_i\ge v\land s_i$\nl
+lines 11--13: ternary clauses; \dots But the order encoding \becomes
+ ternary clauses, together with $(\bar c_7)\land(\bar z_7)$.
+ Unit propagation, and the removal
+of clauses with the pure literals $z_0$, $z_2$, $z_4$, $z_6$,
+now reduce the result. But the order encoding
+\endchange
+
+\bugonpage 4b.633 replacement for first two lines of answer 415 (25.09.16)
+\ans415. Via \eq(166), construct clauses for $1\le k\le n$ to encode
+`$a_{k-1}$ implies $x_k<y_k+a_k$':\tighten
+$$\advance\abovedisplayskip-2pt % paging 2019.02.04
+  \advance\belowdisplayskip-2pt
+\Bigl(\,\bigwedge_{j=1}^{d-1}\bigl(\bar a_{k-1}\lor\bar x_k^{@j}\lor y_k^j)\Bigr)
+\land\Bigl(\,\bigwedge_{j=0}^{d-1}(\bar a_{k-1}\lor a_k\lor
+       \bar x_k^{@j}\lor y_k^{j+1})\Bigr),
+\quad\hbox{omitting $\bar x_k^0$ and $y_k^d$};$$
+\endchange
+
+\amendpage 4b.635 replacement for the first paragraph of answer 436 (26.04.02)
+\ans436. Let the variables $q_k$ for $0\le k\le n$ and $q\in Q$ represent
+the sequence of states, and let the variables
+$t_{kaq}$ represent a transition when
+$1\le k\le n$ and when $T$ contains a triple of the form $(q',a,q)$.
+The clauses,~$F$, are the following, for $1\le k\le n$:
+(i)~$(\bar t_{kaq}\!\lor x_k^a)\land(\bar t_{kaq}\!\lor q_k)$,
+  when $t_{kaq}$ exists,
+   where $x_k^0$ denotes $\bar x_k$ and $x_k^1$ denotes~$x_k$;
+(ii)~$\bigl(\bar q_{k-1}\!\lor\bigvee\{t_{kaq'}\mid(q,a,q')\in T\}\bigr)$,
+for $q\in Q$;
+(iii)~$\bigl(\bar q_k\!\lor\bigvee\{t_{kaq}\mid(q',a,q)\in T\}\bigr)$,
+for $q\in Q$;
+(iv)~$\bigl(\bar x_k^a\lor\bigvee\{t_{kaq}\mid(q',a,q)\in T\}\bigr)$,
+for $a\in A$;
+(v)~$\bigl(\bar t_{kaq'}\!\lor\break\bigvee\{q_{k-1}\mid(q,a,q')\in T\}\bigr)$,
+ when $t_{kaq'}$ exists.
+And (vi)~$(\bar q_0$) for $q\in Q{\setminus}I$,
+     $(\bar q_n$) for $q\in Q{\setminus O}$.\tighten\par
+\endchange
+
+\bugonpage 4b.635 line $-7$ of answer 436 (26.04.02)
+$8n+3$ \becomes $7n+3$
+\endchange
+
+\bugonpage 4b.639 in answer 456 (24.11.20)
+0.06\% \becomes 0.62\%
+\endchange
+
+\bugonpage 4b.644 line 2 of answer 480{(c)} (25.01.02)
+$c_{n-3}\le c_n\?+9$ \becomes $c_{n+3}\le c_n\?+9$
+\endchange
+
+\bugonpage 4b.645 line 8 of answer 483 (26.03.13)
+191-vertex graph \becomes
+3071-vertex graph
+\endchange
+
+\bugonpage 4b.647 line $-3$ of answer 488 (26.03.13)
+2--16, for generalizations \becomes
+12--16, for generalizations
+\endchange
+
+\amendpage 4b.648 replacement for last two lines of answer 495 (24.02.16)
+\noindent row increase lexicographically;
+and the same holds for columns.
+[See Anna Lubiw, {\sl SICOMP\/ \bf16} (1987), 854--879. % proof on 856--857
+The matrix entries needn't be only $0@$s and~1s.]
+\endchange
+
+\amendpage 4b.653 line 2 of answer 521 (23.01.19)
+\arXiv:1402.1956 [cs.AI] (2014), 13~pages. \becomes
+{\sl Int.\ J. Artificial Intelligence Tools\/ \bf27},8 (2018), 1850033:1--19.
+\endchange
+
+\bugonpage 4b.662 line 8 (25.08.05)
+$\Gamma(x+k)/\Gamma(k)$ \becomes $\Gamma(x+k)/\Gamma(x)$
+\endchange
+
+\amendpage 4b.662 line 16 (24.02.26)
+Stirling subset number \becomes Stirling partition number
+\endchange
+
+\bugonpage 4b.662 line $-4$ (22.08.15)
+saturated subtraction \becomes saturating subtraction
+\endchange
+
+\bugonpage 4b.665 lines $-4$ and $-3$ (25.09.15)
+\vskip1pt{\quoteformat
+In the end, however, I\/ {\rm did} put in one equation,
+{Einstein}'s famous equation, {\ninepoint $E=mc^2$}.
+}
+\endchange
+
+\amendpage 4b.668 in the Independent Set entry (24.12.29)
+no-three-on-a-line problem \becomes no-three-in-line problem
+\endchange
+
+\bugonpage 4b.668 in the Clique entry (23.01.19)
+${\sim}G$ \becomes $\overline G$
+\endchange
+
+\amendpage 4b.671 line 3 (23.01.03)
+in Section 7.2.2.1.  \becomes  in Section 7.2.2.1, unless stated otherwise.
+\endchange
+
+\amendpage 4b.671 new answer inserted at left of line 4 (23.03.14)
+$$\vcenter{\def\epsfsize#1#2{.38#1}\epsfbox{\figdir/v4b.3345}}\quad
+\vcenter{\halign{&\hfil#\hfil\cr\llap(see\cr answer\cr 7.2.2--69\rlap)\cr}}$$
+\endchange
+
+\amendpage 4b.671 replacement for the answers re answer 173 (23.10.12)
+$$\def\epsfsize#1#2{.22#1}
+\def\\#1#2{\epsfbox{\figdir/v4b.21#1#2}}
+\centerline{\\60\enspace\\61\enspace\\62\enspace\\63\enspace\\64\enspace\\65\enspace\\66\quad\\67}$$
+$$\def\epsfsize#1#2{.22#1}
+\setbox0=\hbox{\epsfbox{\figdir/v4b.2140}}
+\def\\#1#2{\epsfbox{\figdir/v4b.21#1#2}}
+\centerline{\\40\enspace\\41\enspace\\42\enspace\\43\enspace\\44\enspace\\45
+\quad\vbox to\ht0{\vss
+  \halign{\hbox to\wd0{\hfil#\hfil}\cr\llap(see\cr answer\cr 173\rlap)\cr}\vss}}$$
+$$\def\epsfsize#1#2{.22#1}
+\def\\#1#2{\epsfbox{\figdir/v4b.21#1#2}}
+\setbox0=\hbox{\epsfbox{\figdir/v4b.2140}}
+\centerline{\\46\enspace\\47\enspace\\48\enspace\\49\enspace\\69\enspace\\29
+\quad\vbox to\ht0{\vss
+  \halign{\hbox to\wd0{\hfil#\hfil}\cr\cr}\vss}}$$
+\endchange
+
+\amendpage 4b.672 solution to the puzzle in the new answer 403 (23.02.18)
+$$\def\epsfsize#1#2{.5#1}
+\vcenter{\epsfbox{\figdir/v4b.5876}}\quad\hbox{(see answer 403)}$$
+\endchange
+
+\amendpage 4b.672 rightmost solution for answer 408 (23.02.04)
+\def\\#1{\vcenter{\offinterlineskip\everycr{\noalign{\hrule}}%
+  \halign{\strut\vrule##&&\hbox to11pt{\hss##\hss}&\vrule##\cr#1}}}$\\{
+    & 3&& 2&& 7&& 6&&11&&10&\cr
+    & 1&& 4&& 5&& 8&& 9&&12&\cr
+    &23&&21&&20&&18&&13&&15&\cr
+    &24&&22&&19&&17&&16&&14&\cr
+    &27&&25&&31&&30&&33&&36&\cr
+    &26&&28&&29&&32&&35&&34&\cr}$
+\endchange
+
+\amendpage 4b.673 sneak in a new answer near the bottom (23.10.22)
+$$\vcenter{\def\epsfsize#1#2{.8#1}
+\epsfbox{\figdir/v4b.4855}\medskip\hbox{\quad(see answer 449)}}$$
+\endchange
+
+\expandafter\ifx\csname indexeject\endcsname\relax\else\vfill\eject\fi
+\amendpage 4b.674 and following (22.07.23)
+Miscellaneous changes to the existing index of Volume~4B are collected here,
+including corrections and amendments to the old entries as well as new entries
+that are occasioned by the new material. Thus, the lines of the full index
+that have changed serve also as an index to the present document. However,
+when a correction or amendment has caused an old index entry to be deleted,
+the deletion is usually not indicated.
+
+\input exotic
+\begindoublecolumns
+\indexformat
+\gdef\Uni1.08:{\bitmap24:1.08:}
+
+\hangindent2em
+$\Lambda$ (the null link), 65, 172, 407--408, 414. % 3rd
+\.{ACT($c$)}, 258, 309, 603. % 4th
+Ahlswede, Rudolf Friedrich, 379. % 3rd
+All solutions to a {\mc SAT} problem, 327--328, 630. % 3rd
+{\mc AND} operation, bitwise ($x\band y$), 17, 128, 212, 213, 215, 221, 222, 250, 252, 260, 265, 344, 400, 410, 419, 542, 560, 573--575, 584, 605. % 3rd
+Austen, Jane, 548. % 3rd
+Balanced binary sequence, 363. % 3rd
+Bellman, Richard Ernest, xi. % 3rd
+Bent trominoes, 79, 82. % 3rd
+Bitmaps, 201, 323. % 3rd
+Bitwise operations, 33, 55, 72, 76, 127, 144, 181, 195, 196, 265, 342, 345, 410, 561, 605, 610, 622--623. % 4th
+Bizarre result, 103. % 3rd
+Blank (unmatchable) color, 88--89, 463. % 3rd
+Borel, F\'elix \smash{\'E}douard Justin \smash{\'E}mile, 87--88. % 3rd
+Bugs, 200, 253, 261, 317, 329, 604. % 3rd
+Burnside, William, lemma, 450, 465. % 3rd
+Cannon, James Weldon, 432. % 3rd
+Carlsen, Ingwer Curt, 482. % 3rd
+Cartier, Pierre Emile Jean, 267, 270, 347. % 4th
+Chaffin, Benjamin Crawford, 561. % 4th
+Chapovalov, Alexandre Vasilievich ({\rus Shapovalov, Aleksandr Vasilp1evich}), 465. % 3rd
+Chapovalov, Maxim Alexandrovich ({\rus Shapovalov, Maksim Aleksandrovich}), 465. % 3rd
+Chatterjee, Sourav ({\bg esor\C038\ c\C042\C059\C036\C059jRI}), 50, 390. % 3rd
+Chebyshev (= Tschebyscheff), Pafnutii Lvovich ({\rus Chebyshevp2, Pafnut{\char12}i0 Lp1vovichp2} = {\rus Chebyshe0v, Pafnutii0 Lp1vovich}), 377, 388. % 3rd
+Chiral pairs, 82, 91, 167, 169, 449, 455, 511, 516--518. % 3rd
+Chordless path, \see Snake path. % 3rd
+Coil: A snake cycle, 146, 161, 465. % 3rd
+Coloring a graph of queens, 126, 137, 283--284, 298--299, 355. % 3rd
+Covering problems, 93--94, 153, 186, 443, 557, 558, 668; \also Exact cover problem, Tilings by dominoes. % 3rd
+\.{CUTOFF}, 434. % 3rd
+Cycles, requiring just one, 178. % 3rd
+de La Vall\'ee Poussin, Charles \'Etienne Jean Gustave Nicolas, 388. % 3rd
+Diaconis, Persi Warren, 50, 390. % 3rd
+\.{DLINK} field, 67--69, 88--90, 95--98, 109--110, 117--118, 120, 125, 417--418, 433--434, 474--475, 480--481. % 3rd
+Downloadable programs and data, iv, viii, 302, 523. % 3rd
+Elkies, Noam David ({\heb\Hss/\Hqq/\Hll/\Haa/ \Hdd/\Haa/$\?$\Hdd/ \Hfm/\Hai/\Hnn/}), 482. % 3rd
+Elton, John Hancock, III, 375. % 3rd
+Embedded graphs, 132, 353, 626. % 4th
+Expected value, 2--5, 14--16, 49, 393, \also Conditional expectation. % 3rd
+Extreme {\mc XC} problem, 101, 147. % 3rd
+Factoring an exact cover problem, 83--86, 102, 109, 124, 137, 164, 167, 459--460, 482, 491, 492, 499, 523, 527; \also Relaxation of constraints. % 3rd
+Factorization of problems, 52--53, 59, 60, 62, 192--194, 320, 368, 415, 556. % 3rd
+Factorization of traces, 270, 346, 614. % 3rd
+Feller, Vilibald (= Vilim = Willy = William), 381. % 3rd
+Flood fill algorithm, \see Reachability in a graph. % 3rd
+Generating functions, 15, 22, 24, 28, 58, 148, 149, 160, 269, 273--274, 335, 342--344, 348, 376, 378, 381, 384, 385, 392, 393, 406, 408, 415, 418, 430, 481, 552, 558, 561, 583, 586, 594, 617, 648. % 3rd
+Gallery of hitori covers, 546. % 4th
+Gallery of knight--bishop puzzles, 466. % 4th
+Gallery of masyu puzzles, 541. % 4th
+Gallery of polycubes, 165. % 4th
+Gonz\'alez-Morris, Germ\'an Antonio, 411, 431--432, 535. % 3rd
+Graham, Ronald Lewis (\GC72:74:-4:61% G2480
+<0000007c000f8000000000007f800ff000000000003fc00ff000000000003f000fc000e0%
+ 0000003e000fc001f00000003e000fc003f80000003e000fc007f80000003e000fc00ffc%
+ 3ffffffffffffffffe1fffffffffffffffff0fffffffffffffffff0200003e000fc00000%
+ 0000003e000fc000000000003e000fc000000000003e000fc000000000f03e000fc78000%
+ 0000fc7e000fcfe0000000fffffffffff0000000fffffffffff8000000fffffffffff800%
+ 00007c00000007c00000007c00000007c00000007c00000007c00000007c00000007c000%
+ 00007c00000007c00000007c00000007c00000007fffffffffc00000007fffffffffc000%
+ 00007c00000007e00000007c00000007e00000007c00000007e00000007c00000007e000%
+ 00007c00000007e00000007c00000007e00000007fffffffffe0000000ffffffffffe000%
+ 0000fc1fe00007e0000000fc3fc00007e0000000fc7f800007c0000000fcff00000003c0%
+ 000001fe00000003e0000003fc00000007e0000007fffffffffff000000ffffffffffff8%
+ 00003ffffffffffff800007fc007e00007e00000ff000ff00007e00003fe000ff00007e0%
+ 0007fc001fe00007e0001ffe003fe00007e0003ffe003f800007e000fefe007fc00007e0%
+ 07fcfe007ff80007e01ff0f800f0ff0007e0ffc0f801e03fc007c0ff00f807e01fc007c0%
+ 7c00f80fc00fc00fc00000f81f8007c00fc00000f87e0007c01fc00000f8fc0003f81f80%
+ 0000fbf00003fc1f800003fbc00000fe1f800007fb000001ff1f800007ffffffffff9f80%
+ 0003ffffffffff9f000001f0000000003f000000e0000000007e00000040000003fffe00%
+ 0000000000007ffc000000000000003ff8000000000000000ff80000000000000007f000%
+ 000000000000038000000000000000020000>%% Unicode char "845b
+\\\GC75:65:-3:60% G3302
+<00000003e0000000000000000001f8000000000000000001fe000000000000000000ff00%
+ 00000000000000007f0000000000000000007f8000000000000000003f80000000000000%
+ 00001fc000000000000000001fc000000000000000000fc000000000000000000fc00000%
+ 0000000000000fc0000780000000000007c0000fc000000000000400001fe00000000000%
+ 0000003ff0000ffffffffffffffff80003fffffffffffffffc0001fffffffffffffffc00%
+ 000000000000000000000000000000000000000000000000000000000000000000000000%
+ 380000000000000000003e0000000000000000003f0000000000000000007fc000000000%
+ 700000007fe000000000380000007fc0000000003c0000007f80000000001e0000007f80%
+ 000000001f0000007f00000000000f0000007f00000000000f8000007e000000000007c0%
+ 0000fe000000000007e00000fc000000000007f00000fc000000000003f80000fc000000%
+ 000003f80000f8000000000001fc0001f8000000000001fc0001f0000000000001fe0001%
+ f0000000000000fe0003f0000000000000ff0003e0000000000000ff0003e00000000000%
+ 007f8003c00000000000007f8007c00000000000007f8007c00000000000007f80078000%
+ 00000000003f800f800000000000003f800f000000000000003f800f000000000000003f%
+ 801f000000000000003f801e000000000000003f003e000000000000001f003c00000000%
+ 0000001e007c00000000000000180078000000000000001000f8000000000000000000f0%
+ 000000000000000001e000001c000000000001e000003e000000000003c000007f000000%
+ 000003c00000ff80ffffffffffffffffffc07fffffffffffffffffe03fffffffffffffff%
+ ffe0>%% Unicode char "7acb
+\JC48:48:0:40% J5581
+<00fc0000000000f80000000000f00000006000f0000000f000f0fffffff800f07ffffffc%
+ 00f003c0000000f003c0000000f003c0000000f003c0000004f003c0000004f003c00000%
+ 04fc03c006000cf603c00f000cf703ffff800cf383ffffc018f383c00f8018f3c3c00f00%
+ 18f3c3c00f0038f183c00f0038f003cc0f0070f003c70f0070f003c38f00f0f003c1cf00%
+ f0f003c1cf00e0f003c0cf0000f003c00f0000f003c00f0000f003cc0f0000f003c70f00%
+ 00f003c38f0000f003c1cf0000f003c1cf0000f003c0cf0000f003c00f0000f003c00f00%
+ 00f003c00f0000f001800f0000f000000f0000f000000f0000f000000f0000f000000f00%
+ 00f000000f1800f000000f3c00f0fffffffe00f07fffffff00f000000000006000000000%
+ >%% Unicode char "6046
+), 370, 395, 520, 523, 680.
+Green, Ben Joseph, 549. % 3rd
+Gr{\=\i}nbergs (= Grinberg), Emanuels Donats Fr{\=\i}drihs J\=anis, 582. % 3rd
+Guibert, Olivier Patrick Serge, 395, 523. % 3rd
+Hardy, Thomas, 548. % 3rd
+Head of a list, \see List heads. % 3rd
+Hexadecimal digits, extended past \.f, 73, 80, 484. % 3rd
+Hunter, Zachary William Saunders, 549. % 3rd
+Induced subgraphs, 63, 114, 145--146, 153, 183, 265, 436, 626. % 3rd
+inf: infimum (greatest lower bound), 343, 395. % 3rd
+Infinite mean, 380--382. % 3rd
+$k$-clauses: $k$-ary clauses, 187, 231. % 3rd
+Keller, Michael, 132, 432, 494, 505. % 3rd
+Kelley, Alexander (= Zander) Wilson, 549. % 3rd
+Kint-Bruynseels, Ronald Odilon Bondewijn, 509. % 3rd
+Knightley, Henry, 548. % 3rd
+Knuth, Donald Ervin (\GC75:75:-3:62% G2463
+<0000001f0000000000000000001ff8000000000000000007ff000000000000000003ff80%
+ 00000000000000007f8000000000000000007f8000000000000000003f8000003c000000%
+ 00003f8000007e00000000001f800000ff00000000000f800001ff00ffffffffffffffff%
+ ff80ffffffffffffffffffc07fffffffffffffffffe03800000000000000000000000000%
+ 00000000000000000000000070000000000078000000f800000000007f000001fc000000%
+ 00007ffffffffe00000000007fffffffff00000000003ffffffffe00000000003f000000%
+ fc00000000003f000000fc00000000003f000000fc00000000003f000000fc0000000000%
+ 3f000000fc00000000003f000000fc00000000003f000000fc00000000003f000000fc00%
+ 000000003ffffffffc00000000003ffffffffc00000000003ffffffffc00000000003f00%
+ 0000fc00000000003f000000fc00000000003f000000fc00000001c03e0000000003c000%
+ 01e03e0000000007e00001f800000000000ff00001fffffffffffffff00001ffffffffff%
+ fffff80001f8000000000007f80001f8000000000007e00001f8000000000007e00001f8%
+ 000000000007e00001f801c000078007e00001f801e00007e007e00001f801f8000ff007%
+ e00001f801fffffff007e00001f801fffffff007e00001f801ffffffc007e00001f801f8%
+ 000fc007e00001f801f8000fc007e00001f801f8000fc007e00001f801f8000fc007e000%
+ 01f801f8000fc007e00001f801f8000fc007e00001f801f8000fc007e00001f801f8000f%
+ c007e00001f801f8000fc007e00001f801ffffffc007e00001f801ffffffc007e00001f8%
+ 01ffffffc007e00001f801f8000fc007e00001f801f0000fc007e00001f801f0000f0007%
+ e00001f801f000000007e00001f8000000000007e00001f800000000ffcfe00001f80000%
+ 00007fffc00001f8000000000fffc00001f80000000000ffc00001f800000000007f8000%
+ 01f800000000003f800001f000000000001f000001f00000000000100000>%% Unicode char "9ad8
+\GC73:74:-4:61% G2134
+<00006000001c000000000000f000001f000000000000f800001fc00000000001fc00001f%
+ e00000000001fe00001fe00000000003fe00001fc00000000003f800001fc00000000007%
+ f000001f800070000007e000003f0000f800000fc000003f0001fc00001f8000007e0003%
+ fe00001f07ffffffffffff00003e03ffffffffffff80007c0100007c0000000000f80000%
+ 00780000000000f0000000780000000001e0000000700000000003c03838007000070000%
+ 07807c3c00f0000f80001f007f3f00e0001f80003e00ffbfffffffffc0007c00ffbfffff%
+ ffffe000f801ff1fffffffffe000c001fe1f03e0780f80000003fe1f03e0780f80000003%
+ fc1f03e0780f80000007f81f03e0780f80000007f01f03e0780f8000000fe01f03e0780f%
+ 8000000fc01f03e0780fc000001f801f03e0780fc000003f001f03e0780fc000003fe01f%
+ 03e0780fc000007fe01f03e0780fc00000ffe01f03e0780fc00000ffc01fffffffffc000%
+ 01ffc01fffffffffc00001ff803fffffffffc00001ff803f0000000f800003df803f0000%
+ 000f8000079f803f0000000038000f9f803f000000007c001f1f800000000000fe003e1f%
+ 800000000001ff007c1fbfffffffffffff80f81f9fffffffffffff80e01f880000000000%
+ 0000801f8000003000000000001f8000001c00000000001f8000f01e00000000001f8000%
+ fc0f001e0000001f8000ff0f801f0000001f8060ff07c00f8000001f8060ff07e00fe000%
+ 001f8060fe03e007f000001f8060fc03e003f800001f8060fc03f003fc00001f80e0fc03%
+ f0c1fe00001f81e0fc03f0c0ff00001f81e0fc03e0e0ff00001f83e0fc01e0e07f00001f%
+ 83e0fc0000e07f00001f87e0fc0000e03f00001f9fe0fc0001f03f00001fbfe0fc0001f0%
+ 1f00001fbfe0fc0003f01f00001f9fe0fe0003f81800001f9fc0fffffff80000001f8380%
+ fffffff80000001f80007ffffff80000001f80003ffffff00000001f80001ffffff00000%
+ 001f8000000000000000001f0000000000000000>%% Unicode char "5fb7
+\GC71:74:-3:61% G3641
+<000000000003800000000000000003f00000000300000003fc00000003c0000003fc0000%
+ 0003e0000003f800000007f0000003f800000007f0000003f000000007e0000003f00000%
+ 0007e0000003f000000007c0000003f00000000fc0000003f00000000f80000003f00000%
+ 001f00000003e00000001f00000003e000e0003e00038003e001f0003e00c3e003e001f8%
+ 007c00e1f803e003fc007800f1fffffffffe00f801f9fffffffffe00f001fdf003e003fc%
+ 01e003fff003e003f801e007fff003e003f001c007fdf003e003f003800ff9f003e003f0%
+ 03001ff1f003e003f00f003fe1f003e003f01e01ffc1f003e003f0ffffff81f003e003f0%
+ ffffff01f003e003f07ffcfe01f007e003f07ff0fc01f007c003f03fc1f801f007c003f0%
+ 3c01f001f007e003f00003e001f00ff003f00003c001f00ff803f00007c001f00ffc03f0%
+ 000f8001f00f9e03f0001f0001f01f9f83f0001e0001f01f0fc3f0003e0001f01f07e3f0%
+ 007c0001f03e07e3f000f80001f03e03f3f001f00001f03c03f3f007e00ff9f07c03fbf0%
+ 0fc3fff9f07803fbf01fffffc1f0f801fbf01fffff01f0f001fbf00ffff001f1f001fbf0%
+ 0ffc0001f1e001fbf007f00001f3c000fbf007c00001f30000fbf002000001f600007bf0%
+ 00000001f4000003f000000001f4000003f000000001f0000003f000000001f0000003f0%
+ 000003fff0000003f00001fffff0000003f000fffff1f0000003f07fffffe1f0000003f0%
+ 7ffffc01f0000003f07fffe001f0000003f03fff8001f0000003f03ff00001f0000003f0%
+ 3f800001f0000007f01e000001f0003c07f010000001f0000ffff000000001f00003fff0%
+ 00000001f000007ff000000001f000003ff000000001f000001ff000000001f000001fc0%
+ 00000003f000000f80000000000000000e00>%% Unicode char "7eb3
+), ii, iv, vi, viii, ix, xvii, 46, 54, 55, 63, 73, 77--79, 100, 118, 123, 185, 198, 200, 203, 235--236, 256, 258, 277, 278, 302, 309--311, 384, 389, 397, 401, 406, 412, 413, 419, 420, 424--425, 427, 429, 431--432, 440, 446, 459, 460, 463, 473, 475--478, 480, 481, 484, 485, 501--503, 508, 511, 514, 523, 527, 532, 533, 538, 540, 541, 544, 548, 556, 557, 559, 561, 566, 574, 576, 577, 580, 583, 584, 591, 599--601, 604, 606, 613, 624, 628--631, 638, 639, 642, 643, 646, 650, 654, 80, 686, 714. % 3rd
+La Vall\'ee Poussin, Charles Jean \'Etienne Gustave Nicolas de, 388. % 3rd
+Lamport, Leslie Barry, 208, 568. % 4th
+Lipschitz, Rudolf Otto Sigismund, condition, 10. % 4th
+List heads, 65--68, 89, 124, 212, 480. % 3rd
+\.{LLINK} field, 65--69, 89, 97--98, 124, 416--418. % 3rd
+Lubiw, Anna, 648. % 3rd
+Markov (= Markoff), Andrei Andreevich ({\rus Markovp2, Andrei0 Andreevich}), the elder, 4, 87--88. % 4th
+Meka, Raghu Vardhan Reddy ({\tl \|0128|\C103\\1\|0128|\C74\C135\ \|1128|\C107\\2\|0128|\raise.1ex\hbox{\|0167|}\C103\\1\|1148|\C90\ \|0141|\C103\\2\raise.1ex\hbox{\|2161|}\|3131|\C83\ \|0142|\C101\|0128|\C71}), 549. % 3rd
+Mikusi\'nski, Jan Geniusz, Cube, 509. % 4th
+Minimax solutions, 133, 402, 434--435, 476--477. % 3rd
+Model RB, 333--334. % 2nd
+Modifications of Algorithm 7\period2\period2\period1C and related algorithms, 126, 127, 132, 133, 138, 183, 422, 442, 445, 463, 542. % 3rd
+Multiple covering with colors, \see {\mc MCC} problem. % 3rd
+Mycielski, Jan Stanis{\l}aw, 444. % 4th
+Nawrotzki, Kurt, 386. % 3rd
+Not-all-equal {\mc SAT}: this entry leaves the index. % 3rd
+Nullstellensatz (zero point theorem), combinatorial, 23. % 3rd
+Oak, Gabriel, 548. % 3rd
+Octabytes, 534. % 3rd [because of reformatting pages 534--535]
+OEIS\regtm: The On-Line Encyclopedia of Integer Sequences\regtm\ ({\tt oeis\period org}), 422, 423, 455, 468, 469, 504, 516, 556, 647. % 3rd
+Online resources, \see Downloadable programs, Internet. % 3rd
+Optimum linear arrangement problem, 669. % 4th
+{\mc OR} operation, bitwise ($x\bor y$), 17, 128, 227, 410, 560, 605, 622--623.
+Pairwise ordering trick, 72, 126, 174, 420, 430, 463. % 3rd
+Parent in a tree, 63, 105. % 3rd
+Path length of a tree: this entry leaves the index. % 3rd
+Paturi, Ramamohan ({\tl\|2103|\C129\|1128|\C101\\1\C239\|0128|\C111\\{-2.5}\|1148|\C90\ \|0129|\C209\\4\C86\C136\\1\C221}), 652. % 4th
+Peitl, Tom\'a\v{s}, 588. % 3rd
+Pi day puzzle, 60, 411, 439. % 3rd
+Posting, Natalia, 422. % 4th
+Prime clauses, 288, 358, 634, 637. % 3rd
+Proof logging, \see Certificates of unsatisfiability. % 3rd
+Progress, display of, 73, 126, 214, 329, 339. % 3rd
+Propagation algorithm, 412. % 3rd
+Purcell, Michael, 370. % 3rd
+${\cal Q}_n$ configuration, 145. % 3rd
+Ramakrishnan, Kajamalai Gopalaswamy\indexbreak
+({\tm\\170\\127\\173\\127\\203\\126\\207\ \\125\\170\\127\\202\\127\\207\\302\\210\\127\\233\ \\205\\127\\203\\220\\315\\161\\176\\150}), 199. % 3rd
+Random sampling, 46, 385. % 3rd
+RB random instances, 333--334. % 2nd
+Recurrence relations, 101--103, 148, 335, 361, 364, 380, 385, 394, 395, 408, 411, 418, 467, 547, 553, 579, 580, 607. % 3rd
+Representation of sets, 534. % 3rd [because of reformatting pages 534--535]
+Reversible memory technique, 44, 59, 222. % 3rd
+\.{RLINK} field, 65--69, 82, 89, 90, 97, 124, 416--418, 434, 480. % 3rd
+Rodr{\'\i}guez Carbonell (= Rodr{\'\i}guez-Carbonell), Enric, 631. % 3rd
+Rokicki, Tomas\sic/ Gerhard, ix, 564, 565. % 3rd
+Root node, 47, 98, 104--105. % 3rd
+Rows of musical tones, 135. % 3rd
+{\mc SCRABBLE}\regtm\ dictionary, \see OSPD4. % 4th
+Search trees, 31, 32, 35, 37--39, 46--48, 52, 54, 73, 98--100, 104--107, 126, 147, 212--213, 216--218, 239, 308, 336, 399, 406, 407, 412, 434. % 3rd
+Self-equivalent sudoku solutions, 111, 137. % 3rd
+Sequential lists, 39--43, 220--221, 328, 534. % 3rd [because of reformatting pages 534--535]
+Set splitting, \see 2-colorability of hypergraphs. % 3rd
+Shuffles, 1, 8, 364. % 3rd
+Signature of a subproblem, 120--122, 154, 484. % 3rd
+Single-loop solutions, 178, 539. % 3rd
+Slack options, 71, 478. % 3rd
+Slack variables, 71. % 3rd
+Snake cycles, 146, 161, 465. % 3rd
+Snake paths, 145. % 3rd
+Stamp folding, 465. % 3rd
+Stappers, Filip Jan Jos, ix, 426, 431, 466, 533. % 3rd
+Stirling, partition numbers, 138, 234, 333, 423, 424, 468, 584, 590. % 3rd
+Strassen, Volker, 386. % 3rd
+Substrings, 37, 57. % 3rd
+Sudoku, symmetries of, 74, 111, 137. % 3rd
+\sub with knights and bishops, 146. % 3rd
+sup: supremum (least upper bound), 20, 395. % 3rd
+Tagged vertices, 414. % 3rd
+Tetraboloes, 163. % 3rd
+\.{TOP} field, 67--69, 88--90, 120, 125, 127, 417--418, 474--475, 481. % 3rd
+Twintree structure, 172. % 3rd
+Two stacks, 534. % 3rd [because of reformatting pages 534--535]
+\.{ULINK} field, 67--69, 88--90, 95--97, 109--110, 120, 417--418, 433--434, 474--475, 481. % 3rd
+\.{UNDO} stack, 44--46. % 3rd
+Uniformly random choices, 406. % 4th
+Uniformly random objects, 385. % 3rd
+Unique solutions, 59, 75, 85, 128, 130--132, 140, 144, 146, 157, 160, 164, 173--183, 413, 453, 490--491, 502, 513, 514, 517, 519, 522, 535, 640. % 3rd
+Unit clauses (= unary clauses), 187, 190, 193, 197, 205, 207, 215, 217, 219, 220, 250, 254, 314, 328, 335, 341, 405, 556, 569, 574, 602, 653. % 4th
+University of Dresden (T\period\ U\period\ Dresden), 34. % 3rd
+Unmatchable (blank) color, 88--89, 463. % 3rd
+Unsatisfiability, certificates of, 253--255, 341, 353, 360, 362. % 3rd
+Unsatisfiable core, 341, 549. % 3rd
+Utility fields in SGB format, 414. % 3rd
+Vall\'ee Poussin, Charles Jean \'Etienne Gustave Nicolas de La, 388. % 3rd
+$\id{waerden}(j,k;n)$ problem, 188--189, 216, 219, 221, 223--226, 229, 247--250, 253, 255--259, 281, 296, 299, 305, 311--313, 317, 326--329, 340, 341, 350, 351, 365, 574, 600--601, 620. % 3rd
+Weigel, Peter Heinrich, 444, 509, 532. % 3rd
+Wilfer, Bella, 548. % 3rd
+Woodhouse, Emma, 548. % 3rd
+Zhang, Tianwei (\GC72:73:-5:60% G5337
+<000000003c00000000000000003f0000000000001e003f8000000000003f003fe0000000%
+ 00003f803fe000000000007fc03fe0003800ffffffe03f00003c007fffffe03f00007f00%
+ 3c003f003f00007f8000003f003f0000ffc000003f003f0000ffc000003f003f0001ff80%
+ 00003f003f0001ff8000003f003f0003fe0000003f003f0007e00000003f003f000fc000%
+ 00003f003f001f800000003f003f003f800000003f003f003f000003803f003f007e0000%
+ 03c03f003f00fc000003e03f803f01f8000003ffff803f03e0000003ffff803f07c00000%
+ 03ffff803f1f80000003f03f803f3e00000003f03f803f7800000003f03f003fe0000000%
+ 03f03f003f8000000003f000003f800001c003f000003f000003e003f000003f000003f0%
+ 07f000003f000007f807f000003f00000ffc07f003fffffffffffe0fe03dfffffffffffe%
+ 0fe07e703f070000003fc0ff003f070000007fffff803f078000007fffffc03f03800000%
+ 1f807f003f038000000f007e003f03c0000002007e003f03c0000000007e003f03e00000%
+ 00007e003f03e0000000007e003f01f0000000007e003f01f0000000007e003f00f80000%
+ 00007e003f00f8000000007e003f007c000000007c003f007e00000000fc003f003f0000%
+ 0000fc003f003f80000001fc003f001fc0000001fc003f001fe0000001f8003f000ff000%
+ 0001f8003f000ff8000001f8003f00f7fe000001f8003f03f3ff000001f8003f0fe1ff80%
+ 0003f8003f1fc0ffe00007f0003f7f80fff87e3ff0003fff007ffe7ffff0003ffe003fff%
+ 07fff0003ffc001ffc01ffe0003ff80007f800ffc0007ff00003e0007f8003ffc0000100%
+ 003f0003ff80000000003c0001ff00000000003800007e00000000002000003800000000%
+ 000000001000000000>%% Unicode char "5f20
+\GC79:72:-1:59% G4476
+<00000000000000070000000000000000000f8000000000000000001fc000000000000000%
+ 003fe00003fffffffffffffff00001fffffffffffffff80000fffffffffffffff8000070%
+ 00003f8000000000000000003f8000000000000000003f8000000000000000003f800000%
+ 0000000000003f8000000000000000003f8000000000000000003f800000000000000000%
+ 3f8000000000000000003f8000000000000000003f8000000000000000003f8000000000%
+ 000000003f8000000000000000003f8000000000000000003f8000000000000000003f80%
+ 00000000000000007f0000007800000000007f000000fc00000000007f000001fe000000%
+ 00007e000003ff007fffffffffffffffff803fffffffffffffffffc01fffffffffffffff%
+ ffc00e000000fef00000000000000001fef00000000000000001fc700000000000000001%
+ fc780000000000000001fc780000000000000001fc7c0000000000000001fc7c00000000%
+ 00000003f83c0000000000000003f83e0000000000000003f83e0000000000000003f81f%
+ 0000000000000007f01f0000000000000007f00f800000000000000fe00f800000000000%
+ 000fe007c00000000000001fc007c00000000000001fc003e00000000000003f8003e000%
+ 00000000003f8001f00000000000007f0001f80000000000007f0000fc000000000000fe%
+ 0000fe000000000001fc00007f000000000001fc00003f800000000003f800003fc00000%
+ 000007f000001fe0000000000ff000000ff0000000000fe000000ffc000000001fc00000%
+ 07fe000000003f80000003ff800000007f00000001ffc0000000fc00000000fff0000001%
+ f8000000007ff8000007f0000000003fff00000fe0000000001fffe0001f80000000000f%
+ fffc003e000000000003fffe00fc000000000000fffe03f00000000000007ff00fc00000%
+ 000000001f803e000000000000000400f000000000000000000080000000000000000000%
+ >%%  Unicode char "5929
+\GC77:77:-1:63% G7166
+<000000000000f0000000000000000000fc000000000000000000ff800000000000000000%
+ ff800000000000000000ff000000000000000000fe000000000000000000fc0000000000%
+ 00000000fc000000000000000000fc0000000000001c0000fc0000000000003e0000fc00%
+ 00000000007f0000fc000000000000ff8000fc0007807fffffffc000fc000fc03fffffff%
+ e000fc001fe03fffffffe000fc003ff01000f801fffffffffff80000f800fffffffffff8%
+ 0000f8004000fc0000000000f8000000fc0000000000f8000000fc0000000000f8000000%
+ fc0000000000f8000000fc0000000000f8000000fc0000000000f8000000fc001c000000%
+ f8000000fc003e000000f8000000fc007f000000f8000000fc00ff800000f8003fffffff%
+ ffc00000f8003fffffffffe00000f81c1fffffffffe00000f83e0800fc0000000000f87f%
+ 0000fc0000003fffffff8000fc0000001fffffffc000fc0000000fffffffc000fc000000%
+ 0000f8000000fc0000000000f8000000fc0000000000f8000000fc0000000000f8000000%
+ fc000f000000f8000000fc001fc00000f807ffffffffffe00000f803fffffffffff00000%
+ f803fffffffffff00000f8010000fc000fe00000f8000000fc000fe00000f8000000fc00%
+ 0fc00000f8000000fc000fc00000f8000000fc000fc00000f8000000fc000fc00000f800%
+ 1e00fc000fc00000f8003e00fc000fc00000f800f800fc000fc00000f83ff000fc000fc0%
+ 0000ffffc000fc000fc00000ffff0000fc000fc00000fffe0000fc000fc00003fff80000%
+ fc000fc0000fffe00000fe000fc003ffff800000fe000fc0fffffc000000fe7e0fc07fff%
+ f0000000fe7fffc07fffc0000000fe3fffc03fff00000000fe1fffc01ff800000000fe0f%
+ ffc00fe000000000fe03ff800f0000000000fe01ff00040000000000fe00fc0000000000%
+ 0000fe00f000000000000000fe000000000000000000fe000000000000000000fe000000%
+ 000000000000fe000000000000000000fe000000000000000000fe000000000000000000%
+ fc000000000000000000fc000000>%%  Unicode char "73ae
+), 588. % 3rd
+\vfill
+\enddoublecolumns
+\endchange
+
+\bugonpage 4b.714 line $-6$ (22.11.14)
+\eightpoint on an Dell Precision \becomes on a Dell Precision
+\endchange
+
+\bye
+
+[The next printing will be the 5th.]
+not listed above:
+page 10, line -8, well known
+page 22, ex 109, [see ...] -> (see ...)
+page 80, line before (36):  August, -> August
+page 80, comma after last line of (37)
+page 87, footnote, Uppsala: -> Uppsala,
+page 90, in (55) and (57), if -> If
+page 188, line 11, ; thus -> . Thus
+page 188, line after (8), these -> those
+page 203, second grid in bottom row of Life figures was too light
+page 241, line 19, well-known
+page 296, comma after the displayed clauses
+page 338, line -3 of ex 245, If -> if
+page 393, line 2 of answer 132(a), (39) should be oldstyle numerals
+page 412, first display: punctuation at end of (i), (ii), (iii)
+page 413, top line, But wait.
+page 467, in answer 177(a), 2's -> 2s
+page 489, line -1 of answer 281: June, -> June
+page 509, line 8, spring -> Spring
+page 565, last grid in top row of Life figures was too light
+page 567, lines 4 and 5, shorten the \overline; also line 5 of answer 98
+page 645, ex 484, add comma after first ellipsis
+page 693, delete Krom from index
+page 695, delete Matsui from index
+
+ARTICLES "TO APPEAR" THAT ARE STILL PENDING:
+Kelley and Meka arXiv.2302.05537 (ans 7.2.2.2--5), I wrote to Meka 2026.04.08

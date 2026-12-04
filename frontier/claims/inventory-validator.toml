@@ -1,0 +1,24 @@
+id = "inventory-validator"
+title = "Validate inventory records against the schema mechanically"
+kind = "build"
+zone = "striated"
+needs = ["shell"]
+priority = 3
+status = "idea"
+owned_paths = ["software/validate/"]
+mechanisms = ["inventory-validator"]
+needs_louis = ""
+question = """
+A standard-library check that every record in inventory/ parses, has the schema's required fields, uses known types, relations, kinds and standings, and refers only to existing unit and concept ids; run it in CI. Software, so it waits until the record set is large enough that hand checking misses things.
+"""
+why = """
+Independent participants writing thousands of records need a mechanical guard against drift from the schema.
+"""
+stop_test = """
+PASS iff it accepts every schema example and the integrated records, and rejects one fixture per rule with a message naming the file and rule.
+"""
+done_when = """
+The validator, its tests and a CI step, with a delta.
+"""
+premises = ["inventory/README.md"]
+links = []

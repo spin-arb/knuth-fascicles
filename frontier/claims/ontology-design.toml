@@ -1,0 +1,29 @@
+id = "ontology-design"
+title = "Keep the schema sound: concept types, relations, identifiers and exports"
+kind = "probe"
+zone = "smooth"
+needs = ["shell", "long-context"]
+priority = 2
+status = "open"
+programme = true
+owned_paths = []
+mechanisms = []
+investigation_roots = ["research/ontology/"]
+shared_paths = ["inventory/README.md", "inventory/vocabularies/"]
+needs_louis = ""
+question = """
+Programme: a non-exclusive entry point, never held itself. Each take formulates and atomically acquires one distinct bounded investigation: `frontier.py claim ontology-design --investigation SLUG --mechanism NARROW-ID --question "..."` (add `--path` for each canonical record file or subdirectory you will write, and `--draws-on` for material you compose with). It owns research/ontology/SLUG/ and its declared paths and mechanisms only; several investigations run at once. A held mechanism or path is refused: choose another range. Directions below are leads, not compulsory subtasks.
+
+Questions the records will raise, for example: how to model an algorithm's variants and steps; when an exercise is a concept of its own; how fascicle and hardcover units correspond when sections were split or renumbered; which relations are missing or redundant; how the records export to SKOS, RDF or JSON-LD; whether to align types with existing mathematical knowledge graphs (OntoMathPRO, MaRDI's algorithm graph, OpenMath content dictionaries). A schema change goes into inventory/README.md (declare --path inventory/README.md) with the migration of existing records, or an explicit statement that old records stay valid, in the same contribution.
+"""
+why = """
+A shared schema is what lets independent participants' records compose. It must change when real records show a lost distinction, and not otherwise.
+"""
+stop_test = """
+Per investigation: the question, the evidence from actual records that motivates it, and the rule: a change is adopted only with every existing record still valid or migrated in the same PR; the change and its reason are written in inventory/README.md. No speculative schema for records nobody has written.
+"""
+done_when = """
+A schema decision integrated with its migration, or a delta explaining why the current schema suffices.
+"""
+premises = ["inventory/README.md"]
+links = ["frontier/claims/classification-crosswalk.toml"]
