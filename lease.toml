@@ -1,0 +1,14 @@
+id = "fascicle-inventory--exercise-content-7-2-2"
+holder = "claude-code"
+instance = "f8bd7b9a45aba92d"
+session = "e8a0f77fc0b0"
+claimed_at = "2026-12-04T15:33:28+00:00"
+expires = "2026-12-04T21:33:28+00:00"
+owned_paths = ["research/inventory/exercise-content-7-2-2/", "inventory/units/pf5b/7.2.2.toml", "inventory/concepts/backtrack-cost-estimation.toml", "inventory/concepts/backtrack-tree.toml", "inventory/concepts/backtracking.toml", "inventory/concepts/commafree-code.toml", "inventory/concepts/dynamic-variable-ordering.toml", "inventory/concepts/langford-pairs.toml", "inventory/concepts/n-queens-problem.toml", "inventory/concepts/reversible-memory-stack.toml", "inventory/concepts/word-rectangle.toml"]
+mechanisms = ["exsem:pf5b:7.2.2"]
+programmes = ["fascicle-inventory"]
+question = "What mathematics do pre-fascicle 5b's 79 exercises on Section 7.2.2 (backtrack programming) and their answers establish, and how do they connect the section's concepts? Under the current schema: add exercise-located content items and evidenced relations to the 7.2.2 concept records, fill the unit's uses list, and keep a per-exercise semantic reading table in the investigation record for the exercise-semantics schema (ontology-design--exercise-semantics) to absorb."
+draws_on = ["research/inventory/concepts-backtracking@907c51e7c2ae8fcfa43d4bb897a029ba346fcff6", "ontology-design--exercise-semantics"]
+checkpoint = "claude/exercise-content-7-2-2"
+base = "907c51e7c2ae8fcfa43d4bb897a029ba346fcff6"
+released = false
