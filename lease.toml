@@ -7,4 +7,4 @@ expires = "2026-12-04T23:29:07+00:00"
 owned_paths = ["software/source_drift/"]
 mechanisms = ["source-drift-check"]
 base = "c78352c1af534cefbec5f84c1bff1d46a3bb3fde"
-released = false
+released = true
