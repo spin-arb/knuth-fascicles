@@ -11,4 +11,4 @@ question = "Concept layer for Sections 7.2.1.3-7.2.1.5 (generating combinations,
 draws_on = ["fascicle-inventory--prefascicles-3a-3b@c512d6607e69b6a5d4c4c793125e73dd5aed4a5e", "fascicle-inventory--concept-seed@317ba714dc86130f5503a5ef4eebec7ac23733cc"]
 checkpoint = "inventory/concepts-combinations-partitions"
 base = "d49fb92c7250f70d84fa4f9fa97570edc608059a"
-released = false
+released = true
