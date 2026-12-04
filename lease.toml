@@ -11,4 +11,4 @@ question = "Fill the defines/uses lists of the pf2a 7.2.1.1 and pf2b 7.2.1.2 uni
 draws_on = ["errata-resolution--err4f2"]
 checkpoint = "claude/err4f2-resolution"
 base = "d49fb92c7250f70d84fa4f9fa97570edc608059a"
-released = false
+released = true
