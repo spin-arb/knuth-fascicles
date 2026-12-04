@@ -1,0 +1,17 @@
+id = "random-set-partition"
+label = "Random set partitions"
+aliases = ["Stam's method"]
+type = "mathematical-object"
+summary = """The typical shape of a uniformly random partition of an n-set (pf3b pp.36-38, Fig. 35): the numbers of k-blocks behave roughly like independent counts with small variance, and the largest block and the block containing element 1 have simple limiting laws (Haigh, Sachkov, Yakubovich, Pittel); A. J. Stam's 1983 method samples one by drawing a number M of urns and n uniform digits below M (p.38)."""
+defined_in = ["pf3b:7.2.1.5"]
+occurs_in = []
+relations = [
+  { rel = "requires", to = "set-partition", standing = "observed", evidence = "pf3b p.36" },
+  { rel = "requires", to = "bell-number", standing = "observed", evidence = "pf3b p.38: Stam's urn probabilities sum to 1 by Dobinski's formula" }
+]
+facets = [
+  { scheme = "msc2020", code = "60C05", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" },
+  { scheme = "msc2020", code = "05A18", match = "relatedMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

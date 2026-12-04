@@ -1,0 +1,17 @@
+id = "theorem-7-2-1-4d"
+label = "Theorem 7.2.1.4D (Dedekind's functional equation for P(z))"
+aliases = ["Dedekind's transformation for the partition generating function"]
+type = "theorem"
+summary = """The partition generating function satisfies a functional relation (31) expressing ln P(e^-t) through ln P(e^(-4 pi^2/t)) for Re t > 0, so its behaviour near z = 1 follows from its behaviour near 0; derived in the text by Poisson summation (pf3b p.7) and credited to Richard Dedekind (1877), who stated it for his eta function, z^(1/24)/P(z) (p.8). It is the starting point of the Hardy-Ramanujan asymptotics."""
+defined_in = ["pf3b:7.2.1.4"]
+occurs_in = []
+relations = [
+  { rel = "requires", to = "partition-function", standing = "observed", evidence = "pf3b p.8" }
+]
+facets = [
+  { scheme = "wikidata", code = "Q1182161", match = "relatedMatch", standing = "observed", evidence = "Wikidata SPARQL (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); Dedekind eta function; pf3b p.8 says Dedekind wrote eta for z^(1/24)/P(z)" },
+  { scheme = "msc2020", code = "11F20", match = "relatedMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" },
+  { scheme = "msc2020", code = "11P82", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

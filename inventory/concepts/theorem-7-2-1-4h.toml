@@ -1,0 +1,15 @@
+id = "theorem-7-2-1-4h"
+label = "Theorem 7.2.1.4H (cost bound for Algorithm H)"
+aliases = []
+type = "theorem"
+summary = """The accumulated cost measure c_m(n) of Algorithm 7.2.1.4H, the sum of j - 1 over its outputs, is at most 3 times the number of partitions it generates plus m, so H's time per partition is bounded although the ratio of cost to output can be m in degenerate cases (pf3b p.14)."""
+defined_in = ["pf3b:7.2.1.4"]
+occurs_in = []
+relations = [
+  { rel = "analyses", to = "algorithm-7-2-1-4h", standing = "observed", evidence = "pf3b p.14" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W40", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

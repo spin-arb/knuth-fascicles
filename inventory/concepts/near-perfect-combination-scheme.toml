@@ -1,0 +1,16 @@
+id = "near-perfect-combination-scheme"
+label = "Near-perfect (and homogeneous, perfect) schemes for combinations"
+aliases = ["near-perfect Gray code for combinations", "homogeneous scheme", "perfect scheme", "genlex order"]
+type = "mathematical-object"
+summary = """A hierarchy of Gray-code conditions on listings of (s,t)-combinations: genlex (common prefixes consecutive; name from Timothy Walsh, pf3a p.9), homogeneous (one index c_j changes per step, p.10), near-perfect (every step is 01<->10 or 001<->100, i.e. one c_j moves by at most 2, p.11) and perfect (every step 01<->10, p.15). Theorem 7.2.1.3N counts the near-perfect genlex listings; Theorem 7.2.1.3P says when perfect ones exist."""
+defined_in = ["pf3a:7.2.1.3"]
+occurs_in = []
+relations = [
+  { rel = "requires", to = "combination", standing = "observed", evidence = "pf3a pp.9-15" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" },
+  { scheme = "msc2020", code = "94B25", match = "relatedMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

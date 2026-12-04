@@ -1,0 +1,16 @@
+id = "partition-into-m-parts"
+label = "Partitions of n into m parts"
+aliases = ["{n over m} (Knuth's notation for partitions into exactly m parts)"]
+type = "sequence"
+summary = """The count of partitions of n with exactly m parts, Knuth's bracket notation introduced on pf3b p.9 with its recurrence and triangle (Table 2); by conjugation it equals the count with largest part m (p.4). Algorithm 7.2.1.4H generates these partitions; Theorem 7.2.1.4E describes the typical number of parts."""
+defined_in = ["pf3b:7.2.1.4"]
+occurs_in = []
+relations = [
+  { rel = "specialises", to = "partition-function", standing = "observed", evidence = "pf3b p.9: summing over m gives p(n)" }
+]
+facets = [
+  { scheme = "oeis", code = "A008284", match = "closeMatch", standing = "observed", evidence = "oeis.org A008284 JSON (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); triangle of partitions of n with greatest part k (equal by conjugation, pf3b p.4); the entry cites Section 7.2.1.4" },
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

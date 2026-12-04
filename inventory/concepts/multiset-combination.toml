@@ -1,0 +1,16 @@
+id = "multiset-combination"
+label = "Combination of a multiset (multicombination)"
+aliases = ["multicombination", "combination with repetitions", "bounded composition"]
+type = "mathematical-object"
+summary = """A t-element submultiset of a multiset (pf3a p.16, the 37 five-ball draws of (51)); counted by Bernoulli's generating-function argument (Ars Conjectandi, 1713) and equivalent to bounded compositions, which are special contingency tables (pp.16-18). Combinations with repetition of s+1 kinds (p.2, eqs. (6)-(7)) are the unbounded case."""
+defined_in = ["pf3a:7.2.1.3"]
+occurs_in = []
+relations = [
+  { rel = "generalises", to = "combination", standing = "observed", evidence = "pf3a p.16" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A15", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (enumeration by generating functions)" },
+  { scheme = "msc2020", code = "05A17", match = "relatedMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

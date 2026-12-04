@@ -1,0 +1,16 @@
+id = "algorithm-7-2-1-4p"
+label = "Algorithm 7.2.1.4P (Partitions in reverse lexicographic order)"
+aliases = ["McKay's partition algorithm"]
+type = "algorithm"
+summary = """Visits all partitions of n from 'n' down to '11...1', tracking the last part q that exceeds 1; the common case just splits a trailing 2 into 1+1 (pf3b p.2, steps P1-P6, following J. K. S. McKay, 1970). Its step counts are expressed exactly through p(n) on pp.13-14."""
+defined_in = ["pf3b:7.2.1.4"]
+occurs_in = []
+relations = [
+  { rel = "requires", to = "integer-partition", standing = "observed", evidence = "pf3b p.2" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" },
+  { scheme = "msc2020", code = "05A17", match = "relatedMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

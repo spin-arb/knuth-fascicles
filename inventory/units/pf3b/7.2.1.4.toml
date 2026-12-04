@@ -26,8 +26,8 @@ theorems = [
 figures = [{ id = "pf3b:7.2.1.4:fig-28", page = "4" }, { id = "pf3b:7.2.1.4:fig-29", page = "11" }, { id = "pf3b:7.2.1.4:fig-30", page = "12" }, { id = "pf3b:7.2.1.4:fig-31", page = "12" }, { id = "pf3b:7.2.1.4:fig-32", page = "23" }]
 tables = [{ id = "pf3b:7.2.1.4:table-1", page = "0" }, { id = "pf3b:7.2.1.4:table-2", page = "10" }, { id = "pf3b:7.2.1.4:table-3", page = "15" }]
 exercises = { count = 72, ranges = ["1-72"], numbering_gaps = 0, recommended = 21, research_level = ["51 [M46]", "62 [46]", "63 [47]", "71 [M46]"], dummies_not_counted = [], sidecar = "inventory/units/pf3b/7.2.1.4.exercises.tsv" }
-defines = []  # concept records for this draft not yet written (see the investigation findings)
-uses = []
+defines = ["algorithm-7-2-1-4h", "algorithm-7-2-1-4p", "conjugate-partition", "ferrers-diagram", "integer-partition", "partition-function", "partition-gray-code", "partition-into-m-parts", "pentagonal-number-theorem", "theorem-7-2-1-4c", "theorem-7-2-1-4d", "theorem-7-2-1-4e", "theorem-7-2-1-4h", "theorem-7-2-1-4s"]  # concept records: fascicle-inventory--concepts-combinations-partitions
+uses = ["combination", "multiset-permutation"]  # uses: (n,n)-combinations and multiset permutations with n inversions for the rim representation (p.5)
 cross_refs = ["exercise 1.2.5-21", "exercise 5.1.1-14", "exercise 5.1.1-20", "exercise 5.1.2-16", "exercise 5.2.2-44", "section 1.2.11.2", "section 1.2.8", "section 5.1.4", "section 7.2.1.3", "section 7.2.1.5"]
 standing = "observed"
 evidence = ["sources/registry.tsv:fasc3b.ps.gz", "research/inventory/prefascicles-3a-3b/LOG.md"]

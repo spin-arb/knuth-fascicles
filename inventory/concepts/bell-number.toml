@@ -1,0 +1,20 @@
+id = "bell-number"
+label = "Bell numbers"
+aliases = ["varpi_n (Knuth's notation, after Comtet)", "exponential numbers", "Peirce's triangle"]
+type = "sequence"
+summary = """The number of partitions of an n-element set, written varpi_n (pf3b p.28); computed by C. S. Peirce's triangle (12) and its recurrence (13), satisfying Matsunaga's recurrence (14) and W. A. Whitworth's exponential generating function exp(e^z - 1) (15) (pp.28-29), Dobinski's series (16) (p.29), and estimated by the saddle point method (pp.29-33). Kramp's 1796 table erred at the coefficient 115975 (p.29)."""
+defined_in = ["pf3b:7.2.1.5"]
+occurs_in = []
+relations = [
+
+]
+facets = [
+  { scheme = "oeis", code = "A000110", match = "exactMatch", standing = "observed", evidence = "oeis.org A000110 JSON (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); data 1,1,2,5,15,52,203,877,4140,21147,115975,...; the 15 partitions of a 4-set and Kramp's 115975 agree with pf3b pp.26-29" },
+  { scheme = "wikidata", code = "Q816063", match = "exactMatch", standing = "observed", evidence = "Wikidata SPARQL (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); item 'Bell number' with OEIS ID (P829) A000110" },
+  { scheme = "wikipedia", code = "en:Bell_number", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink of the Wikidata item (Wikidata SPARQL, research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); same sequence" },
+  { scheme = "msc2020", code = "11B73", match = "broadMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; label names Bell and Stirling numbers" },
+  { scheme = "oeis", code = "A011971", match = "relatedMatch", standing = "observed", evidence = "oeis.org A011971 JSON (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); Aitken's array (Peirce's or the Bell triangle), citing Section 7.2.1.5; Knuth's triangle (12) on pf3b p.28" },
+  { scheme = "wikidata", code = "Q3998567", match = "relatedMatch", standing = "observed", evidence = "Wikidata SPARQL (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); Bell triangle, the same array as Peirce's triangle (12)" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

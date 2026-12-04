@@ -1,0 +1,16 @@
+id = "restricted-growth-string"
+label = "Restricted growth string"
+aliases = ["RGS"]
+type = "notation"
+summary = """A string a_1...a_n with a_1 = 0 and a_{j+1} <= 1 + max(a_1..a_j), which encodes a set partition by giving each element the number of its block in order of first appearance (pf3b p.26, condition (4)); Algorithm 7.2.1.5H generates them and the set-partition Gray codes change one digit at a time (p.27)."""
+defined_in = ["pf3b:7.2.1.5"]
+occurs_in = []
+relations = [
+  { rel = "requires", to = "set-partition", standing = "observed", evidence = "pf3b p.26" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A18", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" },
+  { scheme = "msc2020", code = "68R15", match = "relatedMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

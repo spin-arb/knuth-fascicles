@@ -1,0 +1,15 @@
+id = "algorithm-7-2-1-3t"
+label = "Algorithm 7.2.1.3T (Lexicographic combinations, tuned)"
+aliases = []
+type = "algorithm"
+summary = """A faster form of Algorithm 7.2.1.3L that predicts the index to change from the previous step, so its resets are never redundant; assumes t < n (pf3a p.5, steps T1-T6; exercise 6 analyses it)."""
+defined_in = ["pf3a:7.2.1.3"]
+occurs_in = []
+relations = [
+  { rel = "variant-of", to = "algorithm-7-2-1-3l", standing = "observed", evidence = "pf3a p.5: 'like Algorithm L, but faster'" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none
