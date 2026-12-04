@@ -1,0 +1,19 @@
+id = "algorithm-7-2-1-1s"
+label = "Algorithm 7.2.1.1S (Generic shift register generation)"
+aliases = []
+type = "algorithm"
+summary = """Visits all m-ary n-tuples by repeatedly shifting in a new digit computed from the last n digits by a successor function f; valid exactly when f defines an m-ary de Bruijn cycle. Heading at pf2a p.22."""
+defined_in = ["pf2a:7.2.1.1:alg-S", "v4a:7.2.1.1"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Generic shift-register generation: given a successor function f of n m-ary digits, start from the all-zero window, repeatedly append a_k = f(previous n digits) and visit the window of the last n digits; it visits all m^n n-tuples (stopping after m^n visits) exactly when f defines a de Bruijn cycle.", at = "pf2a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.22 Algorithm S" },
+  { kind = "data", text = "Exactly m!^(m^(n-1))/m^n functions f are valid (exercise 2.3.4.2-23); the text names three efficiently computable families: the almost-linear recurrence (55), Algorithms R and D, and prime concatenation (Algorithm F).", at = "pf2a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.22" }
+]
+relations = [
+  { rel = "requires", to = "de-bruijn-cycle", standing = "observed", evidence = "pf2a p.22 (sources/registry.tsv:fasc2a.ps.gz): valid f correspond to de Bruijn cycles" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" },
+  { scheme = "msc2020", code = "94A55", match = "relatedMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 94A55 'Shift register sequences and sequences over finite alphabets in information and communication theory'; the match is a classification judgement" }
+]
+merged_into = ""

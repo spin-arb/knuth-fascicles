@@ -1,0 +1,33 @@
+PASS | 01101 not prime, 01102 prime | pf2a:p25 | 
+PASS | L_m(n) by (60) equals brute-force prime count | pf2a:p26 eq.(60) | 
+PASS | sum_{d|n} d L_m(d) = m^n | pf2a:p26 eq.(59) | 
+PASS | Algorithm F visits 32 ternary preprimes for n=4 | pf2a:p27 (61) | 32
+PASS | visited set = n-extensions of primes of length <= n (Theorem Q), increasing | pf2a:p26-27 Thm Q | 
+PASS | first visits of (61) with prime prefix marks | pf2a:p27 (61) | 0^0000001^0002^001^00011^0012^ (61) is printed column-major: column 1 = 0^000, 0001^, 0002^, 001^0
+PASS | primes with length | n concatenated = (62) | pf2a:p27 (62) | 
+PASS | (62) is a ternary de Bruijn cycle of order 4 | pf2a:p27; ex.108 | 
+PASS | FKM concatenation is de Bruijn for m=2..5, n=1..6 | ex.108 (pf2a:p38) | 
+PASS | Martin's cycle = 2 - (62) digitwise, starts 2222122202211, ends 10000 | pf2a:p27 | 
+PASS | (53) is a binary de Bruijn cycle of order 5 | pf2a:p22 (53) | 
+PASS | (53) equals FKM cycle for m=2,n=5 | pf2a:p22 (53) vs p27 | 
+PASS | (54) first m^2 digits are de Bruijn for n=2 | pf2a:p22 (54) | 
+PASS | Algorithm R output x on (57) | pf2a:p24 | 000110102220120020211122121
+PASS | Algorithm R 27-cycle is de Bruijn (m=3,n=3) | pf2a:p24; ex.93 | 
+PASS | Algorithm R lifts FKM base cycles (n=2,3; m=2..6) | ex.93 (pf2a:p37, ans p58) | 
+PASS | Algorithm R with n=1 valid iff m mod 4 != 2 | ans.93 (pf2a:p58) | {2: False, 3: True, 4: True, 5: True, 6: False, 7: True, 8: True, 9: True, 10: False}
+PASS | Algorithm D 81-cycle prefix/suffix | pf2a:p25 | 000010110120...112222
+PASS | Algorithm D 81-cycle is de Bruijn (m=3,n=4) | pf2a:p25; ex.95 | 
+PASS | exercise 94: D with m=5,n=1,r=3 | ans.94 (pf2a:p58) | 
+PASS | R&D binary cycles n=3,4,5 | ans.97(a) (pf2a:p59) | 
+PASS | R&D binary family de Bruijn for n=2..14 | pf2a:p25; ex.96 | 
+PASS | Algorithm A with Table 1 parameters, n=3..18 | pf2a:p23 Table 1 | 
+PASS | n=22: s=1 (Case 1) visits all 2^22 vectors | pf2a:p23 Table 1; err4f2.textxt:27 | 4194304
+PASS | n=22: printed (s,t)=(1,7) (Case 2) fails to visit all 2^22 vectors | err4f2.textxt:27 | period-limited run length 262141
+PASS | (55) gives de Bruijn cycles for exactly phi(m^n-1)/n coefficient vectors | pf2a:p23 eqs.(55),(56) | m=2 n=3: 2 vs 2; m=2 n=4: 2 vs 2; m=2 n=5: 6 vs 6; m=3 n=2: 2 vs 2; m=3 n=3: 4 vs 4; m=3 n=4: 8 vs 8; m=5 n=2: 4 vs 4; m=5 n=3: 20 vs 20; m=7 n=2: 8 vs 8
+PASS | 101(e): prime factors of the pi digits | ans.101(e) (pf2a:p61) | 3 | 1415926535897932384626433832795 | 02884197
+PASS | factorization into nonincreasing primes, all ternary 7-strings | ex.101(b,c) | 
+PASS | Algorithm B (answer 106) visits F's (string, j) in reverse | ans.106 (pf2a:p62) | 
+PASS | 108(d) occurrences lie within the stated consecutive primes | ans.108(d) (pf2a:p62) | 
+PASS | FKM decimal cycle n=6 is de Bruijn | ex.108 | 
+
+31 checks, 0 failed
