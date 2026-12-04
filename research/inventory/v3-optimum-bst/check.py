@@ -31,7 +31,7 @@ def dp(w, fast=False):
             costs[i,j]=best; roots[i,j]=root
     return costs,roots,trials
 
-cases=0; tree_scores=0; interval_checks=0
+cases=0; tree_scores=0; interval_checks=0; quadrangle_checks=0
 for n in range(7):
     for w in product(range(3),repeat=n):
         c,r,t=dp(w); fc,fr,ft=dp(w,True)
@@ -44,6 +44,12 @@ for n in range(7):
         for (i,j),root in r.items():
             if i<j: assert r[i,j-1]<=root<=r[i+1,j]
             interval_checks+=1
+        for a in range(n):
+            for b in range(a,n+1):
+                for end in range(max(a,b-1),n):
+                    for d in range(end,n):
+                        assert c[a,end]+c[b,d] <= c[a,d]+c[b,end]
+                        quadrangle_checks+=1
         # An independent endpoint recurrence for maximal chain cost.
         m={(i,i-1):0 for i in range(n+1)}
         for length in range(1,n+1):
@@ -54,4 +60,4 @@ for n in range(7):
         cases+=1; tree_scores+=len(scores)
 w=(4,3,4); c,r,t=dp(w)
 assert c[0,2]==19 and r[0,2]==1
-print(json.dumps({'domain':'n=0..6; all key weights in {0,1,2}; successful searches only','instances':cases,'enumerated_tree_scores':tree_scores,'interval_root_checks':interval_checks,'checks':'cubic and restricted DP tables agree; exhaustive minimum agrees; largest-root monotonicity; exhaustive maximum attained by a chain; chain endpoint recurrence agrees','example':{'weights':w,'minimum_cost':c[0,2],'root_1_based':r[0,2]+1},'scope':'Finite verification, not a proof of the root theorem or Hamilton theorem.'},indent=2))
+print(json.dumps({'domain':'n=0..6; all key weights in {0,1,2}; successful searches only','instances':cases,'enumerated_tree_scores':tree_scores,'interval_root_checks':interval_checks,'quadrangle_checks':quadrangle_checks,'checks':'cubic and restricted DP tables agree; exhaustive minimum agrees; largest-root monotonicity; extended quadrangle inequality; exhaustive maximum attained by a chain; chain endpoint recurrence agrees','example':{'weights':w,'minimum_cost':c[0,2],'root_1_based':r[0,2]+1},'scope':'Finite verification, not a proof of the root theorem or Hamilton theorem.'},indent=2))

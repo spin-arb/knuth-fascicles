@@ -94,3 +94,16 @@ No overlapping code write or acquisition was made here. Continuation
 then rerun its exact-head validation and merge under the existing hold. Ordinary
 adjacent-row rebase contention in surface.tsv was resolved by retaining master's
 Volume 2 row and only this contribution's Volume 3 row.
+
+## Distinct mathematical rescue: specialized proof
+
+The earlier admitted-source gap remains true: neither pinned exposition supplies
+the full root-excluding specialization. Within the original budget, an independent
+derivation now supplies it in `monotonicity-proof.md`. It proves the extended
+quadrangle inequality by a pruning boundary argument and four root-order cases,
+then derives both monotone-root bounds with the largest-minimizer tie convention.
+This is explicitly provisional independent mathematics, not a claim about the
+printed book's proof or theorem number. Two additional content entries bring the
+slice to 25 assertions. The expanded finite oracle also checks 163,410 quadrangle
+inequalities, including empty overlaps; all pass. Previous source and finite-domain
+verdicts remain unchanged. Exact hardcover attribution is still unknown.
