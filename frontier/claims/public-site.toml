@@ -4,12 +4,10 @@ kind = "build"
 zone = "striated"
 needs = ["shell", "web", "long-context"]
 priority = 1
-status = "blocked"
+status = "open"
 owned_paths = ["zensical.toml", "site/", ".github/workflows/site.yml"]
 mechanisms = ["public-site"]
-needs_louis = """
-The website is built, checked and deployed (to the repository's gh-pages branch), but GitHub Pages is switched off for this repository, so https://spin-arb.github.io/knuth-fascicles/ still shows "404". Could you switch it on? In the repository's Settings, open Pages; under "Build and deployment" choose Source "Deploy from a branch", Branch "gh-pages", folder "/ (root)", and Save. Recommendation: yes. Nothing else is needed: every later merge republishes the site automatically, and pull-request previews start working. After that, the next session checks the live pages and closes this claim.
-"""
+needs_louis = ""
 question = """
 Louis's commission of 4 December 2026 (docs/journal/2026-12-04-site-design/00-owner-commission.md, supplemented by 02-consolidated-design-brief.md): a faceted scholarly reference website for TAOCP's volumes, fascicles and pre-fascicles, generated entirely from the canonical inventory TOML/TSV records, built with Zensical on mibz2's publishing practices (strict build, KaTeX, llms.txt and per-page Markdown, sitemap, canonical URLs, rendered-page checks, asset versioning, pinned dependencies, no redirects), with a book-derived visual identity verified from cover references, textual cartography of draft-to-print lineage, local concept neighbourhoods, locator search, errata and coverage views, and provenance for every assertion. Deployed through GitHub Pages and checked on the live site. Presentation only: no invented content, no substantial schema change, no transcription of copyrighted text. The owned paths are a starting point; amend them in the claim if the build needs others.
 """
