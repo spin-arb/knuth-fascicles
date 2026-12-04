@@ -1,0 +1,16 @@
+id = "site-unknown-locator-check"
+title = "Check rendered unknown statement locators without inventing page numbers"
+kind = "build"
+zone = "striated"
+needs = ["shell"]
+priority = 1
+status = "done"
+owned_paths = ["site/tests/statements.test.py"]
+mechanisms = ["public-site:unknown-statement-locators"]
+needs_louis = ""
+question = "Repair the concrete PR 44 integration obstruction: schema accepts at=unknown and the renderer correctly prints unknown, but the site statement test insists on p. unknown. Preserve strict checks of actual page locators and all standing/text/export checks."
+why = "Honest line-located source mathematics must not need invented book pages to satisfy the website test. Existing public-site contribution is terminal; this is its newly evidenced narrow test dependency."
+stop_test = "Before edits: unknown and empty allowed locators must accept the renderer's explicit unknown marker; valid page locators must still require the corresponding page text; missing unknown markers, incorrect known pages and missing standing must fail. Run site build/checks and inventory validator. One minimal repair within the existing v2-lagged-generators 90-minute budget; no schema or gate weakening."
+done_when = "The minimal site-test repair and its checks are integrated with PR 44, then this narrow hold is released."
+premises = ["inventory/README.md", "software/validate/validate.py", "site/kfsite/pages.py", "site/tests/statements.test.py", "frontier/claims/public-site.toml"]
+links = ["https://github.com/spin-arb/knuth-fascicles/pull/44"]
