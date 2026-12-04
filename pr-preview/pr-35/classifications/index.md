@@ -8,11 +8,11 @@ External vocabularies give overlapping views of the same concepts. They are not 
 
 | Scheme | What it is | Mappings | Codes | Standing |
 |---|---|---|---|---|
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/classifications/msc2020/) | Mathematics Subject Classification 2020, the subject classification of zbMATH Open and MathSciNet: a hierarchy of research subjects. | 388 | 96 | 354 provisional, 34 observed |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/classifications/msc2020/) | Mathematics Subject Classification 2020, the subject classification of zbMATH Open and MathSciNet: a hierarchy of research subjects. | 390 | 96 | 356 provisional, 34 observed |
 | [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/classifications/acm-ccs-2012/) | ACM Computing Classification System (2012): a poly-hierarchical SKOS thesaurus of computing topics. | 55 | 24 | 55 provisional |
 | [OEIS](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/classifications/oeis/) | On-Line Encyclopedia of Integer Sequences: an index of integer sequences, not of subjects. | 59 | 53 | 31 provisional, 28 observed |
-| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/classifications/wikidata/) | Wikidata: an entity graph; an item is a thing, not a category. | 123 | 114 | 86 provisional, 37 observed |
-| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/classifications/wikipedia/) | Wikipedia: an encyclopedia article that treats the concept. | 142 | 135 | 111 provisional, 31 observed |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/classifications/wikidata/) | Wikidata: an entity graph; an item is a thing, not a category. | 125 | 116 | 86 provisional, 39 observed |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/classifications/wikipedia/) | Wikipedia: an encyclopedia article that treats the concept. | 144 | 137 | 111 provisional, 33 observed |
 | nLab | nLab: a wiki for category-theoretic mathematics. | 0 | 0 | – |
 | [MathWorld](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/classifications/mathworld/) | Wolfram MathWorld: an encyclopedia of mathematics. | 6 | 6 | 1 provisional, 5 observed |
 | zbMATH | zbMATH Open: a bibliographic database of mathematics. | 0 | 0 | – |

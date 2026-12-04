@@ -29,6 +29,8 @@ Statements in the inventory's own words and notation, each located on a page of 
   Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.21; pp.21-22
 - **method** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 22 (draft pagination); observed): Pointer view: easy case p_n \> 0 sets p_n to its grandparent; otherwise take the largest k \< n with p_k != 0, d = k - p_k, and copy pointers forward with offset d (p_k \<- p_{k-d} + d, or p_j when p_{k-d} = p_j).
   Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.22; steps O3-O5
+- **method** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 22 (draft pagination); observed): Operative form: p_k \<- k-1 for 0 \<= k \<= n (p_0 = -1 serves as a nonzero sentinel). After each visit: if p_n \> 0 then p_n \<- p_{p_n}; otherwise find the largest k \< n with p_k != 0, stop if k = 0, set j \<- p_k, d \<- k - j, and for k, k+1, ..., n in turn set p_k \<- p_j if p_{k-d} = p_j, else p_k \<- p_{k-d} + d.
+  Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.22; steps O1-O5; readback R2
 
 ### Cost and measurements
 

@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=cd7f7497bcb2">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=de40c9c40a91">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -265,6 +265,8 @@
       
         
           
+        
+      
         
       
         
@@ -7644,6 +7646,8 @@
       
         
       
+        
+      
     
     
     
@@ -8716,6 +8720,17 @@
     <span class="md-ellipsis">
       <span class="md-typeset">
         Cost and measurements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Examples
       </span>
     </span>
   </a>
@@ -12359,6 +12374,33 @@
     
   
   Magic masks mu_k
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../majorization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Majorization of partitions
 
     
   </span>
@@ -16127,6 +16169,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#content-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Examples
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#content-history" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -16220,10 +16273,13 @@
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--contract" id="contract-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#contract-1" title="Link to this statement">contract</a> Input <i class="kf-v">n</i> ≥ 1; visits all <span class="arithmatex" data-src="C_n">\(C_{n}\)</span> binary trees with nodes labelled in preorder, as left links <span class="arithmatex" data-src="l_k">\(l_{k}\)</span> (either <i class="kf-v">k</i>+1 or 0) and right links <span class="arithmatex" data-src="r_k">\(r_{k}\)</span>.</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 4 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.4; R: n &lt;= 8</span></p></div></div>
 
 <h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Find the smallest <i class="kf-v">j</i> with <span class="arithmatex" data-src="l_j">\(l_{j}\)</span> ≠ 0 (resetting the nodes before it to a left-going chain); follow right links from <i class="kf-v">y</i> = <span class="arithmatex" data-src="l_j">\(l_{j}\)</span> to the end of its right spine; detach that last node <i class="kf-v">y</i> from its parent (or clear <span class="arithmatex" data-src="l_j">\(l_{j}\)</span>) and splice it in as <i class="kf-v">j</i>'s new right child, keeping <i class="kf-v">j</i>'s old right subtree as <i class="kf-v">y</i>'s right subtree ('promote y').</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 4 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.4; steps B3-B5</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Find the smallest <i class="kf-v">j</i> with <span class="arithmatex" data-src="l_j">\(l_{j}\)</span> ≠ 0 (resetting the nodes before it to a left-going chain); follow right links from <i class="kf-v">y</i> = <span class="arithmatex" data-src="l_j">\(l_{j}\)</span> to the end of its right spine; detach that last node <i class="kf-v">y</i> from its parent (or clear <span class="arithmatex" data-src="l_j">\(l_{j}\)</span>) and splice it in as <i class="kf-v">j</i>'s new right child, keeping <i class="kf-v">j</i>'s old right subtree as <i class="kf-v">y</i>'s right subtree ('promote y').</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 4 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.4; steps B3-B5</span></p></div><div class="kf-stmt kf-stmt--method" id="method-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-2" title="Link to this statement">method</a> Operative form: arrays <span class="arithmatex" data-src="l_1">\(l_{1}\)</span>…<span class="arithmatex" data-src="l_{n+1}">\(l_{n+1}\)</span>, <span class="arithmatex" data-src="r_1">\(r_{1}\)</span>…<span class="arithmatex" data-src="r_n">\(r_{n}\)</span>; start <span class="arithmatex" data-src="l_k">\(l_{k}\)</span> = <i class="kf-v">k</i>+1, <span class="arithmatex" data-src="r_k">\(r_{k}\)</span> = 0 (<i class="kf-v">k</i> &lt; <i class="kf-v">n</i>), <span class="arithmatex" data-src="l_n">\(l_{n}\)</span> = <span class="arithmatex" data-src="r_n">\(r_{n}\)</span> = 0 and sentinel <span class="arithmatex" data-src="l_{n+1}">\(l_{n+1}\)</span> = 1. After each visit: <i class="kf-v">j</i> ← 1; while <span class="arithmatex" data-src="l_j">\(l_{j}\)</span> = 0 do (<span class="arithmatex" data-src="r_j">\(r_{j}\)</span> ← 0, <span class="arithmatex" data-src="l_j">\(l_{j}\)</span> ← <i class="kf-v">j</i>+1, <i class="kf-v">j</i> ← <i class="kf-v">j</i>+1); stop if <i class="kf-v">j</i> &gt; <i class="kf-v">n</i>. Then <i class="kf-v">y</i> ← <span class="arithmatex" data-src="l_j">\(l_{j}\)</span>, <i class="kf-v">k</i> ← 0; while <span class="arithmatex" data-src="r_y">\(r_{y}\)</span> ≠ 0 do (<i class="kf-v">k</i> ← <i class="kf-v">y</i>, <i class="kf-v">y</i> ← <span class="arithmatex" data-src="r_y">\(r_{y}\)</span>). If <i class="kf-v">k</i> ≠ 0 then <span class="arithmatex" data-src="r_k">\(r_{k}\)</span> ← 0 else <span class="arithmatex" data-src="l_j">\(l_{j}\)</span> ← 0. Finally <span class="arithmatex" data-src="r_y">\(r_{y}\)</span> ← <span class="arithmatex" data-src="r_j">\(r_{j}\)</span> and <span class="arithmatex" data-src="r_j">\(r_{j}\)</span> ← <i class="kf-v">y</i>.</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 4 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.4; steps B1-B5; readback R2</span></p></div></div>
 
 <h3 id="content-cost">Cost and measurements<a class="headerlink" href="#content-cost" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--cost" id="cost-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#cost-1" title="Link to this statement">cost</a> Mems between visits are 3<i class="kf-v">j</i>−2 in B3, <i class="kf-v">h</i>+1 in B4 and 4 in B5; summing with ballot numbers gives 8 2/3 + O(1/<i class="kf-v">n</i>) memory references per tree (exercise 44).</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 4 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.4; exercise 44 p.36; answer 44</span></p></div></div>
+
+<h3 id="content-examples">Examples<a class="headerlink" href="#content-examples" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--example" id="example-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#example-1" title="Link to this statement">example</a> <i class="kf-v">n</i> = 4 (Table 2): (l1…l4; r1…r4) runs 2340;0000, then 0340;2000, then 2040;0300, then 2040;3000, then 0040;2300, …, ending 0000;2340 (the right-going chain).</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 5 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.5; Table 2; readback R2</span></p></div></div>
 
 <h3 id="content-history">History<a class="headerlink" href="#content-history" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--history" id="history-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#history-1" title="Link to this statement">history</a> W. Skarbek, Theoretical Computer Science 57 (1988); Table 2 shows its 14 outputs for <i class="kf-v">n</i> = 4 with the child counts <span class="arithmatex" data-src="e_k">\(e_{k}\)</span> and scope <span class="arithmatex" data-src="s_k">\(s_{k}\)</span>.</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 4 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.4; Table 2 p.5</span></p></div></div>
@@ -16370,13 +16426,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/find-core.js?v=de40c9c40a91"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/kf.js?v=de40c9c40a91"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/katex.js?v=de40c9c40a91"></script>
       
     
   </body>

@@ -61,6 +61,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | `pf5b:7.2.2:alg-E` (no unit record yet) |
+| defines (unit record) | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/7.2.2/) |
 
 ## Neighbourhood
 

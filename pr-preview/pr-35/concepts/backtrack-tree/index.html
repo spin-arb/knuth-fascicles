@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=cd7f7497bcb2">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=de40c9c40a91">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -265,6 +265,8 @@
       
         
           
+        
+      
         
       
         
@@ -7644,6 +7646,8 @@
       
         
       
+        
+      
     
     
     
@@ -12378,6 +12382,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../majorization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Majorization of partitions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../halls-marriage-theorem/" class="md-nav__link">
         
   
@@ -16220,7 +16251,7 @@
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--definition" id="definition-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-1" title="Link to this statement">definition</a> Node at tree level <i class="kf-v">l</i>−1 ↔ prefix x1…xl-1 entered in step B2 at algorithm level <i class="kf-v">l</i>; edge from level <i class="kf-v">l</i>−1 to <i class="kf-v">l</i> labelled xl. Profile pk = number of nodes at tree level <i class="kf-v">k</i>; the leaves at level <i class="kf-v">n</i> are the solutions.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 3 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.3</span></p></div></div>
 
 <h3 id="content-results">Results<a class="headerlink" href="#content-results" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--formula" id="formula-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#formula-1" title="Link to this statement">formula</a> Subtree cost: C(x1…xl) = <i class="kf-v">c</i>(x1…xl) + sum over children <i class="kf-v">y</i> of C(x1…xl <i class="kf-v">y</i>); C() is the program's total cost, the quantity Theorem 7.2.2E estimates.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 20 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.20</span></p></div><div class="kf-stmt kf-stmt--formula" id="formula-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#formula-2" title="Link to this statement">formula</a> Factoring: if the property splits as G(x1…xk) AND H(xk+1…xn), the backtrack tree's size is essentially the product of the trees for G and H, whereas solving them separately costs the sum.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 24 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.24</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--theorem" id="theorem-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-1" title="Link to this statement">theorem</a> Every finite tree is the backtrack tree of some choice of domains and cutoff properties: take Dk = {1, …, maximum degree at level <i class="kf-v">k</i>−1} and let Pl hold exactly when x1.x2....xl is a node label in the tree's Dewey decimal notation.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 27 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> exercise 3 p.27; answer p.36</span></p></div><div class="kf-stmt kf-stmt--formula" id="formula-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#formula-1" title="Link to this statement">formula</a> Subtree cost: C(x1…xl) = <i class="kf-v">c</i>(x1…xl) + sum over children <i class="kf-v">y</i> of C(x1…xl <i class="kf-v">y</i>); C() is the program's total cost, the quantity Theorem 7.2.2E estimates.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 20 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.20</span></p></div><div class="kf-stmt kf-stmt--formula" id="formula-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#formula-2" title="Link to this statement">formula</a> Factoring: if the property splits as G(x1…xk) AND H(xk+1…xn), the backtrack tree's size is essentially the product of the trees for G and H, whereas solving them separately costs the sum.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 24 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.24</span></p></div></div>
 
 <h3 id="content-cost">Cost and measurements<a class="headerlink" href="#content-cost" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--data" id="data-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-1" title="Link to this statement">data</a> Typical shape: the profile peaks well before the bottom level (8 queens near level 5, 16 queens near level 12; commafree <i class="kf-v">m</i> = 4 at levels 30 ± 10).</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 4 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> pp.4, 18</span></p></div></div>
@@ -16368,13 +16399,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/find-core.js?v=de40c9c40a91"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/kf.js?v=de40c9c40a91"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/katex.js?v=de40c9c40a91"></script>
       
     
   </body>

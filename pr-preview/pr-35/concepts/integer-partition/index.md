@@ -20,6 +20,7 @@ A way to write n as a sum of positive integers without regard to order, formally
 |---|---|
 | defined | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf3b/7.2.1.4/) |
 | occurs | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf3b/7.2.1.5/) |
+| uses (unit record) | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/7.2.2/) |
 
 ## Neighbourhood
 
@@ -29,6 +30,7 @@ A way to write n as a sum of positive integers without regard to order, formally
 | → counts | [Partitions of n into m parts](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/partition-into-m-parts/) | (observed) | pf3b p.9 |
 | ← required by | [Algorithm 7.2.1.4P (Partitions in reverse lexicographic order)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-1-4p/) | (observed) | pf3b p.2 |
 | ← required by | [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/ferrers-diagram/) | (observed) | pf3b p.3 |
+| ← required by | [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/majorization/) | (observed) | pf3b p.22, exercise 54: defined on partitions alpha = a1 a2 ... |
 | ← generalised by | [Partitions of a multiset (multipartitions)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/multiset-partition/) | (observed) | pf3b p.38: partitions of n are partitions of a multiset of n equal elements |
 | ← required by | [Gray codes for integer partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/partition-gray-code/) | (observed) | pf3b p.15 |
 | ← required by | [Theorem 7.2.1.4C (Cauchy's formula for doubly bounded partitions)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/theorem-7-2-1-4c/) | (observed) | pf3b p.13 |

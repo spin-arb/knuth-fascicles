@@ -19,6 +19,7 @@ The trees T_n in which T_n is T_{n-1} with an extra copy of T_{n-1} attached (pf
 | How | Section |
 |---|---|
 | defined | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf3a/7.2.1.3/) |
+| uses (unit record) | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/7.2.2/) |
 
 ## Neighbourhood
 

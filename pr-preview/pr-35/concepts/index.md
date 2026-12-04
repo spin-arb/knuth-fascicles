@@ -1,6 +1,6 @@
 # Concepts
 
-> The inventory's 280 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
+> The inventory's 281 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/
 
@@ -96,7 +96,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Arbitrary bit mappings by cyclic delta-shifts (Chung-Wong)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/bit-mapping-by-cyclic-delta-shifts/) | technique | pf1a | 2 | MSC2020 |
 | [Arbitrary bit permutation by 2d-1 delta-swaps](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/bit-permutation-by-delta-swaps/) | technique | pf1a | 8 | ACM CCS 2012, MSC2020 |
 | [Augmenting paths](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/augmenting-path/) | technique | pf14a | 4 | MSC2020, Wikidata, Wikipedia |
-| [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtracking/) | technique | v4b v4f5 pf5b pf8a pf9b | 24 | MSC2020, Wikidata, Wikipedia |
+| [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtracking/) | technique | v4b v4f5 pf5b pf8a pf9b | 25 | MSC2020, Wikidata, Wikipedia |
 | [Backtrack tree (search tree) and its profile](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtrack-tree/) | mathematical-object | pf5b | 5 | MSC2020, OEIS |
 | [Balanced Gray cycle](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/balanced-gray-code/) | mathematical-object | v4f2 pf2a | 2 | MSC2020, Wikipedia |
 | [Ballot numbers C_pq (Catalan triangle)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/ballot-number/) | sequence | pf4a | 5 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
@@ -122,8 +122,8 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/combination/) | mathematical-object | pf3a pf3b | 10 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Combination of a multiset (multicombination)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/multiset-combination/) | mathematical-object | pf3a | 2 | MSC2020 |
 | [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/combinatorial-number-system/) | notation | pf3a | 3 | MSC2020, OEIS, Wikidata, Wikipedia |
-| [Commafree codes](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/commafree-code/) | mathematical-object | pf5b | 4 | MSC2020, Wikidata, Wikipedia |
-| [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/conjugate-partition/) | mathematical-object | pf3b | 2 | MSC2020 |
+| [Commafree codes](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/commafree-code/) | mathematical-object | pf5b | 5 | MSC2020, Wikidata, Wikipedia |
+| [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/conjugate-partition/) | mathematical-object | pf3b | 3 | MSC2020 |
 | [Connected component (of a graph)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/connected-component/) | mathematical-object | pf12a | 3 | MSC2020, Wikidata, Wikipedia |
 | [Corollary 7.1.3I (functions no 2-adic chain computes)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/corollary-7-1-3i/) | theorem | pf1a | 2 | MSC2020 |
 | [Corollary 7.1.3L (binary logarithm needs Omega(log log n) steps)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/corollary-7-1-3l/) | theorem | pf1a | 2 | MSC2020 |
@@ -176,6 +176,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Levialdi shrinking transformation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/levialdi-shrinking/) | algorithm | pf1a | 1 | MSC2020 |
 | [Loopless generation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/loopless-generation/) | technique | v4f2 pf2a | 6 | MSC2020, Wikidata, Wikipedia |
 | [Magic masks mu_k](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/magic-masks/) | mathematical-object | pf1a | 12 | MSC2020 |
+| [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/majorization/) | mathematical-object | pf3b | 2 | MSC2020, Wikidata, Wikipedia |
 | [Marriage theorem (Hall)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/halls-marriage-theorem/) | theorem | pf14a | 1 | MSC2020, MathWorld, Wikidata, Wikipedia |
 | [Matrix tree theorem and graph aspects (Laplacian eigenvalues)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/matrix-tree-theorem/) | theorem | pf4a | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/bipartite-matching/) | problem | pf14a | 5 | MSC2020, MathWorld, NIST DADS, Wikidata, Wikipedia |
@@ -184,11 +185,11 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [MMIX MOR and MXOR (8x8 Boolean matrix multiplication)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/mor-mxor-instructions/) | machine | pf1a | 4 | MSC2020 |
 | [Monotone Boolean functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/monotone-boolean-function/) | mathematical-object | pf4a | 3 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
 | [Monotonic Gray path](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/monotonic-gray-code/) | mathematical-object | v4f2 pf2a | 1 | MSC2020, Wikipedia |
-| [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtrack-cost-estimation/) | technique | pf5b pf9c | 5 | MSC2020, Wikidata |
+| [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtrack-cost-estimation/) | technique | pf5b pf9c | 7 | MSC2020, Wikidata |
 | [Moody-Hollis bitwise maximal-clique algorithm](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/moody-hollis-maximal-cliques/) | algorithm | pf1a | 1 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [MRV heuristic (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/mrv-heuristic/) | technique | pf5c | 9 | MSC2020 |
 | [Multiple covering with colors (MCC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/mcc-problem/) | problem | pf5c | 6 | MSC2020 |
-| [n queens problem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/n-queens-problem/) | problem | pf5b | 6 | MSC2020, OEIS, Wikipedia |
+| [n queens problem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/n-queens-problem/) | problem | pf5b | 7 | MSC2020, OEIS, Wikipedia |
 | [Natural correspondence between forests and binary trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/forest-binary-tree-correspondence/) | technique | pf4a | 5 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Navigation pile](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/navigation-pile/) | data-structure | pf1a | 2 | ACM CCS 2012, MSC2020 |
 | [Near-perfect (and homogeneous, perfect) schemes for combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/near-perfect-combination-scheme/) | mathematical-object | pf3a | 5 | MSC2020 |
@@ -201,7 +202,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Packing and unpacking of fields ('fractional precision')](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/packing-and-unpacking/) | technique | pf1a | 3 | MSC2020, Wikidata, Wikipedia |
 | [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/partition-function/) | sequence | pf3b | 4 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Partition of a set](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/set-partition/) | mathematical-object | pf3b | 6 | MSC2020, OEIS, Wikidata, Wikipedia |
-| [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/integer-partition/) | mathematical-object | pf3b | 7 | MSC2020, OEIS, Wikidata, Wikipedia |
+| [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/integer-partition/) | mathematical-object | pf3b | 8 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Partitions of a multiset (multipartitions)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/multiset-partition/) | mathematical-object | pf3b | 3 | MSC2020 |
 | [Partitions of n into m parts](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/partition-into-m-parts/) | sequence | pf3b | 4 | MSC2020, OEIS |
 | [Pentagrid (right-angled pentagon tiling of the hyperbolic plane)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/pentagrid/) | mathematical-object | pf1a | 2 | MSC2020, Wikidata, Wikipedia |
@@ -212,7 +213,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Pixel algebra on bitmaps (one-pixel shifts and custering)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/pixel-algebra/) | technique | pf1a | 3 | ACM CCS 2012, MSC2020 |
 | [Plain changes](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/plain-changes/) | technique | v4a v4f2 pf2b | 3 | MSC2020, Wikidata, Wikipedia |
 | [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/polycube/) | mathematical-object | pf5c | 3 | MSC2020, OEIS, Wikidata, Wikipedia |
-| [Polyominoes (and their packing as exact cover)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/polyomino/) | mathematical-object | pf5c | 4 | MSC2020, OEIS, Wikidata, Wikipedia |
+| [Polyominoes (and their packing as exact cover)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/polyomino/) | mathematical-object | pf5c | 5 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Prepostorder and postpreorder traversal](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/prepostorder/) | technique | pf4a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Preprocessing exact cover options (blocking and forcing)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/option-preprocessing/) | technique | pf5c | 3 | MSC2020, Wikidata, Wikipedia |
 | [Primary and secondary items](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/primary-and-secondary-items/) | technique | pf5c | 5 | MSC2020 |
@@ -230,7 +231,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Rookwise connectivity](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/rookwise-connectivity/) | mathematical-object | pf9b | 3 | – |
 | [Rotation of binary trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/tree-rotation/) | technique | pf4a | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Ruler function rho x](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/ruler-function/) | mathematical-object | pf1a | 13 | MSC2020, OEIS, Wikidata, Wikipedia |
-| [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/satisfiability-problem/) | problem | v4b v4f6 pf8a pf9b | 10 | MSC2020, Wikipedia |
+| [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/satisfiability-problem/) | problem | v4b v4f6 pf8a pf9b | 11 | MSC2020, Wikipedia |
 | [SB(m, n), shift and save or bump](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/shift-and-save-or-bump-digraph/) | mathematical-object | pf8a | 1 | – |
 | [Scattered accumulator arithmetic](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/scattered-accumulator/) | technique | pf1a | 2 | MSC2020 |
 | [Schroder trees and Schroder numbers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/schroder-tree/) | mathematical-object | pf4a | 2 | MSC2020, OEIS, Wikidata, Wikipedia |
@@ -273,7 +274,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Theorem 7.2.1.6S (Sekanina: the cube of a connected graph is Hamiltonian)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/theorem-7-2-1-6s/) | theorem | pf4a | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Theorem 7.2.2.1E (search-tree size of Algorithm X)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/theorem-7-2-2-1e/) | theorem | pf5c | 3 | MSC2020 |
 | [Theorem 7.2.2.1S (strong solutions exist)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/theorem-7-2-2-1s/) | theorem | pf5c | 1 | MSC2020 |
-| [Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/theorem-7-2-2e/) | theorem | pf5b | 4 | MSC2020, Wikidata |
+| [Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/theorem-7-2-2e/) | theorem | pf5b | 5 | MSC2020, Wikidata |
 | [Theorem 7.4.1.2D (classifying nontree arcs by PRE and POST)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/theorem-7-4-1-2d/) | theorem | pf12a | 2 | MSC2020 |
 | [Theorem 7.4.1.2T (LOW = PRE identifies a sink-component leader)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/theorem-7-4-1-2t/) | theorem | pf12a | 3 | MSC2020 |
 | [Theorem 7.5.1H (shortest augmenting paths are good augmenters)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/theorem-7-5-1h/) | theorem | pf14a | 3 | MSC2020 |

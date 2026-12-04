@@ -27,6 +27,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **method** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 20 (draft pagination); observed): Rows in order m = 1..M_n: binary-search the row's column interval \[a, z\] using known thresholds of earlier rows at the relative complements (44), then evaluate f at chi(m,a) and if needed chi(m,z).
   Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.20; steps H2-H4
+- **method** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 20 (draft pagination); observed): Operative form: rows m = 1..M_n in the order produced by growth rule (36), chi(m,k) the entry of row m in column k (k = number of 1s). For each row: a \<- (n+1-s(m))/2, z \<- (n-1+s(m))/2; while z \> a+1: k \<- floor((a+z)/2), sigma \<- chi(m,k-1) XOR chi(m,k) XOR chi(m,k+1); if k \>= t(r(sigma)) then z \<- k else a \<- k. Then if f(chi(m,a)) = 1, t(m) \<- a; else if a = z, t(m) \<- a+1; else t(m) \<- z + 1 - f(chi(m,z)).
+  Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.20; steps H1-H4, eq. (44); readback R2
 
 ### Results
 

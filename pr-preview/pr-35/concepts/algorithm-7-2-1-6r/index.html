@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=cd7f7497bcb2">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=de40c9c40a91">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -265,6 +265,8 @@
       
         
           
+        
+      
         
       
         
@@ -7644,6 +7646,8 @@
       
         
       
+        
+      
     
     
     
@@ -12367,6 +12371,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../majorization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Majorization of partitions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../halls-marriage-theorem/" class="md-nav__link">
         
   
@@ -16198,7 +16229,7 @@
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--contract" id="contract-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#contract-1" title="Link to this statement">contract</a> Output: links L0 L1 … L2N of a uniformly random binary tree with N internal nodes; L0 is the root, branch node 2<i class="kf-v">k</i>−1 has children <span class="arithmatex" data-src="L_{2k-1}">\(L_{2k-1}\)</span>, <span class="arithmatex" data-src="L_{2k}">\(L_{2k}\)</span>; even numbers are leaves.</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 17 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.17; R: every choice sequence for N &lt;= 4 gives a distinct decorated tree</span></p></div></div>
 
 <h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> For <i class="kf-v">n</i> = 0…N-1: X uniform in 0…4<i class="kf-v">n</i>+1, <i class="kf-v">b</i> = X mod 2, <i class="kf-v">k</i> = floor(X/2) picks one of the 2<i class="kf-v">n</i>+1 nodes; the new branch node 2<i class="kf-v">n</i>+1 takes node <span class="arithmatex" data-src="L_k">\(L_{k}\)</span>'s place, with the old subtree on one side and new leaf 2<i class="kf-v">n</i>+2 on the other according to <i class="kf-v">b</i>.</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 17 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.17; step R3</span></p></div><div class="kf-stmt kf-stmt--invariant" id="invariant-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#invariant-1" title="Link to this statement">invariant</a> After each round the table is a uniformly random decorated tree of the current order (labels 0…<i class="kf-v">n</i> on the leaves).</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 17 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.17; step R2</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> For <i class="kf-v">n</i> = 0…N-1: X uniform in 0…4<i class="kf-v">n</i>+1, <i class="kf-v">b</i> = X mod 2, <i class="kf-v">k</i> = floor(X/2) picks one of the 2<i class="kf-v">n</i>+1 nodes; the new branch node 2<i class="kf-v">n</i>+1 takes node <span class="arithmatex" data-src="L_k">\(L_{k}\)</span>'s place, with the old subtree on one side and new leaf 2<i class="kf-v">n</i>+2 on the other according to <i class="kf-v">b</i>.</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 17 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.17; step R3; readback R2</span></p></div><div class="kf-stmt kf-stmt--invariant" id="invariant-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#invariant-1" title="Link to this statement">invariant</a> After each round the table is a uniformly random decorated tree of the current order (labels 0…<i class="kf-v">n</i> on the leaves).</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 17 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.17; step R2</span></p></div></div>
 
 <h3 id="content-history">History<a class="headerlink" href="#content-history" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--history" id="history-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#history-1" title="Link to this statement">history</a> J. L. Remy (1985); exercise 65 asks for a t-ary generalisation; exercise 64 replays (34).</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 16 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.16; exercises 63-65 p.38</span></p></div></div>
@@ -16345,13 +16376,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/find-core.js?v=de40c9c40a91"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/kf.js?v=de40c9c40a91"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/katex.js?v=de40c9c40a91"></script>
       
     
   </body>

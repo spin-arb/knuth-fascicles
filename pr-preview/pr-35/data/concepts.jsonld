@@ -1851,6 +1851,24 @@
      "kf:evidence": "sources/registry.tsv:fasc4a.ps.gz p.4; steps B3-B5"
     },
     {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-1-6b/#method-2",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Operative form: arrays l_1..l_{n+1}, r_1..r_n; start l_k = k+1, r_k = 0 (k < n), l_n = r_n = 0 and sentinel l_{n+1} = 1. After each visit: j <- 1; while l_j = 0 do (r_j <- 0, l_j <- j+1, j <- j+1); stop if j > n. Then y <- l_j, k <- 0; while r_y != 0 do (k <- y, y <- r_y). If k != 0 then r_k <- 0 else l_j <- 0. Finally r_y <- r_j and r_j <- y.",
+     "kf:at": "pf4a:p4",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc4a.ps.gz p.4; steps B1-B5; readback R2"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-1-6b/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "n = 4 (Table 2): (l1..l4; r1..r4) runs 2340;0000, then 0340;2000, then 2040;0300, then 2040;3000, then 0040;2300, ..., ending 0000;2340 (the right-going chain).",
+     "kf:at": "pf4a:p5",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc4a.ps.gz p.5; Table 2; readback R2"
+    },
+    {
      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-1-6b/#cost-1",
      "@type": "kf:Statement",
      "kf:kind": "cost",
@@ -2063,6 +2081,15 @@
      "kf:evidence": "sources/registry.tsv:fasc4a.ps.gz p.20; steps H2-H4"
     },
     {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-1-6h/#method-2",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Operative form: rows m = 1..M_n in the order produced by growth rule (36), chi(m,k) the entry of row m in column k (k = number of 1s). For each row: a <- (n+1-s(m))/2, z <- (n-1+s(m))/2; while z > a+1: k <- floor((a+z)/2), sigma <- chi(m,k-1) XOR chi(m,k) XOR chi(m,k+1); if k >= t(r(sigma)) then z <- k else a <- k. Then if f(chi(m,a)) = 1, t(m) <- a; else if a = z, t(m) <- a+1; else t(m) <- z + 1 - f(chi(m,z)).",
+     "kf:at": "pf4a:p20",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc4a.ps.gz p.20; steps H1-H4, eq. (44); readback R2"
+    },
+    {
      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-1-6h/#cost-1",
      "@type": "kf:Statement",
      "kf:kind": "cost",
@@ -2264,6 +2291,24 @@
      "kf:at": "pf4a:p9",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc4a.ps.gz p.9; Table 3"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-1-6l/#method-2",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Operative form: arrays l_0..l_n, r_1..r_n, k_1..k_n, o_0..o_n. Start l_j = 0, r_j = j+1, k_j = j-1, o_j = -1 (1 <= j < n), l_0 = o_0 = 1, l_n = r_n = 0, k_n = n-1, o_n = -1. After each visit set j <- n, p <- 0 and repeat: if o_j > 0, m <- l_j and if m != 0 rotate right: stop if j = 0, else l_j <- r_m, r_m <- j, k_j <- m, x <- k_m, then l_p <- m if x = 0 else r_x <- m, and visit. If o_j < 0, m <- k_j and if m != 0 rotate left: r_m <- l_j, l_j <- m, x <- k_m, k_j <- x, then l_p <- j if x = 0 else r_x <- j, and visit; if m = 0 here set p <- j. Whenever m = 0: o_j <- -o_j, j <- j-1.",
+     "kf:at": "pf4a:p8",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc4a.ps.gz p.8; steps L1-L5; readback R2"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-1-6l/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "n = 4 (Table 3): (l0..l4; r1..r4) runs 10000;2340, 10003;2400, 10002;4300, 40001;2300, 40021;3000, ..., ending 40102;0300.",
+     "kf:at": "pf4a:p9",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc4a.ps.gz p.9; Table 3; readback R2"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-1-6l/#limitation-1",
@@ -2485,6 +2530,15 @@
      "kf:evidence": "sources/registry.tsv:fasc4a.ps.gz p.6"
     },
     {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-1-6n/#method-2",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Operative form (z_0 = 0 assumed as in (8)): start z_j = 2j-1, g_j = 2j-2. After each visit: j <- n; while z_j = g_j do (g_j <- g_j XOR 1, j <- j-1). If g_j - z_j is even, z_j <- z_j + 2. Otherwise t <- z_j - 2; stop if t < 0; if t <= z_{j-1} then t <- t + 2[t < z_{j-1}] + 1; z_j <- t.",
+     "kf:at": "pf4a:p6",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc4a.ps.gz p.6; steps N1-N5; readback R2"
+    },
+    {
      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-1-6n/#limitation-1",
      "@type": "kf:Statement",
      "kf:kind": "limitation",
@@ -2598,6 +2652,15 @@
      "kf:at": "pf4a:p22",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc4a.ps.gz p.22; steps O3-O5"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-1-6o/#method-3",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Operative form: p_k <- k-1 for 0 <= k <= n (p_0 = -1 serves as a nonzero sentinel). After each visit: if p_n > 0 then p_n <- p_{p_n}; otherwise find the largest k < n with p_k != 0, stop if k = 0, set j <- p_k, d <- k - j, and for k, k+1, ..., n in turn set p_k <- p_j if p_{k-d} = p_j, else p_k <- p_{k-d} + d.",
+     "kf:at": "pf4a:p22",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc4a.ps.gz p.22; steps O1-O5; readback R2"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-1-6o/#cost-1",
@@ -2896,7 +2959,7 @@
      "kf:text": "For n = 0..N-1: X uniform in 0..4n+1, b = X mod 2, k = floor(X/2) picks one of the 2n+1 nodes; the new branch node 2n+1 takes node L_k's place, with the old subtree on one side and new leaf 2n+2 on the other according to b.",
      "kf:at": "pf4a:p17",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc4a.ps.gz p.17; step R3"
+     "kf:evidence": "sources/registry.tsv:fasc4a.ps.gz p.17; step R3; readback R2"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-1-6r/#invariant-1",
@@ -3353,6 +3416,15 @@
      "kf:at": "pf4a:p13",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc4a.ps.gz p.13"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-1-6w/#invariant-1",
+     "@type": "kf:Statement",
+     "kf:kind": "invariant",
+     "kf:text": "When the branch is drawn after m-1 symbols, q + p = 2n + 1 - m and q - p = w_{m-1}, the current worm depth; the walk ends when q = 0.",
+     "kf:at": "pf4a:p13",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc4a.ps.gz p.13; readback R2"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-1-6w/#cost-1",
@@ -6770,6 +6842,96 @@
      "kf:at": "pf5b:p26",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz p.26"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtrack-cost-estimation/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Profile estimation: E(D1 D2 ... Dl) equals the number of nodes at depth l of the search tree (Knuth's level l+1), so one random probe gives unbiased estimates of the whole profile.",
+     "kf:at": "pf5b:p30",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 50 p.30; answer p.44"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtrack-cost-estimation/#formula-2",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Martingale view of Theorem 7.2.2E: Z0 = C(), Z(l+1) = c() + D1 c(X1) + ... + D1...Dl c(X1...Xl) + D1...D(l+1) C(X1...X(l+1)); each Zl has expectation C().",
+     "kf:at": "pf5b:p30",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 51 p.30; answer p.44"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtrack-cost-estimation/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Nonuniform branching (importance sampling): if child yi is chosen with any positive probability p(yi) depending on the path so far, replacing D <- D d by D <- D / p(I) keeps S unbiased; if all costs are positive, p proportional to the child's subtree cost C(child) / (C(parent) - c(parent)) makes S exact (zero variance), which is unattainable in practice but shows which biases reduce variance.",
+     "kf:at": "pf5b:p31",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 54 p.31; answer p.45"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtrack-cost-estimation/#theorem-2",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "If the probe can end at M leaves with final degree products D(1), ..., D(M), then their geometric mean is at least M (the bound follows from nonnegativity of the Kullback-Leibler divergence of the leaf distribution from uniform).",
+     "kf:at": "pf5b:p31",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 57 p.31; answer p.45"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtrack-cost-estimation/#limitation-2",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "On the binomial tree (Pl = 'x1 > ... > xl', Dk = {1..n}, 2^n nodes) the probe's depth behaves like the number of heads among independent coins with probabilities 1/k, so the estimate is quasi-surely below exp((ln n)^2 ln ln n): typical estimates are drastically low.",
+     "kf:at": "pf5b:p30",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 52 p.30; answer p.44"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtrack-cost-estimation/#method-5",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Exact quality assessment: one full backtrack can compute the minimum, maximum, mean and variance of the estimator S, via recursive formulas for the subtree extremes m(), M() and second moment, kept in per-level arrays.",
+     "kf:at": "pf5b:p30",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 53 p.30; answer p.44"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtrack-cost-estimation/#method-6",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Searches with lookahead and dynamic ordering (as in Algorithm 7.2.2C) are better estimated as sequences of binary include/exclude branches on the chosen candidate, giving less weight to the include branch when that candidate eliminates many others.",
+     "kf:at": "pf5b:p31",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 56 p.31; answer p.45"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtrack-cost-estimation/#method-7",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Counting simple s-t paths by random walks that never dead-end: maintain for every unused vertex its shortest distance to t through unused vertices and step only to finite-distance vertices; when a vertex joins the path, a two-phase update first marks the vertices whose every route to t used it, then repairs their distances from a distance-ordered queue of unaffected neighbours. Weighting moves by 1 + DIST(v)^2 improved the king-path estimates (exercise 60).",
+     "kf:at": "pf5b:p31",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 58 p.31; answer p.45"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtrack-cost-estimation/#data-2",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Variance can dominate: for self-avoiding up/down/right paths across an m x n grid the probe has E D = m^(n-1) but E D^2 = Theta(rho_m^n) with rho_m = 2m + O(1); the generating function of E D^2 over n is rational, e.g. (z + z^2)/(1 - 9z - 6z^2) for m = 3, with numerators and denominators obeying a recurrence in m (Bousquet-Melou, Combinatorics, Probability and Computing 23, 2014).",
+     "kf:at": "pf5b:p32",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 70 p.32; answer p.49"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtrack-cost-estimation/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Using the estimator as a proof tool: Cayley's sequence Pn (x1 = 1, 1 <= x(k+1) <= 2xk; 1, 2, 6, 26, 166, 1626, ...; also profiles of binary trees of height n and binary partitions of 2^n - 1) satisfies Pn >= 2^C(n,2)/(n-1)!, by lower-bounding the product of degrees along a random path; Pn itself is computable exactly by a joint recurrence in O(n^5) bit operations.",
+     "kf:at": "pf5b:p31",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 61 p.31; answer p.46"
     }
    ],
    "kf:relation": [
@@ -6799,6 +6961,24 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf5b:7.2.2 p.26: 'special cases of so-called importance sampling' (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/n-queens-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5b:7.2.2 pp.18-20 and exercise 6 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/theorem-7-2-2e/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5b:7.2.2 p.20 and exercises 51, 54-55, 61 (sources/registry.tsv:fasc5b.ps.gz)"
     }
    ]
   },
@@ -6901,6 +7081,15 @@
      "kf:at": "pf5b:p24",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz p.24"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtrack-tree/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Every finite tree is the backtrack tree of some choice of domains and cutoff properties: take Dk = {1, ..., maximum degree at level k-1} and let Pl hold exactly when x1.x2....xl is a node label in the tree's Dewey decimal notation.",
+     "kf:at": "pf5b:p27",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 3 p.27; answer p.36"
     }
    ],
    "kf:relation": [
@@ -7074,6 +7263,60 @@
      "kf:at": "pf5b:p25",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz pp.25-26"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtracking/#construction-2",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Encodings of 7.2.1's patterns: permutations Dk = {1..n}, Pl = all distinct; combinations of n out of N, Dk = {1..N+1-k}, Pl = 'x1 > ... > xl'; set partitions as restricted growth strings, Dk = {0..k-1}, Pl = each new value at most one more than the previous maximum; nested parentheses by the positions of left parentheses, Dk = {1..2k-1}, increasing.",
+     "kf:at": "pf5b:p27",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 1 p.27; answer p.36"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtracking/#method-5",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Recursive form try(l): visit if l > n, else for each x in Dl satisfying Pl call try(l+1). Knuth prefers the iterative Algorithm 7.2.2B because efficiency comes from explicit updating and downdating of auxiliary data at level changes, which recursion hides.",
+     "kf:at": "pf5b:p27",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 5 p.27; answer p.36"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtracking/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Factoring by hand: a four-disk rotating sum puzzle (Fool's Disk) splits into successive conditions on ray sums, reducing 8^3 trials to 2^3 + 2^3 + 2^3; a nine-card sum puzzle (Royal Aquarium Thirteen) is solved through its mod-2 image and row/column symmetries.",
+     "kf:at": "pf5b:p32",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 66 p.32; answer p.47"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtracking/#example-2",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Self-referential questionnaire (D. R. Woods' twenty questions): each answer constrains a Boolean grading; backtracking with simple propagation and deferred checking of hard questions proves no perfect score in 52,859 nodes (3.4 megamems) and finds the three score-19 answer lists.",
+     "kf:at": "pf5b:p33",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 71 p.33; answer p.49"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtracking/#example-3",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Generating all n-vertex connected subsets containing v (Algorithm R in the answer): extends a canonical breadth-first listing, using per-vertex tag counts so that rejected vertices stay excluded until an earlier decision changes; run from each vertex in turn (excluding earlier vertices) it counts the connected n-cell subsets of the n x n grid, i.e. n-omino placements: 1, 4, 22, 113, 571, 2816, 13616, 64678, 302574 for n = 1..9.",
+     "kf:at": "pf5b:p34",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 75 p.34; answer p.51"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtracking/#example-4",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Counting playable pipe-organ sounds: the pipe functions are monotone in the console inputs (usable as cutoffs), couplers can be simulated, and the problem factors into three independent divisions whose generating functions multiply, Q(z) = P(z) S(z) G(z); e.g. Q1 = 700 of 812 single pipes, Q811 = 12.",
+     "kf:at": "pf5b:p35",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 79 p.35; answer p.52"
     }
    ],
    "kf:relation": [
@@ -7121,6 +7364,15 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf5b:7.2.2 pp.9-18 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/polyomino/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5b:7.2.2 exercise 76, answer p.52: connected-subset generation counts polyomino placements (sources/registry.tsv:fasc5b.ps.gz)"
     }
    ]
   },
@@ -9591,6 +9843,51 @@
      "kf:at": "pf5b:p9",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz p.9"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/commafree-code/#theorem-2",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Block length 2: a code over m letters is a digraph with an arc a -> b per codeword ab, and it is commafree iff the digraph has no oriented path of length 3. The most arcs in an m-vertex digraph without oriented paths of length r come from layering vertices into r classes as equally as possible; for r = 3 the maximum is floor(m^2/3).",
+     "kf:at": "pf5b:p29",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 36 p.29; answer p.41"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/commafree-code/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Eastman (IEEE Trans. IT-11, 1965): for any odd block length n and any alphabet, choosing from each aperiodic cyclic class the shift found by repeatedly factoring the periodic sequence into dips (z1 >= ... >= z(k-1) < zk) and keeping only boundaries before odd-length dips gives a commafree code with one word per class, hence of maximum size. Each round at least triples substring length, so at most floor(log3 n) rounds; the bound is attained by binary words built as a(e+1) = a(e)a(e)b(e), b(e+1) = a(e)b(e)b(e). The answer implements it as Algorithm O; Scholtz (IT-15, 1969) characterised the same codewords differently.",
+     "kf:at": "pf5b:p29",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 37 p.29; answer p.41"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/commafree-code/#data-2",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Binary commafree codes with one codeword per aperiodic cyclic class exist for all odd n (Eastman) and for n = 2, 4, 6, 8, 10 (Niho 1973 for 10), but not for n = 12: encoded in CNF (4020 variables, 175 million clauses), split into seven subproblems and refuted by Algorithm 7.2.2.2C in about 86 teramems (n = 10: 990 variables, 8.6 million clauses, 10.5 gigamems). The maximum size for n = 12 is unknown.",
+     "kf:at": "pf5b:p30",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 46 p.30; answer p.43"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/commafree-code/#data-3",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Maximum four-letter commafree codes up to permuting letters and left-right reflection: m = 2, 28 codes of size 3 in 8 classes; m = 3, 144 codes of size 18 in 12 classes; m = 4, 2304 codes of size 57 in 48 classes. Algorithm 7.2.2C finds half of each count (those containing 0001 or 0010).",
+     "kf:at": "pf5b:p30",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 47 p.30; answer p.43"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/commafree-code/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Open: the maximum size of a four-letter commafree code on 5 letters (Algorithm 7.2.2C too slow on one machine), and of a six-letter code on 3 letters, where a SAT solver shows the class bound of 116 is not attained.",
+     "kf:at": "pf5b:p30",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 48 p.30; answer p.44"
     }
    ],
    "kf:relation": [
@@ -9602,6 +9899,15 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf5b:7.2.2 pp.9-18 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "reduces-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/satisfiability-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5b:7.2.2 exercise 46, answer p.43: the one-word-per-class question is encoded in CNF and given to Algorithm 7.2.2.2C (sources/registry.tsv:fasc5b.ps.gz)"
     }
    ]
   },
@@ -11013,6 +11319,15 @@
      "kf:at": "pf5b:p26",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz p.26"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/dynamic-variable-ordering/#method-3",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Refinement in Algorithm 7.2.2C: among classes tied at more than one remaining candidate, prefer the candidate that would eliminate the most others through the poison list ('max kill'); experiments show it slightly beats choosing by remaining count alone.",
+     "kf:at": "pf5b:p30",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 44 p.30; answer p.42"
     }
    ],
    "kf:relation": [
@@ -12977,6 +13292,33 @@
      "kf:at": "pf5b:p7",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz pp.7-8"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/langford-pairs/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Symmetry breaking between a solution and its dual -x^R: for odd n, the value n sits in the first half (xk = n for some k <= floor(n/2)) of exactly one of the two; for even n the same test applies to n - 1. Built into Algorithm 7.2.2L with forced placements so that exactly one of each dual pair is visited.",
+     "kf:at": "pf5b:p28",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 21 p.28; answer p.38"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/langford-pairs/#data-2",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Loose Langford pairs (the two copies of k separated by floor(3k/2) - 1 entries instead of k): 1, 1, 0, 2, 4, 20, 0, 156, 516, 2008, 0, 52536, 297800, 1767792, 0, 75678864 solutions for n = 1..16; none when n mod 4 = 3 by a parity argument; n = 15 was also shown impossible by search (397 million nodes, 9.93 gigamems).",
+     "kf:at": "pf5b:p28",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 22 p.28; answer p.38"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/langford-pairs/#assumption-1",
+     "@type": "kf:Statement",
+     "kf:kind": "assumption",
+     "kf:text": "In Algorithm 7.2.2L the negative sign on a second copy is what records that the entry was forced; dropping the signs breaks the retreat step L5.",
+     "kf:at": "pf5b:p27",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 17 p.27; answer p.37"
     }
    ],
    "kf:relation": [
@@ -13825,6 +14167,225 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf1a p.12 eq. (65) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/majorization/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/"
+   },
+   "skos:notation": "majorization",
+   "skos:prefLabel": "Majorization of partitions",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "dominance order",
+    "alpha majorizes beta",
+    "alpha >= beta (majorization)"
+   ],
+   "skos:scopeNote": "The partial order on partitions of n in which alpha majorizes beta when every prefix sum of alpha is at least the corresponding prefix sum of beta; it forms a lattice (Fig. 32 draws it for n = 12) and underlies the Gale-Ryser and Muirhead theorems. In pf3b it is introduced and developed entirely in exercises 54-58 and their answers (pp.22-24, 59-62).",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf3b/7.2.1.4/"
+   ],
+   "kf:definedInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4:ex-54",
+    "pf3b:7.2.1.4:ex-55",
+    "pf3b:7.2.1.4:ex-56",
+    "pf3b:7.2.1.4:ex-57",
+    "pf3b:7.2.1.4:ex-58",
+    "pf3b:7.2.1.4:ex-63",
+    "pf3b:7.2.1.4:fig-32"
+   ],
+   "skos:exactMatch": [
+    "wikidata:Q5290288",
+    "wikipedia:en:Dominance_order"
+   ],
+   "skos:broadMatch": [
+    "wikidata:Q1994695",
+    "wikipedia:en:Majorization"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q5290288",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata SPARQL (research/inventory/concept-majorization/data/authority-pins.tsv): item 'dominance order', described as a partial order on the partitions of a positive integer"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1994695",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata SPARQL (research/inventory/concept-majorization/data/authority-pins.tsv): item 'majorization', a preorder on real vectors, of which the partition order is the integer case"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Dominance_order",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink of Q5290288 (research/inventory/concept-majorization/data/authority-pins.tsv)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Majorization",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink of Q1994695 (research/inventory/concept-majorization/data/authority-pins.tsv)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv: code exists with this label; classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "06A07",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv: code exists with this label; classification judgement (a lattice on partitions)"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/majorization/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "alpha = a1 a2 ... majorizes beta = b1 b2 ... (partitions of the same n) when a1 + ... + ak >= b1 + ... + bk for all k >= 0.",
+     "kf:at": "pf3b:p22",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.22 (exercise 54)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/majorization/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Majorization implies lexicographic order, and alpha majorizes beta iff beta^T majorizes alpha^T.",
+     "kf:at": "pf3b:p59",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.59 (answer 54(a),(b))"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/majorization/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Meet: c_k = min(a1+...+ak, b1+...+bk) - (c1+...+c_(k-1)) is a partition and the greatest lower bound; join = (alpha^T meet beta^T)^T, because the analogous max recurrence can fail. The meet has max(l,m) parts and the join min(l,m) parts for alpha, beta with l and m parts.",
+     "kf:at": "pf3b:p59",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.59 (answer 54(c)-(e)); reference T. Brylawski (1973)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/majorization/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Distinct parts are preserved by the meet but not by the join: (17 16 5 4 3 2) join (17 9 8 7 6) = (17 16 5 5 4), although the join preserves them throughout Fig. 32 (n = 12).",
+     "kf:at": "pf3b:p59",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.59 (answer 54(f)); checked on the rendered page image"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/majorization/#theorem-2",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "alpha covers beta iff beta arises from alpha by moving one dot from row l to row l+1 (b_k = a_k - [k=l] + [k=l+1]) or the conjugates are so related; on rim bit strings these are the rewrites 01 1^q 10 -> 10 1^q 01 and 01 0^q 10 -> 10 0^q 01.",
+     "kf:at": "pf3b:p59",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz pp.22, 59-60 (exercise 55(a),(b) and answer)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/majorization/#theorem-3",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "A partition is minimal for the elementary dot-move relation iff its conjugate has distinct parts; every descending chain of such moves from alpha ends at the same minimal partition, with the same length.",
+     "kf:at": "pf3b:p60",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz pp.22, 60 (exercise 55(d),(e) and answer)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/majorization/#data-1",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "The shortest chain of covers from n down to 1^n has length 2n - 4 for n >= 3; the longest has a closed form in n2, n1 where n = C(n2,2) + C(n1,1) (C. Greene and D. J. Kleitman, 1986).",
+     "kf:at": "pf3b:p60",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.60 (answer 55(h))"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/majorization/#construction-2",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "All partitions in an interval lambda <= alpha <= mu can be generated in colex order, maintaining alpha and alpha^T and using the meet of answer 54(c); partitions with m parts and largest part at most l form such an interval.",
+     "kf:at": "pf3b:p60",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz pp.23, 60-61 (exercise 56 and answer)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/majorization/#theorem-4",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Gale-Ryser: a 0-1 matrix with row-sum partition rho and column-sum partition kappa exists iff kappa^T majorizes rho.",
+     "kf:at": "pf3b:p61",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz pp.24, 61 (exercise 57 and answer)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/majorization/#theorem-5",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Muirhead: the symmetric mean of x^alpha is at least that of x^beta for all nonnegative x iff alpha majorizes beta; the arithmetic-geometric mean inequality is a special case.",
+     "kf:at": "pf3b:p61",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz pp.24, 61 (exercise 58 and answer)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/majorization/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Earliest known appearance in R. F. Muirhead (1903); equivalent forms by M. O. Lorenz (1905, inequality of wealth) and I. Schur (1923); named by Hardy, Littlewood and Polya (1929).",
+     "kf:at": "pf3b:p61",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz pp.61-62 (answer 58, historical notes)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/majorization/#limitation-2",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Which majorization intervals admit a Gray code is left as a research problem (rated 47).",
+     "kf:at": "pf3b:p24",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.24 (exercise 63)"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/integer-partition/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b p.22, exercise 54: defined on partitions alpha = a1 a2 ..."
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/conjugate-partition/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b p.59, answer 54(b),(d): conjugation reverses the order and gives the join"
     }
    ]
   },
@@ -15086,6 +15647,78 @@
      "kf:at": "pf5b:p6",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz pp.5-6, 25"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/n-queens-problem/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Wraparound (toroidal) queens, where diagonals are taken modulo n, have a solution iff n is divisible by neither 2 nor 3. Necessity: summing xk + k, and then the squares of xk + k and xk - k, modulo n gives contradictions for n even and for 3 | n; sufficiency: xk = 2k mod n (1 <= k <= n, writing n for 0), and 3k mod n also works (Lucas 1882).",
+     "kf:at": "pf5b:p27",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 12 p.27; answer p.37"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/n-queens-problem/#theorem-2",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "The n queens problem has a solution for every n except 2 and 3. An n-queen solution with a queen-free main diagonal yields an (n+1)-queen solution with a corner queen; combining the toroidal construction with Franel's formula xk = (n/2 + 2k - 3[2k <= n]) mod n + 1 for n mod 6 in {2,4} (1894), whose diagonals are also empty, covers every other n. Pauls (1874) had an earlier, more complicated construction.",
+     "kf:at": "pf5b:p27",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 13 p.27; answer p.37"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/n-queens-problem/#theorem-3",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Product bound Q(mn) >= Q(m) T(n), T(n) the number of toroidal n-queen solutions: an mn-queen solution is assembled blockwise from n (possibly different) m-queen solutions arranged by one toroidal n-queen solution (Rivin, Vardi and Zimmermann, AMM 101, 1994, Theorem 2).",
+     "kf:at": "pf5b:p27",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 14 p.27; answer p.37"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/n-queens-problem/#theorem-4",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Symmetry: no solution with n > 1 is symmetric under reflection; quarter-turn symmetric solutions need n mod 4 in {0,1} (non-central queens come in 4-cycles); the four queens of a tilted square can be re-tilted, so if cn of the Cn quarter-turn solutions have xk > k for k <= n/2 then Cn = 2^floor(n/4) cn (Ahrens 1910).",
+     "kf:at": "pf5b:p27",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 11 p.27; answer p.36"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/n-queens-problem/#theorem-5",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Colour parity (de Jaenisch 1862): the number of queens on white squares in a 4m-queen solution is even, since the sum of xk + k over all rows is even; every 8-queen solution has four queens of each colour. Placements of 4m queens with 3m on one colour exist for m = 4 and m = 6 but not for m = 5.",
+     "kf:at": "pf5b:p27",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 9 p.27; answer p.36"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/n-queens-problem/#data-3",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Seven nonattacking queens on 8 x 8 avoiding row r: 312, 396, 430, 458, 458, 430, 396, 312 placements for r = 1..8; avoiding both row r and column r: 40, 46, 42, 80, 80, 42, 46, 40.",
+     "kf:at": "pf5b:p27",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 6 p.27; answer p.36"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/n-queens-problem/#data-4",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Queen bees (n x n honeycomb, no two in one line), a relaxation of n queens that drops one diagonal test: H(n) for n = 0..14 is 1, 1, 1, 3, 7, 23, 83, 405, 2113, 12657, 82297, 596483, 4698655, 40071743, 367854835 (Cavenagh and Wanless 2010).",
+     "kf:at": "pf5b:p27",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 16 p.27; answer p.37"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/n-queens-problem/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Whether (ln Q(n))/(n ln n) tends to a positive constant is posed as a research problem (rated HM47); Rivin, Vardi and Zimmermann observed the ratio appears to increase.",
+     "kf:at": "pf5b:p27",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 15 p.27; answer p.37"
     }
    ],
    "kf:relation": [
@@ -18622,6 +19255,15 @@
      "kf:at": "pf5b:p15",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz pp.15-16"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/reversible-memory-stack/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Stamp overflow: if bumping the stamp sigma wraps to zero, reset every STAMP entry to 0 and set sigma <- 1 (resetting to -1 with sigma = 0 can fail later).",
+     "kf:at": "pf5b:p30",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 43 p.30; answer p.42"
     }
    ],
    "kf:relation": [
@@ -23590,6 +24232,60 @@
      "kf:at": "pf5b:p8",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz p.8 footnote"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/word-rectangle/#data-2",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "5 x 6 rectangles: exactly 1618 of the 625,415 contain a repeated word. Larger: 5 x 7 and 5 x 8 examples exist, exactly two 5 x 9 rectangles, and no 5 x 10, under the section's dictionary conventions.",
+     "kf:at": "pf5b:p28",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 29 p.28; answer p.39"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/word-rectangle/#data-3",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "6 x 5 (transposed) search: profile (1, 15727, 8072679, 630967290, 90962081, 625415), average candidates per level (15727.0, 4321.6, 1749.7, 450.4, 286.0), total about 18.3 teramems.",
+     "kf:at": "pf5b:p28",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 27 p.28; answer p.39"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/word-rectangle/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Cell-by-cell filling (mn levels, one letter per level) with compressed tries for both row and column words, a node stored as consecutive (character, link) pairs ending in (0,0): all 5 x 6 rectangles in about 400 gigamems, 6 x 5 in about 380 (McIlroy 1975).",
+     "kf:at": "pf5b:p28",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 28 p.28; answer p.39"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/word-rectangle/#data-4",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Symmetric word squares (rows equal columns): 541,968 of size 5 x 5 from WORDS(5757) with one compressed trie in about 120 megamems, six of them within WORDS(500); 27 also have words on both diagonals; there are 622,544 unsymmetric 5 x 5 squares. Over OSPD4, sizes 2 x 2 .. 8 x 8 give 717, 120386, 2784632, 6571160, 1117161, 13077, 6 symmetric squares and none larger.",
+     "kf:at": "pf5b:p28",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 30 p.28; answer p.39"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/word-rectangle/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Reversed ('colex') dictionaries shrink the tries (6-letter trie 6347 -> 5188 nodes, compressed 5-letter trie 63060 -> 56064) but slow the 6 x 5 search from 380 to 825 gigamems.",
+     "kf:at": "pf5b:p28",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 33 p.28; answer p.40"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/word-rectangle/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Word squares are ancient (the SATOR square, found at Pompeii, has fourfold symmetry); the first 6 x 6 appeared in Notes and Queries (1859, W. Winthrop); Dudeney built 7 x 7 squares from 1896; M. D. McIlroy first used computers (Word Ways 8, 1975), then double word squares (Word Ways 9, 1976).",
+     "kf:at": "pf5b:p28",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 32 p.28; answer p.40"
     }
    ],
    "kf:relation": [

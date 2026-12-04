@@ -19,6 +19,7 @@ Traverse a digraph by always continuing from the most recently discovered vertex
 | How | Section |
 |---|---|
 | defined | pf12a [§7.4.1.2 Depth-first search](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf12a/7.4.1.2/) |
+| uses (unit record) | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/7.2.2/) |
 
 ## Neighbourhood
 

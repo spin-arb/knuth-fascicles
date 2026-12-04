@@ -26,6 +26,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-3
 
 ## Concepts recorded here
 
+- [Algorithm 7.2.2.2C (conflict-driven clause learning SAT solver)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-2-2c/)
 - [Algorithm 7.2.2B (Basic backtrack)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-2b/)
 - [Algorithm 7.2.2C (Four-letter commafree codes)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-2c/)
 - [Algorithm 7.2.2E (Estimated cost of backtrack)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/algorithm-7-2-2e/)
@@ -34,13 +35,23 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-3
 - [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtrack-cost-estimation/)
 - [Backtrack tree (search tree) and its profile](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtrack-tree/)
 - [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/backtracking/)
+- [Binomial tree T_n](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/binomial-tree/)
+- [Bitwise Boolean operations on integers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/bitwise-boolean-operations/)
+- [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/combination/)
 - [Commafree codes](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/commafree-code/)
+- [Depth-first search](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/depth-first-search/)
 - [Dynamic ordering of choices (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/dynamic-variable-ordering/)
+- [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/exact-cover-problem/)
+- [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/integer-partition/)
 - [Langford pairs](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/langford-pairs/)
 - [n queens problem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/n-queens-problem/)
+- [Polyominoes (and their packing as exact cover)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/polyomino/)
+- [Restricted growth string](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/restricted-growth-string/)
 - [Reversible memory: UNDO stack with stamping](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/reversible-memory-stack/)
+- [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/satisfiability-problem/)
 - [Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/theorem-7-2-2e/)
 - [Word rectangles](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/word-rectangle/)
+- [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/zero-suppressed-decision-diagram/)
 
 ## Sources
 

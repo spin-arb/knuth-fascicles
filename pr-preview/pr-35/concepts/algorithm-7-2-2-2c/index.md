@@ -18,6 +18,7 @@ Named on Knuth's programs page as 'conflict-driven clause learning SAT solver'; 
 | How | Section |
 |---|---|
 | defined | `v4b:7.2.2.2` (no unit record yet); same section number recorded in [pf6a §7.2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf6a/7.2.2.2/) |
+| uses (unit record) | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/7.2.2/) |
 | defines (unit record) | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf6a/7.2.2.2/) |
 
 ## Neighbourhood

@@ -27,11 +27,18 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **method** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 4 (draft pagination); observed): Find the smallest j with l_j != 0 (resetting the nodes before it to a left-going chain); follow right links from y = l_j to the end of its right spine; detach that last node y from its parent (or clear l_j) and splice it in as j's new right child, keeping j's old right subtree as y's right subtree ('promote y').
   Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.4; steps B3-B5
+- **method** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 4 (draft pagination); observed): Operative form: arrays l_1..l_{n+1}, r_1..r_n; start l_k = k+1, r_k = 0 (k \< n), l_n = r_n = 0 and sentinel l_{n+1} = 1. After each visit: j \<- 1; while l_j = 0 do (r_j \<- 0, l_j \<- j+1, j \<- j+1); stop if j \> n. Then y \<- l_j, k \<- 0; while r_y != 0 do (k \<- y, y \<- r_y). If k != 0 then r_k \<- 0 else l_j \<- 0. Finally r_y \<- r_j and r_j \<- y.
+  Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.4; steps B1-B5; readback R2
 
 ### Cost and measurements
 
 - **cost** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 4 (draft pagination); observed): Mems between visits are 3j-2 in B3, h+1 in B4 and 4 in B5; summing with ballot numbers gives 8 2/3 + O(1/n) memory references per tree (exercise 44).
   Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.4; exercise 44 p.36; answer 44
+
+### Examples
+
+- **example** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 5 (draft pagination); observed): n = 4 (Table 2): (l1..l4; r1..r4) runs 2340;0000, then 0340;2000, then 2040;0300, then 2040;3000, then 0040;2300, ..., ending 0000;2340 (the right-going chain).
+  Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.5; Table 2; readback R2
 
 ### History
 

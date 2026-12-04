@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=cd7f7497bcb2">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=de40c9c40a91">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -265,6 +265,8 @@
       
         
           
+        
+      
         
       
         
@@ -7644,6 +7646,8 @@
       
         
       
+        
+      
     
     
     
@@ -10861,6 +10865,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#content-results" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -10887,6 +10902,17 @@
     <span class="md-ellipsis">
       <span class="md-typeset">
         Examples
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-limitations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Limitations
       </span>
     </span>
   </a>
@@ -12370,6 +12396,33 @@
     
   
   Magic masks mu_k
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../majorization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Majorization of partitions
 
     
   </span>
@@ -16116,6 +16169,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#content-results" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -16142,6 +16206,17 @@
     <span class="md-ellipsis">
       <span class="md-typeset">
         Examples
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-limitations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Limitations
       </span>
     </span>
   </a>
@@ -16241,14 +16316,20 @@
 <h3 id="content-what">What it is<a class="headerlink" href="#content-what" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--definition" id="definition-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-1" title="Link to this statement">definition</a> Block length <i class="kf-v">n</i> = 4 over an m-letter alphabet: the code is commafree iff for any codewords x1x2x3x4 and x5x6x7x8, the words x2x3x4x5, x3x4x5x6, x4x5x6x7 are not codewords; equivalently any 7 consecutive letters of a coded message contain exactly one codeword among their four 4-letter windows.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 9 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.9</span></p></div></div>
 
+<h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--construction" id="construction-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#construction-1" title="Link to this statement">construction</a> Eastman (IEEE Trans. IT-11, 1965): for any odd block length <i class="kf-v">n</i> and any alphabet, choosing from each aperiodic cyclic class the shift found by repeatedly factoring the periodic sequence into dips (z1 ≥ … ≥ <i class="kf-v">z</i>(<i class="kf-v">k</i>−1) &lt; zk) and keeping only boundaries before odd-length dips gives a commafree code with one word per class, hence of maximum size. Each round at least triples substring length, so at most floor(log3 <i class="kf-v">n</i>) rounds; the bound is attained by binary words built as a(<i class="kf-v">e</i>+1) = a(<i class="kf-v">e</i>)a(<i class="kf-v">e</i>)<i class="kf-v">b</i>(<i class="kf-v">e</i>), <i class="kf-v">b</i>(<i class="kf-v">e</i>+1) = a(<i class="kf-v">e</i>)<i class="kf-v">b</i>(<i class="kf-v">e</i>)<i class="kf-v">b</i>(<i class="kf-v">e</i>). The answer implements it as Algorithm O; Scholtz (IT-15, 1969) characterised the same codewords differently.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/exercises/">§7.2.2, exercises</a>, p. 29 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> exercise 37 p.29; answer p.41</span></p></div></div>
+
 <h3 id="content-results">Results<a class="headerlink" href="#content-results" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--theorem" id="theorem-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-1" title="Link to this statement">theorem</a> Codewords are aperiodic (a periodic word such as 'dodo' occurs inside two copies of itself), and at most one word from each cyclic class can be used (a cyclic shift of <i class="kf-v">x</i> occurs inside xx). Hence a four-letter commafree code has at most L = (<span class="arithmatex" data-src="m^4">\(m^{4}\)</span> − <span class="arithmatex" data-src="m^2">\(m^{2}\)</span>)/4 words, one per aperiodic cyclic class.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 10 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.10</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--theorem" id="theorem-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-1" title="Link to this statement">theorem</a> Codewords are aperiodic (a periodic word such as 'dodo' occurs inside two copies of itself), and at most one word from each cyclic class can be used (a cyclic shift of <i class="kf-v">x</i> occurs inside xx). Hence a four-letter commafree code has at most L = (<span class="arithmatex" data-src="m^4">\(m^{4}\)</span> − <span class="arithmatex" data-src="m^2">\(m^{2}\)</span>)/4 words, one per aperiodic cyclic class.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 10 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.10</span></p></div><div class="kf-stmt kf-stmt--theorem" id="theorem-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-2" title="Link to this statement">theorem</a> Block length 2: a code over <i class="kf-v">m</i> letters is a digraph with an arc a → <i class="kf-v">b</i> per codeword ab, and it is commafree iff the digraph has no oriented path of length 3. The most arcs in an m-vertex digraph without oriented paths of length <i class="kf-v">r</i> come from layering vertices into <i class="kf-v">r</i> classes as equally as possible; for <i class="kf-v">r</i> = 3 the maximum is floor(<span class="arithmatex" data-src="m^2">\(m^{2}\)</span>/3).</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/exercises/">§7.2.2, exercises</a>, p. 29 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> exercise 36 p.29; answer p.41</span></p></div></div>
 
 <h3 id="content-cost">Cost and measurements<a class="headerlink" href="#content-cost" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--data" id="data-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-1" title="Link to this statement">data</a> <i class="kf-v">m</i> = 4 (L = 60): no commafree code reaches 60, 59 or 58 words; there are 1152 codes of 57 words that contain 0001 or 0010 (Algorithm 7.2.2C). Lee Laxdal's early program had found that 60 is impossible, reportedly that at least three classes must be omitted, and several 57-word codes (Jiggs, Canad. J. Math. 15, 1963).</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 17 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> pp.17-18</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--data" id="data-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-1" title="Link to this statement">data</a> <i class="kf-v">m</i> = 4 (L = 60): no commafree code reaches 60, 59 or 58 words; there are 1152 codes of 57 words that contain 0001 or 0010 (Algorithm 7.2.2C). Lee Laxdal's early program had found that 60 is impossible, reportedly that at least three classes must be omitted, and several 57-word codes (Jiggs, Canad. J. Math. 15, 1963).</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 17 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> pp.17-18</span></p></div><div class="kf-stmt kf-stmt--data" id="data-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-2" title="Link to this statement">data</a> Binary commafree codes with one codeword per aperiodic cyclic class exist for all odd <i class="kf-v">n</i> (Eastman) and for <i class="kf-v">n</i> = 2, 4, 6, 8, 10 (Niho 1973 for 10), but not for <i class="kf-v">n</i> = 12: encoded in CNF (4020 variables, 175 million clauses), split into seven subproblems and refuted by Algorithm 7.2.2.2C in about 86 teramems (<i class="kf-v">n</i> = 10: 990 variables, 8.6 million clauses, 10.5 gigamems). The maximum size for <i class="kf-v">n</i> = 12 is unknown.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/exercises/">§7.2.2, exercises</a>, p. 30 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> exercise 46 p.30; answer p.43</span></p></div><div class="kf-stmt kf-stmt--data" id="data-3"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-3" title="Link to this statement">data</a> Maximum four-letter commafree codes up to permuting letters and left-right reflection: <i class="kf-v">m</i> = 2, 28 codes of size 3 in 8 classes; <i class="kf-v">m</i> = 3, 144 codes of size 18 in 12 classes; <i class="kf-v">m</i> = 4, 2304 codes of size 57 in 48 classes. Algorithm 7.2.2C finds half of each count (those containing 0001 or 0010).</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/exercises/">§7.2.2, exercises</a>, p. 30 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> exercise 47 p.30; answer p.43</span></p></div></div>
 
 <h3 id="content-examples">Examples<a class="headerlink" href="#content-examples" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--example" id="example-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#example-1" title="Link to this statement">example</a> <i class="kf-v">m</i> = 2: L = 3 and taking the least word of each class, {0001, 0011, 0111}, works (least rotations are the prime strings of 7.2.1.1). <i class="kf-v">m</i> = 3: L = 18 and the least-word choice fails: 1112 is excluded once 0001 and 0011 are chosen; no commafree code contains both 0001 and 0011 except when <i class="kf-v">m</i> = 2.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 10 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> pp.10-11</span></p></div></div>
+
+<h3 id="content-limitations">Limitations<a class="headerlink" href="#content-limitations" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--limitation" id="limitation-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#limitation-1" title="Link to this statement">limitation</a> Open: the maximum size of a four-letter commafree code on 5 letters (Algorithm 7.2.2C too slow on one machine), and of a six-letter code on 3 letters, where a SAT solver shows the class bound of 116 is not attained.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/exercises/">§7.2.2, exercises</a>, p. 30 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> exercise 48 p.30; answer p.44</span></p></div></div>
 
 <h3 id="content-history">History<a class="headerlink" href="#content-history" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--history" id="history-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#history-1" title="Link to this statement">history</a> Introduced by Crick, Griffith and Orgel (PNAS 43, 1957) in a genetic-coding context; Golomb, Gordon and Welch (Canad. J. Math. 10, 1958) treated m-letter alphabets and n-letter words and found optimum codes for all <i class="kf-v">m</i> when <i class="kf-v">n</i> = 2, 3, 5, 7, …, 15; optimum codes for all <i class="kf-v">m</i> are now known for every odd <i class="kf-v">n</i> (exercise 37). The case <i class="kf-v">n</i> = 4 remains far from resolved.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 9 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.9</span></p></div></div>
@@ -16257,9 +16338,9 @@
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span> <a href="../../works/pf5b/7.2.2/">§7.2.2 Backtrack programming</a></td></tr></tbody></table></div>
 
 <h2 id="neighbourhood">Neighbourhood<a class="headerlink" href="#neighbourhood" title="Permanent link">&para;</a></h2>
-<figure class="kf-atlas"><svg viewBox="0 0 760 280" role="img" aria-labelledby="atlas-t atlas-d" xmlns="http://www.w3.org/2000/svg"><title id="atlas-t">Local neighbourhood of Commafree codes</title><desc id="atlas-d">5 recorded relations and locations around Commafree codes; the same relations are listed in the table below.</desc><defs><marker id="kf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="kf-atlas__arrow"/></marker></defs><line x1="380" y1="122" x2="380" y2="42" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="78" class="kf-atlas__rel" text-anchor="middle">exemplifies</text><a href="../backtracking/"><title>Backtrack programming (exemplifies, observed)</title><rect x="316" y="15" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="32" text-anchor="middle" class="kf-atlas__label">Backtrack programming</text></a><line x1="608" y1="110" x2="447" y2="134" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="527" y="118" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../algorithm-7-2-2c/"><title>Algorithm 7.2.2C (Four-letter commafree codes) (solves, observed)</title><rect x="601" y="92" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="665" y="109" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2C</text></a><line x1="521" y1="219" x2="421" y2="155" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="471" y="183" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../backtracking/"><title>Backtrack programming (applied-to, observed)</title><rect x="492" y="218" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="556" y="235" text-anchor="middle" class="kf-atlas__label">Backtrack programming</text></a><line x1="239" y1="219" x2="339" y2="155" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="289" y="183" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../dynamic-variable-ordering/"><title>Dynamic ordering of choices (minimum remaining values) (applied-to, observed)</title><rect x="140" y="218" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="204" y="235" text-anchor="middle" class="kf-atlas__label">Dynamic ordering of ch…</text></a><line x1="313" y1="134" x2="152" y2="110" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="233" y="118" class="kf-atlas__rel" text-anchor="middle">defined in</text><a href="../../works/pf5b/7.2.2/"><title>pf5b §7.2.2 (defined in, observed)</title><rect x="31" y="92" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="95" y="109" text-anchor="middle" class="kf-atlas__label">pf5b §7.2.2</text></a><rect x="300" y="122" width="160" height="36" rx="18" class="kf-atlas__centre"/><text x="380" y="145" text-anchor="middle" class="kf-atlas__clabel">Commafree codes</text></svg><figcaption>Recorded relations only, labelled by type; arrows point from subject to object; dashed edges are provisional; square nodes are sections. Select a node to go to its record.</figcaption></figure>
+<figure class="kf-atlas"><svg viewBox="0 0 760 360" role="img" aria-labelledby="atlas-t atlas-d" xmlns="http://www.w3.org/2000/svg"><title id="atlas-t">Local neighbourhood of Commafree codes</title><desc id="atlas-d">6 recorded relations and locations around Commafree codes; the same relations are listed in the table below.</desc><defs><marker id="kf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="kf-atlas__arrow"/></marker></defs><line x1="380" y1="162" x2="380" y2="42" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="98" class="kf-atlas__rel" text-anchor="middle">exemplifies</text><a href="../backtracking/"><title>Backtrack programming (exemplifies, observed)</title><rect x="316" y="15" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="32" text-anchor="middle" class="kf-atlas__label">Backtrack programming</text></a><line x1="441" y1="171" x2="588" y2="111" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="514" y="137" class="kf-atlas__rel" text-anchor="middle">reduces-to</text><a href="../satisfiability-problem/"><title>Satisfiability (SAT) (reduces-to, observed)</title><rect x="576" y="91" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="640" y="108" text-anchor="middle" class="kf-atlas__label">Satisfiability (SAT)</text></a><line x1="588" y1="249" x2="441" y2="189" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="514" y="215" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../algorithm-7-2-2c/"><title>Algorithm 7.2.2C (Four-letter commafree codes) (solves, observed)</title><rect x="576" y="243" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="640" y="260" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2C</text></a><line x1="380" y1="318" x2="380" y2="198" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="254" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../backtracking/"><title>Backtrack programming (applied-to, observed)</title><rect x="316" y="319" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="336" text-anchor="middle" class="kf-atlas__label">Backtrack programming</text></a><line x1="172" y1="249" x2="319" y2="189" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="246" y="215" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../dynamic-variable-ordering/"><title>Dynamic ordering of choices (minimum remaining values) (applied-to, observed)</title><rect x="56" y="243" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="120" y="260" text-anchor="middle" class="kf-atlas__label">Dynamic ordering of ch…</text></a><line x1="319" y1="171" x2="172" y2="111" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="246" y="137" class="kf-atlas__rel" text-anchor="middle">defined in</text><a href="../../works/pf5b/7.2.2/"><title>pf5b §7.2.2 (defined in, observed)</title><rect x="56" y="91" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="120" y="108" text-anchor="middle" class="kf-atlas__label">pf5b §7.2.2</text></a><rect x="300" y="162" width="160" height="36" rx="18" class="kf-atlas__centre"/><text x="380" y="185" text-anchor="middle" class="kf-atlas__clabel">Commafree codes</text></svg><figcaption>Recorded relations only, labelled by type; arrows point from subject to object; dashed edges are provisional; square nodes are sections. Select a node to go to its record.</figcaption></figure>
 
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>→ exemplifies</td><td><a href="../backtracking/">Backtrack programming</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.9-18 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← solved by</td><td><a href="../algorithm-7-2-2c/">Algorithm 7.2.2C (Four-letter commafree codes)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 p.17 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← approached by</td><td><a href="../backtracking/">Backtrack programming</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.9-18 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← approached by</td><td><a href="../dynamic-variable-ordering/">Dynamic ordering of choices (minimum remaining values)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.10-11 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>→ exemplifies</td><td><a href="../backtracking/">Backtrack programming</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.9-18 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>→ reduces-to</td><td><a href="../satisfiability-problem/">Satisfiability (SAT)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 exercise 46, answer p.43: the one-word-per-class question is encoded in CNF and given to Algorithm 7.2.2.2C (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← solved by</td><td><a href="../algorithm-7-2-2c/">Algorithm 7.2.2C (Four-letter commafree codes)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 p.17 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← approached by</td><td><a href="../backtracking/">Backtrack programming</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.9-18 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr><tr><td>← approached by</td><td><a href="../dynamic-variable-ordering/">Dynamic ordering of choices (minimum remaining values)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5b:7.2.2 pp.10-11 (<a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a>)</td></tr></tbody></table></div>
 
 <p class="kf-aside">Outgoing relations (→) are recorded in this concept&#x27;s record; incoming ones (←) in the other concept&#x27;s. Dashed lines in the diagram are provisional.</p>
 
@@ -16395,13 +16476,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/find-core.js?v=de40c9c40a91"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/kf.js?v=de40c9c40a91"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/katex.js?v=de40c9c40a91"></script>
       
     
   </body>

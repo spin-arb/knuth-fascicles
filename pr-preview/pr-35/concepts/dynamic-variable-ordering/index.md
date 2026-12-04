@@ -31,6 +31,8 @@ Statements in the inventory's own words and notation, each located on a page of 
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc5b-ps-gz) p.11
 - **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/7.2.2/), p. 11 (draft pagination); observed): After a subtree is exhausted the ordering may change again: having explored every case with x0011 = 0011, the search need not try the next value of x0011, but must remember that 0011 is excluded until x0001 changes; branching next on x0012 \<- 0012 immediately forces six further moves.
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc5b-ps-gz) p.11
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/7.2.2/exercises/), p. 30 (draft pagination); observed): Refinement in Algorithm 7.2.2C: among classes tied at more than one remaining candidate, prefer the candidate that would eliminate the most others through the poison list ('max kill'); experiments show it slightly beats choosing by remaining count alone.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc5b-ps-gz) exercise 44 p.30; answer p.42
 
 ### Limitations
 

@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=cd7f7497bcb2">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=de40c9c40a91">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -265,6 +265,8 @@
       
         
           
+        
+      
         
       
         
@@ -7644,6 +7646,8 @@
       
         
       
+        
+      
     
     
     
@@ -12378,6 +12382,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../majorization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Majorization of partitions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../halls-marriage-theorem/" class="md-nav__link">
         
   
@@ -16220,7 +16251,7 @@
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--contract" id="contract-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#contract-1" title="Link to this statement">contract</a> Given oracle access to a monotone <i class="kf-v">f</i>, computes the row thresholds <i class="kf-v">t</i>(1)…<i class="kf-v">t</i>(<span class="arithmatex" data-src="M_n">\(M_{n}\)</span>) with <i class="kf-v">f</i>(<i class="kf-v">σ</i>) = 1 iff <i class="kf-v">ν</i>(<i class="kf-v">σ</i>) ≥ <i class="kf-v">t</i>(<i class="kf-v">r</i>(<i class="kf-v">σ</i>)), evaluating <i class="kf-v">f</i> at most twice per row.</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 20 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.20; eq. (43)</span></p></div></div>
 
 <h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Rows in order <i class="kf-v">m</i> = 1…<span class="arithmatex" data-src="M_n">\(M_{n}\)</span>: binary-search the row's column interval [a, <i class="kf-v">z</i>] using known thresholds of earlier rows at the relative complements (44), then evaluate <i class="kf-v">f</i> at <i class="kf-v">χ</i>(<i class="kf-v">m</i>,a) and if needed <i class="kf-v">χ</i>(<i class="kf-v">m</i>,<i class="kf-v">z</i>).</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 20 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.20; steps H2-H4</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Rows in order <i class="kf-v">m</i> = 1…<span class="arithmatex" data-src="M_n">\(M_{n}\)</span>: binary-search the row's column interval [a, <i class="kf-v">z</i>] using known thresholds of earlier rows at the relative complements (44), then evaluate <i class="kf-v">f</i> at <i class="kf-v">χ</i>(<i class="kf-v">m</i>,a) and if needed <i class="kf-v">χ</i>(<i class="kf-v">m</i>,<i class="kf-v">z</i>).</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 20 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.20; steps H2-H4</span></p></div><div class="kf-stmt kf-stmt--method" id="method-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-2" title="Link to this statement">method</a> Operative form: rows <i class="kf-v">m</i> = 1…<span class="arithmatex" data-src="M_n">\(M_{n}\)</span> in the order produced by growth rule (36), <i class="kf-v">χ</i>(<i class="kf-v">m</i>,<i class="kf-v">k</i>) the entry of row <i class="kf-v">m</i> in column <i class="kf-v">k</i> (<i class="kf-v">k</i> = number of 1<i class="kf-v">s</i>). For each row: a ← (<i class="kf-v">n</i>+1-s(<i class="kf-v">m</i>))/2, <i class="kf-v">z</i> ← (<i class="kf-v">n</i>−1+<i class="kf-v">s</i>(<i class="kf-v">m</i>))/2; while <i class="kf-v">z</i> &gt; a+1: <i class="kf-v">k</i> ← floor((a+<i class="kf-v">z</i>)/2), <i class="kf-v">σ</i> ← <i class="kf-v">χ</i>(<i class="kf-v">m</i>,<i class="kf-v">k</i>−1) XOR <i class="kf-v">χ</i>(<i class="kf-v">m</i>,<i class="kf-v">k</i>) XOR <i class="kf-v">χ</i>(<i class="kf-v">m</i>,<i class="kf-v">k</i>+1); if <i class="kf-v">k</i> ≥ <i class="kf-v">t</i>(<i class="kf-v">r</i>(<i class="kf-v">σ</i>)) then <i class="kf-v">z</i> ← <i class="kf-v">k</i> else a ← <i class="kf-v">k</i>. Then if <i class="kf-v">f</i>(<i class="kf-v">χ</i>(<i class="kf-v">m</i>,a)) = 1, <i class="kf-v">t</i>(<i class="kf-v">m</i>) ← a; else if a = <i class="kf-v">z</i>, <i class="kf-v">t</i>(<i class="kf-v">m</i>) ← a+1; else <i class="kf-v">t</i>(<i class="kf-v">m</i>) ← <i class="kf-v">z</i> + 1 − <i class="kf-v">f</i>(<i class="kf-v">χ</i>(<i class="kf-v">m</i>,<i class="kf-v">z</i>)).</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 20 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.20; steps H1-H4, eq. (44); readback R2</span></p></div></div>
 
 <h3 id="content-results">Results<a class="headerlink" href="#content-results" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--theorem" id="theorem-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-1" title="Link to this statement">theorem</a> Hansel's observation: for three consecutive entries of a row, <i class="kf-v">σ</i>'_j = <span class="arithmatex" data-src="sigma_{j-1}">\(\sigma_{j-1}\)</span> XOR <span class="arithmatex" data-src="sigma_j">\(\sigma_{j}\)</span> XOR <span class="arithmatex" data-src="sigma_{j+1}">\(\sigma_{j+1}\)</span> (the relative complement of <span class="arithmatex" data-src="sigma_j">\(\sigma_{j}\)</span> in the interval) lies in an earlier row, in <span class="arithmatex" data-src="sigma_j">\(\sigma_{j}\)</span>'s column, with <span class="arithmatex" data-src="sigma_{j-1}">\(\sigma_{j-1}\)</span> ≤ <i class="kf-v">σ</i>'_j ≤ <span class="arithmatex" data-src="sigma_{j+1}">\(\sigma_{j+1}\)</span>; so the known value <i class="kf-v">f</i>(<i class="kf-v">σ</i>'_j) settles <i class="kf-v">f</i>(<span class="arithmatex" data-src="sigma_{j-1}">\(\sigma_{j-1}\)</span>) or <i class="kf-v">f</i>(<span class="arithmatex" data-src="sigma_{j+1}">\(\sigma_{j+1}\)</span>).</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 20 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.20; eqs. (41)-(42); R: n &lt;= 10</span></p></div><div class="kf-stmt kf-stmt--theorem" id="theorem-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-2" title="Link to this statement">theorem</a> Optimal in the worst case: for <i class="kf-v">f</i> = [<i class="kf-v">ν</i>(<i class="kf-v">σ</i>) &gt; <i class="kf-v">n</i>/2] any learner must evaluate <i class="kf-v">f</i> at every row's middle column(<i class="kf-v">s</i>) (Korobkov 1965, Theorem 5).</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 21 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.21; eq. (45)</span></p></div></div>
@@ -16370,13 +16401,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/find-core.js?v=de40c9c40a91"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/kf.js?v=de40c9c40a91"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/katex.js?v=de40c9c40a91"></script>
       
     
   </body>

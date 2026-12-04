@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=cd7f7497bcb2">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=de40c9c40a91">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -265,6 +265,8 @@
       
         
           
+        
+      
         
       
         
@@ -7644,6 +7646,8 @@
       
         
       
+        
+      
     
     
     
@@ -12241,6 +12245,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../majorization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Majorization of partitions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../halls-marriage-theorem/" class="md-nav__link">
         
   
@@ -16264,7 +16295,7 @@
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--assumption" id="assumption-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#assumption-1" title="Link to this statement">assumption</a> All changes of state are confined to a single MEM array; the UNDO stack size may need an overflow check when the number of assignments has no a priori bound.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 15 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> pp.15-16</span></p></div></div>
 
 <h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--invariant" id="invariant-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#invariant-1" title="Link to this statement">invariant</a> After unstore(u0), MEM is exactly as it was when the stack height was u0 (pairs are restored in reverse order of their pushing).</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 16 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.16</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Stamp overflow: if bumping the stamp <i class="kf-v">σ</i> wraps to zero, reset every STAMP entry to 0 and set <i class="kf-v">σ</i> ← 1 (resetting to -1 with <i class="kf-v">σ</i> = 0 can fail later).</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/exercises/">§7.2.2, exercises</a>, p. 30 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> exercise 43 p.30; answer p.42</span></p></div><div class="kf-stmt kf-stmt--invariant" id="invariant-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#invariant-1" title="Link to this statement">invariant</a> After unstore(u0), MEM is exactly as it was when the stack height was u0 (pairs are restored in reverse order of their pushing).</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 16 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.16</span></p></div></div>
 
 <h3 id="content-results">Results<a class="headerlink" href="#content-results" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--formula" id="formula-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#formula-1" title="Link to this statement">formula</a> store(a, <i class="kf-v">v</i>): UNDO[<i class="kf-v">u</i>] ← (a, MEM[a]); MEM[a] ← <i class="kf-v">v</i>; <i class="kf-v">u</i> ← <i class="kf-v">u</i> + 1. unstore(u0): while <i class="kf-v">u</i> &gt; u0, <i class="kf-v">u</i> ← <i class="kf-v">u</i> − 1, (a, <i class="kf-v">v</i>) ← UNDO[<i class="kf-v">u</i>], MEM[a] ← <i class="kf-v">v</i>. With 16-bit addresses and values a pair packs into one word as (a &lt;&lt; 16) + MEM[a].</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 16 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> pp.15-16</span></p></div><div class="kf-stmt kf-stmt--formula" id="formula-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#formula-2" title="Link to this statement">formula</a> Stamped store(a, <i class="kf-v">v</i>): if STAMP[a] ≠ <i class="kf-v">σ</i>, set STAMP[a] ← <i class="kf-v">σ</i> and push (a, MEM[a]); then MEM[a] ← <i class="kf-v">v</i>. STAMP is initially 0 and <i class="kf-v">σ</i> initially 1; at each fallback point (where <i class="kf-v">u</i> is remembered as some future u0) 'bump' <i class="kf-v">σ</i> ← <i class="kf-v">σ</i> + 1. Integer overflow of <i class="kf-v">σ</i> needs care (exercise 43).</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 16 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.16</span></p></div></div>
@@ -16418,13 +16449,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/find-core.js?v=de40c9c40a91"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/kf.js?v=de40c9c40a91"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/katex.js?v=de40c9c40a91"></script>
       
     
   </body>

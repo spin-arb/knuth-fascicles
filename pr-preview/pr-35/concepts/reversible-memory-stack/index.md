@@ -25,6 +25,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 ### How it works
 
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/7.2.2/exercises/), p. 30 (draft pagination); observed): Stamp overflow: if bumping the stamp sigma wraps to zero, reset every STAMP entry to 0 and set sigma \<- 1 (resetting to -1 with sigma = 0 can fail later).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc5b-ps-gz) exercise 43 p.30; answer p.42
 - **invariant** ([pf5b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/7.2.2/), p. 16 (draft pagination); observed): After unstore(u0), MEM is exactly as it was when the stack height was u0 (pairs are restored in reverse order of their pushing).
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc5b-ps-gz) p.16
 

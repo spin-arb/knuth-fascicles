@@ -26,7 +26,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 ### How it works
 
 - **method** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 17 (draft pagination); observed): For n = 0..N-1: X uniform in 0..4n+1, b = X mod 2, k = floor(X/2) picks one of the 2n+1 nodes; the new branch node 2n+1 takes node L_k's place, with the old subtree on one side and new leaf 2n+2 on the other according to b.
-  Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.17; step R3
+  Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.17; step R3; readback R2
 - **invariant** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 17 (draft pagination); observed): After each round the table is a uniformly random decorated tree of the current order (labels 0..n on the leaves).
   Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.17; step R2
 

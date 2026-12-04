@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=cd7f7497bcb2">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=de40c9c40a91">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -265,6 +265,8 @@
       
         
           
+        
+      
         
       
         
@@ -7644,6 +7646,8 @@
       
         
       
+        
+      
     
     
     
@@ -12378,6 +12382,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../majorization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Majorization of partitions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../halls-marriage-theorem/" class="md-nav__link">
         
   
@@ -16220,7 +16251,7 @@
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--contract" id="contract-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#contract-1" title="Link to this statement">contract</a> Output: a uniformly random properly nested string a1…a2n.</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 13 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.13</span></p></div></div>
 
 <h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Same walk as Algorithm U, but the branch is chosen by a random integer X in [0, (<i class="kf-v">q</i>+<i class="kf-v">p</i>)(q-p+1)): emit ')' and move up when X &lt; (<i class="kf-v">q</i>+1)(q-p), else emit '(' and move left; the ratio is exactly <span class="arithmatex" data-src="C_p">\(C_{p}\)</span>(<i class="kf-v">q</i>−1)/<span class="arithmatex" data-src="C_pq">\(C_{pq}\)</span>.</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 13 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.13</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Same walk as Algorithm U, but the branch is chosen by a random integer X in [0, (<i class="kf-v">q</i>+<i class="kf-v">p</i>)(q-p+1)): emit ')' and move up when X &lt; (<i class="kf-v">q</i>+1)(q-p), else emit '(' and move left; the ratio is exactly <span class="arithmatex" data-src="C_p">\(C_{p}\)</span>(<i class="kf-v">q</i>−1)/<span class="arithmatex" data-src="C_pq">\(C_{pq}\)</span>.</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 13 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.13</span></p></div><div class="kf-stmt kf-stmt--invariant" id="invariant-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#invariant-1" title="Link to this statement">invariant</a> When the branch is drawn after <i class="kf-v">m</i>−1 symbols, <i class="kf-v">q</i> + <i class="kf-v">p</i> = 2<i class="kf-v">n</i> + 1 − <i class="kf-v">m</i> and <i class="kf-v">q</i> − <i class="kf-v">p</i> = <span class="arithmatex" data-src="w_{m-1}">\(w_{m-1}\)</span>, the current worm depth; the walk ends when <i class="kf-v">q</i> = 0.</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 13 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.13; readback R2</span></p></div></div>
 
 <h3 id="content-cost">Cost and measurements<a class="headerlink" href="#content-cost" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--cost" id="cost-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#cost-1" title="Link to this statement">cost</a> 2<i class="kf-v">n</i> random choices, each with integers less than <span class="arithmatex" data-src="n^2">\(n^{2}\)</span>+<i class="kf-v">n</i>+1, no big numbers.</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 13 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.13</span></p></div></div>
@@ -16370,13 +16401,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/find-core.js?v=de40c9c40a91"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/kf.js?v=de40c9c40a91"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/katex.js?v=de40c9c40a91"></script>
       
     
   </body>

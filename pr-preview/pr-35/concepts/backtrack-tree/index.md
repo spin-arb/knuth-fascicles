@@ -25,6 +25,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 ### Results
 
+- **theorem** ([pf5b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/7.2.2/), p. 27 (draft pagination); observed): Every finite tree is the backtrack tree of some choice of domains and cutoff properties: take Dk = {1, ..., maximum degree at level k-1} and let Pl hold exactly when x1.x2....xl is a node label in the tree's Dewey decimal notation.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc5b-ps-gz) exercise 3 p.27; answer p.36
 - **formula** ([pf5b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/7.2.2/), p. 20 (draft pagination); observed): Subtree cost: C(x1..xl) = c(x1..xl) + sum over children y of C(x1..xl y); C() is the program's total cost, the quantity Theorem 7.2.2E estimates.
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc5b-ps-gz) p.20
 - **formula** ([pf5b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf5b/7.2.2/), p. 24 (draft pagination); observed): Factoring: if the property splits as G(x1..xk) AND H(xk+1..xn), the backtrack tree's size is essentially the product of the trees for G and H, whereas solving them separately costs the sum.

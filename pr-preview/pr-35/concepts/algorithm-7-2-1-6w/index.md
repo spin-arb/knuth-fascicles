@@ -27,6 +27,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **method** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 13 (draft pagination); observed): Same walk as Algorithm U, but the branch is chosen by a random integer X in \[0, (q+p)(q-p+1)): emit ')' and move up when X \< (q+1)(q-p), else emit '(' and move left; the ratio is exactly C_p(q-1)/C_pq.
   Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.13
+- **invariant** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 13 (draft pagination); observed): When the branch is drawn after m-1 symbols, q + p = 2n + 1 - m and q - p = w_{m-1}, the current worm depth; the walk ends when q = 0.
+  Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.13; readback R2
 
 ### Cost and measurements
 

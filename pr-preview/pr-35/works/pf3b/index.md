@@ -36,6 +36,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-3
 - [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/conjugate-partition/)
 - [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/ferrers-diagram/)
 - [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/integer-partition/)
+- [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/majorization/)
 - [Partitions of a multiset (multipartitions)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/multiset-partition/)
 - `multiset-permutation` (no concept record yet)
 - [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/concepts/partition-function/)

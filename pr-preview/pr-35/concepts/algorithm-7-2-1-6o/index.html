@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=cd7f7497bcb2">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=de40c9c40a91">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -265,6 +265,8 @@
       
         
           
+        
+      
         
       
         
@@ -7644,6 +7646,8 @@
       
         
       
+        
+      
     
     
     
@@ -12367,6 +12371,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../majorization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Majorization of partitions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../halls-marriage-theorem/" class="md-nav__link">
         
   
@@ -16198,7 +16229,7 @@
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--contract" id="contract-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#contract-1" title="Link to this statement">contract</a> Visits every n-node oriented forest exactly once as the parent pointers p1…pn of its canonical ordered representative in preorder; node 0 as a common root gives all (<i class="kf-v">n</i>+1)-node oriented trees.</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 22 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.22; R: counts A000081(n+1) for n &lt;= 9</span></p></div></div>
 
 <h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Level-code view: with <span class="arithmatex" data-src="c_k">\(c_{k}\)</span> the last positive level and <i class="kf-v">j</i> = <span class="arithmatex" data-src="p_k">\(p_{k}\)</span>, the successor lowers <span class="arithmatex" data-src="c_k">\(c_{k}\)</span> and refills <span class="arithmatex" data-src="c_k">\(c_{k}\)</span>…<span class="arithmatex" data-src="c_n">\(c_{n}\)</span> with the first <i class="kf-v">n</i>+1-k terms of the periodic sequence (<span class="arithmatex" data-src="c_j">\(c_{j}\)</span>…<span class="arithmatex" data-src="c_{k-1}">\(c_{k-1}\)</span>)<span class="arithmatex" data-src="^infinity">\({}^{\mathrm{infinity}}\)</span>, i.e. moves <i class="kf-v">k</i> out of <i class="kf-v">j</i>'s family and clones <i class="kf-v">j</i>'s subtree as new right siblings as often as fits (any prefix of a canonical sequence is canonical). Example tail 3000000000 after 2344343 becomes 2344343234.</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 21 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.21; pp.21-22</span></p></div><div class="kf-stmt kf-stmt--method" id="method-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-2" title="Link to this statement">method</a> Pointer view: easy case <span class="arithmatex" data-src="p_n">\(p_{n}\)</span> &gt; 0 sets <span class="arithmatex" data-src="p_n">\(p_{n}\)</span> to its grandparent; otherwise take the largest <i class="kf-v">k</i> &lt; <i class="kf-v">n</i> with <span class="arithmatex" data-src="p_k">\(p_{k}\)</span> ≠ 0, <i class="kf-v">d</i> = <i class="kf-v">k</i> − <span class="arithmatex" data-src="p_k">\(p_{k}\)</span>, and copy pointers forward with offset <i class="kf-v">d</i> (<span class="arithmatex" data-src="p_k">\(p_{k}\)</span> ← <span class="arithmatex" data-src="p_{k-d}">\(p_{k-d}\)</span> + <i class="kf-v">d</i>, or <span class="arithmatex" data-src="p_j">\(p_{j}\)</span> when <span class="arithmatex" data-src="p_{k-d}">\(p_{k-d}\)</span> = <span class="arithmatex" data-src="p_j">\(p_{j}\)</span>).</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 22 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.22; steps O3-O5</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Level-code view: with <span class="arithmatex" data-src="c_k">\(c_{k}\)</span> the last positive level and <i class="kf-v">j</i> = <span class="arithmatex" data-src="p_k">\(p_{k}\)</span>, the successor lowers <span class="arithmatex" data-src="c_k">\(c_{k}\)</span> and refills <span class="arithmatex" data-src="c_k">\(c_{k}\)</span>…<span class="arithmatex" data-src="c_n">\(c_{n}\)</span> with the first <i class="kf-v">n</i>+1-k terms of the periodic sequence (<span class="arithmatex" data-src="c_j">\(c_{j}\)</span>…<span class="arithmatex" data-src="c_{k-1}">\(c_{k-1}\)</span>)<span class="arithmatex" data-src="^infinity">\({}^{\mathrm{infinity}}\)</span>, i.e. moves <i class="kf-v">k</i> out of <i class="kf-v">j</i>'s family and clones <i class="kf-v">j</i>'s subtree as new right siblings as often as fits (any prefix of a canonical sequence is canonical). Example tail 3000000000 after 2344343 becomes 2344343234.</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 21 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.21; pp.21-22</span></p></div><div class="kf-stmt kf-stmt--method" id="method-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-2" title="Link to this statement">method</a> Pointer view: easy case <span class="arithmatex" data-src="p_n">\(p_{n}\)</span> &gt; 0 sets <span class="arithmatex" data-src="p_n">\(p_{n}\)</span> to its grandparent; otherwise take the largest <i class="kf-v">k</i> &lt; <i class="kf-v">n</i> with <span class="arithmatex" data-src="p_k">\(p_{k}\)</span> ≠ 0, <i class="kf-v">d</i> = <i class="kf-v">k</i> − <span class="arithmatex" data-src="p_k">\(p_{k}\)</span>, and copy pointers forward with offset <i class="kf-v">d</i> (<span class="arithmatex" data-src="p_k">\(p_{k}\)</span> ← <span class="arithmatex" data-src="p_{k-d}">\(p_{k-d}\)</span> + <i class="kf-v">d</i>, or <span class="arithmatex" data-src="p_j">\(p_{j}\)</span> when <span class="arithmatex" data-src="p_{k-d}">\(p_{k-d}\)</span> = <span class="arithmatex" data-src="p_j">\(p_{j}\)</span>).</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 22 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.22; steps O3-O5</span></p></div><div class="kf-stmt kf-stmt--method" id="method-3"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-3" title="Link to this statement">method</a> Operative form: <span class="arithmatex" data-src="p_k">\(p_{k}\)</span> ← <i class="kf-v">k</i>−1 for 0 ≤ <i class="kf-v">k</i> ≤ <i class="kf-v">n</i> (<span class="arithmatex" data-src="p_0">\(p_{0}\)</span> = -1 serves as a nonzero sentinel). After each visit: if <span class="arithmatex" data-src="p_n">\(p_{n}\)</span> &gt; 0 then <span class="arithmatex" data-src="p_n">\(p_{n}\)</span> ← <span class="arithmatex" data-src="p_{p_n}">\(p_{p_{n}}\)</span>; otherwise find the largest <i class="kf-v">k</i> &lt; <i class="kf-v">n</i> with <span class="arithmatex" data-src="p_k">\(p_{k}\)</span> ≠ 0, stop if <i class="kf-v">k</i> = 0, set <i class="kf-v">j</i> ← <span class="arithmatex" data-src="p_k">\(p_{k}\)</span>, <i class="kf-v">d</i> ← <i class="kf-v">k</i> − <i class="kf-v">j</i>, and for <i class="kf-v">k</i>, <i class="kf-v">k</i>+1, …, <i class="kf-v">n</i> in turn set <span class="arithmatex" data-src="p_k">\(p_{k}\)</span> ← <span class="arithmatex" data-src="p_j">\(p_{j}\)</span> if <span class="arithmatex" data-src="p_{k-d}">\(p_{k-d}\)</span> = <span class="arithmatex" data-src="p_j">\(p_{j}\)</span>, else <span class="arithmatex" data-src="p_k">\(p_{k}\)</span> ← <span class="arithmatex" data-src="p_{k-d}">\(p_{k-d}\)</span> + <i class="kf-v">d</i>.</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 22 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.22; steps O1-O5; readback R2</span></p></div></div>
 
 <h3 id="content-cost">Cost and measurements<a class="headerlink" href="#content-cost" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--cost" id="cost-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#cost-1" title="Link to this statement">cost</a> The loops of O4 and O5 are short on average (exercise 88); how often O5 sets <span class="arithmatex" data-src="p_k">\(p_{k}\)</span> ← <span class="arithmatex" data-src="p_j">\(p_{j}\)</span> is open (exercise 89, rated M46).</p><p class="kf-stmt__src"><a href="../../works/pf4a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span></a> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6</a>, p. 22 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc4a-ps-gz">fasc4a.ps.gz</a> p.22; exercises 88-89 p.40</span></p></div></div>
@@ -16345,13 +16376,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/find-core.js?v=de40c9c40a91"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/kf.js?v=de40c9c40a91"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=cd7f7497bcb2"></script>
+        <script src="../../assets/javascripts/katex.js?v=de40c9c40a91"></script>
       
     
   </body>

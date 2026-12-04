@@ -87,7 +87,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-3
 
 ## Declared coverage
 
-- **Inventoried**: 100% of sections (1 of 1: 7.2.1.6 with 10 run-in subsections, 11 algorithms in the text and 9 in answers, Theorem S, Figs. 36-42, Tables 1-5, equations (1)-(58), 124 exercises in a sidecar; 40 concept records with 169 located content statements, relations and provisional MSC2020/ACM CCS/OEIS/Wikidata facets)
+- **Inventoried**: 100% of sections (1 of 1: 7.2.1.6 with 10 run-in subsections, 11 algorithms in the text and 9 in answers, Theorem S, Figs. 36-42, Tables 1-5, equations (1)-(58), 124 exercises in a sidecar; 40 concept records with 177 located content statements, relations and provisional MSC2020/ACM CCS/OEIS/Wikidata facets)
 - **Errata resolved**: unknown (errata are keyed to Volume 4A; err4a not yet aligned with this draft)
 - **State**: provisional record set (fascicle-inventory--pf4a-trees)
 

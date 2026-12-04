@@ -27,6 +27,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **method** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 6 (draft pagination); observed): Extend an (n-1)-solution by letting z_n run through its legal values in endo-order or reverse (down from 2n-2 then up to 2n-1, skipping values \<= z_{n-1}), as in 7.2.1.3-(45); the auxiliary goals g_j record the turning value, and toggling g_j's low bit reverses direction.
   Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.6
+- **method** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 6 (draft pagination); observed): Operative form (z_0 = 0 assumed as in (8)): start z_j = 2j-1, g_j = 2j-2. After each visit: j \<- n; while z_j = g_j do (g_j \<- g_j XOR 1, j \<- j-1). If g_j - z_j is even, z_j \<- z_j + 2. Otherwise t \<- z_j - 2; stop if t \< 0; if t \<= z_{j-1} then t \<- t + 2\[t \< z_{j-1}\] + 1; z_j \<- t.
+  Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.6; steps N1-N5; readback R2
 
 ### Examples
 

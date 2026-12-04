@@ -27,6 +27,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **method** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 7 (draft pagination); observed): Plain-changes style recursion: given a forest on n-1 nodes with k roots, the k+1 forests with node n last in postorder arise by successively rotating the roots left under n; at the extremes (n rightmost or on top) any rotation of the other nodes is possible, so node n sweeps back and forth. Backpointers k_j and directions o_j drive the sweep.
   Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.7
+- **method** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 8 (draft pagination); observed): Operative form: arrays l_0..l_n, r_1..r_n, k_1..k_n, o_0..o_n. Start l_j = 0, r_j = j+1, k_j = j-1, o_j = -1 (1 \<= j \< n), l_0 = o_0 = 1, l_n = r_n = 0, k_n = n-1, o_n = -1. After each visit set j \<- n, p \<- 0 and repeat: if o_j \> 0, m \<- l_j and if m != 0 rotate right: stop if j = 0, else l_j \<- r_m, r_m \<- j, k_j \<- m, x \<- k_m, then l_p \<- m if x = 0 else r_x \<- m, and visit. If o_j \< 0, m \<- k_j and if m != 0 rotate left: r_m \<- l_j, l_j \<- m, x \<- k_m, k_j \<- x, then l_p \<- j if x = 0 else r_x \<- j, and visit; if m = 0 here set p \<- j. Whenever m = 0: o_j \<- -o_j, j \<- j-1.
+  Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.8; steps L1-L5; readback R2
 
 ### Cost and measurements
 
@@ -34,6 +36,11 @@ Statements in the inventory's own words and notation, each located on a page of 
   Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.8; exercise 38 p.36; answer 38
 - **data** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 9 (draft pagination); observed): Table 3 shows the 14 trees for n = 4 with k_j, the preorder permutation q (inverse of Table 1's p), the coforest, its scope coordinates u and the dual forest.
   Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.9; Table 3
+
+### Examples
+
+- **example** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/works/pf4a/7.2.1.6/), p. 9 (draft pagination); observed): n = 4 (Table 3): (l0..l4; r1..r4) runs 10000;2340, 10003;2400, 10002;4300, 40001;2300, 40021;3000, ..., ending 40102;0300.
+  Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-35/sources/#src-fasc4a-ps-gz) p.9; Table 3; readback R2
 
 ### Limitations
 
