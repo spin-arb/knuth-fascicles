@@ -488,12 +488,7 @@ class Site:
         bits = [f"{v} {k}{'s' if v != 1 else ''}" for k, v in cnt.items()]
         desc = f"Section {u.section}" + (f", {u.title}," if u.title != "unknown" else "") + f" in {work_short(w)} ({u.work}) of The Art of Computer Programming: " + (", ".join(bits) if bits else "its recorded locators") + ", with sources and standing."
         p = self.page(u.url, f"§{u.section} {u.title if u.title != 'unknown' else ''} · {u.work}".replace("  ", " "), desc, kind="section", nav_title=f"§{u.section} {u.title if u.title != 'unknown' else ''}".strip(), family=work_family(u.work))
-        crumbs = [f"[{{w:{u.work}}} {clean_title(w)}](@{w.url})"]
-        par = inv.units.get(u.get("parent", ""))
-        if par:
-            crumbs.append(self.ulink(par))
-        p.raw(f'<nav class="kf-crumbs" aria-label="Breadcrumb">{" › ".join(p.inline.html(c) for c in crumbs)}</nav>', "Within: " + " › ".join(crumbs))
-        self.work_header(p, w, h1, work_short(w) + (f" · {w.year}" if w.year else ""))
+        self.work_header(p, w, h1, f"[{work_short(w)}: {bare_title(w)}](@{w.url})" + (f" · {w.year}" if w.year else ""))
         cite = self.citation(u)
         p.raw(f'<p class="kf-cite"><button type="button" class="kf-copy" data-copy="{esc(cite)}">Copy citation</button> <span class="kf-cite__text">{esc(cite)}</span></p>', f"Citation: {cite}")
 
@@ -688,8 +683,7 @@ class Site:
         w = self.inv.works[u.work]
         n = len(u.exercises)
         p = self.page(u.url + "exercises/", f"Exercises of §{u.section} · {u.work}", f"The {n} exercises of Section {u.section} in {work_short(w)} ({u.work}): page, Knuth's rating, recommended marks and answer page for each, as located in the source.", kind="exercises", nav_title="Exercises", family=work_family(u.work))
-        p.raw(f'<nav class="kf-crumbs" aria-label="Breadcrumb">{p.inline.html(f"[{{w:{u.work}}} {clean_title(w)}](@{w.url}) › " + self.ulink(u))}</nav>', None)
-        self.work_header(p, w, f"Exercises of §{u.section}", f"{u.title if u.title != 'unknown' else ''} · {work_short(w)}")
+        self.work_header(p, w, f"Exercises of §{u.section}", self.ulink(u) + f" · {work_short(w)}")
         p.p(f"Locators only: page, rating and answer page. The exercises' text and answers are Knuth's and are not reproduced; read them in [the source](@{u.url}#exercises) cited below. Ratings are Knuth's: the number is difficulty (00 immediate to 50 unsolved research), M marks mathematical and HM higher-mathematical exercises. ▸ marks Knuth's recommended exercises.")
         cols = u.exercise_columns
         has_set = "set" in cols
