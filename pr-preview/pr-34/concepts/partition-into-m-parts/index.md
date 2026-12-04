@@ -1,0 +1,41 @@
+# Partitions of n into m parts
+
+> The count of partitions of n with exactly m parts, Knuth's bracket notation introduced on pf3b p.9 with its recurrence and triangle (Table 2); by conjugation it equals the count with largest part m (p.4). Algorithm 7.2.1.4H generates these partitions; Theorem 7.2.1.4E describes the typical number of
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-34/concepts/partition-into-m-parts/
+
+Concept `partition-into-m-parts`, type sequence.
+
+# Partitions of n into m parts
+
+The count of partitions of n with exactly m parts, Knuth's bracket notation introduced on pf3b p.9 with its recurrence and triangle (Table 2); by conjugation it equals the count with largest part m (p.4). Algorithm 7.2.1.4H generates these partitions; Theorem 7.2.1.4E describes the typical number of parts.
+
+- **Record**: `partition-into-m-parts` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/partition-into-m-parts.toml))
+- **Type**: sequence
+- **Aliases**: {n over m} (Knuth's notation for partitions into exactly m parts)
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-34/works/pf3b/7.2.1.4/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → specialises | [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-34/concepts/partition-function/) | (observed) | pf3b p.9: summing over m gives p(n) |
+| ← required by | [Algorithm 7.2.1.4H (Partitions into m parts)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-34/concepts/algorithm-7-2-1-4h/) | (observed) | pf3b p.2 |
+| ← counted by | [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-34/concepts/integer-partition/) | (observed) | pf3b p.9 |
+| ← required by | [Theorem 7.2.1.4E (Erdos-Lehner distribution of the number of parts)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-34/concepts/theorem-7-2-1-4e/) | (observed) | pf3b pp.9-10 |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [OEIS](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-34/classifications/oeis/) | [`A008284`](https://oeis.org/A008284) | close match | (observed) | oeis.org A008284 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); triangle of partitions of n with greatest part k (equal by conjugation, pf3b p.4); the entry cites Section 7.2.1.4 |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-34/classifications/msc2020/) | [`05A17`](https://zbmath.org/classification/?q=cc%3A05A17) | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
