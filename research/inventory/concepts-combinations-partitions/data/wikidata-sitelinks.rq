@@ -1,0 +1,8 @@
+SELECT ?item ?itemLabel ?article ?oeis ?msc ?acm WHERE {
+  VALUES ?item { wd:Q202805 wd:Q5150829 wd:Q3607994 wd:Q3527102 wd:Q1082910 wd:Q15846551 wd:Q20202373 wd:Q282649 wd:Q381060 wd:Q816063 wd:Q2601117 wd:Q3998567 wd:Q1182161 wd:Q864457 wd:Q5316364 wd:Q332772 wd:Q3302331 wd:Q864377 wd:Q1541178 }
+  OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> }
+  OPTIONAL { ?item wdt:P829 ?oeis }
+  OPTIONAL { ?item wdt:P3285 ?msc }
+  OPTIONAL { ?item wdt:P2179 ?acm }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

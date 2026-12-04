@@ -1,0 +1,20 @@
+id = "integer-partition"
+label = "Partition of an integer"
+aliases = ["partition", "integer partition"]
+type = "mathematical-object"
+summary = """A way to write n as a sum of positive integers without regard to order, formally a nonincreasing sequence a_1 >= a_2 >= ... summing to n; the number of nonzero terms is its number of parts (pf3b p.1). Other representations: part counts c_1...c_n (p.3), Ferrers diagrams, conjugates, and the rim as an (n,n)-combination with n inversions (pp.3-5). Five of Stanley's Twelvefold Way entries involve partitions (pp.0-1)."""
+defined_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.5"]
+relations = [
+  { rel = "counts", to = "partition-function", standing = "observed", evidence = "pf3b p.5: p(n) is the number of partitions of n" },
+  { rel = "counts", to = "partition-into-m-parts", standing = "observed", evidence = "pf3b p.9" }
+]
+facets = [
+  { scheme = "wikidata", code = "Q1082910", match = "exactMatch", standing = "observed", evidence = "Wikidata SPARQL (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); item 'integer partition'" },
+  { scheme = "wikipedia", code = "en:Integer_partition", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink of the Wikidata item (Wikidata SPARQL, research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); same notion" },
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; label names combinatorial aspects of partitions of integers" },
+  { scheme = "msc2020", code = "11P81", match = "broadMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; label names the elementary theory of partitions" },
+  { scheme = "oeis", code = "A000041", match = "relatedMatch", standing = "observed", evidence = "oeis.org A000041 JSON (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); the partition numbers count this object; the entry cites Section 7.2.1.4" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

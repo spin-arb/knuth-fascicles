@@ -1,0 +1,16 @@
+id = "theorem-7-2-1-4c"
+label = "Theorem 7.2.1.4C (Cauchy's formula for doubly bounded partitions)"
+aliases = ["Cauchy's theorem on partitions in a box"]
+type = "theorem"
+summary = """The partitions of n with at most m parts, each at most l, are counted by a q-binomial (Gaussian) coefficient; credited to A. Cauchy (1843), and proved through the rim representation and inversions of multiset permutations (pf3b p.13)."""
+defined_in = ["pf3b:7.2.1.4"]
+occurs_in = []
+relations = [
+  { rel = "requires", to = "integer-partition", standing = "observed", evidence = "pf3b p.13" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" },
+  { scheme = "msc2020", code = "05A30", match = "relatedMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (q-binomial coefficients)" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

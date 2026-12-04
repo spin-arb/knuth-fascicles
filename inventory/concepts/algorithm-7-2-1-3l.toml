@@ -1,0 +1,16 @@
+id = "algorithm-7-2-1-3l"
+label = "Algorithm 7.2.1.3L (Lexicographic combinations)"
+aliases = []
+type = "algorithm"
+summary = """Visits all t-combinations c_t...c_1 of {0,...,n-1} in lexicographic order, using sentinels c_{t+1}, c_{t+2}; finds the rightmost index that can increase and resets the indices below it (pf3a p.4, steps L1-L5). Its inner loop runs fewer than once per visit when t <= s but can be slow when s is small (p.5)."""
+defined_in = ["pf3a:7.2.1.3"]
+occurs_in = []
+relations = [
+  { rel = "requires", to = "combination", standing = "observed", evidence = "pf3a p.4" },
+  { rel = "implements", to = "binomial-tree", standing = "provisional", evidence = "pf3a p.6 says L and T can be regarded as traversing level t of T_n; a reading, not the stated mechanism" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

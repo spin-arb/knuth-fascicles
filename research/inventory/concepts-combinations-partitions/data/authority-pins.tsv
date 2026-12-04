@@ -1,0 +1,45 @@
+source	url	retrieved	sha256	used_for
+msc2020	https://msc2020.org/MSC_2020.csv	2026-12-04	f7c889354c202551fe01f89bad2ae95ccadec4c57ac1f6f9de38bbd658d3c78c	MSC2020 code labels (6603 codes)
+oeis	https://oeis.org/search?q=id:A000041&fmt=json	2026-12-04	792b29bb798774eba856ee329b6303cf3ce37c444866d912c19710dd526170b3	name, data and Knuth references of A000041
+oeis	https://oeis.org/search?q=id:A000108&fmt=json	2026-12-04	22e65eee819894c55dfb5fe55a993de7adf94c7c63e28baa408b64b65f460165	name, data and Knuth references of A000108
+oeis	https://oeis.org/search?q=id:A000110&fmt=json	2026-12-04	21f7a7c3fffc4a7a1fd4acd22f58eeda539677742675cc984b7ce297cd320465	name, data and Knuth references of A000110
+oeis	https://oeis.org/search?q=id:A001055&fmt=json	2026-12-04	b7d686e25a5fa2c5b647cea9ccfc33c7317edabfc71703c8079e462c95aab156	name, data and Knuth references of A001055
+oeis	https://oeis.org/search?q=id:A001318&fmt=json	2026-12-04	50b4521fa26b1b3318c41d096140e2646198bb11e8110e24c968590bcd131bde	name, data and Knuth references of A001318
+oeis	https://oeis.org/search?q=id:A007318&fmt=json	2026-12-04	6225f2a7a05c18fa50f92ab1942bbd42b474cba8f3d51d96c8312c825b252f93	name, data and Knuth references of A007318
+oeis	https://oeis.org/search?q=id:A008275&fmt=json	2026-12-04	6ac163d83c023d8cc4e5acf8fbd2771f9ce8bf78df93ad8c19b5b9cc728ec5f4	name, data and Knuth references of A008275
+oeis	https://oeis.org/search?q=id:A008277&fmt=json	2026-12-04	5784540aa6c7cde33a33c0eb018285f65317c518bded70a28a7e21b2b2245c06	name, data and Knuth references of A008277
+oeis	https://oeis.org/search?q=id:A008284&fmt=json	2026-12-04	042f7740e53b2257baa8f19260993614fb66c50b58c40e4be682a683cc084604	name, data and Knuth references of A008284
+oeis	https://oeis.org/search?q=id:A010815&fmt=json	2026-12-04	b6b82a903e6becd8751bbae4277bdda613e75996984192ab58159cb45fd2fd72	name, data and Knuth references of A010815
+oeis	https://oeis.org/search?q=id:A011971&fmt=json	2026-12-04	f475337739f9de763c6ac46eab7523c970ba13bb1e767d5cf301c442e444cd71	name, data and Knuth references of A011971
+oeis	https://oeis.org/search?q=id:A048993&fmt=json	2026-12-04	af357a49a60dd45b376db247b5cab4169bbeb8a669ed550eec75be502ebc71b6	name, data and Knuth references of A048993
+oeis	https://oeis.org/search?q=id:A095988&fmt=json	2026-12-04	f97728556acbf2105a35a284c32f0ce2b30e587a9fc18691cdfc7aeccec4b4db	name, data and Knuth references of A095988
+oeis	https://oeis.org/search?q=id:A123572&fmt=json	2026-12-04	4a71b7b27d2d53577ac7fafe5aa55a6c2eb2877dac2ba6062ffbfa4dc516039f	name, data and Knuth references of A123572
+oeis	https://oeis.org/search?q=id:A123575&fmt=json	2026-12-04	0a780a671f737dd02df7c018a3419b60d3ea28a552022f387cf87dd022eb6167	name, data and Knuth references of A123575
+oeis	https://oeis.org/search?q=id:A123578&fmt=json	2026-12-04	3ee3a5409d76483af8e6e9cf02791e80007585a7d427f565e04aac23c5fdf602	name, data and Knuth references of A123578
+oeis	https://oeis.org/search?q=id:A155971&fmt=json	2026-12-04	93d4c2835d340ea6377e6877b38157fb34cf92bb0f7f18c9a388d06b1a30715e	name, data and Knuth references of A155971
+oeis	https://oeis.org/search?q=id:A194847&fmt=json	2026-12-04	b756253d695e63228862c07305630788113ba688b845c6ced03aacc999a80667	name, data and Knuth references of A194847
+oeis-search	https://oeis.org/search?q=%22Section+7.2.1.3%22&fmt=json&start=0	2026-12-04	3057121e133fd1487ac917861b8e72cec45f956131c55dc27257120426fbf57c	reverse index: OEIS entries citing Section 7.2.1.3
+oeis-search	https://oeis.org/search?q=%22Section+7.2.1.3%22&fmt=json&start=10	2026-12-04	7d9dff0afe30600e81be11e6b88297cb6a32a35b74460e17915633bba950a5c9	reverse index: OEIS entries citing Section 7.2.1.3
+oeis-search	https://oeis.org/search?q=%22Section+7.2.1.3%22&fmt=json&start=20	2026-12-04	98973b43027b1d8c5744722e8508207ab74584dd7239991df11a2e809270703a	reverse index: OEIS entries citing Section 7.2.1.3
+oeis-search	https://oeis.org/search?q=%22Section+7.2.1.3%22&fmt=json&start=30	2026-12-04	ac125234f0dc639e1791408f8e512ba32b2d2b6eb424a8228eecc5367d5821e6	reverse index: OEIS entries citing Section 7.2.1.3
+oeis-search	https://oeis.org/search?q=%22Section+7.2.1.3%22&fmt=json&start=40	2026-12-04	ac125234f0dc639e1791408f8e512ba32b2d2b6eb424a8228eecc5367d5821e6	reverse index: OEIS entries citing Section 7.2.1.3
+oeis-search	https://oeis.org/search?q=%22Section+7.2.1.4%22&fmt=json&start=0	2026-12-04	d87d503d2dbb43efdda44d62bac406e6a6d683a79a014daf627bc7daa9fa4908	reverse index: OEIS entries citing Section 7.2.1.4
+oeis-search	https://oeis.org/search?q=%22Section+7.2.1.4%22&fmt=json&start=10	2026-12-04	bd62a0eae4ae5c0904194c56ab8f0c3d9429bbd6e27a7294af16a9d3acdc2ec6	reverse index: OEIS entries citing Section 7.2.1.4
+oeis-search	https://oeis.org/search?q=%22Section+7.2.1.4%22&fmt=json&start=20	2026-12-04	bd62a0eae4ae5c0904194c56ab8f0c3d9429bbd6e27a7294af16a9d3acdc2ec6	reverse index: OEIS entries citing Section 7.2.1.4
+oeis-search	https://oeis.org/search?q=%22Section+7.2.1.4%22&fmt=json&start=30	2026-12-04	bd62a0eae4ae5c0904194c56ab8f0c3d9429bbd6e27a7294af16a9d3acdc2ec6	reverse index: OEIS entries citing Section 7.2.1.4
+oeis-search	https://oeis.org/search?q=%22Section+7.2.1.4%22&fmt=json&start=40	2026-12-04	bd62a0eae4ae5c0904194c56ab8f0c3d9429bbd6e27a7294af16a9d3acdc2ec6	reverse index: OEIS entries citing Section 7.2.1.4
+oeis-search	https://oeis.org/search?q=%22Section+7.2.1.5%22&fmt=json&start=0	2026-12-04	7bd73a8d5b010c44a85f87ce4d5c12b6547c46173386b401fa975a4b038fc09e	reverse index: OEIS entries citing Section 7.2.1.5
+oeis-search	https://oeis.org/search?q=%22Section+7.2.1.5%22&fmt=json&start=10	2026-12-04	39f3210d110ae9452291a9a8c089a396d77df1a65ec25ffa1229360f67f13f48	reverse index: OEIS entries citing Section 7.2.1.5
+oeis-search	https://oeis.org/search?q=%22Section+7.2.1.5%22&fmt=json&start=20	2026-12-04	39f3210d110ae9452291a9a8c089a396d77df1a65ec25ffa1229360f67f13f48	reverse index: OEIS entries citing Section 7.2.1.5
+oeis-search	https://oeis.org/search?q=%22Section+7.2.1.5%22&fmt=json&start=30	2026-12-04	39f3210d110ae9452291a9a8c089a396d77df1a65ec25ffa1229360f67f13f48	reverse index: OEIS entries citing Section 7.2.1.5
+oeis-search	https://oeis.org/search?q=%22Section+7.2.1.5%22&fmt=json&start=40	2026-12-04	39f3210d110ae9452291a9a8c089a396d77df1a65ec25ffa1229360f67f13f48	reverse index: OEIS entries citing Section 7.2.1.5
+wikidata-sparql	https://query.wikidata.org/sparql (query: data/wikidata-labels.rq)	2026-12-04	5e302206ebcf78aaec464c5e5d249dabbf85c1c8d772fdad79513e40df8cc32c	QIDs by exact English label, with P829/P3285
+wikidata-sparql	https://query.wikidata.org/sparql (query: data/wikidata-sitelinks.rq)	2026-12-04	8dc5c80969aa32812beb5157ac5db136391e0bc0d6211cf210041a15c02a3669	enwiki sitelinks and P829/P3285/P2179 of the chosen QIDs
+wikidata-entity	https://www.wikidata.org/wiki/Special:EntityData/Q816063.json	2026-12-04	9f877462a07c59915bbca1e2b39cc40257de860c8bc2652c7bd5da6b4c77a59c	re-verification: label, enwiki sitelink, P829, P3285
+wikidata-entity	https://www.wikidata.org/wiki/Special:EntityData/Q1082910.json	2026-12-04	c67f87a878d7d1ffac747ca430ee72715e07ce32b12e2f9c11c4fddacc1925e5	re-verification: label, enwiki sitelink, P829, P3285
+wikidata-entity	https://www.wikidata.org/wiki/Special:EntityData/Q381060.json	2026-12-04	aedf966775b437c46ab18ef1ccdd89b15a56b5c03e02a558ef46e8e12af13494	re-verification: label, enwiki sitelink, P829, P3285
+wikidata-entity	https://www.wikidata.org/wiki/Special:EntityData/Q2601117.json	2026-12-04	472f529d76b29eb5835d17bc672c2b9dfca149be2a9424e320419d7fa5245ca6	re-verification: label, enwiki sitelink, P829, P3285
+wikidata-entity	https://www.wikidata.org/wiki/Special:EntityData/Q15846551.json	2026-12-04	ce2f544fcfbcc5956d68479a6ed9b7483067b322165df073aed6acea9c39c713	re-verification: label, enwiki sitelink, P829, P3285
+wikidata-entity	https://www.wikidata.org/wiki/Special:EntityData/Q20202373.json	2026-12-04	d63b51452f98c1c2a032205c65fc029caeaf7199244958221747be2e7406b995	re-verification: label, enwiki sitelink, P829, P3285
+wikidata-entity	https://www.wikidata.org/wiki/Special:EntityData/Q282649.json	2026-12-04	0b7b24a8342fe3a66472494ab610e4758017fef3caa873ce6be24fbea587dd14	re-verification: label, enwiki sitelink, P829, P3285
+wikidata-entity	https://www.wikidata.org/wiki/Special:EntityData/Q5150829.json	2026-12-04	19ca776b491b480ce344c3cc3195c10dec95f2f861ab16fc0174cca771c5fe7a	re-verification: label, enwiki sitelink, P829, P3285
