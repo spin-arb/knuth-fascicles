@@ -11,4 +11,4 @@ question = "Seed the concept layer: record the concepts that the located pf8a/pf
 draws_on = ["fascicle-inventory--initial-research-surface@05df40fb379763efc302db921cfee225c92e54df"]
 checkpoint = "inventory/initial-research-surface"
 base = "27712756389cd0e9b0c02a5d0f2ad554bd792b43"
-released = false
+released = true
