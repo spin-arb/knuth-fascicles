@@ -1,0 +1,21 @@
+id = "v1f1:1.4´"
+work = "v1f1"
+section = "1.4´"
+title = "Some Fundamental Programming Techniques"
+parent = "v1f1"
+pages = "52"
+editions = ["v1f1 zeroth printing (revision 15), 15 Feb 2004 draft (fasc1.ps.gz)"]
+incorporated_into = "unknown"  # see _work.toml
+subsections = []
+algorithms = []
+programs = []
+theorems = []  # no Theorem, Lemma or Corollary head in this section of the draft
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }  # the draft prints no exercises for this section
+defines = []  # concept records not yet written for this work (see the investigation findings)
+uses = []
+cross_refs = []
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc1.ps.gz", "research/inventory/v1f1-mmix-draft/LOG.md"]
+notes = """Section heading only; Section 1.4.1´ begins immediately on p.52."""

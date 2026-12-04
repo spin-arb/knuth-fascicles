@@ -1,0 +1,17 @@
+item	n	set	page	rating	level	recommended	answer_page	standing	evidence
+v1f1:1.4.1´:ex-1	1	1	65	20	20	false	113	observed	sources/registry.tsv:fasc1.ps.gz p.65; answer p.113
+v1f1:1.4.1´:ex-2	2	1	65	20	20	false	113	observed	sources/registry.tsv:fasc1.ps.gz p.65; answer p.113
+v1f1:1.4.1´:ex-3	3	1	65	15	15	false	113	observed	sources/registry.tsv:fasc1.ps.gz p.65; answer p.113
+v1f1:1.4.1´:ex-4	4	1	65	15	15	false	114	observed	sources/registry.tsv:fasc1.ps.gz p.65; answer p.114
+v1f1:1.4.1´:ex-5	5	1	65	0	0	false	114	observed	sources/registry.tsv:fasc1.ps.gz p.65; answer p.114
+v1f1:1.4.1´:ex-6	6	1	65	10	10	false	114	observed	sources/registry.tsv:fasc1.ps.gz p.65; answer p.114
+v1f1:1.4.1´:ex-7	7	1	65	10	10	false	114	observed	sources/registry.tsv:fasc1.ps.gz p.65; answer p.114
+v1f1:1.4.1´:ex-8	8	1	65	15	15	false	114	observed	sources/registry.tsv:fasc1.ps.gz p.65; answer p.114
+v1f1:1.4.1´:ex-9	9	1	65	20	20	false	114	observed	sources/registry.tsv:fasc1.ps.gz p.65; answer p.114
+v1f1:1.4.1´:ex-10	10	1	65	20	20	true	114	observed	sources/registry.tsv:fasc1.ps.gz p.65; answer p.114
+v1f1:1.4.1´:ex-11	11	1	65	20	20	false	114	observed	sources/registry.tsv:fasc1.ps.gz p.65; answer p.114
+v1f1:1.4.1´:ex-12	12	1	65	10	10	true	114	observed	sources/registry.tsv:fasc1.ps.gz p.65; answer p.114
+v1f1:1.4.1´:ex-13	13	1	66	21	21	true	114	observed	sources/registry.tsv:fasc1.ps.gz p.66; answer p.114
+v1f1:1.4.1´:ex-14	14	1	66	M21	21	true	115	observed	sources/registry.tsv:fasc1.ps.gz p.66; answer p.115
+v1f1:1.4.1´:ex-15	15	1	66	21	21	true	115	observed	sources/registry.tsv:fasc1.ps.gz p.66; answer p.115
+v1f1:1.4.1´:ex-16	16	1	66	25	25	true	115	observed	sources/registry.tsv:fasc1.ps.gz p.66; answer p.115

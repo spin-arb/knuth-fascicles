@@ -1,0 +1,318 @@
+{
+ "sections": [
+  {
+   "section": "1.3´",
+   "title": "MMIX",
+   "parent": null,
+   "pages": "2",
+   "body_span": "2-2",
+   "notes": "Section heading with a short introduction on p.2; Section 1.3.1´ begins on the same page. Pages are those of the 2004 draft; err1f1 locators (2005 printing and later) agree with the draft's pagination wherever they could be tested (research/inventory/v1f1-mmix-draft/data/errata-pagecheck.tsv)."
+  },
+  {
+   "section": "1.3.1´",
+   "title": "Description of MMIX",
+   "parent": "1.3´",
+   "pages": "2-28",
+   "body_span": "2-28",
+   "answer_end": "98",
+   "subsections": [
+    {
+     "title": "Bits and bytes",
+     "page": "2"
+    },
+    {
+     "title": "Memory and registers",
+     "page": "4"
+    },
+    {
+     "title": "Instructions",
+     "page": "5"
+    },
+    {
+     "title": "Loading and storing",
+     "page": "6"
+    },
+    {
+     "title": "Arithmetic operators",
+     "page": "8"
+    },
+    {
+     "title": "Conditional instructions",
+     "page": "10"
+    },
+    {
+     "title": "Bitwise operations",
+     "page": "10"
+    },
+    {
+     "title": "Bytewise operations",
+     "page": "11"
+    },
+    {
+     "title": "Floating point operators",
+     "page": "12"
+    },
+    {
+     "title": "Immediate constants",
+     "page": "13"
+    },
+    {
+     "title": "Jumps and branches",
+     "page": "15"
+    },
+    {
+     "title": "*Subroutine calls (starred)",
+     "page": "16"
+    },
+    {
+     "title": "*System considerations (starred)",
+     "page": "17"
+    },
+    {
+     "title": "*Interrupts (starred)",
+     "page": "18"
+    },
+    {
+     "title": "The complete instruction set",
+     "page": "19"
+    },
+    {
+     "title": "Timing",
+     "page": "21"
+    },
+    {
+     "title": "MMIX versus reality",
+     "page": "23"
+    },
+    {
+     "title": "Summary",
+     "page": "24"
+    },
+    {
+     "title": "Exercises",
+     "page": "24"
+    }
+   ],
+   "figures": [
+    {
+     "n": 13,
+     "label": "The MMIX computer as seen by a programmer (registers and memory)",
+     "page": "5"
+    }
+   ],
+   "tables": [
+    {
+     "n": 1,
+     "label": "The opcodes of MMIX",
+     "page": "20"
+    },
+    {
+     "n": 2,
+     "label": "Special registers of MMIX",
+     "page": "21"
+    }
+   ],
+   "notes": "The description of the MMIX machine: data units, registers and memory, then the instruction set by family, interrupts, the full opcode table (Table 1, which the text says is also repeated in the endpapers) and special-register table (Table 2), timing conventions. Subsection heads are Knuth's bold run-in heads, located from the font switches of the pinned PostScript; starred heads mark material Knuth flags as skippable on first reading. The draft prints no answer heads for exercises 45 and 58 (45 checked on the rendered page)."
+  },
+  {
+   "section": "1.3.2´",
+   "title": "The MMIX Assembly Language",
+   "parent": "1.3´",
+   "pages": "28-51",
+   "body_span": "28-51",
+   "answer_end": "113",
+   "subsections": [
+    {
+     "title": "Language summary",
+     "page": "37"
+    },
+    {
+     "title": "Primitive input and output",
+     "page": "40"
+    },
+    {
+     "title": "Exercises: first set",
+     "page": "43"
+    },
+    {
+     "title": "Exercises: second set",
+     "page": "45"
+    }
+   ],
+   "algorithms": [
+    {
+     "letter": "P",
+     "label": "Algorithm P (Print table of 500 primes)",
+     "page": "32",
+     "steps": "P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11"
+    },
+    {
+     "letter": "E",
+     "label": "Algorithm E (Date of Easter)",
+     "page": "49",
+     "steps": "E1, E2, E3, E4, E5, E6, E7, E8",
+     "in_exercise": 32
+    }
+   ],
+   "programs": [
+    {
+     "letter": "M",
+     "label": "Program M (Find the maximum)",
+     "page": "28"
+    },
+    {
+     "letter": "H",
+     "label": "Program H (Hail the world)",
+     "page": "30"
+    },
+    {
+     "letter": "P",
+     "label": "Program P (Print table of 500 primes)",
+     "page": "32",
+     "implements": "v1f1:1.3.2´:alg-P"
+    }
+   ],
+   "figures": [
+    {
+     "n": 14,
+     "label": "Algorithm P (flow chart)",
+     "page": "33"
+    },
+    {
+     "n": 15,
+     "label": "Program P as a computer file",
+     "page": "40"
+    },
+    {
+     "n": 16,
+     "label": "A magic square",
+     "page": "48",
+     "in_exercises": true
+    },
+    {
+     "n": 17,
+     "label": "Josephus's problem, n = 8, m = 4",
+     "page": "48",
+     "in_exercises": true
+    },
+    {
+     "n": 18,
+     "label": "Diagram corresponding to the matrix in exercise 35",
+     "page": "50",
+     "in_exercises": true
+    },
+    {
+     "n": 19,
+     "label": "The METAPOST program that generated Fig. 18",
+     "page": "51",
+     "in_exercises": true
+    }
+   ],
+   "notes": "MMIXAL, the assembly language, introduced through three example programs (M, H, P), with Algorithm P and its flow chart, a language summary, and the primitive input/output conventions (TRAP calls to the simple operating system). Two sets of exercises with continuous numbering: 1-16 from p.43, 17-35 from p.45. Exercise 30 contains an unlabelled four-step method with steps H1-H4 (p.49); exercise 32 states Algorithm E for the date of Easter. Figures 16-19 belong to exercises (18 and 19 to exercise 35). The draft prints no answer heads for exercises 16, 28 and 35 (by the text extractor; not checked on the page images)."
+  },
+  {
+   "section": "1.3.3´",
+   "title": "Applications to Permutations",
+   "parent": "1.3´",
+   "pages": "51",
+   "body_span": "51-51",
+   "notes": "A placeholder only in this draft, and absent from its contents page: a short note on p.51 says the MIX programs of the former Section 1.3.3 (and of Chapters 2-6) will be converted to MMIX, inviting readers to join the MMIXmasters. No algorithms, programs or exercises."
+  },
+  {
+   "section": "1.4´",
+   "title": "Some Fundamental Programming Techniques",
+   "parent": null,
+   "pages": "52",
+   "body_span": "52-52",
+   "notes": "Section heading only; Section 1.4.1´ begins immediately on p.52."
+  },
+  {
+   "section": "1.4.1´",
+   "title": "Subroutines",
+   "parent": "1.4´",
+   "pages": "52-66",
+   "body_span": "52-66",
+   "answer_end": "115",
+   "subsections": [
+    {
+     "title": "Using a memory stack",
+     "page": "57"
+    },
+    {
+     "title": "Using the register stack",
+     "page": "58"
+    },
+    {
+     "title": "*Assembly language features (starred)",
+     "page": "61"
+    },
+    {
+     "title": "Strategic considerations",
+     "page": "62"
+    },
+    {
+     "title": "Exercises",
+     "page": "65"
+    }
+   ],
+   "notes": "Subroutine linkage on MMIX: GO-type linkage (illustrated with a main program and subroutines A, B, C on p.57 to show why recursion breaks it), then memory-stack and register-stack (PUSHJ/POP) linkage, MMIXAL features for subroutines (PREFIX), and an iterative procedure for developing a program and its subroutines (bold heads Step 0 to Step 4, pp.63-64). Program displays here are unlabelled."
+  },
+  {
+   "section": "1.4.2´",
+   "title": "Coroutines",
+   "parent": "1.4´",
+   "pages": "66-73",
+   "body_span": "66-73",
+   "answer_end": "116",
+   "programs": [
+    {
+     "label": "Example of coroutines: two coroutines and a subroutine translating one character code into another",
+     "page": "68",
+     "lines": "01-72, pp.68-70"
+    }
+   ],
+   "figures": [
+    {
+     "n": 22,
+     "label": "Passes: (a) a four-pass algorithm, and (b) a one-pass algorithm",
+     "page": "71"
+    }
+   ],
+   "notes": "Coroutine linkage on MMIX with a complete example program (lines 01-72) built from two coroutines and a subroutine, then multipass algorithms and their relation to coroutines (Fig. 22). Figure numbers 20 and 21 do not occur anywhere in the draft; the numbering goes from 19 to 22. The draft prints no answer head for exercise 7 (by the text extractor)."
+  },
+  {
+   "section": "1.4.3´",
+   "title": "Interpretive Routines",
+   "parent": "1.4´",
+   "pages": "73-93",
+   "body_span": "73-93",
+   "answer_end": "126",
+   "subsections": [
+    {
+     "title": "*An MMIX simulator (starred)",
+     "page": "75"
+    },
+    {
+     "title": "Exercises",
+     "page": "91"
+    }
+   ],
+   "programs": [
+    {
+     "label": "MMIX Simulator (Simplified), an MMIX program that interprets MMIX programs",
+     "page": "77",
+     "lines": "001-309, pp.77-87; 500-594, pp.89-90"
+    }
+   ],
+   "tables": [
+    {
+     "n": 1,
+     "label": "Master information table for simulator control",
+     "page": "88"
+    }
+   ],
+   "notes": "Interpreters and why they are used, then a starred subsection building a simplified MMIX simulator written in MMIX: listing lines 001-309 (pp.77-87) and 500-594 (pp.89-90), driven by the master information table of p.88 (numbered Table 1 within this section). Errata locators naming program lines (062, 068, 142, 158, 227, 254, 505, 580) fall on the same pages in the draft."
+  }
+ ],
+ "work_toml": "id = \"v1f1\"\nwork = \"v1f1\"\ntitle = \"The Art of Computer Programming, Volume 1, Fascicle 1: MMIX\"\nedition_recorded = \"zeroth printing (revision 15), 15 February 2004 (fasc1.ps.gz, the draft Knuth still serves, marked no longer maintained)\"\nprinted_edition = \"Addison-Wesley 2005 (not freely available; not read)\"\nfront_matter = \"i-v (title, copyright, preface iii-v)\"\ncontents_page = \"1\"\nsections = [\"v1f1:1.3´\", \"v1f1:1.3.1´\", \"v1f1:1.3.2´\", \"v1f1:1.3.3´\", \"v1f1:1.4´\", \"v1f1:1.4.1´\", \"v1f1:1.4.2´\", \"v1f1:1.4.3´\"]\nbody_pages = \"2-93\"\nanswers_pages = \"94-126\"\nindex_pages = \"127-134\"\nback_matter = \"a final unnumbered page with an ASCII character chart\"\nexercises_total = 138\nerrata_sources = [\"sources/registry.tsv:err1f1.textxt\", \"sources/registry.tsv:err1f1.ps.gz\", \"sources/registry.tsv:all1f1.ps.gz\"]\npagination_vs_2005_printing = \"agree on every tested locator (38 of 38 err1f1 heads naming an exercise, answer, step or program line; research/inventory/v1f1-mmix-draft/data/errata-pagecheck.tsv); untested pages unknown\"\nincorporated_into = \"unknown\"  # the preface describes MMIX as the replacement for MIX in the series; no destination volume and printing is stated in this draft\nstanding = \"observed\"\nevidence = [\"sources/registry.tsv:fasc1.ps.gz\", \"research/inventory/v1f1-mmix-draft/LOG.md\"]\nnotes = \"\"\"Section numbers carry a prime (1.3´, 1.4´) because they replace the MIX-based Sections 1.3 and 1.4 of Volume 1. The draft's contents page lists 1.3´, 1.3.1´, 1.3.2´, 1.4´, 1.4.1´-1.4.3´; Section 1.3.3´ appears in the text only as a one-paragraph placeholder. Whether the 2005 printing differs beyond the errata is unknown from free sources.\"\"\"\n"
+}

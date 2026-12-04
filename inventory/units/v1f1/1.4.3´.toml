@@ -1,0 +1,30 @@
+id = "v1f1:1.4.3´"
+work = "v1f1"
+section = "1.4.3´"
+title = "Interpretive Routines"
+parent = "v1f1:1.4´"
+pages = "73-93"
+exercise_pages = "91-93"
+answer_pages = "116-126"
+editions = ["v1f1 zeroth printing (revision 15), 15 Feb 2004 draft (fasc1.ps.gz)"]
+incorporated_into = "unknown"  # see _work.toml
+subsections = [
+  { title = "*An MMIX simulator (starred)", page = "75" },
+  { title = "Exercises", page = "91" }
+]
+algorithms = []
+programs = [
+  { id = "unknown", label = "MMIX Simulator (Simplified), an MMIX program that interprets MMIX programs", page = "77", lines = "001-309, pp.77-87; 500-594, pp.89-90", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.77" }
+]
+theorems = []  # no Theorem, Lemma or Corollary head in this section of the draft
+figures = []
+tables = [
+  { id = "v1f1:1.4.3´:table-1", label = "Master information table for simulator control", page = "88" }
+]
+exercises = { count = 22, ranges = ["1-22"], numbering_gaps = 0, recommended = 9, sets = [{ set = 1, page = "91", first = 1 }], sidecar = "inventory/units/v1f1/1.4.3´.exercises.tsv" }
+defines = []  # concept records not yet written for this work (see the investigation findings)
+uses = []
+cross_refs = ["chapter 10", "chapter 8", "program 1.3.2´P", "section 1.3.1´", "section 1.3.2´", "section 1.4.1´", "section 2.2.5", "section 6.1", "table 1.3.1´-1", "table 1.3.1´-2"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc1.ps.gz", "research/inventory/v1f1-mmix-draft/LOG.md"]
+notes = """Interpreters and why they are used, then a starred subsection building a simplified MMIX simulator written in MMIX: listing lines 001-309 (pp.77-87) and 500-594 (pp.89-90), driven by the master information table of p.88 (numbered Table 1 within this section). Errata locators naming program lines (062, 068, 142, 158, 227, 254, 505, 580) fall on the same pages in the draft."""

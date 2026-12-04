@@ -1,0 +1,29 @@
+id = "v1f1:1.4.1´"
+work = "v1f1"
+section = "1.4.1´"
+title = "Subroutines"
+parent = "v1f1:1.4´"
+pages = "52-66"
+exercise_pages = "65-66"
+answer_pages = "113-115"
+editions = ["v1f1 zeroth printing (revision 15), 15 Feb 2004 draft (fasc1.ps.gz)"]
+incorporated_into = "unknown"  # see _work.toml
+subsections = [
+  { title = "Using a memory stack", page = "57" },
+  { title = "Using the register stack", page = "58" },
+  { title = "*Assembly language features (starred)", page = "61" },
+  { title = "Strategic considerations", page = "62" },
+  { title = "Exercises", page = "65" }
+]
+algorithms = []
+programs = []
+theorems = []  # no Theorem, Lemma or Corollary head in this section of the draft
+figures = []
+tables = []
+exercises = { count = 16, ranges = ["1-16"], numbering_gaps = 0, recommended = 6, sets = [{ set = 1, page = "65", first = 1 }], sidecar = "inventory/units/v1f1/1.4.1´.exercises.tsv" }
+defines = []  # concept records not yet written for this work (see the investigation findings)
+uses = []
+cross_refs = ["algorithm 1.2.10M", "chapter 1", "chapter 11", "chapter 8", "exercise 1.3.2´-3", "program 1.3.2´H", "section 1.3.1´", "section 1.3.2´", "section 1.4.3´", "section 2.2.1", "section 2.3", "table 1.3.1´-1"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc1.ps.gz", "research/inventory/v1f1-mmix-draft/LOG.md"]
+notes = """Subroutine linkage on MMIX: GO-type linkage (illustrated with a main program and subroutines A, B, C on p.57 to show why recursion breaks it), then memory-stack and register-stack (PUSHJ/POP) linkage, MMIXAL features for subroutines (PREFIX), and an iterative procedure for developing a program and its subroutines (bold heads Step 0 to Step 4, pp.63-64). Program displays here are unlabelled."""
