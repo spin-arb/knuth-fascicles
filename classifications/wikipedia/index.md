@@ -6,6 +6,28 @@ Source page: https://spin-arb.github.io/knuth-fascicles/classifications/wikipedi
 
 Wikipedia: an encyclopedia article that treats the concept.
 
+## en:Abelian sandpile model
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Abelian sandpile on a digraph](https://spin-arb.github.io/knuth-fascicles/concepts/abelian-sandpile/) | mathematical-object | exact match | (provisional) | article title confirmed as a sitelink of Q4666685 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
+## en:Antichain
+
+Authority entry: [https://en.wikipedia.org/wiki/Antichain](https://en.wikipedia.org/wiki/Antichain)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Sperner's theorem](https://spin-arb.github.io/knuth-fascicles/concepts/sperners-theorem/) | theorem | related | (provisional) | article title confirmed as a sitelink of Q431937 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
+## en:Associahedron
+
+Authority entry: [https://en.wikipedia.org/wiki/Associahedron](https://en.wikipedia.org/wiki/Associahedron)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Tamari lattice of forests (and the associahedron)](https://spin-arb.github.io/knuth-fascicles/concepts/tamari-lattice/) | mathematical-object | related | (provisional) | article title confirmed as a sitelink of Q4809117 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
 ## en:Backtracking
 
 Authority entry: [https://en.wikipedia.org/wiki/Backtracking](https://en.wikipedia.org/wiki/Backtracking)
@@ -30,6 +52,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Berge's_theorem](https://en.wiki
 |---|---|---|---|---|
 | [Augmenting paths](https://spin-arb.github.io/knuth-fascicles/concepts/augmenting-path/) | technique | related | (observed) | enwiki sitelink of Wikidata Q552367 (rev 2454571347), title resolved by the Wikipedia API on 2026-12-04 |
 
+## en:Bertrand's ballot theorem
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Ballot numbers C_pq (Catalan triangle)](https://spin-arb.github.io/knuth-fascicles/concepts/ballot-number/) | sequence | related | (provisional) | article title confirmed as a sitelink of Q2253746 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
 ## en:Biconnected_component
 
 Authority entry: [https://en.wikipedia.org/wiki/Biconnected_component](https://en.wikipedia.org/wiki/Biconnected_component)
@@ -45,6 +73,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Bidirected_graph](https://en.wik
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Bidirected graph](https://spin-arb.github.io/knuth-fascicles/concepts/bidirected-graph/) | mathematical-object | exact match | (provisional) | title judgement; verify the article exists and matches |
+
+## en:Binary tree
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Natural correspondence between forests and binary trees](https://spin-arb.github.io/knuth-fascicles/concepts/forest-binary-tree-correspondence/) | technique | related | (provisional) | article title confirmed as a sitelink of Q380172 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
 
 ## en:Binary_decision_diagram
 
@@ -118,6 +152,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Boolean_satisfiability_problem](
 |---|---|---|---|---|
 | [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/satisfiability-problem/) | problem | exact match | (provisional) | title judgement; verify the article exists and matches |
 
+## en:Brownian excursion
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Worm walk (depth sequence) of a forest](https://spin-arb.github.io/knuth-fascicles/concepts/worm-walk/) | mathematical-object | related | (provisional) | article title confirmed as a sitelink of Q4976524 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
 ## en:Bézier_curve
 
 Authority entry: [https://en.wikipedia.org/wiki/Bézier_curve](https://en.wikipedia.org/wiki/Bézier_curve)
@@ -133,6 +173,18 @@ Authority entry: [https://en.wikipedia.org/wiki/Cartesian_tree](https://en.wikip
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Range minimum query problem](https://spin-arb.github.io/knuth-fascicles/concepts/range-minimum-query/) | problem | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## en:Catalan number
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Catalan numbers C_n](https://spin-arb.github.io/knuth-fascicles/concepts/catalan-number/) | sequence | exact match | (provisional) | article title confirmed as a sitelink of Q270513 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
+## en:Catalan's triangle
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Ballot numbers C_pq (Catalan triangle)](https://spin-arb.github.io/knuth-fascicles/concepts/ballot-number/) | sequence | exact match | (provisional) | article title confirmed as a sitelink of Q5051208 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
 
 ## en:Cayley_graph
 
@@ -212,7 +264,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Conflict-driven_clause_learning]
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Algorithm 7.2.2.2C (conflict-driven clause learning SAT solver)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2c/) | algorithm | close match | (provisional) | title judgement; verify the article exists and matches |
+| [Algorithm 7.2.2.2C (Satisfiability by CDCL)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2c/) | algorithm | close match | (provisional) | title judgement; verify the article exists and matches |
 
 ## en:Connected-component_labeling
 
@@ -252,7 +304,7 @@ Authority entry: [https://en.wikipedia.org/wiki/DPLL_algorithm](https://en.wikip
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Algorithm 7.2.2.2D (Davis-Putnam SAT solver)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2d/) | algorithm | close match | (provisional) | title judgement; verify the article exists and matches |
+| [Algorithm 7.2.2.2D (Satisfiability by cyclic DPLL)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2d/) | algorithm | close match | (provisional) | title judgement; verify the article exists and matches |
 
 ## en:Dancing_links
 
@@ -269,6 +321,18 @@ Authority entry: [https://en.wikipedia.org/wiki/De_Bruijn_sequence](https://en.w
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/) | mathematical-object | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q1953457); title and scope judgement |
+
+## en:Dedekind number
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Monotone Boolean functions](https://spin-arb.github.io/knuth-fascicles/concepts/monotone-boolean-function/) | mathematical-object | related | (provisional) | article title confirmed as a sitelink of Q5249753 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
+## en:Deletion–contraction formula
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/concepts/spanning-tree/) | mathematical-object | related | (provisional) | article title confirmed as a sitelink of Q65067058 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
 
 ## en:Depth-first_search
 
@@ -293,6 +357,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Dominance_order](https://en.wiki
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/concepts/majorization/) | mathematical-object | exact match | (observed) | enwiki sitelink of Q5290288 ([`research/inventory/concept-majorization/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concept-majorization/data/authority-pins.tsv)) |
+
+## en:Dyck language
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Strings of nested parentheses and their encodings](https://spin-arb.github.io/knuth-fascicles/concepts/nested-parentheses/) | mathematical-object | close match | (provisional) | article title confirmed as a sitelink of Q1268618 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
 
 ## en:Eight_queens_puzzle
 
@@ -351,6 +421,18 @@ Authority entry: [https://en.wikipedia.org/wiki/Find_first_set](https://en.wikip
 | [Binary logarithm lambda x = floor(lg x)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/) | mathematical-object | broader external class | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 | [Ruler function rho x](https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/) | mathematical-object | broader external class | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
+## en:Fleischner's theorem
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem 7.2.1.6S (Sekanina: the cube of a connected graph is Hamiltonian)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-6s/) | theorem | related | (provisional) | article title confirmed as a sitelink of Q5458529 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
+## en:Graph power
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem 7.2.1.6S (Sekanina: the cube of a connected graph is Hamiltonian)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-6s/) | theorem | related | (provisional) | article title confirmed as a sitelink of Q5597091 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
 ## en:Graph_traversal
 
 Authority entry: [https://en.wikipedia.org/wiki/Graph_traversal](https://en.wikipedia.org/wiki/Graph_traversal)
@@ -358,6 +440,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Graph_traversal](https://en.wiki
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Digraph search (visiting every vertex and arc)](https://spin-arb.github.io/knuth-fascicles/concepts/graph-search/) | problem | close match | (observed) | enwiki sitelink of Wikidata Q907955 (rev 2484891731), title resolved by the Wikipedia API on 2026-12-04 |
+
+## en:Gray code
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.1.6N (Near-perfect nested parentheses)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-6n/) | algorithm | broader external class | (provisional) | article title confirmed as a sitelink of Q332772 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
 
 ## en:Gray_code
 
@@ -464,6 +552,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Kernelization](https://en.wikipe
 |---|---|---|---|---|
 | [Preprocessing exact cover options (blocking and forcing)](https://spin-arb.github.io/knuth-fascicles/concepts/option-preprocessing/) | technique | broader external class | (observed) | enwiki sitelink 'Kernelization' of Wikidata Q1759539 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)) |
 
+## en:Kirchhoff's theorem
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Matrix tree theorem and graph aspects (Laplacian eigenvalues)](https://spin-arb.github.io/knuth-fascicles/concepts/matrix-tree-theorem/) | theorem | exact match | (provisional) | article title confirmed as a sitelink of Q2226691 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
 ## en:Knight's_tour
 
 Authority entry: [https://en.wikipedia.org/wiki/Knight's_tour](https://en.wikipedia.org/wiki/Knight's_tour)
@@ -487,6 +581,24 @@ Authority entry: [https://en.wikipedia.org/wiki/Kruskal–Katona_theorem](https:
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Theorem 7.2.1.3K (Kruskal-Katona theorem)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3k/) | theorem | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); same theorem |
+
+## en:Laplacian matrix
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Matrix tree theorem and graph aspects (Laplacian eigenvalues)](https://spin-arb.github.io/knuth-fascicles/concepts/matrix-tree-theorem/) | theorem | related | (provisional) | article title confirmed as a sitelink of Q772067 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
+## en:Lattice path
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Worm walk (depth sequence) of a forest](https://spin-arb.github.io/knuth-fascicles/concepts/worm-walk/) | mathematical-object | broader external class | (provisional) | article title confirmed as a sitelink of Q18888837 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
+## en:Left-child right-sibling binary tree
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Natural correspondence between forests and binary trees](https://spin-arb.github.io/knuth-fascicles/concepts/forest-binary-tree-correspondence/) | technique | close match | (provisional) | article title confirmed as a sitelink of Q10854318 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
 
 ## en:Loopless_algorithm
 
@@ -579,6 +691,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Nimber](https://en.wikipedia.org
 | [Nim multiplication (Conway's field)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/) | mathematical-object | broader external class | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 | [Nim sum (bitwise exclusive or)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-sum/) | mathematical-object | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
+## en:Noncrossing partition
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Kreweras lattice of forests (noncrossing partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/kreweras-lattice/) | mathematical-object | close match | (provisional) | article title confirmed as a sitelink of Q7049245 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
 ## en:Order-4_pentagonal_tiling
 
 Authority entry: [https://en.wikipedia.org/wiki/Order-4_pentagonal_tiling](https://en.wikipedia.org/wiki/Order-4_pentagonal_tiling)
@@ -659,6 +777,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Polyomino](https://en.wikipedia.
 |---|---|---|---|---|
 | [Polyominoes (and their packing as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/) | mathematical-object | exact match | (observed) | enwiki sitelink 'Polyomino' of Wikidata Q1144819 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)) |
 
+## en:Random binary tree
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Uniformly random binary trees and forests: shape](https://spin-arb.github.io/knuth-fascicles/concepts/random-binary-tree/) | mathematical-object | close match | (provisional) | article title confirmed as a sitelink of Q751292 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
 ## en:Range_minimum_query
 
 Authority entry: [https://en.wikipedia.org/wiki/Range_minimum_query](https://en.wikipedia.org/wiki/Range_minimum_query)
@@ -691,6 +815,18 @@ Authority entry: [https://en.wikipedia.org/wiki/Schreier–Sims_algorithm](https
 |---|---|---|---|---|
 | [Sims table](https://spin-arb.github.io/knuth-fascicles/concepts/sims-table/) | data-structure | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q7432874); builds the base and strong generating set a Sims table records |
 
+## en:Schröder–Hipparchus number
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Schroder trees and Schroder numbers](https://spin-arb.github.io/knuth-fascicles/concepts/schroder-tree/) | mathematical-object | close match | (provisional) | article title confirmed as a sitelink of Q15264444 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
+## en:Series–parallel graph
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Series-parallel graphs and their decomposition trees](https://spin-arb.github.io/knuth-fascicles/concepts/series-parallel-graph/) | mathematical-object | exact match | (provisional) | article title confirmed as a sitelink of Q7454787 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
 ## en:Soma_cube
 
 Authority entry: [https://en.wikipedia.org/wiki/Soma_cube](https://en.wikipedia.org/wiki/Soma_cube)
@@ -698,6 +834,18 @@ Authority entry: [https://en.wikipedia.org/wiki/Soma_cube](https://en.wikipedia.
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/) | mathematical-object | narrower external class | (observed) | enwiki sitelink 'Soma cube' of Wikidata Q138865 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)) |
+
+## en:Spanning tree
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/concepts/spanning-tree/) | mathematical-object | exact match | (provisional) | article title confirmed as a sitelink of Q831672 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
+## en:Sperner's theorem
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Sperner's theorem](https://spin-arb.github.io/knuth-fascicles/concepts/sperners-theorem/) | theorem | exact match | (provisional) | article title confirmed as a sitelink of Q2226786 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
 
 ## en:Sprague–Grundy_theorem
 
@@ -757,6 +905,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Superpermutation](https://en.wik
 |---|---|---|---|---|
 | [Universal cycle of permutations](https://spin-arb.github.io/knuth-fascicles/concepts/universal-cycle-of-permutations/) | mathematical-object | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q17048413); a different covering notion; en:Universal_cycle does not exist |
 
+## en:Tamari lattice
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Tamari lattice of forests (and the associahedron)](https://spin-arb.github.io/knuth-fascicles/concepts/tamari-lattice/) | mathematical-object | exact match | (provisional) | article title confirmed as a sitelink of Q7680890 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
 ## en:Tarjan's_strongly_connected_components_algorithm
 
 Authority entry: [https://en.wikipedia.org/wiki/Tarjan's_strongly_connected_components_algorithm](https://en.wikipedia.org/wiki/Tarjan's_strongly_connected_components_algorithm)
@@ -764,6 +918,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Tarjan's_strongly_connected_comp
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Algorithm 7.4.1.2T (Strong components)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2t/) | algorithm | exact match | (observed) | enwiki sitelink of Wikidata Q1972285 (rev 2569474036), title resolved by the Wikipedia API on 2026-12-04 |
+
+## en:Ternary tree
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.1.6T (Ternary tree preorder codes, answer 20)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-6t/) | algorithm | related | (provisional) | article title confirmed as a sitelink of Q7263850 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
 
 ## en:Three-valued_logic
 
@@ -804,6 +964,24 @@ Authority entry: [https://en.wikipedia.org/wiki/Transitive_closure](https://en.w
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Reachability problem in a digraph](https://spin-arb.github.io/knuth-fascicles/concepts/reachability-problem/) | problem | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## en:Tree (graph theory)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Oriented forests and trees (unordered rooted)](https://spin-arb.github.io/knuth-fascicles/concepts/oriented-forest/) | mathematical-object | broader external class | (provisional) | article title confirmed as a sitelink of Q272735 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
+## en:Tree rotation
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Rotation of binary trees](https://spin-arb.github.io/knuth-fascicles/concepts/tree-rotation/) | technique | exact match | (provisional) | article title confirmed as a sitelink of Q541347 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
+## en:Tree traversal
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Prepostorder and postpreorder traversal](https://spin-arb.github.io/knuth-fascicles/concepts/prepostorder/) | technique | broader external class | (provisional) | article title confirmed as a sitelink of Q1210082 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
 
 ## en:Verbal_arithmetic
 

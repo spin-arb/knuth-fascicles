@@ -156,7 +156,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | algorithm 5.2.5R | v3 [Algorithm R](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.5/#alg-R) in §5.2.5 |
 | algorithm 5.2D | v3 [Algorithm D](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2/#alg-D) in §5.2 |
 | algorithm 7.1.1C | not inventoried |
-| algorithm 7.2.1.6W | not inventoried |
+| algorithm 7.2.1.6W | pf4a [Algorithm W](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/#alg-W) in §7.2.1.6 |
 | algorithm 7.2.2.1C | pf5c [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/#alg-C) in §7.2.2.1 |
 | algorithm 7.2.2.1M | pf5c [Algorithm M](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/#alg-M) in §7.2.2.1 |
 | algorithm 7.2.2.1P | pf5c [Algorithm P](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/#alg-P) in §7.2.2.1 |

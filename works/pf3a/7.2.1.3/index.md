@@ -114,6 +114,8 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | Section | Reference as printed |
 |---|---|
 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/) | section 7.2.1.3 |
+| pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) | algorithm 7.2.1.3L |
+| pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) | section 7.2.1.3 |
 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) | theorem 7.2.1.3L |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | algorithm 7.2.1.3R |
 | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/) | exercise 7.2.1.3-106 |

@@ -49,6 +49,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | Section | Reference as printed |
 |---|---|
 | pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/) | section 6.4 |
+| pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) | exercise 6.4-31 |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | section 6.4 |
 
 ← [§6.3](@works/v3/6.3/) · [v3 contents](@works/v3/#contents)

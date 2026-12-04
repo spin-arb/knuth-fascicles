@@ -8,11 +8,11 @@ External vocabularies give overlapping views of the same concepts. They are not 
 
 | Scheme | What it is | Mappings | Codes | Standing |
 |---|---|---|---|---|
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | Mathematics Subject Classification 2020, the subject classification of zbMATH Open and MathSciNet: a hierarchy of research subjects. | 310 | 81 | 276 provisional, 34 observed |
-| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/) | ACM Computing Classification System (2012): a poly-hierarchical SKOS thesaurus of computing topics. | 23 | 17 | 23 provisional |
-| [OEIS](https://spin-arb.github.io/knuth-fascicles/classifications/oeis/) | On-Line Encyclopedia of Integer Sequences: an index of integer sequences, not of subjects. | 46 | 41 | 28 observed, 18 provisional |
-| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | Wikidata: an entity graph; an item is a thing, not a category. | 96 | 88 | 57 provisional, 39 observed |
-| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | Wikipedia: an encyclopedia article that treats the concept. | 115 | 108 | 82 provisional, 33 observed |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | Mathematics Subject Classification 2020, the subject classification of zbMATH Open and MathSciNet: a hierarchy of research subjects. | 444 | 101 | 410 provisional, 34 observed |
+| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/) | ACM Computing Classification System (2012): a poly-hierarchical SKOS thesaurus of computing topics. | 89 | 31 | 89 provisional |
+| [OEIS](https://spin-arb.github.io/knuth-fascicles/classifications/oeis/) | On-Line Encyclopedia of Integer Sequences: an index of integer sequences, not of subjects. | 59 | 53 | 31 provisional, 28 observed |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | Wikidata: an entity graph; an item is a thing, not a category. | 125 | 116 | 86 provisional, 39 observed |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | Wikipedia: an encyclopedia article that treats the concept. | 144 | 137 | 111 provisional, 33 observed |
 | nLab | nLab: a wiki for category-theoretic mathematics. | 0 | 0 | – |
 | [MathWorld](https://spin-arb.github.io/knuth-fascicles/classifications/mathworld/) | Wolfram MathWorld: an encyclopedia of mathematics. | 6 | 6 | 1 provisional, 5 observed |
 | zbMATH | zbMATH Open: a bibliographic database of mathematics. | 0 | 0 | – |

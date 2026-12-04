@@ -19,12 +19,14 @@ A hierarchy of Gray-code conditions on listings of (s,t)-combinations: genlex (c
 | How | Section |
 |---|---|
 | defined | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/) |
+| uses (unit record) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) |
 
 ## Neighbourhood
 
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
 | → requires | [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/) | (observed) | pf3a pp.9-15 |
+| ← implemented by | [Algorithm 7.2.1.6N (Near-perfect nested parentheses)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-6n/) | (observed) | pf4a p.6 (sense of Section 7.2.1.3) ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4a-ps-gz)) |
 | ← specialised by | [Chase's sequence C_st](https://spin-arb.github.io/knuth-fascicles/concepts/chases-sequence/) | (observed) | pf3a p.11: Chase's listings are near-perfect |
 | ← proved by | [Theorem 7.2.1.3N (near-perfect genlex listings)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3n/) | (observed) | pf3a p.11 |
 | ← required by | [Theorem 7.2.1.3P (perfect schemes)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3p/) | (observed) | pf3a p.15: perfect schemes are the strictest level of the hierarchy |

@@ -42,7 +42,7 @@ An independent reference to Donald Knuth's volumes, fascicles and preliminary dr
 - [Pre-fascicle 2b: Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/) (pf2b, 2004; inventoried)
 - [Pre-fascicle 3a: Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/) (pf3a, 2005; inventoried)
 - [Pre-fascicle 3b: Generating all partitions and set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/) (pf3b, 2005; inventoried)
-- [Pre-fascicle 4a: Generating all trees (older pre-fascicle draft)](https://spin-arb.github.io/knuth-fascicles/works/pf4a/) (pf4a; not yet inventoried)
+- [Pre-fascicle 4a: Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/) (pf4a, 2005; inventoried)
 - [Pre-fascicle 4b: History of combinatorial generation (older pre-fascicle draft)](https://spin-arb.github.io/knuth-fascicles/works/pf4b/) (pf4b; not yet inventoried)
 - [Pre-fascicle 5a: Mathematical preliminaries redux](https://spin-arb.github.io/knuth-fascicles/works/pf5a/) (pf5a, 2019; inventoried)
 - [Pre-fascicle 5b: Introduction to backtracking](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) (pf5b, 2019; inventoried)

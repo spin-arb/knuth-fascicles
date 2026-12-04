@@ -39,4 +39,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|---|---|---|
 | [Theorem B](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.1/#thm-B) | – | 412–413 | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz) (Appendix C index) |
 
+## Cited from
+
+| Section | Reference as printed |
+|---|---|
+| pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) | section 6.2.1 |
+
 ← [§6.1](@works/v3/6.1/) · [v3 contents](@works/v3/#contents) · [§6.2.2](@works/v3/6.2.2/) →

@@ -37,6 +37,8 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|
 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) | exercise 2.3.4.2-23 |
 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/) | section 2.3.4.2 |
+| pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) | exercise 2.3.4.2-19 |
+| pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) | section 2.3.4.2 |
 | pf12a [§7.4.1.2 Depth-first search](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1.2/) | exercise 2.3.4.2-26 |
 | pf12a [§7.4.1.2 Depth-first search](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1.2/) | theorem 2.3.4.2G |
 

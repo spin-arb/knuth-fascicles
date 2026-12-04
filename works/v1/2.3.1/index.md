@@ -53,6 +53,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | Section | Reference as printed |
 |---|---|
 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/) | section 2.3.1 |
+| pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) | theorem 2.3.1A |
 | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/) | theorem 2.3.1A |
 
 ← [§2.2.6](@works/v1/2.2.6/) · [v1 contents](@works/v1/#contents) · [§2.3.2](@works/v1/2.3.2/) →

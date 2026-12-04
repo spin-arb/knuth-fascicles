@@ -30,6 +30,7 @@ In a bipartite graph every edge joins the two parts (equivalently, a binary rela
 | ← required by | [Discrete dissections](https://spin-arb.github.io/knuth-fascicles/concepts/discrete-dissection/) | (provisional) | pf9b p.19 margin index hints: bipartite matching |
 | ← generalised by | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/) | (observed) | pf5c:7.2.2.1 p.39 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): 2D matching (2DM) is the X2C case with options 'X_j Y_k' |
 | ← required by | [Marriage theorem (Hall)](https://spin-arb.github.io/knuth-fascicles/concepts/halls-marriage-theorem/) | (observed) | pf14a:7.5.1 p.6 ([fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc14a-ps-gz)) |
+| ← required by | [Theorem 7.2.2.2B (restricted pigeonhole axioms need refutation width m/6000)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2b/) | (provisional) | judgement: pigeons and holes as a bipartite graph whose matchings are pigeon placements (pf6a p.58) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

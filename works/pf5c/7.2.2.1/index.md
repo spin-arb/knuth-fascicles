@@ -117,7 +117,7 @@ Basis of the list: concepts introduced or given their operative definition here 
 | algorithm 7.2.1.2L | pf2b [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-L) in §7.2.1.2 |
 | algorithm 7.2.1.2X | pf2b [Algorithm X](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-X) in §7.2.1.2 |
 | algorithm 7.2.1.5M | pf3b [Algorithm M](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/#alg-M) in §7.2.1.5 |
-| algorithm 7.2.1.6P | not inventoried |
+| algorithm 7.2.1.6P | pf4a [Algorithm P](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/#alg-P) in §7.2.1.6 |
 | algorithm 7.2.2.2C | pf6a [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/#alg-C) in §7.2.2.2 |
 | algorithm 7.2.2.2D | pf6a [Algorithm D](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/#alg-D) in §7.2.2.2 |
 | algorithm 7.2.2B | pf5b [Algorithm B](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#alg-B) in §7.2.2 |
@@ -140,7 +140,7 @@ Basis of the list: concepts introduced or given their operative definition here 
 | exercise 7.1.4-55 | not inventoried |
 | exercise 7.2.1.1-109 | pf2a [Exercise 109](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/exercises/#ex-109) in §7.2.1.1 |
 | exercise 7.2.1.5-29 | pf3b [Exercise 29](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/exercises/#ex-29) in §7.2.1.5 |
-| exercise 7.2.1.6-104 | not inventoried |
+| exercise 7.2.1.6-104 | pf4a [Exercise 104](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-104) in §7.2.1.6 |
 | exercise 7.2.1.7-28 | not inventoried |
 | exercise 7.2.2-11 | pf5b [Exercise 11](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-11) in §7.2.2 |
 | exercise 7.2.2-16 | pf5b [Exercise 16](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-16) in §7.2.2 |
@@ -178,6 +178,7 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 
 | Section | Reference as printed |
 |---|---|
+| pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) | section 7.2.2.1 |
 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) | section 7.2.2.1 |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | algorithm 7.2.2.1D |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | section 7.2.2.1 |

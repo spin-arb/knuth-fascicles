@@ -19,6 +19,7 @@ A way to write a set as a union of nonempty disjoint blocks; equivalent to an eq
 | How | Section |
 |---|---|
 | defined | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/) |
+| uses (unit record) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) |
 | uses (unit record) | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
 
 ## Neighbourhood
@@ -27,6 +28,7 @@ A way to write a set as a union of nonempty disjoint blocks; equivalent to an eq
 |---|---|---|---|
 | → counts | [Bell numbers](https://spin-arb.github.io/knuth-fascicles/concepts/bell-number/) | (observed) | pf3b p.28 |
 | → counts | [Stirling numbers of the second kind (set partitions into m blocks)](https://spin-arb.github.io/knuth-fascicles/concepts/stirling-subset-number/) | (observed) | pf3b p.34: partitions with exactly m blocks |
+| ← required by | [Kreweras lattice of forests (noncrossing partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/kreweras-lattice/) | (observed) | pf4a exercise 26 p.34 ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4a-ps-gz)) |
 | ← generalised by | [Partitions of a multiset (multipartitions)](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-partition/) | (observed) | pf3b p.38: the other extreme case |
 | ← required by | [Random set partitions](https://spin-arb.github.io/knuth-fascicles/concepts/random-set-partition/) | (observed) | pf3b p.36 |
 | ← required by | [Restricted growth string](https://spin-arb.github.io/knuth-fascicles/concepts/restricted-growth-string/) | (observed) | pf3b p.26 |

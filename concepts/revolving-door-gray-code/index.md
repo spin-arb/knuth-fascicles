@@ -19,6 +19,7 @@ A listing of all (s,t)-combinations in which each step moves one element out and
 | How | Section |
 |---|---|
 | defined | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/) |
+| uses (unit record) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) |
 
 ## Neighbourhood
 
@@ -27,6 +28,7 @@ A listing of all (s,t)-combinations in which each step moves one element out and
 | → specialises | [Gray binary code](https://spin-arb.github.io/knuth-fascicles/concepts/gray-binary-code/) | (observed) | pf3a p.8: the (s,t) subsequence of Gray binary code |
 | → requires | [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/) | (observed) | pf3a p.8 |
 | ← required by | [Algorithm 7.2.1.3R (Revolving-door combinations)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-3r/) | (observed) | pf3a p.9: visits combinations in the order (28) of the revolving-door code |
+| ← implemented by | [Algorithm 7.2.1.6S (All spanning trees)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-6s/) | (observed) | pf4a p.23: revolving-door order ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

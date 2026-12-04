@@ -27,4 +27,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/v1/2.4/#alg-C) | – | 431 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz) (Appendix C index) |
 | [Algorithm C′](https://spin-arb.github.io/knuth-fascicles/works/v1/2.4/#alg-C-prime) | – | 606–607 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz) (Appendix C index) |
 
+## Cited from
+
+| Section | Reference as printed |
+|---|---|
+| pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) | algorithm 2.4C |
+
 ← [§2.3.5](@works/v1/2.3.5/) · [v1 contents](@works/v1/#contents) · [§2.5](@works/v1/2.5/) →

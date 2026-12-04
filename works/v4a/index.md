@@ -18,6 +18,7 @@ No section records yet. This page lists what is known about the work from the so
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
 | incorporates (from draft) | [pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) records `incorporated_into = v4a:7.1.3` | (provisional) |
+| incorporates (from draft) | [pf4a](https://spin-arb.github.io/knuth-fascicles/works/pf4a/) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) records `incorporated_into = v4a:7.2.1.6` | (provisional) |
 | incorporates | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
 | incorporates | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
 | incorporates | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |

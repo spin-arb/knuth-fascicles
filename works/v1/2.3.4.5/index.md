@@ -22,4 +22,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|---|---|---|---|
 | [Algorithm H](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.5/#alg-H) | – | 596 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz) (Appendix C index) |
 
+## Cited from
+
+| Section | Reference as printed |
+|---|---|
+| pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) | exercise 2.3.4.5-6 |
+
 ← [§2.3.4.4](@works/v1/2.3.4.4/) · [v1 contents](@works/v1/#contents) · [§2.3.5](@works/v1/2.3.5/) →
