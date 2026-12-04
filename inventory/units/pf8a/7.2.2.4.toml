@@ -1,0 +1,62 @@
+id = "pf8a:7.2.2.4"
+work = "pf8a"
+section = "7.2.2.4"
+title = "Hamiltonian paths and cycles"
+parent = "pf8a:7.2.2"
+pages = "1-48"
+exercise_pages = "49-71"
+answer_pages = "72-125"
+editions = ["pf8a zeroth printing (revision -48), 08 May 2026"]
+incorporated_into = "unknown"  # a pre-fascicle precedes Volume 4C; not yet incorporated
+subsections = [
+  { title = "Hamiltonian paths in antiquity", page = "2" },
+  { title = "A greedy heuristic", page = "6" },
+  { title = "Path flipping", page = "9" },
+  { title = "Searching exhaustively", page = "11" },
+  { title = "A census of knight's tours", page = "18" },
+  { title = "Dynamic enumeration", page = "21" },
+  { title = "Directed and bidirected graphs", page = "30" },
+  { title = "SAT encodings", page = "37" },
+  { title = "*Color coding (starred)", page = "42" },
+  { title = "History", page = "43" },
+  { title = "Exercises", page = "49" }
+]
+algorithms = [
+  { id = "pf8a:7.2.2.4:alg-W", label = "Algorithm W (Warnsdorf’s rule)", page = "7", steps = "W1, W2, W3, W4, W5, W6, W7", standing = "observed", evidence = "sources/registry.tsv:fasc8a.ps.gz p.7" },
+  { id = "pf8a:7.2.2.4:alg-F", label = "Algorithm F (Long paths by flipping)", page = "10", steps = "F1, F2, F3, F4, F5, F6", standing = "observed", evidence = "sources/registry.tsv:fasc8a.ps.gz p.10" },
+  { id = "pf8a:7.2.2.4:alg-H", label = "Algorithm H (All Hamiltonian cycles)", page = "14", steps = "H1, H2, H3, H4, H5, H6, H7, H8, H9, H10, H11, H12, H13, H14, H15, H16", standing = "observed", evidence = "sources/registry.tsv:fasc8a.ps.gz p.14" },
+  { id = "pf8a:7.2.2.4:alg-E", label = "Algorithm E (Enumerate Hamiltonian cycles)", page = "26", steps = "E1, E2, E3, E4, E5, E6, E7, E8", standing = "observed", evidence = "sources/registry.tsv:fasc8a.ps.gz p.26" },
+  { id = "pf8a:7.2.2.4:alg-B", label = "Algorithm B (All directed or bidirected Hamiltonian cycles)", page = "34", steps = "B1, B2, B3, B4, B5, B6, B7, B8, B9, B10, B11, B12, B13, B14, B15, B16", standing = "observed", evidence = "sources/registry.tsv:fasc8a.ps.gz p.34" },
+  { id = "pf8a:7.2.2.4:alg-C", label = "Algorithm C (CEGAR cuts)", page = "40", steps = "C1, C2, C3, C4, C5, C6, C7, C8", standing = "observed", evidence = "sources/registry.tsv:fasc8a.ps.gz p.40" },
+  { id = "pf8a:7.2.2.4:alg-E+", label = "Algorithm E+ (the Hamiltonian-path counterpart of Algorithm E)", page = "unknown", steps = "unknown", standing = "observed", evidence = "sources/registry.tsv:fasc8a.ps.gz preface p.iv" }
+]
+programs = [
+  { program = "SSBIDIHAM", implements = "pf8a:7.2.2.4:alg-B", standing = "observed", evidence = "sources/registry.tsv:fasc8a.ps.gz preface p.iv; sources/registry.tsv:programs.html" },
+  { program = "SSDIHAM", implements = "pf8a:7.2.2.4:alg-B", standing = "observed", evidence = "sources/registry.tsv:fasc8a.ps.gz preface p.iv; sources/registry.tsv:programs.html" },
+  { program = "HAMSAT", implements = "pf8a:7.2.2.4:alg-C", standing = "observed", evidence = "sources/registry.tsv:fasc8a.ps.gz preface p.iv; sources/registry.tsv:programs.html" },
+  { program = "DYNAHAM", implements = "pf8a:7.2.2.4:alg-E", standing = "observed", evidence = "sources/registry.tsv:fasc8a.ps.gz preface p.iv; sources/registry.tsv:programs.html" },
+  { program = "DYNAHAMP", implements = "pf8a:7.2.2.4:alg-E+", standing = "observed", evidence = "sources/registry.tsv:fasc8a.ps.gz preface p.iv; sources/registry.tsv:programs.html" },
+  { program = "HAM-EULER", implements = "pf8a:7.2.2.4:alg-F", standing = "observed", evidence = "sources/registry.tsv:fasc8a.ps.gz preface p.iv; sources/registry.tsv:programs.html" },
+  { program = "SSHAM", implements = "pf8a:7.2.2.4:alg-H", standing = "observed", evidence = "sources/registry.tsv:fasc8a.ps.gz preface p.iv; sources/registry.tsv:programs.html" },
+  { program = "BACK-WARNSDORF", implements = "pf8a:7.2.2.4:alg-W", standing = "observed", evidence = "sources/registry.tsv:fasc8a.ps.gz preface p.iv; sources/registry.tsv:programs.html" }
+]
+theorems = []  # none with a printed 'Theorem' header found by the extractor
+figures = [
+  { id = "pf8a:7.2.2.4:fig-121", page = "1", placeholder = false },
+  { id = "pf8a:7.2.2.4:fig-122", page = "2", placeholder = false },
+  { id = "pf8a:7.2.2.4:fig-123", page = "19", placeholder = false },
+  { id = "pf8a:7.2.2.4:fig-124", page = "21", placeholder = false },
+  { id = "pf8a:7.2.2.4:fig-125", page = "24", placeholder = false },
+  { id = "pf8a:7.2.2.4:fig-126", page = "28", placeholder = false },
+  { id = "pf8a:7.2.2.4:fig-127", page = "38", placeholder = false },
+  { id = "pf8a:7.2.2.4:fig-777", page = "43", placeholder = true }
+]
+tables = ["pf8a:7.2.2.4:table-1"]
+exercises = { count = 215, ranges = ["1-375"], numbering_gaps = 160, recommended = 63, research_level = ["161 [46]", "163 [40]", "205 [HM46]", "210 [HM46]", "225 [46]", "275 [41]"], sidecar = "inventory/units/pf8a/7.2.2.4.exercises.tsv" }
+defines = []  # concepts: see fascicle-inventory--concept-seed (separate investigation)
+uses = []
+cross_refs = ["algorithm 2.2.3T", "algorithm 7.2.1.2P", "algorithm 7.2.1.6L", "algorithm 7.2.2.1X", "algorithm 7.2.2.2C", "algorithm 7.2.2B", "exercise 1.2.8-19", "exercise 7.1.4-226", "exercise 7.2.1.1-17", "exercise 7.2.1.3-106", "exercise 7.2.1.5-51", "exercise 7.2.1.6-106", "exercise 7.2.1.6-29", "exercise 7.2.2.1-136", "exercise 7.2.2.2-176", "exercise 7.2.2.2-517", "section 5.1.4", "section 6.3", "section 7.1.4", "section 7.2.1.1", "section 7.2.1.2", "section 7.2.2.2", "section 7.2.2.3", "section 7.2.3", "theorem 2.3.1A"]
+toc_locates = [{ section = "7", at = "4A.1" }, { section = "7.2", at = "4A.281" }, { section = "7.2.1", at = "4A.281" }, { section = "7.2.2", at = "4B.30" }, { section = "7.2.2.1", at = "4B.65" }, { section = "7.2.2.2", at = "4B.185" }, { section = "7.2.2.3", at = "4fasc7.1" }]  # from this work's contents page
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc8a.ps.gz", "sources/cache rendering checked by research/inventory/initial-research-surface/LOG.md"]
+notes = """Located from the freely available pre-fascicle (alpha-test) PostScript on Knuth's site, printed pages of this printing only. Exercise numbers 1-375 have 160 numbers absent from the printing (not yet written; listed in the sidecar's complement), which is how this draft is printed, not an extraction loss. Margin notes are Knuth's index hints and are kept only in the investigation data. The preface's research, unsolved and attribution lists end with ". . ." and are partial by Knuth's own statement."""

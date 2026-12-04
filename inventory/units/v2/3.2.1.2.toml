@@ -1,0 +1,30 @@
+id = "v2:3.2.1.2"
+work = "v2"
+section = "3.2.1.2"
+title = "unknown"  # the index sheet names items, not sections
+parent = "unknown"
+pages = "unknown"
+editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
+incorporated_into = ""
+algorithms = [
+
+]
+programs = [
+
+]
+theorems = [
+  { id = "v2:3.2.1.2:thm-A", label = "Theorem 3.2.1.2A", page = "17-19", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.2.1.2:thm-B", label = "Theorem 3.2.1.2B", page = "20", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.2.1.2:thm-C", label = "Theorem 3.2.1.2C", page = "20-21", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.2.1.2:thm-D", label = "Theorem 3.2.1.2D", page = "21", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.2.1.2:lemma-P", label = "Lemma 3.2.1.2P", page = "17-18", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.2.1.2:lemma-Q", label = "Lemma 3.2.1.2Q", page = "18", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:3.2.1.2:lemma-R", label = "Lemma 3.2.1.2R", page = "19", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" }
+]
+exercises = { count = "unknown", ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "observed"
+evidence = ["sources/registry.tsv:2-appc.ps.gz"]
+notes = """Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source."""

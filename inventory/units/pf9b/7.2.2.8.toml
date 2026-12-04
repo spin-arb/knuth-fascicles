@@ -1,0 +1,41 @@
+id = "pf9b:7.2.2.8"
+work = "pf9b"
+section = "7.2.2.8"
+title = "A potpourri of puzzles"
+parent = "pf9b:7.2.2"
+pages = "1-22"
+exercise_pages = "23-28"
+answer_pages = "29-42"
+editions = ["pf9b draft of 05 November 2026"]
+incorporated_into = "unknown"  # a pre-fascicle precedes Volume 4C; not yet incorporated
+subsections = [
+  { title = "The Enigma", page = "1" },
+  { title = "The Bombes", page = "6" },
+  { title = "A secret message", page = "8" },
+  { title = "Perfect digital invariants", page = "11" },
+  { title = "Skeleton multiplication puzzles", page = "14" },
+  { title = "Discrete dissections", page = "18" },
+  { title = "Exercises", page = "23" }
+]
+algorithms = [
+  { id = "pf9b:7.2.2.8:alg-P", label = "Algorithm P (Perfect digital invariants)", page = "13", steps = "P1, P2, P3, P4, P5, P6, P7", standing = "observed", evidence = "sources/registry.tsv:fasc9b.ps.gz p.13" }
+]
+programs = [
+
+]
+theorems = []  # none with a printed 'Theorem' header found by the extractor
+figures = [
+  { id = "pf9b:7.2.2.8:fig-295", page = "2", placeholder = false },
+  { id = "pf9b:7.2.2.8:fig-296", page = "5", placeholder = false },
+  { id = "pf9b:7.2.2.8:fig-300", page = "26", placeholder = false },
+  { id = "pf9b:7.2.2.8:fig-301", page = "27", placeholder = false },
+  { id = "pf9b:7.2.2.8:fig-302", page = "28", placeholder = false }
+]
+tables = ["pf9b:7.2.2.8:table-1"]
+exercises = { count = 70, ranges = ["1-96"], numbering_gaps = 26, recommended = 22, research_level = ["40 [HM46]", "89 [M46]", "95 [40]", "96 [40]"], sidecar = "inventory/units/pf9b/7.2.2.8.exercises.tsv" }
+defines = []  # concepts: see fascicle-inventory--concept-seed (separate investigation)
+uses = []
+cross_refs = ["algorithm 2.3.3E", "algorithm 7.2.1.3L", "algorithm 7.2.1.3T", "algorithm 7.2.2.2B", "algorithm 7.2.2B", "exercise 1.3.3-21", "exercise 1.3.3-38", "exercise 3.1-6", "exercise 7.1.3-100", "exercise 7.2.2.1-33", "exercise 7.2.2.1-34", "exercise 7.2.2.2-125", "section 1.3.3", "section 7.1.3", "section 7.2.1.3", "theorem 7.2.1.3L"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc9b.ps.gz", "sources/cache rendering checked by research/inventory/initial-research-surface/LOG.md"]
+notes = """Located from the freely available pre-fascicle (alpha-test) PostScript on Knuth's site, printed pages of this printing only. Exercise numbers 1-96 have 26 numbers absent from the printing (not yet written; listed in the sidecar's complement), which is how this draft is printed, not an extraction loss. Margin notes are Knuth's index hints and are kept only in the investigation data. The preface's research, unsolved and attribution lists end with ". . ." and are partial by Knuth's own statement."""

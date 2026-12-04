@@ -1,0 +1,25 @@
+id = "v3:5.3.2"
+work = "v3"
+section = "5.3.2"
+title = "unknown"  # the index sheet names items, not sections
+parent = "unknown"
+pages = "unknown"
+editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
+incorporated_into = ""
+algorithms = [
+  { id = "v3:5.3.2:alg-H", label = "Algorithm 5.3.2H", page = "203", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" }
+]
+programs = [
+
+]
+theorems = [
+  { id = "v3:5.3.2:thm-K", label = "Theorem 5.3.2K", page = "202", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
+  { id = "v3:5.3.2:thm-M", label = "Theorem 5.3.2M", page = "198", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" }
+]
+exercises = { count = "unknown", ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "observed"
+evidence = ["sources/registry.tsv:3-appc.ps.gz"]
+notes = """Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source."""

@@ -1,0 +1,38 @@
+id = "v1:2.3.1"
+work = "v1"
+section = "2.3.1"
+title = "unknown"  # the index sheet names items, not sections
+parent = "unknown"
+pages = "unknown"
+editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
+incorporated_into = ""
+algorithms = [
+  { id = "v1:2.3.1:alg-A", label = "Algorithm 2.3.1A", page = "571", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.3.1:alg-C", label = "Algorithm 2.3.1C", page = "329-330,570", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.3.1:alg-F", label = "Algorithm 2.3.1F", page = "566", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.3.1:alg-I", label = "Algorithm 2.3.1I", page = "327", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.3.1:alg-L", label = "Algorithm 2.3.1L", page = "570", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.3.1:alg-R", label = "Algorithm 2.3.1R", page = "569", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.3.1:alg-S", label = "Algorithm 2.3.1S", page = "323", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.3.1:alg-T", label = "Algorithm 2.3.1T", page = "320", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.3.1:alg-T′", label = "Algorithm 2.3.1T′", page = "565", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.3.1:alg-U", label = "Algorithm 2.3.1U", page = "567", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.3.1:alg-W", label = "Algorithm 2.3.1W", page = "567-568", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.3.1:alg-X", label = "Algorithm 2.3.1X", page = "570", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" }
+]
+programs = [
+  { id = "v1:2.3.1:prog-C", label = "Program 2.3.1C", page = "572-573", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.3.1:prog-T", label = "Program 2.3.1T", page = "325,567", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.3.1:prog-U", label = "Program 2.3.1U", page = "568", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" }
+]
+theorems = [
+  { id = "v1:2.3.1:thm-A", label = "Theorem 2.3.1A", page = "328-329", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
+  { id = "v1:2.3.1:lemma-P", label = "Lemma 2.3.1P", page = "329", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" }
+]
+exercises = { count = "unknown", ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "observed"
+evidence = ["sources/registry.tsv:1-appc.ps.gz"]
+notes = """Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source."""
