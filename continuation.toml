@@ -9,3 +9,6 @@ key = "fascicle-inventory--v2-gcd-condensation--final-ci"
 next = "Read the final exact-head CI result, verify ownership, squash merge PR46 with expected head, run merged-head gate, release and depart."
 priority = 1
 state = "waiting"
+waiter_holder = "codex"
+waiter_session = "40434fb6fda4"
+waiter_until = 1796428253
