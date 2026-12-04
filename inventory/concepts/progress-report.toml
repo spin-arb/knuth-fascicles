@@ -2,13 +2,15 @@ id = "progress-report"
 label = "Progress reports and the completion estimate of a backtrack search"
 aliases = ["progress report", "completion ratio", "ratio of completion"]
 type = "technique"
-summary = """Mechanism (pf5c p.9). Amend step X2: on entering a node, if accumulated time T (in mems) has passed a threshold Theta, initially Delta, print a report and set Theta <- Theta + Delta (Delta = infinity: never; Delta = 0: every node). Knuth uses Delta = 10 G-mems. The long form lists, per level, the option being tried as 'k of t' (exercise 12 prints an option from any of its nodes); the short form prints one line of two-character codes, one per level (branch k of t), so the position in the tree reads like an odometer.
-
-Completion estimate. At level l, trying choice c_k of t_k at each level k <= l, the fraction of the tree already examined is estimated as (c_0 - 1)/t_0 + (c_1 - 1)/(t_0 t_1) + ... + (c_l - 1)/(t_0 t_1 ... t_l) + 1/(2 t_0 t_1 ... t_l), i.e. the tree is assumed uniform below each node. Example: the 16 queens run reports .19048, .43074, .68205, .90370 at 10, 20, 30, 40 G-mems and finishes at about 45.6 G-mems (p.9).
-
-Relation. A cheap, deterministic progress gauge, distinct from the Monte Carlo cost estimates of Section 7.2.2 (Algorithm 7.2.2E), which sample random paths before searching."""
+summary = """Periodic reports during a long backtrack search, with a one-number estimate of the fraction of the search tree already explored computed from the branch positions on the current path."""
 defined_in = ["pf5c:7.2.2.1"]
 occurs_in = []
+content = [
+  { kind = "method", text = "At each node entry (step X2), if elapsed mems T >= Theta (initially Delta), print a report and set Theta <- Theta + Delta; Delta = infinity gives none, Delta = 0 one per node; Knuth uses Delta = 10 G-mems.", at = "pf5c:p9", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.9" },
+  { kind = "method", text = "Long form: per level, the option tried as 'k of t' (exercise 12 prints an option from any node). Short form: one line of two-character codes giving branch k of t at each level, which advance like an odometer.", at = "pf5c:p9", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.9" },
+  { kind = "formula", text = "Estimated fraction done at level l, trying choice c_k of t_k at each level k: (c_0 - 1)/t_0 + (c_1 - 1)/(t_0 t_1) + ... + (c_l - 1)/(t_0 ... t_l) + 1/(2 t_0 ... t_l), assuming the tree is uniform below each node.", at = "pf5c:p9", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.9" },
+  { kind = "data", text = "16 queens: reports .19048, .43074, .68205, .90370 at 10, 20, 30 and 40 G-mems; the run ends with 14,772,512 solutions after 62,296 + 45,565,990,457 mems and 193,032,021 nodes.", at = "pf5c:p9", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.9" }
+]
 relations = [
   { rel = "applied-to", to = "backtracking", standing = "observed", evidence = "pf5c:7.2.2.1 p.9 (sources/registry.tsv:fasc5c.ps.gz)" }
 ]

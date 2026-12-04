@@ -2,15 +2,17 @@ id = "theorem-7-2-2-1s"
 label = "Theorem 7.2.2.1S (strong solutions exist)"
 aliases = ["Theorem S", "bipair theorem"]
 type = "theorem"
-summary = """Definitions (pf5c pp.43-44). A bipair (alpha, beta; alpha', beta') is four distinct options with alpha, beta disjoint, alpha', beta' disjoint, and alpha + beta = alpha' + beta' as 0-1 vectors; any solution containing alpha and beta yields one containing alpha' and beta', and vice versa. Fix any total order on the options; a bipair is canonical if alpha < beta, alpha < alpha', alpha' < beta'. An exact cover is strong with respect to a set of canonical bipairs if, for none of them, it contains both alpha' and beta'.
-
-Statement (p.44). If an exact cover problem has a solution, it has a strong solution (for any fixed set of canonical bipairs).
-
-Proof idea. Encode a solution as x_1..x_M. If it contains alpha', beta' of a canonical bipair (indices j < k, j < j', j' < k'), swapping to alpha, beta gives another solution whose vector is lexicographically greater; iterate to termination.
-
-Use. A new secondary item appended to alpha' and beta' forbids that half of the bipair; choosing halves by containing the minimum option keeps all choices consistent. Arbitrary choices can be inconsistent: K_{3,3} perfect matching with six bipairs forbidden carelessly has no solutions (p.43). An alternative consistent rule orders primary items instead (exercise 212). Results: the unsolvable K_{2q+1} matching problem, Omega(2^q q!) mems for Algorithm X, drops to Theta(q^4) mems using Theta(q^3) of its Theta(q^4) bipairs in natural order, and to Theta(q^2) mems with a cleverer order, search tree 2q + 1 nodes, optimum (exercise 215). Y-pentomino 15 x 15: 212 incongruent tilings in 92 G-mems; with H-shape equivalence forbidden, 16 representative solutions in 26 G-mems (p.42)."""
+summary = """Theorem S: if an exact cover problem has a solution, it has one that avoids, for every canonical bipair, the half not containing the smallest option; so half of each bipair can be forbidden safely."""
 defined_in = ["pf5c:7.2.2.1"]
 occurs_in = []
+content = [
+  { kind = "definition", text = "A bipair (alpha, beta; alpha', beta') is four distinct options with alpha, beta disjoint, alpha', beta' disjoint and alpha + beta = alpha' + beta' as 0-1 vectors; solutions with alpha and beta correspond to solutions with alpha' and beta'.", at = "pf5c:p43", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.43" },
+  { kind = "definition", text = "Fix any order of the options; a bipair is canonical if alpha < beta, alpha < alpha' and alpha' < beta'. An exact cover is strong for a set of canonical bipairs if it never contains both alpha' and beta' of one of them.", at = "pf5c:p44", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.44" },
+  { kind = "theorem", text = "If an exact cover problem has a solution, it has a strong solution.", at = "pf5c:p44", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.44" },
+  { kind = "proof", text = "Write a solution as x_1..x_M; if it contains alpha', beta' of a canonical bipair, swapping them for alpha, beta gives another solution whose vector is lexicographically greater; repeat until strong.", at = "pf5c:p44", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.44" },
+  { kind = "limitation", text = "Arbitrary choices among overlapping bipairs can remove every solution: forbidding six careless halves in K_{3,3} perfect matching leaves no solutions.", at = "pf5c:p43", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.43" },
+  { kind = "data", text = "Perfect matching in K_{2q+1}: Omega(2^q q!) mems for Algorithm X; with Theorem S in natural option order, Theta(q^4) mems using Theta(q^3) of the Theta(q^4) bipairs; with a cleverer order Theta(q^2) mems and a search tree of 2q + 1 nodes, optimal (exercise 215).", at = "pf5c:p44", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.44" }
+]
 relations = [
   { rel = "proves", to = "local-equivalence", standing = "observed", evidence = "pf5c:7.2.2.1 p.44 (sources/registry.tsv:fasc5c.ps.gz): Theorem S justifies excluding one half of each canonical bipair" }
 ]

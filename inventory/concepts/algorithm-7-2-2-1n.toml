@@ -2,17 +2,16 @@ id = "algorithm-7-2-2-1n"
 label = "Algorithm 7.2.2.1N (counting exact covers by bitwise dynamic programming)"
 aliases = ["Algorithm N"]
 type = "algorithm"
-summary = """Source. Stated, untitled, in exercise 40 (pf5c pp.63-64, rated 21; answer p.128). The title used here is our own description; Knuth prints only the step labels N1-N4.
-
-Contract. Count the solutions of an exact cover problem, without constructing them, given the m options as n-bit vectors r_1..r_m and a mask p of the primary items.
-
-Mechanism. Keep a database of pairs (s_j, c_j): s_j an n-bit set of items, c_j the number of ways to cover exactly s_j with options seen so far. Start with the single pair (0, 1). For each option r_k in turn, for every pair with s_j & r_k = 0 insert (s_j + r_k, c_j), merging by adding counts when the set is already present. The answer is the sum of c_j over pairs with s_j & p = p (all primary items covered; secondary items at most once automatically, since only disjoint unions are formed).
-
-Improvement asked for (exercise 40). With f_k = r_{k+1} | ... | r_m the OR of all future options and u_k = r_k & not f_k, the items in u_k can never be covered after step k; so if u_k != 0, every entry whose set lacks u_k & p can be discarded. Answer 40 (p.128) carries this out at the start of step N4: drop entries missing a primary bit of u_k, and fold entries that use a secondary bit of u_k onto the same key; the algorithm then ends with at most one entry, and the database never exceeds 2^{nu_k} entries, where nu_k is the size of the 'frontier' <p_k r_k f_k> (median of the past OR p_k = r_1|...|r_{k-1}, r_k and the future OR f_k; cf. exercise 7.1.4-55). It is a set-indexed dynamic program, the bitwise counterpart of the memo cache of Algorithm Z. For n queens it is the algorithm of I. Rivin, R. Zabih and J. Lamping (IPL 41, 1992), who showed that the frontier never exceeds 3n items.
-
-Contrast. Algorithm X visits solutions by list processing; Algorithm N only counts, by bitwise AND/OR on item masks (p.63: 'a completely different approach based on bitwise manipulation instead of list processing')."""
+summary = """Algorithm N (exercise 40): count exact covers without listing them, by a dynamic program over n-bit item sets, merging partial covers that cover the same set; a bitwise alternative to dancing links."""
 defined_in = ["pf5c:7.2.2.1"]
 occurs_in = []
+content = [
+  { kind = "contract", text = "Input: options as n-bit vectors r_1..r_m and a primary-item mask p. Output: the number of solutions. Knuth prints step labels N1-N4 but no title; the title used for this record is ours.", at = "pf5c:p63", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.63" },
+  { kind = "method", text = "Keep a database of pairs (s_j, c_j), s_j a set of items, c_j the number of ways to cover exactly s_j with options seen so far, starting from (0, 1). For each r_k, for every pair with s_j & r_k = 0 insert (s_j + r_k, c_j), adding counts when the set is already present. The answer is the sum of c_j over pairs with s_j & p = p.", at = "pf5c:p64", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.64" },
+  { kind = "method", text = "Improvement: with f_k = r_{k+1} | ... | r_m the OR of future options and u_k = r_k & not f_k (items seen for the last time), discard entries lacking a primary bit of u_k and fold entries on the secondary bits of u_k (answer 40, p.128).", at = "pf5c:p64", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.64" },
+  { kind = "cost", text = "With the improvement the run ends with at most one entry, and the database never exceeds 2^{nu_k} entries, nu_k the size of the frontier <p_k r_k f_k> (bitwise median of the past OR p_k = r_1 | ... | r_{k-1}, r_k and f_k; cf. exercise 7.1.4-55).", at = "pf5c:p128", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.128" },
+  { kind = "history", text = "For n queens as an exact cover problem this is the algorithm of I. Rivin, R. Zabih and J. Lamping, Information Processing Letters 41 (1992), 253-256, who proved the n queens frontier never exceeds 3n items.", at = "pf5c:p128", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.128" }
+]
 relations = [
   { rel = "solves", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 exercise 40, pp.63-64 (sources/registry.tsv:fasc5c.ps.gz): counts its solutions" },
   { rel = "attributed-to", to = "person:i-rivin", standing = "observed", evidence = "pf5c:7.2.2.1 answer 40, p.128 (sources/registry.tsv:fasc5c.ps.gz): printed as 'I. Rivin, R. Zabih, and J. Lamping' for the n queens case" },

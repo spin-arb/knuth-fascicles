@@ -2,17 +2,17 @@ id = "primary-and-secondary-items"
 label = "Primary and secondary items"
 aliases = ["required and elective items", "primary items", "secondary items"]
 type = "technique"
-summary = """Definition (pf5c p.7). The items of an exact cover problem are split into primary items, which every solution must cover exactly once, and secondary items, which it may cover at most once. Implementation: only primary items are placed in the active item list in step X1 (answer to exercise 8), so Algorithm X never branches on a secondary item, yet choosing an option still hides every option that shares any of its items.
-
-Why it matters. It replaces slack variables. Example (pp.6-7): n queens as exact cover needs items r_i, c_j (rows, columns: exactly one queen) and a_s, b_d (diagonals: at most one). With slack options 'a_s', 'b_d' the problem has n^2 + 4n - 2 binary variables; declaring the 4n - 2 diagonal items secondary removes the slack options altogether.
-
-Pairwise ordering gadget (p.8). Options alpha_j = 'a x_0 ... x_{j-1}' and beta_j = 'b x_j' for 0 <= j < m, with a, b primary and the x's secondary, have exactly C(m+1,2) solutions, namely alpha_j with beta_k for j <= k: choosing alpha_j knocks out beta_0..beta_{j-1}. This enforces 'index of a <= index of b' and is the basis of symmetry breaking (exercises 22-23); exercise 20 reaches the same effect with O(m log m) entries. Promoting secondary items to primary restricts solutions (e.g. queens required on the 2 + 4l longest diagonals, p.8).
-
-Generalisation. With colours (XCC, p.24) a secondary item may be shared by several chosen options as long as all give it the same colour; an uncoloured secondary item implicitly carries a colour unique to its option, so the plain at-most-once rule is the special case. Primary items are 'required', secondary 'elective' (p.24).
-
-Effect on search (pp.13, 17). Making the wrong items secondary can be catastrophic: sudoku (b) with only cells primary needs a 41,877-node tree instead of 89; pentomino 3 x 20 with cells secondary needs 1,086,521,921 nodes."""
+summary = """Splitting the items of an exact cover problem into primary (covered exactly once) and secondary (covered at most once) items; replaces slack options and is the hook for colours, symmetry breaking and many encodings."""
 defined_in = ["pf5c:7.2.2.1"]
 occurs_in = []
+content = [
+  { kind = "definition", text = "Primary items must be covered exactly once, secondary items at most once; implemented by putting only primary items in the active list in step X1 (answer to exercise 8), so the solver never branches on a secondary item while choices still hide every option sharing any item.", at = "pf5c:p7", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.7" },
+  { kind = "example", text = "n queens: items r_i, c_j (exactly one queen per row and column) and diagonals a_s, b_d (at most one). With slack options 'a_s', 'b_d' it needs n^2 + 4n - 2 binary variables (p.7); declaring the 4n - 2 diagonal items secondary removes the slack options entirely.", at = "pf5c:p6", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.6" },
+  { kind = "construction", text = "Pairwise ordering gadget: alpha_j = 'a x_0 ... x_{j-1}' and beta_j = 'b x_j' for 0 <= j < m, with a, b primary and x's secondary, have exactly C(m+1,2) solutions, alpha_j with beta_k for j <= k, since alpha_j knocks out beta_0..beta_{j-1}; this enforces an order constraint used for symmetry breaking (exercises 22-23). Exercise 20 achieves the same with O(m log m) entries.", at = "pf5c:p8", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.8" },
+  { kind = "example", text = "Promoting secondary items to primary restricts solutions: requiring queens on the 2 + 4l longest diagonals (16 queens, l = 4: 18048 solutions in 2.7 G-mems with organ-pipe order).", at = "pf5c:p8", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.8" },
+  { kind = "definition", text = "With colours, primary items are 'required' and secondary items 'elective'; an uncoloured secondary occurrence carries a colour unique to its option, so the at-most-once rule is the special case of colour consistency.", at = "pf5c:p24", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.24" },
+  { kind = "data", text = "Choosing which items are primary matters enormously: sudoku puzzle (b) with only cell items primary grows from an 89-node to a 41,877-node tree; 3 x 20 pentominoes with cells secondary needs 1,086,521,921 nodes (p.17).", at = "pf5c:p13", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.13" }
+]
 relations = [
   { rel = "applied-to", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.7 (sources/registry.tsv:fasc5c.ps.gz)" },
   { rel = "applied-to", to = "n-queens-problem", standing = "observed", evidence = "pf5c:7.2.2.1 pp.6-8 (sources/registry.tsv:fasc5c.ps.gz)" }

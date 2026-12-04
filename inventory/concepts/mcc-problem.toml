@@ -2,15 +2,18 @@ id = "mcc-problem"
 label = "Multiple covering with colors (MCC)"
 aliases = ["MCC", "covering with multiplicities and colors", "exact cover with multiplicities"]
 type = "problem"
-summary = """Contract (pf5c p.29). N items, N1 primary and N - N1 secondary. Each primary item j has a permitted multiplicity interval [u_j .. v_j] with 0 <= u_j <= v_j and v_j > 0. M options, each containing at least one primary item; secondary items in options carry colours (blank = a colour unique to that option). Find all sets of options such that (i) each primary item j occurs at least u_j and at most v_j times, (ii) each secondary item is assigned at most one colour. In matrix terms: find all row subsets whose column sums lie in the prescribed intervals (p.29).
-
-Special cases. u_j = v_j = 1: XCC. u_j = 1, v_j = M with no secondary items: the classical (not necessarily exact) cover problem, the subject of Section 7.2.2.6 (p.29).
-
-Worked encodings. Wainwright's partridge puzzle (pp.28-29): items #k (multiplicity k) for squares of side k and cells ij; option '#k' plus the k^2 cells of a placement; (N+1-k)^2 options for #k, each of 1 + k^2 items. No perfect packing for n = 6, 7; thousands for n = 8; with #1..#3 given [0..13], [0..2], [0..3] the n = 5 problem has no solutions, proving at least 13 cells stay vacant. Queen domination (p.30): items ij with multiplicity [1..m] and # with multiplicity m, one option per queen placement listing # and the cells it attacks; all 4860 placements of 5 queens dominating the 8 x 8 board in 13 gigamems, and variants by editing multiplicities. Word rectangles with few distinct letters (pp.30-31): letter-counting options '#A A:0', '#A A:1 #' with # of multiplicity 8; six 4 x 5 solutions using eight distinct letters.
-
-Solver. Algorithm 7.2.2.1M; an Algorithm M$ (min-cost) and ZDD output for MCC are named as desirable extensions not yet done (p.60)."""
+summary = """Multiple covering with colors: each primary item must be covered a number of times within a prescribed interval [u..v], with colour-consistent secondary items. It contains XCC (u = v = 1) and the classical set cover problem."""
 defined_in = ["pf5c:7.2.2.1"]
 occurs_in = []
+content = [
+  { kind = "definition", text = "N items, N1 primary; primary item j has interval [u_j .. v_j], 0 <= u_j <= v_j, v_j > 0; M options with at least one primary item each, secondary items coloured as in XCC. Find all option sets in which each primary item j occurs between u_j and v_j times and each secondary item has at most one colour. In matrix terms: row subsets whose column sums lie in given intervals.", at = "pf5c:p29", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.29" },
+  { kind = "theorem", text = "u_j = v_j = 1 gives XCC; u_j = 1, v_j = M with no secondary items gives the classical (not necessarily exact) cover problem of Section 7.2.2.6.", at = "pf5c:p29", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.29" },
+  { kind = "construction", text = "Wainwright's partridge puzzle: items #k with multiplicity k (k squares of side k) and N^2 cells, N = 1 + ... + n; options '#k' plus the k^2 cells of a k x k placement, (N+1-k)^2 of them for each k.", at = "pf5c:p28", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.28" },
+  { kind = "data", text = "Partridge puzzle: no perfect packing for n = 6 or 7, thousands for n = 8; giving #1, #2, #3 multiplicities [0..13], [0..2], [0..3] makes n = 5 unsolvable, proving at least 13 cells stay empty (p.29).", at = "pf5c:p28", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.28" },
+  { kind = "construction", text = "Queen domination: primary items ij with multiplicity [1..m] and # with multiplicity m; one option per queen placement listing # and the cells it attacks (including its own).", at = "pf5c:p30", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.30" },
+  { kind = "data", text = "All 4860 ways for 5 queens to dominate the 8 x 8 board, in 13 G-mems; edits of options and multiplicities give 284 (no edge queens), 880 (none near the middle), 200 (all on black), 3248 ([1..4] everywhere), 96 ([1..3]) and other counts.", at = "pf5c:p30", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.30" },
+  { kind = "construction", text = "Word rectangles with few letters: primary items for rows and columns, letter counters #A..#Z with options '#A A:0' and '#A A:1 #', and # of multiplicity 8; six 4 x 5 rectangles use only eight distinct letters.", at = "pf5c:p31", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.31" }
+]
 relations = [
   { rel = "generalises", to = "xcc-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.29 (sources/registry.tsv:fasc5c.ps.gz)" },
   { rel = "generalises", to = "set-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.29 (sources/registry.tsv:fasc5c.ps.gz): u_j = 1, v_j = M without secondary items is the cover problem of 7.2.2.6" }

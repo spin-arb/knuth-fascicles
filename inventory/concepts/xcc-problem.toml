@@ -2,15 +2,18 @@ id = "xcc-problem"
 label = "Exact covering with colors (XCC)"
 aliases = ["XCC", "exact cover with colors", "color-controlled covering"]
 type = "problem"
-summary = """Contract (pf5c p.24). Items: N1 primary, N - N1 secondary. M options, each containing at least one primary item; every secondary item occurrence in an option carries a colour (written 'x:c'; an item without a colon gets a colour unique to that option). Find all sets of options such that (i) every primary item occurs exactly once and (ii) every secondary item is assigned at most one colour, i.e. all chosen options that mention it agree on its colour.
-
-Relations. Ordinary exact cover (with secondary items) is the special case in which no colours are written (p.24). XCC is the case u_j = v_j = 1 of MCC (p.29). Every constraint satisfaction problem is a special case (p.28, exercise 100): one primary item per constraint, one secondary item per variable, and one option per tuple allowed by the constraint, colouring each variable with its value; answer 100 encodes 0 <= x1 <= ... <= x5 <= 2 with x1 + x3 + x5 = 3 (five solutions).
-
-Motivating example (pp.23-24). Building a word-search puzzle: one primary item per word, one secondary item per cell coloured by the letter placed there; overlaps are allowed exactly when letters agree. Other applications named: word rectangles, de Bruijn cycles and their 2D analogues, tetrad tiles, MacMahon's coloured triangles and cubes, sudoku variants (pp.27, 14).
-
-Solver. Algorithm 7.2.2.1C (dancing links plus 'purify' on colours). Min-cost version: Algorithm C$. Symmetry under permutations of d colours can be divided out by an extension of Algorithm C, reducing the solution count by d! (p.27, exercise 122). Knuth's summary (p.58): the colour codes are the section's most important generalisation of classical exact cover."""
+summary = """Exact covering with colors: an exact cover problem whose secondary items carry colours in each option, so several chosen options may share a secondary item provided they agree on its colour. It contains ordinary exact cover and every constraint satisfaction problem."""
 defined_in = ["pf5c:7.2.2.1"]
 occurs_in = []
+content = [
+  { kind = "definition", text = "N1 primary and N - N1 secondary items; M options, each with at least one primary item; a colour is assigned to the secondary items of each option ('x:c'; no colon means a colour unique to that option). Find all option sets in which every primary item occurs exactly once and every secondary item is assigned at most one colour.", at = "pf5c:p24", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.24" },
+  { kind = "theorem", text = "Ordinary exact cover with secondary items is the special case with no explicit colours.", at = "pf5c:p24", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.24" },
+  { kind = "theorem", text = "XCC is the case u_j = v_j = 1 of the MCC problem.", at = "pf5c:p29", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.29" },
+  { kind = "construction", text = "Every constraint satisfaction problem is an XCC problem (exercise 100): one primary item per constraint, one secondary item per variable, and one option per tuple the constraint allows, colouring each variable with its value. Answer 100 (p.142) encodes 0 <= x1 <= ... <= x5 <= 2 with x1 + x3 + x5 = 3, which has five solutions.", at = "pf5c:p28", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.28" },
+  { kind = "example", text = "Word-search construction (Fig. 71): one primary item per word and one secondary item per cell coloured by its letter; 27 names, 184 letters packed into 135 cells of a 15 x 15 array.", at = "pf5c:p23", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.23" },
+  { kind = "example", text = "Applications named: word rectangles, de Bruijn cycles and their 2D analogues, tetrad tiles, MacMahon's 24 four-coloured triangles in a hexagon (solutions counted 72 times by symmetry; an extension of Algorithm C divides out d! colour symmetries, exercise 122), sudoku and jigsaw sudoku (p.14).", at = "pf5c:p27", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.27" },
+  { kind = "history", text = "Knuth's summary: the colour codes are the section's most important 'takeaway', a significant generalisation of classical exact cover with an extraordinary number of applications.", at = "pf5c:p58", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.58" }
+]
 relations = [
   { rel = "generalises", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.24 (sources/registry.tsv:fasc5c.ps.gz)" },
   { rel = "specialises", to = "mcc-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.29 (sources/registry.tsv:fasc5c.ps.gz): every XCC problem is the case u_j = v_j = 1" },

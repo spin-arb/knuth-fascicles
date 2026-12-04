@@ -2,15 +2,18 @@ id = "lemma-7-2-2-1d"
 label = "Lemma 7.2.2.1D (dominant nodes of a direct-sum search tree)"
 aliases = ["Lemma D", "focus lemma"]
 type = "theorem"
-summary = """Setting (pf5c pp.40-41). The search tree T of an exact cover problem is a solution leaf if no items remain, else a node with d >= 0 subtrees T_1..T_d for the d options of the item chosen in step X3 (with MRV, d is the minimum active list length, leftmost item on ties). For two independent problems A, A' (direct sum A + A', Eq. 7-(...)), the MRV tree T + T' depends only on T and T': a solution leaf is an identity; otherwise, with root degrees d and d', T + T' branches like T (subtrees T_k + T') if d <= d', and like T' (subtrees T + T'_k) if d > d'. Each node of T + T' is an ordered pair (alpha, alpha') of nodes of T and T', and its parent is (parent(alpha), alpha') or (alpha, parent(alpha')).
-
-Definitions. deg(alpha) = number of children, or infinity at a solution (equivalently the minimum active list length). alpha is dominant if its degree exceeds that of every proper ancestor; the root and every solution are dominant.
-
-Statement (p.41). Every node (alpha, alpha') of T + T' has alpha dominant in T or alpha' dominant in T' (or both). Proof: exercise 205 (M28).
-
-Consequence. MRV keeps a search 'focused' when trees have few dominant nodes; Langford-pair and n-queens trees are 'minimally dominant' (only the root and solutions dominate). Counterexamples to focus (p.40): n independent copies of a 7-item, 13-option unsolvable 2DM problem give 10 * 2^n - 1 nodes instead of 19; n copies of an 11-option problem with one solution give 8 * 2^n - 7 nodes instead of 8n + 1. Remedies discussed: sharp preference (exercise 10), recency weighting (exercise 207, experimental), and bipairs (local equivalence)."""
+summary = """Lemma D: in the MRV search tree of two independent exact cover problems, every node pairs nodes of the two separate trees, at least one of which is dominant; so MRV stays focused when trees have few dominant nodes."""
 defined_in = ["pf5c:7.2.2.1"]
 occurs_in = []
+content = [
+  { kind = "definition", text = "Search tree T of an exact cover problem: a solution leaf when no items remain, otherwise a node with subtrees T_1..T_d for the d options of the item chosen in X3 (with MRV, the minimum active list length, leftmost on ties).", at = "pf5c:p40", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.40" },
+  { kind = "formula", text = "For independent problems A, A' (direct sum A + A'), the MRV tree T + T' depends only on T and T': a solution leaf is an identity, and otherwise, with root degrees d and d', T + T' branches as T (subtrees T_k + T') if d <= d' and as T' (subtrees T + T'_k) if d > d'.", at = "pf5c:p41", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.41" },
+  { kind = "definition", text = "deg(alpha) is the number of children, or infinity at a solution; alpha is dominant if its degree exceeds the degree of every proper ancestor (the root and every solution are dominant).", at = "pf5c:p41", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.41" },
+  { kind = "theorem", text = "Every node of T + T' corresponds to an ordered pair (alpha, alpha') of nodes of T and T', with parent (parent(alpha), alpha') or (alpha, parent(alpha')); alpha or alpha' is dominant in its tree, or both. Proof: exercise 205.", at = "pf5c:p41", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.41" },
+  { kind = "example", text = "Loss of focus: n copies of an unsolvable 7-item, 13-option 2DM problem give 10 * 2^n - 1 nodes rather than 19; n copies of an 11-option problem with one solution give 8 * 2^n - 7 nodes rather than 8n + 1.", at = "pf5c:p40", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.40" },
+  { kind = "data", text = "Langford-pair and n-queens trees are minimally dominant (only the root and the solutions dominate), so MRV keeps such searches well focused.", at = "pf5c:p41", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.41" },
+  { kind = "method", text = "Remedies for poor focus: the sharp preference heuristic (exercise 10), an experimental recency weighting (exercise 207, no spectacular successes yet), and bipairs (local equivalence, p.43).", at = "pf5c:p42", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.42" }
+]
 relations = [
   { rel = "analyses", to = "mrv-heuristic", standing = "observed", evidence = "pf5c:7.2.2.1 pp.40-41 (sources/registry.tsv:fasc5c.ps.gz)" },
   { rel = "analyses", to = "algorithm-7-2-2-1x", standing = "observed", evidence = "pf5c:7.2.2.1 pp.40-41 (sources/registry.tsv:fasc5c.ps.gz)" }

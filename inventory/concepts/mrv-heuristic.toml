@@ -2,15 +2,18 @@ id = "mrv-heuristic"
 label = "MRV heuristic (minimum remaining values)"
 aliases = ["MRV", "minimum remaining values", "branch on the item with fewest options", "sharp preference heuristic (variant)", "nonsharp preference heuristic (variant)"]
 type = "technique"
-summary = """Rule (pf5c exercise 9, p.61; answer p.121). In step X3 branch on an active primary item i with minimum LEN(i), the number of options still able to cover it; among ties take the first in the active list. One pass over the active list; it may stop early when a length 0 is seen (immediate backtrack) and a length-1 item is a forced move.
-
-Variants. Sharp preference (exercise 10): an item whose name does not begin with '#' is chosen only if LEN <= 1 or nothing else is available (implemented by adding M to the score of non-sharp items); nonsharp preference is the mirror image (answer 10) and is needed for the word-rectangle MCC encoding so that the solver branches on words rather than on letter counters (p.31). For multiplicities (exercise 166): score theta_p = (LEN(p) + 1) monus (BOUND(p) monus SLACK(p)), the number of branches item p would cause; Knuth's implementation breaks ties by smaller SLACK, then by larger LEN (answer 166, p.167). For min-cost search (p.54): fewest not-too-costly options, ties broken by the largest cheapest option.
-
-Effects stated. Ordering of the active list matters for ties: 16 queens 76 G-mems in natural order versus 40 G-mems in organ-pipe (centre-first) order (p.8). In sudoku MRV makes Algorithm X find every naked single and hidden single automatically as length-1 lists (p.13). Without MRV (always branch on the first item), 3 x 20 pentomino packing needs a 1.5-billion-node tree in row order but only 71,191 nodes for the transposed 20 x 3 order (p.18); MRV wins as problems grow. Theorem 7.2.2.1E's bound assumes MRV. MRV can lose focus on independent subproblems (Lemma 7.2.2.1D, pp.40-41).
-
-Relation to Section 7.2.2. This is the item-level form of the dynamic ordering of choices introduced for backtracking in 7.2.2 (the sibling investigation's concept dynamic-variable-ordering)."""
+summary = """MRV (minimum remaining values): branch on the active primary item with the fewest remaining options; Knuth's default choice rule in Algorithms X, C, M and their variants."""
 defined_in = ["pf5c:7.2.2.1"]
 occurs_in = []
+content = [
+  { kind = "definition", text = "Exercise 9: in step X3 choose an active item i with minimum LEN(i), and the first such item on ties; answer 9 (p.121) does this in one pass over the active list, optionally exiting at once on LEN = 0.", at = "pf5c:p61", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.61" },
+  { kind = "method", text = "Sharp preference (exercise 10): an item whose name does not start with '#' is chosen only if its LEN <= 1 or no other choice exists (answer: add M to its score); nonsharp preference is the mirror image (answer 10, p.121).", at = "pf5c:p61", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.61" },
+  { kind = "formula", text = "For multiplicities (answer 166): score theta_p = (LEN(p) + 1) monus (BOUND(p) monus SLACK(p)); ties go to smaller SLACK, then larger LEN.", at = "pf5c:p167", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.167" },
+  { kind = "method", text = "For min-cost search (C$): fewest not-too-costly options, ties broken by the most expensive cheapest option, to reach cutoffs sooner.", at = "pf5c:p54", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.54" },
+  { kind = "data", text = "The order of the active list matters through the tie rule: 16 queens takes 76 G-mems with items in natural order and 40 G-mems in organ-pipe (centre-first) order.", at = "pf5c:p8", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.8" },
+  { kind = "example", text = "In sudoku, length-1 item lists are exactly naked singles (cell items) and hidden singles (row, column and box items), so MRV makes Algorithm X take every such forced move automatically.", at = "pf5c:p13", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.13" },
+  { kind = "limitation", text = "MRV can lose focus when the input splits into independent parts (Lemma 7.2.2.1D); and without MRV, pentomino trees range from 71,191 to 1.5 billion nodes depending on cell order (p.18).", at = "pf5c:p40", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.40" }
+]
 relations = [
   { rel = "specialises", to = "dynamic-variable-ordering", standing = "provisional", evidence = "pf5c:7.2.2.1 exercise 9 (p.61) (sources/registry.tsv:fasc5c.ps.gz) names MRV; pf5b:7.2.2 subsection 'Dynamic ordering of choices' p.10 (sources/registry.tsv:fasc5b.ps.gz); the link is our reading, target owned by fascicle-inventory--concepts-backtracking" },
   { rel = "applied-to", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.5 step X3 (sources/registry.tsv:fasc5c.ps.gz)" },

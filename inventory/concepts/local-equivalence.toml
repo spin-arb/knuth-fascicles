@@ -2,13 +2,17 @@ id = "local-equivalence"
 label = "Exploiting local equivalence (bipairs)"
 aliases = ["bipair", "bipairs", "local equivalence", "strong exact covering"]
 type = "technique"
-summary = """Observation (pf5c p.42). Solutions often differ only locally: in the Y-pentomino tiling of a 15 x 15 square, each 'H' formed by two tiles can be reflected, so one picture with four H's stands for 2^4 = 16 solutions.
-
-Technique (pp.43-44). A bipair (alpha, beta; alpha', beta') is two pairs of disjoint options covering the same items (alpha + beta = alpha' + beta'). To avoid generating both halves, append a new secondary item to alpha' and beta', so they cannot be chosen together. For consistency across overlapping bipairs, fix any order of the options and always keep the half containing the smallest option (canonical form alpha < beta, alpha < alpha', alpha' < beta'); Theorem 7.2.2.1S guarantees a 'strong' solution survives whenever any solution exists. Careless choices can kill all solutions (K_{3,3} example, p.43). Exercise 212 orders primary items instead.
-
-Effects stated. Restores focus on badly focused toy problems (p.43). Perfect matching in K_{2q+1}: from Omega(2^q q!) mems to Theta(q^4) (natural order, Theta(q^3) bipairs) or Theta(q^2) mems with a 2q + 1-node tree (exercise 215). Y-pentomino 15 x 15: 212 incongruent solutions in 92 G-mems become 16 representatives in 26 G-mems (exercise 208). In a perfect matching problem every bipair is a 4-cycle of the graph (p.43). ZDD output (Algorithm Z) captures such repetitions and more, by merging identical residual problems (p.55)."""
+summary = """When two pairs of disjoint options cover the same items (a bipair), every solution using one pair has a twin using the other; forbidding one half of each bipair, chosen consistently, removes redundant search without losing solvability."""
 defined_in = ["pf5c:7.2.2.1"]
 occurs_in = []
+content = [
+  { kind = "example", text = "Y-pentomino tiling of a 15 x 15 square (Fig. 73): each 'H' of two tiles can be reflected, so the pictured solution stands for 2^4 = 16 solutions.", at = "pf5c:p42", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.42" },
+  { kind = "method", text = "To exclude solutions containing both alpha' and beta' of a bipair, add a new secondary item to options alpha' and beta'.", at = "pf5c:p43", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.43" },
+  { kind = "method", text = "Consistent choice: order the options and always keep the half containing min(alpha, beta, alpha', beta') (canonical bipairs; Theorem 7.2.2.1S); exercise 212 orders primary items instead.", at = "pf5c:p44", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.44" },
+  { kind = "formula", text = "In a perfect matching problem every bipair ('t u', 'v w'; 't w', 'u v') is a 4-cycle t-u-v-w-t of the graph.", at = "pf5c:p43", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.43" },
+  { kind = "data", text = "Y-pentomino 15 x 15: 212 incongruent tilings in 92 G-mems; forbidding one form of each H and of its 90-degree rotation (exercise 208) gives 16 solutions in 26 G-mems that represent all 212.", at = "pf5c:p42", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.42" },
+  { kind = "limitation", text = "ZDD output (Algorithm Z) captures this and more general repetition by merging identical residual problems.", at = "pf5c:p55", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.55" }
+]
 relations = [
   { rel = "applied-to", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 pp.42-44 (sources/registry.tsv:fasc5c.ps.gz)" },
   { rel = "requires", to = "primary-and-secondary-items", standing = "observed", evidence = "pf5c:7.2.2.1 p.43 (sources/registry.tsv:fasc5c.ps.gz): a new secondary item excludes one half of a bipair" }

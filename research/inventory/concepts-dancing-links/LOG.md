@@ -136,3 +136,16 @@ cells (p.20); exercise 40 rating 21 (pp.63-64); 8.244 (p.39); 2+2+3 forcing opti
 (p.19); pentomino 146/103/4.5/4.0 M-mems and 6x10 2339 (pp.17, 46); theta_0 and TH0 (p.53);
 2000 tribute (p.59); option generation by exercise 266 (pp.16, 19); 2+4l (p.8); sudoku
 definition (p.10). Result: 18/18 agree.
+
+### Attempt 3 (2026-12-04 ~14:10-14:50Z): adopt the sibling's `content` field
+
+While this investigation was writing, `fascicle-inventory--concepts-backtracking` merged (#19)
+an optional `content` array in inventory/README.md (kind / text / at / standing / evidence per
+statement). The 26 records were restructured to it instead of keeping the labelled paragraphs in
+`summary`: each `summary` is now one or two sentences, and 178 `content` items carry the
+contracts, methods, invariants, formulas, theorems, costs, data, constructions, limitations and
+history, each with its own `at = "pf5c:pN"`. Text was carried over from the checked summaries;
+no new claims were added in the move. One item was dropped rather than mislocated: a programs-page
+fact (DLX5) had been given a page number from the programs list; such facts stay in relation
+evidence, which cites programs.html. `frontier.py check`: 0 errors, 0 warnings; `site/build.py`
+builds (175 concepts).

@@ -2,13 +2,17 @@ id = "min-cost-exact-cover"
 label = "Minimum-cost exact cover (and min-cost XCC)"
 aliases = ["min-cost exact cover", "weighted exact cover", "set partitioning problem (operations research)"]
 type = "problem"
-summary = """Contract (pf5c pp.47-49). Every option of an XC or XCC problem has a nonnegative (integer, for the algorithms) cost; find a solution of minimum total cost, or more generally K solutions of least cost (ties counted). Encodings turn objectives into additive option costs: a product of primes becomes a sum of floor(C ln p) (p.49); a graph partition minimising cut edges uses each part's exterior cost, since every cut edge is counted twice (p.50); balancing populations uses cost x^2 per part, minimising the sum of squared deviations when the number of parts is fixed (p.52).
-
-Facts used by the solvers. If every option containing primary item p costs at least c, subtracting c from all of them leaves the set of optimal solutions unchanged, because p is covered exactly once (a 'cover charge', p.54). With item lists sorted by cost, any extension of a partial solution costs at least the partial cost plus the cheapest remaining option of each still-active primary item when each option has exactly one primary item (p.54).
-
-History (p.59). The first exact cover programs (J. F. Pierce, Management Science 1968; R. S. Garfinkel and G. L. Nemhauser, Operations Research 1969) already sought minimum-cost covers; operations research writes items as rows and options as columns. Solvers here: Algorithms 7.2.2.1X$ and C$; an M$ for multiplicities is called for (p.60)."""
+summary = """Exact cover (or XCC) with a nonnegative cost per option, asking for the minimum-cost solution or the K cheapest; objectives such as products, cut sizes and balance are encoded as additive option costs."""
 defined_in = ["pf5c:7.2.2.1"]
 occurs_in = []
+content = [
+  { kind = "definition", text = "Every option has a nonnegative cost; seek solutions of minimum total cost, or the K least-cost solutions, ideally without examining most expensive ones (integer costs for Algorithms X$ and C$).", at = "pf5c:p47", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.47" },
+  { kind = "construction", text = "Products become sums: to minimise a product of primes give option p the cost floor(C ln p), with C large enough to make truncation negligible but small enough to avoid overflow.", at = "pf5c:p49", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.49" },
+  { kind = "construction", text = "Graph partition into connected parts with fewest cut edges: give each part (an option) its exterior cost, the number of edges leaving it; every cut edge is counted twice, so the cut size is half the total cost.", at = "pf5c:p50", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.50" },
+  { kind = "construction", text = "Balanced parts: cost x^2 for a part of population x minimises the sum of squared deviations from P/8 when exactly eight parts are used (exercise 243); choosing the population window [L..U) with L > P/9 and U <= P/7 forces eight parts (p.51).", at = "pf5c:p52", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.52" },
+  { kind = "formula", text = "Cover charge: if every option containing primary item p costs at least c, subtracting c from each leaves the optimal solutions unchanged, since p is covered exactly once.", at = "pf5c:p54", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.54" },
+  { kind = "history", text = "The earliest exact cover programs (J. F. Pierce 1968; R. S. Garfinkel and G. L. Nemhauser 1969) were minimum-cost solvers.", at = "pf5c:p59", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.59" }
+]
 relations = [
   { rel = "generalises", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.47 (sources/registry.tsv:fasc5c.ps.gz): costs added to options" }
 ]
