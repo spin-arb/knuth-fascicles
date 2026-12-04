@@ -1,15 +1,15 @@
 {
-  "archived": 0,
+  "archived": 1,
   "attempts": 0,
   "blocked": 0,
   "custodian": "4cbda181d91c965a",
   "custody_deadline": "2026-12-04T16:57:14Z",
   "mode": "swarm",
-  "reason": "pref swarm: requested 3 (owner bound), started 3, refused 0; preference production engineering/validation/integration/regulatory; custody until 16:57Z",
+  "reason": "15:16Z sweep: 1 archived (completed, unpushed false, hold released, handed off at review PR); 2 active",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-04T14:57:14Z",
   "state": "active",
-  "unarchived": 3,
-  "updated_at": "2026-12-04T14:57:41Z"
+  "unarchived": 2,
+  "updated_at": "2026-12-04T15:16:51Z"
 }
