@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "d8c79f23575fb7da944ea3c225c2809e907075e6",
+ "generated_from": "0b1b057f29a94590dfd892512648638eb941b5fb",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -68582,6 +68582,34 @@
      "evidence": "sources/registry.tsv:fasc1a.ps.gz p.14-15"
     },
     {
+     "kind": "method",
+     "text": "From permutation to masks (editorial bridge, pp.13-15 with exercise 51): route the permutation through P(2^d) as in permutation-network (bit j = line j; new bit j must be old bit j pi); the first-column crossbars give theta_0, the middle column theta_{d-1}, the last column theta^_0, and in general a crossbar exchanging lines j and j + 2^k sets bit j of the mask of the corresponding 2^k-swap (bit k of j is 0, so every mask is a submask of mu_{d,k}). Inner masks interleave by the zipper (answer 51(b)). Execute the eleven (in general 2d-1) delta-swaps (69) in the order theta_0, ..., theta_{d-1}, theta^_{d-2}, ..., theta^_0; skip any stage whose mask is 0; to invert, run the same stages in reverse order.",
+     "at": "pf1a:p13",
+     "standing": "provisional",
+     "evidence": "editorial reconstruction from sources/registry.tsv:fasc1a.ps.gz p.13 (71), p.14-15, p.56 (exercise 51 statement), p.80 (answer 51(b)), p.82 (answer 62); executed by research/inventory/benes-operative-readback/tools/benes.py on all 8-bit and random 16- to 64-bit permutations, bitwise (69)/(71) agreeing with a line simulation; no second reader"
+    },
+    {
+     "kind": "example",
+     "text": "Index-digit masks (answer 52), with j = (j5 ... j0)_2, mu_k = mu_{6,k} and mu_{-1} = 0. (a) Perfect shuffle j pi = (j0 j5 j4 j3 j2 j1)_2: theta_k = mu_{6,k} & mu_5 and theta^_k = mu_{6,k} & (mu_{k+1} xor mu_{k-1}) for 0 <= k < 5, theta_5 = theta_4; the other shuffle (x31 x63 ... x0 x32)_2 changes only theta^_0 to mu_{6,0} & ~mu_1. (b) 8x8 transpose j pi = (j2 j1 j0 j5 j4 j3)_2: theta_0 = theta_3 = theta^_0 = mu_{6,0} & mu_3, theta_1 = theta_4 = theta^_1 = mu_{6,1} & mu_4, theta_2 = theta_5 = theta^_2 = mu_{6,2} & mu_5, theta^_3 = theta^_4 = 0. (c) 4x16 transpose (j1 j0 j5 j4 j3 j2)_2: theta_0 = mu_{6,0} & mu_4, theta_1 = mu_{6,1} & mu_5, theta_2 = theta_4 = mu_{6,2} & mu_4, theta_3 = theta_5 = mu_{6,3} & mu_5, theta^_0 = mu_{6,0} & mu_2, theta^_1 = mu_{6,1} & mu_3, theta^_2 = theta^_0 xor theta_2, theta^_3 = theta^_1 xor theta_3, theta^_4 = 0. (d) digit reversal (j0 j1 j2 j3 j4 j5)_2 (the FFT permutation): theta_k = mu_{6,k} & mu_{5-k} for 0 <= k <= 5, theta^_k = theta_k for 0 <= k <= 2, theta^_3 = theta^_4 = 0. Example of the mu form: mu_{6,5} & mu_0 = #55555555.",
+     "at": "pf1a:p80",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.56 (exercise 52), p.80 (answer 52, glyphs read in a 300 dpi render); every listed sequence was executed through (71) and produces its stated permutation (research/inventory/benes-operative-readback/tools/benes.py); the theta_5 glyph reads theta_4 (theta^_4 would violate theta_5 within mu_{6,5})"
+    },
+    {
+     "kind": "example",
+     "text": "XOR and rotation (answer 51): for j pi = j xor c with c = (c_{d-1} ... c_0)_2, necessarily theta_{d-1} = c_{d-1} mu_{d,d-1}, and theta_k = c_k mu_{d,k} xor theta^_k with theta^_k any submask of mu_{d,k}; taking all theta^_k = 0 omits the second half of (71). Reversal is c = 2^d - 1. For the cyclic right shift j pi = (j + c) mod 2^d the mask sets Theta(d,c) satisfy the zipper recursion of permutation-network, with (theta_0, theta^_0, c', c'') = (mu_{d,0}, 0, ceil(c/2), floor(c/2)) or (0, mu_{d,0}, floor(c/2), ceil(c/2)) when c is odd (one cycle) and theta_0 = theta^_0 any submask of mu_{d,0}, c' = c'' = c/2 when c is even (2^(d-1) double bonds); lg |Theta(d,c)| = 2^(d-1)(d-1) - sum_{k=1}^{d-1} (2^(d-k) - 1)(2^(k-1) - |2^(k-1) - c mod 2^k|). Here too theta^_k = 0 suffices.",
+     "at": "pf1a:p80",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.56 (exercise 51), p.80 (answer 51); part (a) with theta^ = 0 executed for c = 0, 1, 37, 63 by research/inventory/benes-operative-readback/tools/benes.py"
+    },
+    {
+     "kind": "method",
+     "text": "Fewer swaps for permutations of index digits (answer 53): if j pi permutes the d binary digits of j by a digit permutation with t cycles, write it as d - t transpositions (u v), u < v; each is one (2^v - 2^u)-swap with mask mu_{d,v} & ~mu_{d,u}. So the 8x8 transpose (transpositions (0,3), (1,4), (2,5)) is the 7-, 14- and 28-swap of p.15, in any order, and a 2^d-bit perfect shuffle takes d - 1 swaps; Steele's alternative does a 2^k-swap with mask mu_{d,k+1} & ~mu_{d,k} for d-1 > k >= 0 (executed in decreasing k).",
+     "at": "pf1a:p80",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.56 (exercise 53), p.80 (answer 53), p.15; the 8x8 case and Steele's shuffle for d = 2..6 executed by research/inventory/benes-operative-readback/tools/benes.py"
+    },
+    {
      "kind": "limitation",
      "text": "Special cases beat it: transposing an 8x8 bit matrix needs nine swaps by (71) (exercise 52) but three (distances 7, 14, 28) suffice (p.15); a perfect shuffle needs d-1 swaps (exercise 53). Exercise 61 [46] (no answer printed) asks whether deciding realizability with at least one zero mask in this recursive method is NP-hard.",
      "at": "pf1a:p15",
@@ -68605,8 +68633,8 @@
     {
      "rel": "requires",
      "to": "magic-masks",
-     "standing": "provisional",
-     "evidence": "judgement: masks have the same distance structure; text uses general masks"
+     "standing": "observed",
+     "evidence": "pf1a p.56 exercise 51 (theta_k, theta^_k contained in mu_{d,k}) and p.80 answers 51-53 (masks written in mu form) (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ],
    "facets": [
@@ -71278,6 +71306,20 @@
      "at": "pf1a:p12",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc1a.ps.gz p.12, p.13"
+    },
+    {
+     "kind": "theorem",
+     "text": "A delta-swap with a fixed mask is an involution (applying it twice restores x), so a sequence of delta-swaps is undone by the same swaps in reverse order; this is how answer 62 inverts a permutation stored as P(2^d) settings, and how the d-1 shuffle swaps are undone on p.16.",
+     "at": "pf1a:p16",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.16 (reverse order undoes the perfect shuffle), p.82 (answer 62: inverse by proceeding right to left)"
+    },
+    {
+     "kind": "assumption",
+     "text": "Mask validity: the pairs (j, j + delta) for 1-bits j of theta must be disjoint and inside the register, i.e. theta & (theta << delta) = 0 and theta < 2^(n - delta) for n bits; for the 2^k-swaps of (71) this holds whenever theta is a submask of mu_{d,k}.",
+     "at": "pf1a:p13",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.13 ('non-overlapping pairs'), p.56 (exercise 51 statement); the formal condition is our restatement"
     },
     {
      "kind": "example",
@@ -77494,6 +77536,20 @@
      "evidence": "sources/registry.tsv:fasc1a.ps.gz p.14, p.13"
     },
     {
+     "kind": "assumption",
+     "text": "Direction convention: a permutation pi is specified by the contents wanted on the output lines, output line j receiving input element j pi; in register form x' = (x_{(N-1)pi} ... x_{1 pi} x_{0 pi})_2, so new bit j is old bit j pi. The example 'route (0,...,7) to (3,2,4,1,6,0,5,7)' means output line 0 gets 3, line 1 gets 2, ..., line 7 gets 7.",
+     "at": "pf1a:p14",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.13 (statement before (71)), p.14 (72) and the constraints {A,B} = {3,2}, ..., {G,H} = {5,7}"
+    },
+    {
+     "kind": "construction",
+     "text": "Wiring for N = 2^d lines numbered 0..N-1 (line j = bit position j): each first-column crossbar joins lines 2i and 2i+1; the lines left on even positions (a, c, e, g in (72)) form one inner P(N/2) and the odd ones (b, d, f, h) the other, and the last column again joins 2i and 2i+1, so {a,c,e,g} = {A,C,E,G} and {b,d,f,h} = {B,D,F,H}. Unrolled, each inner network works on one parity class with every distance doubled, so the 2d-1 columns are 2^0-, 2^1-, ..., 2^(d-1)-, ..., 2^1-, 2^0-swaps; a crossbar between lines j and j + 2^k has bit k of j equal to 0, hence column masks theta_k, theta^_k are submasks of the magic mask mu_{d,k}. Exercise 58 states that the first d columns, stretched into horizontal lines, perform a 1-swap, 2-swap, ..., 2^(d-1)-swap.",
+     "at": "pf1a:p14",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.14 ((72) and the parity constraints), p.56 (exercise 51 statement: theta_k, theta^_k contained in mu_{d,k} 'so that (71) corresponds to Fig. 12'; exercise 58 statement)"
+    },
+    {
      "kind": "method",
      "text": "Routing (pp.14-15): build the multigraph whose vertices are input pairs {ab, cd, ...} and output pairs {AB, CD, ...}, with an edge when an input pair and an output pair share an element; every vertex has degree 2 and edges alternate lower/upper case, so it is a union of disjoint even cycles (double bonds allowed). Choosing one crossbar setting on a cycle forces the rest; k cycles give 2^k settings of the outer columns; recurse into the inner P(n). Worked example: route (0..7) to (3,2,4,1,6,0,5,7), forced chains (73)-(74), cycles (75).",
      "at": "pf1a:p14",
@@ -77502,10 +77558,66 @@
     },
     {
      "kind": "method",
+     "text": "Operative routing procedure (editorial reconstruction of pp.14-15 with answer 51(b); not printed as numbered steps). Input: N = 2^d and the output list p (output line j receives element p_j). If N = 2 the single crossbar exchanges iff p_0 = 1 (mask c with Theta(1,c) = {c}). Otherwise give every element a side s(x) in {even, odd} subject to s(x) != s(x xor 1) (the two members of an input pair go to different inner networks) and s(p_2i) != s(p_2i+1) (the two members of an output pair come from different inner networks); following these two constraints alternately from any unassigned element walks one cycle of the graph (75), the first choice on each cycle is free and the rest forced. Then first-column crossbar i exchanges iff element 2i goes odd; last-column crossbar i exchanges iff p_2i comes from the odd network. The even (odd) inner network has input i = the even-side (odd-side) member of input pair i, and must deliver at its output i the even-side (odd-side) member of output pair {p_2i, p_2i+1}; numbering every element by x >> 1 gives the two half-size output lists. Route both recursively and combine masks as in the zipper formula below. Masks are in execution order theta_0..theta_{d-1}, theta^_{d-2}..theta^_0 of (71), a 1 at the lower line of each exchanging crossbar.",
+     "at": "pf1a:p14",
+     "standing": "provisional",
+     "evidence": "editorial reconstruction from sources/registry.tsv:fasc1a.ps.gz p.14-15 and p.80 (answer 51(b)); executed by research/inventory/benes-operative-readback/tools/benes.py, which reproduces (73), (74), (75) and realises all 8! permutations for d = 3 and random permutations for d <= 6 through (69)/(71); no second reader"
+    },
+    {
+     "kind": "formula",
+     "text": "Mask recursion (answer 51(b)): the masks of P(2^d) are theta_k = theta'_{k-1} zip theta''_{k-1} and theta^_k = theta^'_{k-1} zip theta^''_{k-1} for 1 <= k, where (theta'...), (theta''...) are mask sequences of the two inner P(2^(d-1)) and theta_0, theta^_0 are the outer columns; base Theta(1,c) = {c}. With the zipper x zip y = (... x1 y1 x0 y0)_2 of (76), the primed (first) sequence lands on the odd lines.",
+     "at": "pf1a:p80",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.80 (answer 51(b)), p.16 (76); the odd-line placement of the primed sequence follows from (76) and was checked by research/inventory/benes-operative-readback/tools/benes.py"
+    },
+    {
+     "kind": "example",
+     "text": "Worked example (72)-(75): routing (0..7) to (3,2,4,1,6,0,5,7), choosing h = 7 (do not disturb line 7) forces H=7, G=5, e=5, f=4, D=4, C=1, a=1, b=0, F=0, E=6, g=6 (73); h = 6 gives the complementary chain (74); either completes with d = 3 (B=3, A=2, c=2) or d = 2 (B=2, A=3, c=3). The graph has two cycles, ab-EF-gh-GH-ef-CD-ab (from (73)/(74)) and the double bond cd = AB, so 2^2 outer settings.",
+     "at": "pf1a:p14",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.14 (73)-(74), p.15 (75)"
+    },
+    {
+     "kind": "example",
+     "text": "Complete settings for that example (derived, not printed): with (73) and d = 3, the outer columns are theta_0 = #11 (crossbars at lines 0-1 and 4-5 exchange) and theta^_0 = #05 (lines 0-1 and 2-3); the inner networks must realise even-side list (1,0,3,2) and odd-side list (1,2,0,3) in their own numbering, which with the same rule (keep each cycle's largest element in place) give theta_1 = 0, theta_2 = #02, theta^_1 = #13; the five delta-swaps at distances 1, 2, 4, 2, 1 with masks #11, #00, #02, #13, #05 turn x = (x7 ... x0)_2 into (x7 x5 x0 x6 x1 x4 x2 x3)_2, i.e. the required permutation.",
+     "at": "pf1a:p14",
+     "standing": "provisional",
+     "evidence": "derived by research/inventory/benes-operative-readback/tools/benes.py from the procedure above; outer columns agree with (73) and the d = 3 completion on p.14; inner settings are one of the 2^k choices at each level"
+    },
+    {
+     "kind": "theorem",
+     "text": "Choices and their number: each cycle of the input-pair/output-pair graph admits exactly two settings of the crossbars it touches, complementary to each other, so k cycles give 2^k settings of the first and last columns (p.15). For a uniformly random permutation of 2n elements, the number k of cycles has generating function G(z) = prod_{j=1..n} (2n - 2j + z)/(2n - 2j + 1); E k = H_{2n} - H_n/2 = (1/2) ln n + ln 2 + gamma/2 + O(1/n), and the mean number of outer settings E 2^k = G(2) = (2^n n!)^2/(2n)! = sqrt(pi n) + O(n^{-1/2}) (answer 60).",
+     "at": "pf1a:p82",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.15 (75) and text, p.57 (exercise 60), p.82 (answer 60); the distribution was also checked exhaustively for 2n = 4 and 8 by research/inventory/benes-operative-readback/tools/benes.py"
+    },
+    {
+     "kind": "method",
      "text": "For N = 2^d lines: 2d-1 columns, the source of the 2d-1 delta-swaps of (71); settings storable in about N lg N - N/2 bits (answer 62).",
      "at": "pf1a:p13",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc1a.ps.gz p.13"
+    },
+    {
+     "kind": "cost",
+     "text": "P(2^d) has (2d-1)2^(d-1) crossbars (exercise 57). Since the two choices on each cycle are complementary (for d > 1), one can always take the setting with at least half its crossbars inactive, so every permutation is realisable with at most d 2^(d-1) active crossbars, the middle column being the exception to the halving (answer 57). Storing all settings takes (2d-1)2^(d-1) = Nd - N/2 bits, and the inverse permutation is obtained by running the columns right to left; any representation of an arbitrary permutation needs at least lg N! > Nd - N/ln 2 bits, so this is nearly optimal in space (answer 62, after Heckel and Schroeppel 1980).",
+     "at": "pf1a:p82",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.56 (exercise 57), p.81 (answer 57), p.82 (answer 62)"
+    },
+    {
+     "kind": "limitation",
+     "text": "Fixed lines: when input and output agree on the bottom lines, the free choices can be made so that no crossbar touching those lines is active, which is why the 64-bit (71) also serves a 60-bit register without needing the four extra bits (p.15). Operationally, starting each cycle at its largest element and leaving that element on its own line achieves this for fixed top bit positions.",
+     "at": "pf1a:p15",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.15; the operational rule is an editorial reading of the choice h = 7 in (73), checked on 200 random 60-bit cases by research/inventory/benes-operative-readback/tools/benes.py"
+    },
+    {
+     "kind": "construction",
+     "text": "Omega router (exercise 58): the first d columns of P(2^d) alone (N d/2 crossbars) form a banyan network, with exactly one path from each input i to each output j; after k swapping steps that path is on line l(i,j,k) = ((i >> k) << k) + (j mod 2^k). It realises exactly 2^(N d/2) permutations (lg of that is about half of lg N!), namely those phi with lambda(i phi xor j phi) >= rho(i xor j) for all i != j; D. Lawrie (IEEE Trans. C-24, 1975) proved the corresponding condition necessary and sufficient for arbitrary, possibly partial, mappings with 2x2 mapping modules. These are the permutations (71) handles with all theta^_k = 0.",
+     "at": "pf1a:p56",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.56-57 (exercise 58), p.81-82 (answer 58), p.80 (answer 51: 'many other useful permutations ... handled by (71) with theta^_k = 0')"
     }
    ],
    "relations": [
@@ -77514,6 +77626,18 @@
      "to": "bit-permutation-by-delta-swaps",
      "standing": "observed",
      "evidence": "pf1a p.13-15 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "magic-masks",
+     "standing": "observed",
+     "evidence": "pf1a p.56 exercise 51: column masks are submasks of mu_{d,k} (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "perfect-shuffle",
+     "standing": "observed",
+     "evidence": "pf1a p.80 answer 51(b): inner mask sequences combine by the zipper of (76) (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ],
    "facets": [

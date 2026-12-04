@@ -22,11 +22,18 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 13 (draft pagination); observed): Swap every pair of bits that are delta places apart and flagged by a mask theta (1 in the lower position of each pair; pairs must not overlap): y = (x ^ (x \>\> delta)) & theta; x = x ^ y ^ (y \<\< delta) (pf1a p.13, eq. (69)). Invariant: y holds x_{j+delta} ^ x_j at each flagged j, and XORing it into both positions exchanges them. Cost: 2 shifts and 4 Boolean operations, one mask.
   Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.13
+- **assumption** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 13 (draft pagination); observed): Mask validity: the pairs (j, j + delta) for 1-bits j of theta must be disjoint and inside the register, i.e. theta & (theta \<\< delta) = 0 and theta \< 2^(n - delta) for n bits; for the 2^k-swaps of (71) this holds whenever theta is a submask of mu_{d,k}.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.13 ('non-overlapping pairs'), p.56 (exercise 51 statement); the formal condition is our restatement
 
 ### How it works
 
 - **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 12 (draft pagination); observed): Single swap x_i \<-\> x_j, delta = i - j: with an extra mask m = ~(2^i | 2^j) it takes 2 shifts and 5 Boolean ops and has circuit depth 4 (eq. (67)); the XOR form with theta = 2^j saves one operation and one constant but has depth 5 (eq. (68)). General lesson stated in the text: replace 'change x to f(x)' by 'change x to x ^ g(x)' when the difference g is easy.
   Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.12, p.13
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 16 (draft pagination); observed): A delta-swap with a fixed mask is an involution (applying it twice restores x), so a sequence of delta-swaps is undone by the same swaps in reverse order; this is how answer 62 inverts a permutation stored as P(2^d) settings, and how the d-1 shuffle swaps are undone on p.16.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.16 (reverse order undoes the perfect shuffle), p.82 (answer 62: inverse by proceeding right to left)
 
 ### Examples
 

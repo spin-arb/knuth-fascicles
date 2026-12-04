@@ -102,7 +102,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 
 ## Declared coverage
 
-- **Inventoried**: 100% of sections (1 of 1: 7.1.3 with 22 run-in subsections, 4 algorithms in the text and 7 in answers, Program R, 10 lemmas/theorems/corollaries, Figs. 11-19, Tables 1-2, 217 exercises in a sidecar; 65 concept records with locators, relations and provisional MSC2020/ACM CCS/OEIS facets)
+- **Inventoried**: 100% of sections (1 of 1: 7.1.3 with 22 run-in subsections, 4 algorithms in the text and 7 in answers, Program R, 10 lemmas/theorems/corollaries, Figs. 11-19, Tables 1-2, 217 exercises in a sidecar; 65 concept records with locators, relations and provisional MSC2020/ACM CCS/OEIS facets); operative readback of the Benes records (permutation-network, bit-permutation-by-delta-swaps, delta-swap): routing procedure, mask recursion and printed mask tables recovered from answers 51-62 and executed (fascicle-inventory--benes-operative-readback)
 - **Errata resolved**: unknown (errata are keyed to the printed v4f1; err4f1 not yet aligned with this draft)
 - **State**: provisional record set (fascicle-inventory--pf1a-bitwise)
 
