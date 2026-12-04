@@ -11,4 +11,4 @@ question = "Record the concepts that err4f2's resolved rows most often affect bu
 draws_on = ["errata-resolution--err4f2"]
 checkpoint = "claude/err4f2-resolution"
 base = "d49fb92c7250f70d84fa4f9fa97570edc608059a"
-released = false
+released = true
