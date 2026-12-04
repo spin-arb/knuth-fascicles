@@ -1,0 +1,2037 @@
+{
+ "@context": {
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "kf": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/data/vocab#"
+ },
+ "@graph": [
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/",
+   "@type": "skos:ConceptScheme",
+   "skos:prefLabel": "knuth-fascicles concepts"
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-1c-dollar/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-1c-dollar",
+   "skos:prefLabel": "Algorithm 7.2.2.1C$ (min-cost covers)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Named on Knuth's programs page as min-cost covers; his implementation is DLX5. Section and page in Volume 4B unknown from the free sources.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4b/"
+   ],
+   "kf:definedInRecord": [
+    "v4b:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry DLX5 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/dancing-links/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry DLX5 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-1c/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry DLX5 (sources/registry.tsv:programs.html): extension to min-cost covers"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-1c/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-1c",
+   "skos:prefLabel": "Algorithm 7.2.2.1C (color-controlled covers)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Named on Knuth's programs page as color-controlled covers; his implementation is DLX2. Section and page in Volume 4B unknown from the free sources.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4b/"
+   ],
+   "kf:definedInRecord": [
+    "v4b:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry DLX2 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/dancing-links/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry DLX2 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-1x/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry DLX2 (sources/registry.tsv:programs.html): extension to color-controlled covers"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-1m/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-1m",
+   "skos:prefLabel": "Algorithm 7.2.2.1M (general column sums)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Named on Knuth's programs page as general column sums; his implementation is DLX3. Section and page in Volume 4B unknown from the free sources.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4b/"
+   ],
+   "kf:definedInRecord": [
+    "v4b:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry DLX3 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/dancing-links/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry DLX3 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-1c/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry DLX3 (sources/registry.tsv:programs.html): extension to general column sums"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-1x/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-1x",
+   "skos:prefLabel": "Algorithm 7.2.2.1X (exact cover via dancing links)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Named on Knuth's programs page as exact cover via dancing links; his implementation is DLX1. Section and page in Volume 4B unknown from the free sources.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4b/"
+   ],
+   "kf:definedInRecord": [
+    "v4b:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry DLX1 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/dancing-links/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry DLX1 (sources/registry.tsv:programs.html)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-1z/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-1z",
+   "skos:prefLabel": "Algorithm 7.2.2.1Z (dancing with ZDDs)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Named on Knuth's programs page as dancing with ZDDs; his implementation is DLX6. Section and page in Volume 4B unknown from the free sources.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4b/"
+   ],
+   "kf:definedInRecord": [
+    "v4b:7.2.2.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry DLX6 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/dancing-links/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry DLX6 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-1x/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "programs.html entry DLX6 (sources/registry.tsv:programs.html): 'dancing with ZDDs'"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/zero-suppressed-decision-diagram/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry DLX6 (sources/registry.tsv:programs.html)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-2a/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-2a",
+   "skos:prefLabel": "Algorithm 7.2.2.2A (very basic SAT solver)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Named on Knuth's programs page as 'very basic SAT solver'; his implementation is SAT0.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4b/"
+   ],
+   "kf:definedInRecord": [
+    "v4b:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/satisfiability-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry SAT0 (sources/registry.tsv:programs.html)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-2b/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-2b",
+   "skos:prefLabel": "Algorithm 7.2.2.2B (teeny tiny SAT solver)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Named on Knuth's programs page as 'teeny tiny SAT solver'; his implementation is SAT0W.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4b/"
+   ],
+   "kf:definedInRecord": [
+    "v4b:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/satisfiability-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry SAT0W (sources/registry.tsv:programs.html)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-2c/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-2c",
+   "skos:prefLabel": "Algorithm 7.2.2.2C (conflict-driven clause learning SAT solver)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Named on Knuth's programs page as 'conflict-driven clause learning SAT solver'; his implementation is SAT13.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4b/"
+   ],
+   "kf:definedInRecord": [
+    "v4b:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Conflict-driven_clause_learning",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/satisfiability-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry SAT13 (sources/registry.tsv:programs.html)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-2d/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-2d",
+   "skos:prefLabel": "Algorithm 7.2.2.2D (Davis-Putnam SAT solver)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Named on Knuth's programs page as 'Davis-Putnam SAT solver'; his implementation is SAT10.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4b/"
+   ],
+   "kf:definedInRecord": [
+    "v4b:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:DPLL_algorithm",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/satisfiability-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry SAT10 (sources/registry.tsv:programs.html)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-2l/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-2l",
+   "skos:prefLabel": "Algorithm 7.2.2.2L (lookahead 3SAT solver)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Named on Knuth's programs page as 'lookahead 3SAT solver'; his implementation is SAT11.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4b/"
+   ],
+   "kf:definedInRecord": [
+    "v4b:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/satisfiability-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry SAT11 (sources/registry.tsv:programs.html)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-2s/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-2s",
+   "skos:prefLabel": "Algorithm 7.2.2.2S (survey propagation SAT solver)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Named on Knuth's programs page as 'survey propagation SAT solver'; his implementation is SAT9.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4b/"
+   ],
+   "kf:definedInRecord": [
+    "v4b:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/satisfiability-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry SAT9 (sources/registry.tsv:programs.html)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-2w/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-2w",
+   "skos:prefLabel": "Algorithm 7.2.2.2W (WalkSAT)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Named on Knuth's programs page as 'WalkSAT'; his implementation is SAT8.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4b/"
+   ],
+   "kf:definedInRecord": [
+    "v4b:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:WalkSAT",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/satisfiability-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry SAT8 (sources/registry.tsv:programs.html)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-4b/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-4b",
+   "skos:prefLabel": "Algorithm 7.2.2.4B (All directed or bidirected Hamiltonian cycles)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Extends exhaustive Hamiltonian-cycle search to digraphs and bidirected graphs.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/pf8a/"
+   ],
+   "kf:definedInRecord": [
+    "pf8a:7.2.2.4:alg-B"
+   ],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/hamiltonian-cycle-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4 p.34 (sources/registry.tsv:fasc8a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/sparse-set/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry SSBIDIHAM (sources/registry.tsv:programs.html); programs.html entry SSDIHAM (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-4h/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf8a:7.2.2.4 p.34 (sources/registry.tsv:fasc8a.ps.gz) step names B1-B16 parallel H1-H16 (our reading of the structure)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/bidirected-graph/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4 p.30 (sources/registry.tsv:fasc8a.ps.gz) subsection 'Directed and bidirected graphs'"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-4c/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-4c",
+   "skos:prefLabel": "Algorithm 7.2.2.4C (CEGAR cuts)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Finds Hamiltonian cycles with a SAT solver: solve a relaxation, find the short cycles in the answer, add clauses that cut them, repeat.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/pf8a/"
+   ],
+   "kf:definedInRecord": [
+    "pf8a:7.2.2.4:alg-C"
+   ],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/cegar/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4 p.40 (sources/registry.tsv:fasc8a.ps.gz) algorithm title"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-2c/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4 p.47 (sources/registry.tsv:fasc8a.ps.gz) implemented as an extension of Algorithm 7.2.2.2C"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/hamiltonian-cycle-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4 p.40 (sources/registry.tsv:fasc8a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/cycle-cover/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf8a:7.2.2.4 p.38 (sources/registry.tsv:fasc8a.ps.gz) Fig. 127 shows cycle covers in the SAT-encodings subsection"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-4e-plus/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-4e-plus",
+   "skos:prefLabel": "Algorithm 7.2.2.4E+ (Hamiltonian paths)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "The variant of Algorithm E that counts Hamiltonian paths (open tours) instead of cycles.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/pf8a/"
+   ],
+   "kf:definedInRecord": [
+    "pf8a:7.2.2.4:alg-E+"
+   ],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-4e/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry DYNAHAMP (sources/registry.tsv:programs.html); pf8a:7.2.2.4 p.iv (sources/registry.tsv:fasc8a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-4e/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-4e",
+   "skos:prefLabel": "Algorithm 7.2.2.4E (Enumerate Hamiltonian cycles)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Counts Hamiltonian cycles by dynamic programming over frontier states ('m-classes') stored in a trie, rather than visiting each cycle.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/pf8a/"
+   ],
+   "kf:definedInRecord": [
+    "pf8a:7.2.2.4:alg-E"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A15",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/hamiltonian-cycle-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4 p.26 (sources/registry.tsv:fasc8a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/transfer-matrix-method/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4 p.45 (sources/registry.tsv:fasc8a.ps.gz) History: the approach 'often called the transfer-matrix' method"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/knights-tour/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4:ex-210 p.61 (generating functions of closed m x n knight's tours via Algorithm E)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-4f/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-4f",
+   "skos:prefLabel": "Algorithm 7.2.2.4F (Long paths by flipping)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Grows long simple paths by reversing ('flipping') subpaths, a method the text traces to Euler.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/pf8a/"
+   ],
+   "kf:definedInRecord": [
+    "pf8a:7.2.2.4:alg-F"
+   ],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/hamiltonian-cycle-problem/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf8a:7.2.2.4 p.10 (sources/registry.tsv:fasc8a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/person:leonhard-euler/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4 p.9 (sources/registry.tsv:fasc8a.ps.gz) subsection 'Path flipping'; programs.html entry HAM-EULER (sources/registry.tsv:programs.html)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-4h/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-4h",
+   "skos:prefLabel": "Algorithm 7.2.2.4H (All Hamiltonian cycles)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Exhaustive search that visits every Hamiltonian cycle of a graph, maintaining forced edges with reversible sparse-set structures.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/pf8a/"
+   ],
+   "kf:definedInRecord": [
+    "pf8a:7.2.2.4:alg-H"
+   ],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/hamiltonian-cycle-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4 p.14 (sources/registry.tsv:fasc8a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/sparse-set/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry SSHAM (sources/registry.tsv:programs.html); pf8a:7.2.2.4 p.iv (sources/registry.tsv:fasc8a.ps.gz) preface pairs H with SSHAM"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/backtracking/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4 p.11 (sources/registry.tsv:fasc8a.ps.gz) subsection 'Searching exhaustively'"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-4w/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-4w",
+   "skos:prefLabel": "Algorithm 7.2.2.4W (Warnsdorf's rule)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "A greedy heuristic that extends a path by moving to a neighbour of least remaining degree, optionally toward target vertices.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/pf8a/"
+   ],
+   "kf:definedInRecord": [
+    "pf8a:7.2.2.4:alg-W"
+   ],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/knights-tour/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4 p.6 (sources/registry.tsv:fasc8a.ps.gz) subsection 'A greedy heuristic'"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/hamiltonian-cycle-problem/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf8a:7.2.2.4 p.7 (sources/registry.tsv:fasc8a.ps.gz) heuristic: may fail to find a path"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/backtracking/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry BACK-WARNSDORF (sources/registry.tsv:programs.html) and pf8a:7.2.2.4 p.iv (sources/registry.tsv:fasc8a.ps.gz) preface pairs W with BACK-WARNSDORF"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2-8p/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-8p",
+   "skos:prefLabel": "Algorithm 7.2.2.8P (Perfect digital invariants)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Search over digit multisets for perfect digital invariants (Knuth's related program BACK-PDI is on his programs page).",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/pf9b/"
+   ],
+   "kf:definedInRecord": [
+    "pf9b:7.2.2.8:alg-P"
+   ],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/perfect-digital-invariant/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf9b:7.2.2.8 p.13 (sources/registry.tsv:fasc9b.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/backtracking/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf9b p.12 margin index hints: backtrack algorithm"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/algorithm-7-2-2b/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2b",
+   "skos:prefLabel": "Algorithm 7.2.2B",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "The generic backtrack algorithm of Section 7.2.2, cited by both pre-fascicles.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4b/"
+   ],
+   "kf:definedInRecord": [
+    "v4b:7.2.2"
+   ],
+   "kf:occursInRecord": [
+    "pf8a:7.2.2.4",
+    "pf9b:7.2.2.8"
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/backtracking/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4 p.37 (sources/registry.tsv:fasc8a.ps.gz) cites Algorithm 7.2.2B"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/backtracking/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "backtracking",
+   "skos:prefLabel": "Backtrack programming",
+   "kf:type": "technique",
+   "skos:scopeNote": "Depth-first search of partial solutions with undoing; Section 7.2.2 and the framework of 7.2.2.1-7.2.2.9.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4b/",
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4f5/"
+   ],
+   "kf:definedInRecord": [
+    "v4b:7.2.2",
+    "v4f5:7.2.2"
+   ],
+   "kf:occursInRecord": [
+    "pf8a:7.2.2.4",
+    "pf9b:7.2.2.8"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68T20",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Backtracking",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/bidirected-graph/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "bidirected-graph",
+   "skos:prefLabel": "Bidirected graph",
+   "kf:type": "mathematical-object",
+   "skos:scopeNote": "A graph whose edge ends each carry an orientation; 7.2.2.4 defines Hamiltonian cycles for them and studies their reachability.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf8a:7.2.2.4",
+    "pf8a:7.2.2.4:ex-275",
+    "pf8a:7.2.2.4:ex-281"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Bidirected_graph",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/directed-graph/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf8a:7.2.2.4 p.30 (sources/registry.tsv:fasc8a.ps.gz) our reading: digraphs are the special case used by SSDIHAM"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/binary-decision-diagram/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "binary-decision-diagram",
+   "skos:prefLabel": "Binary decision diagram (BDD)",
+   "kf:type": "data-structure",
+   "skos:scopeNote": "Reduced ordered DAG representing a Boolean function; Section 7.1.4, where Knuth practised with his BDD14 package.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4a/",
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4f1/"
+   ],
+   "kf:definedInRecord": [
+    "v4a:7.1.4",
+    "v4f1:7.1.4"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Binary_decision_diagram",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/bombe/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "bombe",
+   "skos:prefLabel": "Bombe",
+   "kf:type": "machine",
+   "skos:scopeNote": "The electromechanical device used to search Enigma settings, discussed in the subsection 'The Bombes'.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf9b:7.2.2.8"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Bombe",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/enigma-machine/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf9b:7.2.2.8 p.6 (sources/registry.tsv:fasc9b.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/person:alan-turing/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf9b p.6 margin index hints: Bombe; involution; Turing; Welchman"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/cegar/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "cegar",
+   "skos:prefLabel": "Counterexample-guided abstraction refinement (CEGAR)",
+   "kf:type": "technique",
+   "skos:scopeNote": "Solve a relaxed problem, inspect the solution for violations, add constraints that exclude them, and repeat.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf8a:7.2.2.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Counterexample-guided_abstraction_refinement",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/hamiltonian-cycle-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4 p.40 (sources/registry.tsv:fasc8a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/color-coding/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "color-coding",
+   "skos:prefLabel": "Color coding",
+   "kf:type": "technique",
+   "skos:scopeNote": "A starred subsection heading of 7.2.2.4 whose body is not yet written in this printing (p.42 holds only a placeholder); what it will cover is unknown from this source.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf8a:7.2.2.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Color-coding",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/hamiltonian-cycle-problem/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf8a:7.2.2.4 p.42 (sources/registry.tsv:fasc8a.ps.gz) placement as a subsection of 7.2.2.4 only; body is a placeholder"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/cycle-cover/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "cycle-cover",
+   "skos:prefLabel": "Cycle cover",
+   "kf:type": "mathematical-object",
+   "skos:scopeNote": "A set of disjoint cycles covering every vertex; a Hamiltonian cycle is a cycle cover with one cycle.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf8a:7.2.2.4"
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/hamiltonian-cycle-problem/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf8a:7.2.2.4 p.38 (sources/registry.tsv:fasc8a.ps.gz) Fig. 127"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/dancing-cells/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "dancing-cells",
+   "skos:prefLabel": "Dancing cells",
+   "kf:type": "technique",
+   "skos:scopeNote": "Knuth's sparse-set replacement for dancing links in exact-cover solvers.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/sparse-set/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry SSXCC0 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/dancing-links/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "programs.html entry SSXCC0 (sources/registry.tsv:programs.html) ('instead of dancing links'); relation type is our judgement"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/dancing-links/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "dancing-links",
+   "skos:prefLabel": "Dancing links",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "DLX"
+   ],
+   "skos:scopeNote": "Reversible deletion from doubly linked lists, letting a backtrack search undo its choices cheaply; the mechanism of Algorithm 7.2.2.1X.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4b/",
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4f5/"
+   ],
+   "kf:definedInRecord": [
+    "v4b:7.2.2.1",
+    "v4f5:7.2.2.1"
+   ],
+   "kf:occursInRecord": [
+    "pf9b:7.2.2.8"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Dancing_Links",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry DLX1 (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/discrete-dissection/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf9b p.20 margin index hints: dancing links"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/de-bruijn-cycle/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "de-bruijn-cycle",
+   "skos:prefLabel": "de Bruijn cycle",
+   "kf:type": "mathematical-object",
+   "skos:scopeNote": "A cyclic sequence containing every m-ary n-tuple exactly once; generated by the recursive coroutines Algorithms 7.2.1.1R and 7.2.1.1D (programs page, CO-DEBRUIJN; ranking in exercises 7.2.1.1-97 to 99).",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4a/",
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4f2/"
+   ],
+   "kf:definedInRecord": [
+    "v4a:7.2.1.1",
+    "v4f2:7.2.1.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:De_Bruijn_sequence",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/delta-tree/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "delta-tree",
+   "skos:prefLabel": "Delta tree",
+   "kf:type": "data-structure",
+   "skos:scopeNote": "Knuth's tree of rotor-offset sequences used to enumerate feasible Enigma settings.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/pf9b/7.2.2.8/"
+   ],
+   "kf:definedInRecord": [
+    "pf9b:7.2.2.8"
+   ],
+   "kf:occursInRecord": [
+    "pf9b:7.2.2.8:ex-14",
+    "pf9b:7.2.2.8:ex-15"
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/enigma-machine/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf9b:7.2.2.8 p.5 (sources/registry.tsv:fasc9b.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/discrete-dissection/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "discrete-dissection",
+   "skos:prefLabel": "Discrete dissections",
+   "kf:type": "problem",
+   "skos:scopeNote": "Cut one pixel shape into a few pieces that reassemble into another, e.g. a square into two smaller squares.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/pf9b/7.2.2.8/"
+   ],
+   "kf:definedInRecord": [
+    "pf9b:7.2.2.8"
+   ],
+   "kf:occursInRecord": [
+    "pf9b:7.2.2.8:ex-89",
+    "pf9b:7.2.2.8:ex-95",
+    "pf9b:7.2.2.8:ex-96"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "52C20",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/rookwise-connectivity/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf9b:7.2.2.8 p.21 (sources/registry.tsv:fasc9b.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "exemplifies",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/backtracking/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry BACK-DISSECT (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/bipartite-matching/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf9b p.19 margin index hints: bipartite matching"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/enigma-machine/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "enigma-machine",
+   "skos:prefLabel": "Enigma machine",
+   "kf:type": "machine",
+   "skos:scopeNote": "The rotor cipher machine; 7.2.2.8 models its rotors, reflector and plugboard as permutations and breaks a toy message.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/pf9b/7.2.2.8/"
+   ],
+   "kf:definedInRecord": [
+    "pf9b:7.2.2.8"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "94A60",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Enigma_machine",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/fullswap/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf9b:7.2.2.8 p.1 (sources/registry.tsv:fasc9b.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "reduces-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf9b p.9 margin index hints: exact cover problem; XC problem; SAT solver"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "reduces-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/satisfiability-problem/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf9b p.9 margin index hints: SAT solver"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/union-find/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf9b p.7 margin index hints: equivalence algorithm; union-find algorithm"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/exact-cover-problem/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "exact-cover-problem",
+   "skos:prefLabel": "Exact cover problem (XC)",
+   "kf:type": "problem",
+   "skos:altLabel": [
+    "XC"
+   ],
+   "skos:scopeNote": "Choose options so that every primary item is covered exactly once; with colours and multiplicities in Knuth's extensions.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4b/"
+   ],
+   "kf:definedInRecord": [
+    "v4b:7.2.2.1"
+   ],
+   "kf:occursInRecord": [
+    "pf9b:7.2.2.8"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Exact_cover",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "reduces-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/satisfiability-problem/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf9b p.9 margin index hints: exact cover problem; XC problem; SAT solver"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/fullswap/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "fullswap",
+   "skos:prefLabel": "Fullswap",
+   "kf:type": "mathematical-object",
+   "skos:scopeNote": "Knuth's term for a fixed-point-free involution (a permutation made only of 2-cycles), as in Enigma's reflector.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/pf9b/7.2.2.8/"
+   ],
+   "kf:definedInRecord": [
+    "pf9b:7.2.2.8"
+   ],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/involution/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf9b p.1 margin index hints: fullswap; 2-cycles; derangement; involution; perfect matchings"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/hamiltonian-cycle-problem/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "hamiltonian-cycle-problem",
+   "skos:prefLabel": "Hamiltonian path and cycle problems",
+   "kf:type": "problem",
+   "skos:altLabel": [
+    "Hamiltonian circuit",
+    "spanning cycle",
+    "HC",
+    "HP"
+   ],
+   "skos:scopeNote": "Find, list or count paths or cycles that visit every vertex of a graph exactly once; the subject of Section 7.2.2.4.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/pf8a/7.2.2.4/"
+   ],
+   "kf:definedInRecord": [
+    "pf8a:7.2.2.4"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C45",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C85",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Hamiltonian_path_problem",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "reduces-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/satisfiability-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4 p.37 (sources/registry.tsv:fasc8a.ps.gz) subsection 'SAT encodings'"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/knights-tour/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "knights-tour",
+   "skos:prefLabel": "Knight's tour",
+   "kf:type": "puzzle",
+   "skos:scopeNote": "A Hamiltonian path or cycle in the graph of knight moves on a board; 7.2.2.4 treats its history, heuristics and censuses.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/pf8a/7.2.2.4/"
+   ],
+   "kf:definedInRecord": [
+    "pf8a:7.2.2.4"
+   ],
+   "kf:occursInRecord": [
+    "pf8a:7.2.2.4:ex-160",
+    "pf8a:7.2.2.4:ex-161",
+    "pf8a:7.2.2.4:ex-210"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "00A08",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Knight's_tour",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "exemplifies",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/hamiltonian-cycle-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4 p.2 (sources/registry.tsv:fasc8a.ps.gz) subsection 'Hamiltonian paths in antiquity'"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "exemplifies",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/hamiltonian-cycle-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4 p.18 (sources/registry.tsv:fasc8a.ps.gz) subsection 'A census of knight's tours'"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/perfect-digital-invariant/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "perfect-digital-invariant",
+   "skos:prefLabel": "Perfect digital invariant (PDI)",
+   "kf:type": "sequence",
+   "skos:altLabel": [
+    "narcissistic number"
+   ],
+   "skos:scopeNote": "A number equal to the sum of a fixed power of its digits (e.g. 153 in radix 10); 7.2.2.8 finds all of them by backtracking.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/pf9b/7.2.2.8/"
+   ],
+   "kf:definedInRecord": [
+    "pf9b:7.2.2.8"
+   ],
+   "kf:occursInRecord": [
+    "pf9b:7.2.2.8:ex-38",
+    "pf9b:7.2.2.8:ex-39",
+    "pf9b:7.2.2.8:ex-40"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11A63",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Perfect_digital_invariant",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/person:henry-dudeney/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf9b:7.2.2.8 p.11 (sources/registry.tsv:fasc9b.ps.gz) subsection opens with Dudeney (1923)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/rookwise-connectivity/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "rookwise-connectivity",
+   "skos:prefLabel": "Rookwise connectivity",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "4-connectivity"
+   ],
+   "skos:scopeNote": "Connectivity of a pixel set through edge-adjacent cells, as opposed to kingwise (diagonal) adjacency.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf9b:7.2.2.8"
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/discrete-dissection/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf9b:7.2.2.8 p.21 (sources/registry.tsv:fasc9b.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/satisfiability-problem/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "satisfiability-problem",
+   "skos:prefLabel": "Satisfiability (SAT)",
+   "kf:type": "problem",
+   "skos:scopeNote": "Decide whether a Boolean formula in conjunctive normal form has a satisfying assignment; the subject of Section 7.2.2.2.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4b/",
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4f6/"
+   ],
+   "kf:definedInRecord": [
+    "v4b:7.2.2.2",
+    "v4f6:7.2.2.2"
+   ],
+   "kf:occursInRecord": [
+    "pf8a:7.2.2.4",
+    "pf9b:7.2.2.8"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R07",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Boolean_satisfiability_problem",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/shift-and-save-or-bump-digraph/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "shift-and-save-or-bump-digraph",
+   "skos:prefLabel": "SB(m, n), shift and save or bump",
+   "kf:type": "mathematical-object",
+   "skos:scopeNote": "Digraph on m-ary n-strings with a rotation arc and a rotate-and-increment arc from each vertex; Hamiltonicity studied in exercises.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/pf8a/"
+   ],
+   "kf:definedInRecord": [
+    "pf8a:7.2.2.4:ex-223"
+   ],
+   "kf:occursInRecord": [
+    "pf8a:7.2.2.4:ex-224",
+    "pf8a:7.2.2.4:ex-225"
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "exemplifies",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/hamiltonian-cycle-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4:ex-223 to ex-225 pp.62-63 (sources/registry.tsv:fasc8a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/simpath/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "simpath",
+   "skos:prefLabel": "SIMPATH (ZDDs of simple paths)",
+   "kf:type": "program",
+   "skos:scopeNote": "Knuth's program family that builds a ZDD of all simple paths (or cycles, Hamiltonian paths) of a graph.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/zero-suppressed-decision-diagram/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry SIMPATH (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/hamiltonian-cycle-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry SIMPATH (sources/registry.tsv:programs.html) change files for Hamiltonian paths"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/skeleton-multiplication-puzzle/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "skeleton-multiplication-puzzle",
+   "skos:prefLabel": "Skeleton multiplication puzzles",
+   "kf:type": "puzzle",
+   "skos:altLabel": [
+    "hidden-digit puzzle",
+    "mushikuizan"
+   ],
+   "skos:scopeNote": "Reconstruct a long multiplication from the positions of a few digits; 7.2.2.8 searches for such puzzles with special digit patterns.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/pf9b/7.2.2.8/"
+   ],
+   "kf:definedInRecord": [
+    "pf9b:7.2.2.8"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "00A08",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "exemplifies",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/backtracking/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry BACK-SKELETON (sources/registry.tsv:programs.html); pf9b:7.2.2.8 p.14 (sources/registry.tsv:fasc9b.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/sparse-set/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "sparse-set",
+   "skos:prefLabel": "Sparse-set data structures",
+   "kf:type": "data-structure",
+   "skos:scopeNote": "Paired permutation and inverse arrays that support constant-time deletion and exact undoing during backtracking.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf8a:7.2.2.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/hamiltonian-cycle-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry SSHAM (sources/registry.tsv:programs.html)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/exact-cover-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry SSXCC0 (sources/registry.tsv:programs.html)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/transfer-matrix-method/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "transfer-matrix-method",
+   "skos:prefLabel": "Transfer-matrix method",
+   "kf:type": "technique",
+   "skos:scopeNote": "Enumeration by propagating counts over a finite set of boundary states, column by column.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf8a:7.2.2.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A15",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Transfer-matrix_method",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/knights-tour/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4 p.45 (sources/registry.tsv:fasc8a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/union-find/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "union-find",
+   "skos:prefLabel": "Union-find algorithms",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Maintaining a partition under merging; planned as Section 7.4.1.1 (Knuth's TAOCP page) and indexed in 7.2.2.8's Enigma analysis.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf9b:7.2.2.8"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Disjoint-set_data_structure",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/enigma-machine/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf9b p.7 margin index hints: union-find algorithm"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/zero-suppressed-decision-diagram/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/"
+   },
+   "skos:notation": "zero-suppressed-decision-diagram",
+   "skos:prefLabel": "Zero-suppressed decision diagram (ZDD)",
+   "kf:type": "data-structure",
+   "skos:scopeNote": "BDD variant suited to families of sparse sets; Section 7.1.4.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4a/",
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/works/v4f1/"
+   ],
+   "kf:definedInRecord": [
+    "v4a:7.1.4",
+    "v4f1:7.1.4"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Zero-suppressed_decision_diagram",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-15/concepts/binary-decision-diagram/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "programs.html entry BDD15 (sources/registry.tsv:programs.html) (ZDD package for Section 7.1.4)"
+    }
+   ]
+  }
+ ]
+}
