@@ -1,0 +1,64 @@
+# Sideways addition nu x (population count)
+
+> nu x, the number of 1 bits (population count), computed by the Gillies-Miller divide-and-conquer with magic masks and one multiplication, or by Wegner's loop for sparse words.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/concepts/sideways-addition/
+
+Concept `sideways-addition`, type mathematical-object.
+
+# Sideways addition nu x (population count)
+
+nu x, the number of 1 bits (population count), computed by the Gillies-Miller divide-and-conquer with magic masks and one multiplication, or by Wegner's loop for sparse words.
+
+- **Record**: `sideways-addition` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/sideways-addition.toml))
+- **Type**: mathematical-object
+- **Aliases**: nu, popcount, population count, Hamming weight, sideways sum
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/works/pf1a/7.1.3/), p. 11 (draft pagination); observed): nu x = x_{n-1} + ... + x_1 + x_0, the number of 1 bits; for a bit set X it is |X| (pf1a p.11, eq. (59); 4.6.3-(7)). Recurrence nu 0 = 0, nu(2x) = nu x, nu(2x+1) = nu x + 1 (eq. (60)); rho x = 1 + nu(x-1) - nu x (eq. (61)).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/sources/#src-fasc1a-ps-gz) p.11
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/works/pf1a/7.1.3/), p. 11 (draft pagination); observed): Gillies-Miller method (Wilkes, Wheeler and Gill 1957, for EDSAC; Muller on ILLIAC I 1954), 64-bit form (eq. (62)): y = x - ((x \>\> 1) & mu0) (2-bit counts); y = (y & mu1) + ((y \>\> 2) & mu1) (4-bit counts); y = (y + (y \>\> 4)) & mu2 (byte counts); nu = ((a\*y) mod 2^64) \>\> 56 with a = (11111111)_256: the multiplication adds the eight bytes, which cannot overflow 8 bits. Divide and conquer in O(log n) steps.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/sources/#src-fasc1a-ps-gz) p.11
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/works/pf1a/7.1.3/), p. 2 (draft pagination); observed): Sparse x: Wegner's loop nu += 1, y = y & (y-1) until y = 0 (eq. (63)), cost proportional to nu x; dense x: y = y | (y+1) counts zeros. Hardware: Ferranti Mark II/Mercury sideways-add instruction (p.2), MMIX SADD.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/sources/#src-fasc1a-ps-gz) p.2
+
+### Limitations
+
+- **limitation** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/works/pf1a/7.1.3/), p. 27 (draft pagination); observed): Open (exercise 129, \[M46\], no answer printed): does sideways addition need Omega(log n) broadword steps? Parity nu x mod 2 and majority \[nu x \> n/2\] are open analogues (p.27; exercises 126-128).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/sources/#src-fasc1a-ps-gz) p.27
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/works/pf1a/7.1.3/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Magic masks mu_k](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/concepts/magic-masks/) | (observed) | pf1a p.11 eq. (62) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/sources/#src-fasc1a-ps-gz)) |
+| → requires | [Rightmost-bit operations (x & (x-1), x & -x and relatives)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/concepts/rightmost-bit-operations/) | (observed) | pf1a p.12 eq. (63) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/sources/#src-fasc1a-ps-gz)) |
+| ← required by | [Gosper's hack](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/concepts/gospers-hack/) | (observed) | pf1a answer 20 p.75 (nu y = nu x) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/sources/#src-fasc1a-ps-gz)) |
+| ← approached by | [Magic masks mu_k](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/concepts/magic-masks/) | (observed) | pf1a p.11 eq. (62) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/sources/#src-fasc1a-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [OEIS](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/classifications/oeis/) | [`A000120`](https://oeis.org/A000120) | exact match | (provisional) | OEIS A000120 name read 2026-12-04: 'Ones-counting sequence: number of 1's in binary expansion of n (or the binary weight of n).'; match strength is a judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/classifications/msc2020/) | [`68W01`](https://zbmath.org/classification/?q=cc%3A68W01) | broader external class | (provisional) | code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/classifications/wikidata/) | [`Q5645805`](https://www.wikidata.org/wiki/Q5645805) | exact match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Hamming weight' is about Q5645805 ('Hamming weight') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/classifications/wikipedia/) | [`en:Hamming_weight`](https://en.wikipedia.org/wiki/Hamming_weight) | exact match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

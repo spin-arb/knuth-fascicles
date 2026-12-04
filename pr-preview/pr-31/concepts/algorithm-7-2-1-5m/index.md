@@ -1,0 +1,36 @@
+# Algorithm 7.2.1.5M (Multipartitions in decreasing lexicographic order)
+
+> Visits all partitions of a multiset {n_1*1,...,n_m*m} with a stack of (component, unpartitioned amount, current part) triples and frame pointers, repeatedly subtracting the largest permissible part and backtracking (pf3b pp.39-40, steps M1-M6).
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/concepts/algorithm-7-2-1-5m/
+
+Concept `algorithm-7-2-1-5m`, type algorithm.
+
+# Algorithm 7.2.1.5M (Multipartitions in decreasing lexicographic order)
+
+Visits all partitions of a multiset {n_1*1,...,n_m*m} with a stack of (component, unpartitioned amount, current part) triples and frame pointers, repeatedly subtracting the largest permissible part and backtracking (pf3b pp.39-40, steps M1-M6).
+
+- **Record**: `algorithm-7-2-1-5m` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/algorithm-7-2-1-5m.toml))
+- **Type**: algorithm
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/works/pf3b/7.2.1.5/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Partitions of a multiset (multipartitions)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/concepts/multiset-partition/) | (observed) | pf3b p.39 |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-31/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
