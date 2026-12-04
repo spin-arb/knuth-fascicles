@@ -1,0 +1,15 @@
+id = "algorithm-7-2-1-1f"
+label = "Algorithm 7.2.1.1F (Prime and preprime string generation)"
+aliases = ["Fredricksen-Maiorana algorithm"]
+type = "algorithm"
+summary = """Visits all m-ary preprime strings of length n in lexicographic order, identifying which are prime; discovered by Fredricksen and Maiorana while seeking de Bruijn cycles, and justified by Theorem Q. Heading at pf2a p.27 = v4f2 p.27."""
+defined_in = ["v4f2:7.2.1.1:alg-F", "pf2a:7.2.1.1:alg-F", "v4a:7.2.1.1"]
+occurs_in = ["v4f2:7.2.1.1:ex-107", "v4f2:7.2.1.1:ans-106"]
+relations = [
+  { rel = "requires", to = "prime-string", standing = "observed", evidence = "pf2a p.27 = v4f2 p.27 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Theorem Q explains why the algorithm is correct" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: necklace

@@ -1,0 +1,14 @@
+id = "algorithm-7-2-1-2e"
+label = "Algorithm 7.2.1.2E (Ehrlich swaps)"
+aliases = ["star transpositions"]
+type = "algorithm"
+summary = """Visits all permutations by star transpositions, swapping the first element with another at each step, driven by Ehrlich's precomputable index tables. Heading at pf2b p.19 = v4f2 p.57."""
+defined_in = ["v4f2:7.2.1.2:alg-E", "pf2b:7.2.1.2:alg-E", "v4a:7.2.1.2"]
+occurs_in = ["v4f2:7.2.1.2:ans-55"]
+relations = [
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

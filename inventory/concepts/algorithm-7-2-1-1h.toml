@@ -1,0 +1,17 @@
+id = "algorithm-7-2-1-1h"
+label = "Algorithm 7.2.1.1H (Loopless reflected mixed-radix Gray generation)"
+aliases = []
+type = "algorithm"
+summary = """Visits all mixed-radix n-tuples in reflected Gray order, changing one component by +-1 per step, looplessly with focus pointers and direction bits. Heading at pf2a p.20 = v4f2 p.20."""
+defined_in = ["v4f2:7.2.1.1:alg-H", "pf2a:7.2.1.1:alg-H", "v4a:7.2.1.1"]
+occurs_in = ["v4f2:p20:l7"]
+relations = [
+  { rel = "generalises", to = "algorithm-7-2-1-1l", standing = "provisional", evidence = "pf2a p.20 = v4f2 p.20 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): the case m_j = 2 is Gray binary" },
+  { rel = "implements", to = "focus-pointers", standing = "observed", evidence = "pf2a p.20 = v4f2 p.20 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv) line 7" },
+  { rel = "implements", to = "loopless-generation", standing = "observed", evidence = "pf2a p.20 = v4f2 p.20 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

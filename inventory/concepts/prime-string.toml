@@ -1,0 +1,17 @@
+id = "prime-string"
+label = "Prime string"
+aliases = ["Lyndon word", "standard sequence"]
+type = "mathematical-object"
+summary = """Definition P: a nonempty string lexicographically smaller than each of its proper suffixes; Knuth's name for Lyndon words (Lyndon's 'standard sequences'). Preprime strings and n-extensions (Definition Q, Theorem Q) underlie Algorithm F, which Fredricksen and Maiorana found while seeking de Bruijn cycles."""
+defined_in = ["v4f2:7.2.1.1", "pf2a:7.2.1.1:def-P", "pf2a:7.2.1.1:thm-P", "v4a:7.2.1.1"]
+occurs_in = ["pf2a:7.2.1.1:def-Q", "pf2a:7.2.1.1:thm-Q", "pf2a:7.2.1.1:alg-F"]
+relations = [
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Lyndon_word", match = "exactMatch", standing = "observed", evidence = "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q1878827); pf2a p.26 = v4f2 p.26 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv) equates prime strings with Lyndon words" },
+  { scheme = "wikidata", code = "Q1878827", match = "exactMatch", standing = "observed", evidence = "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Lyndon_word; pf2a p.26 = v4f2 p.26 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv) equates prime strings with Lyndon words" },
+  { scheme = "oeis", code = "A001037", match = "relatedMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row A001037; counts binary Lyndon words (its comments); the binary case only" },
+  { scheme = "msc2020", code = "68R15", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R15 'Combinatorics on words'; the match is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: necklace

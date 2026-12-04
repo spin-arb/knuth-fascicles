@@ -30,8 +30,8 @@ theorems = [
 figures = [{ id = "pf2b:7.2.1.2:fig-18", page = "5" }, { id = "pf2b:7.2.1.2:fig-19", page = "11" }, { id = "pf2b:7.2.1.2:fig-20", page = "14" }, { id = "pf2b:7.2.1.2:fig-21", page = "16" }, { id = "pf2b:7.2.1.2:fig-22", page = "21" }, { id = "pf2b:7.2.1.2:fig-23", page = "31" }, { id = "pf2b:7.2.1.2:fig-24", page = "32" }, { id = "pf2b:7.2.1.2:fig-25", page = "34" }]
 tables = []
 exercises = { count = 112, ranges = ["1-112"], numbering_gaps = 0, recommended = 32, research_level = ["71 [48]", "109 [M47]"], dummies_not_counted = [], sidecar = "inventory/units/pf2b/7.2.1.2.exercises.tsv" }
-defines = []  # concept records for this draft not yet written (see the investigation findings)
-uses = []
+defines = ["plain-changes", "alphametic", "sims-table", "cayley-graph", "universal-cycle-of-permutations", "algorithm-7-2-1-2l", "algorithm-7-2-1-2p", "algorithm-7-2-1-2t", "algorithm-7-2-1-2g", "algorithm-7-2-1-2x", "algorithm-7-2-1-2h", "algorithm-7-2-1-2c", "algorithm-7-2-1-2e", "algorithm-7-2-1-2v"]  # concept records from errata-resolution--err4f2; Langdon's method, topswops, weak orders and others are not yet recorded
+uses = ["de-bruijn-cycle", "knights-tour"]
 cross_refs = ["algorithm 2.2.3T", "algorithm 5.2.2B", "algorithm 7.2.1.1L", "algorithm 7.2.1.1M", "exercise 2.2.3-14", "exercise 5.1.1-7", "exercise 7.2.1.1-17", "section 1.3.3", "section 2.2.3", "section 5.1.1", "section 5.1.4", "section 5.2.1", "section 7.2.1.1", "section 7.2.1.7", "section 7.5.2", "theorem 5.1.4H", "theorem 6.1S"]
 standing = "observed"
 evidence = ["sources/registry.tsv:fasc2b.ps.gz", "research/inventory/prefascicles-2a-2b/LOG.md"]

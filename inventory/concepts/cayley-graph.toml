@@ -1,0 +1,17 @@
+id = "cayley-graph"
+label = "Cayley graph"
+aliases = []
+type = "mathematical-object"
+summary = """For a permutation group G with generators alpha_1..alpha_k, the directed graph on G with arcs from pi to pi alpha_j; 7.2.1.2 recasts Gray cycles for permutations as Hamiltonian cycles of Cayley graphs, with Rankin's Theorem R and exercises 68-75 and 112."""
+defined_in = ["v4f2:7.2.1.2", "pf2b:7.2.1.2"]
+occurs_in = ["pf2b:7.2.1.2:thm-R", "v4f2:7.2.1.2:ex-112", "v4f2:7.2.1.2:ans-73", "v4f2:7.2.1.2:ans-74"]
+relations = [
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Cayley_graph", match = "exactMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q859174); title and scope judgement" },
+  { scheme = "wikidata", code = "Q859174", match = "exactMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Cayley_graph; title and scope judgement" },
+  { scheme = "msc2020", code = "05C25", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C25 'Graphs and abstract algebra (groups, rings, fields, etc.)'; the match is a classification judgement" },
+  { scheme = "msc2020", code = "05C45", match = "relatedMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

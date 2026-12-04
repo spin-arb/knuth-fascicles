@@ -1,0 +1,16 @@
+id = "algorithm-7-2-1-2g"
+label = "Algorithm 7.2.1.2G (General permutation generator)"
+aliases = []
+type = "algorithm"
+summary = """Given a Sims table for a permutation group, visits every group element by a mixed-radix counter c_k whose increments apply table entries; bypass steps G2.0-G2.2 skip unwanted blocks. Heap's method is one choice of table. Heading at pf2b p.11 = v4f2 p.49."""
+defined_in = ["v4f2:7.2.1.2:alg-G", "pf2b:7.2.1.2:alg-G", "v4a:7.2.1.2"]
+occurs_in = ["v4f2:p52:l6", "v4f2:7.2.1.2:ans-37"]
+relations = [
+  { rel = "implements", to = "sims-table", standing = "observed", evidence = "pf2b p.9 = v4f2 p.47 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv) (Lemma S) and p.11" }
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Heap's_algorithm", match = "narrowMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q16907296); pf2b p.13 = v4f2 p.51 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Heap's method as a Sims-table choice" },
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

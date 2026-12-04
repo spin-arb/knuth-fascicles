@@ -1,0 +1,17 @@
+id = "algorithm-7-2-1-1k"
+label = "Algorithm 7.2.1.1K (Loopless reflected subforest generation)"
+aliases = ["Koda-Ruskey algorithm"]
+type = "algorithm"
+summary = """Visits all principal subforests of a forest (sets of nodes closed under taking parents) in a Gray order that adds or removes one node per step, looplessly; the Koda-Ruskey generalisation of Algorithm H. Heading at pf2a p.21 = v4f2 p.21."""
+defined_in = ["v4f2:7.2.1.1:alg-K", "pf2a:7.2.1.1:alg-K", "v4a:7.2.1.1"]
+occurs_in = ["v4f2:p20:l-1"]
+relations = [
+  { rel = "generalises", to = "algorithm-7-2-1-1h", standing = "observed", evidence = "pf2a p.20 = v4f2 p.20 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): introduced as a generalization of Algorithm H; nonbranching forests give mixed-radix tuples" },
+  { rel = "implements", to = "loopless-generation", standing = "observed", evidence = "pf2a p.21 = v4f2 p.21 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)" },
+  { rel = "implements", to = "focus-pointers", standing = "provisional", evidence = "pf2a p.21 = v4f2 p.21 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: principal-subforest

@@ -1,0 +1,17 @@
+id = "universal-cycle-of-permutations"
+label = "Universal cycle of permutations"
+aliases = []
+type = "mathematical-object"
+summary = """A permutation analog of a de Bruijn cycle (exercise 111): a cycle of n! symbols whose successive windows correspond one-to-one with the permutations; err4f2 adds Williams's explicit constructions as exercise and answer 112 (via Hamiltonian cycles in a two-generator Cayley graph) and moves the counting problem to exercise 113."""
+defined_in = ["v4f2:7.2.1.2:ex-111", "pf2b:7.2.1.2"]
+occurs_in = ["v4f2:7.2.1.2:ex-112", "v4f2:7.2.1.2:ans-112", "v4f2:7.2.1.2:ans-113"]
+relations = [
+  { rel = "requires", to = "cayley-graph", standing = "observed", evidence = "err4f2.textxt:67 (sources/knuth/errata/err4f2.textxt): exercise 112(a) equates universal cycles with Cayley-graph Hamiltonian cycles" },
+  { rel = "requires", to = "de-bruijn-cycle", standing = "provisional", evidence = "pf2b p.37 = v4f2 p.75 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): defined as a permutation-oriented analog of de Bruijn cycles" }
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Superpermutation", match = "relatedMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q17048413); a different covering notion; en:Universal_cycle does not exist" },
+  { scheme = "msc2020", code = "05A05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 05A05 'Permutations, words, matrices'; the match is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

@@ -1,0 +1,17 @@
+id = "walsh-function"
+label = "Walsh functions"
+aliases = ["Walsh function w_k(x)"]
+type = "mathematical-object"
+summary = """The orthogonal +-1 step functions w_k(x) on [0,1), expressed by Eq. (17) as products of Rademacher functions through the Gray digits of k, with the Walsh matrix and Walsh transform; Paley functions and Sylvester's construction follow in exercises 33-39."""
+defined_in = ["v4f2:7.2.1.1:eq-17", "pf2a:7.2.1.1"]
+occurs_in = ["v4f2:7.2.1.1:ans-36", "v4f2:7.2.1.1:ans-37"]
+relations = [
+  { rel = "requires", to = "gray-binary-code", standing = "observed", evidence = "pf2a p.8 = v4f2 p.8 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Walsh's discovery tied to Gray binary code; (17) uses b_j XOR b_{j+1}" }
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Walsh_function", match = "exactMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q1934233); title and scope judgement" },
+  { scheme = "wikidata", code = "Q1934233", match = "exactMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Walsh_function; title and scope judgement" },
+  { scheme = "msc2020", code = "42C10", match = "broadMatch", standing = "observed", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 42C10, whose label names Walsh functions" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: rademacher-function, paley-function, walsh-transform

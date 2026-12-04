@@ -1,0 +1,15 @@
+id = "algorithm-7-2-1-2l"
+label = "Algorithm 7.2.1.2L (Lexicographic permutation generation)"
+aliases = []
+type = "algorithm"
+summary = """Visits all permutations of a multiset in lexicographic order by finding the rightmost ascent, swapping in the next larger element and reversing the suffix; analysed for multisets in exercises 6-7. Heading at pf2b p.1 = v4f2 p.39."""
+defined_in = ["v4f2:7.2.1.2:alg-L", "pf2b:7.2.1.2:alg-L", "v4a:7.2.1.2"]
+occurs_in = ["v4f2:7.2.1.2:ans-1", "v4f2:7.2.1.2:ans-2", "v4f2:7.2.1.2:ans-6", "v4f2:7.2.1.2:ans-7"]
+relations = [
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Permutation#Generation_in_lexicographic_order", match = "closeMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv: article Permutation (Wikidata Q161519); section anchor not machine-checked" },
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

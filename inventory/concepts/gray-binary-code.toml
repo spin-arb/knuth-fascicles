@@ -1,0 +1,21 @@
+id = "gray-binary-code"
+label = "Gray binary code"
+aliases = ["reflected binary Gray code", "Gamma_n"]
+type = "mathematical-object"
+summary = """The listing of all 2^n binary n-tuples, Gamma_n, in which consecutive strings differ in one bit and the kth string is the Gray image g(k) of k; defined by reflection, with its inverse, its ruler-function transitions and its history (Stibitz, Frank Gray) in the subsection 'Gray binary code' of 7.2.1.1."""
+defined_in = ["v4f2:7.2.1.1", "pf2a:7.2.1.1", "v4a:7.2.1.1"]
+occurs_in = ["pf2a:7.2.1.1:alg-G", "pf2a:7.2.1.1:alg-L", "v4f2:7.2.1.1:eq-12"]
+relations = [
+  { rel = "specialises", to = "gray-cycle", standing = "observed", evidence = "pf2a p.12 = v4f2 p.12 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Gray cycles defined in general after Gamma_n" },
+  { rel = "specialises", to = "mixed-radix-gray-code", standing = "provisional", evidence = "pf2a p.18 = v4f2 p.18 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): nonbinary reflected codes reduce to Gamma_n when every radix is 2" }
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Gray_code", match = "exactMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q332772); title and scope judgement" },
+  { scheme = "wikidata", code = "Q332772", match = "exactMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Gray_code; title and scope judgement" },
+  { scheme = "oeis", code = "A003188", match = "closeMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row A003188; decimal values of the Gray images g(n); the sequence, not the listing" },
+  { scheme = "oeis", code = "A006068", match = "relatedMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row A006068; the inverse Gray function" },
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" },
+  { scheme = "msc2020", code = "05C45", match = "relatedMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: inverse-gray-function, ruler-function, karnaugh-map, chinese-rings

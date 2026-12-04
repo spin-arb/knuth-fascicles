@@ -1,0 +1,16 @@
+id = "algorithm-7-2-1-2t"
+label = "Algorithm 7.2.1.2T (Plain change transitions)"
+aliases = []
+type = "algorithm"
+summary = """Precomputes the table t[1..N-1] of positions interchanged by plain changes of a given number of elements, so that a fast inner loop (for instance an alphametic solver) can apply them; steps T3-T5 hunt down and up. Heading at pf2b p.5 = v4f2 p.43."""
+defined_in = ["v4f2:7.2.1.2:alg-T", "pf2b:7.2.1.2:alg-T", "v4a:7.2.1.2"]
+occurs_in = []
+relations = [
+  { rel = "implements", to = "plain-changes", standing = "observed", evidence = "pf2b p.5 = v4f2 p.43 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): algorithm titled Plain change transitions" },
+  { rel = "variant-of", to = "algorithm-7-2-1-2p", standing = "provisional", evidence = "pf2b p.5 = v4f2 p.43 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

@@ -35,7 +35,7 @@ theorems = [
 figures = [{ id = "pf2a:7.2.1.1:fig-10", page = "3" }, { id = "pf2a:7.2.1.1:fig-11", page = "5" }, { id = "pf2a:7.2.1.1:fig-12", page = "7" }, { id = "pf2a:7.2.1.1:fig-13", page = "13" }, { id = "pf2a:7.2.1.1:fig-14", page = "16" }, { id = "pf2a:7.2.1.1:fig-15", page = "22" }, { id = "pf2a:7.2.1.1:fig-16", page = "30" }, { id = "pf2a:7.2.1.1:fig-17", page = "36" }]
 tables = []
 exercises = { count = 112, ranges = ["1-112"], numbering_gaps = 0, recommended = 35, research_level = ["43 [47]", "46 [HM48]", "47 [M46]", "53 [M46]", "55 [47]", "62 [46]"], dummies_not_counted = [], sidecar = "inventory/units/pf2a/7.2.1.1.exercises.tsv" }
-defines = []  # concept records for this draft not yet written (see the investigation findings)
+defines = ["gray-binary-code", "gray-cycle", "gray-path", "balanced-gray-code", "monotonic-gray-code", "mixed-radix-gray-code", "walsh-function", "loopless-generation", "focus-pointers", "prime-string", "de-bruijn-cycle", "algorithm-7-2-1-1m", "algorithm-7-2-1-1g", "algorithm-7-2-1-1l", "algorithm-7-2-1-1h", "algorithm-7-2-1-1k", "algorithm-7-2-1-1r", "algorithm-7-2-1-1d", "algorithm-7-2-1-1f"]  # concept records from errata-resolution--err4f2; the rest of this section's concepts (Algorithms S and A, ruler function, Chinese rings, Gray streams, ...) are not yet recorded
 uses = []
 cross_refs = ["exercise 3.2.2-21", "exercise 4.1-31", "exercise 4.3.1-9", "exercise 4.5.3-28", "exercise 4.5.3-32", "exercise 4.6.4-14", "exercise 7.1-00", "section 2.3.1", "section 2.3.4.2", "section 4.6.4", "section 6.3", "section 7.1"]
 standing = "observed"
