@@ -1,0 +1,10 @@
+id = "site-unknown-locator-check"
+holder = "codex"
+instance = "803a668d299125e4"
+session = "5e3e78fd4bfa"
+claimed_at = "2026-12-04T23:26:05+00:00"
+expires = "2026-12-05T07:26:05+00:00"
+owned_paths = ["site/tests/statements.test.py"]
+mechanisms = ["public-site:unknown-statement-locators"]
+base = "36c15bd6cb6d22f95c46048b41ff14aea6540ccf"
+released = false
