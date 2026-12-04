@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{#- Link previews (Open Graph, Twitter) from each page's own title and description, a
+    shared card drawn with the site's typography (no cover artwork); the Source Sans 3
+    companion face for controls; and the page's work family as a class, so a work's accent
+    follows it into its sections and items. Adapted from lmmx/mibz2's overrides. -#}
+{% block extrahead %}
+  <meta name="format-detection" content="telephone=no">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap">
+  {{ super() }}
+  {%- set og_title = page.meta.title if (page.meta and page.meta.title) else config.site_name %}
+  {%- set og_description = page.meta.description if (page.meta and page.meta.description) else config.site_description %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ og_title }}">
+  <meta property="og:description" content="{{ og_description }}">
+  {%- if page.canonical_url %}
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  {%- endif %}
+  <meta property="og:image" content="{{ config.site_url }}assets/social.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Art of Computer Programming: an inventory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ og_title }}">
+  <meta name="twitter:description" content="{{ og_description }}">
+  <meta name="twitter:image" content="{{ config.site_url }}assets/social.png">
+  {%- if page.is_homepage %}
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Art of Computer Programming: an inventory","url":"{{ config.site_url }}","description":"{{ config.site_description }}","about":{"@type":"BookSeries","name":"The Art of Computer Programming","author":{"@type":"Person","name":"Donald E. Knuth"}}}</script>
+  {%- endif %}
+{% endblock %}
+
+{% block content %}
+  <div class="kf-page{% if page.meta and page.meta.kf_family %} kf-fam-{{ page.meta.kf_family }}{% endif %}">
+    {{ super() }}
+  </div>
+{% endblock %}

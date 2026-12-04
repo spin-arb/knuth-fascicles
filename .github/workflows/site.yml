@@ -1,0 +1,189 @@
+name: Reference site
+
+# Generates the public reference site from the inventory (python3 site/build.py), builds it
+# with the pinned Zensical, checks it, and publishes it to GitHub Pages from the gh-pages
+# branch: production (pushes to master) at the root, served at
+# https://spin-arb.github.io/knuth-fascicles/; each pull request from this repository that
+# touches the site or the records gets a preview under gh-pages/pr-preview/pr-<number>/,
+# removed when it closes. Production deploys leave pr-preview/ alone.
+#
+# Every push to master rebuilds, so a merged inventory record appears on the site without
+# further work. Previews are deployed only once Pages serves the gh-pages branch (the pages
+# job reads the Pages build type; "legacy" is a branch source). Until then only production
+# is pushed to gh-pages, which creates the branch for the owner to select as the Pages
+# source (Settings > Pages > Deploy from a branch > gh-pages, / (root)).
+#
+# Adapted from lmmx/mibz2's site.yml (itself lmmx/pq-glue's and lmmx/wend's).
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    types: [opened, reopened, synchronize, closed]
+    paths:
+      - ".github/workflows/site.yml"
+      - "zensical.toml"
+      - "site/**"
+      - "inventory/**"
+      - "sources/registry.tsv"
+      - "frontier/surface.tsv"
+      - "research/*/*/data/errata-*.tsv"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  ZENSICAL: zensical==0.0.71
+  PLAYWRIGHT: playwright==1.56.0
+  PAGES_URL: https://spin-arb.github.io/knuth-fascicles/
+
+jobs:
+  # "legacy" once Pages serves a branch; "unknown" while Pages is not enabled.
+  pages:
+    runs-on: ubuntu-latest
+    permissions:
+      pages: read
+    outputs:
+      build_type: ${{ steps.pages.outputs.build_type }}
+    steps:
+      - id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          build_type=$(gh api "repos/${GITHUB_REPOSITORY}/pages" --jq .build_type 2>/dev/null || true)
+          case "${build_type}" in
+            legacy | workflow) ;;
+            *) build_type=unknown ;;
+          esac
+          echo "Pages build type: ${build_type}"
+          echo "build_type=${build_type}" >> "$GITHUB_OUTPUT"
+
+  build:
+    if: github.event.action != 'closed'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v8.1.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Generate the pages from the inventory
+        env:
+          KF_SITE_URL: ${{ github.event_name == 'pull_request' && format('{0}pr-preview/pr-{1}/', env.PAGES_URL, github.event.pull_request.number) || env.PAGES_URL }}
+        run: python3 site/build.py
+      - name: Locator queries against the generated index
+        run: node site/tests/find.test.mjs
+      # --strict fails on warnings, including broken Markdown links and anchors
+      - name: Build
+        run: uv run --no-project -p 3.13 --with "${ZENSICAL}" zensical build -f site/_build/zensical.toml --clean --strict
+      - name: Markdown copies, llms.txt, robots.txt
+        run: python3 site/build.py --post
+      - name: Check links, anchors, metadata, llms.txt, sitemap and exports
+        run: python3 site/tests/check_site.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: site/_build/public
+          include-hidden-files: true
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site-build
+          path: |
+            site/_build/zensical.toml
+          retention-days: 7
+
+  # Representative pages in Chromium, from the build job's own artifact: desktop and phone,
+  # paper and boxed-set themes. Fails on objective defects (console errors, failed requests,
+  # phone overflow, unrendered maths, empty search); the screenshots are for reading.
+  look:
+    if: github.event.action != 'closed'
+    needs: build
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: site/_build/public
+      - uses: astral-sh/setup-uv@v8.1.0
+      - name: Look at the pages
+        run: |
+          uv run --no-project -p 3.13 --with "${PLAYWRIGHT}" playwright install --with-deps chromium
+          uv run --no-project -p 3.13 --with "${PLAYWRIGHT}" python site/tests/look.py --out site-shots
+      - if: always()
+        run: test -f site-shots/report.md && cat site-shots/report.md >> "$GITHUB_STEP_SUMMARY" || true
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: page-shots
+          path: site-shots
+          retention-days: 14
+          if-no-files-found: ignore
+
+  # Production, on the gh-pages branch (created by the first run).
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    needs: [build, look]
+    runs-on: ubuntu-latest
+    concurrency:
+      group: gh-pages-production
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: public
+      - run: touch public/.nojekyll
+      - uses: JamesIves/github-pages-deploy-action@v4.7.4
+        with:
+          branch: gh-pages
+          folder: public
+          clean: true
+          clean-exclude: pr-preview/
+          force: false
+          commit-message: Deploy the reference site from ${{ github.sha }}
+          git-config-name: Louis Maddox
+          git-config-email: louismmx@gmail.com
+
+  # Pull request previews, only for pull requests from this repository and only once Pages
+  # serves gh-pages. This job runs none of the pull request's code, only its built files.
+  preview:
+    if: >-
+      !cancelled()
+      && github.event_name == 'pull_request'
+      && github.event.pull_request.head.repo.full_name == github.repository
+      && needs.pages.outputs.build_type == 'legacy'
+      && (needs.build.result == 'success' || github.event.action == 'closed')
+    needs: [pages, build]
+    runs-on: ubuntu-latest
+    concurrency:
+      group: gh-pages-preview-${{ github.event.pull_request.number }}
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - if: github.event.action != 'closed'
+        uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: public
+      - uses: rossjrw/pr-preview-action@v1.8.1
+        with:
+          source-dir: public
+          preview-branch: gh-pages
+          umbrella-dir: pr-preview
+          qr-code: "false"
+          wait-for-pages-deployment: false
