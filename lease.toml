@@ -7,4 +7,4 @@ expires = "2026-12-04T23:04:49+00:00"
 owned_paths = ["software/validate/"]
 mechanisms = ["inventory-validator"]
 base = "fbce33aa991d1af9af70e0768db96c6fe0d7a683"
-released = false
+released = true
