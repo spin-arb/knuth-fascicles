@@ -11,4 +11,4 @@ question = "Locate and condense Section 7.2.1.6 (Generating all trees) from the 
 draws_on = ["sources/registry.tsv@c78352c1af534cefbec5f84c1bff1d46a3bb3fde"]
 checkpoint = "claude/pf4a-trees"
 base = "c78352c1af534cefbec5f84c1bff1d46a3bb3fde"
-released = false
+released = true
