@@ -1,0 +1,38 @@
+# Detecting all occurrences of 0 1^r (Paterson-Knuth)
+
+> A fixed 20-step broadword method (Paterson and Knuth) marking every occurrence of 0 followed by r 1s, beating the obvious 2 ceil(lg r)+2 steps only for r > 512.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/concepts/pattern-01r-detection/
+
+Concept `pattern-01r-detection`, type algorithm.
+
+# Detecting all occurrences of 0 1^r (Paterson-Knuth)
+
+A fixed 20-step broadword method (Paterson and Knuth) marking every occurrence of 0 followed by r 1s, beating the obvious 2 ceil(lg r)+2 steps only for r > 512.
+
+- **Record**: `pattern-01r-detection` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/pattern-01r-detection.toml))
+- **Type**: algorithm
+- **Aliases**: 01^r pattern, eq. 7.1.3-(98)
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → implements | [Broadword computing](https://spin-arb.github.io/knuth-fascicles/concepts/broadword-computing/) | (observed) | pf1a p.22-23 ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68R15`](https://zbmath.org/classification/?q=cc%3A68R15) | related | (provisional) | code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68W01`](https://zbmath.org/classification/?q=cc%3A68W01) | broader external class | (provisional) | code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

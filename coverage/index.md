@@ -25,7 +25,7 @@ Counts of records actually present, per work, beside each work's declared covera
 | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |
 | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |
 | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |
-| [pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |
+| [pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) | Pre-fascicle | 1 | 22 | 11 | 217 | 1 | 0 | 100% of sections (1 of 1: 7.1.3 with 22 run-in subsections, 4 algorithms in the text and 7 in answers, Program R, 10 lemmas/theorems/corollaries, Figs. 11-19, Tables 1-2, 217 exercises in a sidecar; 65 concept records with locators, relations and provisional MSC2020/ACM CCS/OEIS facets) |
 | [pf1b](https://spin-arb.github.io/knuth-fascicles/works/pf1b/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |
 | [pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) | Pre-fascicle | 3 | 16 | 8 | 112 | 1 | 0 | 100% of sections (3 of 3: 7.2, 7.2.1, 7.2.1.1 unit records; 10 algorithms, 6 theorems/corollaries/definitions, Table 1, Figs. 10-17, 112 exercises in a sidecar; defines/uses pending) |
 | [pf2b](https://spin-arb.github.io/knuth-fascicles/works/pf2b/) | Pre-fascicle | 1 | 11 | 8 | 112 | 1 | 0 | 100% of sections (1 of 1: 7.2.1.2 unit record; 9 algorithms, Lemma S, Theorem R, Figs. 18-25, 112 exercises in a sidecar; defines/uses pending) |
@@ -47,11 +47,11 @@ Counts of records actually present, per work, beside each work's declared covera
 
 ## Concepts and classifications
 
-- **Concept records**: 175
-- **Typed relations**: 316 (281 observed, 35 provisional)
+- **Concept records**: 240
+- **Typed relations**: 435 (394 observed, 41 provisional)
 - **Relation targets without a record**: 45
-- **External mappings**: 387 (249 provisional, 138 observed)
+- **External mappings**: 594 (456 provisional, 138 observed)
 - **Concepts with no external mapping**: 18
-- **Section records with concept links**: 13 of 112
+- **Section records with concept links**: 14 of 113
 
 Declared coverage is quoted from [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv), which inventory investigations maintain.

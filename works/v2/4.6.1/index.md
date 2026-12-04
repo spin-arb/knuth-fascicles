@@ -39,6 +39,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | Section | Reference as printed |
 |---|---|
 | pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/) | exercise 4.6.1-16 |
+| pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) | algorithm 4.6.1D |
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) | exercise 4.6.1-16 |
 
 ← [§4.5.4](@works/v2/4.5.4/) · [v2 contents](@works/v2/#contents) · [§4.6.2](@works/v2/4.6.2/) →

@@ -38,4 +38,11 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|---|---|---|
 | [Program E](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.5/#prog-E) | – | 601–602 | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz) (Appendix C index) |
 
+## Cited from
+
+| Section | Reference as printed |
+|---|---|
+| pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) | algorithm 2.3.5E |
+| pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) | section 2.3.5 |
+
 ← [§2.3.4.5](@works/v1/2.3.4.5/) · [v1 contents](@works/v1/#contents) · [§2.4](@works/v1/2.4/) →

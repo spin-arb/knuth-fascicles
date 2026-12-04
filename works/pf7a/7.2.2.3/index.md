@@ -178,7 +178,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | section 5.4.2 | v3 [§5.4.2](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.2/) |
 | section 6.3 | v3 [§6.3](https://spin-arb.github.io/knuth-fascicles/works/v3/6.3/) |
 | section 7.1.1 | not inventoried |
-| section 7.1.3 | not inventoried |
+| section 7.1.3 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) |
 | section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/) |
 | section 7.2.1.5 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/) |
 | section 7.2.2 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |

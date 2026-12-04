@@ -27,5 +27,6 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | Section | Reference as printed |
 |---|---|
 | v1f1 [§1.3.2´ The MMIX Assembly Language](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.2-prime/) | section 4.4 |
+| pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) | exercise 4.4-9 |
 
 ← [§4.3.3](@works/v2/4.3.3/) · [v2 contents](@works/v2/#contents) · [§4.5.2](@works/v2/4.5.2/) →

@@ -10,6 +10,308 @@
    "skos:prefLabel": "knuth-fascicles concepts"
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3b/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-1-3b",
+   "skos:prefLabel": "Algorithm 7.1.3B (Binary logarithm, Brodal)",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "Algorithm B (7.1.3)",
+    "Brodal's algorithm"
+   ],
+   "skos:scopeNote": "Brodal's multiplication-free broadword computation of floor(lg x) in O(log log n) steps: scale down, replicate into fields, test all candidate bit positions of the answer in parallel, compress the flags.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W01",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q25",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.22 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/magic-masks/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.22 step B3 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/broadword-computing/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.22 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/swar/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "judgement: step B4 is a field-parallel comparison (p.22)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3r/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-1-3r",
+   "skos:prefLabel": "Algorithm 7.1.3R (Reachability via bit sets)",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "Algorithm R (7.1.3)",
+    "Program R (7.1.3)"
+   ],
+   "skos:scopeNote": "Reachability with vertex sets as words: repeatedly take an unexamined reached vertex (the ruler function of R - X picks it) and OR in its successor set; time (mu+9)|R|+7 on MMIX for up to 64 vertices.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C85",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003633.10010917",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/reachability-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.27 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.28 Program R (u = rho t via SADD) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.28 (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3t/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-1-3t",
+   "skos:prefLabel": "Algorithm 7.1.3T (Three-register algorithm for conics)",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "Algorithm T (7.1.3)",
+    "Pitteway's algorithm",
+    "three-register algorithm"
+   ],
+   "skos:scopeNote": "Pitteway's three-register algorithm: trace the pixel edges of a monotone arc of an integer conic with one sign test and three additions per step.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68U05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computer graphics; computational geometry (digital and algorithmic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10010147.10010371.10010372.10010373",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Computing methodologies → Computer graphics → Rendering → Rasterization' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/edge-parity-filling/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.47 (H(y) update on horizontal moves) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3v/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-1-3v",
+   "skos:prefLabel": "Algorithm 7.1.3V (Nearest common ancestors, Schieber-Vishkin)",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "Algorithm V (7.1.3)",
+    "Schieber-Vishkin algorithm"
+   ],
+   "skos:scopeNote": "Schieber and Vishkin's constant-time nearest-common-ancestor queries after O(n) preprocessing, by mapping the forest into a sideways heap and combining a few bitwise operations on precomputed codes.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C85",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003809.10010031",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q4312352",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Lowest common ancestor' is about Q4312352 ('lowest common ancestor') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Lowest_common_ancestor",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nearest-common-ancestor-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.34 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sideways-heap/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.33-35 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.35 step V2 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.35 step V1 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/range-minimum-query/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a exercise 150 p.64; answer 150 (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1d/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -3815,6 +4117,73 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/basic-ram/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "basic-ram",
+   "skos:prefLabel": "Basic RAM (abstract reduced-instruction-set computer)",
+   "kf:type": "machine",
+   "skos:altLabel": [
+    "basic n-bit RAM",
+    "word RAM model (as defined in 7.1.3)"
+   ],
+   "skos:scopeNote": "An idealised reduced-instruction-set machine with n-bit registers, 2^m memory words, variable shifts, branches and precomputed tables, under which the chain lower bounds still hold.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q06",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003753.10010622",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Models of computation → Abstract machines' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q48970419",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Word RAM' is about Q48970419 ('Word RAM') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Word_RAM",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/broadword-chain/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.26 (goes beyond chains: branches, tables) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bell-number/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -4052,6 +4421,108 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "binary-logarithm-function",
+   "skos:prefLabel": "Binary logarithm lambda x = floor(lg x)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "lambda",
+    "floor lg",
+    "most significant bit position",
+    "clz complement"
+   ],
+   "skos:scopeNote": "lambda x = floor(lg x), the position of the leftmost 1, computed by floating-point conversion, binary reduction, smearing or broadword methods; Lynch's test decides lambda x = lambda y in two operations.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A000523",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "OEIS A000523 name read 2026-12-04: 'a(n) = floor(log_2(n)).'; match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A053644",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "OEIS A053644 name read 2026-12-04: 'Most significant bit of n, msb(n); largest power of 2 less than or equal to n; write n in binary and change all but the first digit to zero.'; match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11A63",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Radix representation; digital problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q5449888",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Find first set' is about Q5449888 ('find first set and related operations') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Find_first_set",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q581168",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Binary logarithm' is about Q581168 ('binary logarithm') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Binary_logarithm",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/magic-masks/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.22 eq. (96) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "judgement: dual function (leftmost versus rightmost 1), p.10"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binomial-tree/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -4209,6 +4680,342 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bit-extraction-by-delta-shifts/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "bit-extraction-by-delta-shifts",
+   "skos:prefLabel": "Bit extraction (compress) by delta-shifts",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "compress",
+    "delta-shift",
+    "bit gather",
+    "Steele's extraction"
+   ],
+   "skos:scopeNote": "Gathering the bits selected by a mask into a contiguous field with d delta-shifts whose masks depend only on the selection mask (Steele).",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W01",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/perfect-shuffle/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.16 (unshuffle as special case) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.16 eq. (79) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bit-mapping-by-cyclic-delta-shifts/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "bit-mapping-by-cyclic-delta-shifts",
+   "skos:prefLabel": "Arbitrary bit mappings by cyclic delta-shifts (Chung-Wong)",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "cyclic delta-shift",
+    "Chung-Wong bit mapping"
+   ],
+   "skos:scopeNote": "Applying an arbitrary function (not just a permutation) of bit positions to a word in O(d) steps: cyclic delta-shifts replicate bits to the needed counts, then a permutation finishes (Chung and Wong).",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W01",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bit-permutation-by-delta-swaps/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.17 (mappings, not only permutations) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bit-permutation-by-delta-swaps/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.17 (final permutation step uses (71)) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bit-permutation-by-delta-swaps/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "bit-permutation-by-delta-swaps",
+   "skos:prefLabel": "Arbitrary bit permutation by 2d-1 delta-swaps",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "Benes bit permutation",
+    "eq. 7.1.3-(71)"
+   ],
+   "skos:scopeNote": "Any permutation of the 2^d bits of a register is achieved by 2d-1 delta-swaps at distances 1, 2, ..., 2^(d-1), ..., 2, 1, with masks read off a Benes permutation network.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003627",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/delta-swap/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.13 eq. (71) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/permutation-network/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.13-15 Fig. 12 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/magic-masks/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "judgement: masks have the same distance structure; text uses general masks"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bit-reversal/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "bit-reversal",
+   "skos:prefLabel": "Bit reversal x^R",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "x^R",
+    "bit reverse",
+    "mirror image of a word"
+   ],
+   "skos:scopeNote": "Reversing the bits of a word by divide-and-conquer swaps with magic masks, by fewer delta-swaps, by two MMIX MOR instructions or by Schroeppel's multiplications; needs Omega(log n) broadword steps.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A030101",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "OEIS A030101 name read 2026-12-04: 'a(n) is the number produced when n is converted to binary digits, the binary digits are reversed and then converted back into a decimal number.'; match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W01",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q4918660",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Bit-reversal permutation' is about Q4918660 ('bit-reversal permutation') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Bit-reversal_permutation",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/magic-masks/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.12 eq. (65) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/delta-swap/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.13 eq. (70) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bit-permutation-by-delta-swaps/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "judgement: reversal is one particular bit permutation (p.13)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "bitwise-boolean-operations",
+   "skos:prefLabel": "Bitwise Boolean operations on integers",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "bitwise and/or/xor",
+    "bitwise operations"
+   ],
+   "skos:scopeNote": "AND, OR and XOR applied position by position to integers viewed as infinite two's-complement (2-adic) bit strings; every Boolean identity then holds for whole words, and complement links them to arithmetic by -x = ~x + 1.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "06E30",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W01",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10010147.10010148.10010149.10010160",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Computing methodologies → Symbolic and algebraic manipulation → Symbolic and algebraic algorithms → Boolean algebra algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q879126",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Bitwise operation' is about Q879126 ('bitwise operation') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Bitwise_operation",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/two-adic-integers/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.2 (operators defined on 2-adic numbers) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bombe/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -4251,6 +5058,169 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "pf9b p.6 margin index hints: Bombe; involution; Turing; Welchman"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/branchless-computation/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "branchless-computation",
+   "skos:prefLabel": "Branchless computation",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "branch-free code",
+    "predication by masks"
+   ],
+   "skos:scopeNote": "Replacing unpredictable conditional branches by masks or conditional-set instructions, e.g. a merge loop with one branch instead of four.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W01",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68M07",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Mathematical problems of computer architecture' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.49 eq. (174) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/broadword-chain/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "broadword-chain",
+   "skos:prefLabel": "2-adic chains and n-bit broadword chains",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "2-adic chain",
+    "broadword chain of width n",
+    "shift sets",
+    "bounds B_i"
+   ],
+   "skos:scopeNote": "Straight-line programs of bitwise, additive and constant-shift steps on 2-adic or n-bit numbers, with shift sets and bounds that track how information can move; the model for the section's lower bounds.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q06",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q17",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003777.10003781",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Computational complexity and cryptography → Circuit complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.23 eq. (99) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/broadword-computing/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "broadword-computing",
+   "skos:prefLabel": "Broadword computing",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "broadword",
+    "wide-word computing"
+   ],
+   "skos:scopeNote": "Ramshaw's term for computing with n-bit words when n is a parameter, as distinct from width-independent 2-adic methods; the setting of the section's constant- and log-log-step algorithms and its lower bounds.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W01",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q25",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/swar/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "judgement: SWAR is the byte-field case of broadword thinking (pp.19-21)"
     }
    ]
   },
@@ -4347,6 +5317,89 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf8a:7.2.2.4 p.40 (sources/registry.tsv:fasc8a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/cellular-automaton-3x3/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "cellular-automaton-3x3",
+   "skos:prefLabel": "3x3 cellular automaton on a bitmap",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "3x3 cellular automaton",
+    "game of Life (as an instance)"
+   ],
+   "skos:scopeNote": "A bitmap whose pixels all update by one Boolean function of their 3x3 neighbourhood, evaluated with pixel algebra; Life, thinning and shrinking are instances.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q80",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Cellular automata (computational aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "37B15",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Dynamical aspects of cellular automata' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q189156",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Cellular automaton' is about Q189156 ('cellular automaton') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Cellular_automaton",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q244615",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Conway's Game of Life' is about Q244615 ('Conway's Game of Life') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Conway's_Game_of_Life",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/pixel-algebra/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.40 (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -4777,6 +5830,200 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3i/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "corollary-7-1-3i",
+   "skos:prefLabel": "Corollary 7.1.3I (functions no 2-adic chain computes)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Corollary I (7.1.3)"
+   ],
+   "skos:scopeNote": "No 2-adic chain computes x monus 1, or any function with an output bit depending on unboundedly many input bits.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q17",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-3a/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.24 (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3l/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "corollary-7-1-3l",
+   "skos:prefLabel": "Corollary 7.1.3L (binary logarithm needs Omega(log log n) steps)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Corollary L (7.1.3)"
+   ],
+   "skos:scopeNote": "Computing floor(lg x) with n-bit broadword chains, n = d 2^d > 2, needs more than lg d steps that are not shifts.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q17",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3r/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.25 (same proof) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.25 (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3m/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "corollary-7-1-3m",
+   "skos:prefLabel": "Corollary 7.1.3M (multiplication by constants needs Omega(log n) steps)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Corollary M (7.1.3)"
+   ],
+   "skos:scopeNote": "Multiplication by certain constants mod 2^n needs Omega(log n) broadword steps, because two such multiplications reverse sqrt(n) bits.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q17",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3p/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.26 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bit-reversal/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.26 eq. (104) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3w/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "corollary-7-1-3w",
+   "skos:prefLabel": "Corollary 7.1.3W (shift-free broadword chains)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Corollary W (7.1.3)"
+   ],
+   "skos:scopeNote": "An n-bit function has a shift-free broadword chain exactly when it respects congruence modulo every 2^p, p < n.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q17",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "06E30",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-3a/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.24 (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-4-1-2s/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -4913,6 +6160,73 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "pf8a:7.2.2.4 p.38 (sources/registry.tsv:fasc8a.ps.gz) Fig. 127"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/cyclic-redundancy-check/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "cyclic-redundancy-check",
+   "skos:prefLabel": "Cyclic redundancy check (CRC-16) by MXOR",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "CRC",
+    "cyclic redundancy check"
+   ],
+   "skos:scopeNote": "The 16-bit CRC remainder modulo x^16 + x^15 + x^2 + 1 over GF(2), computed a byte at a time with a table or eight bytes at a time with two MXOR matrix products.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "94B15",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Cyclic codes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003033.10003083.10003095.10010752",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Networks → Network properties → Network reliability → Error detection and error correction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q245471",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Cyclic redundancy check' is about Q245471 ('cyclic redundancy check') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Cyclic_redundancy_check",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mor-mxor-instructions/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.51 eq. (183) (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -5162,6 +6476,57 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 94A55 'Shift register sequences and sequences over finite alphabets in information and communication theory'; the match is a classification judgement"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/delta-swap/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "delta-swap",
+   "skos:prefLabel": "Delta-swap",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "δ-swap",
+    "bit swapping"
+   ],
+   "skos:scopeNote": "Exchanging every masked pair of bits a fixed distance delta apart with two shifts and four Boolean operations, by XORing in the pairwise differences.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W01",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.13 eq. (69) (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -5441,6 +6806,134 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf5b:7.2.2 pp.10-11 (sources/registry.tsv:fasc5b.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/edge-parity-filling/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "edge-parity-filling",
+   "skos:prefLabel": "Filling contours from horizontal edge vectors",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "even-odd fill",
+    "H vectors",
+    "edge-transition filling"
+   ],
+   "skos:scopeNote": "Representing a digitized region by its horizontal edges, one bit vector per row, and recovering the filled bitmap as running XORs of those vectors.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68U05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computer graphics; computational geometry (digital and algorithmic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10010147.10010371.10010372.10010373",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Computing methodologies → Computer graphics → Rendering → Rasterization' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q260928",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Jordan curve theorem' is about Q260928 ('Jordan curve theorem') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Jordan_curve_theorem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3t/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.47 (moves of Algorithm T toggle H bits) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/endianness/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "endianness",
+   "skos:prefLabel": "Big-endian and little-endian conventions",
+   "kf:type": "notation",
+   "skos:altLabel": [
+    "byte order",
+    "big-endian",
+    "little-endian"
+   ],
+   "skos:scopeNote": "Big-endian versus little-endian placement of items in words and memory; the little-endian reading makes packed bit tables equal simple sums such as sum 2^k [2k+1 is prime].",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68M07",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Mathematical problems of computer architecture' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q339338",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Endianness' is about Q339338 ('endianness') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Endianness",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/packing-and-unpacking/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a pp.5-7 eqs. (25)-(31) (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -5831,6 +7324,66 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/fredman-willard-msb/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "fredman-willard-msb",
+   "skos:prefLabel": "Fredman-Willard constant-step binary logarithm",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "fusion-tree MSB",
+    "eq. 7.1.3-(95)"
+   ],
+   "skos:scopeNote": "A 29-step broadword computation of floor(lg x) for any width n = g^2, constant in n but impractical because five steps are multiplications.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q25",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W01",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.22 eq. (95) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/broadword-computing/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.22 (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/fullswap/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -5856,6 +7409,67 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "pf9b p.1 margin index hints: fullswap; 2-cycles; derangement; involution; perfect matchings"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gospers-hack/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "gospers-hack",
+   "skos:prefLabel": "Gosper's hack",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "HAKMEM 175",
+    "snoob",
+    "next combination bit trick"
+   ],
+   "skos:scopeNote": "Seven operations giving the next larger integer with the same number of 1 bits, used to step through all m-element subsets of an n-set.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003627",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/rightmost-bit-operations/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a exercise 20 (u = x & -x) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sideways-addition/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a answer 20 p.75 (nu y = nu x) (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -6146,6 +7760,81 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf2a p.15 = v4f2 p.15 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): a Gray cycle is a Hamiltonian cycle, a Gray code only a Hamiltonian path"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/guo-hall-thinning/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "guo-hall-thinning",
+   "skos:prefLabel": "Guo-Hall thinning automaton",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "thinning",
+    "skeletonization (Guo-Hall)"
+   ],
+   "skos:scopeNote": "A two-phase 3x3 cellular automaton (Guo and Hall) that strips black components down to skeletons while preserving their connectivity structure.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68U10",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computing methodologies for image processing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68T45",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Machine vision and scene understanding' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "54H30",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Applications of general topology to computer science (e.g., digital topology, image processing)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q786441",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Topological skeleton' is about Q786441 ('topological skeleton') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Topological_skeleton",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/cellular-automaton-3x3/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.41 eq. (159) (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -6530,6 +8219,134 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-3a/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "lemma-7-1-3a",
+   "skos:prefLabel": "Lemma 7.1.3A (bit dependence through shifts)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Lemma A (7.1.3)"
+   ],
+   "skos:scopeNote": "In a 2-adic or broadword chain an output bit can depend on input bit q only if q <= p + max S_i, so high bits reach low bits only through right shifts.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q17",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "proves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3i/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.24 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "proves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3w/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.24 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/broadword-chain/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.24 (S_i, B_i of eq. (100)) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-3b/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "lemma-7-1-3b",
+   "skos:prefLabel": "Lemma 7.1.3B (few output patterns when input windows are zero)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Lemma B (7.1.3)"
+   ],
+   "skos:scopeNote": "If certain shifted windows of the input are zero, at most B_r bit patterns appear in a given window of a broadword chain's output; the principal lower-bound tool.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q17",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003809.10010055.10010058",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Streaming, sublinear and near linear time algorithms → Lower bounds and information complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/broadword-chain/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.25 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "proves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3r/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.25 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "proves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3p/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.25-26 (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-1d/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -6695,6 +8512,57 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/levialdi-shrinking/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "levialdi-shrinking",
+   "skos:prefLabel": "Levialdi shrinking transformation",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "Levialdi's algorithm",
+    "Beyer-Levialdi shrinking"
+   ],
+   "skos:scopeNote": "A 2x2-rule cellular automaton that shrinks every component of a picture without merging components, erasing an M x N picture in at most M+N-1 steps.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68U10",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computing methodologies for image processing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "54H30",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Applications of general topology to computer science (e.g., digital topology, image processing)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/cellular-automaton-3x3/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.42 eq. (161) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/local-equivalence/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -6800,6 +8668,151 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lukasiewicz-three-valued-logic/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "lukasiewicz-three-valued-logic",
+   "skos:prefLabel": "Łukasiewicz three-valued logic (bitwise encoding)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "Lukasiewicz logic",
+    "three-valued logic"
+   ],
+   "skos:scopeNote": "Łukasiewicz's logic of true, false and maybe, whose conjunction and disjunction become plain bitwise AND and OR under the code 0 -> 00, maybe -> 01, 1 -> 11.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "03B50",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Many-valued logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q8080919",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Łukasiewicz logic' is about Q8080919 ('Łukasiewicz logic') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Łukasiewicz_logic",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q185443",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Three-valued logic' is about Q185443 ('three-valued logic') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Three-valued_logic",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ternary-to-two-bit-encoding/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.31 (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/magic-masks/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "magic-masks",
+   "skos:prefLabel": "Magic masks mu_k",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "mu_k",
+    "mu_{d,k}"
+   ],
+   "skos:scopeNote": "The 2-adic constants mu_k = -1/(2^(2^k)+1), alternating runs of 2^k zeros and ones, which drive every divide-and-conquer bit method of the section.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "06E30",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/two-adic-integers/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.9 eq. (47) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.9 eq. (49) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sideways-addition/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.11 eq. (62) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bit-reversal/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.12 eq. (65) (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -6913,6 +8926,90 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf5c:7.2.2.1 p.47 (sources/registry.tsv:fasc5c.ps.gz): costs added to options"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/minimal-excludant/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "minimal-excludant",
+   "skos:prefLabel": "Minimal excludant mex",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "mex",
+    "Sprague-Grundy minimal excludant"
+   ],
+   "skos:scopeNote": "mex S, the least nonnegative integer not in S; the Sprague-Grundy rule expresses nim sums of game values through it.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "91A46",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial games' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q6825699",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Mex (mathematics)' is about Q6825699 ('mex') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Mex_(mathematics)",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1687147",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Sprague–Grundy theorem' is about Q1687147 ('Sprague–Grundy theorem') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Sprague–Grundy_theorem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a answer 9 p.71 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a exercise 10 p.52 (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -7036,6 +9133,143 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf2a p.15 = v4f2 p.15 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): the most important Gray paths that are not cycles"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/moody-hollis-maximal-cliques/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "moody-hollis-maximal-cliques",
+   "skos:prefLabel": "Moody-Hollis bitwise maximal-clique algorithm",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "Algorithm M (7.1.3 answer 132)",
+    "maximal cliques by bit vectors"
+   ],
+   "skos:scopeNote": "Moody and Hollis's bitwise method listing every maximal clique of a small graph from the rows of its reflexive adjacency matrix.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C69",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003633.10010917",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1196873",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Clique problem' is about Q1196873 ('clique problem') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Clique_problem",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a exercise 132 p.62 (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mor-mxor-instructions/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "mor-mxor-instructions",
+   "skos:prefLabel": "MMIX MOR and MXOR (8x8 Boolean matrix multiplication)",
+   "kf:type": "machine",
+   "skos:altLabel": [
+    "MOR",
+    "MXOR",
+    "Boolean matrix multiplication instruction"
+   ],
+   "skos:scopeNote": "MMIX instructions that multiply 8x8 bit matrices over (OR, AND) or GF(2), giving one-instruction byte tests, bit and byte permutations, fast shuffles and GF(2^k) arithmetic.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68M07",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Mathematical problems of computer architecture' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "12E20",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Finite fields (field-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/perfect-shuffle/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.50 eq. (178) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bit-reversal/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.12 eq. (66) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/cyclic-redundancy-check/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.51 eq. (183) (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -7331,6 +9565,65 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/navigation-pile/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "navigation-pile",
+   "skos:prefLabel": "Navigation pile",
+   "kf:type": "data-structure",
+   "skos:altLabel": [
+    "Katajainen-Vitale navigation pile"
+   ],
+   "skos:scopeNote": "Katajainen and Vitale's priority queue on a sideways heap, whose branch nodes point to their largest leaf using rho j bits each, under two bits per item on average.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003809.10010031",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sideways-heap/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.35 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.35 (pointer j needs rho j bits) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/near-perfect-combination-scheme/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -7380,6 +9673,444 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf3a pp.9-15"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nearest-common-ancestor-problem/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "nearest-common-ancestor-problem",
+   "skos:prefLabel": "Nearest common ancestor problem",
+   "kf:type": "problem",
+   "skos:altLabel": [
+    "lowest common ancestor",
+    "LCA",
+    "NCA"
+   ],
+   "skos:scopeNote": "Given two vertices of an oriented forest, find their deepest common ancestor (or report different trees); equivalent to range minimum queries.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003633.10003634",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q4312352",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Lowest common ancestor' is about Q4312352 ('lowest common ancestor') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Lowest_common_ancestor",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "reduces-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/range-minimum-query/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf1a exercise 151 p.64 (conversely RMQ solves NCA) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/negafibonacci-number-system/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "negafibonacci-number-system",
+   "skos:prefLabel": "NegaFibonacci number system",
+   "kf:type": "notation",
+   "skos:altLabel": [
+    "negaFibonacci codes",
+    "NegaFibonacci representation"
+   ],
+   "skos:scopeNote": "Every integer is uniquely a sum of non-consecutive negaFibonacci numbers F_{-k} = (-1)^(k-1) F_k; the resulting binary codes have 2-adic successor and predecessor formulas.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A215022",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "OEIS A215022 name read 2026-12-04: 'NegaFibonacci representation code for n.'; match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A215023",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "OEIS A215023 name read 2026-12-04: 'NegaFibonacci representation for -n.'; match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11A67",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Other number representations' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11B39",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Fibonacci and Lucas numbers and polynomials and generalizations' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q16254296",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Negafibonacci coding' is about Q16254296 ('NegaFibonacci coding') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Negafibonacci_coding",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/magic-masks/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.37 eq. (149) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/pentagrid/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.38 eqs. (150)-(153) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "nim-multiplication",
+   "skos:prefLabel": "Nim multiplication (Conway's field)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "nim product",
+    "Conway's field",
+    "On_2"
+   ],
+   "skos:scopeNote": "Conway's recursive nim product, defined with mex and nim sums, which with nim addition makes the nonnegative integers a field with subfields of order 2^(2^n).",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A051775",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "OEIS A051775 name read 2026-12-04: 'Table T(n,m) = Nim-product of n and m, read by antidiagonals, for n >= 0, m >= 0.'; match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "12E20",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Finite fields (field-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "91A46",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial games' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2392819",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Nimber' is about Q2392819 ('nimber') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Nimber",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/minimal-excludant/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a exercise 10 p.52 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-sum/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a exercise 10 p.52 (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-sum/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "nim-sum",
+   "skos:prefLabel": "Nim sum (bitwise exclusive or)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "xor",
+    "exclusive or",
+    "x ^ y"
+   ],
+   "skos:scopeNote": "The bitwise exclusive or x ^ y of nonnegative integers, named for its role in Nim, where a position is lost exactly when the piles' nim sum is zero.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A003987",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "OEIS A003987 name read 2026-12-04: 'Table of n XOR m (or Nim-sum of n and m) read by antidiagonals with m>=0, n>=0.'; match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "91A46",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial games' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q498186",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Exclusive or' is about Q498186 ('exclusive or') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Exclusive_or",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2392819",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Nimber' is about Q2392819 ('nimber') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Nimber",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.2 (x ^ y is called the nim sum) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a exercise 9 p.52; answer 9 p.71 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/minimal-excludant/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a exercise 8 p.52 (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "nim",
+   "skos:prefLabel": "Nim (game)",
+   "kf:type": "puzzle",
+   "skos:altLabel": [
+    "game of Nim"
+   ],
+   "skos:scopeNote": "The take-away game on several piles, won by the player to move exactly when the nim sum of the pile sizes is nonzero.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "91A46",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial games' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10010070.10010099.10010100",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Theory and algorithms for application domains → Algorithmic game theory and mechanism design → Algorithmic game theory' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q724409",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Nim' is about Q724409 ('Nim') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Nim",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1687147",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Sprague–Grundy theorem' is about Q1687147 ('Sprague–Grundy theorem') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Sprague–Grundy_theorem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-sum/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a exercise 9 p.52 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/minimal-excludant/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a answer 9 p.71 (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -7454,6 +10185,99 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf5c:7.2.2.1 pp.44-47 (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/packing-and-unpacking/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "packing-and-unpacking",
+   "skos:prefLabel": "Packing and unpacking of fields ('fractional precision')",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "fractional precision",
+    "bit packing",
+    "bit fields"
+   ],
+   "skos:scopeNote": "Storing several small integers in one word with shifts and masks, using x mod 2^n = x & (2^n - 1); packed fields compare, move and cache as single words.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P20",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Information storage and retrieval of data' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2374485",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Bit field' is about Q2374485 ('bit field') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Bit_field",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1992074",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Bit array' is about Q1992074 ('bit array') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Bit_array",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.4 eq. (24) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/endianness/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.5-6 (P versus Q tables) (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -7650,6 +10474,57 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/pattern-01r-detection/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "pattern-01r-detection",
+   "skos:prefLabel": "Detecting all occurrences of 0 1^r (Paterson-Knuth)",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "01^r pattern",
+    "eq. 7.1.3-(98)"
+   ],
+   "skos:scopeNote": "A fixed 20-step broadword method (Paterson and Knuth) marking every occurrence of 0 followed by r 1s, beating the obvious 2 ceil(lg r)+2 steps only for r > 512.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R15",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W01",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/broadword-computing/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.22-23 (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/pentagonal-number-theorem/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -7717,6 +10592,82 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (partition identities)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/pentagrid/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "pentagrid",
+   "skos:prefLabel": "Pentagrid (right-angled pentagon tiling of the hyperbolic plane)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "{5,4} tiling",
+    "hyperbolic pentagrid",
+    "cells in the hyperbolic plane"
+   ],
+   "skos:scopeNote": "The tiling of the hyperbolic plane by right-angled regular pentagons, whose five neighbours of each cell are reached by shifts and successor/predecessor steps on negaFibonacci codes.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "52C20",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Tilings in \\(2\\) dimensions (aspects of discrete geometry)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "51M10",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Hyperbolic and elliptic geometries (general) and generalizations' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B45",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of tessellation and tiling problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q7100400",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Order-4 pentagonal tiling' is about Q7100400 ('Order-4 pentagonal tiling') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Order-4_pentagonal_tiling",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/negafibonacci-number-system/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.38 eqs. (150)-(151) (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -7861,6 +10812,230 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf9b:7.2.2.8 p.11 (sources/registry.tsv:fasc9b.ps.gz) subsection opens with Dudeney (1923)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/perfect-shuffle/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "perfect-shuffle",
+   "skos:prefLabel": "Perfect shuffle and the zipper function x zip y",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "zipper function",
+    "bit interleaving",
+    "x ‡ y"
+   ],
+   "skos:scopeNote": "Interleaving the bits of two numbers (x zip y), useful for 2-dimensional data; done in d-1 delta-swaps on a 2^d-bit register, undone at half cost when one operand suffices.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A000695",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "OEIS A000695 name read 2026-12-04: 'Moser-de Bruijn sequence: sums of distinct powers of 4.'; match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q135766",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Z-order curve' is about Q135766 ('Z-order curve') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Z-order_curve",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q28405345",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Moser–de Bruijn sequence' is about Q28405345 ('Moser–De Bruijn sequence') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Moser–de_Bruijn_sequence",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/magic-masks/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.16 eq. (77) and the unshuffle recurrence (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bit-permutation-by-delta-swaps/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.16 (d-1 swaps instead of 2d-1) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bit-extraction-by-delta-shifts/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.16 (extracting y is the case chi = mu0) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/permutation-network/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "permutation-network",
+   "skos:prefLabel": "Permutation network P(2n) (Duguid-Le Corre / Benes)",
+   "kf:type": "data-structure",
+   "skos:altLabel": [
+    "Benes network",
+    "rearrangeable network",
+    "P(2n)"
+   ],
+   "skos:scopeNote": "The recursive Duguid-Le Corre/Benes network of crossbars that realises every permutation of 2n lines, routed by following the even cycles that pair inputs with outputs.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10010520.10010521.10010528.10010530",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Computer systems organization → Architectures → Parallel architectures → Interconnection architectures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68M07",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Mathematical problems of computer architecture' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bit-permutation-by-delta-swaps/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.13-15 (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/pixel-algebra/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "pixel-algebra",
+   "skos:prefLabel": "Pixel algebra on bitmaps (one-pixel shifts and custering)",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "custering",
+    "bitmap shifts X^N X^W X^E X^S",
+    "king-neighbors",
+    "rook-neighbors"
+   ],
+   "skos:scopeNote": "Whole-bitmap Boolean algebra with one-pixel shifts X^N, X^W, X^E, X^S, in which local pixel predicates such as edge detection ('custering') are single expressions.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68U10",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computing methodologies for image processing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10010147.10010371.10010382.10010383",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Computing methodologies → Computer graphics → Image manipulation → Image processing' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/cellular-automaton-3x3/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.40 eq. (158) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.40 (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -8366,6 +11541,168 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/range-minimum-query/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "range-minimum-query",
+   "skos:prefLabel": "Range minimum query problem",
+   "kf:type": "problem",
+   "skos:altLabel": [
+    "RMQ"
+   ],
+   "skos:scopeNote": "Find the position of the minimum of any subarray A_i..A_j; solvable with nearest-common-ancestor queries on a Cartesian tree after O(n) preprocessing.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P10",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2130898",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Range minimum query' is about Q2130898 ('Range Minimum Query') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Range_minimum_query",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q5047286",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Cartesian tree' is about Q5047286 ('Cartesian tree') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Cartesian_tree",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "reduces-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nearest-common-ancestor-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a answer 150 (via Cartesian tree) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/reachability-problem/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "reachability-problem",
+   "skos:prefLabel": "Reachability problem in a digraph",
+   "kf:type": "problem",
+   "skos:altLabel": [
+    "transitive closure from a set",
+    "marking"
+   ],
+   "skos:scopeNote": "Finding every vertex reachable from a given set in a digraph, as in garbage-collection marking.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C85",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C38",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Paths and cycles' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003633.10003640",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1361526",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Reachability' is about Q1361526 ('reachability') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Reachability",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1501387",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Transitive closure' is about Q1501387 ('transitive closure') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Transitive_closure",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/restricted-growth-string/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -8544,6 +11881,82 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/rightmost-bit-operations/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "rightmost-bit-operations",
+   "skos:prefLabel": "Rightmost-bit operations (x & (x-1), x & -x and relatives)",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "lowest set bit",
+    "x & -x"
+   ],
+   "skos:scopeNote": "Two-operation formulas such as x & (x-1) and x & -x that remove, extract or smear the rightmost 1 bit of any 2-adic integer, derived from the shapes of x, ~x, x-1 and -x.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A006519",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "OEIS A006519 name read 2026-12-04: 'Highest power of 2 dividing n.'; match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W01",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q540627",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Bit manipulation' is about Q540627 ('Bit manipulation') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Bit_manipulation",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.8 eqs. (33)-(35) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.8-9 (x & -x then identify the bit) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/rookwise-connectivity/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -8570,6 +11983,102 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf9b:7.2.2.8 p.21 (sources/registry.tsv:fasc9b.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "ruler-function",
+   "skos:prefLabel": "Ruler function rho x",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "rho",
+    "trailing zero count",
+    "2-adic valuation",
+    "binary valuation",
+    "ctz"
+   ],
+   "skos:scopeNote": "rho x, the number of trailing zeros of x (largest k with 2^k dividing x), with its recurrences, its link to sideways addition and three computation methods; needs Omega(log log n) broadword steps.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A007814",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "OEIS A007814 name read 2026-12-04: 'Exponent of highest power of 2 dividing n, a.k.a. the binary carry sequence, the ruler sequence, or the 2-adic valuation of n.'; match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A001511",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "OEIS A001511 name read 2026-12-04: 'The ruler function: exponent of the highest power of 2 dividing 2n. Equivalently, the 2-adic valuation of 2n.'; match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11A63",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Radix representation; digital problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q5449888",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Find first set' is about Q5449888 ('find first set and related operations') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Find_first_set",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/magic-masks/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.9 eq. (49) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.10 eq. (52) (exercise 2.3.4.2-23) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/rightmost-bit-operations/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.9 eq. (37) (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -8611,6 +12120,49 @@
      "kf:match": "skos:exactMatch",
      "kf:standing": "provisional",
      "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/scattered-accumulator/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "scattered-accumulator",
+   "skos:prefLabel": "Scattered accumulator arithmetic",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "masked addition",
+    "addition in scattered fields"
+   ],
+   "skos:scopeNote": "Adding numbers whose bits are scattered under a mask among unrelated bits, by filling the gaps with 1s so that carries jump them: ((z & chi) + (z' | ~chi)) & chi.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W01",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/submask-enumeration/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.18-19 eqs. (84)-(86) (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -8816,6 +12368,49 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sheep-and-goats-operation/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "sheep-and-goats-operation",
+   "skos:prefLabel": "Sheep-and-goats operation",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "SAG",
+    "unshuffle by mask"
+   ],
+   "skos:scopeNote": "A proposed instruction that stably separates the bits a mask marks from the rest; any bit permutation of 2^d bits is at most d of them.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bit-extraction-by-delta-shifts/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.17 (extends (78)) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/shift-and-save-or-bump-digraph/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -8844,6 +12439,162 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf8a:7.2.2.4:ex-223 to ex-225 pp.62-63 (sources/registry.tsv:fasc8a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sideways-addition/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "sideways-addition",
+   "skos:prefLabel": "Sideways addition nu x (population count)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "nu",
+    "popcount",
+    "population count",
+    "Hamming weight",
+    "sideways sum"
+   ],
+   "skos:scopeNote": "nu x, the number of 1 bits (population count), computed by the Gillies-Miller divide-and-conquer with magic masks and one multiplication, or by Wegner's loop for sparse words.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A000120",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "OEIS A000120 name read 2026-12-04: 'Ones-counting sequence: number of 1's in binary expansion of n (or the binary weight of n).'; match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W01",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q5645805",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Hamming weight' is about Q5645805 ('Hamming weight') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Hamming_weight",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/magic-masks/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.11 eq. (62) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/rightmost-bit-operations/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.12 eq. (63) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sideways-heap/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "sideways-heap",
+   "skos:prefLabel": "Sideways heap",
+   "kf:type": "data-structure",
+   "skos:altLabel": [
+    "Harel's sideways heap",
+    "implicit inorder tree"
+   ],
+   "skos:scopeNote": "Harel's implicit binary tree on the positive integers, with node j at height rho j and inorder equal to numeric order; parents, children, ancestors and nearest common ancestors come from a few bitwise operations.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003809.10010031",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.32-33 eqs. (134)-(137) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.33 eq. (138) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nearest-common-ancestor-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.33 eq. (138) (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -9026,6 +12777,73 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/squine/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "squine",
+   "skos:prefLabel": "Squine (quadratic Bezier spline)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "quadratic Bezier spline",
+    "piecewise conic"
+   ],
+   "skos:scopeNote": "A quadratic Bezier spline: a closed chain of conic sections defined by on-curve points and control points, digitizable piece by piece with Algorithm T.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "65D17",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computer-aided design (modeling of curves and surfaces)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10010147.10010371.10010396.10010399",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Computing methodologies → Computer graphics → Shape modeling → Parametric curve and surface models' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q214728",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Bézier curve' is about Q214728 ('Bézier curve') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Bézier_curve",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3t/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.48 (exercise 187) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/stirling-subset-number/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -9200,6 +13018,67 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/submask-enumeration/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "submask-enumeration",
+   "skos:prefLabel": "Submask and subcube enumeration",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "next submask",
+    "subset enumeration by mask",
+    "(x - chi) & chi"
+   ],
+   "skos:scopeNote": "Visiting all subsets of a masked set in increasing order with x' = (x - chi) & chi, and all members of a subcube pattern with a similar two-operation step.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003627",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/rightmost-bit-operations/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.18 (first step equals (37)) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/scattered-accumulator/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.18 (successor is y + 1 inside a scattered accumulator) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -9317,6 +13196,431 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf5c:7.2.2.1 p.10 (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/surroundedness-tree/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "surroundedness-tree",
+   "skos:prefLabel": "Surroundedness tree of a bitmap's components",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "component hierarchy of an image",
+    "connected-component tree"
+   ],
+   "skos:scopeNote": "The tree of a picture's black (kingwise) and white (rookwise) components, each surrounded by its parent, rooted at the background and computable one row at a time.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68U10",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computing methodologies for image processing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "54H30",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Applications of general topology to computer science (e.g., digital topology, image processing)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68U03",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational aspects of digital topology' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3136397",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Connected-component labeling' is about Q3136397 ('connected-component labeling') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Connected-component_labeling",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/rookwise-connectivity/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.41 (white components are rookwise connected) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/swar/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "swar",
+   "skos:prefLabel": "SWAR: SIMD within a register",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "SIMD within a register",
+    "multibyte techniques",
+    "parallel processing of subwords"
+   ],
+   "skos:scopeNote": "SIMD within a register: arithmetic, averages and comparisons on all bytes of a word at once, with high-bit masks preventing carries from crossing fields.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W10",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Parallel algorithms in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003809.10010170",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Parallel algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3460296",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'SWAR' is about Q3460296 ('SWAR') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:SWAR",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/zero-byte-test/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.20 eqs. (90)-(92) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.19 eq. (89) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ternary-to-two-bit-encoding/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "ternary-to-two-bit-encoding",
+   "skos:prefLabel": "Encoding three-valued data in two bits",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "representing three states with two bits",
+    "2-cube equivalence classes"
+   ],
+   "skos:scopeNote": "Choosing two-bit codes for three-valued data so that the needed operations become the cheapest Boolean functions; 60 possible codes reduce to nine equivalence classes.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "06E30",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "94C11",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lukasiewicz-three-valued-logic/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.31 eqs. (127)-(129) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3p-prime/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "theorem-7-1-3p-prime",
+   "skos:prefLabel": "Theorem 7.1.3P′ (bit reversal on a basic RAM)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Theorem P' (7.1.3)"
+   ],
+   "skos:scopeNote": "A basic n-bit RAM with modest memory needs at least (1/3) lg g steps to reverse g bits.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q17",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/basic-ram/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.27 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3p/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.27 (from chains to the RAM) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bit-reversal/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.27 (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3p/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "theorem-7-1-3p",
+   "skos:prefLabel": "Theorem 7.1.3P (bit reversal needs Omega(log n) steps)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Theorem P (7.1.3)"
+   ],
+   "skos:scopeNote": "Reversing g bits with n-bit broadword chains needs at least floor((1/3) lg g) steps that are not shifts, so bit permutation in general needs Omega(log n).",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q17",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-3b/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.25 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bit-reversal/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.25 (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3r-prime/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "theorem-7-1-3r-prime",
+   "skos:prefLabel": "Theorem 7.1.3R′ (ruler function on a basic RAM)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Theorem R' (7.1.3)"
+   ],
+   "skos:scopeNote": "A basic n-bit RAM with memory n^(1-2^-e) needs at least lg lg n - e steps for the ruler function, as n grows.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q17",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/basic-ram/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.26 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3r/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.26 (from chains to the RAM) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.26 (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3r/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "theorem-7-1-3r",
+   "skos:prefLabel": "Theorem 7.1.3R (ruler function needs Omega(log log n) steps)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Theorem R (7.1.3)"
+   ],
+   "skos:scopeNote": "Computing the ruler function with n-bit broadword chains, n = d 2^d, needs more than lg d steps that are not shifts.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q17",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-3b/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.25 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.25 (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -10287,6 +14591,62 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/two-adic-integers/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "two-adic-integers",
+   "skos:prefLabel": "2-adic integers (as the domain of bitwise arithmetic)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "infinite-precision two's complement",
+    "2-adic method"
+   ],
+   "skos:scopeNote": "Infinite binary strings with leftward carries, the domain in which Section 7.1.3 defines its bitwise operators; a method is '2-adic' when it is correct at every precision.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11E95",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label '\\(p\\)-adic theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11D88",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label '\\(p\\)-adic and power series fields' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q311627",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'P-adic number' is about Q311627 ('p-adic number') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:P-adic_number",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/union-find/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -10705,6 +15065,76 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf5c:7.2.2.1 p.24 (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/zero-byte-test/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "zero-byte-test",
+   "skos:prefLabel": "Zero-byte test (Mycroft)",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "haszero",
+    "Mycroft's trick",
+    "find zero byte"
+   ],
+   "skos:scopeNote": "Mycroft's three-operation test h & (x - l) & ~x for a zero byte in a word, with a four-operation exact variant that flags every zero byte.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W01",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P10",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/swar/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.20 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.20 (rho t = 8j + 7) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.20 (lambda t = 8j + 7) (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },

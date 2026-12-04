@@ -205,7 +205,7 @@ Basis of the list: existing concept records named by Knuth's identifier of an al
 | section 7.1 | not inventoried |
 | section 7.1.1 | not inventoried |
 | section 7.1.2 | not inventoried |
-| section 7.1.3 | not inventoried |
+| section 7.1.3 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) |
 | section 7.2 | pf2a [§7.2 Generating all possibilities](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2/) |
 | section 7.2.1 | pf2a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/) |
 | section 7.2.1.2 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |

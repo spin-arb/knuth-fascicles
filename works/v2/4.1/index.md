@@ -27,6 +27,8 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Section | Reference as printed |
 |---|---|
+| pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) | exercise 4.1-31 |
+| pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) | exercise 4.1-34 |
 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/) | exercise 4.1-31 |
 
 ← [§3.5](@works/v2/3.5/) · [v2 contents](@works/v2/#contents) · [§4.2.1](@works/v2/4.2.1/) →

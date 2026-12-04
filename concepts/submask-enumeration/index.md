@@ -1,0 +1,40 @@
+# Submask and subcube enumeration
+
+> Visiting all subsets of a masked set in increasing order with x' = (x - chi) & chi, and all members of a subcube pattern with a similar two-operation step.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/concepts/submask-enumeration/
+
+Concept `submask-enumeration`, type technique.
+
+# Submask and subcube enumeration
+
+Visiting all subsets of a masked set in increasing order with x' = (x - chi) & chi, and all members of a subcube pattern with a similar two-operation step.
+
+- **Record**: `submask-enumeration` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/submask-enumeration.toml))
+- **Type**: technique
+- **Aliases**: next submask, subset enumeration by mask, (x - chi) & chi
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Rightmost-bit operations (x & (x-1), x & -x and relatives)](https://spin-arb.github.io/knuth-fascicles/concepts/rightmost-bit-operations/) | (observed) | pf1a p.18 (first step equals (37)) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
+| → specialises | [Scattered accumulator arithmetic](https://spin-arb.github.io/knuth-fascicles/concepts/scattered-accumulator/) | (observed) | pf1a p.18 (successor is y + 1 inside a scattered accumulator) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
+| ← generalised by | [Scattered accumulator arithmetic](https://spin-arb.github.io/knuth-fascicles/concepts/scattered-accumulator/) | (observed) | pf1a p.18-19 eqs. (84)-(86) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/) | `10002950.10003624.10003625.10003627` | related | (provisional) | concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05A05`](https://zbmath.org/classification/?q=cc%3A05A05) | related | (provisional) | code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

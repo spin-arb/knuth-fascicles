@@ -32,6 +32,14 @@ Authority entry: [https://oeis.org/A000110](https://oeis.org/A000110)
 | [Bell numbers](https://spin-arb.github.io/knuth-fascicles/concepts/bell-number/) | sequence | exact match | (observed) | oeis.org A000110 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); data 1,1,2,5,15,52,203,877,4140,21147,115975,...; the 15 partitions of a 4-set and Kramp's 115975 agree with pf3b pp.26-29 |
 | [Partition of a set](https://spin-arb.github.io/knuth-fascicles/concepts/set-partition/) | mathematical-object | related | (observed) | oeis.org A000110 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Bell numbers count set partitions; entry cites Section 7.2.1.5 |
 
+## A000120
+
+Authority entry: [https://oeis.org/A000120](https://oeis.org/A000120)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Sideways addition nu x (population count)](https://spin-arb.github.io/knuth-fascicles/concepts/sideways-addition/) | mathematical-object | exact match | (provisional) | OEIS A000120 name read 2026-12-04: 'Ones-counting sequence: number of 1's in binary expansion of n (or the binary weight of n).'; match strength is a judgement |
+
 ## A000162
 
 Authority entry: [https://oeis.org/A000162](https://oeis.org/A000162)
@@ -47,6 +55,22 @@ Authority entry: [https://oeis.org/A000170](https://oeis.org/A000170)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [n queens problem](https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/) | problem | exact match | (observed) | terms 0-16 agree with pf5b p.5; entry pinned in [`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv) (oeis) |
+
+## A000523
+
+Authority entry: [https://oeis.org/A000523](https://oeis.org/A000523)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Binary logarithm lambda x = floor(lg x)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/) | mathematical-object | exact match | (provisional) | OEIS A000523 name read 2026-12-04: 'a(n) = floor(log_2(n)).'; match strength is a judgement |
+
+## A000695
+
+Authority entry: [https://oeis.org/A000695](https://oeis.org/A000695)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Perfect shuffle and the zipper function x zip y](https://spin-arb.github.io/knuth-fascicles/concepts/perfect-shuffle/) | technique | related | (provisional) | OEIS A000695 name read 2026-12-04: 'Moser-de Bruijn sequence: sums of distinct powers of 4.'; match strength is a judgement |
 
 ## A001037
 
@@ -64,6 +88,14 @@ Authority entry: [https://oeis.org/A001318](https://oeis.org/A001318)
 |---|---|---|---|---|
 | [Euler's pentagonal number theorem](https://spin-arb.github.io/knuth-fascicles/concepts/pentagonal-number-theorem/) | theorem | related | (observed) | oeis.org A001318 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); generalized pentagonal numbers; cites Section 7.2.1.4 equation (18) |
 
+## A001511
+
+Authority entry: [https://oeis.org/A001511](https://oeis.org/A001511)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Ruler function rho x](https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/) | mathematical-object | close match | (provisional) | OEIS A001511 name read 2026-12-04: 'The ruler function: exponent of the highest power of 2 dividing 2n. Equivalently, the 2-adic valuation of 2n.'; match strength is a judgement |
+
 ## A003042
 
 Authority entry: [https://oeis.org/A003042](https://oeis.org/A003042)
@@ -80,6 +112,14 @@ Authority entry: [https://oeis.org/A003188](https://oeis.org/A003188)
 |---|---|---|---|---|
 | [Gray binary code](https://spin-arb.github.io/knuth-fascicles/concepts/gray-binary-code/) | mathematical-object | close match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row A003188; decimal values of the Gray images g(n); the sequence, not the listing |
 
+## A003987
+
+Authority entry: [https://oeis.org/A003987](https://oeis.org/A003987)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Nim sum (bitwise exclusive or)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-sum/) | mathematical-object | exact match | (provisional) | OEIS A003987 name read 2026-12-04: 'Table of n XOR m (or Nim-sum of n and m) read by antidiagonals with m>=0, n>=0.'; match strength is a judgement |
+
 ## A006068
 
 Authority entry: [https://oeis.org/A006068](https://oeis.org/A006068)
@@ -88,6 +128,14 @@ Authority entry: [https://oeis.org/A006068](https://oeis.org/A006068)
 |---|---|---|---|---|
 | [Gray binary code](https://spin-arb.github.io/knuth-fascicles/concepts/gray-binary-code/) | mathematical-object | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row A006068; the inverse Gray function |
 
+## A006519
+
+Authority entry: [https://oeis.org/A006519](https://oeis.org/A006519)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Rightmost-bit operations (x & (x-1), x & -x and relatives)](https://spin-arb.github.io/knuth-fascicles/concepts/rightmost-bit-operations/) | technique | related | (provisional) | OEIS A006519 name read 2026-12-04: 'Highest power of 2 dividing n.'; match strength is a judgement |
+
 ## A007318
 
 Authority entry: [https://oeis.org/A007318](https://oeis.org/A007318)
@@ -95,6 +143,14 @@ Authority entry: [https://oeis.org/A007318](https://oeis.org/A007318)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/) | mathematical-object | related | (observed) | oeis.org A007318 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Pascal's triangle; pf3a p.1 counts the t-combinations of n by the binomial coefficient |
+
+## A007814
+
+Authority entry: [https://oeis.org/A007814](https://oeis.org/A007814)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Ruler function rho x](https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/) | mathematical-object | exact match | (provisional) | OEIS A007814 name read 2026-12-04: 'Exponent of highest power of 2 dividing n, a.k.a. the binary carry sequence, the ruler sequence, or the 2-adic valuation of n.'; match strength is a judgement |
 
 ## A008277
 
@@ -143,6 +199,30 @@ Authority entry: [https://oeis.org/A016031](https://oeis.org/A016031)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/) | mathematical-object | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row A016031; counts binary de Bruijn cycles, 2^(2^(n-1)-n) |
+
+## A030101
+
+Authority entry: [https://oeis.org/A030101](https://oeis.org/A030101)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Bit reversal x^R](https://spin-arb.github.io/knuth-fascicles/concepts/bit-reversal/) | technique | related | (provisional) | OEIS A030101 name read 2026-12-04: 'a(n) is the number produced when n is converted to binary digits, the binary digits are reversed and then converted back into a decimal number.'; match strength is a judgement |
+
+## A051775
+
+Authority entry: [https://oeis.org/A051775](https://oeis.org/A051775)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Nim multiplication (Conway's field)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/) | mathematical-object | exact match | (provisional) | OEIS A051775 name read 2026-12-04: 'Table T(n,m) = Nim-product of n and m, read by antidiagonals, for n >= 0, m >= 0.'; match strength is a judgement |
+
+## A053644
+
+Authority entry: [https://oeis.org/A053644](https://oeis.org/A053644)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Binary logarithm lambda x = floor(lg x)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/) | mathematical-object | related | (provisional) | OEIS A053644 name read 2026-12-04: 'Most significant bit of n, msb(n); largest power of 2 less than or equal to n; write n in binary and change all but the first digit to zero.'; match strength is a judgement |
 
 ## A066037
 
@@ -216,6 +296,22 @@ Authority entry: [https://oeis.org/A194847](https://oeis.org/A194847)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/concepts/combinatorial-number-system/) | notation | related | (observed) | oeis.org A194847 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); gives the leading digit i of n = C(i,3)+C(j,2)+C(k,1) and cites Section 7.2.1.3 eq. (20); its data start 2,3,3,3, the degree-3 representation of 0,1,2,3 |
+
+## A215022
+
+Authority entry: [https://oeis.org/A215022](https://oeis.org/A215022)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [NegaFibonacci number system](https://spin-arb.github.io/knuth-fascicles/concepts/negafibonacci-number-system/) | notation | exact match | (provisional) | OEIS A215022 name read 2026-12-04: 'NegaFibonacci representation code for n.'; match strength is a judgement |
+
+## A215023
+
+Authority entry: [https://oeis.org/A215023](https://oeis.org/A215023)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [NegaFibonacci number system](https://spin-arb.github.io/knuth-fascicles/concepts/negafibonacci-number-system/) | notation | close match | (provisional) | OEIS A215023 name read 2026-12-04: 'NegaFibonacci representation for -n.'; match strength is a judgement |
 
 ## A319235
 

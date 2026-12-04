@@ -19,6 +19,7 @@ Connectivity of a pixel set through edge-adjacent cells, as opposed to kingwise 
 | How | Section |
 |---|---|
 | occurs | pf9b [§7.2.2.8 A potpourri of puzzles](https://spin-arb.github.io/knuth-fascicles/works/pf9b/7.2.2.8/) |
+| uses (unit record) | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) |
 
 ## Neighbourhood
 
@@ -26,6 +27,7 @@ Connectivity of a pixel set through edge-adjacent cells, as opposed to kingwise 
 |---|---|---|---|
 | → applied-to | [Discrete dissections](https://spin-arb.github.io/knuth-fascicles/concepts/discrete-dissection/) | (observed) | pf9b:7.2.2.8 p.21 ([fasc9b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9b-ps-gz)) |
 | ← required by | [Discrete dissections](https://spin-arb.github.io/knuth-fascicles/concepts/discrete-dissection/) | (observed) | pf9b:7.2.2.8 p.21 ([fasc9b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9b-ps-gz)) |
+| ← required by | [Surroundedness tree of a bitmap's components](https://spin-arb.github.io/knuth-fascicles/concepts/surroundedness-tree/) | (observed) | pf1a p.41 (white components are rookwise connected) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

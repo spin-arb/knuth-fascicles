@@ -48,6 +48,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Section | Reference as printed |
 |---|---|
+| pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) | exercise 4.5.4-8 |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | section 4.5.4 |
 
 ← [§4.5.3](@works/v2/4.5.3/) · [v2 contents](@works/v2/#contents) · [§4.6.1](@works/v2/4.6.1/) →

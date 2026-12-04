@@ -112,7 +112,7 @@ Basis of the list: concepts introduced or given their operative definition here 
 | algorithm 3.4.2S | v2 [Algorithm S](https://spin-arb.github.io/knuth-fascicles/works/v2/3.4.2/#alg-S) in §3.4.2 |
 | algorithm 5.2.3H | v3 [Algorithm H](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.3/#alg-H) in §5.2.3 |
 | algorithm 6.2.2T | v3 [Algorithm T](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.2/#alg-T) in §6.2.2 |
-| algorithm 7.1.3R | not inventoried |
+| algorithm 7.1.3R | pf1a [Algorithm R](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/#alg-R) in §7.1.3 |
 | algorithm 7.1.4R | not inventoried |
 | algorithm 7.2.1.2L | pf2b [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-L) in §7.2.1.2 |
 | algorithm 7.2.1.2X | pf2b [Algorithm X](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-X) in §7.2.1.2 |
@@ -132,7 +132,7 @@ Basis of the list: concepts introduced or given their operative definition here 
 | exercise 5.1.4-36 | not inventoried |
 | exercise 5.2.4-12 | not inventoried |
 | exercise 6.2.2-5 | not inventoried |
-| exercise 7.1.3-8 | not inventoried |
+| exercise 7.1.3-8 | pf1a [Exercise 8](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/#ex-8) in §7.1.3 |
 | exercise 7.1.4-215 | not inventoried |
 | exercise 7.1.4-234 | not inventoried |
 | exercise 7.1.4-236 | not inventoried |
@@ -155,7 +155,7 @@ Basis of the list: concepts introduced or given their operative definition here 
 | section 2.3.4.3 | v1 [§2.3.4.3](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.3/) |
 | section 5.1.4 | v3 [§5.1.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/) |
 | section 6.2.2 | v3 [§6.2.2](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.2/) |
-| section 7.1.3 | not inventoried |
+| section 7.1.3 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) |
 | section 7.1.4 | not inventoried |
 | section 7.2.1 | pf2a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/) |
 | section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/) |
