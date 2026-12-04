@@ -11,4 +11,4 @@ question = "Inventory pre-fascicles 3a (7.2.1.3 Generating all combinations) and
 draws_on = ["fascicle-inventory--prefascicles-2a-2b@c512d6607e69b6a5d4c4c793125e73dd5aed4a5e", "research/inventory/v1f1-mmix-draft@6d03efc4ad3aafadc4a32439878193e33121e822"]
 checkpoint = "inventory/prefascicles-2a-2b"
 base = "6d03efc4ad3aafadc4a32439878193e33121e822"
-released = false
+released = true
