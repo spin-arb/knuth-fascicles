@@ -1,0 +1,14 @@
+id = "fascicle-inventory--prefascicles-2a-2b"
+holder = "claude-code"
+instance = "d618dfbfaf40f0e0"
+session = "602340cd0f1b"
+claimed_at = "2026-12-04T03:42:36+00:00"
+expires = "2026-12-04T09:42:36+00:00"
+owned_paths = ["research/inventory/prefascicles-2a-2b/", "inventory/units/pf2a/", "inventory/units/pf2b/"]
+mechanisms = ["units:pf2a", "units:pf2b"]
+programmes = ["fascicle-inventory"]
+question = "Inventory pre-fascicles 2a (7.2.1.1 Generating all n-tuples) and 2b (7.2.1.2 Generating all permutations), the 2004 drafts of Volume 4 Fascicle 2 material, from their pins: subsections, algorithms and steps, programs, theorems, figures, tables, exercises (rating, recommended, answer page), cross-references, in the drafts own pagination; test that pagination against the err4f2.textxt heads (printed 2005 fascicle) as done for v1f1."
+draws_on = ["research/inventory/v1f1-mmix-draft@c9289c8623bc626b6e19a03860aca585ac04cbbd", "fascicle-inventory--prefascicles-8b-9c-12a-14a@d3b03b65555aa78977203b0e3db09ee4884214c8", "research/inventory/initial-research-surface@c9289c8623bc626b6e19a03860aca585ac04cbbd"]
+checkpoint = "inventory/prefascicles-2a-2b"
+base = "c9289c8623bc626b6e19a03860aca585ac04cbbd"
+released = false
