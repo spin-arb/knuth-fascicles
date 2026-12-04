@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=f7e7e3401856">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=a27f7316df56">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -265,6 +265,8 @@
       
         
           
+        
+      
         
       
         
@@ -7435,6 +7437,8 @@
       
         
       
+        
+      
     
     
     
@@ -11548,6 +11552,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../majorization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Majorization of partitions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../halls-marriage-theorem/" class="md-nav__link">
         
   
@@ -14931,7 +14962,7 @@
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--definition" id="definition-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-1" title="Link to this statement">definition</a> Each node keeps a frame recording the variable it branches on and the value chosen, together a 'move'. Variables are named by what they represent (for commafree codes, one variable per cyclic class, x0001 … x1222 when <i class="kf-v">m</i> = 3) rather than by position.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 11 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> pp.10-11</span></p></div><div class="kf-stmt kf-stmt--assumption" id="assumption-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#assumption-1" title="Link to this statement">assumption</a> Planning must cost less than it saves: dynamic ordering pays only with data structures that answer 'how many candidates remain for this variable?' cheaply and are cheap to update and downdate (motivating the sequential lists and reversible memory of the same section).</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 11 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.11</span></p></div></div>
 
 <h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Branch on forced variables first, then on the variable with fewest remaining choices: in the <i class="kf-v">m</i> = 3 commafree example, after x0001 = 0001 and x0011 = 0011 five moves are forced, and branching on x0012 (two choices left) beats x0122 (three).</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 11 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.11</span></p></div><div class="kf-stmt kf-stmt--method" id="method-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-2" title="Link to this statement">method</a> After a subtree is exhausted the ordering may change again: having explored every case with x0011 = 0011, the search need not try the next value of x0011, but must remember that 0011 is excluded until x0001 changes; branching next on x0012 ← 0012 immediately forces six further moves.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 11 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.11</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Branch on forced variables first, then on the variable with fewest remaining choices: in the <i class="kf-v">m</i> = 3 commafree example, after x0001 = 0001 and x0011 = 0011 five moves are forced, and branching on x0012 (two choices left) beats x0122 (three).</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 11 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.11</span></p></div><div class="kf-stmt kf-stmt--method" id="method-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-2" title="Link to this statement">method</a> After a subtree is exhausted the ordering may change again: having explored every case with x0011 = 0011, the search need not try the next value of x0011, but must remember that 0011 is excluded until x0001 changes; branching next on x0012 ← 0012 immediately forces six further moves.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 11 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.11</span></p></div><div class="kf-stmt kf-stmt--method" id="method-3"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-3" title="Link to this statement">method</a> Refinement in Algorithm 7.2.2C: among classes tied at more than one remaining candidate, prefer the candidate that would eliminate the most others through the poison list ('max kill'); experiments show it slightly beats choosing by remaining count alone.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/exercises/">§7.2.2, exercises</a>, p. 30 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> exercise 44 p.30; answer p.42</span></p></div></div>
 
 <h3 id="content-limitations">Limitations<a class="headerlink" href="#content-limitations" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--limitation" id="limitation-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#limitation-1" title="Link to this statement">limitation</a> Does not avoid the product blow-up of independent subproblems: with dynamic ordering the tree for G AND H is still essentially the product of the two trees (factor the problem instead).</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 24 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.24</span></p></div></div>
@@ -15079,13 +15110,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=f7e7e3401856"></script>
+        <script src="../../assets/javascripts/find-core.js?v=a27f7316df56"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=f7e7e3401856"></script>
+        <script src="../../assets/javascripts/kf.js?v=a27f7316df56"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=f7e7e3401856"></script>
+        <script src="../../assets/javascripts/katex.js?v=a27f7316df56"></script>
       
     
   </body>

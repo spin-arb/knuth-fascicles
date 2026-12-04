@@ -19,6 +19,7 @@ BDD variant suited to families of sparse sets; Section 7.1.4.
 |---|---|
 | defined | `v4a:7.1.4` (no unit record yet) |
 | defined | `v4f1:7.1.4` (no unit record yet) |
+| uses (unit record) | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |
 | uses (unit record) | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
 
 ## Neighbourhood

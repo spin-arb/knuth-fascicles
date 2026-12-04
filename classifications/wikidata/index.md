@@ -224,6 +224,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q1992074](https://www.wikidata.o
 |---|---|---|---|---|
 | [Packing and unpacking of fields ('fractional precision')](https://spin-arb.github.io/knuth-fascicles/concepts/packing-and-unpacking/) | technique | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Bit array' is about Q1992074 ('bit array') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
+## Q1994695
+
+Authority entry: [https://www.wikidata.org/wiki/Q1994695](https://www.wikidata.org/wiki/Q1994695)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/concepts/majorization/) | mathematical-object | broader external class | (observed) | Wikidata SPARQL ([`research/inventory/concept-majorization/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concept-majorization/data/authority-pins.tsv)): item 'majorization', a preorder on real vectors, of which the partition order is the integer case |
+
 ## Q2003238
 
 Authority entry: [https://www.wikidata.org/wiki/Q2003238](https://www.wikidata.org/wiki/Q2003238)
@@ -514,6 +522,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q5150829](https://www.wikidata.o
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/concepts/combinatorial-number-system/) | notation | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item labelled 'Combinatorial number system' |
+
+## Q5290288
+
+Authority entry: [https://www.wikidata.org/wiki/Q5290288](https://www.wikidata.org/wiki/Q5290288)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/concepts/majorization/) | mathematical-object | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concept-majorization/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concept-majorization/data/authority-pins.tsv)): item 'dominance order', described as a partial order on the partitions of a positive integer |
 
 ## Q5316364
 

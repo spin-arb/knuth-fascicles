@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "f7e7e340185656293691a9eb4c0bfc9e42d8785d",
+ "generated_from": "a27f7316df5696c9ac07f613bedfee6fe678f958",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -22193,9 +22193,35 @@
     "sidecar": "inventory/units/pf5b/7.2.2.exercises.tsv"
    },
    "defines": [
-    "algorithm-7-2-2b"
+    "algorithm-7-2-2b",
+    "algorithm-7-2-2c",
+    "algorithm-7-2-2e",
+    "algorithm-7-2-2l",
+    "algorithm-7-2-2w",
+    "theorem-7-2-2e",
+    "backtracking",
+    "backtrack-tree",
+    "backtrack-cost-estimation",
+    "dynamic-variable-ordering",
+    "reversible-memory-stack",
+    "n-queens-problem",
+    "word-rectangle",
+    "commafree-code"
    ],
-   "uses": [],
+   "uses": [
+    "langford-pairs",
+    "combination",
+    "integer-partition",
+    "restricted-growth-string",
+    "binomial-tree",
+    "depth-first-search",
+    "bitwise-boolean-operations",
+    "satisfiability-problem",
+    "algorithm-7-2-2-2c",
+    "zero-suppressed-decision-diagram",
+    "exact-cover-problem",
+    "polyomino"
+   ],
    "cross_refs": [
     "algorithm 7.2.1.1F",
     "algorithm 7.2.1.2X",
@@ -22227,8 +22253,8 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/",
    "_comments": {
     "incorporated_into": "provisional; basis: preface p.iii: 'this portion of fascicle 5 previews the opening pages of Section 7.2.2', entitled 'Backtrack programming'.",
-    "defines": "existing concept records named by Knuth's identifier of an algorithm printed here",
-    "uses": "not yet linked"
+    "defines": "every concept record whose defined_in names this unit or one of its items",
+    "uses": "relied on, not defined here: text pp.6, 21, 25 and exercises 1, 10, 46, 59, 65, 76 with their answers (research/inventory/exercise-content-7-2-2/exercises.tsv)"
    },
    "exercise_rows": [
     {
@@ -56509,6 +56535,76 @@
      "at": "pf5b:p26",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc5b.ps.gz p.26"
+    },
+    {
+     "kind": "formula",
+     "text": "Profile estimation: E(D1 D2 ... Dl) equals the number of nodes at depth l of the search tree (Knuth's level l+1), so one random probe gives unbiased estimates of the whole profile.",
+     "at": "pf5b:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 50 p.30; answer p.44"
+    },
+    {
+     "kind": "formula",
+     "text": "Martingale view of Theorem 7.2.2E: Z0 = C(), Z(l+1) = c() + D1 c(X1) + ... + D1...Dl c(X1...Xl) + D1...D(l+1) C(X1...X(l+1)); each Zl has expectation C().",
+     "at": "pf5b:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 51 p.30; answer p.44"
+    },
+    {
+     "kind": "theorem",
+     "text": "Nonuniform branching (importance sampling): if child yi is chosen with any positive probability p(yi) depending on the path so far, replacing D <- D d by D <- D / p(I) keeps S unbiased; if all costs are positive, p proportional to the child's subtree cost C(child) / (C(parent) - c(parent)) makes S exact (zero variance), which is unattainable in practice but shows which biases reduce variance.",
+     "at": "pf5b:p31",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 54 p.31; answer p.45"
+    },
+    {
+     "kind": "theorem",
+     "text": "If the probe can end at M leaves with final degree products D(1), ..., D(M), then their geometric mean is at least M (the bound follows from nonnegativity of the Kullback-Leibler divergence of the leaf distribution from uniform).",
+     "at": "pf5b:p31",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 57 p.31; answer p.45"
+    },
+    {
+     "kind": "limitation",
+     "text": "On the binomial tree (Pl = 'x1 > ... > xl', Dk = {1..n}, 2^n nodes) the probe's depth behaves like the number of heads among independent coins with probabilities 1/k, so the estimate is quasi-surely below exp((ln n)^2 ln ln n): typical estimates are drastically low.",
+     "at": "pf5b:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 52 p.30; answer p.44"
+    },
+    {
+     "kind": "method",
+     "text": "Exact quality assessment: one full backtrack can compute the minimum, maximum, mean and variance of the estimator S, via recursive formulas for the subtree extremes m(), M() and second moment, kept in per-level arrays.",
+     "at": "pf5b:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 53 p.30; answer p.44"
+    },
+    {
+     "kind": "method",
+     "text": "Searches with lookahead and dynamic ordering (as in Algorithm 7.2.2C) are better estimated as sequences of binary include/exclude branches on the chosen candidate, giving less weight to the include branch when that candidate eliminates many others.",
+     "at": "pf5b:p31",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 56 p.31; answer p.45"
+    },
+    {
+     "kind": "method",
+     "text": "Counting simple s-t paths by random walks that never dead-end: maintain for every unused vertex its shortest distance to t through unused vertices and step only to finite-distance vertices; when a vertex joins the path, a two-phase update first marks the vertices whose every route to t used it, then repairs their distances from a distance-ordered queue of unaffected neighbours. Weighting moves by 1 + DIST(v)^2 improved the king-path estimates (exercise 60).",
+     "at": "pf5b:p31",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 58 p.31; answer p.45"
+    },
+    {
+     "kind": "data",
+     "text": "Variance can dominate: for self-avoiding up/down/right paths across an m x n grid the probe has E D = m^(n-1) but E D^2 = Theta(rho_m^n) with rho_m = 2m + O(1); the generating function of E D^2 over n is rational, e.g. (z + z^2)/(1 - 9z - 6z^2) for m = 3, with numerators and denominators obeying a recurrence in m (Bousquet-Melou, Combinatorics, Probability and Computing 23, 2014).",
+     "at": "pf5b:p32",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 70 p.32; answer p.49"
+    },
+    {
+     "kind": "example",
+     "text": "Using the estimator as a proof tool: Cayley's sequence Pn (x1 = 1, 1 <= x(k+1) <= 2xk; 1, 2, 6, 26, 166, 1626, ...; also profiles of binary trees of height n and binary partitions of 2^n - 1) satisfies Pn >= 2^C(n,2)/(n-1)!, by lower-bounding the product of degrees along a random path; Pn itself is computable exactly by a joint recurrence in O(n^5) bit operations.",
+     "at": "pf5b:p31",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 61 p.31; answer p.46"
     }
    ],
    "relations": [
@@ -56529,6 +56625,18 @@
      "to": "importance-sampling",
      "standing": "observed",
      "evidence": "pf5b:7.2.2 p.26: 'special cases of so-called importance sampling' (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "n-queens-problem",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 pp.18-20 and exercise 6 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "theorem-7-2-2e",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 p.20 and exercises 51, 54-55, 61 (sources/registry.tsv:fasc5b.ps.gz)"
     }
    ],
    "facets": [
@@ -56612,6 +56720,13 @@
      "at": "pf5b:p24",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc5b.ps.gz p.24"
+    },
+    {
+     "kind": "theorem",
+     "text": "Every finite tree is the backtrack tree of some choice of domains and cutoff properties: take Dk = {1, ..., maximum degree at level k-1} and let Pl hold exactly when x1.x2....xl is a node label in the tree's Dewey decimal notation.",
+     "at": "pf5b:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 3 p.27; answer p.36"
     }
    ],
    "relations": [
@@ -56737,6 +56852,48 @@
      "at": "pf5b:p25",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.25-26"
+    },
+    {
+     "kind": "construction",
+     "text": "Encodings of 7.2.1's patterns: permutations Dk = {1..n}, Pl = all distinct; combinations of n out of N, Dk = {1..N+1-k}, Pl = 'x1 > ... > xl'; set partitions as restricted growth strings, Dk = {0..k-1}, Pl = each new value at most one more than the previous maximum; nested parentheses by the positions of left parentheses, Dk = {1..2k-1}, increasing.",
+     "at": "pf5b:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 1 p.27; answer p.36"
+    },
+    {
+     "kind": "method",
+     "text": "Recursive form try(l): visit if l > n, else for each x in Dl satisfying Pl call try(l+1). Knuth prefers the iterative Algorithm 7.2.2B because efficiency comes from explicit updating and downdating of auxiliary data at level changes, which recursion hides.",
+     "at": "pf5b:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 5 p.27; answer p.36"
+    },
+    {
+     "kind": "example",
+     "text": "Factoring by hand: a four-disk rotating sum puzzle (Fool's Disk) splits into successive conditions on ray sums, reducing 8^3 trials to 2^3 + 2^3 + 2^3; a nine-card sum puzzle (Royal Aquarium Thirteen) is solved through its mod-2 image and row/column symmetries.",
+     "at": "pf5b:p32",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 66 p.32; answer p.47"
+    },
+    {
+     "kind": "example",
+     "text": "Self-referential questionnaire (D. R. Woods' twenty questions): each answer constrains a Boolean grading; backtracking with simple propagation and deferred checking of hard questions proves no perfect score in 52,859 nodes (3.4 megamems) and finds the three score-19 answer lists.",
+     "at": "pf5b:p33",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 71 p.33; answer p.49"
+    },
+    {
+     "kind": "example",
+     "text": "Generating all n-vertex connected subsets containing v (Algorithm R in the answer): extends a canonical breadth-first listing, using per-vertex tag counts so that rejected vertices stay excluded until an earlier decision changes; run from each vertex in turn (excluding earlier vertices) it counts the connected n-cell subsets of the n x n grid, i.e. n-omino placements: 1, 4, 22, 113, 571, 2816, 13616, 64678, 302574 for n = 1..9.",
+     "at": "pf5b:p34",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 75 p.34; answer p.51"
+    },
+    {
+     "kind": "example",
+     "text": "Counting playable pipe-organ sounds: the pipe functions are monotone in the console inputs (usable as cutoffs), couplers can be simulated, and the problem factors into three independent divisions whose generating functions multiply, Q(z) = P(z) S(z) G(z); e.g. Q1 = 700 of 812 single pipes, Q811 = 12.",
+     "at": "pf5b:p35",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 79 p.35; answer p.52"
     }
    ],
    "relations": [
@@ -56769,6 +56926,12 @@
      "to": "commafree-code",
      "standing": "observed",
      "evidence": "pf5b:7.2.2 pp.9-18 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "polyomino",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 exercise 76, answer p.52: connected-subset generation counts polyomino placements (sources/registry.tsv:fasc5b.ps.gz)"
     }
    ],
    "facets": [
@@ -58360,6 +58523,41 @@
      "at": "pf5b:p9",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc5b.ps.gz p.9"
+    },
+    {
+     "kind": "theorem",
+     "text": "Block length 2: a code over m letters is a digraph with an arc a -> b per codeword ab, and it is commafree iff the digraph has no oriented path of length 3. The most arcs in an m-vertex digraph without oriented paths of length r come from layering vertices into r classes as equally as possible; for r = 3 the maximum is floor(m^2/3).",
+     "at": "pf5b:p29",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 36 p.29; answer p.41"
+    },
+    {
+     "kind": "construction",
+     "text": "Eastman (IEEE Trans. IT-11, 1965): for any odd block length n and any alphabet, choosing from each aperiodic cyclic class the shift found by repeatedly factoring the periodic sequence into dips (z1 >= ... >= z(k-1) < zk) and keeping only boundaries before odd-length dips gives a commafree code with one word per class, hence of maximum size. Each round at least triples substring length, so at most floor(log3 n) rounds; the bound is attained by binary words built as a(e+1) = a(e)a(e)b(e), b(e+1) = a(e)b(e)b(e). The answer implements it as Algorithm O; Scholtz (IT-15, 1969) characterised the same codewords differently.",
+     "at": "pf5b:p29",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 37 p.29; answer p.41"
+    },
+    {
+     "kind": "data",
+     "text": "Binary commafree codes with one codeword per aperiodic cyclic class exist for all odd n (Eastman) and for n = 2, 4, 6, 8, 10 (Niho 1973 for 10), but not for n = 12: encoded in CNF (4020 variables, 175 million clauses), split into seven subproblems and refuted by Algorithm 7.2.2.2C in about 86 teramems (n = 10: 990 variables, 8.6 million clauses, 10.5 gigamems). The maximum size for n = 12 is unknown.",
+     "at": "pf5b:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 46 p.30; answer p.43"
+    },
+    {
+     "kind": "data",
+     "text": "Maximum four-letter commafree codes up to permuting letters and left-right reflection: m = 2, 28 codes of size 3 in 8 classes; m = 3, 144 codes of size 18 in 12 classes; m = 4, 2304 codes of size 57 in 48 classes. Algorithm 7.2.2C finds half of each count (those containing 0001 or 0010).",
+     "at": "pf5b:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 47 p.30; answer p.43"
+    },
+    {
+     "kind": "limitation",
+     "text": "Open: the maximum size of a four-letter commafree code on 5 letters (Algorithm 7.2.2C too slow on one machine), and of a six-letter code on 3 letters, where a SAT solver shows the class bound of 116 is not attained.",
+     "at": "pf5b:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 48 p.30; answer p.44"
     }
    ],
    "relations": [
@@ -58368,6 +58566,12 @@
      "to": "backtracking",
      "standing": "observed",
      "evidence": "pf5b:7.2.2 pp.9-18 (sources/registry.tsv:fasc5b.ps.gz)"
+    },
+    {
+     "rel": "reduces-to",
+     "to": "satisfiability-problem",
+     "standing": "observed",
+     "evidence": "pf5b:7.2.2 exercise 46, answer p.43: the one-word-per-class question is encoded in CNF and given to Algorithm 7.2.2.2C (sources/registry.tsv:fasc5b.ps.gz)"
     }
    ],
    "facets": [
@@ -59391,6 +59595,13 @@
      "at": "pf5b:p26",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc5b.ps.gz p.26"
+    },
+    {
+     "kind": "method",
+     "text": "Refinement in Algorithm 7.2.2C: among classes tied at more than one remaining candidate, prefer the candidate that would eliminate the most others through the poison list ('max kill'); experiments show it slightly beats choosing by remaining count alone.",
+     "at": "pf5b:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 44 p.30; answer p.42"
     }
    ],
    "relations": [
@@ -60700,6 +60911,27 @@
      "at": "pf5b:p7",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.7-8"
+    },
+    {
+     "kind": "method",
+     "text": "Symmetry breaking between a solution and its dual -x^R: for odd n, the value n sits in the first half (xk = n for some k <= floor(n/2)) of exactly one of the two; for even n the same test applies to n - 1. Built into Algorithm 7.2.2L with forced placements so that exactly one of each dual pair is visited.",
+     "at": "pf5b:p28",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 21 p.28; answer p.38"
+    },
+    {
+     "kind": "data",
+     "text": "Loose Langford pairs (the two copies of k separated by floor(3k/2) - 1 entries instead of k): 1, 1, 0, 2, 4, 20, 0, 156, 516, 2008, 0, 52536, 297800, 1767792, 0, 75678864 solutions for n = 1..16; none when n mod 4 = 3 by a parity argument; n = 15 was also shown impossible by search (397 million nodes, 9.93 gigamems).",
+     "at": "pf5b:p28",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 22 p.28; answer p.38"
+    },
+    {
+     "kind": "assumption",
+     "text": "In Algorithm 7.2.2L the negative sign on a second copy is what records that the entry was forced; dropping the signs breaks the retreat step L5.",
+     "at": "pf5b:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 17 p.27; answer p.37"
     }
    ],
    "relations": [
@@ -61388,6 +61620,175 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/magic-masks/"
+  },
+  {
+   "id": "majorization",
+   "label": "Majorization of partitions",
+   "aliases": [
+    "dominance order",
+    "alpha majorizes beta",
+    "alpha >= beta (majorization)"
+   ],
+   "type": "mathematical-object",
+   "summary": "The partial order on partitions of n in which alpha majorizes beta when every prefix sum of alpha is at least the corresponding prefix sum of beta; it forms a lattice (Fig. 32 draws it for n = 12) and underlies the Gale-Ryser and Muirhead theorems. In pf3b it is introduced and developed entirely in exercises 54-58 and their answers (pp.22-24, 59-62).",
+   "defined_in": [
+    "pf3b:7.2.1.4"
+   ],
+   "occurs_in": [
+    "pf3b:7.2.1.4:ex-54",
+    "pf3b:7.2.1.4:ex-55",
+    "pf3b:7.2.1.4:ex-56",
+    "pf3b:7.2.1.4:ex-57",
+    "pf3b:7.2.1.4:ex-58",
+    "pf3b:7.2.1.4:ex-63",
+    "pf3b:7.2.1.4:fig-32"
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "integer-partition",
+     "standing": "observed",
+     "evidence": "pf3b p.22, exercise 54: defined on partitions alpha = a1 a2 ..."
+    },
+    {
+     "rel": "requires",
+     "to": "conjugate-partition",
+     "standing": "observed",
+     "evidence": "pf3b p.59, answer 54(b),(d): conjugation reverses the order and gives the join"
+    }
+   ],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "alpha = a1 a2 ... majorizes beta = b1 b2 ... (partitions of the same n) when a1 + ... + ak >= b1 + ... + bk for all k >= 0.",
+     "at": "pf3b:p22",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc3b.ps.gz p.22 (exercise 54)"
+    },
+    {
+     "kind": "theorem",
+     "text": "Majorization implies lexicographic order, and alpha majorizes beta iff beta^T majorizes alpha^T.",
+     "at": "pf3b:p59",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc3b.ps.gz p.59 (answer 54(a),(b))"
+    },
+    {
+     "kind": "construction",
+     "text": "Meet: c_k = min(a1+...+ak, b1+...+bk) - (c1+...+c_(k-1)) is a partition and the greatest lower bound; join = (alpha^T meet beta^T)^T, because the analogous max recurrence can fail. The meet has max(l,m) parts and the join min(l,m) parts for alpha, beta with l and m parts.",
+     "at": "pf3b:p59",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc3b.ps.gz p.59 (answer 54(c)-(e)); reference T. Brylawski (1973)"
+    },
+    {
+     "kind": "limitation",
+     "text": "Distinct parts are preserved by the meet but not by the join: (17 16 5 4 3 2) join (17 9 8 7 6) = (17 16 5 5 4), although the join preserves them throughout Fig. 32 (n = 12).",
+     "at": "pf3b:p59",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc3b.ps.gz p.59 (answer 54(f)); checked on the rendered page image"
+    },
+    {
+     "kind": "theorem",
+     "text": "alpha covers beta iff beta arises from alpha by moving one dot from row l to row l+1 (b_k = a_k - [k=l] + [k=l+1]) or the conjugates are so related; on rim bit strings these are the rewrites 01 1^q 10 -> 10 1^q 01 and 01 0^q 10 -> 10 0^q 01.",
+     "at": "pf3b:p59",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc3b.ps.gz pp.22, 59-60 (exercise 55(a),(b) and answer)"
+    },
+    {
+     "kind": "theorem",
+     "text": "A partition is minimal for the elementary dot-move relation iff its conjugate has distinct parts; every descending chain of such moves from alpha ends at the same minimal partition, with the same length.",
+     "at": "pf3b:p60",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc3b.ps.gz pp.22, 60 (exercise 55(d),(e) and answer)"
+    },
+    {
+     "kind": "data",
+     "text": "The shortest chain of covers from n down to 1^n has length 2n - 4 for n >= 3; the longest has a closed form in n2, n1 where n = C(n2,2) + C(n1,1) (C. Greene and D. J. Kleitman, 1986).",
+     "at": "pf3b:p60",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc3b.ps.gz p.60 (answer 55(h))"
+    },
+    {
+     "kind": "construction",
+     "text": "All partitions in an interval lambda <= alpha <= mu can be generated in colex order, maintaining alpha and alpha^T and using the meet of answer 54(c); partitions with m parts and largest part at most l form such an interval.",
+     "at": "pf3b:p60",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc3b.ps.gz pp.23, 60-61 (exercise 56 and answer)"
+    },
+    {
+     "kind": "theorem",
+     "text": "Gale-Ryser: a 0-1 matrix with row-sum partition rho and column-sum partition kappa exists iff kappa^T majorizes rho.",
+     "at": "pf3b:p61",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc3b.ps.gz pp.24, 61 (exercise 57 and answer)"
+    },
+    {
+     "kind": "theorem",
+     "text": "Muirhead: the symmetric mean of x^alpha is at least that of x^beta for all nonnegative x iff alpha majorizes beta; the arithmetic-geometric mean inequality is a special case.",
+     "at": "pf3b:p61",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc3b.ps.gz pp.24, 61 (exercise 58 and answer)"
+    },
+    {
+     "kind": "history",
+     "text": "Earliest known appearance in R. F. Muirhead (1903); equivalent forms by M. O. Lorenz (1905, inequality of wealth) and I. Schur (1923); named by Hardy, Littlewood and Polya (1929).",
+     "at": "pf3b:p61",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc3b.ps.gz pp.61-62 (answer 58, historical notes)"
+    },
+    {
+     "kind": "limitation",
+     "text": "Which majorization intervals admit a Gray code is left as a research problem (rated 47).",
+     "at": "pf3b:p24",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc3b.ps.gz p.24 (exercise 63)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "wikidata",
+     "code": "Q5290288",
+     "match": "exactMatch",
+     "standing": "observed",
+     "evidence": "Wikidata SPARQL (research/inventory/concept-majorization/data/authority-pins.tsv): item 'dominance order', described as a partial order on the partitions of a positive integer"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1994695",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "Wikidata SPARQL (research/inventory/concept-majorization/data/authority-pins.tsv): item 'majorization', a preorder on real vectors, of which the partition order is the integer case"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Dominance_order",
+     "match": "exactMatch",
+     "standing": "observed",
+     "evidence": "enwiki sitelink of Q5290288 (research/inventory/concept-majorization/data/authority-pins.tsv)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Majorization",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "enwiki sitelink of Q1994695 (research/inventory/concept-majorization/data/authority-pins.tsv)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05A17",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "inventory/vocabularies/msc2020/codes.tsv: code exists with this label; classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "06A07",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "inventory/vocabularies/msc2020/codes.tsv: code exists with this label; classification judgement (a lattice on partitions)"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/majorization/"
   },
   {
    "id": "mcc-problem",
@@ -62121,6 +62522,62 @@
      "at": "pf5b:p6",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.5-6, 25"
+    },
+    {
+     "kind": "theorem",
+     "text": "Wraparound (toroidal) queens, where diagonals are taken modulo n, have a solution iff n is divisible by neither 2 nor 3. Necessity: summing xk + k, and then the squares of xk + k and xk - k, modulo n gives contradictions for n even and for 3 | n; sufficiency: xk = 2k mod n (1 <= k <= n, writing n for 0), and 3k mod n also works (Lucas 1882).",
+     "at": "pf5b:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 12 p.27; answer p.37"
+    },
+    {
+     "kind": "theorem",
+     "text": "The n queens problem has a solution for every n except 2 and 3. An n-queen solution with a queen-free main diagonal yields an (n+1)-queen solution with a corner queen; combining the toroidal construction with Franel's formula xk = (n/2 + 2k - 3[2k <= n]) mod n + 1 for n mod 6 in {2,4} (1894), whose diagonals are also empty, covers every other n. Pauls (1874) had an earlier, more complicated construction.",
+     "at": "pf5b:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 13 p.27; answer p.37"
+    },
+    {
+     "kind": "theorem",
+     "text": "Product bound Q(mn) >= Q(m) T(n), T(n) the number of toroidal n-queen solutions: an mn-queen solution is assembled blockwise from n (possibly different) m-queen solutions arranged by one toroidal n-queen solution (Rivin, Vardi and Zimmermann, AMM 101, 1994, Theorem 2).",
+     "at": "pf5b:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 14 p.27; answer p.37"
+    },
+    {
+     "kind": "theorem",
+     "text": "Symmetry: no solution with n > 1 is symmetric under reflection; quarter-turn symmetric solutions need n mod 4 in {0,1} (non-central queens come in 4-cycles); the four queens of a tilted square can be re-tilted, so if cn of the Cn quarter-turn solutions have xk > k for k <= n/2 then Cn = 2^floor(n/4) cn (Ahrens 1910).",
+     "at": "pf5b:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 11 p.27; answer p.36"
+    },
+    {
+     "kind": "theorem",
+     "text": "Colour parity (de Jaenisch 1862): the number of queens on white squares in a 4m-queen solution is even, since the sum of xk + k over all rows is even; every 8-queen solution has four queens of each colour. Placements of 4m queens with 3m on one colour exist for m = 4 and m = 6 but not for m = 5.",
+     "at": "pf5b:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 9 p.27; answer p.36"
+    },
+    {
+     "kind": "data",
+     "text": "Seven nonattacking queens on 8 x 8 avoiding row r: 312, 396, 430, 458, 458, 430, 396, 312 placements for r = 1..8; avoiding both row r and column r: 40, 46, 42, 80, 80, 42, 46, 40.",
+     "at": "pf5b:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 6 p.27; answer p.36"
+    },
+    {
+     "kind": "data",
+     "text": "Queen bees (n x n honeycomb, no two in one line), a relaxation of n queens that drops one diagonal test: H(n) for n = 0..14 is 1, 1, 1, 3, 7, 23, 83, 405, 2113, 12657, 82297, 596483, 4698655, 40071743, 367854835 (Cavenagh and Wanless 2010).",
+     "at": "pf5b:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 16 p.27; answer p.37"
+    },
+    {
+     "kind": "limitation",
+     "text": "Whether (ln Q(n))/(n ln n) tends to a positive constant is posed as a research problem (rated HM47); Rivin, Vardi and Zimmermann observed the ratio appears to increase.",
+     "at": "pf5b:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 15 p.27; answer p.37"
     }
    ],
    "relations": [
@@ -64445,6 +64902,13 @@
      "at": "pf5b:p15",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc5b.ps.gz pp.15-16"
+    },
+    {
+     "kind": "method",
+     "text": "Stamp overflow: if bumping the stamp sigma wraps to zero, reset every STAMP entry to 0 and set sigma <- 1 (resetting to -1 with sigma = 0 can fail later).",
+     "at": "pf5b:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 43 p.30; answer p.42"
     }
    ],
    "relations": [
@@ -67460,6 +67924,48 @@
      "at": "pf5b:p8",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc5b.ps.gz p.8 footnote"
+    },
+    {
+     "kind": "data",
+     "text": "5 x 6 rectangles: exactly 1618 of the 625,415 contain a repeated word. Larger: 5 x 7 and 5 x 8 examples exist, exactly two 5 x 9 rectangles, and no 5 x 10, under the section's dictionary conventions.",
+     "at": "pf5b:p28",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 29 p.28; answer p.39"
+    },
+    {
+     "kind": "data",
+     "text": "6 x 5 (transposed) search: profile (1, 15727, 8072679, 630967290, 90962081, 625415), average candidates per level (15727.0, 4321.6, 1749.7, 450.4, 286.0), total about 18.3 teramems.",
+     "at": "pf5b:p28",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 27 p.28; answer p.39"
+    },
+    {
+     "kind": "method",
+     "text": "Cell-by-cell filling (mn levels, one letter per level) with compressed tries for both row and column words, a node stored as consecutive (character, link) pairs ending in (0,0): all 5 x 6 rectangles in about 400 gigamems, 6 x 5 in about 380 (McIlroy 1975).",
+     "at": "pf5b:p28",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 28 p.28; answer p.39"
+    },
+    {
+     "kind": "data",
+     "text": "Symmetric word squares (rows equal columns): 541,968 of size 5 x 5 from WORDS(5757) with one compressed trie in about 120 megamems, six of them within WORDS(500); 27 also have words on both diagonals; there are 622,544 unsymmetric 5 x 5 squares. Over OSPD4, sizes 2 x 2 .. 8 x 8 give 717, 120386, 2784632, 6571160, 1117161, 13077, 6 symmetric squares and none larger.",
+     "at": "pf5b:p28",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 30 p.28; answer p.39"
+    },
+    {
+     "kind": "limitation",
+     "text": "Reversed ('colex') dictionaries shrink the tries (6-letter trie 6347 -> 5188 nodes, compressed 5-letter trie 63060 -> 56064) but slow the 6 x 5 search from 380 to 825 gigamems.",
+     "at": "pf5b:p28",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 33 p.28; answer p.40"
+    },
+    {
+     "kind": "history",
+     "text": "Word squares are ancient (the SATOR square, found at Pompeii, has fourfold symmetry); the first 6 x 6 appeared in Notes and Queries (1859, W. Winthrop); Dudeney built 7 x 7 squares from 1896; M. D. McIlroy first used computers (Word Ways 8, 1975), then double word squares (Word Ways 9, 1976).",
+     "at": "pf5b:p28",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 32 p.28; answer p.40"
     }
    ],
    "relations": [

@@ -19,6 +19,7 @@ A string a_1...a_n with a_1 = 0 and a_{j+1} <= 1 + max(a_1..a_j), which encodes 
 | How | Section |
 |---|---|
 | defined | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/) |
+| uses (unit record) | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |
 
 ## Neighbourhood
 

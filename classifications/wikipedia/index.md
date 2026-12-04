@@ -286,6 +286,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Disjoint-set_data_structure](htt
 |---|---|---|---|---|
 | [Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/concepts/union-find/) | algorithm | close match | (observed) | enwiki sitelink of Wikidata Q1259393 (rev 2575457396), title resolved by the Wikipedia API on 2026-12-04 |
 
+## en:Dominance_order
+
+Authority entry: [https://en.wikipedia.org/wiki/Dominance_order](https://en.wikipedia.org/wiki/Dominance_order)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/concepts/majorization/) | mathematical-object | exact match | (observed) | enwiki sitelink of Q5290288 ([`research/inventory/concept-majorization/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concept-majorization/data/authority-pins.tsv)) |
+
 ## en:Eight_queens_puzzle
 
 Authority entry: [https://en.wikipedia.org/wiki/Eight_queens_puzzle](https://en.wikipedia.org/wiki/Eight_queens_puzzle)
@@ -504,6 +512,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Lyndon_word](https://en.wikipedi
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Prime string](https://spin-arb.github.io/knuth-fascicles/concepts/prime-string/) | mathematical-object | exact match | (observed) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q1878827); pf2a p.26 = v4f2 p.26 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) equates prime strings with Lyndon words |
+
+## en:Majorization
+
+Authority entry: [https://en.wikipedia.org/wiki/Majorization](https://en.wikipedia.org/wiki/Majorization)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/concepts/majorization/) | mathematical-object | broader external class | (observed) | enwiki sitelink of Q1994695 ([`research/inventory/concept-majorization/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concept-majorization/data/authority-pins.tsv)) |
 
 ## en:Maximum-cardinality_matching
 

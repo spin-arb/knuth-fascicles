@@ -28,16 +28,42 @@ Statements in the inventory's own words and notation, each located on a page of 
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.22-23
 - **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 26 (draft pagination); observed): Use in parallel search: Monte Carlo subtree-size estimates allow load balancing of disjoint subtrees across machines (generalising Lehmer's 1964 split of a tree of known shape).
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.26
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/), p. 30 (draft pagination); observed): Exact quality assessment: one full backtrack can compute the minimum, maximum, mean and variance of the estimator S, via recursive formulas for the subtree extremes m(), M() and second moment, kept in per-level arrays.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 53 p.30; answer p.44
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/), p. 31 (draft pagination); observed): Searches with lookahead and dynamic ordering (as in Algorithm 7.2.2C) are better estimated as sequences of binary include/exclude branches on the chosen candidate, giving less weight to the include branch when that candidate eliminates many others.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 56 p.31; answer p.45
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/), p. 31 (draft pagination); observed): Counting simple s-t paths by random walks that never dead-end: maintain for every unused vertex its shortest distance to t through unused vertices and step only to finite-distance vertices; when a vertex joins the path, a two-phase update first marks the vertices whose every route to t used it, then repairs their distances from a distance-ordered queue of unaffected neighbours. Weighting moves by 1 + DIST(v)^2 improved the king-path estimates (exercise 60).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 58 p.31; answer p.45
+
+### Results
+
+- **theorem** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/), p. 31 (draft pagination); observed): Nonuniform branching (importance sampling): if child yi is chosen with any positive probability p(yi) depending on the path so far, replacing D \<- D d by D \<- D / p(I) keeps S unbiased; if all costs are positive, p proportional to the child's subtree cost C(child) / (C(parent) - c(parent)) makes S exact (zero variance), which is unattainable in practice but shows which biases reduce variance.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 54 p.31; answer p.45
+- **theorem** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/), p. 31 (draft pagination); observed): If the probe can end at M leaves with final degree products D(1), ..., D(M), then their geometric mean is at least M (the bound follows from nonnegativity of the Kullback-Leibler divergence of the leaf distribution from uniform).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 57 p.31; answer p.45
+- **formula** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/), p. 30 (draft pagination); observed): Profile estimation: E(D1 D2 ... Dl) equals the number of nodes at depth l of the search tree (Knuth's level l+1), so one random probe gives unbiased estimates of the whole profile.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 50 p.30; answer p.44
+- **formula** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/), p. 30 (draft pagination); observed): Martingale view of Theorem 7.2.2E: Z0 = C(), Z(l+1) = c() + D1 c(X1) + ... + D1...Dl c(X1...Xl) + D1...D(l+1) C(X1...X(l+1)); each Zl has expectation C().
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 51 p.30; answer p.44
 
 ### Cost and measurements
 
 - **data** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 22 (draft pagination); observed): 8x8 corner-to-corner king paths: among 10,000 estimates almost half were below 1e20, about 75% below 1e24, four above 1e28 (largest ~ 2.1e28 from a path of length 57; smallest 19,361,664 from length 10); the running mean nevertheless approaches ~ 5e25 while the exact count is ~ 5.08e25. Estimated proportions of paths through the centre / a given corner / both corners / all three: about 34%, 46%, 22%, 7% (true 38.96%, 50.32%, 25.32%, 9.86%).
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.22-23
+- **data** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/), p. 32 (draft pagination); observed): Variance can dominate: for self-avoiding up/down/right paths across an m x n grid the probe has E D = m^(n-1) but E D^2 = Theta(rho_m^n) with rho_m = 2m + O(1); the generating function of E D^2 over n is rational, e.g. (z + z^2)/(1 - 9z - 6z^2) for m = 3, with numerators and denominators obeying a recurrence in m (Bousquet-Melou, Combinatorics, Probability and Computing 23, 2014).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 70 p.32; answer p.49
+
+### Examples
+
+- **example** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/), p. 31 (draft pagination); observed): Using the estimator as a proof tool: Cayley's sequence Pn (x1 = 1, 1 \<= x(k+1) \<= 2xk; 1, 2, 6, 26, 166, 1626, ...; also profiles of binary trees of height n and binary partitions of 2^n - 1) satisfies Pn \>= 2^C(n,2)/(n-1)!, by lower-bounding the product of degrees along a random path; Pn itself is computable exactly by a joint recurrence in O(n^5) bit operations.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 61 p.31; answer p.46
 
 ### Limitations
 
 - **limitation** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 20 (draft pagination); observed): Good for the order of magnitude when the tree is reasonably homogeneous (16 queens: standard deviation about equal to the mean); poor when cost is concentrated on rare deep branches (binomial tree; maximum-length king paths).
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.20-23
+- **limitation** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/), p. 30 (draft pagination); observed): On the binomial tree (Pl = 'x1 \> ... \> xl', Dk = {1..n}, 2^n nodes) the probe's depth behaves like the number of heads among independent coins with probabilities 1/k, so the estimate is quasi-surely below exp((ln n)^2 ln ln n): typical estimates are drastically low.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 52 p.30; answer p.44
 
 ## Where it is treated
 
@@ -53,6 +79,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → analyses | [Algorithm 7.2.2B (Basic backtrack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/) | (observed) | pf5b:7.2.2 pp.18-23: running-time estimates of backtrack programs set up as for Algorithm B ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 | → requires | [Backtrack tree (search tree) and its profile](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-tree/) | (observed) | pf5b:7.2.2 pp.19-20 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 | → specialises | `importance-sampling` (no concept record yet) | (observed) | pf5b:7.2.2 p.26: 'special cases of so-called importance sampling' ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
+| → applied-to | [n queens problem](https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/) | (observed) | pf5b:7.2.2 pp.18-20 and exercise 6 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
+| → requires | [Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2e/) | (observed) | pf5b:7.2.2 p.20 and exercises 51, 54-55, 61 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 | ← solved by | [Algorithm 7.2.2E (Estimated cost of backtrack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2e/) | (observed) | pf5b:7.2.2 p.21 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 | ← proved by | [Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2e/) | (observed) | pf5b:7.2.2 p.20 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 

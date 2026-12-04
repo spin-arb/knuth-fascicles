@@ -47,6 +47,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
+| uses (unit record) | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |
 
 ## Neighbourhood
 
@@ -54,6 +55,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|---|---|
 | → exemplifies | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/) | (observed) | pf5c:7.2.2.1 pp.15-18 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)) |
 | → named-after | `person:solomon-w-golomb` (no concept record yet) | (observed) | pf5c:7.2.2.1 p.15 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): Golomb's suggestion, AMM 61 (1954) |
+| ← approached by | [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/) | (observed) | pf5b:7.2.2 exercise 76, answer p.52: connected-subset generation counts polyomino placements ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 | ← approached by | [Factoring an exact cover problem](https://spin-arb.github.io/knuth-fascicles/concepts/factoring-an-exact-cover-problem/) | (observed) | pf5c:7.2.2.1 p.20 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): trominoes and monomino on the chessboard; isolated pentomino region |
 | ← exemplified by | [Pentominoes](https://spin-arb.github.io/knuth-fascicles/concepts/pentomino/) | (observed) | pf5c:7.2.2.1 p.15 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)) |
 

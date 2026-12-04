@@ -26,6 +26,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 
 ## Concepts recorded here
 
+- [Algorithm 7.2.2.2C (conflict-driven clause learning SAT solver)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2c/)
 - [Algorithm 7.2.2B (Basic backtrack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/)
 - [Algorithm 7.2.2C (Four-letter commafree codes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2c/)
 - [Algorithm 7.2.2E (Estimated cost of backtrack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2e/)
@@ -34,13 +35,23 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-cost-estimation/)
 - [Backtrack tree (search tree) and its profile](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-tree/)
 - [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/)
+- [Binomial tree T_n](https://spin-arb.github.io/knuth-fascicles/concepts/binomial-tree/)
+- [Bitwise Boolean operations on integers](https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/)
+- [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/)
 - [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/)
+- [Depth-first search](https://spin-arb.github.io/knuth-fascicles/concepts/depth-first-search/)
 - [Dynamic ordering of choices (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/)
+- [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/)
+- [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/)
 - [Langford pairs](https://spin-arb.github.io/knuth-fascicles/concepts/langford-pairs/)
 - [n queens problem](https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/)
+- [Polyominoes (and their packing as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/)
+- [Restricted growth string](https://spin-arb.github.io/knuth-fascicles/concepts/restricted-growth-string/)
 - [Reversible memory: UNDO stack with stamping](https://spin-arb.github.io/knuth-fascicles/concepts/reversible-memory-stack/)
+- [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/satisfiability-problem/)
 - [Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2e/)
 - [Word rectangles](https://spin-arb.github.io/knuth-fascicles/concepts/word-rectangle/)
+- [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/)
 
 ## Sources
 
