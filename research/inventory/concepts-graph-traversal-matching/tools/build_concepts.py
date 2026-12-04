@@ -105,7 +105,7 @@ concept(
     2.3.3E already determines the connected components, and announces several improvements and the
     history of union-find. Also indexed in 7.2.2.8's Enigma analysis.""",
     occurs_in=["pf9b:7.2.2.8", "pf12a:7.4.1.1"],
-    aliases=["disjoint-set union", "union-find"],
+    aliases=["disjoint-set union", "union-find structure"],
     relations=[
         rel("applied-to", "enigma-machine", "provisional", "pf9b p.7 margin index hints: union-find algorithm"),
         rel("applied-to", "connected-component", "observed",

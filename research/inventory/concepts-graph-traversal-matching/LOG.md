@@ -91,3 +91,13 @@ changes to Algorithm D; Knuth's favourite-algorithm note), pf12a p.11 (6m+14n ac
 components"; strong partially / weak totally ordered), pf14a p.5 (Theorem H's L/(L+1) bound;
 Corollary K's O((M+N+E) sqrt s); the independent-set certificate; H2-H10 breadth-first, H11-H17
 depth-first). 14 of 14 agree.
+Facets (tools/reverify_facets.py, run 2026-12-04 after the records were written; output
+data/facet-reverify.json): 75 of 75 checkable facets verify (37 MSC2020 codes present in the
+pinned file; 16 Wikidata labels unchanged since first retrieval; 12 Wikipedia titles resolve to
+the same item as the record's Wikidata facet; 6 MathWorld and 4 NIST DADS pages answer). The one
+ACM CCS facet is not checkable here (provisional, from Wikidata P2179).
+
+### Outcome
+21 new concept records and union-find updated; defines/uses on 6 unit records; MSC2020 pinned
+with an inventory-wide codes extract. Budget used: about 2 hours of wall time (including the two
+abandoned choices of range).

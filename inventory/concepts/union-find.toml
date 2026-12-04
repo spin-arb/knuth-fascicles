@@ -1,6 +1,6 @@
 id = "union-find"
 label = "Union-find algorithms"
-aliases = ["disjoint-set union", "union-find"]
+aliases = ["disjoint-set union", "union-find structure"]
 type = "algorithm"
 summary = """Algorithms that maintain a partition of a set under merging of blocks and answer whether two elements lie in the same block. Planned as Section 7.4.1.1, which in pre-fascicle 12a is barely started (an opening and one exercise): it introduces connectivity as the first application, observing that edges given one at a time are individual equivalences, so Algorithm 2.3.3E already determines the connected components, and announces several improvements and the history of union-find. Also indexed in 7.2.2.8's Enigma analysis."""
 defined_in = []
