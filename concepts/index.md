@@ -1,6 +1,6 @@
 # Concepts
 
-> The inventory's 80 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
+> The inventory's 101 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/concepts/
 
@@ -46,20 +46,32 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Algorithm 7.2.2.4W (Warnsdorf's rule)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4w/) | algorithm | pf8a | 3 | – |
 | [Algorithm 7.2.2.8P (Perfect digital invariants)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-8p/) | algorithm | pf9b | 2 | – |
 | [Algorithm 7.2.2B](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/) | algorithm | v4b pf8a pf9b | 1 | – |
+| [Algorithm 7.4.1.2D (Depth-first search)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2d/) | algorithm | pf12a | 3 | MSC2020, Wikidata |
+| [Algorithm 7.4.1.2Q (Quick digraph search)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2q/) | algorithm | pf12a | 1 | MSC2020, Wikidata |
+| [Algorithm 7.4.1.2T (Strong components)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2t/) | algorithm | pf12a | 6 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
+| [Algorithm 7.4.1.2W (Weak components)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2w/) | algorithm | pf12a | 4 | MSC2020 |
+| [Algorithm 7.5.1H (Maximum bipartite matching)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-5-1h/) | algorithm | pf14a | 6 | MSC2020, Wikidata, Wikipedia |
 | [Alphametic](https://spin-arb.github.io/knuth-fascicles/concepts/alphametic/) | puzzle | v4f2 pf2b | 0 | MSC2020, Wikidata, Wikipedia |
+| [Augmenting paths](https://spin-arb.github.io/knuth-fascicles/concepts/augmenting-path/) | technique | pf14a | 4 | MSC2020, Wikidata, Wikipedia |
 | [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/) | technique | v4b v4f5 pf8a pf9b | 6 | MSC2020, Wikipedia |
 | [Balanced Gray cycle](https://spin-arb.github.io/knuth-fascicles/concepts/balanced-gray-code/) | mathematical-object | v4f2 pf2a | 2 | MSC2020, Wikipedia |
+| [Biconnected component (bicomponent)](https://spin-arb.github.io/knuth-fascicles/concepts/biconnected-component/) | mathematical-object | pf12a | 2 | MSC2020, MathWorld, NIST DADS, Wikidata, Wikipedia |
 | [Bidirected graph](https://spin-arb.github.io/knuth-fascicles/concepts/bidirected-graph/) | mathematical-object | pf8a | 2 | Wikipedia |
 | [Binary decision diagram (BDD)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-decision-diagram/) | data-structure | v4a v4f1 | 1 | Wikipedia |
 | [Bombe](https://spin-arb.github.io/knuth-fascicles/concepts/bombe/) | machine | pf9b | 2 | Wikipedia |
 | [Cayley graph](https://spin-arb.github.io/knuth-fascicles/concepts/cayley-graph/) | mathematical-object | v4f2 pf2b | 1 | MSC2020, Wikidata, Wikipedia |
 | [Color coding](https://spin-arb.github.io/knuth-fascicles/concepts/color-coding/) | technique | pf8a | 1 | Wikipedia |
+| [Connected component (of a graph)](https://spin-arb.github.io/knuth-fascicles/concepts/connected-component/) | mathematical-object | pf12a | 3 | MSC2020, Wikidata, Wikipedia |
+| [Corollary 7.4.1.2S (strong components as forest pieces)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-4-1-2s/) | theorem | pf12a | 3 | MSC2020 |
+| [Corollary 7.5.1K (running time of Algorithm H)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-5-1k/) | theorem | pf14a | 2 | MSC2020 |
 | [Counterexample-guided abstraction refinement (CEGAR)](https://spin-arb.github.io/knuth-fascicles/concepts/cegar/) | technique | pf8a | 2 | Wikipedia |
 | [Cycle cover](https://spin-arb.github.io/knuth-fascicles/concepts/cycle-cover/) | mathematical-object | pf8a | 2 | – |
 | [Dancing cells](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-cells/) | technique | – | 2 | – |
 | [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/) | technique | v4b v4f5 pf9b | 8 | MSC2020, Wikipedia |
 | [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/) | mathematical-object | v4a v4f2 pf2a | 1 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Delta tree](https://spin-arb.github.io/knuth-fascicles/concepts/delta-tree/) | data-structure | pf9b | 1 | – |
+| [Depth-first search](https://spin-arb.github.io/knuth-fascicles/concepts/depth-first-search/) | technique | pf12a | 9 | MSC2020, MathWorld, NIST DADS, Wikidata, Wikipedia |
+| [Digraph search (visiting every vertex and arc)](https://spin-arb.github.io/knuth-fascicles/concepts/graph-search/) | problem | pf12a | 3 | MSC2020, Wikidata, Wikipedia |
 | [Discrete dissections](https://spin-arb.github.io/knuth-fascicles/concepts/discrete-dissection/) | problem | pf9b | 5 | MSC2020 |
 | [Enigma machine](https://spin-arb.github.io/knuth-fascicles/concepts/enigma-machine/) | machine | pf9b | 7 | MSC2020, Wikipedia |
 | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/) | problem | v4b pf9b | 9 | MSC2020, Wikipedia |
@@ -70,7 +82,11 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Gray path (binary)](https://spin-arb.github.io/knuth-fascicles/concepts/gray-path/) | mathematical-object | v4f2 pf2a | 2 | MSC2020, OEIS, Wikipedia |
 | [Hamiltonian path and cycle problems](https://spin-arb.github.io/knuth-fascicles/concepts/hamiltonian-cycle-problem/) | problem | pf8a | 15 | MSC2020, Wikipedia |
 | [Knight's tour](https://spin-arb.github.io/knuth-fascicles/concepts/knights-tour/) | puzzle | pf8a | 5 | MSC2020, Wikipedia |
+| [Lemma 7.4.1.2S (structure of the unsettled vertices)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2s/) | theorem | pf12a | 6 | MSC2020 |
+| [Lemma 7.4.1.2W (weak connectivity by cuts)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2w/) | theorem | pf12a | 1 | MSC2020 |
 | [Loopless generation](https://spin-arb.github.io/knuth-fascicles/concepts/loopless-generation/) | technique | v4f2 pf2a | 4 | MSC2020, Wikidata, Wikipedia |
+| [Marriage theorem (Hall)](https://spin-arb.github.io/knuth-fascicles/concepts/halls-marriage-theorem/) | theorem | pf14a | 1 | MSC2020, MathWorld, Wikidata, Wikipedia |
+| [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/) | problem | pf14a | 4 | MSC2020, MathWorld, NIST DADS, Wikidata, Wikipedia |
 | [Monotonic Gray path](https://spin-arb.github.io/knuth-fascicles/concepts/monotonic-gray-code/) | mathematical-object | v4f2 pf2a | 1 | MSC2020, Wikipedia |
 | [Perfect digital invariant (PDI)](https://spin-arb.github.io/knuth-fascicles/concepts/perfect-digital-invariant/) | sequence | pf9b | 2 | MSC2020, Wikipedia |
 | [Plain changes](https://spin-arb.github.io/knuth-fascicles/concepts/plain-changes/) | technique | v4a v4f2 pf2b | 2 | MSC2020, Wikidata, Wikipedia |
@@ -83,8 +99,13 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Sims table](https://spin-arb.github.io/knuth-fascicles/concepts/sims-table/) | data-structure | v4f2 pf2b | 2 | MSC2020, Wikipedia |
 | [Skeleton multiplication puzzles](https://spin-arb.github.io/knuth-fascicles/concepts/skeleton-multiplication-puzzle/) | puzzle | pf9b | 1 | MSC2020 |
 | [Sparse-set data structures](https://spin-arb.github.io/knuth-fascicles/concepts/sparse-set/) | data-structure | pf8a | 5 | MSC2020 |
+| [Strong component](https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/) | mathematical-object | pf12a | 7 | MSC2020, MathWorld, NIST DADS, Wikidata, Wikipedia |
+| [Theorem 7.4.1.2D (classifying nontree arcs by PRE and POST)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-4-1-2d/) | theorem | pf12a | 2 | MSC2020 |
+| [Theorem 7.4.1.2T (LOW = PRE identifies a sink-component leader)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-4-1-2t/) | theorem | pf12a | 3 | MSC2020 |
+| [Theorem 7.5.1H (shortest augmenting paths are good augmenters)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-5-1h/) | theorem | pf14a | 3 | MSC2020 |
 | [Transfer-matrix method](https://spin-arb.github.io/knuth-fascicles/concepts/transfer-matrix-method/) | technique | pf8a | 2 | MSC2020, Wikipedia |
-| [Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/concepts/union-find/) | algorithm | pf9b | 2 | Wikipedia |
+| [Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/concepts/union-find/) | algorithm | pf9b pf12a | 3 | MSC2020, Wikidata, Wikipedia |
 | [Universal cycle of permutations](https://spin-arb.github.io/knuth-fascicles/concepts/universal-cycle-of-permutations/) | mathematical-object | v4f2 pf2b | 2 | MSC2020, Wikipedia |
 | [Walsh functions](https://spin-arb.github.io/knuth-fascicles/concepts/walsh-function/) | mathematical-object | v4f2 pf2a | 1 | MSC2020, Wikidata, Wikipedia |
+| [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/concepts/weak-component/) | mathematical-object | pf12a | 3 | MSC2020, MathWorld, Wikidata, Wikipedia |
 | [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/) | data-structure | v4a v4f1 | 3 | Wikipedia |

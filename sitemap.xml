@@ -10,7 +10,16 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/classifications/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/classifications/mathworld/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/classifications/nist-dads/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/classifications/oeis/</loc>
@@ -139,7 +148,25 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2d/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2q/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2t/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2w/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-5-1h/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/alphametic/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/augmenting-path/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/</loc>
@@ -148,10 +175,16 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/balanced-gray-code/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/biconnected-component/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/bidirected-graph/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/binary-decision-diagram/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/bombe/</loc>
@@ -164,6 +197,15 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/color-coding/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/connected-component/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-4-1-2s/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-5-1k/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/cycle-cover/</loc>
@@ -181,6 +223,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/delta-tree/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/depth-first-search/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/discrete-dissection/</loc>
       </url>
       <url>
@@ -196,6 +241,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/fullswap/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/graph-search/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/gray-binary-code/</loc>
       </url>
       <url>
@@ -205,10 +253,19 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/gray-path/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/halls-marriage-theorem/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/hamiltonian-cycle-problem/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/knights-tour/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2s/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2w/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/loopless-generation/</loc>
@@ -250,6 +307,18 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/sparse-set/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-4-1-2d/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-4-1-2t/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-5-1h/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/transfer-matrix-method/</loc>
       </url>
       <url>
@@ -260,6 +329,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/walsh-function/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/weak-component/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/</loc>

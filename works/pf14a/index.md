@@ -17,6 +17,15 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf14a/
 | [§7.5](https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5/) | [Graphs and optimization](https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5/) | 0 | – | – | 0 | (observed) |
 | [§7.5.1](https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5.1/) | [Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5.1/) | 0-10 | 1 | 2 | 18 | (observed) |
 
+## Concepts recorded here
+
+- [Algorithm 7.5.1H (Maximum bipartite matching)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-5-1h/)
+- [Augmenting paths](https://spin-arb.github.io/knuth-fascicles/concepts/augmenting-path/)
+- [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/)
+- [Corollary 7.5.1K (running time of Algorithm H)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-5-1k/)
+- [Marriage theorem (Hall)](https://spin-arb.github.io/knuth-fascicles/concepts/halls-marriage-theorem/)
+- [Theorem 7.5.1H (shortest augmenting paths are good augmenters)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-5-1h/)
+
 ## Sources
 
 | Source | Kind | Title |
@@ -25,7 +34,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf14a/
 
 ## Declared coverage
 
-- **Inventoried**: 100% of sections (2 of 2: 7.5, 7.5.1 unit records; Algorithm H, Theorem H, Corollary K, 18 exercises in a sidecar; defines/uses pending)
+- **Inventoried**: 100% of sections (2 of 2: 7.5, 7.5.1 unit records; Algorithm H, Theorem H, Corollary K, 18 exercises in a sidecar; defines/uses filled from 6 concept records with relations and MSC2020/Wikidata facets, research/inventory/concepts-graph-traversal-matching)
 - **Errata resolved**: unknown (no errata source pinned for this pre-fascicle)
 - **State**: provisional record set (fascicle-inventory--prefascicles-8b-9c-12a-14a)
 

@@ -14,6 +14,22 @@ Authority entry: [https://en.wikipedia.org/wiki/Backtracking](https://en.wikiped
 |---|---|---|---|---|
 | [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/) | technique | exact match | (provisional) | title judgement; verify the article exists and matches |
 
+## en:Berge's_theorem
+
+Authority entry: [https://en.wikipedia.org/wiki/Berge's_theorem](https://en.wikipedia.org/wiki/Berge's_theorem)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Augmenting paths](https://spin-arb.github.io/knuth-fascicles/concepts/augmenting-path/) | technique | related | (observed) | enwiki sitelink of Wikidata Q552367 (rev 2454571347), title resolved by the Wikipedia API on 2026-12-04 |
+
+## en:Biconnected_component
+
+Authority entry: [https://en.wikipedia.org/wiki/Biconnected_component](https://en.wikipedia.org/wiki/Biconnected_component)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Biconnected component (bicomponent)](https://spin-arb.github.io/knuth-fascicles/concepts/biconnected-component/) | mathematical-object | exact match | (provisional) | enwiki sitelink of Wikidata Q25439959 (rev 2476350979), title resolved by the Wikipedia API on 2026-12-04 |
+
 ## en:Bidirected_graph
 
 Authority entry: [https://en.wikipedia.org/wiki/Bidirected_graph](https://en.wikipedia.org/wiki/Bidirected_graph)
@@ -70,6 +86,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Color-coding](https://en.wikiped
 |---|---|---|---|---|
 | [Color coding](https://spin-arb.github.io/knuth-fascicles/concepts/color-coding/) | technique | exact match | (provisional) | title judgement; verify the article exists and matches |
 
+## en:Component_(graph_theory)
+
+Authority entry: [https://en.wikipedia.org/wiki/Component_(graph_theory)](https://en.wikipedia.org/wiki/Component_(graph_theory))
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Connected component (of a graph)](https://spin-arb.github.io/knuth-fascicles/concepts/connected-component/) | mathematical-object | exact match | (observed) | enwiki sitelink of Wikidata Q2997928 (rev 2538172054), title resolved by the Wikipedia API on 2026-12-04 |
+
 ## en:Conflict-driven_clause_learning
 
 Authority entry: [https://en.wikipedia.org/wiki/Conflict-driven_clause_learning](https://en.wikipedia.org/wiki/Conflict-driven_clause_learning)
@@ -110,13 +134,21 @@ Authority entry: [https://en.wikipedia.org/wiki/De_Bruijn_sequence](https://en.w
 |---|---|---|---|---|
 | [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/) | mathematical-object | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q1953457); title and scope judgement |
 
+## en:Depth-first_search
+
+Authority entry: [https://en.wikipedia.org/wiki/Depth-first_search](https://en.wikipedia.org/wiki/Depth-first_search)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Depth-first search](https://spin-arb.github.io/knuth-fascicles/concepts/depth-first-search/) | technique | exact match | (observed) | enwiki sitelink of Wikidata Q816319 (rev 2576314042), title resolved by the Wikipedia API on 2026-12-04 |
+
 ## en:Disjoint-set_data_structure
 
 Authority entry: [https://en.wikipedia.org/wiki/Disjoint-set_data_structure](https://en.wikipedia.org/wiki/Disjoint-set_data_structure)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/concepts/union-find/) | algorithm | exact match | (provisional) | title judgement; verify the article exists and matches |
+| [Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/concepts/union-find/) | algorithm | close match | (observed) | enwiki sitelink of Wikidata Q1259393 (rev 2575457396), title resolved by the Wikipedia API on 2026-12-04 |
 
 ## en:Enigma_machine
 
@@ -133,6 +165,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Exact_cover](https://en.wikipedi
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/) | problem | exact match | (provisional) | title judgement; verify the article exists and matches |
+
+## en:Graph_traversal
+
+Authority entry: [https://en.wikipedia.org/wiki/Graph_traversal](https://en.wikipedia.org/wiki/Graph_traversal)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Digraph search (visiting every vertex and arc)](https://spin-arb.github.io/knuth-fascicles/concepts/graph-search/) | problem | close match | (observed) | enwiki sitelink of Wikidata Q907955 (rev 2484891731), title resolved by the Wikipedia API on 2026-12-04 |
 
 ## en:Gray_code
 
@@ -159,6 +199,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Gray_code#Monotonic_Gray_code](h
 |---|---|---|---|---|
 | [Monotonic Gray path](https://spin-arb.github.io/knuth-fascicles/concepts/monotonic-gray-code/) | mathematical-object | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) en:Monotonic_Gray_code redirects to this section |
 
+## en:Hall's_marriage_theorem
+
+Authority entry: [https://en.wikipedia.org/wiki/Hall's_marriage_theorem](https://en.wikipedia.org/wiki/Hall's_marriage_theorem)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Marriage theorem (Hall)](https://spin-arb.github.io/knuth-fascicles/concepts/halls-marriage-theorem/) | theorem | exact match | (observed) | enwiki sitelink of Wikidata Q536640 (rev 2396181860), title resolved by the Wikipedia API on 2026-12-04 |
+
 ## en:Hamiltonian_path
 
 Authority entry: [https://en.wikipedia.org/wiki/Hamiltonian_path](https://en.wikipedia.org/wiki/Hamiltonian_path)
@@ -182,6 +230,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Heap's_algorithm](https://en.wik
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Algorithm 7.2.1.2G (General permutation generator)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2g/) | algorithm | narrower external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q16907296); pf2b p.13 = v4f2 p.51 ([fasc2b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2b-ps-gz); page zone offset +38, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)): Heap's method as a Sims-table choice |
+
+## en:Hopcroft–Karp_algorithm
+
+Authority entry: [https://en.wikipedia.org/wiki/Hopcroft–Karp_algorithm](https://en.wikipedia.org/wiki/Hopcroft–Karp_algorithm)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.5.1H (Maximum bipartite matching)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-5-1h/) | algorithm | exact match | (observed) | enwiki sitelink of Wikidata Q1516988 (rev 2569406193), title resolved by the Wikipedia API on 2026-12-04 |
 
 ## en:Hypercube_graph
 
@@ -214,6 +270,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Lyndon_word](https://en.wikipedi
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Prime string](https://spin-arb.github.io/knuth-fascicles/concepts/prime-string/) | mathematical-object | exact match | (observed) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q1878827); pf2a p.26 = v4f2 p.26 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) equates prime strings with Lyndon words |
+
+## en:Maximum-cardinality_matching
+
+Authority entry: [https://en.wikipedia.org/wiki/Maximum-cardinality_matching](https://en.wikipedia.org/wiki/Maximum-cardinality_matching)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/) | problem | broader external class | (observed) | enwiki sitelink of Wikidata Q65088751 (rev 2461590346), title resolved by the Wikipedia API on 2026-12-04 |
 
 ## en:Mixed_radix
 
@@ -265,6 +329,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Strong_generating_set](https://e
 |---|---|---|---|---|
 | [Sims table](https://spin-arb.github.io/knuth-fascicles/concepts/sims-table/) | data-structure | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q7624555) |
 
+## en:Strongly_connected_component
+
+Authority entry: [https://en.wikipedia.org/wiki/Strongly_connected_component](https://en.wikipedia.org/wiki/Strongly_connected_component)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Strong component](https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/) | mathematical-object | exact match | (observed) | enwiki sitelink of Wikidata Q2003238 (rev 2541428628), title resolved by the Wikipedia API on 2026-12-04 |
+
 ## en:Superpermutation
 
 Authority entry: [https://en.wikipedia.org/wiki/Superpermutation](https://en.wikipedia.org/wiki/Superpermutation)
@@ -272,6 +344,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Superpermutation](https://en.wik
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Universal cycle of permutations](https://spin-arb.github.io/knuth-fascicles/concepts/universal-cycle-of-permutations/) | mathematical-object | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q17048413); a different covering notion; en:Universal_cycle does not exist |
+
+## en:Tarjan's_strongly_connected_components_algorithm
+
+Authority entry: [https://en.wikipedia.org/wiki/Tarjan's_strongly_connected_components_algorithm](https://en.wikipedia.org/wiki/Tarjan's_strongly_connected_components_algorithm)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.4.1.2T (Strong components)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2t/) | algorithm | exact match | (observed) | enwiki sitelink of Wikidata Q1972285 (rev 2569474036), title resolved by the Wikipedia API on 2026-12-04 |
 
 ## en:Topological_sorting
 
@@ -312,6 +392,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Walsh_function](https://en.wikip
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Walsh functions](https://spin-arb.github.io/knuth-fascicles/concepts/walsh-function/) | mathematical-object | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q1934233); title and scope judgement |
+
+## en:Weak_component
+
+Authority entry: [https://en.wikipedia.org/wiki/Weak_component](https://en.wikipedia.org/wiki/Weak_component)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/concepts/weak-component/) | mathematical-object | exact match | (observed) | enwiki sitelink of Wikidata Q110612946 (rev 1567649210), title resolved by the Wikipedia API on 2026-12-04; article lead (rev 1354582825, 2026-05-17) read 2026-12-04: partition of a digraph's vertices into subsets totally ordered by reachability, the finest such |
 
 ## en:Zero-suppressed_decision_diagram
 

@@ -42,16 +42,16 @@ Counts of records actually present, per work, beside each work's declared covera
 | [pf8b](https://spin-arb.github.io/knuth-fascicles/works/pf8b/) | Pre-fascicle | 1 | 0 | 0 | 1 | 0 | 0 | 100% of sections (1 of 1: 7.2.2.5 unit record; a stub with one exercise and the pi graph definition) |
 | [pf9b](https://spin-arb.github.io/knuth-fascicles/works/pf9b/) | Pre-fascicle | 1 | 1 | 5 | 71 | 1 | 0 | 100% of sections (1 of 1: 7.2.2.8 unit record with subsections, Algorithm P, 5 figures, 70 exercises in a sidecar; defines/uses pending; second reading pending) |
 | [pf9c](https://spin-arb.github.io/knuth-fascicles/works/pf9c/) | Pre-fascicle | 1 | 4 | 7 | 29 | 0 | 0 | 100% of sections (1 of 1: 7.2.2.9 unit record with subsections, Algorithms P and C, Theorem V and Corollary V, Figs. 400-406, 29 exercises in a sidecar; defines/uses pending) |
-| [pf12a](https://spin-arb.github.io/knuth-fascicles/works/pf12a/) | Pre-fascicle | 4 | 9 | 1 | 79 | 0 | 0 | 100% of sections (4 of 4: 7.4, 7.4.1, 7.4.1.1, 7.4.1.2 unit records; Algorithms Q, D, T, W, 5 theorems/lemmas/corollaries, 2 programs, 79 exercises in sidecars; defines/uses pending) |
-| [pf14a](https://spin-arb.github.io/knuth-fascicles/works/pf14a/) | Pre-fascicle | 2 | 3 | 0 | 18 | 0 | 0 | 100% of sections (2 of 2: 7.5, 7.5.1 unit records; Algorithm H, Theorem H, Corollary K, 18 exercises in a sidecar; defines/uses pending) |
+| [pf12a](https://spin-arb.github.io/knuth-fascicles/works/pf12a/) | Pre-fascicle | 4 | 9 | 1 | 79 | 2 | 0 | 100% of sections (4 of 4: 7.4, 7.4.1, 7.4.1.1, 7.4.1.2 unit records; Algorithms Q, D, T, W, 5 theorems/lemmas/corollaries, 2 programs, 79 exercises in sidecars; defines/uses filled from 16 concept records with relations and MSC2020/Wikidata facets, research/inventory/concepts-graph-traversal-matching) |
+| [pf14a](https://spin-arb.github.io/knuth-fascicles/works/pf14a/) | Pre-fascicle | 2 | 3 | 0 | 18 | 1 | 0 | 100% of sections (2 of 2: 7.5, 7.5.1 unit records; Algorithm H, Theorem H, Corollary K, 18 exercises in a sidecar; defines/uses filled from 6 concept records with relations and MSC2020/Wikidata facets, research/inventory/concepts-graph-traversal-matching) |
 
 ## Concepts and classifications
 
-- **Concept records**: 80
-- **Typed relations**: 109 (81 observed, 28 provisional)
-- **Relation targets without a record**: 6
-- **External mappings**: 109 (105 provisional, 4 observed)
+- **Concept records**: 101
+- **Typed relations**: 154 (124 observed, 30 provisional)
+- **Relation targets without a record**: 19
+- **External mappings**: 184 (149 provisional, 35 observed)
 - **Concepts with no external mapping**: 24
-- **Section records with concept links**: 7 of 112
+- **Section records with concept links**: 10 of 112
 
 Declared coverage is quoted from [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv), which inventory investigations maintain.

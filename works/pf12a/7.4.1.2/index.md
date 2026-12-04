@@ -66,6 +66,14 @@ Same section number in other works: pf7a [§7.4.1.2 Depth-first search](https://
 
 Every exercise is listed with its page, rating and answer page on [the exercises page](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1.2/exercises/).
 
+## Concepts
+
+- **Defines**: [Digraph search (visiting every vertex and arc)](https://spin-arb.github.io/knuth-fascicles/concepts/graph-search/), [Depth-first search](https://spin-arb.github.io/knuth-fascicles/concepts/depth-first-search/), [Algorithm 7.4.1.2Q (Quick digraph search)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2q/), [Algorithm 7.4.1.2D (Depth-first search)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2d/), [Theorem 7.4.1.2D (classifying nontree arcs by PRE and POST)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-4-1-2d/), [Strong component](https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/), [Lemma 7.4.1.2S (structure of the unsettled vertices)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2s/), [Corollary 7.4.1.2S (strong components as forest pieces)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-4-1-2s/), [Theorem 7.4.1.2T (LOW = PRE identifies a sink-component leader)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-4-1-2t/), [Algorithm 7.4.1.2T (Strong components)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2t/), [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/concepts/weak-component/), [Lemma 7.4.1.2W (weak connectivity by cuts)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2w/), [Algorithm 7.4.1.2W (Weak components)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2w/)
+- **Uses**: [Connected component (of a graph)](https://spin-arb.github.io/knuth-fascicles/concepts/connected-component/)
+- **Concept records locating it here**: [Biconnected component (bicomponent)](https://spin-arb.github.io/knuth-fascicles/concepts/biconnected-component/)
+
+Basis of the list: concept records: research/inventory/concepts-graph-traversal-matching; biconnected-component is named (planned Algorithm 7.4.1.2B) but not defined; see its occurs_in
+
 ## Knuth's cross-references
 
 | Reference as printed | Inventoried candidates (by edition) |

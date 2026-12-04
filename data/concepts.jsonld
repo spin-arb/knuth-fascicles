@@ -1723,6 +1723,402 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2d/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-4-1-2d",
+   "skos:prefLabel": "Algorithm 7.4.1.2D (Depth-first search)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Given a Stanford GraphBase digraph, builds the depth-first spanning forest (PARENT, with the sentinel SENT marking roots) and assigns preorder and postorder ranks PRE and POST, moving only along arcs: step D7 descends to a newly discovered vertex, D4 and D8 retreat to the parent and resume its saved arc pointer ARC, and D6 skips arcs to vertices already seen. Roots are tried in decreasing vertex order. Every vertex and arc is examined once. It is the skeleton that Algorithm 7.4.1.2T extends to strong components.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf12a/"
+   ],
+   "kf:definedInRecord": [
+    "pf12a:7.4.1.2:alg-D"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q816319",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Q816319 rev 2576314042 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'depth-first search', description 'algorithm for traversing or searching tree or graph data structures'; the item is the technique; this is Knuth's formulation of it"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C85",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/depth-first-search/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.4 (sources/registry.tsv:fasc12a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/graph-search/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.4 (sources/registry.tsv:fasc12a.ps.gz): traverses g and constructs an oriented spanning forest"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2q/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-4-1-2q",
+   "skos:prefLabel": "Algorithm 7.4.1.2Q (Quick digraph search)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Marks every vertex and visits every arc of a Stanford GraphBase digraph with a single utility field MARK per vertex: the stack of vertices seen but not yet explored is threaded through the MARK fields themselves, so a nonnull MARK doubles as the seen flag, and roots are tried in decreasing vertex order with a sentinel SENT. Fewer than 3m+5n memory accesses for m arcs and n vertices (exercise 5). Its weakness is the order: popping a stacked vertex teleports the search, so the visiting order has no clean recursive characterization, which is why depth-first search (Algorithm 7.4.1.2D) supersedes it; Nilsson's early methods resembled it.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf12a/"
+   ],
+   "kf:definedInRecord": [
+    "pf12a:7.4.1.2:alg-Q"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q907955",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Q907955 rev 2484891731 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'graph traversal', description 'checking and/or changing each vertex in a graph'; graph traversal is broader; our judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C85",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/graph-search/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.3 (sources/registry.tsv:fasc12a.ps.gz): marks every vertex and visits every arc of g"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2t/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-4-1-2t",
+   "skos:prefLabel": "Algorithm 7.4.1.2T (Strong components)",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "Tarjan's strongly connected components algorithm",
+    "Tarjan's algorithm for strong components"
+   ],
+   "skos:scopeNote": "Tarjan's one-pass method: a depth-first search that keeps the inactive but unsettled vertices on a stack (top SINK, linked through LINK) and, when a vertex finishes with LOW = PRE (Theorem 7.4.1.2T), pops it together with its unsettled descendants as a new strong component, setting REP to SENT plus the leader for each, so REP(v) = REP(w) at the end exactly when v and w are strongly connected. This draft stores only whether LOW = PRE (in LINK) and keeps LOW itself in REP, a space saving Tarjan noticed in 2021. At most 6m+14n memory accesses (exercise 63); it may stop before seeing every arc once the last component is known (step T6). Components emerge in reverse topological order, so on an acyclic digraph it is a backwards topological sort. Knuth names it the algorithm he loves best. Precursor in Tarjan, SICOMP 1 (1972); earlier, less efficient methods by Sargent and Westerberg (1964), Leifman (1966), Purdom (1970), Munro (1971). The preface points to the CWEB program tarjan-strong.w.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf12a/"
+   ],
+   "kf:definedInRecord": [
+    "pf12a:7.4.1.2:alg-T"
+   ],
+   "kf:occursInRecord": [],
+   "skos:exactMatch": [
+    "wikidata:Q1972285",
+    "wikipedia:en:Tarjan's_strongly_connected_components_algorithm"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1972285",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q1972285 rev 2569474036 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'Tarjan's strongly connected components algorithm', description 'graph theory algorithm'"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Tarjan's_strongly_connected_components_algorithm",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1972285 (rev 2569474036), title resolved by the Wikipedia API on 2026-12-04"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10010917",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Q1972285 rev 2569474036 property P2179 (ACM CCS id); not checked in the CCS 2012 SKOS file, which was not reachable (dl.acm.org refused, 2026-12-04); match strength our judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C85",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R10",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C40",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.10 (sources/registry.tsv:fasc12a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/depth-first-search/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.6 (sources/registry.tsv:fasc12a.ps.gz): strong components found during a depth-first search by modest changes to Algorithm D"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:robert-e-tarjan/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.6 (sources/registry.tsv:fasc12a.ps.gz); p.16 historical notes"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2w/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-4-1-2w",
+   "skos:prefLabel": "Algorithm 7.4.1.2W (Weak components)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Extends Algorithm 7.4.1.2T (its steps W1-W8 replace step T8) so that the weak components are found in the same pass, still in O(m+n). Because T discovers strong components from right to left in topological order, each newly found component acts like a new vertex inserted at the left of the current dag of weak components, and the case analysis of where it lands needs only the sources of each weak component. Extra vertex fields: WLINK (leader of the next weak component), SRC (next source), one-bit HIT and WHIT (keep the time linear), SRANK (serial number of a strong component in topological order). At the end all vertices are linked so that every strong and every weak component is consecutive, led by its leader. After Tarjan, Information Processing Letters 3 (1974). The preface points to the CWEB program tarjan-strong-and-weak.w.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf12a/"
+   ],
+   "kf:definedInRecord": [
+    "pf12a:7.4.1.2:alg-W"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C85",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C40",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2t/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.14 (sources/registry.tsv:fasc12a.ps.gz): extends Algorithm T; steps W1-W8 take the place of T8"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/weak-component/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.14 (sources/registry.tsv:fasc12a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.14 (sources/registry.tsv:fasc12a.ps.gz): identifies the weak components while still finding the strong ones"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:robert-e-tarjan/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.13 (sources/registry.tsv:fasc12a.ps.gz): Tarjan, IPL 3 (1974), 13-15"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-5-1h/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-5-1h",
+   "skos:prefLabel": "Algorithm 7.5.1H (Maximum bipartite matching)",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "Hopcroft-Karp algorithm",
+    "Hopcroft–Karp algorithm"
+   ],
+   "skos:scopeNote": "Hopcroft and Karp's method, SICOMP 2 (1973). Start from any maximal matching (H1), then repeat rounds: build breadth-first, from the free girls, a layered dag whose paths from the special top node to the bottom node are exactly the current shortest augmenting paths (H2-H10); then dismantle it depth-first, augmenting along vertex-disjoint SAPs and deleting their vertices, which provably loses no other augmenting path of that length (H11-H17; exercise 5). Stop when a round finds none. Input: sparse edge nodes (GTIP, BTIP, GNEXT, BNEXT); output: the GMATE and BMATE tables. On termination the data certify optimality: girls in the final dag plus boys outside it form a maximum independent set. Time O((M+N+E) sqrt(s)) (Corollary 7.5.1K), and in practice close to O(E) because long SAPs are rare (Motwani); empirically better with fewer girls than boys (Stappers). Dinitz's max-flow algorithm, as improved by Even and Itai, is essentially equivalent when a maximum flow is a maximum bipartite matching.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf14a/"
+   ],
+   "kf:definedInRecord": [
+    "pf14a:7.5.1:alg-H"
+   ],
+   "kf:occursInRecord": [],
+   "skos:exactMatch": [
+    "wikidata:Q1516988",
+    "wikipedia:en:Hopcroft–Karp_algorithm"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1516988",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q1516988 rev 2569406193 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'Hopcroft–Karp algorithm', description 'algorithm for maximum cardinality matching in bipartite graphs'"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Hopcroft–Karp_algorithm",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1516988 (rev 2569406193), title resolved by the Wikipedia API on 2026-12-04"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q730933",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Q730933 rev 2569275136 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'Dinic's algorithm', description 'algorithm for computing the maximal flow of a network'; pf14a:7.5.1 p.7 (sources/registry.tsv:fasc14a.ps.gz): Dinitz's algorithm (with Even and Itai's improvements) essentially equivalent in the matching case; our mapping"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C70",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C85",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R10",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf14a:7.5.1 p.4 (sources/registry.tsv:fasc14a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/augmenting-path/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf14a:7.5.1 p.2 (sources/registry.tsv:fasc14a.ps.gz)-5"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:john-hopcroft/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf14a:7.5.1 p.2 (sources/registry.tsv:fasc14a.ps.gz); exercise 6 (p.8) calls it Hopcroft and Karp's Algorithm H"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:richard-m-karp/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf14a:7.5.1 p.2 (sources/registry.tsv:fasc14a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/alphametic/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -1774,6 +2170,79 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 00A08 'Recreational mathematics'; the match is a classification judgement"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/augmenting-path/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "augmenting-path",
+   "skos:prefLabel": "Augmenting paths",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "alternating path (augmenting)",
+    "SAP (shortest augmenting path)",
+    "Berge's lemma"
+   ],
+   "skos:scopeNote": "Given a matching M', an augmenting path joins two vertices left free by M' and alternates between edges outside and inside M'; exchanging its edges gives a matching with one more edge. Berge's observation: the union of two matchings breaks into isolated points, even cycles and alternating paths, so if a maximum matching has s edges and M' has s' there are at least s - s' vertex-disjoint augmenting paths; hence M' is maximum exactly when none exists. Hopcroft and Karp work with shortest augmenting paths (SAPs), all found at once as the top-to-bottom paths of a layered dag built breadth-first from the free girls.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf14a:7.5.1"
+   ],
+   "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "wikidata:Q552367",
+    "wikipedia:en:Berge's_theorem"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q552367",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q552367 rev 2454571347 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'Berge's lemma', description 'theorem in graph theory'; Berge's lemma is the theorem that a matching is maximum iff it has no augmenting path; the item is the theorem, this record the technique"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Berge's_theorem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink of Wikidata Q552367 (rev 2454571347), title resolved by the Wikipedia API on 2026-12-04"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C70",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf14a:7.5.1 p.1 (sources/registry.tsv:fasc14a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:claude-berge/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf14a:7.5.1 p.1 (sources/registry.tsv:fasc14a.ps.gz): Berge, PNAS 43 (1957)"
     }
    ]
   },
@@ -1885,6 +2354,89 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/biconnected-component/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "biconnected-component",
+   "skos:prefLabel": "Biconnected component (bicomponent)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "bicomponent",
+    "block (graph theory)",
+    "2-connected component"
+   ],
+   "skos:scopeNote": "Named in pre-fascicle 12a only as the subject of a planned major algorithm, Algorithm 7.4.1.2B, the Hopcroft-Tarjan method for bicomponents; the subsection 'Biconnected components' has a heading and an epigraph but no text yet, and no definition is given. The historical notes credit Hopcroft and Tarjan's discovery of Algorithm B with revealing how useful depth-first search is for graph algorithms. External mappings are therefore presumptive until the definition appears.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf12a:7.4.1.2"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q25439959",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Q25439959 rev 2476350979 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'biconnected component', description 'maximal biconnected subgraph'; Knuth gives no definition yet; the identification rests on the name"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Biconnected_component",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q25439959 (rev 2476350979), title resolved by the Wikipedia API on 2026-12-04"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "mathworld",
+     "kf:code": "Block",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "https://mathworld.wolfram.com/Block.html read 2026-12-04 (page description): graph block, a maximal connected subgraph without a cut vertex"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "nist-dads",
+     "kf:code": "biconnectedComponent",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "https://xlinux.nist.gov/dads/HTML/biconnectedComponent.html read 2026-12-04 (Definition): maximal set of edges whose induced subgraph cannot be disconnected by deleting a vertex"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:john-hopcroft/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.15 (sources/registry.tsv:fasc12a.ps.gz): 'the Hopcroft-Tarjan [algorithm] for bicomponents'"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:robert-e-tarjan/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.15 (sources/registry.tsv:fasc12a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bidirected-graph/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -1950,6 +2502,102 @@
      "kf:match": "skos:exactMatch",
      "kf:standing": "provisional",
      "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "bipartite-matching",
+   "skos:prefLabel": "Maximum bipartite matching",
+   "kf:type": "problem",
+   "skos:altLabel": [
+    "maximum cardinality bipartite matching",
+    "bipartite matching problem",
+    "maximum matching"
+   ],
+   "skos:scopeNote": "In a bipartite graph every edge joins the two parts (equivalently, a binary relation between two sets, or a 0-1 matrix); a matching is a set of edges with no common vertex (in the matrix, 1s in distinct rows and columns). The problem is to find a maximum matching, one of largest possible cardinality, as opposed to a maximal one that no edge can extend, which greedy choice finds easily: in Knuth's puzzle of the 60 two-letter US postal codes, greedy pairing gives 16 codes with distinct first and distinct last letters, while 18 is possible. Knuth calls the two parts girls and boys, partners mates, and unmatched vertices free. A maximum matching is certified by an independent set of size M + N - (matching size) (exercise 10).",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf14a:7.5.1"
+   ],
+   "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "wikidata:Q65088751",
+    "wikidata:Q1065144",
+    "wikipedia:en:Maximum-cardinality_matching",
+    "mathworld:Matching",
+    "nist-dads:matching"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q65088751",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q65088751 rev 2461590346 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'maximum cardinality matching', description 'a graph theory problem'; the item is maximum cardinality matching in general graphs; Knuth's problem is its bipartite case"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1065144",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q1065144 rev 2548945871 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'matching', description 'set of edges without common vertices'; matching as an edge set; Knuth's record is the optimisation problem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Maximum-cardinality_matching",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink of Wikidata Q65088751 (rev 2461590346), title resolved by the Wikipedia API on 2026-12-04"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "mathworld",
+     "kf:code": "Matching",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "https://mathworld.wolfram.com/Matching.html read 2026-12-04 (page description): independent edge set on a graph"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "nist-dads",
+     "kf:code": "matching",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "https://xlinux.nist.gov/dads/HTML/matching.html read 2026-12-04 (Definition): a subgraph in which every vertex has degree at most one, or the problem of finding one"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C70",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D15",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05D15 Transversal (matching) theory"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R10",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science"
     }
    ]
   },
@@ -2129,6 +2777,173 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "pf8a:7.2.2.4 p.42 (sources/registry.tsv:fasc8a.ps.gz) placement as a subsection of 7.2.2.4 only; body is a placeholder"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/connected-component/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "connected-component",
+   "skos:prefLabel": "Connected component (of a graph)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "component",
+    "connected components"
+   ],
+   "skos:scopeNote": "Vertex w is reachable from v when w = v or some path runs from v to w; reachability is an equivalence relation and its classes are the connected components. A graph is connected when it is nonempty and has a single component (the empty graph is deliberately not connected, as 1 is not prime). Equivalently, every split of the vertices into two nonempty parts is crossed by an edge. When edges arrive one at a time as individual equivalences, Algorithm 2.3.3E already computes the components, which is the starting point of the union-find algorithms of 7.4.1.1.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1.1/"
+   ],
+   "kf:definedInRecord": [
+    "pf12a:7.4.1.1"
+   ],
+   "kf:occursInRecord": [
+    "pf12a:7.4.1.2"
+   ],
+   "skos:exactMatch": [
+    "wikidata:Q2997928",
+    "wikipedia:en:Component_(graph_theory)"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2997928",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q2997928 rev 2538172054 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'connected component of a graph', description 'maximal subgraph of a given node-link graph within which every two vertices may be connected by a path'"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Component_(graph_theory)",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink of Wikidata Q2997928 (rev 2538172054), title resolved by the Wikipedia API on 2026-12-04"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-4-1-2s/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "corollary-7-4-1-2s",
+   "skos:prefLabel": "Corollary 7.4.1.2S (strong components as forest pieces)",
+   "kf:type": "theorem",
+   "skos:scopeNote": "Let v_j be the preorder-first vertex of the j-th strong component, numbering the components so that POST(v_1) < ... < POST(v_s). Then component C_j consists of the descendants of v_j in the depth-first forest that are not descendants of v_1, ..., v_(j-1). Equivalently, deleting the forest arcs that enter v_1, ..., v_s cuts the forest into pieces that are exactly the strong components.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf12a/"
+   ],
+   "kf:definedInRecord": [
+    "pf12a:7.4.1.2:cor-S"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2s/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.9 (sources/registry.tsv:fasc12a.ps.gz): stated directly after the proof of Lemma S, as its corollary"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.9 (sources/registry.tsv:fasc12a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/connected-component/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.9 (sources/registry.tsv:fasc12a.ps.gz): the parenthetical restatement in terms of connected components"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-5-1k/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "corollary-7-5-1k",
+   "skos:prefLabel": "Corollary 7.5.1K (running time of Algorithm H)",
+   "kf:type": "theorem",
+   "skos:scopeNote": "Algorithm 7.5.1H finds a maximum matching of size s in O((M+N+E) sqrt(s)) time for M girls, N boys and E edges: each build-and-dismantle round costs O(M+N+E), L grows every round, and once L exceeds sqrt(s) the matching is within sqrt(s) of maximum, so about sqrt(s) further rounds finish. Inputs that force anything like sqrt(s) rounds are hard to construct (exercise 15).",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf14a/"
+   ],
+   "kf:definedInRecord": [
+    "pf14a:7.5.1:cor-K"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68W40 Analysis of algorithms"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C85",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-5-1h/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf14a:7.5.1 p.5 (sources/registry.tsv:fasc14a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-5-1h/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf14a:7.5.1 p.5 (sources/registry.tsv:fasc14a.ps.gz): the proof applies Theorem H's bound"
     }
    ]
   },
@@ -2359,6 +3174,134 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf9b:7.2.2.8 p.5 (sources/registry.tsv:fasc9b.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/depth-first-search/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "depth-first-search",
+   "skos:prefLabel": "Depth-first search",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "DFS",
+    "depth-first traversal",
+    "depth-first jungle (the forest it builds)"
+   ],
+   "skos:scopeNote": "Traverse a digraph by always continuing from the most recently discovered vertex that still has unexamined arcs, moving only along arcs and retreating along the arc by which a vertex was entered. The arcs that lead to newly discovered vertices form an oriented spanning forest, which Knuth calls the depth-first jungle, and vertices are discovered in its preorder; recording preorder and postorder ranks (PRE, POST) classifies every other arc as a back arc, forward arc, cross arc or loop (Theorem 7.4.1.2D). The jungle depends on the order of vertices and arcs, not on the graph alone, yet that choice hardly affects the efficiency of algorithms built on it (strong components, weak components, bicomponents). Each vertex goes unseen, then active, then explored.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf12a:7.4.1.2"
+   ],
+   "kf:occursInRecord": [],
+   "skos:exactMatch": [
+    "wikidata:Q816319",
+    "wikipedia:en:Depth-first_search",
+    "nist-dads:depthfirst"
+   ],
+   "skos:closeMatch": [
+    "mathworld:Depth-FirstTraversal"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q816319",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q816319 rev 2576314042 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'depth-first search', description 'algorithm for traversing or searching tree or graph data structures'"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Depth-first_search",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink of Wikidata Q816319 (rev 2576314042), title resolved by the Wikipedia API on 2026-12-04"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "nist-dads",
+     "kf:code": "depthfirst",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "https://xlinux.nist.gov/dads/HTML/depthfirst.html read 2026-12-04 (Definition): a search that considers a vertex's outgoing edges before its siblings"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "mathworld",
+     "kf:code": "Depth-FirstTraversal",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "https://mathworld.wolfram.com/Depth-FirstTraversal.html read 2026-12-04 (page description): MathWorld describes depth-first traversal of a tree and cites Tarjan (1972) and Hopcroft and Tarjan (1973) for graphs"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C85",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R10",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/graph-search/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.4 (sources/registry.tsv:fasc12a.ps.gz): depth-first search introduced as a better way to do the traversal of Algorithm Q"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:nils-nilsson/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): the term introduced by Nilsson (1969), popularised in his 1971 book"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:charles-pierre-tremaux/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): the connected undirected case devised by Trémaux in the 19th century (via Lucas 1882); first proved valid by König (1936)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:john-hopcroft/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): its usefulness for graph algorithms discovered by Hopcroft and Tarjan"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:robert-e-tarjan/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): its usefulness for graph algorithms discovered by Hopcroft and Tarjan"
     }
    ]
   },
@@ -2624,6 +3567,66 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/graph-search/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "graph-search",
+   "skos:prefLabel": "Digraph search (visiting every vertex and arc)",
+   "kf:type": "problem",
+   "skos:altLabel": [
+    "graph traversal",
+    "digraph traversal"
+   ],
+   "skos:scopeNote": "The task of 7.4.1.2: visit every vertex and every arc of a given digraph, an undirected graph being the case in which each edge is a pair of opposite arcs. It resembles forest traversal but must cope with cycles, so a vertex must not be processed twice. Knuth's inputs are digraphs in Stanford GraphBase format (vertices with ARCS lists; arcs with TIP and NEXT); Algorithm 7.4.1.2Q solves it with a stack in an arbitrary order, depth-first search (Algorithm 7.4.1.2D) in a recursive order that also yields a spanning forest. Nilsson's 'state spaces' in artificial intelligence are the historical setting of the term depth-first search.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf12a:7.4.1.2"
+   ],
+   "kf:occursInRecord": [],
+   "skos:closeMatch": [
+    "wikidata:Q907955",
+    "wikipedia:en:Graph_traversal"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q907955",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q907955 rev 2484891731 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'graph traversal', description 'checking and/or changing each vertex in a graph'; checking each vertex; Knuth's task also visits every arc"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Graph_traversal",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink of Wikidata Q907955 (rev 2484891731), title resolved by the Wikipedia API on 2026-12-04"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C85",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R10",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gray-binary-code/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -2854,6 +3857,87 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/halls-marriage-theorem/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "halls-marriage-theorem",
+   "skos:prefLabel": "Marriage theorem (Hall)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Hall's marriage theorem",
+    "Hall's theorem",
+    "Theorem 7.5.1H (as cited elsewhere)"
+   ],
+   "skos:scopeNote": "A perfect matching exists exactly when no k boys together have fewer than k potential mates. Pre-fascicle 14a has not yet written it up: a placeholder paragraph (p.6) says it will be mentioned and that other sections cite it as Theorem 7.5.1H, with the corollaries Theorem 7.5.1E (every regular bipartite graph has a perfect matching) and Theorem 7.5.1L (every m x n Latin rectangle with m < n completes to an n x n Latin square). The name Hall is from the external authorities; the draft says 'marriage theorem'. See the label clash noted on theorem-7-5-1h.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf14a:7.5.1"
+   ],
+   "skos:exactMatch": [
+    "wikidata:Q536640",
+    "wikipedia:en:Hall's_marriage_theorem"
+   ],
+   "skos:closeMatch": [
+    "mathworld:HallsTheorem"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q536640",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q536640 rev 2396181860 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'Hall's marriage theorem', description 'theorem that a finite bipartite graph has a perfect matching iff any subset of vertices from one group has a neighbourhood of equal or greater size'"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Hall's_marriage_theorem",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink of Wikidata Q536640 (rev 2396181860), title resolved by the Wikipedia API on 2026-12-04"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "mathworld",
+     "kf:code": "HallsTheorem",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "https://mathworld.wolfram.com/HallsTheorem.html read 2026-12-04 (page description): stated for systems of distinct representatives, an equivalent formulation"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D15",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05D15 Transversal (matching) theory"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C70",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf14a:7.5.1 p.6 (sources/registry.tsv:fasc14a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/hamiltonian-cycle-problem/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -2971,6 +4055,111 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf8a:7.2.2.4 p.18 (sources/registry.tsv:fasc8a.ps.gz) subsection 'A census of knight's tours'"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2s/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "lemma-7-4-1-2s",
+   "skos:prefLabel": "Lemma 7.4.1.2S (structure of the unsettled vertices)",
+   "kf:type": "theorem",
+   "skos:scopeNote": "During a depth-first search for strong components, list the vertices that are seen but not yet settled in preorder. In the digraph of arcs seen so far among them, each strong component is a consecutive interval of the list whose leftmost element (its leader) is still active; consecutive components are joined by exactly one tree arc, from the rightmost active vertex of one to the leader of the next, so the components form a path; every other arc stays inside a component. The invariant is maintained by the four events of the search (finish a vertex, ignore an arc, merge a suffix of components, discover a vertex). Based largely on Dijkstra's ideas in A Discipline of Programming (1976), Chapter 25.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf12a/"
+   ],
+   "kf:definedInRecord": [
+    "pf12a:7.4.1.2:lemma-S"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2t/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.8 (sources/registry.tsv:fasc12a.ps.gz)-9: the structure that 'almost gives' the efficient algorithm"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/depth-first-search/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.8 (sources/registry.tsv:fasc12a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.8 (sources/registry.tsv:fasc12a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:edsger-w-dijkstra/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): Lemma S based largely on Dijkstra (1976), Chapter 25"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2w/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "lemma-7-4-1-2w",
+   "skos:prefLabel": "Lemma 7.4.1.2W (weak connectivity by cuts)",
+   "kf:type": "theorem",
+   "skos:scopeNote": "A nonempty digraph is weakly connected exactly when its vertices cannot be split into two nonempty parts L and R such that every vertex of R is reachable from every vertex of L while no vertex of L is reachable from any vertex of R. (The second condition alone characterizes ordinary connectedness of undirected graphs.) Consequence noted in the text: a weak component with more than one vertex has at least two sources and two sinks. Proved in exercise 84, among alternative definitions in exercises 80-85.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf12a/"
+   ],
+   "kf:definedInRecord": [
+    "pf12a:7.4.1.2:lemma-W"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/weak-component/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.12 (sources/registry.tsv:fasc12a.ps.gz)"
     }
    ]
   },
@@ -3621,6 +4810,274 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "strong-component",
+   "skos:prefLabel": "Strong component",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "strongly connected component",
+    "SCC",
+    "strong equivalence class"
+   ],
+   "skos:scopeNote": "Vertices u and v of a digraph are in the same strong component when each is reachable from the other; a digraph with one strong component is strongly connected. Loops and forward arcs do not affect them. Shrinking oriented cycles to points until none remain leaves the strong components as the vertices of an acyclic digraph, which always has a sink component with no arcs leaving it; removing a sink component and recursing gives the components, and Tarjan's method (Algorithm 7.4.1.2T) recognizes sink components on the fly during depth-first search. Strong components are partially ordered by reachability; weak components are the coarser, totally ordered counterpart. Term 'strongly connected' from Harary (1955), after Robbins (1939) and Luce (1952).",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf12a:7.4.1.2"
+   ],
+   "kf:occursInRecord": [],
+   "skos:exactMatch": [
+    "wikidata:Q2003238",
+    "wikipedia:en:Strongly_connected_component",
+    "mathworld:StronglyConnectedComponent",
+    "nist-dads:stronglyConnectedCompo"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2003238",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q2003238 rev 2541428628 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'strongly connected component', description 'subgraph of a directed graph containing paths in both directions between each pair of vertices'"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Strongly_connected_component",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink of Wikidata Q2003238 (rev 2541428628), title resolved by the Wikipedia API on 2026-12-04"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "mathworld",
+     "kf:code": "StronglyConnectedComponent",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "https://mathworld.wolfram.com/StronglyConnectedComponent.html read 2026-12-04 (page description): maximal subdigraph with a directed path between every ordered pair of distinct vertices"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "nist-dads",
+     "kf:code": "stronglyConnectedCompo",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "https://xlinux.nist.gov/dads/HTML/stronglyConnectedCompo.html read 2026-12-04 (Definition): maximal subgraph in which every vertex is reachable from every other"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C20",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C20 Directed graphs (digraphs), tournaments"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/connected-component/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf12a:7.4.1.2 p.3 (sources/registry.tsv:fasc12a.ps.gz) treats an undirected graph as a digraph with each edge as two opposite arcs, so mutual reachability there is reachability; the relation is our reading"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:frank-harary/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): the term 'strongly connected' introduced by Harary (1955)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-4-1-2d/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "theorem-7-4-1-2d",
+   "skos:prefLabel": "Theorem 7.4.1.2D (classifying nontree arcs by PRE and POST)",
+   "kf:type": "theorem",
+   "skos:scopeNote": "After a depth-first search, a nontree arc v->u is a back arc exactly when PRE(v) > PRE(u) and POST(v) < POST(u), a forward arc exactly when PRE(v) < PRE(u) and POST(v) > POST(u), and a cross arc exactly when both ranks of v exceed those of u; the fourth combination cannot occur. The proof follows a vertex from unseen to active to explored and uses the characterization of ancestry by preorder and postorder (exercise 2.3.2-20), completed in exercise 18.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf12a/"
+   ],
+   "kf:definedInRecord": [
+    "pf12a:7.4.1.2:thm-D"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C85",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2d/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.6 (sources/registry.tsv:fasc12a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/depth-first-search/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.6 (sources/registry.tsv:fasc12a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-4-1-2t/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "theorem-7-4-1-2t",
+   "skos:prefLabel": "Theorem 7.4.1.2T (LOW = PRE identifies a sink-component leader)",
+   "kf:type": "theorem",
+   "skos:scopeNote": "When vertex v becomes inactive during a depth-first search for strong components, v is the leader of the current sink component exactly when LOW(v) = PRE(v). Here, while v is seen and unsettled, LOW(v) is the least preorder rank of an unsettled vertex reached from v by a 'downpath', an oriented path whose arcs matured in reverse order along it (a tree arc matures when its head becomes inactive, a nontree arc when first seen); at most one LOW changes per step. Knuth calls it Tarjan's 'secret sauce'; proof in exercise 60. Tarjan's original 1972 LOW was defined differently; this version follows Eve and Kurki-Suonio (1977).",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf12a/"
+   ],
+   "kf:definedInRecord": [
+    "pf12a:7.4.1.2:thm-T"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C85",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-4-1-2t/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.10 (sources/registry.tsv:fasc12a.ps.gz): step T7 refers to Theorem T"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2s/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf12a:7.4.1.2 p.9 (sources/registry.tsv:fasc12a.ps.gz): LOW is introduced as the ingredient missing from Lemma S's structure; the dependency is our reading"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:robert-e-tarjan/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.9 (sources/registry.tsv:fasc12a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-5-1h/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "theorem-7-5-1h",
+   "skos:prefLabel": "Theorem 7.5.1H (shortest augmenting paths are good augmenters)",
+   "kf:type": "theorem",
+   "skos:scopeNote": "Let s be the size of a maximum matching. When Algorithm 7.5.1H has exhausted the dag whose augmenting paths have length 2L - 1 (r = 0 in step H11), the current matching has at least L/(L+1) times s edges: there are at least s - s' disjoint augmenting paths, each containing at least L + 1 edges of a maximum matching. Label clash in this draft: p.6 says that other sections refer to the marriage theorem as 'Theorem 7.5.1H', while the head printed on p.5 is this bound; the two uses of the label are different statements.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf14a/"
+   ],
+   "kf:definedInRecord": [
+    "pf14a:7.5.1:thm-H"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C70",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W40",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68W40 Analysis of algorithms"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-5-1h/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf14a:7.5.1 p.5 (sources/registry.tsv:fasc14a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/augmenting-path/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf14a:7.5.1 p.5 (sources/registry.tsv:fasc14a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/transfer-matrix-method/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -3674,20 +5131,45 @@
    "skos:notation": "union-find",
    "skos:prefLabel": "Union-find algorithms",
    "kf:type": "algorithm",
-   "skos:scopeNote": "Maintaining a partition under merging; planned as Section 7.4.1.1 (Knuth's TAOCP page) and indexed in 7.2.2.8's Enigma analysis.",
+   "skos:altLabel": [
+    "disjoint-set union",
+    "union-find structure"
+   ],
+   "skos:scopeNote": "Algorithms that maintain a partition of a set under merging of blocks and answer whether two elements lie in the same block. Planned as Section 7.4.1.1, which in pre-fascicle 12a is barely started (an opening and one exercise): it introduces connectivity as the first application, observing that edges given one at a time are individual equivalences, so Algorithm 2.3.3E already determines the connected components, and announces several improvements and the history of union-find. Also indexed in 7.2.2.8's Enigma analysis.",
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf9b:7.2.2.8"
+    "pf9b:7.2.2.8",
+    "pf12a:7.4.1.1"
+   ],
+   "skos:closeMatch": [
+    "wikidata:Q1259393",
+    "wikipedia:en:Disjoint-set_data_structure"
    ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1259393",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q1259393 rev 2575457396 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'disjoint-set data structure', description 'data structure that keeps track of a set of elements partitioned into a number of disjoint (nonoverlapping) subsets'; the item is the data structure; Knuth's record is the family of algorithms operating on it"
+    },
+    {
+     "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Disjoint-set_data_structure",
-     "kf:match": "skos:exactMatch",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1259393 (rev 2575457396), title resolved by the Wikipedia API on 2026-12-04"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P05",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "title judgement; verify the article exists and matches"
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68P05 Data structures"
     }
    ],
    "kf:relation": [
@@ -3699,6 +5181,15 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "pf9b p.7 margin index hints: union-find algorithm"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/connected-component/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.1 p.1 (sources/registry.tsv:fasc12a.ps.gz): Algorithm 2.3.3E regarded as an algorithm to determine the connected components of a graph given as individual equivalences"
     }
    ]
   },
@@ -3827,6 +5318,88 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf2a p.8 = v4f2 p.8 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Walsh's discovery tied to Gray binary code; (17) uses b_j XOR b_{j+1}"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/weak-component/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "weak-component",
+   "skos:prefLabel": "Weak component (Knuth's sense)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "weak equivalence class",
+    "weakly connected (digraph with one weak component)"
+   ],
+   "skos:scopeNote": "Call vertices weakly equivalent when a chain links them in which each step joins two vertices that are either mutually reachable or mutually unreachable. The classes, the weak components, are unions of strong components and are totally ordered by reachability (every vertex of an earlier one reaches every vertex of a later one): the finest vertex partition with that property, just as strong components are the finest partially ordered by it. A digraph is weakly connected when it has one weak component; by Lemma 7.4.1.2W, exactly when no split into L and R has all of R reachable from all of L and nothing of L reachable from R. On the dag of strong components, adjacent weak components are joined by arcs from every sink of one to every source of the next. Warning: many authors (MathWorld among them) use 'weakly connected component' for the components of the underlying undirected graph; Knuth calls those undirected components.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf12a:7.4.1.2"
+   ],
+   "kf:occursInRecord": [],
+   "skos:exactMatch": [
+    "wikidata:Q110612946",
+    "wikipedia:en:Weak_component"
+   ],
+   "skos:relatedMatch": [
+    "mathworld:WeaklyConnectedComponent"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q110612946",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "Wikidata Q110612946 rev 1567649210 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'Weak component', description 'partition of vertices of a directed graph'"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Weak_component",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "enwiki sitelink of Wikidata Q110612946 (rev 1567649210), title resolved by the Wikipedia API on 2026-12-04; article lead (rev 1354582825, 2026-05-17) read 2026-12-04: partition of a digraph's vertices into subsets totally ordered by reachability, the finest such"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "mathworld",
+     "kf:code": "WeaklyConnectedComponent",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "https://mathworld.wolfram.com/WeaklyConnectedComponent.html read 2026-12-04 (page description): MathWorld's weakly connected component uses undirected paths, which Knuth explicitly distinguishes as 'undirected components' (pf12a p.11); not the same notion"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C20",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C20 Directed graphs (digraphs), tournaments"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf12a:7.4.1.2 p.11 (sources/registry.tsv:fasc12a.ps.gz): weak equivalence is built from strong equivalence and mutual unreachability"
     }
    ]
   },

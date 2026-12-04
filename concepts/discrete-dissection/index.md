@@ -28,7 +28,7 @@ Cut one pixel shape into a few pieces that reassemble into another, e.g. a squar
 |---|---|---|---|
 | → requires | [Rookwise connectivity](https://spin-arb.github.io/knuth-fascicles/concepts/rookwise-connectivity/) | (observed) | pf9b:7.2.2.8 p.21 ([fasc9b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9b-ps-gz)) |
 | → exemplifies | [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/) | (observed) | programs.html entry BACK-DISSECT ([programs.html](https://spin-arb.github.io/knuth-fascicles/sources/#src-programs-html)) |
-| → requires | `bipartite-matching` (no concept record yet) | (provisional) | pf9b p.19 margin index hints: bipartite matching |
+| → requires | [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/) | (provisional) | pf9b p.19 margin index hints: bipartite matching |
 | ← approached by | [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/) | (provisional) | pf9b p.20 margin index hints: dancing links |
 | ← approached by | [Rookwise connectivity](https://spin-arb.github.io/knuth-fascicles/concepts/rookwise-connectivity/) | (observed) | pf9b:7.2.2.8 p.21 ([fasc9b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9b-ps-gz)) |
 

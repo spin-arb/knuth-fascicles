@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Maintaining a partition under merging; planned as Section 7.4.1.1 (Knuth's TAOCP page) and indexed in 7.2.2.8's Enigma analysis.">
+        <meta name="description" content="Algorithms that maintain a partition of a set under merging of blocks and answer whether two elements lie in the same block. Planned as Section 7.4.1.1, which in pre-fascicle 12a is barely started (an opening and one exercise): it introduces connectivity as the first application, observing that edge">
       
       
         <meta name="author" content="knuth-fascicles">
@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=65575cec6f1c">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=7a04ed9f2541">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -78,7 +78,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TAOCP inventory">
   <meta property="og:title" content="Union-find algorithms">
-  <meta property="og:description" content="Maintaining a partition under merging; planned as Section 7.4.1.1 (Knuth's TAOCP page) and indexed in 7.2.2.8's Enigma analysis.">
+  <meta property="og:description" content="Algorithms that maintain a partition of a set under merging of blocks and answer whether two elements lie in the same block. Planned as Section 7.4.1.1, which in pre-fascicle 12a is barely started (an opening and one exercise): it introduces connectivity as the first application, observing that edge">
   <meta property="og:url" content="https://spin-arb.github.io/knuth-fascicles/concepts/union-find/">
   <meta property="og:image" content="https://spin-arb.github.io/knuth-fascicles/assets/social.png">
   <meta property="og:image:type" content="image/png">
@@ -87,7 +87,7 @@
   <meta property="og:image:alt" content="The Art of Computer Programming: an inventory">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Union-find algorithms">
-  <meta name="twitter:description" content="Maintaining a partition under merging; planned as Section 7.4.1.1 (Knuth's TAOCP page) and indexed in 7.2.2.8's Enigma analysis.">
+  <meta name="twitter:description" content="Algorithms that maintain a partition of a set under merging of blocks and answer whether two elements lie in the same block. Planned as Section 7.4.1.1, which in pre-fascicle 12a is barely started (an opening and one exercise): it introduces connectivity as the first application, observing that edge">
   <meta name="twitter:image" content="https://spin-arb.github.io/knuth-fascicles/assets/social.png">
 
   </head>
@@ -427,6 +427,48 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -453,6 +495,12 @@
       
         
           
+        
+      
+        
+      
+        
+      
         
       
         
@@ -6740,6 +6788,48 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -7827,6 +7917,141 @@
   
   
     <li class="md-nav__item">
+      <a href="../algorithm-7-4-1-2d/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm 7.4.1.2D (Depth-first search)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithm-7-4-1-2q/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm 7.4.1.2Q (Quick digraph search)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithm-7-4-1-2t/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm 7.4.1.2T (Strong components)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithm-7-4-1-2w/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm 7.4.1.2W (Weak components)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithm-7-5-1h/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm 7.5.1H (Maximum bipartite matching)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../alphametic/" class="md-nav__link">
         
   
@@ -7835,6 +8060,33 @@
     
   
   Alphametic
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../augmenting-path/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Augmenting paths
 
     
   </span>
@@ -7889,6 +8141,33 @@
     
   
   Balanced Gray cycle
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../biconnected-component/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Biconnected component (bicomponent)
 
     
   </span>
@@ -8024,6 +8303,87 @@
     
   
   Color coding
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../connected-component/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Connected component (of a graph)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../corollary-7-4-1-2s/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Corollary 7.4.1.2S (strong components as forest pieces)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../corollary-7-5-1k/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Corollary 7.5.1K (running time of Algorithm H)
 
     
   </span>
@@ -8186,6 +8546,60 @@
     
   
   Delta tree
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../depth-first-search/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Depth-first search
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../graph-search/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Digraph search (visiting every vertex and arc)
 
     
   </span>
@@ -8475,6 +8889,60 @@
   
   
     <li class="md-nav__item">
+      <a href="../lemma-7-4-1-2s/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Lemma 7.4.1.2S (structure of the unsettled vertices)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lemma-7-4-1-2w/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Lemma 7.4.1.2W (weak connectivity by cuts)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../loopless-generation/" class="md-nav__link">
         
   
@@ -8483,6 +8951,60 @@
     
   
   Loopless generation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../halls-marriage-theorem/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Marriage theorem (Hall)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bipartite-matching/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Maximum bipartite matching
 
     
   </span>
@@ -8826,6 +9348,114 @@
   
   
     <li class="md-nav__item">
+      <a href="../strong-component/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Strong component
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theorem-7-4-1-2d/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem 7.4.1.2D (classifying nontree arcs by PRE and POST)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theorem-7-4-1-2t/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem 7.4.1.2T (LOW = PRE identifies a sink-component leader)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theorem-7-5-1h/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem 7.5.1H (shortest augmenting paths are good augmenters)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../transfer-matrix-method/" class="md-nav__link">
         
   
@@ -9010,6 +9640,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../weak-component/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weak component (Knuth's sense)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../zero-suppressed-decision-diagram/" class="md-nav__link">
         
   
@@ -9049,6 +9706,12 @@
       
         
           
+        
+      
+        
+      
+        
+      
         
       
         
@@ -9179,6 +9842,87 @@
     
   
   Wikidata
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../classifications/acm-ccs-2012/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  ACM CCS 2012
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../classifications/mathworld/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  MathWorld
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../classifications/nist-dads/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  NIST DADS
 
     
   </span>
@@ -9694,24 +10438,24 @@
 
 <h1>Union-find algorithms</h1>
 
-<p class="kf-summary">Maintaining a partition under merging; planned as Section 7.4.1.1 (Knuth&#x27;s TAOCP page) and indexed in 7.2.2.8&#x27;s Enigma analysis.</p>
+<p class="kf-summary">Algorithms that maintain a partition of a set under merging of blocks and answer whether two elements lie in the same block. Planned as Section 7.4.1.1, which in pre-fascicle 12a is barely started (an opening and one exercise): it introduces connectivity as the first application, observing that edges given one at a time are individual equivalences, so Algorithm 2.3.3E already determines the connected components, and announces several improvements and the history of union-find. Also indexed in 7.2.2.8&#x27;s Enigma analysis.</p>
 
 <p class="kf-cite"><button type="button" class="kf-copy" data-copy="Union-find algorithms. knuth-fascicles inventory concept union-find: https://spin-arb.github.io/knuth-fascicles/concepts/union-find/">Copy citation</button></p>
 
-<dl class="kf-meta"><dt>Record</dt><dd><code>union-find</code> (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/union-find.toml" rel="noopener">TOML</a>)</dd><dt>Type</dt><dd>algorithm</dd></dl>
+<dl class="kf-meta"><dt>Record</dt><dd><code>union-find</code> (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/union-find.toml" rel="noopener">TOML</a>)</dd><dt>Type</dt><dd>algorithm</dd><dt>Aliases</dt><dd>disjoint-set union, union-find structure</dd></dl>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>occurs</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf9b</span> <a href="../../works/pf9b/7.2.2.8/">§7.2.2.8 A potpourri of puzzles</a></td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>occurs</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf9b</span> <a href="../../works/pf9b/7.2.2.8/">§7.2.2.8 A potpourri of puzzles</a></td></tr><tr><td>occurs</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf12a</span> <a href="../../works/pf12a/7.4.1.1/">§7.4.1.1 Union-find algorithms</a></td></tr></tbody></table></div>
 
 <h2 id="neighbourhood">Neighbourhood<a class="headerlink" href="#neighbourhood" title="Permanent link">&para;</a></h2>
-<figure class="kf-atlas"><svg viewBox="0 0 760 280" role="img" aria-labelledby="atlas-t atlas-d" xmlns="http://www.w3.org/2000/svg"><title id="atlas-t">Local neighbourhood of Union-find algorithms</title><desc id="atlas-d">3 recorded relations and locations around Union-find algorithms; the same relations are listed in the table below.</desc><defs><marker id="kf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="kf-atlas__arrow"/></marker></defs><line x1="380" y1="122" x2="380" y2="42" class="kf-atlas__edge kf-atlas__edge--provisional" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="380" y="78" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../enigma-machine/"><title>Enigma machine (applied-to, provisional)</title><rect x="316" y="15" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="32" text-anchor="middle" class="kf-atlas__label">Enigma machine</text></a><line x1="588" y1="189" x2="441" y2="149" class="kf-atlas__edge kf-atlas__edge--provisional" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="514" y="165" class="kf-atlas__rel" text-anchor="middle">requires</text><a href="../enigma-machine/"><title>Enigma machine (requires, provisional)</title><rect x="576" y="183" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="640" y="200" text-anchor="middle" class="kf-atlas__label">Enigma machine</text></a><line x1="319" y1="149" x2="172" y2="189" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="246" y="165" class="kf-atlas__rel" text-anchor="middle">occurs in</text><a href="../../works/pf9b/7.2.2.8/"><title>pf9b §7.2.2.8 (occurs in, observed)</title><rect x="56" y="183" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="120" y="200" text-anchor="middle" class="kf-atlas__label">pf9b §7.2.2.8</text></a><rect x="300" y="122" width="160" height="36" rx="18" class="kf-atlas__centre"/><text x="380" y="145" text-anchor="middle" class="kf-atlas__clabel">Union-find algorithms</text></svg><figcaption>Recorded relations only, labelled by type; arrows point from subject to object; dashed edges are provisional; square nodes are sections. Select a node to go to its record.</figcaption></figure>
+<figure class="kf-atlas"><svg viewBox="0 0 760 280" role="img" aria-labelledby="atlas-t atlas-d" xmlns="http://www.w3.org/2000/svg"><title id="atlas-t">Local neighbourhood of Union-find algorithms</title><desc id="atlas-d">5 recorded relations and locations around Union-find algorithms; the same relations are listed in the table below.</desc><defs><marker id="kf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="kf-atlas__arrow"/></marker></defs><line x1="380" y1="122" x2="380" y2="42" class="kf-atlas__edge kf-atlas__edge--provisional" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="380" y="78" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../enigma-machine/"><title>Enigma machine (applied-to, provisional)</title><rect x="316" y="15" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="32" text-anchor="middle" class="kf-atlas__label">Enigma machine</text></a><line x1="447" y1="134" x2="608" y2="110" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="527" y="118" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../connected-component/"><title>Connected component (of a graph) (applied-to, observed)</title><rect x="601" y="92" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="665" y="109" text-anchor="middle" class="kf-atlas__label">Connected component (o…</text></a><line x1="521" y1="219" x2="421" y2="155" class="kf-atlas__edge kf-atlas__edge--provisional" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="471" y="183" class="kf-atlas__rel" text-anchor="middle">requires</text><a href="../enigma-machine/"><title>Enigma machine (requires, provisional)</title><rect x="492" y="218" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="556" y="235" text-anchor="middle" class="kf-atlas__label">Enigma machine</text></a><line x1="339" y1="155" x2="239" y2="219" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="289" y="183" class="kf-atlas__rel" text-anchor="middle">occurs in</text><a href="../../works/pf9b/7.2.2.8/"><title>pf9b §7.2.2.8 (occurs in, observed)</title><rect x="140" y="218" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="204" y="235" text-anchor="middle" class="kf-atlas__label">pf9b §7.2.2.8</text></a><line x1="313" y1="134" x2="152" y2="110" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="233" y="118" class="kf-atlas__rel" text-anchor="middle">occurs in</text><a href="../../works/pf12a/7.4.1.1/"><title>pf12a §7.4.1.1 (occurs in, observed)</title><rect x="31" y="92" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="95" y="109" text-anchor="middle" class="kf-atlas__label">pf12a §7.4.1.1</text></a><rect x="300" y="122" width="160" height="36" rx="18" class="kf-atlas__centre"/><text x="380" y="145" text-anchor="middle" class="kf-atlas__clabel">Union-find algorithms</text></svg><figcaption>Recorded relations only, labelled by type; arrows point from subject to object; dashed edges are provisional; square nodes are sections. Select a node to go to its record.</figcaption></figure>
 
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>→ applied-to</td><td><a href="../enigma-machine/">Enigma machine</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf9b p.7 margin index hints: union-find algorithm</td></tr><tr><td>← required by</td><td><a href="../enigma-machine/">Enigma machine</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf9b p.7 margin index hints: equivalence algorithm; union-find algorithm</td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>→ applied-to</td><td><a href="../enigma-machine/">Enigma machine</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf9b p.7 margin index hints: union-find algorithm</td></tr><tr><td>→ applied-to</td><td><a href="../connected-component/">Connected component (of a graph)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf12a:7.4.1.1 p.1 (<a href="../../sources/#src-fasc12a-ps-gz">fasc12a.ps.gz</a>): Algorithm 2.3.3E regarded as an algorithm to determine the connected components of a graph given as individual equivalences</td></tr><tr><td>← required by</td><td><a href="../enigma-machine/">Enigma machine</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf9b p.7 margin index hints: equivalence algorithm; union-find algorithm</td></tr></tbody></table></div>
 
 <p class="kf-aside">Outgoing relations (→) are recorded in this concept&#x27;s record; incoming ones (←) in the other concept&#x27;s. Dashed lines in the diagram are provisional.</p>
 
 <h2 id="classifications">Classifications<a class="headerlink" href="#classifications" title="Permanent link">&para;</a></h2>
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-facets"><thead><tr><th scope="col" class="kf-id">Scheme</th><th scope="col" class="kf-id">Code</th><th scope="col">Match</th><th scope="col">Standing</th></tr></thead><tbody><tr><td class="kf-id"><a href="../../classifications/wikipedia/">Wikipedia</a></td><td class="kf-id"><a href="https://en.wikipedia.org/wiki/Disjoint-set_data_structure" rel="noopener"><code>en:Disjoint-set_data_structure</code></a></td><td>exact match</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> title judgement; verify the article exists and matches</td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-facets"><thead><tr><th scope="col" class="kf-id">Scheme</th><th scope="col" class="kf-id">Code</th><th scope="col">Match</th><th scope="col">Standing</th></tr></thead><tbody><tr><td class="kf-id"><a href="../../classifications/wikidata/">Wikidata</a></td><td class="kf-id"><a href="https://www.wikidata.org/wiki/Q1259393" rel="noopener"><code>Q1259393</code></a></td><td>close match</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> Wikidata Q1259393 rev 2575457396 (Special:EntityData, 2026-12-04; <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json" rel="noopener"><code>research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json</code></a>): label &#x27;disjoint-set data structure&#x27;, description &#x27;data structure that keeps track of a set of elements partitioned into a number of disjoint (nonoverlapping) subsets&#x27;; the item is the data structure; Knuth&#x27;s record is the family of algorithms operating on it</td></tr><tr><td class="kf-id"><a href="../../classifications/wikipedia/">Wikipedia</a></td><td class="kf-id"><a href="https://en.wikipedia.org/wiki/Disjoint-set_data_structure" rel="noopener"><code>en:Disjoint-set_data_structure</code></a></td><td>close match</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> enwiki sitelink of Wikidata Q1259393 (rev 2575457396), title resolved by the Wikipedia API on 2026-12-04</td></tr><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A68P05" rel="noopener"><code>68P05</code></a></td><td>broader external class</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv" rel="noopener"><code>inventory/vocabularies/msc2020/codes.tsv</code></a> (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68P05 Data structures</td></tr></tbody></table></div>
 
 <p class="kf-aside">A provisional mapping is a classification judgement not yet checked against the authority&#x27;s pinned file; its link is offered for checking, not as a verified entry.</p>
 
@@ -9842,13 +10586,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=65575cec6f1c"></script>
+        <script src="../../assets/javascripts/find-core.js?v=7a04ed9f2541"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=65575cec6f1c"></script>
+        <script src="../../assets/javascripts/kf.js?v=7a04ed9f2541"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=65575cec6f1c"></script>
+        <script src="../../assets/javascripts/katex.js?v=7a04ed9f2541"></script>
       
     
   </body>

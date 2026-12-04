@@ -28,6 +28,13 @@ Barely started in this draft (the preface says so): a short opening and one exer
 
 Every exercise is listed with its page, rating and answer page on [the exercises page](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1.1/exercises/).
 
+## Concepts
+
+- **Defines**: [Connected component (of a graph)](https://spin-arb.github.io/knuth-fascicles/concepts/connected-component/)
+- **Uses**: [Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/concepts/union-find/)
+
+Basis of the list: concept records: research/inventory/concepts-graph-traversal-matching; union-find is the section's announced subject, not yet written; Algorithm 2.3.3E is relied on
+
 ## Knuth's cross-references
 
 | Reference as printed | Inventoried candidates (by edition) |
