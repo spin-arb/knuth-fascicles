@@ -1,0 +1,27 @@
+id = "pf12a:7.4.1"
+work = "pf12a"
+section = "7.4.1"
+title = "Components and traversal"
+parent = "pf12a:7.4"
+pages = "1"
+editions = ["pf12a zeroth printing (revision -76), 18 Sep 2026"]
+incorporated_into = "unknown"  # a pre-fascicle precedes its hardcover volume; not yet incorporated
+subsections = []
+algorithms = [
+
+]
+programs = [
+
+]
+theorems = [
+
+]
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }  # none printed at this level
+defines = []  # concept records for this draft not yet written (see the investigation findings)
+uses = []
+cross_refs = []
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc12a.ps.gz", "research/inventory/prefascicles-8b-9c-12a-14a/LOG.md"]
+notes = """Heading for Section 7.4.1, followed at once by 7.4.1.1 on p.1. The preface describes 7.4.1 as having two parts so far, 7.4.1.1 (barely started) and 7.4.1.2."""

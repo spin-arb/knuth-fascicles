@@ -1,0 +1,29 @@
+id = "pf8b:7.2.2.5"
+work = "pf8b"
+section = "7.2.2.5"
+title = "Cliques"
+parent = "pf8b:7.2.2"
+pages = "1-2"
+exercise_pages = "2"
+answer_pages = "3"
+editions = ["pf8b zeroth printing (revision -98), 26 Mar 2020"]
+incorporated_into = "unknown"  # a pre-fascicle precedes its hardcover volume; not yet incorporated
+subsections = []
+algorithms = [
+
+]
+programs = [
+
+]
+theorems = [
+
+]
+figures = []
+tables = []
+exercises = { count = 1, ranges = ["50-50"], numbering_gaps = 0, recommended = 0, research_level = [], dummies_not_counted = [99, 999], sidecar = "inventory/units/pf8b/7.2.2.5.exercises.tsv" }
+defines = []  # concept records for this draft not yet written (see the investigation findings)
+uses = []
+cross_refs = []
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc8b.ps.gz", "research/inventory/prefascicles-8b-9c-12a-14a/LOG.md"]
+notes = """A stub in this draft (its own description: a ridiculously preliminary draft): one page of placeholder text that defines the pi graph (an infinite graph on the nonnegative integers built from the binary digits of pi) and its order-n restrictions, then one real exercise (50) and Knuth's two temporary dummy exercises 99 and 999, which are not counted."""
