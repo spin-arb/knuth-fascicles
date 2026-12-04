@@ -10,4 +10,4 @@ programmes = ["fascicle-inventory"]
 question = "From the freely available full texts (pre-fascicles 8a, 9b), the Volume 1-3 algorithm/theorem index sheets, Knuth's programs and TAOCP pages and the vendored errata heads: (1) locate every section, named algorithm, theorem, program, figure, table and exercise (with rating, page, answer page) of pf8a and pf9b; (2) locate every named algorithm/theorem/program of Volumes 1-3 by section and page; (3) extract the cross-section reference graph and an implementation oracle (CWEB program -> named algorithm); (4) publish reusable extractors and a findings surface of research-level exercises, stated open questions and computational opportunities, each located, distinguishing Knuth's statements from our interpretation."
 checkpoint = "inventory/initial-research-surface"
 base = "27712756389cd0e9b0c02a5d0f2ad554bd792b43"
-released = false
+released = true
