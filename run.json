@@ -5,11 +5,11 @@
   "custodian": "52aa5f4070b1054f",
   "custody_deadline": "2026-12-05T01:13:48Z",
   "mode": "swarm",
-  "reason": "PR42, PR43, PR44 and PR45 merged. Each terminal peer independently verified: preserved clone, released holds on origin, no active process. PR46 and PR47 continuing author integration after shared site repair. Native archives=0; verified terminal retirements=4; outstanding custody=2. No refill or successor.",
+  "reason": "Finite preference batch complete: PR42-47 all merged; all six terminal peers independently audited for exact merged disposition, clean preserved clones, released holds on origin and no active peer processes. Native archives=0; verified terminal retirements=6; outstanding custody=0. Five inventory contributions report 14 concepts and 111 mathematical assertions in Volumes 2 and 3; Newton research preserved with source-pin admission blocked. Volume 1 remains unenriched by this batch. No refill or successor.",
   "requested": 8,
   "started": 6,
   "started_at": "2026-12-04T23:13:48Z",
-  "state": "active",
+  "state": "stopped",
   "unarchived": 6,
-  "updated_at": "2026-12-04T23:35:32Z"
+  "updated_at": "2026-12-04T23:47:05Z"
 }
