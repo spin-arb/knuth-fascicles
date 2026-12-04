@@ -1,0 +1,21 @@
+id = "theorem-7-1-4x"
+label = "Theorem X (Woelfel: the middle bit of multiplication needs exponential BDDs)"
+aliases = []
+type = "theorem"
+summary = """There is a constant multiplier a for which every BDD of the middle product bit Z_{n,a}(x) (the middle bit of x times a) has Bmin(Z_{n,a}) > (5/288) 2^(floor(n/2)) - 2; Theorem Y shows this is tight up to a constant factor."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "For (x_m..x1)_2 x (y_n..y1)_2 = (z_(m+n)..z1)_2, Z_k(x1..xk, y1..yk) is the middle bit of the k x k product; Z_{n,a}(x) = Z_n(x, a) fixes the second operand.", at = "pf1b:p45", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.45" },
+  { kind = "theorem", text = "There is a constant a = (an..a1)_2 such that Bmin(Z_{n,a}) > (5/288) 2^(floor(n/2)) - 2 (constant read on the page image).", at = "pf1b:p45", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.45" },
+  { kind = "proof", text = "Assume n = 2t. After t branches of a BDD with ordering pi, split x into known bits q = x & mask and unknown p; the subfunctions are f_q(p) = ((pa + qa) >> (n-1)) & 1 for the 2^t values of q (eq. (119)), with P and Q the sets of possible p and q (eq. (118)); Z_{2t+1, 2a} = Z_{2t, a} reduces odd n to even; one shows a large set of q whose subfunctions pairwise differ (eq. (120), exercise 176). P. Woelfel, J. Computer and System Sci. 71 (2005), 520-534.", at = "pf1b:p45", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.45" },
+  { kind = "data", text = "Bmin(Z_n) for n = 1..12: 4, 8, 14, 31, 63, 136, 315, 756, 1717, 4026, 9654, 21931, close to 2^(6n/5) (2, 5, 12, 28, 64, 147, 338, 776, 1783, 4096, 9410, 21619); exercise 179 [M47] asks whether Bmin(Z_n) = Theta(2^(6n/5)). Tables 1-2 give best and worst orderings for Z8, Z12 and all bits.", at = "pf1b:p47", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.47; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'Bmin(Z_4)')" }
+]
+relations = [
+  { rel = "analyses", to = "binary-decision-diagram", standing = "observed", evidence = "pf1b p.45 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68Q06", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

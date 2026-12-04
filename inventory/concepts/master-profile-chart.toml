@@ -1,0 +1,25 @@
+id = "master-profile-chart"
+label = "Master profile chart"
+aliases = ["Bmin", "Bmax", "optimal variable ordering"]
+type = "mathematical-object"
+summary = """The n-cube on subsets of the variables, each edge X -> X+{x} weighted by the number of subfunctions (over all settings of X) that depend on x; every root-to-top path is a variable ordering and its weight plus 2 is that ordering's BDD size, so a least-weight path gives Bmin(f)."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Bmin(f) and Bmax(f) are the least and greatest B(f^pi) over orderings pi. The chart has 2^n vertices (subsets of variables) and n 2^(n-1) edges; the weight from X to X + {x} counts distinct subfunctions, with X set to constants in all 2^|X| ways, that depend on x.", at = "pf1b:p37", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.37" },
+  { kind = "theorem", text = "The path emptyset -> {a1} -> {a1, a2} -> ... corresponds to the ordering with a1 first; its weight plus 2 (sinks) is B(f^pi). For (92) the single minimal path emptyset -> {4} -> {2,4} -> {1,2,4} -> all gives B = 6.", at = "pf1b:p37", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.37; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'B(f^pi), pi = (3,2,4,1)')" },
+  { kind = "cost", text = "The chart, though exponential, is far smaller than n!; for n up to about 25 it is computable and yields an optimum ordering (exercise 138, via the QDD and Algorithm E in its answer); partial exploration can find a least path (exercise 140); windows of 16 consecutive levels can be optimised (exercise 139). Finding the best ordering is NP-complete (exercise 137).", at = "pf1b:p38", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.38" },
+  { kind = "data", text = "Hidden weighted bit, n = 25: Bmin = 2090 with ordering (3,5,...,17,25,24,...,18,16,...,2,1) and Bmax = 35,441.", at = "pf1b:p38", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.38" },
+  { kind = "data", text = "USA independent sets: window optimisation of width 16 (34 windows, about 9.6 gigamems, exercise 139) improves sifting's 354 to 339 with ordering (110), unimprovable by sifting or by width-25 windows, so perhaps optimum; but ordering (111) is likewise locally unimprovable and has 606 nodes (p.44).", at = "pf1b:p43", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.43" },
+  { kind = "example", text = "Order sensitivity: the subset function (x1-bar OR x2) AND (x3-bar OR x4) AND ... (n even) has B = Bmin = n + 2, but organ-pipe order (pairing x1 with xn, x2 with x(n-1), ...) gives Bmax = 2^(n/2+1) (eqs. (100)-(101)).", at = "pf1b:p37", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.37; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'B in organ-pipe order, n=8')" }
+]
+relations = [
+  { rel = "requires", to = "bdd-profile", standing = "observed", evidence = "pf1b p.37 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "analyses", to = "binary-decision-diagram", standing = "observed", evidence = "pf1b p.37 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q25", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68Q17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

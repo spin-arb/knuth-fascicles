@@ -1,0 +1,20 @@
+id = "theorem-7-1-4w"
+label = "Theorem W (optimal orderings of read-once functions keep subformulas contiguous)"
+aliases = []
+type = "theorem"
+summary = """If f = g(x1..xk) o h(x(k+1)..xn) is read-once, some ordering minimises both B(f^pi) and B(f^pi, f-bar^pi) and places x1..xk entirely first or entirely last; with (112)-(113) this yields optimum orderings in O(n)."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "For read-once f = g(x1..xk) o h(x(k+1)..xn) there is a permutation pi minimising B(f^pi) and B(f^pi, f-bar^pi) simultaneously in which {x1, ..., xk} occur either first or last.", at = "pf1b:p44", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.44" },
+  { kind = "proof", text = "From any pi form the 'unshuffled' sigma that keeps the relative order within {1..k} and within {k+1..n} but puts one group first; exercise 166 shows B(f^sigma) <= B(f^pi) and B(f^sigma, f-bar^sigma) <= B(f^pi, f-bar^pi) in the appropriate cases.", at = "pf1b:p45", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.45" },
+  { kind = "history", text = "M. Sauerhoff, I. Wegener and R. Werchner.", at = "pf1b:p44", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.44" }
+]
+relations = [
+  { rel = "analyses", to = "read-once-function", standing = "observed", evidence = "pf1b p.44 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68Q25", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

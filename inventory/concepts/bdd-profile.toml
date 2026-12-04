@@ -1,0 +1,24 @@
+id = "bdd-profile"
+label = "Profile and quasi-profile of a BDD"
+aliases = ["profile", "quasi-profile", "BDD level profile"]
+type = "mathematical-object"
+summary = """The level counts of a BDD (b0..bn: nodes branching on x(k+1), then sinks) and of its QDD (q0..qn: distinct subtables of order n-k); each quasi-profile entry bounds the BDD size from below, and B and Q are within a factor of about (n+1)/2 of each other."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Profile (b0, ..., b(n-1), bn): bk nodes branch on x(k+1) and bn are sinks; B(f) = b0 + ... + bn (eq. (74)); bk counts the distinct subfunctions of (x(k+1)..xn) that depend on x(k+1) once x1..xk are fixed. bn = 2 when f is not constant and b(n-1) <= 2.", at = "pf1b:p31", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.31" },
+  { kind = "definition", text = "Quasi-profile (q0, ..., qn): q(k-1) is the number of nodes on level k of the QDD; qk is the number of distinct subtables of order n-k.", at = "pf1b:p33", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.33" },
+  { kind = "theorem", text = "qk >= bk (eq. (83)); qk <= 1 + b0 + ... + b(k-1) and qk <= bk + ... + bn (eq. (84), exercise 115); hence B(f) >= 2qk - 1 for every k (eq. (85)), and B(f) <= Q(f) <= ((n+1)/2)(B(f) + 1) (eq. (86)).", at = "pf1b:p33", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.33" },
+  { kind = "example", text = "Worst-case profile for n = 11 is (1,2,4,8,16,32,64,128,240,12,2,2), reached by the truth table listing all 256 bytes in order (eq. (78)); the average profile of a random 11-variable function, (1.0,2.0,4.0,8.0,16.0,32.0,64.0,127.4,151.9,12.0,2.0,2.0), differs from it only at k = 7, 8 (eq. (81); exercise 112).", at = "pf1b:p32", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.32; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'profile of (78)')" },
+  { kind = "formula", text = "Average count of nodes branching on x(k+1) for a uniformly random f: (2^(2^(n-k)) - 2^(2^(n-k-1))) (2^(2^n) - (2^(2^(n-k)) - 1)^(2^k)) / 2^(2^n) (eq. (80)).", at = "pf1b:p32", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.32" },
+  { kind = "definition", text = "For a BDD base of m functions the profile and quasi-profile count nodes per level of the shared base; the (4+4)-bit addition base (36) has profile (2,4,3,6,3,6,3,2,2).", at = "pf1b:p38", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.38; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'profile of the (4+4)-bit addition base')" }
+]
+relations = [
+  { rel = "requires", to = "truth-table-bead", standing = "observed", evidence = "pf1b p.31 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "requires", to = "quasi-bdd", standing = "observed", evidence = "pf1b p.33 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q25", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

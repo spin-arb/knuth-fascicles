@@ -1,0 +1,21 @@
+id = "theorem-7-1-4k"
+label = "Theorem K (permutation-matrix function needs large BDDs)"
+aliases = ["permutation function P_m"]
+type = "theorem"
+summary = """For every ordering, the BDD of P_m (true iff an m x m 0-1 matrix is a permutation matrix) has more than m 2^(m-1) branch nodes; the bound is within a factor of 4 of the truth since B(P_m) < m 2^(m+1)."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "P_m(x1..x(m^2)) = AND over rows of S1(row) AND AND over columns of S1(column), with x((i-1)m+j) in row i, column j.", at = "pf1b:p36", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.36" },
+  { kind = "theorem", text = "B(P_m^pi) > m 2^(m-1) for all permutations pi.", at = "pf1b:p36", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.36" },
+  { kind = "proof", text = "Each of the m! solutions tests every variable on its path; let vk(x) be where the path takes its kth HI branch. If paths of x and x' share such a node, splicing them gives another solution, so the node has the same k and the same set of earlier (row, column) pairs (eq. (99)). Colouring nodes by k, at most (k-1)!(m-k)! solutions use a node of colour k, so at least m!/((k-1)!(m-k)!) = k C(m, k) nodes have colour k; summing over k gives m 2^(m-1). After Wegener, Branching Programs and BDDs, Theorem 4.12.3.", at = "pf1b:p36", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.36" },
+  { kind = "data", text = "B(P_m) < m 2^(m+1) (exercise 184); B(P20) = 38,797,317 for a function of 400 variables, growth exponential in sqrt(n) only.", at = "pf1b:p36", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.36; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'm 2^{m-1} < B(P_3) - 2')" }
+]
+relations = [
+  { rel = "analyses", to = "binary-decision-diagram", standing = "observed", evidence = "pf1b p.36 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05A05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

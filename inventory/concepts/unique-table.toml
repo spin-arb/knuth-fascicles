@@ -1,0 +1,21 @@
+id = "unique-table"
+label = "Unique table"
+aliases = ["unique tables"]
+type = "data-structure"
+summary = """The dictionary from (V, LO, HI) to the node with that content, kept per variable in a BDD base, which enforces reducedness: a node is created only if its triple is new and LO != HI."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "A content-addressed dictionary of all existing nodes (V, LO, HI), traditionally called the unique table because it forbids duplicates; better kept as one smaller table per variable, so that all nodes branching on a variable can be found (needed for reordering).", at = "pf1b:p24", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.24" },
+  { kind = "assumption", text = "Unique-table entries are not counted as references; finding a dead node there resurrects it (and its descendants' counts are restored recursively).", at = "pf1b:p26", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.26" }
+]
+relations = [
+  { rel = "applied-to", to = "bdd-base", standing = "observed", evidence = "pf1b p.24 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68P05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68P10", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q3366087", match = "closeMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Hash consing' is about Q3366087 ('Hash consing') (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Hash_consing", match = "closeMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
+]
+merged_into = ""

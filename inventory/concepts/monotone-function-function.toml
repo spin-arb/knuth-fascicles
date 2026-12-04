@@ -1,0 +1,23 @@
+id = "monotone-function-function"
+label = "Monotone-function function mu_n"
+aliases = ["mu_n"]
+type = "mathematical-object"
+summary = """The Boolean function of 2^n variables that is true iff its argument is the truth table of a monotone function; its solutions number the Dedekind numbers, and it is built by Algorithm S from a three-way AND recursion."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "mu_n(x1..x(2^n)) = AND over 0 <= i <= j < 2^n with i a submask of j (i & j = i) of [x(i+1) <= x(j+1)] (eq. (48)).", at = "pf1b:p21", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.21" },
+  { kind = "formula", text = "mu_0(x1) = 1 and mu_n(x1..x(2^n)) = mu_(n-1)(odd-indexed x) AND mu_(n-1)(even-indexed x) AND G_(2^n), with G_(2^n) = [x1 <= x2] AND [x3 <= x4] AND ... AND [x(2^n - 1) <= x(2^n)], which has a very simple BDD (eq. (49), Fig. 25).", at = "pf1b:p22", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.22" },
+  { kind = "data", text = "B(mu6) = 103,924 nodes (about 4.8 million mems with Algorithm S) characterising the 7,828,354 monotone functions of six variables; B(mu7) = 155,207,320 (6.7 billion mems) for 2,414,682,040,998; B(mu8) = 69,258,301,585,604 is out of reach (exercise 77).", at = "pf1b:p22", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.22; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'solutions of mu_3 (monotone functions)')" }
+]
+relations = [
+  { rel = "exemplifies", to = "algorithm-7-1-4s", standing = "observed", evidence = "pf1b p.21 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "06A07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "oeis", code = "A000372", match = "relatedMatch", standing = "provisional", evidence = "OEIS A000372 name read 2026-12-04: 'Dedekind numbers or Dedekind's problem: number of monotone Boolean functions of n variables, number of antichains of subsets of an n-set, number of elements in a free distributive lattice on n generators, number of Sperner families.'; draft values among its terms: 7828354; 2414682040998 (pf1b p.22) (research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv); match strength is a judgement" },
+  { scheme = "wikidata", code = "Q5249753", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Dedekind number' is about Q5249753 ('Dedekind number') (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Dedekind_number", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
+]
+merged_into = ""

@@ -1,0 +1,27 @@
+id = "boolean-quantification"
+label = "Boolean quantifiers and the Boolean difference on BDDs"
+aliases = ["existential quantification", "universal quantification", "Boolean difference", "yes/no quantifiers", "EXISTS(f, g)", "relational product"]
+type = "technique"
+summary = """Existential and universal quantification of a variable (f0 OR f1, f0 AND f1), the Boolean difference f0 XOR f1 and the yes/no quantifiers, computed on BDDs; multiple existential quantification is Rudell's binary operation f E g with g a conjunction of the quantified variables, which yields Boolean matrix products and queries on implicit graphs."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "For fc = f(x1..x(j-1), c, x(j+1)..xn): EXISTS xj f = f0 OR f1, FORALL xj f = f0 AND f1 (eq. (63)); several quantifiers OR or AND all 2^m restrictions.", at = "pf1b:p28", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.28" },
+  { kind = "definition", text = "Boolean difference: f0 XOR f1, true exactly where f depends on xj; yes/no quantifiers: (NOT f0) AND f1 and f0 AND (NOT f1) (eq. (66), operators read on the page image). If f = (xj g + h) mod 2 with g, h multilinear in the other variables, the difference is g mod 2, a derivative over GF(2). f is monotone iff the OR over j of f0 AND NOT f1 is 0 (exercise 105 is faster).", at = "pf1b:p29", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.29" },
+  { kind = "construction", text = "Boolean matrix product: if f(i, j) and g(j, k) are the entries of 2^l x 2^m and 2^m x 2^n Boolean matrices, h(i, k) = EXISTS j1..jm (f(i, j) AND g(j, k)) is the product matrix (eq. (64)).", at = "pf1b:p28", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.28" },
+  { kind = "method", text = "Rudell: for g = x(j1) AND ... AND x(jm), compute f E g recursively: if v != fv recurse on (f, gh); otherwise use the memo cache, recurse on (fl, gh) and (fh, gh), then make UNIQUE(v, rl, rh) when v != gv, or OR(rl, rh) when xv is quantified (eq. (65)).", at = "pf1b:p28", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.28" },
+  { kind = "cost", text = "Highly variable: up to order B(f)^(2^m) when the quantified variables are near the root (only O(B(f)^2) for m = 1), but O(B(f)) when they are near the sinks (exercise 97).", at = "pf1b:p28", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.28" },
+  { kind = "example", text = "Kernel graph: IND(x) = NOT OR over edges (xu AND xv), KER(x) = IND(x) AND AND over v (xv OR OR over neighbours u of xu) (eq. (67)); a(x) = [nu(x) = 2] AND NOT IND(x); ADJ(x, y) = a(x XOR y) AND KER(x) AND KER(y) (eqs. (68)-(69)); isolated kernels ISO(x) = KER(x) AND NOT EXISTS y ADJ(x, y) (eq. (70)). Interleaving x and y keeps B(a(x XOR y)) <= 3B(a). For the USA graph: B(a) = 286, B(ADJ) = 7260 on 98 variables, B(EXISTS y ADJ) = 842, B(ISO) = 77, exactly three isolated kernels, about 4 megamems and 1.6 MB.", at = "pf1b:p29", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.29" }
+]
+relations = [
+  { rel = "requires", to = "bdd-synthesis-recursion", standing = "observed", evidence = "pf1b p.28 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "requires", to = "memo-cache", standing = "observed", evidence = "pf1b p.28 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "03B05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010147.10010148.10010149.10010160", match = "relatedMatch", standing = "provisional", evidence = "concept 'Computing methodologies → Symbolic and algebraic manipulation → Symbolic and algebraic algorithms → Boolean algebra algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q893021", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Boolean differential calculus' is about Q893021 ('Boolean differential calculus') (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Boolean_differential_calculus", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
+]
+merged_into = ""

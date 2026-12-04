@@ -1,0 +1,20 @@
+id = "family-algebra"
+label = "Family algebra (join, meet, delta of set families)"
+aliases = ["join", "meet", "delta", "e_j", "orthogonal families"]
+type = "notation"
+summary = """Operations on finite families of finite sets that ZDDs implement: union, intersection, difference and symmetric difference (OR, AND, BUTNOT, XOR on ZDDs) and three new constructions, join {a union b}, meet {a intersect b} and delta {a xor b}, with the empty family, the unit family {emptyset} and the elementary families e_j."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Empty family (ZDD FALSE), unit family {emptyset} (ZDD TRUE), elementary families e_j = {{j}} (a node branching on j with LO = FALSE, HI = TRUE); union, intersection, difference, symmetric difference via OR, AND, BUTNOT, XOR; join f join g = {a union b}, meet {a intersect b}, delta {a symmetric-difference b}, all commutative and associative (exercise 203).", at = "pf1b:p70", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.70" },
+  { kind = "example", text = "A five-letter word as a set of letter-position variables, written f1 join u2 join n3 join n4 join y5, replaces a 130-variable minterm; family algebra builds collections of words and fragments (exercise 222).", at = "pf1b:p51", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.51" },
+  { kind = "example", text = "The minimal solutions 100 and 011 of x1 OR (x2 AND x3) are written e1 and e2 join e3.", at = "pf1b:p53", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.53" }
+]
+relations = [
+  { rel = "requires", to = "zero-suppressed-decision-diagram", standing = "observed", evidence = "pf1b p.51 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A18", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Partitions of sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

@@ -1,0 +1,19 @@
+id = "corollary-7-1-4y"
+label = "Corollary Y (BDD base of all product bits)"
+aliases = []
+type = "theorem"
+summary = """For m <= n, the BDD base of all m + n bits of an m-bit by n-bit product has fewer than 3(m + n) 2^(m + (n+1)/2) nodes, far below the 2^(m+n)-order size typical of m + n random functions of m + n variables."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "If m <= n, B(Z^(1)_{m,n}, ..., Z^(m+n)_{m,n}) < 3(m + n) 2^(m + (n+1)/2).", at = "pf1b:p47", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.47" },
+  { kind = "data", text = "Empirically Bmax/Bmin is surprisingly small for the full base (Table 2), so all orderings might be roughly equivalent; best orderings for Zn and the full base remain mysterious.", at = "pf1b:p47", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.47" }
+]
+relations = [
+  { rel = "requires", to = "theorem-7-1-4y", standing = "observed", evidence = "pf1b p.47 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "analyses", to = "bdd-base", standing = "observed", evidence = "pf1b p.47 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q06", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

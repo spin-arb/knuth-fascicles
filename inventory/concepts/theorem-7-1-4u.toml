@@ -1,0 +1,22 @@
+id = "theorem-7-1-4u"
+label = "Theorem U (worst-case BDD size)"
+aliases = []
+type = "theorem"
+summary = """Every n-variable Boolean function has B(f) <= U_n = 2 + sum_{k<n} min(2^k, 2^(2^(n-k)) - 2^(2^(n-k-1))) = 2^(n - lambda(n - lambda n)) + 2^(2^(lambda(n - lambda n))) - 1, and the bound is attained for every n; U_n is between about 2^n/n and 2 x 2^n/n."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "B(f) <= U_n with U_n = 2 + sum_{k=0}^{n-1} min(2^k, 2^(2^(n-k)) - 2^(2^(n-k-1))) = 2^(n - lambda(n - lambda n)) + 2^(2^(lambda(n - lambda n))) - 1 (eq. (79), lambda = floor of lg); explicit fn with B(fn) = Un exist for all n (exercise 110).", at = "pf1b:p32", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.32; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'sum form equals closed form')" },
+  { kind = "proof", text = "Level k has at most 2^k nodes (two branches each) and at most the number of beads of order n-k; summing the smaller bound gives Un; a truth table containing every 8-bit byte once (eq. (78)) attains U_11 = 511 since all short beads appear and all longer subtables are beads.", at = "pf1b:p31", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.31; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'U_11')" },
+  { kind = "formula", text = "Replacing lambda by lg gives 2^n/(n - lg n) + 2^n/n - 1; Un = un 2^n/n with un between 1 and 2 + O(log n / n); such a BDD needs at most about 2^(n+2) bits, four times the truth table.", at = "pf1b:p32", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.32" },
+  { kind = "data", text = "The average case is nearly the worst case: see the average profile (80)-(81).", at = "pf1b:p32", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.32" }
+]
+relations = [
+  { rel = "analyses", to = "binary-decision-diagram", standing = "observed", evidence = "pf1b p.32 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "requires", to = "bdd-profile", standing = "observed", evidence = "pf1b p.31 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

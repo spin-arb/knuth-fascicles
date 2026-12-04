@@ -1,0 +1,8 @@
+id	name (read 2026-12-04 from https://oeis.org/search?q=id:ID&fmt=json)	draft values found among the entry terms
+A000032	Lucas numbers beginning at 2: L(n) = L(n-1) + L(n-2), L(0) = 2, L(1) = 1.	18 (pf1b p.6)
+A000372	Dedekind numbers or Dedekind's problem: number of monotone Boolean functions of n variables, number of antichains of subsets of an n-set, number of elements in a free distributive lattice on n generators, number of Sperner families.	7828354; 2414682040998 (pf1b p.22)
+A001608	Perrin sequence (or Perrin numbers, or Ondrej Such sequence): a(n) = a(n-2) + a(n-3) with a(0) = 3, a(1) = 0, a(2) = 2.	5; a(100) = 1630580875002 by its recurrence (pf1b p.6-7)
+A004003	Number of domino tilings (or dimer coverings) of a 2n X 2n square.	12988816 (pf1b p.49)
+A007341	Number of spanning trees in n X n grid.	192 (pf1b p.9, p.54); 126231322912498539682594816 (pf1b p.10, coefficient of z^63)
+A007764	Number of nonintersecting (or self-avoiding) rook paths joining opposite corners of an n X n grid.	12; 789360053252 (pf1b p.52)
+A140517	Number of cycles in an n X n grid.	603841648931 (pf1b p.52)

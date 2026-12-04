@@ -1,0 +1,22 @@
+id = "multiplexer-function"
+label = "2^m-way multiplexer M_m"
+aliases = ["M_m", "multiplexer", "storage access function"]
+type = "mathematical-object"
+summary = """M_m(x1..xm, x(m+1)..xn) = x_{m+1+(x1..xm)_2}, n = m + 2^m: tiny BDD (2^(m+1) + 1 nodes) when the address bits come first, nearly worst-possible (2^(n-m+1) - 1) when they come last, the standard example of order sensitivity."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "M_m(x1..xm; x(m+1)..xn) = x_{m+1+(x1...xm)_2} with n = m + 2^m (eq. (30); Eq. 7.1.2-(31)).", at = "pf1b:p12", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.12" },
+  { kind = "formula", text = "Address bits first: 2^(k-1) branch nodes on xk for 1 <= k <= m (a complete binary tree), then one node for each data variable: B(M_m) = 1 + 2 + ... + 2^(m-1) + 2^m + 2 = 2^(m+1) + 1 < 2n.", at = "pf1b:p12", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.12; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'B(M_3)')" },
+  { kind = "formula", text = "Address bits last: M3(x9, x10, x11, x1..x8) has truth table (78) and B = 511, the worst case U_11; in general B jumps from 2n - 2m + 1 to 2^(n-m+1) - 1. Thus Bmin(M_m) ~ 2n and Bmax(M_m) ~ 2^n/n (p.37).", at = "pf1b:p33", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.33; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'M3 with perverse order has truth table (78)')" }
+]
+relations = [
+  { rel = "exemplifies", to = "theorem-7-1-4u", standing = "observed", evidence = "pf1b p.33 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "94C11", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q189434", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Multiplexer' is about Q189434 ('multiplexer') (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Multiplexer", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
+]
+merged_into = ""

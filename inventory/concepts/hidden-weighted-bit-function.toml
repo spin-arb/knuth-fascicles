@@ -1,0 +1,26 @@
+id = "hidden-weighted-bit-function"
+label = "Hidden weighted bit function h_n"
+aliases = ["HWB", "h_n", "hidden weighted bit"]
+type = "mathematical-object"
+summary = """Bryant's 'navel-gazing' multiplexer h_n(x) = x_{nu x} (with x0 = 0), whose BDD is exponential under every variable ordering (Theorem B) yet only about 2^(0.2029n) under the best known one; in the standard order B(h_n) grows like the plastic constant to the n."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "h_n(x1..xn) = x_{x1+...+xn} = x_{nu x}, with x0 = 0 (eq. (88)); h4 has truth table 0000 0111 1001 1011.", at = "pf1b:p33", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.33; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'truth table of h4')" },
+  { kind = "data", text = "Standard order: profile of h11 is (1,2,4,8,15,27,46,40,18,7,2,2), B(h11) = 172 (eq. (89)); bk = F(k+4) - k - 2 for k < n/2, growing like the Fibonacci rather than doubling; B(h32) = 86,636, B(h100) = 17,530,618,296,680 with b59 = 2,947,635,944,748.", at = "pf1b:p34", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.34; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'profile of h11')" },
+  { kind = "formula", text = "B(h_n) = c chi^n + O(n^2) where chi = 1.32471 79572... is the plastic constant (positive root of chi^3 = chi + 1, eq. (90)) and c = 7 chi - 1 + 14/(3 + 2 chi), about 10.75115 (exercise 125).", at = "pf1b:p34", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.34" },
+  { kind = "definition", text = "Slates: after x1..xk are fixed with s = c1 + ... + ck, a subfunction of h_n^pi is described by [r0, ..., r(n-k)], rj its value when x(k+1) + ... + xn = j (a constant cj' or a remaining variable), first and last entries constant; two subfunctions are equal iff their slates are equal, so qk counts slates (exercises 123-124; Algorithm H in answer 124).", at = "pf1b:p35", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.35" },
+  { kind = "data", text = "A permutation (95) reduces B(h100^pi) from 17.5 trillion to 1,124,432,105.", at = "pf1b:p35", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.35" },
+  { kind = "data", text = "Bollig, Lobbing, Sauerhoff and Wegener (Theoretical Informatics and Applications 33, 1999) give orderings with B(h_n^pi) = O(2^(0.2029n)) (large constant): the first n/5 positions alternate between indices above 9n/10 and at most n/10, the rest in colex order of 9n/10 - j.", at = "pf1b:p36", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.36" },
+  { kind = "data", text = "For n = 25, Bmin(h25) = 2090 and Bmax(h25) = 35,441 (master profile chart).", at = "pf1b:p38", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.38" }
+]
+relations = [
+  { rel = "variant-of", to = "multiplexer-function", standing = "observed", evidence = "pf1b p.33 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68Q06", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q2345603", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Plastic ratio' is about Q2345603 ('plastic ratio') (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Plastic_ratio", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
+]
+merged_into = ""
