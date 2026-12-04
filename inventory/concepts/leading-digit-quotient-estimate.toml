@@ -1,0 +1,26 @@
+id = "leading-digit-quotient-estimate"
+label = "Leading-digit quotient estimate"
+aliases = []
+type = "technique"
+summary = "Dividing the top two dividend digits by the top divisor digit gives an upper estimate of one quotient digit. Under normalization the overestimate is at most three, with a sharper bound for even radices."
+defined_in = [
+  "v2:4.3.1",
+]
+occurs_in = []
+content = [
+  { kind = "formula", text = "For b>=2, n>=2, n-digit v>0 and 0<=u<b*v, let a=v_{n-1} and q=floor(u/v). The estimate is h=floor((u_n*b+u_{n-1})/a)=floor(u/(a*b^(n-1))).", at = "v2:p271", standing = "observed", evidence = "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)" },
+  { kind = "theorem", text = "The estimate never undershoots: q<=h. This requires only a>0, not normalization.", at = "v2:p271", standing = "provisional", evidence = "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py" },
+  { kind = "proof", text = "Put B=b^(n-1). Since a*B<=v, dividing u by a*B cannot produce a smaller integer quotient than dividing u by v. The nested floor identity floor(floor(u/B)/a)=floor(u/(a*B)) identifies this quotient with h.", at = "v2:p271", standing = "provisional", evidence = "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py" },
+  { kind = "cost", text = "Under normalization h-q<=3, so the directly derived subtract-and-correct loop requires at most three decrements; when b is even the bound is two. These are correction counts, not a whole-division running-time claim.", at = "v2:p272", standing = "provisional", evidence = "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py" },
+  { kind = "method", text = "The 2026 correction to D3 first handles b odd and h=b+2 by setting h=b-1; the previous test is used in the other cases.", at = "v2:p272", standing = "observed", evidence = "sources/registry.tsv:err2.textxt, 2.272 step D3 (26.05.14)" },
+  { kind = "proof", text = "The exceptional D3 replacement is exact: if h=b+2, h<=q+3 and q<=b-1 force q=b-1.", at = "v2:p272", standing = "provisional", evidence = "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py" },
+  { kind = "limitation", text = "Without normalization the constant error bound fails. In radix 10, u=189 and v=19 give q=9 but h=floor(18/1)=18, an overestimate of nine.", at = "v2:p271", standing = "provisional", evidence = "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py" },
+]
+relations = [
+  { rel = "applied-to", to = "multiple-precision-division", standing = "provisional", evidence = "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)" },
+  { rel = "requires", to = "theorem-4-3-1b", standing = "observed", evidence = "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)" },
+]
+facets = [
+  { scheme = "msc2020", code = "11A63", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv: 'Radix representation; digital problems'; subject match is editorial" },
+]
+merged_into = ""

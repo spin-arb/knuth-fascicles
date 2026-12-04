@@ -1,0 +1,24 @@
+id = "multiple-precision-division"
+label = "Multiple-precision division: one quotient digit"
+aliases = []
+type = "problem"
+summary = "Division of a radix-b partial dividend by an n-digit divisor reduces to estimating and correcting one quotient digit. The contract here is the bounded digit step underlying the 2026 corrections, not a complete reconstruction of Algorithm D."
+defined_in = [
+  "v2:4.3.1",
+]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Let b>=2 and n>=2 be integers. Write v=sum(v_i*b^i,i=0..n-1), with 0<=v_i<b and v_{n-1}>0; write u=sum(u_i*b^i,i=0..n), with radix-b digits. Require 0<=u<b*v. The exact quotient digit q=floor(u/v) lies in 0..b-1, and the remainder r=u-q*v satisfies 0<=r<v.", at = "v2:p271", standing = "provisional", evidence = "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py" },
+  { kind = "assumption", text = "Normalized divisors satisfy a=v_{n-1}>=floor(b/2). This is the hypothesis used for the uniform trial-quotient error bound; it does not require b to be even.", at = "v2:p271", standing = "observed", evidence = "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)" },
+  { kind = "method", text = "Given an upper estimate h>=q, cap it at b-1 and form R=u-h*v. While R<0, decrease h by one and increase R by v. On termination h=q and R=r. This is a directly derived correction scheme, not the complete published Algorithm D.", at = "v2:p272", standing = "provisional", evidence = "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py" },
+  { kind = "invariant", text = "The correction loop maintains u=h*v+R and h>=q. Its exit condition R>=0 forces h=q: a larger h would make R<0. The initial overestimate bound therefore bounds the number of corrections.", at = "v2:p272", standing = "provisional", evidence = "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py" },
+  { kind = "limitation", text = "The freely available correction gives the exceptional change to D3, but does not supply every step, normalization operation, or whole-division complexity. Those details are not asserted here.", at = "v2:p272", standing = "observed", evidence = "sources/registry.tsv:err2.textxt, 2.272 step D3 (26.05.14)" },
+]
+relations = [
+  { rel = "uses", to = "leading-digit-quotient-estimate", standing = "provisional", evidence = "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)" },
+  { rel = "uses", to = "two-leading-digit-quotient-estimate", standing = "provisional", evidence = "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)" },
+]
+facets = [
+  { scheme = "msc2020", code = "11A63", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv: 'Radix representation; digital problems'; subject match is editorial" },
+]
+merged_into = ""

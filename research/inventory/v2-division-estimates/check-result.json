@@ -1,0 +1,43 @@
+{
+  "cases": 627601,
+  "coverage": "b=2..11,n=2; b=2..7,n=3; all normalized v and 0<=u<b*v",
+  "max_error_by_radix": {
+    "2": 2,
+    "3": 3,
+    "4": 2,
+    "5": 3,
+    "6": 2,
+    "7": 3,
+    "8": 2,
+    "9": 2,
+    "10": 2,
+    "11": 2
+  },
+  "first_error_three": [
+    3,
+    3,
+    45,
+    16,
+    2,
+    5,
+    3
+  ],
+  "literal_v1_counterexample": [
+    3,
+    3,
+    45,
+    16,
+    2,
+    5,
+    2,
+    1
+  ],
+  "unnormalized_counterexample": [
+    10,
+    2,
+    189,
+    19,
+    9,
+    18
+  ]
+}

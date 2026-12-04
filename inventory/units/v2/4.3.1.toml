@@ -28,9 +28,9 @@ theorems = [
   { id = "v2:4.3.1:thm-B", label = "Theorem 4.3.1B", page = "272", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" }
 ]
 exercises = { count = "unknown", ranges = [] }
-defines = []
+defines = ["multiple-precision-division", "leading-digit-quotient-estimate", "theorem-4-3-1b", "two-leading-digit-quotient-estimate"]
 uses = []
 cross_refs = []
 standing = "observed"
-evidence = ["sources/registry.tsv:2-appc.ps.gz"]
-notes = """Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source."""
+evidence = ["sources/registry.tsv:2-appc.ps.gz", "sources/registry.tsv:err2.textxt (2.271–272 replacements, 26.05.14)"]
+notes = """Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. The May 2026 errata add the bounded quotient-estimation content linked in defines; this is not full section coverage. The old index locates Theorem B on p.272, while the replacement is headed p.271. Its v_1 versus v_{n-1} ambiguity is documented in theorem-4-3-1b, not silently corrected."""
