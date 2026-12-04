@@ -1,0 +1,43 @@
+id = "pf2a:7.2.1.1"
+work = "pf2a"
+section = "7.2.1.1"
+title = "Generating all n-tuples"
+parent = "pf2a:7.2.1"
+pages = "1-39"
+exercise_pages = "28-39"
+answer_pages = "40-64"
+editions = ["pf2a zeroth printing (revision 14), 10 Dec 2004"]
+incorporated_into = "unknown"  # a pre-fascicle precedes its hardcover volume; not yet incorporated
+subsections = [{ title = "Gray binary code", page = "2" }, { title = "Going faster", page = "9" }, { title = "Other binary Gray codes", page = "12" }, { title = "*Binary Gray paths (starred)", page = "15" }, { title = "Nonbinary Gray codes", page = "18" }, { title = "*Subforests (starred)", page = "20" }, { title = "*Shift register sequences (starred)", page = "22" }, { title = "Exercises", page = "28" }]
+algorithms = [
+  { id = "pf2a:7.2.1.1:alg-M", label = "Algorithm M (Mixed-radix generation)", page = "2", steps = "M1, M2, M3, M4, M5", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.2" },
+  { id = "pf2a:7.2.1.1:alg-G", label = "Algorithm G (Gray binary generation)", page = "6", steps = "G1, G2, G3, G4, G5", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.6" },
+  { id = "pf2a:7.2.1.1:alg-L", label = "Algorithm L (Loopless Gray binary generation)", page = "10", steps = "L1, L2, L3, L4", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.10" },
+  { id = "pf2a:7.2.1.1:alg-H", label = "Algorithm H (Loopless reflected mixed-radix Gray generation)", page = "20", steps = "H1, H2, H3, H4, H5", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.20" },
+  { id = "pf2a:7.2.1.1:alg-K", label = "Algorithm K (Loopless reflected subforest generation)", page = "21", steps = "K1, K2, K3, K4, K5, K6, K7", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.21" },
+  { id = "pf2a:7.2.1.1:alg-S", label = "Algorithm S (Generic shift register generation)", page = "22", steps = "S1, S2, S3", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.22" },
+  { id = "pf2a:7.2.1.1:alg-A", label = "Algorithm A (Almost-linear bit-shift generation)", page = "23", steps = "A1, A2, A3, A4, A5, A6", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.23" },
+  { id = "pf2a:7.2.1.1:alg-R", label = "Algorithm R (Recursive de Bruijn cycle generation)", page = "24", steps = "R1, R2, R3, R4, R5", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.24" },
+  { id = "pf2a:7.2.1.1:alg-D", label = "Algorithm D (Doubly recursive de Bruijn cycle generation)", page = "24", steps = "D1, D2, D3, D4, D5, D6, D7", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.24" },
+  { id = "pf2a:7.2.1.1:alg-F", label = "Algorithm F (Prime and preprime string generation)", page = "27", steps = "F1, F2, F3, F4, F5", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.27" }
+]
+programs = [
+
+]
+theorems = [
+  { id = "pf2a:7.2.1.1:thm-D", label = "Theorem D", page = "14", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.14" },
+  { id = "pf2a:7.2.1.1:cor-B", label = "Corollary B", page = "14", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.14" },
+  { id = "pf2a:7.2.1.1:def-P", label = "Definition P", page = "25", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.25" },
+  { id = "pf2a:7.2.1.1:thm-P", label = "Theorem P", page = "26", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.26" },
+  { id = "pf2a:7.2.1.1:def-Q", label = "Definition Q", page = "26", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.26" },
+  { id = "pf2a:7.2.1.1:thm-Q", label = "Theorem Q", page = "26", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.26" }
+]
+figures = [{ id = "pf2a:7.2.1.1:fig-10", page = "3" }, { id = "pf2a:7.2.1.1:fig-11", page = "5" }, { id = "pf2a:7.2.1.1:fig-12", page = "7" }, { id = "pf2a:7.2.1.1:fig-13", page = "13" }, { id = "pf2a:7.2.1.1:fig-14", page = "16" }, { id = "pf2a:7.2.1.1:fig-15", page = "22" }, { id = "pf2a:7.2.1.1:fig-16", page = "30" }, { id = "pf2a:7.2.1.1:fig-17", page = "36" }]
+tables = []
+exercises = { count = 112, ranges = ["1-112"], numbering_gaps = 0, recommended = 35, research_level = ["43 [47]", "46 [HM48]", "47 [M46]", "53 [M46]", "55 [47]", "62 [46]"], dummies_not_counted = [], sidecar = "inventory/units/pf2a/7.2.1.1.exercises.tsv" }
+defines = []  # concept records for this draft not yet written (see the investigation findings)
+uses = []
+cross_refs = ["exercise 3.2.2-21", "exercise 4.1-31", "exercise 4.3.1-9", "exercise 4.5.3-28", "exercise 4.5.3-32", "exercise 4.6.4-14", "exercise 7.1-00", "section 2.3.1", "section 2.3.4.2", "section 4.6.4", "section 6.3", "section 7.1"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc2a.ps.gz", "research/inventory/prefascicles-2a-2b/LOG.md"]
+notes = """Mixed-radix generation, Gray binary code and loopless Gray generation, other binary and nonbinary Gray codes, Gray paths, subforest generation, shift register sequences and de Bruijn cycles, and prime/preprime strings: ten algorithms (M, G, L, H, K, S, A, R, D, F). Table 1 on p.23; Figs. 10-17. Exercises 47, 55 and 62 (all rated 46 or higher) have no answer head. Pages are this 2004 draft's; they coincide with the printed Fascicle 2 (2005) for 7.2.1.1's text and exercises (research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv), whose page 11 has an Algorithm W with steps W1-W2 that this draft lacks."""
