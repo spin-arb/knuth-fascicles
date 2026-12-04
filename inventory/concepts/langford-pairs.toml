@@ -1,0 +1,27 @@
+id = "langford-pairs"
+label = "Langford pairs"
+aliases = ["Langford pairing", "Langford-Skolem problem"]
+type = "problem"
+summary = """Arrange two copies of each of 1..n in a row of 2n so that the two k's have exactly k entries between them. In 7.2.2 it is recast as a permutation problem on {1..n} union {-1..-n} and solved by Algorithm 7.2.2L, whose list-undo step is the germ of dancing links."""
+defined_in = []
+occurs_in = ["pf5b:7.2.2"]
+content = [
+  { kind = "history", text = "Section 7.2.2 says the problem was discussed at the very beginning of Chapter 7 (the Chapter 7 introduction, not among the pinned free sources here).", at = "pf5b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.6" },
+  { kind = "formula", text = "Permutation form: find permutations x1...x2n of {1..n} union {-1..-n} such that xj = k implies xj+k+1 = -k (1 <= j <= 2n, 1 <= k <= n); the negative entry marks the second copy.", at = "pf5b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.6" },
+  { kind = "definition", text = "Duality: if x1...x2n is a solution so is its dual -x^R = (-x2n)...(-x1); breaking this symmetry halves the search.", at = "pf5b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.6, 8" },
+  { kind = "example", text = "n = 4 has exactly two solutions, 2 3 4 -2 1 -3 -1 -4 and 4 1 3 -1 2 -4 -3 -2, which are duals of each other.", at = "pf5b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.6" },
+  { kind = "formula", text = "Forced placement: k can be placed at position l only if l + k + 1 <= 2n, so k must appear among x1..x(2n-k-1); e.g. for n = 4 the value 4 must lie in {x1, x2, x3}.", at = "pf5b:p7", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.7" },
+  { kind = "data", text = "Search effort for n = 17 (Algorithm L and its refinements): 1.29 trillion nodes plain, 330 billion with forced placements, 160 billion with symmetry breaking.", at = "pf5b:p7", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.7-8" },
+]
+relations = [
+  { rel = "exemplifies", to = "backtracking", standing = "observed", evidence = "pf5b:7.2.2 pp.6-8 (sources/registry.tsv:fasc5b.ps.gz)" },
+  { rel = "counts", to = "oeis:A014552", standing = "observed", evidence = "OEIS A014552 counts solutions up to reversal; pf5b counts both a solution and its dual (n=4: 2 = 2 x a(4)) (research/inventory/concepts-backtracking/authorities.tsv)" },
+]
+facets = [
+  { scheme = "oeis", code = "A014552", match = "closeMatch", standing = "observed", evidence = "A014552 counts Langford pairings up to reversal, a(4) = 1; Section 7.2.2 counts both members of a dual pair (two for n = 4); pinned in research/inventory/concepts-backtracking/authorities.tsv (oeis)" },
+  { scheme = "wikidata", code = "Q3503249", match = "exactMatch", standing = "provisional", evidence = "Wikidata search API 2026-12-04: label 'Langford pairing' (research/inventory/concepts-backtracking/authorities.tsv); entity not pinned" },
+  { scheme = "msc2020", code = "05A05", match = "broadMatch", standing = "observed", evidence = "MSC2020 'Permutations, words, matrices'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement" },
+  { scheme = "msc2020", code = "00A08", match = "broadMatch", standing = "observed", evidence = "MSC2020 'Recreational mathematics'; code and label verified in authorities.tsv (msc2020); match strength is our judgement" },
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: oeis:A014552 (sequences are cited by OEIS id, not as concept records)

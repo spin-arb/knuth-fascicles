@@ -1,0 +1,24 @@
+id = "word-rectangle"
+label = "Word rectangles"
+aliases = ["m x n word rectangle"]
+type = "puzzle"
+summary = """An m x n array of letters whose n rows are n-letter words and whose m columns are m-letter words from given dictionaries; Section 7.2.2's example of backtracking with very large domains (each column chosen from thousands of words), solved by testing row prefixes in a trie."""
+defined_in = ["pf5b:7.2.2"]
+occurs_in = []
+content = [
+  { kind = "formula", text = "Encoding for 5 x 6: column l is the xl-th most common five-letter word, 1 <= xl <= 5757 (WORDS(5757) of the Stanford GraphBase), l = 1..6, so 5757^6 ~ 3.64e22 candidate sequences; Pl requires every row's first l letters to be a prefix of a six-letter word.", at = "pf5b:p8", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.8-9" },
+  { kind = "construction", text = "Row words live in a trie with one 26-entry node per legitimate l-letter prefix (0 <= l <= n); for n = 6 the trie holds 15,727 words in 23,667 nodes. Entries of a node at depth n-1 give the rank of the completed word rather than a child node.", at = "pf5b:p8", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.8" },
+  { kind = "data", text = "There are exactly 625,415 valid 5 x 6 word rectangles under these conventions; the search-tree profile is (1, 5757, 2458830, 360728099, 579940198, 29621728, 625415), so only 360,728,099 of the 5757^3 ~ 1.9e11 choices of x1x2x3 give valid six-letter-word prefixes.", at = "pf5b:p9", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.9" },
+  { kind = "cost", text = "Plain trie method (exercise 24) about 19 teramems. Indexing the five-letter words by letter-in-position lowers the average candidates per level to (5757.0, 1697.9, 844.1, 273.5, 153.5, 100.8) and the total to 1.15 teramems (exercise 25); exercise 28 is faster still.", at = "pf5b:p9", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.9" },
+  { kind = "assumption", text = "Dictionaries: five-letter words from the 5757 Stanford GraphBase words; other lengths from the Official Scrabble Players Dictionary, 4th ed. (2005), ranked by British National Corpus (2007) frequency. OSPD4 has 101, 1004, 4002, 8887, 15727, 23958, 29718, 29130, 22314, 16161, 11412 words of lengths 2..12.", at = "pf5b:p8", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.8 footnote" },
+]
+relations = [
+  { rel = "exemplifies", to = "backtracking", standing = "observed", evidence = "pf5b:7.2.2 pp.8-9 (sources/registry.tsv:fasc5b.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "00A08", match = "broadMatch", standing = "observed", evidence = "MSC2020 'Recreational mathematics'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement" },
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "observed", evidence = "MSC2020 'Combinatorics in computer science'; code and label verified in authorities.tsv (msc2020); match strength is our judgement" },
+  { scheme = "wikipedia", code = "en:Word_square", match = "broadMatch", standing = "provisional", evidence = "title judgement (a word square is the square, symmetric special case); verify the article exists and matches" },
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

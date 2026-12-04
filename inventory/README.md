@@ -114,6 +114,44 @@ merged_into = ""
 example's other codes are placeholders. Verify every code against its pinned authority before
 recording it as `observed`.)
 
+### Content: the concept's mathematics, condensed (optional)
+
+A `summary` says what a concept is; it cannot carry what a reader needs to *use* it. An optional
+`content` array holds the concept's located mathematical content as separately evidenced
+statements, so that the record is locally intelligible and operative: the exact contract of an
+algorithm, its invariants and assumptions, the formula a theorem gives and the conditions under
+which it holds, the measured costs and counts Knuth reports, the constructions and limitations,
+each with its own page. Records without `content` stay valid.
+
+```toml
+content = [
+  { kind = "theorem", text = "E[S] = C(), where S = c() + D1(c(X1) + D2(c(X1X2) + ...)) along one uniformly random root-to-leaf path and Dk are the branching degrees met.", at = "pf5b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.20 (Theorem E)" },
+]
+```
+
+| `kind` | holds |
+|---|---|
+| `definition` | what the concept is, with its notation |
+| `contract` | an algorithm's input, output and guarantee (what it visits or computes) |
+| `method` | how it works, as an outline in our own words (never a transcription of the steps) |
+| `invariant` | a condition that holds at a named point of an algorithm |
+| `formula` | an identity, recurrence or encoding |
+| `theorem` | a proved statement, with its hypotheses |
+| `proof` | the idea of a proof, in a sentence or two |
+| `assumption` | a condition the method or result depends on |
+| `cost` | running time, memory or mems reported or derived in the source |
+| `data` | a computed value, count or table reported in the source |
+| `construction` | a way of building an object or encoding a problem |
+| `example` | a worked instance used in the text |
+| `limitation` | where the method or estimate fails or misleads |
+| `history` | who, when and where, from the historical notes |
+
+`text` is our own wording plus mathematical notation (plain text, `x1...xl` for subscripts);
+formulas and numbers are facts and may be stated exactly, but prose, steps and exercises are never
+transcribed. `at` is a page locator in the unit's work (`<work>:p<page>`); `standing` and
+`evidence` follow the rules below. Items that belong to another concept (a theorem used by an
+algorithm) go in that concept's record and are linked by a relation, not repeated.
+
 ### Relations: the custom vocabulary
 
 Relations are directed, typed and individually evidenced. Keep the vocabulary small; extend it in

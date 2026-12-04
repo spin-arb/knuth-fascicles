@@ -1,0 +1,12 @@
+scheme	code_or_file	url	sha256	retrieved	use
+msc2020	MSC_2020.csv	https://msc2020.org/MSC_2020.csv	f7c889354c202551fe01f89bad2ae95ccadec4c57ac1f6f9de38bbd658d3c78c	2026-12-04	codes 00A08 05A05 05A15 65C05 68P05 68R05 68T20 68W20 68W40 94A45 94B50 verified with labels
+oeis	A000170	https://oeis.org/search?q=id:A000170&fmt=json	d312ae5bb834a903cd7baaeeeab3ad6aae834c1e5a49e349dbb4b75a9b9a752f	2026-12-04	entry JSON; terms compared with pf5b where cited
+oeis	A014552	https://oeis.org/search?q=id:A014552&fmt=json	b508bff8c8d088cc2a551f9d25bbb1489960ad1349c7b2179a85223237ec9efd	2026-12-04	entry JSON; terms compared with pf5b where cited
+oeis	A140518	https://oeis.org/search?q=id:A140518&fmt=json	ef585b26d1bc80f65e27266ad862607248b8afa990957070462c224ba92b2b36	2026-12-04	entry JSON; terms compared with pf5b where cited
+oeis	A319235	https://oeis.org/search?q=id:A319235&fmt=json	eac8b4cbaba10bbff11e89ccf012bc7c864492db8892d96e05a06d8d922e1945	2026-12-04	entry JSON; terms compared with pf5b where cited
+oeis	A319283	https://oeis.org/search?q=id:A319283&fmt=json	71f21441417a9447852215a33752573e5a0f2b4a9e290dfca3e40a2e796d07c7	2026-12-04	entry JSON; terms compared with pf5b where cited
+oeis	A319284	https://oeis.org/search?q=id:A319284&fmt=json	3c36cca4d8cbf6e6a64fe6d4ea198c766cf49794a542fb8b4ac3cb18fba88ccc	2026-12-04	entry JSON; terms compared with pf5b where cited
+wikidata	Q798554	https://www.wikidata.org/w/api.php?action=wbsearchentities&search=backtracking	unpinned	2026-12-04	search hit label backtracking (class of algorithm); entity JSON not fetched (HTTP 429)
+wikidata	Q3503249	https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Langford%20pairing	unpinned	2026-12-04	search hit label Langford pairing
+wikidata	Q16769588	https://www.wikidata.org/w/api.php?action=wbsearchentities&search=comma-free%20code	unpinned	2026-12-04	search hit label comma-free code
+wikidata	Q1539564	https://www.wikidata.org/w/api.php?action=wbsearchentities&search=importance%20sampling	unpinned	2026-12-04	search hit label importance sampling
