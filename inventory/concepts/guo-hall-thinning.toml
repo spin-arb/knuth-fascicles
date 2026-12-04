@@ -2,17 +2,21 @@ id = "guo-hall-thinning"
 label = "Guo-Hall thinning automaton"
 aliases = ["thinning", "skeletonization (Guo-Hall)"]
 type = "algorithm"
-summary = """Problem: reduce each black component of an image to a thin skeleton without changing its connectivity, e.g. before character or fingerprint recognition (pf1a p.40-41). Earlier symmetric parallel schemes erred (e.g. erasing all four pixels of a 2x2 block); Rutovitz (1966) proposed a 4x4 scheme.
-Rule (Z. Guo and R. W. Hall 1989): f = x AND NOT g(neighbours), where g = 1 in 37 specified configurations around a black pixel (eq. (159)); apply on odd steps, and its 180-degree rotation on even steps; stop when two consecutive cycles change nothing. Guo and Hall proved it preserves the connectivity structure; images with no three mutually king-adjacent pixels are left intact; four extra configurations (eq. (160)) thin slightly more. g is computable by a Boolean chain of length 25 (exercises 170-172). Fig. 16 shows an example."""
+summary = """A two-phase 3x3 cellular automaton (Guo and Hall) that strips black components down to skeletons while preserving their connectivity structure."""
 defined_in = ["pf1a:7.1.3"]
 occurs_in = []
+content = [
+  { kind = "contract", text = "Problem: reduce each black component of an image to a thin skeleton without changing its connectivity, e.g. before character or fingerprint recognition (pf1a p.40-41). Earlier symmetric parallel schemes erred (e.g. erasing all four pixels of a 2x2 block); Rutovitz (1966) proposed a 4x4 scheme.", at = "pf1a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.40-41" },
+  { kind = "method", text = "Rule (Z. Guo and R. W. Hall 1989): f = x AND NOT g(neighbours), where g = 1 in 37 specified configurations around a black pixel (eq. (159)); apply on odd steps, and its 180-degree rotation on even steps; stop when two consecutive cycles change nothing. Guo and Hall proved it preserves the connectivity structure; images with no three mutually king-adjacent pixels are left intact; four extra configurations (eq. (160)) thin slightly more. g is computable by a Boolean chain of length 25 (exercises 170-172). Fig. 16 shows an example.", at = "pf1a:p41", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.41" }
+]
 relations = [
   { rel = "implements", to = "cellular-automaton-3x3", standing = "observed", evidence = "pf1a p.41 eq. (159) (sources/registry.tsv:fasc1a.ps.gz)" }
 ]
 facets = [
   { scheme = "msc2020", code = "68U10", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computing methodologies for image processing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
   { scheme = "msc2020", code = "68T45", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Machine vision and scene understanding' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
-  { scheme = "msc2020", code = "54H30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Applications of general topology to computer science (e.g., digital topology, image processing)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+  { scheme = "msc2020", code = "54H30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Applications of general topology to computer science (e.g., digital topology, image processing)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q786441", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Topological skeleton' is about Q786441 ('topological skeleton') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Topological_skeleton", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
 ]
 merged_into = ""
-standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

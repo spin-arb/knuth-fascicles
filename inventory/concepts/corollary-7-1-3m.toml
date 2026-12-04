@@ -2,10 +2,13 @@ id = "corollary-7-1-3m"
 label = "Corollary 7.1.3M (multiplication by constants needs Omega(log n) steps)"
 aliases = ["Corollary M (7.1.3)"]
 type = "theorem"
-summary = """Statement (pf1a p.26): multiplication by certain constants, modulo 2^n, requires Omega(log n) steps in an n-bit broadword chain.
-Proof: Schroeppel's HAKMEM 167 (1972) computes y = x^R for n = g^2 and 0 <= x < 2^g with two multiplications and a mask: t = ((a x) mod 2^n) & b, y = ((c t) mod 2^n) >> (n - g), with a = (2^(n+g) - 1)/(2^(g+1) - 1), b = 2^(g-1)(2^n - 1)/(2^g - 1), c = (2^(n-g) - 1)/(2^(g-1) - 1) (eq. (104); exercise 123). If both multiplications were cheap, Theorem P would be violated."""
+summary = """Multiplication by certain constants mod 2^n needs Omega(log n) broadword steps, because two such multiplications reverse sqrt(n) bits."""
 defined_in = ["pf1a:7.1.3"]
 occurs_in = []
+content = [
+  { kind = "theorem", text = "Statement (pf1a p.26): multiplication by certain constants, modulo 2^n, requires Omega(log n) steps in an n-bit broadword chain.", at = "pf1a:p26", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.26" },
+  { kind = "proof", text = "Proof: Schroeppel's HAKMEM 167 (1972) computes y = x^R for n = g^2 and 0 <= x < 2^g with two multiplications and a mask: t = ((a x) mod 2^n) & b, y = ((c t) mod 2^n) >> (n - g), with a = (2^(n+g) - 1)/(2^(g+1) - 1), b = 2^(g-1)(2^n - 1)/(2^g - 1), c = (2^(n-g) - 1)/(2^(g-1) - 1) (eq. (104); exercise 123). If both multiplications were cheap, Theorem P would be violated.", at = "pf1a:p26", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.26" }
+]
 relations = [
   { rel = "requires", to = "theorem-7-1-3p", standing = "observed", evidence = "pf1a p.26 (sources/registry.tsv:fasc1a.ps.gz)" },
   { rel = "requires", to = "bit-reversal", standing = "observed", evidence = "pf1a p.26 eq. (104) (sources/registry.tsv:fasc1a.ps.gz)" }
@@ -14,4 +17,3 @@ facets = [
   { scheme = "msc2020", code = "68Q17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
 ]
 merged_into = ""
-standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

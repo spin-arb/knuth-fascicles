@@ -2,11 +2,14 @@ id = "algorithm-7-1-3b"
 label = "Algorithm 7.1.3B (Binary logarithm, Brodal)"
 aliases = ["Algorithm B (7.1.3)", "Brodal's algorithm"]
 type = "algorithm"
-summary = """Contract (pf1a p.22): with n-bit operations, n = d 2^d, compute lambda x = floor(lg x) for 0 < x < 2^n, using no multiplication and O(log log n) broadword steps (G. Brodal 1997).
-Steps: B1 scale down: lambda = 0; for k = ceil(lg n)-1 down to d, if x >= 2^(2^k) add 2^k to lambda and shift x right by 2^k (now x < 2^(2^d)). B2 replicate x into d fields of 2^d bits (x |= x << 2^(d+k), 0 <= k < ceil(lg d)). B3 y = x & (field-wise complemented masks ~mu_{d,d-1} ... ~mu_{d,0}), so field k holds x & ~mu_{d,k}. B4 compare all fields at once: an h-masked field test in the style of (91), h holding the top bit of each 2^d-bit field, applies Lynch's relation (58) to flag the fields where lambda(x & ~mu_k) = lambda x. B5 compress the d flags into adjacent bits by ceil(lg d) shift-add steps. B6 lambda += t >> (n - d).
-Invariant: after B1, the remaining task is to add floor(lg x); B3-B6 evaluate eq. (96) bit by bit in parallel. Cost: almost competitive with (56) at n = 64 (exercise 107); O(log log n) in general (answer 108), matching Corollary L."""
+summary = """Brodal's multiplication-free broadword computation of floor(lg x) in O(log log n) steps: scale down, replicate into fields, test all candidate bit positions of the answer in parallel, compress the flags."""
 defined_in = ["pf1a:7.1.3"]
 occurs_in = []
+content = [
+  { kind = "contract", text = "Contract (pf1a p.22): with n-bit operations, n = d 2^d, compute lambda x = floor(lg x) for 0 < x < 2^n, using no multiplication and O(log log n) broadword steps (G. Brodal 1997).", at = "pf1a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.22" },
+  { kind = "method", text = "Steps: B1 scale down: lambda = 0; for k = ceil(lg n)-1 down to d, if x >= 2^(2^k) add 2^k to lambda and shift x right by 2^k (now x < 2^(2^d)). B2 replicate x into d fields of 2^d bits (x |= x << 2^(d+k), 0 <= k < ceil(lg d)). B3 y = x & (field-wise complemented masks ~mu_{d,d-1} ... ~mu_{d,0}), so field k holds x & ~mu_{d,k}. B4 compare all fields at once: an h-masked field test in the style of (91), h holding the top bit of each 2^d-bit field, applies Lynch's relation (58) to flag the fields where lambda(x & ~mu_k) = lambda x. B5 compress the d flags into adjacent bits by ceil(lg d) shift-add steps. B6 lambda += t >> (n - d).", at = "pf1a:p20", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.20, p.11" },
+  { kind = "invariant", text = "Invariant: after B1, the remaining task is to add floor(lg x); B3-B6 evaluate eq. (96) bit by bit in parallel. Cost: almost competitive with (56) at n = 64 (exercise 107); O(log log n) in general (answer 108), matching Corollary L.", at = "pf1a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.22, p.10" }
+]
 relations = [
   { rel = "solves", to = "binary-logarithm-function", standing = "observed", evidence = "pf1a p.22 (sources/registry.tsv:fasc1a.ps.gz)" },
   { rel = "implements", to = "magic-masks", standing = "observed", evidence = "pf1a p.22 step B3 (sources/registry.tsv:fasc1a.ps.gz)" },
@@ -18,4 +21,3 @@ facets = [
   { scheme = "msc2020", code = "68Q25", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
 ]
 merged_into = ""
-standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

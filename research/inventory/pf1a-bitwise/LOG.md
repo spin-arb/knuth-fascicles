@@ -125,3 +125,35 @@ checker artifacts, each confirmed by hand on the stated page: the seven answer-r
 algorithms (K, M, Q, S, C, I, N) are untitled, and their step labels "K1. [" etc. are on the
 recorded first pages; equations (4), (76), (156) share their layout line with margin index
 notes; answer 171 is printed without a space after its number on p.99. Net: 482/482.
+
+### Attempt 4 (2026-12-04 ~13:20-13:50Z): align with the integrated schema; Wikidata; MSC extract
+
+While this branch was open, master integrated three sibling concept layers and an optional
+`content` array in the concept schema (inventory/README.md: kind, text, at, standing, evidence
+per statement). The records were restructured to it: each paragraph of a condensation became
+one content statement (`tools/split_content.py`: kind from its lead word, 26 hand overrides;
+`at` = the first page it cites, else the page of the first equation it cites via the
+equation-page index, else the record's first page; evidence lists every page cited), and each
+record got a hand-written one- or two-sentence `summary` (`tools/summaries.py`). Result: 159
+content statements (definition 45, method 43, theorem 17, formula 16, contract 11, example 7,
+proof 7, limitation 4, history 3, cost 3, construction 1, invariant 1, assumption 1). The
+record-level `standing` key used in attempt 3 was dropped to match the schema.
+
+Wikidata: the search API and Special:ItemByTitle still answered 429. A single Wikidata Query
+Service (SPARQL) request asking which items 42 exact English Wikipedia titles are about answered
+200 with 38 bindings (response kept as data/wikidata-enwiki-titles-2026-12-04.json, sha256
+4551219fcd147981e51e72ad48a6c50328d2fffa2447447d5804408915db6161, CC0); Gosper's hack, Beneš
+network, Pentagrid and Branch predication are not article titles. 40 Wikidata and 40 Wikipedia
+facets for 30 concepts (`tools/wikidata_facets.py`); the writer refuses a title absent from the
+pinned response. exactMatch only where the article's subject is the concept itself (Hamming
+weight, Endianness, SWAR, Nim, Mex, Reachability, Lowest common ancestor, Range minimum query,
+NegaFibonacci coding).
+
+MSC extract: inventory/vocabularies/msc2020/codes.tsv listed 17 codes while the records on
+master already used more (sibling layers had not regenerated it). Lease re-acquired (session
+cc3f445970c3) to add codes.tsv and its README to the owned paths; `tools/msc_codes.py`
+regenerated it from all concept records: 74 codes, all present in the pinned MSC_2020.csv.
+
+Re-checks after the restructure: writer checks pass; `accuracy_check.py` seed 20261204, 25/25.
+Totals: 65 records, 159 content statements, 119 relations, 207 facets (MSC2020 93, Wikidata 40,
+Wikipedia 40, ACM CCS 22, OEIS 12), all facets `provisional`.

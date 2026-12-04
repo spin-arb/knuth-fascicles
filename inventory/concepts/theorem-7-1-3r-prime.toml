@@ -2,10 +2,13 @@ id = "theorem-7-1-3r-prime"
 label = "Theorem 7.1.3R′ (ruler function on a basic RAM)"
 aliases = ["Theorem R' (7.1.3)"]
 type = "theorem"
-summary = """Statement (pf1a p.26): let epsilon = 2^(-e). A basic n-bit RAM with memory parameter m <= n^(1 - epsilon) requires at least lg lg n - e steps to evaluate the ruler function rho x, as n -> infinity.
-Proof sketch: with n = 2^(2^(e+f)), an omniscient observer constructs, for a suitable class of inputs that all take the same branches, shift amounts and memory addresses, a broadword chain (exercise 124), whose length is at least f by the earlier methods. The text concedes lg lg n never exceeds 6 in practice."""
+summary = """A basic n-bit RAM with memory n^(1-2^-e) needs at least lg lg n - e steps for the ruler function, as n grows."""
 defined_in = ["pf1a:7.1.3"]
 occurs_in = []
+content = [
+  { kind = "theorem", text = "Statement (pf1a p.26): let epsilon = 2^(-e). A basic n-bit RAM with memory parameter m <= n^(1 - epsilon) requires at least lg lg n - e steps to evaluate the ruler function rho x, as n -> infinity.", at = "pf1a:p26", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.26" },
+  { kind = "proof", text = "Proof sketch: with n = 2^(2^(e+f)), an omniscient observer constructs, for a suitable class of inputs that all take the same branches, shift amounts and memory addresses, a broadword chain (exercise 124), whose length is at least f by the earlier methods. The text concedes lg lg n never exceeds 6 in practice.", at = "pf1a:p26", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.26" }
+]
 relations = [
   { rel = "requires", to = "basic-ram", standing = "observed", evidence = "pf1a p.26 (sources/registry.tsv:fasc1a.ps.gz)" },
   { rel = "generalises", to = "theorem-7-1-3r", standing = "observed", evidence = "pf1a p.26 (from chains to the RAM) (sources/registry.tsv:fasc1a.ps.gz)" },
@@ -15,4 +18,3 @@ facets = [
   { scheme = "msc2020", code = "68Q17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
 ]
 merged_into = ""
-standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

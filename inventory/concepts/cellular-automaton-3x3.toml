@@ -2,16 +2,22 @@ id = "cellular-automaton-3x3"
 label = "3x3 cellular automaton on a bitmap"
 aliases = ["3x3 cellular automaton", "game of Life (as an instance)"]
 type = "mathematical-object"
-summary = """A bitmap evolving by simultaneous local rules: X^(t+1) = f(X^(t)_NW, X^(t)_N, X^(t)_NE, X^(t)_W, X^(t), X^(t)_E, X^(t)_SW, X^(t)_S, X^(t)_SE) for a Boolean function f of nine variables, evaluated bitwise over whole rows (pf1a p.40, eq. (158)). There are 2^512 such automata; Conway's game of Life (Gardner 1970) is one (exercise 167). Useful practical cases: thinning (Guo-Hall) and shrinking (Levialdi).
-Simulation on an M x N torus with few memory references: Algorithm C (answer 168) needs about two reads and two writes per raster word."""
+summary = """A bitmap whose pixels all update by one Boolean function of their 3x3 neighbourhood, evaluated with pixel algebra; Life, thinning and shrinking are instances."""
 defined_in = ["pf1a:7.1.3"]
 occurs_in = []
+content = [
+  { kind = "definition", text = "A bitmap evolving by simultaneous local rules: X^(t+1) = f(X^(t)_NW, X^(t)_N, X^(t)_NE, X^(t)_W, X^(t), X^(t)_E, X^(t)_SW, X^(t)_S, X^(t)_SE) for a Boolean function f of nine variables, evaluated bitwise over whole rows (pf1a p.40, eq. (158)). There are 2^512 such automata; Conway's game of Life (Gardner 1970) is one (exercise 167). Useful practical cases: thinning (Guo-Hall) and shrinking (Levialdi).", at = "pf1a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.40" },
+  { kind = "method", text = "Simulation on an M x N torus with few memory references: Algorithm C (answer 168) needs about two reads and two writes per raster word.", at = "pf1a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.40" }
+]
 relations = [
   { rel = "requires", to = "pixel-algebra", standing = "observed", evidence = "pf1a p.40 (sources/registry.tsv:fasc1a.ps.gz)" }
 ]
 facets = [
   { scheme = "msc2020", code = "68Q80", match = "broadMatch", standing = "provisional", evidence = "code and label 'Cellular automata (computational aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
-  { scheme = "msc2020", code = "37B15", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Dynamical aspects of cellular automata' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+  { scheme = "msc2020", code = "37B15", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Dynamical aspects of cellular automata' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q189156", match = "broadMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Cellular automaton' is about Q189156 ('cellular automaton') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Cellular_automaton", match = "broadMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikidata", code = "Q244615", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Conway's Game of Life' is about Q244615 ('Conway's Game of Life') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Conway's_Game_of_Life", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
 ]
 merged_into = ""
-standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

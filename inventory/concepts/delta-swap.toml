@@ -2,11 +2,14 @@ id = "delta-swap"
 label = "Delta-swap"
 aliases = ["δ-swap", "bit swapping"]
 type = "technique"
-summary = """Swap every pair of bits that are delta places apart and flagged by a mask theta (1 in the lower position of each pair; pairs must not overlap): y = (x ^ (x >> delta)) & theta; x = x ^ y ^ (y << delta) (pf1a p.13, eq. (69)). Invariant: y holds x_{j+delta} ^ x_j at each flagged j, and XORing it into both positions exchanges them. Cost: 2 shifts and 4 Boolean operations, one mask.
-Single swap x_i <-> x_j, delta = i - j: with an extra mask m = ~(2^i | 2^j) it takes 2 shifts and 5 Boolean ops and has circuit depth 4 (eq. (67)); the XOR form with theta = 2^j saves one operation and one constant but has depth 5 (eq. (68)). General lesson stated in the text: replace 'change x to f(x)' by 'change x to x ^ g(x)' when the difference g is easy.
-Example: delta = 39, theta = 2^25 - 1 swaps the leftmost and rightmost 25 bits of a 64-bit word, leaving the middle 14 bits (p.13)."""
+summary = """Exchanging every masked pair of bits a fixed distance delta apart with two shifts and four Boolean operations, by XORing in the pairwise differences."""
 defined_in = ["pf1a:7.1.3"]
 occurs_in = []
+content = [
+  { kind = "definition", text = "Swap every pair of bits that are delta places apart and flagged by a mask theta (1 in the lower position of each pair; pairs must not overlap): y = (x ^ (x >> delta)) & theta; x = x ^ y ^ (y << delta) (pf1a p.13, eq. (69)). Invariant: y holds x_{j+delta} ^ x_j at each flagged j, and XORing it into both positions exchanges them. Cost: 2 shifts and 4 Boolean operations, one mask.", at = "pf1a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.13" },
+  { kind = "method", text = "Single swap x_i <-> x_j, delta = i - j: with an extra mask m = ~(2^i | 2^j) it takes 2 shifts and 5 Boolean ops and has circuit depth 4 (eq. (67)); the XOR form with theta = 2^j saves one operation and one constant but has depth 5 (eq. (68)). General lesson stated in the text: replace 'change x to f(x)' by 'change x to x ^ g(x)' when the difference g is easy.", at = "pf1a:p12", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.12, p.13" },
+  { kind = "example", text = "Example: delta = 39, theta = 2^25 - 1 swaps the leftmost and rightmost 25 bits of a 64-bit word, leaving the middle 14 bits (p.13).", at = "pf1a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.13" }
+]
 relations = [
   { rel = "requires", to = "bitwise-boolean-operations", standing = "observed", evidence = "pf1a p.13 eq. (69) (sources/registry.tsv:fasc1a.ps.gz)" }
 ]
@@ -15,4 +18,3 @@ facets = [
   { scheme = "msc2020", code = "68W01", match = "broadMatch", standing = "provisional", evidence = "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
 ]
 merged_into = ""
-standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

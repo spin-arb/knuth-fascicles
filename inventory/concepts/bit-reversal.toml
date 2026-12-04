@@ -2,12 +2,15 @@ id = "bit-reversal"
 label = "Bit reversal x^R"
 aliases = ["x^R", "bit reverse", "mirror image of a word"]
 type = "technique"
-summary = """x^R is the left-right mirror image of a fixed-width word (pf1a p.12). Divide and conquer, since (xy)^R = y^R x^R: swap adjacent bits, then 2-bit 'nyps', nybbles, bytes, ... halves; each stage is (x >> 2^k) & mu_k together with (x & mu_k) << 2^k, then OR; six stages for 64 bits (eq. (64)-(65); Strachey 1961 foresaw it, Baumgart 1973 ternary variant (exercise 49), mature form Warren 2002).
-Fewer operations with delta-swaps: one 1-swap, then delta-swaps at distances 4, 8, 20 with special masks, then a 34/30 rotation (eq. (70)), saving two of the bitwise operations of (65).
-MMIX: two MOR instructions with the constant #0102040810204080 reverse the bytes, then the bits within bytes (eq. (66)). With multiplication: Schroeppel's HAKMEM 167 computes g-bit reversal for n = g^2 with two multiplications (eq. (104)).
-Lower bounds: at least floor((1/3) lg g) nonshift steps in an n-bit broadword chain (Theorem P), similarly on a basic RAM (Theorem P'). Hence Omega(log n) for general bit permutation."""
+summary = """Reversing the bits of a word by divide-and-conquer swaps with magic masks, by fewer delta-swaps, by two MMIX MOR instructions or by Schroeppel's multiplications; needs Omega(log n) broadword steps."""
 defined_in = ["pf1a:7.1.3"]
 occurs_in = []
+content = [
+  { kind = "definition", text = "x^R is the left-right mirror image of a fixed-width word (pf1a p.12). Divide and conquer, since (xy)^R = y^R x^R: swap adjacent bits, then 2-bit 'nyps', nybbles, bytes, ... halves; each stage is (x >> 2^k) & mu_k together with (x & mu_k) << 2^k, then OR; six stages for 64 bits (eq. (64)-(65); Strachey 1961 foresaw it, Baumgart 1973 ternary variant (exercise 49), mature form Warren 2002).", at = "pf1a:p12", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.12" },
+  { kind = "method", text = "Fewer operations with delta-swaps: one 1-swap, then delta-swaps at distances 4, 8, 20 with special masks, then a 34/30 rotation (eq. (70)), saving two of the bitwise operations of (65).", at = "pf1a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.13, p.12" },
+  { kind = "method", text = "MMIX: two MOR instructions with the constant #0102040810204080 reverse the bytes, then the bits within bytes (eq. (66)). With multiplication: Schroeppel's HAKMEM 167 computes g-bit reversal for n = g^2 with two multiplications (eq. (104)).", at = "pf1a:p12", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.12, p.26" },
+  { kind = "theorem", text = "Lower bounds: at least floor((1/3) lg g) nonshift steps in an n-bit broadword chain (Theorem P), similarly on a basic RAM (Theorem P'). Hence Omega(log n) for general bit permutation.", at = "pf1a:p12", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.12" }
+]
 relations = [
   { rel = "requires", to = "magic-masks", standing = "observed", evidence = "pf1a p.12 eq. (65) (sources/registry.tsv:fasc1a.ps.gz)" },
   { rel = "implements", to = "delta-swap", standing = "observed", evidence = "pf1a p.13 eq. (70) (sources/registry.tsv:fasc1a.ps.gz)" },
@@ -15,7 +18,8 @@ relations = [
 ]
 facets = [
   { scheme = "oeis", code = "A030101", match = "relatedMatch", standing = "provisional", evidence = "OEIS A030101 name read 2026-12-04: 'a(n) is the number produced when n is converted to binary digits, the binary digits are reversed and then converted back into a decimal number.'; match strength is a judgement" },
-  { scheme = "msc2020", code = "68W01", match = "broadMatch", standing = "provisional", evidence = "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+  { scheme = "msc2020", code = "68W01", match = "broadMatch", standing = "provisional", evidence = "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q4918660", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Bit-reversal permutation' is about Q4918660 ('bit-reversal permutation') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Bit-reversal_permutation", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
 ]
 merged_into = ""
-standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

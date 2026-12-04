@@ -47,7 +47,7 @@ AND, OR and XOR of integers defined position by position: z = x & y iff z_k = x_
 Algebra (p.3, eqs. (4)-(14)): every identity of Boolean values from Section 7.1.1 holds bit by bit: commutative, associative, & and | distribute over each other and & over ^, absorption, (x & y) ^ (x | y) = x ^ y, identities with 0 and with -1 = (...111)_2 (which replaces the 1 of 7.1.1), complement ~x with x & ~x = 0, x | ~x = -1, De Morgan.
 Containment (eq. (15)): x is contained in y iff x & y = x iff x | y = y iff x & ~y = 0 (subset order on bit sets).
 Bridges to arithmetic (eqs. (16)-(18)): -x = ~x + 1; -x = ~(x - 1); ~(x - y) = ~x + y, so subtraction reduces to complement and addition. Shifts (eqs. (19)-(21)): x << k = floor(2^k x), x >> k = floor(2^-k x) for any integer k, and a negative shift reverses direction; shifts distribute over &, |, ^.
-Operative use: any identity provable per bit transfers to whole words, so an n-bit register performs n Boolean evaluations per instruction.""",
+Every relation among Boolean values transfers to whole words because it holds in every bit position (p.3), so one instruction performs a Boolean operation on all bit positions at once.""",
   [R("requires", "two-adic-integers", "p.2 (operators defined on 2-adic numbers)")],
   [M("06E30", "relatedMatch"), M("68W01", "broadMatch"),
    A("10010147.10010148.10010149.10010160", "relatedMatch")],

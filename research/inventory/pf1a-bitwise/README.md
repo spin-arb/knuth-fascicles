@@ -8,7 +8,8 @@ zeroth printing (revision 6), 22 December 2008 (`sources/registry.tsv:fasc1a.ps.
 |---|---|
 | `inventory/units/pf1a/7.1.3.toml` | pp.1-51 main text, 22 run-in subsections; Algorithms B, R, V, T in the text and K, M, Q, S, C, I, N in answers; Program R; Lemmas A, B, Theorems R, P, R′, P′, Corollaries I, W, L, M; Figs. 11-19; Tables 1-2; equations (1)-(183); cross-references |
 | `inventory/units/pf1a/7.1.3.exercises.tsv` | all 217 exercises: page, rating, recommended mark (73), answer page (61 and 129 have none printed), research-level flags, Knuth's open-question markers |
-| `inventory/concepts/` (65 files) | operative concept records: each states the definition, contract or theorem, mechanism, invariant, cost and assumptions as the draft gives them, with page and equation locators, typed evidenced relations and provisional MSC2020 / ACM CCS 2012 / OEIS facets |
+| `inventory/concepts/` (65 files) | operative concept records: a short summary, then 159 located `content` statements in all (definitions, contracts, methods, formulas, theorems, proofs, costs, examples, limitations) with page and equation locators, 119 typed evidenced relations and 207 provisional facets (MSC2020 93, Wikidata 40, Wikipedia 40, ACM CCS 2012 22, OEIS 12) checked against pinned authority data |
+| `inventory/vocabularies/msc2020/codes.tsv` | regenerated from every concept record: 74 codes (was 17) |
 
 Concept families: 2-adic bitwise algebra (bitwise operations, 2-adic integers, nim sum,
 packing, endianness); the three word functions rho, lambda, nu and the magic masks; bit
@@ -34,4 +35,5 @@ Rebuild: fetch `fasc1a.ps.gz` into `sources/cache/`, check its digest, gunzip,
 and `stepblocks.py` (exercise/answer regions as LOG.md states), then
 `tools/build_unit.py STRUCT HEADS BLOCKS inventory/units/pf1a < concept-id-list`; fetch the
 MSC2020 CSV, CCS SKOS and OEIS entries named in LOG.md and run
-`tools/write_concepts.py MSC CCS OEIS_DIR .`; `tools/accuracy_check.py` re-reads locators.
+`tools/write_concepts.py MSC CCS OEIS_DIR .` (it reads `concept_data.py`, `summaries.py`,
+`split_content.py`, `wikidata_facets.py` and `data/`) and `tools/msc_codes.py MSC .`; `tools/accuracy_check.py` re-reads locators.

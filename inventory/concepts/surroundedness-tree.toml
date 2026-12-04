@@ -2,17 +2,21 @@ id = "surroundedness-tree"
 label = "Surroundedness tree of a bitmap's components"
 aliases = ["component hierarchy of an image", "connected-component tree"]
 type = "mathematical-object"
-summary = """For a picture with finitely many black pixels (pf1a p.41-43): black pixels form kingwise-connected components and white pixels rookwise-connected components (different adjacencies keep 'inside' and 'outside' meaningful, after Rosenfeld 1970; corner points imagined black). There is one infinite white component, the background. Components form an oriented tree rooted at the background: each component is surrounded by its parent; black components lie at odd levels, white at even; childless components are simply connected. Example: the Cheshire cat's labelled components and tree (eq. (162)).
-Computation: online, one row at a time, merging and launching components as rows are compared (eq. (163)); Algorithm I in answer 179 maintains the tree with double-order traversal and can record area, first pixel, bounding box or centre of gravity on the fly."""
+summary = """The tree of a picture's black (kingwise) and white (rookwise) components, each surrounded by its parent, rooted at the background and computable one row at a time."""
 defined_in = ["pf1a:7.1.3"]
 occurs_in = []
+content = [
+  { kind = "definition", text = "For a picture with finitely many black pixels (pf1a p.41-43): black pixels form kingwise-connected components and white pixels rookwise-connected components (different adjacencies keep 'inside' and 'outside' meaningful, after Rosenfeld 1970; corner points imagined black). There is one infinite white component, the background. Components form an oriented tree rooted at the background: each component is surrounded by its parent; black components lie at odd levels, white at even; childless components are simply connected. Example: the Cheshire cat's labelled components and tree (eq. (162)).", at = "pf1a:p41", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.41-43" },
+  { kind = "method", text = "Computation: online, one row at a time, merging and launching components as rows are compared (eq. (163)); Algorithm I in answer 179 maintains the tree with double-order traversal and can record area, first pixel, bounding box or centre of gravity on the fly.", at = "pf1a:p43", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.43" }
+]
 relations = [
   { rel = "requires", to = "rookwise-connectivity", standing = "observed", evidence = "pf1a p.41 (white components are rookwise connected) (sources/registry.tsv:fasc1a.ps.gz)" }
 ]
 facets = [
   { scheme = "msc2020", code = "68U10", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computing methodologies for image processing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
   { scheme = "msc2020", code = "54H30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Applications of general topology to computer science (e.g., digital topology, image processing)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
-  { scheme = "msc2020", code = "68U03", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of digital topology' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+  { scheme = "msc2020", code = "68U03", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of digital topology' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q3136397", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Connected-component labeling' is about Q3136397 ('connected-component labeling') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Connected-component_labeling", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
 ]
 merged_into = ""
-standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

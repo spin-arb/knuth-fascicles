@@ -22,6 +22,10 @@ import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import concept_data as D  # noqa: E402
+import split_content as SC  # noqa: E402
+from summaries import SUMMARY  # noqa: E402
+from wikidata_facets import WD  # noqa: E402
+WD_FILE = "research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json"
 
 MSC_SHA = "f7c889354c202551fe01f89bad2ae95ccadec4c57ac1f6f9de38bbd658d3c78c"
 CCS_SHA = "49f7911725537408517d00a3a7fef2ab5600777a9e1c1b79d9a0925b868dc045"
@@ -91,6 +95,17 @@ def main():
                 errors.append(f"{c['id']}: CCS {code} not in file")
             if sch == "oeis" and code not in oeis:
                 errors.append(f"{c['id']}: OEIS {code} not fetched")
+    wd = {b["title"]["value"]: (b["item"]["value"].rsplit("/", 1)[1], b["itemLabel"]["value"])
+          for b in json.load(open(os.path.join(root, WD_FILE)))["results"]["bindings"]}
+    for cid, lst in WD.items():
+        if cid not in ids:
+            errors.append(f"wikidata facet for unknown concept {cid}")
+        for title, match in lst:
+            if title not in wd:
+                errors.append(f"{cid}: title {title} not in the pinned SPARQL response")
+    for c in D.CONCEPTS:
+        if c["id"] not in SUMMARY:
+            errors.append(f"{c['id']}: no short summary")
     if errors:
         print("\n".join(errors))
         sys.exit(1)
@@ -108,13 +123,21 @@ def main():
             else:
                 ev = f"OEIS {code} name read 2026-12-04: '{oeis[code]}'; match strength is a judgement"
             fac.append(f'  {{ scheme = "{sch}", code = "{code}", match = "{match}", standing = "provisional", evidence = {q(ev)} }}')
+        for title, match in WD.get(c["id"], []):
+            qid, label = wd[title]
+            ev = f"Wikidata Query Service 2026-12-04: the English Wikipedia article '{title}' is about {qid} ('{label}') ({WD_FILE}); match strength is a judgement"
+            fac.append(f'  {{ scheme = "wikidata", code = "{qid}", match = "{match}", standing = "provisional", evidence = {q(ev)} }}')
+            ev = f"article title confirmed to exist by the same query ({WD_FILE}); match strength is a judgement"
+            fac.append(f'  {{ scheme = "wikipedia", code = {q("en:" + title.replace(" ", "_"))}, match = "{match}", standing = "provisional", evidence = {q(ev)} }}')
+        _, content = SC.split(c, D.SRC)
+        cont = [f'  {{ kind = "{x["kind"]}", text = {q(x["text"])}, at = "{x["at"]}", standing = "{x["standing"]}", evidence = {q(x["evidence"])} }}' for x in content]
         out = (f'id = "{c["id"]}"\nlabel = {q(c["label"])}\naliases = [{", ".join(q(a) for a in c["aliases"])}]\n'
-               f'type = "{c["type"]}"\nsummary = """{c["summary"].replace(chr(92), chr(92)*2)}"""\n'
+               f'type = "{c["type"]}"\nsummary = """{SUMMARY[c["id"]]}"""\n'
                f'defined_in = [{", ".join(q(d) for d in c["defined_in"])}]\noccurs_in = [{", ".join(q(d) for d in c["occurs_in"])}]\n'
-               f'relations = [\n{(","+chr(10)).join(rels)}\n]\nfacets = [\n{(","+chr(10)).join(fac)}\n]\nmerged_into = ""\n'
-               f'standing = "observed"  # located and condensed from {D.SRC}; see research/inventory/pf1a-bitwise/LOG.md\n')
+               f'content = [\n{(","+chr(10)).join(cont)}\n]\n'
+               f'relations = [\n{(","+chr(10)).join(rels)}\n]\nfacets = [\n{(","+chr(10)).join(fac)}\n]\nmerged_into = ""\n')
         data = tomllib.loads(out)
-        assert data["id"] == c["id"] and data["summary"] == c["summary"] and len(data["relations"]) == len(rels)
+        assert data["id"] == c["id"] and data["summary"] == SUMMARY[c["id"]] and len(data["relations"]) == len(rels) and [x["text"] for x in data["content"]] == [x["text"] for x in content]
         with open(os.path.join(root, "inventory/concepts", c["id"] + ".toml"), "w", encoding="utf-8") as f:
             f.write(out)
     print(f"wrote {len(D.CONCEPTS)} concept records")

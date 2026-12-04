@@ -2,11 +2,14 @@ id = "ruler-function"
 label = "Ruler function rho x"
 aliases = ["rho", "trailing zero count", "2-adic valuation", "binary valuation", "ctz"]
 type = "mathematical-object"
-summary = """rho x = number of trailing zeros = largest k with 2^k dividing x (x != 0); rho 0 = infinity (pf1a p.8). Recurrence rho(2x+1) = 0, rho(2x) = rho(x) + 1 (eq. (44)); rho(x - y) = rho(x ^ y) (eq. (45)); with sideways addition rho x = 1 + nu(x-1) - nu x, hence sum_{1<=k<=n} rho k = n - nu n (p.11, eq. (61)). Dual of lambda (leftmost 1). For a bit set X, rho gives min X.
-Computation (p.9-10): (a) MMIX two instructions SUBU t,x,1; SADD rho,t,x (Dallos; popcount of ~x & (x-1)) (eq. (46)); (b) with y = x & -x, binary search with magic masks: rho x = [y & mu0 = 0] + 2[y & mu1 = 0] + 4[y & mu2 = 0] + ... (eq. (49)), 2^d-bit version in d conditional sets, MMIX (50) or a short table finish (51); (c) de Bruijn multiplication: decode[((a*y) mod 2^64) >> 58] with a 64-bit de Bruijn-cycle constant a (e.g. Martin's #03f79d71b4ca8b09) and a 64-byte decode table (eqs. (52)-(53); Lauter 1997, Leiserson-Prokop-Randall, Seal 1994). Anomaly at x = 0 needs correction (exercise 30). Also via Lynch's lambda test and broadword methods.
-Lower bounds: more than lg d nonshift steps in an n-bit broadword chain when n = d 2^d (Theorem R); at least lg lg n - e steps on a basic RAM with memory n^(1-2^-e) (Theorem R')."""
+summary = """rho x, the number of trailing zeros of x (largest k with 2^k dividing x), with its recurrences, its link to sideways addition and three computation methods; needs Omega(log log n) broadword steps."""
 defined_in = ["pf1a:7.1.3"]
 occurs_in = []
+content = [
+  { kind = "definition", text = "rho x = number of trailing zeros = largest k with 2^k dividing x (x != 0); rho 0 = infinity (pf1a p.8). Recurrence rho(2x+1) = 0, rho(2x) = rho(x) + 1 (eq. (44)); rho(x - y) = rho(x ^ y) (eq. (45)); with sideways addition rho x = 1 + nu(x-1) - nu x, hence sum_{1<=k<=n} rho k = n - nu n (p.11, eq. (61)). Dual of lambda (leftmost 1). For a bit set X, rho gives min X.", at = "pf1a:p8", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.8, p.11" },
+  { kind = "method", text = "Computation (p.9-10): (a) MMIX two instructions SUBU t,x,1; SADD rho,t,x (Dallos; popcount of ~x & (x-1)) (eq. (46)); (b) with y = x & -x, binary search with magic masks: rho x = [y & mu0 = 0] + 2[y & mu1 = 0] + 4[y & mu2 = 0] + ... (eq. (49)), 2^d-bit version in d conditional sets, MMIX (50) or a short table finish (51); (c) de Bruijn multiplication: decode[((a*y) mod 2^64) >> 58] with a 64-bit de Bruijn-cycle constant a (e.g. Martin's #03f79d71b4ca8b09) and a 64-byte decode table (eqs. (52)-(53); Lauter 1997, Leiserson-Prokop-Randall, Seal 1994). Anomaly at x = 0 needs correction (exercise 30). Also via Lynch's lambda test and broadword methods.", at = "pf1a:p9", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.9-10" },
+  { kind = "theorem", text = "Lower bounds: more than lg d nonshift steps in an n-bit broadword chain when n = d 2^d (Theorem R); at least lg lg n - e steps on a basic RAM with memory n^(1-2^-e) (Theorem R').", at = "pf1a:p8", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.8" }
+]
 relations = [
   { rel = "requires", to = "magic-masks", standing = "observed", evidence = "pf1a p.9 eq. (49) (sources/registry.tsv:fasc1a.ps.gz)" },
   { rel = "requires", to = "de-bruijn-cycle", standing = "observed", evidence = "pf1a p.10 eq. (52) (exercise 2.3.4.2-23) (sources/registry.tsv:fasc1a.ps.gz)" },
@@ -15,7 +18,8 @@ relations = [
 facets = [
   { scheme = "oeis", code = "A007814", match = "exactMatch", standing = "provisional", evidence = "OEIS A007814 name read 2026-12-04: 'Exponent of highest power of 2 dividing n, a.k.a. the binary carry sequence, the ruler sequence, or the 2-adic valuation of n.'; match strength is a judgement" },
   { scheme = "oeis", code = "A001511", match = "closeMatch", standing = "provisional", evidence = "OEIS A001511 name read 2026-12-04: 'The ruler function: exponent of the highest power of 2 dividing 2n. Equivalently, the 2-adic valuation of 2n.'; match strength is a judgement" },
-  { scheme = "msc2020", code = "11A63", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Radix representation; digital problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+  { scheme = "msc2020", code = "11A63", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Radix representation; digital problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q5449888", match = "broadMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Find first set' is about Q5449888 ('find first set and related operations') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Find_first_set", match = "broadMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
 ]
 merged_into = ""
-standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

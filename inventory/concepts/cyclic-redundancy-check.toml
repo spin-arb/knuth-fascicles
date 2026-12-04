@@ -2,17 +2,21 @@ id = "cyclic-redundancy-check"
 label = "Cyclic redundancy check (CRC-16) by MXOR"
 aliases = ["CRC", "cyclic redundancy check"]
 type = "algorithm"
-summary = """Problem (pf1a p.51): append a 16-bit check to n bytes alpha_{n-1}..alpha_0 so that common transmission errors are detected (Peterson and Brown 1961). Read each byte as a polynomial alpha(x) = a7 x^7 + ... + a0 over GF(2) (eq. (179)) and take beta = (alpha_{n-1}(x) x^(8(n-1)) + ... + alpha_0(x)) x^16 mod p(x) with p(x) = x^16 + x^15 + x^2 + 1, as in MP3 (eq. (180)).
-Bytewise method (Perez 1983; cf. Algorithm 4.6.1D): beta_m = ((beta_{m+1} << 8) & #ff00) ^ crc_table[(beta_{m+1} >> 8) ^ alpha_m] with a 256-entry table of alpha(x) x^16 mod p(x) (eq. (181)).
-Eight bytes at a time: find 8x8 GF(2) matrices A and B with alpha(x) x^64 = (alpha A)(x) + (alpha B)(x) x^-8 (mod p(x) and 2) (eq. (182)), pad to a multiple of 8 bytes, and iterate: u = t A, v = t B (two MXORs), then form the new t by XOR-combining the next octabyte with u, a byte-shifted v and the carried byte c, and keep c = v & #ff (eq. (183)); the CRC is (t x^16 + c x^8) mod p(x). Running time (mu + 10) n/8 + O(1) (exercise 213)."""
+summary = """The 16-bit CRC remainder modulo x^16 + x^15 + x^2 + 1 over GF(2), computed a byte at a time with a table or eight bytes at a time with two MXOR matrix products."""
 defined_in = ["pf1a:7.1.3"]
 occurs_in = []
+content = [
+  { kind = "contract", text = "Problem (pf1a p.51): append a 16-bit check to n bytes alpha_{n-1}..alpha_0 so that common transmission errors are detected (Peterson and Brown 1961). Read each byte as a polynomial alpha(x) = a7 x^7 + ... + a0 over GF(2) (eq. (179)) and take beta = (alpha_{n-1}(x) x^(8(n-1)) + ... + alpha_0(x)) x^16 mod p(x) with p(x) = x^16 + x^15 + x^2 + 1, as in MP3 (eq. (180)).", at = "pf1a:p51", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.51" },
+  { kind = "method", text = "Bytewise method (Perez 1983; cf. Algorithm 4.6.1D): beta_m = ((beta_{m+1} << 8) & #ff00) ^ crc_table[(beta_{m+1} >> 8) ^ alpha_m] with a 256-entry table of alpha(x) x^16 mod p(x) (eq. (181)).", at = "pf1a:p51", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.51" },
+  { kind = "method", text = "Eight bytes at a time: find 8x8 GF(2) matrices A and B with alpha(x) x^64 = (alpha A)(x) + (alpha B)(x) x^-8 (mod p(x) and 2) (eq. (182)), pad to a multiple of 8 bytes, and iterate: u = t A, v = t B (two MXORs), then form the new t by XOR-combining the next octabyte with u, a byte-shifted v and the carried byte c, and keep c = v & #ff (eq. (183)); the CRC is (t x^16 + c x^8) mod p(x). Running time (mu + 10) n/8 + O(1) (exercise 213).", at = "pf1a:p2", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.2, p.51" }
+]
 relations = [
   { rel = "implements", to = "mor-mxor-instructions", standing = "observed", evidence = "pf1a p.51 eq. (183) (sources/registry.tsv:fasc1a.ps.gz)" }
 ]
 facets = [
   { scheme = "msc2020", code = "94B15", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Cyclic codes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
-  { scheme = "acm-ccs-2012", code = "10003033.10003083.10003095.10010752", match = "relatedMatch", standing = "provisional", evidence = "concept 'Networks → Network properties → Network reliability → Error detection and error correction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+  { scheme = "acm-ccs-2012", code = "10003033.10003083.10003095.10010752", match = "relatedMatch", standing = "provisional", evidence = "concept 'Networks → Network properties → Network reliability → Error detection and error correction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q245471", match = "broadMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Cyclic redundancy check' is about Q245471 ('cyclic redundancy check') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Cyclic_redundancy_check", match = "broadMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
 ]
 merged_into = ""
-standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

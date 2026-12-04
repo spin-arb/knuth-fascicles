@@ -2,10 +2,13 @@ id = "theorem-7-1-3p"
 label = "Theorem 7.1.3P (bit reversal needs Omega(log n) steps)"
 aliases = ["Theorem P (7.1.3)"]
 type = "theorem"
-summary = """Statement (pf1a p.25): if 2 <= g <= n, every n-bit broadword chain that computes the g-bit reversal x^R for 0 <= x < 2^g has at least floor((1/3) lg g) steps that are not shifts. Consequently bit permutation in general needs Omega(log n).
-Proof idea (pp.25-26): let h = floor(g^(1/3)) and suppose l < floor(lg(h+1)) nonshifts, so |S_r| <= (h+1)/2. Apply Lemma B with p = q + h: reversal sends window [q, q+h) to a window that is independent of the shifted zeroed windows unless some index coincidence occurs; at most (h+1)h^2/2 < g - h choices of q are bad, so some good q gives |X_pqr| = 2^h > B_r, a contradiction."""
+summary = """Reversing g bits with n-bit broadword chains needs at least floor((1/3) lg g) steps that are not shifts, so bit permutation in general needs Omega(log n)."""
 defined_in = ["pf1a:7.1.3"]
 occurs_in = []
+content = [
+  { kind = "theorem", text = "Statement (pf1a p.25): if 2 <= g <= n, every n-bit broadword chain that computes the g-bit reversal x^R for 0 <= x < 2^g has at least floor((1/3) lg g) steps that are not shifts. Consequently bit permutation in general needs Omega(log n).", at = "pf1a:p25", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.25" },
+  { kind = "proof", text = "Proof idea (pp.25-26): let h = floor(g^(1/3)) and suppose l < floor(lg(h+1)) nonshifts, so |S_r| <= (h+1)/2. Apply Lemma B with p = q + h: reversal sends window [q, q+h) to a window that is independent of the shifted zeroed windows unless some index coincidence occurs; at most (h+1)h^2/2 < g - h choices of q are bad, so some good q gives |X_pqr| = 2^h > B_r, a contradiction.", at = "pf1a:p25", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.25-26" }
+]
 relations = [
   { rel = "requires", to = "lemma-7-1-3b", standing = "observed", evidence = "pf1a p.25 (sources/registry.tsv:fasc1a.ps.gz)" },
   { rel = "analyses", to = "bit-reversal", standing = "observed", evidence = "pf1a p.25 (sources/registry.tsv:fasc1a.ps.gz)" }
@@ -14,4 +17,3 @@ facets = [
   { scheme = "msc2020", code = "68Q17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
 ]
 merged_into = ""
-standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md

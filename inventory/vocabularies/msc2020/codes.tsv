@@ -1,18 +1,75 @@
 code	text	concepts_using
-00A08	Recreational mathematics	knights-tour,skeleton-multiplication-puzzle
-05A15	Exact enumeration problems, generating functions	algorithm-7-2-2-4e,transfer-matrix-method
+00A08	Recreational mathematics	alphametic,knights-tour,langford-pairs,n-queens-problem,skeleton-multiplication-puzzle,word-rectangle
+03B50	Many-valued logic	lukasiewicz-three-valued-logic
+05A05	Permutations, words, matrices	algorithm-7-2-2l,bit-permutation-by-delta-swaps,delta-swap,gospers-hack,langford-pairs,perfect-shuffle,permutation-network,plain-changes,sheep-and-goats-operation,submask-enumeration,universal-cycle-of-permutations
+05A10	Factorials, binomial coefficients, combinatorial functions	combination,combinatorial-number-system,theorem-7-2-1-3l
+05A15	Exact enumeration problems, generating functions	algorithm-7-2-2-4e,multiset-combination,n-queens-problem,theorem-7-2-1-3n,transfer-matrix-method
+05A16	Asymptotic enumeration	theorem-7-2-1-4e
+05A17	Combinatorial aspects of partitions of integers	algorithm-7-2-1-4p,conjugate-partition,ferrers-diagram,integer-partition,multiset-combination,multiset-partition,partition-function,partition-gray-code,partition-into-m-parts,theorem-7-2-1-4c,theorem-7-2-1-4s
+05A18	Partitions of sets	algorithm-7-2-1-5h,multiset-partition,random-set-partition,restricted-growth-string,set-partition,set-partition-gray-code
+05A30	\(q\)-calculus and related topics	theorem-7-2-1-4c
 05B40	Combinatorial aspects of packing and covering	exact-cover-problem
+05B45	Combinatorial aspects of tessellation and tiling problems	pentagrid
+05C05	Trees	binomial-tree,nearest-common-ancestor-problem,sideways-heap
 05C20	Directed graphs (digraphs), tournaments	strong-component,weak-component
+05C25	Graphs and abstract algebra (groups, rings, fields, etc.)	cayley-graph
+05C38	Paths and cycles	reachability-problem
 05C40	Connectivity	algorithm-7-4-1-2t,algorithm-7-4-1-2w,biconnected-component,connected-component,corollary-7-4-1-2s,lemma-7-4-1-2s,lemma-7-4-1-2w,strong-component,theorem-7-4-1-2t,weak-component
-05C45	Eulerian and Hamiltonian graphs	hamiltonian-cycle-problem
+05C45	Eulerian and Hamiltonian graphs	balanced-gray-code,cayley-graph,gray-binary-code,gray-cycle,gray-path,hamiltonian-cycle-problem,monotonic-gray-code,theorem-7-2-1-3p
+05C69	Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)	moody-hollis-maximal-cliques
 05C70	Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)	algorithm-7-5-1h,augmenting-path,bipartite-matching,halls-marriage-theorem,theorem-7-5-1h
-05C85	Graph algorithms (graph-theoretic aspects)	algorithm-7-4-1-2d,algorithm-7-4-1-2q,algorithm-7-4-1-2t,algorithm-7-4-1-2w,algorithm-7-5-1h,corollary-7-5-1k,depth-first-search,graph-search,hamiltonian-cycle-problem,theorem-7-4-1-2d,theorem-7-4-1-2t
+05C85	Graph algorithms (graph-theoretic aspects)	algorithm-7-1-3r,algorithm-7-1-3v,algorithm-7-4-1-2d,algorithm-7-4-1-2q,algorithm-7-4-1-2t,algorithm-7-4-1-2w,algorithm-7-5-1h,corollary-7-5-1k,depth-first-search,graph-search,hamiltonian-cycle-problem,reachability-problem,theorem-7-4-1-2d,theorem-7-4-1-2t
+05D05	Extremal set theory	shadow,theorem-7-2-1-3k,theorem-7-2-1-3m,theorem-7-2-1-3w
 05D15	Transversal (matching) theory	bipartite-matching,halls-marriage-theorem
-11A63	Radix representation; digital problems	perfect-digital-invariant
-52C20	Tilings in \(2\) dimensions (aspects of discrete geometry)	discrete-dissection
-68P05	Data structures	dancing-links,sparse-set,union-find
+06A07	Combinatorics of partially ordered sets	algorithm-7-2-1-2v
+06E30	Boolean functions	bitwise-boolean-operations,corollary-7-1-3w,magic-masks,ternary-to-two-bit-encoding
+11A63	Radix representation; digital problems	binary-logarithm-function,combinatorial-number-system,perfect-digital-invariant,ruler-function
+11A67	Other number representations	negafibonacci-number-system
+11B39	Fibonacci and Lucas numbers and polynomials and generalizations	negafibonacci-number-system
+11B73	Bell and Stirling numbers	bell-number,stirling-subset-number
+11D88	\(p\)-adic and power series fields	two-adic-integers
+11E95	\(p\)-adic theory	two-adic-integers
+11F20	Dedekind eta function, Dedekind sums	theorem-7-2-1-4d
+11P81	Elementary theory of partitions	integer-partition
+11P82	Analytic theory of partitions	partition-function,theorem-7-2-1-4d,theorem-7-2-1-4e
+11P84	Partition identities; identities of Rogers-Ramanujan type	pentagonal-number-theorem
+12E20	Finite fields (field-theoretic aspects)	mor-mxor-instructions,nim-multiplication
+20B35	Subgroups of symmetric groups	sims-table
+37B15	Dynamical aspects of cellular automata	cellular-automaton-3x3
+42C10	Fourier series in special orthogonal functions (Legendre polynomials, Walsh functions, etc.)	walsh-function
+51M10	Hyperbolic and elliptic geometries (general) and generalizations	pentagrid
+52C20	Tilings in \(2\) dimensions (aspects of discrete geometry)	discrete-dissection,pentagrid
+54H30	Applications of general topology to computer science (e.g., digital topology, image processing)	guo-hall-thinning,levialdi-shrinking,surroundedness-tree
+60C05	Combinatorial probability	random-set-partition
+65C05	Monte Carlo methods	algorithm-7-2-2e,backtrack-cost-estimation,theorem-7-2-2e
+65D17	Computer-aided design (modeling of curves and surfaces)	squine
+68M07	Mathematical problems of computer architecture	branchless-computation,endianness,mor-mxor-instructions,permutation-network
+68P05	Data structures	binomial-tree,dancing-links,navigation-pile,packing-and-unpacking,range-minimum-query,reversible-memory-stack,sideways-heap,sparse-set,union-find
+68P10	Searching and sorting	range-minimum-query,zero-byte-test
+68P20	Information storage and retrieval of data	packing-and-unpacking
+68Q06	Networks and circuits as models of computation; circuit complexity	basic-ram,broadword-chain
+68Q17	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	broadword-chain,corollary-7-1-3i,corollary-7-1-3l,corollary-7-1-3m,corollary-7-1-3w,lemma-7-1-3a,lemma-7-1-3b,theorem-7-1-3p,theorem-7-1-3p-prime,theorem-7-1-3r,theorem-7-1-3r-prime
+68Q25	Analysis of algorithms and problem complexity	algorithm-7-1-3b,broadword-computing,fredman-willard-msb
+68Q80	Cellular automata (computational aspects)	cellular-automaton-3x3
+68R05	Combinatorics in computer science	algorithm-7-2-1-1d,algorithm-7-2-1-1f,algorithm-7-2-1-1g,algorithm-7-2-1-1h,algorithm-7-2-1-1k,algorithm-7-2-1-1l,algorithm-7-2-1-1m,algorithm-7-2-1-1r,algorithm-7-2-1-2c,algorithm-7-2-1-2e,algorithm-7-2-1-2g,algorithm-7-2-1-2h,algorithm-7-2-1-2l,algorithm-7-2-1-2p,algorithm-7-2-1-2t,algorithm-7-2-1-2v,algorithm-7-2-1-2x,algorithm-7-2-1-3c,algorithm-7-2-1-3f,algorithm-7-2-1-3l,algorithm-7-2-1-3r,algorithm-7-2-1-3t,algorithm-7-2-1-4h,algorithm-7-2-1-4p,algorithm-7-2-1-5h,algorithm-7-2-1-5m,algorithm-7-2-2b,algorithm-7-2-2c,algorithm-7-2-2l,algorithm-7-2-2w,backtrack-tree,backtracking,chases-sequence,combination,focus-pointers,gray-binary-code,loopless-generation,mixed-radix-gray-code,near-perfect-combination-scheme,revolving-door-gray-code,set-partition-gray-code,word-rectangle
 68R07	Computational aspects of satisfiability	satisfiability-problem
 68R10	Graph theory (including graph drawing) in computer science	algorithm-7-4-1-2t,algorithm-7-5-1h,bipartite-matching,depth-first-search,graph-search
-68T20	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)	backtracking
-68W40	Analysis of algorithms	corollary-7-5-1k,theorem-7-5-1h
+68R15	Combinatorics on words	de-bruijn-cycle,pattern-01r-detection,prime-string,restricted-growth-string
+68T20	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)	algorithm-7-2-2b,backtracking,dynamic-variable-ordering
+68T45	Machine vision and scene understanding	guo-hall-thinning
+68U03	Computational aspects of digital topology	surroundedness-tree
+68U05	Computer graphics; computational geometry (digital and algorithmic aspects)	algorithm-7-1-3t,edge-parity-filling
+68U10	Computing methodologies for image processing	guo-hall-thinning,levialdi-shrinking,pixel-algebra,surroundedness-tree
+68W01	General topics in the theory of algorithms	algorithm-7-1-3b,bit-extraction-by-delta-shifts,bit-mapping-by-cyclic-delta-shifts,bit-reversal,bitwise-boolean-operations,branchless-computation,broadword-computing,delta-swap,fredman-willard-msb,pattern-01r-detection,rightmost-bit-operations,scattered-accumulator,sideways-addition,zero-byte-test
+68W10	Parallel algorithms in computer science	swar
+68W20	Randomized algorithms	algorithm-7-2-2e,backtrack-cost-estimation
+68W40	Analysis of algorithms	backtrack-cost-estimation,corollary-7-5-1k,theorem-7-2-1-4h,theorem-7-2-2e,theorem-7-5-1h
+90C27	Combinatorial optimization	algorithm-7-2-1-3f
+91A46	Combinatorial games	minimal-excludant,nim,nim-multiplication,nim-sum
+94A45	Prefix, length-variable, comma-free codes	algorithm-7-2-2c,commafree-code
+94A55	Shift register sequences and sequences over finite alphabets in information and communication theory	de-bruijn-cycle
 94A60	Cryptography	enigma-machine
+94B15	Cyclic codes	cyclic-redundancy-check
+94B25	Combinatorial codes	near-perfect-combination-scheme,revolving-door-gray-code
+94B50	Synchronization error-correcting codes	commafree-code
+94C11	Switching theory, applications of Boolean algebras to circuits and networks	ternary-to-two-bit-encoding

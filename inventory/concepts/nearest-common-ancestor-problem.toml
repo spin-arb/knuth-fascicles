@@ -2,16 +2,20 @@ id = "nearest-common-ancestor-problem"
 label = "Nearest common ancestor problem"
 aliases = ["lowest common ancestor", "LCA", "NCA"]
 type = "problem"
-summary = """In an oriented forest (acyclic digraph with at most one arc out of each vertex; roots have out-degree 0; m trees and n vertices have n - m arcs), w is the nearest common ancestor of u and v when u ->* z and v ->* z hold iff w ->* z (pf1a p.33, eq. (139)); it exists iff u and v lie in the same tree.
-Known solutions cited: dynamic forests, asymptotically efficient (Harel and Tarjan 1984); fixed forests, simpler, by Schieber and Vishkin (1988) via sideways heaps, realised as Algorithm 7.1.3V with O(n) preprocessing (exercise 149) and constant-time queries. Equivalent in difficulty to range minimum queries (exercises 150-151)."""
+summary = """Given two vertices of an oriented forest, find their deepest common ancestor (or report different trees); equivalent to range minimum queries."""
 defined_in = ["pf1a:7.1.3"]
 occurs_in = []
+content = [
+  { kind = "definition", text = "In an oriented forest (acyclic digraph with at most one arc out of each vertex; roots have out-degree 0; m trees and n vertices have n - m arcs), w is the nearest common ancestor of u and v when u ->* z and v ->* z hold iff w ->* z (pf1a p.33, eq. (139)); it exists iff u and v lie in the same tree.", at = "pf1a:p33", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.33" },
+  { kind = "history", text = "Known solutions cited: dynamic forests, asymptotically efficient (Harel and Tarjan 1984); fixed forests, simpler, by Schieber and Vishkin (1988) via sideways heaps, realised as Algorithm 7.1.3V with O(n) preprocessing (exercise 149) and constant-time queries. Equivalent in difficulty to range minimum queries (exercises 150-151).", at = "pf1a:p33", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.33" }
+]
 relations = [
   { rel = "reduces-to", to = "range-minimum-query", standing = "provisional", evidence = "pf1a exercise 151 p.64 (conversely RMQ solves NCA) (sources/registry.tsv:fasc1a.ps.gz)" }
 ]
 facets = [
   { scheme = "msc2020", code = "05C05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
-  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10003634", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10003634", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q4312352", match = "exactMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Lowest common ancestor' is about Q4312352 ('lowest common ancestor') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Lowest_common_ancestor", match = "exactMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
 ]
 merged_into = ""
-standing = "observed"  # located and condensed from sources/registry.tsv:fasc1a.ps.gz; see research/inventory/pf1a-bitwise/LOG.md
