@@ -1,17 +1,31 @@
 id = "algorithm-7-2-2-1c-dollar"
 label = "Algorithm 7.2.2.1C$ (min-cost covers)"
-aliases = []
+aliases = ["Algorithm C$", "DLX5 (Knuth's CWEB implementation)"]
 type = "algorithm"
-summary = """Named on Knuth's programs page as min-cost covers; his implementation is DLX5. Section and page in Volume 4B unknown from the free sources."""
-defined_in = ["v4b:7.2.2.1"]
+summary = """Algorithm C$: Algorithm C with option costs, finding the K least-cost solutions by keeping a heap of the K best costs as a moving cutoff and never walking list entries too expensive to help."""
+defined_in = ["pf5c:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = []
+content = [
+  { kind = "contract", text = "Input: an XCC problem with a nonnegative integer cost per option, and K. Output: K solutions of least total cost (ties allowed). Described as modifications C1$-C8$ of Algorithm C; the same changes turn X into X$ (p.49).", at = "pf5c:p52", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.52" },
+  { kind = "method", text = "BEST[1..K] holds the K least costs so far, heap-ordered with BEST[floor(j/2)] >= BEST[j] (Eq. 5.2.3), initially infinite; the cutoff T = BEST[1]; a solution of cost c < T is sifted in as in Algorithm 5.2.3H, otherwise rejected.", at = "pf5c:p53", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.53" },
+  { kind = "example", text = "Ten solutions found with costs 3,1,4,1,5,9,2,6,5,3: with K = 3 only those of cost 3,1,4,1,2 are accepted and the successive cutoffs are inf, inf, 4, 3, 3, 3, 2, 2, 2, 2 (p.53).", at = "pf5c:p52", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.52" },
+  { kind = "invariant", text = "Step C1$ stores each option's cost in all its nodes (64 extra bits) and sorts every item list by cost: COST(x) <= COST(DLINK(x)) for non-header nodes.", at = "pf5c:p53", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.53" },
+  { kind = "method", text = "Cover, purify, uncover and unpurify take a threshold theta and stop when COST(q) >= theta; uncover/unpurify then walk downward and unhide goes left to right (valid by exercise 2). At level l with partial cost C_l, C4$ covers i with theta_0 = T - C_l - COST(x_l), kept in TH0[l]; C5$ uses theta = T - C_l - COST(x_l), kept in TH[l], and goes to C7$ if theta <= 0.", at = "pf5c:p53", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.53" },
+  { kind = "method", text = "C3$ jumps to C8$ if some primary item has no affordable option; otherwise it picks the item with fewest not-too-costly options, breaking ties by the most expensive cheapest option (exercise 248). Problem-specific lower bounds cut earlier: with one primary item per option, C_l plus the cheapest option of every active primary item must stay below T; queens bound rows and columns separately; the USA partition uses exercise 249.", at = "pf5c:p54", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.54" },
+  { kind = "formula", text = "Cost preprocessing ('cover charge'): if every option containing primary item p costs at least c, subtracting c from all of them leaves the set of optimal solutions unchanged, since p is covered exactly once (exercise 247).", at = "pf5c:p54", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.54" },
+  { kind = "data", text = "Prime squares (ten distinct 5-digit primes in the rows and columns of a 5 x 5 array, minimum product via costs floor(C ln p)): the K = 10 cheapest in 440 G-mems with preprocessing, 1270 without; the five costliest in 22 G-mems.", at = "pf5c:p50", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.50" },
+  { kind = "data", text = "USA 48 contiguous states into eight connected 6-state parts with fewest cut edges: optimum exterior cost 72, i.e. 36 edges, in 3.2 G-mems (1046 M-mems after removing 4961 useless options); six 8-state parts: cost 54 in under 2 G-mems; equipopulated parts with cost x^2: 3.3 G-mems (pp.51-52).", at = "pf5c:p50", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.50" }
+]
 relations = [
-  { rel = "solves", to = "exact-cover-problem", standing = "observed", evidence = "programs.html entry DLX5 (sources/registry.tsv:programs.html)" },
-  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "programs.html entry DLX5 (sources/registry.tsv:programs.html)" },
-  { rel = "variant-of", to = "algorithm-7-2-2-1c", standing = "observed", evidence = "programs.html entry DLX5 (sources/registry.tsv:programs.html): extension to min-cost covers" }
+  { rel = "solves", to = "min-cost-exact-cover", standing = "observed", evidence = "pf5c:7.2.2.1 pp.49, 52 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-2-1c", standing = "observed", evidence = "pf5c:7.2.2.1 p.52 (sources/registry.tsv:fasc5c.ps.gz); programs.html entry DLX5 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv): extension to min-cost covers" },
+  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "programs.html entry DLX5 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv); pf5c:7.2.2.1 p.53 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "implements", to = "branch-and-bound", standing = "provisional", evidence = "pf5c:7.2.2.1 pp.53-54 (sources/registry.tsv:fasc5c.ps.gz): cutoff T with lower bounds; the name 'branch and bound' is our classification, not Knuth's word here" },
+  { rel = "requires", to = "heap", standing = "observed", evidence = "pf5c:7.2.2.1 p.53 (sources/registry.tsv:fasc5c.ps.gz): BEST table heap-ordered as in Eq. 5.2.3, sifted as in Algorithm 5.2.3H" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "90C27", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "msc2020", code = "90C57", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Polyhedral combinatorics, branch-and-bound, branch-and-cut' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: none
+# targets not (yet) recorded as concepts: branch-and-bound, heap

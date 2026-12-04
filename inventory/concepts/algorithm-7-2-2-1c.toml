@@ -1,17 +1,28 @@
 id = "algorithm-7-2-2-1c"
-label = "Algorithm 7.2.2.1C (color-controlled covers)"
-aliases = []
+label = "Algorithm 7.2.2.1C (exact covering with colors)"
+aliases = ["Algorithm C", "DLX2 (Knuth's CWEB implementation)"]
 type = "algorithm"
-summary = """Named on Knuth's programs page as color-controlled covers; his implementation is DLX2. Section and page in Volume 4B unknown from the free sources."""
-defined_in = ["v4b:7.2.2.1"]
+summary = """Algorithm C: Algorithm X extended to colours, visiting every solution of an XCC problem by 'committing' coloured secondary items (purifying their lists) instead of covering them."""
+defined_in = ["pf5c:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = []
+content = [
+  { kind = "contract", text = "Input: an XCC problem in the Table 2 layout (Table 1 plus a COLOR field: c > 0 for an explicit colour, 0 otherwise; header colours unused, spacer colours nonnegative). Output: every solution, as for Algorithm X.", at = "pf5c:p26", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.26" },
+  { kind = "method", text = "Steps C1-C8 match X1-X8 except that C5 commits each other item of the chosen option and C6 uncommits in reverse. commit(p, j): cover'(j) if COLOR(p) = 0, purify(p) if COLOR(p) > 0. purify(p): for every node q in the list of item TOP(p), set COLOR(q) <- -1 if it has p's colour, else hide'(q). unpurify restores colour c or unhides, walking upward.", at = "pf5c:p26", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.26" },
+  { kind = "method", text = "cover', hide', uncover', unhide' are the operations of Algorithm X except that hide'/unhide' skip nodes with COLOR < 0, so a list already purified is not purged again.", at = "pf5c:p26", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.26" },
+  { kind = "invariant", text = "After committing, every secondary item fixed to colour c by a chosen option has only colour-c options left, marked COLOR = -1 (nodes already known correct, except hidden ones); uncoloured secondary items are covered outright.", at = "pf5c:p25", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.25" },
+  { kind = "theorem", text = "Algorithm C is almost word-for-word identical to Algorithm X, and solves every XCC problem, hence every CSP (p.28).", at = "pf5c:p26", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.26" },
+  { kind = "data", text = "MacMahon's 24 triangles in a hexagon with all-white boundary: all solutions in 5.2 G-mems once hexagon symmetry (fixing the all-white triangle) and colour symmetry (exercise 122) are removed.", at = "pf5c:p27", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.27" },
+  { kind = "history", text = "Knuth extended Algorithm X to Algorithm C in November 2000 while thinking about two-dimensional de Bruijn sequences; CWEB program DLX2 (2016) implements it.", at = "pf5c:p59", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.59; programs.html entry DLX2 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv)" }
+]
 relations = [
-  { rel = "solves", to = "exact-cover-problem", standing = "observed", evidence = "programs.html entry DLX2 (sources/registry.tsv:programs.html)" },
-  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "programs.html entry DLX2 (sources/registry.tsv:programs.html)" },
-  { rel = "variant-of", to = "algorithm-7-2-2-1x", standing = "observed", evidence = "programs.html entry DLX2 (sources/registry.tsv:programs.html): extension to color-controlled covers" }
+  { rel = "solves", to = "xcc-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.26 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-2-1x", standing = "observed", evidence = "pf5c:7.2.2.1 p.26 (sources/registry.tsv:fasc5c.ps.gz): almost word-for-word identical to Algorithm X" },
+  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "pf5c:7.2.2.1 pp.25-26 (sources/registry.tsv:fasc5c.ps.gz); programs.html entry DLX2 (sources/registry.tsv:programs.html)" },
+  { rel = "implements", to = "mrv-heuristic", standing = "observed", evidence = "pf5c:7.2.2.1 p.26 step C3 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "solves", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.24 (sources/registry.tsv:fasc5c.ps.gz): XC is a special case of XCC" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

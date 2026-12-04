@@ -1,0 +1,30 @@
+id = "polycube"
+label = "Polycubes (and the Soma cube)"
+aliases = ["monocube", "dicube", "tricube", "tetracube", "pentacube", "Soma cube", "Soma pieces"]
+type = "mathematical-object"
+summary = """Solids of unit cubes joined face to face; packing them (Soma cube, bricks in boxes) is 3D exact cover with 24 rotations per piece, and the showcase for factoring."""
+defined_in = ["pf5c:7.2.2.1"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "A polycube is a solid formed by one or more 1 x 1 x 1 cubies joined face to face (monocubes, dicubes, tricubes, tetracubes, pentacubes; not 'n-cubes'). From four cubies on a piece can be chiral (different from its mirror image), and placements use only the 24 rotations (exercise 324).", at = "pf5c:p18", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.18" },
+  { kind = "definition", text = "Soma (Piet Hein, 1933): the seven smallest non-cuboid polycubes, the bent tricube and six tetracubes (ell, tee, skew, L-twist, R-twist, claw), which pack a 3 x 3 x 3 cube; the twists are chiral.", at = "pf5c:p18", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.18" },
+  { kind = "construction", text = "Soma as exact cover: 34 items (pieces 1..7 and cubies 000..222) and 688 options (144 for the bent piece).", at = "pf5c:p19", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.19" },
+  { kind = "data", text = "All 11,520 Soma solutions in 407 M-mems; fixing the ell piece's orientation (six placements, 138 options removed) gives the 480 canonical solutions (240 mirror pairs) in 20 M-mems.", at = "pf5c:p19", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.19" },
+  { kind = "data", text = "After factoring (488 options plus 6 corner options): 11,520 solutions in 108 M-mems; with piece 3 fixed and piece 7 kept off k = 2, 455 options give the 240 essentially distinct solutions in 2 M-mems.", at = "pf5c:p22", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.22" },
+  { kind = "history", text = "Martin Gardner's 1958 Scientific American column made Soma popular; Parker Brothers sold over two million sets; Hein's UK patent 420,349 (1934).", at = "pf5c:p19", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.19" }
+]
+relations = [
+  { rel = "exemplifies", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 pp.18-22 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "attributed-to", to = "person:piet-hein", standing = "observed", evidence = "pf5c:7.2.2.1 pp.18-19 (sources/registry.tsv:fasc5c.ps.gz): Soma, 1933; UK patent 420,349 (1934)" }
+]
+facets = [
+  { scheme = "oeis", code = "A000162", match = "relatedMatch", standing = "observed", evidence = "oeis.org entry JSON fetched 2026-12-04: 'Number of 3-dimensional polyominoes (or polycubes) with n cells', data 1, 1, 2, 8, 29, ...; chiral pairs counted separately, consistent with p.18" },
+  { scheme = "msc2020", code = "05B50", match = "broadMatch", standing = "provisional", evidence = "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "msc2020", code = "52C22", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Tilings in n dimensions (aspects of discrete geometry)' verified in the pinned MSC_2020.csv; placement is a classification judgement" },
+  { scheme = "wikidata", code = "Q1317394", match = "exactMatch", standing = "observed", evidence = "Wikidata Q1317394 rev 2563908534 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'polycube', description 'shape made from cubes joined together'" },
+  { scheme = "wikipedia", code = "en:Polycube", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink 'Polycube' of Wikidata Q1317394 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))" },
+  { scheme = "wikidata", code = "Q138865", match = "narrowMatch", standing = "observed", evidence = "Wikidata Q138865 rev 2505894162 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'Soma cube', description 'mechanical puzzle'; the Soma cube is treated within this record" },
+  { scheme = "wikipedia", code = "en:Soma_cube", match = "narrowMatch", standing = "observed", evidence = "enwiki sitelink 'Soma cube' of Wikidata Q138865 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: person:piet-hein

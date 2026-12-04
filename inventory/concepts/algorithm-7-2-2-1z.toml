@@ -1,18 +1,29 @@
 id = "algorithm-7-2-2-1z"
 label = "Algorithm 7.2.2.1Z (dancing with ZDDs)"
-aliases = []
+aliases = ["Algorithm Z", "DLX6 (Knuth's CWEB implementation)"]
 type = "algorithm"
-summary = """Named on Knuth's programs page as dancing with ZDDs; his implementation is DLX6. Section and page in Volume 4B unknown from the free sources."""
-defined_in = ["v4b:7.2.2.1"]
+summary = """Algorithm Z: Algorithm C turned into a ZDD constructor, memoising residual subproblems by signature so that repeated subproblems are solved once; outputs a ZDD of all solutions."""
+defined_in = ["pf5c:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = []
+content = [
+  { kind = "contract", text = "Input: an XCC problem as for Algorithm C. Output: a free ZDD for the family of solutions, as branch instructions I_j = (not o_j ? l_j : h_j) built bottom-up with I_s the root; s = 1 and root 0 if there are no solutions. Exercise 253 makes it count solutions instead or as well.", at = "pf5c:p56", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.56" },
+  { kind = "method", text = "A memo cache of signatures S[t] with subZDD roots Z[t]. Z2 computes the signature of the current residual problem; on a cache hit it reuses Z[t] without searching; otherwise it searches as in C and stores the new root in Z7. Without secondary items the signature is the bit vector of still-active items (exercise 254 handles secondary items). Steps Z5/Z6 use the uncoloured cover/hide/uncover/unhide.", at = "pf5c:p56", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.56" },
+  { kind = "construction", text = "For a signature whose branch item i has successful options o_1..o_k with subZDDs zeta_1..zeta_k, the output is the chain 'o_k ? zeta_k : ... o_2 ? zeta_2 : o_1 ? zeta_1 : bottom': one visible node per successful signature (possibly many parents) and k - 1 invisible single-parent nodes.", at = "pf5c:p58", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.58" },
+  { kind = "cost", text = "Perfect matchings of K_N, branching on the smallest uncovered item: C(N-l, l) signatures at level l, F_{N+1} cache entries in all; the ZDD for even N has sum_l (N-1-2l) C(N-l,l) + 2 nodes, about (N/sqrt5) F_{N+1}; time Theta(N^2 phi^N) versus Theta((N/e)^{N/2}) for Algorithm X. Values checked: 99 nodes for N = 8 (p.58), 10,228 for N = 16 (research/inventory/concepts-dancing-links/check_formulas.py).", at = "pf5c:p57", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.57" },
+  { kind = "data", text = "K16 (2,027,025 matchings): Algorithm X about 360 M-mems and 6 KB; Algorithm Z about 2 M-mems, 2.5 MB, 10,228-node ZDD. K32 (191,898,783,962,510,625 matchings): X about 34 thousand peta-mems and 25 KB; Z about 16 G-mems, 85 MB, 48-meganode ZDD.", at = "pf5c:p57", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.57" },
+  { kind = "limitation", text = "Little gain without repeated subproblems: Langford n = 14 (no solutions) 15 -> 11 G-mems; n = 16 counted in 450 versus 1153 G-mems but with 20 GB and a 500-million-node ZDD; not the method of choice for n queens or word packing (exercise 263). The output ZDD can far exceed the cache (p.57).", at = "pf5c:p58", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.58" },
+  { kind = "history", text = "Dancing with ZDDs was introduced by M. Nishino, N. Yasuda, S. Minato and M. Nagata (AAAI 31, 2017, 868-874) for the all-primary case; CWEB program DLX6 (2019) implements Algorithm 7.2.2.1Z.", at = "pf5c:p59", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.59; programs.html entry DLX6 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv)" }
+]
 relations = [
-  { rel = "solves", to = "exact-cover-problem", standing = "observed", evidence = "programs.html entry DLX6 (sources/registry.tsv:programs.html)" },
-  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "programs.html entry DLX6 (sources/registry.tsv:programs.html)" },
-  { rel = "variant-of", to = "algorithm-7-2-2-1x", standing = "provisional", evidence = "programs.html entry DLX6 (sources/registry.tsv:programs.html): 'dancing with ZDDs'" },
-  { rel = "implements", to = "zero-suppressed-decision-diagram", standing = "observed", evidence = "programs.html entry DLX6 (sources/registry.tsv:programs.html)" }
+  { rel = "solves", to = "xcc-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.56 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-2-1c", standing = "observed", evidence = "pf5c:7.2.2.1 p.56 (sources/registry.tsv:fasc5c.ps.gz): every step slightly different from the corresponding step of C; only Z2 substantially" },
+  { rel = "implements", to = "zero-suppressed-decision-diagram", standing = "observed", evidence = "pf5c:7.2.2.1 pp.55-56 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "pf5c:7.2.2.1 p.56 (sources/registry.tsv:fasc5c.ps.gz); programs.html entry DLX6 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv)" },
+  { rel = "attributed-to", to = "person:m-nishino", standing = "observed", evidence = "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): M. Nishino, N. Yasuda, S. Minato, M. Nagata, AAAI 31 (2017), 868-874" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Data structures' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: none
+# targets not (yet) recorded as concepts: person:m-nishino

@@ -1,0 +1,25 @@
+id = "option-preprocessing"
+label = "Preprocessing exact cover options (blocking and forcing)"
+aliases = ["kernelization (of exact cover problems)", "blocking", "forcing", "preprocessing the options"]
+type = "technique"
+summary = """Reduce an exact cover problem before searching, by deleting options that block a primary item and items forced by a primary item (Knuth's instance of kernelization), keeping the solution count."""
+defined_in = ["pf5c:7.2.2.1"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Preprocessing transforms a combinatorial problem into an equivalent, hopefully simpler one (often called kernelization); here it keeps the number of solutions and lets solutions be converted back.", at = "pf5c:p44", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.44" },
+  { kind = "method", text = "Blocking: delete an option if choosing it would leave some primary item with no options. Forcing: delete item i if some primary item has an uncoloured i in every one of its options.", at = "pf5c:p45", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.45" },
+  { kind = "limitation", text = "Polynomial-time and incomplete: misses area/parity arguments (a pentomino placement isolating 27 cells) and the Soma factoring; a perfect preprocessor would recognise problems with at most one solution, so one must stop somewhere.", at = "pf5c:p45", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.45" },
+  { kind = "limitation", text = "A mixed bag: large wins on diagonally symmetric sudoku (7.5x) and prime squares, little or nothing on Langford pairs, queens or MacMahon triangles; it can be time-boxed, and could be applied to subproblems during search.", at = "pf5c:p47", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.47" },
+  { kind = "example", text = "Problem-specific removal of useless options: 4961 of 11505 connected 6-state sets cannot occur in any partition of the USA graph (e.g. one cutting the map into 11 and 31 states), detected by exercise 242.", at = "pf5c:p51", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.51" }
+]
+relations = [
+  { rel = "applied-to", to = "xcc-problem", standing = "observed", evidence = "pf5c:7.2.2.1 pp.44-47 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "applied-to", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 pp.44-47 (sources/registry.tsv:fasc5c.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q27", match = "broadMatch", standing = "provisional", evidence = "code and label 'Parameterized complexity, tractability and kernelization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "wikidata", code = "Q1759539", match = "broadMatch", standing = "observed", evidence = "Wikidata Q1759539 rev 2573981617 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)): label 'kernelization', description 'technique for designing efficient algorithms that achieve their efficiency by a preprocessing stage...'; Knuth names the paradigm kernelization (p.44)" },
+  { scheme = "wikipedia", code = "en:Kernelization", match = "broadMatch", standing = "observed", evidence = "enwiki sitelink 'Kernelization' of Wikidata Q1759539 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

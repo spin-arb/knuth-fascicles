@@ -1,0 +1,398 @@
+{
+  "head" : {
+    "vars" : [ "item", "itemLabel", "desc", "rev", "mod", "enwiki", "msc", "oeis", "ccs" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q44914"
+      },
+      "enwiki" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sudoku"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "logic-based number-placement puzzle"
+      },
+      "rev" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2558013907"
+      },
+      "mod" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-10-17T15:13:01Z"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sudoku"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q138865"
+      },
+      "enwiki" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Soma cube"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mechanical puzzle"
+      },
+      "rev" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2505894162"
+      },
+      "mod" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-06-14T13:03:03Z"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Soma cube"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1144819"
+      },
+      "enwiki" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Polyomino"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "polyform whose cells are squares"
+      },
+      "rev" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2535912279"
+      },
+      "mod" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-08-24T19:17:10Z"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "polyomino"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1317394"
+      },
+      "enwiki" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Polycube"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "shape made from cubes joined together"
+      },
+      "rev" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2563908534"
+      },
+      "mod" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-02T14:53:06Z"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "polycube"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1759539"
+      },
+      "enwiki" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kernelization"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "technique for designing efficient algorithms that achieve their efficiency by a preprocessing stage in which inputs to the algorithm are replaced by a smaller input, called a \"kernel\""
+      },
+      "rev" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2573981617"
+      },
+      "mod" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-23T09:14:02Z"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "kernelization"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2393251"
+      },
+      "enwiki" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dancing links"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "a technique for reverting a deleted node from a circular doubly linked list"
+      },
+      "rev" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2572548392"
+      },
+      "mod" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-20T10:03:55Z"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dancing Links"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3503249"
+      },
+      "enwiki" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Langford pairing"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sequence of integers"
+      },
+      "rev" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2336042988"
+      },
+      "mod" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-04-08T22:08:54Z"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Langford pairing"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6424025"
+      },
+      "enwiki" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Knuth's Algorithm X"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Algorithm for exact cover problem"
+      },
+      "rev" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2570665542"
+      },
+      "mod" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-17T02:20:18Z"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Knuth's Algorithm X"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17018254"
+      },
+      "enwiki" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gompertz constant"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "special constant related to the exponential integral"
+      },
+      "rev" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2422410978"
+      },
+      "mod" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-10-27T06:47:37Z"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gompertz constant"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q247406"
+      },
+      "enwiki" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pentomino"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "a polygon in the plane made of 5 equal-sized squares connected edge-to-edge"
+      },
+      "rev" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2555638403"
+      },
+      "mod" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-10-10T16:53:57Z"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pentomino"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q362451"
+      },
+      "enwiki" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "DLX"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "RISC processor architecture designed by John L. Hennessy and David A. Patterson"
+      },
+      "rev" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2361921698"
+      },
+      "mod" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-06-16T10:26:09Z"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "DLX"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q388260"
+      },
+      "enwiki" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Exact cover"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "disjoint family of sets, drawn from a larger collection, with the same union as the whole collection"
+      },
+      "rev" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1941414171"
+      },
+      "mod" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-07-27T14:20:32Z"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "exact cover"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q623317"
+      },
+      "enwiki" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Eight queens puzzle"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mathematical chess problem of placing eight chess queens on an 8×8 chessboard so that no two queens threaten each other"
+      },
+      "rev" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2559598561"
+      },
+      "mod" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-10-21T22:41:30Z"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Eight queens puzzle"
+      }
+    } ]
+  }
+}

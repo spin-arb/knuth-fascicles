@@ -1,0 +1,24 @@
+id = "min-cost-exact-cover"
+label = "Minimum-cost exact cover (and min-cost XCC)"
+aliases = ["min-cost exact cover", "weighted exact cover", "set partitioning problem (operations research)"]
+type = "problem"
+summary = """Exact cover (or XCC) with a nonnegative cost per option, asking for the minimum-cost solution or the K cheapest; objectives such as products, cut sizes and balance are encoded as additive option costs."""
+defined_in = ["pf5c:7.2.2.1"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Every option has a nonnegative cost; seek solutions of minimum total cost, or the K least-cost solutions, ideally without examining most expensive ones (integer costs for Algorithms X$ and C$).", at = "pf5c:p47", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.47" },
+  { kind = "construction", text = "Products become sums: to minimise a product of primes give option p the cost floor(C ln p), with C large enough to make truncation negligible but small enough to avoid overflow.", at = "pf5c:p49", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.49" },
+  { kind = "construction", text = "Graph partition into connected parts with fewest cut edges: give each part (an option) its exterior cost, the number of edges leaving it; every cut edge is counted twice, so the cut size is half the total cost.", at = "pf5c:p50", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.50" },
+  { kind = "construction", text = "Balanced parts: cost x^2 for a part of population x minimises the sum of squared deviations from P/8 when exactly eight parts are used (exercise 243); choosing the population window [L..U) with L > P/9 and U <= P/7 forces eight parts (p.51).", at = "pf5c:p52", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.52" },
+  { kind = "formula", text = "Cover charge: if every option containing primary item p costs at least c, subtracting c from each leaves the optimal solutions unchanged, since p is covered exactly once.", at = "pf5c:p54", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.54" },
+  { kind = "history", text = "The earliest exact cover programs (J. F. Pierce 1968; R. S. Garfinkel and G. L. Nemhauser 1969) were minimum-cost solvers.", at = "pf5c:p59", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.59" }
+]
+relations = [
+  { rel = "generalises", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.47 (sources/registry.tsv:fasc5c.ps.gz): costs added to options" }
+]
+facets = [
+  { scheme = "msc2020", code = "90C27", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "msc2020", code = "90C09", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean programming' verified in the pinned MSC_2020.csv; placement is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none
