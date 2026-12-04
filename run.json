@@ -1,15 +1,15 @@
 {
-  "archived": 0,
+  "archived": 1,
   "attempts": 0,
   "blocked": 0,
   "custodian": "8cb6682b57a2dc53",
   "custody_deadline": "2026-12-04T11:40:14Z",
   "mode": "swarm",
-  "reason": "10:10Z checkpoint: peer idle awaiting CI on its PR #12, hold/public-site live; not archivable; native archives=0; verified terminal retirements=0; outstanding custody=1; deadline 11:40Z",
+  "reason": "preference swarm of 1 (public inventory website) complete: peer merged #12 (site) and #13 (public-site blocked on Pages setting), hold released, unpushed_work false, natively archived 10:17Z; incidents none; native archives=1; verified terminal retirements=0; outstanding custody=0",
   "requested": 1,
   "started": 1,
   "started_at": "2026-12-04T09:40:14Z",
-  "state": "active",
-  "unarchived": 1,
-  "updated_at": "2026-12-04T10:10:39Z"
+  "state": "stopped",
+  "unarchived": 0,
+  "updated_at": "2026-12-04T10:17:26Z"
 }
