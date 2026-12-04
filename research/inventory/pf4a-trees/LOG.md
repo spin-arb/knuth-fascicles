@@ -117,3 +117,29 @@ loopless-generation, hamiltonian-cycle-problem; none of those files edited); 183
 numbers cited by content statements). Seed 20261204, 25 of 323: **25/25 agree**. Whole population:
 322 agree automatically; the other (Algorithm Z p.46) is a checker artifact, since step Z1 follows
 the answer number "2." on the same layout line; confirmed on p.46. Net 323/323.
+
+### Attempt 4 (~16:45-17:05Z): readback from the records alone
+
+While PR #35 waited for CI, master gained the owner's journal entry
+`docs/journal/2026-12-04-benes-and-operative-extraction.md`, which proposes judging condensation
+by whether a reader can *use* a construction from the inventory alone (a bounded readback),
+and keeping residual gaps visible. Applied here: the algorithm records whose method statements
+were outlines (B, N, L, O, H) gained an "Operative form" statement giving every array, start
+state and update in our own notation, B and L gained Table 2/3 example rows, W an invariant;
+177 content statements now (method 30, example 5, invariant 5).
+
+`tools/readback.py` was then written from those record statements only and checked against
+facts stated in other records: B, N and L give C_n distinct objects (n = 2..8), N's codes satisfy
+(8) and move one index by 1 or 2, B and L reproduce the Table 2 and Table 3 rows, N the n = 4
+order; O gives A_{n+1} forests (n = 1..8); H learns 360 random monotone functions (n = 1..6)
+exactly within M_{n+1} evaluations; W's exact output distribution is uniform on the C_n strings
+(n = 1..6). **44/44 pass.** What the reader had to supply (printed as GUESS lines): z_0 = 0 for N
+(stated as an assumption); visiting the start state first; H's row order taken as the order the
+growth rule (36) emits rows (any order where each relative complement's row precedes works, and
+this one does); W's vacuous re-test after '('. Residual gaps left visible (findings.tsv):
+Algorithm S's step-level arc-list surgery is only described by role, and its initial tree and
+bridge test live in answers 94-95, which are not condensed; Algorithm M's and F's control
+mechanisms likewise.
+
+Re-checks: build.py checks pass; validate.py 0 problems; accuracy_check.py seed 20261204
+25/25 (population 324), whole population 323/324 automatically with the same Algorithm Z artifact.

@@ -8,7 +8,7 @@ Generating all trees", zeroth printing (revision 15), 28 October 2005 (`sources/
 |---|---|
 | `inventory/units/pf4a/7.2.1.6.toml` | pp.0-31 main text, 10 run-in subsections; Algorithms P, B, N, L, U, W, R, H, O, S, Q in the text and Z, T, G, K, M, A, I, X, F in answers; Theorem S; Figs. 36-42; Tables 1-5; equations (1)-(58); cross-references |
 | `inventory/units/pf4a/7.2.1.6.exercises.tsv` | all 124 exercises: page, rating, recommended mark (33), answer page (101 has none printed), research-level flags |
-| `inventory/concepts/` (40 files) | operative concept records: summary plus 169 located `content` statements, 68 typed evidenced relations, 183 provisional facets (MSC2020 80, ACM CCS 32, Wikidata 29, Wikipedia 29, OEIS 13) checked against pinned authority data |
+| `inventory/concepts/` (40 files) | operative concept records: summary plus 177 located `content` statements, 68 typed evidenced relations, 183 provisional facets (MSC2020 80, ACM CCS 32, Wikidata 29, Wikipedia 29, OEIS 13) checked against pinned authority data |
 
 Concept families: nested parentheses and their d/z/p/c encodings, Catalan and ballot numbers with
 generating functions and asymptotics, the forest/binary-tree correspondence, worm walks and the
@@ -31,4 +31,4 @@ Rebuild: fetch `fasc4a.ps.gz` into `sources/cache/`, check its digest, gunzip,
 `tools/structure.py RAW > data/structure.json`; fetch the MSC2020 CSV, CCS SKOS and OEIS entries
 named in LOG.md and run `tools/build.py data/structure.json RAW MSC CCS OEIS_DIR .` (it reads
 `concept_data.py` and `data/wikidata-enwiki-titles-pf4a.json`); `tools/accuracy_check.py LAYOUT . SEED [K]`
-re-reads locators; `tools/reproduce.py` re-runs the algorithm checks.
+re-reads locators; `tools/reproduce.py` re-runs the algorithm checks; `tools/readback.py` re-implements Algorithms B, N, L, O, H, W from the records alone (44/44).

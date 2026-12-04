@@ -8,6 +8,7 @@ occurs_in = []
 content = [
   { kind = "contract", text = "Output: a uniformly random properly nested string a1...a2n.", at = "pf4a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.13" },
   { kind = "method", text = "Same walk as Algorithm U, but the branch is chosen by a random integer X in [0, (q+p)(q-p+1)): emit ')' and move up when X < (q+1)(q-p), else emit '(' and move left; the ratio is exactly C_p(q-1)/C_pq.", at = "pf4a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.13" },
+  { kind = "invariant", text = "When the branch is drawn after m-1 symbols, q + p = 2n + 1 - m and q - p = w_{m-1}, the current worm depth; the walk ends when q = 0.", at = "pf4a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.13; readback R2" },
   { kind = "cost", text = "2n random choices, each with integers less than n^2+n+1, no big numbers.", at = "pf4a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.13" },
   { kind = "history", text = "D. B. Arnold and M. R. Sleep, ACM Trans. Prog. Languages and Systems 2 (1980).", at = "pf4a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.13" }
 ]
