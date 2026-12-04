@@ -10,4 +10,4 @@ programmes = ["reproduce-and-verify"]
 question = "Do independent computations reproduce the corrected values in err4f7 heads 24-25 (v4f7 pp.25-26, pf7a pp.25-26): the 1872 labelings essentially equivalent to Fig.109(b), and 844164 graceful digraphs among the 1540944 nonisomorphic six-vertex digraphs?"
 checkpoint = "claude/inventory-validator"
 base = "480b887dc1337d2eb641446bac55731947f5c34f"
-released = false
+released = true
