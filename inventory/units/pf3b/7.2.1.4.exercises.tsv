@@ -1,0 +1,73 @@
+item	n	page	rating	level	recommended	answer_page	research_level	knuth_lists	standing	evidence
+pf3b:7.2.1.4:ex-1	1	17	M21	21	true	51	false		observed	sources/registry.tsv:fasc3b.ps.gz p.17; answer p.51
+pf3b:7.2.1.4:ex-2	2	17	20	20	true	51	false		observed	sources/registry.tsv:fasc3b.ps.gz p.17; answer p.51
+pf3b:7.2.1.4:ex-3	3	17	M17	17	false	51	false		observed	sources/registry.tsv:fasc3b.ps.gz p.17; answer p.51
+pf3b:7.2.1.4:ex-4	4	17	M22	22	false	51	false		observed	sources/registry.tsv:fasc3b.ps.gz p.17; answer p.51
+pf3b:7.2.1.4:ex-5	5	17	23	23	true	51	false		observed	sources/registry.tsv:fasc3b.ps.gz p.17; answer p.51
+pf3b:7.2.1.4:ex-6	6	18	20	20	false	51	false		observed	sources/registry.tsv:fasc3b.ps.gz p.18; answer p.51
+pf3b:7.2.1.4:ex-7	7	18	M20	20	false	51	false		observed	sources/registry.tsv:fasc3b.ps.gz p.18; answer p.51
+pf3b:7.2.1.4:ex-8	8	18	15	15	false	51	false		observed	sources/registry.tsv:fasc3b.ps.gz p.18; answer p.51
+pf3b:7.2.1.4:ex-9	9	18	22	22	false	52	false		observed	sources/registry.tsv:fasc3b.ps.gz p.18; answer p.52
+pf3b:7.2.1.4:ex-10	10	18	21	21	false	52	false		observed	sources/registry.tsv:fasc3b.ps.gz p.18; answer p.52
+pf3b:7.2.1.4:ex-11	11	18	M22	22	false	52	false		observed	sources/registry.tsv:fasc3b.ps.gz p.18; answer p.52
+pf3b:7.2.1.4:ex-12	12	18	M21	21	true	52	false		observed	sources/registry.tsv:fasc3b.ps.gz p.18; answer p.52
+pf3b:7.2.1.4:ex-13	13	18	M22	22	true	52	false		observed	sources/registry.tsv:fasc3b.ps.gz p.18; answer p.52
+pf3b:7.2.1.4:ex-14	14	18	M28	28	true	52	false		observed	sources/registry.tsv:fasc3b.ps.gz p.18; answer p.52
+pf3b:7.2.1.4:ex-15	15	18	M20	20	false	53	false		observed	sources/registry.tsv:fasc3b.ps.gz p.18; answer p.53
+pf3b:7.2.1.4:ex-16	16	18	M21	21	false	53	false		observed	sources/registry.tsv:fasc3b.ps.gz p.18; answer p.53
+pf3b:7.2.1.4:ex-17	17	19	M26	26	false	53	false		observed	sources/registry.tsv:fasc3b.ps.gz p.19; answer p.53
+pf3b:7.2.1.4:ex-18	18	19	M23	23	true	53	false		observed	sources/registry.tsv:fasc3b.ps.gz p.19; answer p.53
+pf3b:7.2.1.4:ex-19	19	19	M21	21	false	54	false		observed	sources/registry.tsv:fasc3b.ps.gz p.19; answer p.54
+pf3b:7.2.1.4:ex-20	20	19	M21	21	true	54	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.19; answer p.54
+pf3b:7.2.1.4:ex-21	21	19	M21	21	false	54	false		observed	sources/registry.tsv:fasc3b.ps.gz p.19; answer p.54
+pf3b:7.2.1.4:ex-22	22	19	HM21	21	false	54	false		observed	sources/registry.tsv:fasc3b.ps.gz p.19; answer p.54
+pf3b:7.2.1.4:ex-23	23	20	HM25	25	false	54	false		observed	sources/registry.tsv:fasc3b.ps.gz p.20; answer p.54
+pf3b:7.2.1.4:ex-24	24	20	M26	26	false	55	false		observed	sources/registry.tsv:fasc3b.ps.gz p.20; answer p.55
+pf3b:7.2.1.4:ex-25	25	20	HM27	27	false	55	false		observed	sources/registry.tsv:fasc3b.ps.gz p.20; answer p.55
+pf3b:7.2.1.4:ex-26	26	20	HM22	22	false	55	false		observed	sources/registry.tsv:fasc3b.ps.gz p.20; answer p.55
+pf3b:7.2.1.4:ex-27	27	20	HM23	23	false	55	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.20; answer p.55
+pf3b:7.2.1.4:ex-28	28	20	HM42	42	false	56	false		observed	sources/registry.tsv:fasc3b.ps.gz p.20; answer p.56
+pf3b:7.2.1.4:ex-29	29	20	M16	16	true	56	false		observed	sources/registry.tsv:fasc3b.ps.gz p.20; answer p.56
+pf3b:7.2.1.4:ex-30	30	20	M17	17	false	56	false		observed	sources/registry.tsv:fasc3b.ps.gz p.20; answer p.56
+pf3b:7.2.1.4:ex-31	31	20	M24	24	false	56	false		observed	sources/registry.tsv:fasc3b.ps.gz p.20; answer p.56
+pf3b:7.2.1.4:ex-32	32	20	M15	15	false	56	false		observed	sources/registry.tsv:fasc3b.ps.gz p.20; answer p.56
+pf3b:7.2.1.4:ex-33	33	20	HM20	20	false	56	false		observed	sources/registry.tsv:fasc3b.ps.gz p.20; answer p.56
+pf3b:7.2.1.4:ex-34	34	21	HM21	21	true	56	false		observed	sources/registry.tsv:fasc3b.ps.gz p.21; answer p.56
+pf3b:7.2.1.4:ex-35	35	21	HM21	21	false	57	false		observed	sources/registry.tsv:fasc3b.ps.gz p.21; answer p.57
+pf3b:7.2.1.4:ex-36	36	21	HM24	24	false	57	false		observed	sources/registry.tsv:fasc3b.ps.gz p.21; answer p.57
+pf3b:7.2.1.4:ex-37	37	21	M22	22	false	57	false		observed	sources/registry.tsv:fasc3b.ps.gz p.21; answer p.57
+pf3b:7.2.1.4:ex-38	38	21	M20	20	false	57	false		observed	sources/registry.tsv:fasc3b.ps.gz p.21; answer p.57
+pf3b:7.2.1.4:ex-39	39	21	M25	25	true	57	false		observed	sources/registry.tsv:fasc3b.ps.gz p.21; answer p.57
+pf3b:7.2.1.4:ex-40	40	21	M22	22	false	57	false		observed	sources/registry.tsv:fasc3b.ps.gz p.21; answer p.57
+pf3b:7.2.1.4:ex-41	41	21	HM42	42	false	57	false		observed	sources/registry.tsv:fasc3b.ps.gz p.21; answer p.57
+pf3b:7.2.1.4:ex-42	42	21	HM42	42	false	58	false		observed	sources/registry.tsv:fasc3b.ps.gz p.21; answer p.58
+pf3b:7.2.1.4:ex-43	43	21	M21	21	false	58	false		observed	sources/registry.tsv:fasc3b.ps.gz p.21; answer p.58
+pf3b:7.2.1.4:ex-44	44	21	M22	22	true	58	false		observed	sources/registry.tsv:fasc3b.ps.gz p.21; answer p.58
+pf3b:7.2.1.4:ex-45	45	21	HM21	21	false	58	false		observed	sources/registry.tsv:fasc3b.ps.gz p.21; answer p.58
+pf3b:7.2.1.4:ex-46	46	21	M20	20	false	58	false		observed	sources/registry.tsv:fasc3b.ps.gz p.21; answer p.58
+pf3b:7.2.1.4:ex-47	47	21	HM22	22	true	58	false		observed	sources/registry.tsv:fasc3b.ps.gz p.21; answer p.58
+pf3b:7.2.1.4:ex-48	48	22	HM40	40	false	58	false	unsolved-in-answer,credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.22; answer p.58
+pf3b:7.2.1.4:ex-49	49	22	HM26	26	true	58	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.22; answer p.58
+pf3b:7.2.1.4:ex-50	50	22	HM33	33	false	59	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.22; answer p.59
+pf3b:7.2.1.4:ex-51	51	22	M46	46	false	unknown	true	research-level	observed	sources/registry.tsv:fasc3b.ps.gz p.22; answer p.unknown
+pf3b:7.2.1.4:ex-52	52	22	M21	21	true	59	false		observed	sources/registry.tsv:fasc3b.ps.gz p.22; answer p.59
+pf3b:7.2.1.4:ex-53	53	22	M21	21	true	59	false		observed	sources/registry.tsv:fasc3b.ps.gz p.22; answer p.59
+pf3b:7.2.1.4:ex-54	54	22	M30	30	true	59	false		observed	sources/registry.tsv:fasc3b.ps.gz p.22; answer p.59
+pf3b:7.2.1.4:ex-55	55	22	M37	37	true	59	false		observed	sources/registry.tsv:fasc3b.ps.gz p.22; answer p.59
+pf3b:7.2.1.4:ex-56	56	23	M27	27	true	60	false	credit-wanted	observed	sources/registry.tsv:fasc3b.ps.gz p.23; answer p.60
+pf3b:7.2.1.4:ex-57	57	24	M22	22	false	61	false		observed	sources/registry.tsv:fasc3b.ps.gz p.24; answer p.61
+pf3b:7.2.1.4:ex-58	58	24	M23	23	false	61	false		observed	sources/registry.tsv:fasc3b.ps.gz p.24; answer p.61
+pf3b:7.2.1.4:ex-59	59	24	M22	22	false	62	false		observed	sources/registry.tsv:fasc3b.ps.gz p.24; answer p.62
+pf3b:7.2.1.4:ex-60	60	24	23	23	false	62	false		observed	sources/registry.tsv:fasc3b.ps.gz p.24; answer p.62
+pf3b:7.2.1.4:ex-61	61	24	26	26	false	unknown	false		observed	sources/registry.tsv:fasc3b.ps.gz p.24; answer p.unknown
+pf3b:7.2.1.4:ex-62	62	24	46	46	false	62	true	research-level	observed	sources/registry.tsv:fasc3b.ps.gz p.24; answer p.62
+pf3b:7.2.1.4:ex-63	63	24	47	47	false	unknown	true	research-level	observed	sources/registry.tsv:fasc3b.ps.gz p.24; answer p.unknown
+pf3b:7.2.1.4:ex-64	64	24	32	32	true	62	false		observed	sources/registry.tsv:fasc3b.ps.gz p.24; answer p.62
+pf3b:7.2.1.4:ex-65	65	24	23	23	false	63	false		observed	sources/registry.tsv:fasc3b.ps.gz p.24; answer p.63
+pf3b:7.2.1.4:ex-66	66	24	M25	25	true	63	false		observed	sources/registry.tsv:fasc3b.ps.gz p.24; answer p.63
+pf3b:7.2.1.4:ex-67	67	25	M25	25	false	64	false		observed	sources/registry.tsv:fasc3b.ps.gz p.25; answer p.64
+pf3b:7.2.1.4:ex-68	68	25	M23	23	false	64	false		observed	sources/registry.tsv:fasc3b.ps.gz p.25; answer p.64
+pf3b:7.2.1.4:ex-69	69	25	M30	30	false	64	false	unsolved-in-answer	observed	sources/registry.tsv:fasc3b.ps.gz p.25; answer p.64
+pf3b:7.2.1.4:ex-70	70	25	M30	30	false	64	false		observed	sources/registry.tsv:fasc3b.ps.gz p.25; answer p.64
+pf3b:7.2.1.4:ex-71	71	25	M46	46	false	65	true	research-level	observed	sources/registry.tsv:fasc3b.ps.gz p.25; answer p.65
+pf3b:7.2.1.4:ex-72	72	25	M25	25	false	65	false		observed	sources/registry.tsv:fasc3b.ps.gz p.25; answer p.65
