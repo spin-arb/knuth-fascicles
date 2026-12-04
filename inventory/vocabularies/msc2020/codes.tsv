@@ -1,0 +1,18 @@
+code	text	concepts_using
+00A08	Recreational mathematics	knights-tour,skeleton-multiplication-puzzle
+05A15	Exact enumeration problems, generating functions	algorithm-7-2-2-4e,transfer-matrix-method
+05B40	Combinatorial aspects of packing and covering	exact-cover-problem
+05C20	Directed graphs (digraphs), tournaments	strong-component,weak-component
+05C40	Connectivity	algorithm-7-4-1-2t,algorithm-7-4-1-2w,biconnected-component,connected-component,corollary-7-4-1-2s,lemma-7-4-1-2s,lemma-7-4-1-2w,strong-component,theorem-7-4-1-2t,weak-component
+05C45	Eulerian and Hamiltonian graphs	hamiltonian-cycle-problem
+05C70	Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)	algorithm-7-5-1h,augmenting-path,bipartite-matching,halls-marriage-theorem,theorem-7-5-1h
+05C85	Graph algorithms (graph-theoretic aspects)	algorithm-7-4-1-2d,algorithm-7-4-1-2q,algorithm-7-4-1-2t,algorithm-7-4-1-2w,algorithm-7-5-1h,corollary-7-5-1k,depth-first-search,graph-search,hamiltonian-cycle-problem,theorem-7-4-1-2d,theorem-7-4-1-2t
+05D15	Transversal (matching) theory	bipartite-matching,halls-marriage-theorem
+11A63	Radix representation; digital problems	perfect-digital-invariant
+52C20	Tilings in \(2\) dimensions (aspects of discrete geometry)	discrete-dissection
+68P05	Data structures	dancing-links,sparse-set,union-find
+68R07	Computational aspects of satisfiability	satisfiability-problem
+68R10	Graph theory (including graph drawing) in computer science	algorithm-7-4-1-2t,algorithm-7-5-1h,bipartite-matching,depth-first-search,graph-search
+68T20	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)	backtracking
+68W40	Analysis of algorithms	corollary-7-5-1k,theorem-7-5-1h
+94A60	Cryptography	enigma-machine

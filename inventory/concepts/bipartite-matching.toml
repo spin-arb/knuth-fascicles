@@ -1,0 +1,22 @@
+id = "bipartite-matching"
+label = "Maximum bipartite matching"
+aliases = ["maximum cardinality bipartite matching", "bipartite matching problem", "maximum matching"]
+type = "problem"
+summary = """In a bipartite graph every edge joins the two parts (equivalently, a binary relation between two sets, or a 0-1 matrix); a matching is a set of edges with no common vertex (in the matrix, 1s in distinct rows and columns). The problem is to find a maximum matching, one of largest possible cardinality, as opposed to a maximal one that no edge can extend, which greedy choice finds easily: in Knuth's puzzle of the 60 two-letter US postal codes, greedy pairing gives 16 codes with distinct first and distinct last letters, while 18 is possible. Knuth calls the two parts girls and boys, partners mates, and unmatched vertices free. A maximum matching is certified by an independent set of size M + N - (matching size) (exercise 10)."""
+defined_in = ["pf14a:7.5.1"]
+occurs_in = []
+relations = [
+
+]
+facets = [
+  { scheme = "wikidata", code = "Q65088751", match = "broadMatch", standing = "observed", evidence = "Wikidata Q65088751 rev 2461590346 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'maximum cardinality matching', description 'a graph theory problem'; the item is maximum cardinality matching in general graphs; Knuth's problem is its bipartite case" },
+  { scheme = "wikidata", code = "Q1065144", match = "broadMatch", standing = "observed", evidence = "Wikidata Q1065144 rev 2548945871 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'matching', description 'set of edges without common vertices'; matching as an edge set; Knuth's record is the optimisation problem" },
+  { scheme = "wikipedia", code = "en:Maximum-cardinality_matching", match = "broadMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q65088751 (rev 2461590346), title resolved by the Wikipedia API on 2026-12-04" },
+  { scheme = "mathworld", code = "Matching", match = "broadMatch", standing = "observed", evidence = "https://mathworld.wolfram.com/Matching.html read 2026-12-04 (page description): independent edge set on a graph" },
+  { scheme = "nist-dads", code = "matching", match = "broadMatch", standing = "observed", evidence = "https://xlinux.nist.gov/dads/HTML/matching.html read 2026-12-04 (Definition): a subgraph in which every vertex has degree at most one, or the problem of finding one" },
+  { scheme = "msc2020", code = "05C70", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)" },
+  { scheme = "msc2020", code = "05D15", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05D15 Transversal (matching) theory" },
+  { scheme = "msc2020", code = "68R10", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

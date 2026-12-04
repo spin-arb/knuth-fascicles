@@ -1,0 +1,16 @@
+id = "theorem-7-4-1-2d"
+label = "Theorem 7.4.1.2D (classifying nontree arcs by PRE and POST)"
+aliases = []
+type = "theorem"
+summary = """After a depth-first search, a nontree arc v->u is a back arc exactly when PRE(v) > PRE(u) and POST(v) < POST(u), a forward arc exactly when PRE(v) < PRE(u) and POST(v) > POST(u), and a cross arc exactly when both ranks of v exceed those of u; the fourth combination cannot occur. The proof follows a vertex from unseen to active to explored and uses the characterization of ancestry by preorder and postorder (exercise 2.3.2-20), completed in exercise 18."""
+defined_in = ["pf12a:7.4.1.2:thm-D"]
+occurs_in = []
+relations = [
+  { rel = "analyses", to = "algorithm-7-4-1-2d", standing = "observed", evidence = "pf12a:7.4.1.2 p.6 (sources/registry.tsv:fasc12a.ps.gz)" },
+  { rel = "requires", to = "depth-first-search", standing = "observed", evidence = "pf12a:7.4.1.2 p.6 (sources/registry.tsv:fasc12a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C85", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

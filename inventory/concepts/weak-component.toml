@@ -1,0 +1,19 @@
+id = "weak-component"
+label = "Weak component (Knuth's sense)"
+aliases = ["weak equivalence class", "weakly connected (digraph with one weak component)"]
+type = "mathematical-object"
+summary = """Call vertices weakly equivalent when a chain links them in which each step joins two vertices that are either mutually reachable or mutually unreachable. The classes, the weak components, are unions of strong components and are totally ordered by reachability (every vertex of an earlier one reaches every vertex of a later one): the finest vertex partition with that property, just as strong components are the finest partially ordered by it. A digraph is weakly connected when it has one weak component; by Lemma 7.4.1.2W, exactly when no split into L and R has all of R reachable from all of L and nothing of L reachable from R. On the dag of strong components, adjacent weak components are joined by arcs from every sink of one to every source of the next. Warning: many authors (MathWorld among them) use 'weakly connected component' for the components of the underlying undirected graph; Knuth calls those undirected components."""
+defined_in = ["pf12a:7.4.1.2"]
+occurs_in = []
+relations = [
+  { rel = "requires", to = "strong-component", standing = "observed", evidence = "pf12a:7.4.1.2 p.11 (sources/registry.tsv:fasc12a.ps.gz): weak equivalence is built from strong equivalence and mutual unreachability" }
+]
+facets = [
+  { scheme = "wikidata", code = "Q110612946", match = "exactMatch", standing = "observed", evidence = "Wikidata Q110612946 rev 1567649210 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'Weak component', description 'partition of vertices of a directed graph'" },
+  { scheme = "wikipedia", code = "en:Weak_component", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q110612946 (rev 1567649210), title resolved by the Wikipedia API on 2026-12-04; article lead (rev 1354582825, 2026-05-17) read 2026-12-04: partition of a digraph's vertices into subsets totally ordered by reachability, the finest such" },
+  { scheme = "mathworld", code = "WeaklyConnectedComponent", match = "relatedMatch", standing = "observed", evidence = "https://mathworld.wolfram.com/WeaklyConnectedComponent.html read 2026-12-04 (page description): MathWorld's weakly connected component uses undirected paths, which Knuth explicitly distinguishes as 'undirected components' (pf12a p.11); not the same notion" },
+  { scheme = "msc2020", code = "05C40", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity" },
+  { scheme = "msc2020", code = "05C20", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C20 Directed graphs (digraphs), tournaments" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

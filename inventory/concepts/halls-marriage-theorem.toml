@@ -1,0 +1,19 @@
+id = "halls-marriage-theorem"
+label = "Marriage theorem (Hall)"
+aliases = ["Hall's marriage theorem", "Hall's theorem", "Theorem 7.5.1H (as cited elsewhere)"]
+type = "theorem"
+summary = """A perfect matching exists exactly when no k boys together have fewer than k potential mates. Pre-fascicle 14a has not yet written it up: a placeholder paragraph (p.6) says it will be mentioned and that other sections cite it as Theorem 7.5.1H, with the corollaries Theorem 7.5.1E (every regular bipartite graph has a perfect matching) and Theorem 7.5.1L (every m x n Latin rectangle with m < n completes to an n x n Latin square). The name Hall is from the external authorities; the draft says 'marriage theorem'. See the label clash noted on theorem-7-5-1h."""
+defined_in = []
+occurs_in = ["pf14a:7.5.1"]
+relations = [
+  { rel = "requires", to = "bipartite-matching", standing = "observed", evidence = "pf14a:7.5.1 p.6 (sources/registry.tsv:fasc14a.ps.gz)" }
+]
+facets = [
+  { scheme = "wikidata", code = "Q536640", match = "exactMatch", standing = "observed", evidence = "Wikidata Q536640 rev 2396181860 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'Hall's marriage theorem', description 'theorem that a finite bipartite graph has a perfect matching iff any subset of vertices from one group has a neighbourhood of equal or greater size'" },
+  { scheme = "wikipedia", code = "en:Hall's_marriage_theorem", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q536640 (rev 2396181860), title resolved by the Wikipedia API on 2026-12-04" },
+  { scheme = "mathworld", code = "HallsTheorem", match = "closeMatch", standing = "observed", evidence = "https://mathworld.wolfram.com/HallsTheorem.html read 2026-12-04 (page description): stated for systems of distinct representatives, an equivalent formulation" },
+  { scheme = "msc2020", code = "05D15", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05D15 Transversal (matching) theory" },
+  { scheme = "msc2020", code = "05C70", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

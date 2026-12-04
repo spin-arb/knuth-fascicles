@@ -1,0 +1,16 @@
+id = "algorithm-7-4-1-2q"
+label = "Algorithm 7.4.1.2Q (Quick digraph search)"
+aliases = []
+type = "algorithm"
+summary = """Marks every vertex and visits every arc of a Stanford GraphBase digraph with a single utility field MARK per vertex: the stack of vertices seen but not yet explored is threaded through the MARK fields themselves, so a nonnull MARK doubles as the seen flag, and roots are tried in decreasing vertex order with a sentinel SENT. Fewer than 3m+5n memory accesses for m arcs and n vertices (exercise 5). Its weakness is the order: popping a stacked vertex teleports the search, so the visiting order has no clean recursive characterization, which is why depth-first search (Algorithm 7.4.1.2D) supersedes it; Nilsson's early methods resembled it."""
+defined_in = ["pf12a:7.4.1.2:alg-Q"]
+occurs_in = []
+relations = [
+  { rel = "solves", to = "graph-search", standing = "observed", evidence = "pf12a:7.4.1.2 p.3 (sources/registry.tsv:fasc12a.ps.gz): marks every vertex and visits every arc of g" }
+]
+facets = [
+  { scheme = "wikidata", code = "Q907955", match = "broadMatch", standing = "provisional", evidence = "Wikidata Q907955 rev 2484891731 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'graph traversal', description 'checking and/or changing each vertex in a graph'; graph traversal is broader; our judgement" },
+  { scheme = "msc2020", code = "05C85", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

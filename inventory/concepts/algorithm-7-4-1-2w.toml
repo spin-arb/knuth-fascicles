@@ -1,0 +1,19 @@
+id = "algorithm-7-4-1-2w"
+label = "Algorithm 7.4.1.2W (Weak components)"
+aliases = []
+type = "algorithm"
+summary = """Extends Algorithm 7.4.1.2T (its steps W1-W8 replace step T8) so that the weak components are found in the same pass, still in O(m+n). Because T discovers strong components from right to left in topological order, each newly found component acts like a new vertex inserted at the left of the current dag of weak components, and the case analysis of where it lands needs only the sources of each weak component. Extra vertex fields: WLINK (leader of the next weak component), SRC (next source), one-bit HIT and WHIT (keep the time linear), SRANK (serial number of a strong component in topological order). At the end all vertices are linked so that every strong and every weak component is consecutive, led by its leader. After Tarjan, Information Processing Letters 3 (1974). The preface points to the CWEB program tarjan-strong-and-weak.w."""
+defined_in = ["pf12a:7.4.1.2:alg-W"]
+occurs_in = []
+relations = [
+  { rel = "variant-of", to = "algorithm-7-4-1-2t", standing = "observed", evidence = "pf12a:7.4.1.2 p.14 (sources/registry.tsv:fasc12a.ps.gz): extends Algorithm T; steps W1-W8 take the place of T8" },
+  { rel = "solves", to = "weak-component", standing = "observed", evidence = "pf12a:7.4.1.2 p.14 (sources/registry.tsv:fasc12a.ps.gz)" },
+  { rel = "solves", to = "strong-component", standing = "observed", evidence = "pf12a:7.4.1.2 p.14 (sources/registry.tsv:fasc12a.ps.gz): identifies the weak components while still finding the strong ones" },
+  { rel = "attributed-to", to = "person:robert-e-tarjan", standing = "observed", evidence = "pf12a:7.4.1.2 p.13 (sources/registry.tsv:fasc12a.ps.gz): Tarjan, IPL 3 (1974), 13-15" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C85", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)" },
+  { scheme = "msc2020", code = "05C40", match = "relatedMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: person:robert-e-tarjan

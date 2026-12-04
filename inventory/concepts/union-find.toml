@@ -1,15 +1,18 @@
 id = "union-find"
 label = "Union-find algorithms"
-aliases = []
+aliases = ["disjoint-set union", "union-find"]
 type = "algorithm"
-summary = """Maintaining a partition under merging; planned as Section 7.4.1.1 (Knuth's TAOCP page) and indexed in 7.2.2.8's Enigma analysis."""
+summary = """Algorithms that maintain a partition of a set under merging of blocks and answer whether two elements lie in the same block. Planned as Section 7.4.1.1, which in pre-fascicle 12a is barely started (an opening and one exercise): it introduces connectivity as the first application, observing that edges given one at a time are individual equivalences, so Algorithm 2.3.3E already determines the connected components, and announces several improvements and the history of union-find. Also indexed in 7.2.2.8's Enigma analysis."""
 defined_in = []
-occurs_in = ["pf9b:7.2.2.8"]
+occurs_in = ["pf9b:7.2.2.8", "pf12a:7.4.1.1"]
 relations = [
-  { rel = "applied-to", to = "enigma-machine", standing = "provisional", evidence = "pf9b p.7 margin index hints: union-find algorithm" }
+  { rel = "applied-to", to = "enigma-machine", standing = "provisional", evidence = "pf9b p.7 margin index hints: union-find algorithm" },
+  { rel = "applied-to", to = "connected-component", standing = "observed", evidence = "pf12a:7.4.1.1 p.1 (sources/registry.tsv:fasc12a.ps.gz): Algorithm 2.3.3E regarded as an algorithm to determine the connected components of a graph given as individual equivalences" }
 ]
 facets = [
-  { scheme = "wikipedia", code = "en:Disjoint-set_data_structure", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+  { scheme = "wikidata", code = "Q1259393", match = "closeMatch", standing = "observed", evidence = "Wikidata Q1259393 rev 2575457396 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'disjoint-set data structure', description 'data structure that keeps track of a set of elements partitioned into a number of disjoint (nonoverlapping) subsets'; the item is the data structure; Knuth's record is the family of algorithms operating on it" },
+  { scheme = "wikipedia", code = "en:Disjoint-set_data_structure", match = "closeMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q1259393 (rev 2575457396), title resolved by the Wikipedia API on 2026-12-04" },
+  { scheme = "msc2020", code = "68P05", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68P05 Data structures" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

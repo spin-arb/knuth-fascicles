@@ -1,0 +1,18 @@
+id = "lemma-7-4-1-2s"
+label = "Lemma 7.4.1.2S (structure of the unsettled vertices)"
+aliases = []
+type = "theorem"
+summary = """During a depth-first search for strong components, list the vertices that are seen but not yet settled in preorder. In the digraph of arcs seen so far among them, each strong component is a consecutive interval of the list whose leftmost element (its leader) is still active; consecutive components are joined by exactly one tree arc, from the rightmost active vertex of one to the leader of the next, so the components form a path; every other arc stays inside a component. The invariant is maintained by the four events of the search (finish a vertex, ignore an arc, merge a suffix of components, discover a vertex). Based largely on Dijkstra's ideas in A Discipline of Programming (1976), Chapter 25."""
+defined_in = ["pf12a:7.4.1.2:lemma-S"]
+occurs_in = []
+relations = [
+  { rel = "analyses", to = "algorithm-7-4-1-2t", standing = "observed", evidence = "pf12a:7.4.1.2 p.8 (sources/registry.tsv:fasc12a.ps.gz)-9: the structure that 'almost gives' the efficient algorithm" },
+  { rel = "requires", to = "depth-first-search", standing = "observed", evidence = "pf12a:7.4.1.2 p.8 (sources/registry.tsv:fasc12a.ps.gz)" },
+  { rel = "requires", to = "strong-component", standing = "observed", evidence = "pf12a:7.4.1.2 p.8 (sources/registry.tsv:fasc12a.ps.gz)" },
+  { rel = "attributed-to", to = "person:edsger-w-dijkstra", standing = "observed", evidence = "pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): Lemma S based largely on Dijkstra (1976), Chapter 25" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C40", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: person:edsger-w-dijkstra

@@ -1,0 +1,17 @@
+id = "theorem-7-5-1h"
+label = "Theorem 7.5.1H (shortest augmenting paths are good augmenters)"
+aliases = []
+type = "theorem"
+summary = """Let s be the size of a maximum matching. When Algorithm 7.5.1H has exhausted the dag whose augmenting paths have length 2L - 1 (r = 0 in step H11), the current matching has at least L/(L+1) times s edges: there are at least s - s' disjoint augmenting paths, each containing at least L + 1 edges of a maximum matching. Label clash in this draft: p.6 says that other sections refer to the marriage theorem as 'Theorem 7.5.1H', while the head printed on p.5 is this bound; the two uses of the label are different statements."""
+defined_in = ["pf14a:7.5.1:thm-H"]
+occurs_in = []
+relations = [
+  { rel = "analyses", to = "algorithm-7-5-1h", standing = "observed", evidence = "pf14a:7.5.1 p.5 (sources/registry.tsv:fasc14a.ps.gz)" },
+  { rel = "requires", to = "augmenting-path", standing = "observed", evidence = "pf14a:7.5.1 p.5 (sources/registry.tsv:fasc14a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C70", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)" },
+  { scheme = "msc2020", code = "68W40", match = "relatedMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68W40 Analysis of algorithms" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

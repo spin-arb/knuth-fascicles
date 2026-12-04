@@ -1,0 +1,18 @@
+id = "graph-search"
+label = "Digraph search (visiting every vertex and arc)"
+aliases = ["graph traversal", "digraph traversal"]
+type = "problem"
+summary = """The task of 7.4.1.2: visit every vertex and every arc of a given digraph, an undirected graph being the case in which each edge is a pair of opposite arcs. It resembles forest traversal but must cope with cycles, so a vertex must not be processed twice. Knuth's inputs are digraphs in Stanford GraphBase format (vertices with ARCS lists; arcs with TIP and NEXT); Algorithm 7.4.1.2Q solves it with a stack in an arbitrary order, depth-first search (Algorithm 7.4.1.2D) in a recursive order that also yields a spanning forest. Nilsson's 'state spaces' in artificial intelligence are the historical setting of the term depth-first search."""
+defined_in = ["pf12a:7.4.1.2"]
+occurs_in = []
+relations = [
+
+]
+facets = [
+  { scheme = "wikidata", code = "Q907955", match = "closeMatch", standing = "observed", evidence = "Wikidata Q907955 rev 2484891731 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'graph traversal', description 'checking and/or changing each vertex in a graph'; checking each vertex; Knuth's task also visits every arc" },
+  { scheme = "wikipedia", code = "en:Graph_traversal", match = "closeMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q907955 (rev 2484891731), title resolved by the Wikipedia API on 2026-12-04" },
+  { scheme = "msc2020", code = "05C85", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)" },
+  { scheme = "msc2020", code = "68R10", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

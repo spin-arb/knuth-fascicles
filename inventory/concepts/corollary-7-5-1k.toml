@@ -1,0 +1,17 @@
+id = "corollary-7-5-1k"
+label = "Corollary 7.5.1K (running time of Algorithm H)"
+aliases = []
+type = "theorem"
+summary = """Algorithm 7.5.1H finds a maximum matching of size s in O((M+N+E) sqrt(s)) time for M girls, N boys and E edges: each build-and-dismantle round costs O(M+N+E), L grows every round, and once L exceeds sqrt(s) the matching is within sqrt(s) of maximum, so about sqrt(s) further rounds finish. Inputs that force anything like sqrt(s) rounds are hard to construct (exercise 15)."""
+defined_in = ["pf14a:7.5.1:cor-K"]
+occurs_in = []
+relations = [
+  { rel = "analyses", to = "algorithm-7-5-1h", standing = "observed", evidence = "pf14a:7.5.1 p.5 (sources/registry.tsv:fasc14a.ps.gz)" },
+  { rel = "requires", to = "theorem-7-5-1h", standing = "observed", evidence = "pf14a:7.5.1 p.5 (sources/registry.tsv:fasc14a.ps.gz): the proof applies Theorem H's bound" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W40", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68W40 Analysis of algorithms" },
+  { scheme = "msc2020", code = "05C85", match = "relatedMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

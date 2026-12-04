@@ -1,0 +1,18 @@
+id = "theorem-7-4-1-2t"
+label = "Theorem 7.4.1.2T (LOW = PRE identifies a sink-component leader)"
+aliases = []
+type = "theorem"
+summary = """When vertex v becomes inactive during a depth-first search for strong components, v is the leader of the current sink component exactly when LOW(v) = PRE(v). Here, while v is seen and unsettled, LOW(v) is the least preorder rank of an unsettled vertex reached from v by a 'downpath', an oriented path whose arcs matured in reverse order along it (a tree arc matures when its head becomes inactive, a nontree arc when first seen); at most one LOW changes per step. Knuth calls it Tarjan's 'secret sauce'; proof in exercise 60. Tarjan's original 1972 LOW was defined differently; this version follows Eve and Kurki-Suonio (1977)."""
+defined_in = ["pf12a:7.4.1.2:thm-T"]
+occurs_in = []
+relations = [
+  { rel = "analyses", to = "algorithm-7-4-1-2t", standing = "observed", evidence = "pf12a:7.4.1.2 p.10 (sources/registry.tsv:fasc12a.ps.gz): step T7 refers to Theorem T" },
+  { rel = "requires", to = "lemma-7-4-1-2s", standing = "provisional", evidence = "pf12a:7.4.1.2 p.9 (sources/registry.tsv:fasc12a.ps.gz): LOW is introduced as the ingredient missing from Lemma S's structure; the dependency is our reading" },
+  { rel = "attributed-to", to = "person:robert-e-tarjan", standing = "observed", evidence = "pf12a:7.4.1.2 p.9 (sources/registry.tsv:fasc12a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C40", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity" },
+  { scheme = "msc2020", code = "05C85", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: person:robert-e-tarjan

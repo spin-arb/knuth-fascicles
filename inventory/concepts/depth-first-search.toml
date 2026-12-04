@@ -1,0 +1,24 @@
+id = "depth-first-search"
+label = "Depth-first search"
+aliases = ["DFS", "depth-first traversal", "depth-first jungle (the forest it builds)"]
+type = "technique"
+summary = """Traverse a digraph by always continuing from the most recently discovered vertex that still has unexamined arcs, moving only along arcs and retreating along the arc by which a vertex was entered. The arcs that lead to newly discovered vertices form an oriented spanning forest, which Knuth calls the depth-first jungle, and vertices are discovered in its preorder; recording preorder and postorder ranks (PRE, POST) classifies every other arc as a back arc, forward arc, cross arc or loop (Theorem 7.4.1.2D). The jungle depends on the order of vertices and arcs, not on the graph alone, yet that choice hardly affects the efficiency of algorithms built on it (strong components, weak components, bicomponents). Each vertex goes unseen, then active, then explored."""
+defined_in = ["pf12a:7.4.1.2"]
+occurs_in = []
+relations = [
+  { rel = "applied-to", to = "graph-search", standing = "observed", evidence = "pf12a:7.4.1.2 p.4 (sources/registry.tsv:fasc12a.ps.gz): depth-first search introduced as a better way to do the traversal of Algorithm Q" },
+  { rel = "attributed-to", to = "person:nils-nilsson", standing = "observed", evidence = "pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): the term introduced by Nilsson (1969), popularised in his 1971 book" },
+  { rel = "attributed-to", to = "person:charles-pierre-tremaux", standing = "observed", evidence = "pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): the connected undirected case devised by Trémaux in the 19th century (via Lucas 1882); first proved valid by König (1936)" },
+  { rel = "attributed-to", to = "person:john-hopcroft", standing = "observed", evidence = "pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): its usefulness for graph algorithms discovered by Hopcroft and Tarjan" },
+  { rel = "attributed-to", to = "person:robert-e-tarjan", standing = "observed", evidence = "pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): its usefulness for graph algorithms discovered by Hopcroft and Tarjan" }
+]
+facets = [
+  { scheme = "wikidata", code = "Q816319", match = "exactMatch", standing = "observed", evidence = "Wikidata Q816319 rev 2576314042 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'depth-first search', description 'algorithm for traversing or searching tree or graph data structures'" },
+  { scheme = "wikipedia", code = "en:Depth-first_search", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q816319 (rev 2576314042), title resolved by the Wikipedia API on 2026-12-04" },
+  { scheme = "nist-dads", code = "depthfirst", match = "exactMatch", standing = "observed", evidence = "https://xlinux.nist.gov/dads/HTML/depthfirst.html read 2026-12-04 (Definition): a search that considers a vertex's outgoing edges before its siblings" },
+  { scheme = "mathworld", code = "Depth-FirstTraversal", match = "closeMatch", standing = "observed", evidence = "https://mathworld.wolfram.com/Depth-FirstTraversal.html read 2026-12-04 (page description): MathWorld describes depth-first traversal of a tree and cites Tarjan (1972) and Hopcroft and Tarjan (1973) for graphs" },
+  { scheme = "msc2020", code = "05C85", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)" },
+  { scheme = "msc2020", code = "68R10", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: person:charles-pierre-tremaux, person:john-hopcroft, person:nils-nilsson, person:robert-e-tarjan
