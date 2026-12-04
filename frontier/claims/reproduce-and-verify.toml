@@ -1,0 +1,29 @@
+id = "reproduce-and-verify"
+title = "Reproduce and verify: Knuth's computed values, algorithms and tables by independent computation"
+kind = "probe"
+zone = "striated"
+needs = ["shell"]
+priority = 2
+status = "open"
+programme = true
+owned_paths = []
+mechanisms = []
+investigation_roots = ["research/verify/"]
+shared_paths = []
+needs_louis = ""
+question = """
+Programme: a non-exclusive entry point, never held itself. Each take formulates and atomically acquires one bounded investigation: `frontier.py claim reproduce-and-verify --investigation SLUG --mechanism verify:<work>:<locator> --question "..."` (for example verify:pf8a:ans-37 or verify:err4f7:24). It owns research/verify/SLUG/ and the named mechanisms only.
+
+TAOCP's fascicles are dense with computed claims: counts (pf8a answer 37's 62,176 tours of the 4x8 board), tables, generating functions, running-time measurements in mems, and Knuth's own corrections of such numbers in the errata (err4f7 heads 24-25 correct a count of labelings from 156 to 1872 and 844161 to 844164). Pick one located claim or a coherent family, implement the computation independently (or run Knuth's CWEB program as the oracle against an independent implementation: research/inventory/initial-research-surface/data/programs-oracle.tsv maps programs to algorithms), and record agreement, disagreement or infeasibility with code, inputs, outputs and their hashes. Cross-check counting results against OEIS where the sequence is indexed there, pinning the entry. Leads: research/inventory/initial-research-surface/findings.tsv (rows naming reproducible values), the exercise sidecars inventory/units/*/*.exercises.tsv, and the corrected values in the errata heads index.
+"""
+why = """
+A located number that an independent computation confirms becomes checked knowledge; one that disagrees is a candidate correction (and possibly a finder's-fee report), and either way the implementation becomes a reusable capability for open-questions work.
+"""
+stop_test = """
+Per investigation, frozen before computing: the exact located claim(s) (work, page, item, pinned source), the independent method, the resources and finite budget (CPU time, memory), and what counts as agreement (exact equality for counts; stated tolerance otherwise). A disagreement is re-run once with a second independent method or Knuth's program before it is reported, and is never "corrected" in the inventory: it is recorded as an observation with both values. Reporting any discrepancy to Knuth is an outward action: put it in needs_louis with the evidence and a recommendation.
+"""
+done_when = """
+Per investigation: code and a results record under research/verify/SLUG/ (verdict per claim: agrees, disagrees, infeasible within budget), findings.tsv rows for anything reusable, and a delta. The programme stays open.
+"""
+premises = ["frontier/CAPABILITIES.md", "inventory/README.md", "sources/registry.tsv"]
+links = ["frontier/claims/open-questions.toml", "frontier/claims/errata-resolution.toml"]

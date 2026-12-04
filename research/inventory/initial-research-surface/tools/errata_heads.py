@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Index the heads of Knuth's errata TeX files and the TAOCP references in their bodies.
+r"""Index the heads of Knuth's errata TeX files and the TAOCP references in their bodies.
 
 Reads the vendored, unmodified files in sources/knuth/errata/*.textxt (never writes them).
 Outputs two TSVs:
@@ -8,9 +8,10 @@ Outputs two TSVs:
          new_exercise (number and rating of any \\ex the body adds), anomaly
   refs:  id, kind (exercise|algorithm|section|theorem|program-name), target
 
-`id` is `<file>:<ordinal>` in file order, as inventory/README.md specifies; the first head of
-each file (page 0.666, 76.07.04) is Knuth's worked example and is flagged `example`, not an
-erratum. A head whose work code differs from the file's own is flagged `anomaly` (a probable
+`id` is `<file>:<ordinal>` in file order, as inventory/README.md specifies; the first FOUR heads
+of each file (page 0.666, one per macro) are Knuth's worked examples and are flagged `example`,
+not errata (their dates use a locally redefined century). In the new_exercise column a trailing
+`*` marks an exercise added with \EX (Knuth's recommended-exercise triangle). A head whose work code differs from the file's own is flagged `anomaly` (a probable
 typo in Knuth's key, or a cross-file entry): it is reported, never corrected.
 
 This is a locating aid for errata-resolution, not a resolution: `unit` and `item` stay
@@ -29,7 +30,8 @@ KIND = {"bugonpage": "bug", "amendpage": "amendment", "improvepage": "improvemen
 FILE_WORK = {"err1": "1", "err1f1": "1f1", "err2": "2", "err3": "3", "err4a": "4a",
              "err4b": "4b", "err4f0": "4f0", "err4f1": "4f1", "err4f2": "4f2", "err4f3": "4f3",
              "err4f4": "4f4", "err4f5": "4f5", "err4f6": "4f6", "err4f7": "4f7"}
-NEWEX = re.compile(r"\\ex\s*(\d+)\.\s*\[\\?(HM|M)?(\d\d)\]")
+# \ex adds an exercise; \EX adds one marked with Knuth's recommended-exercise triangle.
+NEWEX = re.compile(r"\\(ex|EX)\s*(\d+)\.\s*\[\\?(HM|M)?(\d\d)\]")
 REFS = [
     ("exercise", re.compile(r"exercises?~?\s*\$?(\d+(?:\.\d+)*)\$?\s*-{1,3}\s*\$?(\d+)")),
     ("algorithm", re.compile(r"Algorithms?~?\s*(\d+(?:\.\d+)+)([A-Z])")),
@@ -39,9 +41,11 @@ REFS = [
 
 
 def year(yy):
+    # Knuth's own \date macro: years below 97 print with \hundred (20 in every file's
+    # preamble; the page-0.666 examples redefine it locally), the rest with 19.
     if len(yy) != 2:
         return "?" + yy  # malformed in the source; reported as an anomaly
-    return ("20" if int(yy) < 60 else "19") + yy
+    return ("20" if int(yy) < 97 else "19") + yy
 
 
 def parse_file(path):
@@ -55,7 +59,8 @@ def parse_file(path):
             return
         text = "\n".join(body)
         ex = NEWEX.findall(text)
-        cur["new_exercise"] = ";".join(f"{n}[{m}{r}]" for n, m, r in ex)
+        cur["new_exercise"] = ";".join(f"{n}[{m}{r}]" + ("*" if mac == "EX" else "")
+                                       for mac, n, m, r in ex)
         for kind, rx in REFS:
             for m in rx.finditer(text):
                 tgt = (f"{m.group(1)}-{m.group(2)}" if kind == "exercise"

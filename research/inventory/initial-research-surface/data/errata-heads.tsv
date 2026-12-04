@@ -1,6 +1,6 @@
 id	file	ordinal	printed_key	macro	kind	date	work_code	page	location	new_exercise	anomaly
-err1.textxt:1	err1.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	1976-07-04	0	666	line 1		example
-err1.textxt:2	err1.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	1989-07-14	0	666	line 2		example
+err1.textxt:1	err1.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	2076-07-04	0	666	line 1		example
+err1.textxt:2	err1.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	2089-07-14	0	666	line 2		example
 err1.textxt:3	err1.textxt	3	0.666 line 3 (17.11.20)	planforpage	plan	2017-11-20	0	666	line 3		example
 err1.textxt:4	err1.textxt	4	0.666 line 4 (38.01.10)	improvepage	improvement	2038-01-10	0	666	line 4		example
 err1.textxt:5	err1.textxt	5	1.1 line $-5$ (25.11.03)	amendpage	amendment	2025-11-03	1	1	line -5		
@@ -79,7 +79,7 @@ err1.textxt:77	err1.textxt	77	1.178 replacement for the beginning of Program J (
 err1.textxt:78	err1.textxt	78	1.181 replacement for line 3 (24.12.23)	improvepage	improvement	2024-12-23	1	181	replacement for line 3		
 err1.textxt:79	err1.textxt	79	1.182 line 3 (23.03.29)	bugonpage	bug	2023-03-29	1	182	line 3		
 err1.textxt:80	err1.textxt	80	1.183 line $-4$ (23.03.29)	bugonpage	bug	2023-03-29	1	183	line -4		
-err1.textxt:81	err1.textxt	81	1.185 new exercise (23.03.24)	amendpage	amendment	2023-03-24	1	185	new exercise		
+err1.textxt:81	err1.textxt	81	1.185 new exercise (23.03.24)	amendpage	amendment	2023-03-24	1	185	new exercise	38[M22]*	
 err1.textxt:82	err1.textxt	82	1.212 new exercise (25.01.01)	amendpage	amendment	2025-01-01	1	212	new exercise	9[20]	
 err1.textxt:83	err1.textxt	83	1.229 line $-14$ (23.03.29)	bugonpage	bug	2023-03-29	1	229	line -14		
 err1.textxt:84	err1.textxt	84	1.231 line $-5$ (24.05.22)	improvepage	improvement	2024-05-22	1	231	line -5		
@@ -189,8 +189,8 @@ err1.textxt:187	err1.textxt	187	1.625 add a definition of multinomial coefficien
 err1.textxt:188	err1.textxt	188	1.629 page numbers for Algorithms {2.3.5H and 2.3.5Z} (23.07.07)	bugonpage	bug	2023-07-07	1	629	page numbers for Algorithms {2.3.5H and 2.3.5Z}		
 err1.textxt:189	err1.textxt	189	1.623 and continuing through page 627 (25.09.07)	amendpage	amendment	2025-09-07	1	623	and continuing through page 627		
 err1.textxt:190	err1.textxt	190	1.630 and following (22.02.01)	amendpage	amendment	2022-02-01	1	630	and following		
-err1f1.textxt:1	err1f1.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	1976-07-04	0	666	line 1		example
-err1f1.textxt:2	err1f1.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	1989-07-14	0	666	line 2		example
+err1f1.textxt:1	err1f1.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	2076-07-04	0	666	line 1		example
+err1f1.textxt:2	err1f1.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	2089-07-14	0	666	line 2		example
 err1f1.textxt:3	err1f1.textxt	3	0.666 line 3 (17.11.20)	planforpage	plan	2017-11-20	0	666	line 3		example
 err1f1.textxt:4	err1f1.textxt	4	0.666 line 4 (38.01.10)	improvepage	improvement	2038-01-10	0	666	line 4		example
 err1f1.textxt:5	err1f1.textxt	5	1f1.ii new line to follow line 6 (06.01.01)	amendpage	amendment	2006-01-01	1f1	ii	new line to follow line 6		
@@ -303,8 +303,8 @@ err1f1.textxt:111	err1f1.textxt	111	1f1.118 line 7 of answer 8 (11.06.03)	amendp
 err1f1.textxt:112	err1f1.textxt	112	1f1.119 line $-5$ of answer 9 (24.03.15)	bugonpage	bug	2024-03-15	1f1	119	line -5 of answer 9		
 err1f1.textxt:113	err1f1.textxt	113	1f1.125 line 2 of answer 19 (05.05.19)	amendpage	amendment	2005-05-19	1f1	125	line 2 of answer 19		
 err1f1.textxt:114	err1f1.textxt	114	1f1.127 and following (05.02.25)	amendpage	amendment	2005-02-25	1f1	127	and following		
-err2.textxt:1	err2.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	1976-07-04	0	666	line 1		example
-err2.textxt:2	err2.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	1989-07-14	0	666	line 2		example
+err2.textxt:1	err2.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	2076-07-04	0	666	line 1		example
+err2.textxt:2	err2.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	2089-07-14	0	666	line 2		example
 err2.textxt:3	err2.textxt	3	0.666 line 3 (17.11.20)	planforpage	plan	2017-11-20	0	666	line 3		example
 err2.textxt:4	err2.textxt	4	0.666 line 4 (38.01.10)	improvepage	improvement	2038-01-10	0	666	line 4		example
 err2.textxt:5	err2.textxt	5	2.3 line 12 (24.09.23)	bugonpage	bug	2024-09-23	2	3	line 12		
@@ -376,7 +376,7 @@ err2.textxt:70	err2.textxt	70	2.479 bottom line (24.09.24)	amendpage	amendment	2
 err2.textxt:71	err2.textxt	71	2.485 rewording exercise 37 (22.08.14)	amendpage	amendment	2022-08-14	2	485	rewording exercise 37		
 err2.textxt:72	err2.textxt	72	2.485 in exercise 43 (24.09.24)	amendpage	amendment	2024-09-24	2	485	in exercise 43		
 err2.textxt:73	err2.textxt	73	2.505 line $-2$ (25.07.17)	bugonpage	bug	2025-07-17	2	505	line -2		
-err2.textxt:74	err2.textxt	74	2.537 new exercise (24.04.01)	amendpage	amendment	2024-04-01	2	537	new exercise		
+err2.textxt:74	err2.textxt	74	2.537 new exercise (24.04.01)	amendpage	amendment	2024-04-01	2	537	new exercise	29[HM21]*	
 err2.textxt:75	err2.textxt	75	2.537 in the Stillingfleet quote (24.05.24)	bugonpage	bug	2024-05-24	2	537	in the Stillingfleet quote		
 err2.textxt:76	err2.textxt	76	2.538 new answer for Notes on the Exercises (23.11.24)	amendpage	amendment	2023-11-24	2	538	new answer for Notes on the Exercises		
 err2.textxt:77	err2.textxt	77	2.539 line 10 of answer 6 (24.12.23)	bugonpage	bug	2024-12-23	2	539	line 10 of answer 6		
@@ -418,8 +418,8 @@ err2.textxt:112	err2.textxt	112	2.730 and continuing through page 734 (25.09.07)
 err2.textxt:113	err2.textxt	113	2.734 new entry {(after $x\approx y$)} (24.11.05)	amendpage	amendment	2024-11-05	2	734	new entry {(after x\approx y)}		
 err2.textxt:114	err2.textxt	114	2.735 the page number for Theorem 4.3.1B (26.05.14)	amendpage	amendment	2026-05-14	2	735	the page number for Theorem 4.3.1B		
 err2.textxt:115	err2.textxt	115	2.737 and following (22.02.01)	amendpage	amendment	2022-02-01	2	737	and following		
-err3.textxt:1	err3.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	1976-07-04	0	666	line 1		example
-err3.textxt:2	err3.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	1989-07-14	0	666	line 2		example
+err3.textxt:1	err3.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	2076-07-04	0	666	line 1		example
+err3.textxt:2	err3.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	2089-07-14	0	666	line 2		example
 err3.textxt:3	err3.textxt	3	0.666 line 3 (17.11.20)	planforpage	plan	2017-11-20	0	666	line 3		example
 err3.textxt:4	err3.textxt	4	0.666 line 4 (38.01.10)	improvepage	improvement	2038-01-10	0	666	line 4		example
 err3.textxt:5	err3.textxt	5	3.46 hi-res replacement for Fig.~4 (25.02.03)	improvepage	improvement	2025-02-03	3	46	hi-res replacement for Fig.~4		
@@ -477,8 +477,8 @@ err3.textxt:56	err3.textxt	56	3.727 in lines 3--8 of answer 34 (26.05.19)	bugonp
 err3.textxt:57	err3.textxt	57	3.736 line 2 of answer 43 (26.03.04)	bugonpage	bug	2026-03-04	3	736	line 2 of answer 43		
 err3.textxt:58	err3.textxt	58	3.752 and continuing through page 756 (25.09.07)	amendpage	amendment	2025-09-07	3	752	and continuing through page 756		
 err3.textxt:59	err3.textxt	59	3.759 and following (22.02.01)	amendpage	amendment	2022-02-01	3	759	and following		
-err4a.textxt:1	err4a.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	1976-07-04	0	666	line 1		example
-err4a.textxt:2	err4a.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	1989-07-14	0	666	line 2		example
+err4a.textxt:1	err4a.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	2076-07-04	0	666	line 1		example
+err4a.textxt:2	err4a.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	2089-07-14	0	666	line 2		example
 err4a.textxt:3	err4a.textxt	3	0.666 line 3 (17.11.20)	planforpage	plan	2017-11-20	0	666	line 3		example
 err4a.textxt:4	err4a.textxt	4	0.666 line 4 (38.01.10)	improvepage	improvement	2038-01-10	0	666	line 4		example
 err4a.textxt:5	err4a.textxt	5	4a.v lines $-6$ and $-5$ (22.06.15)	improvepage	improvement	2022-06-15	4a	v	lines -6 and -5		
@@ -579,8 +579,8 @@ err4a.textxt:99	err4a.textxt	99	4a.829 new entry in the rightmost column (23.05.
 err4a.textxt:100	err4a.textxt	100	4a.831 in the Independent Set entry (24.12.29)	amendpage	amendment	2024-12-29	4a	831	in the Independent Set entry		
 err4a.textxt:101	err4a.textxt	101	4a.831 in the Clique entry (23.01.19)	bugonpage	bug	2023-01-19	4a	831	in the Clique entry		
 err4a.textxt:102	err4a.textxt	102	4a.834 and following (11.01.01)	amendpage	amendment	2011-01-01	4a	834	and following		
-err4b.textxt:1	err4b.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	1976-07-04	0	666	line 1		example
-err4b.textxt:2	err4b.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	1989-07-14	0	666	line 2		example
+err4b.textxt:1	err4b.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	2076-07-04	0	666	line 1		example
+err4b.textxt:2	err4b.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	2089-07-14	0	666	line 2		example
 err4b.textxt:3	err4b.textxt	3	0.666 line 3 (17.11.20)	planforpage	plan	2017-11-20	0	666	line 3		example
 err4b.textxt:4	err4b.textxt	4	0.666 line 4 (38.01.10)	improvepage	improvement	2038-01-10	0	666	line 4		example
 err4b.textxt:5	err4b.textxt	5	4b.ix lines 10 and 11 (23.01.06)	bugonpage	bug	2023-01-06	4b	ix	lines 10 and 11		
@@ -629,7 +629,7 @@ err4b.textxt:47	err4b.textxt	47	4b.138 line 8 of exercise 121 (23.01.07)	bugonpa
 err4b.textxt:48	err4b.textxt	48	4b.142 line 7 (23.02.13)	improvepage	improvement	2023-02-13	4b	142	line 7		
 err4b.textxt:49	err4b.textxt	49	4b.145 line 3 of exercise 162 (23.11.04)	improvepage	improvement	2023-11-04	4b	145	line 3 of exercise 162		
 err4b.textxt:50	err4b.textxt	50	4b.145 line 4 of exercise 165 (25.01.02)	bugonpage	bug	2025-01-02	4b	145	line 4 of exercise 165		
-err4b.textxt:51	err4b.textxt	51	4b.145 new rating for exercise 171 (25.01.02)	amendpage	amendment	2025-01-02	4b	145	new rating for exercise 171		
+err4b.textxt:51	err4b.textxt	51	4b.145 new rating for exercise 171 (25.01.02)	amendpage	amendment	2025-01-02	4b	145	new rating for exercise 171	171[35]*	
 err4b.textxt:52	err4b.textxt	52	4b.145 and 146 in exercise 172 (23.01.03)	amendpage	amendment	2023-01-03	4b	145	and 146 in exercise 172		
 err4b.textxt:53	err4b.textxt	53	4b.146 new rating for exercise 175 (24.03.27)	amendpage	amendment	2024-03-27	4b	146	new rating for exercise 175		
 err4b.textxt:54	err4b.textxt	54	4b.146 lines 2 and 4 of exercise 175 (24.03.27)	bugonpage	bug	2024-03-27	4b	146	lines 2 and 4 of exercise 175		
@@ -823,8 +823,8 @@ err4b.textxt:241	err4b.textxt	241	4b.672 rightmost solution for answer 408 (23.0
 err4b.textxt:242	err4b.textxt	242	4b.673 sneak in a new answer near the bottom (23.10.22)	amendpage	amendment	2023-10-22	4b	673	sneak in a new answer near the bottom		
 err4b.textxt:243	err4b.textxt	243	4b.674 and following (22.07.23)	amendpage	amendment	2022-07-23	4b	674	and following		
 err4b.textxt:244	err4b.textxt	244	4b.714 line $-6$ (22.11.14)	bugonpage	bug	2022-11-14	4b	714	line -6		
-err4f0.textxt:1	err4f0.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	1976-07-04	0	666	line 1		example
-err4f0.textxt:2	err4f0.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	1989-07-14	0	666	line 2		example
+err4f0.textxt:1	err4f0.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	2076-07-04	0	666	line 1		example
+err4f0.textxt:2	err4f0.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	2089-07-14	0	666	line 2		example
 err4f0.textxt:3	err4f0.textxt	3	0.666 line 3 (17.11.20)	planforpage	plan	2017-11-20	0	666	line 3		example
 err4f0.textxt:4	err4f0.textxt	4	0.666 line 4 (38.01.10)	improvepage	improvement	2038-01-10	0	666	line 4		example
 err4f0.textxt:5	err4f0.textxt	5	4f0.{\tenbsy1} back cover line 10 (09.04.07)	bugonpage	bug	2009-04-07	4f0	{\tenbsy1}	back cover line 10		
@@ -922,8 +922,8 @@ err4f0.textxt:96	err4f0.textxt	96	4f0.195 line 5 of answer 76 (10.05.08)	amendpa
 err4f0.textxt:97	err4f0.textxt	97	4f0.197 answer 80 (09.03.20)	improvepage	improvement	2009-03-20	4f0	197	answer 80		
 err4f0.textxt:98	err4f0.textxt	98	4f0.199 line $-3$ (09.03.22)	bugonpage	bug	2009-03-22	4f0	199	line -3		
 err4f0.textxt:99	err4f0.textxt	99	4f0.201 and following (08.02.05)	amendpage	amendment	2008-02-05	4f0	201	and following		
-err4f1.textxt:1	err4f1.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	1976-07-04	0	666	line 1		example
-err4f1.textxt:2	err4f1.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	1989-07-14	0	666	line 2		example
+err4f1.textxt:1	err4f1.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	2076-07-04	0	666	line 1		example
+err4f1.textxt:2	err4f1.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	2089-07-14	0	666	line 2		example
 err4f1.textxt:3	err4f1.textxt	3	0.666 line 3 (17.11.20)	planforpage	plan	2017-11-20	0	666	line 3		example
 err4f1.textxt:4	err4f1.textxt	4	0.666 line 4 (38.01.10)	improvepage	improvement	2038-01-10	0	666	line 4		example
 err4f1.textxt:5	err4f1.textxt	5	4f0.{\tenbsy1} back cover line 10 (09.04.07)	bugonpage	bug	2009-04-07	4f0	{\tenbsy1}	back cover line 10		work code '4f0' differs from file's '4f1'
@@ -952,7 +952,7 @@ err4f1.textxt:27	err4f1.textxt	27	4f1.57 new part for exercise 58 (09.05.07)	ame
 err4f1.textxt:28	err4f1.textxt	28	4f1.57 replacement for exercise 72 (09.05.07)	amendpage	amendment	2009-05-07	4f1	57	replacement for exercise 72	72[25]	
 err4f1.textxt:29	err4f1.textxt	29	4f1.58 replacement for exercise 73 (09.05.07)	amendpage	amendment	2009-05-07	4f1	58	replacement for exercise 73	73[22]	
 err4f1.textxt:30	err4f1.textxt	30	4f1.67 line 2 of exercise 190 (10.06.27)	amendpage	amendment	2010-06-27	4f1	67	line 2 of exercise 190		
-err4f1.textxt:31	err4f1.textxt	31	4f1.70 new exercise (10.03.09)	amendpage	amendment	2010-03-09	4f1	70	new exercise		
+err4f1.textxt:31	err4f1.textxt	31	4f1.70 new exercise (10.03.09)	amendpage	amendment	2010-03-09	4f1	70	new exercise	218[M30]*	
 err4f1.textxt:32	err4f1.textxt	32	4f1.74 line 21 (10.10.18)	improvepage	improvement	2010-10-18	4f1	74	line 21		
 err4f1.textxt:33	err4f1.textxt	33	4f1.76 line 10 after {\eq(12)} (09.05.05)	bugonpage	bug	2009-05-05	4f1	76	line 10 after {\eq(12)}		
 err4f1.textxt:34	err4f1.textxt	34	4f1.80 line 4 (09.10.13)	bugonpage	bug	2009-10-13	4f1	80	line 4		
@@ -983,7 +983,7 @@ err4f1.textxt:58	err4f1.textxt	58	4f1.137 line 5 of exercise 160 (10.01.30)	amen
 err4f1.textxt:59	err4f1.textxt	59	4f1.138 replacement for pattern {(4)} in line 2 (10.11.18)	amendpage	amendment	2010-11-18	4f1	138	replacement for pattern {(4)} in line 2		
 err4f1.textxt:60	err4f1.textxt	60	4f1.146 line 1 of exercise 256 (09.03.06)	bugonpage	bug	2009-03-06	4f1	146	line 1 of exercise 256		
 err4f1.textxt:61	err4f1.textxt	61	4f1.146 line 1 of exercise 259 (09.05.17)	bugonpage	bug	2009-05-17	4f1	146	line 1 of exercise 259		
-err4f1.textxt:62	err4f1.textxt	62	4f1.148 new exercise (09.10.01)	amendpage	amendment	2009-10-01	4f1	148	new exercise		
+err4f1.textxt:62	err4f1.textxt	62	4f1.148 new exercise (09.10.01)	amendpage	amendment	2009-10-01	4f1	148	new exercise	265[21]*	
 err4f1.textxt:63	err4f1.textxt	63	4f1.149 in answer 5 (10.02.04)	improvepage	improvement	2010-02-04	4f1	149	in answer 5		
 err4f1.textxt:64	err4f1.textxt	64	4f1.149 line 3 of answer 8 (09.11.29)	bugonpage	bug	2009-11-29	4f1	149	line 3 of answer 8		
 err4f1.textxt:65	err4f1.textxt	65	4f1.149 line 5 of answer 10 (09.05.13)	bugonpage	bug	2009-05-13	4f1	149	line 5 of answer 10		
@@ -1043,8 +1043,8 @@ err4f1.textxt:118	err4f1.textxt	118	4f1.241 line 12 of answer 260 (09.06.10)	bug
 err4f1.textxt:119	err4f1.textxt	119	4f1.243 line 6 (09.12.24)	bugonpage	bug	2009-12-24	4f1	243	line 6		
 err4f1.textxt:120	err4f1.textxt	120	4f1.243 new answer (09.10.01)	amendpage	amendment	2009-10-01	4f1	243	new answer		
 err4f1.textxt:121	err4f1.textxt	121	4f1.244 and following (09.01.03)	amendpage	amendment	2009-01-03	4f1	244	and following		
-err4f2.textxt:1	err4f2.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	1976-07-04	0	666	line 1		example
-err4f2.textxt:2	err4f2.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	1989-07-14	0	666	line 2		example
+err4f2.textxt:1	err4f2.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	2076-07-04	0	666	line 1		example
+err4f2.textxt:2	err4f2.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	2089-07-14	0	666	line 2		example
 err4f2.textxt:3	err4f2.textxt	3	0.666 line 3 (17.11.20)	planforpage	plan	2017-11-20	0	666	line 3		example
 err4f2.textxt:4	err4f2.textxt	4	0.666 line 4 (38.01.10)	improvepage	improvement	2038-01-10	0	666	line 4		example
 err4f2.textxt:5	err4f2.textxt	5	4f2.iii line 12 (05.09.15)	amendpage	amendment	2005-09-15	4f2	iii	line 12		
@@ -1084,7 +1084,7 @@ err4f2.textxt:38	err4f2.textxt	38	4f2.33 replacement for exercises 44--48 (09.03
 err4f2.textxt:39	err4f2.textxt	39	4f2.33 line 1 of exercise 51 (08.10.11)	improvepage	improvement	2008-10-11	4f2	33	line 1 of exercise 51		
 err4f2.textxt:40	err4f2.textxt	40	4f2.33 new rating for exercise 55 (07.08.28)	amendpage	amendment	2007-08-28	4f2	33	new rating for exercise 55		
 err4f2.textxt:41	err4f2.textxt	41	4f2.36 in exercise 85 (07.02.02)	amendpage	amendment	2007-02-02	4f2	36	in exercise 85		
-err4f2.textxt:42	err4f2.textxt	42	4f2.37 replacement for lines 1--4 of exercise 96 (10.01.19)	amendpage	amendment	2010-01-19	4f2	37	replacement for lines 1--4 of exercise 96		
+err4f2.textxt:42	err4f2.textxt	42	4f2.37 replacement for lines 1--4 of exercise 96 (10.01.19)	amendpage	amendment	2010-01-19	4f2	37	replacement for lines 1--4 of exercise 96	96[M28]*	
 err4f2.textxt:43	err4f2.textxt	43	4f2.38 in exercise 107 (09.04.25)	amendpage	amendment	2009-04-25	4f2	38	in exercise 107		
 err4f2.textxt:44	err4f2.textxt	44	4f2.39 and 40 formatting change (05.06.11)	improvepage	improvement	2005-06-11	4f2	39	and 40 formatting change		
 err4f2.textxt:45	err4f2.textxt	45	4f2.39 or 40, in step L4 (09.08.10)	improvepage	improvement	2009-08-10	4f2	39	or 40, in step L4		
@@ -1109,7 +1109,7 @@ err4f2.textxt:63	err4f2.textxt	63	4f2.72 line 1 of exercise 75 (08.12.20)	amendp
 err4f2.textxt:64	err4f2.textxt	64	4f2.72 line 1 of exercise 75 (08.10.11)	amendpage	amendment	2008-10-11	4f2	72	line 1 of exercise 75		
 err4f2.textxt:65	err4f2.textxt	65	4f2.72 line 3 of exercise 76 (05.02.17)	improvepage	improvement	2005-02-17	4f2	72	line 3 of exercise 76		
 err4f2.textxt:66	err4f2.textxt	66	4f2.73 line 1 of exercise 89 (10.03.22)	improvepage	improvement	2010-03-22	4f2	73	line 1 of exercise 89		
-err4f2.textxt:67	err4f2.textxt	67	4f2.75 replacement for exercise 112 (08.02.03)	amendpage	amendment	2008-02-03	4f2	75	replacement for exercise 112	113[HM43]	
+err4f2.textxt:67	err4f2.textxt	67	4f2.75 replacement for exercise 112 (08.02.03)	amendpage	amendment	2008-02-03	4f2	75	replacement for exercise 112	112[M30]*;113[HM43]	
 err4f2.textxt:68	err4f2.textxt	68	4f2.76 running headline should be blank (08.10.11)	bugonpage	bug	2008-10-11	4f2	76	running headline should be blank		
 err4f2.textxt:69	err4f2.textxt	69	4f2.76 for greater elegance in answer 5 line 4 (05.06.09)	amendpage	amendment	2005-06-09	4f2	76	for greater elegance in answer 5 line 4		
 err4f2.textxt:70	err4f2.textxt	70	4f2.76 in answer 5 (10.01.30)	improvepage	improvement	2010-01-30	4f2	76	in answer 5		
@@ -1201,8 +1201,8 @@ err4f2.textxt:155	err4f2.textxt	155	4f2.120 line $-2$ of answer 111 (06.04.21)	b
 err4f2.textxt:156	err4f2.textxt	156	4f2.120 new answer 112 (10.01.25)	amendpage	amendment	2010-01-25	4f2	120	new answer 112		
 err4f2.textxt:157	err4f2.textxt	157	4f2.120 and 121, changes to old answer 112 (08.02.03)	amendpage	amendment	2008-02-03	4f2	120	and 121, changes to old answer 112		
 err4f2.textxt:158	err4f2.textxt	158	4f2.122 and following (05.02.07)	amendpage	amendment	2005-02-07	4f2	122	and following		
-err4f3.textxt:1	err4f3.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	1976-07-04	0	666	line 1		example
-err4f3.textxt:2	err4f3.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	1989-07-14	0	666	line 2		example
+err4f3.textxt:1	err4f3.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	2076-07-04	0	666	line 1		example
+err4f3.textxt:2	err4f3.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	2089-07-14	0	666	line 2		example
 err4f3.textxt:3	err4f3.textxt	3	0.666 line 3 (17.11.20)	planforpage	plan	2017-11-20	0	666	line 3		example
 err4f3.textxt:4	err4f3.textxt	4	0.666 line 4 (38.01.10)	improvepage	improvement	2038-01-10	0	666	line 4		example
 err4f3.textxt:5	err4f3.textxt	5	4f3.ii in the ISBN numbers (08.04.29)	bugonpage	bug	2008-04-29	4f3	ii	in the ISBN numbers		
@@ -1229,7 +1229,7 @@ err4f3.textxt:25	err4f3.textxt	25	4f3.27 exercise 20 (10.05.30)	improvepage	impr
 err4f3.textxt:26	err4f3.textxt	26	4f3.27 exercise 21 (06.03.24)	amendpage	amendment	2006-03-24	4f3	27	exercise 21		
 err4f3.textxt:27	err4f3.textxt	27	4f3.35 in the running headline (05.10.25)	bugonpage	bug	2005-10-25	4f3	35	in the running headline		
 err4f3.textxt:28	err4f3.textxt	28	4f3.35 line 3 of exercise 34 (06.03.07)	bugonpage	bug	2006-03-07	4f3	35	line 3 of exercise 34		
-err4f3.textxt:29	err4f3.textxt	29	4f3.35 new exercise (06.08.09)	amendpage	amendment	2006-08-09	4f3	35	new exercise		
+err4f3.textxt:29	err4f3.textxt	29	4f3.35 new exercise (06.08.09)	amendpage	amendment	2006-08-09	4f3	35	new exercise	111[M26]*	
 err4f3.textxt:30	err4f3.textxt	30	4f3.36 line 4 (07.08.21)	amendpage	amendment	2007-08-21	4f3	36	line 4		
 err4f3.textxt:31	err4f3.textxt	31	4f3.37 line 12 (08.09.22)	amendpage	amendment	2008-09-22	4f3	37	line 12		
 err4f3.textxt:32	err4f3.textxt	32	4f3.37 bottom line (05.10.24)	amendpage	amendment	2005-10-24	4f3	37	bottom line		
@@ -1262,7 +1262,7 @@ err4f3.textxt:58	err4f3.textxt	58	4f3.50 line 10 (08.09.22)	amendpage	amendment	
 err4f3.textxt:59	err4f3.textxt	59	4f3.51 line 4 after Table~3 (10.05.30)	improvepage	improvement	2010-05-30	4f3	51	line 4 after Table~3		
 err4f3.textxt:60	err4f3.textxt	60	4f3.53 bottom line (06.12.08)	bugonpage	bug	2006-12-08	4f3	53	bottom line		
 err4f3.textxt:61	err4f3.textxt	61	4f3.54 new wording for exercise 8 (10.06.14)	amendpage	amendment	2010-06-14	4f3	54	new wording for exercise 8	8[15]	
-err4f3.textxt:62	err4f3.textxt	62	4f3.54 new wording for exercise 13 (10.09.26)	bugonpage	bug	2010-09-26	4f3	54	new wording for exercise 13		
+err4f3.textxt:62	err4f3.textxt	62	4f3.54 new wording for exercise 13 (10.09.26)	bugonpage	bug	2010-09-26	4f3	54	new wording for exercise 13	13[M23]*	
 err4f3.textxt:63	err4f3.textxt	63	4f3.54 new rating for exercise 14 (10.06.14)	amendpage	amendment	2010-06-14	4f3	54	new rating for exercise 14		
 err4f3.textxt:64	err4f3.textxt	64	4f3.54 new wording for exercise 16 (08.09.22)	improvepage	improvement	2008-09-22	4f3	54	new wording for exercise 16		
 err4f3.textxt:65	err4f3.textxt	65	4f3.55 new sentence for end of exercise {17(b)} (10.06.14)	amendpage	amendment	2010-06-14	4f3	55	new sentence for end of exercise {17(b)}		
@@ -1386,8 +1386,8 @@ err4f3.textxt:182	err4f3.textxt	182	4f3.141 lines 2 and 3 of answer 68 (07.01.18
 err4f3.textxt:183	err4f3.textxt	183	4f3.142 bottom line of answer 76 (10.06.17)	bugonpage	bug	2010-06-17	4f3	142	bottom line of answer 76		
 err4f3.textxt:184	err4f3.textxt	184	4f3.143 replacement for domino displays in answer 82 (05.09.17)	bugonpage	bug	2005-09-17	4f3	143	replacement for domino displays in answer 82		
 err4f3.textxt:185	err4f3.textxt	185	4f3.144 and following (05.06.23)	amendpage	amendment	2005-06-23	4f3	144	and following		
-err4f4.textxt:1	err4f4.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	1976-07-04	0	666	line 1		example
-err4f4.textxt:2	err4f4.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	1989-07-14	0	666	line 2		example
+err4f4.textxt:1	err4f4.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	2076-07-04	0	666	line 1		example
+err4f4.textxt:2	err4f4.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	2089-07-14	0	666	line 2		example
 err4f4.textxt:3	err4f4.textxt	3	0.666 line 3 (17.11.20)	planforpage	plan	2017-11-20	0	666	line 3		example
 err4f4.textxt:4	err4f4.textxt	4	0.666 line 4 (38.01.10)	improvepage	improvement	2038-01-10	0	666	line 4		example
 err4f4.textxt:5	err4f4.textxt	5	4f4.iv line 27 (08.10.28)	improvepage	improvement	2008-10-28	4f4	iv	line 27		
@@ -1462,8 +1462,8 @@ err4f4.textxt:73	err4f4.textxt	73	4f4.109 answer 22 (06.01.12)	bugonpage	bug	200
 err4f4.textxt:74	err4f4.textxt	74	4f4.110 line $-3$ of answer 26 (06.12.27)	amendpage	amendment	2006-12-27	4f4	110	line -3 of answer 26		
 err4f4.textxt:75	err4f4.textxt	75	4f4.111 new quotations for bottom of page (10.11.11)	amendpage	amendment	2010-11-11	4f4	111	new quotations for bottom of page		
 err4f4.textxt:76	err4f4.textxt	76	4f4.112 and following (06.03.19)	amendpage	amendment	2006-03-19	4f4	112	and following		
-err4f5.textxt:1	err4f5.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	1976-07-04	0	666	line 1		example
-err4f5.textxt:2	err4f5.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	1989-07-14	0	666	line 2		example
+err4f5.textxt:1	err4f5.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	2076-07-04	0	666	line 1		example
+err4f5.textxt:2	err4f5.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	2089-07-14	0	666	line 2		example
 err4f5.textxt:3	err4f5.textxt	3	0.666 line 3 (17.11.20)	planforpage	plan	2017-11-20	0	666	line 3		example
 err4f5.textxt:4	err4f5.textxt	4	0.666 line 4 (38.01.10)	improvepage	improvement	2038-01-10	0	666	line 4		example
 err4f5.textxt:5	err4f5.textxt	5	4f5.ii line $-4$ (20.02.10)	amendpage	amendment	2020-02-10	4f5	ii	line -4		
@@ -1544,7 +1544,7 @@ err4f5.textxt:79	err4f5.textxt	79	4f5.161 replacement for lines 4--6 of exercise
 err4f5.textxt:80	err4f5.textxt	80	4f5.161 changes to exercise 322 (22.06.07)	amendpage	amendment	2022-06-07	4f5	161	changes to exercise 322		
 err4f5.textxt:81	err4f5.textxt	81	4f5.164 in exercise 337 (22.03.17)	bugonpage	bug	2022-03-17	4f5	164	in exercise 337		
 err4f5.textxt:82	err4f5.textxt	82	4f5.165 the illustrations in exercise {341(a)} and 345 (21.05.25)	bugonpage	bug	2021-05-25	4f5	165	the illustrations in exercise {341(a)} and 345		
-err4f5.textxt:83	err4f5.textxt	83	4f5.169 and 170, replacement for exercise 372 (21.09.10)	amendpage	amendment	2021-09-10	4f5	169	and 170, replacement for exercise 372		
+err4f5.textxt:83	err4f5.textxt	83	4f5.169 and 170, replacement for exercise 372 (21.09.10)	amendpage	amendment	2021-09-10	4f5	169	and 170, replacement for exercise 372	372[M35]*	
 err4f5.textxt:84	err4f5.textxt	84	4f5.170 and 171, in exercise 375 (20.02.10)	amendpage	amendment	2020-02-10	4f5	170	and 171, in exercise 375		
 err4f5.textxt:85	err4f5.textxt	85	4f5.172, append new sentence to exercise 387 (20.10.27)	amendpage	amendment	2020-10-27	4f5	172,	append new sentence to exercise 387		
 err4f5.textxt:86	err4f5.textxt	86	4f5.180 corrected diagram in exercise 433 (21.05.25)	bugonpage	bug	2021-05-25	4f5	180	corrected diagram in exercise 433		
@@ -1679,8 +1679,8 @@ err4f5.textxt:214	err4f5.textxt	214	4f5.360 include a missing answer (21.05.25)	
 err4f5.textxt:215	err4f5.textxt	215	4f5.361 and following (19.09.17)	amendpage	amendment	2019-09-17	4f5	361	and following		
 err4f5.textxt:216	err4f5.textxt	216	4f5.384 a new section following the index (21.09.18)	amendpage	amendment	2021-09-18	4f5	384	a new section following the index		
 err4f5.textxt:217	err4f5.textxt	217	4f5.384 new answer (21.09.26)	amendpage	amendment	2021-09-26	4f5	384	new answer		
-err4f6.textxt:1	err4f6.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	1976-07-04	0	666	line 1		example
-err4f6.textxt:2	err4f6.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	1989-07-14	0	666	line 2		example
+err4f6.textxt:1	err4f6.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	2076-07-04	0	666	line 1		example
+err4f6.textxt:2	err4f6.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	2089-07-14	0	666	line 2		example
 err4f6.textxt:3	err4f6.textxt	3	0.666 line 3 (17.11.20)	planforpage	plan	2017-11-20	0	666	line 3		example
 err4f6.textxt:4	err4f6.textxt	4	0.666 line 4 (38.01.10)	improvepage	improvement	2038-01-10	0	666	line 4		example
 err4f6.textxt:5	err4f6.textxt	5	4f6.0 throughout (19.07.28)	bugoverall	bug	2019-07-28	4f6	0	throughout		
@@ -1755,7 +1755,7 @@ err4f6.textxt:73	err4f6.textxt	73	4f6.136 line 3 of exercise 43 (18.01.21)	amend
 err4f6.textxt:74	err4f6.textxt	74	4f6.138 last line of exercise 70 (20.06.01)	bugonpage	bug	2020-06-01	4f6	138	last line of exercise 70		
 err4f6.textxt:75	err4f6.textxt	75	4f6.145 new rating for exercise 150 (19.12.15)	amendpage	amendment	2019-12-15	4f6	145	new rating for exercise 150		
 err4f6.textxt:76	err4f6.textxt	76	4f6.147 last lines of exercise 176 (22.05.26)	amendpage	amendment	2022-05-26	4f6	147	last lines of exercise 176		
-err4f6.textxt:77	err4f6.textxt	77	4f6.150 replacement for exercise 204 (19.05.01)	amendpage	amendment	2019-05-01	4f6	150	replacement for exercise 204		
+err4f6.textxt:77	err4f6.textxt	77	4f6.150 replacement for exercise 204 (19.05.01)	amendpage	amendment	2019-05-01	4f6	150	replacement for exercise 204	204[28]*	
 err4f6.textxt:78	err4f6.textxt	78	4f6.150 replacement for exercise 205 (19.05.01)	amendpage	amendment	2019-05-01	4f6	150	replacement for exercise 205	205[26]	
 err4f6.textxt:79	err4f6.textxt	79	4f6.151 new rating for exercise 215 (18.07.09)	amendpage	amendment	2018-07-09	4f6	151	new rating for exercise 215		
 err4f6.textxt:80	err4f6.textxt	80	4f6.154 the displayed equation on line 13 (18.07.17)	bugonpage	bug	2018-07-17	4f6	154	the displayed equation on line 13		
@@ -1890,8 +1890,8 @@ err4f6.textxt:208	err4f6.textxt	208	4f6.288 replacement for answer 517{(a)} (16.
 err4f6.textxt:209	err4f6.textxt	209	4f6.290 or 291 {(in third paragraph of answer 525)} (22.06.21)	amendpage	amendment	2022-06-21	4f6	290	or 291 {(in third paragraph of answer 525)}		
 err4f6.textxt:210	err4f6.textxt	210	4f6.291 last lines of answer 525 (22.02.09)	amendpage	amendment	2022-02-09	4f6	291	last lines of answer 525		
 err4f6.textxt:211	err4f6.textxt	211	4f6.293 and following (06.03.19)	amendpage	amendment	2006-03-19	4f6	293	and following		
-err4f7.textxt:1	err4f7.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	1976-07-04	0	666	line 1		example
-err4f7.textxt:2	err4f7.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	1989-07-14	0	666	line 2		example
+err4f7.textxt:1	err4f7.textxt	1	0.666 line 1 (76.07.04)	bugonpage	bug	2076-07-04	0	666	line 1		example
+err4f7.textxt:2	err4f7.textxt	2	0.666 line 2 (89.07.14)	amendpage	amendment	2089-07-14	0	666	line 2		example
 err4f7.textxt:3	err4f7.textxt	3	0.666 line 3 (17.11.20)	planforpage	plan	2017-11-20	0	666	line 3		example
 err4f7.textxt:4	err4f7.textxt	4	0.666 line 4 (38.01.10)	improvepage	improvement	2038-01-10	0	666	line 4		example
 err4f7.textxt:5	err4f7.textxt	5	4f7.v new sentence amidst the acknowledgments (26.09.08)	amendpage	amendment	2026-09-08	4f7	v	new sentence amidst the acknowledgments		
@@ -1976,7 +1976,7 @@ err4f7.textxt:83	err4f7.textxt	83	4f7.126 second line of exercise {137(d)} (26.1
 err4f7.textxt:84	err4f7.textxt	84	4f7.128 new rating for exercise 154 (26.06.23)	amendpage	amendment	2026-06-23	4f7	128	new rating for exercise 154		
 err4f7.textxt:85	err4f7.textxt	85	4f7.130 line 2 of exercise 163 (26.09.13)	bugonpage	bug	2026-09-13	4f7	130	line 2 of exercise 163		
 err4f7.textxt:86	err4f7.textxt	86	4f7.130 replacement for exercises 168 and 169 (26.09.13)	bugonpage	bug	2026-09-13	4f7	130	replacement for exercises 168 and 169	168[20];169[20]	
-err4f7.textxt:87	err4f7.textxt	87	4f7.131 replacement for exercise 173 (26.09.05)	amendpage	amendment	2026-09-05	4f7	131	replacement for exercise 173		
+err4f7.textxt:87	err4f7.textxt	87	4f7.131 replacement for exercise 173 (26.09.05)	amendpage	amendment	2026-09-05	4f7	131	replacement for exercise 173	173[22]*	
 err4f7.textxt:88	err4f7.textxt	88	4f7.131 last two lines of exercise 175 (26.09.13)	bugonpage	bug	2026-09-13	4f7	131	last two lines of exercise 175		
 err4f7.textxt:89	err4f7.textxt	89	4f7.131 last sentence of exercise 185 (26.09.13)	bugonpage	bug	2026-09-13	4f7	131	last sentence of exercise 185		
 err4f7.textxt:90	err4f7.textxt	90	4f7.132 replacement for exercise 193 (26.09.06)	amendpage	amendment	2026-09-06	4f7	132	replacement for exercise 193	193[M19]	

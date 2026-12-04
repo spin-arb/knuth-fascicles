@@ -1,0 +1,12 @@
+claim: fascicle-inventory--initial-research-surface
+by: claude-code
+outcome: done
+evidence: branch inventory/initial-research-surface; research/inventory/initial-research-surface/{README.md,LOG.md,findings.tsv,data/,tools/}; inventory/units/{pf8a,pf9b,v1,v2,v3}/
+
+**What was asked:** establish the initial research conditions: survey what the free sources hold, inventory it with located evidence, and expose where discovery can start.
+**What I found:** the two pre-fascicles are complete free texts and inventory cleanly: pf8a 7.2.2.4 (pp.1-48, 10 subsections, Algorithms W F H E B C plus E+, each paired by Knuth with a program; 215 exercises), pf9b 7.2.2.8 (pp.1-22, Enigma / PDIs / skeleton puzzles / dissections, Algorithm P; 70 exercises). The research-level exercises extracted from ratings equal the prefaces' lists exactly (pf8a 161, 205, 210, 225; pf9b 40, 89). The Volume 1-3 index sheets give 484 named items in 80 sections. The 14 errata files hold 2,176 dated changes plus 56 worked-example heads (four per file, not one). Knuth's programs page maps 17 programs to named algorithms. Accuracy: 24/24 seeded assertions agree under an independent rendering path.
+**What changed:** unit records for pf8a, pf9b and 80 Volume 1-3 sections (exercise sidecars as a proposed additive schema extension); data tables (errata heads index, index-sheet rows, programs oracle, full pre-fascicle structure with Knuth's margin index hints); five reusable extractors; findings.tsv (42 rows: operations, oracles, observations, schema counterexamples, obstructions, labelled conjectures); a participant guide (README.md). Surface rows pf8a, pf9b, v1-v3 updated. New programmes reproduce-and-verify and open-questions.
+**What's next:** v4* unit records from errata bodies, pf8a's contents page anchors (in toc_locates) and publisher previews; read out the unsolved questions in pf8a answers 281, 369, 370, 375; ontology-design: four-example errata preamble, Knuth's 97 century threshold, exercise sidecar; first open-questions targets: pf9b answer 89's three triples, pf8a ex 210 for m = 5, 6.
+**Caveats:** pages are of the cited printings (pre-fascicles change between drafts). Margin hints are Knuth's "often flaky" index notes; relations resting on them are provisional. No v4* text was available, so no v4* units were written. Knuth's CWEB programs compile here but were not run (permission policy).
+**Incidents:** none
+**Utility:** 3 | the repository now has located records, oracles and a list of Knuth's own open questions to form investigations from.

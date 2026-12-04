@@ -178,8 +178,8 @@ def prefascicle(scratch, root, work):
         % (len(nums), q(f"1-{max(nums)}"), len(gaps), sum(e["recommended"] for e in exs if e["n"] != 999),
            ", ".join(q(f"{e['n']} [{e['rating']}]") for e in research),
            q(f"inventory/units/{work}/{sec}.exercises.tsv")),
-        "defines = []  # concepts: see fascicle-inventory--concept-seed (separate investigation)",
-        "uses = []",
+        f"defines = {arr(map(q, linked(root, uid, 'defined_in')))}  # concept records whose defined_in cites this unit or its items",
+        f"uses = {arr(map(q, linked(root, uid, 'occurs_in')))}  # concept records whose occurs_in cites it",
         f"cross_refs = {arr(xrefs)}",
         'standing = "observed"',
         f"evidence = [{q(ev)}, {q('sources/cache rendering checked by ' + INV + '/LOG.md')}]",
@@ -197,6 +197,17 @@ def prefascicle(scratch, root, work):
         json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return {"work": work, "exercises": len(nums), "gaps": len(gaps), "algorithms": len(alg_items),
             "figures": len(figs), "research": [(e["n"], e["rating"]) for e in research]}
+
+
+def linked(root, uid, field):
+    """Concept ids whose `field` cites the unit or one of its items (inventory/concepts/)."""
+    import tomllib
+    out = []
+    for f in sorted((root / "inventory" / "concepts").glob("*.toml")):
+        d = tomllib.loads(f.read_text(encoding="utf-8"))
+        if any(x == uid or x.startswith(uid + ":") for x in d.get(field, [])):
+            out.append(d["id"])
+    return out
 
 
 def volumes(scratch, root):
