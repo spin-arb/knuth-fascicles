@@ -5,11 +5,11 @@
   "custodian": "97fd1b3b022a8606",
   "custody_deadline": "2026-12-04T13:41:08Z",
   "mode": "swarm",
-  "reason": "started",
+  "reason": "pref swarm 3 (owner bound 3 < target 8), second concurrent batch beside 575e50 (3 outstanding there; 6 <= Claude ceiling 8); shared preference: deep mathematical inventorying, classification and condensation (definitions, formulas, algorithms, invariants, results, assumptions, complexity, constructions, relationships) favouring areas not already held: backtracking, dancing links, satisfiability, constraint satisfaction, trees, bitwise techniques; read-only mibz2 journal references on condensation/operative knowledge; custody deadline 13:41Z",
   "requested": 3,
   "started": null,
   "started_at": "2026-12-04T11:41:08Z",
   "state": "launching",
   "unarchived": null,
-  "updated_at": "2026-12-04T11:41:08Z"
+  "updated_at": "2026-12-04T11:41:13Z"
 }
