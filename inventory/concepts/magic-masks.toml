@@ -1,0 +1,22 @@
+id = "magic-masks"
+label = "Magic masks mu_k"
+aliases = ["mu_k", "mu_{d,k}"]
+type = "mathematical-object"
+summary = """The 2-adic constants mu_k = -1/(2^(2^k)+1), alternating runs of 2^k zeros and ones, which drive every divide-and-conquer bit method of the section."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "The 2-adic constants mu_k = -1/(2^(2^k) + 1): mu0 = (...010101)_2 = -1/3, mu1 = (...00110011)_2 = -1/5, mu2 = (...0000111100001111)_2 = -1/17, i.e. alternating blocks of 2^k zeros and 2^k ones starting with ones at the right (pf1a p.9, eq. (47)); (2^(2^k)+1) mu_k = -1 explains the period. On a 2^d-bit machine use mu_{d,k} = (2^(2^d) - 1)/(2^(2^k) + 1) for 0 <= k < d (eq. (48)); for 64 bits #5555..., #3333..., #0f0f..., #00ff..., #0000ffff..., #00000000ffffffff.", at = "pf1a:p9", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.9" },
+  { kind = "formula", text = "They are the truth tables of the projection functions x_{d-k} (7.1.2-(7)); for x = 2^j, [x & mu_k = 0] equals bit k of j (eq. (49)); mu_k zip mu_k = mu_{k+1} (p.16, eq. (77)).", at = "pf1a:p16", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.16" },
+  { kind = "method", text = "Operative role: the shared constants of every divide-and-conquer bit method in the section: rho (49)-(50), sideways addition (62), bit reversal (65), unshuffling (p.16), Brodal's lambda (Algorithm B), negaFibonacci successor (149).", at = "pf1a:p16", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.16" }
+]
+relations = [
+  { rel = "requires", to = "two-adic-integers", standing = "observed", evidence = "pf1a p.9 eq. (47) (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "applied-to", to = "ruler-function", standing = "observed", evidence = "pf1a p.9 eq. (49) (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "applied-to", to = "sideways-addition", standing = "observed", evidence = "pf1a p.11 eq. (62) (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "applied-to", to = "bit-reversal", standing = "observed", evidence = "pf1a p.12 eq. (65) (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

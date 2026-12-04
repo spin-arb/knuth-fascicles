@@ -1,0 +1,22 @@
+id = "algorithm-7-1-3r"
+label = "Algorithm 7.1.3R (Reachability via bit sets)"
+aliases = ["Algorithm R (7.1.3)", "Program R (7.1.3)"]
+type = "algorithm"
+summary = """Reachability with vertex sets as words: repeatedly take an unexamined reached vertex (the ruler function of R - X picks it) and OR in its successor set; time (mu+9)|R|+7 on MMIX for up to 64 vertices."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Contract (pf1a p.27): given successor sets S[u] of a simple digraph, compute the set R of vertices reachable from Q.", at = "pf1a:p27", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.27" },
+  { kind = "method", text = "Steps: R1 R = Q, X = empty (X = vertices whose successors were examined). R2 if X = R, stop. R3 pick u in R \\ X, X = X U {u}, R = R U S[u], go to R2. Correct because every element added is reachable, every vertex on a path from Q enters R by induction along the path, and |X| grows each time.", at = "pf1a:p27", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.27" },
+  { kind = "method", text = "Bitwise implementation (Program R, MMIX, p.28): sets as 64-bit words; u = rho(R - X) chosen by SUBU/SADD (since X is contained in R, R - X is the set difference); running time (mu + 9)|R| + 7, against a linked-list version (exercise 131) that is much slower but scales to millions of vertices.", at = "pf1a:p28", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.28" }
+]
+relations = [
+  { rel = "solves", to = "reachability-problem", standing = "observed", evidence = "pf1a p.27 (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "implements", to = "ruler-function", standing = "observed", evidence = "pf1a p.28 Program R (u = rho t via SADD) (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "implements", to = "bitwise-boolean-operations", standing = "observed", evidence = "pf1a p.28 (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C85", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10010917", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

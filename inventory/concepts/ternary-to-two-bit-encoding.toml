@@ -1,0 +1,21 @@
+id = "ternary-to-two-bit-encoding"
+label = "Encoding three-valued data in two bits"
+aliases = ["representing three states with two bits", "2-cube equivalence classes"]
+type = "technique"
+summary = """Choosing two-bit codes for three-valued data so that the needed operations become the cheapest Boolean functions; 60 possible codes reduce to nine equivalence classes."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Problem (pf1a p.28-31): represent x in {a, b, c} by two bits x_l x_r so that a binary operation z = x op y becomes two cheap Boolean functions z_l = f_l(x_l, x_r, y_l, y_r), z_r = f_r(...) (eq. (110)).", at = "pf1a:p28", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.28-31" },
+  { kind = "method", text = "Search space reduction: 4*3*2 = 24 injective codes fall into 3 classes I, II, III under '2-cube equivalence' (swap the two coordinates, complement either; 8 symmetries) (eqs. (117)-(119)); 36 one-to-many codes (one value gets two codes) give classes IVa, IVb, IVc (eq. (123)) and three classes Va, Vb, Vc of four mappings each whose indeterminacy is not mere don't-cares (eqs. (124)-(126)); nine representatives must be examined for an optimum (exercise 138: Va-Vc rarely win).", at = "pf1a:p29", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.29, p.30" },
+  { kind = "example", text = "Worked case {-1, 0, +1} with multiplication: natural code x mod 3 (eq. (111)) needs 6 operations (eqs. (112)-(113)); +1 -> 00, 0 -> 01, -1 -> 10 (class I) needs 3 (eqs. (114)-(116)); the one-to-many code with 0 -> 01 or 11 (class IVb) needs 2: z_l = x_l ^ y_l, z_r = x_r | y_r (eqs. (120)-(122)). With max and min also required, the natural code (111) wins (p.31).", at = "pf1a:p31", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.31" },
+  { kind = "method", text = "Vectors of ternary values: two parallel bit vectors (eq. (130)) usually beat interleaved 2-bit fields (eq. (131)), avoiding shifts and masks.", at = "pf1a:p31", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.31" }
+]
+relations = [
+  { rel = "applied-to", to = "lukasiewicz-three-valued-logic", standing = "observed", evidence = "pf1a p.31 eqs. (127)-(129) (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "94C11", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

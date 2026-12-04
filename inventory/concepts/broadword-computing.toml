@@ -1,0 +1,19 @@
+id = "broadword-computing"
+label = "Broadword computing"
+aliases = ["broadword", "wide-word computing"]
+type = "technique"
+summary = """Ramshaw's term for computing with n-bit words when n is a parameter, as distinct from width-independent 2-adic methods; the setting of the section's constant- and log-log-step algorithms and its lower bounds."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "The art of working with n-bit words when the width n is a parameter that is not tiny (pf1a p.21; term 'broadword' suggested by Lyle Ramshaw; motivation from Berlekamp's remark that only O(log N) of N flip-flops change at a time). Contrast: 2-adic methods are width-independent (x & -x), broadword ones exploit the width, e.g. O(d) steps for sideways addition or bit permutation of 2^d bits.", at = "pf1a:p21", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.21" },
+  { kind = "method", text = "Some results are asymptotic curiosities (Fredman-Willard lambda in O(1) steps with multiplications, eq. (95); Paterson-Knuth 01^r detection, eq. (98)); others practical at n = 64. Formal models: n-bit broadword chains and the basic RAM, with matching lower bounds (Lemma B; Theorems R, P, R', P'). An mn-bit broadword chain can do m simultaneous evaluations of any function computable by an n-bit chain (exercise 114).", at = "pf1a:p2", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.2, p.22, p.23" }
+]
+relations = [
+  { rel = "generalises", to = "swar", standing = "provisional", evidence = "judgement: SWAR is the byte-field case of broadword thinking (pp.19-21)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W01", match = "broadMatch", standing = "provisional", evidence = "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68Q25", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

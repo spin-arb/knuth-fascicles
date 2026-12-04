@@ -1,0 +1,20 @@
+id = "theorem-7-1-3r"
+label = "Theorem 7.1.3R (ruler function needs Omega(log log n) steps)"
+aliases = ["Theorem R (7.1.3)"]
+type = "theorem"
+summary = """Computing the ruler function with n-bit broadword chains, n = d 2^d, needs more than lg d steps that are not shifts."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Statement (pf1a p.25): if n = d 2^d, every n-bit broadword chain that computes rho x for 0 < x < 2^n has more than lg d steps that are not shifts. Hence Omega(log log n).", at = "pf1a:p25", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.25" },
+  { kind = "proof", text = "Proof idea: with l nonshift steps, |S_r| <= 2^l and B_r <= 2^(2^l - 1). Apply Lemma B with p = d, q = 0: the 2^d powers of 2 whose d shifted copies avoid V_d0r give at least 2^d - 2^l d distinct outputs in the low d bits; if l <= lg d this exceeds B_r unless d <= 2.", at = "pf1a:p25", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.25" },
+  { kind = "history", text = "Credited (p.27) to Brodnik, Miltersen and Munro (1997), after Miltersen (1996).", at = "pf1a:p27", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.27" }
+]
+relations = [
+  { rel = "requires", to = "lemma-7-1-3b", standing = "observed", evidence = "pf1a p.25 (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "analyses", to = "ruler-function", standing = "observed", evidence = "pf1a p.25 (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

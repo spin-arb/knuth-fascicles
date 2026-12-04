@@ -1,0 +1,22 @@
+id = "lemma-7-1-3b"
+label = "Lemma 7.1.3B (few output patterns when input windows are zero)"
+aliases = ["Lemma B (7.1.3)"]
+type = "theorem"
+summary = """If certain shifted windows of the input are zero, at most B_r bit patterns appear in a given window of a broadword chain's output; the principal lower-bound tool."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Statement (pf1a p.25, eq. (103)): in an n-bit broadword chain let V_pqr = {x : x & floor(2^(p+s) - 2^(q+s)) = 0 for all s in S_r} and X_pqr = {x_r & floor(2^p - 2^q) : x0 in V_pqr}, with p > q (integers, possibly negative). Then |X_pqr| <= B_r: at most B_r different bit patterns can appear in positions q..p-1 of the output when the input windows shifted by the shift set are held at zero.", at = "pf1a:p25", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.25" },
+  { kind = "proof", text = "Proof by induction on r: for x_r = x_j + x_k, V_pqr is contained in V_pqj and V_pqk, at most B_j B_k patterns arise with no carry into position q and as many with a carry, total 2 B_j B_k = B_r; other operators in exercise 122.", at = "pf1a:p25", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.25" },
+  { kind = "method", text = "The principal lower-bound tool of the section (Theorems R, P and corollaries; due to Brodnik, Miltersen and Munro 1997).", at = "pf1a:p25", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.25" }
+]
+relations = [
+  { rel = "requires", to = "broadword-chain", standing = "observed", evidence = "pf1a p.25 (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "proves", to = "theorem-7-1-3r", standing = "observed", evidence = "pf1a p.25 (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "proves", to = "theorem-7-1-3p", standing = "observed", evidence = "pf1a p.25-26 (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003809.10010055.10010058", match = "relatedMatch", standing = "provisional", evidence = "concept 'Theory of computation → Design and analysis of algorithms → Streaming, sublinear and near linear time algorithms → Lower bounds and information complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

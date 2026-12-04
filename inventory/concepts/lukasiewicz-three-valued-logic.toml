@@ -1,0 +1,21 @@
+id = "lukasiewicz-three-valued-logic"
+label = "Łukasiewicz three-valued logic (bitwise encoding)"
+aliases = ["Lukasiewicz logic", "three-valued logic"]
+type = "mathematical-object"
+summary = """Łukasiewicz's logic of true, false and maybe, whose conjunction and disjunction become plain bitwise AND and OR under the code 0 -> 00, maybe -> 01, 1 -> 11."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Values false 0, maybe *, true 1 with Łukasiewicz's 1917 conjunction (min), disjunction (max) and implication tables (pf1a p.31, eq. (127)). Encoding 0 -> 00, * -> 01, 1 -> 11 (eq. (128)) makes conjunction and disjunction componentwise AND and OR of the two bit planes and implication a three-operation formula (eq. (129)); with vectors stored as two bit planes (eq. (130)) a whole vector of ternary values is processed per instruction.", at = "pf1a:p31", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.31" }
+]
+relations = [
+  { rel = "requires", to = "ternary-to-two-bit-encoding", standing = "observed", evidence = "pf1a p.31 (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "03B50", match = "broadMatch", standing = "provisional", evidence = "code and label 'Many-valued logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q8080919", match = "broadMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Łukasiewicz logic' is about Q8080919 ('Łukasiewicz logic') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Łukasiewicz_logic", match = "broadMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikidata", code = "Q185443", match = "broadMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Three-valued logic' is about Q185443 ('three-valued logic') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Three-valued_logic", match = "broadMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
+]
+merged_into = ""

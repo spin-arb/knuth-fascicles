@@ -1,0 +1,22 @@
+id = "minimal-excludant"
+label = "Minimal excludant mex"
+aliases = ["mex", "Sprague-Grundy minimal excludant"]
+type = "mathematical-object"
+summary = """mex S, the least nonnegative integer not in S; the Sprague-Grundy rule expresses nim sums of game values through it."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "mex(S) = min{k : k >= 0 and k not in S} for a finite set S of nonnegative integers (pf1a exercise 8, p.52). With x ^ S = {x ^ y : y in S}: if x = mex S and y = mex T then x ^ y = mex((S ^ y) U (x ^ T)) (exercise 8; answer p.71 cites Sprague 1936 and Grundy 1939). Basis of nim multiplication (exercise 10).", at = "pf1a:p52", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.52, p.71" }
+]
+relations = [
+  { rel = "applied-to", to = "nim", standing = "observed", evidence = "pf1a answer 9 p.71 (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "applied-to", to = "nim-multiplication", standing = "observed", evidence = "pf1a exercise 10 p.52 (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "91A46", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial games' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q6825699", match = "exactMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Mex (mathematics)' is about Q6825699 ('mex') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Mex_(mathematics)", match = "exactMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikidata", code = "Q1687147", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Sprague–Grundy theorem' is about Q1687147 ('Sprague–Grundy theorem') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Sprague–Grundy_theorem", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
+]
+merged_into = ""

@@ -1,0 +1,22 @@
+id = "range-minimum-query"
+label = "Range minimum query problem"
+aliases = ["RMQ"]
+type = "problem"
+summary = """Find the position of the minimum of any subarray A_i..A_j; solvable with nearest-common-ancestor queries on a Cartesian tree after O(n) preprocessing."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Given A_1..A_n, determine k(i, j) with A_{k(i,j)} = min(A_i, ..., A_j) for any 1 <= i <= j <= n (pf1a exercise 150 [25], p.64). Algorithm 7.1.3V answers it after O(n) preprocessing: build the binary search tree of the keys in order of increasing value (a Cartesian tree, Vuillemin 1980); then k(i, j) is the nearest common ancestor of i and j (answer 150, treating equal elements as pairs (A_j, j)). Conversely any RMQ algorithm solves NCA (exercise 151).", at = "pf1a:p64", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.64" }
+]
+relations = [
+  { rel = "reduces-to", to = "nearest-common-ancestor-problem", standing = "observed", evidence = "pf1a answer 150 (via Cartesian tree) (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68P10", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q2130898", match = "exactMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Range minimum query' is about Q2130898 ('Range Minimum Query') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Range_minimum_query", match = "exactMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikidata", code = "Q5047286", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Cartesian tree' is about Q5047286 ('Cartesian tree') (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Cartesian_tree", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
+]
+merged_into = ""

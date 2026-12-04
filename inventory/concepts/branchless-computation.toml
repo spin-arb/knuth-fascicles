@@ -1,0 +1,19 @@
+id = "branchless-computation"
+label = "Branchless computation"
+aliases = ["branch-free code", "predication by masks"]
+type = "technique"
+summary = """Replacing unpredictable conditional branches by masks or conditional-set instructions, e.g. a merge loop with one branch instead of four."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Avoid unpredictable conditional branches on pipelined machines (pf1a p.48-49). Use conditional-set instructions (MMIX CSNZ, ZSZ) or masks: m = -[q != 0] by sign-smearing (NEGU m,q; OR m,m,q; SR m,m,63), then x = x ^ ((x ^ t) & m) installs t only when q != 0 (eq. (174)); eleven such instructions may beat three with a branch (eq. (173)).", at = "pf1a:p48", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.48-49" },
+  { kind = "method", text = "Merge inner loop example: the straightforward loop has four conditional branches (three active per path); with CMP, CSN and arithmetic on the flag [x_i < y_j] the indices advance as i += [x_i < y_j], j += [x_i >= y_j], and a single combined test ii & jj & kk < 0 ends the loop (p.49).", at = "pf1a:p49", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.49" }
+]
+relations = [
+  { rel = "requires", to = "bitwise-boolean-operations", standing = "observed", evidence = "pf1a p.49 eq. (174) (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W01", match = "broadMatch", standing = "provisional", evidence = "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68M07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Mathematical problems of computer architecture' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

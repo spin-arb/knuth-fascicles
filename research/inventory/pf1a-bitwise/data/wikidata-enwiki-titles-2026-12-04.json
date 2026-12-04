@@ -1,0 +1,578 @@
+{
+  "head" : {
+    "vars" : [ "title", "item", "itemLabel" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Clique problem"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1196873"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "clique problem"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Z-order curve"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q135766"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Z-order curve"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Reachability"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1361526"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "reachability"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Transitive closure"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1501387"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "transitive closure"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Negafibonacci coding"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16254296"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "NegaFibonacci coding"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sprague–Grundy theorem"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1687147"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sprague–Grundy theorem"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Three-valued logic"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q185443"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "three-valued logic"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cellular automaton"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q189156"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "cellular automaton"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "De Bruijn sequence"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1953457"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "De Bruijn sequence"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bit array"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1992074"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bit array"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Range minimum query"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2130898"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Range Minimum Query"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bézier curve"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q214728"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bézier curve"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bit field"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2374485"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bit field"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nimber"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2392819"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "nimber"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Conway's Game of Life"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q244615"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Conway's Game of Life"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cyclic redundancy check"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q245471"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "cyclic redundancy check"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jordan curve theorem"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q260928"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jordan curve theorem"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Fibonacci coding"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2633"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Fibonacci coding"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Moser–de Bruijn sequence"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28405345"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Moser–De Bruijn sequence"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "P-adic number"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q311627"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "p-adic number"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Connected-component labeling"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3136397"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "connected-component labeling"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Endianness"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q339338"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "endianness"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "SWAR"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3460296"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "SWAR"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lowest common ancestor"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4312352"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "lowest common ancestor"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Word RAM"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q48970419"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Word RAM"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bit-reversal permutation"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4918660"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bit-reversal permutation"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Exclusive or"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q498186"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "exclusive or"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cartesian tree"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5047286"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cartesian tree"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bit manipulation"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q540627"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bit manipulation"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Find first set"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5449888"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "find first set and related operations"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hamming weight"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5645805"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hamming weight"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Binary logarithm"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q581168"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "binary logarithm"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mex (mathematics)"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6825699"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mex"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Order-4 pentagonal tiling"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7100400"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Order-4 pentagonal tiling"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nim"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q724409"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nim"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Topological skeleton"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q786441"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "topological skeleton"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Łukasiewicz logic"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8080919"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Łukasiewicz logic"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bitwise operation"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q879126"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bitwise operation"
+      }
+    } ]
+  }
+}

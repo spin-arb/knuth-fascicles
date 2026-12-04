@@ -1,0 +1,20 @@
+id = "lemma-7-1-3a"
+label = "Lemma 7.1.3A (bit dependence through shifts)"
+aliases = ["Lemma A (7.1.3)"]
+type = "theorem"
+summary = """In a 2-adic or broadword chain an output bit can depend on input bit q only if q <= p + max S_i, so high bits reach low bits only through right shifts."""
+defined_in = ["pf1a:7.1.3"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Statement (pf1a p.24): in a 2-adic or broadword chain, bit p of x_i can depend on bit q of the input x0 only if q <= p + max S_i. Stronger form proved by induction: if B_i = 1, only if q - p is in S_i. Reason: + and - (which force B_i > 1) let an operand bit influence all bits to its left in the result but none to its right; shifts translate the dependence.", at = "pf1a:p24", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.24" },
+  { kind = "method", text = "Use: high-order input bits cannot influence low-order output bits without right shifts; source of Corollaries I and W.", at = "pf1a:p24", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.24" }
+]
+relations = [
+  { rel = "proves", to = "corollary-7-1-3i", standing = "observed", evidence = "pf1a p.24 (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "proves", to = "corollary-7-1-3w", standing = "observed", evidence = "pf1a p.24 (sources/registry.tsv:fasc1a.ps.gz)" },
+  { rel = "requires", to = "broadword-chain", standing = "observed", evidence = "pf1a p.24 (S_i, B_i of eq. (100)) (sources/registry.tsv:fasc1a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""
