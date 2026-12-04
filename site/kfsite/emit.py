@@ -19,7 +19,9 @@ import html
 import os
 import re
 
-SITE_URL = "https://spin-arb.github.io/knuth-fascicles/"
+# the production URL; a pull request's preview build sets KF_SITE_URL to its own path, so that
+# citations, llms.txt and the exports name the pages actually served there
+SITE_URL = os.environ.get("KF_SITE_URL") or "https://spin-arb.github.io/knuth-fascicles/"
 REPO_URL = "https://github.com/spin-arb/knuth-fascicles"
 
 STANDINGS = {
