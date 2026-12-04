@@ -1,0 +1,155 @@
+ord	unit	item	nature	concepts	incorporated	summary	unrecorded_targets
+5	v4f2:preface	v4f2:piii:l12	new-text	none	not applicable (fascicle-only)	Preface now also announces a Fascicle 0 alongside Fascicle 1 of Volume 4.	
+6	v4f2:preface	v4f2:piv:l20	wording	none	not applicable (fascicle-only)	Rewords the sentence offering the $2.56 finder's fee.	
+7	v4f2:preface	v4f2:piv:l24	wording	none	not applicable (fascicle-only)	Rewords the promise of glory instead of money to readers who find errors.	
+8	v4f2:preface	v4f2:piv:l-13	typo	none	not applicable (fascicle-only)	Spelling of the plural: "indices" becomes "indexes".	
+9	v4f2:7	v4f2:p0:l3	new-text	none	not applicable (fascicle-only)	Lines 3-4 of page 0 replaced by a note that the chapter's opening sections are in Fascicles 0 and 1 (2008, 2009).	
+10	v4f2:7.2.1.1	v4f2:p2	typo	none	not applicable (fascicle-only)	Even-page running headlines of the fascicle gain the fascicle tag "(F2)".	
+11	v4f2:7.2.1.1	v4f2:7.2.1.1:fig-10	figure	none	v4a 1st printing (file note)	Every figure number in the fascicle is raised by 20, so Fig. 10 becomes Fig. 30.	
+12	v4f2:7.2.1.1	v4f2:p4:l16	cross-ref	gray-binary-code	v4a 1st printing (file note)	The placeholder reference "7.1-00" (on computing the inverse Gray function) is resolved to exercise 7.1.3-117.	inverse-gray-function
+13	v4f2:7.2.1.1	v4f2:7.2.1.1:eq-12	notation	gray-binary-code	v4a 1st printing (file note)	Eq. (12) for the reflected Gray code Gamma_n^R is restated as Gamma_n XOR 1 followed by n-1 zeros, with the short form 10^{n-1}.	
+14	v4f2:7.2.1.1	v4f2:p5	notation	gray-binary-code	v4a 1st printing (file note)	Adds a bracketed remark distinguishing the repetition exponent in (1^{j+1})_2 from the power 2^{j+1} in the same formula.	
+15	v4f2:7.2.1.1	v4f2:p6:l4	cross-ref	gray-binary-code	v4a 1st printing (file note)	Placeholder reference to the ruler function, 7.1-(00), resolved to equation 7.1.3-(44).	ruler-function
+16	v4f2:7.2.1.1	v4f2:7.2.1.1:eq-17	notation	walsh-function	v4a 1st printing (file note)	In the Walsh-function formula (17) the binary expansion of k is written as an unbounded (...b2b1b0)_2 instead of n bits.	
+17	v4f2:7.2.1.1	v4f2:p9:l-7	cross-ref	none	v4a 1st printing (file note)	The reference to bit tricks learned in "Section 7.1" is narrowed to Section 7.1.3.	bitwise-tricks
+18	v4f2:7.2.1.1	v4f2:p11	notation	none	v4a 1st printing (file note)	In step W1 of the five-letter word-swap procedure (steps W1-W4, no algorithm heading in the draft) AND is written with the bitwise operator, and the placeholder 7.1-(00) becomes 7.1.3-(90).	bitwise-tricks
+19	v4f2:7.2.1.1	v4f2:p11	notation	none	v4a 1st printing (file note)	Step W2's five masks m_0..m_4 are written out in full with the bitwise AND operator.	bitwise-tricks
+20	v4f2:7.2.1.1	v4f2:7.2.1.1:eq-23	typo	none	v4a 1st printing (file note)	Display (23), the 21 words produced by the record-setting pair ducks/piney, is reset with punctuation and alignment; the words are unchanged from the draft.	
+21	v4f2:7.2.1.1	v4f2:p13:l-7	cross-ref	gray-cycle	v4a 1st printing (file note)	Reference to the exercise on the unknown exact number of Gray cycles changes from 45 to 47, following the renumbering by entry 38.	
+22	v4f2:7.2.1.1	v4f2:p15:l-12	math	gray-path	v4a 1st printing (file note)	In the definition of an n-bit Gray path the adjacency condition ranges over k < 2^n - 1, not k < 2^n (a path, not a cycle).	
+23	v4f2:7.2.1.1	v4f2:p18:l-6	wording	mixed-radix-gray-code	v4a 1st printing (file note)	"with coordinates" becomes "with integer components" in the opening of the nonbinary Gray codes discussion.	
+24	v4f2:7.2.1.1	v4f2:p19:l4	wording	mixed-radix-gray-code	v4a 1st printing (file note)	"coordinate" becomes "component" (decimal odometer analogy of the reflected Gray code).	
+25	v4f2:7.2.1.1	v4f2:p20:l7	wording	algorithm-7-2-1-1h,focus-pointers	v4a 1st printing (file note)	"coordinate" becomes "component" in the introduction to Algorithm H and its focus pointers.	
+26	v4f2:7.2.1.1	v4f2:p20:l-1	math	algorithm-7-2-1-1k	v4a 1st printing (file note)	In the subforest discussion, x_j counts nodes selected in the jth tree, not the jth forest.	principal-subforest
+27	v4f2:7.2.1.1	v4f2:7.2.1.1:table-1	table	none	v4a 1st printing (file note)	Table 1 (the smallest suitable shift-register parameters (s,t) for each n): the entry for n = 22 lists only 1, not 1,7.	linear-feedback-shift-register
+28	v4f2:7.2.1.1	v4f2:p24:l-10	wording	de-bruijn-cycle,algorithm-7-2-1-1r	v4a 1st printing (file note)	The two cycles consumed by separate coroutines in the recursive de Bruijn construction "may be" identical rather than "are".	
+29	v4f2:7.2.1.1	v4f2:7.2.1.1:alg-D	algorithm	algorithm-7-2-1-1d,de-bruijn-cycle	v4a 1st printing (file note)	In the commentary on Algorithm D a reference to step D6 should be to step D5.	
+30	v4f2:7.2.1.1	v4f2:p26:l9	bibliography	prime-string	v4a 1st printing (file note)	The 1958 citation for the basic result on prime strings gains its series number "(2)".	
+31	v4f2:7.2.1.1	v4f2:7.2.1.1:ex-1	wording	none	v4a 1st printing (file note)	Exercise 1: "coordinate" becomes "component".	
+32	v4f2:7.2.1.1	v4f2:7.2.1.1:ex-16	wording	none	v4a 1st printing (file note)	Exercise 16 (no loopless lexicographic binary generation): "coordinates" becomes "components".	
+33	v4f2:7.2.1.1	v4f2:7.2.1.1:ex-17	wording	gray-binary-code	v4a 1st printing (file note)	Exercise 17 (Karnaugh map): "changes" made precise as "position changes".	karnaugh-map
+34	v4f2:7.2.1.1	v4f2:7.2.1.1:ex-19	exercise	none	v4a 1st printing (file note)	Exercise 19 (the octacode) is re-rated from 21 to 23.	octacode
+35	v4f2:7.2.1.1	v4f2:7.2.1.1:ex-19	exercise	none	v4a 1st printing (file note)	Exercise 19(a) now says the sum is of a polynomial in z_0..z_3, summed over the 256 polynomials.	octacode
+36	v4f2:7.2.1.1	v4f2:7.2.1.1:ex-29	math	gray-binary-code	v4a 1st printing (file note)	Exercise 29 (average numerical error of Gray-coded transmission): the averaged quantity is corrected to |g^{-1}(g(k) XOR p) - k| over 0 <= k < 2^n, normalised by 2^n.	
+37	v4f2:7.2.1.1	v4f2:7.2.1.1:ex-40	notation	none	v4a 1st printing (file note)	Exercise 40's alternative masks for step W2 use z (not x) and the bitwise AND operator.	bitwise-tricks
+38	v4f2:7.2.1.1	v4f2:7.2.1.1:ex-44	new-exercise	gray-cycle	v4a 1st printing (file note)	Exercises 44-48 replaced: d(n) bounded by matchings of the n-cube; the Feder-Subi (2009) construction of many Gray cycles in the (4r+2)-cube; its extension to (kr+2)-cubes; asymptotics of d(n)^{1/2^n}, the last as a research problem rated HM48.	perfect-matching
+39	v4f2:7.2.1.1	v4f2:7.2.1.1:ex-51	exercise	balanced-gray-code	v4a 1st printing (file note)	Exercise 51 (completing the proof of Corollary B) gains the title "Balanced Gray cycles".	
+40	v4f2:7.2.1.1	v4f2:7.2.1.1:ex-55	exercise	gray-cycle	v4a 1st printing (file note)	Exercise 55 (Ruskey and Savage's question on extending matchings of the n-cube to Gray cycles) is re-rated from 47 to 35; new answer 55 (entry 92) cites Fink (2007).	perfect-matching
+41	v4f2:7.2.1.1	v4f2:7.2.1.1:ex-85	notation	mixed-radix-gray-code	v4a 1st printing (file note)	Exercise 85 (Richards' product of string sequences): the product symbol becomes Knuth's boustrophedon-product sign; answers 85-87 change with it.	boustrophedon-product
+42	v4f2:7.2.1.1	v4f2:7.2.1.1:ex-96	exercise	de-bruijn-cycle,algorithm-7-2-1-1r,algorithm-7-2-1-1d	v4a 1st printing (file note)	Exercise 96 restated: coroutines R, D and S build a de Bruijn cycle with S as base case n = 2 and D for even n > 2; part (a) asks how many coroutines of each type; re-rated M28.	algorithm-7-2-1-1s
+43	v4f2:7.2.1.1	v4f2:7.2.1.1:ex-107	exercise	algorithm-7-2-1-1f	v4a 1st printing (file note)	Exercise 107 asks for Algorithm F's running time for fixed m as n grows.	
+44	v4f2:7.2.1.2	v4f2:p39	figure	none	not applicable (fascicle-only)	Page-break change: the opening quotations of 7.2.1.2 move from page 39 to page 40 (affecting index page numbers).	
+45	v4f2:7.2.1.2	v4f2:7.2.1.2:alg-L	algorithm	algorithm-7-2-1-2l	v4a 1st printing (file note)	Step L4's reversal loop is restated as a while loop.	
+46	v4f2:7.2.1.2	v4f2:p42:l-1	history	plain-changes	v4a 1st printing (file note)	The attribution under the Tintinnalogia quotation gains initials: R. Duckworth and F. Stedman.	change-ringing
+47	v4f2:7.2.1.2	v4f2:p43:l-21	wording	algorithm-7-2-1-2p,plain-changes	v4a 1st printing (file note)	Algorithm P is viewed from a "musical" standpoint only (dropping "or mathematical").	
+48	v4f2:7.2.1.2	v4f2:7.2.1.2:alg-T	algorithm	algorithm-7-2-1-2t	v4a 1st printing (file note)	Steps T3-T5 of Algorithm T (hunt down, offset, hunt up) are rewritten with explicit while loops.	
+49	v4f2:7.2.1.2	v4f2:7.2.1.2:alg-G	algorithm	algorithm-7-2-1-2g	v4a 1st printing (file note)	Step G3's carry loop on c_k restated as a while loop.	
+50	v4f2:7.2.1.2	v4f2:7.2.1.2:alg-G	algorithm	algorithm-7-2-1-2g	v4a 1st printing (file note)	Bypass step G2.1 restated as a while loop.	
+51	v4f2:7.2.1.2	v4f2:p52:l6	math	algorithm-7-2-1-2g,sims-table	v4a 1st printing (file note)	In the tree view of the general permutation generator, the move to a right sibling goes from c_{n-1}..c_{k+1}(j-1) to c_{n-1}..c_{k+1}j (indices shifted by one).	
+52	v4f2:7.2.1.2	v4f2:7.2.1.2:alg-E	algorithm	algorithm-7-2-1-2e	v4a 1st printing (file note)	Step E3's carry loop restated as a while loop.	
+53	v4f2:7.2.1.2	v4f2:7.2.1.2:alg-E	algorithm	algorithm-7-2-1-2e	v4a 1st printing (file note)	Step E5's reversal of b_j..b_k restated as a while loop.	
+54	v4f2:7.2.1.2	v4f2:7.2.1.2:eq-45	program	none	v4a 1st printing (file note)	MMIX fragment (45): the logical AND is written with the bitwise operator.	langdon-cyclic-shift-method
+55	v4f2:7.2.1.2	v4f2:7.2.1.2:eq-46	program	none	v4a 1st printing (file note)	MMIX fragment (46): the logical OR is written with the bitwise operator.	langdon-cyclic-shift-method
+56	v4f2:7.2.1.2	v4f2:7.2.1.2:alg-V	algorithm	algorithm-7-2-1-2v	v4a 1st printing (file note)	Algorithm V's convention is extended so that both a_0 and the inverse's a'_0 are 0.	
+57	v4f2:7.2.1.2	v4f2:7.2.1.2:ex-31	exercise	alphametic	v4a 1st printing (stated)	Exercise 31 (Yoshigahara's fraction puzzle) gains a part (b) on digit strings whose prefixes are divisible by their lengths; Volume 4A only.	polydivisible-number
+58	v4f2:7.2.1.2	v4f2:7.2.1.2:ex-45	exercise	algorithm-7-2-1-2x	v4a 1st printing (file note)	Exercise 45(b)'s index sequence u_1..u_9 for Algorithm X is replaced by 161800000.	
+59	v4f2:7.2.1.2	v4f2:7.2.1.2:ex-69	math	algorithm-7-2-1-2p	v4a 1st printing (file note)	Step Z1 of exercise 69's three-involution generator restricts the initial a_j assignments to j >= 1.	
+60	v4f2:7.2.1.2	v4f2:7.2.1.2:ex-69	math	algorithm-7-2-1-2p	v4a 1st printing (file note)	Step Z2 of exercise 69: the formulas recovering the two elements just swapped by Algorithm P's step P5 exchange their bracketed o_j conditions.	
+61	v4f2:7.2.1.2	v4f2:7.2.1.2:ex-69	algorithm	algorithm-7-2-1-2p	v4a 1st printing (file note)	Exercise 69: step Z4 must terminate when A_1..A_n reaches n..1.	
+62	v4f2:7.2.1.2	v4f2:7.2.1.2:ex-74	wording	cayley-graph	v4a 1st printing (file note)	Exercise 74 (Rankin): the Hamiltonian cycle is said to be in the Cayley graph for G.	
+63	v4f2:7.2.1.2	v4f2:7.2.1.2:ex-75	exercise	cayley-graph	v4a 1st printing (file note)	Exercise 75 (directed torus) re-rated from M25 to M26.	
+64	v4f2:7.2.1.2	v4f2:7.2.1.2:ex-75	notation	cayley-graph	v4a 1st printing (file note)	Exercise 75: the directed torus is written with oriented-cycle symbols.	
+65	v4f2:7.2.1.2	v4f2:7.2.1.2:ex-76	notation	knights-tour	v4a 1st printing (file note)	Exercise 76 (northeasterly knight's tour on a torus): the step relation is a congruence, not an equality.	
+66	v4f2:7.2.1.2	v4f2:7.2.1.2:ex-89	cross-ref	algorithm-7-2-1-2v	v4a 1st printing (file note)	Exercise 89 refers to numbers t_j "defined before" (51) rather than "in" (51).	
+67	v4f2:7.2.1.2	v4f2:7.2.1.2:ex-112	new-exercise	universal-cycle-of-permutations,cayley-graph	v4a 1st printing (file note)	Exercise 112 replaced by Williams's (2007) explicit universal cycles of permutations via Hamiltonian cycles in a two-generator Cayley graph; the old 112 becomes exercise 113 (HM43).	
+68	v4f2:7.2.1.1	v4f2:p76	typo	none	not applicable (fascicle-only)	The running headline of the first answer page wrongly carried "7.2.1.2" and is to be blank.	
+69	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-5	math	none	v4a 1st printing (file note)	Answer 5 (bit-reversal permutation): an inequality is reversed, j < k instead of j > k, for elegance.	bit-reversal-permutation
+70	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-5	notation	none	v4a 1st printing (file note)	The algorithm in answer 5 has its steps renamed R1-R4 to Z1-Z4.	bit-reversal-permutation
+71	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-12	notation	none	v4a 1st printing (file note)	The composition-generating algorithm in answers 12-13 has steps renamed A1-A4 to C1-C4.	composition-of-an-integer
+72	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-14	notation	none	v4a 1st printing (file note)	The algorithm in answer 14 (strings of varying length in lexicographic order) has steps renamed S1-S5 to V1-V5.	
+73	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-15	notation	loopless-generation	v4a 1st printing (file note)	The loopless algorithm in answer 15 has steps renamed T1-T6 to J1-J6.	
+74	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-16	math	none	v4a 1st printing (file note)	Answer 16: the mapping is g(a_1..a_n) = b_1..b_n, with arguments and values the other way round.	
+75	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-17	wording	gray-binary-code	v4a 1st printing (file note)	Answer 17 (Karnaugh map): "coordinates" becomes "coordinate positions".	karnaugh-map
+76	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-18	bibliography	none	v4a 1st printing (file note)	Answer 18 (Lee weight): the journal is IRE Transactions, not IEEE Transactions.	lee-metric
+77	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-25	cross-ref	gray-binary-code	v4a 1st printing (file note)	Answer 25: placeholder 7.1-00 resolved to exercise 7.1.3-3.	
+78	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-25	math	gray-binary-code	v4a 1st printing (file note)	Answer 25: the extremal p is characterised by 2^{floor(lg p)+1} - p = ceil(2^t/3), not p = ceil(2^t/3).	
+79	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-25	bibliography	gray-binary-code,mixed-radix-gray-code	v4a 1st printing (file note)	Answer 25 extended: the analogous bound ceil(m^t/(m^2-1)) for modular m-ary Gray codes, also for reflected ones when m is even, with van Zanten and Suparta (2003) references.	
+80	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-30	math	gray-binary-code	v4a 1st printing (file note)	Answer 30 (in-place Gray permutation of an array): subscript b_{j+l+1} corrected to b_{j+2^l}.	gray-permutation
+81	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-30	notation	gray-binary-code	v4a 1st printing (file note)	Answer 30: AND written with the bitwise operator in lines 11 and 13, and placeholder 7.1-00 resolved to 7.1.3-79.	gray-permutation
+82	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-30	algorithm	gray-binary-code	v4a 1st printing (file note)	Step Q2 of answer 30's algorithm restated as a while loop.	gray-permutation
+83	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-34	math	none	v4a 1st printing (file note)	Answer 34 (Paley functions via Rademacher functions): the factor r_{j+1}^{b_j} gains its argument (x).	paley-function,rademacher-function
+84	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-35	wording	none	v4a 1st printing (file note)	Answer 35 (Paley matrix): "Kronecker product" becomes "direct product".	paley-function
+85	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-36	notation	none	v4a 1st printing (file note)	The Walsh-transform algorithm in answer 36 has steps renamed W1-W3 to T1-T3.	walsh-transform
+86	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-37	math	walsh-function	v4a 1st printing (file note)	Answer 37 (sign changes of Walsh functions): denominator 2^e corrected to 2^{e+1}.	
+87	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-39	typo	none	v4a 1st printing (file note)	Answer 39 (Sylvester's orthogonal matrices): first paragraph labelled (a).	
+88	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-39	math	none	v4a 1st printing (file note)	Answer 39: a sum of indices and of p-values corrected to XORs, (j XOR j')(p(j) XOR p(j')).	
+89	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-39	bibliography	none	v4a 1st printing (file note)	Answer 39 adds a 2005 erratum to Baez's octonions survey and Conway and Smith's On Quaternions and Octonions (2003).	octonions
+90	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-44	new-text	gray-cycle	v4a 1st printing (file note)	Answers 44-48 replaced to match the new exercises: matchings from Gray cycles, the Feder-Subi construction and its count, Information Processing Letters 109 (2009), and the bounds n/(4e) <~ d(n)^{1/2^n} <~ n/e.	perfect-matching
+91	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-51	new-text	balanced-gray-code	v4a 1st printing (file note)	Answer 51 replaced by an explicit proof of Corollary B via Theorem D, with the history of balanced Gray codes (Bakos 1950s, Adam 1968, Pollak, Robinson and Cohn 1981).	
+92	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-55	new-text	gray-cycle	v4a 1st printing (file note)	New answer 55: any perfect matching of K_{2^n} extends by a matching of the n-cube to a Hamiltonian cycle, in O(2^n) steps (Fink 2007).	perfect-matching
+93	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-59	math	gray-cycle	v4a 1st printing (file note)	Answer 59 (nonlocal Gray cycles): the four-element window is v_k..v_{k+3}, not v_{k-1}..v_{k+2}.	
+94	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-64	math	none	v4a 1st printing (file note)	Answer 64 (Goddyn-Gvozdjak Gray streams): the bound is expressed in N rather than m+n, with epsilon < 1 + [N = m+n].	gray-stream
+95	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-67	math	none	v4a 1st printing (file note)	Answer 67 (maximally changing binary sequences): subscript 2^n - 1 corrected to 2^{n-1} - 1.	
+96	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-73	notation	monotonic-gray-code	v4a 1st printing (file note)	Answer 73's monotonic Gray code construction has steps renamed R1-R5 to X1-X5 and S1-S10 to Y1-Y10 (Algorithm S becomes Algorithm Y).	
+97	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-74	math	monotonic-gray-code	v4a 1st printing (file note)	Answer 74 (Savage-Winkler distances in monotonic Gray codes): estimate 3*2^n/sqrt(2 pi n) corrected to 3*2^{n+1}/sqrt(2 pi n).	
+98	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-75	answer	none	v4a 1st printing (file note)	Answer 75 replaced: all trend-free canonical 5-bit delta sequences give Gray cycles, listed in six lines (two cyclically equivalent).	trend-free-gray-code
+99	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-78	math	mixed-radix-gray-code	v4a 1st printing (file note)	Answer 78 (reflected mixed-radix conversion formulas): condition b_j < m_j corrected to b_j < m_j - 1.	
+100	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-87	math	mixed-radix-gray-code	v4a 1st printing (file note)	Answer 87 (infinite Gray code on integer n-tuples): the boustrophedon product term is reversed (superscript R).	boustrophedon-product
+101	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-91	notation	loopless-generation	v4a 1st printing (file note)	The loopless zigzag-tuple algorithm in answer 91 has steps renamed Q1-Q7 to U1-U7.	
+102	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-95	wording	none	v4a 1st printing (file note)	Answer 95 (interleaved periodic sequences): "extra bits" becomes "extra digits".	
+103	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-96	answer	de-bruijn-cycle,algorithm-7-2-1-1r,algorithm-7-2-1-1d	v4a 1st printing (file note)	Answer 96(a) rewritten: recurrences for the numbers of R, D and S coroutines, solved as S_n = 2^{floor(lg n)-1}, D_n = S_n - 1, R_n = n - 2S_n, totalling n - 1.	algorithm-7-2-1-1s
+104	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-96	math	de-bruijn-cycle	v4a 1st printing (file note)	Answer 96, second paragraph: the run (x')^n is qualified by x' < r.	
+105	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-96	math	de-bruijn-cycle,algorithm-7-2-1-1r,algorithm-7-2-1-1d	v4a 1st printing (file note)	Answer 96's last paragraph replaced: no exceptions arise at the end of a run x^n or just after it, so the worst case is 2 floor(lg n) + 2 nu(n) - 3 coroutine activations in all.	
+106	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-97	math	de-bruijn-cycle	v4a 1st printing (file note)	Answer 97 (binary de Bruijn cycles from R and D): partial sums Sigma(k...) corrected to Sigma f_n(k...).	
+107	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-98	math	de-bruijn-cycle	v4a 1st printing (file note)	Answer 98: the periodicity of Sigma f_n is a congruence, not an equality.	
+108	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-98	math	de-bruijn-cycle	v4a 1st printing (file note)	Answer 98: Sigma c_n(k-2) corrected to a double sum.	
+109	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-98	math	de-bruijn-cycle	v4a 1st printing (file note)	Answer 98's closing remark replaced by an explicit formula for S(k) in terms of the binary gaps of k.	
+110	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-106	notation	algorithm-7-2-1-1f,prime-string	v4a 1st printing (file note)	The decreasing-order prime/preprime algorithm in answer 106 has steps renamed B1-B5 to E1-E5.	
+111	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-110	history	de-bruijn-cycle	v4a 1st printing (file note)	Answer 110 (ourotoruses): credit is to Antal Ivanyi and Zoltan Toth jointly.	de-bruijn-torus
+112	v4f2:7.2.1.1	v4f2:7.2.1.1:ans-111	cross-ref	none	v4a 1st printing (file note)	Answer 111 (inserting + and - into 123456789 to make 100) adds a cross-reference to exercise 7.2.1.6-122.	
+113	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-1	algorithm	algorithm-7-2-1-2l	v4a 1st printing (file note)	Step L2.2' of the streamlined Algorithm L in answer 1 restated as a while loop.	
+114	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-1	math	algorithm-7-2-1-2l	v4a 1st printing (file note)	Answer 1: the reversed segment is a_{j+2}..a_{n-1}, not a_{j+1}..a_{n-1}.	
+115	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-1	algorithm	algorithm-7-2-1-2l	v4a 1st printing (file note)	Step L4.1' of answer 1 restated as a while loop.	
+116	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-2	notation	algorithm-7-2-1-2l	v4a 1st printing (file note)	The reverse-colex variant of Algorithm L in answer 2 has steps renamed L1-L4 to M1-M4.	
+117	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-3	history	none	v4a 1st printing (file note)	Answer 3 (ranking permutations): Sarngadeva is credited alongside Narayana.	
+118	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-6	math	algorithm-7-2-1-2l	v4a 1st printing (file note)	Answer 6(b) (comparisons in Algorithm L on multisets): the Iverson bracket is [n_l > n'_l], not <.	
+119	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-7	math	algorithm-7-2-1-2l	v4a 1st printing (file note)	Answer 7: line 2's expansion of the mean comparison count is replaced by a corrected series.	
+120	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-9	answer	none	v4a 1st printing (file note)	Answer 9 (r-variations of a multiset) begins by stating its assumptions r > 0 and a_0 < a_1 <= ... <= a_n.	
+121	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-11	math	algorithm-7-2-1-2p	v4a 1st printing (file note)	Answer 11 (step counts of Algorithm P): one count is n! - 1, not n!.	
+122	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-15	math	algorithm-7-2-1-2p	v4a 1st printing (file note)	Answer 15 (Johnson: offset s <= 2 in Algorithm P): b_k becomes b_{n-k}, and the bound k <= m becomes k <= n.	
+123	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-17	math	algorithm-7-2-1-2p	v4a 1st printing (file note)	Answer 17 (Algorithm P with inverses): the direction variable is o_j, not d_j.	
+124	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-17	algorithm	algorithm-7-2-1-2p	v4a 1st printing (file note)	Step Q3 of answer 17 restated as a while loop.	
+125	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-20	math	none	v4a 1st printing (file note)	Answer 20 (signed permutations as n-cube symmetries): 2n+1 operations, not 2n-1.	
+126	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-22	math	alphametic	v4a 1st printing (file note)	Answer 22 (radix b versus b+1 alphametics): the counterexample becomes X + X = XY.	
+127	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-27	new-text	alphametic	v4a 1st printing (file note)	Answer 27 (five-letter pure additive alphametics) adds two further examples credited to Brown, Szabo and Trowbridge.	
+128	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-31	new-text	alphametic,algorithm-7-2-1-2x	v4a 1st printing (stated)	Answer 31 gains part (b), solved by Algorithm X; Volume 4A only.	polydivisible-number
+129	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-33	math	none	v4a 1st printing (file note)	Answer 33 (Dudeney-style representations below 150): two values corrected.	
+130	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-34	answer	alphametic	v4a 1st printing (file note)	Answer 34 (EVEN + ODD + PRIME): the doubly true sum is shown term by term.	
+131	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-36	math	sims-table	v4a 1st printing (file note)	Answer 36 (Sims table for 4x4 tic-tac-toe automorphisms): two cycle notations corrected.	
+132	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-37	math	algorithm-7-2-1-2g,algorithm-7-2-1-2h,sims-table	v4a 1st printing (file note)	Answer 37 (number of Sims tables usable with Algorithms G and H): count corrected to k!^k ways and A_n restated as a product with A_10 ~ 1.148 x 10^170.	
+133	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-43	math	sims-table	v4a 1st printing (file note)	Answer 43 (Sims table of short cycles): the missing definitions of alpha(k,1) and alpha(k,j) are supplied.	
+134	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-45	math	algorithm-7-2-1-2x	v4a 1st printing (file note)	Answer 45(b): the permutation visited by Algorithm X for the revised indices is 273914568.	
+135	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-55	math	algorithm-7-2-1-2e	v4a 1st printing (file note)	Answer 55 (factorial ruler function, validity of Algorithm E): subscript (n+1)!-1-n corrected to (n+1)!-1-n!.	
+136	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-60	typo	none	v4a 1st printing (file note)	Answer 60 (Gray cycles for permutations) is labelled "(a, b)".	
+137	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-68	bibliography	cayley-graph	v4a 1st printing (file note)	Answer 68 (Kompel'makher-Liskovets): page range 17-25 corrected to 17-21.	
+138	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-69	math	algorithm-7-2-1-2p	v4a 1st printing (file note)	Answer 69: one permutation in the left column of the display is 15432, not 15342.	
+139	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-69	bibliography	algorithm-7-2-1-2p	v4a 1st printing (file note)	Answer 69's closing reference is replaced by Discrete Mathematics 309 (2009).	
+140	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-73	math	cayley-graph	v4a 1st printing (file note)	Answer 73 (Theorem R's hypotheses): the argument is redone with induced permutations alpha-hat and beta-hat on the vertex set, whose cycle counts give the odd-cycle conclusion.	
+141	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-74	math	cayley-graph	v4a 1st printing (file note)	Answer 74 (Rankin's criterion): lines 4-10 replaced by a corrected argument with gamma-hat = alpha-hat beta-hat^-, ending in the coprimality condition.	
+142	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-75	typo	cayley-graph	v4a 1st printing (file note)	Answer 75: Erdős is spelled with an umlaut, as in the cited paper.	
+143	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-75	notation	cayley-graph	v4a 1st printing (file note)	Answer 75: the directed torus is written with oriented-cycle symbols.	
+144	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-76	math	knights-tour	v4a 1st printing (file note)	Answer 76 (toroidal knight's tours): summation range k = 1..d-1 corrected to k = 0..d.	
+145	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-79	cross-ref	none	v4a 1st printing (file note)	Answer 79 (MMIX nybble swap for (45)) adds a pointer to the similar code 7.1.3-(69).	langdon-cyclic-shift-method,bitwise-tricks
+146	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-81	program	none	v4a 1st printing (file note)	Answer 81's MMIX program: the first line's register declaration is dropped, leaving just k.	langdon-cyclic-shift-method
+147	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-89	math	algorithm-7-2-1-2v	v4a 1st printing (file note)	Answer 89 (Peczarski's estimate on topological sorts): strict inequality j > 1.	
+148	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-89	typo	algorithm-7-2-1-2v	v4a 1st printing (file note)	Answer 89: malformed summation subscript j+1 corrected to j=1.	
+149	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-89	math	algorithm-7-2-1-2v	v4a 1st printing (file note)	Answer 89: sign of the (-1)^j F_{r+1-j} term corrected from + to -.	
+150	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-100	new-text	none	v4a 1st printing (file note)	Answer 100: a conjecture is replaced by King's 2006 result that indecomposable permutations can be generated by single transpositions, with adjacent transpositions suggested.	indecomposable-permutation
+151	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-105	typo	none	v4a 1st printing (file note)	Answer 105 (weak orders): closing quotation punctuation fixed.	
+152	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-108	bibliography	none	v4a 1st printing (file note)	Answer 108 (topswops bound): page range 239-241 corrected to 739-741.	topswops
+153	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-109	new-text	none	v4a 1st printing (file note)	New answer 109: Sudborough and Morales (2010) prove a quadratic lower bound 19n^2/128 + O(1) on the topswops function.	topswops
+154	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-111	cross-ref	de-bruijn-cycle,universal-cycle-of-permutations	v4a 1st printing (file note)	Answer 111 (universal cycles of permutations): the theorem cited is 2.3.4.2G, not 2.3.4.2D.	
+155	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-111	typo	universal-cycle-of-permutations	v4a 1st printing (file note)	Answer 111: "Eulerian trials" corrected to "Eulerian trails".	
+156	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-112	new-text	universal-cycle-of-permutations,cayley-graph	v4a 1st printing (file note)	New answer 112: Ruskey and Williams's (2010) recursive sigma/rho construction of explicit universal cycles of permutations, with the n = 4 example.	
+157	v4f2:7.2.1.2	v4f2:7.2.1.2:ans-113	answer	universal-cycle-of-permutations	v4a 1st printing (file note)	The old answer 112 becomes answer 113 (counting universal cycles), shortened by two edits.	
+158	v4f2:index	v4f2:p122	index	none	not applicable (fascicle-only)	Collected changes to the fascicle's index occasioned by the corrections and new material.	

@@ -1,0 +1,14 @@
+id = "algorithm-7-2-1-2c"
+label = "Algorithm 7.2.1.2C (Permutation generation by cyclic shifts)"
+aliases = []
+type = "algorithm"
+summary = """Visits all permutations using only cyclic left shifts of prefixes a_1..a_k; Langdon's machine-level version follows, as MMIX fragments (45)-(46). Heading at pf2b p.18 = v4f2 p.56."""
+defined_in = ["v4f2:7.2.1.2:alg-C", "pf2b:7.2.1.2:alg-C", "v4a:7.2.1.2"]
+occurs_in = ["v4f2:7.2.1.2:eq-45", "v4f2:7.2.1.2:eq-46"]
+relations = [
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: langdon-cyclic-shift-method

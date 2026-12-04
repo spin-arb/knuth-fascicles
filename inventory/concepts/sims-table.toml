@@ -1,0 +1,16 @@
+id = "sims-table"
+label = "Sims table"
+aliases = ["table of coset representatives"]
+type = "data-structure"
+summary = """Sets S_1..S_{n-1} of permutations (after Charles C. Sims) such that every element of a permutation group is uniquely a product of one member of each; Lemma S characterises them, and they parameterise the general permutation generator Algorithm 7.2.1.2G and its dual H."""
+defined_in = ["v4f2:7.2.1.2", "pf2b:7.2.1.2:lemma-S"]
+occurs_in = ["pf2b:7.2.1.2:alg-G", "pf2b:7.2.1.2:alg-H", "v4f2:7.2.1.2:ans-36", "v4f2:7.2.1.2:ans-37", "v4f2:7.2.1.2:ans-43"]
+relations = [
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Schreier–Sims_algorithm", match = "relatedMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q7432874); builds the base and strong generating set a Sims table records" },
+  { scheme = "wikipedia", code = "en:Strong_generating_set", match = "relatedMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q7624555)" },
+  { scheme = "msc2020", code = "20B35", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 20B35 'Subgroups of symmetric groups'; the match is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

@@ -1,0 +1,17 @@
+id = "algorithm-7-2-1-2p"
+label = "Algorithm 7.2.1.2P (Plain changes)"
+aliases = []
+type = "algorithm"
+summary = """Visits all permutations of n distinct elements by single adjacent interchanges, tracking direction o_j and offset s; the classic bell-ringers' order (Steinhaus-Johnson-Trotter). Heading at pf2b p.4 = v4f2 p.42."""
+defined_in = ["v4f2:7.2.1.2:alg-P", "pf2b:7.2.1.2:alg-P", "v4a:7.2.1.2"]
+occurs_in = ["v4f2:7.2.1.2:ex-69", "v4f2:7.2.1.2:ans-11", "v4f2:7.2.1.2:ans-15", "v4f2:7.2.1.2:ans-17"]
+relations = [
+  { rel = "implements", to = "plain-changes", standing = "observed", evidence = "pf2b p.4 = v4f2 p.42 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): algorithm titled Plain changes" }
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Steinhaus–Johnson–Trotter_algorithm", match = "closeMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q4925248); title and scope judgement" },
+  { scheme = "wikidata", code = "Q4925248", match = "closeMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Steinhaus–Johnson–Trotter_algorithm; title and scope judgement" },
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

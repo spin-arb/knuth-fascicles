@@ -1,0 +1,16 @@
+id = "algorithm-7-2-1-2h"
+label = "Algorithm 7.2.1.2H (Dual permutation generator)"
+aliases = []
+type = "algorithm"
+summary = """Given a Sims table as for Algorithm G, visits all permutations through the dual (inverse-order) product form, so that the changes act on positions rather than values. Heading at pf2b p.17 = v4f2 p.55."""
+defined_in = ["v4f2:7.2.1.2:alg-H", "pf2b:7.2.1.2:alg-H", "v4a:7.2.1.2"]
+occurs_in = ["v4f2:7.2.1.2:ans-37"]
+relations = [
+  { rel = "variant-of", to = "algorithm-7-2-1-2g", standing = "observed", evidence = "pf2b p.17 = v4f2 p.55 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): given a Sims table as in Algorithm G" },
+  { rel = "implements", to = "sims-table", standing = "observed", evidence = "pf2b p.17 = v4f2 p.55 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

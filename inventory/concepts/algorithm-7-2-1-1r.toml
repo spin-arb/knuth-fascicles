@@ -1,0 +1,14 @@
+id = "algorithm-7-2-1-1r"
+label = "Algorithm 7.2.1.1R (Recursive de Bruijn cycle generation)"
+aliases = []
+type = "algorithm"
+summary = """Given a coroutine that outputs an m-ary de Bruijn cycle of length m^n, a coroutine that outputs one of length m^(n+1) (for n >= 2); with Algorithm D it forms the coroutine families analysed in exercises 96-98. Heading at pf2a p.24 = v4f2 p.24."""
+defined_in = ["v4f2:7.2.1.1:alg-R", "pf2a:7.2.1.1:alg-R", "v4a:7.2.1.1"]
+occurs_in = ["v4f2:7.2.1.1:ex-96", "v4f2:7.2.1.1:ans-96", "v4f2:7.2.1.1:ans-97"]
+relations = [
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: algorithm-7-2-1-1s, coroutine

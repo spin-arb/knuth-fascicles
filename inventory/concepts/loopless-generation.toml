@@ -1,0 +1,16 @@
+id = "loopless-generation"
+label = "Loopless generation"
+aliases = ["loopless algorithm"]
+type = "technique"
+summary = """Generating each combinatorial object from its predecessor with a bounded number of operations, no inner loop (after Ehrlich; Bitner, Ehrlich and Reingold 1976); 7.2.1.1 develops loopless generators for Gray binary code, mixed-radix Gray codes and subforests."""
+defined_in = ["v4f2:7.2.1.1", "pf2a:7.2.1.1"]
+occurs_in = ["pf2a:7.2.1.1:alg-L", "pf2a:7.2.1.1:alg-H", "pf2a:7.2.1.1:alg-K", "v4f2:7.2.1.1:ans-15", "v4f2:7.2.1.1:ans-91"]
+relations = [
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Loopless_algorithm", match = "exactMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q6675889); title and scope judgement" },
+  { scheme = "wikidata", code = "Q6675889", match = "exactMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Loopless_algorithm; title and scope judgement" },
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none
