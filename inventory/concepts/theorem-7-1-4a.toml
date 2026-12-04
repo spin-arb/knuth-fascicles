@@ -1,0 +1,21 @@
+id = "theorem-7-1-4a"
+label = "Theorem A (Amano-Maruoka upper bound for the middle bit)"
+aliases = []
+type = "theorem"
+summary = """With the operands' bits interleaved, the middle bit of an n x n product has B(f) <= Q(f) < (19/7) 2^(ceil(6n/5)), via a QDD that remembers only three (n-k)-bit residues at level 2k."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "For f(x1..x2n) = Z_n(x1, x3, ..., x(2n-1), x2, x4, ..., x2n): B(f) <= Q(f) < (19/7) 2^(ceil(6n/5)) (eq. (121), constant read on the page image).", at = "pf1b:p46", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.46" },
+  { kind = "proof", text = "Write x = 2^k xh + xl, y = 2^k yh + yl with the low k bits known; for k >= n/2 the middle bit is fixed by the sum of xh yl mod 2^(n-k), xl yh mod 2^(n-k) and (xl yl >> k) mod 2^(n-k), so level 2k of the QDD remembers 3n - 3k bits: q(2k) <= 2^(3n-3k); combined with qk <= 2^k (exercise 177).", at = "pf1b:p46", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.46" },
+  { kind = "history", text = "K. Amano and A. Maruoka, Discrete Applied Math. 155 (2007), 1224-1232.", at = "pf1b:p46", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.46" }
+]
+relations = [
+  { rel = "analyses", to = "binary-decision-diagram", standing = "observed", evidence = "pf1b p.46 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "requires", to = "quasi-bdd", standing = "observed", evidence = "pf1b p.46 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q06", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68Q25", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

@@ -1,0 +1,23 @@
+id = "read-once-function"
+label = "Read-once function"
+aliases = ["read-once formula", "fanout-free function"]
+type = "mathematical-object"
+summary = """A Boolean function given by a formula using each variable exactly once (x1 alone, or g(x1..xk) o h(x(k+1)..xn) for a binary operator o and read-once g, h); BDD sizes obey exact recurrences and an optimum variable order is found in O(n) steps."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "f is read-once if n = 1 and f = x1, or f = g(x1..xk) o h(x(k+1)..xn) with o one of AND, OR, NAND, NOR, the four implication-type operators, XOR, EQUIV, and g, h read-once (operators read on the page image).", at = "pf1b:p44", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.44" },
+  { kind = "formula", text = "B(f) = 3 for n = 1; B(f) = B(g) + B(h) - 2 for the eight non-parity operators and B(g) + B(h, h-bar) - 2 for XOR and EQUIV (eq. (112), exercise 163); B(f, f-bar) = 4 for n = 1, 2B(g) + B(h, h-bar) - 4 or B(g, g-bar) + B(h, h-bar) - 2 respectively (eq. (113)).", at = "pf1b:p44", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.44" },
+  { kind = "example", text = "u(m+1) = v_m AND v_m and v(m+1) = u_m XOR u_m on the two halves, u0 = v0 = x1 (eq. (114)): B(u(2m)) = 2^m F(2m+2) + 2, B(u(2m+1)) = 2^(m+1) F(2m+2) + 2, B(v(2m)) = 2^m F(2m+2) + 2, B(v(2m+1)) = 2^m F(2m+4) + 2 (eq. (115), exercise 165), so sizes grow as Theta(n^beta), beta = 1/2 + lg phi about 1.19424 (eq. (116)); these sizes are optimum over all orderings (Theorem W).", at = "pf1b:p44", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.44; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'B(u_3), B(v_3)')" },
+  { kind = "cost", text = "Exercise 167 finds an optimum ordering of any read-once function in O(n) steps, and then B(f^pi) = O(n^beta) (exercise 168). Example: (x1 OR x2) XOR (x3 AND x4 AND x5) has candidates (1,2,3,4,5) with B = 10 and (4,5,1,2,3) with B = 9.", at = "pf1b:p45", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.45" }
+]
+relations = [
+  { rel = "requires", to = "theorem-7-1-4w", standing = "observed", evidence = "pf1b p.45 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "broadMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "94C11", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q25305410", match = "exactMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Read-once function' is about Q25305410 ('Read-once function') (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Read-once_function", match = "exactMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
+]
+merged_into = ""

@@ -1,0 +1,25 @@
+id = "bdd-semiring-evaluation"
+label = "Bottom-up BDD evaluation over a distributive algebra (fully elaborated truth table)"
+aliases = ["sweeping generalization", "fully elaborated truth table", "semiring evaluation on a BDD"]
+type = "technique"
+summary = """Knuth's 'sweeping generalization': any algebra with two associative operators o and * where * distributes over o assigns a value to the fully elaborated truth table of f, and that value is computed bottom-up on the BDD; counting (+, x), maximum weight (max, +) and reliability are instances."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "assumption", text = "Two associative binary operators o and * with both distributive laws alpha * (beta o gamma) = (alpha * beta) o (alpha * gamma) and (beta o gamma) * alpha = (beta * alpha) o (gamma * alpha) (eq. (22)).", at = "pf1b:p10", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.10" },
+  { kind = "definition", text = "Fully elaborated truth table: the o-combination over all 2^n inputs of the *-product of literals (x-bar j or xj by input bit) and the value (bottom or top); for truth table 0010 it is (x1' * x2' * bot) o (x1' * x2 * bot) o (x1 * x2' * top) o (x1 * x2 * bot) (eq. (23), primes for the overbars read on the page image).", at = "pf1b:p10", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.10" },
+  { kind = "method", text = "Elaborate the sinks as themselves; elaborate a node branching on xv from its children's elaborations, inserting (x-bar j o xj) factors for every variable skipped by an arc; expanding by (22) reproduces the 2^n-term elaboration (eq. (24); exercise 31 gives the general procedure).", at = "pf1b:p10", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.10" },
+  { kind = "theorem", text = "Algorithm C is the instance o = +, * = x, bottom = 0, top = 1, both literals = 1. Algorithm B is o = max, * = +, bottom = minus infinity, top = 0, x-bar j = 0, xj = wj; then the elaboration equals max{w1x1 + ... + wnxn : f(x) = 1} (eq. (25)).", at = "pf1b:p11", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.11" }
+]
+relations = [
+  { rel = "requires", to = "binary-decision-diagram", standing = "observed", evidence = "pf1b p.10 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "generalises", to = "algorithm-7-1-4c", standing = "observed", evidence = "pf1b p.11 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "generalises", to = "algorithm-7-1-4b", standing = "observed", evidence = "pf1b p.11 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "16Y60", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Semirings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q1333055", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Semiring' is about Q1333055 ('semiring') (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Semiring", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
+]
+merged_into = ""

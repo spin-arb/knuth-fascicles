@@ -1,0 +1,20 @@
+id = "algorithm-7-1-4u"
+label = "Algorithm U (Unique table lookup)"
+aliases = ["UNIQUE(v, p, q)", "find-or-add"]
+type = "algorithm"
+summary = """UNIQUE(v, p, q): returns p if p = q, else the existing node (xv ? p : q) found in xv's unique table, else a newly created and registered node; the primitive that keeps a BDD base reduced."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Given v and nodes p, q of variable rank greater than v, return a node representing (xv ? p : q), adding one only if it was absent.", at = "pf1b:p25", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.25" },
+  { kind = "method", text = "U1: if p = q return p. U2: search xv's unique table with key (p, q) and return a hit. U3: allocate r with V = v, LO = p, HI = q, insert it under (p, q), return r.", at = "pf1b:p25", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.25" },
+  { kind = "cost", text = "The infrastructure behind it (table sizing, resizing as the base grows or shrinks, garbage collection) makes (55) plus Algorithm U about ten times longer to implement than Algorithm S.", at = "pf1b:p25", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.25" }
+]
+relations = [
+  { rel = "implements", to = "unique-table", standing = "observed", evidence = "pf1b p.25 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68P10", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

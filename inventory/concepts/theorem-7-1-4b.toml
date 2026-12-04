@@ -1,0 +1,21 @@
+id = "theorem-7-1-4b"
+label = "Theorem B (Bryant: hidden weighted bit needs exponential BDDs)"
+aliases = []
+type = "theorem"
+summary = """For every ordering pi, B(h_n^pi) > 2^floor(n/5): the hidden weighted bit function has no polynomial-size BDD."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "B(h_n^pi) > 2^(floor(n/5)) for all permutations pi.", at = "pf1b:p35", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.35" },
+  { kind = "proof", text = "Two subfunctions are equal iff their slates are; the number of slates for given k, n and s is a sum of binomial coefficients (eq. (97), exercise 123). Take k = floor(3n/5) + 1 and two offsets s = k - ceil(n/2), s' = floor(n/2) + 1; the free-index counts w and w' satisfy w + w' >= ceil(2n/5) + 1, so one exceeds floor(n/5) and qk > 2^(floor(n/5) - 1); conclude by B >= 2qk - 1 (eq. (85)).", at = "pf1b:p35", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.35" },
+  { kind = "history", text = "R. E. Bryant, IEEE Trans. C-40 (1991), 208-210.", at = "pf1b:p33", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.33" }
+]
+relations = [
+  { rel = "analyses", to = "hidden-weighted-bit-function", standing = "observed", evidence = "pf1b p.35 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "requires", to = "bdd-profile", standing = "observed", evidence = "pf1b p.36 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

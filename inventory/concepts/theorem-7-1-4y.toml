@@ -1,0 +1,20 @@
+id = "theorem-7-1-4y"
+label = "Theorem Y (any product bit with one constant operand has small BDDs)"
+aliases = []
+type = "theorem"
+summary = """For every constant (a_m..a1)_2 and every bit position p, the BDD and QDD of bit p of a x (x_n..x1)_2 have fewer than 3 x 2^(n/2) nodes; so Theorem X is tight up to a constant factor."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "For all constants a and all p, the BDD and QDD of Z^(p)_{m,n}(a1..am, x1..xn) have fewer than 3 x 2^(n/2) nodes (read on the page image).", at = "pf1b:p46", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.46" },
+  { kind = "proof", text = "Exercise 180 shows qk <= 2^(n+1-k); combine with qk <= 2^k.", at = "pf1b:p46", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.46" }
+]
+relations = [
+  { rel = "analyses", to = "binary-decision-diagram", standing = "observed", evidence = "pf1b p.46 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "requires", to = "quasi-bdd", standing = "observed", evidence = "pf1b p.46 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q06", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68Q25", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

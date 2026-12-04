@@ -1,0 +1,25 @@
+id = "bdd-synthesis-recursion"
+label = "Top-down BDD synthesis with memoization (AND(f, g) and its kin)"
+aliases = ["apply", "ITE-style recursion", "AND(f, g)", "OR(f, g)", "XOR(f, g)", "BUTNOT(f, g)"]
+type = "technique"
+summary = """The depth-first recursion that computes f op g in a BDD base by splitting on the first variable, with terminal cases, a memo cache to prevent exponential re-expansion and the unique table to keep the result reduced; it costs O(B(f)B(g)) and works on overlapping BDDs, unlike Algorithm S."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "method", text = "AND(f, g): return an obvious value if there is one (f AND 1 = f, 1 AND g = g, 0 AND g = f AND 0 = 0, f AND f = f); otherwise split both on v = min(fv, gv), recurse on (fl, gl) and (fh, gh), and return the node (xv ? rl : rh) (eq. (54)).", at = "pf1b:p23", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.23" },
+  { kind = "limitation", text = "Without memory the recursion doubles at every level (2^k calls at depth k) although at most B(f)B(g) distinct subproblems exist.", at = "pf1b:p23", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.23" },
+  { kind = "method", text = "Full form (eq. (55)): after the terminal test, look up 'f AND g = r' in the memo cache; otherwise recurse, form r = UNIQUE(v, rl, rh) with Algorithm U, store the memo and return r. Memos stay valid across top-level calls, so the cache need not be cleared. Refinement: swap f and g when f > g so that AND(g, f) reuses AND(f, g) (p.25).", at = "pf1b:p24", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.24" },
+  { kind = "cost", text = "O(B(f)B(g)) worst case for any binary operator; the other operators (OR, XOR, BUTNOT, NOR, ...) differ only in terminal cases (exercise 81).", at = "pf1b:p28", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.28" }
+]
+relations = [
+  { rel = "implements", to = "bdd-melding", standing = "observed", evidence = "pf1b p.23 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "requires", to = "unique-table", standing = "observed", evidence = "pf1b p.24 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "requires", to = "memo-cache", standing = "observed", evidence = "pf1b p.24 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "requires", to = "algorithm-7-1-4u", standing = "observed", evidence = "pf1b p.24 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68W40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003809.10011254.10011258", match = "relatedMatch", standing = "provisional", evidence = "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Dynamic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

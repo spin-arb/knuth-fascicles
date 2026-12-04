@@ -1,0 +1,22 @@
+id = "boolean-programming-problem"
+label = "Linear Boolean programming problem"
+aliases = ["Boolean programming", "0-1 programming with a Boolean constraint"]
+type = "problem"
+summary = """Maximise w1x1 + ... + wnxn subject to f(x1..xn) = 1 for a Boolean constraint f; solved by Algorithm B in O(n + B(f)) once f's BDD is known, which realised the 1960s programme of Boolean methods in operations research."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Given integer weights (w1..wn) and a Boolean function f, find x maximising w1x1 + ... + wnxn subject to f(x) = 1 (eq. (7)).", at = "pf1b:p4", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.4" },
+  { kind = "example", text = "Thue-Morse weights wj = (-1)^(nu j) (defined on p.7) on kernels of C100: an optimum kernel of 38 vertices containing only five odd-parity vertices {1, 25, 41, 73, 97} attains 28 (eq. (16)). USA kernels weighted by the letter sums of postal codes: minimum 155 (eq. (18)); the maximum-weight kernel can come from the smaller independent-set BDD (428 nodes) since all weights are positive.", at = "pf1b:p8", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.8" },
+  { kind = "example", text = "Minimum-length Hamiltonian path through the contiguous-state capitals: Algorithm B on the ZDD of all Hamiltonian paths from ME (exercise 230).", at = "pf1b:p53", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.53" },
+  { kind = "history", text = "K. Maghout (1959) expressed maximal independent and minimal dominating sets as prime implicants of monotone functions; R. Fortet (1959) Boolean approaches including 2-bit 4-colouring; P. Camion (1960) integer programming as Boolean algebra; Hammer and Rudeanu, Boolean Methods in Operations Research (1968); the approach stalled until BDDs. Lin and Somenzi (ICCAD 1990) introduced the all-nonnegative-weights case of Algorithm B; Minato converted linear inequalities between integer variables to BDDs (the draft cites Formal Methods in System Design 10 (1999); Knuth's errata for the printed Fascicle 1 change the year to 1997).", at = "pf1b:p56", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.56; sources/knuth/errata/err4f1.textxt line 524 (page 4f1.126)" }
+]
+relations = [
+  { rel = "requires", to = "binary-decision-diagram", standing = "observed", evidence = "pf1b p.7 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "90C09", match = "closeMatch", standing = "provisional", evidence = "code and label 'Boolean programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "90C10", match = "broadMatch", standing = "provisional", evidence = "code and label 'Integer programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003714.10003716.10011141.10010045", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Mathematical analysis → Mathematical optimization → Mixed discrete-continuous optimization → Integer programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

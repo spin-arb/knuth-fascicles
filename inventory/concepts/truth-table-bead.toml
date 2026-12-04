@@ -1,0 +1,22 @@
+id = "truth-table-bead"
+label = "Bead (of a truth table)"
+aliases = ["bead", "primitive string of length 2^n"]
+type = "mathematical-object"
+summary = """A truth table of order n (a binary string of length 2^n) that is not a square alpha alpha; every truth table is a power of a unique bead, its root, and a Boolean function's beads, the bead-valued subtables of its truth table, are exactly the nodes of its BDD."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Order-n truth table: f(0..0), f(0..01), ..., f(1..1) as a string of length 2^n. A bead of order n is such a string that is not of the form alpha alpha (a 'primitive string of length 2^n'). Order 0 beads: 0 and 1; order 1: 01 and 10.", at = "pf1b:p2", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.2" },
+  { kind = "formula", text = "There are 2^(2^n) - 2^(2^(n-1)) beads of order n for n > 0; the 12 beads of order 2 are the truth tables of the functions f(x1, x2) that depend on x1 (eq. (3)).", at = "pf1b:p2", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.2; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'number of beads of order 2')" },
+  { kind = "theorem", text = "Every truth table tau is a power of a unique bead (its root): if tau is not a bead it is a square tau' tau', and by induction tau' = beta^k, so tau = beta^(2k) with k a power of 2.", at = "pf1b:p2", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.2" },
+  { kind = "definition", text = "Subtables: tau = tau0 tau1 with tau0, tau1 representing f(0, x2..xn) and f(1, x2..xn) (the subfunctions); subtables of subtables are subtables and tau is its own; there are 2^k subtables of order n-k. The beads of f are its subtables that are beads; for <x1x2x3> (truth table 00010111) they are {00010111, 0001, 0111, 01, 0, 1} (eq. (4)).", at = "pf1b:p2", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.2" },
+  { kind = "formula", text = "Profile bound: bk, the number of beads of order n-k, is at most 2^k and at most 2^(2^(n-k)) - 2^(2^(n-k-1)) (eqs. (75)-(76)).", at = "pf1b:p31", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.31" }
+]
+relations = [
+
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68R15", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

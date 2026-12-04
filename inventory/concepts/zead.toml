@@ -1,0 +1,19 @@
+id = "zead"
+label = "Zead"
+aliases = []
+type = "mathematical-object"
+summary = """The ZDD analogue of a bead: a binary string alpha beta with |alpha| = |beta| and beta nonzero, or of odd length; every binary string has a unique zead obtained by repeatedly dropping an all-zero right half, and the zeads met in a truth table are the nodes of its ZDD."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "A zead is a string alpha beta with |alpha| = |beta| and beta != 0...0, or a string with |alpha| = |beta| - 1 (odd length). The zead of any string is found by lopping off the right half while the length is even and the right half is zero.", at = "pf1b:p48", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.48" },
+  { kind = "formula", text = "z-profile (z0, ..., zn): zk is the number of zeads of order n-k in f's truth table (the ZDD nodes branching on x(k+1)), zn the number of sinks; Z(f) = z0 + ... + zn. The C6 independent-set and kernel functions have z-profiles (1,1,2,2,2,1,1) and (1,1,2,2,1,1,2), so Z = 10 for each.", at = "pf1b:p48", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.48; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'z-profile of C6 independent-set function')" }
+]
+relations = [
+  { rel = "requires", to = "truth-table-bead", standing = "observed", evidence = "pf1b p.48 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68R15", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

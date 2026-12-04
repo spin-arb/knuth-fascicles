@@ -1,0 +1,22 @@
+id = "theorem-7-1-4j-minus"
+label = "Theorem J- (jump-down can square a BDD base)"
+aliases = []
+type = "theorem"
+summary = """Moving the top variable down k - 1 levels leaves fewer than B^2 nodes, and nearly quadratic growth does occur; consequently a jump-up can shrink a base to about its square root while a jump-down cannot shrink it below about half."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "After a jump-down, B(f1^pi, ..., fm^pi) < B(f1, ..., fm)^2.", at = "pf1b:p40", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.40" },
+  { kind = "proof", text = "The extended truth table becomes the zipper of its halves, a1 a(2^(k-1)+1) a2 a(2^(k-1)+2) ... (7.1.3-(76)); each new bead is identified with an ordered pair of old subfunctions, as in melding (e.g. 12345678 -> 15263748, bead 1526 = meld of 12 and 56).", at = "pf1b:p40", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.40" },
+  { kind = "example", text = "f = x1 ? M_m(x2..x(m+1); x(2m+2)..xn) : M_m(x(m+2)..x(2m+1); NOT x(2m+2)..NOT xn), n = 1 + 2m + 2^m (eq. (103), complements read on the page image): a jump-down of 2m levels turns B(f) = 4n - 8m - 3 into B(f^pi) = 2n^2 - 8m(n - m) - 2(n - 2m) + 1, which the draft calls approximately (1/2)B(f)^2.", at = "pf1b:p41", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.41" },
+  { kind = "history", text = "Bollig, Lobbing and Wegener (1996); see also exercise 149.", at = "pf1b:p41", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.41" }
+]
+relations = [
+  { rel = "analyses", to = "bdd-level-swap", standing = "observed", evidence = "pf1b p.40 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "requires", to = "bdd-melding", standing = "observed", evidence = "pf1b p.40 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q25", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

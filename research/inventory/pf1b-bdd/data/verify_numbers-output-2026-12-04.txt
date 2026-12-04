@@ -1,0 +1,52 @@
+ok   pf1b p.2 (3): number of beads of order 2: draft 12, recomputed 12
+ok   pf1b p.2: truth table of <x1x2x3>: draft 00010111, recomputed 00010111
+ok   pf1b p.3: B(<x1x2x3>): draft 6, recomputed 6
+ok   pf1b p.3 (6): B(1100100100001111): draft 9, recomputed 9
+ok   pf1b p.33 (82): QDD size of <x1x2x3>: draft 8, recomputed 8
+ok   pf1b p.6 (13): independent sets of C6: draft 18, recomputed 18
+ok   pf1b p.6 (13): kernels of C6: draft 5, recomputed 5
+ok   pf1b p.48: z-profile of C6 independent-set function: draft [1, 1, 2, 2, 2, 1, 1], recomputed [1, 1, 2, 2, 2, 1, 1]
+ok   pf1b p.48: z-profile of C6 kernel function: draft [1, 1, 2, 2, 1, 1, 2], recomputed [1, 1, 2, 2, 1, 1, 2]
+ok   pf1b p.9: connected spanning subgraphs of P3xP3: draft 431, recomputed 431
+ok   pf1b p.9 (19): G(z) coefficients z^8..z^12: draft [192, 164, 62, 12, 1], recomputed [192, 164, 62, 12, 1]
+ok   pf1b p.12 (29): B([x >= (101101)_2]), n=6: draft 8, recomputed 8
+ok   pf1b p.12 (29): B([x >= (01100111)_2]), n=8: draft 10, recomputed 10
+ok   pf1b p.12: B(M_2): draft 9, recomputed 9
+ok   pf1b p.12: B(M_3): draft 17, recomputed 17
+ok   pf1b p.32 (77): profile of (78): draft [1, 2, 4, 8, 16, 32, 64, 128, 240, 12, 2, 2], recomputed [1, 2, 4, 8, 16, 32, 64, 128, 240, 12, 2, 2]
+ok   pf1b p.33 (87): M3 with perverse order has truth table (78): draft True, recomputed True
+ok   pf1b p.32 (79): U_11: draft 511, recomputed 511
+ok   pf1b p.32 (79): sum form equals closed form 2^{n-lam(n-lam n)} + 2^{2^{lam(n-lam n)}} - 1, n=2..24: draft [5, 7, 11, 19, 31, 47, 79, 143, 271, 511, 767, 1279, 2303, 4351, 8447, 16639, 33023, 65791, 131071, 196607, 327679, 589823, 1114111], recomputed [5, 7, 11, 19, 31, 47, 79, 143, 271, 511, 767, 1279, 2303, 4351, 8447, 16639, 33023, 65791, 131071, 196607, 327679, 589823, 1114111]
+ok   pf1b p.13: B(three-in-a-row), n=6 below 9n: draft True, recomputed True
+ok   pf1b p.13: B(three-in-a-row), n=7 below 9n: draft True, recomputed True
+ok   pf1b p.13: B(three-in-a-row), n=8 below 9n: draft True, recomputed True
+ok   pf1b p.13: B(three-in-a-row), n=9 below 9n: draft True, recomputed True
+ok   pf1b p.13: B(three-in-a-row), n=10 below 9n: draft True, recomputed True
+ok   pf1b p.13: B(three-in-a-row), n=11 below 9n: draft True, recomputed True
+ok   pf1b p.13: B(three-in-a-row), n=12 below 9n: draft True, recomputed True
+ok   pf1b p.14: B(f1..f3) for 2-bit addition: draft 13, recomputed 13
+ok   pf1b p.14: B(f1..f4) for 3-bit addition: draft 22, recomputed 22
+ok   pf1b p.14: B(f1..f5) for 4-bit addition: draft 31, recomputed 31
+ok   pf1b p.14: B(f1..f6) for 5-bit addition: draft 40, recomputed 40
+ok   pf1b p.38: profile of the (4+4)-bit addition base: draft [2, 4, 3, 6, 3, 6, 3, 2, 2], recomputed [2, 4, 3, 6, 3, 6, 3, 2, 2]
+ok   pf1b p.33: truth table of h4: draft 0000011110011011, recomputed 0000011110011011
+ok   pf1b p.34 (89): profile of h11: draft [1, 2, 4, 8, 15, 27, 46, 40, 18, 7, 2, 2], recomputed [1, 2, 4, 8, 15, 27, 46, 40, 18, 7, 2, 2]
+ok   pf1b p.34: B(h11): draft 172, recomputed 172
+ok   pf1b p.34: b_k = F_{k+4} - k - 2 for k < 11/2: draft [1, 2, 4, 8, 15, 27], recomputed [1, 2, 4, 8, 15, 27]
+ok   pf1b p.34 (92): B(f): draft 10, recomputed 10
+ok   pf1b p.34 (92): B(f^pi), pi = (3,2,4,1): draft 6, recomputed 6
+ok   pf1b p.37 (100): B(subset function), n=8: draft 10, recomputed 10
+ok   pf1b p.37 (101): B in organ-pipe order, n=8: draft 32, recomputed 32
+ok   pf1b p.36: m 2^{m-1} < B(P_3) - 2 (non-sink nodes) and B(P_3) < m 2^{m+1}: draft True, recomputed True
+ok   pf1b p.44 (115): B(u_1), B(v_1): draft [4, 5], recomputed [4, 5]
+ok   pf1b p.44 (115): B(u_2), B(v_2): draft [8, 8], recomputed [8, 8]
+ok   pf1b p.44 (115): B(u_3), B(v_3): draft [14, 18], recomputed [14, 18]
+ok   pf1b p.44 (115): B(u_4), B(v_4): draft [34, 34], recomputed [34, 34]
+ok   pf1b p.47: Bmin(Z_1): draft 4, recomputed 4
+ok   pf1b p.47: Bmin(Z_2): draft 8, recomputed 8
+ok   pf1b p.47: Bmin(Z_3): draft 14, recomputed 14
+ok   pf1b p.47: Bmin(Z_4): draft 31, recomputed 31
+ok   pf1b p.21 (48): solutions of mu_2 (monotone functions): draft 6, recomputed 6
+ok   pf1b p.21 (48): solutions of mu_3 (monotone functions): draft 20, recomputed 20
+ok   pf1b p.7: kernels of C100 (Perrin recurrence): draft 1630580875002, recomputed 1630580875002
+0 disagreement(s)

@@ -1,0 +1,24 @@
+id = "bdd-level-swap"
+label = "Swapping adjacent levels of a BDD base (Rudell's swap in place)"
+aliases = ["swap in place", "adjacent variable swap", "level exchange", "jump-up", "jump-down"]
+type = "technique"
+summary = """Interchanging the order of two adjacent variables in a BDD base by rewriting only the nodes on those two levels: solitary nodes move down, visible ones move up, tangled ones are transmogrified (extended truth table abcd becomes acbd), hidden ones die and newbies may appear; no pointer from outside the two levels changes."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Before swapping x1 and x2: a top-level node is tangled if it has level-2 descendants, else solitary; a level-2 node is visible if it is a source function, else hidden (reachable only from level 1). Nodes created by the swap are newbies.", at = "pf1b:p38", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.38" },
+  { kind = "method", text = "Treat lower nodes as sinks: a source f(x1, x2) has extended truth table abcd = f(0,0) f(0,1) f(1,0) f(1,1); after the swap it is acbd. abcd points to a solitary node when a = b != c = d, to a visible node when a = c != b = d, otherwise to a tangled node (unless all equal). A tangled node with LO = ab, HI = cd becomes LO = ac, HI = bd (newbies, visibles or sinks). (tangled, solitary, visible, hidden) become (tangled, visible, solitary, newbie).", at = "pf1b:p39", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.39" },
+  { kind = "theorem", text = "The size decreases iff hidden nodes outnumber newbies; with (s, t, v, h, nu) solitary, tangled, visible, hidden and newbie nodes the top two levels end with s + t + v + nu <= m + 2t nodes for m sources, so one swap at most doubles the size plus the number of sources (p.40).", at = "pf1b:p39", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.39" },
+  { kind = "assumption", text = "Works for any adjacent pair xj, xk because the upper levels define source functions for a lower BDD base; all sources keep their memory addresses and sinks their identity.", at = "pf1b:p40", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.40" },
+  { kind = "method", text = "Any reordering is a sequence of adjacent swaps; jump-up brings xk to the top with k - 1 swaps (Theorem J+), jump-down is its inverse (Theorem J-).", at = "pf1b:p40", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.40" },
+  { kind = "history", text = "Richard Rudell, IEEE/ACM ICCAD-93 (1993), 42-47; implementation with Algorithm U conventions and reference counts in exercise 147 (Algorithm T in its answer).", at = "pf1b:p39", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.39" }
+]
+relations = [
+  { rel = "requires", to = "bdd-base", standing = "observed", evidence = "pf1b p.38 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "requires", to = "unique-table", standing = "observed", evidence = "pf1b p.39 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010682.10010690", match = "relatedMatch", standing = "provisional", evidence = "concept 'Hardware → Electronic design automation → Logic synthesis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

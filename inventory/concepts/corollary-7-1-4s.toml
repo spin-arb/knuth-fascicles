@@ -1,0 +1,22 @@
+id = "corollary-7-1-4s"
+label = "Corollary S (graph connectedness functions are sweet)"
+aliases = []
+type = "theorem"
+summary = """The connectedness function of any graph (true iff the chosen edges connect all vertices) is sweet: its BDD is also the ZDD of its prime implicants, the spanning trees."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "The connectedness function of any graph is sweet.", at = "pf1b:p54", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.54" },
+  { kind = "proof", text = "Prime implicants are the spanning trees; every spanning tree avoiding edge x1 contains a subtree that becomes spanning when x1 is added, and all subfunctions are connectedness functions of smaller graphs; apply Theorem S.", at = "pf1b:p54", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.54" },
+  { kind = "example", text = "P3xP3: the Fig. 22 BDD (431 connected subgraphs) is the ZDD of the 192 spanning trees.", at = "pf1b:p54", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.54; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'G(z) coefficients z^8..z^12')" }
+]
+relations = [
+  { rel = "requires", to = "theorem-7-1-4s", standing = "observed", evidence = "pf1b p.54 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "exemplifies", to = "sweet-boolean-function", standing = "observed", evidence = "pf1b p.54 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05C05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "oeis", code = "A007341", match = "relatedMatch", standing = "provisional", evidence = "OEIS A007341 name read 2026-12-04: 'Number of spanning trees in n X n grid.'; draft values among its terms: 192 (pf1b p.9, p.54); 126231322912498539682594816 (pf1b p.10, coefficient of z^63) (research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv); match strength is a judgement" }
+]
+merged_into = ""

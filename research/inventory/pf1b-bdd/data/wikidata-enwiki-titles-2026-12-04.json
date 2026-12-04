@@ -1,0 +1,122 @@
+{
+ "query": "SELECT ?t ?item ?itemLabel WHERE { VALUES ?t { \"Binary decision diagram\"@en \"Zero-suppressed decision diagram\"@en \"Reliability polynomial\"@en \"Implicant\"@en \"Read-once function\"@en \"Multiplexer\"@en \"Plastic ratio\"@en \"Memoization\"@en \"Hash consing\"@en \"Dedekind number\"@en \"Boolean differential calculus\"@en \"Pseudo-Boolean function\"@en \"Primitive word\"@en \"Quantifier (logic)\"@en \"Function composition\"@en \"Branching program\"@en \"Perrin number\"@en \"Lucas number\"@en \"Domino tiling\"@en \"Self-avoiding walk\"@en \"Boolean function\"@en \"Variable ordering\"@en \"Shannon expansion\"@en \"Zero-suppressed binary decision diagram\"@en \"Network reliability\"@en \"Existential quantification\"@en \"Boole's expansion theorem\"@en \"Semiring\"@en \"Kernel (set theory)\"@en \"Maximal independent set\"@en } ?a schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>; schema:name ?t . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }",
+ "endpoint": "https://query.wikidata.org/sparql",
+ "retrieved": "2026-12-04",
+ "rows": [
+  [
+   "Implicant",
+   "Q1291626",
+   "implicant"
+  ],
+  [
+   "Semiring",
+   "Q1333055",
+   "semiring"
+  ],
+  [
+   "Memoization",
+   "Q1376168",
+   "memoization"
+  ],
+  [
+   "Multiplexer",
+   "Q189434",
+   "multiplexer"
+  ],
+  [
+   "Domino tiling",
+   "Q21042776",
+   "domino tiling"
+  ],
+  [
+   "Boole's expansion theorem",
+   "Q2277040",
+   "Shannon's expansion"
+  ],
+  [
+   "Plastic ratio",
+   "Q2345603",
+   "plastic ratio"
+  ],
+  [
+   "Function composition",
+   "Q244761",
+   "function composition"
+  ],
+  [
+   "Lucas number",
+   "Q2503280",
+   "Lucas number"
+  ],
+  [
+   "Read-once function",
+   "Q25305410",
+   "Read-once function"
+  ],
+  [
+   "Hash consing",
+   "Q3366087",
+   "Hash consing"
+  ],
+  [
+   "Dedekind number",
+   "Q5249753",
+   "Dedekind number"
+  ],
+  [
+   "Quantifier (logic)",
+   "Q592911",
+   "quantifier"
+  ],
+  [
+   "Perrin number",
+   "Q599093",
+   "Perrin number"
+  ],
+  [
+   "Kernel (set theory)",
+   "Q687704",
+   "kernel"
+  ],
+  [
+   "Pseudo-Boolean function",
+   "Q7254398",
+   "Pseudo-Boolean function"
+  ],
+  [
+   "Self-avoiding walk",
+   "Q7448025",
+   "self-avoiding walk"
+  ],
+  [
+   "Existential quantification",
+   "Q773483",
+   "existential quantification"
+  ],
+  [
+   "Maximal independent set",
+   "Q7888149",
+   "maximal independent set"
+  ],
+  [
+   "Zero-suppressed decision diagram",
+   "Q8069463",
+   "Zero-suppressed decision diagram"
+  ],
+  [
+   "Binary decision diagram",
+   "Q864155",
+   "binary decision diagram"
+  ],
+  [
+   "Boolean differential calculus",
+   "Q893021",
+   "Boolean differential calculus"
+  ],
+  [
+   "Boolean function",
+   "Q942353",
+   "Boolean function"
+  ]
+ ]
+}

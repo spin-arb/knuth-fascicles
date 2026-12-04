@@ -1,0 +1,24 @@
+id = "bdd-ternary-operations"
+label = "Ternary BDD operations (MUX, ANDAND)"
+aliases = ["MUX(f, g, h)", "ITE", "if-then-else", "ANDAND(f, g, h)"]
+type = "technique"
+summary = """Three-operand recursions on a BDD base, splitting all operands on v = min(fv, gv, hv): the multiplexer (f ? g : h) and the three-way AND, with three-pointer memos; cost O(B(f)B(g)B(h))."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "formula", text = "With v = min(fv, gv, hv): <fgh> = (xv ? <fl gl hl> : <fh gh hh>) (eq. (60)) and (f ? g : h) = (xv ? (fl ? gl : hl) : (fh ? gh : hh)) (eq. (61)); MUX is the recursion (62) with memo cache and Algorithm U.", at = "pf1b:p27", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.27" },
+  { kind = "cost", text = "O(B(f)B(g)B(h)) time; memo keys include an operation code and three pointers.", at = "pf1b:p27", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.27" },
+  { kind = "method", text = "ANDAND(f, g, h): sort pointers so f <= g <= h; return 0 if f = 0; AND(g, h) if f = 1 or f = g; AND(f, g) if g = h; otherwise split all three.", at = "pf1b:p27", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.27" },
+  { kind = "data", text = "For f = mu5 on odd variables, g = mu5 on even variables, h = G64: AND(f, AND(g, h)) costs 7.0 megamems, AND(g, AND(h, f)) 7.1, AND(h, AND(f, g)) 30.0, ANDAND 7.5; the order of binary operations matters, and sometimes the ternary routine wins (exercise 88).", at = "pf1b:p28", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.28" }
+]
+relations = [
+  { rel = "generalises", to = "bdd-synthesis-recursion", standing = "observed", evidence = "pf1b p.27 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "requires", to = "memo-cache", standing = "observed", evidence = "pf1b p.27 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010147.10010148.10010149.10010160", match = "relatedMatch", standing = "provisional", evidence = "concept 'Computing methodologies → Symbolic and algebraic manipulation → Symbolic and algebraic algorithms → Boolean algebra algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q2277040", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Boole's expansion theorem' is about Q2277040 ('Shannon's expansion') (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Boole's_expansion_theorem", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
+]
+merged_into = ""

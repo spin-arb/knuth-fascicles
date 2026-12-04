@@ -1,0 +1,25 @@
+id = "bdd-functional-composition"
+label = "Functional composition of BDDs (COMPOSE)"
+aliases = ["COMPOSE", "substitution", "vector composition"]
+type = "technique"
+summary = """Computing f(g1, ..., gn) from BDDs for f and the gj by recursing on f's top variable and combining the two results with MUX(gv, rl, rh); the general substitution operation, potentially expensive because intermediate results range over all variables."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "method", text = "If f is constant return it; else f = (xv ? fl : fh); if v > m (all gj = xj for j > m) return f; else consult the cache, compute rl = COMPOSE(fl, g...), rh = COMPOSE(fh, g...), set r = MUX(gv, rl, rh) via (62), store and return (eq. (72)).", at = "pf1b:p30", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.30" },
+  { kind = "limitation", text = "Unlike the binary recursions, rl and rh can involve every variable, so the running time can be huge; many practical cases (such as a(x XOR y) in (69)) are cheap.", at = "pf1b:p30", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.30" },
+  { kind = "construction", text = "Memo keys store f[G] = r, where G is an identification number for the argument sequence (g1..gn), renewed when the sequence changes (exercise 102 gives an alternative).", at = "pf1b:p31", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.31" },
+  { kind = "example", text = "4-colouring the USA graph with two bits (a, b) per state: COLOR = IND(a AND b) AND IND(a AND NOT b) AND IND(NOT a AND b) AND IND(NOT a AND NOT b), each IND applied by composition (854 nodes, about 70 kilomems each) (eq. (73), complements read on the page image); B(COLOR) = 25,579 on 98 variables; Algorithm C gives 25,623,183,458,304 colourings (about 1.1 trillion up to the 4! colour permutations), total under 3.5 megamems in 2.2 MB.", at = "pf1b:p31", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.31" },
+  { kind = "data", text = "With the improved state ordering (110), B(COLOR) = 22,037 instead of 25,579; sifting reduces it to 16,098.", at = "pf1b:p44", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.44" }
+]
+relations = [
+  { rel = "requires", to = "bdd-ternary-operations", standing = "observed", evidence = "pf1b p.30 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "requires", to = "memo-cache", standing = "observed", evidence = "pf1b p.31 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010147.10010148.10010149.10010160", match = "relatedMatch", standing = "provisional", evidence = "concept 'Computing methodologies → Symbolic and algebraic manipulation → Symbolic and algebraic algorithms → Boolean algebra algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q244761", match = "broadMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Function composition' is about Q244761 ('function composition') (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Function_composition", match = "broadMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
+]
+merged_into = ""

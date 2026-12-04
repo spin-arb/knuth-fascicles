@@ -1,0 +1,24 @@
+id = "algorithm-7-1-4b"
+label = "Algorithm B (Solutions of maximum weight)"
+aliases = ["BDD max-weight solution"]
+type = "algorithm"
+summary = """Solves the linear Boolean programming problem on a BDD bottom-up: the best weight below each node is the better of its LO child and its HI child plus the branching variable's weight, with the positive weights of skipped variables added in; then reads off an optimal x top-down."""
+defined_in = ["pf1b:7.1.4"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Input: BDD instructions I(s-1)..I0 for f (s > 1) and integer weights w1..wn. Output: x with f(x) = 1 maximising w1x1 + ... + wnxn. Uses m1..m(s-1), W1..W(n+1) and bits t2..t(s-1).", at = "pf1b:p7", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.7" },
+  { kind = "formula", text = "W(n+1) = 0, Wj = W(j+1) + max(wj, 0) (suffix sums of positive weights); mk = max(m_l + W(v+1) - W(v_l), m_h + W(v+1) - W(v_h) + wv) for Ik = (v ? l : h) (eq. (14)), with tk recording which side wins; when v_l = v_h = v+1 this is max(m_l, m_h + wv).", at = "pf1b:p7", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.7" },
+  { kind = "method", text = "Avoid fetching m0 (which is minus infinity) by treating l = 0 or h = 0 specially; then walk from the root, setting skipped xj = [wj > 0] and branch variables from tk.", at = "pf1b:p7", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.7" },
+  { kind = "cost", text = "O(n + B(f)) steps (p.4).", at = "pf1b:p4", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.4" },
+  { kind = "theorem", text = "Instance of the semiring scheme with (max, +): the full elaboration equals max{w.x : f(x) = 1}.", at = "pf1b:p11", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.11" }
+]
+relations = [
+  { rel = "solves", to = "boolean-programming-problem", standing = "observed", evidence = "pf1b p.7 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "specialises", to = "bdd-semiring-evaluation", standing = "observed", evidence = "pf1b p.11 (sources/registry.tsv:fasc1b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "90C09", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "90C39", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Dynamic programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003809.10011254.10011258", match = "relatedMatch", standing = "provisional", evidence = "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Dynamic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""
