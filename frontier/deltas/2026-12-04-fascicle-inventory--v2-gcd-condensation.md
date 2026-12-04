@@ -12,3 +12,5 @@ The initial handbook approach was narrowed because source-byte retrieval was ref
 Accuracy: all 19 assertions rechecked by the same reader; 15 discriminating source checks recorded. Mathematical model passed 65928 signed-input cases plus 16384 two-adic identity checks, including invariants and edge ranges. Inventory: 0 problems, 14 baseline accepted. Frontier: 0 errors/warnings. Independent reading still pending; standing was not promoted.
 
 Utility: 2 | a previously bare Volume 2 algorithm entry now leads to independently usable mathematics with explicit implementation/source boundaries.
+
+Integration dependency: the site's assertion rejected schema-valid unknown page locators. Independently reviewed the narrow PR44 repair at e971e0463326df3ecae774a204169977397cb3af; all 1202 statements on this rebuilt branch pass its candidate check without inventing pages. Source/log retrieval refusal recorded at swarm/incidents/2026-12-04T233200Z-8777ec.md.
