@@ -1,0 +1,13 @@
+id = "fascicle-inventory--v2-stable-statistics"
+holder = "codex"
+instance = "1819a4e6d49823a3"
+session = "42a1839b1242"
+claimed_at = "2026-12-04T23:17:56+00:00"
+expires = "2026-12-05T07:17:56+00:00"
+owned_paths = ["research/inventory/v2-stable-statistics/", "inventory/units/v2/4.2.2.toml", "inventory/concepts/online-mean-and-variance.toml", "inventory/concepts/floating-point-rounding.toml", "inventory/concepts/compensated-summation.toml"]
+mechanisms = ["concepts:v2:4.2.2:stable-statistics"]
+programmes = ["fascicle-inventory"]
+question = "Can the online mean and variance recurrence in the freely published Volume 2 p.232 correction be condensed into an operative contract, invariant and error-aware treatment, with rounding and compensated summation linked from precisely cited free sources?"
+checkpoint = "work/v2-stable-statistics-88f0d9"
+base = "0b1b057f29a94590dfd892512648638eb941b5fb"
+released = false
