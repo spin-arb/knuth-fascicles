@@ -1,0 +1,15 @@
+# Volume 2 gcd condensation
+
+Question: Can freely accessible, precisely cited sources turn the bare §4.5.2 item inventory into independently usable mathematics for gcd algorithms and their inverse application?
+
+Frozen scope and rule (2026-12-04, before source-range reading): read Handbook of Applied Cryptography §14.4 and its historical notes, plus the already pinned Volume 2 index and relevant Knuth errata. Condense every gcd variant actually treated in that range into contracts, method, invariants or proof, bounds and limitations where stated. Connect to TAOCP only at locators supported by the source; secondary mathematics remains provisional and its exact source page is cited, never presented as a reading of the unavailable book. Recheck at least ten substantive assertions against the source and run inventory/frontier validation. Budget: one investigation, at most 60 minutes, two main source retrievals plus bounded bibliography verification. No book-wide completeness claim; missing full-text/exercise coverage stays unknown. Do not add inferred named-algorithm correspondences.
+
+Source custody: freely downloadable author-hosted handbook chapters; source bytes cached and hash pinned in a research-local sources.tsv, pending any permission-free append convention for the shared source registry.
+
+## Attempt 1 and changed mechanism (append-only)
+
+The handbook chapters are readable through the search service, but direct source-byte retrieval receives HTTP 403 from the workspace proxy. Consequently no PDF byte digest is available. No handbook-derived assertion is admitted to inventory, and no source-byte hash is invented. The observed chapter topics (binary gcd, Lehmer batching, binary Bezout coefficients and inverse computation) remain candidates only. The source range did not establish TAOCP algorithm-letter correspondences. No complete §4.5.2 or exercise coverage is claimed.
+
+Rescue frozen before detailed reading of its code: use the official Apache Commons Numbers repository, whose `ArithmeticUtils` explicitly identifies its gcd methods as modifications of TAOCP §4.5.2 Algorithm B. Git transport supplies exact bytes. Read only both gcd overloads, adjacent lcm application and their tests. Admit two concept records (gcd and binary gcd), their mathematical relationships, and the secondary identification of the existing Algorithm B item. Derive invariants, a termination proof and an explicitly cost-model-dependent upper bound from that exact implementation; distinguish these derivations from source statements. Do not assert that Apache's negative representation or boundary contract occurs in Knuth. Preserve unknown book pages for these implementation details. Original 60-minute budget still applies; no successor.
+
+The initial source-custody paragraph was a pre-reading plan: no handbook bytes or research-local `sources.tsv` were produced. The successful rescue instead pins Apache's actual source-file bytes in `sources/registry.tsv`; its source copy stays in ignored cache.
