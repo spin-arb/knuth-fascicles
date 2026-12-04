@@ -1,15 +1,15 @@
 {
-  "archived": 1,
+  "archived": 3,
   "attempts": 0,
   "blocked": 0,
   "custodian": "0594fdc06a34e20e",
   "custody_deadline": "2026-12-04T13:23:50Z",
   "mode": "swarm",
-  "reason": "pref swarm 3; peer 2 completed (err4f2 errata 154/154 + 7.2.1.1-2 concepts, PR #16 merged, holds released, unpushed_work false) and natively archived 11:49Z; native archives=1; verified terminal retirements=0; outstanding custody=2; custody deadline 13:24Z",
+  "reason": "pref swarm 3 complete: PRs #16 (err4f2 errata 154/154 + 7.2.1.1-2 concepts), #17 (7.4-7.4.1.2, 7.5-7.5.1 concepts), #18 (7.2.1.3-7.2.1.5 concepts) merged; all peer holds released, unpushed_work false; native archives=3; verified terminal retirements=0; outstanding custody=0",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-04T11:23:50Z",
-  "state": "active",
-  "unarchived": 2,
-  "updated_at": "2026-12-04T11:49:00Z"
+  "state": "stopped",
+  "unarchived": 0,
+  "updated_at": "2026-12-04T11:56:15Z"
 }
