@@ -58,4 +58,4 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Lemma T](https://spin-arb.github.io/knuth-fascicles/works/v2/3.5/#lemma-T) | – | 163 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 | [Theorem W](https://spin-arb.github.io/knuth-fascicles/works/v2/3.5/#thm-W) | – | 164–165 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 
-← [§3.4.2](@works/v2/3.4.2/) · [v2 contents](@works/v2/#contents) · [§4.1](@works/v2/4.1/) →
+← [§3.4.2](@works/v2/3.4.2/) · [v2 contents](@works/v2/#contents) · [§3.6](@works/v2/3.6/) →

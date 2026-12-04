@@ -1,6 +1,6 @@
 # Concepts
 
-> The inventory's 358 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
+> The inventory's 361 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/concepts/
 
@@ -132,6 +132,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Bottom-up BDD evaluation over a distributive algebra (fully elaborated truth table)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-semiring-evaluation/) | technique | pf1b | 6 | MSC2020, Wikidata, Wikipedia |
 | [Branchless computation](https://spin-arb.github.io/knuth-fascicles/concepts/branchless-computation/) | technique | pf1a | 1 | MSC2020 |
 | [Broadword computing](https://spin-arb.github.io/knuth-fascicles/concepts/broadword-computing/) | technique | pf1a | 4 | MSC2020 |
+| [Buffered ran_array and ranf_array generators](https://spin-arb.github.io/knuth-fascicles/concepts/ran-array-generator/) | program | v2 | 2 | – |
 | [Catalan numbers C_n](https://spin-arb.github.io/knuth-fascicles/concepts/catalan-number/) | sequence | pf4a | 7 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
 | [Cayley graph](https://spin-arb.github.io/knuth-fascicles/concepts/cayley-graph/) | mathematical-object | v4f2 pf2b | 1 | MSC2020, Wikidata, Wikipedia |
 | [Certificate of unsatisfiability (reverse unit propagation)](https://spin-arb.github.io/knuth-fascicles/concepts/rup-certificate/) | mathematical-object | pf6a | 4 | ACM CCS 2012, MSC2020 |
@@ -194,6 +195,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Hamiltonian path and cycle problems](https://spin-arb.github.io/knuth-fascicles/concepts/hamiltonian-cycle-problem/) | problem | pf8a | 16 | MSC2020, Wikipedia |
 | [Hidden weighted bit function h_n](https://spin-arb.github.io/knuth-fascicles/concepts/hidden-weighted-bit-function/) | mathematical-object | pf1b | 2 | MSC2020, Wikidata, Wikipedia |
 | [Implication digraph of 2SAT clauses](https://spin-arb.github.io/knuth-fascicles/concepts/implication-digraph/) | mathematical-object | pf6a | 4 | MSC2020 |
+| [Initialization and separation of lagged-generator streams](https://spin-arb.github.io/knuth-fascicles/concepts/lagged-generator-stream-separation/) | technique | v2 | 2 | – |
 | [Knight's tour](https://spin-arb.github.io/knuth-fascicles/concepts/knights-tour/) | puzzle | pf8a | 5 | MSC2020, Wikipedia |
 | [Kreweras lattice of forests (noncrossing partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/kreweras-lattice/) | mathematical-object | pf4a | 2 | MSC2020, Wikidata, Wikipedia |
 | [Langford pairs](https://spin-arb.github.io/knuth-fascicles/concepts/langford-pairs/) | problem | pf5b | 4 | MSC2020, OEIS, Wikidata |
@@ -304,6 +306,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Strings of nested parentheses and their encodings](https://spin-arb.github.io/knuth-fascicles/concepts/nested-parentheses/) | mathematical-object | pf4a | 14 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
 | [Strong component](https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/) | mathematical-object | pf12a | 9 | MSC2020, MathWorld, NIST DADS, Wikidata, Wikipedia |
 | [Submask and subcube enumeration](https://spin-arb.github.io/knuth-fascicles/concepts/submask-enumeration/) | technique | pf1a | 3 | ACM CCS 2012, MSC2020 |
+| [Subtractive lagged Fibonacci generator (lags 100 and 37)](https://spin-arb.github.io/knuth-fascicles/concepts/subtractive-lagged-fibonacci-generator/) | algorithm | v2 | 2 | – |
 | [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/) | puzzle | pf5c | 4 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Surroundedness tree of a bitmap's components](https://spin-arb.github.io/knuth-fascicles/concepts/surroundedness-tree/) | mathematical-object | pf1a | 1 | MSC2020, Wikidata, Wikipedia |
 | [Swapping adjacent levels of a BDD base (Rudell's swap in place)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-level-swap/) | technique | pf1b | 5 | ACM CCS 2012, MSC2020 |

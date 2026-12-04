@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "17cea28febcd6e439966264fad001b9b20d72279",
+ "generated_from": "dc483356aeccbd40797e5e33de96f5a5cbb67d4f",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -115,6 +115,7 @@
     "v2:3.4.1",
     "v2:3.4.2",
     "v2:3.5",
+    "v2:3.6",
     "v2:4.1",
     "v2:4.2.1",
     "v2:4.2.2",
@@ -5552,6 +5553,55 @@
    "_comments": {
     "title": "the index sheet names items, not sections"
    }
+  },
+  {
+   "id": "v2:3.6",
+   "work": "v2",
+   "section": "3.6",
+   "title": "unknown",
+   "parent": "unknown",
+   "pages": "unknown",
+   "editions": [
+    "Volume 2, third edition, 2002 ninth-printing generator revision; historical author code mirrored by TestU01"
+   ],
+   "incorporated_into": "",
+   "algorithms": [],
+   "programs": [
+    {
+     "program": "ran_array / ran_start",
+     "url_path": "https://www-cs-faculty.stanford.edu/~knuth/programs/rng.c",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 398-497"
+    },
+    {
+     "program": "ranf_array / ranf_start",
+     "url_path": "https://www-cs-faculty.stanford.edu/~knuth/programs/rng-double.c",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 580-684"
+    }
+   ],
+   "theorems": [],
+   "exercises": {
+    "count": "unknown",
+    "ranges": []
+   },
+   "defines": [
+    "subtractive-lagged-fibonacci-generator",
+    "ran-array-generator",
+    "lagged-generator-stream-separation"
+   ],
+   "uses": [],
+   "cross_refs": [
+    "exercise 3.6-15"
+   ],
+   "standing": "provisional",
+   "evidence": [
+    "sources/registry.tsv:testu01-uknuth.c lines 404-412,443,588-596,626",
+    "sources/registry.tsv:testu01-uknuth.tex lines 28-85"
+   ],
+   "notes": "The freely accessible historical author-program copies explicitly name section 3.6 and exercise 3.6-15. They establish the program connection, not the section title, span, complete list of algorithms or exercises. The concept records condense the routines and clearly label editorial invariants, counts and verification. Historical mirrored programs require seeding; the current author copies add a default seed. Unknown page locators are deliberate.",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/works/v2/3.6/",
+   "_comments": {}
   },
   {
    "id": "v2:4.1",
@@ -73472,6 +73522,73 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/kreweras-lattice/"
   },
   {
+   "id": "lagged-generator-stream-separation",
+   "label": "Initialization and separation of lagged-generator streams",
+   "aliases": [],
+   "type": "technique",
+   "summary": "A seed selects a prepared state rather than serving directly as an output. The historical 2002 initialization includes bit-based preparation, a 70-step separation parameter and a 1990-position warmup; its full separation proof is outside the selected sources.",
+   "defined_in": [
+    "v2:3.6"
+   ],
+   "occurs_in": [],
+   "standing": "provisional",
+   "content": [
+    {
+     "kind": "contract",
+     "text": "For ordinary seeded use, the TestU01 interface accepts 0 <= s <= 1073741821 = 2^30-3; a negative argument requests explicit state loading in that wrapper. Negative seeding is not a claim about Knuth's own ran_start contract.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.tex lines 44-60; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "construction",
+     "text": "Integer preparation starts with ss = (seed+2) & (2^30-2), repeatedly doubles and reduces by 2^30-2 when needed, and fills 100 even entries. Incrementing entry 1 makes that entry alone odd before the subsequent transformations.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 472-477; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "method",
+     "text": "The 199-word preparation buffer repeatedly spreads coefficients into even positions (the source calls this squaring), reduces the high positions using the two lags, and conditionally performs a cyclic shift and correction when a seed bit is one. Seed bits are consumed low bit first; after they are exhausted, 69 further iterations remain. This is a condensed account of the code, not a reconstructed proof of its polynomial interpretation.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 478-488; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "construction",
+     "text": "After permuting the preparation buffer into the 100-word state, initialization makes ten array calls of length 199. By the array contract this discards 1990 recurrence positions, then resets the scalar-buffer sentinel. The 2002 version explicitly warns of incompatibility with the earlier streams.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 411-412,491-493; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "construction",
+     "text": "Fractional preparation uses delta = 2^-52, starts from 2*delta*((seed & (2^30-1))+2), cyclically doubles modulo 1-2*delta, and adds delta only to entry 1. Thus exactly one bootstrap entry has an odd coefficient in units of delta; analogous preparation and warmup then follow.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 655-680; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "limitation",
+     "text": "The source labels TT = 70 a stream-separation guarantee, but the selected pinned files do not state the complete theorem, proof or exact overlap predicate. Do not infer that different seeds produce independent random variables, or promote this comment to a proved 2^70 bound.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 460,643; historical 2002 mirror; book page unknown"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "subtractive-lagged-fibonacci-generator",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 464-493,657-681"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/lagged-generator-stream-separation/"
+  },
+  {
    "id": "langford-pairs",
    "label": "Langford pairs",
    "aliases": [
@@ -78985,6 +79102,100 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/quasi-bdd/"
   },
   {
+   "id": "ran-array-generator",
+   "label": "Buffered ran_array and ranf_array generators",
+   "aliases": [],
+   "type": "program",
+   "summary": "Array generation with explicit state continuation, plus the exercise 3.6-15 sampling interface that retains 100 values out of every 1009 generated values.",
+   "defined_in": [
+    "v2:3.6"
+   ],
+   "occurs_in": [],
+   "standing": "provisional",
+   "content": [
+    {
+     "kind": "contract",
+     "text": "After initialization, ran_array(aa,n) requires n >= 100 and destination space for n integers. It returns n consecutive recurrence values and advances the stored 100-value state by n positions. ranf_array has the same contract for fractions.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 429-440,612-623; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "method",
+     "text": "Copy the 100 stored values into the start of the destination, extend the recurrence through position n-1, then compute the next 100 values into the persistent state. In the last 63 updates, the short-lag operand is already in the newly written state.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 437-440,620-623; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "invariant",
+     "text": "Editorial invariant: if the entry state is (X_t,...,X_{t+99}), output aa[j] is X_{t+j} for 0 <= j < n and the exit state is (X_{t+n},...,X_{t+n+99}). Induction over the two tail loops explains why computing the next state does not consume an extra 100 output values.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 437-440,620-623; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "cost",
+     "text": "Editorial count: one n-value array call copies 100 words and computes exactly n recurrence operations: n-100 inside the output and 100 for the next state. Persistent state is 100 words and the caller supplies n output words.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 437-440; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "construction",
+     "text": "The exercise 3.6-15 interface fills a 1009-element buffer, returns its entries 0 through 99, and refills instead of exposing entries 100 through 1008. Its j-th scalar value (zero-based) is therefore X_{1009*floor(j/100)+(j mod 100)} relative to the initialized recurrence.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 443-457,626-640; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "cost",
+     "text": "The retained fraction is 100/1009; 909 recurrence values per refill are discarded. Amortized recurrence work is 1009/100 operations per returned scalar, plus copying and control costs. This is a deterministic decimation rule, not a bound on statistical error.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 443-457; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "method",
+     "text": "A negative sentinel is placed at buffer index 100, beyond all valid nonnegative output values. The pointer advances through retained values until the sentinel triggers refilling. Reinitialization must also reset that pointer; otherwise leftover buffered values would belong to the old stream.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 448-457,492-493; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "data",
+     "text": "With seed 310952, 2009 calls of length 1009 and 1009 calls of length 2009 both leave integer state[0] = 995235265 and fractional state[0] = 0.36410514377569680455 (rounded decimal). Both paths advance 2027081 recurrence positions. These were computed from the pinned code by the investigation harness; this is a batching check, not a randomness test.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 429-440,464-493,612-623,647-680; historical 2002 mirror; research/inventory/v2-lagged-generators/tools/check.py; book page unknown"
+    },
+    {
+     "kind": "limitation",
+     "text": "The historical mirrored routines require initialization before use. Current Stanford versions add automatic seed 314159, but that behavior is absent from this pin. The routines use global state; interleaving two logical streams through the same globals is not supported.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.tex lines 10-12; historical 2002 mirror; book page unknown"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "implements",
+     "to": "subtractive-lagged-fibonacci-generator",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 421-440,605-630"
+    },
+    {
+     "rel": "requires",
+     "to": "lagged-generator-stream-separation",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 443-444,464-493"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/ran-array-generator/"
+  },
+  {
    "id": "random-binary-tree",
    "label": "Uniformly random binary trees and forests: shape",
    "aliases": [
@@ -82112,6 +82323,80 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/submask-enumeration/"
+  },
+  {
+   "id": "subtractive-lagged-fibonacci-generator",
+   "label": "Subtractive lagged Fibonacci generator (lags 100 and 37)",
+   "aliases": [],
+   "type": "algorithm",
+   "summary": "A deterministic recurrence on 100 residues modulo 2^30, used by the integer generator in Volume 2 section 3.6. Its fractional companion uses addition modulo one; the two companions have different streams.",
+   "defined_in": [
+    "v2:3.6"
+   ],
+   "occurs_in": [],
+   "standing": "provisional",
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Let M = 2^30. A state consists of 100 integers in [0,M); subsequent values satisfy X_j = (X_{j-100} - X_{j-37}) mod M. The state, not a single last value, determines the future.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 421-440; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "formula",
+     "text": "The normalized integer output U_j = X_j/2^30 lies on the grid {0,2^-30,...,1-2^-30}; it has 30 bits of resolution.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.tex lines 35-42; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "assumption",
+     "text": "The bit-mask implementation computes (x-y) & (2^30-1), and the author explicitly requires two's-complement arithmetic. Inputs are residues, so each difference fits in a signed integer of at least 32 bits.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 419-424; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "invariant",
+     "text": "Editorial deduction: reduction by M preserves 0 <= X_j < M. A state with all entries even remains even; an all-zero state remains zero. Thus arbitrary state loading cannot inherit guarantees proved only for the prescribed initialization.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 421-440; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "proof",
+     "text": "Editorial deduction: the recurrence is reversible on states because X_{j-100} = (X_j + X_{j-37}) mod M. Therefore the finite state transition is a permutation: every starting state is on a cycle, but this alone says neither that all cycles have one length nor that samples are statistically independent.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 421-440; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "formula",
+     "text": "The companion ranf_array uses U_j = (U_{j-100}+U_{j-37}) mod 1, with 100 fractions in [0,1). This is an alternative generator, not the normalization of the subtractive integer stream.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.tex lines 65-85; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "invariant",
+     "text": "The fractional initialization uses ulp = 2^-52; with binary floating arithmetic of at least 53 significant bits, its sums of two grid points are exact and reducing a sum in [0,2) by its integer part keeps the output on the 2^-52 grid in [0,1). This arithmetic argument is editorial, not a source theorem.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 605-623,655-680; historical 2002 mirror; book page unknown"
+    },
+    {
+     "kind": "limitation",
+     "text": "Neither supplied code nor the selected documentation proves an exact period, a discrepancy bound or cryptographic security. The recurrence and reproducibility checks do not establish independence. The full section's mathematical caveats and period proof remain unrecorded.",
+     "at": "unknown",
+     "standing": "provisional",
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 418-440; historical 2002 mirror; book page unknown"
+    }
+   ],
+   "relations": [],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/subtractive-lagged-fibonacci-generator/"
   },
   {
    "id": "sudoku",

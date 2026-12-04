@@ -13,7 +13,7 @@ An independent reference to Donald Knuth's volumes, fascicles and preliminary dr
 
 ## Volume 2: Seminumerical Algorithms
 
-- [Volume 2: Seminumerical algorithms, 3rd ed.](https://spin-arb.github.io/knuth-fascicles/works/v2/) (v2; inventoried)
+- [Volume 2: Seminumerical algorithms, 3rd ed.](https://spin-arb.github.io/knuth-fascicles/works/v2/) (v2, 2002; inventoried)
 
 ## Volume 3: Sorting and Searching
 
@@ -208,7 +208,7 @@ As declared on the project's coverage surface ([`frontier/surface.tsv`](https://
 
 # Volume 2: Seminumerical algorithms, 3rd ed.
 
-> Volume 2 of The Art of Computer Programming (v2): Seminumerical algorithms, 3rd ed.. 26 section records with their named items, exercises and sources.
+> Volume 2 of The Art of Computer Programming (v2): Seminumerical algorithms, 3rd ed.. 27 section records with their named items, exercises and sources.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v2/
 
@@ -230,6 +230,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v2/
 | [§3.4.1](https://spin-arb.github.io/knuth-fascicles/works/v2/3.4.1/) | title not recorded | unknown | 10 | – | unknown | (observed) |
 | [§3.4.2](https://spin-arb.github.io/knuth-fascicles/works/v2/3.4.2/) | title not recorded | unknown | 3 | – | unknown | (observed) |
 | [§3.5](https://spin-arb.github.io/knuth-fascicles/works/v2/3.5/) | title not recorded | unknown | 2 | 30 | unknown | (observed) |
+| [§3.6](https://spin-arb.github.io/knuth-fascicles/works/v2/3.6/) | title not recorded | unknown | – | – | unknown | (provisional) |
 | [§4.1](https://spin-arb.github.io/knuth-fascicles/works/v2/4.1/) | title not recorded | unknown | 2 | – | unknown | (observed) |
 | [§4.2.1](https://spin-arb.github.io/knuth-fascicles/works/v2/4.2.1/) | title not recorded | unknown | 3 | – | unknown | (observed) |
 | [§4.2.2](https://spin-arb.github.io/knuth-fascicles/works/v2/4.2.2/) | title not recorded | unknown | – | 5 | unknown | (observed) |
@@ -253,9 +254,12 @@ These records list the algorithms, programs and theorems that Knuth's *Index to 
 ## Concepts recorded here
 
 - [Floating-point rounding and relative error](https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/)
+- [Initialization and separation of lagged-generator streams](https://spin-arb.github.io/knuth-fascicles/concepts/lagged-generator-stream-separation/)
 - [Leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/)
 - [Multiple-precision division: one quotient digit](https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/)
 - [Online mean and variance](https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/)
+- [Buffered ran_array and ranf_array generators](https://spin-arb.github.io/knuth-fascicles/concepts/ran-array-generator/)
+- [Subtractive lagged Fibonacci generator (lags 100 and 37)](https://spin-arb.github.io/knuth-fascicles/concepts/subtractive-lagged-fibonacci-generator/)
 - [Theorem B (normalized trial-quotient error)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/)
 - [Two-leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/)
 
@@ -277,12 +281,14 @@ No structured errata rows yet: Knuth's corrections to this work are not yet loca
 | Source | Kind | Title |
 |---|---|---|
 | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) | index | [Index to Algorithms and Theorems in Volume 2](https://www-cs-faculty.stanford.edu/~knuth/2-appc.ps.gz) |
+| [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) | program | [TestU01 historical copies of Knuth random generators (2002)](https://github.com/umontreal-simul/TestU01-2009/blob/57e98bf33880daedc930739c81e39b89a8d24dba/testu01/uknuth.c) |
+| [testu01-uknuth.tex](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-tex) | documentation | [TestU01 uknuth generator contracts](https://github.com/umontreal-simul/TestU01-2009/blob/57e98bf33880daedc930739c81e39b89a8d24dba/testu01/uknuth.tex) |
 
 ## Declared coverage
 
-- **Inventoried**: unknown (26 sections have item lists from the Appendix C index sheet: 188 items with pages; section count, titles and spans not established)
+- **Inventoried**: unknown (26 sections have item lists from the Appendix C index sheet: 188 items with pages; section count, titles and spans not established); section 3.6 additionally has 3 provisional operative generator concepts (23 content assertions) from pinned historical author-code copies, without book-page completeness
 - **Errata resolved**: 0% (no errata rows yet)
-- **State**: item lists plus 2 mathematical concepts (online statistics and rounding; primary errata with explicitly provisional derivations)
+- **State**: item lists plus 2 mathematical concepts (online statistics and rounding; primary errata with explicitly provisional derivations); 3 provisional operative generator concepts
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).
 
@@ -4679,7 +4685,41 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Lemma T](https://spin-arb.github.io/knuth-fascicles/works/v2/3.5/#lemma-T) | – | 163 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 | [Theorem W](https://spin-arb.github.io/knuth-fascicles/works/v2/3.5/#thm-W) | – | 164–165 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 
-← [§3.4.2](@works/v2/3.4.2/) · [v2 contents](@works/v2/#contents) · [§4.1](@works/v2/4.1/) →
+← [§3.4.2](@works/v2/3.4.2/) · [v2 contents](@works/v2/#contents) · [§3.6](@works/v2/3.6/) →
+
+
+---
+
+# §3.6 · v2
+
+> Section 3.6 in Volume 2 (v2) of The Art of Computer Programming: its recorded locators, with sources and standing.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/works/v2/3.6/
+
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §3.6. Inventory record v2:3.6: https://spin-arb.github.io/knuth-fascicles/works/v2/3.6/
+
+- **Record**: `v2:3.6` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v2/3.6.toml))
+- **Pages**: unknown
+- **Edition**: Volume 2, third edition, 2002 ninth-printing generator revision; historical author code mirrored by TestU01
+- **Parent**: `unknown` (no unit record yet)
+- **Standing**: (provisional)
+- **Evidence**: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 404-412,443,588-596,626; [testu01-uknuth.tex](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-tex) lines 28-85
+
+The freely accessible historical author-program copies explicitly name section 3.6 and exercise 3.6-15. They establish the program connection, not the section title, span, complete list of algorithms or exercises. The concept records condense the routines and clearly label editorial invariants, counts and verification. Historical mirrored programs require seeding; the current author copies add a default seed. Unknown page locators are deliberate.
+
+## Concepts
+
+- **Defines**: [Subtractive lagged Fibonacci generator (lags 100 and 37)](https://spin-arb.github.io/knuth-fascicles/concepts/subtractive-lagged-fibonacci-generator/), [Buffered ran_array and ranf_array generators](https://spin-arb.github.io/knuth-fascicles/concepts/ran-array-generator/), [Initialization and separation of lagged-generator streams](https://spin-arb.github.io/knuth-fascicles/concepts/lagged-generator-stream-separation/)
+
+## Knuth's cross-references
+
+| Reference as printed | Inventoried candidates (by edition) |
+|---|---|
+| exercise 3.6-15 | not inventoried |
+
+Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.
+
+← [§3.5](@works/v2/3.5/) · [v2 contents](@works/v2/#contents) · [§4.1](@works/v2/4.1/) →
 
 
 ---
@@ -4717,7 +4757,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) | exercise 4.1-34 |
 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/) | exercise 4.1-31 |
 
-← [§3.5](@works/v2/3.5/) · [v2 contents](@works/v2/#contents) · [§4.2.1](@works/v2/4.2.1/) →
+← [§3.6](@works/v2/3.6/) · [v2 contents](@works/v2/#contents) · [§4.2.1](@works/v2/4.2.1/) →
 
 
 ---
@@ -12822,7 +12862,7 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 
 # Concepts
 
-> The inventory's 358 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
+> The inventory's 361 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/concepts/
 
@@ -12954,6 +12994,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Bottom-up BDD evaluation over a distributive algebra (fully elaborated truth table)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-semiring-evaluation/) | technique | pf1b | 6 | MSC2020, Wikidata, Wikipedia |
 | [Branchless computation](https://spin-arb.github.io/knuth-fascicles/concepts/branchless-computation/) | technique | pf1a | 1 | MSC2020 |
 | [Broadword computing](https://spin-arb.github.io/knuth-fascicles/concepts/broadword-computing/) | technique | pf1a | 4 | MSC2020 |
+| [Buffered ran_array and ranf_array generators](https://spin-arb.github.io/knuth-fascicles/concepts/ran-array-generator/) | program | v2 | 2 | – |
 | [Catalan numbers C_n](https://spin-arb.github.io/knuth-fascicles/concepts/catalan-number/) | sequence | pf4a | 7 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
 | [Cayley graph](https://spin-arb.github.io/knuth-fascicles/concepts/cayley-graph/) | mathematical-object | v4f2 pf2b | 1 | MSC2020, Wikidata, Wikipedia |
 | [Certificate of unsatisfiability (reverse unit propagation)](https://spin-arb.github.io/knuth-fascicles/concepts/rup-certificate/) | mathematical-object | pf6a | 4 | ACM CCS 2012, MSC2020 |
@@ -13016,6 +13057,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Hamiltonian path and cycle problems](https://spin-arb.github.io/knuth-fascicles/concepts/hamiltonian-cycle-problem/) | problem | pf8a | 16 | MSC2020, Wikipedia |
 | [Hidden weighted bit function h_n](https://spin-arb.github.io/knuth-fascicles/concepts/hidden-weighted-bit-function/) | mathematical-object | pf1b | 2 | MSC2020, Wikidata, Wikipedia |
 | [Implication digraph of 2SAT clauses](https://spin-arb.github.io/knuth-fascicles/concepts/implication-digraph/) | mathematical-object | pf6a | 4 | MSC2020 |
+| [Initialization and separation of lagged-generator streams](https://spin-arb.github.io/knuth-fascicles/concepts/lagged-generator-stream-separation/) | technique | v2 | 2 | – |
 | [Knight's tour](https://spin-arb.github.io/knuth-fascicles/concepts/knights-tour/) | puzzle | pf8a | 5 | MSC2020, Wikipedia |
 | [Kreweras lattice of forests (noncrossing partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/kreweras-lattice/) | mathematical-object | pf4a | 2 | MSC2020, Wikidata, Wikipedia |
 | [Langford pairs](https://spin-arb.github.io/knuth-fascicles/concepts/langford-pairs/) | problem | pf5b | 4 | MSC2020, OEIS, Wikidata |
@@ -13126,6 +13168,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Strings of nested parentheses and their encodings](https://spin-arb.github.io/knuth-fascicles/concepts/nested-parentheses/) | mathematical-object | pf4a | 14 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
 | [Strong component](https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/) | mathematical-object | pf12a | 9 | MSC2020, MathWorld, NIST DADS, Wikidata, Wikipedia |
 | [Submask and subcube enumeration](https://spin-arb.github.io/knuth-fascicles/concepts/submask-enumeration/) | technique | pf1a | 3 | ACM CCS 2012, MSC2020 |
+| [Subtractive lagged Fibonacci generator (lags 100 and 37)](https://spin-arb.github.io/knuth-fascicles/concepts/subtractive-lagged-fibonacci-generator/) | algorithm | v2 | 2 | – |
 | [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/) | puzzle | pf5c | 4 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Surroundedness tree of a bitmap's components](https://spin-arb.github.io/knuth-fascicles/concepts/surroundedness-tree/) | mathematical-object | pf1a | 1 | MSC2020, Wikidata, Wikipedia |
 | [Swapping adjacent levels of a BDD base (Rudell's swap in place)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-level-swap/) | technique | pf1b | 5 | ACM CCS 2012, MSC2020 |
@@ -20871,6 +20914,77 @@ A provisional mapping is a classification judgement not yet checked against the 
 
 ---
 
+# Buffered ran_array and ranf_array generators
+
+> Array generation with explicit state continuation, plus the exercise 3.6-15 sampling interface that retains 100 values out of every 1009 generated values.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/concepts/ran-array-generator/
+
+Concept `ran-array-generator`, type program.
+
+# Buffered ran_array and ranf_array generators
+
+Array generation with explicit state continuation, plus the exercise 3.6-15 sampling interface that retains 100 values out of every 1009 generated values.
+
+- **Record**: `ran-array-generator` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/ran-array-generator.toml))
+- **Type**: program
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** (`unknown`; provisional): After initialization, ran_array(aa,n) requires n \>= 100 and destination space for n integers. It returns n consecutive recurrence values and advances the stored 100-value state by n positions. ranf_array has the same contract for fractions.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 429-440,612-623; historical 2002 mirror; book page unknown
+
+### How it works
+
+- **method** (`unknown`; provisional): Copy the 100 stored values into the start of the destination, extend the recurrence through position n-1, then compute the next 100 values into the persistent state. In the last 63 updates, the short-lag operand is already in the newly written state.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 437-440,620-623; historical 2002 mirror; book page unknown
+- **method** (`unknown`; provisional): A negative sentinel is placed at buffer index 100, beyond all valid nonnegative output values. The pointer advances through retained values until the sentinel triggers refilling. Reinitialization must also reset that pointer; otherwise leftover buffered values would belong to the old stream.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 448-457,492-493; historical 2002 mirror; book page unknown
+- **construction** (`unknown`; provisional): The exercise 3.6-15 interface fills a 1009-element buffer, returns its entries 0 through 99, and refills instead of exposing entries 100 through 1008. Its j-th scalar value (zero-based) is therefore X_{1009\*floor(j/100)+(j mod 100)} relative to the initialized recurrence.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 443-457,626-640; historical 2002 mirror; book page unknown
+- **invariant** (`unknown`; provisional): Editorial invariant: if the entry state is (X_t,...,X_{t+99}), output aa\[j\] is X_{t+j} for 0 \<= j \< n and the exit state is (X_{t+n},...,X_{t+n+99}). Induction over the two tail loops explains why computing the next state does not consume an extra 100 output values.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 437-440,620-623; historical 2002 mirror; book page unknown
+
+### Cost and measurements
+
+- **cost** (`unknown`; provisional): Editorial count: one n-value array call copies 100 words and computes exactly n recurrence operations: n-100 inside the output and 100 for the next state. Persistent state is 100 words and the caller supplies n output words.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 437-440; historical 2002 mirror; book page unknown
+- **cost** (`unknown`; provisional): The retained fraction is 100/1009; 909 recurrence values per refill are discarded. Amortized recurrence work is 1009/100 operations per returned scalar, plus copying and control costs. This is a deterministic decimation rule, not a bound on statistical error.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 443-457; historical 2002 mirror; book page unknown
+- **data** (`unknown`; provisional): With seed 310952, 2009 calls of length 1009 and 1009 calls of length 2009 both leave integer state\[0\] = 995235265 and fractional state\[0\] = 0.36410514377569680455 (rounded decimal). Both paths advance 2027081 recurrence positions. These were computed from the pinned code by the investigation harness; this is a batching check, not a randomness test.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 429-440,464-493,612-623,647-680; historical 2002 mirror; [`research/inventory/v2-lagged-generators/tools/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-lagged-generators/tools/check.py); book page unknown
+
+### Limitations
+
+- **limitation** (`unknown`; provisional): The historical mirrored routines require initialization before use. Current Stanford versions add automatic seed 314159, but that behavior is absent from this pin. The routines use global state; interleaving two logical streams through the same globals is not supported.
+  Evidence: [testu01-uknuth.tex](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-tex) lines 10-12; historical 2002 mirror; book page unknown
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | v2 [§3.6](https://spin-arb.github.io/knuth-fascicles/works/v2/3.6/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → implements | [Subtractive lagged Fibonacci generator (lags 100 and 37)](https://spin-arb.github.io/knuth-fascicles/concepts/subtractive-lagged-fibonacci-generator/) | (provisional) | [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 421-440,605-630 |
+| → requires | [Initialization and separation of lagged-generator streams](https://spin-arb.github.io/knuth-fascicles/concepts/lagged-generator-stream-separation/) | (provisional) | [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 443-444,464-493 |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+No external classifications recorded yet.
+
+
+---
+
 # Catalan numbers C_n
 
 > C_n = binom(2n,n)/(n+1), the number of n-node forests, n-node binary trees and nested strings of n parenthesis pairs; 7.2.1.6 recalls its generating function and asymptotics and uses them to analyse every generator in the section.
@@ -24518,6 +24632,68 @@ Outgoing relations (→) are recorded in this concept's record; incoming ones (�
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68R10`](https://zbmath.org/classification/?q=cc%3A68R10) | related | (provisional) | code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
+
+
+---
+
+# Initialization and separation of lagged-generator streams
+
+> A seed selects a prepared state rather than serving directly as an output. The historical 2002 initialization includes bit-based preparation, a 70-step separation parameter and a 1990-position warmup; its full separation proof is outside the selected sources.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/concepts/lagged-generator-stream-separation/
+
+Concept `lagged-generator-stream-separation`, type technique.
+
+# Initialization and separation of lagged-generator streams
+
+A seed selects a prepared state rather than serving directly as an output. The historical 2002 initialization includes bit-based preparation, a 70-step separation parameter and a 1990-position warmup; its full separation proof is outside the selected sources.
+
+- **Record**: `lagged-generator-stream-separation` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/lagged-generator-stream-separation.toml))
+- **Type**: technique
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** (`unknown`; provisional): For ordinary seeded use, the TestU01 interface accepts 0 \<= s \<= 1073741821 = 2^30-3; a negative argument requests explicit state loading in that wrapper. Negative seeding is not a claim about Knuth's own ran_start contract.
+  Evidence: [testu01-uknuth.tex](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-tex) lines 44-60; historical 2002 mirror; book page unknown
+
+### How it works
+
+- **method** (`unknown`; provisional): The 199-word preparation buffer repeatedly spreads coefficients into even positions (the source calls this squaring), reduces the high positions using the two lags, and conditionally performs a cyclic shift and correction when a seed bit is one. Seed bits are consumed low bit first; after they are exhausted, 69 further iterations remain. This is a condensed account of the code, not a reconstructed proof of its polynomial interpretation.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 478-488; historical 2002 mirror; book page unknown
+- **construction** (`unknown`; provisional): Integer preparation starts with ss = (seed+2) & (2^30-2), repeatedly doubles and reduces by 2^30-2 when needed, and fills 100 even entries. Incrementing entry 1 makes that entry alone odd before the subsequent transformations.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 472-477; historical 2002 mirror; book page unknown
+- **construction** (`unknown`; provisional): After permuting the preparation buffer into the 100-word state, initialization makes ten array calls of length 199. By the array contract this discards 1990 recurrence positions, then resets the scalar-buffer sentinel. The 2002 version explicitly warns of incompatibility with the earlier streams.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 411-412,491-493; historical 2002 mirror; book page unknown
+- **construction** (`unknown`; provisional): Fractional preparation uses delta = 2^-52, starts from 2\*delta\*((seed & (2^30-1))+2), cyclically doubles modulo 1-2\*delta, and adds delta only to entry 1. Thus exactly one bootstrap entry has an odd coefficient in units of delta; analogous preparation and warmup then follow.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 655-680; historical 2002 mirror; book page unknown
+
+### Limitations
+
+- **limitation** (`unknown`; provisional): The source labels TT = 70 a stream-separation guarantee, but the selected pinned files do not state the complete theorem, proof or exact overlap predicate. Do not infer that different seeds produce independent random variables, or promote this comment to a proved 2^70 bound.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 460,643; historical 2002 mirror; book page unknown
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | v2 [§3.6](https://spin-arb.github.io/knuth-fascicles/works/v2/3.6/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Subtractive lagged Fibonacci generator (lags 100 and 37)](https://spin-arb.github.io/knuth-fascicles/concepts/subtractive-lagged-fibonacci-generator/) | (provisional) | [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 464-493,657-681 |
+| ← required by | [Buffered ran_array and ranf_array generators](https://spin-arb.github.io/knuth-fascicles/concepts/ran-array-generator/) | (provisional) | [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 443-444,464-493 |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+No external classifications recorded yet.
 
 
 ---
@@ -31616,6 +31792,75 @@ Outgoing relations (→) are recorded in this concept's record; incoming ones (�
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05A05`](https://zbmath.org/classification/?q=cc%3A05A05) | related | (provisional) | code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
+
+
+---
+
+# Subtractive lagged Fibonacci generator (lags 100 and 37)
+
+> A deterministic recurrence on 100 residues modulo 2^30, used by the integer generator in Volume 2 section 3.6. Its fractional companion uses addition modulo one; the two companions have different streams.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/concepts/subtractive-lagged-fibonacci-generator/
+
+Concept `subtractive-lagged-fibonacci-generator`, type algorithm.
+
+# Subtractive lagged Fibonacci generator (lags 100 and 37)
+
+A deterministic recurrence on 100 residues modulo 2^30, used by the integer generator in Volume 2 section 3.6. Its fractional companion uses addition modulo one; the two companions have different streams.
+
+- **Record**: `subtractive-lagged-fibonacci-generator` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/subtractive-lagged-fibonacci-generator.toml))
+- **Type**: algorithm
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** (`unknown`; provisional): Let M = 2^30. A state consists of 100 integers in \[0,M); subsequent values satisfy X_j = (X_{j-100} - X_{j-37}) mod M. The state, not a single last value, determines the future.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 421-440; historical 2002 mirror; book page unknown
+- **assumption** (`unknown`; provisional): The bit-mask implementation computes (x-y) & (2^30-1), and the author explicitly requires two's-complement arithmetic. Inputs are residues, so each difference fits in a signed integer of at least 32 bits.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 419-424; historical 2002 mirror; book page unknown
+
+### How it works
+
+- **invariant** (`unknown`; provisional): Editorial deduction: reduction by M preserves 0 \<= X_j \< M. A state with all entries even remains even; an all-zero state remains zero. Thus arbitrary state loading cannot inherit guarantees proved only for the prescribed initialization.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 421-440; historical 2002 mirror; book page unknown
+- **invariant** (`unknown`; provisional): The fractional initialization uses ulp = 2^-52; with binary floating arithmetic of at least 53 significant bits, its sums of two grid points are exact and reducing a sum in \[0,2) by its integer part keeps the output on the 2^-52 grid in \[0,1). This arithmetic argument is editorial, not a source theorem.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 605-623,655-680; historical 2002 mirror; book page unknown
+
+### Results
+
+- **formula** (`unknown`; provisional): The normalized integer output U_j = X_j/2^30 lies on the grid {0,2^-30,...,1-2^-30}; it has 30 bits of resolution.
+  Evidence: [testu01-uknuth.tex](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-tex) lines 35-42; historical 2002 mirror; book page unknown
+- **formula** (`unknown`; provisional): The companion ranf_array uses U_j = (U_{j-100}+U_{j-37}) mod 1, with 100 fractions in \[0,1). This is an alternative generator, not the normalization of the subtractive integer stream.
+  Evidence: [testu01-uknuth.tex](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-tex) lines 65-85; historical 2002 mirror; book page unknown
+- **proof** (`unknown`; provisional): Editorial deduction: the recurrence is reversible on states because X_{j-100} = (X_j + X_{j-37}) mod M. Therefore the finite state transition is a permutation: every starting state is on a cycle, but this alone says neither that all cycles have one length nor that samples are statistically independent.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 421-440; historical 2002 mirror; book page unknown
+
+### Limitations
+
+- **limitation** (`unknown`; provisional): Neither supplied code nor the selected documentation proves an exact period, a discrepancy bound or cryptographic security. The recurrence and reproducibility checks do not establish independence. The full section's mathematical caveats and period proof remain unrecorded.
+  Evidence: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 418-440; historical 2002 mirror; book page unknown
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | v2 [§3.6](https://spin-arb.github.io/knuth-fascicles/works/v2/3.6/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| ← required by | [Initialization and separation of lagged-generator streams](https://spin-arb.github.io/knuth-fascicles/concepts/lagged-generator-stream-separation/) | (provisional) | [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 464-493,657-681 |
+| ← implemented by | [Buffered ran_array and ranf_array generators](https://spin-arb.github.io/knuth-fascicles/concepts/ran-array-generator/) | (provisional) | [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 421-440,605-630 |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+No external classifications recorded yet.
 
 
 ---
@@ -40051,7 +40296,7 @@ Knuth publishes Volume 4 in stages: drafts on his website (pre-fascicles), paper
 |---|---|---|---|---|---|
 | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | Volume | Volume 1: fundamental algorithms, 3rd ed. | 1–2 | unknown | inventoried |
 | [v1f1](https://spin-arb.github.io/knuth-fascicles/works/v1f1/) | Fascicle | The Art of Computer Programming, Volume 1, Fascicle 1: MMIX | 1.3´–1.4.3´ | 2005 | inventoried |
-| [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | Volume | Volume 2: seminumerical algorithms, 3rd ed. | 3–4 | unknown | inventoried |
+| [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | Volume | Volume 2: seminumerical algorithms, 3rd ed. | 3–4 | 2002 | inventoried |
 | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | Volume | Volume 3: sorting and searching, 2nd ed. | 5–6 | unknown | inventoried |
 | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | Volume | Volume 4A: combinatorial algorithms part 1 | 7–7.2.1 | unknown | not yet |
 | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | Volume | Volume 4B: combinatorial algorithms part 2 | 7.2.2–7.2.2.2 | unknown | not yet |
@@ -40466,7 +40711,7 @@ Counts of records actually present, per work, beside each work's declared covera
 |---|---|---|---|---|---|---|---|---|
 | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | Volume | 28 (0 titled) | 137 | 0 | 0 | 0 | 0 | unknown (28 sections have item lists from the Appendix C index sheet: 137 items with pages; section count, titles and spans not established) |
 | [v1f1](https://spin-arb.github.io/knuth-fascicles/works/v1f1/) | Fascicle | 8 | 7 | 11 | 138 | 0 | 0 | 100% of sections in the free 2004 draft (8 of 8: 1.3´, 1.3.1´-1.3.3´, 1.4´, 1.4.1´-1.4.3´ unit records; 3 algorithms/methods, 3 lettered programs, 2 listings, 8 figures, 3 tables, 138 exercises in sidecars; defines/uses pending); pages are the 2004 draft's, agreeing with the 2005-and-later printing on all 38 errata locators tested |
-| [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | Volume | 26 (0 titled) | 188 | 0 | 0 | 2 | 0 | unknown (26 sections have item lists from the Appendix C index sheet: 188 items with pages; section count, titles and spans not established) |
+| [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | Volume | 27 (0 titled) | 188 | 0 | 0 | 3 | 0 | unknown (26 sections have item lists from the Appendix C index sheet: 188 items with pages; section count, titles and spans not established); section 3.6 additionally has 3 provisional operative generator concepts (23 content assertions) from pinned historical author-code copies, without book-page completeness |
 | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | Volume | 26 (0 titled) | 159 | 0 | 0 | 0 | 0 | unknown (26 sections have item lists from the Appendix C index sheet: 159 items with pages; section count, titles and spans not established) |
 | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | Volume | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | Volume | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
@@ -40503,12 +40748,12 @@ Counts of records actually present, per work, beside each work's declared covera
 
 ## Concepts and classifications
 
-- **Concept records**: 358
-- **Typed relations**: 681 (628 observed, 53 provisional)
+- **Concept records**: 361
+- **Typed relations**: 684 (628 observed, 56 provisional)
 - **Relation targets without a record**: 45
 - **External mappings**: 1012 (870 provisional, 142 observed)
-- **Concepts with no external mapping**: 17
-- **Section records with concept links**: 18 of 115
+- **Concepts with no external mapping**: 20
+- **Section records with concept links**: 19 of 116
 
 Declared coverage is quoted from [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv), which inventory investigations maintain.
 
@@ -40605,6 +40850,8 @@ Every primary source is pinned in [`sources/registry.tsv`](https://github.com/sp
 | `fasc3b.ps.gz` | text | [pf3b](https://spin-arb.github.io/knuth-fascicles/works/pf3b/) | [Pre-Fascicle 3b: a draft of Sections 7.2.1.4-5, Generating all partitions (older pre-fascicle draft)](https://www-cs-faculty.stanford.edu/~knuth/fasc3b.ps.gz) | Fri, 01 Apr 2005 06:26:26 GMT | `27406c178f0e…` | – |
 | `fasc4a.ps.gz` | text | [pf4a](https://spin-arb.github.io/knuth-fascicles/works/pf4a/) | [Pre-Fascicle 4a: a draft of Section 7.2.1.6, Generating all trees (older pre-fascicle draft)](https://www-cs-faculty.stanford.edu/~knuth/fasc4a.ps.gz) | Sat, 29 Oct 2005 00:26:19 GMT | `a54ccaf00bbd…` | – |
 | `fasc4b.ps.gz` | text | [pf4b](https://spin-arb.github.io/knuth-fascicles/works/pf4b/) | [Pre-Fascicle 4b: a draft of Section 7.2.1.7, History of combinatorial generation (older pre-fascicle draft)](https://www-cs-faculty.stanford.edu/~knuth/fasc4b.ps.gz) | Sat, 29 Oct 2005 00:26:20 GMT | `95204027eb53…` | – |
+| `testu01-uknuth.c` | program | [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | [TestU01 historical copies of Knuth random generators (2002)](https://github.com/umontreal-simul/TestU01-2009/blob/57e98bf33880daedc930739c81e39b89a8d24dba/testu01/uknuth.c) | unknown | `f0d76a4b6056…` | – |
+| `testu01-uknuth.tex` | documentation | [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | [TestU01 uknuth generator contracts](https://github.com/umontreal-simul/TestU01-2009/blob/57e98bf33880daedc930739c81e39b89a8d24dba/testu01/uknuth.tex) | unknown | `977cd9d4fbd0…` | – |
 
 
 ---

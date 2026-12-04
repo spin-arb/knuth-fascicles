@@ -1,6 +1,6 @@
 # Volume 2: Seminumerical algorithms, 3rd ed.
 
-> Volume 2 of The Art of Computer Programming (v2): Seminumerical algorithms, 3rd ed.. 26 section records with their named items, exercises and sources.
+> Volume 2 of The Art of Computer Programming (v2): Seminumerical algorithms, 3rd ed.. 27 section records with their named items, exercises and sources.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v2/
 
@@ -22,6 +22,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v2/
 | [§3.4.1](https://spin-arb.github.io/knuth-fascicles/works/v2/3.4.1/) | title not recorded | unknown | 10 | – | unknown | (observed) |
 | [§3.4.2](https://spin-arb.github.io/knuth-fascicles/works/v2/3.4.2/) | title not recorded | unknown | 3 | – | unknown | (observed) |
 | [§3.5](https://spin-arb.github.io/knuth-fascicles/works/v2/3.5/) | title not recorded | unknown | 2 | 30 | unknown | (observed) |
+| [§3.6](https://spin-arb.github.io/knuth-fascicles/works/v2/3.6/) | title not recorded | unknown | – | – | unknown | (provisional) |
 | [§4.1](https://spin-arb.github.io/knuth-fascicles/works/v2/4.1/) | title not recorded | unknown | 2 | – | unknown | (observed) |
 | [§4.2.1](https://spin-arb.github.io/knuth-fascicles/works/v2/4.2.1/) | title not recorded | unknown | 3 | – | unknown | (observed) |
 | [§4.2.2](https://spin-arb.github.io/knuth-fascicles/works/v2/4.2.2/) | title not recorded | unknown | – | 5 | unknown | (observed) |
@@ -45,9 +46,12 @@ These records list the algorithms, programs and theorems that Knuth's *Index to 
 ## Concepts recorded here
 
 - [Floating-point rounding and relative error](https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/)
+- [Initialization and separation of lagged-generator streams](https://spin-arb.github.io/knuth-fascicles/concepts/lagged-generator-stream-separation/)
 - [Leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/)
 - [Multiple-precision division: one quotient digit](https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/)
 - [Online mean and variance](https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/)
+- [Buffered ran_array and ranf_array generators](https://spin-arb.github.io/knuth-fascicles/concepts/ran-array-generator/)
+- [Subtractive lagged Fibonacci generator (lags 100 and 37)](https://spin-arb.github.io/knuth-fascicles/concepts/subtractive-lagged-fibonacci-generator/)
 - [Theorem B (normalized trial-quotient error)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/)
 - [Two-leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/)
 
@@ -69,11 +73,13 @@ No structured errata rows yet: Knuth's corrections to this work are not yet loca
 | Source | Kind | Title |
 |---|---|---|
 | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) | index | [Index to Algorithms and Theorems in Volume 2](https://www-cs-faculty.stanford.edu/~knuth/2-appc.ps.gz) |
+| [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) | program | [TestU01 historical copies of Knuth random generators (2002)](https://github.com/umontreal-simul/TestU01-2009/blob/57e98bf33880daedc930739c81e39b89a8d24dba/testu01/uknuth.c) |
+| [testu01-uknuth.tex](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-tex) | documentation | [TestU01 uknuth generator contracts](https://github.com/umontreal-simul/TestU01-2009/blob/57e98bf33880daedc930739c81e39b89a8d24dba/testu01/uknuth.tex) |
 
 ## Declared coverage
 
-- **Inventoried**: unknown (26 sections have item lists from the Appendix C index sheet: 188 items with pages; section count, titles and spans not established)
+- **Inventoried**: unknown (26 sections have item lists from the Appendix C index sheet: 188 items with pages; section count, titles and spans not established); section 3.6 additionally has 3 provisional operative generator concepts (23 content assertions) from pinned historical author-code copies, without book-page completeness
 - **Errata resolved**: 0% (no errata rows yet)
-- **State**: item lists plus 2 mathematical concepts (online statistics and rounding; primary errata with explicitly provisional derivations)
+- **State**: item lists plus 2 mathematical concepts (online statistics and rounding; primary errata with explicitly provisional derivations); 3 provisional operative generator concepts
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).

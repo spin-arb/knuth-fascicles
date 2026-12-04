@@ -13,7 +13,7 @@ An independent reference to Donald Knuth's volumes, fascicles and preliminary dr
 
 ## Volume 2: Seminumerical Algorithms
 
-- [Volume 2: Seminumerical algorithms, 3rd ed.](https://spin-arb.github.io/knuth-fascicles/works/v2/) (v2; inventoried)
+- [Volume 2: Seminumerical algorithms, 3rd ed.](https://spin-arb.github.io/knuth-fascicles/works/v2/) (v2, 2002; inventoried)
 
 ## Volume 3: Sorting and Searching
 
