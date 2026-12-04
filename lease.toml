@@ -11,4 +11,4 @@ question = "Resolve every entry of err4f2.textxt (Volume 4 Fascicle 2, generatin
 draws_on = ["research/inventory/prefascicles-2a-2b@d49fb92c7250f70d84fa4f9fa97570edc608059a", "inventory/units/pf2a@d49fb92c7250f70d84fa4f9fa97570edc608059a", "inventory/units/pf2b@d49fb92c7250f70d84fa4f9fa97570edc608059a"]
 checkpoint = "claude/err4f2-resolution"
 base = "d49fb92c7250f70d84fa4f9fa97570edc608059a"
-released = false
+released = true
