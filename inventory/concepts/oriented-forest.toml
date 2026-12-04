@@ -1,0 +1,26 @@
+id = "oriented-forest"
+label = "Oriented forests and trees (unordered rooted)"
+aliases = ["rooted unordered trees", "parent-pointer forests"]
+type = "mathematical-object"
+summary = """Forests in which only the parent relation matters (children unordered), given by parent pointers p1...pn; each has a unique canonical ordered representative (Scoins order: subtree level codes nonincreasing), which Algorithm O enumerates in decreasing lexicographic order."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "An n-node oriented forest is a parent sequence p1...pn (p_j = 0 for roots) whose arcs j -> p_j have no oriented cycles; an oriented tree has one root; n-node oriented forests correspond to (n+1)-node oriented trees by adding a common root 0.", at = "pf4a:p21", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.21" },
+  { kind = "data", text = "A_n (oriented trees on n nodes) = 1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842, 4766, 12486, 32973 for n = 1..14, with A_n = c alpha^n n^{-3/2} + O(alpha^n n^{-5/2}), alpha ~ 2.9558, c ~ 0.4399; only 9 of the 14 ordered 4-node forests are distinct as oriented forests.", at = "pf4a:p21", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.21; eq. (46); R: Algorithm O counts n <= 9" },
+  { kind = "definition", text = "Canonical ordered forest (H. I. Scoins 1968): in every family the subtrees' level codes are in nonincreasing lexicographic order; the canonical code is the lexicographically largest over all reorderings (n = 4: 0000, 0100, 0101, 0110, 0111, 0120, 0121, 0122, 0123).", at = "pf4a:p21", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.21" },
+  { kind = "construction", text = "Exercise 90: with p1...pn canonical, the edges k - p_k form a free tree; slight changes to Algorithm O restrict to centroid-rooted codes and so list free trees (bicentroidal ones by pairing two canonical forests of size n/2).", at = "pf4a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.40; exercise 90 p.40; answer 90" }
+]
+relations = [
+  { rel = "counts", to = "catalan-number", standing = "observed", evidence = "pf4a p.21: ordered forests counted by C_n map onto oriented forests (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05C30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10003634", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "oeis", code = "A000081", match = "exactMatch", standing = "provisional", evidence = "entry name 'Number of unlabeled rooted trees with n nodes (or connected functions with a fixed point).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "oeis", code = "A000055", match = "relatedMatch", standing = "provisional", evidence = "entry name 'Number of trees with n unlabeled nodes.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q272735", match = "broadMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Tree (graph theory)' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Tree (graph theory)", match = "broadMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q272735 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" }
+]
+merged_into = ""

@@ -1,0 +1,28 @@
+id = "ballot-number"
+label = "Ballot numbers C_pq (Catalan triangle)"
+aliases = ["Catalan triangle", "C_pq"]
+type = "sequence"
+summary = """C_pq counts parenthesis strings with p '(' and q ')' that complete to nested strings, i.e. lattice paths from (p,q) to (0,0) staying in p <= q; it organises Algorithm P's recursion, unranking, random generation and the Christmas tree pattern's row counts."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "formula", text = "C_pq = C_p(q-1) + C_(p-1)q for 0 <= p <= q != 0, C_00 = 1, and C_pq = 0 if p < 0 or p > q; closed form C_pq = (q-p+1)/(q+1) binom(p+q,p) = binom(p+q,p) - binom(p+q,p-1) = [z^p] C(z)^{q-p+1}.", at = "pf4a:p11", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.11; eqs. (21), (23), (24)" },
+  { kind = "data", text = "Rows of the triangle (22): 1; 1 1; 1 2 2; 1 3 5 5; 1 4 9 14 14; 1 5 14 28 42 42; 1 6 20 48 90 132 132; each entry is the sum of its neighbours above and to the left and the diagonal is C_n.", at = "pf4a:p11", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.11; eq. (22)" },
+  { kind = "definition", text = "Ballot interpretation (de Moivre, 1711): sequences of p+q ballots whose running tally never favours the candidate with p votes over the one with q votes; equivalently C_pq is the number of paths from node pq to node 00 in the infinite digraph (28), '(' a step left and ')' a step up.", at = "pf4a:p11", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.11; eq. (28) p.12" },
+  { kind = "formula", text = "Recursion-tree identity: node pq of Algorithm P's recursion tree has C_pq leaves and occurs C_(n-q)(n-1-p) times on level n-1-p, so sum_q C_(n-q)(n-1-p) C_pq = C_n for 0 <= p < n.", at = "pf4a:p11", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.11; eqs. (25)-(27)" },
+  { kind = "formula", text = "Generalized Catalan polynomials (exercise 46): C_pq(x) = C_p(q-1)(x) + x^{q-p} C_(p-1)q(x); at x = -1 they measure the imbalance of a bipartite transposition graph, which forbids a perfect Gray code for nested strings when n >= 5 is odd (exercise 48, Ruskey-Proskurowski).", at = "pf4a:p36", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.36; exercises 46, 48 p.36-37; answer 48" }
+]
+relations = [
+  { rel = "counts", to = "nested-parentheses", standing = "observed", evidence = "pf4a p.11: C_pq = |A_pq|, the strings of (5) (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A15", match = "broadMatch", standing = "provisional", evidence = "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05A10", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Factorials, binomial coefficients, combinatorial functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003632", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "oeis", code = "A009766", match = "exactMatch", standing = "provisional", evidence = "entry name 'Catalan's triangle T(n,k) (read by rows): each term is the sum of the entries above and to the left, i.e., T(n,k) = Sum_' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q5051208", match = "exactMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Catalan's triangle' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Catalan's triangle", match = "exactMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q5051208 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q2253746", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Bertrand's ballot theorem' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Bertrand's ballot theorem", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q2253746 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" }
+]
+merged_into = ""

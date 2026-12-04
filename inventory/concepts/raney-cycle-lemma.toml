@@ -1,0 +1,21 @@
+id = "raney-cycle-lemma"
+label = "Raney's cycle lemma"
+aliases = ["cycle lemma"]
+type = "theorem"
+summary = """If b1...bN are nonnegative integers with f = N - (b1+...+bN) > 0, exactly f cyclic shifts are valid preorder degree sequences of forests; this gives combinatorial proofs of Catalan formulas and a way to generate random forests with a prescribed degree distribution."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "For nonnegative b1...bN with f = N - b1 - ... - bN > 0, exactly f of the cyclic shifts b_{j+1}...b_N b_1...b_j are preorder degree sequences of forests (the property of exercise 20).", at = "pf4a:p38", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.38; exercise 61 p.38" },
+  { kind = "proof", text = "With c_j = 1 - b_j <= 1 extended periodically and partial sums sigma_j, each level x is first reached at a well-defined index j(x), increasing in x with j(x+f) = j(x)+N; the valid shifts are those by j(x) mod N for x = 1..f.", at = "pf4a:p62", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.62; answer 61 p.62" },
+  { kind = "method", text = "Random forest with n_j nodes of degree j: shuffle a string with those multiplicities, find the f valid shifts in one left-to-right pass, and choose one uniformly; t-ary trees are the case n0 = (t-1)n+1, n_t = n.", at = "pf4a:p62", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.62; answer 61(b,c) p.62" },
+  { kind = "history", text = "Alonso, Remy and Schott, Algorithmica 17 (1997), give a more general algorithm; the lemma's history is in answer 2.3.4.4-32.", at = "pf4a:p62", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.62; answer 61 p.62" }
+]
+relations = [
+  { rel = "applied-to", to = "random-binary-tree", standing = "observed", evidence = "pf4a exercises 60-62 p.15-16, 38 (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A19", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial identities, bijective combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05C05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

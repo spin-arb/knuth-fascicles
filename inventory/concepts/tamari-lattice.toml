@@ -1,0 +1,27 @@
+id = "tamari-lattice"
+label = "Tamari lattice of forests (and the associahedron)"
+aliases = ["associahedron", "rotation lattice"]
+type = "mathematical-object"
+summary = """Order n-node forests by F <= F' iff every node (in preorder) has at least as many descendants in F' as in F; this is a lattice whose meet is the componentwise minimum of scope coordinates and whose covering moves are rotations; its covering graph is the associahedron."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "F <= F' iff s_j <= s'_j for 1 <= j <= n, where s_j counts the descendants of the jth node in preorder (scope coordinates, Table 2). Fig. 40 draws order 4 with depth codes and scope codes.", at = "pf4a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.34; exercise 27 p.34; Fig. 40" },
+  { kind = "theorem", text = "Meet: the componentwise minimum of two valid scope sequences is again valid and is the greatest lower bound F meet F'; the join is (F^D meet F'^D)^D through the dual forests, because dualization preserves covering and exchanges left with right; exercise 32 derives the semidistributive laws.", at = "pf4a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.34; exercises 27, 32 pp.34-36" },
+  { kind = "theorem", text = "Covering is exactly one rotation (exercise 27(b)); the covering graph is called the associahedron, and the order-4 picture looks like three squares and six regular pentagons but cannot be realised that way (exercise 29: the 4-edged faces are not planar squares).", at = "pf4a:p35", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.35; exercise 29 p.35; answer 29" },
+  { kind = "data", text = "The number of maximal chains in Tamari lattices has no known formula; the answer to exercise 34 lists 1, 1, 2, 9, 98, 2981, 340549, ...", at = "pf4a:p55", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.55; answer 34 p.55" }
+]
+relations = [
+  { rel = "requires", to = "forest-binary-tree-correspondence", standing = "observed", evidence = "pf4a exercise 27 p.34 (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "requires", to = "tree-rotation", standing = "observed", evidence = "pf4a answer 27 p.52 (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06B05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Structure theory of lattices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05C05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "52B05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q7680890", match = "exactMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Tamari lattice' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Tamari lattice", match = "exactMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q7680890 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q4809117", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Associahedron' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Associahedron", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q4809117 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" }
+]
+merged_into = ""

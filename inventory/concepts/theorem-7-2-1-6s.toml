@@ -1,0 +1,29 @@
+id = "theorem-7-2-1-6s"
+label = "Theorem 7.2.1.6S (Sekanina: the cube of a connected graph is Hamiltonian)"
+aliases = ["Theorem S (7.2.1.6)", "Sekanina's theorem"]
+type = "theorem"
+summary = """Every connected graph's vertices can be listed cyclically with consecutive vertices at distance at most 3; for n > 2 this says G^3 is Hamiltonian. Proof: traverse a spanning tree in prepostorder. It guarantees a 'quasi-Gray code' for any family of patterns connected by short moves."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "The vertices of any connected graph can be listed in a cyclic order v0...v_{n-1} such that dist(v_k, v_{(k+1) mod n}) <= 3 for all k; equivalently, for n > 2 the cube G^3 (u - v iff a path of length <= 3) is Hamiltonian.", at = "pf4a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.30" },
+  { kind = "proof", text = "Take a spanning tree and list it in prepostorder; consecutive nodes are at most three steps apart, including the wrap-around.", at = "pf4a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.30" },
+  { kind = "assumption", text = "Use as a general quasi-Gray code: form the graph of all patterns with edges between 'close' patterns; if it is connected, all patterns can be listed with each step a composition of at most three close moves.", at = "pf4a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.30" },
+  { kind = "limitation", text = "Squares are not enough: exercise 120 asks whether bridgeless connectivity suffices for G^2 Hamiltonian, and exercise 121 (F. Neuman 1964) characterises trees whose square has a Hamiltonian path; T^2 has a Hamiltonian cycle iff T is a caterpillar.", at = "pf4a:p44", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.44; exercises 120-121 p.44; answer 121" },
+  { kind = "history", text = "Milan Sekanina, Spisy Prirodovedecke Fakulty University v Brne, No. 412 (1960).", at = "pf4a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.30" }
+]
+relations = [
+  { rel = "requires", to = "prepostorder", standing = "observed", evidence = "pf4a p.30 proof (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "requires", to = "spanning-tree", standing = "observed", evidence = "pf4a p.30 proof (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "generalises", to = "hamiltonian-cycle-problem", standing = "observed", evidence = "pf4a p.30: Hamiltonicity of G^3 (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C45", match = "broadMatch", standing = "provisional", evidence = "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05C76", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Graph operations (line graphs, products, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10003640", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q5597091", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Graph power' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Graph power", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q5597091 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q5458529", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Fleischner's theorem' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Fleischner's theorem", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q5458529 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" }
+]
+merged_into = ""

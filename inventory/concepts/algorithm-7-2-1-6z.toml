@@ -1,0 +1,20 @@
+id = "algorithm-7-2-1-6z"
+label = "Algorithm 7.2.1.6Z (Index codes of nested parentheses, answer 2)"
+aliases = ["Algorithm Z (7.2.1.6, answer 2)"]
+type = "algorithm"
+summary = """Answer to exercise 2 (after S. Zaks 1980): Algorithm P rewritten to produce the left-parenthesis indices z1...zn directly in the same order, with an easy case decrementing z_n."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Visits all z1...zn with z_{k-1} < z_k < 2k (n >= 2) in the order corresponding to Algorithm P.", at = "pf4a:p46", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.46; answer 2 p.46" },
+  { kind = "method", text = "Start from z_k = 2k-1; easy case: decrement z_n when it exceeds z_{n-1}+1; otherwise reset a run of consecutive indices to their maximal values 2k-1 and decrement the first z_j that can move, stopping at j = 1.", at = "pf4a:p46", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.46; answer 2 p.46" }
+]
+relations = [
+  { rel = "variant-of", to = "algorithm-7-2-1-6p", standing = "observed", evidence = "pf4a exercise 2 p.31; answer 2 p.46 (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "solves", to = "nested-parentheses", standing = "observed", evidence = "pf4a answer 2 (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003628", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

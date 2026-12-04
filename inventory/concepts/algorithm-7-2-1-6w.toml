@@ -1,0 +1,23 @@
+id = "algorithm-7-2-1-6w"
+label = "Algorithm 7.2.1.6W (Uniformly random strings of nested parentheses)"
+aliases = ["Algorithm W (7.2.1.6)", "Arnold-Sleep algorithm"]
+type = "algorithm"
+summary = """Generates a uniformly random nested string by a random worm walk from nn to 00 in the ballot digraph, going up with probability C_p(q-1)/C_pq, using only integers below n^2+n+1 (Arnold and Sleep 1980)."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Output: a uniformly random properly nested string a1...a2n.", at = "pf4a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.13" },
+  { kind = "method", text = "Same walk as Algorithm U, but the branch is chosen by a random integer X in [0, (q+p)(q-p+1)): emit ')' and move up when X < (q+1)(q-p), else emit '(' and move left; the ratio is exactly C_p(q-1)/C_pq.", at = "pf4a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.13" },
+  { kind = "cost", text = "2n random choices, each with integers less than n^2+n+1, no big numbers.", at = "pf4a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.13" },
+  { kind = "history", text = "D. B. Arnold and M. R. Sleep, ACM Trans. Prog. Languages and Systems 2 (1980).", at = "pf4a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.13" }
+]
+relations = [
+  { rel = "solves", to = "random-binary-tree", standing = "observed", evidence = "pf4a p.13 (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "implements", to = "worm-walk", standing = "observed", evidence = "pf4a p.13 (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "60C05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10010061.10010064", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Randomness, geometry and discrete structures → Generating random combinatorial structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

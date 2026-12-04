@@ -1,0 +1,23 @@
+id = "algorithm-7-2-1-6r"
+label = "Algorithm 7.2.1.6R (Growing a random binary tree)"
+aliases = ["Algorithm R (7.2.1.6)", "Remy's algorithm"]
+type = "algorithm"
+summary = """Builds a uniformly random N-node binary tree in linked form by N applications of Remy's insertion step, each one random integer in [0, 4n+1] and three link updates in a table where leaves are even and branch nodes odd."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Output: links L0 L1 ... L2N of a uniformly random binary tree with N internal nodes; L0 is the root, branch node 2k-1 has children L_{2k-1}, L_{2k}; even numbers are leaves.", at = "pf4a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.17; R: every choice sequence for N <= 4 gives a distinct decorated tree" },
+  { kind = "method", text = "For n = 0..N-1: X uniform in 0..4n+1, b = X mod 2, k = floor(X/2) picks one of the 2n+1 nodes; the new branch node 2n+1 takes node L_k's place, with the old subtree on one side and new leaf 2n+2 on the other according to b.", at = "pf4a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.17; step R3" },
+  { kind = "invariant", text = "After each round the table is a uniformly random decorated tree of the current order (labels 0..n on the leaves).", at = "pf4a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.17; step R2" },
+  { kind = "history", text = "J. L. Remy (1985); exercise 65 asks for a t-ary generalisation; exercise 64 replays (34).", at = "pf4a:p16", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.16; exercises 63-65 p.38" }
+]
+relations = [
+  { rel = "implements", to = "decorated-binary-tree", standing = "observed", evidence = "pf4a p.16-17 (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "solves", to = "random-binary-tree", standing = "observed", evidence = "pf4a p.17 (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05C05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10010061.10010064", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Randomness, geometry and discrete structures → Generating random combinatorial structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

@@ -1,0 +1,22 @@
+id = "algorithm-7-2-1-6o"
+label = "Algorithm 7.2.1.6O (Oriented forests)"
+aliases = ["Algorithm O (7.2.1.6)", "Beyer-Hedetniemi algorithm"]
+type = "algorithm"
+summary = """Generates all n-node oriented forests (all (n+1)-node rooted trees) as canonical parent-pointer sequences in decreasing lexicographic order of level codes, by decrementing the last nonzero level and cloning the subtree above it (Beyer and Hedetniemi 1980)."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Visits every n-node oriented forest exactly once as the parent pointers p1...pn of its canonical ordered representative in preorder; node 0 as a common root gives all (n+1)-node oriented trees.", at = "pf4a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.22; R: counts A000081(n+1) for n <= 9" },
+  { kind = "method", text = "Level-code view: with c_k the last positive level and j = p_k, the successor lowers c_k and refills c_k...c_n with the first n+1-k terms of the periodic sequence (c_j...c_{k-1})^infinity, i.e. moves k out of j's family and clones j's subtree as new right siblings as often as fits (any prefix of a canonical sequence is canonical). Example tail 3000000000 after 2344343 becomes 2344343234.", at = "pf4a:p21", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.21; pp.21-22" },
+  { kind = "method", text = "Pointer view: easy case p_n > 0 sets p_n to its grandparent; otherwise take the largest k < n with p_k != 0, d = k - p_k, and copy pointers forward with offset d (p_k <- p_{k-d} + d, or p_j when p_{k-d} = p_j).", at = "pf4a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.22; steps O3-O5" },
+  { kind = "cost", text = "The loops of O4 and O5 are short on average (exercise 88); how often O5 sets p_k <- p_j is open (exercise 89, rated M46).", at = "pf4a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.22; exercises 88-89 p.40" }
+]
+relations = [
+  { rel = "solves", to = "oriented-forest", standing = "observed", evidence = "pf4a p.22 (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003628", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

@@ -1,0 +1,27 @@
+id = "forest-binary-tree-correspondence"
+label = "Natural correspondence between forests and binary trees"
+aliases = ["left-child/right-sibling representation", "rotation correspondence"]
+type = "technique"
+summary = """The bijection of Section 2.3.2 between n-node ordered forests and n-node binary trees (left link = leftmost child, right link = right sibling) on which 7.2.1.6 builds; the section adds conjugate, transpose and dual operations and alternative link conventions that make different generators natural."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Binary tree of a forest: node x's left subtree is its leftmost child (or an external node if childless), its right subtree its right sibling (external if rightmost); the forest's roots are siblings and the leftmost root is the binary tree's root. Forest preorder = binary-tree preorder, forest postorder = binary-tree symmetric order (inorder).", at = "pf4a:p1", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.1; eq. (4)" },
+  { kind = "definition", text = "Exercises 11-12: the conjugate F^R mirrors the forest left-to-right; the transpose F^T swaps left and right links of its binary tree; repeated conjugation/transposition partitions forests into cognate classes (exercise 18).", at = "pf4a:p31", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.31; exercises 11, 12, 18 p.31-32" },
+  { kind = "construction", text = "Alternative linking by left sibling and rightmost child (exercise 2.3.2-5) turns forest preorder into binary-tree inorder; in that view the scope coordinates s_j are right-subtree sizes and the colex forest of Algorithm P corresponds to Algorithm B's preorder links, which explains B's validity (Table 2 last column; exercise 19).", at = "pf4a:p5", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.5; Table 2; exercise 19 p.32" },
+  { kind = "formula", text = "Per-node encodings used with preorder labelling: e_k = number of children, s_k = number of descendants (size of k's left binary subtree); s_k + 1 is the SCOPE link length of 2.3.3-(5); c_k = depth. Exercise 9: c_k = [s1 >= k-1] + [s2 >= k-2] + ... + [s_{k-1} >= 1].", at = "pf4a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.4; Table 2; exercise 9 p.31" },
+  { kind = "construction", text = "Exercise 33: a single permutation sigma of {1..n} encodes both link fields of a binary tree in symmetric order (left link = sigma k when sigma k < k, right link = sigma k when sigma k > k); for left-sibling/right-child form its cycles are the families of the forest.", at = "pf4a:p36", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.36; exercise 33 p.36; answer 33" }
+]
+relations = [
+  { rel = "requires", to = "nested-parentheses", standing = "observed", evidence = "pf4a pp.0-2: (1) -> (2) -> (4) (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10003634", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q10854318", match = "closeMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Left-child right-sibling binary tree' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Left-child right-sibling binary tree", match = "closeMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q10854318 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q380172", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Binary tree' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Binary tree", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q380172 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" }
+]
+merged_into = ""

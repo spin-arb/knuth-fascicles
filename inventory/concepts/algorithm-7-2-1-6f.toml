@@ -1,0 +1,22 @@
+id = "algorithm-7-2-1-6f"
+label = "Algorithm 7.2.1.6F (Spanning and near trees of series-parallel graphs, answer 99)"
+aliases = ["Algorithm F (7.2.1.6, answer 99)"]
+type = "algorithm"
+summary = """Answer to exercise 99: a revolving-door Gray code for all spanning trees (or near trees) of a series-parallel graph, using focus pointers over the uneasy branch nodes and changing designated children cyclically."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "method", text = "Branch nodes numbered 1..m in preorder; leaves are passive; each step selects an active uneasy node p through focus pointers f, advances its designated child to the right sibling cyclically, then propagates new v values down the old and new designated paths, so exactly one leaf leaves and one enters the config.", at = "pf4a:p68", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.68; answer 99 p.68" },
+  { kind = "invariant", text = "Focus pointers follow the rule f_p = p except for a passive uneasy node whose nearest uneasy node to the right is active, which points to the nearest active uneasy node on its left (as in Section 7.2.1.1's loopless Gray codes).", at = "pf4a:p68", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.68; answer 99 p.68" },
+  { kind = "construction", text = "Combined with Algorithm S's reductions (parallel edges and degree-2 vertices become superedges, degree-1 vertices forced) it yields Algorithm S', visiting all N spanning trees in O(m + n + N) steps and about 18-19 mems per tree on dense examples (exercise 100 asks for the implementation).", at = "pf4a:p27", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.27; pp.27-29; exercise 100 p.41" }
+]
+relations = [
+  { rel = "solves", to = "spanning-tree", standing = "observed", evidence = "pf4a exercise 99 p.42 (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "requires", to = "series-parallel-graph", standing = "observed", evidence = "pf4a exercise 99 (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "implements", to = "focus-pointers", standing = "observed", evidence = "pf4a p.27 and answer 99 (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C85", match = "broadMatch", standing = "provisional", evidence = "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10010917", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

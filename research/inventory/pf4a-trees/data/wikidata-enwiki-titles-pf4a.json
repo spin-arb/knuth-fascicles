@@ -1,0 +1,388 @@
+{
+  "head" : {
+    "vars" : [ "title", "item" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ordered tree"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10396021"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Left-child right-sibling binary tree"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10854318"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tree traversal"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1210082"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dyck language"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1268618"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Edge contraction"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1397646"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Arborescence (graph theory)"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1520825"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Schröder–Hipparchus number"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15264444"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lattice path"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18888837"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Young tableau"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2166280"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kirchhoff's theorem"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2226691"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sperner's theorem"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2226786"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bertrand's ballot theorem"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2253746"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bridge (graph theory)"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2532492"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Catalan number"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q270513"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tree (graph theory)"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q272735"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hamiltonian path"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q273037"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gray code"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q332772"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Binary tree"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380172"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Antichain"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q431937"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Abelian sandpile model"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4666685"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Associahedron"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4809117"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Brownian excursion"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4976524"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Catalan's triangle"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5051208"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Caterpillar tree"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5051951"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dedekind number"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5249753"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tree rotation"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q541347"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Fleischner's theorem"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5458529"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Graph power"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5597091"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Stern–Brocot tree"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q599079"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Rooted tree"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q63721528"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Deletion–contraction formula"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65067058"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Noncrossing partition"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7049245"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ternary tree"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7263850"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Series–parallel graph"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7454787"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Random binary tree"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q751292"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tamari lattice"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7680890"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Laplacian matrix"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q772067"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Spanning tree"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q831672"
+      }
+    } ]
+  }
+}

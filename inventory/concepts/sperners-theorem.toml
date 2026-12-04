@@ -1,0 +1,25 @@
+id = "sperners-theorem"
+label = "Sperner's theorem"
+aliases = ["Sperner's lemma on antichains of subsets"]
+type = "theorem"
+summary = """No clutter (antichain of subsets) of {1..n} has more than binom(n,floor(n/2)) members; the Christmas tree pattern proves it at once because a clutter meets each of its M_n chains at most once."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "A clutter (antichain of subsets) is a set C of bit strings with no alpha contained in beta for distinct alpha, beta in C.", at = "pf4a:p19", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.19" },
+  { kind = "theorem", text = "|C| <= M_n = binom(n,floor(n/2)) for every clutter on {1..n} (E. Sperner, Math. Zeitschrift 27 (1928)).", at = "pf4a:p19", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.19" },
+  { kind = "proof", text = "Each row of the Christmas tree pattern is a chain, so a clutter contains at most one element per row, and there are M_n rows.", at = "pf4a:p19", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.19" },
+  { kind = "theorem", text = "Exercise 71 generalises to sets in which comparable members differ in weight by less than t (M_tn), and exercise 81 to biclutters.", at = "pf4a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.40; exercises 71, 81 pp.40-41" }
+]
+relations = [
+  { rel = "requires", to = "christmas-tree-pattern", standing = "observed", evidence = "pf4a p.19 (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05D05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Extremal set theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "06A07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q2226786", match = "exactMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Sperner's theorem' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Sperner's theorem", match = "exactMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q2226786 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q431937", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Antichain' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Antichain", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q431937 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" }
+]
+merged_into = ""
