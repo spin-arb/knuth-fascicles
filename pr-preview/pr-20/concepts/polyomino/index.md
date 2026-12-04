@@ -1,0 +1,44 @@
+# Polyominoes (and their packing as exact cover)
+
+> Rookwise-connected sets of n unit squares (Golomb's n-ominoes); packing them is the classic geometric exact cover problem, with one item per piece and per cell and one option per placement.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-20/concepts/polyomino/
+
+Concept `polyomino`, type mathematical-object.
+
+# Polyominoes (and their packing as exact cover)
+
+Rookwise-connected sets of n unit squares (Golomb's n-ominoes); packing them is the classic geometric exact cover problem, with one item per piece and per cell and one option per placement.
+
+- **Record**: `polyomino` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/polyomino.toml))
+- **Type**: mathematical-object
+- **Aliases**: n-omino, monomino, domino, tromino, tetromino, pentomino, hexomino
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-20/works/pf5c/7.2.2.1/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → exemplifies | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-20/concepts/exact-cover-problem/) | (observed) | pf5c:7.2.2.1 pp.15-18 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-20/sources/#src-fasc5c-ps-gz)) |
+| → named-after | `person:solomon-w-golomb` (no concept record yet) | (observed) | pf5c:7.2.2.1 p.15 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-20/sources/#src-fasc5c-ps-gz)): Golomb's suggestion, AMM 61 (1954) |
+| ← approached by | [Factoring an exact cover problem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-20/concepts/factoring-an-exact-cover-problem/) | (observed) | pf5c:7.2.2.1 p.20 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-20/sources/#src-fasc5c-ps-gz)): trominoes and monomino on the chessboard; isolated pentomino region |
+| ← exemplified by | [Pentominoes](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-20/concepts/pentomino/) | (observed) | pf5c:7.2.2.1 p.15 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-20/sources/#src-fasc5c-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [OEIS](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-20/classifications/oeis/) | [`A000105`](https://oeis.org/A000105) | related | (observed) | oeis.org entry JSON fetched 2026-12-04: 'Number of free polyominoes (or square animals) with n cells', data 1, 1, 1, 2, 5, 12, 35, ... agrees with the counts 1, 2, 5, 12 for n = 2..5 on pp.15-16 |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-20/classifications/msc2020/) | [`05B50`](https://zbmath.org/classification/?q=cc%3A05B50) | broader external class | (provisional) | code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); the class is named for this object but classifies research on it, so broadMatch; a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-20/classifications/msc2020/) | [`05B45`](https://zbmath.org/classification/?q=cc%3A05B45) | related | (provisional) | code and label 'Combinatorial aspects of tessellation and tiling problems' verified in the pinned MSC_2020.csv; placement is a classification judgement |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-20/classifications/wikidata/) | [`Q1144819`](https://www.wikidata.org/wiki/Q1144819) | exact match | (observed) | Wikidata Q1144819 rev 2535912279 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'polyomino', description 'polyform whose cells are squares' |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-20/classifications/wikipedia/) | [`en:Polyomino`](https://en.wikipedia.org/wiki/Polyomino) | exact match | (observed) | enwiki sitelink 'Polyomino' of Wikidata Q1144819 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)) |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
