@@ -254,3 +254,87 @@ self-tuning trigger, to discover that l0 fails or implies new binary clauses."""
     ("implements", "lookahead-sat-solving", "pf6a p.45"),
     ("requires", "algorithm-7-2-2-2x", "pf6a p.45"),
 ], facets=[M("68R07", "relatedMatch"), A(CCS_HEUR, "relatedMatch")], aliases=["double lookahead"])
+
+# ------------------------------------------------------------------ random clauses (pp.47-54)
+
+C("random-k-sat", "Random k-SAT", "mathematical-object", """
+The probability model of m random k-clauses on n variables, studied through the chance of
+satisfiability, the number of solutions, and the stopping time at which satisfiability is lost.""", [
+    ("definition", 47, "There are N = 2^k C(n,k) clauses of k distinct variables. q_m = Q_m / C(N,m) is the probability that m distinct random clauses are satisfiable, Q_m counting the m-sets of clauses satisfied by at least one vector x1...xn."),
+    ("data", 47, "Exact for k = 3, n = 5 (N = 80, Fig. 40): q20 ~ 0.776, q30 ~ 0.179, q40 ~ 0.016; q8 < 1 already (exercise 179); Q70 = 32 and q70 = 32/1646492110120 ~ 2*10^-11. Each vector satisfies exactly (2^k - 1) C(n,k) = (1 - 2^-k) N of the k-clauses."),
+    ("data", 48, "Number T_m of satisfying vectors for k = 3, n = 5 (Fig. 41): T0 = 32, T1 = 28, T2 is 24, 25 or 26 with probabilities (2200, 480, 480)/3160 (mean ~ 24.5, sd ~ 0.743); T20 ~ 1.47 +- 1.17, equal to 1 more than 33% of the time, Pr(T20 > 4) ~ 0.013; T30 ~ 0.20 +- 0.45, below 2 more than 98% of the time but up to 11; Pr(T40 > 1) < 1/4700."),
+    ("formula", 48, "Stopping time P (number of clauses received when they first become unsatisfiable): Pr(P = m) = p_m = q_{m-1} - q_m; by summation by parts E P = sum_m q_m (74) and E P^2 = sum_m (2m+1) q_m (75)."),
+    ("data", 49, "For n = 5 the stopping times are 4.06 +- 1.19 (1SAT), 11.60 +- 3.04 (2SAT), 25.22 +- 5.98 (3SAT; variance ~ 35.73), 43.39 +- 7.62 (4SAT). S_{k,n} = E P_{k,n} (eq. (76))."),
+    ("definition", 49, "The natural generator samples clauses with replacement (all N^m sequences equally likely); its satisfiability probability q^_m satisfies q^_m >= q_m, never reaches 0 while q_N = 0, and differs noticeably from q_m when N is small (birthday paradox)."),
+    ("formula", 50, "q^_m = sum_{t=0}^{N} {m over t} t! q_t C(N,t) / N^m (eq. (77), Stirling subset numbers); for the stopping time with replacement, E P^ = sum_{m=0}^{N-1} N/(N-m) q_m (78) and E P^2 = sum_{m=0}^{N-1} N/(N-m) q_m (1 + 2(N/(N-1) + ... + N/(N-m))) (79)."),
+    ("data", 50, "For k = 3, n = 5 the stopping time with replacement is 30.58 +- 9.56, noticeably above P's; for large n, q^_m and q_m are essentially indistinguishable."),
+    ("definition", 50, "S_k(m,n) = Pr(m random kSAT clauses, sampled with replacement, are satisfiable) (eq. (80)); instances rand(k,m,n,seed) are generated pseudorandomly."),
+    ("limitation", 47, "Real-world instances are highly nonrandom, and deviations from randomness change running times dramatically, so random-clause theory can mislead about practice; exact formulas seem out of reach for n > 5 (p.50)."),
+], rels=[
+    ("specialises", "satisfiability-problem", "pf6a p.47"),
+    ("requires", "stirling-subset-number", "pf6a p.50 eq. (77)"),
+], facets=[M("68Q87"), M("60C05", "relatedMatch"), M("68R07", "relatedMatch"), A(CCS_RANDSTRUCT, "broadMatch")],
+  aliases=["random satisfiability", "rand(k,m,n,seed)"])
+
+C("sat-threshold", "Satisfiability threshold (phase transition of random k-SAT)", "mathematical-object", """
+The clause density alpha_k at which random k-SAT abruptly turns from almost surely satisfiable to
+almost surely unsatisfiable.""", [
+    ("definition", 50, "alpha_k = lim_{n -> infinity} S_{k,n}/n (eq. (81)), where S_{k,n} is the expected stopping time of random kSAT on n variables."),
+    ("data", 50, "Selman, Mitchell and Levesque (Artificial Intelligence 81 (1996), 17-29) observed a dramatic drop in satisfiability of random 3SAT beyond about 4.27n clauses, sharpening as n grows (Fig. 46)."),
+    ("data", 51, "Hardness peaks at the threshold: for large n, random 3SAT with 4.3n clauses typically takes orders of magnitude longer than with 4n or 4.6n; rare unsatisfiable instances with about 3.9n clauses are tougher still."),
+    ("theorem", 51, "Proved bounds for k = 3 (eq. (82)): liminf S_{3,n}/n >= 3.52 and limsup S_{3,n}/n <= 4.49 (Kaporis, Kirousis and Lalas, Random Structures & Algorithms 28 (2006); Diaz, Kirousis, Mitsche and Perez-Gimenez, Theor. Comp. Sci. 410 (2009))."),
+    ("theorem", 51, "Sharp threshold (Friedgut, J. Amer. Math. Soc. 12 (1999)): for k >= 2 there are functions alpha_k(n) with S_k(floor((alpha_k(n) - eps) n), n) -> 1 and S_k(floor((alpha_k(n) + eps) n), n) -> 0 for every eps > 0 (eq. (83)); they need not converge and might oscillate like the wobble function of 5.2.2-(47)."),
+    ("data", 51, "Estimates: alpha_3 = 4.26675 +- 0.00015 from survey-propagation heuristics (Mertens, Mezard and Zecchina, RSA 28 (2006)); alpha_4 ~ 9.931, alpha_5 ~ 21.12, alpha_6 ~ 43.37, alpha_7 ~ 87.79; alpha_k = Theta(2^k) (exercise 195), and alpha_k is a constant for all sufficiently large k (Ding, Sly and Sun, STOC 47 (2015))."),
+    ("limitation", 51, "As of the draft, the existence of the limit alpha_k is unproved in general (in particular for k = 3) despite overwhelming empirical evidence."),
+    ("theorem", 51, "alpha_2 = 1 (Theorem C); in the author's trial of 1000 random 2SAT problems on a million variables, 999 were satisfiable with 960,000 clauses and none with 1,040,000."),
+], rels=[
+    ("analyses", "random-k-sat", "pf6a p.50"),
+    ("analyses", "satisfiability-problem", "pf6a p.51 (hardness near the threshold)"),
+], facets=[M("68Q87", "closeMatch"), M("60C05", "relatedMatch"), A(CCS_RANDSTRUCT, "broadMatch")],
+  aliases=["phase transition", "crossover point", "satisfiability threshold alpha_k"])
+
+C("implication-digraph", "Implication digraph of 2SAT clauses", "mathematical-object", """
+The digraph on the 2n literals with arcs ~l -> l' and ~l' -> l for each binary clause (l OR l');
+its strong components decide 2SAT.""", [
+    ("definition", 52, "For each clause (l OR l') draw the arcs ~l -> l' and ~l' -> l; m clauses on n variables give 2m arcs on 2n vertices, arriving in dual pairs u -> v, ~v -> ~u."),
+    ("theorem", 52, "(Theorem 7.1.1K) A set of 2SAT clauses is satisfiable iff no strong component of its implication digraph contains both x and ~x."),
+    ("assumption", 52, "For a truly random digraph with cn arcs on n vertices, Karp's theorems (Section 7.4.1) give only O(log n) vertices reachable from any vertex when c < 1 and a unique giant strong component of size Theta(n) when c > 1; the 2SAT digraph is only 'halfway random', but behaves similarly."),
+    ("data", 52, "Random 2SAT with n = 10^6 and m = .99n: only two complementary pairs of nontrivial strong components (sizes 2,2 and 7,7), satisfiable, still so after 0.01n more clauses; with m = n a strong component of 420 literals (210 variables with their complements) made the instance unsatisfiable."),
+    ("construction", 36, "Algorithm L keeps exactly this digraph as its BIMP tables (u in BIMP(~v) and v in BIMP(~u) for each binary clause), and its lookahead takes strong components of the candidates' dependency digraph (pp.41-42)."),
+], rels=[
+    ("requires", "strong-component", "pf6a p.52"),
+    ("applied-to", "two-sat", "pf6a p.52"),
+], facets=[M("05C20", "relatedMatch"), M("68R10", "relatedMatch")],
+  aliases=["binary implication graph", "dependency digraph"])
+
+C("two-sat", "2SAT", "problem", """
+Satisfiability with clauses of at most two literals: solvable through the implication digraph,
+with random threshold exactly one clause per variable.""", [
+    ("definition", 52, "Instances of SAT all of whose clauses have two literals; every instance corresponds to an implication digraph on the literals."),
+    ("theorem", 52, "Decided by strong components: satisfiable iff no variable shares a strong component with its complement (Theorem 7.1.1K)."),
+    ("theorem", 51, "Random threshold alpha_2 = 1 (Theorem C)."),
+    ("data", 49, "Random 2SAT on n = 5 variables has expected stopping time 11.60 +- 3.04."),
+    ("data", 52, "Fig. 47: with n = 100 the satisfaction probability stays non-negligible until roughly 180 clauses; the transition around n clauses sharpens for n = 10^4 and 10^6."),
+], rels=[
+    ("specialises", "satisfiability-problem", "pf6a p.51"),
+    ("requires", "implication-digraph", "pf6a p.52"),
+], facets=[M("68R07", "broadMatch"), M("68Q25", "relatedMatch")], aliases=["2-satisfiability", "2-CNF satisfiability"])
+
+C("theorem-7-2-2-2c", "Theorem 7.2.2.2C (the 2SAT threshold is 1)", "theorem", """
+Random 2SAT with floor(cn) clauses is almost surely satisfiable if c < 1 and almost surely
+unsatisfiable if c > 1.""", [
+    ("theorem", 52, "For fixed c, lim_{n -> infinity} S2(floor(cn), n) = 1 if c < 1 and = 0 if c > 1 (eq. (84))."),
+    ("definition", 52, "An s-chain is a sequence of s strictly distinct literals l1...ls (2^s n^(s falling) of them); it stands for the clauses (~l1 OR l2), ..., (~l(s-1) OR ls) (85), i.e. the paths l1 -> ... -> ls and ~ls -> ... -> ~l1 (86)."),
+    ("definition", 53, "An s-snare (C,t,u), 1 < t <= s, 1 <= |u| < s, adds to the chain's clauses (lt OR l1) and either (~ls OR lu) for u > 0 or (~ls OR ~l(-u)) for u < 0 (87), i.e. ~lt -> l1 and ls -> l|u| or ls -> ~l|u|; there are 2^(s+1) (s-1)^2 n^(s falling) s-snares."),
+    ("proof", 53, "c < 1, first moment: every unsatisfiable 2SAT formula contains all clauses of some snare (exercise 200); with X(C,t,u) = [all clauses of the snare present] (88), E X(C,t,u) <= m^(s+1) / (2n(n-1))^(s+1) (89), and summing, E X <= sum_{s>=0} 2^(s+1) s(s-1) n^s (m/(2n(n-1)))^(s+1) = (2/n) (m/(n-1-m))^3 (via eq. 1.2.9-(20)). For m = n - n^(3/4) this is O(n^(-1/4)), so S2(floor(n - n^(3/4)), n) >= Pr(X = 0) >= 1 - O(n^(-1/4)) (90)."),
+    ("definition", 53, "A t-snake is the snare (C,t,-t) of a (2t-1)-chain with lt in the middle: its 2t clauses, (85) plus (lt OR l1) and (~ls OR ~lt), close into a strong component containing lt and ~lt, so it makes the formula unsatisfiable (example t = 5 on x1...x9: 10 clauses, 20 arcs)."),
+    ("proof", 53, "c > 1, second moment: X_C = [each clause of the snake occurs exactly once] (91) has E X_C = f(2t), where f(r) = m^(r falling) (2n(n-1) - r)^(m-r) / (2n(n-1))^m (92) = (m/(2n(n-1)))^r (1 + O(r^2/m) + O(rm/n^2)) (93). Over all R = 2^(2t-1) n^(2t-1 falling) snakes, E X = R f(2t) and E X_C X_D = f(4t - r) when C and D share r clauses (94); so E X^2/(E X)^2 = sum_{r=0}^{2t} p_r (2n(n-1)/m)^r (1 + O(t^2/n)) (95), p_r being the chance that a random snake shares r clauses with a fixed one."),
+    ("proof", 54, "Snake interactions give (2n)^r p_r = O(t^4/n) + O(t)[r >= t] + O(n)[r = 2t] for 1 <= r <= 2t (96, exercise 201); with t = floor(n^(1/5)) and m = floor(n + n^(5/6)) the second moment principle yields S2(floor(n + n^(5/6)), n) = O(n^(-1/30)) (97, exercise 202)."),
+    ("theorem", 54, "Sharper window (Bollobas, Borgs, Chayes, Kim and Wilson, Random Structures & Algorithms 18 (2001), 201-256): S2(floor(n - n^(3/4)), n) = exp(-Theta(n^(-1/4))) and S2(floor(n + n^(3/4)), n) = exp(-Theta(n^(1/4))) (eq. (98))."),
+    ("history", 52, "Discovered in 1991 by V. Chvatal and B. Reed (FOCS 33 (1992), 620-627), whose proof uses 'snares and snakes'; obtained independently by A. Goerdt (J. Comp. Syst. Sci. 53 (1996), 469-486) and W. Fernandez de la Vega (Theor. Comp. Sci. 265 (2001), 131-146)."),
+], rels=[
+    ("analyses", "two-sat", "pf6a p.52"),
+    ("analyses", "sat-threshold", "pf6a p.51-52"),
+    ("requires", "implication-digraph", "pf6a p.52"),
+], facets=[M("68Q87"), M("60C05", "relatedMatch"), M("05C80", "relatedMatch")],
+  aliases=["Theorem C (7.2.2.2)", "Chvatal-Reed theorem"])
