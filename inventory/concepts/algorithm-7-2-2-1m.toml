@@ -1,17 +1,27 @@
 id = "algorithm-7-2-2-1m"
-label = "Algorithm 7.2.2.1M (general column sums)"
-aliases = []
+label = "Algorithm 7.2.2.1M (covering with multiplicities and colors)"
+aliases = ["Algorithm M", "DLX3 (Knuth's CWEB implementation)"]
 type = "algorithm"
-summary = """Named on Knuth's programs page as general column sums; his implementation is DLX3. Section and page in Volume 4B unknown from the free sources."""
-defined_in = ["v4b:7.2.2.1"]
+summary = """Contract (pf5c pp.33-34, steps M1-M9). Visits all solutions of an MCC problem. Each primary item p gets SLACK(p) = v - u (constant) and BOUND(p) = v (decreases as options for p are chosen) for multiplicity interval [u..v], 0 <= u <= v, v != 0; X and C are the case u = v = 1.
+
+Key idea: the 'new dance step' (pp.31-33). To choose k of an item's options without a C(t,k)-way branch, each level chooses only the first option that will be used for item i; the item stays active (it is not covered unless BOUND reaches 0) and the residual problem asks for the rest from the later options in its list. Options passed over are removed from i's list by tweak(x, p): hide'(x) then unlink x from the top of p's list and decrement LEN(p) (only when x = DLINK(p)). untweak(l) restores all options tweaked at level l from FT[l], the first tweak recorded per level, by walking the surviving DLINKs, re-setting ULINKs, unhiding in the same order as hiding (safe by exercise 2(a)) and restoring LEN. For multiplicity 0 or 1 the item is covered with cover'(p) and tweak'/untweak' omit the hide/unhide.
+
+Steps in outline. M3 chooses i (MRV in the form of exercise 166) and jumps to M9 if its branching degree theta_i = (LEN(i) + 1) monus (BOUND(i) monus SLACK(i)) is zero. M4 decrements BOUND(i), covering i if it reaches 0, and records FT[l]. M5 tweaks x_l (or, when x_l = i and BOUND(i) != 0, removes i from the active list to explore solutions that use no more of its options); it gives up when LEN(i) <= BOUND(i) - SLACK(i) (list too short). M6 decrements BOUND for the option's other primary items (covering at 0) and commits its secondaries; M7 reverses; M8 restores i by uncover or untweak; M9 reactivates an item removed in M5.
+
+Heuristic details (answer 166, p.167). Ties in theta are broken by smaller SLACK, then by longer LEN. With letter-counting items (word rectangles, p.31) the 'nonsharp preference' of exercise 10 is needed to avoid binary branches on #A..#Z.
+
+History (p.59): fixed-multiplicity case August 2004 (bricks into boxes); current form January 2017 after Wei-Hwa Huang's 2007 generalisation of Algorithm X. Algorithm M$ and ZDD output for M are open desiderata (p.60)."""
+defined_in = ["pf5c:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = []
 relations = [
-  { rel = "solves", to = "exact-cover-problem", standing = "observed", evidence = "programs.html entry DLX3 (sources/registry.tsv:programs.html)" },
-  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "programs.html entry DLX3 (sources/registry.tsv:programs.html)" },
-  { rel = "variant-of", to = "algorithm-7-2-2-1c", standing = "observed", evidence = "programs.html entry DLX3 (sources/registry.tsv:programs.html): extension to general column sums" }
+  { rel = "solves", to = "mcc-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.33 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-2-1c", standing = "observed", evidence = "pf5c:7.2.2.1 p.33 (sources/registry.tsv:fasc5c.ps.gz): extends Algorithms X and C" },
+  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "pf5c:7.2.2.1 pp.31-33 (sources/registry.tsv:fasc5c.ps.gz): tweak/untweak dance step; programs.html entry DLX3 (sources/registry.tsv:programs.html)" },
+  { rel = "implements", to = "mrv-heuristic", standing = "observed", evidence = "pf5c:7.2.2.1 p.33 step M3 and exercise 166 (p.81, answer p.167) (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "attributed-to", to = "person:wei-hwa-huang", standing = "observed", evidence = "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): independent 2007 generalisation of Algorithm X that preceded the current form" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: none
+# targets not (yet) recorded as concepts: person:wei-hwa-huang

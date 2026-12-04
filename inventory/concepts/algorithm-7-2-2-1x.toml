@@ -1,16 +1,30 @@
 id = "algorithm-7-2-2-1x"
 label = "Algorithm 7.2.2.1X (exact cover via dancing links)"
-aliases = []
+aliases = ["Algorithm X", "DLX1 (Knuth's CWEB implementation)"]
 type = "algorithm"
-summary = """Named on Knuth's programs page as exact cover via dancing links; his implementation is DLX1. Section and page in Volume 4B unknown from the free sources."""
-defined_in = ["v4b:7.2.2.1"]
+summary = """Contract (pf5c p.5, steps X1-X8). Input: an exact cover problem with primary and secondary items, stored as in Table 1 (p.4): item records 0..N with NAME/LLINK/RLINK (only primary items in the active list headed by 0), then nodes with TOP/ULINK/DLINK, item headers using TOP as LEN, spacers (TOP <= 0) between options. Output: visits every solution, as the list x_0 ... x_{l-1} of option nodes chosen at levels 0..l-1. On termination every link is restored.
+
+Mechanism. X2: if the active list is empty, visit the solution. X3: choose an active item i (MRV, exercise 9: minimum LEN, leftmost on ties). X4: cover(i), set x_l to the first node in i's list. X5: for the option containing x_l, cover every other item in it (cyclically, skipping spacers via ULINK) and descend. X6: uncover those items in reverse order and advance x_l down i's list. X7: when i's list is exhausted, uncover(i) and backtrack (X8). The procedural core is the 'cover/hide' pair of p.4 and its exact reverse 'uncover/unhide' of p.5.
+
+Invariants. At level l the data structure is exactly the residual problem after choosing x_0..x_{l-1}: active items are the uncovered primary items and each item list holds precisely the options compatible with the choices. Undoing in strict reverse order restores the state of each level.
+
+Costs and behaviour stated. About 13 mems per update (p.37). Langford pairs n = 16 with symmetry removed: 326,721,800 solutions in about 1.13 trillion mems, about 3460 mems per solution (p.6). 16 queens: 14,772,512 solutions in 76 G-mems with items in natural order, 40 G-mems in organ-pipe order (centre first), versus 9 G-mems for the bitwise Algorithm 7.2.2W (p.8). Search tree size is at most the doomsday bound D(n) of Theorem 7.2.2.1E for strict problems with n options. Extreme problem on n items (all 2^n - 1 options): about 29.156 updates per solution (p.38). K_{2q+1} (no perfect matching): fewer than 8.244 updates per leaf; K_{2q}: fewer than 10.054 updates per matching (p.39). Running without MRV (i <- RLINK(0)) imitates early pentomino programs and can be exponentially worse or better depending on item order (p.18).
+
+Variants in the same section. Algorithm C (colours), M (multiplicities), X$/C$ (min-cost), Z (ZDD output), P (preprocessing). Progress reports amend step X2 (p.9); exercise 36 finds the lexicographically first solution; exercise 40 counts solutions bitwise instead (Algorithm N)."""
+defined_in = ["pf5c:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = []
 relations = [
-  { rel = "solves", to = "exact-cover-problem", standing = "observed", evidence = "programs.html entry DLX1 (sources/registry.tsv:programs.html)" },
-  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "programs.html entry DLX1 (sources/registry.tsv:programs.html)" }
+  { rel = "solves", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.5 (sources/registry.tsv:fasc5c.ps.gz); programs.html entry DLX1 (sources/registry.tsv:programs.html)" },
+  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "pf5c:7.2.2.1 pp.4-5 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "implements", to = "backtracking", standing = "observed", evidence = "pf5c:7.2.2.1 p.5 (sources/registry.tsv:fasc5c.ps.gz): levels l with backtrack list x_0..x_T" },
+  { rel = "implements", to = "mrv-heuristic", standing = "observed", evidence = "pf5c:7.2.2.1 p.5 step X3 and exercise 9 (p.61, answer p.121) (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-2b", standing = "provisional", evidence = "pf5c:7.2.2.1 pp.1-6 (sources/registry.tsv:fasc5c.ps.gz): a backtrack procedure in the framework of Section 7.2.2; Knuth compares it with Algorithms 7.2.2L and 7.2.2W but does not call it a variant of 7.2.2B" },
+  { rel = "attributed-to", to = "person:donald-e-knuth", standing = "observed", evidence = "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): general exact cover version in Knuth's 2000 tribute to Hoare" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "msc2020", code = "05B40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Knuth's_Algorithm_X", match = "exactMatch", standing = "provisional", evidence = "title judgement; not re-verified (Wikimedia APIs answered 429 on 2026-12-04)" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: none
+# targets not (yet) recorded as concepts: person:donald-e-knuth

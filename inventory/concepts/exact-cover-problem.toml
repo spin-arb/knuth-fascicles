@@ -1,16 +1,30 @@
 id = "exact-cover-problem"
 label = "Exact cover problem (XC)"
-aliases = ["XC"]
+aliases = ["XC", "exact covering", "set partitioning (as a 0-1 matrix problem)", "tiling (geometric exact cover)"]
 type = "problem"
-summary = """Choose options so that every primary item is covered exactly once; with colours and multiplicities in Knuth's extensions."""
-defined_in = ["v4b:7.2.2.1"]
+summary = """Contract (pf5c p.2). Given an M x N 0-1 matrix, find all sets of rows whose sum is 1 in every column. Knuth's vocabulary replaces rows and columns by options and items: each option is a set of items; find all sets of pairwise disjoint options whose union is every item. Worked instance (p.2): seven items a-g, six options 'c e', 'a d g', 'b c f', 'a d f', 'b g', 'd e g'; the unique solution is options 1, 4, 5.
+
+Refined definition with secondary items (p.7). N items, N1 primary and N2 = N - N1 secondary; every option contains at least one primary item; a solution contains every primary item exactly once and every secondary item at most once. Purely secondary options are excluded (they would never be chosen); slack options are the alternative.
+
+Key structural facts. (i) Every tentative choice leaves a residual exact cover problem on fewer items and options (p.3), which is what makes backtracking natural. (ii) As linear equations: a solution is a 0-1 vector x with sum_i x_i a_ij = 1 for every column j, so any weighted column sum b_i = sum_j alpha_j a_ij must give sum_i x_i b_i = sum_j alpha_j; choosing the weights well yields necessary conditions ('factoring', p.19). (iii) Strictness (p.34): a problem is strict if no two rows and no two columns are equal; every problem reduces to a strict one with related solutions.
+
+Special cases named in the text. Every option of size 2 (X2C) is perfect matching in a graph; X3C, X4C similarly (sudoku is X4C, p.38); bipartite matching is 2DM and sudoku is 4DM (p.39). When all 2^n - 1 nonempty subsets of n items are options, the solutions are the set partitions, counted by Bell numbers (p.37). Generalisations in the same section: colours (XCC), multiplicities (MCC), costs (min-cost XC/XCC).
+
+Practice. Inputs are very sparse, so they are stored with one node per 1 (p.2). Operations-research literature transposes rows and columns relative to this convention (p.59). The first computer programs (J. F. Pierce 1968; R. S. Garfinkel and G. L. Nemhauser 1969) sought minimum-cost covers with bit-vector options and a fixed item order (p.59)."""
+defined_in = ["pf5c:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = ["pf9b:7.2.2.8"]
 relations = [
+  { rel = "generalises", to = "perfect-matching-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.38 (sources/registry.tsv:fasc5c.ps.gz): X2C is perfect matching" },
+  { rel = "generalises", to = "bipartite-matching", standing = "observed", evidence = "pf5c:7.2.2.1 p.39 (sources/registry.tsv:fasc5c.ps.gz): 2D matching (2DM) is the X2C case with options 'X_j Y_k'" },
+  { rel = "specialises", to = "xcc-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.24 (sources/registry.tsv:fasc5c.ps.gz): ordinary exact cover is a special case of XCC" },
+  { rel = "requires", to = "primary-and-secondary-items", standing = "observed", evidence = "pf5c:7.2.2.1 p.7 (sources/registry.tsv:fasc5c.ps.gz)" },
   { rel = "reduces-to", to = "satisfiability-problem", standing = "provisional", evidence = "pf9b p.9 margin index hints: exact cover problem; XC problem; SAT solver" }
 ]
 facets = [
-  { scheme = "msc2020", code = "05B40", match = "broadMatch", standing = "provisional", evidence = "classification judgement; verify against a pinned MSC2020 file" },
-  { scheme = "wikipedia", code = "en:Exact_cover", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+  { scheme = "msc2020", code = "05B40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "msc2020", code = "68R05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "msc2020", code = "90C09", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean programming' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; the 0-1 equation view of p.19" },
+  { scheme = "wikipedia", code = "en:Exact_cover", match = "exactMatch", standing = "provisional", evidence = "title judgement; not re-verified (Wikimedia APIs answered 429 on 2026-12-04)" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: none
+# targets not (yet) recorded as concepts: perfect-matching-problem (bipartite-matching is on the sibling checkpoint inventory/concepts-graph-traversal-matching)

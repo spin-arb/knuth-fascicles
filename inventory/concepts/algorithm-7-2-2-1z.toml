@@ -1,18 +1,26 @@
 id = "algorithm-7-2-2-1z"
 label = "Algorithm 7.2.2.1Z (dancing with ZDDs)"
-aliases = []
+aliases = ["Algorithm Z", "DLX6 (Knuth's CWEB implementation)"]
 type = "algorithm"
-summary = """Named on Knuth's programs page as dancing with ZDDs; his implementation is DLX6. Section and page in Volume 4B unknown from the free sources."""
-defined_in = ["v4b:7.2.2.1"]
+summary = """Contract (pf5c p.56, steps Z1-Z8). Input: an XCC problem as for Algorithm C. Output: a free ZDD whose root-to-top paths are exactly the solutions, as branch instructions I_j = (not o_j ? l_j : h_j) emitted bottom-up, I_s the root (s = 1 and root 0 if there is no solution). Exercise 253 turns it into a solution counter.
+
+Mechanism. Algorithm C with a memo cache of (signature S[t], ZDD pointer Z[t]) pairs. Z2 forms a signature sigma of the current residual problem; a cache hit returns the stored subZDD without searching; otherwise the subproblem is solved recursively and its subZDD root stored in Z7. Without secondary items sigma is the N-bit vector of still-active items; with secondary items it is subtler (exercise 254). Steps Z5/Z6 must call the uncoloured cover/hide/uncover/unhide (not the primed versions). Each signature where branching on item i finds solutions for options o_1..o_k yields a chain of k branch nodes 'o_k ? zeta_k : ... o_1 ? zeta_1 : bottom' (p.58): one visible node per successful signature (possibly many parents) and k - 1 invisible single-parent nodes.
+
+Analysis: perfect matchings of K_N (pp.56-57). Branching on the smallest uncovered item gives C(N-l, l) signatures at level l, so F_{N+1} cache entries in all (Fibonacci). The ZDD for even N has sum_l (N-1-2l) C(N-l,l) + 2 nodes, about (N/sqrt5) F_{N+1}; e.g. 99 nodes for N = 8, 10,228 for N = 16; running time Theta(N^2 phi^N), versus Theta((N/e)^{N/2}) for Algorithm X. K16: Algorithm X 360 M-mems and about 6 KB; Algorithm Z about 2 M-mems and 2.5 MB. K32 (31!! = 191,898,783,962,510,625 matchings): X about 34 thousand peta-mems; Z about 16 G-mems, 85 MB, 48-meganode ZDD.
+
+Lessons stated (pp.57-58). It trades space for time; it also speeds up unsolvable problems (K_{2q+1}); the output ZDD can be much larger than the cache. It helps little when subproblems rarely repeat: Langford n = 14 (no solutions) 15 -> 11 G-mems; n = 16 count in 450 versus 1153 G-mems but 20 GB of memory and a 500-million-node ZDD. History: Nishino, Yasuda, Minato and Nagata (AAAI 2017) introduced the all-primary special case (p.59)."""
+defined_in = ["pf5c:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = []
 relations = [
-  { rel = "solves", to = "exact-cover-problem", standing = "observed", evidence = "programs.html entry DLX6 (sources/registry.tsv:programs.html)" },
-  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "programs.html entry DLX6 (sources/registry.tsv:programs.html)" },
-  { rel = "variant-of", to = "algorithm-7-2-2-1x", standing = "provisional", evidence = "programs.html entry DLX6 (sources/registry.tsv:programs.html): 'dancing with ZDDs'" },
-  { rel = "implements", to = "zero-suppressed-decision-diagram", standing = "observed", evidence = "programs.html entry DLX6 (sources/registry.tsv:programs.html)" }
+  { rel = "solves", to = "xcc-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.56 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-2-1c", standing = "observed", evidence = "pf5c:7.2.2.1 p.56 (sources/registry.tsv:fasc5c.ps.gz): every step slightly different from the corresponding step of C; only Z2 substantially" },
+  { rel = "implements", to = "zero-suppressed-decision-diagram", standing = "observed", evidence = "pf5c:7.2.2.1 pp.55-56 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "pf5c:7.2.2.1 p.56 (sources/registry.tsv:fasc5c.ps.gz); programs.html entry DLX6 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv)" },
+  { rel = "attributed-to", to = "person:m-nishino", standing = "observed", evidence = "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): M. Nishino, N. Yasuda, S. Minato, M. Nagata, AAAI 31 (2017), 868-874" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Data structures' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: none
+# targets not (yet) recorded as concepts: person:m-nishino

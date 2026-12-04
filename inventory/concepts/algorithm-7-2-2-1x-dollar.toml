@@ -1,0 +1,19 @@
+id = "algorithm-7-2-2-1x-dollar"
+label = "Algorithm 7.2.2.1X$ (min-cost exact cover)"
+aliases = ["Algorithm X$"]
+type = "algorithm"
+summary = """Named on pf5c p.48 as the min-cost variant of Algorithm X; its mechanism is given only through Algorithm C$ (p.52: 'it will suffice to describe Algorithm C$'), so its contract is C$'s restricted to exact cover without colours: given option costs and K, find K least-cost solutions using a heap of the K best costs as a cutoff and cost-sorted item lists.
+
+Results stated. Langford pairs n = 16 with cost i*(j + k) for option 'i s_j s_k': minimum sum of k*a_k is 3708, found and proved in 60 G-mems versus 2.2 T-mems to enumerate all solutions with Algorithm X; K = 12500 in 70 G-mems gives the 12,016 optimal solutions and 484 of the next cost 3720; minimising sum k^2 a_k gives 68880 in 28 G-mems; minimising sum k a_k^2 gives 37552, uniquely, in 10 G-mems (pp.47-48). 16 queens with cost the distance to the board centre: the unique (up to symmetry) minimum in 3.7 G-mems and the maxima in 0.8 G-mems with K = 9 (pp.48-49). USA partition problems (pp.50-52)."""
+defined_in = ["pf5c:7.2.2.1"]
+occurs_in = []
+relations = [
+  { rel = "solves", to = "min-cost-exact-cover", standing = "observed", evidence = "pf5c:7.2.2.1 p.48 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-2-1x", standing = "observed", evidence = "pf5c:7.2.2.1 p.48 (sources/registry.tsv:fasc5c.ps.gz): the min-cost variant of Algorithm X" },
+  { rel = "specialises", to = "algorithm-7-2-2-1c-dollar", standing = "observed", evidence = "pf5c:7.2.2.1 p.49 (sources/registry.tsv:fasc5c.ps.gz): the modifications converting X to X$ also convert C to C$" }
+]
+facets = [
+  { scheme = "msc2020", code = "90C27", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

@@ -1,17 +1,24 @@
 id = "algorithm-7-2-2-1c-dollar"
 label = "Algorithm 7.2.2.1C$ (min-cost covers)"
-aliases = []
+aliases = ["Algorithm C$", "DLX5 (Knuth's CWEB implementation)"]
 type = "algorithm"
-summary = """Named on Knuth's programs page as min-cost covers; his implementation is DLX5. Section and page in Volume 4B unknown from the free sources."""
-defined_in = ["v4b:7.2.2.1"]
+summary = """Contract (pf5c pp.49, 52-54). Input: an XCC problem whose options carry nonnegative integer costs, and K. Output: K solutions of least total cost (ties allowed), found without visiting most high-cost solutions. Described as a modification of Algorithm C, with steps C1$-C8$ (no separate step list printed); the same modifications turn X into X$.
+
+Mechanism. (1) A BEST table of the K least costs found, heap-ordered with BEST[floor(j/2)] >= BEST[j] (as in Eq. 5.2.3), initially infinite; its top BEST[1] is the cutoff T, and only solutions of cost < T are accepted and sifted in (Algorithm 5.2.3H). Example (p.52-53): costs 3,1,4,1,5,9,2,6,5,3 in discovery order with K = 3 give cutoffs inf, inf, 4, 3, 3, 3, 2, 2, 2, 2. (2) Every node carries COST (64 more bits); C1$ sorts each item list by cost, so COST(x) <= COST(DLINK(x)) for non-header nodes. (3) Covering, purifying, uncovering and unpurifying take a threshold theta and stop walking a list once COST(q) >= theta; uncover/unpurify then walk downward and unhide left to right, the same order as hiding, justified by exercise 2. At level l with partial cost C_l, C4$ covers i with theta_0 = T - C_l - COST(x_l), saved in TH0[l]; C5$ uses theta = T - C_l - COST(x_l), saved in TH[l], and skips to C7$ if theta <= 0. (4) C3$ jumps to C8$ if some primary item has no option cheap enough; otherwise MRV over not-too-costly options, ties broken by the largest least-cost option (fail early). (5) Problem-specific lower bounds give earlier cutoffs: with one primary item per option, C_l + sum of the cheapest option per active primary item; for queens, row and column sums separately; for the USA partition, exercise 249. (6) Cost preprocessing: subtracting a primary item's minimum option cost from all its options (a 'cover charge') preserves the min-cost solutions and sharpens the heuristics (exercise 247).
+
+Results stated. Prime squares (10 distinct 5-digit primes in rows and columns, minimum product via costs floor(C ln p)): K = 10 in 440 G-mems with preprocessing (1270 without); maximum-cost five in 22 G-mems (pp.49-50). USA 48-state partitions into eight connected 6-state parts: minimum 36 cut edges (total exterior cost 72) in 3.2 G-mems, 1046 M-mems after removing 4961 useless options; equipopulated clusters with cost x^2 (pp.50-52)."""
+defined_in = ["pf5c:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = []
 relations = [
-  { rel = "solves", to = "exact-cover-problem", standing = "observed", evidence = "programs.html entry DLX5 (sources/registry.tsv:programs.html)" },
-  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "programs.html entry DLX5 (sources/registry.tsv:programs.html)" },
-  { rel = "variant-of", to = "algorithm-7-2-2-1c", standing = "observed", evidence = "programs.html entry DLX5 (sources/registry.tsv:programs.html): extension to min-cost covers" }
+  { rel = "solves", to = "min-cost-exact-cover", standing = "observed", evidence = "pf5c:7.2.2.1 pp.49, 52 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-2-1c", standing = "observed", evidence = "pf5c:7.2.2.1 p.52 (sources/registry.tsv:fasc5c.ps.gz); programs.html entry DLX5 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv): extension to min-cost covers" },
+  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "programs.html entry DLX5 (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv); pf5c:7.2.2.1 p.53 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "implements", to = "branch-and-bound", standing = "provisional", evidence = "pf5c:7.2.2.1 pp.53-54 (sources/registry.tsv:fasc5c.ps.gz): cutoff T with lower bounds; the name 'branch and bound' is our classification, not Knuth's word here" },
+  { rel = "requires", to = "heap", standing = "observed", evidence = "pf5c:7.2.2.1 p.53 (sources/registry.tsv:fasc5c.ps.gz): BEST table heap-ordered as in Eq. 5.2.3, sifted as in Algorithm 5.2.3H" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "90C27", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "msc2020", code = "90C57", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Polyhedral combinatorics, branch-and-bound, branch-and-cut' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: none
+# targets not (yet) recorded as concepts: branch-and-bound, heap

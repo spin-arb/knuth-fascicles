@@ -1,17 +1,32 @@
 id = "dancing-links"
 label = "Dancing links"
-aliases = ["DLX"]
+aliases = ["DLX", "dancing-links trick", "reversible deletion from doubly linked lists"]
 type = "technique"
-summary = """Reversible deletion from doubly linked lists, letting a backtrack search undo its choices cheaply; the mechanism of Algorithm 7.2.2.1X."""
-defined_in = ["v4b:7.2.2.1", "v4f5:7.2.2.1"]
+summary = """Operation. In a doubly linked list, delete node X by RLINK(LLINK(X)) <- RLINK(X), LLINK(RLINK(X)) <- LLINK(X), but leave X's own two links untouched (no garbage collection, no clearing to null). Then RLINK(LLINK(X)) <- X, LLINK(RLINK(X)) <- X undoes the deletion exactly (pf5c pp.1-2).
+
+Invariant. Undeleting in the reverse order of deletion restores the original list, however tangled the deleted nodes' links have become; Knuth's exercise 2(a) shows that undeleting in the same order as deletion also restores it, a fact Algorithm M's untweak and the min-cost variants rely on (pp.32, 53).
+
+Use in exact covering (pp.3-5). A horizontal circular list of items still to be covered (LLINK/RLINK) and, per item, a vertical circular list of active option nodes (ULINK/DLINK) with TOP pointing to the item header and LEN counting active options. Option nodes are stored sequentially with spacer nodes (TOP <= 0) between options, so options never need horizontal links: a spacer's ULINK is the first node of the previous option and its DLINK the last node of the next. cover(i) unlinks item i from the item list and hides every option in i's list (removes each of its other nodes from their vertical lists, decrementing LEN); uncover(i) and unhide(p) perform the same updates backwards, restoring everything in place without copying.
+
+Cost. Each deletion or undeletion is O(1); the data structure needs no allocation during search. Knuth measures run time in mems, and an Algorithm X run costs roughly 13 mems per update (p.37).
+
+History. The list trick is due to H. Hitotumatu and K. Noshita (1979), applied to the n queens problem; Knuth extended it to general exact cover in his 2000 tribute to C. A. R. Hoare (original implementation DLX, with four-way linked nodes) (p.59)."""
+defined_in = ["pf5c:7.2.2.1", "v4b:7.2.2.1", "v4f5:7.2.2.1"]
 occurs_in = ["pf9b:7.2.2.8"]
 relations = [
-  { rel = "applied-to", to = "exact-cover-problem", standing = "observed", evidence = "programs.html entry DLX1 (sources/registry.tsv:programs.html)" },
-  { rel = "applied-to", to = "discrete-dissection", standing = "provisional", evidence = "pf9b p.20 margin index hints: dancing links" }
+  { rel = "applied-to", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 pp.2-5 (sources/registry.tsv:fasc5c.ps.gz); also programs.html entry DLX1 (sources/registry.tsv:programs.html)" },
+  { rel = "applied-to", to = "xcc-problem", standing = "observed", evidence = "pf5c:7.2.2.1 pp.24-26 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "applied-to", to = "mcc-problem", standing = "observed", evidence = "pf5c:7.2.2.1 pp.31-34 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "applied-to", to = "discrete-dissection", standing = "provisional", evidence = "pf9b p.20 margin index hints: dancing links" },
+  { rel = "requires", to = "doubly-linked-list", standing = "observed", evidence = "pf5c:7.2.2.1 p.1 (sources/registry.tsv:fasc5c.ps.gz): builds on the deletion operation of Eq. 2.2.5" },
+  { rel = "applied-to", to = "backtracking", standing = "observed", evidence = "pf5c:7.2.2.1 p.1 (sources/registry.tsv:fasc5c.ps.gz): motivation is that backtrack algorithms must undo their changes" },
+  { rel = "attributed-to", to = "person:h-hitotumatu", standing = "observed", evidence = "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): Hitotumatu and Noshita, IPL 8 (1979)" },
+  { rel = "attributed-to", to = "person:k-noshita", standing = "observed", evidence = "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz)" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "classification judgement; verify against a pinned MSC2020 file" },
-  { scheme = "wikipedia", code = "en:Dancing_Links", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+  { scheme = "msc2020", code = "68P05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Data structures' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "msc2020", code = "68R05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in the pinned MSC_2020.csv; placement is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Dancing_Links", match = "exactMatch", standing = "provisional", evidence = "title judgement; the article's existence was not re-verified (Wikimedia APIs answered 429 on 2026-12-04)" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: none
+# targets not (yet) recorded as concepts: doubly-linked-list, person:h-hitotumatu, person:k-noshita

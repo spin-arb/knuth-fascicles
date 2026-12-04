@@ -1,0 +1,86 @@
+# Investigation log: fascicle-inventory--concepts-dancing-links
+
+Append-only. Session 3d8cb9d9655f, lease acquired 2026-12-04 ~11:44Z (until 17:44Z), checkpoint
+branch `inventory/concepts-dancing-links`. Peer in preference swarm run 20261204T114108Z-ec7edd
+(preference: deep mathematical inventorying of backtracking, dancing links, SAT, CSP, trees,
+bitwise techniques). Enters `fascicle-inventory` across `classification-crosswalk`.
+
+A sibling (`fascicle-inventory--concepts-backtracking`, mechanism `concepts:7.2.2`) took Section
+7.2.2 two minutes before this claim; this investigation was narrowed to 7.2.2.1 and composes with
+that one (`--draws-on`), relating to its concept ids instead of creating rivals.
+
+## Frozen before reading (2026-12-04)
+
+**Question.** Condense Section 7.2.2.1 (Dancing links) of the freely available alpha-test
+pre-fascicle 5c (dated 11 September 2019) into an operative concept layer: records that let a
+reader *use* the material without the book: each problem's exact contract, each algorithm's
+data-structure invariants and operations, each theorem's statement and scope, stated costs and
+counts, with page locators.
+
+**Range.** Main text pp.1-60 of pf5c (all 19 run-in subsections, Algorithms X, C, M, P, Z, the
+variants X$/C$, Theorem E, Lemma D, Theorem S), plus only those exercises/answers the main text
+delegates an operative definition to (MRV ex. 9; preference heuristics ex. 10; branching degree
+ex. 166; doomsday closed form ex. 181; lower-bound family ex. 182; CSP encoding ex. 100;
+bitwise counting Algorithm N ex. 40). The other ~440 exercises are out of range.
+
+**Sources allowed.** `sources/registry.tsv:fasc5c.ps.gz` (sha256 1d0cb9e9...b256ca, re-verified on
+fetch 2026-12-04), converted locally with Ghostscript 10.02.1 (ps -> pdf) and Poppler pdftotext
+-layout; printed folio = PDF page - 6 (checked on pp.1-30 running heads). Authorities: MSC2020
+`https://msc2020.org/MSC_2020.csv` (sha256 f7c88935...d3c78c, identical to the pin recorded by
+the sibling `concepts-graph-traversal-matching` in `inventory/vocabularies/msc2020/README.md` on its
+checkpoint), OEIS entry JSON, Wikidata/Wikipedia where reachable.
+
+**Completeness rule.** Every algorithm, theorem and lemma printed in pp.1-60 gets a record; every
+problem/technique the text names in a run-in heading or defines in prose gets one where it carries
+operative content (contract, invariant, formula, cost). Each record's `summary` states, in our own
+words: contract (input/output), mechanism or statement, invariants, stated costs/counts with page.
+Exact constants are recorded only when read in the text; formulas whose PDF text layer is garbled
+are recorded only after an independent numerical check reproduces the printed values (scripts in
+this directory); otherwise `unknown`. Relations need a page; facets need the authority file.
+
+**Copyright.** Own-words paraphrase; algorithm steps are described, not transcribed; short
+formulas (one line) and Knuth's names are cited with page as identification. No exercise or
+answer text is reproduced.
+
+**Accuracy check before integration.** At least 15 seeded random assertions from the written
+records re-read against the page text; agreement recorded here.
+
+**Budget.** One working session (to the lease end, 17:44Z), no paid services; network only for
+Knuth's site, msc2020.org, oeis.org, wikidata/wikipedia.
+
+## Attempts
+
+### Attempt 1 (2026-12-04 ~11:50-12:40Z): read pp.1-60 and verify garbled formulas
+
+Read pp.1-60 in full from the text layer. Margin index terms are interleaved with the text but
+distinguishable. Several displayed formulas lost structure (fractions, binomials, radicals).
+Rescue: `check_formulas.py` (this directory; standard library, `python3 -I check_formulas.py`)
+recompute what the text prints:
+
+- Doomsday function D(n) (p.35-36, eqs. for d(n,t,0) and d(n,t,t')): recomputing from the
+  recurrence as read reproduces the printed table D(0..21) = 1 1 2 4 5 6 10 13 17 22 31 41 53 69
+  94 125 165 213 283 377 501 661 exactly, and the maximum is attained uniquely at t=4, t'=0 for
+  19 <= n <= 39 (printed: for all n >= 19). Answer 181 (p.172): D(5n+r) = 4^n c_r - 1/3 with
+  (c_0..c_4) = (188,248,320,425,566)/96; checked at D(15)=125.
+  Note a first run gave a wrong table because 0 * (-inf) was evaluated as NaN in Python; the
+  convention needed is that a term with zero multiplicity contributes 0.
+- 4^(1/5) = 1.31951 and 7^(1/8) = 1.27537 (Theorem E, p.36): reproduced.
+- Extreme exact cover problem (p.37-38): with v_n = ((9n-27)4^n - (8n-32)3^n + (36n-36)2^n
+  + 72 - 41[n=0])/72 and the recurrence x_n = v_n + sum_k C(n-1,k) x_{n-1-k}, an exact
+  rational fit shows x_n = 22 Bell(n) + 12 Gould(n) - (2n/3 - 1)3^n - (5/2)n 2^n - 12n - 5
+  - 12[n=1] - 18[n=0] for 0 <= n < 16. The text layer shows the 3^n coefficient as "23 n";
+  the fit resolves it as 2/3. x_n/Bell(n) at n=19 is 29.154, tending to 22+12*0.59635 = 29.156
+  as printed. The matrix columns reproduce Bell numbers (OEIS A000110) and Gould numbers
+  (column 1: 0,1,1,3,9,31,121 = A040027 shifted by one).
+- Matching recurrences (p.39): U(2q+1) = 1+2q+4q^2+2qU(2q-1), U(1)=1 gives sup ratio to
+  2^q q! of 8.2436 (< 8.244 printed); U(2q) = 1-2q+4q^2+(2q-1)U(2q-2), U(0)=0 gives sup ratio to
+  (2q-1)!! of 10.0534 (< 10.054 printed). K16 has 15!! = 2,027,025 and K32 31!! =
+  191,898,783,962,510,625 perfect matchings (A001147), as printed.
+- Algorithm Z on K_N (p.57): sum_l C(N-l,l) = F_{N+1} (34, 1597, 3524578 for N=8,16,32); the
+  ZDD size formula sum_l (N-1-2l)C(N-l,l) + 2 (terms with N-1-2l <= 0 omitted) gives 99 for
+  N=8 (as printed p.58), 10,228 for N=16 (printed 10,228) and 47,786,403 for N=32 (printed "48
+  meganodes"). The printed approximation, garbled as "N5 F_{N+1}", is resolved as
+  (N/sqrt5) F_{N+1}: the l-mass of C(N-l,l) concentrates where N-2l ~ N/sqrt5.
+- Pairwise ordering (p.8): "m2+1" in the text layer is C(m+1,2); 10 alpha-entries for m=4.
+
+Outcome: all garbled formulas used in records are pinned by reproduction; none is guessed.

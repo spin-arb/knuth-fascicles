@@ -1,17 +1,25 @@
 id = "algorithm-7-2-2-1c"
-label = "Algorithm 7.2.2.1C (color-controlled covers)"
-aliases = []
+label = "Algorithm 7.2.2.1C (exact covering with colors)"
+aliases = ["Algorithm C", "DLX2 (Knuth's CWEB implementation)"]
 type = "algorithm"
-summary = """Named on Knuth's programs page as color-controlled covers; his implementation is DLX2. Section and page in Volume 4B unknown from the free sources."""
-defined_in = ["v4b:7.2.2.1"]
+summary = """Contract (pf5c p.26, steps C1-C8). Visits all solutions of an XCC problem. Same layout as Algorithm X plus a COLOR field per node (Table 2, p.25): COLOR = c > 0 for an explicitly coloured secondary occurrence, 0 otherwise; header colours are never read, spacer colours must be nonnegative.
+
+Mechanism. Identical to Algorithm X except that step C5 commits each other item j of the chosen option instead of covering it, and C6 uncommits in reverse. commit(p, j): if COLOR(p) = 0, cover'(j); if COLOR(p) > 0, purify(p). purify(p): walk item TOP(p)'s list; nodes of the same colour c get COLOR <- -1 (known compatible), other nodes have their options hidden. unpurify walks back up restoring colour c or unhiding. cover'/hide'/uncover'/unhide' are cover/hide/uncover/unhide that skip any node with COLOR < 0, so an already-purified list is never purged twice (pp.25-26).
+
+Invariant. After the commits at level l, each secondary item mentioned by a chosen option with colour c has only colour-c options left in its list (marked -1), and uncoloured secondary items are covered outright; the -1 marks are exactly undone by unpurify.
+
+Scope stated. 'Almost word-for-word identical' to Algorithm X (p.26); it solves arbitrary XCC problems and hence every CSP (p.28). Applications in the text: word search construction, word rectangles, de Bruijn cycles, tetrad tiles, MacMahon triangle hexagons (all-white boundary: solutions found in 5.2 G-mems with symmetry removed, p.27). History: Knuth extended X to C in November 2000 while thinking about two-dimensional de Bruijn sequences (p.59)."""
+defined_in = ["pf5c:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = []
 relations = [
-  { rel = "solves", to = "exact-cover-problem", standing = "observed", evidence = "programs.html entry DLX2 (sources/registry.tsv:programs.html)" },
-  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "programs.html entry DLX2 (sources/registry.tsv:programs.html)" },
-  { rel = "variant-of", to = "algorithm-7-2-2-1x", standing = "observed", evidence = "programs.html entry DLX2 (sources/registry.tsv:programs.html): extension to color-controlled covers" }
+  { rel = "solves", to = "xcc-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.26 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-2-1x", standing = "observed", evidence = "pf5c:7.2.2.1 p.26 (sources/registry.tsv:fasc5c.ps.gz): almost word-for-word identical to Algorithm X" },
+  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "pf5c:7.2.2.1 pp.25-26 (sources/registry.tsv:fasc5c.ps.gz); programs.html entry DLX2 (sources/registry.tsv:programs.html)" },
+  { rel = "implements", to = "mrv-heuristic", standing = "observed", evidence = "pf5c:7.2.2.1 p.26 step C3 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "solves", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.24 (sources/registry.tsv:fasc5c.ps.gz): XC is a special case of XCC" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

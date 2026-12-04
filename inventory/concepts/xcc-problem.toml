@@ -1,0 +1,25 @@
+id = "xcc-problem"
+label = "Exact covering with colors (XCC)"
+aliases = ["XCC", "exact cover with colors", "color-controlled covering"]
+type = "problem"
+summary = """Contract (pf5c p.24). Items: N1 primary, N - N1 secondary. M options, each containing at least one primary item; every secondary item occurrence in an option carries a colour (written 'x:c'; an item without a colon gets a colour unique to that option). Find all sets of options such that (i) every primary item occurs exactly once and (ii) every secondary item is assigned at most one colour, i.e. all chosen options that mention it agree on its colour.
+
+Relations. Ordinary exact cover (with secondary items) is the special case in which no colours are written (p.24). XCC is the case u_j = v_j = 1 of MCC (p.29). Every constraint satisfaction problem is a special case (p.28, exercise 100): one primary item per constraint, one secondary item per variable, and one option per tuple allowed by the constraint, colouring each variable with its value; answer 100 encodes 0 <= x1 <= ... <= x5 <= 2 with x1 + x3 + x5 = 3 (five solutions).
+
+Motivating example (pp.23-24). Building a word-search puzzle: one primary item per word, one secondary item per cell coloured by the letter placed there; overlaps are allowed exactly when letters agree. Other applications named: word rectangles, de Bruijn cycles and their 2D analogues, tetrad tiles, MacMahon's coloured triangles and cubes, sudoku variants (pp.27, 14).
+
+Solver. Algorithm 7.2.2.1C (dancing links plus 'purify' on colours). Min-cost version: Algorithm C$. Symmetry under permutations of d colours can be divided out by an extension of Algorithm C, reducing the solution count by d! (p.27, exercise 122). Knuth's summary (p.58): the colour codes are the section's most important generalisation of classical exact cover."""
+defined_in = ["pf5c:7.2.2.1"]
+occurs_in = []
+relations = [
+  { rel = "generalises", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.24 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "specialises", to = "mcc-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.29 (sources/registry.tsv:fasc5c.ps.gz): every XCC problem is the case u_j = v_j = 1" },
+  { rel = "generalises", to = "constraint-satisfaction-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.28 and exercise 100 (p.70, answer p.142) (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "requires", to = "primary-and-secondary-items", standing = "observed", evidence = "pf5c:7.2.2.1 p.24 (sources/registry.tsv:fasc5c.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05B40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "msc2020", code = "68R05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: constraint-satisfaction-problem

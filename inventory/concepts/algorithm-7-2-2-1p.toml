@@ -1,0 +1,23 @@
+id = "algorithm-7-2-2-1p"
+label = "Algorithm 7.2.2.1P (preprocessing for exact covering)"
+aliases = ["Algorithm P"]
+type = "algorithm"
+summary = """Contract (pf5c p.46, steps P1-P10). Input: any item/option list acceptable to Algorithm X or C (XCC with colours). Output: a reduced XCC problem with the same number of solutions, in which no option blocks a primary item and no primary item forces another item; any solution of the output converts back to one of the input. If some primary item has no options the output collapses to an unsolvable problem (P9).
+
+Principles (p.45). Blocking: option o blocks primary item p if covering o's first item and committing its others (as Algorithm C would) leaves p with no option; such o is useless and is deleted. Forcing: primary item p forces item i if every option of p contains an uncoloured occurrence of i; then i can be deleted (p carries it into every solution), shortening those options. Examples: 'd e g' blocks a in the 7-item toy problem, and a forces d; in Langford n = 3, '1 s4 s6' blocks s3, after which '1 s1 s3' and '2 s2 s5' block s4.
+
+Mechanism. Rounds over all items i (P2-P8) until a round changes nothing (flag C): cover i with cover'' (which records in S any primary item whose LEN drops to 0, i.e. a forcing primary); if found, remove i (P7, exercise 222); otherwise for each option whose leftmost remaining node is in i's list, test blocking (exercise 220) and stack blockers for deletion after uncovering (exercise 221). The state at P3 is safe, so the run can be stopped there with a time budget and jump to P10 (p.47).
+
+Scope and effect (pp.45-47). Blocking and forcing are polynomial-time and not complete: they miss the pentomino isolation argument and the Soma factoring; a complete preprocessor would decide problems with at most one solution, which is not expected. Results: nothing to remove for Langford pairs (n > 5) or n queens (n > 3); MacMahon triangles: removes 576 of 1537 options in 20 M-mems with no change to Algorithm C's tree; 6 x 10 pentominoes: removes 235 of 2032 options in 0.19 G-mems, total 3.71 versus 4.11 G-mems; one-sided pentominoes in 6 x 15: 3308 -> 3157 options, 15.5 -> 13.1 T-mems for 260 M-mems; diagonally self-equivalent sudoku (exercise 114): 5410 -> 2426 options, 2162 -> 287 G-mems (7.5x). The variant P+ appears in the answers (p.235)."""
+defined_in = ["pf5c:7.2.2.1"]
+occurs_in = []
+relations = [
+  { rel = "implements", to = "option-preprocessing", standing = "observed", evidence = "pf5c:7.2.2.1 pp.44-46 (sources/registry.tsv:fasc5c.ps.gz)" },
+  { rel = "implements", to = "dancing-links", standing = "observed", evidence = "pf5c:7.2.2.1 p.45 (sources/registry.tsv:fasc5c.ps.gz): uses the data structures of Algorithm C with cover''/hide''/uncover''" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q27", match = "broadMatch", standing = "provisional", evidence = "code and label 'Parameterized complexity, tractability and kernelization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; Knuth calls preprocessing 'kernelization' (p.44)" },
+  { scheme = "msc2020", code = "68R05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none. Knuth's program DLX-PRE ('A preprocessor for DLX data', March 2017) (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv) is plausibly its implementation; the programs page does not say so, so no relation is recorded.
