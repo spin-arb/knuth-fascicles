@@ -1,0 +1,21 @@
+id = "v2:3.6"
+work = "v2"
+section = "3.6"
+title = "unknown"
+parent = "unknown"
+pages = "unknown"
+editions = ["Volume 2, third edition, 2002 ninth-printing generator revision; historical author code mirrored by TestU01"]
+incorporated_into = ""
+algorithms = []
+programs = [
+  { program = "ran_array / ran_start", url_path = "https://www-cs-faculty.stanford.edu/~knuth/programs/rng.c", standing = "provisional", evidence = "sources/registry.tsv:testu01-uknuth.c lines 398-497" },
+  { program = "ranf_array / ranf_start", url_path = "https://www-cs-faculty.stanford.edu/~knuth/programs/rng-double.c", standing = "provisional", evidence = "sources/registry.tsv:testu01-uknuth.c lines 580-684" }
+]
+theorems = []
+exercises = { count = "unknown", ranges = [] }
+defines = ["subtractive-lagged-fibonacci-generator", "ran-array-generator", "lagged-generator-stream-separation"]
+uses = []
+cross_refs = ["exercise 3.6-15"]
+standing = "provisional"
+evidence = ["sources/registry.tsv:testu01-uknuth.c lines 404-412,443,588-596,626", "sources/registry.tsv:testu01-uknuth.tex lines 28-85"]
+notes = """The freely accessible historical author-program copies explicitly name section 3.6 and exercise 3.6-15. They establish the program connection, not the section title, span, complete list of algorithms or exercises. The concept records condense the routines and clearly label editorial invariants, counts and verification. Historical mirrored programs require seeding; the current author copies add a default seed. Unknown page locators are deliberate."""

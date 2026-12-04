@@ -46,8 +46,29 @@ CASES = [
 ]
 
 
+def locator_present(at: str, block: str) -> bool:
+    # Unknown page locations are valid inventory data. Check the actual locator
+    # marker, not an occurrence of "unknown" in a statement or its evidence.
+    if at in ("", "unknown"):
+        marker = "<code>unknown</code>" if at else "unknown"
+        return f'<p class="kf-stmt__src">{marker} · ' in block
+    return f'p. {at.split(":p", 1)[-1]}' in block
+
+
 def main() -> int:
     fails = []
+    locator_cases = [
+        ("unknown", '<p class="kf-stmt__src"><code>unknown</code> · ', True),
+        ("", '<p class="kf-stmt__src">unknown · ', True),
+        ("unknown", '<p class="kf-stmt__text">unknown</p>', False),
+        ("unknown", '<p class="kf-stmt__src">p. 7 · ', False),
+        ("v2:p37", '<p class="kf-stmt__src">Volume 2 p. 37 · ', True),
+        ("v2:p37", '<p class="kf-stmt__src">unknown · ', False),
+        ("v2:p37", '<p class="kf-stmt__src">Volume 2 p. 38 · ', False),
+    ]
+    for at, block, want in locator_cases:
+        if locator_present(at, block) != want:
+            fails.append(f"locator case {at!r}: expected {want} for {block!r}")
     for src, want in CASES:
         got = to_html(src)
         if want not in got:
@@ -83,7 +104,7 @@ def main() -> int:
                 fails.append(f"{cid}#{a}: not on the page")
             else:
                 block = m.group(1)
-                if f'p. {e["at"].split(":p", 1)[-1]}' not in block or f'kf-st--{e["standing"]}' not in block:
+                if not locator_present(e["at"], block) or f'kf-st--{e["standing"]}' not in block:
                     fails.append(f"{cid}#{a}: locator or standing missing on the page")
                 if to_html(e["text"]) not in block:
                     fails.append(f"{cid}#{a}: page text differs from the typeset record text")
