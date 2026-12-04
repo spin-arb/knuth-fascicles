@@ -13,7 +13,8 @@ import math
 import re
 from collections import Counter, defaultdict
 
-from .emit import REPO_URL, SITE_URL, STANDINGS, Page, esc, rel, work_family
+from .emit import REPO_URL, SITE_URL, STANDINGS, Inline, Page, esc, rel, work_family
+from .mathtext import to_html as statement_html
 from .load import Inventory, Item, Unit, Work, section_key, work_sort_key
 from .refs import (
     GITHUB_BLOB,
@@ -49,6 +50,46 @@ MATCH_LABEL = {
     "narrowMatch": "narrower external class",
     "relatedMatch": "related",
 }
+
+# The order in which a concept's content statements are read, grouped by what they answer.
+# Kinds are the schema's (inventory/README.md, "Content"); an unlisted kind goes last, as written.
+CONTENT_GROUPS = [
+    ("What it is", "what", ["definition", "contract", "assumption"]),
+    ("How it works", "how", ["method", "construction", "invariant"]),
+    ("Results", "results", ["theorem", "formula", "proof"]),
+    ("Cost and measurements", "cost", ["cost", "data"]),
+    ("Examples", "examples", ["example"]),
+    ("Limitations", "limitations", ["limitation"]),
+    ("History", "history", ["history"]),
+]
+CONTENT_KINDS = {k for _, _, ks in CONTENT_GROUPS for k in ks}
+
+
+def statement_anchors(content: list[dict]) -> list[str]:
+    """Stable-per-record anchors for a concept's statements: `<kind>-<n>`, numbered within kind."""
+    seen: Counter = Counter()
+    out = []
+    for e in content:
+        k = re.sub(r"[^a-z0-9-]", "", str(e.get("kind", "statement")).lower()) or "statement"
+        seen[k] += 1
+        out.append(f"{k}-{seen[k]}")
+    return out
+
+
+def md_text(s: str) -> str:
+    """A record's text for the Markdown copy: exact up to line breaks, with only the characters that
+    Markdown would otherwise read as markup escaped."""
+    return re.sub(r"([\\`*\[\]<>])", r"\\\1", " ".join(str(s).split()))
+
+
+def page_in(span, page: int) -> bool:
+    """Does a recorded page span ("1-60", "329-330,570") contain an arabic page number?"""
+    for part in str(span or "").split(","):
+        a, _, b = part.strip().partition("-")
+        if a.isdigit() and int(a) <= page <= int(b if b.isdigit() else a):
+            return True
+    return False
+
 
 REL_INVERSE = {
     "implements": "implemented by",
@@ -816,6 +857,7 @@ class Site:
         if c.get("merged_into"):
             pairs.append(("Merged into", self.concept_link(c.get("merged_into"))))
         p.meta(pairs)
+        self.content_section(p, c)
 
         p.h(2, "Where it is treated", anchor="locations")
         rows = []
@@ -860,6 +902,61 @@ class Site:
                 p.p("A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.", cls="kf-aside")
         else:
             p.p("No external classifications recorded yet.", cls="kf-caveat")
+
+    def at_md(self, at: str) -> str:
+        """A statement's page locator (`pf5c:p37`) in inline notation: the work, the section whose
+        recorded pages contain it (text, exercises or answers) and the page, with draft
+        pagination labelled. A locator the records cannot place stays as written."""
+        work, _, pg = str(at or "").partition(":")
+        m = re.fullmatch(r"p(\d+)", pg)
+        if not work or not m:
+            return f"`{at}`" if at else "unknown"
+        page = int(m.group(1))
+        draft = " (draft pagination)" if work.startswith("pf") or work == "v1f1" else ""
+        wpart = f"[{{w:{work}}}](@works/{work}/)" if work in self.inv.works else f"{{w:{work}}}"
+        for u in sort_units([u for u in self.inv.units.values() if u.work == work]):
+            for key, part in (("pages", ""), ("exercise_pages", ", exercises"), ("answer_pages", ", answers")):
+                if page_in(u.get(key), page):
+                    target = u.url + ("exercises/" if key != "pages" and u.exercises else "")
+                    return f"{wpart} [§{u.section}{part}](@{target}), p. {page}{draft}"
+        return f"{wpart} p. {page}{draft}"
+
+    def content_section(self, p: Page, c):
+        """The concept's content statements, grouped by what they answer, each with its locator,
+        standing and evidence. The HTML typesets the notation; the Markdown copy keeps the record's
+        text exactly."""
+        content = c.get("content") or []
+        if not content:
+            return
+        anchors = statement_anchors(content)
+        p.h(2, "Content", anchor="content")
+        p.p("Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.", cls="kf-aside")
+        groups = [(t, a, ks) for t, a, ks in CONTENT_GROUPS]
+        extra = sorted({e.get("kind", "") for e in content} - CONTENT_KINDS)
+        if extra:
+            groups.append(("Other statements", "other", extra))
+        for title, anchor, kinds in groups:
+            idx = [i for i, e in enumerate(content) if e.get("kind") in kinds]
+            idx.sort(key=lambda i: (kinds.index(content[i].get("kind")), i))
+            if not idx:
+                continue
+            p.h(3, title, anchor=f"content-{anchor}")
+            site, md = [], []
+            for i in idx:
+                e = content[i]
+                kind = e.get("kind", "")
+                loc = self.at_md(e.get("at", ""))
+                st = (e.get("standing") or "unknown").strip() or "unknown"
+                ev = evidence_md(e.get("evidence", ""))
+                site.append(
+                    f'<div class="kf-stmt kf-stmt--{esc(kind)}" id="{anchors[i]}">'
+                    f'<p class="kf-stmt__text"><a class="kf-stmt__kind" href="#{anchors[i]}" title="Link to this statement">{esc(kind)}</a> {statement_html(e.get("text", ""))}</p>'
+                    f'<p class="kf-stmt__src">{p.inline.html(loc)} · {p.inline.html(self.standing(st))}'
+                    + (f'<span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> {p.inline.html(ev)}</span>' if ev else "")
+                    + "</p></div>"
+                )
+                md.append(f"- **{kind}** ({Inline.md(loc)}; {st}): {md_text(e.get('text', ''))}" + (f"\n  Evidence: {Inline.md(ev)}" if ev else ""))
+            p.raw('<div class="kf-stmts">' + "".join(site) + "</div>", "\n".join(md))
 
     def neighbourhood_svg(self, p: Page, c, rels_out, rels_in) -> str:
         nodes = []  # (label, href, rel label, direction, standing, shape)

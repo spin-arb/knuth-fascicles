@@ -10,7 +10,7 @@ import re
 
 from .emit import SITE_URL
 from .load import Inventory, work_sort_key
-from .pages import KIND_LABEL, SCHEMES, Site, clean_title, work_short
+from .pages import KIND_LABEL, SCHEMES, Site, clean_title, statement_anchors, work_short
 from .refs import item_name, item_url
 
 
@@ -51,6 +51,11 @@ def locator_index(site: Site) -> dict:
             recs.append(rec)
     for c in inv.concepts.values():
         recs.append({"t": "concept", "id": c.id, "l": c.label, "u": c.url, "k": [c.id, c.label] + list(c.get("aliases") or []), "x": (c.get("summary") or "").strip()[:300], "c": c.get("type", "")})
+        # each content statement is searchable in full; its words also find the concept (find-core.js)
+        content = c.get("content") or []
+        for e, a in zip(content, statement_anchors(content)):
+            work, _, pg = str(e.get("at", "")).partition(":")
+            recs.append({"t": "statement", "id": f"{c.id}#{a}", "cid": c.id, "w": work, "l": f"{c.label}: {e.get('kind', '')}", "u": f"{c.url}#{a}", "p": pg[1:] if pg.startswith("p") else "", "k": [], "c": e.get("kind", ""), "x": " ".join(str(e.get("text", "")).split())})
     for al in inv.alignments:
         for r in al["rows"]:
             page = r.get("printed_page") or r.get("page") or ""
@@ -104,6 +109,9 @@ def concepts_jsonld(site: Site) -> dict:
                 node.setdefault("skos:" + f.get("match", "relatedMatch"), []).append(f"{f.get('scheme')}:{f.get('code')}")
         if maps:
             node["kf:mapping"] = maps
+        stmts = [{"@id": base + c.id + "/#" + a, "@type": "kf:Statement", "kf:kind": e.get("kind"), "kf:text": e.get("text"), "kf:at": e.get("at"), "kf:standing": e.get("standing"), "kf:evidence": e.get("evidence")} for e, a in zip(c.get("content") or [], statement_anchors(c.get("content") or []))]
+        if stmts:
+            node["kf:statement"] = stmts
         rels = [{"@type": "kf:Relation", "kf:relation": r.get("rel"), "kf:target": {"@id": base + r.get("to", "") + "/"}, "kf:standing": r.get("standing"), "kf:evidence": r.get("evidence")} for r in c.get("relations") or []]
         if rels:
             node["kf:relation"] = rels

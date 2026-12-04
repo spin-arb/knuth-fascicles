@@ -47,6 +47,9 @@ const cases = [
   ["MPR", (r) => r[0]?.rec.id === "pf5a:mpr", "unnumbered section"],
   ["satisfiability", (r) => r.slice(0, 5).some((x) => x.rec.id === "satisfiability-problem" || x.rec.id === "pf6a:7.2.2.2"), "words"],
   ["7.2.2.1Q", (r) => r.length === 0, "no such algorithm: nothing invented"],
+  // words that occur only in concepts' content statements find the concept and the statement
+  ["Gompertz", (r) => r[0]?.rec.id === "algorithm-7-2-2-1x" && r.some((x) => x.rec.id === "algorithm-7-2-2-1x#cost-2"), "statement-only term finds its concept"],
+  ["organ-pipe", (r) => ["algorithm-7-2-2-1x", "mrv-heuristic", "primary-and-secondary-items"].every((id) => r.some((x) => x.rec.t === "concept" && x.rec.id === id)), "statement term in several concepts"],
 ];
 
 let fail = 0;

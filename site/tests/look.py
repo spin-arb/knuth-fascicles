@@ -34,6 +34,8 @@ DEFAULT_PAGES = [
     "works/pf5c/7.2.2.1/exercises/",
     "works/v1/2.3.1/",
     "concepts/dancing-links/",
+    "concepts/algorithm-7-2-2-1x/",
+    "concepts/bit-mapping-by-cyclic-delta-shifts/",
     "concepts/",
     "classifications/",
     "classifications/msc2020/",
@@ -42,6 +44,7 @@ DEFAULT_PAGES = [
     "errata/",
     "coverage/",
     "find/?q=7.2.2.1X",
+    "find/?q=Gompertz",
     "about/",
 ]
 
@@ -68,6 +71,26 @@ def serve(base: str):
     return httpd, httpd.server_address[1]
 
 
+def katex_parses(browser, url) -> list[str]:
+    """Every notation atom of every concept content statement, parsed by the KaTeX the pages load
+    (strict mode, errors thrown), so that no statement anywhere shows a KaTeX error."""
+    sys.path.insert(0, str(ROOT / "site"))
+    import tomllib
+
+    from kfsite.mathtext import segments
+
+    atoms = set()
+    for f in (ROOT / "inventory/concepts").glob("*.toml"):
+        for e in tomllib.loads(f.read_text()).get("content") or []:
+            atoms |= {tex for kind, _, tex in segments(e.get("text", "")) if kind == "tex"}
+    page = browser.new_page()
+    page.goto(url, wait_until="networkidle")
+    bad = page.evaluate("(a) => a.filter(t => { try { katex.renderToString(t, {throwOnError: true, strict: 'error'}); return false } catch (e) { return true } })", sorted(atoms))
+    page.close()
+    print(f"KaTeX parsed {len(atoms) - len(bad)} of {len(atoms)} statement notation atoms")
+    return [f"KaTeX cannot parse statement notation {t!r}" for t in bad]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(ROOT / "site/_build/shots"))
@@ -86,6 +109,7 @@ def main():
     with sync_playwright() as pw:
         exe = os.environ.get("KF_CHROMIUM")  # a preinstalled Chromium, if the pinned one is absent
         browser = pw.chromium.launch(executable_path=exe) if exe else pw.chromium.launch()
+        problems += katex_parses(browser, f"{origin}{a.base}about/")
         for scheme in a.schemes:
             for view, vp in (("desktop", {"width": 1366, "height": 900}), ("phone", {"width": 390, "height": 844})):
                 ctx = browser.new_context(viewport=vp, color_scheme=scheme, device_scale_factor=1)
@@ -109,6 +133,9 @@ def main():
                     raw_math = page.evaluate("[...document.querySelectorAll('.arithmatex')].filter(e => !e.dataset.katex).length")
                     if raw_math:
                         notes.append(f"{raw_math} unrendered formulas")
+                    bad_math = page.evaluate("document.querySelectorAll('.katex-error').length")
+                    if bad_math:
+                        notes.append(f"{bad_math} formulas KaTeX could not parse")
                     if path.startswith("about/") and not page.evaluate("document.querySelectorAll('.arithmatex .katex').length"):
                         notes.append("KaTeX did not typeset the About page's formulas")
                     if path.startswith("find/"):

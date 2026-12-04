@@ -140,7 +140,20 @@
 
   function letterOf(rec) { return primes(String(rec.n || "")); }
 
-  function score(rec, p, qn) {
+  // A concept's statements (records of type "statement", carrying the concept id in `cid`) extend
+  // the words that find the concept itself; computed once per index.
+  function bodies(index) {
+    if (index.__kfBodies) return index.__kfBodies;
+    var b = {};
+    for (var i = 0; i < index.length; i++) {
+      var r = index[i];
+      if (r.t === "statement" && r.cid) b[r.cid] = (b[r.cid] || "") + " " + r.x;
+    }
+    Object.defineProperty(index, "__kfBodies", { value: b, enumerable: false });
+    return b;
+  }
+
+  function score(rec, p, qn, body) {
     var s = 0;
     var t = rec.t;
     if (p.id && (norm(rec.id) === p.id || (rec.k || []).some(function (k) { return norm(k) === p.id; }))) return 1000;
@@ -172,7 +185,7 @@
       else if (t === "section" && rec.w === p.work) s = 500;
     }
     if (p.words.length) {
-      var hay = norm([rec.l, (rec.k || []).join(" "), rec.x || "", rec.id].join(" "));
+      var hay = norm([rec.l, (rec.k || []).join(" "), rec.x || "", rec.id, (rec.t === "concept" && body && body[rec.id]) || ""].join(" "));
       var all = p.words.every(function (w) { return hay.indexOf(w) >= 0; });
       if (all) {
         var lab = norm(rec.l);
@@ -183,6 +196,7 @@
         if (t === "concept") ws += 30;
         if (t === "work") ws += 20;
         if (t === "exercise" || t === "subsection") ws -= 40;
+        if (t === "statement") ws -= 20;
         if (s > 0) s += 30; else if (!p.sec && !p.letter && !p.num && !p.page) s = ws;
       } else if (s > 0 && !p.sec && !p.letter) {
         s = 0;
@@ -192,7 +206,7 @@
     return s;
   }
 
-  var TYPE_ORDER = { work: 0, section: 1, algorithm: 2, program: 3, theorem: 4, exercise: 5, figure: 6, table: 7, subsection: 8, concept: 9, erratum: 10 };
+  var TYPE_ORDER = { work: 0, section: 1, algorithm: 2, program: 3, theorem: 4, exercise: 5, figure: 6, table: 7, subsection: 8, concept: 9, statement: 10, erratum: 11 };
 
   function search(index, q, limit) {
     var p = parse(q);
@@ -204,9 +218,10 @@
       alt = Object.assign({}, p, { sec: p.sec.slice(0, p.sec.lastIndexOf(".")), num: p.sec.slice(p.sec.lastIndexOf(".") + 1) });
     }
     var res = [];
+    var body = p.words.length ? bodies(index) : null;
     for (var i = 0; i < index.length; i++) {
-      var s = score(index[i], p, qn);
-      if (alt) s = Math.max(s, score(index[i], alt, qn));
+      var s = score(index[i], p, qn, body);
+      if (alt) s = Math.max(s, score(index[i], alt, qn, body));
       if (s > 0) res.push({ rec: index[i], score: s, i: i });
     }
     if (alt && res.some(function (x) { return x.rec.t === "exercise"; })) p = alt;
