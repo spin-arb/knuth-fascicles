@@ -9,3 +9,6 @@ key = "fascicle-inventory--v2-gcd-condensation--site-unknown-locator"
 next = "Fetch the merged site locator repair, rebase PR46 without changing unknown locators, run exact-head checks and integrate the gcd inventory."
 priority = 1
 state = "waiting"
+waiter_holder = "codex"
+waiter_session = "c5e7f0e338ca"
+waiter_until = 1796427879
