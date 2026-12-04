@@ -1,0 +1,256 @@
+"""Concept data condensed from Section 7.2.2.2 pp.27-77 of pre-fascicle 6a (alpha test, 23 Sep 2015).
+
+Each content item is (kind, page, text[, pages cited in evidence]). The text is our own wording;
+formulas and numbers are restated as facts. Notation: literals l and ~l; F|l is F conditioned on l;
+[P] is Iverson's bracket; x1...xn are subscripts; Mmu/Gmu = megamems/gigamems; lg = log base 2.
+Relations are (rel, target, page-or-judgement). Facets are (scheme, code, match); write_sat.py
+checks every code against the pinned authority file and copies its label into the evidence.
+"""
+
+SRC = "sources/registry.tsv:fasc6a.ps.gz"
+U = "pf6a:7.2.2.2"
+CONCEPTS = []
+
+
+def C(id, label, type, summary, content, rels=(), facets=(), aliases=(), occurs=(), keep=True):
+    CONCEPTS.append(dict(id=id, label=label, type=type, summary=" ".join(summary.split()),
+                         content=list(content), relations=list(rels), facets=list(facets),
+                         aliases=list(aliases), occurs_in=list(occurs), keep=keep))
+
+
+M = lambda code, match="broadMatch": ("msc2020", code, match)  # noqa: E731
+A = lambda code, match="broadMatch": ("acm-ccs-2012", code, match)  # noqa: E731
+
+CCS_SAT = "10010583.10010717.10010721.10010727"      # Hardware > ... > Theorem proving and SAT solving
+CCS_AUTOREASON = "10003752.10003790.10003794"        # Theory of computation > Logic > Automated reasoning
+CCS_BACKTRACK = "10003752.10003809.10011254.10011255"  # ... > Algorithm design techniques > Backtracking
+CCS_PROOFCX = "10003752.10003777.10003785"           # Theory of computation > Computational complexity > Proof complexity
+CCS_THMPROVE = "10010147.10010148.10010149.10010159"  # Computing methodologies > ... > Theorem proving algorithms
+CCS_HEUR = "10010147.10010178.10010205.10010206"     # ... > Search methodologies > Heuristic function construction
+CCS_DISCSEARCH = "10010147.10010178.10010205.10010207"  # ... > Search methodologies > Discrete space search
+CCS_RANDSTRUCT = "10003752.10010061"                 # Theory of computation > Randomness, geometry and discrete structures
+CCS_RANDSEARCH = "10003752.10010061.10011795"        # ... > Random search heuristics
+
+# ------------------------------------------------------------------ the problem and its basic operation
+
+C("satisfiability-problem", "Satisfiability (SAT)", "problem", """
+Decide whether a set of clauses (a Boolean formula in conjunctive normal form) has a satisfying
+assignment; the subject of Section 7.2.2.2.""", [
+    ("definition", 27, "Conditioning: for a set of clauses F and a literal l, F|l ('F given l') deletes every clause containing l and deletes ~l from every clause containing ~l. It commutes: F|l|l' = F|l'|l when l' != ~l; for a set L = {l1,...,lk} of strictly distinct literals, F|L = F|l1|...|lk."),
+    ("theorem", 27, "F is satisfiable iff F|L is the empty set of clauses for some set L of strictly distinct literals; such an L satisfies every clause of F. An instance containing the empty clause is unsatisfiable; the empty instance is trivially satisfiable."),
+    ("definition", 30, "A partial assignment fixes some variables and leaves the rest unknown; it is consistent with F if no clause has all its literals false. Solvers keep the partial assignment consistent and try to extend it to a consistent total assignment."),
+    ("construction", 28, "Standard internal encoding used by all the algorithms of the section: variable xk has literals 2k (xk) and 2k+1 (~xk), so ~l = l XOR 1 and |l| = l >> 1; with variables x1...xn the 2n literals occupy 2 <= l <= 2n+1 (eq. (57))."),
+    ("assumption", 27, "3SAT is the 'poster child' of NP-completeness: every problem in NP (yes/no questions of size N whose affirmative answers are checkable in N^O(1) steps) can be recast as an equivalent 3SAT instance without great growth (to be shown in Section 7.9)."),
+    ("limitation", 35, "Unsatisfiable instances are the better benchmarks: on satisfiable ones performance varies wildly because a solution may be hit by luck. The unsatisfiable family langford(4k+1), easy to refute by a parity argument (beginning of Chapter 7), is very hard for SAT solvers."),
+], rels=[
+    ("reduces-to", "exact-cover-problem", "judgement: listed as an application of SAT encodings (pf6a p.5, 'Exact covering'); direction recorded as exact cover encoded in SAT"),
+], facets=[M("68R07", "exactMatch"), M("03B05", "relatedMatch"), A(CCS_SAT, "broadMatch"), A(CCS_AUTOREASON, "broadMatch")])
+
+C("dpll-procedure", "DPLL algorithm (SAT by partial assignment and backtracking)", "technique", """
+Solve SAT by extending a partial assignment one literal at a time, setting forced literals
+before any two-way branch, and backtracking when a clause is falsified.""", [
+    ("definition", 32, "'DPLL algorithm' now names SAT solving by partial assignment and backtracking in general, after Davis, Putnam, Logemann and Loveland."),
+    ("method", 27, "Recursive skeleton B(F) (eq. (56)): return the empty set if F is empty; return failure if F contains the empty clause; otherwise pick a literal l of F and recurse on F|l, adding l to a successful answer, and if that fails recurse on F|~l, adding ~l; if both fail, fail."),
+    ("method", 32, "The original program recognised clauses shrinking to size 1 and literals no longer occurring in unsatisfied clauses, put their variables on a 'ready list', and fixed them before any two-way branching."),
+    ("history", 32, "First computer SAT solver: M. Davis, G. Logemann and D. Loveland, CACM 5 (1962), 394-397, building on Davis and H. Putnam, JACM 7 (1960), 201-215; memory was so scarce that each search-tree node's data was written to magnetic tape and restored from the latest tape records on backtracking."),
+], rels=[
+    ("specialises", "backtracking", "pf6a p.27-28 (backtracking applied to clauses)"),
+    ("applied-to", "satisfiability-problem", "pf6a p.32"),
+    ("requires", "unit-propagation", "pf6a p.32"),
+], facets=[M("68R07"), M("68T20", "relatedMatch"), A(CCS_SAT), A(CCS_BACKTRACK, "broadMatch")],
+  aliases=["DPLL", "Davis-Putnam-Logemann-Loveland procedure"])
+
+C("pure-literal", "Pure literal", "mathematical-object", """
+A literal whose complement occurs in no (active) clause; it can be set true without loss.""", [
+    ("definition", 29, "If no clause contains ~l, asserting l cannot falsify anything, so l may be assumed true without loss of generality."),
+    ("method", 29, "Algorithm A detects pure literals from its occurrence counts and records them with move codes 4 and 5, avoiding a two-way branch."),
+    ("limitation", 31, "Lazy (watched-literal) structures lack the occurrence counts needed to recognise pure literals; in practice the shortcut matters little, since problems it helps are usually solved quickly without it."),
+    ("theorem", 44, "A pure literal is the one-literal case of an autarky."),
+], rels=[
+    ("specialises", "autarky", "pf6a p.44"),
+], facets=[M("68R07", "relatedMatch")])
+
+C("autarky", "Autarky", "mathematical-object", """
+A set of literals that satisfies every clause it touches; it may be assumed true without loss of
+satisfiability.""", [
+    ("definition", 44, "An autarky for F is a set A = {a1,...,at} of strictly distinct literals such that every clause of F either contains some literal of A or contains no literal of ~A = {~a1,...,~at}: every clause that A touches, A satisfies."),
+    ("theorem", 44, "Autarky principle: if A is an autarky, F is satisfiable iff F|A is; so all of A may be asserted without loss."),
+    ("proof", 44, "The clauses untouched by A form a subset of F and are satisfiable if F is (and they are exactly F|A); A itself satisfies every touched clause, and the two assignments involve disjoint variables."),
+    ("method", 44, "Lookahead detects autarkies cheaply: if asserting l0 and propagating creates no new binary clause (weight w = 0 in (72)) and no conflict, the literals fixed form an autarky, so l0 is forced (step X9)."),
+], rels=[
+    ("generalises", "pure-literal", "pf6a p.44"),
+    ("applied-to", "satisfiability-problem", "pf6a p.44"),
+], facets=[M("68R07", "relatedMatch"), M("03B05", "relatedMatch")])
+
+# ------------------------------------------------------------------ data-structure techniques
+
+C("watched-literals", "Watched literals (lazy clause data structure)", "data-structure", """
+Each clause watches one non-false literal; only the clauses watching a literal must be visited
+when it becomes false, and nothing is updated on backtracking.""", [
+    ("definition", 30, "In a consistent partial assignment every clause has a non-false literal; keep one of them first in the clause as its 'watchee'. When the watchee becomes false, swap in another non-false literal of the clause; if none exists the clause has become a unit (or empty)."),
+    ("construction", 30, "Per literal l a singly linked watch list W_l of the clauses currently watching l; one link per clause, 2n + m links in total, against two links per cell for the doubly linked occurrence lists of Algorithm A."),
+    ("invariant", 30, "Backtracking needs no update of the watch lists: undoing assignments only turns known values into unknown ones, so it never makes a watched literal false. This is why such structures are called lazy, as against the eager structures of Algorithm A."),
+    ("method", 32, "Unit clauses can be detected by inspecting watches alone (Algorithm D's active ring), as Brown and Purdom showed."),
+    ("limitation", 31, "No occurrence counts are kept, so pure literals cannot be identified."),
+    ("history", 30, "C. A. Brown and P. W. Purdom, Jr., IEEE Trans. PAMI-4 (1982), 309-316, introduced watched literals."),
+], rels=[
+    ("applied-to", "satisfiability-problem", "pf6a p.30"),
+    ("applied-to", "unit-propagation", "pf6a p.32"),
+], facets=[M("68P05", "broadMatch"), M("68R07", "relatedMatch"), A(CCS_SAT, "relatedMatch")],
+  aliases=["watch lists", "lazy data structure (SAT)", "two-watched-literal scheme"])
+
+C("unit-propagation", "Unit propagation", "technique", """
+Repeatedly assert the remaining literal of any clause whose other literals are all false,
+before branching.""", [
+    ("definition", 31, "A unit clause (l) forces l to be true, so no two-way branch is needed while one exists; a literal is forced when the current assignment L reduces some clause C to C|L = (l)."),
+    ("data", 31, "Unit clauses are almost ubiquitous in practice; with forced moves the actual search trees often have only dozens of branch nodes instead of thousands or millions."),
+    ("method", 37, "Eager binary propagation (eq. (62)): units arise from binary clauses, so keep for each literal l the list BIMP(l) of literals implied by l; breadth-first over a stack R: push l, then for each newly stacked literal push every not-yet-fixed member of its BIMP list, jumping to a changeable CONFLICT step if an implied literal is already false."),
+    ("assumption", 36, "Its speed dominates practical performance: high-speed propagation of the consequences of each new value is 'extremely important', which justifies data structures designed for it."),
+], rels=[
+    ("applied-to", "satisfiability-problem", "pf6a p.31"),
+    ("requires", "watched-literals", "judgement: one of the two mechanisms the pages give (lazy watches, eager BIMP tables)"),
+], facets=[M("68R07", "relatedMatch"), A(CCS_SAT, "relatedMatch")],
+  aliases=["forced moves from unit clauses", "Boolean constraint propagation"])
+
+# ------------------------------------------------------------------ Algorithms A, B, D
+
+LANGFORD_DATA = [
+    ("data", 34, "langford(5) (213 clauses, 480 cells, 28 variables): A 5379+108952 mems, 10552 bytes, 705 nodes; B 1206+30789 mems, 4320 bytes, 771 nodes; D 1417+28372 mems, 4589 bytes, 11 nodes (first figure = initialisation mems)."),
+    ("data", 35, "langford(9) (1722 clauses, 3702 cells, 104 variables): A 332.0 Mmu, 1,405,230 nodes; B 53.4 Mmu, 1,654,352 nodes; D 23.4 Mmu, 6093 nodes. langford(13) (5875 clauses, 228 variables): A 2699.1 Gmu, 8.7 giganodes; B 305.2 Gmu, 10.6 giganodes; D 71.7 Gmu, 14.0 meganodes. Satisfiable langford(16) (11494 clauses, 352 variables): A 11262.6 Mmu, 28.8 meganodes; B 932.1 Mmu, 40.9 meganodes; D 4.9 Mmu, 167 nodes."),
+    ("data", 35, "waerden(3,10;97) (2779 unsatisfiable clauses, 97 variables): A 150.9 Gmu, 106.7114 meganodes; B 6.2 Gmu, 106.7116 meganodes; D 1430.4 Gmu, 102.7 meganodes. Satisfiable waerden(3,10;96) (2721 clauses, 96 variables): A 96.9 Mmu, 72.9 kilonodes; B 12.4 Mmu, 207.7 kilonodes; D 57962.8 Mmu, 4447.7 kilonodes."),
+]
+
+C("algorithm-7-2-2-2a", "Algorithm 7.2.2.2A (Satisfiability by backtracking)", "algorithm", """
+Backtracking over x1, x2, ... in fixed order with eager doubly linked occurrence lists, choosing
+the polarity that satisfies more clauses and exploiting pure literals.""", [
+    ("contract", 28, "Input: nonempty clauses C1...Cm on variables x1...xn (n > 0). Output: a satisfying assignment if and only if one exists; progress recorded as move codes m1...mn."),
+    ("construction", 28, "Data: every clause is a run of cells START(i)+j, 0 <= j < SIZE(i); cell p holds literal L(p), doubly linked occurrence links F(p), B(p) and clause number C(p); cells 0..2n+1 are list heads, and C(l) for a head is the number of active clauses containing l. Literals sit in decreasing order inside each clause, so the variable being set (always the smallest unset one) is at the right end and is removed or restored just by changing SIZE."),
+    ("method", 28, "At depth d branch on x_d: try first the literal l in {2d, 2d+1} occurring in more active clauses (ties: x_d = 0); remove ~l from active clauses, failing if a clause would become empty; then suppress the clauses containing l (now satisfied) and descend. On failure try the other polarity; when both fail, backtrack, reactivating the clauses and reinstating the literals in reverse order. Success when the chosen literal occurs in all a remaining active clauses."),
+    ("invariant", 28, "a = number of active (unsatisfied) clauses; d - 1 = number of variables already set; occurrence counts C(l) count active clauses only."),
+    ("definition", 29, "Move codes: m_j = 0/1 trying x_j = 1/0 with the other value untried; 2/3 trying x_j = 1/0 after the other failed; 4/5 trying x_j = 1/0 because the complementary literal does not occur (pure literal). The string m1...md increases lexicographically during the run, so it serves as a progress indicator; a solution is read off as x_j = 1 - (m_j & 1)."),
+    ("example", 29, "On the satisfiable clauses R' of (7) it goes straight to m1m2m3m4 = 1014 (x = 0101); on the eight unsatisfiable clauses R of (6) it passes through the code strings of (58) and the search tree of Fig. 38."),
+    *LANGFORD_DATA,
+    ("cost", 34, "Fewer nodes than Algorithm B (pure literals) but much more work per node; Algorithm B is more than three times faster on langford(5)."),
+], rels=[
+    ("solves", "satisfiability-problem", "pf6a p.28"),
+    ("implements", "backtracking", "pf6a p.27-28"),
+    ("implements", "pure-literal", "pf6a p.29"),
+    ("implements", "dancing-links", "judgement: doubly linked lists with deletion and reinstatement 'based on our experience with exact cover problems' (pf6a p.28)"),
+], facets=[M("68R07"), M("68W40", "relatedMatch"), A(CCS_SAT), A(CCS_BACKTRACK)])
+
+C("algorithm-7-2-2-2b", "Algorithm 7.2.2.2B (Satisfiability by watching)", "algorithm", """
+Algorithm A rebuilt on watched literals: one literal field per cell, one watch list per literal,
+no work at all when backtracking.""", [
+    ("contract", 31, "Input: nonempty clauses C1...Cm on x1...xn in the lazy representation. Output: a satisfying assignment iff one exists, with move codes m1...mn as in Algorithm A (codes 0-3 only)."),
+    ("construction", 30, "Data: cells hold only L(p); clause j occupies START(j) up to START(j-1)-1; its watched literal is the one at START(j); LINK(j) chains the clauses watching the same literal, from the head W_l."),
+    ("method", 31, "At depth d set m_d = [W_2d = 0 or W_2d+1 != 0] and l = 2d + m_d: make x_d true only if some clause watches ~x_d and none watches x_d, i.e. prefer the polarity whose falsified literal is watched by nobody, with ties going to x_d = 0. Making l true, every clause watching ~l must move its watch to a literal that is not false; if some clause cannot, try the other polarity, then backtrack. The emptied list W_~l is cleared and the depth advances."),
+    ("invariant", 30, "Every clause watches a literal that is not false under the current partial assignment."),
+    ("assumption", 31, "Ties go to x_d = 0 (as in A), because human-designed instances tend to have solutions made of mostly false literals."),
+    ("cost", 31, "'Almost unbelievably short'; probably the simplest SAT solver that is efficient on problems of modest size. More nodes than A (no pure literals) but much less work per node: more than three times faster than A on langford(5), and on waerden(3,10;97) 6.2 Gmu against A's 150.9 and D's 1430.4."),
+    *LANGFORD_DATA[1:],
+], rels=[
+    ("solves", "satisfiability-problem", "pf6a p.31"),
+    ("variant-of", "algorithm-7-2-2-2a", "pf6a p.30"),
+    ("implements", "watched-literals", "pf6a p.30-31"),
+], facets=[M("68R07"), A(CCS_SAT), A(CCS_BACKTRACK)])
+
+C("algorithm-7-2-2-2d", "Algorithm 7.2.2.2D (Satisfiability by cyclic DPLL)", "algorithm", """
+Watched-literal backtracking that branches only after a cyclic scan of the unset variables finds no
+unit clause.""", [
+    ("contract", 33, "Input: nonempty clauses on x1...xn with watch lists. Output: a solution iff the clauses are satisfiable; progress in indices h1...hn (x_{h_d} is set at depth d) and move codes m0...mn."),
+    ("construction", 32, "Active ring: a circular list, via NEXT, of the unset variables whose watch lists are not both empty, with tail t and head h = NEXT(t) (t = 0 when empty)."),
+    ("method", 33, "Walk around the ring from the tail asking, for each variable, whether either of its literals is now a unit (exercise 129's test yields f = [2h unit] + 2[2h+1 unit]). Both units: conflict, backtrack. One unit: set it as a forced move (code 4 or 5). Only if a full circuit finds no unit, branch two ways on the first ring variable with Algorithm B's polarity rule. The chosen variable leaves the ring, its value is set and the watches on its false literal are moved (exercise 130). On backtracking, variables regain the unset state and re-enter the ring at the left when their watch lists are nonempty."),
+    ("definition", 34, "Move codes as in A except that 4 and 5 now mean 'forced by a unit clause'; the number of two-way branch nodes is the number of times a code 0 or 1 is set."),
+    ("example", 32, "Trace on waerden(3,3;9) (32 clauses, table (59)): the ring starts as (1234567), since 8 and 9 are not watched; the scan continues cyclically after the last forced variable so that recently examined clauses are not revisited at once."),
+    ("example", 34, "On langford(5) a code string 1255555555555555114545545 occurs (eq. (60)): only four two-way branches among many forced moves."),
+    *LANGFORD_DATA,
+    ("limitation", 35, "Each node is expensive; when unit clauses do not shrink the search tree (waerden(3,10;97), waerden(3,10;96)) D loses badly, e.g. 1430.4 Gmu against B's 6.2 Gmu."),
+], rels=[
+    ("solves", "satisfiability-problem", "pf6a p.33"),
+    ("variant-of", "algorithm-7-2-2-2b", "pf6a p.32"),
+    ("implements", "watched-literals", "pf6a p.32"),
+    ("implements", "unit-propagation", "pf6a p.32-33"),
+    ("implements", "dpll-procedure", "pf6a p.32-33"),
+], facets=[M("68R07"), A(CCS_SAT), A(CCS_BACKTRACK)])
+
+# ------------------------------------------------------------------ Algorithm L and its lookahead
+
+C("algorithm-7-2-2-2l", "Algorithm 7.2.2.2L (Satisfiability by DPLL with lookahead)", "algorithm", """
+A DPLL solver for clauses of size <= 3 built on eager binary-implication tables, ternary-pair
+tables and graded 'degrees of truth', with a lookahead procedure choosing each branch.""", [
+    ("contract", 38, "Input: nonempty clauses of size at most 3 on x1...xn (exercise 143 extends the algorithm to longer clauses). Output: a solution iff the clauses are satisfiable."),
+    ("construction", 36, "BIMP(l): the literals implied by l through current binary clauses; a binary clause (u OR v) puts u in BIMP(~v) and v in BIMP(~u); sequential lists of length BSIZE(l), memory allocated by the buddy system."),
+    ("construction", 36, "TIMP(l): pairs (u,v) whose clause (u OR v) becomes binary when l is true; a ternary clause (u OR v OR w) contributes (v,w) to TIMP(~u), (w,u) to TIMP(~v) and (u,v) to TIMP(~w), the three pairs linked cyclically (eq. (61)); allocated once, since no ternary clauses are generated; active pairs are swapped to the first TSIZE(l) slots."),
+    ("definition", 37, "Degrees of truth: x_k is true with degree D if VAL[k] = D and false with degree D if VAL[k] = D+1 (D even). RT = 2^32 - 2 ('real truth'), NT = 2^32 - 4 ('near truth'), PT = 2^32 - 6 ('proto truth'), and lower even degrees down to 2. A literal is fixed in context T iff VAL[|l|] >= T; fixed true if moreover the parity agrees with l."),
+    ("construction", 37, "Stack R0...R_{E-1} (E <= n) of literals given values; free variables kept as the first N entries of a permutation VAR with inverse INX, so fixing is a swap and unfixing just increments N; ISTAMP/IST(l)/ISTACK (eq. (63)) record the old BSIZE(l) once per round so the BIMP tables can be downdated on backtracking."),
+    ("method", 38, "Each node first calls Algorithm X (unless forced literals are pending), which may finish, report a conflict, or force literals and score candidates. The branch literal and all forced literals are propagated through BIMP at near truth; then each nearly true literal is promoted to real truth, scanning its TIMP pairs (u,v): satisfied pairs are ignored, a pair with both literals false is a conflict, one false literal forces the other, and otherwise the new binary clause (u OR v) is added to BIMP, except that if ~v is already in BIMP(~u) then u is forced (both v and ~v would follow from ~u), and nothing is added if the clause already exists. Conflicts undo near truths, then real truths (reactivating TIMP pairs), downdate BIMP sizes, then try the complementary branch or backtrack."),
+    ("method", 39, "Exercise 139 adds 'compensation resolvents', further implications deduced when a binary clause is added."),
+    ("data", 39, "Algorithm D / L0 (L with the trivial branch choice) / L+ (L with all lookahead heuristics): waerden(3,10;97) 1430 Gmu, 103 meganodes / 391 Gmu, 31 meganodes / 772 Mmu, 4672 nodes; langford(13) 71.7 Gmu, 14.0 meganodes / 21.5 Gmu, 10.9 meganodes / 45.7 Gmu, 944 kilonodes; rand(3,420,100,0) 184 Mmu, 34 kilonodes / 34 Mmu, 7489 nodes / 626 kilomems, 19 nodes."),
+    ("data", 40, "The 420 random ternary clauses rand(3,420,100,0) cost Algorithm B 80.1 teramems and a search tree of 4.50 teranodes."),
+    ("cost", 39, "Faster propagation alone (L0) makes L about three times faster than D; a sophisticated lookahead gains another factor of 10 or more on significant problems."),
+    ("data", 46, "On rand(3,2062,500,314), 2062 random ternary clauses on 500 variables, L proves unsatisfiability with 684,433,234,661 memory accesses and a search tree of 9,530,489 nodes; none of the other solvers of the section handles such random problems in reasonable time (exercise 173 gives ablations)."),
+    ("history", 37, "Degrees of truth follow M. Heule, M. Dufour, J. van Zwieten and H. van Maaren, LNCS 3542 (2005), 345-359."),
+], rels=[
+    ("solves", "satisfiability-problem", "pf6a p.38"),
+    ("implements", "dpll-procedure", "pf6a p.38"),
+    ("implements", "unit-propagation", "pf6a p.36-37"),
+    ("implements", "lookahead-sat-solving", "pf6a p.39-40"),
+    ("requires", "algorithm-7-2-2-2x", "pf6a p.38 step L2"),
+], facets=[M("68R07"), M("68T20", "relatedMatch"), A(CCS_SAT), A(CCS_BACKTRACK)])
+
+C("lookahead-sat-solving", "Lookahead (for SAT branching)", "technique", """
+Before branching, tentatively assert candidate literals and propagate, to find forced literals,
+conflicts and autarkies and to score how much each choice would simplify the problem.""", [
+    ("assumption", 40, "Spending a hundred times as much work per node pays when it shrinks the search tree a thousandfold."),
+    ("method", 40, "Three stages: preselecting promising free variables by cheap scores, nesting the candidates so they can share implied computation, and exploring each candidate's immediate consequences."),
+    ("method", 42, "Failed literal: if propagating l leads to a contradiction, ~l must hold whenever the clauses are satisfiable; it is forced (made proto true) at once."),
+    ("method", 43, "Windfall: a ternary clause (~L OR u OR v) whose L became true and u false as consequences of asserting l0 yields the binary clause (~l0 OR v) for the current subproblem."),
+    ("method", 45, "Necessary assignment: a literal implied both by l0 (through lookahead) and by ~l0 (through BIMP) is forced."),
+    ("data", 39, "With all lookahead heuristics (L+) against none (L0): waerden(3,10;97) 772 Mmu vs 391 Gmu; rand(3,420,100,0) 19 nodes vs 7489 nodes."),
+    ("history", 40, "The recommended procedure follows Marijn Heule's lookahead solver march as it existed in 2013."),
+], rels=[
+    ("applied-to", "satisfiability-problem", "pf6a p.39-40"),
+    ("requires", "unit-propagation", "pf6a p.41"),
+    ("requires", "autarky", "pf6a p.44"),
+    ("specialises", "backtracking", "judgement: the lookahead idea of Section 7.2.2 (pf5b p.10) specialised to clauses"),
+], facets=[M("68R07", "relatedMatch"), M("68T20", "broadMatch"), A(CCS_HEUR, "relatedMatch")],
+  aliases=["lookahead SAT solver", "failed-literal detection"])
+
+C("algorithm-7-2-2-2x", "Algorithm 7.2.2.2X (Lookahead for Algorithm L)", "algorithm", """
+Algorithm L's per-node lookahead: preselect candidates by iterated scores, nest them in a forest,
+and explore each by propagation at graded truth degrees, forcing failed literals and scoring the
+rest.""", [
+    ("contract", 44, "Called at step L2 with L's data structures. Puts U >= 0 forced literals in FORCE and ends by (i) satisfying all clauses, (ii) finding a contradiction, or (iii) computing scores H(l) from which L3 chooses a branch literal; it may also add binary clauses."),
+    ("formula", 40, "Rough score (64): h(l) = 0.1 + alpha * sum over u in BIMP(l), u not fixed, of h^(u) + sum over (u,v) in TIMP(l) of h^(u) h^(v), with alpha a magic constant (typically 3.5) and h^ = h normalised so that the sum over all free literals is 2N (average 1)."),
+    ("formula", 40, "Refinement (65): h'(l) = 0.1 + alpha * sum_{u in BIMP(l), u free} h(u)/h_ave + sum_{(u,v) in TIMP(l)} (h(u)/h_ave)(h(v)/h_ave), with h_ave = (1/2N) sum_l h(l). Near the root (d <= 1) start from h = 1 and refine about five times; deeper, start from the parent's scores and refine once."),
+    ("formula", 40, "Candidate limit (66): C_max = max(C0, C1/d), typically C0 = 30, C1 = 600."),
+    ("method", 41, "Preselection: prefer 'participants' (variables some literal of which played u or v in step L8 above this node) over 'newbies', to keep focus while backtracking; rate x by r(x) = h(x) h(~x); while more than 2 C_max candidates remain, drop those rated above the mean (stop if none are dropped); then keep the top C_max."),
+    ("formula", 41, "Sharper score (67): H(l) = sum of h(u) h(v) over all binary clauses (u OR v) that asserting l would create in step L9; computed by simulating L4-L9 without changing BIMP."),
+    ("example", 41, "waerden(3,3;9) at the root: H(1) = 168.6, H(2) = 157.3, H(3) = 233.4, H(4) = 231.8, H(5) = 284.0 (with symmetry H(6) = H(~6) = H(4), etc.), so the best branch is on x5."),
+    ("method", 42, "Nesting: the candidate literals and their BIMP implications form a dependency digraph; its strong components (Tarjan) give: unsatisfiable if l and ~l share a component, else one representative per component (S <= 2C of them). A spanning subforest (the lookahead forest) lets a literal inherit everything implied by its parent."),
+    ("construction", 42, "Visit the forest in preorder and assert each literal at truth degree twice its postorder rank (eq. (70)); then, during the lookahead on a node, exactly its ancestors' consequences are visible, because u is a proper ancestor of v iff u precedes v in preorder and follows it in postorder (exercise 2.3.2-20)."),
+    ("invariant", 43, "On the stack R the truth degrees never increase from bottom to top (eq. (71)): VAL[|R_{j-1}|] | 1 >= VAL[|R_j|] for 1 < j < E; real truths lie at the bottom, then near truths, proto truths and lower degrees."),
+    ("method", 43, "Exploration (72): for each forest literal l0 at degree T, propagate through BIMP, scan the TIMP pairs of each newly true literal, accumulate w = sum h(u)h(v) over pairs with both literals free, propagate pairs with one false literal and record those as windfalls W_i, then add the binary clauses (~l0 OR W_i)."),
+    ("method", 44, "Outcomes per literal: a conflict makes ~l0 proto true (forced); w = 0 means the consequences of l0 form an autarky, so l0 is forced, or else the clause (l0 OR ~PARENT(l0)) is added (exercise 166); literals implied by both l0 and ~l0 are forced (exercise 167). The forest is swept repeatedly, BASE rising by 2S per pass and staying below PT, until a full pass forces nothing new."),
+    ("history", 40, "Based on M. Heule's lookahead solver march (2013)."),
+], rels=[
+    ("implements", "lookahead-sat-solving", "pf6a p.40-44"),
+    ("implements", "autarky", "pf6a p.44"),
+    ("implements", "strong-component", "pf6a p.41-42"),
+    ("requires", "algorithm-7-2-2-2l", "pf6a p.44"),
+    ("requires", "algorithm-7-2-2-2y", "pf6a p.45 step X10"),
+], facets=[M("68R07", "relatedMatch"), M("68T20", "relatedMatch"), A(CCS_SAT, "relatedMatch"), A(CCS_HEUR, "relatedMatch")])
+
+C("algorithm-7-2-2-2y", "Algorithm 7.2.2.2Y (Double lookahead for Algorithm X)", "algorithm", """
+A second level of lookahead under the hypothesis l0, run only when l0's score exceeds a
+self-tuning trigger, to discover that l0 fails or implies new binary clauses.""", [
+    ("contract", 45, "Called in step X10 for a literal l0 under lookahead. Tentatively asserts further literals l^0 under the hypothesis l0, to find branches that die early: new implications of l0 (binary clauses (~l0 OR W_k)) or a proof that l0 is false."),
+    ("definition", 45, "Double truth DT bounds a band of truth degrees between the current context T and DT, of width set by a parameter Y (typically below 10); literals fixed at level DT are conditionally true or false ('Dtrue', 'Dfalse') given l0. Double truth is less trustworthy than proto truth."),
+    ("method", 45, "The inner loop (73) is (72) without the weight computation: propagate binary implications and act only on ternary pairs with one false literal or two false literals (conflict). A conflict on l^0 makes ~l^0 Dtrue and records it as a new implication of l0; a conflict at the top level makes l0 proto false."),
+    ("method", 46, "Self-tuning trigger tau (initially 0): double-look only if H(l0) > tau, otherwise decay tau to beta*tau (damping factor beta, typically 0.999); after a double look that fails to refute l0, set tau = H(l0). DFAIL(l0) = ISTAMP prevents repeating l0 in the same round; it is skipped if T + 2S(Y+1) > PT."),
+    ("example", 45, "On waerden(3,3;9) with Y = 8 and S = 8, DT = 130; double lookahead below literal 1 reaches a contradiction that makes 1 proto false before Algorithm X even looks at literal 2."),
+    ("history", 46, "Trigger mechanism from M. Heule and H. van Maaren, LNCS 4501 (2007), 258-271."),
+], rels=[
+    ("implements", "lookahead-sat-solving", "pf6a p.45"),
+    ("requires", "algorithm-7-2-2-2x", "pf6a p.45"),
+], facets=[M("68R07", "relatedMatch"), A(CCS_HEUR, "relatedMatch")], aliases=["double lookahead"])
