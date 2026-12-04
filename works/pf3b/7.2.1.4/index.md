@@ -78,6 +78,13 @@ Integer partitions: generation in reverse lexicographic order (Algorithm P) and 
 
 Every exercise is listed with its page, rating and answer page on [the exercises page](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/).
 
+## Concepts
+
+- **Defines**: [Algorithm 7.2.1.4H (Partitions into m parts)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-4h/), [Algorithm 7.2.1.4P (Partitions in reverse lexicographic order)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-4p/), [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/), [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/), [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/), [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/), [Gray codes for integer partitions](https://spin-arb.github.io/knuth-fascicles/concepts/partition-gray-code/), [Partitions of n into m parts](https://spin-arb.github.io/knuth-fascicles/concepts/partition-into-m-parts/), [Euler's pentagonal number theorem](https://spin-arb.github.io/knuth-fascicles/concepts/pentagonal-number-theorem/), [Theorem 7.2.1.4C (Cauchy's formula for doubly bounded partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4c/), [Theorem 7.2.1.4D (Dedekind's functional equation for P(z))](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4d/), [Theorem 7.2.1.4E (Erdos-Lehner distribution of the number of parts)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4e/), [Theorem 7.2.1.4H (cost bound for Algorithm H)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4h/), [Theorem 7.2.1.4S (Savage's Gray paths for partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4s/)
+- **Uses**: [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/), `multiset-permutation` (no concept record yet)
+
+Basis of the list: concept records: fascicle-inventory--concepts-combinations-partitions
+
 ## Knuth's cross-references
 
 | Reference as printed | Inventoried candidates (by edition) |

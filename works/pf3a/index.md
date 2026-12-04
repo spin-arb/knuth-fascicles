@@ -24,6 +24,31 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf3a/
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
 
+## Concepts recorded here
+
+- [Algorithm 7.2.1.2L (Lexicographic permutation generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2l/)
+- [Algorithm 7.2.1.3C (Chase's sequence)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-3c/)
+- [Algorithm 7.2.1.3F (Filling a rucksack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-3f/)
+- [Algorithm 7.2.1.3L (Lexicographic combinations)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-3l/)
+- [Algorithm 7.2.1.3R (Revolving-door combinations)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-3r/)
+- [Algorithm 7.2.1.3T (Lexicographic combinations, tuned)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-3t/)
+- [Binomial tree T_n](https://spin-arb.github.io/knuth-fascicles/concepts/binomial-tree/)
+- [Chase's sequence C_st](https://spin-arb.github.io/knuth-fascicles/concepts/chases-sequence/)
+- [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/)
+- [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/concepts/combinatorial-number-system/)
+- [Gray binary code](https://spin-arb.github.io/knuth-fascicles/concepts/gray-binary-code/)
+- [Combination of a multiset (multicombination)](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-combination/)
+- `multiset-permutation` (no concept record yet)
+- [Near-perfect (and homogeneous, perfect) schemes for combinations](https://spin-arb.github.io/knuth-fascicles/concepts/near-perfect-combination-scheme/)
+- [Revolving-door Gray code for combinations](https://spin-arb.github.io/knuth-fascicles/concepts/revolving-door-gray-code/)
+- [Shadow (and upper shadow) of a set of combinations](https://spin-arb.github.io/knuth-fascicles/concepts/shadow/)
+- [Theorem 7.2.1.3K (Kruskal-Katona theorem)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3k/)
+- [Theorem 7.2.1.3L (rank of a combination in lexicographic order)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3l/)
+- [Theorem 7.2.1.3M (Macaulay's theorem for multicombinations)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3m/)
+- [Theorem 7.2.1.3N (near-perfect genlex listings)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3n/)
+- [Theorem 7.2.1.3P (perfect schemes)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3p/)
+- [Theorem 7.2.1.3W (Wang-Wang theorem on the discrete torus)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3w/)
+
 ## Sources
 
 | Source | Kind | Title |
@@ -32,7 +57,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 
 ## Declared coverage
 
-- **Inventoried**: 100% of sections (1 of 1: 7.2.1.3 unit record; 5 algorithms, 8 theorems/lemmas/corollaries, Tables 1-3, Figs. 26-27, 110 exercises in a sidecar; defines/uses pending)
+- **Inventoried**: 100% of sections (1 of 1: 7.2.1.3 unit record; 5 algorithms, 8 theorems/lemmas/corollaries, Tables 1-3, Figs. 26-27, 110 exercises in a sidecar; defines/uses filled: 19 concept records (fascicle-inventory--concepts-combinations-partitions))
 - **Errata resolved**: unknown (errata are keyed to the printed v4f3; data/errata-align-4f3.tsv maps 91 of 102 testable err4f3 locators exactly onto these drafts)
 - **State**: provisional record set (fascicle-inventory--prefascicles-3a-3b)
 

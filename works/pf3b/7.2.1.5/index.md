@@ -63,6 +63,13 @@ Set partitions as restricted growth strings (Algorithm H, lexicographic order), 
 
 Every exercise is listed with its page, rating and answer page on [the exercises page](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/exercises/).
 
+## Concepts
+
+- **Defines**: [Algorithm 7.2.1.5H (Restricted growth strings in lexicographic order)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-5h/), [Algorithm 7.2.1.5M (Multipartitions in decreasing lexicographic order)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-5m/), [Bell numbers](https://spin-arb.github.io/knuth-fascicles/concepts/bell-number/), [Partitions of a multiset (multipartitions)](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-partition/), [Random set partitions](https://spin-arb.github.io/knuth-fascicles/concepts/random-set-partition/), [Restricted growth string](https://spin-arb.github.io/knuth-fascicles/concepts/restricted-growth-string/), [Partition of a set](https://spin-arb.github.io/knuth-fascicles/concepts/set-partition/), [Gray codes for set partitions](https://spin-arb.github.io/knuth-fascicles/concepts/set-partition-gray-code/), [Stirling numbers of the second kind (set partitions into m blocks)](https://spin-arb.github.io/knuth-fascicles/concepts/stirling-subset-number/)
+- **Uses**: [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/), [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/)
+
+Basis of the list: concept records: fascicle-inventory--concepts-combinations-partitions
+
 ## Knuth's cross-references
 
 | Reference as printed | Inventoried candidates (by edition) |

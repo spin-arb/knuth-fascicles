@@ -14,6 +14,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Backtracking](https://en.wikiped
 |---|---|---|---|---|
 | [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/) | technique | exact match | (provisional) | title judgement; verify the article exists and matches |
 
+## en:Bell_number
+
+Authority entry: [https://en.wikipedia.org/wiki/Bell_number](https://en.wikipedia.org/wiki/Bell_number)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Bell numbers](https://spin-arb.github.io/knuth-fascicles/concepts/bell-number/) | sequence | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); same sequence |
+
 ## en:Berge's_theorem
 
 Authority entry: [https://en.wikipedia.org/wiki/Berge's_theorem](https://en.wikipedia.org/wiki/Berge's_theorem)
@@ -85,6 +93,22 @@ Authority entry: [https://en.wikipedia.org/wiki/Color-coding](https://en.wikiped
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Color coding](https://spin-arb.github.io/knuth-fascicles/concepts/color-coding/) | technique | exact match | (provisional) | title judgement; verify the article exists and matches |
+
+## en:Combination
+
+Authority entry: [https://en.wikipedia.org/wiki/Combination](https://en.wikipedia.org/wiki/Combination)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/) | mathematical-object | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); article on the same notion |
+
+## en:Combinatorial_number_system
+
+Authority entry: [https://en.wikipedia.org/wiki/Combinatorial_number_system](https://en.wikipedia.org/wiki/Combinatorial_number_system)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/concepts/combinatorial-number-system/) | notation | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); article on the same representation |
 
 ## en:Component_(graph_theory)
 
@@ -165,6 +189,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Exact_cover](https://en.wikipedi
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/) | problem | exact match | (provisional) | title judgement; verify the article exists and matches |
+
+## en:Ferrers_diagram
+
+Authority entry: [https://en.wikipedia.org/wiki/Ferrers_diagram](https://en.wikipedia.org/wiki/Ferrers_diagram)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/) | notation | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); enwiki sitelink of that item |
 
 ## en:Graph_traversal
 
@@ -247,6 +279,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Hypercube_graph](https://en.wiki
 |---|---|---|---|---|
 | [Gray cycle (binary)](https://spin-arb.github.io/knuth-fascicles/concepts/gray-cycle/) | mathematical-object | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q958394); Gray cycles are its Hamiltonian cycles |
 
+## en:Integer_partition
+
+Authority entry: [https://en.wikipedia.org/wiki/Integer_partition](https://en.wikipedia.org/wiki/Integer_partition)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/) | mathematical-object | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); same notion |
+
 ## en:Knight's_tour
 
 Authority entry: [https://en.wikipedia.org/wiki/Knight's_tour](https://en.wikipedia.org/wiki/Knight's_tour)
@@ -254,6 +294,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Knight's_tour](https://en.wikipe
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Knight's tour](https://spin-arb.github.io/knuth-fascicles/concepts/knights-tour/) | puzzle | exact match | (provisional) | title judgement; verify the article exists and matches |
+
+## en:Kruskal–Katona_theorem
+
+Authority entry: [https://en.wikipedia.org/wiki/Kruskal–Katona_theorem](https://en.wikipedia.org/wiki/Kruskal–Katona_theorem)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem 7.2.1.3K (Kruskal-Katona theorem)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3k/) | theorem | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); same theorem |
 
 ## en:Loopless_algorithm
 
@@ -288,6 +336,30 @@ Authority entry: [https://en.wikipedia.org/wiki/Mixed_radix](https://en.wikipedi
 | [Algorithm 7.2.1.1M (Mixed-radix generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1m/) | algorithm | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q6884002) |
 | [Reflected mixed-radix Gray code](https://spin-arb.github.io/knuth-fascicles/concepts/mixed-radix-gray-code/) | mathematical-object | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q6884002) |
 
+## en:Partition_function_(number_theory)
+
+Authority entry: [https://en.wikipedia.org/wiki/Partition_function_(number_theory)](https://en.wikipedia.org/wiki/Partition_function_(number_theory))
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/) | sequence | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); same function |
+
+## en:Partition_of_a_set
+
+Authority entry: [https://en.wikipedia.org/wiki/Partition_of_a_set](https://en.wikipedia.org/wiki/Partition_of_a_set)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Partition of a set](https://spin-arb.github.io/knuth-fascicles/concepts/set-partition/) | mathematical-object | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); same notion |
+
+## en:Pentagonal_number_theorem
+
+Authority entry: [https://en.wikipedia.org/wiki/Pentagonal_number_theorem](https://en.wikipedia.org/wiki/Pentagonal_number_theorem)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Euler's pentagonal number theorem](https://spin-arb.github.io/knuth-fascicles/concepts/pentagonal-number-theorem/) | theorem | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); same theorem |
+
 ## en:Perfect_digital_invariant
 
 Authority entry: [https://en.wikipedia.org/wiki/Perfect_digital_invariant](https://en.wikipedia.org/wiki/Perfect_digital_invariant)
@@ -320,6 +392,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Steinhaus–Johnson–Trotter_al
 |---|---|---|---|---|
 | [Algorithm 7.2.1.2P (Plain changes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2p/) | algorithm | close match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q4925248); title and scope judgement |
 | [Plain changes](https://spin-arb.github.io/knuth-fascicles/concepts/plain-changes/) | technique | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q4925248); title and scope judgement |
+
+## en:Stirling_numbers_of_the_second_kind
+
+Authority entry: [https://en.wikipedia.org/wiki/Stirling_numbers_of_the_second_kind](https://en.wikipedia.org/wiki/Stirling_numbers_of_the_second_kind)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Stirling numbers of the second kind (set partitions into m blocks)](https://spin-arb.github.io/knuth-fascicles/concepts/stirling-subset-number/) | sequence | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); same numbers |
 
 ## en:Strong_generating_set
 

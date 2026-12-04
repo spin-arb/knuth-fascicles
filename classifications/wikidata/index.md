@@ -14,6 +14,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q1065144](https://www.wikidata.o
 |---|---|---|---|---|
 | [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/) | problem | broader external class | (observed) | Wikidata Q1065144 rev 2548945871 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'matching', description 'set of edges without common vertices'; matching as an edge set; Knuth's record is the optimisation problem |
 
+## Q1082910
+
+Authority entry: [https://www.wikidata.org/wiki/Q1082910](https://www.wikidata.org/wiki/Q1082910)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/) | mathematical-object | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'integer partition' |
+
 ## Q110612946
 
 Authority entry: [https://www.wikidata.org/wiki/Q110612946](https://www.wikidata.org/wiki/Q110612946)
@@ -21,6 +29,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q110612946](https://www.wikidata
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/concepts/weak-component/) | mathematical-object | exact match | (observed) | Wikidata Q110612946 rev 1567649210 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Weak component', description 'partition of vertices of a directed graph' |
+
+## Q1182161
+
+Authority entry: [https://www.wikidata.org/wiki/Q1182161](https://www.wikidata.org/wiki/Q1182161)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem 7.2.1.4D (Dedekind's functional equation for P(z))](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4d/) | theorem | related | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Dedekind eta function; pf3b p.8 says Dedekind wrote eta for z^(1/24)/P(z) |
 
 ## Q1259393
 
@@ -45,6 +61,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q1516988](https://www.wikidata.o
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Algorithm 7.5.1H (Maximum bipartite matching)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-5-1h/) | algorithm | exact match | (observed) | Wikidata Q1516988 rev 2569406193 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Hopcroft–Karp algorithm', description 'algorithm for maximum cardinality matching in bipartite graphs' |
+
+## Q15846551
+
+Authority entry: [https://www.wikidata.org/wiki/Q15846551](https://www.wikidata.org/wiki/Q15846551)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/) | sequence | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'partition function', number of partitions of an integer, with OEIS ID (P829) A000041 |
 
 ## Q1878827
 
@@ -86,6 +110,22 @@ Authority entry: [https://www.wikidata.org/wiki/Q2003238](https://www.wikidata.o
 |---|---|---|---|---|
 | [Strong component](https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/) | mathematical-object | exact match | (observed) | Wikidata Q2003238 rev 2541428628 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'strongly connected component', description 'subgraph of a directed graph containing paths in both directions between each pair of vertices' |
 
+## Q20202373
+
+Authority entry: [https://www.wikidata.org/wiki/Q20202373](https://www.wikidata.org/wiki/Q20202373)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/) | notation | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'Ferrers diagram' |
+
+## Q202805
+
+Authority entry: [https://www.wikidata.org/wiki/Q202805](https://www.wikidata.org/wiki/Q202805)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/) | mathematical-object | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); label 'combination', described as a selection where order does not matter |
+
 ## Q25439959
 
 Authority entry: [https://www.wikidata.org/wiki/Q25439959](https://www.wikidata.org/wiki/Q25439959)
@@ -93,6 +133,22 @@ Authority entry: [https://www.wikidata.org/wiki/Q25439959](https://www.wikidata.
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Biconnected component (bicomponent)](https://spin-arb.github.io/knuth-fascicles/concepts/biconnected-component/) | mathematical-object | exact match | (provisional) | Wikidata Q25439959 rev 2476350979 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'biconnected component', description 'maximal biconnected subgraph'; Knuth gives no definition yet; the identification rests on the name |
+
+## Q2601117
+
+Authority entry: [https://www.wikidata.org/wiki/Q2601117](https://www.wikidata.org/wiki/Q2601117)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Stirling numbers of the second kind (set partitions into m blocks)](https://spin-arb.github.io/knuth-fascicles/concepts/stirling-subset-number/) | sequence | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'Stirling number of the second kind' with OEIS ID (P829) A008277 |
+
+## Q282649
+
+Authority entry: [https://www.wikidata.org/wiki/Q282649](https://www.wikidata.org/wiki/Q282649)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Euler's pentagonal number theorem](https://spin-arb.github.io/knuth-fascicles/concepts/pentagonal-number-theorem/) | theorem | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'pentagonal number theorem' |
 
 ## Q2997928
 
@@ -110,6 +166,38 @@ Authority entry: [https://www.wikidata.org/wiki/Q332772](https://www.wikidata.or
 |---|---|---|---|---|
 | [Gray binary code](https://spin-arb.github.io/knuth-fascicles/concepts/gray-binary-code/) | mathematical-object | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Gray_code; title and scope judgement |
 
+## Q3527102
+
+Authority entry: [https://www.wikidata.org/wiki/Q3527102](https://www.wikidata.org/wiki/Q3527102)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem 7.2.1.3K (Kruskal-Katona theorem)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3k/) | theorem | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item labelled 'Kruskal-Katona theorem' (en dash), on face numbers of simplicial complexes |
+
+## Q3607994
+
+Authority entry: [https://www.wikidata.org/wiki/Q3607994](https://www.wikidata.org/wiki/Q3607994)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Binomial tree T_n](https://spin-arb.github.io/knuth-fascicles/concepts/binomial-tree/) | data-structure | close match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'binomial tree' with the same recursive shape (B_k's root has children B_{k-1}, ..., B_0); our record also carries the combination labelling |
+
+## Q381060
+
+Authority entry: [https://www.wikidata.org/wiki/Q381060](https://www.wikidata.org/wiki/Q381060)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Partition of a set](https://spin-arb.github.io/knuth-fascicles/concepts/set-partition/) | mathematical-object | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'partition of a set' |
+
+## Q3998567
+
+Authority entry: [https://www.wikidata.org/wiki/Q3998567](https://www.wikidata.org/wiki/Q3998567)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Bell numbers](https://spin-arb.github.io/knuth-fascicles/concepts/bell-number/) | sequence | related | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Bell triangle, the same array as Peirce's triangle (12) |
+
 ## Q4925248
 
 Authority entry: [https://www.wikidata.org/wiki/Q4925248](https://www.wikidata.org/wiki/Q4925248)
@@ -118,6 +206,22 @@ Authority entry: [https://www.wikidata.org/wiki/Q4925248](https://www.wikidata.o
 |---|---|---|---|---|
 | [Algorithm 7.2.1.2P (Plain changes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2p/) | algorithm | close match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Steinhaus–Johnson–Trotter_algorithm; title and scope judgement |
 | [Plain changes](https://spin-arb.github.io/knuth-fascicles/concepts/plain-changes/) | technique | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Steinhaus–Johnson–Trotter_algorithm; title and scope judgement |
+
+## Q5150829
+
+Authority entry: [https://www.wikidata.org/wiki/Q5150829](https://www.wikidata.org/wiki/Q5150829)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/concepts/combinatorial-number-system/) | notation | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item labelled 'Combinatorial number system' |
+
+## Q5316364
+
+Authority entry: [https://www.wikidata.org/wiki/Q5316364](https://www.wikidata.org/wiki/Q5316364)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/) | notation | related | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Durfee square, defined on the same page |
 
 ## Q536640
 
@@ -159,6 +263,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q730933](https://www.wikidata.or
 |---|---|---|---|---|
 | [Algorithm 7.5.1H (Maximum bipartite matching)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-5-1h/) | algorithm | related | (provisional) | Wikidata Q730933 rev 2569275136 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Dinic's algorithm', description 'algorithm for computing the maximal flow of a network'; pf14a:7.5.1 p.7 ([fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc14a-ps-gz)): Dinitz's algorithm (with Even and Itai's improvements) essentially equivalent in the matching case; our mapping |
 
+## Q816063
+
+Authority entry: [https://www.wikidata.org/wiki/Q816063](https://www.wikidata.org/wiki/Q816063)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Bell numbers](https://spin-arb.github.io/knuth-fascicles/concepts/bell-number/) | sequence | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'Bell number' with OEIS ID (P829) A000110 |
+
 ## Q816319
 
 Authority entry: [https://www.wikidata.org/wiki/Q816319](https://www.wikidata.org/wiki/Q816319)
@@ -175,6 +287,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q859174](https://www.wikidata.or
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Cayley graph](https://spin-arb.github.io/knuth-fascicles/concepts/cayley-graph/) | mathematical-object | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Cayley_graph; title and scope judgement |
+
+## Q864457
+
+Authority entry: [https://www.wikidata.org/wiki/Q864457](https://www.wikidata.org/wiki/Q864457)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.1.3F (Filling a rucksack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-3f/) | algorithm | related | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); knapsack problem; pf3a p.7 distinguishes it from Algorithm F's all-feasible-subsets task |
 
 ## Q907955
 

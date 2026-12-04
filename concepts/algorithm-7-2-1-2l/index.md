@@ -25,6 +25,7 @@ Visits all permutations of a multiset in lexicographic order by finding the righ
 | occurs | `v4f2:7.2.1.2:ans-6` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-7` (no unit record yet) |
 | defines (unit record) | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
+| uses (unit record) | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/) |
 
 ## Neighbourhood
 

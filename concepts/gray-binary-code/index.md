@@ -24,6 +24,7 @@ The listing of all 2^n binary n-tuples, Gamma_n, in which consecutive strings di
 | occurs | `pf2a:7.2.1.1:alg-G` (no unit record yet) |
 | occurs | `pf2a:7.2.1.1:alg-L` (no unit record yet) |
 | occurs | `v4f2:7.2.1.1:eq-12` (no unit record yet) |
+| uses (unit record) | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/) |
 
 ## Neighbourhood
 
@@ -32,6 +33,7 @@ The listing of all 2^n binary n-tuples, Gamma_n, in which consecutive strings di
 | → specialises | [Gray cycle (binary)](https://spin-arb.github.io/knuth-fascicles/concepts/gray-cycle/) | (observed) | pf2a p.12 = v4f2 p.12 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)): Gray cycles defined in general after Gamma_n |
 | → specialises | [Reflected mixed-radix Gray code](https://spin-arb.github.io/knuth-fascicles/concepts/mixed-radix-gray-code/) | (provisional) | pf2a p.18 = v4f2 p.18 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)): nonbinary reflected codes reduce to Gamma_n when every radix is 2 |
 | ← generalised by | [Reflected mixed-radix Gray code](https://spin-arb.github.io/knuth-fascicles/concepts/mixed-radix-gray-code/) | (provisional) | pf2a p.18 = v4f2 p.18 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) |
+| ← specialised by | [Revolving-door Gray code for combinations](https://spin-arb.github.io/knuth-fascicles/concepts/revolving-door-gray-code/) | (observed) | pf3a p.8: the (s,t) subsequence of Gray binary code |
 | ← required by | [Walsh functions](https://spin-arb.github.io/knuth-fascicles/concepts/walsh-function/) | (observed) | pf2a p.8 = v4f2 p.8 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)): Walsh's discovery tied to Gray binary code; (17) uses b_j XOR b_{j+1} |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
