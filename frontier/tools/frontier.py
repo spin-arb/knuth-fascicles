@@ -2440,6 +2440,19 @@ def _last_release_tag():
     return tag if rc == 0 and tag else None
 
 
+def _never_released():
+    """True only when origin verifiably has no v* tag and master carries none of release_paths."""
+    rc, tags = git("ls-remote", "--tags", "origin", "v[0-9]*")
+    if rc != 0 or tags.strip():
+        return False
+    if git("rev-parse", "--verify", "-q", "origin/master^{commit}")[0] != 0:
+        return False
+    for path in RELEASE_PATHS:
+        if git("cat-file", "-e", f"origin/master:{path}")[0] == 0:
+            return False
+    return True
+
+
 def _ready_since_release(shas):
     """Return the subset of `shas` committed no earlier than the last release tag's commit.
 
@@ -3896,6 +3909,13 @@ def release_completion_state(
                 b.append(f"capability-blocked (needs {', '.join(missing)})")
         return b
 
+    # A project that has never released (no release tag on origin, verified, and none of its
+    # release_paths on master) has no release state to be unknown about (knuth-fascicles).
+    if info is None and not live_releases and _never_released():
+        result["stage"] = "never-released"
+        result["summary_lines"] = ["- none: no release tag on origin and no released software "
+                                   "(release_paths absent on master); nothing to release"]
+        return result
     # Fail-closed git tag lookup: never silently drop pressure if git describe fails.
     if info is None:
         reason = "cannot determine last release tag on origin/master"
@@ -5459,7 +5479,15 @@ def check(pr_event=None):
     try:
         base_cfg = config("origin/master") if base else local_cfg
     except (OSError, ValueError) as exc:
-        errs.append(f"invalid frontier configuration on origin/master: {exc}")
+        # The one change that installs the frontier meets a readable master with no frontier/
+        # tree at all: there is no authoritative configuration yet to be invalid. Anything
+        # else (an unreadable master, a partial or broken frontier there) stays an error.
+        if (git("rev-parse", "--verify", "-q", "origin/master^{commit}")[0] == 0
+                and git("cat-file", "-e", "origin/master:frontier")[0] != 0):
+            warn.append("origin/master has no frontier yet: this change installs it, and "
+                        "master's configuration binds from the next change")
+        else:
+            errs.append(f"invalid frontier configuration on origin/master: {exc}")
     if local_cfg is not None:
         errs += [f"frontier/config.toml: {e}"
                  for e in config_field_errors(local_cfg, (ROOT / "limits.toml").exists())]

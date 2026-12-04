@@ -40,6 +40,8 @@ suites under `tests/` and `.github/`. Runbooks: `frontier/README.md`, `SWARM.md`
 | limits | 80 holds, swarm 80/49, flux and pulse on | 16 holds, swarm 8/8 (Louis), flux and pulse off | not inherited; raising them is Louis's |
 | protected paths | included `bench/`, `docs/RELEASING.md` | this repository's instruction, config and tool paths | those files do not exist here |
 | rules | decoder safety (byte-exactness, `unsafe`, Miri), workstation timing, decoder acceptance | faithfulness, source integrity, copyright, second reading (`docs/team/RULES.md` B, C4) | the same meaning, applied to knowledge records |
+| release state with no tag | "unknown", fail-closed | "none" when origin verifiably has no `v*` tag and master has no release paths; otherwise unchanged | an honest reading of a project that has never released |
+| installing the frontier | `check` errors when master's configuration is unreadable | the one change that installs it (master readable, no `frontier/` at all) warns instead; a broken frontier on master still fails | the bootstrap PR could not otherwise pass its own check |
 | owner questions | `needs_louis` | the same, in plain words and only for real decisions (Louis, 4 December) | owner direction |
 
 ## Left out, deliberately
@@ -66,7 +68,7 @@ learned from.
 
 ## Verified
 
-See the delta `frontier/deltas/2026-12-04-transfer.md` for the exact results. In short: every
+See the delta `frontier/deltas/2026-12-04-transfer.md`. In short: every
 transferred regression suite passes (skips only for the absent bench scripts and pre-commit
 workflow); `tests/test_transfer.py` runs this repository's actual frontier state on a disposable
 bare remote: `check` passes, `brief --rules` on a fresh clone prints the loop and live state with

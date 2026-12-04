@@ -88,6 +88,9 @@ class EquivalentValidation(unittest.TestCase):
         spec = importlib.util.spec_from_file_location("coord", root / '.github/coordination/coord.py')
         coord = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(coord)
+        # The repository now comes from origin (knuth-fascicles); hold it fixed so the test
+        # stays hermetic wherever its checkout's origin points.
+        coord.repository = lambda: "owner/repo"
         for conclusion, expected in (("success", 0), ("failure", 1)):
             run = {**self.run, "conclusion": conclusion}
             responses = [{"head": {"sha": HEAD}}, {"check_runs": [run], "total_count": 1}, self.status]

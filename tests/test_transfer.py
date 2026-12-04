@@ -108,6 +108,8 @@ class RepositoryState(unittest.TestCase):
         self.assertIn("The loop: autonomous work towards the complete inventory", out)
         self.assertIn("## Workstation\n- not configured", out)
         self.assertNotIn("Workstation replenishment pressure", out)
+        self.assertIn("- none: no release tag on origin and no released software", out)
+        self.assertNotIn("inventoried 0% vs errata resolved 0%", out)
         for prog in ("fascicle-inventory", "errata-resolution", "classification-crosswalk",
                      "ontology-design", "explore"):
             self.assertIn(prog, out)
@@ -156,6 +158,43 @@ class RepositoryState(unittest.TestCase):
         self.assertEqual(again.returncode, 0, again.stdout + again.stderr)
 
 
+class Bootstrap(unittest.TestCase):
+    """The change that installs the frontier passes `check` against a master without one."""
+
+    def test_install_passes_and_a_broken_master_frontier_still_fails(self):
+        with tempfile.TemporaryDirectory(prefix="bootstrap-") as td:
+            tmp = pathlib.Path(td)
+            remote = tmp / "origin.git"
+            _git(tmp, "init", "--bare", "-b", "master", str(remote))
+            work = tmp / "work"
+            _git(tmp, "clone", "-q", str(remote), str(work))
+            (work / "README.md").write_text("# empty\n")
+            _git(work, "add", ".")
+            _git(work, "commit", "-q", "-m", "initial")
+            _git(work, "push", "-q", "origin", "master")
+            for rel in ("frontier", "inventory", "sources", "docs"):
+                shutil.copytree(REPO_ROOT / rel, work / rel,
+                                ignore=shutil.ignore_patterns("__pycache__", "STATUS.md"))
+            run = lambda: subprocess.run(
+                [sys.executable, str(work / "frontier/tools/frontier.py"), "check"], cwd=str(work),
+                capture_output=True, text=True, env={**os.environ, **GIT_ENV})
+            res = run()
+            self.assertEqual(res.returncode, 0, res.stdout + res.stderr)
+            self.assertIn("origin/master has no frontier yet", res.stdout)
+            # A master whose frontier exists but whose configuration is broken is not exempt.
+            other = tmp / "other"
+            _git(tmp, "clone", "-q", str(remote), str(other))
+            (other / "frontier").mkdir()
+            (other / "frontier" / "config.toml").write_text("max_live_holds = [broken\n")
+            _git(other, "add", ".")
+            _git(other, "commit", "-q", "-m", "broken")
+            _git(other, "push", "-q", "origin", "master")
+            _git(work, "fetch", "-q", "origin")
+            res = run()
+            self.assertNotEqual(res.returncode, 0, res.stdout)
+            self.assertIn("invalid frontier configuration on origin/master", res.stdout)
+
+
 class Adaptations(unittest.TestCase):
     """The transfer's own changes to the mechanisms."""
 
@@ -177,6 +216,8 @@ class Adaptations(unittest.TestCase):
         keys = [e["key"] for e in enc]
         self.assertIn("regime:v4f5/v4f6", keys)
         self.assertNotIn("surface:pf9b", keys)  # unknown contributes nothing, never zero
+        same = [{"target": "v1", "part": "1-2", "inventoried": "0%", "errata_resolved": "0%"}]
+        self.assertEqual(self.rc.regime_contrasts(same), [])  # equal coverage is no contrast
         self.assertTrue(all(e["kind"] == self.rc.REGIME for e in enc))
 
     def test_release_paths_are_configuration(self):

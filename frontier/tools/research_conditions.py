@@ -143,6 +143,8 @@ def regime_contrasts(surface_rows, model_state=""):
             f"({low_err[0].get('part')}, {low_err[2]:g}%: '{_clip(low_err[0].get('errata_resolved'), 50)}')",
             standing, "frontier/surface.tsv"))
     for r, a, b in sorted(parsed, key=lambda x: (-abs(x[1] - x[2]), str(x[0].get("target")))):
+        if a == b:
+            continue  # equal coverage is no contrast
         out.append(_encounter(
             REGIME, "surface:" + str(r.get("target")),
             f"{r.get('target')} ({r.get('part')}): inventoried {a:g}% vs errata resolved {b:g}% "
