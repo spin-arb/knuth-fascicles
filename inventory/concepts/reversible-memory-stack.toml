@@ -13,6 +13,7 @@ content = [
   { kind = "assumption", text = "All changes of state are confined to a single MEM array; the UNDO stack size may need an overflow check when the number of assignments has no a priori bound.", at = "pf5b:p15", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.15-16" },
   { kind = "limitation", text = "Alternative rejected: copying the whole state at every node (more than 5000 cells for commafree m = 4) costs thousands of mems per node.", at = "pf5b:p15", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.15" },
   { kind = "history", text = "A simplification of R. W. Floyd's 'Nondeterministic algorithms' (JACM 14, 1967, 636-644), which needed a compiler generating forward and backward versions of every step; stamping is programming folklore.", at = "pf5b:p15", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.15-16" },
+  { kind = "method", text = "Stamp overflow: if bumping the stamp sigma wraps to zero, reset every STAMP entry to 0 and set sigma <- 1 (resetting to -1 with sigma = 0 can fail later).", at = "pf5b:p30", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz exercise 43 p.30; answer p.42" },
 ]
 relations = [
   { rel = "requires", to = "backtracking", standing = "observed", evidence = "pf5b:7.2.2 pp.15-16 (sources/registry.tsv:fasc5b.ps.gz)" },

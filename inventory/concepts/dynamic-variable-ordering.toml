@@ -12,6 +12,7 @@ content = [
   { kind = "assumption", text = "Planning must cost less than it saves: dynamic ordering pays only with data structures that answer 'how many candidates remain for this variable?' cheaply and are cheap to update and downdate (motivating the sequential lists and reversible memory of the same section).", at = "pf5b:p11", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.11" },
   { kind = "limitation", text = "Does not avoid the product blow-up of independent subproblems: with dynamic ordering the tree for G AND H is still essentially the product of the two trees (factor the problem instead).", at = "pf5b:p24", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.24" },
   { kind = "history", text = "Golomb and Baumert (JACM 12, 1965) introduced dynamic ordering by branching on variables with the fewest remaining choices.", at = "pf5b:p26", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.26" },
+  { kind = "method", text = "Refinement in Algorithm 7.2.2C: among classes tied at more than one remaining candidate, prefer the candidate that would eliminate the most others through the poison list ('max kill'); experiments show it slightly beats choosing by remaining count alone.", at = "pf5b:p30", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz exercise 44 p.30; answer p.42" },
 ]
 relations = [
   { rel = "requires", to = "backtracking", standing = "observed", evidence = "pf5b:7.2.2 pp.10-11 (sources/registry.tsv:fasc5b.ps.gz)" },
