@@ -1,0 +1,32 @@
+PASS  example (73) forced values with h=7  a..h=1,0,2,3,5,4,6,7 A..H=2,3,1,4,6,0,5,7
+PASS  example completes with d=3 (B=3, A=2, c=2)  
+PASS  example graph (75): one 6-vertex cycle and one double bond  elements per cycle [2, 6] (a pair-graph cycle of length L covers L elements)
+PASS  example masks realise the permutation  masks (theta0,theta1,theta2,hat1,hat0) = 0x11, 0x00, 0x02, 0x13, 0x05
+      trace: N=8 first=0x11 last=0x5 sub_even=[1, 0, 3, 2] sub_odd=[1, 2, 0, 3]; N=4 first=0x0 last=0x1 sub_even=[1, 0] sub_odd=[0, 1]; N=4 first=0x0 last=0x5 sub_even=[0, 1] sub_odd=[0, 1]
+PASS  example (74) is the complementary colouring of the long cycle  
+PASS  random permutations d=1  both choice rules, bitwise (69)/(71) and line simulation
+PASS  random permutations d=2  both choice rules, bitwise (69)/(71) and line simulation
+PASS  random permutations d=3  both choice rules, bitwise (69)/(71) and line simulation
+PASS  random permutations d=4  both choice rules, bitwise (69)/(71) and line simulation
+PASS  random permutations d=5  both choice rules, bitwise (69)/(71) and line simulation
+PASS  random permutations d=6  both choice rules, bitwise (69)/(71) and line simulation
+PASS  all 8! permutations, d=3  
+PASS  60-bit use of the 64-bit network (p.15): top 4 bit positions never touched  with the 'stay' rule (largest element of each cycle keeps its parity)
+PASS  inverse = same masks in reverse order (answer 62)  
+PASS  ex. 57 bound: active crossbars <= d 2^{d-1} with per-cycle complement choice  max(active - d 2^(d-1)) over 500 random cases = 0
+PASS  ex. 57 count of crossbars (2d-1)2^{d-1}  
+PASS  answer 51(a) masks (hat = 0) give j pi = j xor c, incl. reversal c = 63  
+PASS  answer 52(a) masks realise the perfect shuffle j pi = (j0 j5 j4 j3 j2 j1)_2  (realises its inverse instead: False)
+PASS  answer 52(a) 'other' perfect shuffle with hat_0 = mu_{6,0} & ~mu_1  
+PASS  answer 52(c) masks transpose a 4x16 matrix: j pi = (j1 j0 j5 j4 j3 j2)_2  
+PASS  answer 52(d) masks reverse the index digits: j pi = (j0 j1 j2 j3 j4 j5)_2  
+PASS  answer 52(b) masks transpose the 8x8 bit matrix  
+PASS  answer 60 mean cycle count, 2n=4 (exhaustive)  4/3 vs H_2n - H_n/2 = 4/3
+PASS  answer 60 mean cycle count, 2n=8 (exhaustive)  176/105 vs H_2n - H_n/2 = 176/105
+PASS  answer 60 G(z) gives the exact distribution of k, 2n=4 (exhaustive)  p_nk = ['0', '2/3', '1/3']; mean 2^k = G(2) = 8/3 = (2^n n!)^2/(2n)! = 8/3
+PASS  answer 60 G(z) gives the exact distribution of k, 2n=8 (exhaustive)  p_nk = ['0', '16/35', '44/105', '4/35', '1/105']; mean 2^k = G(2) = 128/35 = (2^n n!)^2/(2n)! = 128/35
+PASS  answer 53: digit transpositions (0,3),(1,4),(2,5) as 7-,14-,28-swaps transpose 8x8  
+PASS  answer 53: Steele's d-1 swaps (k = d-2 down to 0) give the perfect shuffle, d = 2..6  
+PASS  exercise 58(a),(d): Omega router N=8 gives 2^12 permutations, exactly those meeting the lambda/rho criterion  4096 realised, 4096 meet the criterion
+
+0 failure(s)
