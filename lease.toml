@@ -11,4 +11,4 @@ question = "Locate and condense Section 7.1.3 (Bitwise tricks and techniques) fr
 draws_on = ["sources/registry.tsv@65575cec6f1c67c27400dd9edeeec91632a72d70"]
 checkpoint = "inventory/pf1a-bitwise"
 base = "65575cec6f1c67c27400dd9edeeec91632a72d70"
-released = false
+released = true
