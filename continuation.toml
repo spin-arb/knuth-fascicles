@@ -9,3 +9,6 @@ key = "fascicle-inventory--v3-optimum-bst--site-locator-fix"
 next = "Rebase PR47 onto the integrated unknown-locator site-check repair, rerun the exact-head checks and merge PR47 under its live investigation hold."
 priority = 1
 state = "waiting"
+waiter_holder = "codex"
+waiter_session = "6baa56d6f73b"
+waiter_until = 1796428032
