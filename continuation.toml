@@ -1,0 +1,11 @@
+action = "merge-checks"
+by = "codex"
+claim = "fascicle-inventory--v2-lagged-generators"
+critical = false
+declared_at = 1796426588
+dep = "pr:44@455133184254186228b6801e6e71bf4cf94e4933"
+independent = false
+key = "fascicle-inventory--v2-lagged-generators--merge-checks"
+next = "Verify live hold and exact PR head, merge with expected head and explicit squash text, verify merged head, release and depart."
+priority = 1
+state = "waiting"
