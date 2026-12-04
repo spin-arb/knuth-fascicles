@@ -1,0 +1,14 @@
+id = "fascicle-inventory--prefascicles-8b-9c-12a-14a"
+holder = "claude-code"
+instance = "d618dfbfaf40f0e0"
+session = "7a15bb17b99d"
+claimed_at = "2026-12-04T03:34:40+00:00"
+expires = "2026-12-04T09:34:40+00:00"
+owned_paths = ["research/inventory/prefascicles-8b-9c-12a-14a/", "inventory/units/pf8b/", "inventory/units/pf9c/", "inventory/units/pf12a/", "inventory/units/pf14a/"]
+mechanisms = ["units:pf8b", "units:pf9c", "units:pf12a", "units:pf14a"]
+programmes = ["fascicle-inventory"]
+question = "Knuth serves four further current pre-fascicles (8b, 9c, 12a, 14a) absent from sources/registry.tsv. Pin them and inventory each: sections, subsections with pages, named algorithms (steps), programs, theorems, figures, tables, exercises (rating, recommended, answer page), Knuth cross-references; every assertion in the draft own pagination, unknown where not established. Also record which older drafts of Volume 4 Fascicles 0-4 Knuth still serves, as pins only."
+draws_on = ["research/inventory/initial-research-surface@c9289c8623bc626b6e19a03860aca585ac04cbbd", "research/inventory/v1f1-mmix-draft@c9289c8623bc626b6e19a03860aca585ac04cbbd"]
+checkpoint = "inventory/prefascicles-8b-9c-12a-14a"
+base = "c9289c8623bc626b6e19a03860aca585ac04cbbd"
+released = false
