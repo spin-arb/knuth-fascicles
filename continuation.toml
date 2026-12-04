@@ -1,0 +1,11 @@
+action = "integration-ci"
+by = "codex"
+claim = "fascicle-inventory--v2-gcd-condensation"
+critical = false
+declared_at = 1796427436
+dep = "pr:46@acb5b86a6ff4b7db5dd08786ce1429fdc82e274c"
+independent = false
+key = "fascicle-inventory--v2-gcd-condensation--integration-ci"
+next = "Final mathematical wording now explicitly requires nonzero n-bit inputs for the product-bound proof. Read exact-head CI, verify ownership, squash merge PR46 with expected head, verify merged head, release and depart."
+priority = 1
+state = "waiting"
