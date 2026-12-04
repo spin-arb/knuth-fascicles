@@ -1,0 +1,13 @@
+id = "fascicle-inventory--pf1b-bdd"
+holder = "claude-code"
+instance = "07b8aab4d86cc2f4"
+session = "b99efb6fbcf1"
+claimed_at = "2026-12-04T15:29:02+00:00"
+expires = "2026-12-04T21:29:02+00:00"
+owned_paths = ["research/inventory/pf1b-bdd/", "inventory/units/pf1b/"]
+mechanisms = ["units:pf1b"]
+programmes = ["fascicle-inventory"]
+question = "Locate Section 7.1.4 (binary decision diagrams) in pre-fascicle 1b: every run-in subsection, algorithm, theorem, figure, table and exercise with printed page; condense the mathematics it defines into structured concept records (definitions, formulas, constructions, algorithmic mechanisms, invariants, theorems, proof ideas, costs) with typed relations and verified classification facets"
+checkpoint = "inventory/pf1b-bdd"
+base = "b587f68343ed3995a84fe62d4426903a6adf44af"
+released = false
