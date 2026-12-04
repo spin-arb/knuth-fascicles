@@ -8,7 +8,7 @@ editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
 incorporated_into = ""
 algorithms = [
   { id = "v2:4.5.2:alg-A", label = "Algorithm 4.5.2A", page = "337", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
-  { id = "v2:4.5.2:alg-B", label = "Algorithm 4.5.2B", page = "338", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
+  { id = "v2:4.5.2:alg-B", label = "Binary gcd (secondary identification of Algorithm 4.5.2B)", page = "338", standing = "provisional", evidence = "sources/registry.tsv:2-appc.ps.gz (observed Algorithm B page); sources/registry.tsv:apache-arithmetic-utils-509c72c lines 39-41 and 113-116 (secondary name correspondence)" },
   { id = "v2:4.5.2:alg-C", label = "Algorithm 4.5.2C", page = "341", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
   { id = "v2:4.5.2:alg-E", label = "Algorithm 4.5.2E", page = "336", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
   { id = "v2:4.5.2:alg-K", label = "Algorithm 4.5.2K", page = "356", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
@@ -25,8 +25,8 @@ theorems = [
 ]
 exercises = { count = "unknown", ranges = [] }
 defines = []
-uses = []
+uses = ["greatest-common-divisor", "binary-gcd-algorithm"]
 cross_refs = []
-standing = "observed"
-evidence = ["sources/registry.tsv:2-appc.ps.gz"]
-notes = """Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source."""
+standing = "provisional"
+evidence = ["sources/registry.tsv:2-appc.ps.gz", "sources/registry.tsv:apache-arithmetic-utils-509c72c"]
+notes = """Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. The binary-gcd identification and concept links are provisional secondary evidence from Apache Commons Numbers, whose gcd documentation explicitly cites section 4.5.2 Algorithm B. Its implementation details are not asserted to occur on Knuth page 338; those concept content locators remain unknown. All other index item locators retain their observed standing."""

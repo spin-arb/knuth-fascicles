@@ -1,0 +1,21 @@
+id = "greatest-common-divisor"
+label = "Greatest common divisor"
+aliases = []
+type = "mathematical-object"
+summary = "Nonnegative common-divisor measure underlying the gcd algorithm family. The documented programming convention extends gcd(0,0) to zero."
+defined_in = []
+occurs_in = ["v2:4.5.2"]
+relations = []
+facets = []
+content = [
+  { kind = "definition", text = "For integers p,q not both zero, gcd(p,q) is the largest positive integer dividing both; signs do not matter. The programming extension is gcd(0,0)=0.", at = "unknown", standing = "provisional", evidence = "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 39-64; implementation statement, not a located reading of Knuth" },
+  { kind = "formula", text = "gcd(p,0)=gcd(0,p)=gcd(p,p)=|p|. Coprime means gcd(p,q)=1.", at = "unknown", standing = "provisional", evidence = "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 51-59; implementation statement, not a located reading of Knuth" },
+  { kind = "theorem", text = "For positive x,y and nonnegative i,j with x,y odd, gcd(2^i*x,2^j*y)=2^min(i,j)*gcd(x,y). More generally, removing a factor 2 from one operand preserves gcd when the other operand is odd.", at = "unknown", standing = "provisional", evidence = "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 78-104; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text" },
+  { kind = "proof", text = "Every common divisor of odd x,y is odd. After extracting 2^min(i,j), any remaining power of 2 in just one operand cannot divide the odd operand; the common odd divisors remain unchanged.", at = "unknown", standing = "provisional", evidence = "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 78-104; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text" },
+  { kind = "theorem", text = "For integers x,y, gcd(x,y)=gcd(x-y,y)=gcd(x,y-x). For unequal positive odd x,y, gcd(x,y)=gcd(|x-y|/2^k,min(x,y)), where k is the exponent of 2 dividing |x-y|.", at = "unknown", standing = "provisional", evidence = "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 85-100; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text" },
+  { kind = "proof", text = "A divisor divides x and y exactly when it divides x-y and y. Their odd common divisors also divide the odd part of x-y; exchanging operands preserves the set of divisors.", at = "unknown", standing = "provisional", evidence = "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 85-100; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text" },
+  { kind = "formula", text = "For nonzero integers p,q, lcm(p,q)=|(p/gcd(p,q))*q|; if either input is zero the implementation returns zero. Divide before multiplying to reduce intermediate overflow, but the final nonnegative result may still be unrepresentable.", at = "unknown", standing = "provisional", evidence = "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 194-259; implementation statement, not a located reading of Knuth" },
+]
+standing = "provisional"
+evidence = ["sources/registry.tsv:apache-arithmetic-utils-509c72c"]
+merged_into = ""
