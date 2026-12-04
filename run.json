@@ -1,15 +1,15 @@
 {
-  "archived": 0,
+  "archived": 1,
   "attempts": 0,
   "blocked": 0,
   "custodian": "8e01aa3313f5dacd",
   "custody_deadline": "2026-12-04T17:22:57Z",
   "mode": "swarm",
-  "reason": "pref swarm 1 (owner bound 1 < target 8): shared preference: expose the concept records' structured mathematical content on the public reference website (owner instruction recorded verbatim in #27, public-site reopened); 1 native sibling created, 0 refusals; custody check armed ~5 min; deadline 17:23Z",
+  "reason": "pref swarm 1 complete (preference: expose concept records' structured content on the public site; owner instruction #27): peer merged #31 (87f3d7d) and #41 (6923911), public-site done, hold released, unpushed_work false; launcher spot-checked live site 16:2xZ (algorithm-7-2-2-1x Content section, 21 KaTeX 0 errors, find?q=Gompertz hits concept+statement, statements in concepts.jsonld/locators.json/llms-full.txt/index.md); native archives=1; verified terminal retirements=0; outstanding custody=0; incidents none",
   "requested": 1,
   "started": 1,
   "started_at": "2026-12-04T15:22:57Z",
-  "state": "active",
-  "unarchived": 1,
-  "updated_at": "2026-12-04T15:24:08Z"
+  "state": "stopped",
+  "unarchived": 0,
+  "updated_at": "2026-12-04T16:19:12Z"
 }
