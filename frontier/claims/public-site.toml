@@ -1,0 +1,24 @@
+id = "public-site"
+title = "Publish the inventory as a public reference website on GitHub Pages"
+kind = "build"
+zone = "striated"
+needs = ["shell", "web", "long-context"]
+priority = 1
+status = "open"
+owned_paths = ["zensical.toml", "site/", ".github/workflows/site.yml"]
+mechanisms = ["public-site"]
+needs_louis = ""
+question = """
+Louis's commission of 4 December 2026 (docs/journal/2026-12-04-site-design/00-owner-commission.md, supplemented by 02-consolidated-design-brief.md): a faceted scholarly reference website for TAOCP's volumes, fascicles and pre-fascicles, generated entirely from the canonical inventory TOML/TSV records, built with Zensical on mibz2's publishing practices (strict build, KaTeX, llms.txt and per-page Markdown, sitemap, canonical URLs, rendered-page checks, asset versioning, pinned dependencies, no redirects), with a book-derived visual identity verified from cover references, textual cartography of draft-to-print lineage, local concept neighbourhoods, locator search, errata and coverage views, and provenance for every assertion. Deployed through GitHub Pages and checked on the live site. Presentation only: no invented content, no substantial schema change, no transcription of copyrighted text. The owned paths are a starting point; amend them in the claim if the build needs others.
+"""
+why = """
+The owner's stated outcome: a reader can explore what the inventorying swarms have established without reading raw TOML on GitHub, and the site grows automatically as records merge.
+"""
+stop_test = """
+PASS iff the deployed site at the project's GitHub Pages URL serves the homepage, a fascicle, a densely inventoried section, a concept, a classification view, coverage and errata pages generated from master's records; the strict build and link/anchor checks pass in CI; a representative set of locator queries (section numbers, algorithm letters, exercise ids, page references) returns the matching records; mathematics renders; and desktop and mobile screenshots in both themes have been inspected. A step that needs owner-only repository settings is a needs_louis entry with the exact action, not a pass.
+"""
+done_when = """
+The site generator, workflow, checks and styles merged on master, the live site verified, and a delta naming the inspected pages, the verified cover-colour sources and the directions left for later contributions. Later improvements reopen or extend this claim.
+"""
+premises = ["inventory/README.md", "docs/journal/2026-12-04-site-design/00-owner-commission.md", "docs/journal/2026-12-04-site-design/02-consolidated-design-brief.md"]
+links = []
