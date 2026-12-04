@@ -1,0 +1,28 @@
+id = "theorem-7-2-2e"
+label = "Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)"
+aliases = ["Theorem E (Section 7.2.2)", "Corollary E (Section 7.2.2)", "Knuth's tree-size estimator"]
+type = "theorem"
+summary = """The expected value of c() + D1(c(X1) + D2(c(X1X2) + D3(c(X1X2X3) + ...))), along a path chosen by picking a uniformly random child at each node (Dk the branching degrees met), equals the total cost of the backtrack tree; with every cost 1 it is the number of nodes, E(1 + D1 + D1D2 + ...)."""
+defined_in = ["pf5b:7.2.2:thm-E", "pf5b:7.2.2:cor-E"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Nodes are prefixes x1...xl; c(x1...xl) is the cost at that node; C(x1...xl) is the subtree cost, with the recurrence C(x1..xl) = c(x1..xl) + sum over the d legal children y of C(x1..xl y). C() is the total cost.", at = "pf5b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.19-20" },
+  { kind = "theorem", text = "Theorem E: if X1, X2, ... are chosen by moving from the root to a uniformly random child at each node until a leaf, with Dk the number of children of the node at depth k-1, then C() = E[ c() + D1(c(X1) + D2(c(X1X2) + D3(c(X1X2X3) + ...))) ].", at = "pf5b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.20" },
+  { kind = "proof", text = "A node x1...xl whose ancestors have degrees d1, ..., dl is reached with probability 1/(d1...dl) and then contributes d1...dl c(x1...xl); so its expected contribution is exactly c(x1...xl), and linearity of expectation sums these over all nodes.", at = "pf5b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.20" },
+  { kind = "theorem", text = "Corollary E (all costs 1): the number of nodes of the backtrack tree equals E(1 + D1 + D1D2 + D1D2D3 + ...) = E(1 + D1(1 + D2(1 + D3(1 + ...)))).", at = "pf5b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.20" },
+  { kind = "example", text = "4-queens tree (17 nodes): six root-to-leaf paths with probabilities 1/8, 1/8, 1/4, 1/4, 1/8, 1/8; the first contributes c()/8 + c(1)/2 + c(13).", at = "pf5b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.20" },
+  { kind = "assumption", text = "Uniform child choice at each node; the estimate is unbiased but its variance depends on how balanced the tree is (the binomial tree is an extreme case: see algorithm-7-2-2e).", at = "pf5b:p21", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.20-21" },
+  { kind = "history", text = "First described briefly by M. Hall, Jr. and D. E. Knuth (AMM 72, no. 2 part 2, 1965, 21-28), in detail by Knuth (Math. Comp. 29, 1975, 121-136); a special case of importance sampling (Hammersley and Handscomb, Monte Carlo Methods, 1964, 57-59); random self-avoiding walks of this kind were inaugurated by M. N. and A. W. Rosenbluth (J. Chem. Phys. 23, 1955).", at = "pf5b:p26", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.26" },
+]
+relations = [
+  { rel = "proves", to = "backtrack-cost-estimation", standing = "observed", evidence = "pf5b:7.2.2 p.20 (sources/registry.tsv:fasc5b.ps.gz)" },
+  { rel = "analyses", to = "algorithm-7-2-2e", standing = "observed", evidence = "pf5b:7.2.2 p.21: E[S] is the true cost (sources/registry.tsv:fasc5b.ps.gz)" },
+  { rel = "requires", to = "backtrack-tree", standing = "observed", evidence = "pf5b:7.2.2 pp.19-20 (sources/registry.tsv:fasc5b.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "65C05", match = "broadMatch", standing = "observed", evidence = "MSC2020 'Monte Carlo methods'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement" },
+  { scheme = "msc2020", code = "68W40", match = "broadMatch", standing = "observed", evidence = "MSC2020 'Analysis of algorithms'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement" },
+  { scheme = "wikidata", code = "Q1539564", match = "broadMatch", standing = "provisional", evidence = "Wikidata search API 2026-12-04: 'importance sampling', 'distribution estimation technique'; Knuth calls the method a special case of importance sampling (pf5b p.26); entity not pinned" },
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

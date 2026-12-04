@@ -1,0 +1,25 @@
+id = "reversible-memory-stack"
+label = "Reversible memory: UNDO stack with stamping"
+aliases = ["reversible-memory technique", "store/unstore", "trail", "stamping"]
+type = "technique"
+summary = """A general way to undo arbitrary state changes in backtracking when all mutable state lives in one array MEM: every assignment MEM[a] <- v first pushes (a, old MEM[a]) on an UNDO stack; returning to a remembered stack height u0 pops and restores. Stamping pushes each address at most once per round, making repeated assignments cheap."""
+defined_in = ["pf5b:7.2.2"]
+occurs_in = []
+content = [
+  { kind = "formula", text = "store(a, v): UNDO[u] <- (a, MEM[a]); MEM[a] <- v; u <- u + 1. unstore(u0): while u > u0, u <- u - 1, (a, v) <- UNDO[u], MEM[a] <- v. With 16-bit addresses and values a pair packs into one word as (a << 16) + MEM[a].", at = "pf5b:p16", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.15-16" },
+  { kind = "invariant", text = "After unstore(u0), MEM is exactly as it was when the stack height was u0 (pairs are restored in reverse order of their pushing).", at = "pf5b:p16", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.16" },
+  { kind = "formula", text = "Stamped store(a, v): if STAMP[a] != sigma, set STAMP[a] <- sigma and push (a, MEM[a]); then MEM[a] <- v. STAMP is initially 0 and sigma initially 1; at each fallback point (where u is remembered as some future u0) 'bump' sigma <- sigma + 1. Integer overflow of sigma needs care (exercise 43).", at = "pf5b:p16", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.16" },
+  { kind = "cost", text = "Plain store plus unstore: 5 mems per assignment-and-undo. Stamped: 7 mems for the first assignment to an address in a round, 2 for each later one; stamping wins when repeated assignments to the same address outnumber one-time ones.", at = "pf5b:p16", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.16" },
+  { kind = "assumption", text = "All changes of state are confined to a single MEM array; the UNDO stack size may need an overflow check when the number of assignments has no a priori bound.", at = "pf5b:p15", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.15-16" },
+  { kind = "limitation", text = "Alternative rejected: copying the whole state at every node (more than 5000 cells for commafree m = 4) costs thousands of mems per node.", at = "pf5b:p15", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.15" },
+  { kind = "history", text = "A simplification of R. W. Floyd's 'Nondeterministic algorithms' (JACM 14, 1967, 636-644), which needed a compiler generating forward and backward versions of every step; stamping is programming folklore.", at = "pf5b:p15", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.15-16" },
+]
+relations = [
+  { rel = "requires", to = "backtracking", standing = "observed", evidence = "pf5b:7.2.2 pp.15-16 (sources/registry.tsv:fasc5b.ps.gz)" },
+  { rel = "attributed-to", to = "person:robert-w-floyd", standing = "observed", evidence = "pf5b:7.2.2 p.15 (sources/registry.tsv:fasc5b.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "68P05", match = "broadMatch", standing = "observed", evidence = "MSC2020 'Data structures'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement" },
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: person:robert-w-floyd (persons are not yet modelled as records)

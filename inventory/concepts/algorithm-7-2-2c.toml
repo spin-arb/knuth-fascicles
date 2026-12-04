@@ -1,0 +1,30 @@
+id = "algorithm-7-2-2c"
+label = "Algorithm 7.2.2C (Four-letter commafree codes)"
+aliases = ["Algorithm C (Section 7.2.2)"]
+type = "algorithm"
+summary = """A backtrack that finds every commafree code of g four-letter words over an m-letter alphabet containing 0001 or 0010, branching on cyclic classes in dynamic order, colouring every word green (chosen), red (excluded) or blue (undecided), maintaining seven sequential prefix/suffix/class lists per word with inverse lists, a 'poison list' lookahead, and all state changes recorded on an UNDO stack with stamping."""
+defined_in = ["pf5b:7.2.2:alg-C"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Input: alphabet size m <= 7 and goal g with L - m(m-1) <= g <= L, L = (m^4 - m^2)/4 (the number of aperiodic cyclic classes). Output: all commafree sets of g four-letter words that include 0001 or 0010 (the other two members of class [0001] are covered by left-right reflection).", at = "pf5b:p17", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.14, 17" },
+  { kind = "definition", text = "Word states: GREEN (2) = tentatively a codeword; RED (0) = excluded, either incompatible with the green words or already fully explored as green; BLUE (1) = undecided. Initially all words are blue except the m^2 periodic words, which are permanently red. A word x = x1x2x3x4 is identified with alpha = (x1x2x3x4) in radix m.", at = "pf5b:p13", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.13" },
+  { kind = "construction", text = "Each blue word sits in seven lists: P1, P2, P3 (blue words sharing its first 1, 2, 3 letters), S1, S2, S3 (sharing its last 1, 2, 3 letters) and CL (blue words in its cyclic class). The lists are unordered sequential lists in MEM at offsets 2m^4, 5m^4, ..., 20m^4, each with an inverse list (at offset - m^4 + alpha) and a TAIL cell (at offset + m^4 + key); the apparatus occupies 22m^4 cells (13,750 when m = 5). A list containing a green word is 'closed' (TAIL set to HEAD - 1) and no longer maintained.", at = "pf5b:p13", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.13-14, Tables 1-2" },
+  { kind = "method", text = "Poison list lookahead: every green word x1x2x3x4 contributes the forbidden suffix/prefix pairs (*x1x2x3, x4***), (**x1x2, x3x4**), (***x1, x2x3x4*). An entry with green words on both sides means failure (backtrack); green on one side only turns all blue words on the other side red; an entry with an empty side is discarded. At most 3(m^4 - m^2)/4 entries; two cells each.", at = "pf5b:p16", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.16-17" },
+  { kind = "method", text = "Because a full code of size L is impossible for m = 4, a class may be omitted: a move may be 'x < 0' (omit class c), allowed only while the slack s = L - g is positive and not at level 1. Free classes are kept as a sequential list FREE with inverse IFREE, deleted with the permutation-preserving delete so that retreat only increments the count. Level states (u, s, move) are saved in arrays U, S, X, C.", at = "pf5b:p18", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.17-18, steps C1-C6" },
+  { kind = "assumption", text = "MEM holds M = floor(23.5 m^4) 16-bit cells; UNDO entries pack (address << 16) + value since addresses and values fit 16 bits; the UNDO stack's maximum size is hard to predict.", at = "pf5b:p17", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.16-17" },
+  { kind = "cost", text = "m = 4: proving no solution for g = 60, 59, 58 takes 13, 177 and 2380 megamems; finding the 1152 solutions for g = 57 takes about 22,800 megamems. Search trees have roughly 14, 240, 3700 and 38,000 thousand nodes, most activity at levels 30 +- 10; the UNDO stack never exceeds 2804 entries and the poison list never more than 12.", at = "pf5b:p18", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.18" },
+  { kind = "history", text = "Knuth developed Algorithm C after pencil-and-paper random trials (the Monte Carlo method of Algorithm 7.2.2E) suggested the prefix/suffix lists.", at = "pf5b:p18", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.18" },
+]
+relations = [
+  { rel = "solves", to = "commafree-code", standing = "observed", evidence = "pf5b:7.2.2 p.17 (sources/registry.tsv:fasc5b.ps.gz)" },
+  { rel = "implements", to = "backtracking", standing = "observed", evidence = "pf5b:7.2.2 pp.16-18 (sources/registry.tsv:fasc5b.ps.gz)" },
+  { rel = "implements", to = "reversible-memory-stack", standing = "observed", evidence = "pf5b:7.2.2 p.18 steps C3, C5 (sources/registry.tsv:fasc5b.ps.gz)" },
+  { rel = "implements", to = "dynamic-variable-ordering", standing = "observed", evidence = "pf5b:7.2.2 p.18 step C2 and exercise 44 (sources/registry.tsv:fasc5b.ps.gz)" },
+  { rel = "implements", to = "sparse-set", standing = "provisional", evidence = "pf5b:7.2.2 pp.12-13, 18: sequential lists with inverse lists and permutation-preserving deletion, the structure the sparse-set record names (our identification; Knuth's term here is 'sequential allocation redux') (sources/registry.tsv:fasc5b.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "94A45", match = "relatedMatch", standing = "observed", evidence = "MSC2020 'Prefix, length-variable, comma-free codes'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement" },
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "observed", evidence = "MSC2020 'Combinatorics in computer science'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement" },
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none
