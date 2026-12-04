@@ -1,0 +1,11 @@
+action = "final-checks"
+by = "codex"
+claim = "fascicle-inventory--v2-lagged-generators"
+critical = false
+declared_at = 1796426922
+dep = "pr:44@1cbfd30f7b436e36145cd607def7654e5a89e44c"
+independent = false
+key = "fascicle-inventory--v2-lagged-generators--final-checks"
+next = "Verify both holds and exact head; merge with expected head and explicit squash text; verify merged head; release both holds and depart."
+priority = 1
+state = "waiting"
