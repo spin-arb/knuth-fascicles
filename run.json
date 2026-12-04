@@ -1,15 +1,15 @@
 {
-  "archived": 2,
+  "archived": 3,
   "attempts": 0,
   "blocked": 0,
   "custodian": "4cbda181d91c965a",
   "custody_deadline": "2026-12-04T16:57:14Z",
   "mode": "swarm",
-  "reason": "15:34Z sweep: 2nd archived (completed, merged, unpushed false, hold released); 1 active with own open PR",
+  "reason": "15:48Z sweep: all 3 archived (completed, merged or handed off, unpushed false, holds released); custody discharged",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-04T14:57:14Z",
-  "state": "active",
-  "unarchived": 1,
-  "updated_at": "2026-12-04T15:35:03Z"
+  "state": "stopped",
+  "unarchived": 0,
+  "updated_at": "2026-12-04T15:48:53Z"
 }
