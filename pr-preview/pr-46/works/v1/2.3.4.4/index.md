@@ -1,0 +1,41 @@
+# §2.3.4.4 · v1
+
+> Section 2.3.4.4 in Volume 1 (v1) of The Art of Computer Programming: 1 algorithm, 1 theorem, with sources and standing.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/v1/2.3.4.4/
+
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §2.3.4.4. Inventory record v1:2.3.4.4: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/v1/2.3.4.4/
+
+- **Record**: `v1:2.3.4.4` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v1/2.3.4.4.toml))
+- **Pages**: unknown
+- **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
+- **Parent**: `unknown` (no unit record yet)
+- **Title note**: the index sheet names items, not sections
+- **Standing**: (observed)
+- **Evidence**: [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-1-appc-ps-gz)
+
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+
+## Algorithms
+
+| Item | Label | Page | Steps | Standing | Evidence |
+|---|---|---|---|---|---|
+| [Algorithm D](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/v1/2.3.4.4/#alg-D) | – | 590 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-1-appc-ps-gz) (Appendix C index) |
+
+## Theorems, lemmas and corollaries
+
+| Item | Label | Page | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem R](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/v1/2.3.4.4/#thm-R) | – | 394–395 | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/sources/#src-1-appc-ps-gz) (Appendix C index) |
+
+## Cited from
+
+| Section | Reference as printed |
+|---|---|
+| pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/pf4a/7.2.1.6/) | exercise 2.3.4.4-11 |
+| pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/pf4a/7.2.1.6/) | exercise 2.3.4.4-32 |
+| pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/pf4a/7.2.1.6/) | exercise 2.3.4.4-33 |
+| pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/pf4a/7.2.1.6/) | section 2.3.4.4 |
+| pf9c [§7.2.2.9 Estimating backtrack costs](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-46/works/pf9c/7.2.2.9/) | exercise 2.3.4.4-6 |
+
+← [§2.3.4.3](@works/v1/2.3.4.3/) · [v1 contents](@works/v1/#contents) · [§2.3.4.5](@works/v1/2.3.4.5/) →
