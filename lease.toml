@@ -1,0 +1,13 @@
+id = "fascicle-inventory--v2-gcd-condensation"
+holder = "codex"
+instance = "29fc37e78cb47883"
+session = "8777ec32ebce"
+claimed_at = "2026-12-04T23:16:47+00:00"
+expires = "2026-12-05T07:16:47+00:00"
+owned_paths = ["research/inventory/v2-gcd-condensation/", "inventory/units/v2/4.5.2.toml", "inventory/concepts/greatest-common-divisor.toml", "inventory/concepts/euclidean-gcd-algorithm.toml", "inventory/concepts/binary-gcd-algorithm.toml", "inventory/concepts/extended-euclidean-algorithm.toml", "inventory/concepts/extended-binary-gcd-algorithm.toml", "inventory/concepts/lehmer-gcd-algorithm.toml", "inventory/concepts/modular-inverse.toml"]
+mechanisms = ["concepts:v2:4.5.2:gcd"]
+programmes = ["fascicle-inventory"]
+question = "What executable mathematical content for Euclidean, binary and extended gcd can be faithfully connected to Volume 2 section 4.5.2 using freely accessible precise secondary sources?"
+checkpoint = "work/v2-gcd-condensation"
+base = "0b1b057f29a94590dfd892512648638eb941b5fb"
+released = false
