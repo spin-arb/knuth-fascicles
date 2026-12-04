@@ -152,7 +152,7 @@ NegaFibonacci coding).
 MSC extract: inventory/vocabularies/msc2020/codes.tsv listed 17 codes while the records on
 master already used more (sibling layers had not regenerated it). Lease re-acquired (session
 cc3f445970c3) to add codes.tsv and its README to the owned paths; `tools/msc_codes.py`
-regenerated it from all concept records: 74 codes, all present in the pinned MSC_2020.csv.
+regenerated it from all concept records: 74 codes, all present in the pinned MSC_2020.csv; rerun after rebasing onto #20 (dancing links): 81 codes.
 
 Re-checks after the restructure: writer checks pass; `accuracy_check.py` seed 20261204, 25/25.
 Totals: 65 records, 159 content statements, 119 relations, 207 facets (MSC2020 93, Wikidata 40,
