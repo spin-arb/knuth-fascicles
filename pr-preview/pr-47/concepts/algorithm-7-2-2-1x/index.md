@@ -1,0 +1,91 @@
+# Algorithm 7.2.2.1X (exact cover via dancing links)
+
+> Algorithm X: visit every solution of an exact cover problem by backtracking on the dancing-links representation, branching on an uncovered primary item and trying each option that covers it.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/concepts/algorithm-7-2-2-1x/
+
+Concept `algorithm-7-2-2-1x`, type algorithm.
+
+# Algorithm 7.2.2.1X (exact cover via dancing links)
+
+Algorithm X: visit every solution of an exact cover problem by backtracking on the dancing-links representation, branching on an uncovered primary item and trying each option that covers it.
+
+- **Record**: `algorithm-7-2-2-1x` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/algorithm-7-2-2-1x.toml))
+- **Type**: algorithm
+- **Aliases**: Algorithm X, DLX1 (Knuth's CWEB implementation)
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/7.2.2.1/), p. 5 (draft pagination); observed): Input: items (primary in the active list) and options in the Table 1 layout. Output: every solution, visited as the options x_0..x_{l-1} chosen at levels 0..l-1; on termination all links are restored.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz) p.5
+
+### How it works
+
+- **method** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/7.2.2.1/), p. 5 (draft pagination); observed): X2: if no primary item is active, visit. X3: choose an active item i (MRV of exercise 9 recommended). X4: cover(i), x_l \<- first node of i. X5: cover the other items of x_l's option, left to right, and descend. X6: uncover them right to left, advance x_l down i's list. X7: when the list is exhausted, uncover(i). X8: leave the level.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz) p.5
+- **invariant** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/7.2.2.1/), p. 5 (draft pagination); observed): On entry to level l the structure represents exactly the residual problem after choosing x_0..x_{l-1}: active items are the uncovered primary items and each item list holds exactly the compatible options.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz) p.5
+
+### Cost and measurements
+
+- **cost** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/7.2.2.1/), p. 37 (draft pagination); observed): Running time is typically about 13 mems per update (a cover call or a LEN decrement in hide).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz) p.37
+- **cost** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/7.2.2.1/), p. 38 (draft pagination); observed): Extreme problem (all 2^n - 1 options on n items, solutions = set partitions): x_n = 22 Bell(n) + 12 Gould(n) - (2n/3 - 1)3^n - (5/2)n 2^n - 12n - 5 - 12\[n=1\] - 18\[n=0\] updates, about 29.156 per solution asymptotically (22 + 12 times the Euler-Gompertz constant 0.59634...). Coefficient 2/3 confirmed by research/inventory/concepts-dancing-links/check_formulas.py.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz) p.38
+- **cost** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/7.2.2.1/), p. 39 (draft pagination); observed): Perfect matching on K_{2q+1} (unsolvable): U(2q+1) = 1 + 2q + 4q^2 + 2q U(2q-1), fewer than 8.244 updates per leaf of 2^q q! leaves; on K_{2q}: U(2q) = 1 - 2q + 4q^2 + (2q-1)U(2q-2), fewer than 10.054 updates per matching.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz) p.39
+- **cost** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/7.2.2.1/), p. 39 (draft pagination); observed): Bounded permutations (p_j \<= a_j, a 2DM problem): about 12 updates per solution for a_j = min(j+1, n) (2^{n-1} solutions) and about 4e - 1 ~ 9.87 for a_j = min(2j, n) (exercise 196).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz) p.39
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/7.2.2.1/), p. 6 (draft pagination); observed): Langford pairs n = 16 with symmetry removed: 326,721,800 solutions in about 1.13 trillion mems, about 3460 mems per solution (the specialised Algorithm 7.2.2L with exercise 7.2.2-21 needs about 400 G-mems).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz) p.6
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/7.2.2.1/), p. 8 (draft pagination); observed): 16 queens: all 14,772,512 solutions in 76 G-mems with items in natural order, 40 G-mems in organ-pipe (centre-first) order, versus 9 G-mems for the bitwise Algorithm 7.2.2W.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz) p.8
+
+### Limitations
+
+- **limitation** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/7.2.2.1/), p. 18 (draft pagination); observed): Without MRV (always i \<- RLINK(0)) the order of items decides everything: 3 x 20 pentominoes need a 1.5-billion-node tree with cells in row order but 71,191 nodes as 20 x 3; tuned early programs (Fletcher 1965, de Bruijn) beat Algorithm X on small problems, MRV wins as problems grow.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz) p.18
+
+### History
+
+- **history** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/7.2.2.1/), p. 59 (draft pagination); observed): General exact cover version published in Knuth's 2000 tribute to C. A. R. Hoare (reprinted with additions as Chapter 38 of the book Knuth cites as FGbook); the CWEB program DLX1 (2016, 2017) implements Algorithm 7.2.2.1X.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz) p.59; programs.html entry DLX1 ([programs.html](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-programs-html); [`research/inventory/initial-research-surface/data/programs-oracle.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/initial-research-surface/data/programs-oracle.tsv))
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/7.2.2.1/) |
+| defined | `v4b:7.2.2.1` (no unit record yet); same section number recorded in [pf5c §7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf5c/7.2.2.1/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → solves | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/concepts/exact-cover-problem/) | (observed) | pf5c:7.2.2.1 p.5 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz)); programs.html entry DLX1 ([programs.html](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-programs-html)) |
+| → implements | [Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/concepts/dancing-links/) | (observed) | pf5c:7.2.2.1 pp.4-5 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz)) |
+| → implements | [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/concepts/backtracking/) | (observed) | pf5c:7.2.2.1 p.5 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz)): levels l with backtrack list x_0..x_T |
+| → implements | [MRV heuristic (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/concepts/mrv-heuristic/) | (observed) | pf5c:7.2.2.1 p.5 step X3 and exercise 9 (p.61, answer p.121) ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz)) |
+| → variant-of | [Algorithm 7.2.2B (Basic backtrack)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/concepts/algorithm-7-2-2b/) | (provisional) | pf5c:7.2.2.1 pp.1-6 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz)): a backtrack procedure in the framework of Section 7.2.2; Knuth compares it with Algorithms 7.2.2L and 7.2.2W but does not call it a variant of 7.2.2B |
+| → attributed-to | `person:donald-e-knuth` (no concept record yet) | (observed) | pf5c:7.2.2.1 p.59 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz)): general exact cover version in Knuth's 2000 tribute to Hoare |
+| ← has variant | [Algorithm 7.2.2.1C (exact covering with colors)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/concepts/algorithm-7-2-2-1c/) | (observed) | pf5c:7.2.2.1 p.26 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz)): almost word-for-word identical to Algorithm X |
+| ← has variant | [Algorithm 7.2.2.1X$ (min-cost exact cover)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/concepts/algorithm-7-2-2-1x-dollar/) | (observed) | pf5c:7.2.2.1 p.48 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz)): the min-cost variant of Algorithm X |
+| ← analysed by | [Lemma 7.2.2.1D (dominant nodes of a direct-sum search tree)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/concepts/lemma-7-2-2-1d/) | (observed) | pf5c:7.2.2.1 pp.40-41 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz)) |
+| ← analysed by | [Theorem 7.2.2.1E (search-tree size of Algorithm X)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/concepts/theorem-7-2-2-1e/) | (observed) | pf5c:7.2.2.1 pp.34-36 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-fasc5c-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) | broader external class | (provisional) | code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/classifications/msc2020/) | [`05B40`](https://zbmath.org/classification/?q=cc%3A05B40) | related | (provisional) | code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/classifications/wikidata/) | [`Q6424025`](https://www.wikidata.org/wiki/Q6424025) | exact match | (observed) | Wikidata Q6424025 rev 2570665542 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'Knuth's Algorithm X', description 'Algorithm for exact cover problem' |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/classifications/wikipedia/) | [`en:Knuth's_Algorithm_X`](https://en.wikipedia.org/wiki/Knuth's_Algorithm_X) | exact match | (observed) | enwiki sitelink 'Knuth's Algorithm X' of Wikidata Q6424025 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)) |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

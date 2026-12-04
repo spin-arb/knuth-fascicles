@@ -1,0 +1,59 @@
+# §2.3.1 · v1
+
+> Section 2.3.1 in Volume 1 (v1) of The Art of Computer Programming: 12 algorithms, 3 programs, 2 theorems, with sources and standing.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/
+
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §2.3.1. Inventory record v1:2.3.1: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/
+
+- **Record**: `v1:2.3.1` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v1/2.3.1.toml))
+- **Pages**: unknown
+- **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
+- **Parent**: `unknown` (no unit record yet)
+- **Title note**: the index sheet names items, not sections
+- **Standing**: (observed)
+- **Evidence**: [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz)
+
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+
+## Algorithms
+
+| Item | Label | Page | Steps | Standing | Evidence |
+|---|---|---|---|---|---|
+| [Algorithm A](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/#alg-A) | – | 571 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz) (Appendix C index) |
+| [Algorithm C](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/#alg-C) | – | 329–330,570 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz) (Appendix C index) |
+| [Algorithm F](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/#alg-F) | – | 566 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz) (Appendix C index) |
+| [Algorithm I](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/#alg-I) | – | 327 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz) (Appendix C index) |
+| [Algorithm L](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/#alg-L) | – | 570 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz) (Appendix C index) |
+| [Algorithm R](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/#alg-R) | – | 569 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz) (Appendix C index) |
+| [Algorithm S](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/#alg-S) | – | 323 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz) (Appendix C index) |
+| [Algorithm T](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/#alg-T) | – | 320 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz) (Appendix C index) |
+| [Algorithm T′](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/#alg-T-prime) | – | 565 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz) (Appendix C index) |
+| [Algorithm U](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/#alg-U) | – | 567 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz) (Appendix C index) |
+| [Algorithm W](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/#alg-W) | – | 567–568 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz) (Appendix C index) |
+| [Algorithm X](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/#alg-X) | – | 570 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz) (Appendix C index) |
+
+## Programs
+
+| Item | Label | Page | Standing | Evidence |
+|---|---|---|---|---|
+| [Program C](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/#prog-C) | – | 572–573 | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz) (Appendix C index) |
+| [Program T](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/#prog-T) | – | 325,567 | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz) (Appendix C index) |
+| [Program U](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/#prog-U) | – | 568 | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz) (Appendix C index) |
+
+## Theorems, lemmas and corollaries
+
+| Item | Label | Page | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem A](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/#thm-A) | – | 328–329 | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz) (Appendix C index) |
+| [Lemma P](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/v1/2.3.1/#lemma-P) | – | 329 | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/sources/#src-1-appc-ps-gz) (Appendix C index) |
+
+## Cited from
+
+| Section | Reference as printed |
+|---|---|
+| pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf2a/7.2.1.1/) | section 2.3.1 |
+| pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf4a/7.2.1.6/) | theorem 2.3.1A |
+| pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-47/works/pf8a/7.2.2.4/) | theorem 2.3.1A |
+
+← [§2.2.6](@works/v1/2.2.6/) · [v1 contents](@works/v1/#contents) · [§2.3.2](@works/v1/2.3.2/) →
