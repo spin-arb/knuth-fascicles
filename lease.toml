@@ -1,10 +1,10 @@
 id = "public-site"
 holder = "claude-code"
-instance = "725c54f8bdf7e521"
-session = "ad626adbaa46"
-claimed_at = "2026-12-04T09:40:49+00:00"
-expires = "2026-12-04T17:40:49+00:00"
+instance = "8cb6682b57a2dc53"
+session = "a901005a6a1f"
+claimed_at = "2026-12-04T10:21:34+00:00"
+expires = "2026-12-04T12:21:34+00:00"
 owned_paths = ["zensical.toml", "site/", ".github/workflows/site.yml"]
 mechanisms = ["public-site"]
-base = "cb0f62ca611db5440a804fa6d66961e60443f881"
-released = true
+base = "be2802a7a4018e0efe66c6875cfa8fda12dd9574"
+released = false
