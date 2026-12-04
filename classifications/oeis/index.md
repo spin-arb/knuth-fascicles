@@ -96,6 +96,7 @@ Authority entry: [https://oeis.org/A000372](https://oeis.org/A000372)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Monotone Boolean functions](https://spin-arb.github.io/knuth-fascicles/concepts/monotone-boolean-function/) | mathematical-object | related | (provisional) | entry name 'Dedekind numbers or Dedekind's problem: number of monotone Boolean functions of n variables, number of antichains of sub' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+| [Monotone-function function mu_n](https://spin-arb.github.io/knuth-fascicles/concepts/monotone-function-function/) | mathematical-object | related | (provisional) | OEIS A000372 name read 2026-12-04: 'Dedekind numbers or Dedekind's problem: number of monotone Boolean functions of n variables, number of antichains of subsets of an n-set, number of elements in a free distributive lattice on n generators, number of Sperner families.'; draft values among its terms: 7828354; 2414682040998 (pf1b p.22) ([`research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv)); match strength is a judgement |
 
 ## A000523
 
@@ -193,6 +194,14 @@ Authority entry: [https://oeis.org/A003987](https://oeis.org/A003987)
 |---|---|---|---|---|
 | [Nim sum (bitwise exclusive or)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-sum/) | mathematical-object | exact match | (provisional) | OEIS A003987 name read 2026-12-04: 'Table of n XOR m (or Nim-sum of n and m) read by antidiagonals with m>=0, n>=0.'; match strength is a judgement |
 
+## A004003
+
+Authority entry: [https://oeis.org/A004003](https://oeis.org/A004003)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/) | data-structure | related | (provisional) | OEIS A004003 name read 2026-12-04: 'Number of domino tilings (or dimer coverings) of a 2n X 2n square.'; draft values among its terms: 12988816 (pf1b p.49) ([`research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv)); match strength is a judgement |
+
 ## A006068
 
 Authority entry: [https://oeis.org/A006068](https://oeis.org/A006068)
@@ -231,7 +240,16 @@ Authority entry: [https://oeis.org/A007341](https://oeis.org/A007341)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Corollary S (graph connectedness functions are sweet)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-4s/) | theorem | related | (provisional) | OEIS A007341 name read 2026-12-04: 'Number of spanning trees in n X n grid.'; draft values among its terms: 192 (pf1b p.9, p.54); 126231322912498539682594816 (pf1b p.10, coefficient of z^63) ([`research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv)); match strength is a judgement |
 | [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/concepts/spanning-tree/) | mathematical-object | related | (provisional) | entry name 'Number of spanning trees in n X n grid.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+
+## A007764
+
+Authority entry: [https://oeis.org/A007764](https://oeis.org/A007764)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/) | data-structure | related | (provisional) | OEIS A007764 name read 2026-12-04: 'Number of nonintersecting (or self-avoiding) rook paths joining opposite corners of an n X n grid.'; draft values among its terms: 12; 789360053252 (pf1b p.52) ([`research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv)); match strength is a judgement |
 
 ## A007814
 
@@ -369,6 +387,14 @@ Authority entry: [https://oeis.org/A123572](https://oeis.org/A123572)
 |---|---|---|---|---|
 | [Shadow (and upper shadow) of a set of combinations](https://spin-arb.github.io/knuth-fascicles/concepts/shadow/) | mathematical-object | related | (observed) | oeis.org A123572 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Kruskal-Macaulay function K_3(n), citing Section 7.2.1.3 Table 3; its data 0,3,5,6,6,8,9,9,10,10,10,12,... equal Table 3's kappa_3 row (pf3a p.21) |
 | [Theorem 7.2.1.3K (Kruskal-Katona theorem)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3k/) | theorem | related | (observed) | oeis.org A123572 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Kruskal-Macaulay function K_3, which the theorem shows is the minimum shadow size (data equal Table 3, pf3a p.21) |
+
+## A140517
+
+Authority entry: [https://oeis.org/A140517](https://oeis.org/A140517)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/) | data-structure | related | (provisional) | OEIS A140517 name read 2026-12-04: 'Number of cycles in an n X n grid.'; draft values among its terms: 603841648931 (pf1b p.52) ([`research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv)); match strength is a judgement |
 
 ## A140518
 

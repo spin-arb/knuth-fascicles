@@ -41,6 +41,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Section | Reference as printed |
 |---|---|
+| pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/) | section 6.3 |
 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/) | section 6.3 |
 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/) | section 6.3 |
 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) | section 6.3 |

@@ -23,4 +23,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Theorem C](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.2/#thm-C) | – | 286 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 | [Theorem S](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.2/#thm-S) | – | 291 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 
+## Cited from
+
+| Section | Reference as printed |
+|---|---|
+| pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/) | section 4.3.2 |
+
 ← [§4.3.1](@works/v2/4.3.1/) · [v2 contents](@works/v2/#contents) · [§4.3.3](@works/v2/4.3.3/) →

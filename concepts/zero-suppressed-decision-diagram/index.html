@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="BDD variant suited to families of sparse sets; Section 7.1.4.">
+        <meta name="description" content="Minato's variant of the BDD for families of sets: same nodes, but a branch from xi to xj with j > i+1 means the skipped variables must be 0, and nodes whose HI is FALSE are removed; it is the natural representation of sparse families (exact covers, simple paths, prime implicants) and its size Z(f) n">
       
       
         <meta name="author" content="knuth-fascicles">
@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=5d4710f2f22d">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=4dc19e2abbd2">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -78,7 +78,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TAOCP inventory">
   <meta property="og:title" content="Zero-suppressed decision diagram (ZDD)">
-  <meta property="og:description" content="BDD variant suited to families of sparse sets; Section 7.1.4.">
+  <meta property="og:description" content="Minato's variant of the BDD for families of sets: same nodes, but a branch from xi to xj with j > i+1 means the skipped variables must be 0, and nodes whose HI is FALSE are removed; it is the natural representation of sparse families (exact covers, simple paths, prime implicants) and its size Z(f) n">
   <meta property="og:url" content="https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/">
   <meta property="og:image" content="https://spin-arb.github.io/knuth-fascicles/assets/social.png">
   <meta property="og:image:type" content="image/png">
@@ -87,7 +87,7 @@
   <meta property="og:image:alt" content="The Art of Computer Programming: an inventory">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Zero-suppressed decision diagram (ZDD)">
-  <meta name="twitter:description" content="BDD variant suited to families of sparse sets; Section 7.1.4.">
+  <meta name="twitter:description" content="Minato's variant of the BDD for families of sets: same nodes, but a branch from xi to xj with j > i+1 means the skipped variables must be 0, and nodes whose HI is FALSE are removed; it is the natural representation of sparse families (exact covers, simple paths, prime implicants) and its size Z(f) n">
   <meta name="twitter:image" content="https://spin-arb.github.io/knuth-fascicles/assets/social.png">
 
   </head>
@@ -265,6 +265,92 @@
       
         
           
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
         
       
         
@@ -5120,6 +5206,8 @@
           
         
       
+        
+      
     
     
     
@@ -5142,7 +5230,7 @@
   <span class="md-ellipsis">
     
   
-  pf1b · Pre-Fascicle 1b: a draft of Section 7.1.4, Binary decision diagrams (older pre-fascicle draft)
+  pf1b · Pre-Fascicle 1b: binary decision diagrams
 
     
   </span>
@@ -5151,8 +5239,55 @@
 
             </a>
             
+              
+              <label class="md-nav__link " for="__nav_1_5_15" id="__nav_1_5_15_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
           </div>
         
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_5_15_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_1_5_15">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  pf1b · Pre-Fascicle 1b: binary decision diagrams
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../works/pf1b/7.1.4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  §7.1.4 Binary decision diagrams
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
         
       
     </li>
@@ -7752,6 +7887,92 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -7848,6 +8069,33 @@
     
   
   2-adic integers (as the domain of bitwise arithmetic)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../multiplexer-function/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  2^m-way multiplexer M_m
 
     
   </span>
@@ -10189,6 +10437,168 @@
   
   
     <li class="md-nav__item">
+      <a href="../algorithm-7-1-4b/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm B (Solutions of maximum weight)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithm-7-1-4c/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm C (Count solutions)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithm-7-1-4j/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm J (Sifting a variable)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithm-7-1-4r/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm R (Reduction to a BDD)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithm-7-1-4s/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm S (Breadth-first synthesis of BDDs)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithm-7-1-4u/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Algorithm U (Unique table lookup)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../alphametic/" class="md-nav__link">
         
   
@@ -10440,6 +10850,60 @@
     
   
   Basic RAM (abstract reduced-instruction-set computer)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bdd-base/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  BDD base (shared BDD)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../truth-table-bead/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Bead (of a truth table)
 
     
   </span>
@@ -10737,6 +11201,60 @@
     
   
   Bombe
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../boolean-quantification/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Boolean quantifiers and the Boolean difference on BDDs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bdd-semiring-evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Bottom-up BDD evaluation over a distributive algebra (fully elaborated truth table)
 
     
   </span>
@@ -11350,6 +11868,60 @@
   
   
     <li class="md-nav__item">
+      <a href="../corollary-7-1-4s/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Corollary S (graph connectedness functions are sweet)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../corollary-7-1-4y/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Corollary Y (BDD base of all product bits)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../cegar/" class="md-nav__link">
         
   
@@ -11944,6 +12516,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../family-algebra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Family algebra (join, meet, delta of set families)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../ferrers-diagram/" class="md-nav__link">
         
   
@@ -12060,6 +12659,33 @@
     
   
   Fullswap
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bdd-functional-composition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Functional composition of BDDs (COMPOSE)
 
     
   </span>
@@ -12276,6 +12902,33 @@
     
   
   Hamiltonian path and cycle problems
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hidden-weighted-bit-function/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Hidden weighted bit function h_n
 
     
   </span>
@@ -12592,6 +13245,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../boolean-programming-problem/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Linear Boolean programming problem
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../literal-block-distance/" class="md-nav__link">
         
   
@@ -12781,6 +13461,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../master-profile-chart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Master profile chart
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../matrix-tree-theorem/" class="md-nav__link">
         
   
@@ -12816,6 +13523,60 @@
     
   
   Maximum bipartite matching
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bdd-melding/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Melding of BDDs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../memo-cache/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Memo cache (computed table) for BDD operations
 
     
   </span>
@@ -12924,6 +13685,33 @@
     
   
   Monotone Boolean functions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../monotone-function-function/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Monotone-function function mu_n
 
     
   </span>
@@ -13834,6 +14622,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../prime-implicant/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Prime implicants as a ZDD family
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../prime-string/" class="md-nav__link">
         
   
@@ -13842,6 +14657,33 @@
     
   
   Prime string
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bdd-profile/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Profile and quasi-profile of a BDD
 
     
   </span>
@@ -13923,6 +14765,33 @@
     
   
   Purging learned clauses
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quasi-bdd/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Quasi-BDD (QDD)
 
     
   </span>
@@ -14077,6 +14946,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../read-once-function/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Read-once function
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../mixed-radix-gray-code/" class="md-nav__link">
         
   
@@ -14085,6 +14981,33 @@
     
   
   Reflected mixed-radix Gray code
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reliability-polynomial/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Reliability polynomial (multilinear representation)
 
     
   </span>
@@ -14995,6 +15918,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../bdd-level-swap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Swapping adjacent levels of a BDD base (Rudell's swap in place)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../swar/" class="md-nav__link">
         
   
@@ -15022,6 +15972,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../sweet-boolean-function/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Sweet Boolean function
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../tamari-lattice/" class="md-nav__link">
         
   
@@ -15030,6 +16007,33 @@
     
   
   Tamari lattice of forests (and the associahedron)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bdd-ternary-operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ternary BDD operations (MUX, ANDAND)
 
     
   </span>
@@ -15751,6 +16755,330 @@
   
   
     <li class="md-nav__item">
+      <a href="../theorem-7-1-4a/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem A (Amano-Maruoka upper bound for the middle bit)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theorem-7-1-4b/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem B (Bryant: hidden weighted bit needs exponential BDDs)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theorem-7-1-4j-plus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem J+ (jump-up at most doubles a BDD base)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theorem-7-1-4j-minus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem J- (jump-down can square a BDD base)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theorem-7-1-4k/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem K (permutation-matrix function needs large BDDs)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theorem-7-1-4m/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem M (BDD size of a linear network of modules)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theorem-7-1-4s/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem S (characterisation of sweet functions)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theorem-7-1-4u/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem U (worst-case BDD size)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theorem-7-1-4w/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem W (optimal orderings of read-once functions keep subformulas contiguous)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theorem-7-1-4x/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem X (Woelfel: the middle bit of multiplication needs exponential BDDs)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../theorem-7-1-4y/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theorem Y (any product bit with one constant operand has small BDDs)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bdd-synthesis-recursion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Top-down BDD synthesis with memoization (AND(f, g) and its kin)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../transfer-matrix-method/" class="md-nav__link">
         
   
@@ -15813,6 +17141,33 @@
     
   
   Union-find algorithms
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unique-table/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Unique table
 
     
   </span>
@@ -16021,6 +17376,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../zead/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Zead
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../zero-byte-test/" class="md-nav__link">
         
   
@@ -16101,6 +17483,89 @@
       On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-results" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Results
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Cost and measurements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Examples
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-history" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        History
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
@@ -16858,6 +18323,89 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-results" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Results
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Cost and measurements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Examples
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-history" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        History
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -16922,24 +18470,45 @@
 
 <h1>Zero-suppressed decision diagram (ZDD)</h1>
 
-<p class="kf-summary">BDD variant suited to families of sparse sets; Section 7.1.4.</p>
+<p class="kf-summary">Minato&#x27;s variant of the BDD for families of sets: same nodes, but a branch from xi to xj with j &gt; i+1 means the skipped variables must be 0, and nodes whose HI is FALSE are removed; it is the natural representation of sparse families (exact covers, simple paths, prime implicants) and its size Z(f) never differs from B(f) by more than a factor of about (n+1)/2.</p>
 
 <p class="kf-cite"><button type="button" class="kf-copy" data-copy="Zero-suppressed decision diagram (ZDD). knuth-fascicles inventory concept zero-suppressed-decision-diagram: https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/">Copy citation</button></p>
 
-<dl class="kf-meta"><dt>Record</dt><dd><code>zero-suppressed-decision-diagram</code> (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/zero-suppressed-decision-diagram.toml" rel="noopener">TOML</a>)</dd><dt>Type</dt><dd>data-structure</dd></dl>
+<dl class="kf-meta"><dt>Record</dt><dd><code>zero-suppressed-decision-diagram</code> (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/zero-suppressed-decision-diagram.toml" rel="noopener">TOML</a>)</dd><dt>Type</dt><dd>data-structure</dd><dt>Aliases</dt><dd>ZDD, zero-suppressed BDD, ZBDD</dd></dl>
+
+<h2 id="content">Content<a class="headerlink" href="#content" title="Permanent link">&para;</a></h2>
+<p class="kf-aside">Statements in the inventory&#x27;s own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.</p>
+
+<h3 id="content-what">What it is<a class="headerlink" href="#content-what" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--definition" id="definition-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-1" title="Link to this statement">definition</a> Nodes as in a BDD, interpreted differently: an arc from a branch on <i class="kf-v">ξ</i> to a branch on xj, <i class="kf-v">j</i> &gt; <i class="kf-v">i</i>+1, means <i class="kf-v">f</i> is false unless <i class="kf-v">x</i>(<i class="kf-v">i</i>+1) = … = <i class="kf-v">x</i>(<i class="kf-v">j</i>−1) = 0. LO = HI is permitted and FALSE need not occur at all.</p><p class="kf-stmt__src"><a href="../../works/pf1b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1b</span></a> <a href="../../works/pf1b/7.1.4/">§7.1.4</a>, p. 47 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1b-ps-gz">fasc1b.ps.gz</a> p.47</span></p></div><div class="kf-stmt kf-stmt--definition" id="definition-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-2" title="Link to this statement">definition</a> As a family of sets: the root names the smallest element in some member; HI and LO are the subfamilies that do and do not contain it; FALSE is the empty family and TRUE the family {emptyset}. The family {{1,3},{2},{2,5}} has the same ZDD for every <i class="kf-v">n</i> ≥ 5, while its BDD needs extra nodes forcing the absent variables to 0. Nodes correspond to zeads.</p><p class="kf-stmt__src"><a href="../../works/pf1b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1b</span></a> <a href="../../works/pf1b/7.1.4/">§7.1.4</a>, p. 48 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1b-ps-gz">fasc1b.ps.gz</a> p.48</span></p></div></div>
+
+<h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Synthesis (AND, OR, XOR, …), counting, optimisation (analogues of Algorithms C and B, a little easier than for BDDs) and sifting all carry over (exercises 197-209). ZDDs win when solutions are sparse (<i class="kf-v">ν</i> <i class="kf-v">x</i> small when <i class="kf-v">f</i>(<i class="kf-v">x</i>) = 1), the more so when they are few.</p><p class="kf-stmt__src"><a href="../../works/pf1b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1b</span></a> <a href="../../works/pf1b/7.1.4/">§7.1.4</a>, p. 49 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1b-ps-gz">fasc1b.ps.gz</a> p.49</span></p></div><div class="kf-stmt kf-stmt--construction" id="construction-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#construction-1" title="Link to this statement">construction</a> Exact cover: with xj selecting row <i class="kf-v">j</i> of a 0-1 matrix, the solutions are AND over columns <i class="kf-v">j</i> of S1(Xj), where Xj is the set of row variables with a 1 in column <i class="kf-v">j</i> (eq. (129)). Dominoes on the 8x8 board (112 variables): Z = 2300, 12,988,816 tilings; monominoes, dominoes and trominoes: Z = 512,227 on 468 variables, 92,109,458,286,284,989,468,604 coverings, about 75 megamems. Mutilated chessboard: 324,480 near-solutions, all with at least two 1<i class="kf-v">s</i> in column 61, so ANDing [X61 = 1] gives FALSE.</p><p class="kf-stmt__src"><a href="../../works/pf1b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1b</span></a> <a href="../../works/pf1b/7.1.4/">§7.1.4</a>, p. 49 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1b-ps-gz">fasc1b.ps.gz</a> p.49</span></p></div><div class="kf-stmt kf-stmt--construction" id="construction-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#construction-2" title="Link to this statement">construction</a> Paths: for a dag whose sources have out-degree 1 and sinks in-degree 1, the ZDD of all source-to-sink paths, on arc variables in topological order, has the dag's shape (Fig. 28, exercise 224). Simple paths in graphs: 12 corner-to-corner paths in the 3x3 grid; 789,360,053,252 in P8xP8 with a ZDD of at most 33,580 nodes (exercise 225); 603,841,648,931 simple cycles of P8xP8 from a ZDD of 22,275 nodes (exercise 226).</p><p class="kf-stmt__src"><a href="../../works/pf1b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1b</span></a> <a href="../../works/pf1b/7.1.4/">§7.1.4</a>, p. 51 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1b-ps-gz">fasc1b.ps.gz</a> p.51</span></p></div></div>
+
+<h3 id="content-results">Results<a class="headerlink" href="#content-results" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--theorem" id="theorem-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-1" title="Link to this statement">theorem</a> As printed in the draft: qk ≥ zk, qk ≤ 1 + z0 + … + <i class="kf-v">z</i>(<i class="kf-v">k</i>−1), qk ≤ zk + … + zn, Z(<i class="kf-v">f</i>) ≥ 2qk − 1 (eqs. (123)-(125)), hence Z(<i class="kf-v">f</i>) ≤ ((<i class="kf-v">n</i>+1)/2)(B(<i class="kf-v">f</i>)+1) and B(<i class="kf-v">f</i>) ≤ ((<i class="kf-v">n</i>+1)/2)(Z(<i class="kf-v">f</i>)+1) (eq. (126)). Knuth's errata for the printed Fascicle 1 replace these: <i class="kf-v">q</i>'k, counting only nonzero subtables of order n-k, satisfies <i class="kf-v">q</i>'k ≥ zk (<i class="kf-v">k</i> &lt; <i class="kf-v">n</i>), <i class="kf-v">q</i>'k ≤ 1 + z0 + … + <i class="kf-v">z</i>(<i class="kf-v">k</i>−1), <i class="kf-v">q</i>'k ≤ zk + … + zn, Z(<i class="kf-v">f</i>) ≥ 2<i class="kf-v">q</i>'k − 1, whence Z(<i class="kf-v">f</i>) ≤ (<i class="kf-v">n</i>/2)(B(<i class="kf-v">f</i>)+1) + 1 and B(<i class="kf-v">f</i>) ≤ (<i class="kf-v">n</i>/2)(Z(<i class="kf-v">f</i>)+1) + 2.</p><p class="kf-stmt__src"><a href="../../works/pf1b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1b</span></a> <a href="../../works/pf1b/7.1.4/">§7.1.4</a>, p. 48 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1b-ps-gz">fasc1b.ps.gz</a> p.48; sources/knuth/errata/err4f1.textxt line 489 (page 4f1.118)</span></p></div></div>
+
+<h3 id="content-cost">Cost and measurements<a class="headerlink" href="#content-cost" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--data" id="data-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-1" title="Link to this statement">data</a> C6: about 40% of the BDD nodes of (12) disappear in the ZDDs (122). Contiguous USA: independent-set and kernel BDDs of 428 and 780 nodes become ZDDs of 177 and 385 (160 and 335 after sifting).</p><p class="kf-stmt__src"><a href="../../works/pf1b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1b</span></a> <a href="../../works/pf1b/7.1.4/">§7.1.4</a>, p. 48 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1b-ps-gz">fasc1b.ps.gz</a> p.48</span></p></div><div class="kf-stmt kf-stmt--data" id="data-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-2" title="Link to this statement">data</a> Dictionaries: the 5757 five-letter words of the Stanford GraphBase as a 25-variable function (5 bits per letter) give Z = 6233 (B = 8870); as a 130-variable one-hot family (letter-position variables), Z = 5020 while B = 46,189. Partial-match and approximate queries are easy.</p><p class="kf-stmt__src"><a href="../../works/pf1b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1b</span></a> <a href="../../works/pf1b/7.1.4/">§7.1.4</a>, p. 50 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1b-ps-gz">fasc1b.ps.gz</a> p.50</span></p></div></div>
+
+<h3 id="content-examples">Examples<a class="headerlink" href="#content-examples" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--example" id="example-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#example-1" title="Link to this statement">example</a> Bryant's question (2008): a shortest tour of the 48 contiguous-state capitals crossing each state once. Paths CA to ME: ZDD 7850 nodes, 437,525,772,584 simple paths, generating function 4<span class="arithmatex" data-src="z^11">\(z^{11}\)</span> + 124<span class="arithmatex" data-src="z^12">\(z^{12}\)</span> + 1539<span class="arithmatex" data-src="z^13">\(z^{13}\)</span> + … + 33385461<span class="arithmatex" data-src="z^46">\(z^{46}\)</span> + 2707075<span class="arithmatex" data-src="z^47">\(z^{47}\)</span> (eq. (134)), so 2,707,075 Hamiltonian paths CA to ME (ZDD 4726, exercise 227); all Hamiltonian paths from ME: ZDD 28,808 nodes, 68,656,026 paths; Algorithm B then gives the minimum route (exercise 230).</p><p class="kf-stmt__src"><a href="../../works/pf1b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1b</span></a> <a href="../../works/pf1b/7.1.4/">§7.1.4</a>, p. 52 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1b-ps-gz">fasc1b.ps.gz</a> p.52</span></p></div></div>
+
+<h3 id="content-history">History<a class="headerlink" href="#content-history" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--history" id="history-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#history-1" title="Link to this statement">history</a> Introduced by Shin-ichi Minato, ACM/IEEE Design Automation Conf. 30 (1993), 272-277; retrospective in Software Tools for Technology Transfer 3 (2001) (p.56).</p><p class="kf-stmt__src"><a href="../../works/pf1b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1b</span></a> <a href="../../works/pf1b/7.1.4/">§7.1.4</a>, p. 47 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1b-ps-gz">fasc1b.ps.gz</a> p.47</span></p></div></div>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><code>v4a:7.1.4</code> (no unit record yet)</td></tr><tr><td>defined</td><td><code>v4f1:7.1.4</code> (no unit record yet)</td></tr><tr><td>uses (unit record)</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span> <a href="../../works/pf5b/7.2.2/">§7.2.2 Backtrack programming</a></td></tr><tr><td>uses (unit record)</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5c</span> <a href="../../works/pf5c/7.2.2.1/">§7.2.2.1 Dancing links</a></td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1b</span> <a href="../../works/pf1b/7.1.4/">§7.1.4 Binary decision diagrams</a></td></tr><tr><td>defined</td><td><code>v4a:7.1.4</code> (no unit record yet); same section number recorded in <a href="../../works/pf1b/7.1.4/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1b</span> §7.1.4</a></td></tr><tr><td>defined</td><td><code>v4f1:7.1.4</code> (no unit record yet); same section number recorded in <a href="../../works/pf1b/7.1.4/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1b</span> §7.1.4</a></td></tr><tr><td>uses (unit record)</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span> <a href="../../works/pf5b/7.2.2/">§7.2.2 Backtrack programming</a></td></tr><tr><td>uses (unit record)</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5c</span> <a href="../../works/pf5c/7.2.2.1/">§7.2.2.1 Dancing links</a></td></tr></tbody></table></div>
 
 <h2 id="neighbourhood">Neighbourhood<a class="headerlink" href="#neighbourhood" title="Permanent link">&para;</a></h2>
-<figure class="kf-atlas"><svg viewBox="0 0 760 280" role="img" aria-labelledby="atlas-t atlas-d" xmlns="http://www.w3.org/2000/svg"><title id="atlas-t">Local neighbourhood of Zero-suppressed decision diagram (ZDD)</title><desc id="atlas-d">5 recorded relations and locations around Zero-suppressed decision diagram (ZDD); the same relations are listed in the table below.</desc><defs><marker id="kf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="kf-atlas__arrow"/></marker></defs><line x1="380" y1="122" x2="380" y2="42" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="78" class="kf-atlas__rel" text-anchor="middle">variant-of</text><a href="../binary-decision-diagram/"><title>Binary decision diagram (BDD) (variant-of, observed)</title><rect x="316" y="15" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="32" text-anchor="middle" class="kf-atlas__label">Binary decision diagra…</text></a><line x1="608" y1="110" x2="447" y2="134" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="527" y="118" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../algorithm-7-2-2-1z/"><title>Algorithm 7.2.2.1Z (dancing with ZDDs) (implements, observed)</title><rect x="601" y="92" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="665" y="109" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.1Z</text></a><line x1="521" y1="219" x2="421" y2="155" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="471" y="183" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../simpath/"><title>SIMPATH (ZDDs of simple paths) (implements, observed)</title><rect x="492" y="218" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="556" y="235" text-anchor="middle" class="kf-atlas__label">SIMPATH (ZDDs of simpl…</text></a><line x1="339" y1="155" x2="239" y2="219" class="kf-atlas__edge kf-atlas__edge--unknown" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="289" y="183" class="kf-atlas__rel" text-anchor="middle">defined in</text><g class="kf-atlas__missing"><title>v4a §7.1.4: no record yet</title><rect x="140" y="218" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="204" y="235" text-anchor="middle" class="kf-atlas__label">v4a §7.1.4</text></g><line x1="313" y1="134" x2="152" y2="110" class="kf-atlas__edge kf-atlas__edge--unknown" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="233" y="118" class="kf-atlas__rel" text-anchor="middle">defined in</text><g class="kf-atlas__missing"><title>v4f1 §7.1.4: no record yet</title><rect x="31" y="92" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="95" y="109" text-anchor="middle" class="kf-atlas__label">v4f1 §7.1.4</text></g><rect x="300" y="122" width="160" height="36" rx="18" class="kf-atlas__centre"/><text x="380" y="145" text-anchor="middle" class="kf-atlas__clabel">Zero-suppressed decision diagram…</text></svg><figcaption>Recorded relations only, labelled by type; arrows point from subject to object; dashed edges are provisional; square nodes are sections. Select a node to go to its record.</figcaption></figure>
+<figure class="kf-atlas"><svg viewBox="0 0 760 420" role="img" aria-labelledby="atlas-t atlas-d" xmlns="http://www.w3.org/2000/svg"><title id="atlas-t">Local neighbourhood of Zero-suppressed decision diagram (ZDD)</title><desc id="atlas-d">11 recorded relations and locations around Zero-suppressed decision diagram (ZDD); the same relations are listed in the table below.</desc><defs><marker id="kf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="kf-atlas__arrow"/></marker></defs><line x1="380" y1="192" x2="380" y2="42" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="113" class="kf-atlas__rel" text-anchor="middle">variant-of</text><a href="../binary-decision-diagram/"><title>Binary decision diagram (BDD) (variant-of, observed)</title><rect x="316" y="15" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="32" text-anchor="middle" class="kf-atlas__label">Binary decision diagra…</text></a><line x1="418" y1="195" x2="510" y2="69" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="464" y="128" class="kf-atlas__rel" text-anchor="middle">requires</text><a href="../zead/"><title>Zead (requires, observed)</title><rect x="478" y="44" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="542" y="61" text-anchor="middle" class="kf-atlas__label">Zead</text></a><line x1="444" y1="203" x2="598" y2="140" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="521" y="167" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../exact-cover-problem/"><title>Exact cover problem (XC) (applied-to, observed)</title><rect x="589" y="121" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="653" y="138" text-anchor="middle" class="kf-atlas__label">Exact cover problem (XC)</text></a><line x1="449" y1="213" x2="618" y2="234" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="533" y="219" class="kf-atlas__rel" text-anchor="middle">requires</text><a href="../family-algebra/"><title>Family algebra (join, meet, delta of set families) (requires, observed)</title><rect x="613" y="223" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="677" y="240" text-anchor="middle" class="kf-atlas__label">Family algebra (join, …</text></a><line x1="561" y1="320" x2="433" y2="222" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="497" y="267" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../algorithm-7-2-2-1z/"><title>Algorithm 7.2.2.1Z (dancing with ZDDs) (implements, observed)</title><rect x="543" y="316" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="607" y="333" text-anchor="middle" class="kf-atlas__label">Algorithm 7.2.2.1Z</text></a><line x1="448" y1="371" x2="400" y2="227" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="424" y="295" class="kf-atlas__rel" text-anchor="middle">requires</text><a href="../family-algebra/"><title>Family algebra (join, meet, delta of set families) (requires, observed)</title><rect x="401" y="372" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="465" y="389" text-anchor="middle" class="kf-atlas__label">Family algebra (join, …</text></a><line x1="312" y1="371" x2="360" y2="227" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="336" y="295" class="kf-atlas__rel" text-anchor="middle">requires</text><a href="../prime-implicant/"><title>Prime implicants as a ZDD family (requires, observed)</title><rect x="231" y="372" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="295" y="389" text-anchor="middle" class="kf-atlas__label">Prime implicants as a …</text></a><line x1="199" y1="320" x2="327" y2="222" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="263" y="267" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../simpath/"><title>SIMPATH (ZDDs of simple paths) (implements, observed)</title><rect x="89" y="316" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="153" y="333" text-anchor="middle" class="kf-atlas__label">SIMPATH (ZDDs of simpl…</text></a><line x1="311" y1="213" x2="142" y2="234" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="227" y="219" class="kf-atlas__rel" text-anchor="middle">defined in</text><a href="../../works/pf1b/7.1.4/"><title>pf1b §7.1.4 (defined in, observed)</title><rect x="19" y="223" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="83" y="240" text-anchor="middle" class="kf-atlas__label">pf1b §7.1.4</text></a><line x1="316" y1="203" x2="162" y2="140" class="kf-atlas__edge kf-atlas__edge--unknown" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="239" y="167" class="kf-atlas__rel" text-anchor="middle">defined in</text><g class="kf-atlas__missing"><title>v4a §7.1.4: no record yet</title><rect x="43" y="121" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="107" y="138" text-anchor="middle" class="kf-atlas__label">v4a §7.1.4</text></g><line x1="342" y1="195" x2="250" y2="69" class="kf-atlas__edge kf-atlas__edge--unknown" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="296" y="128" class="kf-atlas__rel" text-anchor="middle">defined in</text><g class="kf-atlas__missing"><title>v4f1 §7.1.4: no record yet</title><rect x="154" y="44" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="218" y="61" text-anchor="middle" class="kf-atlas__label">v4f1 §7.1.4</text></g><rect x="300" y="192" width="160" height="36" rx="18" class="kf-atlas__centre"/><text x="380" y="215" text-anchor="middle" class="kf-atlas__clabel">Zero-suppressed decision diagram…</text></svg><figcaption>Recorded relations only, labelled by type; arrows point from subject to object; dashed edges are provisional; square nodes are sections. Select a node to go to its record.</figcaption></figure>
 
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>→ variant-of</td><td><a href="../binary-decision-diagram/">Binary decision diagram (BDD)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry BDD15 (<a href="../../sources/#src-programs-html">programs.html</a>) (ZDD package for Section 7.1.4)</td></tr><tr><td>← implemented by</td><td><a href="../algorithm-7-2-2-1z/">Algorithm 7.2.2.1Z (dancing with ZDDs)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5c:7.2.2.1 pp.55-56 (<a href="../../sources/#src-fasc5c-ps-gz">fasc5c.ps.gz</a>)</td></tr><tr><td>← implemented by</td><td><a href="../simpath/">SIMPATH (ZDDs of simple paths)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry SIMPATH (<a href="../../sources/#src-programs-html">programs.html</a>)</td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>→ variant-of</td><td><a href="../binary-decision-diagram/">Binary decision diagram (BDD)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry BDD15 (<a href="../../sources/#src-programs-html">programs.html</a>) (ZDD package for Section 7.1.4)</td></tr><tr><td>→ requires</td><td><a href="../zead/">Zead</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1b p.48 (<a href="../../sources/#src-fasc1b-ps-gz">fasc1b.ps.gz</a>)</td></tr><tr><td>→ applied-to</td><td><a href="../exact-cover-problem/">Exact cover problem (XC)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1b p.49 (<a href="../../sources/#src-fasc1b-ps-gz">fasc1b.ps.gz</a>)</td></tr><tr><td>→ requires</td><td><a href="../family-algebra/">Family algebra (join, meet, delta of set families)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1b p.51 (<a href="../../sources/#src-fasc1b-ps-gz">fasc1b.ps.gz</a>)</td></tr><tr><td>← implemented by</td><td><a href="../algorithm-7-2-2-1z/">Algorithm 7.2.2.1Z (dancing with ZDDs)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf5c:7.2.2.1 pp.55-56 (<a href="../../sources/#src-fasc5c-ps-gz">fasc5c.ps.gz</a>)</td></tr><tr><td>← required by</td><td><a href="../family-algebra/">Family algebra (join, meet, delta of set families)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1b p.51 (<a href="../../sources/#src-fasc1b-ps-gz">fasc1b.ps.gz</a>)</td></tr><tr><td>← required by</td><td><a href="../prime-implicant/">Prime implicants as a ZDD family</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1b p.54 (<a href="../../sources/#src-fasc1b-ps-gz">fasc1b.ps.gz</a>)</td></tr><tr><td>← implemented by</td><td><a href="../simpath/">SIMPATH (ZDDs of simple paths)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> programs.html entry SIMPATH (<a href="../../sources/#src-programs-html">programs.html</a>)</td></tr></tbody></table></div>
 
 <p class="kf-aside">Outgoing relations (→) are recorded in this concept&#x27;s record; incoming ones (←) in the other concept&#x27;s. Dashed lines in the diagram are provisional.</p>
 
 <h2 id="classifications">Classifications<a class="headerlink" href="#classifications" title="Permanent link">&para;</a></h2>
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-facets"><thead><tr><th scope="col" class="kf-id">Scheme</th><th scope="col" class="kf-id">Code</th><th scope="col">Match</th><th scope="col">Standing</th></tr></thead><tbody><tr><td class="kf-id"><a href="../../classifications/wikipedia/">Wikipedia</a></td><td class="kf-id"><a href="https://en.wikipedia.org/wiki/Zero-suppressed_decision_diagram" rel="noopener"><code>en:Zero-suppressed_decision_diagram</code></a></td><td>exact match</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> title judgement; verify the article exists and matches</td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-facets"><thead><tr><th scope="col" class="kf-id">Scheme</th><th scope="col" class="kf-id">Code</th><th scope="col">Match</th><th scope="col">Standing</th></tr></thead><tbody><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A68P05" rel="noopener"><code>68P05</code></a></td><td>broader external class</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> code and label &#x27;Data structures&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A05A15" rel="noopener"><code>05A15</code></a></td><td>related</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> code and label &#x27;Exact enumeration problems, generating functions&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/acm-ccs-2012/">ACM CCS 2012</a></td><td class="kf-id"><code>10002950.10003648.10003649.10003653</code></td><td>related</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> concept &#x27;Mathematics of computing → Probability and statistics → Probabilistic representations → Decision diagrams&#x27; read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/oeis/">OEIS</a></td><td class="kf-id"><a href="https://oeis.org/A004003" rel="noopener"><code>A004003</code></a></td><td>related</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> OEIS A004003 name read 2026-12-04: &#x27;Number of domino tilings (or dimer coverings) of a 2n X 2n square.&#x27;; draft values among its terms: 12988816 (pf1b p.49) (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv" rel="noopener"><code>research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv</code></a>); match strength is a judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/oeis/">OEIS</a></td><td class="kf-id"><a href="https://oeis.org/A007764" rel="noopener"><code>A007764</code></a></td><td>related</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> OEIS A007764 name read 2026-12-04: &#x27;Number of nonintersecting (or self-avoiding) rook paths joining opposite corners of an n X n grid.&#x27;; draft values among its terms: 12; 789360053252 (pf1b p.52) (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv" rel="noopener"><code>research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv</code></a>); match strength is a judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/oeis/">OEIS</a></td><td class="kf-id"><a href="https://oeis.org/A140517" rel="noopener"><code>A140517</code></a></td><td>related</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> OEIS A140517 name read 2026-12-04: &#x27;Number of cycles in an n X n grid.&#x27;; draft values among its terms: 603841648931 (pf1b p.52) (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv" rel="noopener"><code>research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv</code></a>); match strength is a judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/wikidata/">Wikidata</a></td><td class="kf-id"><a href="https://www.wikidata.org/wiki/Q8069463" rel="noopener"><code>Q8069463</code></a></td><td>exact match</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> Wikidata Query Service 2026-12-04: the English Wikipedia article &#x27;Zero-suppressed decision diagram&#x27; is about Q8069463 (&#x27;Zero-suppressed decision diagram&#x27;) (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json" rel="noopener"><code>research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json</code></a>); match strength is a judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/wikipedia/">Wikipedia</a></td><td class="kf-id"><a href="https://en.wikipedia.org/wiki/Zero-suppressed_decision_diagram" rel="noopener"><code>en:Zero-suppressed_decision_diagram</code></a></td><td>exact match</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> article title confirmed to exist by the same query (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json" rel="noopener"><code>research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json</code></a>); match strength is a judgement</td></tr></tbody></table></div>
 
 <p class="kf-aside">A provisional mapping is a classification judgement not yet checked against the authority&#x27;s pinned file; its link is offered for checking, not as a verified entry.</p>
 
@@ -17070,13 +18639,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=5d4710f2f22d"></script>
+        <script src="../../assets/javascripts/find-core.js?v=4dc19e2abbd2"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=5d4710f2f22d"></script>
+        <script src="../../assets/javascripts/kf.js?v=4dc19e2abbd2"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=5d4710f2f22d"></script>
+        <script src="../../assets/javascripts/katex.js?v=4dc19e2abbd2"></script>
       
     
   </body>

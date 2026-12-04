@@ -86,7 +86,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Binary_decision_diagram](https:/
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Binary decision diagram (BDD)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-decision-diagram/) | data-structure | exact match | (provisional) | title judgement; verify the article exists and matches |
+| [Binary decision diagram (BDD)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-decision-diagram/) | data-structure | exact match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
 ## en:Binary_logarithm
 
@@ -143,6 +143,22 @@ Authority entry: [https://en.wikipedia.org/wiki/Bombe](https://en.wikipedia.org/
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Bombe](https://spin-arb.github.io/knuth-fascicles/concepts/bombe/) | machine | exact match | (provisional) | title judgement; verify the article exists and matches |
+
+## en:Boole's_expansion_theorem
+
+Authority entry: [https://en.wikipedia.org/wiki/Boole's_expansion_theorem](https://en.wikipedia.org/wiki/Boole's_expansion_theorem)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Ternary BDD operations (MUX, ANDAND)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-ternary-operations/) | technique | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## en:Boolean_differential_calculus
+
+Authority entry: [https://en.wikipedia.org/wiki/Boolean_differential_calculus](https://en.wikipedia.org/wiki/Boolean_differential_calculus)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Boolean quantifiers and the Boolean difference on BDDs](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-quantification/) | technique | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
 ## en:Boolean_satisfiability_problem
 
@@ -328,6 +344,14 @@ Authority entry: [https://en.wikipedia.org/wiki/De_Bruijn_sequence](https://en.w
 |---|---|---|---|---|
 | [Monotone Boolean functions](https://spin-arb.github.io/knuth-fascicles/concepts/monotone-boolean-function/) | mathematical-object | related | (provisional) | article title confirmed as a sitelink of Q5249753 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
 
+## en:Dedekind_number
+
+Authority entry: [https://en.wikipedia.org/wiki/Dedekind_number](https://en.wikipedia.org/wiki/Dedekind_number)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Monotone-function function mu_n](https://spin-arb.github.io/knuth-fascicles/concepts/monotone-function-function/) | mathematical-object | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
 ## en:Deletion–contraction formula
 
 | Concept | Type | Match | Standing | Evidence |
@@ -427,6 +451,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Find_first_set](https://en.wikip
 |---|---|---|---|---|
 | [Theorem 7.2.1.6S (Sekanina: the cube of a connected graph is Hamiltonian)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-6s/) | theorem | related | (provisional) | article title confirmed as a sitelink of Q5458529 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
 
+## en:Function_composition
+
+Authority entry: [https://en.wikipedia.org/wiki/Function_composition](https://en.wikipedia.org/wiki/Function_composition)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Functional composition of BDDs (COMPOSE)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-functional-composition/) | technique | broader external class | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
 ## en:Graph power
 
 | Concept | Type | Match | Standing | Evidence |
@@ -504,6 +536,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Hamming_weight](https://en.wikip
 |---|---|---|---|---|
 | [Sideways addition nu x (population count)](https://spin-arb.github.io/knuth-fascicles/concepts/sideways-addition/) | mathematical-object | exact match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
+## en:Hash_consing
+
+Authority entry: [https://en.wikipedia.org/wiki/Hash_consing](https://en.wikipedia.org/wiki/Hash_consing)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Unique table](https://spin-arb.github.io/knuth-fascicles/concepts/unique-table/) | data-structure | close match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
 ## en:Heap's_algorithm
 
 Authority entry: [https://en.wikipedia.org/wiki/Heap's_algorithm](https://en.wikipedia.org/wiki/Heap's_algorithm)
@@ -527,6 +567,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Hypercube_graph](https://en.wiki
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Gray cycle (binary)](https://spin-arb.github.io/knuth-fascicles/concepts/gray-cycle/) | mathematical-object | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q958394); Gray cycles are its Hamiltonian cycles |
+
+## en:Implicant
+
+Authority entry: [https://en.wikipedia.org/wiki/Implicant](https://en.wikipedia.org/wiki/Implicant)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Prime implicants as a ZDD family](https://spin-arb.github.io/knuth-fascicles/concepts/prime-implicant/) | mathematical-object | close match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
 ## en:Integer_partition
 
@@ -641,6 +689,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Maximum-cardinality_matching](ht
 |---|---|---|---|---|
 | [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/) | problem | broader external class | (observed) | enwiki sitelink of Wikidata Q65088751 (rev 2461590346), title resolved by the Wikipedia API on 2026-12-04 |
 
+## en:Memoization
+
+Authority entry: [https://en.wikipedia.org/wiki/Memoization](https://en.wikipedia.org/wiki/Memoization)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Memo cache (computed table) for BDD operations](https://spin-arb.github.io/knuth-fascicles/concepts/memo-cache/) | data-structure | broader external class | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
 ## en:Mex_(mathematics)
 
 Authority entry: [https://en.wikipedia.org/wiki/Mex_(mathematics)](https://en.wikipedia.org/wiki/Mex_(mathematics))
@@ -665,6 +721,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Moser–de_Bruijn_sequence](http
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Perfect shuffle and the zipper function x zip y](https://spin-arb.github.io/knuth-fascicles/concepts/perfect-shuffle/) | technique | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## en:Multiplexer
+
+Authority entry: [https://en.wikipedia.org/wiki/Multiplexer](https://en.wikipedia.org/wiki/Multiplexer)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [2^m-way multiplexer M_m](https://spin-arb.github.io/knuth-fascicles/concepts/multiplexer-function/) | mathematical-object | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
 ## en:Negafibonacci_coding
 
@@ -761,6 +825,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Permutation#Generation_in_lexico
 |---|---|---|---|---|
 | [Algorithm 7.2.1.2L (Lexicographic permutation generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2l/) | algorithm | close match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) article Permutation (Wikidata Q161519); section anchor not machine-checked |
 
+## en:Plastic_ratio
+
+Authority entry: [https://en.wikipedia.org/wiki/Plastic_ratio](https://en.wikipedia.org/wiki/Plastic_ratio)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Hidden weighted bit function h_n](https://spin-arb.github.io/knuth-fascicles/concepts/hidden-weighted-bit-function/) | mathematical-object | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
 ## en:Polycube
 
 Authority entry: [https://en.wikipedia.org/wiki/Polycube](https://en.wikipedia.org/wiki/Polycube)
@@ -776,6 +848,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Polyomino](https://en.wikipedia.
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Polyominoes (and their packing as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/) | mathematical-object | exact match | (observed) | enwiki sitelink 'Polyomino' of Wikidata Q1144819 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)) |
+
+## en:Pseudo-Boolean_function
+
+Authority entry: [https://en.wikipedia.org/wiki/Pseudo-Boolean_function](https://en.wikipedia.org/wiki/Pseudo-Boolean_function)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Reliability polynomial (multilinear representation)](https://spin-arb.github.io/knuth-fascicles/concepts/reliability-polynomial/) | mathematical-object | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
 ## en:Random binary tree
 
@@ -799,6 +879,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Reachability](https://en.wikiped
 |---|---|---|---|---|
 | [Reachability problem in a digraph](https://spin-arb.github.io/knuth-fascicles/concepts/reachability-problem/) | problem | exact match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
+## en:Read-once_function
+
+Authority entry: [https://en.wikipedia.org/wiki/Read-once_function](https://en.wikipedia.org/wiki/Read-once_function)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Read-once function](https://spin-arb.github.io/knuth-fascicles/concepts/read-once-function/) | mathematical-object | exact match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
 ## en:SWAR
 
 Authority entry: [https://en.wikipedia.org/wiki/SWAR](https://en.wikipedia.org/wiki/SWAR)
@@ -820,6 +908,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Schreier–Sims_algorithm](https
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Schroder trees and Schroder numbers](https://spin-arb.github.io/knuth-fascicles/concepts/schroder-tree/) | mathematical-object | close match | (provisional) | article title confirmed as a sitelink of Q15264444 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
+## en:Semiring
+
+Authority entry: [https://en.wikipedia.org/wiki/Semiring](https://en.wikipedia.org/wiki/Semiring)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Bottom-up BDD evaluation over a distributive algebra (fully elaborated truth table)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-semiring-evaluation/) | technique | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
 ## en:Series–parallel graph
 
@@ -1045,7 +1141,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Zero-suppressed_decision_diagram
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/) | data-structure | exact match | (provisional) | title judgement; verify the article exists and matches |
+| [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/) | data-structure | exact match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
 ## en:Łukasiewicz_logic
 

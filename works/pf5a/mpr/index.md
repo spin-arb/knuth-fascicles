@@ -58,7 +58,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | exercise 6.2.2-36 | not inventoried |
 | exercise 6.2.2-6 | not inventoried |
 | exercise 7.1.1-12 | not inventoried |
-| exercise 7.1.4-25 | not inventoried |
+| exercise 7.1.4-25 | pf1b [Exercise 25](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/exercises/#ex-25) in §7.1.4 |
 | exercise 7.2.1.5-63 | pf3b [Exercise 63](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/exercises/#ex-63) in §7.2.1.5 |
 | exercise 7.2.1.6-36 | pf4a [Exercise 36](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-36) in §7.2.1.6 |
 | section 1.2 | not inventoried |
@@ -68,7 +68,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | section 3.4.1 | v2 [§3.4.1](https://spin-arb.github.io/knuth-fascicles/works/v2/3.4.1/) |
 | section 5.1.3 | not inventoried |
 | section 6.4 | v3 [§6.4](https://spin-arb.github.io/knuth-fascicles/works/v3/6.4/) |
-| section 7.1.4 | not inventoried |
+| section 7.1.4 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/) |
 | section 7.2.1.5 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/) |
 | section 7.5.3 | not inventoried |
 | section 7.6 | not inventoried |

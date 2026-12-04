@@ -44,5 +44,6 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|
 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) | algorithm 2.3.5E |
 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) | section 2.3.5 |
+| pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/) | section 2.3.5 |
 
 ← [§2.3.4.5](@works/v1/2.3.4.5/) · [v1 contents](@works/v1/#contents) · [§2.4](@works/v1/2.4/) →
