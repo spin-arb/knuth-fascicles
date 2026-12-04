@@ -151,7 +151,8 @@ body, .md-typeset {
 /* controls and small print in a sans companion */
 .md-header, .md-tabs, .md-nav, .md-search, .md-footer, .kf-filter, .kf-find__form,
 .kf-quickfind, .kf-copy, .kf-st, .kf-k, .kf-tile__kind, .kf-tile__state, .kf-masthead__series,
-.kf-eyebrow, .kf-crumbs, .kf-prevnext, .kf-shelf-label, .kf-counts, figcaption, .kf-aside {
+.kf-eyebrow, .kf-crumbs, .kf-prevnext, .kf-shelf-label, .kf-counts, figcaption, .kf-aside,
+.kf-stmt__kind, .kf-stmt__src {
   font-family: "Source Sans 3", "Source Sans Pro", system-ui, sans-serif;
 }
 
@@ -303,6 +304,26 @@ body, .md-typeset {
 .kf-aside { font-size: 0.78em; color: var(--kf-ink-3); }
 .kf-caveat { font-style: italic; color: var(--kf-ink-2); }
 .kf-cite { font-size: 0.74em; color: var(--kf-ink-3); }
+
+/* ------------------------------------------------------------------ concept content statements */
+/* One statement per block: the kind as a small-capital label (a permalink), the text with its
+ * notation typeset, then its locator, standing and evidence in small print. */
+.kf-stmts { margin: 0.3rem 0 1.2rem; }
+.kf-stmt { padding: 0.6rem 0.4rem 0.65rem 0.6rem; border-top: 1px solid var(--kf-rule-2); scroll-margin-top: 4rem; }
+.kf-stmt:first-child { border-top: none; }
+.kf-stmt:target { background: var(--kf-target); box-shadow: inset 3px 0 0 var(--kf-acc, var(--kf-series)); }
+.md-typeset .kf-stmt__text { margin: 0; line-height: 1.65; overflow-wrap: break-word; }
+.md-typeset a.kf-stmt__kind {
+  font-size: 0.68em; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase;
+  color: var(--kf-acc, var(--kf-ink-3)); text-decoration: none; margin-right: 0.45em; white-space: nowrap;
+}
+.md-typeset a.kf-stmt__kind:hover { text-decoration: underline; }
+.md-typeset .kf-stmt__src { margin: 0.25rem 0 0; font-size: 0.76em; line-height: 1.5; color: var(--kf-ink-3); }
+.md-typeset .kf-stmt__src a { color: inherit; }
+.kf-stmt__ev { display: block; overflow-wrap: anywhere; }
+/* a lone variable or Greek letter, in KaTeX's math italic so it matches the typeset scripts */
+.kf-v { font-family: KaTeX_Math, "Latin Modern Math", "STIX Two Math", "Times New Roman", serif; font-style: italic; font-size: 1.1em; line-height: 1; }
+.kf-stmt .katex { font-size: 1.1em; }
 .kf-cite__text { display: none; }
 .kf-copy {
   font-size: 0.7rem; font-weight: 600; padding: 0.15rem 0.5rem; border: 1px solid var(--kf-rule);

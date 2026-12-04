@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import json
 import re
+import subprocess
 import sys
 import tomllib
 from html.parser import HTMLParser
@@ -165,6 +166,12 @@ def main():
         f = PUBLIC / r["u"].split("#")[0].split("?")[0]
         if not (f / "index.html").exists() and not f.exists():
             problems.append(f"locator record {r['id']} points to a missing page {r['u']}")
+
+    # concept content statements: notation, page, Markdown copy and exports (statements.test.py)
+    st = subprocess.run([sys.executable, str(Path(__file__).with_name("statements.test.py"))], capture_output=True, text=True)
+    print(st.stdout.strip().splitlines()[-1] if st.stdout.strip() else st.stderr.strip()[:300])
+    if st.returncode:
+        problems += [l for l in st.stdout.splitlines() if l.startswith("FAIL")] or ["statements.test.py failed: " + st.stderr.strip()[:300]]
 
     print(f"checked {len(pages)} HTML pages, {len(listed_md)} llms.txt entries, {len(locs)} sitemap URLs, {len(loc['records'])} locator records")
     if problems:

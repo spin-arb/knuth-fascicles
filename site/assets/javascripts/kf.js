@@ -66,7 +66,7 @@
     });
   }
 
-  var TYPE_LABEL = { work: "work", section: "section", subsection: "heading", algorithm: "algorithm", program: "program", theorem: "theorem", exercise: "exercise", figure: "figure", table: "table", concept: "concept", erratum: "erratum" };
+  var TYPE_LABEL = { work: "work", section: "section", subsection: "heading", algorithm: "algorithm", program: "program", theorem: "theorem", exercise: "exercise", figure: "figure", table: "table", concept: "concept", statement: "statement", erratum: "erratum" };
 
   function finder() {
     var box = document.querySelector(".kf-find");
