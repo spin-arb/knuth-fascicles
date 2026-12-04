@@ -11,4 +11,4 @@ question = "Knuth serves four further current pre-fascicles (8b, 9c, 12a, 14a) a
 draws_on = ["research/inventory/initial-research-surface@c9289c8623bc626b6e19a03860aca585ac04cbbd", "research/inventory/v1f1-mmix-draft@c9289c8623bc626b6e19a03860aca585ac04cbbd"]
 checkpoint = "inventory/prefascicles-8b-9c-12a-14a"
 base = "c9289c8623bc626b6e19a03860aca585ac04cbbd"
-released = false
+released = true
