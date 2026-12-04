@@ -1,9 +1,9 @@
-id = "inventory-validator"
+id = "source-drift-check"
 holder = "claude-code"
-instance = "71b575f52681ee10"
-session = "86cf6afb85c4"
-claimed_at = "2026-12-04T14:58:07+00:00"
-expires = "2026-12-04T22:58:07+00:00"
+instance = "c51c5bad280f6b10"
+session = "8d25c5cd2ef9"
+claimed_at = "2026-12-04T14:58:22+00:00"
+expires = "2026-12-04T22:58:22+00:00"
 owned_paths = []
 mechanisms = []
 base = "480b887dc1337d2eb641446bac55731947f5c34f"
