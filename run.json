@@ -5,11 +5,11 @@
   "custodian": "8cb6682b57a2dc53",
   "custody_deadline": "2026-12-04T11:40:14Z",
   "mode": "swarm",
-  "reason": "09:46Z checkpoint: peer running (site generator in progress); native archives=0; verified terminal retirements=0; outstanding custody=1; deadline 11:40Z",
+  "reason": "09:52Z checkpoint: peer running (site generator in progress); native archives=0; verified terminal retirements=0; outstanding custody=1; deadline 11:40Z",
   "requested": 1,
   "started": 1,
   "started_at": "2026-12-04T09:40:14Z",
   "state": "active",
   "unarchived": 1,
-  "updated_at": "2026-12-04T09:46:34Z"
+  "updated_at": "2026-12-04T09:52:31Z"
 }
