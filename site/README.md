@@ -50,4 +50,6 @@ a shared section number is offered as navigation, never as a correspondence; no 
 Directions not yet built, for later contributions: richer section-level edition comparison once
 printed-fascicle units exist; errata overlays per item once `inventory/errata/` rows exist (the
 section pages already render them); labels for MSC2020 and ACM CCS codes once a vocabulary is
-pinned in `inventory/vocabularies/`; per-page social cards.
+pinned in `inventory/vocabularies/`; per-page social cards; whole-formula typesetting of concept
+statements, which would need a notation convention in the records (`inventory/README.md`, Content)
+rather than more inference in `kfsite/mathtext.py`.

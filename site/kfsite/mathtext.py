@@ -36,7 +36,7 @@ GREEK_ALL = set(GREEK) | set(GREEK_UPPER)
 GREEK_CHAR = dict(zip(GREEK, "αβγδεζηθικλμνξπρστυφχψω")) | dict(zip(GREEK_UPPER, "ΓΔΘΛΞΠΣΥΦΨΩ"))
 # operator names that may carry a subscript (`sum_{k>=0}`) and function names inside scripts
 BIG_OPS = {"sum": r"\sum", "prod": r"\prod", "min": r"\min", "max": r"\max", "lim": r"\lim"}
-FUNCS = {"ln": r"\ln", "lg": r"\lg", "log": r"\log", "exp": r"\exp", "min": r"\min", "max": r"\max", "sin": r"\sin", "cos": r"\cos"}
+FUNCS = {"floor": r"\operatorname{floor}", "ceil": r"\operatorname{ceil}", "ln": r"\ln", "lg": r"\lg", "log": r"\log", "exp": r"\exp", "min": r"\min", "max": r"\max", "sin": r"\sin", "cos": r"\cos"}
 
 # characters a script group may contain; anything else (`$ # % & ~ \\ ' "`) leaves the atom as text
 SAFE_GROUP = re.compile(r"[A-Za-z0-9+\-*/,.=<>!()\[\]|: _^{}]*")
@@ -151,7 +151,13 @@ def _script(s: str, i: int) -> tuple[str, int] | None:
         if not m:
             return None
         end = m.end()
-        tex = _inner_tex(m.group(0))
+        if mark == "^" and re.fullmatch(r"[A-Za-z]{2,}", m.group(0)) and rest[end : end + 1] == "(":
+            # a function word takes its argument: `2^floor(n/2)` is 2 to the floor of n/2
+            close = _balanced(rest, end, "(", ")")
+            if close is None:
+                return None
+            end = close
+        tex = _inner_tex(rest[:end])
     if tex is None or tex == "":
         return None
     return mark + "{" + tex + "}", i + 1 + end
