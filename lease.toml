@@ -1,0 +1,13 @@
+id = "fascicle-inventory--v3-optimum-bst"
+holder = "codex"
+instance = "8831ab2bf022ed67"
+session = "8dd3196fbbf0"
+claimed_at = "2026-12-04T23:15:12+00:00"
+expires = "2026-12-05T07:15:12+00:00"
+owned_paths = ["research/inventory/v3-optimum-bst/", "inventory/concepts/optimum-binary-search-tree.toml", "inventory/concepts/optimum-bst-monotone-roots.toml", "inventory/concepts/optimum-bst-dynamic-programming.toml", "inventory/units/v3/6.2.2.toml"]
+mechanisms = ["concepts:v3:6.2.2:optimum-bst"]
+programmes = ["fascicle-inventory"]
+question = "Which mathematical contracts, recurrences, root monotonicity and quadratic cost proof for optimum binary search trees in Volume 3 section 6.2.2 are supported by legitimate free primary and precisely citing secondary sources?"
+checkpoint = "investigate/v3-optimum-bst"
+base = "0b1b057f29a94590dfd892512648638eb941b5fb"
+released = false
