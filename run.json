@@ -1,15 +1,15 @@
 {
-  "archived": null,
+  "archived": 0,
   "attempts": 0,
-  "blocked": null,
+  "blocked": 0,
   "custodian": "4cbda181d91c965a",
   "custody_deadline": "2026-12-04T16:57:14Z",
   "mode": "swarm",
-  "reason": "pref swarm, owner bound 3 (target 8); Claude Code default preference: production engineering, validation and integration, regulatory engineering",
+  "reason": "pref swarm: requested 3 (owner bound), started 3, refused 0; preference production engineering/validation/integration/regulatory; custody until 16:57Z",
   "requested": 3,
-  "started": null,
+  "started": 3,
   "started_at": "2026-12-04T14:57:14Z",
-  "state": "launching",
-  "unarchived": null,
-  "updated_at": "2026-12-04T14:57:19Z"
+  "state": "active",
+  "unarchived": 3,
+  "updated_at": "2026-12-04T14:57:41Z"
 }
