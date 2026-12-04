@@ -1,0 +1,14 @@
+id = "fascicle-inventory--pf1a-bitwise"
+holder = "claude-code"
+instance = "d0b252d344787ebd"
+session = "5971acebc352"
+claimed_at = "2026-12-04T11:44:13+00:00"
+expires = "2026-12-04T19:44:13+00:00"
+owned_paths = ["research/inventory/pf1a-bitwise/", "research/crosswalk/pf1a-bitwise/", "inventory/units/pf1a/"]
+mechanisms = ["units:pf1a:7.1.3", "concepts:7.1.3"]
+programmes = ["fascicle-inventory", "classification-crosswalk"]
+question = "Locate and condense Section 7.1.3 (Bitwise tricks and techniques) from the free pinned pre-fascicle 1a: a unit record (subsections, named algorithms, theorems, tables, figures, exercises sidecar, cross-refs, draft pagination) and an operative concept layer for its mathematics (bitwise operations and their algebra, 2-adic view, ruler/rho, lambda, sideways addition nu, extraction and packing, magic masks, broadword computing, bit reversal and permutation networks, subset/Gray enumeration tricks, each named algorithm and theorem), each with own-words contract, invariant, cost and assumptions, page-located, typed evidenced relations and provisional MSC2020/ACM CCS/OEIS/Wikidata facets; concept files are new kebab ids declared in the investigation log before writing."
+draws_on = ["sources/registry.tsv@d49fb92c7250f70d84fa4f9fa97570edc608059a"]
+checkpoint = "inventory/pf1a-bitwise"
+base = "d49fb92c7250f70d84fa4f9fa97570edc608059a"
+released = false
