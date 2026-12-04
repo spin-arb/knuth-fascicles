@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=907c51e7c2ae">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=87f3d7d460a3">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -13194,6 +13194,45 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -14732,6 +14771,45 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -14801,6 +14879,15 @@
 <p class="kf-cite"><button type="button" class="kf-copy" data-copy="SWAR: SIMD within a register. knuth-fascicles inventory concept swar: https://spin-arb.github.io/knuth-fascicles/concepts/swar/">Copy citation</button></p>
 
 <dl class="kf-meta"><dt>Record</dt><dd><code>swar</code> (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/swar.toml" rel="noopener">TOML</a>)</dd><dt>Type</dt><dd>technique</dd><dt>Aliases</dt><dd>SIMD within a register, multibyte techniques, parallel processing of subwords</dd></dl>
+
+<h2 id="content">Content<a class="headerlink" href="#content" title="Permanent link">&para;</a></h2>
+<p class="kf-aside">Statements in the inventory&#x27;s own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.</p>
+
+<h3 id="content-what">What it is<a class="headerlink" href="#content-what" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--definition" id="definition-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-1" title="Link to this statement">definition</a> Treat the bytes (or other subfields) of a word as independent synchronized processors (pf1a p.19-20; Lamport 1975, name by Fisher and Dietz 1999).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 19 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.19-20</span></p></div></div>
+
+<h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Bytewise addition mod 256 (eq. (87)): with <i class="kf-v">h</i> = #8080808080808080, <i class="kf-v">z</i> = (<i class="kf-v">x</i> ^ <i class="kf-v">y</i>) &amp; <i class="kf-v">h</i>; <i class="kf-v">z</i> = ((<i class="kf-v">x</i> &amp; ~<i class="kf-v">h</i>) + (<i class="kf-v">y</i> &amp; ~<i class="kf-v">h</i>)) ^ <i class="kf-v">z</i>: add the low 7 bits of each byte without inter-byte carries, then fix the top bits by XOR. MMIX cost 6 (plus loads/store), against about 24 + 32 for eight separate byte adds. Subtraction similar (exercise 88).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 19 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.19</span></p></div><div class="kf-stmt kf-stmt--method" id="method-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-2" title="Link to this statement">method</a> Bytewise average floor((<span class="arithmatex" data-src="x_j">\(x_{j}\)</span> + <span class="arithmatex" data-src="y_j">\(y_{j}\)</span>)/2) (eq. (88), Dietz): with <i class="kf-v">l</i> = #0101010101010101, <i class="kf-v">z</i> = ((<i class="kf-v">x</i> ^ <i class="kf-v">y</i>) &amp; ~<i class="kf-v">l</i>) &gt;&gt; 1; <i class="kf-v">z</i> = (<i class="kf-v">x</i> &amp; <i class="kf-v">y</i>) + <i class="kf-v">z</i>, based on <i class="kf-v">x</i> + <i class="kf-v">y</i> = (<i class="kf-v">x</i> ^ <i class="kf-v">y</i>) + ((<i class="kf-v">x</i> &amp; <i class="kf-v">y</i>) &lt;&lt; 1) (eq. (89)); four MMIX instructions using MOR.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 19 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.19</span></p></div><div class="kf-stmt kf-stmt--method" id="method-3"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-3" title="Link to this statement">method</a> Bytewise comparison <span class="arithmatex" data-src="t_j">\(t_{j}\)</span> = 128[<span class="arithmatex" data-src="x_j">\(x_{j}\)</span> &lt; <span class="arithmatex" data-src="y_j">\(y_{j}\)</span>] in 8 steps, via the median &lt;<i class="kf-v">x</i> ~<i class="kf-v">y</i> <i class="kf-v">z</i>&gt; of <i class="kf-v">x</i>, ~<i class="kf-v">y</i> and an auxiliary word <i class="kf-v">z</i> formed from <i class="kf-v">x</i> | <i class="kf-v">h</i> and <i class="kf-v">y</i> &amp; ~<i class="kf-v">h</i> (eq. (93); exercise 96); with <i class="kf-v">y</i> = <i class="kf-v">l</i> it reduces to (91). Turning a flag word <i class="kf-v">t</i> into the byte index <i class="kf-v">j</i>: <i class="kf-v">j</i> = table[((a*<i class="kf-v">t</i>) mod <span class="arithmatex" data-src="2^64">\(2^{64}\)</span>) &gt;&gt; 56] with a = (<span class="arithmatex" data-src="2^56">\(2^{56}\)</span> − 1)/(<span class="arithmatex" data-src="2^7">\(2^{7}\)</span> − 1), or three shift-adds (eq. (94)). Mixed-radix and modulo-m vector arithmetic in exercises 88-93, 100-104.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 21 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.21, p.20</span></p></div></div>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span> <a href="../../works/pf1a/7.1.3/">§7.1.3 Bitwise tricks and techniques</a></td></tr></tbody></table></div>
@@ -14944,13 +15031,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/find-core.js?v=87f3d7d460a3"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/kf.js?v=87f3d7d460a3"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/katex.js?v=87f3d7d460a3"></script>
       
     
   </body>

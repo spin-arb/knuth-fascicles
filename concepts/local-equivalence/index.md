@@ -14,6 +14,37 @@ When two pairs of disjoint options cover the same items (a bipair), every soluti
 - **Type**: technique
 - **Aliases**: bipair, bipairs, local equivalence, strong exact covering
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### How it works
+
+- **method** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 43 (draft pagination); observed): To exclude solutions containing both alpha' and beta' of a bipair, add a new secondary item to options alpha' and beta'.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.43
+- **method** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 44 (draft pagination); observed): Consistent choice: order the options and always keep the half containing min(alpha, beta, alpha', beta') (canonical bipairs; Theorem 7.2.2.1S); exercise 212 orders primary items instead.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.44
+
+### Results
+
+- **formula** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 43 (draft pagination); observed): In a perfect matching problem every bipair ('t u', 'v w'; 't w', 'u v') is a 4-cycle t-u-v-w-t of the graph.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.43
+
+### Cost and measurements
+
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 42 (draft pagination); observed): Y-pentomino 15 x 15: 212 incongruent tilings in 92 G-mems; forbidding one form of each H and of its 90-degree rotation (exercise 208) gives 16 solutions in 26 G-mems that represent all 212.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.42
+
+### Examples
+
+- **example** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 42 (draft pagination); observed): Y-pentomino tiling of a 15 x 15 square (Fig. 73): each 'H' of two tiles can be reflected, so the pictured solution stands for 2^4 = 16 solutions.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.42
+
+### Limitations
+
+- **limitation** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 55 (draft pagination); observed): ZDD output (Algorithm Z) captures this and more general repetition by merging identical residual problems.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.55
+
 ## Where it is treated
 
 | How | Section |

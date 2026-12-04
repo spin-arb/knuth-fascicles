@@ -14,6 +14,27 @@ Reversing the bits of a word by divide-and-conquer swaps with magic masks, by fe
 - **Type**: technique
 - **Aliases**: x^R, bit reverse, mirror image of a word
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 12 (draft pagination); observed): x^R is the left-right mirror image of a fixed-width word (pf1a p.12). Divide and conquer, since (xy)^R = y^R x^R: swap adjacent bits, then 2-bit 'nyps', nybbles, bytes, ... halves; each stage is (x \>\> 2^k) & mu_k together with (x & mu_k) \<\< 2^k, then OR; six stages for 64 bits (eq. (64)-(65); Strachey 1961 foresaw it, Baumgart 1973 ternary variant (exercise 49), mature form Warren 2002).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.12
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 13 (draft pagination); observed): Fewer operations with delta-swaps: one 1-swap, then delta-swaps at distances 4, 8, 20 with special masks, then a 34/30 rotation (eq. (70)), saving two of the bitwise operations of (65).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.13, p.12
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 12 (draft pagination); observed): MMIX: two MOR instructions with the constant #0102040810204080 reverse the bytes, then the bits within bytes (eq. (66)). With multiplication: Schroeppel's HAKMEM 167 computes g-bit reversal for n = g^2 with two multiplications (eq. (104)).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.12, p.26
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 12 (draft pagination); observed): Lower bounds: at least floor((1/3) lg g) nonshift steps in an n-bit broadword chain (Theorem P), similarly on a basic RAM (Theorem P'). Hence Omega(log n) for general bit permutation.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.12
+
 ## Where it is treated
 
 | How | Section |

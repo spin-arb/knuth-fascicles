@@ -14,6 +14,15 @@ No 2-adic chain computes x monus 1, or any function with an output bit depending
 - **Type**: theorem
 - **Aliases**: Corollary I (7.1.3)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 24 (draft pagination); observed): Statement (pf1a p.24): the function x monus 1 (that is, max(x - 1, 0)) cannot be computed by a 2-adic chain, nor can any function for which at least one bit of f(x) depends on an unbounded number of bits of x. Follows from Lemma A, since max S_i is bounded for every finite chain.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.24
+
 ## Where it is treated
 
 | How | Section |

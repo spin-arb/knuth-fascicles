@@ -14,6 +14,20 @@ A bitmap whose pixels all update by one Boolean function of their 3x3 neighbourh
 - **Type**: mathematical-object
 - **Aliases**: 3x3 cellular automaton, game of Life (as an instance)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 40 (draft pagination); observed): A bitmap evolving by simultaneous local rules: X^(t+1) = f(X^(t)_NW, X^(t)_N, X^(t)_NE, X^(t)_W, X^(t), X^(t)_E, X^(t)_SW, X^(t)_S, X^(t)_SE) for a Boolean function f of nine variables, evaluated bitwise over whole rows (pf1a p.40, eq. (158)). There are 2^512 such automata; Conway's game of Life (Gardner 1970) is one (exercise 167). Useful practical cases: thinning (Guo-Hall) and shrinking (Levialdi).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.40
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 40 (draft pagination); observed): Simulation on an M x N torus with few memory references: Algorithm C (answer 168) needs about two reads and two writes per raster word.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.40
+
 ## Where it is treated
 
 | How | Section |

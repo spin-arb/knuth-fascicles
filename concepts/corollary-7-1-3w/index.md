@@ -14,6 +14,17 @@ An n-bit function has a shift-free broadword chain exactly when it respects cong
 - **Type**: theorem
 - **Aliases**: Corollary W (7.1.3)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 24 (draft pagination); observed): Statement (pf1a p.24): an n-bit function f can be computed by an n-bit broadword chain without shifts iff x = y (mod 2^p) implies f(x) = f(y) (mod 2^p) for 0 \<= p \< n, i.e. iff every output bit depends only on input bits at the same or lower positions.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.24
+- **proof** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 24 (draft pagination); observed): Proof: without shifts every S_i = {0}, so Lemma A gives necessity; conversely the functions f_{py}(x) = 2^p \[x mod 2^(p+1) = y\] (0 \<= p \< n, 0 \<= y \< 2^(p+1)) have shift-free chains (eq. (102), exercise 119), and every admissible f is a sum of them (p.24-25). Warren (1977) generalised to functions of m variables.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.24-25
+
 ## Where it is treated
 
 | How | Section |

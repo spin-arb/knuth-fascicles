@@ -14,6 +14,39 @@ Exact covering with colors: an exact cover problem whose secondary items carry c
 - **Type**: problem
 - **Aliases**: XCC, exact cover with colors, color-controlled covering
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 24 (draft pagination); observed): N1 primary and N - N1 secondary items; M options, each with at least one primary item; a colour is assigned to the secondary items of each option ('x:c'; no colon means a colour unique to that option). Find all option sets in which every primary item occurs exactly once and every secondary item is assigned at most one colour.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.24
+
+### How it works
+
+- **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 28 (draft pagination); observed): Every constraint satisfaction problem is an XCC problem (exercise 100): one primary item per constraint, one secondary item per variable, and one option per tuple the constraint allows, colouring each variable with its value. Answer 100 (p.142) encodes 0 \<= x1 \<= ... \<= x5 \<= 2 with x1 + x3 + x5 = 3, which has five solutions.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.28
+
+### Results
+
+- **theorem** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 24 (draft pagination); observed): Ordinary exact cover with secondary items is the special case with no explicit colours.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.24
+- **theorem** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 29 (draft pagination); observed): XCC is the case u_j = v_j = 1 of the MCC problem.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.29
+
+### Examples
+
+- **example** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 23 (draft pagination); observed): Word-search construction (Fig. 71): one primary item per word and one secondary item per cell coloured by its letter; 27 names, 184 letters packed into 135 cells of a 15 x 15 array.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.23
+- **example** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 27 (draft pagination); observed): Applications named: word rectangles, de Bruijn cycles and their 2D analogues, tetrad tiles, MacMahon's 24 four-coloured triangles in a hexagon (solutions counted 72 times by symmetry; an extension of Algorithm C divides out d! colour symmetries, exercise 122), sudoku and jigsaw sudoku (p.14).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.27
+
+### History
+
+- **history** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 58 (draft pagination); observed): Knuth's summary: the colour codes are the section's most important 'takeaway', a significant generalisation of classical exact cover with an extraordinary number of applications.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.58
+
 ## Where it is treated
 
 | How | Section |

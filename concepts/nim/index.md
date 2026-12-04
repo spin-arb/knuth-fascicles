@@ -14,6 +14,15 @@ The take-away game on several piles, won by the player to move exactly when the 
 - **Type**: puzzle
 - **Aliases**: game of Nim
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 52 (draft pagination); observed): k piles of sticks; a move removes any positive number of sticks from one pile; a player with no move loses (pf1a exercise 9, p.52). The player to move can force a win iff a1 ^ ... ^ ak != 0 (answer 9, p.71, citing Bouton 1901-02): by the Sprague-Grundy rule of exercise 8 the piles are equivalent to a single pile of size a1 ^ ... ^ ak. The game gives the nim sum its name (p.2).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.52, p.71, p.2
+
 ## Where it is treated
 
 | How | Section |

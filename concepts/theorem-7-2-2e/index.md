@@ -14,6 +14,36 @@ The expected value of c() + D1(c(X1) + D2(c(X1X2) + D3(c(X1X2X3) + ...))), along
 - **Type**: theorem
 - **Aliases**: Theorem E (Section 7.2.2), Corollary E (Section 7.2.2), Knuth's tree-size estimator
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 20 (draft pagination); observed): Nodes are prefixes x1...xl; c(x1...xl) is the cost at that node; C(x1...xl) is the subtree cost, with the recurrence C(x1..xl) = c(x1..xl) + sum over the d legal children y of C(x1..xl y). C() is the total cost.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.19-20
+- **assumption** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 21 (draft pagination); observed): Uniform child choice at each node; the estimate is unbiased but its variance depends on how balanced the tree is (the binomial tree is an extreme case: see algorithm-7-2-2e).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.20-21
+
+### Results
+
+- **theorem** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 20 (draft pagination); observed): Theorem E: if X1, X2, ... are chosen by moving from the root to a uniformly random child at each node until a leaf, with Dk the number of children of the node at depth k-1, then C() = E\[ c() + D1(c(X1) + D2(c(X1X2) + D3(c(X1X2X3) + ...))) \].
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.20
+- **theorem** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 20 (draft pagination); observed): Corollary E (all costs 1): the number of nodes of the backtrack tree equals E(1 + D1 + D1D2 + D1D2D3 + ...) = E(1 + D1(1 + D2(1 + D3(1 + ...)))).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.20
+- **proof** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 20 (draft pagination); observed): A node x1...xl whose ancestors have degrees d1, ..., dl is reached with probability 1/(d1...dl) and then contributes d1...dl c(x1...xl); so its expected contribution is exactly c(x1...xl), and linearity of expectation sums these over all nodes.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.20
+
+### Examples
+
+- **example** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 20 (draft pagination); observed): 4-queens tree (17 nodes): six root-to-leaf paths with probabilities 1/8, 1/8, 1/4, 1/4, 1/8, 1/8; the first contributes c()/8 + c(1)/2 + c(13).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.20
+
+### History
+
+- **history** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 26 (draft pagination); observed): First described briefly by M. Hall, Jr. and D. E. Knuth (AMM 72, no. 2 part 2, 1965, 21-28), in detail by Knuth (Math. Comp. 29, 1975, 121-136); a special case of importance sampling (Hammersley and Handscomb, Monte Carlo Methods, 1964, 57-59); random self-avoiding walks of this kind were inaugurated by M. N. and A. W. Rosenbluth (J. Chem. Phys. 23, 1955).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.26
+
 ## Where it is treated
 
 | How | Section |

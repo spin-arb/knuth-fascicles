@@ -14,6 +14,20 @@ The bitwise exclusive or x ^ y of nonnegative integers, named for its role in Ni
 - **Type**: mathematical-object
 - **Aliases**: xor, exclusive or, x ^ y
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 2 (draft pagination); observed): x ^ y, the bitwise XOR of nonnegative integers, called the nim sum because of its role in the game of Nim (pf1a p.2). A Nim position with piles a1..ak is lost for the player to move iff a1 ^ ... ^ ak = 0 (exercise 9, answer citing Bouton 1901-02). Grundy-value rule (exercise 8, Sprague 1936 / Grundy 1939): if x = mex S and y = mex T then x ^ y = mex((S ^ y) U (x ^ T)), so two piles of sizes x and y play like one pile of size x ^ y.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.2
+
+### Results
+
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 2 (draft pagination); observed): Algebra: associative, commutative, x ^ x = 0, x ^ 0 = x; the additive group of Conway's field (exercise 10).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.2
+
 ## Where it is treated
 
 | How | Section |

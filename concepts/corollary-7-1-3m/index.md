@@ -14,6 +14,17 @@ Multiplication by certain constants mod 2^n needs Omega(log n) broadword steps, 
 - **Type**: theorem
 - **Aliases**: Corollary M (7.1.3)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 26 (draft pagination); observed): Statement (pf1a p.26): multiplication by certain constants, modulo 2^n, requires Omega(log n) steps in an n-bit broadword chain.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.26
+- **proof** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 26 (draft pagination); observed): Proof: Schroeppel's HAKMEM 167 (1972) computes y = x^R for n = g^2 and 0 \<= x \< 2^g with two multiplications and a mask: t = ((a x) mod 2^n) & b, y = ((c t) mod 2^n) \>\> (n - g), with a = (2^(n+g) - 1)/(2^(g+1) - 1), b = 2^(g-1)(2^n - 1)/(2^g - 1), c = (2^(n-g) - 1)/(2^(g-1) - 1) (eq. (104); exercise 123). If both multiplications were cheap, Theorem P would be violated.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.26
+
 ## Where it is treated
 
 | How | Section |

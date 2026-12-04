@@ -14,6 +14,25 @@ A fixed 20-step broadword method (Paterson and Knuth) marking every occurrence o
 - **Type**: algorithm
 - **Aliases**: 01^r pattern, eq. 7.1.3-(98)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 22 (draft pagination); observed): Problem (pf1a p.22-23, eq. (97)): given an n-bit x, mark every occurrence of the pattern 0 followed by r 1s, i.e. q = ~x & (x \<\< 1) & (x \<\< 2) & ... & (x \<\< r); related to storage allocation (finding r consecutive free slots). Example n = 16, r = 3, x = (1110111101100111)_2 gives q = (0001000000001000)_2.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.22-23
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 23 (draft pagination); observed): Result (M. S. Paterson and D. E. Knuth, 2006): a fixed 20-step broadword computation (eq. (98)) works for all n \> r \> 0, with s = ceil(r/2), l = sum_{k\>=0} 2^(ks) mod 2^n, h = 2^(s-1) l mod 2^n and a = sum_{k\>=0} (-1)^(k+1) 2^(2ks) mod 2^n; correctness in exercise 111. Intuition would suggest Omega(log r) operations.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.23
+
+### Limitations
+
+- **limitation** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 23 (draft pagination); observed): Practicality: the easy method takes 2 ceil(lg r) + 2 steps, so (98) wins only for r \> 512 (p.23).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.23
+
 ## Where it is treated
 
 | How | Section |

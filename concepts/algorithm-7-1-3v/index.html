@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=907c51e7c2ae">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=87f3d7d460a3">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -7713,6 +7713,45 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -14732,6 +14771,45 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -14801,6 +14879,15 @@
 <p class="kf-cite"><button type="button" class="kf-copy" data-copy="Algorithm 7.1.3V (Nearest common ancestors, Schieber-Vishkin). knuth-fascicles inventory concept algorithm-7-1-3v: https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3v/">Copy citation</button></p>
 
 <dl class="kf-meta"><dt>Record</dt><dd><code>algorithm-7-1-3v</code> (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/algorithm-7-1-3v.toml" rel="noopener">TOML</a>)</dd><dt>Type</dt><dd>algorithm</dd><dt>Aliases</dt><dd>Algorithm V (7.1.3), Schieber-Vishkin algorithm</dd></dl>
+
+<h2 id="content">Content<a class="headerlink" href="#content" title="Permanent link">&para;</a></h2>
+<p class="kf-aside">Statements in the inventory&#x27;s own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.</p>
+
+<h3 id="content-what">What it is<a class="headerlink" href="#content-what" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--contract" id="contract-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#contract-1" title="Link to this statement">contract</a> Contract (pf1a p.34-35): after preprocessing an oriented forest of <i class="kf-v">n</i> vertices, return the nearest common ancestor <i class="kf-v">z</i> of any two vertices <i class="kf-v">x</i>, <i class="kf-v">y</i> in O(1) bitwise steps, or the dummy <i class="kf-v">Λ</i> if they lie in different trees.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 34 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.34-35</span></p></div></div>
+
+<h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Steps: V1 common height <i class="kf-v">h</i> = <i class="kf-v">λ</i>(<i class="kf-v">β</i> <i class="kf-v">y</i> &amp; -beta <i class="kf-v">x</i>) (or with <i class="kf-v">x</i>, <i class="kf-v">y</i> exchanged), by (138). V2 true height: <i class="kf-v">k</i> = <i class="kf-v">α</i> <i class="kf-v">x</i> &amp; <i class="kf-v">α</i> <i class="kf-v">y</i> &amp; -(1 &lt;&lt; <i class="kf-v">h</i>), <i class="kf-v">h</i> = <i class="kf-v">ρ</i> <i class="kf-v">k</i>. V3 <i class="kf-v">j</i> = ((<i class="kf-v">β</i> <i class="kf-v">x</i> &gt;&gt; <i class="kf-v">h</i>) | 1) &lt;&lt; <i class="kf-v">h</i>, which is <i class="kf-v">β</i> <i class="kf-v">z</i>. V4 find <i class="kf-v">x</i>^, <i class="kf-v">y</i>^, the lowest ancestors of <i class="kf-v">x</i> and <i class="kf-v">y</i> lying in heap node <i class="kf-v">j</i>, using <i class="kf-v">α</i> and <i class="kf-v">τ</i> (<i class="kf-v">x</i>^ = <i class="kf-v">x</i> if <i class="kf-v">β</i> <i class="kf-v">x</i> = <i class="kf-v">j</i>). V5 <i class="kf-v">z</i> = whichever of <i class="kf-v">x</i>^, <i class="kf-v">y</i>^ has the smaller preorder rank. Correctness in exercise 152; also answers range minimum queries via a Cartesian tree (exercise 150).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 33 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.33</span></p></div><div class="kf-stmt kf-stmt--construction" id="construction-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#construction-1" title="Link to this statement">construction</a> Preprocessed tables (p.33-34, exercise 149 / Algorithm S in answer 149, O(<i class="kf-v">n</i>) time): <i class="kf-v">π</i> <i class="kf-v">v</i> = preorder rank (1…<i class="kf-v">n</i>); <i class="kf-v">β</i> <i class="kf-v">v</i> = the sideways-heap node that is the nearest common ancestor in S of {<i class="kf-v">π</i> <i class="kf-v">u</i> : <i class="kf-v">u</i> a descendant of <i class="kf-v">v</i>}; <i class="kf-v">α</i> <i class="kf-v">v</i> = sum of <span class="arithmatex" data-src="2^(rho beta w)">\(2^{(\rho  \beta  w)}\)</span> over the ancestors <i class="kf-v">w</i> of <i class="kf-v">v</i> (eq. (140)); <i class="kf-v">τ</i> <i class="kf-v">j</i> = the vertex at the tail end of the forest path that maps into heap node <i class="kf-v">j</i>; <i class="kf-v">λ</i> <i class="kf-v">j</i> for <i class="kf-v">j</i> ≤ <i class="kf-v">n</i>. Key facts: <i class="kf-v">u</i> → <i class="kf-v">v</i> implies <i class="kf-v">β</i> <i class="kf-v">u</i> is a descendant of <i class="kf-v">β</i> <i class="kf-v">v</i> in S; vertices with equal <i class="kf-v">β</i> form a path.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 33 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.33-34</span></p></div></div>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span> <a href="../../works/pf1a/7.1.3/">§7.1.3 Bitwise tricks and techniques</a></td></tr></tbody></table></div>
@@ -14944,13 +15031,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/find-core.js?v=87f3d7d460a3"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/kf.js?v=87f3d7d460a3"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/katex.js?v=87f3d7d460a3"></script>
       
     
   </body>

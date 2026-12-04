@@ -14,6 +14,20 @@ A two-phase 3x3 cellular automaton (Guo and Hall) that strips black components d
 - **Type**: algorithm
 - **Aliases**: thinning, skeletonization (Guo-Hall)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 40 (draft pagination); observed): Problem: reduce each black component of an image to a thin skeleton without changing its connectivity, e.g. before character or fingerprint recognition (pf1a p.40-41). Earlier symmetric parallel schemes erred (e.g. erasing all four pixels of a 2x2 block); Rutovitz (1966) proposed a 4x4 scheme.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.40-41
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 41 (draft pagination); observed): Rule (Z. Guo and R. W. Hall 1989): f = x AND NOT g(neighbours), where g = 1 in 37 specified configurations around a black pixel (eq. (159)); apply on odd steps, and its 180-degree rotation on even steps; stop when two consecutive cycles change nothing. Guo and Hall proved it preserves the connectivity structure; images with no three mutually king-adjacent pixels are left intact; four extra configurations (eq. (160)) thin slightly more. g is computable by a Boolean chain of length 25 (exercises 170-172). Fig. 16 shows an example.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.41
+
 ## Where it is treated
 
 | How | Section |

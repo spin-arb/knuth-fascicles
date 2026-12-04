@@ -14,6 +14,20 @@ An idealised reduced-instruction-set machine with n-bit registers, 2^m memory wo
 - **Type**: machine
 - **Aliases**: basic n-bit RAM, word RAM model (as defined in 7.1.3)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 26 (draft pagination); observed): Model (pf1a p.26, eq. (105)): n-bit registers r1..rl and memory M\[0..2^m - 1\]; instructions ri = rj + rk, ri = rj - rk, ri = rj op rk for any bitwise Boolean op, ri = rj shifted by rk (rk read as a signed two's-complement amount), ri = constant, ri = M\[rj mod 2^m\], M\[rj mod 2^m\] = ri; branch if ri \<= rj as unsigned. State: registers, memory and program counter; the program may start with precomputed tables in memory; input x in r1, output f(x) in r1. Q(x, t) is the state after t instructions; the question is the least t with r1 = f(x) for all x \< 2^n.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.26
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 26 (draft pagination); observed): Unlike chains it has branches, variable shifts and table lookup, yet lower bounds survive: Theorems R' and P', via an 'omniscient observer' that converts runs into broadword chains (exercises 124-125).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.26
+
 ## Where it is treated
 
 | How | Section |

@@ -14,6 +14,15 @@ Conway's recursive nim product, defined with mex and nim sums, which with nim ad
 - **Type**: mathematical-object
 - **Aliases**: nim product, Conway's field, On_2
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 52 (draft pagination); observed): x (x) y = mex{(x (x) j) ^ (i (x) y) ^ (i (x) j) : 0 \<= i \< x, 0 \<= j \< y} (pf1a exercise 10 \[HM40\], p.52). Claims to prove: nim sum ^ and nim product make the nonnegative integers a field (Conway's field); x, y \< 2^(2^n) implies x (x) y \< 2^(2^n), so there are subfields of order 2^(2^n); and 2^(2^n) (x) y = 2^(2^n) y for y \< 2^(2^n); efficient computation is part of the exercise. The answer (p.71ff) builds the field laws step by step (cancellation, distributive law).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.52, p.71
+
 ## Where it is treated
 
 | How | Section |

@@ -14,6 +14,34 @@ Solids of unit cubes joined face to face; packing them (Soma cube, bricks in box
 - **Type**: mathematical-object
 - **Aliases**: monocube, dicube, tricube, tetracube, pentacube, Soma cube, Soma pieces
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 18 (draft pagination); observed): A polycube is a solid formed by one or more 1 x 1 x 1 cubies joined face to face (monocubes, dicubes, tricubes, tetracubes, pentacubes; not 'n-cubes'). From four cubies on a piece can be chiral (different from its mirror image), and placements use only the 24 rotations (exercise 324).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.18
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 18 (draft pagination); observed): Soma (Piet Hein, 1933): the seven smallest non-cuboid polycubes, the bent tricube and six tetracubes (ell, tee, skew, L-twist, R-twist, claw), which pack a 3 x 3 x 3 cube; the twists are chiral.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.18
+
+### How it works
+
+- **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 19 (draft pagination); observed): Soma as exact cover: 34 items (pieces 1..7 and cubies 000..222) and 688 options (144 for the bent piece).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.19
+
+### Cost and measurements
+
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 19 (draft pagination); observed): All 11,520 Soma solutions in 407 M-mems; fixing the ell piece's orientation (six placements, 138 options removed) gives the 480 canonical solutions (240 mirror pairs) in 20 M-mems.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.19
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 22 (draft pagination); observed): After factoring (488 options plus 6 corner options): 11,520 solutions in 108 M-mems; with piece 3 fixed and piece 7 kept off k = 2, 455 options give the 240 essentially distinct solutions in 2 M-mems.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.22
+
+### History
+
+- **history** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 19 (draft pagination); observed): Martin Gardner's 1958 Scientific American column made Soma popular; Parker Brothers sold over two million sets; Hein's UK patent 420,349 (1934).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.19
+
 ## Where it is treated
 
 | How | Section |

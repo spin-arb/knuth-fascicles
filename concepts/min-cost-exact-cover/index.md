@@ -14,6 +14,34 @@ Exact cover (or XCC) with a nonnegative cost per option, asking for the minimum-
 - **Type**: problem
 - **Aliases**: min-cost exact cover, weighted exact cover, set partitioning problem (operations research)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 47 (draft pagination); observed): Every option has a nonnegative cost; seek solutions of minimum total cost, or the K least-cost solutions, ideally without examining most expensive ones (integer costs for Algorithms X$ and C$).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.47
+
+### How it works
+
+- **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 49 (draft pagination); observed): Products become sums: to minimise a product of primes give option p the cost floor(C ln p), with C large enough to make truncation negligible but small enough to avoid overflow.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.49
+- **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 50 (draft pagination); observed): Graph partition into connected parts with fewest cut edges: give each part (an option) its exterior cost, the number of edges leaving it; every cut edge is counted twice, so the cut size is half the total cost.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.50
+- **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 52 (draft pagination); observed): Balanced parts: cost x^2 for a part of population x minimises the sum of squared deviations from P/8 when exactly eight parts are used (exercise 243); choosing the population window \[L..U) with L \> P/9 and U \<= P/7 forces eight parts (p.51).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.52
+
+### Results
+
+- **formula** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 54 (draft pagination); observed): Cover charge: if every option containing primary item p costs at least c, subtracting c from each leaves the optimal solutions unchanged, since p is covered exactly once.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.54
+
+### History
+
+- **history** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 59 (draft pagination); observed): The earliest exact cover programs (J. F. Pierce 1968; R. S. Garfinkel and G. L. Nemhauser 1969) were minimum-cost solvers.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.59
+
 ## Where it is treated
 
 | How | Section |

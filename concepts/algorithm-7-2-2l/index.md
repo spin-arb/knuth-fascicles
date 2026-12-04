@@ -14,6 +14,36 @@ A backtrack that visits all Langford pairings of order n in lexicographic order,
 - **Type**: algorithm
 - **Aliases**: Algorithm L
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 7 (draft pagination); observed): Visits, in lexicographic order, all sequences x1...x2n that are permutations of {1..n} union {-1..-n} with xj = k implying xj+k+1 = -k (Langford pairings of order n, with the second copy of k marked negative).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.6-7
+
+### How it works
+
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 7 (draft pagination); observed): At level l skip positions already holding a negative value; try each k in the list with l + k + 1 \<= 2n and position l+k+1 empty; placing k writes xl = k, xl+k+1 = -k, remembers the list predecessor j in yl and deletes k by pj \<- pk. Retreat clears both positions and reinserts k by pj \<- k.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.7, steps L1-L5
+- **invariant** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 6 (draft pagination); observed): When choosing xl, if the positive values not yet in x1...xl-1 are k1 \< ... \< kt, then p0 = k1, p(k1) = k2, ..., p(kt-1) = kt, p(kt) = 0.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.6
+- **invariant** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 7 (draft pagination); observed): Undo correctness: between the deletion pj \<- pk and its undo pj \<- k, the cell pk is never changed, so restoring pj alone re-links k (the dancing-links principle).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.7
+
+### Cost and measurements
+
+- **cost** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 7 (draft pagination); observed): n = 17: plain Algorithm L has about 1.29 trillion nodes and 25.0 teramems (19.4 mems per node); with the forced-value cutoff of exercise 20, 330 billion nodes and 8.1 teramems (24.4 mems per node); additionally excluding duals (exercise 21), 160 billion nodes and 3.94 teramems (24.6 mems per node).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.7-8
+- **data** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 7 (draft pagination); observed): Solutions appear at depth n of the search tree although each has 2n entries (negative entries are passed over, not chosen).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.7
+
+### Limitations
+
+- **limitation** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 7 (draft pagination); observed): Without further cutoffs L makes false starts: value k can occupy position l only if l + k + 1 \<= 2n, so if k is still unused when l reaches 2n - k - 1 it is forced; exercise 20 adds this cutoff.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.7
+
 ## Where it is treated
 
 | How | Section |

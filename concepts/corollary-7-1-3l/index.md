@@ -14,6 +14,15 @@ Computing floor(lg x) with n-bit broadword chains, n = d 2^d > 2, needs more tha
 - **Type**: theorem
 - **Aliases**: Corollary L (7.1.3)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 25 (draft pagination); observed): Statement (pf1a p.25): if n = d 2^d \> 2, every n-bit broadword chain that computes lambda x for 0 \< x \< 2^n has more than lg d steps that are not shifts; the proof of Theorem R carries over. Brodal's Algorithm B (O(log log n) steps) shows the order is right.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.25
+
 ## Where it is treated
 
 | How | Section |

@@ -14,6 +14,20 @@ A 2x2-rule cellular automaton that shrinks every component of a picture without 
 - **Type**: algorithm
 - **Aliases**: Levialdi's algorithm, Beyer-Levialdi shrinking
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 42 (draft pagination); observed): Rule (S. Levialdi 1972; earlier with colours reversed in T. Beyer's 1969 thesis): f = (x AND (x_W OR x_SW OR x_S)) OR (x_W AND x_S) applied at each step (pf1a p.42, eq. (161)); a 2x2 rule, though a 3x3 window is needed to notice one-pixel components vanishing.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.42
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 42 (draft pagination); observed): Behaviour: shrinks a picture while preserving connectivity, except that isolated black or white pixels disappear; distinct components never merge or interfere (exercises 176-177); at most M + N - 1 steps erase any M x N picture, because the lowest visible northwest-southeast diagonal moves up each step. Example: the Cheshire cat (Fig. 17) loses its last pixel at step 46; components vanish in a recorded order. Cubic-time, so not the fastest way to count components (p.42).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.42
+
 ## Where it is treated
 
 | How | Section |

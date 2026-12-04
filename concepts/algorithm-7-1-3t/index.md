@@ -14,6 +14,25 @@ Pitteway's three-register algorithm: trace the pixel edges of a monotone arc of 
 - **Type**: algorithm
 - **Aliases**: Algorithm T (7.1.3), Pitteway's algorithm, three-register algorithm
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 46 (draft pagination); observed): Contract (pf1a p.46-47): given integer points (x, y), (x', y') and an integer quadratic form Q(x, y) = a x^2 + b xy + c y^2 + d x + e y + f with Q(x, y) = F(x - 1/2, y - 1/2) for the conic F = 0 (eq. (168)), output the |x' - x| horizontal and |y' - y| vertical edges of the digitized arc from (x, y) to (x', y'). Assumptions: real endpoints on the conic; the arc is monotone in both coordinates; the integer endpoints are the rounded real ones; F \< 0 on the left of travel; no grid edge contains two roots of Q (exercise 183).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.46-47
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 45 (draft pagination); observed): Mechanism (Pitteway 1967): keep three registers Q, R, S holding Q and offset partial derivatives Q_x = 2ax + by + d, Q_y = bx + 2cy + e (eq. (169)); a unit move updates them by additions only (eq. (170)), e.g. a move up adds S to Q, b to R and 2c to S. T1 initialises according to the quadrant of travel; T2-T5 choose between the two allowed moves by the sign of Q; T6-T9 make the move and update; T10-T11 finish along a line when one coordinate is exhausted. Correctness in exercise 182.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.45
+
+### Cost and measurements
+
+- **cost** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 46 (draft pagination); observed): Cost: one sign test and three additions per edge; faster when b = 0 (circles); straight lines need one register (exercise 185). Example: Q = 4x^2 + 16y^2 - 4x - 16y - 1595 from (20, 0) to (0, 10) (eqs. (171)). Moves right/left toggle a bit of H(y).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.46
+
 ## Where it is treated
 
 | How | Section |

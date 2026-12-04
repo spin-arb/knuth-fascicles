@@ -14,6 +14,34 @@ Theorem S: if an exact cover problem has a solution, it has one that avoids, for
 - **Type**: theorem
 - **Aliases**: Theorem S, bipair theorem
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 43 (draft pagination); observed): A bipair (alpha, beta; alpha', beta') is four distinct options with alpha, beta disjoint, alpha', beta' disjoint and alpha + beta = alpha' + beta' as 0-1 vectors; solutions with alpha and beta correspond to solutions with alpha' and beta'.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.43
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 44 (draft pagination); observed): Fix any order of the options; a bipair is canonical if alpha \< beta, alpha \< alpha' and alpha' \< beta'. An exact cover is strong for a set of canonical bipairs if it never contains both alpha' and beta' of one of them.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.44
+
+### Results
+
+- **theorem** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 44 (draft pagination); observed): If an exact cover problem has a solution, it has a strong solution.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.44
+- **proof** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 44 (draft pagination); observed): Write a solution as x_1..x_M; if it contains alpha', beta' of a canonical bipair, swapping them for alpha, beta gives another solution whose vector is lexicographically greater; repeat until strong.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.44
+
+### Cost and measurements
+
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 44 (draft pagination); observed): Perfect matching in K_{2q+1}: Omega(2^q q!) mems for Algorithm X; with Theorem S in natural option order, Theta(q^4) mems using Theta(q^3) of the Theta(q^4) bipairs; with a cleverer order Theta(q^2) mems and a search tree of 2q + 1 nodes, optimal (exercise 215).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.44
+
+### Limitations
+
+- **limitation** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 43 (draft pagination); observed): Arbitrary choices among overlapping bipairs can remove every solution: forbidding six careless halves in K_{3,3} perfect matching leaves no solutions.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.43
+
 ## Where it is treated
 
 | How | Section |

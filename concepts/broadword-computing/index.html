@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=907c51e7c2ae">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=87f3d7d460a3">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -9873,6 +9873,45 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -14732,6 +14771,45 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -14801,6 +14879,15 @@
 <p class="kf-cite"><button type="button" class="kf-copy" data-copy="Broadword computing. knuth-fascicles inventory concept broadword-computing: https://spin-arb.github.io/knuth-fascicles/concepts/broadword-computing/">Copy citation</button></p>
 
 <dl class="kf-meta"><dt>Record</dt><dd><code>broadword-computing</code> (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/broadword-computing.toml" rel="noopener">TOML</a>)</dd><dt>Type</dt><dd>technique</dd><dt>Aliases</dt><dd>broadword, wide-word computing</dd></dl>
+
+<h2 id="content">Content<a class="headerlink" href="#content" title="Permanent link">&para;</a></h2>
+<p class="kf-aside">Statements in the inventory&#x27;s own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.</p>
+
+<h3 id="content-what">What it is<a class="headerlink" href="#content-what" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--definition" id="definition-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-1" title="Link to this statement">definition</a> The art of working with n-bit words when the width <i class="kf-v">n</i> is a parameter that is not tiny (pf1a p.21; term 'broadword' suggested by Lyle Ramshaw; motivation from Berlekamp's remark that only O(log N) of N flip-flops change at a time). Contrast: 2-adic methods are width-independent (<i class="kf-v">x</i> &amp; -x), broadword ones exploit the width, e.g. O(<i class="kf-v">d</i>) steps for sideways addition or bit permutation of <span class="arithmatex" data-src="2^d">\(2^{d}\)</span> bits.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 21 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.21</span></p></div></div>
+
+<h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Some results are asymptotic curiosities (Fredman-Willard <i class="kf-v">λ</i> in O(1) steps with multiplications, eq. (95); Paterson-Knuth <span class="arithmatex" data-src="01^r">\(01^{r}\)</span> detection, eq. (98)); others practical at <i class="kf-v">n</i> = 64. Formal models: n-bit broadword chains and the basic RAM, with matching lower bounds (Lemma B; Theorems R, P, R', P'). An mn-bit broadword chain can do <i class="kf-v">m</i> simultaneous evaluations of any function computable by an n-bit chain (exercise 114).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 2 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.2, p.22, p.23</span></p></div></div>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span> <a href="../../works/pf1a/7.1.3/">§7.1.3 Bitwise tricks and techniques</a></td></tr></tbody></table></div>
@@ -14944,13 +15031,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/find-core.js?v=87f3d7d460a3"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/kf.js?v=87f3d7d460a3"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/katex.js?v=87f3d7d460a3"></script>
       
     
   </body>

@@ -14,6 +14,20 @@ Replacing unpredictable conditional branches by masks or conditional-set instruc
 - **Type**: technique
 - **Aliases**: branch-free code, predication by masks
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 48 (draft pagination); observed): Avoid unpredictable conditional branches on pipelined machines (pf1a p.48-49). Use conditional-set instructions (MMIX CSNZ, ZSZ) or masks: m = -\[q != 0\] by sign-smearing (NEGU m,q; OR m,m,q; SR m,m,63), then x = x ^ ((x ^ t) & m) installs t only when q != 0 (eq. (174)); eleven such instructions may beat three with a branch (eq. (173)).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.48-49
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 49 (draft pagination); observed): Merge inner loop example: the straightforward loop has four conditional branches (three active per path); with CMP, CSN and arithmetic on the flag \[x_i \< y_j\] the indices advance as i += \[x_i \< y_j\], j += \[x_i \>= y_j\], and a single combined test ii & jj & kk \< 0 ends the loop (p.49).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.49
+
 ## Where it is treated
 
 | How | Section |

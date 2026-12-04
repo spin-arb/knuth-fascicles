@@ -14,6 +14,22 @@ Every integer is uniquely a sum of non-consecutive negaFibonacci numbers F_{-k} 
 - **Type**: notation
 - **Aliases**: negaFibonacci codes, NegaFibonacci representation
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 36 (draft pagination); observed): NegaFibonacci numbers F_{-n} = (-1)^(n-1) F_n: F_{-1} = 1, F_{-2} = -1, F_{-3} = 2, F_{-4} = -3, ... (pf1a p.36, eq. (145)). Every integer, positive, negative or zero, has a unique representation as a sum of distinct negaFibonacci numbers F_{-k} (k \>= 1) with no two consecutive indices (eq. (147); e.g. 4 = F_{-5} + F_{-2}); compare the Zeckendorf (Fibonacci) system for nonnegative integers (eq. (146), exercise 1.2.8-34).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.36
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 37 (draft pagination); observed): Code: binary string alpha = ...a3 a2 a1 with N(alpha) = sum a_k F_{-k}, no two adjacent 1s; table of codes for -14..+15 on p.37 (e.g. 1 = 1, 2 = 100, 4 = 10010, -1 = 10, -2 = 1001). The sign is read from the parity of the code's length (odd length: positive), as in negadecimal.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.37
+
+### Results
+
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 37 (draft pagination); observed): Predecessor and successor by local rewriting rules (eq. (148), exercise 157) or by ten 2-adic steps on x = (alpha)_2: y = x ^ ~mu0; z = y ^ (y -/+ 1); z = z | (x & (z \<\< 1)); w = x ^ z ^ ((z + 1) \>\> 2) gives the code of the predecessor (with y - 1) or successor (with y + 1) (eq. (149)).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.37
+
 ## Where it is treated
 
 | How | Section |

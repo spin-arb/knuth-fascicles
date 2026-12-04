@@ -14,6 +14,15 @@ Katajainen and Vitale's priority queue on a sideways heap, whose branch nodes po
 - **Type**: data-structure
 - **Aliases**: Katajainen-Vitale navigation pile
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 35 (draft pagination); observed): A priority queue on a sideways heap (J. Katajainen and F. Vitale) (pf1a p.35, eq. (144) for n = 10): data elements, possibly wide and in any order, sit in the leaf positions 1, 3, ..., 2n - 1; each branch position j holds a pointer to its largest descendant leaf, which needs only rho j bits (one bit for 2, 6, 10, ..., two for 4, 12, 20, ...), fewer than two bits per item on average (exercise 153). Little extra memory and good cache behaviour.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.35
+
 ## Where it is treated
 
 | How | Section |

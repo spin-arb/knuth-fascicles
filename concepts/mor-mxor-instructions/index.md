@@ -14,6 +14,20 @@ MMIX instructions that multiply 8x8 bit matrices over (OR, AND) or GF(2), giving
 - **Type**: machine
 - **Aliases**: MOR, MXOR, Boolean matrix multiplication instruction
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 50 (draft pagination); observed): MMIX instructions treating an octabyte as an 8x8 bit matrix (pf1a p.50): for a byte a, MOR t,x,a sets t to the OR of the bytes x_j with a_j = 1, MXOR to their XOR; for a general octabyte y, byte t_j is that result for y_j, i.e. a Boolean (OR-AND) or GF(2) (XOR-AND) matrix product.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.50
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 20 (draft pagination); observed): Uses in the section: with x = -1, MOR flags nonzero bytes in one instruction (replacing seven operations of (92)); two MORs reverse a word (eq. (66)); with permutation-matrix constants, MOR permutes bytes (t_j = x_{j pi}) or the bits inside every byte; four MORs and a MUX do a perfect shuffle in six cycles (eqs. (175)-(178)); XOR and MXOR implement addition and multiplication in GF(2^k), k \<= 8 (exercise 1.3.1-37); MXOR carries the matrix steps of fast CRC computation (eq. (183)).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.20, p.12, p.50, p.51
+
 ## Where it is treated
 
 | How | Section |

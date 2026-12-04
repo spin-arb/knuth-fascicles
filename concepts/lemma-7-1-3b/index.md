@@ -14,6 +14,22 @@ If certain shifted windows of the input are zero, at most B_r bit patterns appea
 - **Type**: theorem
 - **Aliases**: Lemma B (7.1.3)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 25 (draft pagination); observed): The principal lower-bound tool of the section (Theorems R, P and corollaries; due to Brodnik, Miltersen and Munro 1997).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.25
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 25 (draft pagination); observed): Statement (pf1a p.25, eq. (103)): in an n-bit broadword chain let V_pqr = {x : x & floor(2^(p+s) - 2^(q+s)) = 0 for all s in S_r} and X_pqr = {x_r & floor(2^p - 2^q) : x0 in V_pqr}, with p \> q (integers, possibly negative). Then |X_pqr| \<= B_r: at most B_r different bit patterns can appear in positions q..p-1 of the output when the input windows shifted by the shift set are held at zero.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.25
+- **proof** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 25 (draft pagination); observed): Proof by induction on r: for x_r = x_j + x_k, V_pqr is contained in V_pqj and V_pqk, at most B_j B_k patterns arise with no carry into position q and as many with a carry, total 2 B_j B_k = B_r; other operators in exercise 122.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.25
+
 ## Where it is treated
 
 | How | Section |

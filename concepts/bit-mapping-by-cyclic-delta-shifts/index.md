@@ -14,6 +14,25 @@ Applying an arbitrary function (not just a permutation) of bit positions to a wo
 - **Type**: technique
 - **Aliases**: cyclic delta-shift, Chung-Wong bit mapping
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 17 (draft pagination); observed): Transform x into x^phi = (x_{(2^d-1)phi} ... x_{0 phi})_2 for any of the (2^d)^(2^d) functions phi on bit positions, not only permutations (pf1a p.17, eq. (82)), in O(d) steps (K. M. Chung and C. K. Wong 1980).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.17
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 17 (draft pagination); observed): Method: let c_l = number of j with j phi = l. Cyclic delta-shifts x = x ^ ((x ^ (x \>\> delta) ^ (x \<\< (2^d - delta))) & theta) (eq. (83)), done for delta = 2^k, k = 0..d-1, with suitable masks, produce x' holding exactly c_l copies of each x_l; then a general permutation (71) rearranges x' into x^phi. Mask theta_0 comes from balancing: sum c_l = 2^d; if the even-indexed and odd-indexed totals differ, cyclically shift into a run of positions starting at an even l with c_l = 0 until both totals are 2^(d-1); then recurse on even and odd positions separately (exercise 74).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.17, p.13
+
+### Examples
+
+- **example** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 17 (draft pagination); observed): Worked example d = 3 with counts (1,2,0,2,0,2,0,1) (p.17). On MMIX at most 96 cycles for 64 bits; impressive for 256-bit registers.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.17
+
 ## Where it is treated
 
 | How | Section |

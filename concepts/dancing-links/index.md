@@ -14,6 +14,41 @@ Delete a node from a doubly linked list but leave its own links intact, so that 
 - **Type**: technique
 - **Aliases**: DLX, dancing-links trick, reversible deletion from doubly linked lists
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 1 (draft pagination); observed): Delete X by RLINK(LLINK(X)) \<- RLINK(X), LLINK(RLINK(X)) \<- LLINK(X), leaving LLINK(X) and RLINK(X) unchanged (no recycling to AVAIL, no clearing to null); undo by RLINK(LLINK(X)) \<- X, LLINK(RLINK(X)) \<- X.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.1
+
+### How it works
+
+- **method** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 4 (draft pagination); observed): cover(i): for each node p down i's list hide(p), then unlink i from the item list. hide(p): for each other node q of p's option, unlink q from its vertical list and decrement LEN(TOP(q)). uncover/unhide do the same updates backwards, upward and right-to-left, in place without copying (p.5).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.4
+- **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 3 (draft pagination); observed): Exact cover layout: a horizontal circular list of items still to cover (LLINK/RLINK, header 0) and, for each item, a vertical circular list of its active option nodes (ULINK/DLINK), each node pointing to its item header via TOP; headers keep LEN, the list length.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.3
+- **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 4 (draft pagination); observed): Option nodes are allocated sequentially with a spacer node between options (TOP \<= 0); a spacer's ULINK is the first node of the preceding option and its DLINK the last node of the following one, so options can be traversed cyclically in both directions without horizontal links (Table 1 gives the full memory for the 7-item example).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.4
+- **invariant** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 2 (draft pagination); observed): Undeleting in exactly the reverse order of deletion restores the original list, however tangled the deleted nodes' links have become (example: delete 3, 2, 4, 1 from a 4-element list; undelete 1, 4, 2, 3).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.2
+
+### Results
+
+- **theorem** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 32 (draft pagination); observed): Undeleting in the same order as deletion also restores the list (exercise 2(a)); Algorithm M's untweak and the min-cost variants' left-to-right unhiding rely on this.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.32
+
+### Cost and measurements
+
+- **cost** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 37 (draft pagination); observed): Each (un)deletion is O(1); Algorithm X's running time is typically about 13 mems per update (a cover call or a LEN decrement in hide).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.37
+
+### History
+
+- **history** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 59 (draft pagination); observed): The list trick is due to H. Hitotumatu and K. Noshita, Information Processing Letters 8 (1979), applied to n queens; Rohl's Algorithm 7.2.1.2X (1983) is a singly linked special case; Knuth's 2000 tribute to C. A. R. Hoare (Millennial Perspectives in Computer Science, 187-214) extended it to exact cover, with the original program DLX using four-way linked nodes.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.59
+
 ## Where it is treated
 
 | How | Section |

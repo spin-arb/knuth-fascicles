@@ -14,6 +14,20 @@ The tree of a picture's black (kingwise) and white (rookwise) components, each s
 - **Type**: mathematical-object
 - **Aliases**: component hierarchy of an image, connected-component tree
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 41 (draft pagination); observed): For a picture with finitely many black pixels (pf1a p.41-43): black pixels form kingwise-connected components and white pixels rookwise-connected components (different adjacencies keep 'inside' and 'outside' meaningful, after Rosenfeld 1970; corner points imagined black). There is one infinite white component, the background. Components form an oriented tree rooted at the background: each component is surrounded by its parent; black components lie at odd levels, white at even; childless components are simply connected. Example: the Cheshire cat's labelled components and tree (eq. (162)).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.41-43
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 43 (draft pagination); observed): Computation: online, one row at a time, merging and launching components as rows are compared (eq. (163)); Algorithm I in answer 179 maintains the tree with double-order traversal and can record area, first pixel, bounding box or centre of gravity on the fly.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.43
+
 ## Where it is treated
 
 | How | Section |

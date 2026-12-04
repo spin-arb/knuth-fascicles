@@ -14,6 +14,15 @@ Find the position of the minimum of any subarray A_i..A_j; solvable with nearest
 - **Type**: problem
 - **Aliases**: RMQ
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 64 (draft pagination); observed): Given A_1..A_n, determine k(i, j) with A_{k(i,j)} = min(A_i, ..., A_j) for any 1 \<= i \<= j \<= n (pf1a exercise 150 \[25\], p.64). Algorithm 7.1.3V answers it after O(n) preprocessing: build the binary search tree of the keys in order of increasing value (a Cartesian tree, Vuillemin 1980); then k(i, j) is the nearest common ancestor of i and j (answer 150, treating equal elements as pairs (A_j, j)). Conversely any RMQ algorithm solves NCA (exercise 151).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.64
+
 ## Where it is treated
 
 | How | Section |

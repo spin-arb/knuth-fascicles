@@ -14,6 +14,45 @@ Choose options (sets of items) so that every primary item is covered exactly onc
 - **Type**: problem
 - **Aliases**: XC, exact covering, set partitioning (as a 0-1 matrix problem), tiling (geometric exact cover)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 2 (draft pagination); observed): Given an M x N 0-1 matrix, find all row subsets whose sum is exactly 1 in every column. In Knuth's terms each row is an option (a set of items) and the goal is disjoint options covering all items.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.2
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 7 (draft pagination); observed): Refined form: N items, N1 primary and N2 = N - N1 secondary; every option contains at least one primary item; a solution contains each primary item exactly once and each secondary item at most once. Purely secondary options are excluded since they would never be chosen.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.7
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 34 (draft pagination); observed): Strict problem: no two options equal and no two items equal; any problem reduces to a strict one whose solutions determine the original's (exercise 179).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.34
+- **assumption** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 2 (draft pagination); observed): Real inputs are very sparse, so problems are stored with one node per 1 in the matrix rather than as a bit array.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.2
+
+### How it works
+
+- **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 38 (draft pagination); observed): Special cases by option size: every option of size 2 (X2C) is perfect matching in a graph; X3C, X4C likewise; sudoku is X4C. 2D matching (2DM) is X2C with options 'X_j Y_k' between two disjoint item sets (bipartite matching); sudoku is also 4DM (p.39).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.38
+- **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 37 (draft pagination); observed): When the options are all 2^n - 1 nonempty subsets of n items (the 'extreme' problem), the solutions are the set partitions, counted by the Bell numbers.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.37
+
+### Results
+
+- **theorem** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 3 (draft pagination); observed): Every tentative choice of an option leaves a residual exact cover problem on fewer items and options (obtained by deleting all options that meet the chosen one), which is why backtracking is natural.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.3
+- **formula** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 19 (draft pagination); observed): If x in {0,1}^M solves sum_i x_i a_ij = 1 for all j, then for any weights alpha_j and b_i = sum_j alpha_j a_ij, sum_i x_i b_i = alpha_1 + ... + alpha_N (the basis of factoring).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.19
+
+### Examples
+
+- **example** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 2 (draft pagination); observed): Items a..g and options 'c e', 'a d g', 'b c f', 'a d f', 'b g', 'd e g' have the unique solution formed by options 1, 4 and 5.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.2
+
+### History
+
+- **history** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 59 (draft pagination); observed): First computer programs: J. F. Pierce, Management Science 15 (1968), and R. S. Garfinkel and G. L. Nemhauser, Operations Research 17 (1969), both for minimum-cost covers with bit-vector options and a fixed item order; operations research writes items as rows and options as columns.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.59
+
 ## Where it is treated
 
 | How | Section |

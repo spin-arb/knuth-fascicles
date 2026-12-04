@@ -14,6 +14,32 @@ Reduce an exact cover problem before searching, by deleting options that block a
 - **Type**: technique
 - **Aliases**: kernelization (of exact cover problems), blocking, forcing, preprocessing the options
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 44 (draft pagination); observed): Preprocessing transforms a combinatorial problem into an equivalent, hopefully simpler one (often called kernelization); here it keeps the number of solutions and lets solutions be converted back.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.44
+
+### How it works
+
+- **method** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 45 (draft pagination); observed): Blocking: delete an option if choosing it would leave some primary item with no options. Forcing: delete item i if some primary item has an uncoloured i in every one of its options.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.45
+
+### Examples
+
+- **example** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 51 (draft pagination); observed): Problem-specific removal of useless options: 4961 of 11505 connected 6-state sets cannot occur in any partition of the USA graph (e.g. one cutting the map into 11 and 31 states), detected by exercise 242.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.51
+
+### Limitations
+
+- **limitation** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 45 (draft pagination); observed): Polynomial-time and incomplete: misses area/parity arguments (a pentomino placement isolating 27 cells) and the Soma factoring; a perfect preprocessor would recognise problems with at most one solution, so one must stop somewhere.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.45
+- **limitation** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 47 (draft pagination); observed): A mixed bag: large wins on diagonally symmetric sudoku (7.5x) and prime squares, little or nothing on Langford pairs, queens or MacMahon triangles; it can be time-boxed, and could be applied to subproblems during search.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.47
+
 ## Where it is treated
 
 | How | Section |

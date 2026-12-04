@@ -14,6 +14,20 @@ A 29-step broadword computation of floor(lg x) for any width n = g^2, constant i
 - **Type**: algorithm
 - **Aliases**: fusion-tree MSB, eq. 7.1.3-(95)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 22 (draft pagination); observed): Statement (pf1a p.22, eq. (95)): O(1) broadword steps compute lambda x for any nonzero n-bit x, however large n, when n = g^2 with g a power of 2 (M. L. Fredman and D. E. Willard). The 29-step scheme treats the word as g fields of g bits: a field-wise nonzero test in the style of (91) (with l = (2^n - 1)/(2^g - 1) and h = 2^(g-1) l), multiplications by constants to gather the field flags into one field and to broadcast, a second field test to locate the leading nonzero field, extraction of that field, and a final combination of the two partial logarithms (exercise 106).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.22
+
+### Limitations
+
+- **limitation** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 22 (draft pagination); observed): Caveat stated in the text: impractical, since five of the 29 steps are multiplications, and multiplication by a constant needs Omega(log n) bitwise steps (Corollary M).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.22
+
 ## Where it is treated
 
 | How | Section |

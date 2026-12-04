@@ -14,6 +14,24 @@ Two-operation formulas such as x & (x-1) and x & -x that remove, extract or smea
 - **Type**: technique
 - **Aliases**: lowest set bit, x & -x
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 8 (draft pagination); observed): Write a nonzero 2-adic x as (alpha 0 1^a 1 0^b)_2: arbitrary alpha, then 0, then a+1 ones, then b zeros (exception: x = 2^b, a = -1) (pf1a p.8, eq. (32)). Then ~x = (~alpha 1 0^a 0 1^b), x-1 = (alpha 0 1^a 0 1^b), -x = (~alpha 1 0^a 1 0^b) (eqs. (33)-(35)). Two operations give (eqs. (36)-(42)):
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.8
+- **assumption** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 8 (draft pagination); observed): At x = 0 five of the two-operation formulas give 0 and three give -1. All are 2-adic: valid at any width. They underlie the ruler function, Gosper's hack, sideways-heap navigation, sparse popcount and submask enumeration.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.8
+
+### Results
+
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 8 (draft pagination); observed): x & (x-1) removes the rightmost 1 (Wegner 1960); x & -x extracts it (= 2^(rho x)); x | -x smears it left; x ^ -x removes it and smears left; x | (x-1) smears it right; x ^ (x-1) extracts and smears right; ~x & (x-1) extracts, removes and smears right (= 2^(rho x) - 1).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.8
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 8 (draft pagination); observed): Four operations: ((x | (x-1)) + 1) & x removes the rightmost run of 1s (eq. (43), Gladwin 1971).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.8
+
 ## Where it is treated
 
 | How | Section |

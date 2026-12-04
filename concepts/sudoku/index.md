@@ -14,6 +14,44 @@ Sudoku as an exact cover problem: 729 options over 324 items (cell, row-digit, c
 - **Type**: puzzle
 - **Aliases**: sudoku square, Number Place, Su Doku, jigsaw sudoku (variant), gerechte design (prehistory)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 10 (draft pagination); observed): A sudoku square is a 9 x 9 array, divided into 3 x 3 boxes, filled with 1..9 so that every row, column and box contains each digit exactly once (equivalently at least once, or at most once); a puzzle asks to complete a partial square.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.10
+
+### How it works
+
+- **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 10 (draft pagination); observed): With rows, columns and boxes numbered 0..8: options 'p_ij r_ik c_jk b_xk' for 0 \<= i, j \< 9, 1 \<= k \<= 9, x = 3 floor(i/3) + floor(j/3); 729 options, 324 items; option (i,j,k) is chosen iff s_ij = k. Clues remove their items and every option meeting them (p.11).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.10
+- **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 14 (draft pagination); observed): Jigsaw (geometric, polyomino, squiggly) sudoku: the same options with x(i,j) an irregular region map; invented by J. Mark Thompson (GAMES World of Puzzles, 1996, as 'Latin Squares').
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.14
+
+### Results
+
+- **theorem** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 38 (draft pagination); observed): Sudoku is an X4C problem (every option has 4 items) and a 4DM problem (p.39).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.38
+
+### Cost and measurements
+
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 13 (draft pagination); observed): Puzzle (b), 17 clues: 307 options, an 89-node search tree, about 250 kilomems to initialise and 50 more to solve; with only the cell items primary the tree has 41,877 nodes. Among several dozen published puzzles, about 70% needed no branching, 10% more than 100 nodes, none more than 282.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.13
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 12 (draft pagination); observed): Every uniquely solvable puzzle has at least 17 clues (G. McGuire, B. Tugemann, G. Civario, Experimental Mathematics 23 (2014), 190-217, about 3.6 seconds per square); there are exactly 5,472,730,538 nonisomorphic sudoku squares (established in Section 7.2.3).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.12
+
+### Examples
+
+- **example** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 11 (draft pagination); observed): Length-1 item lists are forced moves: a cell item with one option is a naked single, a row/column/box item with one option a hidden single; puzzle (a), with 32 clues, is solved by naked singles alone if cell items come first.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.11
+
+### History
+
+- **history** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 10 (draft pagination); observed): Howard Garns's 'Number Place' (Dell Pencil Puzzles & Word Games #16, May 1979); named Su Doku by Nikoli in 1984; Walter Behrens's 1956 'gerechte' latin squares for crop trials contain the earliest known published sudoku solution (pp.14-15).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.10
+
 ## Where it is treated
 
 | How | Section |

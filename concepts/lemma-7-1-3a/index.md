@@ -14,6 +14,20 @@ In a 2-adic or broadword chain an output bit can depend on input bit q only if q
 - **Type**: theorem
 - **Aliases**: Lemma A (7.1.3)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 24 (draft pagination); observed): Use: high-order input bits cannot influence low-order output bits without right shifts; source of Corollaries I and W.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.24
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 24 (draft pagination); observed): Statement (pf1a p.24): in a 2-adic or broadword chain, bit p of x_i can depend on bit q of the input x0 only if q \<= p + max S_i. Stronger form proved by induction: if B_i = 1, only if q - p is in S_i. Reason: + and - (which force B_i \> 1) let an operand bit influence all bits to its left in the result but none to its right; shifts translate the dependence.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.24
+
 ## Where it is treated
 
 | How | Section |

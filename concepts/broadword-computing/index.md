@@ -14,6 +14,20 @@ Ramshaw's term for computing with n-bit words when n is a parameter, as distinct
 - **Type**: technique
 - **Aliases**: broadword, wide-word computing
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 21 (draft pagination); observed): The art of working with n-bit words when the width n is a parameter that is not tiny (pf1a p.21; term 'broadword' suggested by Lyle Ramshaw; motivation from Berlekamp's remark that only O(log N) of N flip-flops change at a time). Contrast: 2-adic methods are width-independent (x & -x), broadword ones exploit the width, e.g. O(d) steps for sideways addition or bit permutation of 2^d bits.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.21
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 2 (draft pagination); observed): Some results are asymptotic curiosities (Fredman-Willard lambda in O(1) steps with multiplications, eq. (95); Paterson-Knuth 01^r detection, eq. (98)); others practical at n = 64. Formal models: n-bit broadword chains and the basic RAM, with matching lower bounds (Lemma B; Theorems R, P, R', P'). An mn-bit broadword chain can do m simultaneous evaluations of any function computable by an n-bit chain (exercise 114).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.2, p.22, p.23
+
 ## Where it is treated
 
 | How | Section |

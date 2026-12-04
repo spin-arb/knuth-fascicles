@@ -14,6 +14,34 @@ Letting each node of a backtrack search decide which variable to branch on next 
 - **Type**: technique
 - **Aliases**: dynamic ordering, search rearrangement, minimum remaining values, MRV, fewest remaining choices
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 11 (draft pagination); observed): Each node keeps a frame recording the variable it branches on and the value chosen, together a 'move'. Variables are named by what they represent (for commafree codes, one variable per cyclic class, x0001 ... x1222 when m = 3) rather than by position.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.10-11
+- **assumption** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 11 (draft pagination); observed): Planning must cost less than it saves: dynamic ordering pays only with data structures that answer 'how many candidates remain for this variable?' cheaply and are cheap to update and downdate (motivating the sequential lists and reversible memory of the same section).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.11
+
+### How it works
+
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 11 (draft pagination); observed): Branch on forced variables first, then on the variable with fewest remaining choices: in the m = 3 commafree example, after x0001 = 0001 and x0011 = 0011 five moves are forced, and branching on x0012 (two choices left) beats x0122 (three).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.11
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 11 (draft pagination); observed): After a subtree is exhausted the ordering may change again: having explored every case with x0011 = 0011, the search need not try the next value of x0011, but must remember that 0011 is excluded until x0001 changes; branching next on x0012 \<- 0012 immediately forces six further moves.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.11
+
+### Limitations
+
+- **limitation** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 24 (draft pagination); observed): Does not avoid the product blow-up of independent subproblems: with dynamic ordering the tree for G AND H is still essentially the product of the two trees (factor the problem instead).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.24
+
+### History
+
+- **history** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 26 (draft pagination); observed): Golomb and Baumert (JACM 12, 1965) introduced dynamic ordering by branching on variables with the fewest remaining choices.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.26
+
 ## Where it is treated
 
 | How | Section |

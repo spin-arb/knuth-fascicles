@@ -14,6 +14,22 @@ Straight-line programs of bitwise, additive and constant-shift steps on 2-adic o
 - **Type**: mathematical-object
 - **Aliases**: 2-adic chain, broadword chain of width n, shift sets, bounds B_i
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 23 (draft pagination); observed): A 2-adic chain is a sequence (x0, x1, ..., xr) of 2-adic integers in which each x_i (i \> 0) is x_j op x_k, c op x_k or x_j op c for earlier elements and constants, op among +, -, &, |, ^, the other bitwise Boolean operators, left and right shifts (pf1a p.23, eq. (99)); shift amounts must be positive constants, since variable shifts would make every 0-1 function of x computable in two steps ((c \>\> x) & 1). An n-bit broadword chain has the same rules with all values taken mod 2^n; information lost at the left makes it subtly different (exercise 113). Both compute f(x) = x_r from x0 = x; the question is the shortest chain for f.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.23
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 24 (draft pagination); observed): Shift sets and bounds (eq. (100)): S0 = {0}, B0 = 1; a binary step takes S_i = S_j U S_k and B_i = M_i B_j B_k with M_i = 2 for + and -, 1 otherwise; a step with a constant keeps one operand's S and multiplies B by M_i; shifting by c translates S_i by -c or +c and keeps B. Example (eq. (101)): a 7-step 8-bit chain computing floor(x/10) for 0 \<= x \< 160 (exercise 4.4-9) with its S and B columns.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.24
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 23 (draft pagination); observed): These quantities drive Lemma A, Lemma B and the lower bounds. mn-bit chains simulate m n-bit chains in parallel (exercise 114).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.23
+
 ## Where it is treated
 
 | How | Section |

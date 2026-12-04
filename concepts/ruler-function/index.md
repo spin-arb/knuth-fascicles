@@ -14,6 +14,25 @@ rho x, the number of trailing zeros of x (largest k with 2^k dividing x), with i
 - **Type**: mathematical-object
 - **Aliases**: rho, trailing zero count, 2-adic valuation, binary valuation, ctz
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 8 (draft pagination); observed): rho x = number of trailing zeros = largest k with 2^k dividing x (x != 0); rho 0 = infinity (pf1a p.8). Recurrence rho(2x+1) = 0, rho(2x) = rho(x) + 1 (eq. (44)); rho(x - y) = rho(x ^ y) (eq. (45)); with sideways addition rho x = 1 + nu(x-1) - nu x, hence sum_{1\<=k\<=n} rho k = n - nu n (p.11, eq. (61)). Dual of lambda (leftmost 1). For a bit set X, rho gives min X.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.8, p.11
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 9 (draft pagination); observed): Computation (p.9-10): (a) MMIX two instructions SUBU t,x,1; SADD rho,t,x (Dallos; popcount of ~x & (x-1)) (eq. (46)); (b) with y = x & -x, binary search with magic masks: rho x = \[y & mu0 = 0\] + 2\[y & mu1 = 0\] + 4\[y & mu2 = 0\] + ... (eq. (49)), 2^d-bit version in d conditional sets, MMIX (50) or a short table finish (51); (c) de Bruijn multiplication: decode\[((a\*y) mod 2^64) \>\> 58\] with a 64-bit de Bruijn-cycle constant a (e.g. Martin's #03f79d71b4ca8b09) and a 64-byte decode table (eqs. (52)-(53); Lauter 1997, Leiserson-Prokop-Randall, Seal 1994). Anomaly at x = 0 needs correction (exercise 30). Also via Lynch's lambda test and broadword methods.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.9-10
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 8 (draft pagination); observed): Lower bounds: more than lg d nonshift steps in an n-bit broadword chain when n = d 2^d (Theorem R); at least lg lg n - e steps on a basic RAM with memory n^(1-2^-e) (Theorem R').
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.8
+
 ## Where it is treated
 
 | How | Section |

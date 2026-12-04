@@ -14,6 +14,22 @@ The recursive Duguid-Le Corre/Benes network of crossbars that realises every per
 - **Type**: data-structure
 - **Aliases**: Benes network, rearrangeable network, P(2n)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 14 (draft pagination); observed): A network of 2-element crossbars (each passes or exchanges its two lines) that can realise every permutation of its inputs: P(2n) is a first column of n crossbars, two copies of P(n) fed by the upper and lower outputs, and a last column of n crossbars (pf1a p.14, Fig. 12 for n = 4). Discovered independently by A. M. Duguid and J. Le Corre in 1959 after D. Slepian; see Benes 1965, Sec. 3.3 (p.13).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.14, p.13
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 14 (draft pagination); observed): Routing (pp.14-15): build the multigraph whose vertices are input pairs {ab, cd, ...} and output pairs {AB, CD, ...}, with an edge when an input pair and an output pair share an element; every vertex has degree 2 and edges alternate lower/upper case, so it is a union of disjoint even cycles (double bonds allowed). Choosing one crossbar setting on a cycle forces the rest; k cycles give 2^k settings of the outer columns; recurse into the inner P(n). Worked example: route (0..7) to (3,2,4,1,6,0,5,7), forced chains (73)-(74), cycles (75).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.14-15
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 13 (draft pagination); observed): For N = 2^d lines: 2d-1 columns, the source of the 2d-1 delta-swaps of (71); settings storable in about N lg N - N/2 bits (answer 62).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.13
+
 ## Where it is treated
 
 | How | Section |

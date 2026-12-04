@@ -14,6 +14,15 @@ Concept `lukasiewicz-three-valued-logic`, type mathematical-object.
 - **Type**: mathematical-object
 - **Aliases**: Lukasiewicz logic, three-valued logic
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 31 (draft pagination); observed): Values false 0, maybe \*, true 1 with Łukasiewicz's 1917 conjunction (min), disjunction (max) and implication tables (pf1a p.31, eq. (127)). Encoding 0 -\> 00, \* -\> 01, 1 -\> 11 (eq. (128)) makes conjunction and disjunction componentwise AND and OR of the two bit planes and implication a three-operation formula (eq. (129)); with vectors stored as two bit planes (eq. (130)) a whole vector of ternary values is processed per instruction.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.31
+
 ## Where it is treated
 
 | How | Section |

@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=907c51e7c2ae">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=87f3d7d460a3">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -13113,6 +13113,45 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -14732,6 +14771,45 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -14801,6 +14879,15 @@
 <p class="kf-cite"><button type="button" class="kf-copy" data-copy="Submask and subcube enumeration. knuth-fascicles inventory concept submask-enumeration: https://spin-arb.github.io/knuth-fascicles/concepts/submask-enumeration/">Copy citation</button></p>
 
 <dl class="kf-meta"><dt>Record</dt><dd><code>submask-enumeration</code> (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/submask-enumeration.toml" rel="noopener">TOML</a>)</dd><dt>Type</dt><dd>technique</dd><dt>Aliases</dt><dd>next submask, subset enumeration by mask, (x - chi) &amp; chi</dd></dl>
+
+<h2 id="content">Content<a class="headerlink" href="#content" title="Permanent link">&para;</a></h2>
+<p class="kf-aside">Statements in the inventory&#x27;s own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.</p>
+
+<h3 id="content-what">What it is<a class="headerlink" href="#content-what" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--definition" id="definition-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-1" title="Link to this statement">definition</a> Run through all subsets of a set U given as mask <i class="kf-v">χ</i> in increasing numeric (lexicographic) order: if <i class="kf-v">x</i> is contained in <i class="kf-v">χ</i> and <i class="kf-v">x</i> ≠ <i class="kf-v">χ</i>, the next one is <i class="kf-v">x</i>' = (<i class="kf-v">x</i> − <i class="kf-v">χ</i>) &amp; <i class="kf-v">χ</i> (pf1a p.18, eq. (84)); starting from <i class="kf-v">x</i> = 0 the first step gives the rightmost bit of <i class="kf-v">χ</i>; <i class="kf-v">x</i>' = 0 exactly when <i class="kf-v">x</i> = <i class="kf-v">χ</i>, signalling the wrap. Why: adding 1 to <i class="kf-v">x</i> | ~<i class="kf-v">χ</i> carries through the 1<i class="kf-v">s</i> of ~<i class="kf-v">χ</i> to the rightmost position where <i class="kf-v">x</i> has 0 and <i class="kf-v">χ</i> has 1, clearing everything to its right; and (<i class="kf-v">x</i> | ~<i class="kf-v">χ</i>) + 1 = <i class="kf-v">x</i> − <i class="kf-v">χ</i> when <i class="kf-v">x</i> is contained in <i class="kf-v">χ</i>. Two operations per step for any mask; going back to <i class="kf-v">x</i> from <i class="kf-v">x</i>' is exercise 79.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 18 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.18</span></p></div></div>
+
+<h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Subcube generalisation: patterns such as 10*1*01* given by asterisk code a and bit code <i class="kf-v">b</i> (7.1.1-30); the successor is <i class="kf-v">x</i>' = ((<i class="kf-v">x</i> − (a + <i class="kf-v">b</i>)) &amp; a) + <i class="kf-v">b</i> (eq. (85)); subsets of a set are the case a = <i class="kf-v">χ</i>, <i class="kf-v">b</i> = 0.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 18 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.18</span></p></div><div class="kf-stmt kf-stmt--method" id="method-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-2" title="Link to this statement">method</a> Gosper's hack enumerates instead the subsets of fixed size.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 18 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.18</span></p></div></div>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span> <a href="../../works/pf1a/7.1.3/">§7.1.3 Bitwise tricks and techniques</a></td></tr></tbody></table></div>
@@ -14944,13 +15031,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/find-core.js?v=87f3d7d460a3"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/kf.js?v=87f3d7d460a3"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/katex.js?v=87f3d7d460a3"></script>
       
     
   </body>

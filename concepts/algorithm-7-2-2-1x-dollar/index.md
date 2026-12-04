@@ -14,6 +14,27 @@ Algorithm X$: the min-cost variant of Algorithm X, finding the K least-cost exac
 - **Type**: algorithm
 - **Aliases**: Algorithm X$
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 48 (draft pagination); observed): Given an exact cover problem with option costs and K, find the K least-cost solutions; Knuth describes only Algorithm C$, noting that the same changes convert X into X$ (pp.49, 52).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.48
+
+### How it works
+
+- **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 48 (draft pagination); observed): Langford pairs as min-cost exact cover: option 'i s_j s_k' (a_j = a_k = i) gets cost i(j + k), so the cheapest solutions minimise sum_k k a_k (exercise 226).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.48
+
+### Cost and measurements
+
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 48 (draft pagination); observed): Langford n = 16: minimum of sum k a_k is 3708, found and proved optimal in 60 G-mems (Algorithm X needs 2.2 T-mems to enumerate all solutions); K = 12500 in 70 G-mems yields all 12,016 optimal pairings and 484 of the next cost, 3720; minimum of sum k^2 a_k is 68880 (28 G-mems); minimum of sum k a_k^2 is 37552, attained by a unique pairing that also minimises the other two (10 G-mems; exercise 229).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.48
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 49 (draft pagination); observed): 16 queens with cost the Euclidean distance of each queen from the board centre: the minimum (Fig. 74(a), unique up to symmetry) in 3.7 G-mems and the maxima (Figs. 74(b), 74(c)) in 0.8 G-mems with K = 9.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.49
+
 ## Where it is treated
 
 | How | Section |

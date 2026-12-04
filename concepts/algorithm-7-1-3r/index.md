@@ -14,6 +14,22 @@ Reachability with vertex sets as words: repeatedly take an unexamined reached ve
 - **Type**: algorithm
 - **Aliases**: Algorithm R (7.1.3), Program R (7.1.3)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 27 (draft pagination); observed): Contract (pf1a p.27): given successor sets S\[u\] of a simple digraph, compute the set R of vertices reachable from Q.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.27
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 27 (draft pagination); observed): Steps: R1 R = Q, X = empty (X = vertices whose successors were examined). R2 if X = R, stop. R3 pick u in R \\ X, X = X U {u}, R = R U S\[u\], go to R2. Correct because every element added is reachable, every vertex on a path from Q enters R by induction along the path, and |X| grows each time.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.27
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 28 (draft pagination); observed): Bitwise implementation (Program R, MMIX, p.28): sets as 64-bit words; u = rho(R - X) chosen by SUBU/SADD (since X is contained in R, R - X is the set difference); running time (mu + 9)|R| + 7, against a linked-list version (exercise 131) that is much slower but scales to millions of vertices.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.28
+
 ## Where it is treated
 
 | How | Section |

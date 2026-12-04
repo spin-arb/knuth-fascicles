@@ -14,6 +14,32 @@ The twelve pentominoes, Knuth's running benchmark for exact cover: named O..Z in
 - **Type**: puzzle
 - **Aliases**: the twelve pentominoes, Conway's pentomino names O-Z, Golomb's pentomino names F I L N P T U V W X Y Z
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 16 (draft pagination); observed): Names: T U V W X Y Z in both systems; Golomb's F I L P N ('Filipino') versus Conway's O P Q R S, giving twelve consecutive letters O..Z, used by Knuth because it suits programs.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.16
+
+### How it works
+
+- **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 16 (draft pagination); observed): 3 x 20 packing: 12 + 60 = 72 items and 1236 options, piece counts 48, 220, 136, 144, 136, 72, 110, 72, 72, 18, 136, 72 for O..Z (cells written in extended hexadecimal 00..2j).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.16
+
+### Cost and measurements
+
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 17 (draft pagination); observed): 3 x 20: 8 solutions (Hansson's two, with reflections) in 146 M-mems; restricting V to its Gamma orientation, 2 solutions in 103 M-mems; also removing placements that isolate a non-multiple of 5 cells, 716 options and a 1243-node tree in 4.5 M-mems; with X in the left half and Z unflipped instead, 1128 nodes in 4.0 M-mems.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.17
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 46 (draft pagination); observed): 6 x 10: 2339 solutions in 4.11 G-mems, or 3.71 G-mems including preprocessing; one-sided pentominoes in 6 x 15: 15.5 T-mems, 13.1 T-mems after preprocessing.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.46
+
+### History
+
+- **history** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 16 (draft pagination); observed): Golomb posed 3 x 20 in 1954 without an answer; Frans Hansson had published a solution in The Problemist: Fairy Chess Supplement (1935, problem 1844), noting the only other one.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.16
+
 ## Where it is treated
 
 | How | Section |

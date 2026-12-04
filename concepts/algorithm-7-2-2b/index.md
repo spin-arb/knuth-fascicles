@@ -14,6 +14,33 @@ The generic lexicographic backtrack of Section 7.2.2: for domains Dk and monoton
 - **Type**: algorithm
 - **Aliases**: Algorithm B, basic backtrack
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 2 (draft pagination); observed): Input: finite ordered integer domains D1..Dn and cutoff properties P0..Pn as in backtracking (P0 true; Pl+1 implies Pl). Output: visits every x1...xn in D1 x ... x Dn with Pn(x1..xn) true, each exactly once, in lexicographic order.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.2
+
+### How it works
+
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 2 (draft pagination); observed): Five steps: initialise; enter level l (visit if l \> n, else start xl at min Dl); try xl (if Pl holds, update auxiliary data and go deeper); try again (step xl to the next element of Dl); backtrack (go up a level, downdate what the corresponding try step updated, and continue trying there; stop at level 0).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.2, steps B1-B5
+- **construction** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 4 (draft pagination); observed): Algorithm B\* specialises B to n queens with three Boolean arrays: a(j) = 'some xk = j' (size n), b(j) = 'some xk + k - 1 = j' and c(j) = 'some xk - k + n = j' (size 2n-1 each); a trial column t at level l is legal iff a(t), b(t+l-1), c(t-l+n) are all 0; the move sets all three and the retreat clears them in reverse order.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.4, steps B1*-B5*
+- **construction** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 9 (draft pagination); observed): For m x n word rectangles, Algorithm B can keep, for each of the m rows, the trie node a(l,i) reached by the prefix formed by the first l columns; a candidate column word is legal iff every row prefix extends to a trie node (exercise 24).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.9
+- **invariant** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 2 (draft pagination); observed): On entering level l (step B2), Pl-1(x1,...,xl-1) holds.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.2, step B2
+
+### Cost and measurements
+
+- **cost** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 3 (draft pagination); observed): Step B2 executes once per node of the backtrack tree; e.g. 17 times for 4 queens, 2057 times for 8 queens.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.3
+- **cost** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 4 (draft pagination); observed): For n = 16 queens (tree of 1,141,190,303 nodes): direct sequential comparisons cost about 112 billion mems (about 98 mems per node); Algorithm B\* with arrays a, b, c costs about 34 billion mems (about 30 per node). With n \<= 32 and 64-bit registers the bit vectors can live in registers, leaving about two memory accesses per node.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.4-5
+
 ## Where it is treated
 
 | How | Section |

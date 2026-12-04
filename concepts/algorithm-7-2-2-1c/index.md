@@ -14,6 +14,39 @@ Algorithm C: Algorithm X extended to colours, visiting every solution of an XCC 
 - **Type**: algorithm
 - **Aliases**: Algorithm C, DLX2 (Knuth's CWEB implementation)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 26 (draft pagination); observed): Input: an XCC problem in the Table 2 layout (Table 1 plus a COLOR field: c \> 0 for an explicit colour, 0 otherwise; header colours unused, spacer colours nonnegative). Output: every solution, as for Algorithm X.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.26
+
+### How it works
+
+- **method** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 26 (draft pagination); observed): Steps C1-C8 match X1-X8 except that C5 commits each other item of the chosen option and C6 uncommits in reverse. commit(p, j): cover'(j) if COLOR(p) = 0, purify(p) if COLOR(p) \> 0. purify(p): for every node q in the list of item TOP(p), set COLOR(q) \<- -1 if it has p's colour, else hide'(q). unpurify restores colour c or unhides, walking upward.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.26
+- **method** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 26 (draft pagination); observed): cover', hide', uncover', unhide' are the operations of Algorithm X except that hide'/unhide' skip nodes with COLOR \< 0, so a list already purified is not purged again.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.26
+- **invariant** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 25 (draft pagination); observed): After committing, every secondary item fixed to colour c by a chosen option has only colour-c options left, marked COLOR = -1 (nodes already known correct, except hidden ones); uncoloured secondary items are covered outright.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.25
+
+### Results
+
+- **theorem** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 26 (draft pagination); observed): Algorithm C is almost word-for-word identical to Algorithm X, and solves every XCC problem, hence every CSP (p.28).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.26
+
+### Cost and measurements
+
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 27 (draft pagination); observed): MacMahon's 24 triangles in a hexagon with all-white boundary: all solutions in 5.2 G-mems once hexagon symmetry (fixing the all-white triangle) and colour symmetry (exercise 122) are removed.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.27
+
+### History
+
+- **history** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 59 (draft pagination); observed): Knuth extended Algorithm X to Algorithm C in November 2000 while thinking about two-dimensional de Bruijn sequences; CWEB program DLX2 (2016) implements it.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.59; programs.html entry DLX2 ([programs.html](https://spin-arb.github.io/knuth-fascicles/sources/#src-programs-html); [`research/inventory/initial-research-surface/data/programs-oracle.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/initial-research-surface/data/programs-oracle.tsv))
+
 ## Where it is treated
 
 | How | Section |

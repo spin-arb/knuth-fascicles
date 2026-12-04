@@ -14,6 +14,34 @@ Rookwise-connected sets of n unit squares (Golomb's n-ominoes); packing them is 
 - **Type**: mathematical-object
 - **Aliases**: n-omino, monomino, domino, tromino, tetromino, pentomino, hexomino
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 15 (draft pagination); observed): An n-omino is a rookwise-connected region of n square cells (S. W. Golomb, AMM 61 (1954), 675-682); monominoes, dominoes, trominoes, tetrominoes, pentominoes, hexominoes for n = 1..6, polyominoes in general.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.15
+
+### How it works
+
+- **method** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 17 (draft pagination); observed): Symmetry of the board is removed by restricting the placements of one piece; placements isolating a region whose area is not a multiple of the piece size can be discarded beforehand.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.17
+- **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 16 (draft pagination); observed): Packing as exact cover: one primary item per piece and per board cell; one option per placement of a piece in any rotation or reflection, listing the piece and its cells (generated as in exercise 266).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.16
+
+### Cost and measurements
+
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 15 (draft pagination); observed): Shapes counted with mirror images identified (pieces may be flipped): one domino, two trominoes (straight, bent), five tetrominoes, twelve pentominoes (p.15).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.15
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 42 (draft pagination); observed): 45 Y pentominoes tile a 15 x 15 square (first found by J. Haselgrove, 1973, when only even-area rectangles were known); 212 incongruent tilings.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.42
+
+### Limitations
+
+- **limitation** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 18 (draft pagination); observed): Early programs (J. G. Fletcher, CACM 1965; N. G. de Bruijn) generated placements on the fly and always filled the first empty cell; the cell order then decides between 71,191 and 1.5 billion nodes for 3 x 20; MRV eventually wins on larger problems.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.18
+
 ## Where it is treated
 
 | How | Section |

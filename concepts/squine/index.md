@@ -14,6 +14,15 @@ A quadratic Bezier spline: a closed chain of conic sections defined by on-curve 
 - **Type**: mathematical-object
 - **Aliases**: quadratic Bezier spline, piecewise conic
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 48 (draft pagination); observed): A closed piecewise-conic curve given by points z0, z1, ..., z_{2m} = z0 (pf1a p.48, Fig. 19 with 40 points): even-indexed points lie on the curve, odd-indexed ones are control points. Section S(z_{2j}, z_{2j+1}, z_{2j+2}) leaves z_{2j} heading toward z_{2j+1} and arrives at z_{2j+2} heading in direction z_{2j+2} - z_{2j+1}; if z_{2j} lies on the segment from z_{2j-1} to z_{2j+1} the curve passes smoothly. Exact definition in exercise 186; digitization by Algorithm T section by section (exercise 187), then filling. Drawing strokes of uniform apparent thickness is harder (Hobby 1989).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.48
+
 ## Where it is treated
 
 | How | Section |

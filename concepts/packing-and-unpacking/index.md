@@ -14,6 +14,30 @@ Storing several small integers in one word with shifts and masks, using x mod 2^
 - **Type**: technique
 - **Aliases**: fractional precision, bit packing, bit fields
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 4 (draft pagination); observed): Store several small integers in one word (Lehmer's 'fractional precision'): a date (y, m, d) as x = ((y \<\< 4) + m) \<\< 5) + d, so packed dates compare in chronological order as plain integers, and unpack with d = x mod 32, m = (x \>\> 5) mod 16, y = x \>\> 9 (pf1a p.4, eqs. (22)-(23)).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.4
+
+### Results
+
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 4 (draft pagination); observed): Key law (eq. (24)): x mod 2^n = x & (2^n - 1) for n \>= 0, so the 'mod' needs no division.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.4
+
+### Cost and measurements
+
+- **cost** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 4 (draft pagination); observed): Payoff: less memory, faster moves and copies, better cache behaviour.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.4
+
+### Examples
+
+- **example** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 5 (draft pagination); observed): Ultimate density: 1-bit items. Odd primes \< 1024 fit in eight 64-bit words P0..P7 (big-endian) or Q0..Q7 (little-endian, Qj = Pj reversed); 2k+1 is prime iff the leading bit of P_floor(k/64) \<\< (k & 63) is 1 (eq. (25), 5 MMIX instructions (26)), or the trailing bit of Q_floor(k/64) \>\> (k & 63) (eq. (27)) (p.5).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.5
+
 ## Where it is treated
 
 | How | Section |

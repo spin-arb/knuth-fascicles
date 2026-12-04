@@ -14,6 +14,20 @@ Representing a digitized region by its horizontal edges, one bit vector per row,
 - **Type**: technique
 - **Aliases**: even-odd fill, H vectors, edge-transition filling
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 44 (draft pagination); observed): Work with pixel edges rather than pixels (pf1a p.44-45). Digitize a closed curve z(t) by round(z(t)) = (floor(x(t) + 1/2), floor(y(t) + 1/2)) (eq. (164)); after a slight perturbation the path runs along pixel edges and a pixel is inside iff its centre is inside the curve (Jordan curve theorem).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.44-45
+
+### Results
+
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 45 (draft pagination); observed): Store only horizontal edges as bit vectors H(y), one per row. Then H = B ^ B' where B' is the bitmap shifted by one row (eq. (166)), and conversely each row of the filled bitmap is a running XOR: B(y) = H(ymax) ^ H(ymax - 1) ^ ... ^ H(y+1) = H(ymin) ^ ... ^ H(y) (eq. (167)); the XOR of all H vectors is zero. Vertical edge vectors are redundant. Several contours superimposed toggle pixels at each crossing, giving even-odd fill (Fig. 18). Example: the ellipse (x/20)^2 + (y/10)^2 = 1 (eq. (165)).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.45, p.44
+
 ## Where it is treated
 
 | How | Section |

@@ -14,6 +14,37 @@ Arrange two copies of each of 1..n in a row of 2n so that the two k's have exact
 - **Type**: problem
 - **Aliases**: Langford pairing, Langford-Skolem problem
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 6 (draft pagination); observed): Duality: if x1...x2n is a solution so is its dual -x^R = (-x2n)...(-x1); breaking this symmetry halves the search.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.6, 8
+
+### Results
+
+- **formula** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 6 (draft pagination); observed): Permutation form: find permutations x1...x2n of {1..n} union {-1..-n} such that xj = k implies xj+k+1 = -k (1 \<= j \<= 2n, 1 \<= k \<= n); the negative entry marks the second copy.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.6
+- **formula** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 7 (draft pagination); observed): Forced placement: k can be placed at position l only if l + k + 1 \<= 2n, so k must appear among x1..x(2n-k-1); e.g. for n = 4 the value 4 must lie in {x1, x2, x3}.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.7
+
+### Cost and measurements
+
+- **data** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 7 (draft pagination); observed): Search effort for n = 17 (Algorithm L and its refinements): 1.29 trillion nodes plain, 330 billion with forced placements, 160 billion with symmetry breaking.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.7-8
+
+### Examples
+
+- **example** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 6 (draft pagination); observed): n = 4 has exactly two solutions, 2 3 4 -2 1 -3 -1 -4 and 4 1 3 -1 2 -4 -3 -2, which are duals of each other.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.6
+
+### History
+
+- **history** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 6 (draft pagination); observed): Section 7.2.2 says the problem was discussed at the very beginning of Chapter 7 (the Chapter 7 introduction, not among the pinned free sources here).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.6
+
 ## Where it is treated
 
 | How | Section |

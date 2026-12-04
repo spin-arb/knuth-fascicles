@@ -14,6 +14,39 @@ Lemma D: in the MRV search tree of two independent exact cover problems, every n
 - **Type**: theorem
 - **Aliases**: Lemma D, focus lemma
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 40 (draft pagination); observed): Search tree T of an exact cover problem: a solution leaf when no items remain, otherwise a node with subtrees T_1..T_d for the d options of the item chosen in X3 (with MRV, the minimum active list length, leftmost on ties).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.40
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 41 (draft pagination); observed): deg(alpha) is the number of children, or infinity at a solution; alpha is dominant if its degree exceeds the degree of every proper ancestor (the root and every solution are dominant).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.41
+
+### How it works
+
+- **method** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 42 (draft pagination); observed): Remedies for poor focus: the sharp preference heuristic (exercise 10), an experimental recency weighting (exercise 207, no spectacular successes yet), and bipairs (local equivalence, p.43).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.42
+
+### Results
+
+- **theorem** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 41 (draft pagination); observed): Every node of T + T' corresponds to an ordered pair (alpha, alpha') of nodes of T and T', with parent (parent(alpha), alpha') or (alpha, parent(alpha')); alpha or alpha' is dominant in its tree, or both. Proof: exercise 205.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.41
+- **formula** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 41 (draft pagination); observed): For independent problems A, A' (direct sum A + A'), the MRV tree T + T' depends only on T and T': a solution leaf is an identity, and otherwise, with root degrees d and d', T + T' branches as T (subtrees T_k + T') if d \<= d' and as T' (subtrees T + T'_k) if d \> d'.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.41
+
+### Cost and measurements
+
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 41 (draft pagination); observed): Langford-pair and n-queens trees are minimally dominant (only the root and the solutions dominate), so MRV keeps such searches well focused.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.41
+
+### Examples
+
+- **example** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 40 (draft pagination); observed): Loss of focus: n copies of an unsolvable 7-item, 13-option 2DM problem give 10 \* 2^n - 1 nodes rather than 19; n copies of an 11-option problem with one solution give 8 \* 2^n - 7 nodes rather than 8n + 1.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.40
+
 ## Where it is treated
 
 | How | Section |

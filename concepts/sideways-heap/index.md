@@ -14,6 +14,22 @@ Harel's implicit binary tree on the positive integers, with node j at height rho
 - **Type**: data-structure
 - **Aliases**: Harel's sideways heap, implicit inorder tree
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 32 (draft pagination); observed): An implicit binary tree on the positive integers (D. Harel 1980): leaves are the odd numbers, their parents the odd multiples of 2, grandparents odd multiples of 4, so node j stands at height rho j and the inorder (symmetric order) is 1, 2, 3, ... (pf1a p.32-33, Fig. (133) for n = 10, where reaching a parent may exceed n, e.g. 10 -\> 12 -\> 8). The n = 1 case has infinitely many leaves and no root.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.32-33
+
+### Results
+
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 32 (draft pagination); observed): Navigation with k = j & -j: parent (j - k) | (k \<\< 1) (eq. (134)); children j - (k \>\> 1) and j + (k \>\> 1) for even j (eq. (135)); descendants form the interval \[j - 2^(rho j) + 1 .. j + 2^(rho j) - 1\], a complete tree of 2^(1 + rho j) - 1 nodes (eq. (136)); ancestor at height h \>= rho j: (j | (1 \<\< h)) & -(1 \<\< h) = ((j \>\> h) | 1) \<\< h (eq. (137)).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.32, p.33
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 33 (draft pagination); observed): Nearest common ancestor l of nodes i \<= j: rho l = max{rho x : i \<= x \<= j} = lambda(j & -i) (eq. (138), exercise 146), then apply (137). Contrast the ordinary heap (eq. (132)): parent j \>\> 1, children 2j, 2j + 1.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.33, p.32
+
 ## Where it is treated
 
 | How | Section |

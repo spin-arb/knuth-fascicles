@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=907c51e7c2ae">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=87f3d7d460a3">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -7551,6 +7551,45 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -14732,6 +14771,45 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -14801,6 +14879,15 @@
 <p class="kf-cite"><button type="button" class="kf-copy" data-copy="2-adic chains and n-bit broadword chains. knuth-fascicles inventory concept broadword-chain: https://spin-arb.github.io/knuth-fascicles/concepts/broadword-chain/">Copy citation</button></p>
 
 <dl class="kf-meta"><dt>Record</dt><dd><code>broadword-chain</code> (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/broadword-chain.toml" rel="noopener">TOML</a>)</dd><dt>Type</dt><dd>mathematical-object</dd><dt>Aliases</dt><dd>2-adic chain, broadword chain of width n, shift sets, bounds B_i</dd></dl>
+
+<h2 id="content">Content<a class="headerlink" href="#content" title="Permanent link">&para;</a></h2>
+<p class="kf-aside">Statements in the inventory&#x27;s own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.</p>
+
+<h3 id="content-what">What it is<a class="headerlink" href="#content-what" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--definition" id="definition-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-1" title="Link to this statement">definition</a> A 2-adic chain is a sequence (x0, x1, …, xr) of 2-adic integers in which each <span class="arithmatex" data-src="x_i">\(x_{i}\)</span> (<i class="kf-v">i</i> &gt; 0) is <span class="arithmatex" data-src="x_j">\(x_{j}\)</span> op <span class="arithmatex" data-src="x_k">\(x_{k}\)</span>, <i class="kf-v">c</i> op <span class="arithmatex" data-src="x_k">\(x_{k}\)</span> or <span class="arithmatex" data-src="x_j">\(x_{j}\)</span> op <i class="kf-v">c</i> for earlier elements and constants, op among +, -, &amp;, |, ^, the other bitwise Boolean operators, left and right shifts (pf1a p.23, eq. (99)); shift amounts must be positive constants, since variable shifts would make every 0-1 function of <i class="kf-v">x</i> computable in two steps ((<i class="kf-v">c</i> &gt;&gt; <i class="kf-v">x</i>) &amp; 1). An n-bit broadword chain has the same rules with all values taken mod <span class="arithmatex" data-src="2^n">\(2^{n}\)</span>; information lost at the left makes it subtly different (exercise 113). Both compute <i class="kf-v">f</i>(<i class="kf-v">x</i>) = <span class="arithmatex" data-src="x_r">\(x_{r}\)</span> from x0 = <i class="kf-v">x</i>; the question is the shortest chain for <i class="kf-v">f</i>.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 23 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.23</span></p></div><div class="kf-stmt kf-stmt--definition" id="definition-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-2" title="Link to this statement">definition</a> Shift sets and bounds (eq. (100)): S0 = {0}, B0 = 1; a binary step takes <span class="arithmatex" data-src="S_i">\(S_{i}\)</span> = <span class="arithmatex" data-src="S_j">\(S_{j}\)</span> U <span class="arithmatex" data-src="S_k">\(S_{k}\)</span> and <span class="arithmatex" data-src="B_i">\(B_{i}\)</span> = <span class="arithmatex" data-src="M_i">\(M_{i}\)</span> <span class="arithmatex" data-src="B_j">\(B_{j}\)</span> <span class="arithmatex" data-src="B_k">\(B_{k}\)</span> with <span class="arithmatex" data-src="M_i">\(M_{i}\)</span> = 2 for + and -, 1 otherwise; a step with a constant keeps one operand's S and multiplies B by <span class="arithmatex" data-src="M_i">\(M_{i}\)</span>; shifting by <i class="kf-v">c</i> translates <span class="arithmatex" data-src="S_i">\(S_{i}\)</span> by -c or +<i class="kf-v">c</i> and keeps B. Example (eq. (101)): a 7-step 8-bit chain computing floor(<i class="kf-v">x</i>/10) for 0 ≤ <i class="kf-v">x</i> &lt; 160 (exercise 4.4-9) with its S and B columns.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 24 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.24</span></p></div></div>
+
+<h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> These quantities drive Lemma A, Lemma B and the lower bounds. mn-bit chains simulate <i class="kf-v">m</i> n-bit chains in parallel (exercise 114).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 23 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.23</span></p></div></div>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span> <a href="../../works/pf1a/7.1.3/">§7.1.3 Bitwise tricks and techniques</a></td></tr></tbody></table></div>
@@ -14944,13 +15031,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/find-core.js?v=87f3d7d460a3"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/kf.js?v=87f3d7d460a3"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/katex.js?v=87f3d7d460a3"></script>
       
     
   </body>

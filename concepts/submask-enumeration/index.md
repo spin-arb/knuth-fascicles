@@ -14,6 +14,22 @@ Visiting all subsets of a masked set in increasing order with x' = (x - chi) & c
 - **Type**: technique
 - **Aliases**: next submask, subset enumeration by mask, (x - chi) & chi
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 18 (draft pagination); observed): Run through all subsets of a set U given as mask chi in increasing numeric (lexicographic) order: if x is contained in chi and x != chi, the next one is x' = (x - chi) & chi (pf1a p.18, eq. (84)); starting from x = 0 the first step gives the rightmost bit of chi; x' = 0 exactly when x = chi, signalling the wrap. Why: adding 1 to x | ~chi carries through the 1s of ~chi to the rightmost position where x has 0 and chi has 1, clearing everything to its right; and (x | ~chi) + 1 = x - chi when x is contained in chi. Two operations per step for any mask; going back to x from x' is exercise 79.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.18
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 18 (draft pagination); observed): Subcube generalisation: patterns such as 10\*1\*01\* given by asterisk code a and bit code b (7.1.1-30); the successor is x' = ((x - (a + b)) & a) + b (eq. (85)); subsets of a set are the case a = chi, b = 0.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.18
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 18 (draft pagination); observed): Gosper's hack enumerates instead the subsets of fixed size.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.18
+
 ## Where it is treated
 
 | How | Section |

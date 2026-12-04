@@ -14,6 +14,46 @@ Theorem E (Eppstein): Algorithm X with MRV on a strict n-option exact cover prob
 - **Type**: theorem
 - **Aliases**: Theorem E (Eppstein), doomsday function bound
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **assumption** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 34 (draft pagination); observed): Strict: no two options equal and no two items equal (any problem reduces to a strict one, exercise 179). Step X3 uses the MRV heuristic. Nodes are counted, not updates.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.34
+
+### How it works
+
+- **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1, answers](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/exercises/), p. 172 (draft pagination); observed): Lower bound (exercise 182, D. Eppstein 2008): a strict problem with 8 options whose tree has 16 nodes and 7 solutions; n disjoint copies give 7^n solutions in a tree of (5 \* 7^n - 3)/2 nodes, with branching factor never above 3.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.172
+
+### Results
+
+- **theorem** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 36 (draft pagination); observed): The search tree of a strict exact cover problem with n options has O(4^{n/5}) = O(1.31951^n) nodes; it may have Omega(7^{n/8}) = Omega(1.27537^n).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.36
+- **theorem** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 35 (draft pagination); observed): Structure of a t-way branch on item i with options o_1..o_t: every item lies in at least t options; with s_p the number of options meeting o_p, sorted s_1 \<= ... \<= s_t, there is a unique t' in \[0..t\] with s_p = t + p - 1 for p \<= t'; for t' \> 0 the options take the nested forms o_1 = 'i_1', o_2 = 'i_1 i_2', ... (exercise 180).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.35
+- **formula** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 35 (draft pagination); observed): Doomsday function: D(0) = D(1) = 1, D(n) = -infinity for n \< 0, and D(n) = max{d(n,t,t') : 1 \<= t \< n, 0 \<= t' \<= t} for n \>= 2, with d(n,t,0) = 1 + t D(n-t-1) and d(n,t,t') = t' + t' D(n-t-t'+1) + (t-t') D(n-t-t'-1) for t' \>= 1 (a term with zero multiplicity contributes 0). Every strict n-option problem's tree has at most D(n) nodes (p.36).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.35
+- **formula** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1, answers](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/exercises/), p. 172 (draft pagination); observed): Answer 181: D(5n + r) = 4^n c_r - 1/3 for n \>= 3, 0 \<= r \< 5, with (c_0, ..., c_4) = (188, 248, 320, 425, 566)/96.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.172
+
+### Cost and measurements
+
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 36 (draft pagination); observed): D(0..21) = 1, 1, 2, 4, 5, 6, 10, 13, 17, 22, 31, 41, 53, 69, 94, 125, 165, 213, 283, 377, 501, 661; for n \>= 19 the maximum is attained only at t = 4, t' = 0, so D(n) = 1 + 4 D(n-5). Reproduced by research/inventory/concepts-dancing-links/check_formulas.py (which also confirms uniqueness of t = 4 for 19 \<= n \<= 39).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.36
+
+### Limitations
+
+- **limitation** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/exercises/), p. 83 (draft pagination); observed): The exact growth rate, lim sup of (max tree size over strict n-option problems)^{1/n}, is posed as research problem 183 (rated 46).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.83
+
+### History
+
+- **history** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 36 (draft pagination); observed): Presented to Knuth by David Eppstein as a birthday greeting (blog post 11011110.github.io/blog/2008/01/10/analyzing-algorithm-x.html).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.36
+
 ## Where it is treated
 
 | How | Section |

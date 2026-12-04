@@ -14,6 +14,20 @@ Moody and Hollis's bitwise method listing every maximal clique of a small graph 
 - **Type**: algorithm
 - **Aliases**: Algorithm M (7.1.3 answer 132), maximal cliques by bit vectors
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 62 (draft pagination); observed): Problem (pf1a exercise 132 \[M27\], p.62-63): list every maximal clique of a not-too-large graph on V = {0..n-1} (J. K. M. Moody and J. Hollis). Notation: rho_v = row v of the reflexive adjacency matrix (as a bit set), delta_v = 2^n - 1 - 2^v, sigma(U) = sum_{u in U} 2^u; tau(U) = AND over u of (rho_u if u in U, else delta_u). Part (a): U is a clique iff tau(U) = sigma(U).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.62-63
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, answers](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 91 (draft pagination); observed): Answer 132 (p.91-92): splitting each candidate word u into u & rho_k and u & delta_k vertex by vertex, keeping only maximal entries, leaves words that represent the maximal cliques; Algorithm M with subroutine Q does this in cache-friendly sequential workspace, partitioning like radix exchange sort (Algorithm 5.2.2R).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.91-92
+
 ## Where it is treated
 
 | How | Section |

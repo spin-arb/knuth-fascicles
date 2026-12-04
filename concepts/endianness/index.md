@@ -14,6 +14,25 @@ Big-endian versus little-endian placement of items in words and memory; the litt
 - **Type**: notation
 - **Aliases**: byte order, big-endian, little-endian
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 6 (draft pagination); observed): Packing order: big-endian puts the first item in the most significant position, little-endian in the least (pf1a p.6). Tables 1 and 2 (pp.6-7) lay out a 32-byte memory as octabytes, tetrabytes, wydes and bytes under each view (top-down from bit 0 at top left versus bottom-up from bit 0 at bottom right).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.6, p.6-7
+
+### Results
+
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 6 (draft pagination); observed): Mathematical consequence: the little-endian prime table (Q7...Q0)_(2^64) equals sum_{k\<512} 2^k \[2k+1 is prime\] = sum_{k\>=0} 2^k \[2k+1 prime\] mod 2^512 (eqs. (29)-(31)); the big-endian one, and the mixed reading (Q0...Q7), have no comparably nice formula (exercise 25).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.6
+
+### Examples
+
+- **example** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 7 (draft pagination); observed): MMIX is big-endian: storing #0123456789abcdef and loading byte 1 gives #23, where a little-endian machine gives #cd (p.7). Little-endian is preferable for locating the rightmost zero byte (p.20). Arithmetic carries flow leftward, which is why rightmost-bit tricks have no leftmost duals (p.8).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.7, p.20, p.8
+
 ## Where it is treated
 
 | How | Section |

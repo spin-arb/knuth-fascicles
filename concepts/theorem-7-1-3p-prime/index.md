@@ -14,6 +14,20 @@ A basic n-bit RAM with modest memory needs at least (1/3) lg g steps to reverse 
 - **Type**: theorem
 - **Aliases**: Theorem P' (7.1.3)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 27 (draft pagination); observed): Statement (pf1a p.27, eq. (106)): a basic n-bit RAM requires at least (1/3) lg g steps to compute the g-bit reversal x^R for 0 \<= x \< 2^g, provided g \<= n and max(m, 1 + lg n) \< (h+1)/(2 floor(lg(h+1))) - 2, where h = floor(g^(1/3)). Proof parallels Theorem R' (exercise 125).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.27
+
+### History
+
+- **history** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 27 (draft pagination); observed): Lemma B, Theorems R, P, R', P' and their corollaries are due to A. Brodnik, P. B. Miltersen and J. I. Munro (LNCS 1272, 1997), building on Miltersen (LNCS 1099, 1996). Open questions follow (exercises 126-130): Omega(log n) for sideways addition? faster parity or majority?
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.27
+
 ## Where it is treated
 
 | How | Section |

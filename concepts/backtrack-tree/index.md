@@ -14,6 +14,32 @@ The tree whose nodes are the prefixes x1...xl for which every cutoff Pk (k <= l)
 - **Type**: mathematical-object
 - **Aliases**: search tree, profile of a backtrack tree
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 3 (draft pagination); observed): Node at tree level l-1 \<-\> prefix x1...xl-1 entered in step B2 at algorithm level l; edge from level l-1 to l labelled xl. Profile pk = number of nodes at tree level k; the leaves at level n are the solutions.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.3
+
+### Results
+
+- **formula** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 20 (draft pagination); observed): Subtree cost: C(x1..xl) = c(x1..xl) + sum over children y of C(x1..xl y); C() is the program's total cost, the quantity Theorem 7.2.2E estimates.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.20
+- **formula** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 24 (draft pagination); observed): Factoring: if the property splits as G(x1..xk) AND H(xk+1..xn), the backtrack tree's size is essentially the product of the trees for G and H, whereas solving them separately costs the sum.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.24
+
+### Cost and measurements
+
+- **data** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 4 (draft pagination); observed): Typical shape: the profile peaks well before the bottom level (8 queens near level 5, 16 queens near level 12; commafree m = 4 at levels 30 +- 10).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.4, 18
+
+### Examples
+
+- **example** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 21 (draft pagination); observed): For Pl = 'x1 \> x2 \> ... \> xl' on domains {1..n} the backtrack tree is the binomial tree Tn of 7.2.1.3, with C(n,l) nodes on level l+1 and 2^n nodes in all.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.21
+
 ## Where it is treated
 
 | How | Section |

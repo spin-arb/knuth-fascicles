@@ -14,6 +14,43 @@ Algorithm C$: Algorithm C with option costs, finding the K least-cost solutions 
 - **Type**: algorithm
 - **Aliases**: Algorithm C$, DLX5 (Knuth's CWEB implementation)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 52 (draft pagination); observed): Input: an XCC problem with a nonnegative integer cost per option, and K. Output: K solutions of least total cost (ties allowed). Described as modifications C1$-C8$ of Algorithm C; the same changes turn X into X$ (p.49).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.52
+
+### How it works
+
+- **method** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 53 (draft pagination); observed): BEST\[1..K\] holds the K least costs so far, heap-ordered with BEST\[floor(j/2)\] \>= BEST\[j\] (Eq. 5.2.3), initially infinite; the cutoff T = BEST\[1\]; a solution of cost c \< T is sifted in as in Algorithm 5.2.3H, otherwise rejected.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.53
+- **method** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 53 (draft pagination); observed): Cover, purify, uncover and unpurify take a threshold theta and stop when COST(q) \>= theta; uncover/unpurify then walk downward and unhide goes left to right (valid by exercise 2). At level l with partial cost C_l, C4$ covers i with theta_0 = T - C_l - COST(x_l), kept in TH0\[l\]; C5$ uses theta = T - C_l - COST(x_l), kept in TH\[l\], and goes to C7$ if theta \<= 0.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.53
+- **method** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 54 (draft pagination); observed): C3$ jumps to C8$ if some primary item has no affordable option; otherwise it picks the item with fewest not-too-costly options, breaking ties by the most expensive cheapest option (exercise 248). Problem-specific lower bounds cut earlier: with one primary item per option, C_l plus the cheapest option of every active primary item must stay below T; queens bound rows and columns separately; the USA partition uses exercise 249.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.54
+- **invariant** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 53 (draft pagination); observed): Step C1$ stores each option's cost in all its nodes (64 extra bits) and sorts every item list by cost: COST(x) \<= COST(DLINK(x)) for non-header nodes.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.53
+
+### Results
+
+- **formula** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 54 (draft pagination); observed): Cost preprocessing ('cover charge'): if every option containing primary item p costs at least c, subtracting c from all of them leaves the set of optimal solutions unchanged, since p is covered exactly once (exercise 247).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.54
+
+### Cost and measurements
+
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 50 (draft pagination); observed): Prime squares (ten distinct 5-digit primes in the rows and columns of a 5 x 5 array, minimum product via costs floor(C ln p)): the K = 10 cheapest in 440 G-mems with preprocessing, 1270 without; the five costliest in 22 G-mems.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.50
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 50 (draft pagination); observed): USA 48 contiguous states into eight connected 6-state parts with fewest cut edges: optimum exterior cost 72, i.e. 36 edges, in 3.2 G-mems (1046 M-mems after removing 4961 useless options); six 8-state parts: cost 54 in under 2 G-mems; equipopulated parts with cost x^2: 3.3 G-mems (pp.51-52).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.50
+
+### Examples
+
+- **example** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 52 (draft pagination); observed): Ten solutions found with costs 3,1,4,1,5,9,2,6,5,3: with K = 3 only those of cost 3,1,4,1,2 are accepted and the successive cutoffs are inf, inf, 4, 3, 3, 3, 2, 2, 2, 2 (p.53).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.52
+
 ## Where it is treated
 
 | How | Section |

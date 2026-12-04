@@ -14,6 +14,25 @@ Whole-bitmap Boolean algebra with one-pixel shifts X^N, X^W, X^E, X^S, in which 
 - **Type**: technique
 - **Aliases**: custering, bitmap shifts X^N X^W X^E X^S, king-neighbors, rook-neighbors
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 40 (draft pagination); observed): Treat a raster as a bit matrix and operate on whole bitmaps: X^N, X^W, X^E, X^S are X shifted by one pixel so that each pixel sees its north, west, east, south neighbour (pf1a p.40, eq. (156)); shifts compose and commute (X^NE = (X^N)^E = (X^E)^N). Each pixel has four rook-neighbours (shared edge) and eight king-neighbours (shared corner).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.40
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 40 (draft pagination); observed): Symbolic expressions like X^N & (X^S | ~X^E) evaluate a local predicate at every pixel in parallel; the basis of 3x3 cellular automata.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.40
+
+### Results
+
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 40 (draft pagination); observed): Custering (Kirsch, Cahn, Ray and Urban 1957): custer(X) = X & ~(X^N & X^W & X^E & X^S) = X & (~X^N | ~X^W | ~X^E | ~X^S) keeps exactly the black pixels with a white rook-neighbour, i.e. the outline (eqs. (155)-(157), Fig. 15).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.40
+
 ## Where it is treated
 
 | How | Section |

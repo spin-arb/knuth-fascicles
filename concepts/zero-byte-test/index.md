@@ -14,6 +14,20 @@ Mycroft's three-operation test h & (x - l) & ~x for a zero byte in a word, with 
 - **Type**: technique
 - **Aliases**: haszero, Mycroft's trick, find zero byte
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 20 (draft pagination); observed): Decide whether any byte of a word is zero, e.g. to find the end of a 0-terminated string 8 bytes at a time (pf1a p.20). With h = #80...80 and l = #01...01: t = h & (x - l) & ~x is zero iff every byte is nonzero (eq. (90), Mycroft 1987, three operations): for x_j != 0, (x_j - 1) & ~x_j = 2^(rho x_j) - 1 \< #80; for the rightmost zero byte the subtraction yields #ff there. rho t = 8j + 7 locates the rightmost zero byte, but t does not determine the leftmost (exercise 94).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.20
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 20 (draft pagination); observed): Exact flags t_j = 128\[x_j = 0\] in four operations: t = h & ~(x | ((x | h) - l)) (eq. (91)); then lambda t = 8j + 7 gives the leftmost zero byte. Variants: search for byte value c by testing x ^ (cc...c)_256; replace l by c\*l (c \<= 128) to flag bytes less than c; byte-difference mask '\*' substitution example 'beaching'/'belching' (eq. (92)). MMIX 'BDIF t,l,x' does it in one instruction since 1 monus x_j = \[x_j = 0\].
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.20
+
 ## Where it is treated
 
 | How | Section |

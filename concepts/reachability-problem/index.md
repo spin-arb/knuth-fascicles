@@ -14,6 +14,15 @@ Finding every vertex reachable from a given set in a digraph, as in garbage-coll
 - **Type**: problem
 - **Aliases**: transitive closure from a set, marking
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 27 (draft pagination); observed): Given a digraph on V and a set Q of vertices, find R = {v : u -\>\* v for some u in Q}, where u -\>\* v means an oriented path of t \>= 0 arcs (pf1a p.27, eqs. (107)-(108)). Arises in garbage collection (marking all non-garbage list elements, Section 2.3.5, Algorithm 2.3.5E). For |V| \<= 64 it is natural to work with vertex sets as words: successor sets S\[u\] = {v : u -\> v} (eq. (109)) are the rows of the adjacency matrix in little-endian order.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.27
+
 ## Where it is treated
 
 | How | Section |

@@ -14,6 +14,25 @@ The 2-adic constants mu_k = -1/(2^(2^k)+1), alternating runs of 2^k zeros and on
 - **Type**: mathematical-object
 - **Aliases**: mu_k, mu_{d,k}
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 9 (draft pagination); observed): The 2-adic constants mu_k = -1/(2^(2^k) + 1): mu0 = (...010101)_2 = -1/3, mu1 = (...00110011)_2 = -1/5, mu2 = (...0000111100001111)_2 = -1/17, i.e. alternating blocks of 2^k zeros and 2^k ones starting with ones at the right (pf1a p.9, eq. (47)); (2^(2^k)+1) mu_k = -1 explains the period. On a 2^d-bit machine use mu_{d,k} = (2^(2^d) - 1)/(2^(2^k) + 1) for 0 \<= k \< d (eq. (48)); for 64 bits #5555..., #3333..., #0f0f..., #00ff..., #0000ffff..., #00000000ffffffff.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.9
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 16 (draft pagination); observed): Operative role: the shared constants of every divide-and-conquer bit method in the section: rho (49)-(50), sideways addition (62), bit reversal (65), unshuffling (p.16), Brodal's lambda (Algorithm B), negaFibonacci successor (149).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.16
+
+### Results
+
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 16 (draft pagination); observed): They are the truth tables of the projection functions x_{d-k} (7.1.2-(7)); for x = 2^j, \[x & mu_k = 0\] equals bit k of j (eq. (49)); mu_k zip mu_k = mu_{k+1} (p.16, eq. (77)).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.16
+
 ## Where it is treated
 
 | How | Section |

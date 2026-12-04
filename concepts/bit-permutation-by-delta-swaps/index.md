@@ -14,6 +14,22 @@ Any permutation of the 2^d bits of a register is achieved by 2d-1 delta-swaps at
 - **Type**: technique
 - **Aliases**: Benes bit permutation, eq. 7.1.3-(71)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 13 (draft pagination); observed): Statement (pf1a p.13, eq. (71)): for every permutation of the 2^d bits of a register there are masks theta_0..theta_{d-1} and theta^_{d-2}..theta^_0 such that delta-swaps at distances 2^0, 2^1, ..., 2^(d-1), ..., 2^1, 2^0 with those masks produce it; for 64 bits, 11 swaps.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.13
+- **proof** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 14 (draft pagination); observed): Proof and construction: the recursive permutation network of Fig. 12 (Duguid-Le Corre, Benes) routed at each level by following the even cycles of the input-pair/output-pair graph (pp.14-15); crossbar settings become mask bits; an all-zero mask lets its stage be skipped; positions where input equals output can be kept inactive, so the 64-bit method also serves a 60-bit register.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.14-15
+
+### Limitations
+
+- **limitation** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 15 (draft pagination); observed): Special cases beat it: transposing an 8x8 bit matrix needs nine swaps by (71) (exercise 52) but three (distances 7, 14, 28) suffice (p.15); a perfect shuffle needs d-1 swaps (exercise 53). Exercise 61 \[46\] (no answer printed) asks whether deciding realizability with at least one zero mask in this recursive method is NP-hard.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.15
+
 ## Where it is treated
 
 | How | Section |

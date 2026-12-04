@@ -14,6 +14,26 @@ AND, OR and XOR applied position by position to integers viewed as infinite two'
 - **Type**: mathematical-object
 - **Aliases**: bitwise and/or/xor, bitwise operations
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 2 (draft pagination); observed): AND, OR and XOR of integers defined position by position: z = x & y iff z_k = x_k AND y_k for every k \>= 0, likewise | and ^ (pf1a p.2, eqs. (1)-(3)); x AND/OR as min/max are kept for later. Negative integers are infinite-precision two's complement (-5 = (...1111011)_2), so the operators are total on all 2-adic integers.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.2
+
+### Results
+
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 3 (draft pagination); observed): Algebra (p.3, eqs. (4)-(14)): every identity of Boolean values from Section 7.1.1 holds bit by bit: commutative, associative, & and | distribute over each other and & over ^, absorption, (x & y) ^ (x | y) = x ^ y, identities with 0 and with -1 = (...111)_2 (which replaces the 1 of 7.1.1), complement ~x with x & ~x = 0, x | ~x = -1, De Morgan.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.3
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 3 (draft pagination); observed): Containment (eq. (15)): x is contained in y iff x & y = x iff x | y = y iff x & ~y = 0 (subset order on bit sets).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.3
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 3 (draft pagination); observed): Bridges to arithmetic (eqs. (16)-(18)): -x = ~x + 1; -x = ~(x - 1); ~(x - y) = ~x + y, so subtraction reduces to complement and addition. Shifts (eqs. (19)-(21)): x \<\< k = floor(2^k x), x \>\> k = floor(2^-k x) for any integer k, and a negative shift reverses direction; shifts distribute over &, |, ^.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.3
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 3 (draft pagination); observed): Every relation among Boolean values transfers to whole words because it holds in every bit position (p.3), so one instruction performs a Boolean operation on all bit positions at once.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.3
+
 ## Where it is treated
 
 | How | Section |

@@ -14,6 +14,31 @@ Estimating, before or instead of a full search, the total cost of a backtrack tr
 - **Type**: technique
 - **Aliases**: estimating the size of a search tree, Knuth's estimator, estimating the number of solutions
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### How it works
+
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 19 (draft pagination); observed): Write down the root degree D1, choose X1 uniformly among the legal values, write down D2 for the resulting node, and so on until a node with degree 0 (or a solution). The tree-size estimate is 1 + D1 + D1D2 + ...; the cost estimate weights each node's cost c by the product of degrees above it.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.18-20
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 21 (draft pagination); observed): Number of solutions: if the walk can be made never to dead-end (for king paths, never moving so as to cut the current square off from the goal), the product D of degrees along a completed walk has expectation equal to the number of solutions; averaging N independent D's converges almost surely.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.21-22
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 22 (draft pagination); observed): Judging reliability: the sample-variance error bars MN +- sqrt(VN/N) can be misleading for heavy-tailed D; the Diaconis-Chatterjee quality statistic QN = max D(k) / sum D(k) is preferred, stopping when it becomes small (exercise MPR-124).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.22-23
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 26 (draft pagination); observed): Use in parallel search: Monte Carlo subtree-size estimates allow load balancing of disjoint subtrees across machines (generalising Lehmer's 1964 split of a tree of known shape).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.26
+
+### Cost and measurements
+
+- **data** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 22 (draft pagination); observed): 8x8 corner-to-corner king paths: among 10,000 estimates almost half were below 1e20, about 75% below 1e24, four above 1e28 (largest ~ 2.1e28 from a path of length 57; smallest 19,361,664 from length 10); the running mean nevertheless approaches ~ 5e25 while the exact count is ~ 5.08e25. Estimated proportions of paths through the centre / a given corner / both corners / all three: about 34%, 46%, 22%, 7% (true 38.96%, 50.32%, 25.32%, 9.86%).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.22-23
+
+### Limitations
+
+- **limitation** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 20 (draft pagination); observed): Good for the order of magnitude when the tree is reasonably homogeneous (16 queens: standard deviation about equal to the mean); poor when cost is concentrated on rare deep branches (binomial tree; maximum-length king paths).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.20-23
+
 ## Where it is treated
 
 | How | Section |

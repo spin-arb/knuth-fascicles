@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=907c51e7c2ae">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=87f3d7d460a3">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -9063,6 +9063,56 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Cost and measurements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -14732,6 +14782,56 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Cost and measurements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -14801,6 +14901,18 @@
 <p class="kf-cite"><button type="button" class="kf-copy" data-copy="Algorithm 7.2.2B (Basic backtrack). knuth-fascicles inventory concept algorithm-7-2-2b: https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/">Copy citation</button></p>
 
 <dl class="kf-meta"><dt>Record</dt><dd><code>algorithm-7-2-2b</code> (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/algorithm-7-2-2b.toml" rel="noopener">TOML</a>)</dd><dt>Type</dt><dd>algorithm</dd><dt>Aliases</dt><dd>Algorithm B, basic backtrack</dd></dl>
+
+<h2 id="content">Content<a class="headerlink" href="#content" title="Permanent link">&para;</a></h2>
+<p class="kf-aside">Statements in the inventory&#x27;s own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.</p>
+
+<h3 id="content-what">What it is<a class="headerlink" href="#content-what" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--contract" id="contract-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#contract-1" title="Link to this statement">contract</a> Input: finite ordered integer domains D1…Dn and cutoff properties P0…Pn as in backtracking (P0 true; Pl+1 implies Pl). Output: visits every x1…xn in D1 <i class="kf-v">x</i> … <i class="kf-v">x</i> Dn with Pn(x1…xn) true, each exactly once, in lexicographic order.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 2 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.2</span></p></div></div>
+
+<h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Five steps: initialise; enter level <i class="kf-v">l</i> (visit if <i class="kf-v">l</i> &gt; <i class="kf-v">n</i>, else start xl at min Dl); try xl (if Pl holds, update auxiliary data and go deeper); try again (step xl to the next element of Dl); backtrack (go up a level, downdate what the corresponding try step updated, and continue trying there; stop at level 0).</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 2 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.2, steps B1-B5</span></p></div><div class="kf-stmt kf-stmt--construction" id="construction-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#construction-1" title="Link to this statement">construction</a> Algorithm B* specialises B to <i class="kf-v">n</i> queens with three Boolean arrays: a(<i class="kf-v">j</i>) = 'some xk = j' (size <i class="kf-v">n</i>), <i class="kf-v">b</i>(<i class="kf-v">j</i>) = 'some xk + k - 1 = j' and <i class="kf-v">c</i>(<i class="kf-v">j</i>) = 'some xk - k + n = j' (size 2<i class="kf-v">n</i>−1 each); a trial column <i class="kf-v">t</i> at level <i class="kf-v">l</i> is legal iff a(<i class="kf-v">t</i>), <i class="kf-v">b</i>(<i class="kf-v">t</i>+<i class="kf-v">l</i>−1), <i class="kf-v">c</i>(t-l+<i class="kf-v">n</i>) are all 0; the move sets all three and the retreat clears them in reverse order.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 4 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.4, steps B1*-B5*</span></p></div><div class="kf-stmt kf-stmt--construction" id="construction-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#construction-2" title="Link to this statement">construction</a> For <i class="kf-v">m</i> <i class="kf-v">x</i> <i class="kf-v">n</i> word rectangles, Algorithm B can keep, for each of the <i class="kf-v">m</i> rows, the trie node a(<i class="kf-v">l</i>,<i class="kf-v">i</i>) reached by the prefix formed by the first <i class="kf-v">l</i> columns; a candidate column word is legal iff every row prefix extends to a trie node (exercise 24).</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 9 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.9</span></p></div><div class="kf-stmt kf-stmt--invariant" id="invariant-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#invariant-1" title="Link to this statement">invariant</a> On entering level <i class="kf-v">l</i> (step B2), Pl-1(x1,…,xl-1) holds.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 2 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.2, step B2</span></p></div></div>
+
+<h3 id="content-cost">Cost and measurements<a class="headerlink" href="#content-cost" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--cost" id="cost-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#cost-1" title="Link to this statement">cost</a> Step B2 executes once per node of the backtrack tree; e.g. 17 times for 4 queens, 2057 times for 8 queens.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 3 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> p.3</span></p></div><div class="kf-stmt kf-stmt--cost" id="cost-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#cost-2" title="Link to this statement">cost</a> For <i class="kf-v">n</i> = 16 queens (tree of 1,141,190,303 nodes): direct sequential comparisons cost about 112 billion mems (about 98 mems per node); Algorithm B* with arrays a, <i class="kf-v">b</i>, <i class="kf-v">c</i> costs about 34 billion mems (about 30 per node). With <i class="kf-v">n</i> ≤ 32 and 64-bit registers the bit vectors can live in registers, leaving about two memory accesses per node.</p><p class="kf-stmt__src"><a href="../../works/pf5b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span></a> <a href="../../works/pf5b/7.2.2/">§7.2.2</a>, p. 4 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc5b-ps-gz">fasc5b.ps.gz</a> pp.4-5</span></p></div></div>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><code>pf5b:7.2.2:alg-B</code> (no unit record yet)</td></tr><tr><td>defined</td><td><code>v4b:7.2.2</code> (no unit record yet); same section number recorded in <a href="../../works/pf5b/7.2.2/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span> §7.2.2</a></td></tr><tr><td>defined</td><td><code>v4f5:7.2.2</code> (no unit record yet); same section number recorded in <a href="../../works/pf5b/7.2.2/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span> §7.2.2</a></td></tr><tr><td>occurs</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf8a</span> <a href="../../works/pf8a/7.2.2.4/">§7.2.2.4 Hamiltonian paths and cycles</a></td></tr><tr><td>occurs</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf9b</span> <a href="../../works/pf9b/7.2.2.8/">§7.2.2.8 A potpourri of puzzles</a></td></tr><tr><td>defines (unit record)</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf5b</span> <a href="../../works/pf5b/7.2.2/">§7.2.2 Backtrack programming</a></td></tr></tbody></table></div>
@@ -14942,13 +15054,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/find-core.js?v=87f3d7d460a3"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/kf.js?v=87f3d7d460a3"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/katex.js?v=87f3d7d460a3"></script>
       
     
   </body>

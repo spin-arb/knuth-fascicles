@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=907c51e7c2ae">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=87f3d7d460a3">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -7632,6 +7632,45 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -14732,6 +14771,45 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Content
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Content">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#content-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What it is
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#locations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -14801,6 +14879,15 @@
 <p class="kf-cite"><button type="button" class="kf-copy" data-copy="Algorithm 7.1.3B (Binary logarithm, Brodal). knuth-fascicles inventory concept algorithm-7-1-3b: https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3b/">Copy citation</button></p>
 
 <dl class="kf-meta"><dt>Record</dt><dd><code>algorithm-7-1-3b</code> (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/algorithm-7-1-3b.toml" rel="noopener">TOML</a>)</dd><dt>Type</dt><dd>algorithm</dd><dt>Aliases</dt><dd>Algorithm B (7.1.3), Brodal&#x27;s algorithm</dd></dl>
+
+<h2 id="content">Content<a class="headerlink" href="#content" title="Permanent link">&para;</a></h2>
+<p class="kf-aside">Statements in the inventory&#x27;s own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.</p>
+
+<h3 id="content-what">What it is<a class="headerlink" href="#content-what" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--contract" id="contract-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#contract-1" title="Link to this statement">contract</a> Contract (pf1a p.22): with n-bit operations, <i class="kf-v">n</i> = <i class="kf-v">d</i> <span class="arithmatex" data-src="2^d">\(2^{d}\)</span>, compute <i class="kf-v">λ</i> <i class="kf-v">x</i> = floor(lg <i class="kf-v">x</i>) for 0 &lt; <i class="kf-v">x</i> &lt; <span class="arithmatex" data-src="2^n">\(2^{n}\)</span>, using no multiplication and O(log log <i class="kf-v">n</i>) broadword steps (G. Brodal 1997).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 22 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.22</span></p></div></div>
+
+<h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Steps: B1 scale down: <i class="kf-v">λ</i> = 0; for <i class="kf-v">k</i> = ceil(lg <i class="kf-v">n</i>)-1 down to <i class="kf-v">d</i>, if <i class="kf-v">x</i> ≥ <span class="arithmatex" data-src="2^(2^k)">\(2^{(2^{k})}\)</span> add <span class="arithmatex" data-src="2^k">\(2^{k}\)</span> to <i class="kf-v">λ</i> and shift <i class="kf-v">x</i> right by <span class="arithmatex" data-src="2^k">\(2^{k}\)</span> (now <i class="kf-v">x</i> &lt; <span class="arithmatex" data-src="2^(2^d)">\(2^{(2^{d})}\)</span>). B2 replicate <i class="kf-v">x</i> into <i class="kf-v">d</i> fields of <span class="arithmatex" data-src="2^d">\(2^{d}\)</span> bits (<i class="kf-v">x</i> |= <i class="kf-v">x</i> &lt;&lt; <span class="arithmatex" data-src="2^(d+k)">\(2^{(d+k)}\)</span>, 0 ≤ <i class="kf-v">k</i> &lt; ceil(lg <i class="kf-v">d</i>)). B3 <i class="kf-v">y</i> = <i class="kf-v">x</i> &amp; (field-wise complemented masks ~<span class="arithmatex" data-src="mu_{d,d-1}">\(\mu_{d,d-1}\)</span> … ~<span class="arithmatex" data-src="mu_{d,0}">\(\mu_{d,0}\)</span>), so field <i class="kf-v">k</i> holds <i class="kf-v">x</i> &amp; ~<span class="arithmatex" data-src="mu_{d,k}">\(\mu_{d,k}\)</span>. B4 compare all fields at once: an h-masked field test in the style of (91), <i class="kf-v">h</i> holding the top bit of each <span class="arithmatex" data-src="2^d">\(2^{d}\)</span>-bit field, applies Lynch's relation (58) to flag the fields where <i class="kf-v">λ</i>(<i class="kf-v">x</i> &amp; ~<span class="arithmatex" data-src="mu_k">\(\mu_{k}\)</span>) = <i class="kf-v">λ</i> <i class="kf-v">x</i>. B5 compress the <i class="kf-v">d</i> flags into adjacent bits by ceil(lg <i class="kf-v">d</i>) shift-add steps. B6 <i class="kf-v">λ</i> += <i class="kf-v">t</i> &gt;&gt; (<i class="kf-v">n</i> − <i class="kf-v">d</i>).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 20 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.20, p.11</span></p></div><div class="kf-stmt kf-stmt--invariant" id="invariant-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#invariant-1" title="Link to this statement">invariant</a> Invariant: after B1, the remaining task is to add floor(lg <i class="kf-v">x</i>); B3-B6 evaluate eq. (96) bit by bit in parallel. Cost: almost competitive with (56) at <i class="kf-v">n</i> = 64 (exercise 107); O(log log <i class="kf-v">n</i>) in general (answer 108), matching Corollary L.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 22 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.22, p.10</span></p></div></div>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span> <a href="../../works/pf1a/7.1.3/">§7.1.3 Bitwise tricks and techniques</a></td></tr></tbody></table></div>
@@ -14944,13 +15031,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/find-core.js?v=87f3d7d460a3"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/kf.js?v=87f3d7d460a3"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=907c51e7c2ae"></script>
+        <script src="../../assets/javascripts/katex.js?v=87f3d7d460a3"></script>
       
     
   </body>

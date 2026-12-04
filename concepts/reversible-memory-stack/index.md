@@ -14,6 +14,42 @@ A general way to undo arbitrary state changes in backtracking when all mutable s
 - **Type**: technique
 - **Aliases**: reversible-memory technique, store/unstore, trail, stamping
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **assumption** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 15 (draft pagination); observed): All changes of state are confined to a single MEM array; the UNDO stack size may need an overflow check when the number of assignments has no a priori bound.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.15-16
+
+### How it works
+
+- **invariant** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 16 (draft pagination); observed): After unstore(u0), MEM is exactly as it was when the stack height was u0 (pairs are restored in reverse order of their pushing).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.16
+
+### Results
+
+- **formula** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 16 (draft pagination); observed): store(a, v): UNDO\[u\] \<- (a, MEM\[a\]); MEM\[a\] \<- v; u \<- u + 1. unstore(u0): while u \> u0, u \<- u - 1, (a, v) \<- UNDO\[u\], MEM\[a\] \<- v. With 16-bit addresses and values a pair packs into one word as (a \<\< 16) + MEM\[a\].
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.15-16
+- **formula** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 16 (draft pagination); observed): Stamped store(a, v): if STAMP\[a\] != sigma, set STAMP\[a\] \<- sigma and push (a, MEM\[a\]); then MEM\[a\] \<- v. STAMP is initially 0 and sigma initially 1; at each fallback point (where u is remembered as some future u0) 'bump' sigma \<- sigma + 1. Integer overflow of sigma needs care (exercise 43).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.16
+
+### Cost and measurements
+
+- **cost** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 16 (draft pagination); observed): Plain store plus unstore: 5 mems per assignment-and-undo. Stamped: 7 mems for the first assignment to an address in a round, 2 for each later one; stamping wins when repeated assignments to the same address outnumber one-time ones.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.16
+
+### Limitations
+
+- **limitation** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 15 (draft pagination); observed): Alternative rejected: copying the whole state at every node (more than 5000 cells for commafree m = 4) costs thousands of mems per node.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.15
+
+### History
+
+- **history** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 15 (draft pagination); observed): A simplification of R. W. Floyd's 'Nondeterministic algorithms' (JACM 14, 1967, 636-644), which needed a compiler generating forward and backward versions of every step; stamping is programming folklore.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.15-16
+
 ## Where it is treated
 
 | How | Section |

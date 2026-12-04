@@ -14,6 +14,20 @@ Adding numbers whose bits are scattered under a mask among unrelated bits, by fi
 - **Type**: technique
 - **Aliases**: masked addition, addition in scattered fields
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 18 (draft pagination); observed): View z as y's bits scattered at the 1-positions of a mask chi among unrelated 'alien' bits x (pf1a p.18). Addition modulo 2^s of y and y' scattered by the same mask: ((z & chi) + (z' | ~chi)) & chi (eq. (86)): the 1s of ~chi let carries jump the gaps exactly as if the scattered bits were adjacent, and the final AND restores the gaps; x is untouched if one merges back with z & ~chi.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.18
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 18 (draft pagination); observed): Generalises the submask successor (84) and subcube successor (85) (adding 1 inside the accumulator), and makes the sheep-and-goats untangling unnecessary for such arithmetic (p.18-19).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.18-19
+
 ## Where it is treated
 
 | How | Section |

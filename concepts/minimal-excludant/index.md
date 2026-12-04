@@ -14,6 +14,15 @@ mex S, the least nonnegative integer not in S; the Sprague-Grundy rule expresses
 - **Type**: mathematical-object
 - **Aliases**: mex, Sprague-Grundy minimal excludant
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 52 (draft pagination); observed): mex(S) = min{k : k \>= 0 and k not in S} for a finite set S of nonnegative integers (pf1a exercise 8, p.52). With x ^ S = {x ^ y : y in S}: if x = mex S and y = mex T then x ^ y = mex((S ^ y) U (x ^ T)) (exercise 8; answer p.71 cites Sprague 1936 and Grundy 1939). Basis of nim multiplication (exercise 10).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.52, p.71
+
 ## Where it is treated
 
 | How | Section |

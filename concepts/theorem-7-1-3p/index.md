@@ -14,6 +14,17 @@ Reversing g bits with n-bit broadword chains needs at least floor((1/3) lg g) st
 - **Type**: theorem
 - **Aliases**: Theorem P (7.1.3)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 25 (draft pagination); observed): Statement (pf1a p.25): if 2 \<= g \<= n, every n-bit broadword chain that computes the g-bit reversal x^R for 0 \<= x \< 2^g has at least floor((1/3) lg g) steps that are not shifts. Consequently bit permutation in general needs Omega(log n).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.25
+- **proof** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 25 (draft pagination); observed): Proof idea (pp.25-26): let h = floor(g^(1/3)) and suppose l \< floor(lg(h+1)) nonshifts, so |S_r| \<= (h+1)/2. Apply Lemma B with p = q + h: reversal sends window \[q, q+h) to a window that is independent of the shifted zeroed windows unless some index coincidence occurs; at most (h+1)h^2/2 \< g - h choices of q are bad, so some good q gives |X_pqr| = 2^h \> B_r, a contradiction.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.25-26
+
 ## Where it is treated
 
 | How | Section |

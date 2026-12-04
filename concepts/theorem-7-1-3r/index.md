@@ -14,6 +14,22 @@ Computing the ruler function with n-bit broadword chains, n = d 2^d, needs more 
 - **Type**: theorem
 - **Aliases**: Theorem R (7.1.3)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 25 (draft pagination); observed): Statement (pf1a p.25): if n = d 2^d, every n-bit broadword chain that computes rho x for 0 \< x \< 2^n has more than lg d steps that are not shifts. Hence Omega(log log n).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.25
+- **proof** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 25 (draft pagination); observed): Proof idea: with l nonshift steps, |S_r| \<= 2^l and B_r \<= 2^(2^l - 1). Apply Lemma B with p = d, q = 0: the 2^d powers of 2 whose d shifted copies avoid V_d0r give at least 2^d - 2^l d distinct outputs in the low d bits; if l \<= lg d this exceeds B_r unless d \<= 2.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.25
+
+### History
+
+- **history** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 27 (draft pagination); observed): Credited (p.27) to Brodnik, Miltersen and Munro (1997), after Miltersen (1996).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.27
+
 ## Where it is treated
 
 | How | Section |

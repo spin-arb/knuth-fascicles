@@ -14,6 +14,22 @@ The tiling of the hyperbolic plane by right-angled regular pentagons, whose five
 - **Type**: mathematical-object
 - **Aliases**: {5,4} tiling, hyperbolic pentagrid, cells in the hyperbolic plane
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 35 (draft pagination); observed): The hyperbolic plane (Poincare disk view: lines are arcs meeting the rim at right angles; distance d(z, z') = ln(|1 - conj(z) z'| + |z - z'|) - ln(|1 - conj(z) z'| - |z - z'|)) is tiled by regular pentagons with 90-degree corners, each made of ten 36-45-90 triangles, four pentagons meeting at each vertex; the edge lines are pairwise ultraparallel or perpendicular, a grid in which each cell has five neighbours (pf1a p.35-37, Figs. 13-14).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.35-37
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 39 (draft pagination); observed): Codes are not unique (0^n = 0^s = 0, 1^w = 1^o = 1), so full names are pairs (alpha, y), each move adding to y a small increment delta(alpha) that depends only on the direction and on alpha (eq. (153), illustrated in (154)). Ignoring y gives a 'hyperbolic cylinder', a 5-regular multigraph on negaFibonacci codes (p.39).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.39
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 38 (draft pagination); observed): Navigation (Margenstern; Herrmann and Margenstern 2003) with negaFibonacci codes: neighbours n, s, e, w, o of a cell with code alpha are alpha^n = alpha \>\> 2, alpha^s = alpha \<\< 2, alpha^e = (alpha^s)+ (successor), alpha^w = (alpha^s)- (predecessor) (eq. (150)); the 'other' neighbour is alpha^o = (alpha^n)+ if alpha is odd, (alpha^w)- if even (eq. (151)). Labelling any cell 0 with a clockwise n, e, s, w, o orientation gives consistent labels everywhere (exercise 160), e.g. the neighbourhood of 1000 (eq. (152)).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.38
+
 ## Where it is treated
 
 | How | Section |

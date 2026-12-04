@@ -14,6 +14,17 @@ A basic n-bit RAM with memory n^(1-2^-e) needs at least lg lg n - e steps for th
 - **Type**: theorem
 - **Aliases**: Theorem R' (7.1.3)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 26 (draft pagination); observed): Statement (pf1a p.26): let epsilon = 2^(-e). A basic n-bit RAM with memory parameter m \<= n^(1 - epsilon) requires at least lg lg n - e steps to evaluate the ruler function rho x, as n -\> infinity.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.26
+- **proof** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 26 (draft pagination); observed): Proof sketch: with n = 2^(2^(e+f)), an omniscient observer constructs, for a suitable class of inputs that all take the same branches, shift amounts and memory addresses, a broadword chain (exercise 124), whose length is at least f by the earlier methods. The text concedes lg lg n never exceeds 6 in practice.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.26
+
 ## Where it is treated
 
 | How | Section |

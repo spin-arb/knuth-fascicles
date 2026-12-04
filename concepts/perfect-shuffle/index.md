@@ -14,6 +14,25 @@ Interleaving the bits of two numbers (x zip y), useful for 2-dimensional data; d
 - **Type**: technique
 - **Aliases**: zipper function, bit interleaving, x ‡ y
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 16 (draft pagination); observed): x zip y = (...x2 y2 x1 y1 x0 y0)_2 interleaves the bits of two 2-adic integers (pf1a p.16, eq. (76)). Small changes in x or y cause small changes in x zip y, which suits 2-dimensional data (exercise 86). mu_k zip mu_k = mu_{k+1} (eq. (77)). A perfect shuffle of a register holding x in its left half and y in its right half produces x zip y.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.16
+
+### Results
+
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 16 (draft pagination); observed): 0 zip n spreads n's bits onto even positions: the sums of distinct powers of 4.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.16
+
+### Cost and measurements
+
+- **cost** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 16 (draft pagination); observed): Costs: d-1 delta-swaps shuffle a 2^d-bit register, in several ways (exercise 53); undoing them in reverse order unshuffles. To recover only y from z = x zip y, half the work: y = z & mu0, then y = (y + (y \>\> 2^(k-1))) & mu_k for k = 1..d-1 (p.16). With MMIX MOR and MUX: four MORs and a MUX, six cycles in all, against 30 cycles for five delta-swaps (p.50, eqs. (175)-(178); exercise 204).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.16, p.50
+
 ## Where it is treated
 
 | How | Section |

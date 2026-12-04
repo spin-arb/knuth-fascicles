@@ -14,6 +14,27 @@ nu x, the number of 1 bits (population count), computed by the Gillies-Miller di
 - **Type**: mathematical-object
 - **Aliases**: nu, popcount, population count, Hamming weight, sideways sum
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 11 (draft pagination); observed): nu x = x_{n-1} + ... + x_1 + x_0, the number of 1 bits; for a bit set X it is |X| (pf1a p.11, eq. (59); 4.6.3-(7)). Recurrence nu 0 = 0, nu(2x) = nu x, nu(2x+1) = nu x + 1 (eq. (60)); rho x = 1 + nu(x-1) - nu x (eq. (61)).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.11
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 11 (draft pagination); observed): Gillies-Miller method (Wilkes, Wheeler and Gill 1957, for EDSAC; Muller on ILLIAC I 1954), 64-bit form (eq. (62)): y = x - ((x \>\> 1) & mu0) (2-bit counts); y = (y & mu1) + ((y \>\> 2) & mu1) (4-bit counts); y = (y + (y \>\> 4)) & mu2 (byte counts); nu = ((a\*y) mod 2^64) \>\> 56 with a = (11111111)_256: the multiplication adds the eight bytes, which cannot overflow 8 bits. Divide and conquer in O(log n) steps.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.11
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 2 (draft pagination); observed): Sparse x: Wegner's loop nu += 1, y = y & (y-1) until y = 0 (eq. (63)), cost proportional to nu x; dense x: y = y | (y+1) counts zeros. Hardware: Ferranti Mark II/Mercury sideways-add instruction (p.2), MMIX SADD.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.2
+
+### Limitations
+
+- **limitation** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 27 (draft pagination); observed): Open (exercise 129, \[M46\], no answer printed): does sideways addition need Omega(log n) broadword steps? Parity nu x mod 2 and majority \[nu x \> n/2\] are open analogues (p.27; exercises 126-128).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.27
+
 ## Where it is treated
 
 | How | Section |

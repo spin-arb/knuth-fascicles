@@ -14,6 +14,36 @@ Algorithm P: preprocess an XCC problem by repeatedly deleting options that block
 - **Type**: algorithm
 - **Aliases**: Algorithm P
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 45 (draft pagination); observed): Option o blocks primary item p if covering o's first item and committing the others (as Algorithm C would) leaves p with no options; then o is useless. Primary item p forces item i if every option of p contains an uncoloured i; then i can be deleted. Examples: 'd e g' blocks a and a forces d in the 7-item problem; in Langford n = 3, '1 s4 s6' blocks s3, then '1 s1 s3' and '2 s2 s5' block s4.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.45
+- **contract** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 46 (draft pagination); observed): Input: any item/option list acceptable to Algorithm X or C. Output: a problem with the same number of solutions, free of blocking and forcing; its solutions convert back to the original's. If a primary item has no options the problem collapses to an unsolvable one (P9).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.46
+
+### How it works
+
+- **method** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 46 (draft pagination); observed): Rounds over all items until no change: cover i with cover'' (hide'' records any primary item whose LEN falls to 0); if one is found, i is forced and is removed with its occurrences (P7, exercise 222); otherwise test each option starting in i's list for blocking (exercise 220) and delete the stacked blockers after uncovering (exercise 221).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.46
+- **invariant** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 47 (draft pagination); observed): The data structures are in a safe state at step P3, so a run can stop there under a time budget and output the partially reduced problem (P10).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.47
+
+### Cost and measurements
+
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 46 (draft pagination); observed): Nothing to remove for Langford pairs (n \> 5) or n queens (n \> 3); MacMahon triangles: 576 of 1537 options removed in 20 M-mems, same search tree; 6 x 10 pentominoes: 235 of 2032 removed in 0.19 G-mems, total 3.71 versus 4.11 G-mems; one-sided pentominoes 6 x 15: 3308 -\> 3157 options, 15.5 -\> 13.1 T-mems for 260 M-mems.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.46
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 47 (draft pagination); observed): Sudoku solutions symmetric about the main diagonal (exercise 114): 5410 -\> 2426 options (585 -\> 506 primaries), 30,286,432 solutions in 287 G-mems instead of 2162 (7.5x); prime squares: 83630 -\> 62900 options (p.49).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.47
+
+### Limitations
+
+- **limitation** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 45 (draft pagination); observed): Blocking and forcing are polynomial-time and incomplete: they miss the pentomino isolated-region argument and the Soma factoring; a complete preprocessor would recognise every problem with at most one solution, which is not expected.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.45
+
 ## Where it is treated
 
 | How | Section |

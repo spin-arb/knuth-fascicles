@@ -14,6 +14,15 @@ Seven operations giving the next larger integer with the same number of 1 bits, 
 - **Type**: algorithm
 - **Aliases**: HAKMEM 175, snoob, next combination bit trick
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 54 (draft pagination); observed): Seven operations u = x & -x; v = x + u; y = v + (((v ^ x) / u) \>\> 2) map a positive integer x to the least y \> x with nu y = nu x (pf1a exercise 20 \[21\], p.54; answer 20, p.75). Use: generate all m-element subsets of an n-set (combinations), as bit patterns in increasing order. HAKMEM item 175 (MIT AI Memo 239, 1972); the text (p.4) credits it with opening eyes to fast nontrivial bitwise functions. Exercise 21 inverts it; exercise 22 asks for MMIX code without division.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.54, p.75, p.4
+
 ## Where it is treated
 
 | How | Section |

@@ -14,6 +14,22 @@ Schieber and Vishkin's constant-time nearest-common-ancestor queries after O(n) 
 - **Type**: algorithm
 - **Aliases**: Algorithm V (7.1.3), Schieber-Vishkin algorithm
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 34 (draft pagination); observed): Contract (pf1a p.34-35): after preprocessing an oriented forest of n vertices, return the nearest common ancestor z of any two vertices x, y in O(1) bitwise steps, or the dummy Lambda if they lie in different trees.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.34-35
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 33 (draft pagination); observed): Steps: V1 common height h = lambda(beta y & -beta x) (or with x, y exchanged), by (138). V2 true height: k = alpha x & alpha y & -(1 \<\< h), h = rho k. V3 j = ((beta x \>\> h) | 1) \<\< h, which is beta z. V4 find x^, y^, the lowest ancestors of x and y lying in heap node j, using alpha and tau (x^ = x if beta x = j). V5 z = whichever of x^, y^ has the smaller preorder rank. Correctness in exercise 152; also answers range minimum queries via a Cartesian tree (exercise 150).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.33
+- **construction** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 33 (draft pagination); observed): Preprocessed tables (p.33-34, exercise 149 / Algorithm S in answer 149, O(n) time): pi v = preorder rank (1..n); beta v = the sideways-heap node that is the nearest common ancestor in S of {pi u : u a descendant of v}; alpha v = sum of 2^(rho beta w) over the ancestors w of v (eq. (140)); tau j = the vertex at the tail end of the forest path that maps into heap node j; lambda j for j \<= n. Key facts: u -\> v implies beta u is a descendant of beta v in S; vertices with equal beta form a path.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.33-34
+
 ## Where it is treated
 
 | How | Section |

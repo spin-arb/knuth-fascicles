@@ -14,6 +14,42 @@ Systematic generation of all sequences x1...xn satisfying a property Pn, by exte
 - **Type**: technique
 - **Aliases**: backtrack, backtrack search, Tatonniren (Gauss)
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 2 (draft pagination); observed): Problem form: find all x1x2...xn with Pn(x1,...,xn) true, each xk drawn from a given finite domain Dk of integers. Backtracking needs cutoff properties Pl(x1,...,xl), 0 \<= l \< n, with P0() true.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.2
+- **assumption** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 2 (draft pagination); observed): Two requirements on the cutoffs: (monotonicity) Pl+1(x1,...,xl+1) implies Pl(x1,...,xl); (incrementality) Pl is cheap to test once Pl-1 is known to hold. Monotonicity is what makes it safe to discard every extension of a prefix whose Pl fails.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.2 (two displayed conditions)
+
+### How it works
+
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 4 (draft pagination); observed): Downdating usually undoes the updates of the move being retracted in reverse order; independent updates can be undone in any order.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.4-5
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 10 (draft pagination); observed): Dynamic ordering: a node need not branch on x(l+1) next; each node may choose which variable to branch on (and the order of its values) from the current state, recording the chosen variable and value as a 'move' in a per-level frame. Branching on the variable with fewest remaining choices is the 'minimum remaining values' idea credited to Golomb and Baumert (1965).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.10-11, 26
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 10 (draft pagination); observed): Lookahead: rule out values that a current choice already makes impossible, before they are tried, so failure is detected before a bad choice rather than after it (illustrated on commafree codes, where choosing one codeword excludes whole prefix/suffix families).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.10
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 24 (draft pagination); observed): Factoring: if Pn = G(x1..xk) AND H(xk+1..xn) with no shared variables, the backtrack tree has size about the product of the two subtrees' sizes even with dynamic ordering; solving G and H separately costs only the sum. More generally, solutions of homomorphic-image subproblems (relaxations) may be combined and lifted to solutions of the whole.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.24-25
+- **construction** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 2 (draft pagination); observed): All the basic patterns of 7.2.1 (n-tuples, permutations, combinations, integer partitions, set partitions, nested parentheses) can be cast as domains Dk with cutoff properties Pl.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.2, exercise 1 (p.27)
+
+### Cost and measurements
+
+- **cost** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 2 (draft pagination); observed): Memory is small (one partial sequence plus whatever state the cutoff tests keep) even when the number of solutions is huge; time is the sum of per-node costs over the backtrack tree, which can be estimated in advance by Monte Carlo (Algorithm 7.2.2E).
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.2, 18-21
+
+### History
+
+- **history** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 25 (draft pagination); observed): Named 'backtrack' by R. J. Walker in the 1950s (Proc. Symp. Applied Math 10, 1960, 91-94, which gave Algorithm W in machine form). Gauss (letter to Schumacher, 27 Sep 1850) described finding all 8-queens solutions this way ('Tatonniren'); traces appear in James Bernoulli's 17th-century solution of 'Tot tibi sunt dotes'. Golomb and Baumert (JACM 12, 1965) formulated the general problem, lookahead and fewest-choices ordering; Balas (1965) and Geoffrion's 'implicit enumeration' (1967) applied it to integer programming; Gaschnig (1979) introduced backmarking and backjumping.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.25-26
+- **history** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 25 (draft pagination); observed): Backtrack trees traverse in depth-first order, the graph exploration that Lucas (1882) credited to Tremaux. Disjoint subtrees are independent, so backtracking parallelises with little communication (Lehmer 1964 load balancing; Finkel and Manber 1987). Alekhnovich et al. (Computational Complexity 20, 2011) define priority branching trees to prove lower bounds on what backtrack programs can do.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.25-26
+
 ## Where it is treated
 
 | How | Section |

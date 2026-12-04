@@ -14,6 +14,20 @@ Given two vertices of an oriented forest, find their deepest common ancestor (or
 - **Type**: problem
 - **Aliases**: lowest common ancestor, LCA, NCA
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 33 (draft pagination); observed): In an oriented forest (acyclic digraph with at most one arc out of each vertex; roots have out-degree 0; m trees and n vertices have n - m arcs), w is the nearest common ancestor of u and v when u -\>\* z and v -\>\* z hold iff w -\>\* z (pf1a p.33, eq. (139)); it exists iff u and v lie in the same tree.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.33
+
+### History
+
+- **history** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 33 (draft pagination); observed): Known solutions cited: dynamic forests, asymptotically efficient (Harel and Tarjan 1984); fixed forests, simpler, by Schieber and Vishkin (1988) via sideways heaps, realised as Algorithm 7.1.3V with O(n) preprocessing (exercise 149) and constant-time queries. Equivalent in difficulty to range minimum queries (exercises 150-151).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.33
+
 ## Where it is treated
 
 | How | Section |

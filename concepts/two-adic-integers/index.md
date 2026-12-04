@@ -14,6 +14,22 @@ Infinite binary strings with leftward carries, the domain in which Section 7.1.3
 - **Type**: mathematical-object
 - **Aliases**: infinite-precision two's complement, 2-adic method
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 2 (draft pagination); observed): Infinite binary strings (...x2 x1 x0)_2 with carries propagating leftward forever; Section 7.1.3 treats every integer, and every bitwise operation, in this setting (pf1a p.2; Section 4.1 exercise 31 for the theory). Negative means infinitely many leading 1s; fractions with odd denominators exist, e.g. the magic masks mu_k = -1/(2^(2^k)+1) (p.9, eq. (47)).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.2, p.9
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 21 (draft pagination); observed): A method is called 2-adic when it is correct for every precision, including infinite (x & -x extracts 2^(rho x) for any nonzero 2-adic x), in contrast with broadword methods whose cost or correctness depends on a word width n (p.21).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.21
+
+### Examples
+
+- **example** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 52 (draft pagination); observed): Exercise 4 (p.52) studies complement, negation, successor and predecessor as maps of infinite-precision integers.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.52
+
 ## Where it is treated
 
 | How | Section |

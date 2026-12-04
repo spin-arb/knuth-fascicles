@@ -14,6 +14,25 @@ lambda x = floor(lg x), the position of the leftmost 1, computed by floating-poi
 - **Type**: mathematical-object
 - **Aliases**: lambda, floor lg, most significant bit position, clz complement
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 10 (draft pagination); observed): lambda x = floor(lg x), the position of the leftmost 1, defined for positive integers (pf1a p.10; 4.6.3-(6)). Recurrence lambda 1 = 0, lambda(2x) = lambda(2x+1) = lambda(x) + 1 (eq. (54)). For a bit set X it gives max X.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.10
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 10 (draft pagination); observed): Computation: float and extract the exponent (MMIX FLOTU, SUB, SR; 6 cycles; eq. (55)); binary reduction on a 2^d-bit word: lambda += 2^k and x \>\>= 2^k whenever x \>\> 2^k != 0, k = d-1 down to 0, finishing with a 256-entry table (eq. (56)); isolate the leftmost 1 by smearing right y |= y \>\> 2^k (0 \<= k \< d) then y ^ (y \>\> 1) (eq. (57), Warren). Lynch's test (2006): for unsigned x, y, lambda x = lambda y iff x ^ y \<= x & y (eq. (58)). Broadword: Fredman-Willard O(1) with multiplications (eq. (95)); Brodal's multiplication-free O(log log n) Algorithm B, based on lambda x = \[lambda x = lambda(x & ~mu0)\] + 2\[lambda x = lambda(x & ~mu1)\] + ... (eq. (96)); Algorithm K (answer 110) computes 1 \<\< lambda x in O(log log n) constant-shift steps.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.10, p.11, p.2, p.22
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 11 (draft pagination); observed): Lower bound: more than lg d nonshift steps when n = d 2^d \> 2 (Corollary L). No two-operation analogue of x & -x exists for the leftmost 1 (p.11).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.11
+
 ## Where it is treated
 
 | How | Section |
