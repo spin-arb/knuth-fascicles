@@ -158,6 +158,10 @@ body, .md-typeset {
 /* ------------------------------------------------------------------ chrome */
 .md-header { background: var(--kf-series); color: #f8f6e8; box-shadow: none; }
 [data-md-color-scheme="slate"] .md-header { background: #10142a; color: var(--kf-ink); border-bottom: 1px solid #2c3146; }
+/* the search control sits on the navy header in the paper scheme: light ink on a faint light ground */
+[data-md-color-scheme="default"] .md-header .md-search__button { background: rgb(248 246 232 / 0.12); color: #f8f6e8; }
+[data-md-color-scheme="default"] .md-header .md-search__button:hover, [data-md-color-scheme="default"] .md-header .md-search__button:focus-visible { background: rgb(248 246 232 / 0.2); }
+[data-md-color-scheme="default"] .md-header .md-search__button::after { background: transparent; color: #f8f6e8; box-shadow: inset 0 0 0 1px rgb(248 246 232 / 0.45); }
 .md-tabs { background: var(--kf-series); color: #f8f6e8; }
 [data-md-color-scheme="slate"] .md-tabs { background: #10142a; color: var(--kf-ink); }
 .md-tabs__link { font-size: 0.74rem; opacity: 0.82; letter-spacing: 0.02em; }
@@ -332,7 +336,21 @@ tr:hover .kf-row-cite, tr:focus-within .kf-row-cite, .kf-row-cite:focus { opacit
 .md-typeset table.kf-table tr:target, .md-typeset table.kf-table tr.kf-hit { background: var(--kf-target); }
 .md-typeset table.kf-table tr:target td:first-child { box-shadow: inset 3px 0 0 var(--kf-acc, var(--kf-series)); }
 .md-typeset table.kf-table tr { scroll-margin-top: 6rem; }
-.md-typeset .kf-table td.kf-num, .md-typeset .kf-table th.kf-num { text-align: right; white-space: nowrap; }
+.md-typeset .kf-table td.kf-num, .md-typeset .kf-table th.kf-num { text-align: right; }
+.md-typeset .kf-table td.kf-num { white-space: nowrap; }
+/* a long column heading wraps over a narrow numeric column rather than widening it */
+.md-typeset .kf-table th.kf-num { white-space: normal; min-width: 4.5em; }
+/* names in a table break between words, never inside one (the theme lets links break anywhere) */
+.md-typeset table.kf-table td a { word-break: normal; overflow-wrap: normal; hyphens: manual; }
+.md-typeset table.kf-table td.kf-ev a, .md-typeset table.kf-table td code a { overflow-wrap: anywhere; }
+/* a prose column set under its row at full width (emit.table detail_col) */
+.md-typeset table.kf-table tr + tr.kf-detail td { border-top: none; }
+.md-typeset table.kf-table tr.kf-detail td { padding-top: 0; padding-bottom: 0.5rem; font-size: 0.9em; color: var(--kf-ink-3); }
+.md-typeset table.kf-table tr.kf-detail td a { color: inherit; }
+.kf-detail__label {
+  font-family: "Source Sans 3", "Source Sans Pro", system-ui, sans-serif; font-size: 0.78em; font-weight: 600;
+  letter-spacing: 0.06em; text-transform: uppercase; margin-right: 0.3em;
+}
 .md-typeset .kf-table td.kf-id { white-space: nowrap; font-weight: 600; }
 .md-typeset .kf-table td.kf-ev { font-size: 0.9em; color: var(--kf-ink-3); }
 .md-typeset .kf-table td.kf-ev a { color: inherit; }

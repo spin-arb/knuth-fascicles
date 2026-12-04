@@ -179,18 +179,28 @@ class Page:
         self.site.append(f'<dl class="{cls}">{rows}</dl>')
         self.machine.append("\n".join(f"- **{k}**: {Inline.md(v)}" for k, v in pairs))
 
-    def table(self, headers: list[str], rows: list[list[str]], *, cls="kf-table", ids: list[str | None] | None = None, caption: str | None = None, col_cls: list[str] | None = None, row_attrs: list[str] | None = None, machine: bool = True):
+    def table(self, headers: list[str], rows: list[list[str]], *, cls="kf-table", ids: list[str | None] | None = None, caption: str | None = None, col_cls: list[str] | None = None, row_attrs: list[str] | None = None, machine: bool = True, detail_col: int | None = None):
+        """A table in both renderings. With `detail_col`, the site moves that (long, prose) column
+        out of the grid into a full-width line under each row, labelled by its header, so that it
+        neither squeezes nor stretches the numeric columns; the Markdown copy keeps it as a column."""
         if not rows:
             return
         ccls = col_cls or [""] * len(headers)
-        th = "".join(f'<th scope="col"{f" class={chr(34)}{c}{chr(34)}" if c else ""}>{esc(h)}</th>' for h, c in zip(headers, ccls))
+        keep = [j for j in range(len(headers)) if j != detail_col]
+        th = "".join(f'<th scope="col"{f" class={chr(34)}{ccls[j]}{chr(34)}" if ccls[j] else ""}>{esc(headers[j])}</th>' for j in keep)
         body = []
         for i, r in enumerate(rows):
             rid = ids[i] if ids else None
             idattr = f' id="{esc(rid)}"' if rid else ""
             extra = f" {row_attrs[i]}" if row_attrs and row_attrs[i] else ""
-            tds = "".join(f'<td{f" class={chr(34)}{c}{chr(34)}" if c else ""}>{self.inline.html(v)}</td>' for v, c in zip(r, ccls))
+            tds = "".join(f'<td{f" class={chr(34)}{ccls[j]}{chr(34)}" if ccls[j] else ""}>{self.inline.html(r[j])}</td>' for j in keep)
             body.append(f"<tr{idattr}{extra}>{tds}</tr>")
+            if detail_col is not None:
+                # the detail line shares its row's classes (e.g. a not-started work's muted ink)
+                m = re.search(r'class="([^"]*)"', extra)
+                dcls = "kf-detail" + (f" {m.group(1)}" if m else "")
+                label = f'<span class="kf-detail__label">{esc(headers[detail_col])}:</span> '
+                body.append(f'<tr class="{dcls}"><td></td><td colspan="{len(keep) - 1}">{label}{self.inline.html(r[detail_col])}</td></tr>')
         cap = f"<caption>{self.inline.html(caption)}</caption>" if caption else ""
         self.site.append(f'<div class="kf-table-wrap" tabindex="0"><table class="{cls}">{cap}<thead><tr>{th}</tr></thead><tbody>{"".join(body)}</tbody></table></div>')
         if machine:

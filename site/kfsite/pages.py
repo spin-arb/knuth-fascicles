@@ -842,7 +842,7 @@ class Site:
             for src, r in rels_in:
                 trows.append(["← " + REL_INVERSE.get(r.get("rel", ""), r.get("rel", "") + " (from)"), self.concept_link(src.id), self.standing(r.get("standing")), evidence_md(r.get("evidence", ""))])
             if trows:
-                p.table(["Relation", "Concept", "Standing", "Evidence"], trows, cls="kf-table kf-rels")
+                p.table(["Relation", "Concept", "Standing", "Evidence"], trows, cls="kf-table kf-rels", detail_col=3)
                 p.p("Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.", cls="kf-aside")
 
         fac = c.get("facets") or []
@@ -855,7 +855,7 @@ class Site:
                 u = external_url(sc, code, f.get("standing", ""))
                 code_md = f"[`{code}`]({u})" if u else f"`{code}`"
                 rows.append([f"[{SCHEMES.get(sc, (sc,))[0]}](@classifications/{sc}/)", code_md, MATCH_LABEL.get(f.get("match", ""), f.get("match", "")), self.standing(f.get("standing")), evidence_md(f.get("evidence", ""))])
-            p.table(["Scheme", "Code", "Match", "Standing", "Evidence"], rows, cls="kf-table kf-facets", col_cls=["kf-id", "kf-id", "", "", "kf-ev"])
+            p.table(["Scheme", "Code", "Match", "Standing", "Evidence"], rows, cls="kf-table kf-facets", col_cls=["kf-id", "kf-id", "", "", "kf-ev"], detail_col=4)
             if any(f.get("standing") != "observed" for f in fac):
                 p.p("A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.", cls="kf-aside")
         else:
@@ -937,7 +937,7 @@ class Site:
                 q.h(2, code, anchor=anchor)
                 if u:
                     q.p(f"Authority entry: [{u}]({u})", cls="kf-aside")
-                q.table(["Concept", "Type", "Match", "Standing", "Evidence"], [[f"[{c.label}](@{c.url})", f"{{k:{c.get('type', '')}}}", MATCH_LABEL.get(f.get("match", ""), f.get("match", "")), self.standing(f.get("standing")), evidence_md(f.get("evidence", ""))] for c, f in sorted(codes[code], key=lambda x: x[0].label.lower())])
+                q.table(["Concept", "Type", "Match", "Standing", "Evidence"], [[f"[{c.label}](@{c.url})", f"{{k:{c.get('type', '')}}}", MATCH_LABEL.get(f.get("match", ""), f.get("match", "")), self.standing(f.get("standing")), evidence_md(f.get("evidence", ""))] for c, f in sorted(codes[code], key=lambda x: x[0].label.lower())], detail_col=4)
             q.p("No label is shown for a code unless the inventory records one from the authority's pinned file; none is pinned yet.", cls="kf-aside")
 
     # ------------------------------------------------------------------ lineage
@@ -951,7 +951,7 @@ class Site:
         rows = []
         for e in self.lineage_edges():
             rows.append([self.wlink(e["from"]), e["rel"], self.wlink(e["to"]), e["basis"], self.standing(e["standing"])])
-        p.table(["From", "Relation", "To", "Basis", "Standing"], rows)
+        p.table(["From", "Relation", "To", "Basis", "Standing"], rows, detail_col=3)
         p.h(2, "Works by section span", anchor="spans")
         rows = []
         for wid in self.work_order:
@@ -1118,7 +1118,7 @@ class Site:
                 (w.surface or {}).get("inventoried", "–") or "–",
             ])
             attrs.append(f'class="kf-cov-{state.replace(" ", "-")}"')
-        p.table(["Work", "Kind", "Section records", "Alg./prog./thm.", "Figs./tables", "Exercises listed", "Sections with concept links", "Errata rows", "Declared coverage"], rows, cls="kf-table kf-coverage", row_attrs=attrs, col_cls=["", "", "kf-num", "kf-num", "kf-num", "kf-num", "kf-num", "kf-num", "kf-ev"])
+        p.table(["Work", "Kind", "Section records", "Alg./prog./thm.", "Figs./tables", "Exercises listed", "Sections with concept links", "Errata rows", "Declared coverage"], rows, cls="kf-table kf-coverage", row_attrs=attrs, col_cls=["", "", "kf-num", "kf-num", "kf-num", "kf-num", "kf-num", "kf-num", "kf-ev"], detail_col=8)
         p.h(2, "Concepts and classifications", anchor="concepts")
         cs = list(self.inv.concepts.values())
         fac = [f for c in cs for f in c.get("facets") or []]
