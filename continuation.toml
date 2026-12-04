@@ -1,0 +1,11 @@
+action = "repaired-checks"
+by = "codex"
+claim = "fascicle-inventory--v2-lagged-generators"
+critical = false
+declared_at = 1796426879
+dep = "pr:44@e971e0463326df3ecae774a204169977397cb3af"
+independent = false
+key = "fascicle-inventory--v2-lagged-generators--repaired-checks"
+next = "Verify both holds and exact head; merge with expected head and explicit squash text; verify merged head; release both holds and depart."
+priority = 1
+state = "waiting"
