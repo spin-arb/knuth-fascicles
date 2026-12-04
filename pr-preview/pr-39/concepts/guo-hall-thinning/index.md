@@ -1,0 +1,55 @@
+# Guo-Hall thinning automaton
+
+> A two-phase 3x3 cellular automaton (Guo and Hall) that strips black components down to skeletons while preserving their connectivity structure.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/concepts/guo-hall-thinning/
+
+Concept `guo-hall-thinning`, type algorithm.
+
+# Guo-Hall thinning automaton
+
+A two-phase 3x3 cellular automaton (Guo and Hall) that strips black components down to skeletons while preserving their connectivity structure.
+
+- **Record**: `guo-hall-thinning` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/guo-hall-thinning.toml))
+- **Type**: algorithm
+- **Aliases**: thinning, skeletonization (Guo-Hall)
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf1a/7.1.3/), p. 40 (draft pagination); observed): Problem: reduce each black component of an image to a thin skeleton without changing its connectivity, e.g. before character or fingerprint recognition (pf1a p.40-41). Earlier symmetric parallel schemes erred (e.g. erasing all four pixels of a 2x2 block); Rutovitz (1966) proposed a 4x4 scheme.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/sources/#src-fasc1a-ps-gz) p.40-41
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf1a/7.1.3/), p. 41 (draft pagination); observed): Rule (Z. Guo and R. W. Hall 1989): f = x AND NOT g(neighbours), where g = 1 in 37 specified configurations around a black pixel (eq. (159)); apply on odd steps, and its 180-degree rotation on even steps; stop when two consecutive cycles change nothing. Guo and Hall proved it preserves the connectivity structure; images with no three mutually king-adjacent pixels are left intact; four extra configurations (eq. (160)) thin slightly more. g is computable by a Boolean chain of length 25 (exercises 170-172). Fig. 16 shows an example.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/sources/#src-fasc1a-ps-gz) p.41
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf1a/7.1.3/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → implements | [3x3 cellular automaton on a bitmap](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/concepts/cellular-automaton-3x3/) | (observed) | pf1a p.41 eq. (159) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/sources/#src-fasc1a-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/classifications/msc2020/) | [`68U10`](https://zbmath.org/classification/?q=cc%3A68U10) | related | (provisional) | code and label 'Computing methodologies for image processing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/classifications/msc2020/) | [`68T45`](https://zbmath.org/classification/?q=cc%3A68T45) | related | (provisional) | code and label 'Machine vision and scene understanding' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/classifications/msc2020/) | [`54H30`](https://zbmath.org/classification/?q=cc%3A54H30) | related | (provisional) | code and label 'Applications of general topology to computer science (e.g., digital topology, image processing)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/classifications/wikidata/) | [`Q786441`](https://www.wikidata.org/wiki/Q786441) | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Topological skeleton' is about Q786441 ('topological skeleton') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/classifications/wikipedia/) | [`en:Topological_skeleton`](https://en.wikipedia.org/wiki/Topological_skeleton) | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

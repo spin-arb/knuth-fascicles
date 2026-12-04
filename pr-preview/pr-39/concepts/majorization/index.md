@@ -1,0 +1,96 @@
+# Majorization of partitions
+
+> The partial order on partitions of n in which alpha majorizes beta when every prefix sum of alpha is at least the corresponding prefix sum of beta; it forms a lattice (Fig. 32 draws it for n = 12) and underlies the Gale-Ryser and Muirhead theorems. In pf3b it is introduced and developed entirely in 
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/concepts/majorization/
+
+Concept `majorization`, type mathematical-object.
+
+# Majorization of partitions
+
+The partial order on partitions of n in which alpha majorizes beta when every prefix sum of alpha is at least the corresponding prefix sum of beta; it forms a lattice (Fig. 32 draws it for n = 12) and underlies the Gale-Ryser and Muirhead theorems. In pf3b it is introduced and developed entirely in exercises 54-58 and their answers (pp.22-24, 59-62).
+
+- **Record**: `majorization` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/majorization.toml))
+- **Type**: mathematical-object
+- **Aliases**: dominance order, alpha majorizes beta, alpha >= beta (majorization)
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/) [§7.2.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/7.2.1.4/), p. 22 (draft pagination); observed): alpha = a1 a2 ... majorizes beta = b1 b2 ... (partitions of the same n) when a1 + ... + ak \>= b1 + ... + bk for all k \>= 0.
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/sources/#src-fasc3b-ps-gz) p.22 (exercise 54)
+
+### How it works
+
+- **construction** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/7.2.1.4/exercises/), p. 59 (draft pagination); observed): Meet: c_k = min(a1+...+ak, b1+...+bk) - (c1+...+c_(k-1)) is a partition and the greatest lower bound; join = (alpha^T meet beta^T)^T, because the analogous max recurrence can fail. The meet has max(l,m) parts and the join min(l,m) parts for alpha, beta with l and m parts.
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/sources/#src-fasc3b-ps-gz) p.59 (answer 54(c)-(e)); reference T. Brylawski (1973)
+- **construction** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/7.2.1.4/exercises/), p. 60 (draft pagination); observed): All partitions in an interval lambda \<= alpha \<= mu can be generated in colex order, maintaining alpha and alpha^T and using the meet of answer 54(c); partitions with m parts and largest part at most l form such an interval.
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/sources/#src-fasc3b-ps-gz) pp.23, 60-61 (exercise 56 and answer)
+
+### Results
+
+- **theorem** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/7.2.1.4/exercises/), p. 59 (draft pagination); observed): Majorization implies lexicographic order, and alpha majorizes beta iff beta^T majorizes alpha^T.
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/sources/#src-fasc3b-ps-gz) p.59 (answer 54(a),(b))
+- **theorem** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/7.2.1.4/exercises/), p. 59 (draft pagination); observed): alpha covers beta iff beta arises from alpha by moving one dot from row l to row l+1 (b_k = a_k - \[k=l\] + \[k=l+1\]) or the conjugates are so related; on rim bit strings these are the rewrites 01 1^q 10 -\> 10 1^q 01 and 01 0^q 10 -\> 10 0^q 01.
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/sources/#src-fasc3b-ps-gz) pp.22, 59-60 (exercise 55(a),(b) and answer)
+- **theorem** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/7.2.1.4/exercises/), p. 60 (draft pagination); observed): A partition is minimal for the elementary dot-move relation iff its conjugate has distinct parts; every descending chain of such moves from alpha ends at the same minimal partition, with the same length.
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/sources/#src-fasc3b-ps-gz) pp.22, 60 (exercise 55(d),(e) and answer)
+- **theorem** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/7.2.1.4/exercises/), p. 61 (draft pagination); observed): Gale-Ryser: a 0-1 matrix with row-sum partition rho and column-sum partition kappa exists iff kappa^T majorizes rho.
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/sources/#src-fasc3b-ps-gz) pp.24, 61 (exercise 57 and answer)
+- **theorem** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/7.2.1.4/exercises/), p. 61 (draft pagination); observed): Muirhead: the symmetric mean of x^alpha is at least that of x^beta for all nonnegative x iff alpha majorizes beta; the arithmetic-geometric mean inequality is a special case.
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/sources/#src-fasc3b-ps-gz) pp.24, 61 (exercise 58 and answer)
+
+### Cost and measurements
+
+- **data** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/7.2.1.4/exercises/), p. 60 (draft pagination); observed): The shortest chain of covers from n down to 1^n has length 2n - 4 for n \>= 3; the longest has a closed form in n2, n1 where n = C(n2,2) + C(n1,1) (C. Greene and D. J. Kleitman, 1986).
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/sources/#src-fasc3b-ps-gz) p.60 (answer 55(h))
+
+### Limitations
+
+- **limitation** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/7.2.1.4/exercises/), p. 59 (draft pagination); observed): Distinct parts are preserved by the meet but not by the join: (17 16 5 4 3 2) join (17 9 8 7 6) = (17 16 5 5 4), although the join preserves them throughout Fig. 32 (n = 12).
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/sources/#src-fasc3b-ps-gz) p.59 (answer 54(f)); checked on the rendered page image
+- **limitation** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/) [§7.2.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/7.2.1.4/), p. 24 (draft pagination); observed): Which majorization intervals admit a Gray code is left as a research problem (rated 47).
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/sources/#src-fasc3b-ps-gz) p.24 (exercise 63)
+
+### History
+
+- **history** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/7.2.1.4/exercises/), p. 61 (draft pagination); observed): Earliest known appearance in R. F. Muirhead (1903); equivalent forms by M. O. Lorenz (1905, inequality of wealth) and I. Schur (1923); named by Hardy, Littlewood and Polya (1929).
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/sources/#src-fasc3b-ps-gz) pp.61-62 (answer 58, historical notes)
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/works/pf3b/7.2.1.4/) |
+| occurs | `pf3b:7.2.1.4:ex-54` (no unit record yet) |
+| occurs | `pf3b:7.2.1.4:ex-55` (no unit record yet) |
+| occurs | `pf3b:7.2.1.4:ex-56` (no unit record yet) |
+| occurs | `pf3b:7.2.1.4:ex-57` (no unit record yet) |
+| occurs | `pf3b:7.2.1.4:ex-58` (no unit record yet) |
+| occurs | `pf3b:7.2.1.4:ex-63` (no unit record yet) |
+| occurs | `pf3b:7.2.1.4:fig-32` (no unit record yet) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/concepts/integer-partition/) | (observed) | pf3b p.22, exercise 54: defined on partitions alpha = a1 a2 ... |
+| → requires | [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/concepts/conjugate-partition/) | (observed) | pf3b p.59, answer 54(b),(d): conjugation reverses the order and gives the join |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/classifications/wikidata/) | [`Q5290288`](https://www.wikidata.org/wiki/Q5290288) | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concept-majorization/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concept-majorization/data/authority-pins.tsv)): item 'dominance order', described as a partial order on the partitions of a positive integer |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/classifications/wikidata/) | [`Q1994695`](https://www.wikidata.org/wiki/Q1994695) | broader external class | (observed) | Wikidata SPARQL ([`research/inventory/concept-majorization/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concept-majorization/data/authority-pins.tsv)): item 'majorization', a preorder on real vectors, of which the partition order is the integer case |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/classifications/wikipedia/) | [`en:Dominance_order`](https://en.wikipedia.org/wiki/Dominance_order) | exact match | (observed) | enwiki sitelink of Q5290288 ([`research/inventory/concept-majorization/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concept-majorization/data/authority-pins.tsv)) |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/classifications/wikipedia/) | [`en:Majorization`](https://en.wikipedia.org/wiki/Majorization) | broader external class | (observed) | enwiki sitelink of Q1994695 ([`research/inventory/concept-majorization/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concept-majorization/data/authority-pins.tsv)) |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/classifications/msc2020/) | [`05A17`](https://zbmath.org/classification/?q=cc%3A05A17) | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) code exists with this label; classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-39/classifications/msc2020/) | [`06A07`](https://zbmath.org/classification/?q=cc%3A06A07) | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) code exists with this label; classification judgement (a lattice on partitions) |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
