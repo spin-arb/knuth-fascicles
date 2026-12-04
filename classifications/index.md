@@ -8,11 +8,11 @@ External vocabularies give overlapping views of the same concepts. They are not 
 
 | Scheme | What it is | Mappings | Codes | Standing |
 |---|---|---|---|---|
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | Mathematics Subject Classification 2020, the subject classification of zbMATH Open and MathSciNet: a hierarchy of research subjects. | 14 | 11 | 14 provisional |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | Mathematics Subject Classification 2020, the subject classification of zbMATH Open and MathSciNet: a hierarchy of research subjects. | 51 | 19 | 50 provisional, 1 observed |
 | ACM CCS 2012 | ACM Computing Classification System (2012): a poly-hierarchical SKOS thesaurus of computing topics. | 0 | 0 | – |
-| OEIS | On-Line Encyclopedia of Integer Sequences: an index of integer sequences, not of subjects. | 0 | 0 | – |
-| Wikidata | Wikidata: an entity graph; an item is a thing, not a category. | 0 | 0 | – |
-| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | Wikipedia: an encyclopedia article that treats the concept. | 20 | 20 | 20 provisional |
+| [OEIS](https://spin-arb.github.io/knuth-fascicles/classifications/oeis/) | On-Line Encyclopedia of Integer Sequences: an index of integer sequences, not of subjects. | 7 | 7 | 6 provisional, 1 observed |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | Wikidata: an entity graph; an item is a thing, not a category. | 9 | 8 | 8 provisional, 1 observed |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | Wikipedia: an encyclopedia article that treats the concept. | 42 | 39 | 41 provisional, 1 observed |
 | nLab | nLab: a wiki for category-theoretic mathematics. | 0 | 0 | – |
 | MathWorld | Wolfram MathWorld: an encyclopedia of mathematics. | 0 | 0 | – |
 | zbMATH | zbMATH Open: a bibliographic database of mathematics. | 0 | 0 | – |

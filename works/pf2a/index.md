@@ -26,6 +26,28 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf2a/
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
 
+## Concepts recorded here
+
+- [Algorithm 7.2.1.1D (Doubly recursive de Bruijn cycle generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1d/)
+- [Algorithm 7.2.1.1F (Prime and preprime string generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1f/)
+- [Algorithm 7.2.1.1G (Gray binary generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1g/)
+- [Algorithm 7.2.1.1H (Loopless reflected mixed-radix Gray generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1h/)
+- [Algorithm 7.2.1.1K (Loopless reflected subforest generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1k/)
+- [Algorithm 7.2.1.1L (Loopless Gray binary generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1l/)
+- [Algorithm 7.2.1.1M (Mixed-radix generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1m/)
+- [Algorithm 7.2.1.1R (Recursive de Bruijn cycle generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1r/)
+- [Balanced Gray cycle](https://spin-arb.github.io/knuth-fascicles/concepts/balanced-gray-code/)
+- [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/)
+- [Focus pointers](https://spin-arb.github.io/knuth-fascicles/concepts/focus-pointers/)
+- [Gray binary code](https://spin-arb.github.io/knuth-fascicles/concepts/gray-binary-code/)
+- [Gray cycle (binary)](https://spin-arb.github.io/knuth-fascicles/concepts/gray-cycle/)
+- [Gray path (binary)](https://spin-arb.github.io/knuth-fascicles/concepts/gray-path/)
+- [Loopless generation](https://spin-arb.github.io/knuth-fascicles/concepts/loopless-generation/)
+- [Reflected mixed-radix Gray code](https://spin-arb.github.io/knuth-fascicles/concepts/mixed-radix-gray-code/)
+- [Monotonic Gray path](https://spin-arb.github.io/knuth-fascicles/concepts/monotonic-gray-code/)
+- [Prime string](https://spin-arb.github.io/knuth-fascicles/concepts/prime-string/)
+- [Walsh functions](https://spin-arb.github.io/knuth-fascicles/concepts/walsh-function/)
+
 ## Sources
 
 | Source | Kind | Title |

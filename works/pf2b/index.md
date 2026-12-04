@@ -24,6 +24,25 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf2b/
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
 
+## Concepts recorded here
+
+- [Algorithm 7.2.1.2C (Permutation generation by cyclic shifts)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2c/)
+- [Algorithm 7.2.1.2E (Ehrlich swaps)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2e/)
+- [Algorithm 7.2.1.2G (General permutation generator)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2g/)
+- [Algorithm 7.2.1.2H (Dual permutation generator)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2h/)
+- [Algorithm 7.2.1.2L (Lexicographic permutation generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2l/)
+- [Algorithm 7.2.1.2P (Plain changes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2p/)
+- [Algorithm 7.2.1.2T (Plain change transitions)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2t/)
+- [Algorithm 7.2.1.2V (All topological sorts)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2v/)
+- [Algorithm 7.2.1.2X (Lexicographic permutations with restricted prefixes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2x/)
+- [Alphametic](https://spin-arb.github.io/knuth-fascicles/concepts/alphametic/)
+- [Cayley graph](https://spin-arb.github.io/knuth-fascicles/concepts/cayley-graph/)
+- [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/)
+- [Knight's tour](https://spin-arb.github.io/knuth-fascicles/concepts/knights-tour/)
+- [Plain changes](https://spin-arb.github.io/knuth-fascicles/concepts/plain-changes/)
+- [Sims table](https://spin-arb.github.io/knuth-fascicles/concepts/sims-table/)
+- [Universal cycle of permutations](https://spin-arb.github.io/knuth-fascicles/concepts/universal-cycle-of-permutations/)
+
 ## Sources
 
 | Source | Kind | Title |

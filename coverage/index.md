@@ -16,7 +16,7 @@ Counts of records actually present, per work, beside each work's declared covera
 | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | Volume | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
-| [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
+| [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 154 | 0% (no unit records yet) |
 | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
@@ -27,8 +27,8 @@ Counts of records actually present, per work, beside each work's declared covera
 | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |
 | [pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |
 | [pf1b](https://spin-arb.github.io/knuth-fascicles/works/pf1b/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |
-| [pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) | Pre-fascicle | 3 | 16 | 8 | 112 | 0 | 0 | 100% of sections (3 of 3: 7.2, 7.2.1, 7.2.1.1 unit records; 10 algorithms, 6 theorems/corollaries/definitions, Table 1, Figs. 10-17, 112 exercises in a sidecar; defines/uses pending) |
-| [pf2b](https://spin-arb.github.io/knuth-fascicles/works/pf2b/) | Pre-fascicle | 1 | 11 | 8 | 112 | 0 | 0 | 100% of sections (1 of 1: 7.2.1.2 unit record; 9 algorithms, Lemma S, Theorem R, Figs. 18-25, 112 exercises in a sidecar; defines/uses pending) |
+| [pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) | Pre-fascicle | 3 | 16 | 8 | 112 | 1 | 0 | 100% of sections (3 of 3: 7.2, 7.2.1, 7.2.1.1 unit records; 10 algorithms, 6 theorems/corollaries/definitions, Table 1, Figs. 10-17, 112 exercises in a sidecar; defines/uses pending) |
+| [pf2b](https://spin-arb.github.io/knuth-fascicles/works/pf2b/) | Pre-fascicle | 1 | 11 | 8 | 112 | 1 | 0 | 100% of sections (1 of 1: 7.2.1.2 unit record; 9 algorithms, Lemma S, Theorem R, Figs. 18-25, 112 exercises in a sidecar; defines/uses pending) |
 | [pf3a](https://spin-arb.github.io/knuth-fascicles/works/pf3a/) | Pre-fascicle | 1 | 13 | 5 | 110 | 0 | 0 | 100% of sections (1 of 1: 7.2.1.3 unit record; 5 algorithms, 8 theorems/lemmas/corollaries, Tables 1-3, Figs. 26-27, 110 exercises in a sidecar; defines/uses pending) |
 | [pf3b](https://spin-arb.github.io/knuth-fascicles/works/pf3b/) | Pre-fascicle | 2 | 9 | 12 | 154 | 0 | 0 | 100% of sections (2 of 2: 7.2.1.4, 7.2.1.5 unit records; 4 algorithms, 5 theorems, 4 tables, Figs. 28-35, 154 exercises in sidecars; defines/uses pending) |
 | [pf4a](https://spin-arb.github.io/knuth-fascicles/works/pf4a/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |
@@ -47,11 +47,11 @@ Counts of records actually present, per work, beside each work's declared covera
 
 ## Concepts and classifications
 
-- **Concept records**: 48
-- **Typed relations**: 79 (60 observed, 19 provisional)
+- **Concept records**: 80
+- **Typed relations**: 109 (81 observed, 28 provisional)
 - **Relation targets without a record**: 6
-- **External mappings**: 34 (34 provisional)
+- **External mappings**: 109 (105 provisional, 4 observed)
 - **Concepts with no external mapping**: 24
-- **Section records with concept links**: 5 of 112
+- **Section records with concept links**: 7 of 112
 
 Declared coverage is quoted from [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv), which inventory investigations maintain.

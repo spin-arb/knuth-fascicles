@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "d49fb92c7250f70d84fa4f9fa97570edc608059a",
+ "generated_from": "65575cec6f1c67c27400dd9edeeec91632a72d70",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -9177,7 +9177,27 @@
     "dummies_not_counted": [],
     "sidecar": "inventory/units/pf2a/7.2.1.1.exercises.tsv"
    },
-   "defines": [],
+   "defines": [
+    "gray-binary-code",
+    "gray-cycle",
+    "gray-path",
+    "balanced-gray-code",
+    "monotonic-gray-code",
+    "mixed-radix-gray-code",
+    "walsh-function",
+    "loopless-generation",
+    "focus-pointers",
+    "prime-string",
+    "de-bruijn-cycle",
+    "algorithm-7-2-1-1m",
+    "algorithm-7-2-1-1g",
+    "algorithm-7-2-1-1l",
+    "algorithm-7-2-1-1h",
+    "algorithm-7-2-1-1k",
+    "algorithm-7-2-1-1r",
+    "algorithm-7-2-1-1d",
+    "algorithm-7-2-1-1f"
+   ],
    "uses": [],
    "cross_refs": [
     "exercise 3.2.2-21",
@@ -9202,7 +9222,7 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/",
    "_comments": {
     "incorporated_into": "a pre-fascicle precedes its hardcover volume; not yet incorporated",
-    "defines": "concept records for this draft not yet written (see the investigation findings)"
+    "defines": "concept records from errata-resolution--err4f2; the rest of this section's concepts (Algorithms S and A, ruler function, Chinese rings, Gray streams, ...) are not yet recorded"
    },
    "exercise_rows": [
     {
@@ -10866,8 +10886,26 @@
     "dummies_not_counted": [],
     "sidecar": "inventory/units/pf2b/7.2.1.2.exercises.tsv"
    },
-   "defines": [],
-   "uses": [],
+   "defines": [
+    "plain-changes",
+    "alphametic",
+    "sims-table",
+    "cayley-graph",
+    "universal-cycle-of-permutations",
+    "algorithm-7-2-1-2l",
+    "algorithm-7-2-1-2p",
+    "algorithm-7-2-1-2t",
+    "algorithm-7-2-1-2g",
+    "algorithm-7-2-1-2x",
+    "algorithm-7-2-1-2h",
+    "algorithm-7-2-1-2c",
+    "algorithm-7-2-1-2e",
+    "algorithm-7-2-1-2v"
+   ],
+   "uses": [
+    "de-bruijn-cycle",
+    "knights-tour"
+   ],
    "cross_refs": [
     "algorithm 2.2.3T",
     "algorithm 5.2.2B",
@@ -10896,7 +10934,7 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/",
    "_comments": {
     "incorporated_into": "a pre-fascicle precedes its hardcover volume; not yet incorporated",
-    "defines": "concept records for this draft not yet written (see the investigation findings)"
+    "defines": "concept records from errata-resolution--err4f2; Langdon's method, topswops, weak orders and others are not yet recorded"
    },
    "exercise_rows": [
     {
@@ -49100,6 +49138,654 @@
  ],
  "concepts": [
   {
+   "id": "algorithm-7-2-1-1d",
+   "label": "Algorithm 7.2.1.1D (Doubly recursive de Bruijn cycle generation)",
+   "aliases": [],
+   "type": "algorithm",
+   "summary": "Given two independently running coroutines for m-ary de Bruijn cycles of length m^n (whose cycles may be identical, as err4f2.textxt:28 rewords), a coroutine for one of length m^(2n); used for even orders in exercise 96 as amended. Heading at pf2a p.24 = v4f2 p.24.",
+   "defined_in": [
+    "v4f2:7.2.1.1:alg-D",
+    "pf2a:7.2.1.1:alg-D",
+    "v4a:7.2.1.1"
+   ],
+   "occurs_in": [
+    "v4f2:7.2.1.1:ex-96",
+    "v4f2:7.2.1.1:ans-96"
+   ],
+   "relations": [
+    {
+     "rel": "variant-of",
+     "to": "algorithm-7-2-1-1r",
+     "standing": "observed",
+     "evidence": "pf2a p.24 = v4f2 p.24 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): R raises the order from n to n+1, D doubles it to 2n"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1d/"
+  },
+  {
+   "id": "algorithm-7-2-1-1f",
+   "label": "Algorithm 7.2.1.1F (Prime and preprime string generation)",
+   "aliases": [
+    "Fredricksen-Maiorana algorithm"
+   ],
+   "type": "algorithm",
+   "summary": "Visits all m-ary preprime strings of length n in lexicographic order, identifying which are prime; discovered by Fredricksen and Maiorana while seeking de Bruijn cycles, and justified by Theorem Q. Heading at pf2a p.27 = v4f2 p.27.",
+   "defined_in": [
+    "v4f2:7.2.1.1:alg-F",
+    "pf2a:7.2.1.1:alg-F",
+    "v4a:7.2.1.1"
+   ],
+   "occurs_in": [
+    "v4f2:7.2.1.1:ex-107",
+    "v4f2:7.2.1.1:ans-106"
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "prime-string",
+     "standing": "observed",
+     "evidence": "pf2a p.27 = v4f2 p.27 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Theorem Q explains why the algorithm is correct"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1f/"
+  },
+  {
+   "id": "algorithm-7-2-1-1g",
+   "label": "Algorithm 7.2.1.1G (Gray binary generation)",
+   "aliases": [],
+   "type": "algorithm",
+   "summary": "Visits all binary n-tuples in the order of the Gray binary code, keeping a parity bit to decide which bit to complement next. Heading at pf2a p.6 = v4f2 p.6.",
+   "defined_in": [
+    "v4f2:7.2.1.1:alg-G",
+    "pf2a:7.2.1.1:alg-G",
+    "v4a:7.2.1.1"
+   ],
+   "occurs_in": [
+    "v4f2:7.2.1.1:eq-12"
+   ],
+   "relations": [
+    {
+     "rel": "variant-of",
+     "to": "algorithm-7-2-1-1m",
+     "standing": "provisional",
+     "evidence": "pf2a p.6 = v4f2 p.6 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): same tuples, Gray order instead of counting"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1g/"
+  },
+  {
+   "id": "algorithm-7-2-1-1h",
+   "label": "Algorithm 7.2.1.1H (Loopless reflected mixed-radix Gray generation)",
+   "aliases": [],
+   "type": "algorithm",
+   "summary": "Visits all mixed-radix n-tuples in reflected Gray order, changing one component by +-1 per step, looplessly with focus pointers and direction bits. Heading at pf2a p.20 = v4f2 p.20.",
+   "defined_in": [
+    "v4f2:7.2.1.1:alg-H",
+    "pf2a:7.2.1.1:alg-H",
+    "v4a:7.2.1.1"
+   ],
+   "occurs_in": [
+    "v4f2:p20:l7"
+   ],
+   "relations": [
+    {
+     "rel": "generalises",
+     "to": "algorithm-7-2-1-1l",
+     "standing": "provisional",
+     "evidence": "pf2a p.20 = v4f2 p.20 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): the case m_j = 2 is Gray binary"
+    },
+    {
+     "rel": "implements",
+     "to": "focus-pointers",
+     "standing": "observed",
+     "evidence": "pf2a p.20 = v4f2 p.20 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv) line 7"
+    },
+    {
+     "rel": "implements",
+     "to": "loopless-generation",
+     "standing": "observed",
+     "evidence": "pf2a p.20 = v4f2 p.20 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1h/"
+  },
+  {
+   "id": "algorithm-7-2-1-1k",
+   "label": "Algorithm 7.2.1.1K (Loopless reflected subforest generation)",
+   "aliases": [
+    "Koda-Ruskey algorithm"
+   ],
+   "type": "algorithm",
+   "summary": "Visits all principal subforests of a forest (sets of nodes closed under taking parents) in a Gray order that adds or removes one node per step, looplessly; the Koda-Ruskey generalisation of Algorithm H. Heading at pf2a p.21 = v4f2 p.21.",
+   "defined_in": [
+    "v4f2:7.2.1.1:alg-K",
+    "pf2a:7.2.1.1:alg-K",
+    "v4a:7.2.1.1"
+   ],
+   "occurs_in": [
+    "v4f2:p20:l-1"
+   ],
+   "relations": [
+    {
+     "rel": "generalises",
+     "to": "algorithm-7-2-1-1h",
+     "standing": "observed",
+     "evidence": "pf2a p.20 = v4f2 p.20 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): introduced as a generalization of Algorithm H; nonbranching forests give mixed-radix tuples"
+    },
+    {
+     "rel": "implements",
+     "to": "loopless-generation",
+     "standing": "observed",
+     "evidence": "pf2a p.21 = v4f2 p.21 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    },
+    {
+     "rel": "implements",
+     "to": "focus-pointers",
+     "standing": "provisional",
+     "evidence": "pf2a p.21 = v4f2 p.21 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1k/"
+  },
+  {
+   "id": "algorithm-7-2-1-1l",
+   "label": "Algorithm 7.2.1.1L (Loopless Gray binary generation)",
+   "aliases": [],
+   "type": "algorithm",
+   "summary": "Visits the Gray binary code with a bounded number of operations per tuple, replacing Algorithm G's parity bit by focus pointers (after Bitner, Ehrlich and Reingold). Heading at pf2a p.10 = v4f2 p.10.",
+   "defined_in": [
+    "v4f2:7.2.1.1:alg-L",
+    "pf2a:7.2.1.1:alg-L",
+    "v4a:7.2.1.1"
+   ],
+   "occurs_in": [],
+   "relations": [
+    {
+     "rel": "variant-of",
+     "to": "algorithm-7-2-1-1g",
+     "standing": "observed",
+     "evidence": "pf2a p.10 = v4f2 p.10 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): same Gray order, focus pointers instead of a parity bit"
+    },
+    {
+     "rel": "implements",
+     "to": "focus-pointers",
+     "standing": "observed",
+     "evidence": "pf2a p.10 = v4f2 p.10 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    },
+    {
+     "rel": "implements",
+     "to": "loopless-generation",
+     "standing": "observed",
+     "evidence": "pf2a p.9 = v4f2 p.9 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv) (Bitner, Ehrlich and Reingold) and p.10"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1l/"
+  },
+  {
+   "id": "algorithm-7-2-1-1m",
+   "label": "Algorithm 7.2.1.1M (Mixed-radix generation)",
+   "aliases": [],
+   "type": "algorithm",
+   "summary": "Visits all n-tuples with 0 <= a_j < m_j in lexicographic order by counting in the mixed-radix system; the baseline that the Gray-code algorithms of 7.2.1.1 improve. Heading at pf2a p.2 = v4f2 p.2.",
+   "defined_in": [
+    "v4f2:7.2.1.1:alg-M",
+    "pf2a:7.2.1.1:alg-M",
+    "v4a:7.2.1.1"
+   ],
+   "occurs_in": [],
+   "relations": [],
+   "facets": [
+    {
+     "scheme": "wikipedia",
+     "code": "en:Mixed_radix",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q6884002)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1m/"
+  },
+  {
+   "id": "algorithm-7-2-1-1r",
+   "label": "Algorithm 7.2.1.1R (Recursive de Bruijn cycle generation)",
+   "aliases": [],
+   "type": "algorithm",
+   "summary": "Given a coroutine that outputs an m-ary de Bruijn cycle of length m^n, a coroutine that outputs one of length m^(n+1) (for n >= 2); with Algorithm D it forms the coroutine families analysed in exercises 96-98. Heading at pf2a p.24 = v4f2 p.24.",
+   "defined_in": [
+    "v4f2:7.2.1.1:alg-R",
+    "pf2a:7.2.1.1:alg-R",
+    "v4a:7.2.1.1"
+   ],
+   "occurs_in": [
+    "v4f2:7.2.1.1:ex-96",
+    "v4f2:7.2.1.1:ans-96",
+    "v4f2:7.2.1.1:ans-97"
+   ],
+   "relations": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1r/"
+  },
+  {
+   "id": "algorithm-7-2-1-2c",
+   "label": "Algorithm 7.2.1.2C (Permutation generation by cyclic shifts)",
+   "aliases": [],
+   "type": "algorithm",
+   "summary": "Visits all permutations using only cyclic left shifts of prefixes a_1..a_k; Langdon's machine-level version follows, as MMIX fragments (45)-(46). Heading at pf2b p.18 = v4f2 p.56.",
+   "defined_in": [
+    "v4f2:7.2.1.2:alg-C",
+    "pf2b:7.2.1.2:alg-C",
+    "v4a:7.2.1.2"
+   ],
+   "occurs_in": [
+    "v4f2:7.2.1.2:eq-45",
+    "v4f2:7.2.1.2:eq-46"
+   ],
+   "relations": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2c/"
+  },
+  {
+   "id": "algorithm-7-2-1-2e",
+   "label": "Algorithm 7.2.1.2E (Ehrlich swaps)",
+   "aliases": [
+    "star transpositions"
+   ],
+   "type": "algorithm",
+   "summary": "Visits all permutations by star transpositions, swapping the first element with another at each step, driven by Ehrlich's precomputable index tables. Heading at pf2b p.19 = v4f2 p.57.",
+   "defined_in": [
+    "v4f2:7.2.1.2:alg-E",
+    "pf2b:7.2.1.2:alg-E",
+    "v4a:7.2.1.2"
+   ],
+   "occurs_in": [
+    "v4f2:7.2.1.2:ans-55"
+   ],
+   "relations": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2e/"
+  },
+  {
+   "id": "algorithm-7-2-1-2g",
+   "label": "Algorithm 7.2.1.2G (General permutation generator)",
+   "aliases": [],
+   "type": "algorithm",
+   "summary": "Given a Sims table for a permutation group, visits every group element by a mixed-radix counter c_k whose increments apply table entries; bypass steps G2.0-G2.2 skip unwanted blocks. Heap's method is one choice of table. Heading at pf2b p.11 = v4f2 p.49.",
+   "defined_in": [
+    "v4f2:7.2.1.2:alg-G",
+    "pf2b:7.2.1.2:alg-G",
+    "v4a:7.2.1.2"
+   ],
+   "occurs_in": [
+    "v4f2:p52:l6",
+    "v4f2:7.2.1.2:ans-37"
+   ],
+   "relations": [
+    {
+     "rel": "implements",
+     "to": "sims-table",
+     "standing": "observed",
+     "evidence": "pf2b p.9 = v4f2 p.47 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv) (Lemma S) and p.11"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "wikipedia",
+     "code": "en:Heap's_algorithm",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q16907296); pf2b p.13 = v4f2 p.51 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Heap's method as a Sims-table choice"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2g/"
+  },
+  {
+   "id": "algorithm-7-2-1-2h",
+   "label": "Algorithm 7.2.1.2H (Dual permutation generator)",
+   "aliases": [],
+   "type": "algorithm",
+   "summary": "Given a Sims table as for Algorithm G, visits all permutations through the dual (inverse-order) product form, so that the changes act on positions rather than values. Heading at pf2b p.17 = v4f2 p.55.",
+   "defined_in": [
+    "v4f2:7.2.1.2:alg-H",
+    "pf2b:7.2.1.2:alg-H",
+    "v4a:7.2.1.2"
+   ],
+   "occurs_in": [
+    "v4f2:7.2.1.2:ans-37"
+   ],
+   "relations": [
+    {
+     "rel": "variant-of",
+     "to": "algorithm-7-2-1-2g",
+     "standing": "observed",
+     "evidence": "pf2b p.17 = v4f2 p.55 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): given a Sims table as in Algorithm G"
+    },
+    {
+     "rel": "implements",
+     "to": "sims-table",
+     "standing": "observed",
+     "evidence": "pf2b p.17 = v4f2 p.55 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2h/"
+  },
+  {
+   "id": "algorithm-7-2-1-2l",
+   "label": "Algorithm 7.2.1.2L (Lexicographic permutation generation)",
+   "aliases": [],
+   "type": "algorithm",
+   "summary": "Visits all permutations of a multiset in lexicographic order by finding the rightmost ascent, swapping in the next larger element and reversing the suffix; analysed for multisets in exercises 6-7. Heading at pf2b p.1 = v4f2 p.39.",
+   "defined_in": [
+    "v4f2:7.2.1.2:alg-L",
+    "pf2b:7.2.1.2:alg-L",
+    "v4a:7.2.1.2"
+   ],
+   "occurs_in": [
+    "v4f2:7.2.1.2:ans-1",
+    "v4f2:7.2.1.2:ans-2",
+    "v4f2:7.2.1.2:ans-6",
+    "v4f2:7.2.1.2:ans-7"
+   ],
+   "relations": [],
+   "facets": [
+    {
+     "scheme": "wikipedia",
+     "code": "en:Permutation#Generation_in_lexicographic_order",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv: article Permutation (Wikidata Q161519); section anchor not machine-checked"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2l/"
+  },
+  {
+   "id": "algorithm-7-2-1-2p",
+   "label": "Algorithm 7.2.1.2P (Plain changes)",
+   "aliases": [],
+   "type": "algorithm",
+   "summary": "Visits all permutations of n distinct elements by single adjacent interchanges, tracking direction o_j and offset s; the classic bell-ringers' order (Steinhaus-Johnson-Trotter). Heading at pf2b p.4 = v4f2 p.42.",
+   "defined_in": [
+    "v4f2:7.2.1.2:alg-P",
+    "pf2b:7.2.1.2:alg-P",
+    "v4a:7.2.1.2"
+   ],
+   "occurs_in": [
+    "v4f2:7.2.1.2:ex-69",
+    "v4f2:7.2.1.2:ans-11",
+    "v4f2:7.2.1.2:ans-15",
+    "v4f2:7.2.1.2:ans-17"
+   ],
+   "relations": [
+    {
+     "rel": "implements",
+     "to": "plain-changes",
+     "standing": "observed",
+     "evidence": "pf2b p.4 = v4f2 p.42 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): algorithm titled Plain changes"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "wikipedia",
+     "code": "en:Steinhaus–Johnson–Trotter_algorithm",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q4925248); title and scope judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4925248",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Steinhaus–Johnson–Trotter_algorithm; title and scope judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2p/"
+  },
+  {
+   "id": "algorithm-7-2-1-2t",
+   "label": "Algorithm 7.2.1.2T (Plain change transitions)",
+   "aliases": [],
+   "type": "algorithm",
+   "summary": "Precomputes the table t[1..N-1] of positions interchanged by plain changes of a given number of elements, so that a fast inner loop (for instance an alphametic solver) can apply them; steps T3-T5 hunt down and up. Heading at pf2b p.5 = v4f2 p.43.",
+   "defined_in": [
+    "v4f2:7.2.1.2:alg-T",
+    "pf2b:7.2.1.2:alg-T",
+    "v4a:7.2.1.2"
+   ],
+   "occurs_in": [],
+   "relations": [
+    {
+     "rel": "implements",
+     "to": "plain-changes",
+     "standing": "observed",
+     "evidence": "pf2b p.5 = v4f2 p.43 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): algorithm titled Plain change transitions"
+    },
+    {
+     "rel": "variant-of",
+     "to": "algorithm-7-2-1-2p",
+     "standing": "provisional",
+     "evidence": "pf2b p.5 = v4f2 p.43 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2t/"
+  },
+  {
+   "id": "algorithm-7-2-1-2v",
+   "label": "Algorithm 7.2.1.2V (All topological sorts)",
+   "aliases": [],
+   "type": "algorithm",
+   "summary": "Visits all permutations consistent with a given relation, that is all topological sorts of a partial order, together with their inverses; analysed in exercises 88-92 (Peczarski's estimate in answer 89). Heading at pf2b p.25 = v4f2 p.63.",
+   "defined_in": [
+    "v4f2:7.2.1.2:alg-V",
+    "pf2b:7.2.1.2:alg-V",
+    "v4a:7.2.1.2"
+   ],
+   "occurs_in": [
+    "v4f2:7.2.1.2:ex-89",
+    "v4f2:7.2.1.2:ans-89"
+   ],
+   "relations": [],
+   "facets": [
+    {
+     "scheme": "wikipedia",
+     "code": "en:Topological_sorting",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q753127); the article treats finding one sort"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "06A07",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 06A07 'Combinatorics of partially ordered sets'; the match is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2v/"
+  },
+  {
+   "id": "algorithm-7-2-1-2x",
+   "label": "Algorithm 7.2.1.2X (Lexicographic permutations with restricted prefixes)",
+   "aliases": [],
+   "type": "algorithm",
+   "summary": "Visits in lexicographic order only the permutations all of whose prefixes pass given tests, pruning rejected prefixes; used for alphametics and the prefix-divisibility puzzle of exercise 31(b). Heading at pf2b p.16 = v4f2 p.54.",
+   "defined_in": [
+    "v4f2:7.2.1.2:alg-X",
+    "pf2b:7.2.1.2:alg-X",
+    "v4a:7.2.1.2"
+   ],
+   "occurs_in": [
+    "v4f2:7.2.1.2:ex-45",
+    "v4f2:7.2.1.2:ans-31",
+    "v4f2:7.2.1.2:ans-45"
+   ],
+   "relations": [
+    {
+     "rel": "variant-of",
+     "to": "algorithm-7-2-1-2l",
+     "standing": "provisional",
+     "evidence": "pf2b p.16 = v4f2 p.54 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): lexicographic order with prefix cutoffs"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2x/"
+  },
+  {
    "id": "algorithm-7-2-2-1c-dollar",
    "label": "Algorithm 7.2.2.1C$ (min-cost covers)",
    "aliases": [],
@@ -49741,6 +50427,52 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/"
   },
   {
+   "id": "alphametic",
+   "label": "Alphametic",
+   "aliases": [
+    "verbal arithmetic",
+    "cryptarithm"
+   ],
+   "type": "puzzle",
+   "summary": "A puzzle in which letters stand for distinct digits making a word sum true (SEND + MORE = MONEY); 7.2.1.2 solves additive alphametics by running through digit permutations with Algorithm T's transition table and with Algorithm X's prefix cutoffs, and exercises 22-34 include pure and doubly true alphametics.",
+   "defined_in": [
+    "v4f2:7.2.1.2",
+    "pf2b:7.2.1.2"
+   ],
+   "occurs_in": [
+    "pf2b:7.2.1.2:alg-T",
+    "pf2b:7.2.1.2:alg-X",
+    "v4f2:7.2.1.2:ex-31",
+    "v4f2:7.2.1.2:ans-27"
+   ],
+   "relations": [],
+   "facets": [
+    {
+     "scheme": "wikipedia",
+     "code": "en:Verbal_arithmetic",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q1332573); title and scope judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1332573",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Verbal_arithmetic; title and scope judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "00A08",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 00A08 'Recreational mathematics'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/alphametic/"
+  },
+  {
    "id": "backtracking",
    "label": "Backtrack programming",
    "aliases": [],
@@ -49773,6 +50505,56 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/"
+  },
+  {
+   "id": "balanced-gray-code",
+   "label": "Balanced Gray cycle",
+   "aliases": [
+    "balanced Gray code"
+   ],
+   "type": "mathematical-object",
+   "summary": "A Gray cycle whose transition counts (how often each coordinate changes) are as nearly equal as possible; Theorem D and Corollary B of 7.2.1.1 show balanced n-bit cycles exist, after Tootill's 4-bit example, and err4f2 adds the title to exercise 51 and an explicit proof with the Bakos-Adam-Pollak history to answer 51.",
+   "defined_in": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1:thm-D",
+    "pf2a:7.2.1.1:cor-B"
+   ],
+   "occurs_in": [
+    "v4f2:7.2.1.1:ex-51",
+    "v4f2:7.2.1.1:ans-51"
+   ],
+   "relations": [
+    {
+     "rel": "specialises",
+     "to": "gray-cycle",
+     "standing": "observed",
+     "evidence": "pf2a p.14 = v4f2 p.14 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Tootill's cycle and Theorem D"
+    },
+    {
+     "rel": "requires",
+     "to": "gray-cycle",
+     "standing": "observed",
+     "evidence": "pf2a p.14 = v4f2 p.14 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "wikipedia",
+     "code": "en:Gray_code#Balanced_Gray_code",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv: en:Balanced_Gray_code redirects to this section"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C45",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/balanced-gray-code/"
   },
   {
    "id": "bidirected-graph",
@@ -49865,6 +50647,56 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/bombe/"
+  },
+  {
+   "id": "cayley-graph",
+   "label": "Cayley graph",
+   "aliases": [],
+   "type": "mathematical-object",
+   "summary": "For a permutation group G with generators alpha_1..alpha_k, the directed graph on G with arcs from pi to pi alpha_j; 7.2.1.2 recasts Gray cycles for permutations as Hamiltonian cycles of Cayley graphs, with Rankin's Theorem R and exercises 68-75 and 112.",
+   "defined_in": [
+    "v4f2:7.2.1.2",
+    "pf2b:7.2.1.2"
+   ],
+   "occurs_in": [
+    "pf2b:7.2.1.2:thm-R",
+    "v4f2:7.2.1.2:ex-112",
+    "v4f2:7.2.1.2:ans-73",
+    "v4f2:7.2.1.2:ans-74"
+   ],
+   "relations": [],
+   "facets": [
+    {
+     "scheme": "wikipedia",
+     "code": "en:Cayley_graph",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q859174); title and scope judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q859174",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Cayley_graph; title and scope judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C25",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C25 'Graphs and abstract algebra (groups, rings, fields, etc.)'; the match is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C45",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/cayley-graph/"
   },
   {
    "id": "cegar",
@@ -50025,14 +50857,24 @@
   {
    "id": "de-bruijn-cycle",
    "label": "de Bruijn cycle",
-   "aliases": [],
+   "aliases": [
+    "de Bruijn sequence"
+   ],
    "type": "mathematical-object",
-   "summary": "A cyclic sequence containing every m-ary n-tuple exactly once; generated by the recursive coroutines Algorithms 7.2.1.1R and 7.2.1.1D (programs page, CO-DEBRUIJN; ranking in exercises 7.2.1.1-97 to 99).",
+   "summary": "A cyclic sequence containing every m-ary n-tuple exactly once; generated by the recursive coroutines Algorithms 7.2.1.1R and 7.2.1.1D (programs page, CO-DEBRUIJN; ranking in exercises 7.2.1.1-97 to 99) and, through prime strings, by Algorithm 7.2.1.1F; treated in the starred subsection 'Shift register sequences' with Algorithms S and A.",
    "defined_in": [
     "v4a:7.2.1.1",
-    "v4f2:7.2.1.1"
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1"
    ],
-   "occurs_in": [],
+   "occurs_in": [
+    "pf2a:7.2.1.1:alg-R",
+    "pf2a:7.2.1.1:alg-D",
+    "pf2a:7.2.1.1:alg-F",
+    "v4f2:7.2.1.1:ex-96",
+    "v4f2:7.2.1.1:ans-97",
+    "v4f2:7.2.1.1:ans-98"
+   ],
    "relations": [],
    "facets": [
     {
@@ -50040,7 +50882,35 @@
      "code": "en:De_Bruijn_sequence",
      "match": "exactMatch",
      "standing": "provisional",
-     "evidence": "title judgement; verify the article exists and matches"
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q1953457); title and scope judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1953457",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:De_Bruijn_sequence; title and scope judgement"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A016031",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row A016031; counts binary de Bruijn cycles, 2^(2^(n-1)-n)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R15",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R15 'Combinatorics on words'; the match is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "94A55",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 94A55 'Shift register sequences and sequences over finite alphabets in information and communication theory'; the match is a classification judgement"
     }
    ],
    "merged_into": "",
@@ -50214,6 +51084,41 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/"
   },
   {
+   "id": "focus-pointers",
+   "label": "Focus pointers",
+   "aliases": [],
+   "type": "technique",
+   "summary": "An array f_0..f_n by which a loopless Gray generator finds, in constant time, the next coordinate to change; the pointers encode the binary counter implicitly through invariant relations (pf2a p.10) and drive Algorithms L, H and K.",
+   "defined_in": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1"
+   ],
+   "occurs_in": [
+    "pf2a:7.2.1.1:alg-L",
+    "pf2a:7.2.1.1:alg-H",
+    "pf2a:7.2.1.1:alg-K"
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "loopless-generation",
+     "standing": "provisional",
+     "evidence": "pf2a p.10 = v4f2 p.10 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/focus-pointers/"
+  },
+  {
    "id": "fullswap",
    "label": "Fullswap",
    "aliases": [],
@@ -50234,6 +51139,189 @@
    "facets": [],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/fullswap/"
+  },
+  {
+   "id": "gray-binary-code",
+   "label": "Gray binary code",
+   "aliases": [
+    "reflected binary Gray code",
+    "Gamma_n"
+   ],
+   "type": "mathematical-object",
+   "summary": "The listing of all 2^n binary n-tuples, Gamma_n, in which consecutive strings differ in one bit and the kth string is the Gray image g(k) of k; defined by reflection, with its inverse, its ruler-function transitions and its history (Stibitz, Frank Gray) in the subsection 'Gray binary code' of 7.2.1.1.",
+   "defined_in": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1",
+    "v4a:7.2.1.1"
+   ],
+   "occurs_in": [
+    "pf2a:7.2.1.1:alg-G",
+    "pf2a:7.2.1.1:alg-L",
+    "v4f2:7.2.1.1:eq-12"
+   ],
+   "relations": [
+    {
+     "rel": "specialises",
+     "to": "gray-cycle",
+     "standing": "observed",
+     "evidence": "pf2a p.12 = v4f2 p.12 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Gray cycles defined in general after Gamma_n"
+    },
+    {
+     "rel": "specialises",
+     "to": "mixed-radix-gray-code",
+     "standing": "provisional",
+     "evidence": "pf2a p.18 = v4f2 p.18 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): nonbinary reflected codes reduce to Gamma_n when every radix is 2"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "wikipedia",
+     "code": "en:Gray_code",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q332772); title and scope judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q332772",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Gray_code; title and scope judgement"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A003188",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row A003188; decimal values of the Gray images g(n); the sequence, not the listing"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A006068",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row A006068; the inverse Gray function"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C45",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/gray-binary-code/"
+  },
+  {
+   "id": "gray-cycle",
+   "label": "Gray cycle (binary)",
+   "aliases": [
+    "cyclic Gray code",
+    "Hamiltonian cycle of the n-cube"
+   ],
+   "type": "mathematical-object",
+   "summary": "A cyclic listing of all 2^n binary n-tuples in which cyclically consecutive elements differ in one bit, i.e. an oriented Hamiltonian cycle of the n-cube, described by its delta sequence; d(n) counts the delta sequences (d(4) = 2688), and its growth is the subject of exercises 44-48 as replaced by err4f2.textxt:38.",
+   "defined_in": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1",
+    "v4a:7.2.1.1"
+   ],
+   "occurs_in": [
+    "v4f2:7.2.1.1:ex-44",
+    "v4f2:7.2.1.1:ex-55",
+    "v4f2:7.2.1.1:ans-44"
+   ],
+   "relations": [],
+   "facets": [
+    {
+     "scheme": "oeis",
+     "code": "A003042",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row A003042; counts directed n-cube Hamiltonian cycles; the entry cites TAOCP 7.2.1.1 and its a(4) = 2688 equals d(4) in pf2a p.13 = v4f2 p.13 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A066037",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row A066037; undirected count, half of A003042"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Hypercube_graph",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q958394); Gray cycles are its Hamiltonian cycles"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C45",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/gray-cycle/"
+  },
+  {
+   "id": "gray-path",
+   "label": "Gray path (binary)",
+   "aliases": [
+    "Gray code (path)",
+    "Hamiltonian path of the n-cube"
+   ],
+   "type": "mathematical-object",
+   "summary": "A listing v_0..v_{2^n-1} of all binary n-tuples with v_k adjacent to v_{k+1} in the n-cube for 0 <= k < 2^n - 1 (the bound as corrected by err4f2.textxt:22): a Hamiltonian path, which need not close into a Gray cycle; treated in the starred subsection 'Binary Gray paths'.",
+   "defined_in": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1"
+   ],
+   "occurs_in": [
+    "v4f2:7.2.1.1:ex-75"
+   ],
+   "relations": [
+    {
+     "rel": "generalises",
+     "to": "gray-cycle",
+     "standing": "observed",
+     "evidence": "pf2a p.15 = v4f2 p.15 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): a Gray cycle is a Hamiltonian cycle, a Gray code only a Hamiltonian path"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "oeis",
+     "code": "A091299",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row A091299; counts directed Hamiltonian paths of the n-cube; no TAOCP figure compared"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Hamiltonian_path",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q273037)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C45",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/gray-path/"
   },
   {
    "id": "hamiltonian-cycle-problem",
@@ -50332,6 +51420,149 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/knights-tour/"
   },
   {
+   "id": "loopless-generation",
+   "label": "Loopless generation",
+   "aliases": [
+    "loopless algorithm"
+   ],
+   "type": "technique",
+   "summary": "Generating each combinatorial object from its predecessor with a bounded number of operations, no inner loop (after Ehrlich; Bitner, Ehrlich and Reingold 1976); 7.2.1.1 develops loopless generators for Gray binary code, mixed-radix Gray codes and subforests.",
+   "defined_in": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1"
+   ],
+   "occurs_in": [
+    "pf2a:7.2.1.1:alg-L",
+    "pf2a:7.2.1.1:alg-H",
+    "pf2a:7.2.1.1:alg-K",
+    "v4f2:7.2.1.1:ans-15",
+    "v4f2:7.2.1.1:ans-91"
+   ],
+   "relations": [],
+   "facets": [
+    {
+     "scheme": "wikipedia",
+     "code": "en:Loopless_algorithm",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q6675889); title and scope judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q6675889",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Loopless_algorithm; title and scope judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/loopless-generation/"
+  },
+  {
+   "id": "mixed-radix-gray-code",
+   "label": "Reflected mixed-radix Gray code",
+   "aliases": [
+    "nonbinary Gray code",
+    "reflected m-ary Gray code"
+   ],
+   "type": "mathematical-object",
+   "summary": "Orderings of all n-tuples with 0 <= a_j < m_j in which one component changes by +-1 at each step (reflected) or cyclically mod m_j (modular); generated looplessly by Algorithm H, with conversion formulas (50)-(51); subsection 'Nonbinary Gray codes'.",
+   "defined_in": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1",
+    "v4a:7.2.1.1"
+   ],
+   "occurs_in": [
+    "pf2a:7.2.1.1:alg-H",
+    "v4f2:7.2.1.1:ans-25",
+    "v4f2:7.2.1.1:ans-78",
+    "v4f2:7.2.1.1:ex-85"
+   ],
+   "relations": [
+    {
+     "rel": "generalises",
+     "to": "gray-binary-code",
+     "standing": "provisional",
+     "evidence": "pf2a p.18 = v4f2 p.18 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "wikipedia",
+     "code": "en:Gray_code",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q332772); its n-ary section"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Mixed_radix",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q6884002)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/mixed-radix-gray-code/"
+  },
+  {
+   "id": "monotonic-gray-code",
+   "label": "Monotonic Gray path",
+   "aliases": [
+    "monotonic Gray code"
+   ],
+   "type": "mathematical-object",
+   "summary": "A binary Gray path whose weights never fall back by more than one level: nu(v_k) <= nu(v_{k+2}) throughout (Eq. (31)); Savage and Winkler's construction appears in exercises 73-74, and err4f2 corrects answer 74's distance estimate and renames the steps of answer 73's algorithm.",
+   "defined_in": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1"
+   ],
+   "occurs_in": [
+    "v4f2:7.2.1.1:ans-73",
+    "v4f2:7.2.1.1:ans-74"
+   ],
+   "relations": [
+    {
+     "rel": "specialises",
+     "to": "gray-path",
+     "standing": "observed",
+     "evidence": "pf2a p.15 = v4f2 p.15 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): the most important Gray paths that are not cycles"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "wikipedia",
+     "code": "en:Gray_code#Monotonic_Gray_code",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv: en:Monotonic_Gray_code redirects to this section"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C45",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/monotonic-gray-code/"
+  },
+  {
    "id": "perfect-digital-invariant",
    "label": "Perfect digital invariant (PDI)",
    "aliases": [
@@ -50373,6 +51604,112 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/perfect-digital-invariant/"
+  },
+  {
+   "id": "plain-changes",
+   "label": "Plain changes",
+   "aliases": [
+    "Steinhaus-Johnson-Trotter order",
+    "Johnson-Trotter algorithm"
+   ],
+   "type": "technique",
+   "summary": "Running through all permutations so that each differs from its predecessor by one adjacent interchange, a pattern of 17th-century English change ringing (Fig. 18, Tintinnalogia 1668) first programmed by H. F. Trotter; Algorithm 7.2.1.2P and its transition table Algorithm T.",
+   "defined_in": [
+    "v4f2:7.2.1.2",
+    "pf2b:7.2.1.2:alg-P",
+    "v4a:7.2.1.2"
+   ],
+   "occurs_in": [
+    "pf2b:7.2.1.2:alg-T",
+    "v4f2:7.2.1.2:ex-69"
+   ],
+   "relations": [],
+   "facets": [
+    {
+     "scheme": "wikipedia",
+     "code": "en:Steinhaus–Johnson–Trotter_algorithm",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q4925248); title and scope judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4925248",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Steinhaus–Johnson–Trotter_algorithm; title and scope judgement"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Change_ringing",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q461406); pf2b p.5 = v4f2 p.43 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv) Fig. 18"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05A05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05A05 'Permutations, words, matrices'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/plain-changes/"
+  },
+  {
+   "id": "prime-string",
+   "label": "Prime string",
+   "aliases": [
+    "Lyndon word",
+    "standard sequence"
+   ],
+   "type": "mathematical-object",
+   "summary": "Definition P: a nonempty string lexicographically smaller than each of its proper suffixes; Knuth's name for Lyndon words (Lyndon's 'standard sequences'). Preprime strings and n-extensions (Definition Q, Theorem Q) underlie Algorithm F, which Fredricksen and Maiorana found while seeking de Bruijn cycles.",
+   "defined_in": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1:def-P",
+    "pf2a:7.2.1.1:thm-P",
+    "v4a:7.2.1.1"
+   ],
+   "occurs_in": [
+    "pf2a:7.2.1.1:def-Q",
+    "pf2a:7.2.1.1:thm-Q",
+    "pf2a:7.2.1.1:alg-F"
+   ],
+   "relations": [],
+   "facets": [
+    {
+     "scheme": "wikipedia",
+     "code": "en:Lyndon_word",
+     "match": "exactMatch",
+     "standing": "observed",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q1878827); pf2a p.26 = v4f2 p.26 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv) equates prime strings with Lyndon words"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1878827",
+     "match": "exactMatch",
+     "standing": "observed",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Lyndon_word; pf2a p.26 = v4f2 p.26 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv) equates prime strings with Lyndon words"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A001037",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row A001037; counts binary Lyndon words (its comments); the binary case only"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R15",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R15 'Combinatorics on words'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/prime-string/"
   },
   {
    "id": "rookwise-connectivity",
@@ -50482,6 +51819,52 @@
    "facets": [],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/simpath/"
+  },
+  {
+   "id": "sims-table",
+   "label": "Sims table",
+   "aliases": [
+    "table of coset representatives"
+   ],
+   "type": "data-structure",
+   "summary": "Sets S_1..S_{n-1} of permutations (after Charles C. Sims) such that every element of a permutation group is uniquely a product of one member of each; Lemma S characterises them, and they parameterise the general permutation generator Algorithm 7.2.1.2G and its dual H.",
+   "defined_in": [
+    "v4f2:7.2.1.2",
+    "pf2b:7.2.1.2:lemma-S"
+   ],
+   "occurs_in": [
+    "pf2b:7.2.1.2:alg-G",
+    "pf2b:7.2.1.2:alg-H",
+    "v4f2:7.2.1.2:ans-36",
+    "v4f2:7.2.1.2:ans-37",
+    "v4f2:7.2.1.2:ans-43"
+   ],
+   "relations": [],
+   "facets": [
+    {
+     "scheme": "wikipedia",
+     "code": "en:Schreier–Sims_algorithm",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q7432874); builds the base and strong generating set a Sims table records"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Strong_generating_set",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q7624555)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "20B35",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 20B35 'Subgroups of symmetric groups'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/sims-table/"
   },
   {
    "id": "skeleton-multiplication-puzzle",
@@ -50620,6 +52003,104 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/union-find/"
   },
   {
+   "id": "universal-cycle-of-permutations",
+   "label": "Universal cycle of permutations",
+   "aliases": [],
+   "type": "mathematical-object",
+   "summary": "A permutation analog of a de Bruijn cycle (exercise 111): a cycle of n! symbols whose successive windows correspond one-to-one with the permutations; err4f2 adds Williams's explicit constructions as exercise and answer 112 (via Hamiltonian cycles in a two-generator Cayley graph) and moves the counting problem to exercise 113.",
+   "defined_in": [
+    "v4f2:7.2.1.2:ex-111",
+    "pf2b:7.2.1.2"
+   ],
+   "occurs_in": [
+    "v4f2:7.2.1.2:ex-112",
+    "v4f2:7.2.1.2:ans-112",
+    "v4f2:7.2.1.2:ans-113"
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "cayley-graph",
+     "standing": "observed",
+     "evidence": "err4f2.textxt:67 (sources/knuth/errata/err4f2.textxt): exercise 112(a) equates universal cycles with Cayley-graph Hamiltonian cycles"
+    },
+    {
+     "rel": "requires",
+     "to": "de-bruijn-cycle",
+     "standing": "provisional",
+     "evidence": "pf2b p.37 = v4f2 p.75 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): defined as a permutation-oriented analog of de Bruijn cycles"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "wikipedia",
+     "code": "en:Superpermutation",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q17048413); a different covering notion; en:Universal_cycle does not exist"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05A05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05A05 'Permutations, words, matrices'; the match is a classification judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/universal-cycle-of-permutations/"
+  },
+  {
+   "id": "walsh-function",
+   "label": "Walsh functions",
+   "aliases": [
+    "Walsh function w_k(x)"
+   ],
+   "type": "mathematical-object",
+   "summary": "The orthogonal +-1 step functions w_k(x) on [0,1), expressed by Eq. (17) as products of Rademacher functions through the Gray digits of k, with the Walsh matrix and Walsh transform; Paley functions and Sylvester's construction follow in exercises 33-39.",
+   "defined_in": [
+    "v4f2:7.2.1.1:eq-17",
+    "pf2a:7.2.1.1"
+   ],
+   "occurs_in": [
+    "v4f2:7.2.1.1:ans-36",
+    "v4f2:7.2.1.1:ans-37"
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "gray-binary-code",
+     "standing": "observed",
+     "evidence": "pf2a p.8 = v4f2 p.8 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Walsh's discovery tied to Gray binary code; (17) uses b_j XOR b_{j+1}"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "wikipedia",
+     "code": "en:Walsh_function",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q1934233); title and scope judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1934233",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Walsh_function; title and scope judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "42C10",
+     "match": "broadMatch",
+     "standing": "observed",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 42C10, whose label names Walsh functions"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/walsh-function/"
+  },
+  {
    "id": "zero-suppressed-decision-diagram",
    "label": "Zero-suppressed decision diagram (ZDD)",
    "aliases": [],
@@ -50651,5 +52132,2624 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/"
   }
  ],
- "errata": []
+ "errata": [
+  {
+   "id": "err4f2.textxt:113",
+   "printed_key": "4f2.101 in step L2.2$@'$ of answer 1 (09.08.10)",
+   "kind": "improvement",
+   "date": "2009-08-10",
+   "work": "v4f2",
+   "page": "101",
+   "location": "in step L2.2$@'$ of answer 1",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-1",
+   "nature": "algorithm",
+   "concepts": "algorithm-7-2-1-2l",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Step L2.2' of the streamlined Algorithm L in answer 1 restated as a while loop.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:114",
+   "printed_key": "4f2.101 line 13 of answer 1 (05.02.03)",
+   "kind": "bug",
+   "date": "2005-02-03",
+   "work": "v4f2",
+   "page": "101",
+   "location": "line 13 of answer 1",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-1",
+   "nature": "math",
+   "concepts": "algorithm-7-2-1-2l",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 1: the reversed segment is a_{j+2}..a_{n-1}, not a_{j+1}..a_{n-1}.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:115",
+   "printed_key": "4f2.101 in step L4.1$'$ of answer 1 (09.08.10)",
+   "kind": "improvement",
+   "date": "2009-08-10",
+   "work": "v4f2",
+   "page": "101",
+   "location": "in step L4.1$'$ of answer 1",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-1",
+   "nature": "algorithm",
+   "concepts": "algorithm-7-2-1-2l",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Step L4.1' of answer 1 restated as a while loop.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:116",
+   "printed_key": "4f2.101 in answer 2 (10.01.30)",
+   "kind": "improvement",
+   "date": "2010-01-30",
+   "work": "v4f2",
+   "page": "101",
+   "location": "in answer 2",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-2",
+   "nature": "notation",
+   "concepts": "algorithm-7-2-1-2l",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "The reverse-colex variant of Algorithm L in answer 2 has steps renamed L1-L4 to M1-M4.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:117",
+   "printed_key": "4f2.101 line 4 of answer 3 (05.12.31)",
+   "kind": "amendment",
+   "date": "2005-12-31",
+   "work": "v4f2",
+   "page": "101",
+   "location": "line 4 of answer 3",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-3",
+   "nature": "history",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 3 (ranking permutations): Sarngadeva is credited alongside Narayana.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:118",
+   "printed_key": "4f2.102 line 2 of answer 6(b) (05.02.03)",
+   "kind": "bug",
+   "date": "2005-02-03",
+   "work": "v4f2",
+   "page": "102",
+   "location": "line 2 of answer 6(b)",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-6",
+   "nature": "math",
+   "concepts": "algorithm-7-2-1-2l",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 6(b) (comparisons in Algorithm L on multisets): the Iverson bracket is [n_l > n'_l], not <.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:119",
+   "printed_key": "4f2.102 replacement for line 2 of answer 7 (05.02.03)",
+   "kind": "bug",
+   "date": "2005-02-03",
+   "work": "v4f2",
+   "page": "102",
+   "location": "replacement for line 2 of answer 7",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-7",
+   "nature": "math",
+   "concepts": "algorithm-7-2-1-2l",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 7: line 2's expansion of the mean comparison count is replaced by a corrected series.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:120",
+   "printed_key": "4f2.102 insert a new sentence at the beginning of answer 9 (06.04.06)",
+   "kind": "amendment",
+   "date": "2006-04-06",
+   "work": "v4f2",
+   "page": "102",
+   "location": "insert a new sentence at the beginning of answer 9",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-9",
+   "nature": "answer",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 9 (r-variations of a multiset) begins by stating its assumptions r > 0 and a_0 < a_1 <= ... <= a_n.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:121",
+   "printed_key": "4f2.103 line 1 of answer 11 (10.01.05)",
+   "kind": "bug",
+   "date": "2010-01-05",
+   "work": "v4f2",
+   "page": "103",
+   "location": "line 1 of answer 11",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-11",
+   "nature": "math",
+   "concepts": "algorithm-7-2-1-2p",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 11 (step counts of Algorithm P): one count is n! - 1, not n!.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:122",
+   "printed_key": "4f2.103 in answer 15 (10.01.05)",
+   "kind": "bug",
+   "date": "2010-01-05",
+   "work": "v4f2",
+   "page": "103",
+   "location": "in answer 15",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-15",
+   "nature": "math",
+   "concepts": "algorithm-7-2-1-2p",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 15 (Johnson: offset s <= 2 in Algorithm P): b_k becomes b_{n-k}, and the bound k <= m becomes k <= n.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:123",
+   "printed_key": "4f2.103 line 6 of answer 17 (05.08.02)",
+   "kind": "bug",
+   "date": "2005-08-02",
+   "work": "v4f2",
+   "page": "103",
+   "location": "line 6 of answer 17",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-17",
+   "nature": "math",
+   "concepts": "algorithm-7-2-1-2p",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 17 (Algorithm P with inverses): the direction variable is o_j, not d_j.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:124",
+   "printed_key": "4f2.104 in step Q3 of answer 17 (09.08.10)",
+   "kind": "improvement",
+   "date": "2009-08-10",
+   "work": "v4f2",
+   "page": "104",
+   "location": "in step Q3 of answer 17",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-17",
+   "nature": "algorithm",
+   "concepts": "algorithm-7-2-1-2p",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Step Q3 of answer 17 restated as a while loop.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:125",
+   "printed_key": "4f2.104 line 3 of answer 20 (06.09.29)",
+   "kind": "bug",
+   "date": "2006-09-29",
+   "work": "v4f2",
+   "page": "104",
+   "location": "line 3 of answer 20",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-20",
+   "nature": "math",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 20 (signed permutations as n-cube symmetries): 2n+1 operations, not 2n-1.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:126",
+   "printed_key": "4f2.104 in answer 22 (10.01.05)",
+   "kind": "amendment",
+   "date": "2010-01-05",
+   "work": "v4f2",
+   "page": "104",
+   "location": "in answer 22",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-22",
+   "nature": "math",
+   "concepts": "alphametic",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 22 (radix b versus b+1 alphametics): the counterexample becomes X + X = XY.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:127",
+   "printed_key": "4f2.105 new sentence for end of answer 27 (09.11.29)",
+   "kind": "amendment",
+   "date": "2009-11-29",
+   "work": "v4f2",
+   "page": "105",
+   "location": "new sentence for end of answer 27",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-27",
+   "nature": "new-text",
+   "concepts": "alphametic",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 27 (five-letter pure additive alphametics) adds two further examples credited to Brown, Szabo and Trowbridge.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:128",
+   "printed_key": "4f2.105 new paragraph for answer 31 (10.10.02)",
+   "kind": "amendment",
+   "date": "2010-10-02",
+   "work": "v4f2",
+   "page": "105",
+   "location": "new paragraph for answer 31",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-31",
+   "nature": "new-text",
+   "concepts": "alphametic,algorithm-7-2-1-2x",
+   "incorporated": "v4a 1st printing (stated)",
+   "standing": "observed",
+   "summary": "Answer 31 gains part (b), solved by Algorithm X; Volume 4A only.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:129",
+   "printed_key": "4f2.106 in answer 33 (10.01.05)",
+   "kind": "bug",
+   "date": "2010-01-05",
+   "work": "v4f2",
+   "page": "106",
+   "location": "in answer 33",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-33",
+   "nature": "math",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 33 (Dudeney-style representations below 150): two values corrected.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:130",
+   "printed_key": "4f2.106 line 1 of answer 34 (10.10.20)",
+   "kind": "amendment",
+   "date": "2010-10-20",
+   "work": "v4f2",
+   "page": "106",
+   "location": "line 1 of answer 34",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-34",
+   "nature": "answer",
+   "concepts": "alphametic",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 34 (EVEN + ODD + PRIME): the doubly true sum is shown term by term.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:131",
+   "printed_key": "4f2.106 in answer 36 (10.10.20)",
+   "kind": "bug",
+   "date": "2010-10-20",
+   "work": "v4f2",
+   "page": "106",
+   "location": "in answer 36",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-36",
+   "nature": "math",
+   "concepts": "sims-table",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 36 (Sims table for 4x4 tic-tac-toe automorphisms): two cycle notations corrected.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:132",
+   "printed_key": "4f2.106 in answer 37 (10.10.20)",
+   "kind": "bug",
+   "date": "2010-10-20",
+   "work": "v4f2",
+   "page": "106",
+   "location": "in answer 37",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-37",
+   "nature": "math",
+   "concepts": "algorithm-7-2-1-2g,algorithm-7-2-1-2h,sims-table",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 37 (number of Sims tables usable with Algorithms G and H): count corrected to k!^k ways and A_n restated as a product with A_10 ~ 1.148 x 10^170.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:133",
+   "printed_key": "4f2.107 line 4 of answer 43 (05.11.06)",
+   "kind": "bug",
+   "date": "2005-11-06",
+   "work": "v4f2",
+   "page": "107",
+   "location": "line 4 of answer 43",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-43",
+   "nature": "math",
+   "concepts": "sims-table",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 43 (Sims table of short cycles): the missing definitions of alpha(k,1) and alpha(k,j) are supplied.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:134",
+   "printed_key": "4f2.107 line 2 of answer 45 (09.10.16)",
+   "kind": "bug",
+   "date": "2009-10-16",
+   "work": "v4f2",
+   "page": "107",
+   "location": "line 2 of answer 45",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-45",
+   "nature": "math",
+   "concepts": "algorithm-7-2-1-2x",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 45(b): the permutation visited by Algorithm X for the revised indices is 273914568.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:135",
+   "printed_key": "4f2.109 line 7 of answer 55 (10.03.22)",
+   "kind": "bug",
+   "date": "2010-03-22",
+   "work": "v4f2",
+   "page": "109",
+   "location": "line 7 of answer 55",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-55",
+   "nature": "math",
+   "concepts": "algorithm-7-2-1-2e",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 55 (factorial ruler function, validity of Algorithm E): subscript (n+1)!-1-n corrected to (n+1)!-1-n!.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:136",
+   "printed_key": "4f2.109 line 1 of answer 60 (06.02.26)",
+   "kind": "improvement",
+   "date": "2006-02-26",
+   "work": "v4f2",
+   "page": "109",
+   "location": "line 1 of answer 60",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-60",
+   "nature": "typo",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 60 (Gray cycles for permutations) is labelled \"(a, b)\".",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:137",
+   "printed_key": "4f2.111 bottom line of answer 68 (08.06.29)",
+   "kind": "bug",
+   "date": "2008-06-29",
+   "work": "v4f2",
+   "page": "111",
+   "location": "bottom line of answer 68",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-68",
+   "nature": "bibliography",
+   "concepts": "cayley-graph",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 68 (Kompel'makher-Liskovets): page range 17-25 corrected to 17-21.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:138",
+   "printed_key": "4f2.111 in leftmost column of the display (09.09.05)",
+   "kind": "bug",
+   "date": "2009-09-05",
+   "work": "v4f2",
+   "page": "111",
+   "location": "in leftmost column of the display",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-69",
+   "nature": "math",
+   "concepts": "algorithm-7-2-1-2p",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 69: one permutation in the left column of the display is 15432, not 15342.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:139",
+   "printed_key": "4f2.111 replacement for bottom line of answer 69 (09.10.22)",
+   "kind": "amendment",
+   "date": "2009-10-22",
+   "work": "v4f2",
+   "page": "111",
+   "location": "replacement for bottom line of answer 69",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-69",
+   "nature": "bibliography",
+   "concepts": "algorithm-7-2-1-2p",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 69's closing reference is replaced by Discrete Mathematics 309 (2009).",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:140",
+   "printed_key": "4f2.112 lines 9--13 of answer 73 (08.10.11)",
+   "kind": "bug",
+   "date": "2008-10-11",
+   "work": "v4f2",
+   "page": "112",
+   "location": "lines 9--13 of answer 73",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-73",
+   "nature": "math",
+   "concepts": "cayley-graph",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 73 (Theorem R's hypotheses): the argument is redone with induced permutations alpha-hat and beta-hat on the vertex set, whose cycle counts give the odd-cycle conclusion.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:141",
+   "printed_key": "4f2.112 replacement for lines 4--10 of answer 74 (08.10.11)",
+   "kind": "bug",
+   "date": "2008-10-11",
+   "work": "v4f2",
+   "page": "112",
+   "location": "replacement for lines 4--10 of answer 74",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-74",
+   "nature": "math",
+   "concepts": "cayley-graph",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 74 (Rankin's criterion): lines 4-10 replaced by a corrected argument with gamma-hat = alpha-hat beta-hat^-, ending in the coprimality condition.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:142",
+   "printed_key": "4f2.112 line $-1$ (08.03.24)",
+   "kind": "improvement",
+   "date": "2008-03-24",
+   "work": "v4f2",
+   "page": "112",
+   "location": "line $-1$",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-75",
+   "nature": "typo",
+   "concepts": "cayley-graph",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 75: Erdős is spelled with an umlaut, as in the cited paper.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:143",
+   "printed_key": "4f2.113 last line of answer 75 (08.10.11)",
+   "kind": "amendment",
+   "date": "2008-10-11",
+   "work": "v4f2",
+   "page": "113",
+   "location": "last line of answer 75",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-75",
+   "nature": "notation",
+   "concepts": "cayley-graph",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 75: the directed torus is written with oriented-cycle symbols.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:144",
+   "printed_key": "4f2.113 last line of answer 76 (05.02.17)",
+   "kind": "bug",
+   "date": "2005-02-17",
+   "work": "v4f2",
+   "page": "113",
+   "location": "last line of answer 76",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-76",
+   "nature": "math",
+   "concepts": "knights-tour",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 76 (toroidal knight's tours): summation range k = 1..d-1 corrected to k = 0..d.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:145",
+   "printed_key": "4f2.114 new sentence appended to answer 79 (08.02.03)",
+   "kind": "amendment",
+   "date": "2008-02-03",
+   "work": "v4f2",
+   "page": "114",
+   "location": "new sentence appended to answer 79",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-79",
+   "nature": "cross-ref",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 79 (MMIX nybble swap for (45)) adds a pointer to the similar code 7.1.3-(69).",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:146",
+   "printed_key": "4f2.114 first line of answer 81 (10.03.22)",
+   "kind": "improvement",
+   "date": "2010-03-22",
+   "work": "v4f2",
+   "page": "114",
+   "location": "first line of answer 81",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-81",
+   "nature": "program",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 81's MMIX program: the first line's register declaration is dropped, leaving just k.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:147",
+   "printed_key": "4f2.116 line 3 (06.12.02)",
+   "kind": "bug",
+   "date": "2006-12-02",
+   "work": "v4f2",
+   "page": "116",
+   "location": "line 3",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-89",
+   "nature": "math",
+   "concepts": "algorithm-7-2-1-2v",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 89 (Peczarski's estimate on topological sorts): strict inequality j > 1.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:148",
+   "printed_key": "4f2.116 line 8 (06.02.26)",
+   "kind": "bug",
+   "date": "2006-02-26",
+   "work": "v4f2",
+   "page": "116",
+   "location": "line 8",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-89",
+   "nature": "typo",
+   "concepts": "algorithm-7-2-1-2v",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 89: malformed summation subscript j+1 corrected to j=1.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:149",
+   "printed_key": "4f2.116 line 9 (06.12.02)",
+   "kind": "bug",
+   "date": "2006-12-02",
+   "work": "v4f2",
+   "page": "116",
+   "location": "line 9",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-89",
+   "nature": "math",
+   "concepts": "algorithm-7-2-1-2v",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 89: sign of the (-1)^j F_{r+1-j} term corrected from + to -.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:150",
+   "printed_key": "4f2.117 lines 3--5 of answer 100 (05.02.12)",
+   "kind": "amendment",
+   "date": "2005-02-12",
+   "work": "v4f2",
+   "page": "117",
+   "location": "lines 3--5 of answer 100",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-100",
+   "nature": "new-text",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 100: a conjecture is replaced by King's 2006 result that indecomposable permutations can be generated by single transpositions, with adjacent transpositions suggested.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:151",
+   "printed_key": "4f2.118 line 4 of answer 105 (06.03.29)",
+   "kind": "bug",
+   "date": "2006-03-29",
+   "work": "v4f2",
+   "page": "118",
+   "location": "line 4 of answer 105",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-105",
+   "nature": "typo",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 105 (weak orders): closing quotation punctuation fixed.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:152",
+   "printed_key": "4f2.119 line 10 of answer 108 (07.03.21)",
+   "kind": "bug",
+   "date": "2007-03-21",
+   "work": "v4f2",
+   "page": "119",
+   "location": "line 10 of answer 108",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-108",
+   "nature": "bibliography",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 108 (topswops bound): page range 239-241 corrected to 739-741.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:153",
+   "printed_key": "4f2.120 new answer 109 (10.11.11)",
+   "kind": "amendment",
+   "date": "2010-11-11",
+   "work": "v4f2",
+   "page": "120",
+   "location": "new answer 109",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-109",
+   "nature": "new-text",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "New answer 109: Sudborough and Morales (2010) prove a quadratic lower bound 19n^2/128 + O(1) on the topswops function.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:154",
+   "printed_key": "4f2.120 line 5 of answer 111 (06.03.29)",
+   "kind": "bug",
+   "date": "2006-03-29",
+   "work": "v4f2",
+   "page": "120",
+   "location": "line 5 of answer 111",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-111",
+   "nature": "cross-ref",
+   "concepts": "de-bruijn-cycle,universal-cycle-of-permutations",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 111 (universal cycles of permutations): the theorem cited is 2.3.4.2G, not 2.3.4.2D.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:155",
+   "printed_key": "4f2.120 line $-2$ of answer 111 (06.04.21)",
+   "kind": "bug",
+   "date": "2006-04-21",
+   "work": "v4f2",
+   "page": "120",
+   "location": "line $-2$ of answer 111",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-111",
+   "nature": "typo",
+   "concepts": "universal-cycle-of-permutations",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 111: \"Eulerian trials\" corrected to \"Eulerian trails\".",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:156",
+   "printed_key": "4f2.120 new answer 112 (10.01.25)",
+   "kind": "amendment",
+   "date": "2010-01-25",
+   "work": "v4f2",
+   "page": "120",
+   "location": "new answer 112",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-112",
+   "nature": "new-text",
+   "concepts": "universal-cycle-of-permutations,cayley-graph",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "New answer 112: Ruskey and Williams's (2010) recursive sigma/rho construction of explicit universal cycles of permutations, with the n = 4 example.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:157",
+   "printed_key": "4f2.120 and 121, changes to old answer 112 (08.02.03)",
+   "kind": "amendment",
+   "date": "2008-02-03",
+   "work": "v4f2",
+   "page": "120",
+   "location": "and 121, changes to old answer 112",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ans-113",
+   "nature": "answer",
+   "concepts": "universal-cycle-of-permutations",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "The old answer 112 becomes answer 113 (counting universal cycles), shortened by two edits.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:158",
+   "printed_key": "4f2.122 and following (05.02.07)",
+   "kind": "amendment",
+   "date": "2005-02-07",
+   "work": "v4f2",
+   "page": "122",
+   "location": "and following",
+   "unit": "v4f2:index",
+   "item": "v4f2:p122",
+   "nature": "index",
+   "concepts": "none",
+   "incorporated": "not applicable (fascicle-only)",
+   "standing": "observed",
+   "summary": "Collected changes to the fascicle's index occasioned by the corrections and new material.",
+   "_file": "inventory/errata/err4f2.textxt/p101-122.tsv"
+  },
+  {
+   "id": "err4f2.textxt:44",
+   "printed_key": "4f2.39 and 40 formatting change (05.06.11)",
+   "kind": "improvement",
+   "date": "2005-06-11",
+   "work": "v4f2",
+   "page": "39",
+   "location": "and 40 formatting change",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:p39",
+   "nature": "figure",
+   "concepts": "none",
+   "incorporated": "not applicable (fascicle-only)",
+   "standing": "provisional",
+   "summary": "Page-break change: the opening quotations of 7.2.1.2 move from page 39 to page 40 (affecting index page numbers).",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:45",
+   "printed_key": "4f2.39 or 40, in step L4 (09.08.10)",
+   "kind": "improvement",
+   "date": "2009-08-10",
+   "work": "v4f2",
+   "page": "39",
+   "location": "or 40, in step L4",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:alg-L",
+   "nature": "algorithm",
+   "concepts": "algorithm-7-2-1-2l",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Step L4's reversal loop is restated as a while loop.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:46",
+   "printed_key": "4f2.42 bottom line (07.08.26)",
+   "kind": "improvement",
+   "date": "2007-08-26",
+   "work": "v4f2",
+   "page": "42",
+   "location": "bottom line",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:p42:l-1",
+   "nature": "history",
+   "concepts": "plain-changes",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "The attribution under the Tintinnalogia quotation gains initials: R. Duckworth and F. Stedman.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:47",
+   "printed_key": "4f2.43 line $-21$ (05.09.17)",
+   "kind": "improvement",
+   "date": "2005-09-17",
+   "work": "v4f2",
+   "page": "43",
+   "location": "line $-21$",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:p43:l-21",
+   "nature": "wording",
+   "concepts": "algorithm-7-2-1-2p,plain-changes",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Algorithm P is viewed from a \"musical\" standpoint only (dropping \"or mathematical\").",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:48",
+   "printed_key": "4f2.44 replacement for lines 3--7 (07.10.16)",
+   "kind": "improvement",
+   "date": "2007-10-16",
+   "work": "v4f2",
+   "page": "44",
+   "location": "replacement for lines 3--7",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:alg-T",
+   "nature": "algorithm",
+   "concepts": "algorithm-7-2-1-2t",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Steps T3-T5 of Algorithm T (hunt down, offset, hunt up) are rewritten with explicit while loops.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:49",
+   "printed_key": "4f2.49 in step G3 (09.08.10)",
+   "kind": "improvement",
+   "date": "2009-08-10",
+   "work": "v4f2",
+   "page": "49",
+   "location": "in step G3",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:alg-G",
+   "nature": "algorithm",
+   "concepts": "algorithm-7-2-1-2g",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Step G3's carry loop on c_k restated as a while loop.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:50",
+   "printed_key": "4f2.51 in step G2.1 (09.08.10)",
+   "kind": "improvement",
+   "date": "2009-08-10",
+   "work": "v4f2",
+   "page": "51",
+   "location": "in step G2.1",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:alg-G",
+   "nature": "algorithm",
+   "concepts": "algorithm-7-2-1-2g",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Bypass step G2.1 restated as a while loop.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:51",
+   "printed_key": "4f2.52 line 6 after the illustration (09.04.19)",
+   "kind": "bug",
+   "date": "2009-04-19",
+   "work": "v4f2",
+   "page": "52",
+   "location": "line 6 after the illustration",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:p52:l6",
+   "nature": "math",
+   "concepts": "algorithm-7-2-1-2g,sims-table",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "In the tree view of the general permutation generator, the move to a right sibling goes from c_{n-1}..c_{k+1}(j-1) to c_{n-1}..c_{k+1}j (indices shifted by one).",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:52",
+   "printed_key": "4f2.57 in step E3 (09.08.10)",
+   "kind": "improvement",
+   "date": "2009-08-10",
+   "work": "v4f2",
+   "page": "57",
+   "location": "in step E3",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:alg-E",
+   "nature": "algorithm",
+   "concepts": "algorithm-7-2-1-2e",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Step E3's carry loop restated as a while loop.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:53",
+   "printed_key": "4f2.57 in step E5 (09.08.10)",
+   "kind": "improvement",
+   "date": "2009-08-10",
+   "work": "v4f2",
+   "page": "57",
+   "location": "in step E5",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:alg-E",
+   "nature": "algorithm",
+   "concepts": "algorithm-7-2-1-2e",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Step E5's reversal of b_j..b_k restated as a while loop.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:54",
+   "printed_key": "4f2.61 line 7 of {\\eq(45)} (05.05.19)",
+   "kind": "amendment",
+   "date": "2005-05-19",
+   "work": "v4f2",
+   "page": "61",
+   "location": "line 7 of {\\eq(45)}",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:eq-45",
+   "nature": "program",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "MMIX fragment (45): the logical AND is written with the bitwise operator.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:55",
+   "printed_key": "4f2.61 line 6 of {\\eq(46)} (05.05.19)",
+   "kind": "amendment",
+   "date": "2005-05-19",
+   "work": "v4f2",
+   "page": "61",
+   "location": "line 6 of {\\eq(46)}",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:eq-46",
+   "nature": "program",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "MMIX fragment (46): the logical OR is written with the bitwise operator.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:56",
+   "printed_key": "4f2.63 line 4 of Algorithm V (10.03.22)",
+   "kind": "amendment",
+   "date": "2010-03-22",
+   "work": "v4f2",
+   "page": "63",
+   "location": "line 4 of Algorithm V",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:alg-V",
+   "nature": "algorithm",
+   "concepts": "algorithm-7-2-1-2v",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Algorithm V's convention is extended so that both a_0 and the inverse's a'_0 are 0.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:57",
+   "printed_key": "4f2.67 replacement for exercise 31 in Volume 4A (10.01.02)",
+   "kind": "amendment",
+   "date": "2010-01-02",
+   "work": "v4f2",
+   "page": "67",
+   "location": "replacement for exercise 31 in Volume 4A",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ex-31",
+   "nature": "exercise",
+   "concepts": "alphametic",
+   "incorporated": "v4a 1st printing (stated)",
+   "standing": "observed",
+   "summary": "Exercise 31 (Yoshigahara's fraction puzzle) gains a part (b) on digit strings whose prefixes are divisible by their lengths; Volume 4A only.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:58",
+   "printed_key": "4f2.68 line 2 of exercise 45 (09.10.16)",
+   "kind": "amendment",
+   "date": "2009-10-16",
+   "work": "v4f2",
+   "page": "68",
+   "location": "line 2 of exercise 45",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ex-45",
+   "nature": "exercise",
+   "concepts": "algorithm-7-2-1-2x",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 45(b)'s index sequence u_1..u_9 for Algorithm X is replaced by 161800000.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:59",
+   "printed_key": "4f2.70 lines $-3$ and $-2$ (09.10.24)",
+   "kind": "improvement",
+   "date": "2009-10-24",
+   "work": "v4f2",
+   "page": "70",
+   "location": "lines $-3$ and $-2$",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ex-69",
+   "nature": "math",
+   "concepts": "algorithm-7-2-1-2p",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Step Z1 of exercise 69's three-involution generator restricts the initial a_j assignments to j >= 1.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:60",
+   "printed_key": "4f2.71 replacement for line 8 (09.10.11)",
+   "kind": "bug",
+   "date": "2009-10-11",
+   "work": "v4f2",
+   "page": "71",
+   "location": "replacement for line 8",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ex-69",
+   "nature": "math",
+   "concepts": "algorithm-7-2-1-2p",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Step Z2 of exercise 69: the formulas recovering the two elements just swapped by Algorithm P's step P5 exchange their bracketed o_j conditions.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:61",
+   "printed_key": "4f2.71 last line of exercise 69 (09.09.05)",
+   "kind": "bug",
+   "date": "2009-09-05",
+   "work": "v4f2",
+   "page": "71",
+   "location": "last line of exercise 69",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ex-69",
+   "nature": "algorithm",
+   "concepts": "algorithm-7-2-1-2p",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 69: step Z4 must terminate when A_1..A_n reaches n..1.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:62",
+   "printed_key": "4f2.71 line 2 of exercise 74 (08.10.10)",
+   "kind": "improvement",
+   "date": "2008-10-10",
+   "work": "v4f2",
+   "page": "71",
+   "location": "line 2 of exercise 74",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ex-74",
+   "nature": "wording",
+   "concepts": "cayley-graph",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 74 (Rankin): the Hamiltonian cycle is said to be in the Cayley graph for G.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:63",
+   "printed_key": "4f2.72 line 1 of exercise 75 (08.12.20)",
+   "kind": "amendment",
+   "date": "2008-12-20",
+   "work": "v4f2",
+   "page": "72",
+   "location": "line 1 of exercise 75",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ex-75",
+   "nature": "exercise",
+   "concepts": "cayley-graph",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 75 (directed torus) re-rated from M25 to M26.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:64",
+   "printed_key": "4f2.72 line 1 of exercise 75 (08.10.11)",
+   "kind": "amendment",
+   "date": "2008-10-11",
+   "work": "v4f2",
+   "page": "72",
+   "location": "line 1 of exercise 75",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ex-75",
+   "nature": "notation",
+   "concepts": "cayley-graph",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 75: the directed torus is written with oriented-cycle symbols.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:65",
+   "printed_key": "4f2.72 line 3 of exercise 76 (05.02.17)",
+   "kind": "improvement",
+   "date": "2005-02-17",
+   "work": "v4f2",
+   "page": "72",
+   "location": "line 3 of exercise 76",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ex-76",
+   "nature": "notation",
+   "concepts": "knights-tour",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 76 (northeasterly knight's tour on a torus): the step relation is a congruence, not an equality.",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:66",
+   "printed_key": "4f2.73 line 1 of exercise 89 (10.03.22)",
+   "kind": "improvement",
+   "date": "2010-03-22",
+   "work": "v4f2",
+   "page": "73",
+   "location": "line 1 of exercise 89",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ex-89",
+   "nature": "cross-ref",
+   "concepts": "algorithm-7-2-1-2v",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 89 refers to numbers t_j \"defined before\" (51) rather than \"in\" (51).",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:67",
+   "printed_key": "4f2.75 replacement for exercise 112 (08.02.03)",
+   "kind": "amendment",
+   "date": "2008-02-03",
+   "work": "v4f2",
+   "page": "75",
+   "location": "replacement for exercise 112",
+   "unit": "v4f2:7.2.1.2",
+   "item": "v4f2:7.2.1.2:ex-112",
+   "nature": "new-exercise",
+   "concepts": "universal-cycle-of-permutations,cayley-graph",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 112 replaced by Williams's (2007) explicit universal cycles of permutations via Hamiltonian cycles in a two-generator Cayley graph; the old 112 becomes exercise 113 (HM43).",
+   "_file": "inventory/errata/err4f2.textxt/p39-75.tsv"
+  },
+  {
+   "id": "err4f2.textxt:68",
+   "printed_key": "4f2.76 running headline should be blank (08.10.11)",
+   "kind": "bug",
+   "date": "2008-10-11",
+   "work": "v4f2",
+   "page": "76",
+   "location": "running headline should be blank",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:p76",
+   "nature": "typo",
+   "concepts": "none",
+   "incorporated": "not applicable (fascicle-only)",
+   "standing": "observed",
+   "summary": "The running headline of the first answer page wrongly carried \"7.2.1.2\" and is to be blank.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:69",
+   "printed_key": "4f2.76 for greater elegance in answer 5 line 4 (05.06.09)",
+   "kind": "amendment",
+   "date": "2005-06-09",
+   "work": "v4f2",
+   "page": "76",
+   "location": "for greater elegance in answer 5 line 4",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-5",
+   "nature": "math",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 5 (bit-reversal permutation): an inequality is reversed, j < k instead of j > k, for elegance.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:70",
+   "printed_key": "4f2.76 in answer 5 (10.01.30)",
+   "kind": "improvement",
+   "date": "2010-01-30",
+   "work": "v4f2",
+   "page": "76",
+   "location": "in answer 5",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-5",
+   "nature": "notation",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "The algorithm in answer 5 has its steps renamed R1-R4 to Z1-Z4.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:71",
+   "printed_key": "4f2.77 in answers 12 and 13 (10.01.30)",
+   "kind": "improvement",
+   "date": "2010-01-30",
+   "work": "v4f2",
+   "page": "77",
+   "location": "in answers 12 and 13",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-12",
+   "nature": "notation",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "The composition-generating algorithm in answers 12-13 has steps renamed A1-A4 to C1-C4.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:72",
+   "printed_key": "4f2.78 in answer 14 (10.01.30)",
+   "kind": "improvement",
+   "date": "2010-01-30",
+   "work": "v4f2",
+   "page": "78",
+   "location": "in answer 14",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-14",
+   "nature": "notation",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "The algorithm in answer 14 (strings of varying length in lexicographic order) has steps renamed S1-S5 to V1-V5.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:73",
+   "printed_key": "4f2.78 in answer 15 (10.01.30)",
+   "kind": "improvement",
+   "date": "2010-01-30",
+   "work": "v4f2",
+   "page": "78",
+   "location": "in answer 15",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-15",
+   "nature": "notation",
+   "concepts": "loopless-generation",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "The loopless algorithm in answer 15 has steps renamed T1-T6 to J1-J6.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:74",
+   "printed_key": "472.78 line 2 of answer 16 (09.03.19)",
+   "kind": "bug",
+   "date": "2009-03-19",
+   "work": "v4f2",
+   "page": "78",
+   "location": "line 2 of answer 16",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-16",
+   "nature": "math",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 16: the mapping is g(a_1..a_n) = b_1..b_n, with arguments and values the other way round.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:75",
+   "printed_key": "4f2.78 line 3 of answer 17 (09.04.25)",
+   "kind": "improvement",
+   "date": "2009-04-25",
+   "work": "v4f2",
+   "page": "78",
+   "location": "line 3 of answer 17",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-17",
+   "nature": "wording",
+   "concepts": "gray-binary-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 17 (Karnaugh map): \"coordinates\" becomes \"coordinate positions\".",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:76",
+   "printed_key": "4f2.78 line 2 of answer 18 (07.08.26)",
+   "kind": "bug",
+   "date": "2007-08-26",
+   "work": "v4f2",
+   "page": "78",
+   "location": "line 2 of answer 18",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-18",
+   "nature": "bibliography",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 18 (Lee weight): the journal is IRE Transactions, not IEEE Transactions.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:77",
+   "printed_key": "4f2.80 line 1 (06.10.18)",
+   "kind": "amendment",
+   "date": "2006-10-18",
+   "work": "v4f2",
+   "page": "80",
+   "location": "line 1",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-25",
+   "nature": "cross-ref",
+   "concepts": "gray-binary-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 25: placeholder 7.1-00 resolved to exercise 7.1.3-3.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:78",
+   "printed_key": "4f2.80 line 6 (09.03.19)",
+   "kind": "bug",
+   "date": "2009-03-19",
+   "work": "v4f2",
+   "page": "80",
+   "location": "line 6",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-25",
+   "nature": "math",
+   "concepts": "gray-binary-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 25: the extremal p is characterised by 2^{floor(lg p)+1} - p = ceil(2^t/3), not p = ceil(2^t/3).",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:79",
+   "printed_key": "4f2.80 last line of answer 25 (05.09.17)",
+   "kind": "amendment",
+   "date": "2005-09-17",
+   "work": "v4f2",
+   "page": "80",
+   "location": "last line of answer 25",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-25",
+   "nature": "bibliography",
+   "concepts": "gray-binary-code,mixed-radix-gray-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 25 extended: the analogous bound ceil(m^t/(m^2-1)) for modular m-ary Gray codes, also for reflected ones when m is even, with van Zanten and Suparta (2003) references.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:80",
+   "printed_key": "4f2.81 line 3 of answer 30 (07.03.23)",
+   "kind": "bug",
+   "date": "2007-03-23",
+   "work": "v4f2",
+   "page": "81",
+   "location": "line 3 of answer 30",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-30",
+   "nature": "math",
+   "concepts": "gray-binary-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 30 (in-place Gray permutation of an array): subscript b_{j+l+1} corrected to b_{j+2^l}.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:81",
+   "printed_key": "4f2.81 in answer 30 (05.05.19)",
+   "kind": "amendment",
+   "date": "2005-05-19",
+   "work": "v4f2",
+   "page": "81",
+   "location": "in answer 30",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-30",
+   "nature": "notation",
+   "concepts": "gray-binary-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 30: AND written with the bitwise operator in lines 11 and 13, and placeholder 7.1-00 resolved to 7.1.3-79.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:82",
+   "printed_key": "4f2.81 in step Q2 of answer 30 (09.08.10)",
+   "kind": "improvement",
+   "date": "2009-08-10",
+   "work": "v4f2",
+   "page": "81",
+   "location": "in step Q2 of answer 30",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-30",
+   "nature": "algorithm",
+   "concepts": "gray-binary-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Step Q2 of answer 30's algorithm restated as a while loop.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:83",
+   "printed_key": "4f2.81 or 82, line 1 of answer 34 (06.01.22)",
+   "kind": "bug",
+   "date": "2006-01-22",
+   "work": "v4f2",
+   "page": "81",
+   "location": "or 82, line 1 of answer 34",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-34",
+   "nature": "math",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 34 (Paley functions via Rademacher functions): the factor r_{j+1}^{b_j} gains its argument (x).",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:84",
+   "printed_key": "4f2.82, line 6 of answer 35 (07.04.03)",
+   "kind": "amendment",
+   "date": "2007-04-03",
+   "work": "v4f2",
+   "page": "82",
+   "location": "line 6 of answer 35",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-35",
+   "nature": "wording",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 35 (Paley matrix): \"Kronecker product\" becomes \"direct product\".",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:85",
+   "printed_key": "4f2.82 in answer 36 (10.01.30)",
+   "kind": "improvement",
+   "date": "2010-01-30",
+   "work": "v4f2",
+   "page": "82",
+   "location": "in answer 36",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-36",
+   "nature": "notation",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "The Walsh-transform algorithm in answer 36 has steps renamed W1-W3 to T1-T3.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:86",
+   "printed_key": "4f2.82, line 3 of answer 37 (09.03.23)",
+   "kind": "bug",
+   "date": "2009-03-23",
+   "work": "v4f2",
+   "page": "82",
+   "location": "line 3 of answer 37",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-37",
+   "nature": "math",
+   "concepts": "walsh-function",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 37 (sign changes of Walsh functions): denominator 2^e corrected to 2^{e+1}.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:87",
+   "printed_key": "4f2.82 line 1 of answer 39 (06.01.22)",
+   "kind": "bug",
+   "date": "2006-01-22",
+   "work": "v4f2",
+   "page": "82",
+   "location": "line 1 of answer 39",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-39",
+   "nature": "typo",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 39 (Sylvester's orthogonal matrices): first paragraph labelled (a).",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:88",
+   "printed_key": "4f2.82 line 4 of answer 39 (09.04.13)",
+   "kind": "bug",
+   "date": "2009-04-13",
+   "work": "v4f2",
+   "page": "82",
+   "location": "line 4 of answer 39",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-39",
+   "nature": "math",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 39: a sum of indices and of p-values corrected to XORs, (j XOR j')(p(j) XOR p(j')).",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:89",
+   "printed_key": "4f2.83 line 5 (05.05.02)",
+   "kind": "amendment",
+   "date": "2005-05-02",
+   "work": "v4f2",
+   "page": "83",
+   "location": "line 5",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-39",
+   "nature": "bibliography",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 39 adds a 2005 erratum to Baez's octonions survey and Conway and Smith's On Quaternions and Octonions (2003).",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:90",
+   "printed_key": "4f2.84 replacement for answers 44--48 (09.03.26)",
+   "kind": "amendment",
+   "date": "2009-03-26",
+   "work": "v4f2",
+   "page": "84",
+   "location": "replacement for answers 44--48",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-44",
+   "nature": "new-text",
+   "concepts": "gray-cycle",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answers 44-48 replaced to match the new exercises: matchings from Gray cycles, the Feder-Subi construction and its count, Information Processing Letters 109 (2009), and the bounds n/(4e) <~ d(n)^{1/2^n} <~ n/e.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:91",
+   "printed_key": "4f2.85 replacement for answer 51 (05.09.18)",
+   "kind": "amendment",
+   "date": "2005-09-18",
+   "work": "v4f2",
+   "page": "85",
+   "location": "replacement for answer 51",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-51",
+   "nature": "new-text",
+   "concepts": "balanced-gray-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 51 replaced by an explicit proof of Corollary B via Theorem D, with the history of balanced Gray codes (Bakos 1950s, Adam 1968, Pollak, Robinson and Cohn 1981).",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:92",
+   "printed_key": "4f2.85 new answer (09.10.23)",
+   "kind": "amendment",
+   "date": "2009-10-23",
+   "work": "v4f2",
+   "page": "85",
+   "location": "new answer",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-55",
+   "nature": "new-text",
+   "concepts": "gray-cycle",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "New answer 55: any perfect matching of K_{2^n} extends by a matching of the n-cube to a Hamiltonian cycle, in O(2^n) steps (Fink 2007).",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:93",
+   "printed_key": "4f2.86 last line of answer 59 (09.04.13)",
+   "kind": "bug",
+   "date": "2009-04-13",
+   "work": "v4f2",
+   "page": "86",
+   "location": "last line of answer 59",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-59",
+   "nature": "math",
+   "concepts": "gray-cycle",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 59 (nonlocal Gray cycles): the four-element window is v_k..v_{k+3}, not v_{k-1}..v_{k+2}.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:94",
+   "printed_key": "4f2.87 in answer 64 (10.02.28)",
+   "kind": "bug",
+   "date": "2010-02-28",
+   "work": "v4f2",
+   "page": "87",
+   "location": "in answer 64",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-64",
+   "nature": "math",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 64 (Goddyn-Gvozdjak Gray streams): the bound is expressed in N rather than m+n, with epsilon < 1 + [N = m+n].",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:95",
+   "printed_key": "4f2.88 first line of answer 67 (09.04.13)",
+   "kind": "bug",
+   "date": "2009-04-13",
+   "work": "v4f2",
+   "page": "88",
+   "location": "first line of answer 67",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-67",
+   "nature": "math",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 67 (maximally changing binary sequences): subscript 2^n - 1 corrected to 2^{n-1} - 1.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:96",
+   "printed_key": "4f2.89 in answer 73 (10.01.30)",
+   "kind": "improvement",
+   "date": "2010-01-30",
+   "work": "v4f2",
+   "page": "89",
+   "location": "in answer 73",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-73",
+   "nature": "notation",
+   "concepts": "monotonic-gray-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 73's monotonic Gray code construction has steps renamed R1-R5 to X1-X5 and S1-S10 to Y1-Y10 (Algorithm S becomes Algorithm Y).",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:97",
+   "printed_key": "4f2.89 line 4 of answer 74 (09.04.16)",
+   "kind": "bug",
+   "date": "2009-04-16",
+   "work": "v4f2",
+   "page": "89",
+   "location": "line 4 of answer 74",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-74",
+   "nature": "math",
+   "concepts": "monotonic-gray-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 74 (Savage-Winkler distances in monotonic Gray codes): estimate 3*2^n/sqrt(2 pi n) corrected to 3*2^{n+1}/sqrt(2 pi n).",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:98",
+   "printed_key": "4f2.90 replacement for answer 75 (09.06.02)",
+   "kind": "amendment",
+   "date": "2009-06-02",
+   "work": "v4f2",
+   "page": "90",
+   "location": "replacement for answer 75",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-75",
+   "nature": "answer",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 75 replaced: all trend-free canonical 5-bit delta sequences give Gray cycles, listed in six lines (two cyclically equivalent).",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:99",
+   "printed_key": "4f2.90 line 3 of answer 78 (09.04.25)",
+   "kind": "bug",
+   "date": "2009-04-25",
+   "work": "v4f2",
+   "page": "90",
+   "location": "line 3 of answer 78",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-78",
+   "nature": "math",
+   "concepts": "mixed-radix-gray-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 78 (reflected mixed-radix conversion formulas): condition b_j < m_j corrected to b_j < m_j - 1.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:100",
+   "printed_key": "4f2.93 line 6 of answer 87 (09.06.02)",
+   "kind": "bug",
+   "date": "2009-06-02",
+   "work": "v4f2",
+   "page": "93",
+   "location": "line 6 of answer 87",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-87",
+   "nature": "math",
+   "concepts": "mixed-radix-gray-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 87 (infinite Gray code on integer n-tuples): the boustrophedon product term is reversed (superscript R).",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:101",
+   "printed_key": "4f2.93 and 94, in answer 91 (10.01.30)",
+   "kind": "improvement",
+   "date": "2010-01-30",
+   "work": "v4f2",
+   "page": "93",
+   "location": "and 94, in answer 91",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-91",
+   "nature": "notation",
+   "concepts": "loopless-generation",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "The loopless zigzag-tuple algorithm in answer 91 has steps renamed Q1-Q7 to U1-U7.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:102",
+   "printed_key": "4f2.95 last line of answer 95 (05.11.05)",
+   "kind": "bug",
+   "date": "2005-11-05",
+   "work": "v4f2",
+   "page": "95",
+   "location": "last line of answer 95",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-95",
+   "nature": "wording",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 95 (interleaved periodic sequences): \"extra bits\" becomes \"extra digits\".",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:103",
+   "printed_key": "4f2.95 replacement for lines 1--3 of answer 96 (05.06.17)",
+   "kind": "amendment",
+   "date": "2005-06-17",
+   "work": "v4f2",
+   "page": "95",
+   "location": "replacement for lines 1--3 of answer 96",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-96",
+   "nature": "answer",
+   "concepts": "de-bruijn-cycle,algorithm-7-2-1-1r,algorithm-7-2-1-1d",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 96(a) rewritten: recurrences for the numbers of R, D and S coroutines, solved as S_n = 2^{floor(lg n)-1}, D_n = S_n - 1, R_n = n - 2S_n, totalling n - 1.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:104",
+   "printed_key": "4f2.95 in second paragraph of answer 96 (05.11.05)",
+   "kind": "improvement",
+   "date": "2005-11-05",
+   "work": "v4f2",
+   "page": "95",
+   "location": "in second paragraph of answer 96",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-96",
+   "nature": "math",
+   "concepts": "de-bruijn-cycle",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 96, second paragraph: the run (x')^n is qualified by x' < r.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:105",
+   "printed_key": "4f2.95 replacement for last paragraph of answer 96 (05.11.05)",
+   "kind": "bug",
+   "date": "2005-11-05",
+   "work": "v4f2",
+   "page": "95",
+   "location": "replacement for last paragraph of answer 96",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-96",
+   "nature": "math",
+   "concepts": "de-bruijn-cycle,algorithm-7-2-1-1r,algorithm-7-2-1-1d",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 96's last paragraph replaced: no exceptions arise at the end of a run x^n or just after it, so the worst case is 2 floor(lg n) + 2 nu(n) - 3 coroutine activations in all.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:106",
+   "printed_key": "4f2.95 lines 5--8 of answer 97 (09.06.02)",
+   "kind": "bug",
+   "date": "2009-06-02",
+   "work": "v4f2",
+   "page": "95",
+   "location": "lines 5--8 of answer 97",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-97",
+   "nature": "math",
+   "concepts": "de-bruijn-cycle",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 97 (binary de Bruijn cycles from R and D): partial sums Sigma(k...) corrected to Sigma f_n(k...).",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:107",
+   "printed_key": "4f2.96 line 8 of answer 98 (09.06.02)",
+   "kind": "bug",
+   "date": "2009-06-02",
+   "work": "v4f2",
+   "page": "96",
+   "location": "line 8 of answer 98",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-98",
+   "nature": "math",
+   "concepts": "de-bruijn-cycle",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 98: the periodicity of Sigma f_n is a congruence, not an equality.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:108",
+   "printed_key": "4f2.96 line 11 of answer 98 (06.01.22)",
+   "kind": "bug",
+   "date": "2006-01-22",
+   "work": "v4f2",
+   "page": "96",
+   "location": "line 11 of answer 98",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-98",
+   "nature": "math",
+   "concepts": "de-bruijn-cycle",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 98: Sigma c_n(k-2) corrected to a double sum.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:109",
+   "printed_key": "4f2.96 replacement for last two lines of answer 98 (09.06.02)",
+   "kind": "bug",
+   "date": "2009-06-02",
+   "work": "v4f2",
+   "page": "96",
+   "location": "replacement for last two lines of answer 98",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-98",
+   "nature": "math",
+   "concepts": "de-bruijn-cycle",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 98's closing remark replaced by an explicit formula for S(k) in terms of the binary gaps of k.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:110",
+   "printed_key": "4f2.98 in answer 106 (10.01.30)",
+   "kind": "improvement",
+   "date": "2010-01-30",
+   "work": "v4f2",
+   "page": "98",
+   "location": "in answer 106",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-106",
+   "nature": "notation",
+   "concepts": "algorithm-7-2-1-1f,prime-string",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "The decreasing-order prime/preprime algorithm in answer 106 has steps renamed B1-B5 to E1-E5.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:111",
+   "printed_key": "4f2.99 line 10 of answer 110 (05.04.06)",
+   "kind": "amendment",
+   "date": "2005-04-06",
+   "work": "v4f2",
+   "page": "99",
+   "location": "line 10 of answer 110",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-110",
+   "nature": "history",
+   "concepts": "de-bruijn-cycle",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 110 (ourotoruses): credit is to Antal Ivanyi and Zoltan Toth jointly.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:112",
+   "printed_key": "4f2.100 end of answer 111 (07.09.08)",
+   "kind": "amendment",
+   "date": "2007-09-08",
+   "work": "v4f2",
+   "page": "100",
+   "location": "end of answer 111",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ans-111",
+   "nature": "cross-ref",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Answer 111 (inserting + and - into 123456789 to make 100) adds a cross-reference to exercise 7.2.1.6-122.",
+   "_file": "inventory/errata/err4f2.textxt/p76-100.tsv"
+  },
+  {
+   "id": "err4f2.textxt:5",
+   "printed_key": "4f2.iii line 12 (05.09.15)",
+   "kind": "amendment",
+   "date": "2005-09-15",
+   "work": "v4f2",
+   "page": "iii",
+   "location": "line 12",
+   "unit": "v4f2:preface",
+   "item": "v4f2:piii:l12",
+   "nature": "new-text",
+   "concepts": "none",
+   "incorporated": "not applicable (fascicle-only)",
+   "standing": "observed",
+   "summary": "Preface now also announces a Fascicle 0 alongside Fascicle 1 of Volume 4.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:6",
+   "printed_key": "4f2.iv line 20 (08.10.28)",
+   "kind": "improvement",
+   "date": "2008-10-28",
+   "work": "v4f2",
+   "page": "iv",
+   "location": "line 20",
+   "unit": "v4f2:preface",
+   "item": "v4f2:piv:l20",
+   "nature": "wording",
+   "concepts": "none",
+   "incorporated": "not applicable (fascicle-only)",
+   "standing": "observed",
+   "summary": "Rewords the sentence offering the $2.56 finder's fee.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:7",
+   "printed_key": "4f2.iv lines 24 and 25 (08.10.28)",
+   "kind": "improvement",
+   "date": "2008-10-28",
+   "work": "v4f2",
+   "page": "iv",
+   "location": "lines 24 and 25",
+   "unit": "v4f2:preface",
+   "item": "v4f2:piv:l24",
+   "nature": "wording",
+   "concepts": "none",
+   "incorporated": "not applicable (fascicle-only)",
+   "standing": "observed",
+   "summary": "Rewords the promise of glory instead of money to readers who find errors.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:8",
+   "printed_key": "4f2.iv line $-13$ (05.12.04)",
+   "kind": "improvement",
+   "date": "2005-12-04",
+   "work": "v4f2",
+   "page": "iv",
+   "location": "line $-13$",
+   "unit": "v4f2:preface",
+   "item": "v4f2:piv:l-13",
+   "nature": "typo",
+   "concepts": "none",
+   "incorporated": "not applicable (fascicle-only)",
+   "standing": "observed",
+   "summary": "Spelling of the plural: \"indices\" becomes \"indexes\".",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:9",
+   "printed_key": "4f2.0 replacement for lines 3 and 4 (08.10.11)",
+   "kind": "amendment",
+   "date": "2008-10-11",
+   "work": "v4f2",
+   "page": "0",
+   "location": "replacement for lines 3 and 4",
+   "unit": "v4f2:7",
+   "item": "v4f2:p0:l3",
+   "nature": "new-text",
+   "concepts": "none",
+   "incorporated": "not applicable (fascicle-only)",
+   "standing": "provisional",
+   "summary": "Lines 3-4 of page 0 replaced by a note that the chapter's opening sections are in Fascicles 0 and 1 (2008, 2009).",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:10",
+   "printed_key": "4f2.2 in the running headline {(also on pages 4, 6, 8, \\dots!)} (08.01.29)",
+   "kind": "bug",
+   "date": "2008-01-29",
+   "work": "v4f2",
+   "page": "2",
+   "location": "in the running headline {(also on pages 4, 6, 8, \\dots!)}",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:p2",
+   "nature": "typo",
+   "concepts": "none",
+   "incorporated": "not applicable (fascicle-only)",
+   "standing": "provisional",
+   "summary": "Even-page running headlines of the fascicle gain the fascicle tag \"(F2)\".",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:11",
+   "printed_key": "4f2.3 {(and throughout the fascicle!)} (08.04.04)",
+   "kind": "bug",
+   "date": "2008-04-04",
+   "work": "v4f2",
+   "page": "3",
+   "location": "{(and throughout the fascicle!)}",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:fig-10",
+   "nature": "figure",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Every figure number in the fascicle is raised by 20, so Fig. 10 becomes Fig. 30.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:12",
+   "printed_key": "4f2.4 line 16 (06.10.18)",
+   "kind": "amendment",
+   "date": "2006-10-18",
+   "work": "v4f2",
+   "page": "4",
+   "location": "line 16",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:p4:l16",
+   "nature": "cross-ref",
+   "concepts": "gray-binary-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "The placeholder reference \"7.1-00\" (on computing the inverse Gray function) is resolved to exercise 7.1.3-117.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:13",
+   "printed_key": "4f2.4 replacement for {\\eq(12)} (09.03.11)",
+   "kind": "improvement",
+   "date": "2009-03-11",
+   "work": "v4f2",
+   "page": "4",
+   "location": "replacement for {\\eq(12)}",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:eq-12",
+   "nature": "notation",
+   "concepts": "gray-binary-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Eq. (12) for the reflected Gray code Gamma_n^R is restated as Gamma_n XOR 1 followed by n-1 zeros, with the short form 10^{n-1}.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:14",
+   "printed_key": "4f2.5, just before the footnote (09.03.11)",
+   "kind": "improvement",
+   "date": "2009-03-11",
+   "work": "v4f2",
+   "page": "5",
+   "location": "just before the footnote",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:p5",
+   "nature": "notation",
+   "concepts": "gray-binary-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Adds a bracketed remark distinguishing the repetition exponent in (1^{j+1})_2 from the power 2^{j+1} in the same formula.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:15",
+   "printed_key": "4f2.6 line 4 (06.10.18)",
+   "kind": "amendment",
+   "date": "2006-10-18",
+   "work": "v4f2",
+   "page": "6",
+   "location": "line 4",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:p6:l4",
+   "nature": "cross-ref",
+   "concepts": "gray-binary-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Placeholder reference to the ruler function, 7.1-(00), resolved to equation 7.1.3-(44).",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:16",
+   "printed_key": "4f2.8 in {\\eq(17)} (09.04.19)",
+   "kind": "amendment",
+   "date": "2009-04-19",
+   "work": "v4f2",
+   "page": "8",
+   "location": "in {\\eq(17)}",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:eq-17",
+   "nature": "notation",
+   "concepts": "walsh-function",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "In the Walsh-function formula (17) the binary expansion of k is written as an unbounded (...b2b1b0)_2 instead of n bits.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:17",
+   "printed_key": "4f2.9 line $-7$ (06.10.18)",
+   "kind": "amendment",
+   "date": "2006-10-18",
+   "work": "v4f2",
+   "page": "9",
+   "location": "line $-7$",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:p9:l-7",
+   "nature": "cross-ref",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "The reference to bit tricks learned in \"Section 7.1\" is narrowed to Section 7.1.3.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:18",
+   "printed_key": "4f2.11 in step W1 (06.10.18)",
+   "kind": "amendment",
+   "date": "2006-10-18",
+   "work": "v4f2",
+   "page": "11",
+   "location": "in step W1",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:p11",
+   "nature": "notation",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "In step W1 of the five-letter word-swap procedure (steps W1-W4, no algorithm heading in the draft) AND is written with the bitwise operator, and the placeholder 7.1-(00) becomes 7.1.3-(90).",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:19",
+   "printed_key": "4f2.11 lines 1--2 of step W2 (05.05.19)",
+   "kind": "amendment",
+   "date": "2005-05-19",
+   "work": "v4f2",
+   "page": "11",
+   "location": "lines 1--2 of step W2",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:p11",
+   "nature": "notation",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Step W2's five masks m_0..m_4 are written out in full with the bitwise AND operator.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:20",
+   "printed_key": "4f2.12 replacement for {\\eq(23)} (05.04.23)",
+   "kind": "improvement",
+   "date": "2005-04-23",
+   "work": "v4f2",
+   "page": "12",
+   "location": "replacement for {\\eq(23)}",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:eq-23",
+   "nature": "typo",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Display (23), the 21 words produced by the record-setting pair ducks/piney, is reset with punctuation and alignment; the words are unchanged from the draft.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:21",
+   "printed_key": "4f2.13 line $-7$ (09.03.26)",
+   "kind": "amendment",
+   "date": "2009-03-26",
+   "work": "v4f2",
+   "page": "13",
+   "location": "line $-7$",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:p13:l-7",
+   "nature": "cross-ref",
+   "concepts": "gray-cycle",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Reference to the exercise on the unknown exact number of Gray cycles changes from 45 to 47, following the renumbering by entry 38.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:22",
+   "printed_key": "4f2.15 line $-12$ (08.09.05)",
+   "kind": "bug",
+   "date": "2008-09-05",
+   "work": "v4f2",
+   "page": "15",
+   "location": "line $-12$",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:p15:l-12",
+   "nature": "math",
+   "concepts": "gray-path",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "In the definition of an n-bit Gray path the adjacency condition ranges over k < 2^n - 1, not k < 2^n (a path, not a cycle).",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:23",
+   "printed_key": "4f2.18 line $-6$ (09.04.19)",
+   "kind": "improvement",
+   "date": "2009-04-19",
+   "work": "v4f2",
+   "page": "18",
+   "location": "line $-6$",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:p18:l-6",
+   "nature": "wording",
+   "concepts": "mixed-radix-gray-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "with coordinates becomes \"with integer components\" in the opening of the nonbinary Gray codes discussion.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:24",
+   "printed_key": "4f2.19 line 4 (09.04.25)",
+   "kind": "improvement",
+   "date": "2009-04-25",
+   "work": "v4f2",
+   "page": "19",
+   "location": "line 4",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:p19:l4",
+   "nature": "wording",
+   "concepts": "mixed-radix-gray-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "coordinate becomes \"component\" (decimal odometer analogy of the reflected Gray code).",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:25",
+   "printed_key": "4f2.20 line 7 (09.04.25)",
+   "kind": "improvement",
+   "date": "2009-04-25",
+   "work": "v4f2",
+   "page": "20",
+   "location": "line 7",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:p20:l7",
+   "nature": "wording",
+   "concepts": "algorithm-7-2-1-1h,focus-pointers",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "coordinate becomes \"component\" in the introduction to Algorithm H and its focus pointers.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:26",
+   "printed_key": "4f2.20 bottom line (05.04.17)",
+   "kind": "bug",
+   "date": "2005-04-17",
+   "work": "v4f2",
+   "page": "20",
+   "location": "bottom line",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:p20:l-1",
+   "nature": "math",
+   "concepts": "algorithm-7-2-1-1k",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "In the subforest discussion, x_j counts nodes selected in the jth tree, not the jth forest.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:27",
+   "printed_key": "4f2.23 in Table 1 (09.03.02)",
+   "kind": "bug",
+   "date": "2009-03-02",
+   "work": "v4f2",
+   "page": "23",
+   "location": "in Table 1",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:table-1",
+   "nature": "table",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Table 1 (the smallest suitable shift-register parameters (s,t) for each n): the entry for n = 22 lists only 1, not 1,7.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:28",
+   "printed_key": "4f2.24 line $-10$ (09.04.25)",
+   "kind": "improvement",
+   "date": "2009-04-25",
+   "work": "v4f2",
+   "page": "24",
+   "location": "line $-10$",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:p24:l-10",
+   "nature": "wording",
+   "concepts": "de-bruijn-cycle,algorithm-7-2-1-1r",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "The two cycles consumed by separate coroutines in the recursive de Bruijn construction \"may be\" identical rather than \"are\".",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:29",
+   "printed_key": "4f2.25 line 12 (09.04.19)",
+   "kind": "bug",
+   "date": "2009-04-19",
+   "work": "v4f2",
+   "page": "25",
+   "location": "line 12",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:alg-D",
+   "nature": "algorithm",
+   "concepts": "algorithm-7-2-1-1d,de-bruijn-cycle",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "In the commentary on Algorithm D a reference to step D6 should be to step D5.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:30",
+   "printed_key": "4f2.26 line 9 (10.10.08)",
+   "kind": "amendment",
+   "date": "2010-10-08",
+   "work": "v4f2",
+   "page": "26",
+   "location": "line 9",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:p26:l9",
+   "nature": "bibliography",
+   "concepts": "prime-string",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "The 1958 citation for the basic result on prime strings gains its series number \"(2)\".",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:31",
+   "printed_key": "4f2.28 line 2 of exercise 1 (09.04.25)",
+   "kind": "improvement",
+   "date": "2009-04-25",
+   "work": "v4f2",
+   "page": "28",
+   "location": "line 2 of exercise 1",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ex-1",
+   "nature": "wording",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 1: \"coordinate\" becomes \"component\".",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:32",
+   "printed_key": "4f2.29 line 2 of exercise 16 (09.04.25)",
+   "kind": "improvement",
+   "date": "2009-04-25",
+   "work": "v4f2",
+   "page": "29",
+   "location": "line 2 of exercise 16",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ex-16",
+   "nature": "wording",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 16 (no loopless lexicographic binary generation): \"coordinates\" becomes \"components\".",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:33",
+   "printed_key": "4f2.29 last line of exercise 17 (09.04.25)",
+   "kind": "improvement",
+   "date": "2009-04-25",
+   "work": "v4f2",
+   "page": "29",
+   "location": "last line of exercise 17",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ex-17",
+   "nature": "wording",
+   "concepts": "gray-binary-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 17 (Karnaugh map): \"changes\" made precise as \"position changes\".",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:34",
+   "printed_key": "4f2.30 line 1 (07.07.05)",
+   "kind": "amendment",
+   "date": "2007-07-05",
+   "work": "v4f2",
+   "page": "30",
+   "location": "line 1",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ex-19",
+   "nature": "exercise",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 19 (the octacode) is re-rated from 21 to 23.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:35",
+   "printed_key": "4f2.30 line 3 (07.07.05)",
+   "kind": "improvement",
+   "date": "2007-07-05",
+   "work": "v4f2",
+   "page": "30",
+   "location": "line 3",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ex-19",
+   "nature": "exercise",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 19(a) now says the sum is of a polynomial in z_0..z_3, summed over the 256 polynomials.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:36",
+   "printed_key": "4f2.31 replacement for line 4 of exercise 29 (09.03.23)",
+   "kind": "bug",
+   "date": "2009-03-23",
+   "work": "v4f2",
+   "page": "31",
+   "location": "replacement for line 4 of exercise 29",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ex-29",
+   "nature": "math",
+   "concepts": "gray-binary-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 29 (average numerical error of Gray-coded transmission): the averaged quantity is corrected to |g^{-1}(g(k) XOR p) - k| over 0 <= k < 2^n, normalised by 2^n.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:37",
+   "printed_key": "4f2.32 line 2 of exercise 40 (09.03.02)",
+   "kind": "amendment",
+   "date": "2009-03-02",
+   "work": "v4f2",
+   "page": "32",
+   "location": "line 2 of exercise 40",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ex-40",
+   "nature": "notation",
+   "concepts": "none",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 40's alternative masks for step W2 use z (not x) and the bitwise AND operator.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:38",
+   "printed_key": "4f2.33 replacement for exercises 44--48 (09.03.26)",
+   "kind": "amendment",
+   "date": "2009-03-26",
+   "work": "v4f2",
+   "page": "33",
+   "location": "replacement for exercises 44--48",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ex-44",
+   "nature": "new-exercise",
+   "concepts": "gray-cycle",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercises 44-48 replaced: d(n) bounded by matchings of the n-cube; the Feder-Subi (2009) construction of many Gray cycles in the (4r+2)-cube; its extension to (kr+2)-cubes; asymptotics of d(n)^{1/2^n}, the last as a research problem rated HM48.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:39",
+   "printed_key": "4f2.33 line 1 of exercise 51 (08.10.11)",
+   "kind": "improvement",
+   "date": "2008-10-11",
+   "work": "v4f2",
+   "page": "33",
+   "location": "line 1 of exercise 51",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ex-51",
+   "nature": "exercise",
+   "concepts": "balanced-gray-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 51 (completing the proof of Corollary B) gains the title \"Balanced Gray cycles\".",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:40",
+   "printed_key": "4f2.33 new rating for exercise 55 (07.08.28)",
+   "kind": "amendment",
+   "date": "2007-08-28",
+   "work": "v4f2",
+   "page": "33",
+   "location": "new rating for exercise 55",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ex-55",
+   "nature": "exercise",
+   "concepts": "gray-cycle",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 55 (Ruskey and Savage's question on extending matchings of the n-cube to Gray cycles) is re-rated from 47 to 35; new answer 55 (entry 92) cites Fink (2007).",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:41",
+   "printed_key": "4f2.36 in exercise 85 (07.02.02)",
+   "kind": "amendment",
+   "date": "2007-02-02",
+   "work": "v4f2",
+   "page": "36",
+   "location": "in exercise 85",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ex-85",
+   "nature": "notation",
+   "concepts": "mixed-radix-gray-code",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 85 (Richards' product of string sequences): the product symbol becomes Knuth's boustrophedon-product sign; answers 85-87 change with it.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:42",
+   "printed_key": "4f2.37 replacement for lines 1--4 of exercise 96 (10.01.19)",
+   "kind": "amendment",
+   "date": "2010-01-19",
+   "work": "v4f2",
+   "page": "37",
+   "location": "replacement for lines 1--4 of exercise 96",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ex-96",
+   "nature": "exercise",
+   "concepts": "de-bruijn-cycle,algorithm-7-2-1-1r,algorithm-7-2-1-1d",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 96 restated: coroutines R, D and S build a de Bruijn cycle with S as base case n = 2 and D for even n > 2; part (a) asks how many coroutines of each type; re-rated M28.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  },
+  {
+   "id": "err4f2.textxt:43",
+   "printed_key": "4f2.38 in exercise 107 (09.04.25)",
+   "kind": "amendment",
+   "date": "2009-04-25",
+   "work": "v4f2",
+   "page": "38",
+   "location": "in exercise 107",
+   "unit": "v4f2:7.2.1.1",
+   "item": "v4f2:7.2.1.1:ex-107",
+   "nature": "exercise",
+   "concepts": "algorithm-7-2-1-1f",
+   "incorporated": "v4a 1st printing (file note)",
+   "standing": "observed",
+   "summary": "Exercise 107 asks for Algorithm F's running time for fixed m as n grows.",
+   "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  }
+ ]
 }

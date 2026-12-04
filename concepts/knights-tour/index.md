@@ -21,6 +21,7 @@ A Hamiltonian path or cycle in the graph of knight moves on a board; 7.2.2.4 tre
 | occurs | `pf8a:7.2.2.4:ex-160` (no unit record yet) |
 | occurs | `pf8a:7.2.2.4:ex-161` (no unit record yet) |
 | occurs | `pf8a:7.2.2.4:ex-210` (no unit record yet) |
+| uses (unit record) | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
 
 ## Neighbourhood
 

@@ -82,6 +82,13 @@ Lexicographic generation, plain changes and their transitions, alphametics, a ge
 
 Every exercise is listed with its page, rating and answer page on [the exercises page](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/exercises/).
 
+## Concepts
+
+- **Defines**: [Plain changes](https://spin-arb.github.io/knuth-fascicles/concepts/plain-changes/), [Alphametic](https://spin-arb.github.io/knuth-fascicles/concepts/alphametic/), [Sims table](https://spin-arb.github.io/knuth-fascicles/concepts/sims-table/), [Cayley graph](https://spin-arb.github.io/knuth-fascicles/concepts/cayley-graph/), [Universal cycle of permutations](https://spin-arb.github.io/knuth-fascicles/concepts/universal-cycle-of-permutations/), [Algorithm 7.2.1.2L (Lexicographic permutation generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2l/), [Algorithm 7.2.1.2P (Plain changes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2p/), [Algorithm 7.2.1.2T (Plain change transitions)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2t/), [Algorithm 7.2.1.2G (General permutation generator)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2g/), [Algorithm 7.2.1.2X (Lexicographic permutations with restricted prefixes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2x/), [Algorithm 7.2.1.2H (Dual permutation generator)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2h/), [Algorithm 7.2.1.2C (Permutation generation by cyclic shifts)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2c/), [Algorithm 7.2.1.2E (Ehrlich swaps)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2e/), [Algorithm 7.2.1.2V (All topological sorts)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2v/)
+- **Uses**: [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/), [Knight's tour](https://spin-arb.github.io/knuth-fascicles/concepts/knights-tour/)
+
+Basis of the list: concept records from errata-resolution--err4f2; Langdon's method, topswops, weak orders and others are not yet recorded
+
 ## Knuth's cross-references
 
 | Reference as printed | Inventoried candidates (by edition) |

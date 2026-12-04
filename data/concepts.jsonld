@@ -10,6 +10,851 @@
    "skos:prefLabel": "knuth-fascicles concepts"
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1d/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-1-1d",
+   "skos:prefLabel": "Algorithm 7.2.1.1D (Doubly recursive de Bruijn cycle generation)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Given two independently running coroutines for m-ary de Bruijn cycles of length m^n (whose cycles may be identical, as err4f2.textxt:28 rewords), a coroutine for one of length m^(2n); used for even orders in exercise 96 as amended. Heading at pf2a p.24 = v4f2 p.24.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1:alg-D",
+    "pf2a:7.2.1.1:alg-D",
+    "v4a:7.2.1.1"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:7.2.1.1:ex-96",
+    "v4f2:7.2.1.1:ans-96"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1r/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2a p.24 = v4f2 p.24 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): R raises the order from n to n+1, D doubles it to 2n"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1f/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-1-1f",
+   "skos:prefLabel": "Algorithm 7.2.1.1F (Prime and preprime string generation)",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "Fredricksen-Maiorana algorithm"
+   ],
+   "skos:scopeNote": "Visits all m-ary preprime strings of length n in lexicographic order, identifying which are prime; discovered by Fredricksen and Maiorana while seeking de Bruijn cycles, and justified by Theorem Q. Heading at pf2a p.27 = v4f2 p.27.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1:alg-F",
+    "pf2a:7.2.1.1:alg-F",
+    "v4a:7.2.1.1"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:7.2.1.1:ex-107",
+    "v4f2:7.2.1.1:ans-106"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/prime-string/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2a p.27 = v4f2 p.27 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Theorem Q explains why the algorithm is correct"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1g/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-1-1g",
+   "skos:prefLabel": "Algorithm 7.2.1.1G (Gray binary generation)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Visits all binary n-tuples in the order of the Gray binary code, keeping a parity bit to decide which bit to complement next. Heading at pf2a p.6 = v4f2 p.6.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1:alg-G",
+    "pf2a:7.2.1.1:alg-G",
+    "v4a:7.2.1.1"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:7.2.1.1:eq-12"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1m/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf2a p.6 = v4f2 p.6 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): same tuples, Gray order instead of counting"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1h/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-1-1h",
+   "skos:prefLabel": "Algorithm 7.2.1.1H (Loopless reflected mixed-radix Gray generation)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Visits all mixed-radix n-tuples in reflected Gray order, changing one component by +-1 per step, looplessly with focus pointers and direction bits. Heading at pf2a p.20 = v4f2 p.20.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1:alg-H",
+    "pf2a:7.2.1.1:alg-H",
+    "v4a:7.2.1.1"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:p20:l7"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1l/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf2a p.20 = v4f2 p.20 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): the case m_j = 2 is Gray binary"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/focus-pointers/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2a p.20 = v4f2 p.20 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv) line 7"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/loopless-generation/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2a p.20 = v4f2 p.20 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1k/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-1-1k",
+   "skos:prefLabel": "Algorithm 7.2.1.1K (Loopless reflected subforest generation)",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "Koda-Ruskey algorithm"
+   ],
+   "skos:scopeNote": "Visits all principal subforests of a forest (sets of nodes closed under taking parents) in a Gray order that adds or removes one node per step, looplessly; the Koda-Ruskey generalisation of Algorithm H. Heading at pf2a p.21 = v4f2 p.21.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1:alg-K",
+    "pf2a:7.2.1.1:alg-K",
+    "v4a:7.2.1.1"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:p20:l-1"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1h/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2a p.20 = v4f2 p.20 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): introduced as a generalization of Algorithm H; nonbranching forests give mixed-radix tuples"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/loopless-generation/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2a p.21 = v4f2 p.21 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/focus-pointers/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf2a p.21 = v4f2 p.21 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1l/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-1-1l",
+   "skos:prefLabel": "Algorithm 7.2.1.1L (Loopless Gray binary generation)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Visits the Gray binary code with a bounded number of operations per tuple, replacing Algorithm G's parity bit by focus pointers (after Bitner, Ehrlich and Reingold). Heading at pf2a p.10 = v4f2 p.10.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1:alg-L",
+    "pf2a:7.2.1.1:alg-L",
+    "v4a:7.2.1.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1g/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2a p.10 = v4f2 p.10 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): same Gray order, focus pointers instead of a parity bit"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/focus-pointers/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2a p.10 = v4f2 p.10 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/loopless-generation/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2a p.9 = v4f2 p.9 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv) (Bitner, Ehrlich and Reingold) and p.10"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1m/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-1-1m",
+   "skos:prefLabel": "Algorithm 7.2.1.1M (Mixed-radix generation)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Visits all n-tuples with 0 <= a_j < m_j in lexicographic order by counting in the mixed-radix system; the baseline that the Gray-code algorithms of 7.2.1.1 improve. Heading at pf2a p.2 = v4f2 p.2.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1:alg-M",
+    "pf2a:7.2.1.1:alg-M",
+    "v4a:7.2.1.1"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Mixed_radix",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q6884002)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1r/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-1-1r",
+   "skos:prefLabel": "Algorithm 7.2.1.1R (Recursive de Bruijn cycle generation)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Given a coroutine that outputs an m-ary de Bruijn cycle of length m^n, a coroutine that outputs one of length m^(n+1) (for n >= 2); with Algorithm D it forms the coroutine families analysed in exercises 96-98. Heading at pf2a p.24 = v4f2 p.24.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1:alg-R",
+    "pf2a:7.2.1.1:alg-R",
+    "v4a:7.2.1.1"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:7.2.1.1:ex-96",
+    "v4f2:7.2.1.1:ans-96",
+    "v4f2:7.2.1.1:ans-97"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2c/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-1-2c",
+   "skos:prefLabel": "Algorithm 7.2.1.2C (Permutation generation by cyclic shifts)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Visits all permutations using only cyclic left shifts of prefixes a_1..a_k; Langdon's machine-level version follows, as MMIX fragments (45)-(46). Heading at pf2b p.18 = v4f2 p.56.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.2:alg-C",
+    "pf2b:7.2.1.2:alg-C",
+    "v4a:7.2.1.2"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:7.2.1.2:eq-45",
+    "v4f2:7.2.1.2:eq-46"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2e/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-1-2e",
+   "skos:prefLabel": "Algorithm 7.2.1.2E (Ehrlich swaps)",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "star transpositions"
+   ],
+   "skos:scopeNote": "Visits all permutations by star transpositions, swapping the first element with another at each step, driven by Ehrlich's precomputable index tables. Heading at pf2b p.19 = v4f2 p.57.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.2:alg-E",
+    "pf2b:7.2.1.2:alg-E",
+    "v4a:7.2.1.2"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:7.2.1.2:ans-55"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2g/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-1-2g",
+   "skos:prefLabel": "Algorithm 7.2.1.2G (General permutation generator)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Given a Sims table for a permutation group, visits every group element by a mixed-radix counter c_k whose increments apply table entries; bypass steps G2.0-G2.2 skip unwanted blocks. Heap's method is one choice of table. Heading at pf2b p.11 = v4f2 p.49.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.2:alg-G",
+    "pf2b:7.2.1.2:alg-G",
+    "v4a:7.2.1.2"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:p52:l6",
+    "v4f2:7.2.1.2:ans-37"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Heap's_algorithm",
+     "kf:match": "skos:narrowMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q16907296); pf2b p.13 = v4f2 p.51 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Heap's method as a Sims-table choice"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sims-table/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2b p.9 = v4f2 p.47 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv) (Lemma S) and p.11"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2h/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-1-2h",
+   "skos:prefLabel": "Algorithm 7.2.1.2H (Dual permutation generator)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Given a Sims table as for Algorithm G, visits all permutations through the dual (inverse-order) product form, so that the changes act on positions rather than values. Heading at pf2b p.17 = v4f2 p.55.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.2:alg-H",
+    "pf2b:7.2.1.2:alg-H",
+    "v4a:7.2.1.2"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:7.2.1.2:ans-37"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2g/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2b p.17 = v4f2 p.55 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): given a Sims table as in Algorithm G"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sims-table/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2b p.17 = v4f2 p.55 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2l/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-1-2l",
+   "skos:prefLabel": "Algorithm 7.2.1.2L (Lexicographic permutation generation)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Visits all permutations of a multiset in lexicographic order by finding the rightmost ascent, swapping in the next larger element and reversing the suffix; analysed for multisets in exercises 6-7. Heading at pf2b p.1 = v4f2 p.39.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.2:alg-L",
+    "pf2b:7.2.1.2:alg-L",
+    "v4a:7.2.1.2"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:7.2.1.2:ans-1",
+    "v4f2:7.2.1.2:ans-2",
+    "v4f2:7.2.1.2:ans-6",
+    "v4f2:7.2.1.2:ans-7"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Permutation#Generation_in_lexicographic_order",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv: article Permutation (Wikidata Q161519); section anchor not machine-checked"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2p/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-1-2p",
+   "skos:prefLabel": "Algorithm 7.2.1.2P (Plain changes)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Visits all permutations of n distinct elements by single adjacent interchanges, tracking direction o_j and offset s; the classic bell-ringers' order (Steinhaus-Johnson-Trotter). Heading at pf2b p.4 = v4f2 p.42.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.2:alg-P",
+    "pf2b:7.2.1.2:alg-P",
+    "v4a:7.2.1.2"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:7.2.1.2:ex-69",
+    "v4f2:7.2.1.2:ans-11",
+    "v4f2:7.2.1.2:ans-15",
+    "v4f2:7.2.1.2:ans-17"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Steinhaus–Johnson–Trotter_algorithm",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q4925248); title and scope judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q4925248",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Steinhaus–Johnson–Trotter_algorithm; title and scope judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/plain-changes/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2b p.4 = v4f2 p.42 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): algorithm titled Plain changes"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2t/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-1-2t",
+   "skos:prefLabel": "Algorithm 7.2.1.2T (Plain change transitions)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Precomputes the table t[1..N-1] of positions interchanged by plain changes of a given number of elements, so that a fast inner loop (for instance an alphametic solver) can apply them; steps T3-T5 hunt down and up. Heading at pf2b p.5 = v4f2 p.43.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.2:alg-T",
+    "pf2b:7.2.1.2:alg-T",
+    "v4a:7.2.1.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/plain-changes/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2b p.5 = v4f2 p.43 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): algorithm titled Plain change transitions"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2p/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf2b p.5 = v4f2 p.43 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2v/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-1-2v",
+   "skos:prefLabel": "Algorithm 7.2.1.2V (All topological sorts)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Visits all permutations consistent with a given relation, that is all topological sorts of a partial order, together with their inverses; analysed in exercises 88-92 (Peczarski's estimate in answer 89). Heading at pf2b p.25 = v4f2 p.63.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.2:alg-V",
+    "pf2b:7.2.1.2:alg-V",
+    "v4a:7.2.1.2"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:7.2.1.2:ex-89",
+    "v4f2:7.2.1.2:ans-89"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Topological_sorting",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q753127); the article treats finding one sort"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "06A07",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 06A07 'Combinatorics of partially ordered sets'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2x/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-1-2x",
+   "skos:prefLabel": "Algorithm 7.2.1.2X (Lexicographic permutations with restricted prefixes)",
+   "kf:type": "algorithm",
+   "skos:scopeNote": "Visits in lexicographic order only the permutations all of whose prefixes pass given tests, pruning rejected prefixes; used for alphametics and the prefix-divisibility puzzle of exercise 31(b). Heading at pf2b p.16 = v4f2 p.54.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.2:alg-X",
+    "pf2b:7.2.1.2:alg-X",
+    "v4a:7.2.1.2"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:7.2.1.2:ex-45",
+    "v4f2:7.2.1.2:ans-31",
+    "v4f2:7.2.1.2:ans-45"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2l/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf2b p.16 = v4f2 p.54 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): lexicographic order with prefix cutoffs"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c-dollar/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -878,6 +1723,61 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/alphametic/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "alphametic",
+   "skos:prefLabel": "Alphametic",
+   "kf:type": "puzzle",
+   "skos:altLabel": [
+    "verbal arithmetic",
+    "cryptarithm"
+   ],
+   "skos:scopeNote": "A puzzle in which letters stand for distinct digits making a word sum true (SEND + MORE = MONEY); 7.2.1.2 solves additive alphametics by running through digit permutations with Algorithm T's transition table and with Algorithm X's prefix cutoffs, and exercises 22-34 include pure and doubly true alphametics.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.2",
+    "pf2b:7.2.1.2"
+   ],
+   "kf:occursInRecord": [
+    "pf2b:7.2.1.2:alg-T",
+    "pf2b:7.2.1.2:alg-X",
+    "v4f2:7.2.1.2:ex-31",
+    "v4f2:7.2.1.2:ans-27"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Verbal_arithmetic",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q1332573); title and scope judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1332573",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Verbal_arithmetic; title and scope judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "00A08",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 00A08 'Recreational mathematics'; the match is a classification judgement"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -915,6 +1815,72 @@
      "kf:match": "skos:exactMatch",
      "kf:standing": "provisional",
      "kf:evidence": "title judgement; verify the article exists and matches"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/balanced-gray-code/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "balanced-gray-code",
+   "skos:prefLabel": "Balanced Gray cycle",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "balanced Gray code"
+   ],
+   "skos:scopeNote": "A Gray cycle whose transition counts (how often each coordinate changes) are as nearly equal as possible; Theorem D and Corollary B of 7.2.1.1 show balanced n-bit cycles exist, after Tootill's 4-bit example, and err4f2 adds the title to exercise 51 and an explicit proof with the Bakos-Adam-Pollak history to answer 51.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1:thm-D",
+    "pf2a:7.2.1.1:cor-B"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:7.2.1.1:ex-51",
+    "v4f2:7.2.1.1:ans-51"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Gray_code#Balanced_Gray_code",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv: en:Balanced_Gray_code redirects to this section"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C45",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gray-cycle/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2a p.14 = v4f2 p.14 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Tootill's cycle and Theorem D"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gray-cycle/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2a p.14 = v4f2 p.14 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
     }
    ]
   },
@@ -1030,6 +1996,65 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "pf9b p.6 margin index hints: Bombe; involution; Turing; Welchman"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/cayley-graph/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "cayley-graph",
+   "skos:prefLabel": "Cayley graph",
+   "kf:type": "mathematical-object",
+   "skos:scopeNote": "For a permutation group G with generators alpha_1..alpha_k, the directed graph on G with arcs from pi to pi alpha_j; 7.2.1.2 recasts Gray cycles for permutations as Hamiltonian cycles of Cayley graphs, with Rankin's Theorem R and exercises 68-75 and 112.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.2",
+    "pf2b:7.2.1.2"
+   ],
+   "kf:occursInRecord": [
+    "pf2b:7.2.1.2:thm-R",
+    "v4f2:7.2.1.2:ex-112",
+    "v4f2:7.2.1.2:ans-73",
+    "v4f2:7.2.1.2:ans-74"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Cayley_graph",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q859174); title and scope judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q859174",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Cayley_graph; title and scope judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C25",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C25 'Graphs and abstract algebra (groups, rings, fields, etc.)'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C45",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement"
     }
    ]
   },
@@ -1240,16 +2265,28 @@
    "skos:notation": "de-bruijn-cycle",
    "skos:prefLabel": "de Bruijn cycle",
    "kf:type": "mathematical-object",
-   "skos:scopeNote": "A cyclic sequence containing every m-ary n-tuple exactly once; generated by the recursive coroutines Algorithms 7.2.1.1R and 7.2.1.1D (programs page, CO-DEBRUIJN; ranking in exercises 7.2.1.1-97 to 99).",
+   "skos:altLabel": [
+    "de Bruijn sequence"
+   ],
+   "skos:scopeNote": "A cyclic sequence containing every m-ary n-tuple exactly once; generated by the recursive coroutines Algorithms 7.2.1.1R and 7.2.1.1D (programs page, CO-DEBRUIJN; ranking in exercises 7.2.1.1-97 to 99) and, through prime strings, by Algorithm 7.2.1.1F; treated in the starred subsection 'Shift register sequences' with Algorithms S and A.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4a/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "v4a:7.2.1.1",
-    "v4f2:7.2.1.1"
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1"
    ],
-   "kf:occursInRecord": [],
+   "kf:occursInRecord": [
+    "pf2a:7.2.1.1:alg-R",
+    "pf2a:7.2.1.1:alg-D",
+    "pf2a:7.2.1.1:alg-F",
+    "v4f2:7.2.1.1:ex-96",
+    "v4f2:7.2.1.1:ans-97",
+    "v4f2:7.2.1.1:ans-98"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -1257,7 +2294,39 @@
      "kf:code": "en:De_Bruijn_sequence",
      "kf:match": "skos:exactMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "title judgement; verify the article exists and matches"
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q1953457); title and scope judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1953457",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:De_Bruijn_sequence; title and scope judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A016031",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row A016031; counts binary de Bruijn cycles, 2^(2^(n-1)-n)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R15",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R15 'Combinatorics on words'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "94A55",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 94A55 'Shift register sequences and sequences over finite alphabets in information and communication theory'; the match is a classification judgement"
     }
    ]
   },
@@ -1481,6 +2550,51 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/focus-pointers/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "focus-pointers",
+   "skos:prefLabel": "Focus pointers",
+   "kf:type": "technique",
+   "skos:scopeNote": "An array f_0..f_n by which a loopless Gray generator finds, in constant time, the next coordinate to change; the pointers encode the binary counter implicitly through invariant relations (pf2a p.10) and drive Algorithms L, H and K.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1"
+   ],
+   "kf:occursInRecord": [
+    "pf2a:7.2.1.1:alg-L",
+    "pf2a:7.2.1.1:alg-H",
+    "pf2a:7.2.1.1:alg-K"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/loopless-generation/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf2a p.10 = v4f2 p.10 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/fullswap/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -1506,6 +2620,236 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "pf9b p.1 margin index hints: fullswap; 2-cycles; derangement; involution; perfect matchings"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gray-binary-code/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "gray-binary-code",
+   "skos:prefLabel": "Gray binary code",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "reflected binary Gray code",
+    "Gamma_n"
+   ],
+   "skos:scopeNote": "The listing of all 2^n binary n-tuples, Gamma_n, in which consecutive strings differ in one bit and the kth string is the Gray image g(k) of k; defined by reflection, with its inverse, its ruler-function transitions and its history (Stibitz, Frank Gray) in the subsection 'Gray binary code' of 7.2.1.1.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1",
+    "v4a:7.2.1.1"
+   ],
+   "kf:occursInRecord": [
+    "pf2a:7.2.1.1:alg-G",
+    "pf2a:7.2.1.1:alg-L",
+    "v4f2:7.2.1.1:eq-12"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Gray_code",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q332772); title and scope judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q332772",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Gray_code; title and scope judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A003188",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row A003188; decimal values of the Gray images g(n); the sequence, not the listing"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A006068",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row A006068; the inverse Gray function"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C45",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gray-cycle/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2a p.12 = v4f2 p.12 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Gray cycles defined in general after Gamma_n"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mixed-radix-gray-code/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf2a p.18 = v4f2 p.18 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): nonbinary reflected codes reduce to Gamma_n when every radix is 2"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gray-cycle/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "gray-cycle",
+   "skos:prefLabel": "Gray cycle (binary)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "cyclic Gray code",
+    "Hamiltonian cycle of the n-cube"
+   ],
+   "skos:scopeNote": "A cyclic listing of all 2^n binary n-tuples in which cyclically consecutive elements differ in one bit, i.e. an oriented Hamiltonian cycle of the n-cube, described by its delta sequence; d(n) counts the delta sequences (d(4) = 2688), and its growth is the subject of exercises 44-48 as replaced by err4f2.textxt:38.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1",
+    "v4a:7.2.1.1"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:7.2.1.1:ex-44",
+    "v4f2:7.2.1.1:ex-55",
+    "v4f2:7.2.1.1:ans-44"
+   ],
+   "skos:relatedMatch": [
+    "oeis:A003042"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A003042",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row A003042; counts directed n-cube Hamiltonian cycles; the entry cites TAOCP 7.2.1.1 and its a(4) = 2688 equals d(4) in pf2a p.13 = v4f2 p.13 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A066037",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row A066037; undirected count, half of A003042"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Hypercube_graph",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q958394); Gray cycles are its Hamiltonian cycles"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C45",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gray-path/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "gray-path",
+   "skos:prefLabel": "Gray path (binary)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "Gray code (path)",
+    "Hamiltonian path of the n-cube"
+   ],
+   "skos:scopeNote": "A listing v_0..v_{2^n-1} of all binary n-tuples with v_k adjacent to v_{k+1} in the n-cube for 0 <= k < 2^n - 1 (the bound as corrected by err4f2.textxt:22): a Hamiltonian path, which need not close into a Gray cycle; treated in the starred subsection 'Binary Gray paths'.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:7.2.1.1:ex-75"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A091299",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row A091299; counts directed Hamiltonian paths of the n-cube; no TAOCP figure compared"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Hamiltonian_path",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q273037)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C45",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gray-cycle/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2a p.15 = v4f2 p.15 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): a Gray cycle is a Hamiltonian cycle, a Gray code only a Hamiltonian path"
     }
    ]
   },
@@ -1631,6 +2975,184 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/loopless-generation/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "loopless-generation",
+   "skos:prefLabel": "Loopless generation",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "loopless algorithm"
+   ],
+   "skos:scopeNote": "Generating each combinatorial object from its predecessor with a bounded number of operations, no inner loop (after Ehrlich; Bitner, Ehrlich and Reingold 1976); 7.2.1.1 develops loopless generators for Gray binary code, mixed-radix Gray codes and subforests.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1"
+   ],
+   "kf:occursInRecord": [
+    "pf2a:7.2.1.1:alg-L",
+    "pf2a:7.2.1.1:alg-H",
+    "pf2a:7.2.1.1:alg-K",
+    "v4f2:7.2.1.1:ans-15",
+    "v4f2:7.2.1.1:ans-91"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Loopless_algorithm",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q6675889); title and scope judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q6675889",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Loopless_algorithm; title and scope judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mixed-radix-gray-code/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "mixed-radix-gray-code",
+   "skos:prefLabel": "Reflected mixed-radix Gray code",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "nonbinary Gray code",
+    "reflected m-ary Gray code"
+   ],
+   "skos:scopeNote": "Orderings of all n-tuples with 0 <= a_j < m_j in which one component changes by +-1 at each step (reflected) or cyclically mod m_j (modular); generated looplessly by Algorithm H, with conversion formulas (50)-(51); subsection 'Nonbinary Gray codes'.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1",
+    "v4a:7.2.1.1"
+   ],
+   "kf:occursInRecord": [
+    "pf2a:7.2.1.1:alg-H",
+    "v4f2:7.2.1.1:ans-25",
+    "v4f2:7.2.1.1:ans-78",
+    "v4f2:7.2.1.1:ex-85"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Gray_code",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q332772); its n-ary section"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Mixed_radix",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q6884002)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gray-binary-code/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf2a p.18 = v4f2 p.18 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/monotonic-gray-code/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "monotonic-gray-code",
+   "skos:prefLabel": "Monotonic Gray path",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "monotonic Gray code"
+   ],
+   "skos:scopeNote": "A binary Gray path whose weights never fall back by more than one level: nu(v_k) <= nu(v_{k+2}) throughout (Eq. (31)); Savage and Winkler's construction appears in exercises 73-74, and err4f2 corrects answer 74's distance estimate and renames the steps of answer 73's algorithm.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:7.2.1.1:ans-73",
+    "v4f2:7.2.1.1:ans-74"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Gray_code#Monotonic_Gray_code",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv: en:Monotonic_Gray_code redirects to this section"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C45",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gray-path/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2a p.15 = v4f2 p.15 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): the most important Gray paths that are not cycles"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/perfect-digital-invariant/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -1681,6 +3203,139 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf9b:7.2.2.8 p.11 (sources/registry.tsv:fasc9b.ps.gz) subsection opens with Dudeney (1923)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/plain-changes/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "plain-changes",
+   "skos:prefLabel": "Plain changes",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "Steinhaus-Johnson-Trotter order",
+    "Johnson-Trotter algorithm"
+   ],
+   "skos:scopeNote": "Running through all permutations so that each differs from its predecessor by one adjacent interchange, a pattern of 17th-century English change ringing (Fig. 18, Tintinnalogia 1668) first programmed by H. F. Trotter; Algorithm 7.2.1.2P and its transition table Algorithm T.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.2",
+    "pf2b:7.2.1.2:alg-P",
+    "v4a:7.2.1.2"
+   ],
+   "kf:occursInRecord": [
+    "pf2b:7.2.1.2:alg-T",
+    "v4f2:7.2.1.2:ex-69"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Steinhaus–Johnson–Trotter_algorithm",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q4925248); title and scope judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q4925248",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Steinhaus–Johnson–Trotter_algorithm; title and scope judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Change_ringing",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q461406); pf2b p.5 = v4f2 p.43 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv) Fig. 18"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05A05 'Permutations, words, matrices'; the match is a classification judgement"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/prime-string/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "prime-string",
+   "skos:prefLabel": "Prime string",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "Lyndon word",
+    "standard sequence"
+   ],
+   "skos:scopeNote": "Definition P: a nonempty string lexicographically smaller than each of its proper suffixes; Knuth's name for Lyndon words (Lyndon's 'standard sequences'). Preprime strings and n-extensions (Definition Q, Theorem Q) underlie Algorithm F, which Fredricksen and Maiorana found while seeking de Bruijn cycles.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1",
+    "pf2a:7.2.1.1:def-P",
+    "pf2a:7.2.1.1:thm-P",
+    "v4a:7.2.1.1"
+   ],
+   "kf:occursInRecord": [
+    "pf2a:7.2.1.1:def-Q",
+    "pf2a:7.2.1.1:thm-Q",
+    "pf2a:7.2.1.1:alg-F"
+   ],
+   "skos:exactMatch": [
+    "wikipedia:en:Lyndon_word",
+    "wikidata:Q1878827"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Lyndon_word",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q1878827); pf2a p.26 = v4f2 p.26 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv) equates prime strings with Lyndon words"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1878827",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Lyndon_word; pf2a p.26 = v4f2 p.26 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv) equates prime strings with Lyndon words"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A001037",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row A001037; counts binary Lyndon words (its comments); the binary case only"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R15",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R15 'Combinatorics on words'; the match is a classification judgement"
     }
    ]
   },
@@ -1818,6 +3473,61 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "programs.html entry SIMPATH (sources/registry.tsv:programs.html) change files for Hamiltonian paths"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sims-table/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "sims-table",
+   "skos:prefLabel": "Sims table",
+   "kf:type": "data-structure",
+   "skos:altLabel": [
+    "table of coset representatives"
+   ],
+   "skos:scopeNote": "Sets S_1..S_{n-1} of permutations (after Charles C. Sims) such that every element of a permutation group is uniquely a product of one member of each; Lemma S characterises them, and they parameterise the general permutation generator Algorithm 7.2.1.2G and its dual H.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.2",
+    "pf2b:7.2.1.2:lemma-S"
+   ],
+   "kf:occursInRecord": [
+    "pf2b:7.2.1.2:alg-G",
+    "pf2b:7.2.1.2:alg-H",
+    "v4f2:7.2.1.2:ans-36",
+    "v4f2:7.2.1.2:ans-37",
+    "v4f2:7.2.1.2:ans-43"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Schreier–Sims_algorithm",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q7432874); builds the base and strong generating set a Sims table records"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Strong_generating_set",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q7624555)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "20B35",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 20B35 'Subgroups of symmetric groups'; the match is a classification judgement"
     }
    ]
   },
@@ -1989,6 +3699,134 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "pf9b p.7 margin index hints: union-find algorithm"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/universal-cycle-of-permutations/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "universal-cycle-of-permutations",
+   "skos:prefLabel": "Universal cycle of permutations",
+   "kf:type": "mathematical-object",
+   "skos:scopeNote": "A permutation analog of a de Bruijn cycle (exercise 111): a cycle of n! symbols whose successive windows correspond one-to-one with the permutations; err4f2 adds Williams's explicit constructions as exercise and answer 112 (via Hamiltonian cycles in a two-generator Cayley graph) and moves the counting problem to exercise 113.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.2:ex-111",
+    "pf2b:7.2.1.2"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:7.2.1.2:ex-112",
+    "v4f2:7.2.1.2:ans-112",
+    "v4f2:7.2.1.2:ans-113"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Superpermutation",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q17048413); a different covering notion; en:Universal_cycle does not exist"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05A05 'Permutations, words, matrices'; the match is a classification judgement"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/cayley-graph/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "err4f2.textxt:67 (sources/knuth/errata/err4f2.textxt): exercise 112(a) equates universal cycles with Cayley-graph Hamiltonian cycles"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "pf2b p.37 = v4f2 p.75 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): defined as a permutation-oriented analog of de Bruijn cycles"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/walsh-function/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "walsh-function",
+   "skos:prefLabel": "Walsh functions",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "Walsh function w_k(x)"
+   ],
+   "skos:scopeNote": "The orthogonal +-1 step functions w_k(x) on [0,1), expressed by Eq. (17) as products of Rademacher functions through the Gray digits of k, with the Walsh matrix and Walsh transform; Paley functions and Sylvester's construction follow in exercises 33-39.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/"
+   ],
+   "kf:definedInRecord": [
+    "v4f2:7.2.1.1:eq-17",
+    "pf2a:7.2.1.1"
+   ],
+   "kf:occursInRecord": [
+    "v4f2:7.2.1.1:ans-36",
+    "v4f2:7.2.1.1:ans-37"
+   ],
+   "skos:broadMatch": [
+    "msc2020:42C10"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Walsh_function",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q1934233); title and scope judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1934233",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Walsh_function; title and scope judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "42C10",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 42C10, whose label names Walsh functions"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gray-binary-code/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf2a p.8 = v4f2 p.8 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Walsh's discovery tied to Gray binary code; (17) uses b_j XOR b_{j+1}"
     }
    ]
   },
