@@ -1,0 +1,13 @@
+id = "fascicle-inventory--debruijn-operative-readback"
+holder = "claude-code"
+instance = "7668a324d6d45f48"
+session = "0689711cf6f5"
+claimed_at = "2026-12-04T15:49:54+00:00"
+expires = "2026-12-04T19:49:54+00:00"
+owned_paths = ["research/inventory/debruijn-operative-readback/", "inventory/concepts/prime-string.toml", "inventory/concepts/de-bruijn-cycle.toml", "inventory/concepts/algorithm-7-2-1-1f.toml", "inventory/concepts/algorithm-7-2-1-1r.toml", "inventory/concepts/algorithm-7-2-1-1d.toml", "inventory/concepts/algorithm-7-2-1-1s.toml", "inventory/concepts/algorithm-7-2-1-1a.toml", "inventory/concepts/linear-feedback-shift-register.toml", "inventory/concepts/necklace.toml"]
+mechanisms = ["concepts:pf2a:7.2.1.1:debruijn"]
+programmes = ["fascicle-inventory"]
+question = "Operative readback of the de Bruijn neighbourhood of 7.2.1.1 (prime strings, Theorems P and Q, Algorithm F, the prime-concatenation de Bruijn construction, Algorithms R and D, shift-register Algorithms S and A): attempt to construct an m-ary de Bruijn cycle and enumerate prime strings from the inventory alone, record each missing bridge, recover what pf2a pp.22-30 and the corresponding exercises and answers supply, condense it into the records as located content with standing, and name residual gaps precisely."
+checkpoint = "inventory/benes-operative"
+base = "879be2221361b6ee711f414d72f176e2a3c730e0"
+released = false
