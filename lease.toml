@@ -1,0 +1,14 @@
+id = "fascicle-inventory--concepts-graph-traversal-matching"
+holder = "claude-code"
+instance = "48b19dc53cf3f36b"
+session = "578fb1ae19a8"
+claimed_at = "2026-12-04T11:29:01+00:00"
+expires = "2026-12-04T17:29:01+00:00"
+owned_paths = ["research/inventory/concepts-graph-traversal-matching/", "research/crosswalk/concepts-graph-traversal-matching/", "inventory/vocabularies/msc2020", "inventory/concepts/algorithm-7-4-1-2q.toml", "inventory/concepts/algorithm-7-4-1-2d.toml", "inventory/concepts/algorithm-7-4-1-2t.toml", "inventory/concepts/algorithm-7-4-1-2w.toml", "inventory/concepts/algorithm-7-5-1h.toml", "inventory/concepts/theorem-7-4-1-2d.toml", "inventory/concepts/lemma-7-4-1-2s.toml", "inventory/concepts/corollary-7-4-1-2s.toml", "inventory/concepts/theorem-7-4-1-2t.toml", "inventory/concepts/lemma-7-4-1-2w.toml", "inventory/concepts/theorem-7-5-1h.toml", "inventory/concepts/corollary-7-5-1k.toml", "inventory/concepts/union-find.toml", "inventory/concepts/depth-first-search.toml", "inventory/concepts/graph-search.toml", "inventory/concepts/strong-component.toml", "inventory/concepts/weak-component.toml", "inventory/concepts/biconnected-component.toml", "inventory/concepts/articulation-point.toml", "inventory/concepts/bipartite-matching.toml", "inventory/concepts/augmenting-path.toml", "inventory/concepts/halls-marriage-theorem.toml", "inventory/concepts/konigs-theorem.toml", "inventory/units/pf12a/7.4.toml", "inventory/units/pf12a/7.4.1.toml", "inventory/units/pf12a/7.4.1.1.toml", "inventory/units/pf12a/7.4.1.2.toml", "inventory/units/pf14a/7.5.toml", "inventory/units/pf14a/7.5.1.toml"]
+mechanisms = ["concepts:7.4-7.5.1"]
+programmes = ["fascicle-inventory", "classification-crosswalk"]
+question = "Condense Sections 7.4-7.4.1.2 (components and traversal; pre-fascicle 12a) and 7.5-7.5.1 (bipartite matching; pre-fascicle 14a) into an operative concept layer: one concept record per named algorithm, theorem, lemma and corollary and per object, technique or problem the text defines (depth-first search, strong/weak/biconnected components, matching, augmenting paths ...), each with an own-words operative summary (contract, mechanism, cost or statement as given), draft locators, evidenced typed relations, verified Wikidata/Wikipedia/OEIS facets and MSC2020 facets checked against the pinned MSC2020 file; fill defines/uses on the six unit records."
+draws_on = ["research/inventory/prefascicles-8b-9c-12a-14a@d49fb92c7250f70d84fa4f9fa97570edc608059a", "inventory/units/pf12a@d49fb92c7250f70d84fa4f9fa97570edc608059a", "inventory/units/pf14a@d49fb92c7250f70d84fa4f9fa97570edc608059a"]
+checkpoint = "inventory/concepts-graph-traversal-matching"
+base = "d49fb92c7250f70d84fa4f9fa97570edc608059a"
+released = false
