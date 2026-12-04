@@ -1,0 +1,14 @@
+id = "fascicle-inventory--concept-majorization"
+holder = "claude-code"
+instance = "b8b22ba95c7e264c"
+session = "36ad314ff2df"
+claimed_at = "2026-12-04T15:39:16+00:00"
+expires = "2026-12-04T17:39:16+00:00"
+owned_paths = ["research/inventory/concept-majorization/", "inventory/concepts/majorization.toml"]
+mechanisms = ["concepts:majorization"]
+programmes = ["fascicle-inventory"]
+question = "What does pf3b 7.2.1.4 establish about the majorization (dominance) order on partitions, located in exercises 54-58 and 63, Fig. 32 and their answers, as one concept record with located content and verified facets?"
+draws_on = ["ontology-design--exercise-semantics"]
+checkpoint = "claude/exercise-semantics"
+base = "907c51e7c2ae8fcfa43d4bb897a029ba346fcff6"
+released = false
