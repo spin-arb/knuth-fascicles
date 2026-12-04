@@ -10,4 +10,4 @@ programmes = ["fascicle-inventory"]
 question = "Which operative recurrence, state, initialization, stream-separation and sampling contracts for Volume 2 section 3.6 can be established from Knuths freely supplied random-number programs and author notes?"
 checkpoint = "inventory/v2-lagged-generators"
 base = "0b1b057f29a94590dfd892512648638eb941b5fb"
-released = false
+released = true
