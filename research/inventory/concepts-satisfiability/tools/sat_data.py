@@ -349,6 +349,7 @@ proofs, variable elimination and clause learning.""", [
     ("method", 60, "Variable elimination: to remove x from F, resolve every clause x OR A' with every clause ~x OR A'', then discard all clauses containing x or ~x (tautologies vanish); the result F' on the other n - 1 variables is satisfiable iff F is."),
     ("proof", 60, "F satisfiable implies F' satisfiable because a resolvent is true whenever both parents are. Conversely, a setting satisfying F' satisfies A' for every clause x OR A' or else A'' for every clause ~x OR A'' (otherwise some A' OR A'' in F' would be false), so x = 0 or x = 1 extends it. Equivalently, elimination of an existential quantifier (exercise 248)."),
     ("example", 60, "The six clauses 1234, 1~2, ~1~2~3, ~13, 2~3, 3~4 on four variables (eq. (112)): eliminating x4, x3, x2, x1 in turn leaves the empty clause, so they are unsatisfiable."),
+    ("definition", 61, "Subsumption: clause C subsumes C' if every literal of C is in C'; then C' may be discarded. Resolvents that are tautologies or subsumed vanish, and new resolvents may subsume old clauses, so repeated elimination need not explode, though in the worst case it is very inefficient."),
     ("cost", 60, "With p clauses containing x and q containing ~x, elimination creates at most pq clauses, so the clause count does not grow when pq <= p + q, i.e. (p-1)(q-1) <= 1: when p = 0 or q = 0 (pure literal), p = 1 or q = 1, or p = q = 2."),
     ("history", 59, "Introduced for first-order logic by J. A. Robinson, JACM 12 (1965), 23-41; equivalent to Gentzen's cut rule for sequents (Math. Zeitschrift 39 (1935)). Variable elimination by resolution was proposed for hand calculation by E. W. Samson and R. K. Mueller in 1955 (p.60)."),
 ], rels=[
@@ -415,3 +416,154 @@ Haken's theorem.""", [
     ("requires", "lemma-7-2-2-2b", "pf6a p.58"),
     ("requires", "bipartite-matching", "judgement: pigeons and holes as a bipartite graph whose matchings are pigeon placements (pf6a p.58)"),
 ], facets=[M("03F20"), M("05C70", "relatedMatch"), A(CCS_PROOFCX)], aliases=["Theorem B (7.2.2.2)", "restricted pigeonhole principle"])
+
+# ------------------------------------------------------------------ clause learning (pp.61-77)
+
+C("algorithm-7-2-2-2i", "Algorithm 7.2.2.2I (Satisfiability by clause learning; Cook's Method I)", "algorithm", """
+Extend a partial assignment literal by literal; when both values of the newest literal falsify
+clauses, learn their resolvent and back up to where it bites.""", [
+    ("contract", 61, "Input: m nonempty clauses on x1...xn. Output: either a proof of unsatisfiability (the empty clause is derived) or strictly distinct literals l1...ln satisfying all clauses; resolvents are appended as new clauses C(m+1), ... along the way."),
+    ("method", 61, "Choose a new literal l_d. If some clause C_i is falsified, flip l_d to ~l_d; if some clause C_j is then falsified, add the resolvent C_i <> C_j (on the variable of l_d) as a new clause, stop if it is empty, otherwise set d to the largest t with ~l_t in the new clause and repeat the test with the new clause in the role of C_i."),
+    ("invariant", 61, "At the flip: ~l_d is in C_i and C_i is a subset of {~l1,...,~ld}, while no clause is contained in {~l1,...,~l(d-1)}."),
+    ("proof", 61, "Termination: each resolvent C_i <> C_j lies inside {~l1,...,~l(d-1)}, so it is subsumed by no earlier clause; hence no clause is generated twice and only finitely many clauses exist."),
+    ("method", 61, "The three 'let' choices (next literal, falsified C_i, falsified C_j) are free, so Algorithm I is a family of algorithms. Cook's Method IA picks the literal occurring most often among the currently unsatisfied clauses that have fewest unspecified literals; on clauses (112) it sets 3, 2, 1, finds ~1~2~3 false, flips to ~1, finds 1~2 false and learns ~2~3."),
+    ("cost", 62, "It handles the anti-maximal-element clauses (99)-(101) in polynomial time (exercise 251), beating every backtrack-based method (Theorem R); Reckhow's experiments (Ph.D. thesis, Toronto, 1976, 81-84) found relatively short refutations."),
+    ("limitation", 62, "On large problems it fills memory with learned clauses and offers no efficient way to manage them, so it was not seen as practical."),
+    ("history", 61, "Shown by Stephen Cook to his students at Toronto in January 1972 ('Method I'); unpublished for more than forty years. Cook aimed to minimise resolution steps, not running time."),
+], rels=[
+    ("solves", "satisfiability-problem", "pf6a p.61"),
+    ("implements", "clause-learning", "pf6a p.61-62"),
+    ("implements", "resolution-rule", "pf6a p.61"),
+], facets=[M("68R07"), M("68V15", "relatedMatch"), A(CCS_SAT)], aliases=["Method I", "Method IA"])
+
+C("clause-learning", "Clause learning (conflict analysis)", "technique", """
+Turn each conflict into a new clause implied by the current ones, by resolving the conflict clause
+with the reasons of its latest literals until one literal of the current level remains.""", [
+    ("definition", 63, "A conflict clause on level d has the form ~l OR ~a1 OR ... OR ~ak with l and all a_i on the trail, l and at least one a_i on level d, l rightmost on the trail; l is not the decision, so it has a reason l OR ~a'1 OR ... OR ~a'k'."),
+    ("method", 63, "Resolve the conflict clause with the reason of its rightmost level-d literal; while the result still contains more than one literal of level d, repeat. The end result ~l' OR ~b1 OR ... OR ~br has exactly one literal l' on level d and the b's on lower levels."),
+    ("theorem", 63, "The learned clause is implied by the existing clauses and contains none of them: every subclause of it would already have forced something at a lower level. Since only finitely many clauses exist, learning must eventually find a solution or learn the empty clause."),
+    ("method", 64, "Backjump: discard trail levels above d' = the highest level among b1...br and append ~l' to level d' with the learned clause as its reason; propagation resumes as if the clause had always been present. On waerden(3,3;9), the conflict of trail (113) yields the clause 46, and level 2's decision on x9 proves to have been unnecessary (trail (114))."),
+    ("method", 64, "Efficient construction: stamp the literals of the conflict clause with a fresh number s, collect the lower-level ones (above level 0) as the b's, count the stamped level-d literals, and walk back along the trail: at each stamped L_t, if the count exceeds 1, stamp the literals of its reason the same way; when the count reaches 1, L_t is the literal l'."),
+    ("method", 65, "Redundant literals: a literal of the learned clause whose reason's other literals are all already in the clause can be resolved away. A 22-literal clause (115) learned on waerden(3,10;97) shrinks by more than half to (116); there learned clauses averaged 19.9 literals before and 11.2 after, and the solver ran about 33% faster (exercise 257)."),
+    ("assumption", 64, "Learned clauses need not contain any decision variable (exercise 255), and may be long even when the input clauses are short."),
+], rels=[
+    ("requires", "resolution-rule", "pf6a p.63"),
+    ("applied-to", "satisfiability-problem", "pf6a p.62-63"),
+], facets=[M("68R07", "relatedMatch"), M("68V15", "relatedMatch"), A(CCS_SAT, "relatedMatch")],
+  aliases=["learned clause", "conflict clause", "backjumping", "learned-clause minimisation"])
+
+C("conflict-driven-clause-learning", "Conflict-driven clause learning (CDCL)", "technique", """
+SAT solving by building a trail of decisions and forced literals, learning a clause from each
+conflict and backjumping, instead of exploring a backtrack tree.""", [
+    ("definition", 62, "A trail L0 L1 ... L(F-1) is a sequence of strictly distinct literals falsifying no clause. A literal forced by a clause l OR ~a1 OR ... OR ~ak whose a's are on the trail is appended with that clause as its reason; otherwise a new literal is chosen heuristically as a decision (reason Lambda). Decisions split the trail into levels with boundaries 0 = i0 <= i1 < i2 < ...; level 0 holds literals forced by unit clauses, and every other level starts with exactly one decision."),
+    ("definition", 63, "l depends directly on l' if the reason of l contains ~l'; 'depends on' is the transitive closure. A literal can depend only on earlier literals, and a literal forced at level d > 0 depends directly on some literal of level d, hence on the d-th decision."),
+    ("method", 63, "On a conflict (some literal and its complement both forced) learn a clause by conflict analysis, backjump to the highest level of the learned clause's other literals, and assert the clause's remaining literal there."),
+    ("construction", 65, "Unit propagation, where most of the time goes, uses two watched literals per clause: a clause need not be examined until one of its first two literals becomes false; then a non-false replacement is sought, and only if none exists does the clause propagate or conflict."),
+    ("example", 63, "waerden(3,3;9): decisions ~6, ~9, ~4 and propagations 3, 5, 8, 2, ~7 lead to forcing both 2 and ~2 (table (113))."),
+    ("history", 62, "The idea of learning from unsuccessful choices, rediscovered in the 1990s, proved revolutionary: significant industrial instances with thousands or millions of variables became feasible."),
+], rels=[
+    ("requires", "clause-learning", "pf6a p.63"),
+    ("requires", "unit-propagation", "pf6a p.62"),
+    ("requires", "watched-literals", "pf6a p.65-66"),
+    ("applied-to", "satisfiability-problem", "pf6a p.62"),
+], facets=[M("68R07", "relatedMatch"), A(CCS_SAT, "broadMatch")], aliases=["CDCL solver", "trail", "decision level"])
+
+C("algorithm-7-2-2-2c", "Algorithm 7.2.2.2C (Satisfiability by CDCL)", "algorithm", """
+A MiniSAT-style CDCL solver: two watched literals, activity-ordered decisions in a heap, phase
+saving, conflict analysis with backjumping, and periodic purging of learned clauses and flushing
+of the trail.""", [
+    ("contract", 68, "Input: clauses on x1...xn. Output: a solution L0...L(n-1) iff the clauses are satisfiable; meanwhile M clauses implied by the originals are learned. After M_p learned clauses it purges some and resets M_p; after M_f it flushes part of the trail and resets M_f."),
+    ("construction", 66, "MEM holds every clause of length k > 1 at a position c: literals MEM[c+j], size MEM[c-1], watched literals l0 and l1, the next links of their watch lists in MEM[c-2] and MEM[c-3], purging data in MEM[c-4], MEM[c-5]; learned clauses occupy MINL <= c < MAXL; unit clauses live on level 0 of the trail, not in MEM (after Biere, J. Satisfiability, Boolean Modeling and Comp. 4 (2008), 75-97)."),
+    ("construction", 66, "Per variable: stamp S(k), VAL(k), OVAL(k), TLOC(k), HLOC(k), ACT(k). VAL(k) = -1 for a free variable; for a trail literal l = L_t on level d, VAL(|l|) = 2d + (l & 1) and TLOC(|l|) = t (eq. (117)); l is false iff VAL(|l|) >= 0 and VAL(|l|) + l is odd."),
+    ("invariant", 67, "Heap order (118): ACT(HEAP[j]) <= ACT(HEAP[(j-1) >> 1]) for 0 < j < h, so HEAP[0] is a variable of maximum activity, the next decision variable if it is free."),
+    ("formula", 67, "Activity: a variable stamped in conflicts c1, c2, ... out of M so far has score sum rho^(M - ci) for a damping factor rho (say 0.95). Equivalently and cheaply (Een), add rho^(-M) to each stamped variable's score at conflict M; when a score exceeds 10^100 divide all scores (and DEL, the current increment) by 10^100, which preserves the heap."),
+    ("example", 67, "With rho = 0.95, a variable stamped in conflicts 3, 47, 95, 99, 100 and another in 41, 87, 94, 95, 96, 97 have scores rho^0 + rho^1 + rho^5 + rho^53 + rho^97 and rho^3 + rho^4 + rho^5 + rho^6 + rho^13 + rho^59; the first counts as less active unless rho is below about 0.8744."),
+    ("method", 67, "Phase saving ('sticking', 'progress saving'): set OVAL(k) = VAL(k) whenever x_k leaves the trail, and give a new decision the polarity of OVAL's parity (initially odd), since recently forced polarities tend to stay good (Frost and Dechter, AAAI 12 (1994); Pipatsrisawat and Darwiche, LNCS 4501 (2007))."),
+    ("method", 68, "Outline: start from a random heap order and the unit clauses on level 0. Propagate: for each newly true literal visit the clauses watching its complement; a clause with a true first watch is skipped, otherwise a non-false replacement watch is sought, failing which the other watch is forced or a conflict found. With no pending literal, possibly purge or flush, then open a level with the most active free variable in its saved phase. On conflict at level 0 report unsatisfiable; otherwise learn a clause, bump the stamped variables' activities, backjump, assert the learned clause's literal and scale the activity increment by 1/rho."),
+    ("data", 69, "waerden(3,10;97) (97 variables, 2779 clauses): nine runs proved unsatisfiability in 250-300 megamems (median 272 M), more than twice as fast as Algorithm L; about 63 thousand decisions, against 1701 nodes for L and 100 million for A, B and D; about 53 thousand clauses learned, average 11.5 literals (about 19.9 before simplification)."),
+    ("data", 69, "fsnark(q), 42q + 3 unsatisfiable clauses on 18q variables (edge 3-colouring of flower snarks, exercise 176): Algorithms A, B, D and L take time proportional to 2^q, over a gigamem at q = 19; Algorithm C finishes q = 99 in about that time, 24 orders of magnitude better, with apparently linear growth (Fig. 49)."),
+    ("limitation", 69, "Random choices make its running time more variable than that of A, B, D or L; and no satisfactory theory explains its apparently linear behaviour on fsnark(q)."),
+    ("history", 67, "Based on the framework of the pioneering CDCL solver Chaff and its descendant MiniSAT (N. Een and N. Sorensson, LNCS 2919 (2004), 502-518)."),
+], rels=[
+    ("solves", "satisfiability-problem", "pf6a p.68"),
+    ("implements", "conflict-driven-clause-learning", "pf6a p.62-68"),
+    ("implements", "clause-learning", "pf6a p.68 step C7"),
+    ("implements", "watched-literals", "pf6a p.65-66"),
+    ("implements", "clause-purging", "pf6a p.71-75"),
+    ("implements", "sat-restarts", "pf6a p.75-77"),
+    ("variant-of", "algorithm-7-2-2-2i", "judgement: both learn clauses by resolution from conflicts (pf6a p.62)"),
+], facets=[M("68R07"), A(CCS_SAT)], aliases=["Algorithm C (7.2.2.2)"])
+
+C("theorem-7-2-2-2g", "Theorem 7.2.2.2G (learned clauses form a certificate of unsatisfiability)", "theorem", """
+When Algorithm C reports unsatisfiability, the sequence of clauses it learned is a certificate
+checkable by unit propagation alone.""", [
+    ("theorem", 70, "If Algorithm C terminates unsuccessfully, the sequence (C1, C2, ..., Ct) of clauses it learned is a certificate of unsatisfiability in the sense of (119)."),
+    ("proof", 70, "Each learned clause C' = ~l' OR ~b1 OR ... OR ~br arises by repeated resolution C' = (...((C <> R_l1) <> R_l2) ...) <> R_ls (120) of the conflict clause C = A0 with reasons R_li = li OR Ai, where all literals of A0 ... As are false, each ~li lies in A0 u ... u A(i-1), and A0 u ... u As = {~l', ~l1, ..., ~ls, ~b1, ..., ~br} (121). Adding the units l', b1, ..., br to the known clauses forces ls through R_ls, then l(s-1), and so on back to a falsified C: unit propagation reaches a contradiction."),
+    ("assumption", 71, "The proof only shows that some unit-propagation path to the empty clause exists for each learned clause; it need not retrace the solver's own reasoning."),
+    ("history", 70, "E. Goldberg and Y. Novikov, Proc. DATE 6,1 (2003), 886-891, observed that CDCL solvers produce such certificates as a byproduct."),
+], rels=[
+    ("analyses", "algorithm-7-2-2-2c", "pf6a p.70"),
+    ("proves", "rup-certificate", "pf6a p.70"),
+    ("requires", "unit-propagation", "pf6a p.70"),
+], facets=[M("68R07", "relatedMatch"), M("03F20", "relatedMatch"), A(CCS_PROOFCX, "relatedMatch")], aliases=["Theorem G (7.2.2.2)"])
+
+C("rup-certificate", "Certificate of unsatisfiability (reverse unit propagation)", "mathematical-object", """
+A sequence of clauses ending in the empty clause, each of which yields a contradiction by unit
+propagation when negated and added to the clauses before it; a compact, easily checked proof of
+UNSAT.""", [
+    ("definition", 70, "(C1, ..., Ct) is a certificate of unsatisfiability for F if Ct is empty and F AND C1 AND ... AND C(i-1) AND ~Ci |-1 eps for 1 <= i <= t (eq. (119)), where G |-1 eps means unit propagation on G reaches a contradiction and ~Ci, for Ci = a1 OR ... OR ak, is the set of unit clauses ~a1, ..., ~ak."),
+    ("theorem", 70, "A certificate proves unsatisfiability: by (119) each Ci holds whenever F, C1, ..., C(i-1) hold, hence finally the empty clause would hold."),
+    ("example", 70, "For Rivest's clauses R of (6), (12, 1, 2, eps) is a certificate; each step is checked by a short chain of forced literals."),
+    ("assumption", 70, "Checking involves no choices, only forcing, so a simple checker can be trusted even when the solver that produced the certificate is not; this replaces the huge dag of an explicit resolution refutation."),
+    ("data", 71, "Certificates are usually longer than needed: about 53,000 learned clauses for waerden(3,10;97) of which fewer than 50,000 were used later, and about 135,000 for fsnark(99) of which fewer than 47,000 were used; exercise 284 shortens a certificate while checking it."),
+    ("limitation", 71, "Naive checking can cost more than solving: the waerden(3,10;97) certificate took 272 megamems to find and 2.2 gigamems to check by straightforward unit propagation, worse on larger problems because every clause stays watched. Remedy: annotate the certificate with deletion hints when the solver purges clauses."),
+    ("theorem", 71, "Whenever a family of clauses has a certificate of unsatisfiability, a variant of Algorithm C finds one that is not much longer (exercise 386)."),
+    ("history", 71, "The checking procedure is called reverse unit propagation (A. Van Gelder, ISAIM 2008); annotated formats extended to extended resolution and generalised autarkies are due to N. Wetzler, M. J. H. Heule and W. A. Hunt, Jr., LNCS 8561 (2014), 422-429."),
+], rels=[
+    ("requires", "unit-propagation", "pf6a p.70"),
+    ("specialises", "resolution-refutation", "judgement: a RUP certificate abbreviates a resolution refutation (each step is derivable by resolution, pf6a pp.70-71)"),
+    ("applied-to", "satisfiability-problem", "pf6a p.69"),
+], facets=[M("03F20", "relatedMatch"), M("68R07", "relatedMatch"), A(CCS_PROOFCX, "relatedMatch")],
+  aliases=["RUP proof", "clausal proof", "reverse unit propagation"])
+
+C("clause-purging", "Purging learned clauses", "technique", """
+Periodically discard about half of the learned clauses, keeping those with small literal block
+distance and, among ties, high clause activity.""", [
+    ("assumption", 71, "Learned clauses steer the search but slow down propagation, since each must be watched; certificates show many are never needed again."),
+    ("data", 72, "waerden(3,10;97): never purging, a run learns about 48 thousand clauses in about 800 megamems; with M_p = 10000 it learns about 50 thousand in about 500 megamems and rarely holds more than 10 thousand in memory."),
+    ("data", 72, "At the first purge (10002 learned, 6252 still present after the discarding of exercise 271), lengths ran from 2 to 24 with median 11; 12 clauses were reasons for trail literals and may not be purged; the target keeps at most 3126, so 3114 of the other 6240 must go."),
+    ("formula", 74, "Ranking (author's implementation): RANGE(c) = min(floor(16(p + alpha q)), 255) from the clause's signature (p,q), 0 <= alpha <= 1 (eq. (123)); RANGE = 0 for reasons and 256 for clauses satisfied at level 0. With m_j clauses of range j and capacity T, take the largest j <= 256 with m_j > 0 and s_j = m_0 + ... + m_(j-1) <= T (124); keep all clauses of range < j plus T - s_j tie-breakers of range j."),
+    ("example", 74, "With alpha = 15/16 (which favours small p + q and, for equal p + q, small p) and the waerden data, clauses with p = 1, 2, 3, 4, 5 are kept when q <= 5, 4, 3, 2, 0: s_95 = 12 + 3069 clauses, 45 short of T = 3126, so 45 tie-breakers are taken from the 59 clauses with RANGE 95, (p,q) = (5,1)."),
+    ("formula", 74, "Clause activity (125): ACT(c) = sum over the conflicts i that c helped resolve of varrho^(-i), damping varrho (normally 0.999) independent of the variable-activity factor; in the example the 45 most active of the 59 tie candidates include 8 of the 10 that later proved useful."),
+    ("formula", 74, "Schedule: M_p = Delta_p initially; after each purge Delta_p += delta_p and M_p += Delta_p. With Delta_p = 10000 and delta_p = 100, purges occur after about 10000, 20100, 30300, 40600, ..., k Delta_p + C(k,2) delta_p learned clauses, and the kth round starts with about 2 Delta_p + 2k delta_p = 20000 + 200k clauses (exercise 289)."),
+    ("data", 75, "waerden(3,13;160): with purging (Delta_p = 10000, delta_p = 100) 132 gigamems, 9.5 million clauses learned, 503 thousand MEM cells; without purging 7.1 million learned but 4307 gigamems and 102 million cells."),
+], rels=[
+    ("requires", "literal-block-distance", "pf6a p.72-74"),
+    ("applied-to", "conflict-driven-clause-learning", "pf6a p.71"),
+], facets=[M("68R07", "relatedMatch"), A(CCS_SAT, "relatedMatch")], aliases=["clause deletion", "clause database reduction", "clause activity"])
+
+C("literal-block-distance", "Literal block distance (signature of a learned clause)", "mathematical-object", """
+The number of trail levels a clause's literals occupy, split into levels with a true literal (p)
+and levels with only false ones (q); small values predict useful learned clauses.""", [
+    ("definition", 72, "If every literal of C = l1 OR ... OR lr is assigned on the trail, group them by level: p levels contain at least one true l_j, q levels contain only false ones. (p,q) is C's signature and p + q its literal block distance."),
+    ("assumption", 72, "Each trail level is a block of related variables, so a long clause whose literals lie on one or two levels can be more useful than a short one spread over three or more (G. Audemard and L. Simon, IJCAI 21 (2009), 399-404)."),
+    ("example", 73, "The first clause learned in the author's waerden(3,10;97) run, (122), has signature (3,1) with respect to the trail at purge time, read off the VAL fields of its literals."),
+    ("assumption", 73, "Ranking: (p,q) is preferable to (p',q') if p <= p' and q <= q' (not both equal); also, for equal p + q, smaller p, since a clause cannot force anything until literals from at least p + 1 levels change sign."),
+    ("data", 73, "waerden(3,10;97), 6240 purgeable clauses tabulated by (p,q) against those later used: e.g. 536 clauses had p = q = 3 and only 86 of them proved useful; small (p,q) raises the useful fraction (Fig. 50)."),
+    ("method", 73, "Signatures need every variable assigned: perform a 'full run' that, instead of resolving each conflict immediately, keeps propagating and deciding until every variable is on some level, resolving the conflicts afterwards (A. Goultiaeva and F. Bacchus, LNCS 7317 (2012), 30-43); the VAL fields then pass into OVAL, keeping each block's relationships."),
+], rels=[
+    ("applied-to", "clause-purging", "pf6a p.72"),
+], facets=[M("68R07", "relatedMatch")], aliases=["LBD", "glue level", "signature (p,q)"])
+
+C("sat-restarts", "Literal flushing and restarts in CDCL", "technique", """
+Periodically undo the trail down to the first level whose decision is no longer among the most
+active variables, gated by an agility measure; a partial restart that keeps useful work.""", [
+    ("method", 75, "Let x_k be the unassigned variable of maximum activity. Restarting from level 0 with saved phases would essentially reassign every variable more active than x_k as before, so jump back only partway: d' = 0; while ACT(|L_(i_(d'+1))|) >= ACT(k), d' += 1; if d' < d, backjump to level d' (eq. (126)), flushing levels d'+1..d and keeping the rest."),
+    ("formula", 76, "Agility (127): on every literal placed on the trail, AGILITY <- AGILITY - (AGILITY >> 13) + (((OVAL(|l|) - VAL(|l|)) & 1) << 19); i.e. a = AGILITY/2^32 decays by the factor 1 - delta and gains delta when l's polarity differs from its previous one, delta = 2^-13 ~ 0.0001. High agility: many recent flips; low: the solver is in a rut."),
+    ("formula", 76, "Flush schedule (Table 4): when M reaches M_f, set M_f = M + Delta_f with Delta_f from the reluctant doubling sequence 1, 1, 2, 1, 1, 2, 4, 1, ... (exercise 293), and flush only if a <= theta^j psi for Delta_f = 2^j, with psi = 1/6 and theta = 17/16 (thresholds about .17, .18, .19, ..., .39 for Delta_f = 1, 2, 4, ..., 16384); psi can be raised or lowered to flush more or less."),
+    ("example", 76, "In Table 3, if ACT(49) exceeds every other unassigned variable's activity and the decision activity on level 15, while the decisions on levels 1-14 are at least ACT(49), the literals above level 14 are flushed and a new level 15 starts."),
+    ("limitation", 76, "Flushing can be extremely helpful but harmful when it abandons a productive line of search; agility is the guard."),
+    ("history", 75, "Literal flushing with trail reuse from P. van der Tak, A. Ramos and M. Heule, J. Satisfiability, Boolean Modeling and Comp. 7 (2011), 133-138; agility from A. Biere, LNCS 4996 (2008), 28-33."),
+], rels=[
+    ("applied-to", "conflict-driven-clause-learning", "pf6a p.75"),
+], facets=[M("68R07", "relatedMatch"), A(CCS_SAT, "relatedMatch")], aliases=["literal flushing", "partial restart", "agility", "reusing the trail"])
