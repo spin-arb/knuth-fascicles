@@ -11,4 +11,4 @@ question = "Condense Sections 7.4-7.4.1.2 (components and traversal; pre-fascicl
 draws_on = ["research/inventory/prefascicles-8b-9c-12a-14a@d49fb92c7250f70d84fa4f9fa97570edc608059a", "inventory/units/pf12a@d49fb92c7250f70d84fa4f9fa97570edc608059a", "inventory/units/pf14a@d49fb92c7250f70d84fa4f9fa97570edc608059a"]
 checkpoint = "inventory/concepts-graph-traversal-matching"
 base = "d49fb92c7250f70d84fa4f9fa97570edc608059a"
-released = false
+released = true
