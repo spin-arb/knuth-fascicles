@@ -44,7 +44,8 @@ assignment; the subject of Section 7.2.2.2.""", [
     ("limitation", 35, "Unsatisfiable instances are the better benchmarks: on satisfiable ones performance varies wildly because a solution may be hit by luck. The unsatisfiable family langford(4k+1), easy to refute by a parity argument (beginning of Chapter 7), is very hard for SAT solvers."),
 ], rels=[
     ("reduces-to", "exact-cover-problem", "judgement: listed as an application of SAT encodings (pf6a p.5, 'Exact covering'); direction recorded as exact cover encoded in SAT"),
-], facets=[M("68R07", "exactMatch"), M("03B05", "relatedMatch"), A(CCS_SAT, "broadMatch"), A(CCS_AUTOREASON, "broadMatch")])
+], facets=[M("68R07", "exactMatch"), M("03B05", "relatedMatch"), A(CCS_SAT, "broadMatch"), A(CCS_AUTOREASON, "broadMatch")],
+  aliases=["Satisfiability", "SAT"])
 
 C("dpll-procedure", "DPLL algorithm (SAT by partial assignment and backtracking)", "technique", """
 Solve SAT by extending a partial assignment one literal at a time, setting forced literals

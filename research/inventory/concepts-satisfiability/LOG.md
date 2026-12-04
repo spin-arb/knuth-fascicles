@@ -96,3 +96,12 @@ items without numbers were located by a key term on the cited page (15/15).
 methods", after the frozen range; Algorithms W, M, S and the Local Lemma, message passing,
 preprocessing, encodings, symmetry and the 100 test cases (pp.77-132) and the example
 applications (pp.1-26) remain to condense.
+
+### Attempt 3 (~17:45Z): CI repair
+
+PR #34's `build` job failed one site locator case (`site/tests/find.test.mjs`, query
+"satisfiability" must return satisfiability-problem or the section in the top 5): the eight
+records labelled with Knuth's own titles "Satisfiability by ..." tied with it at score 330 and
+outranked it by index order. Repair inside this investigation's paths: satisfiability-problem
+gets the aliases "Satisfiability" (the section's title, pf6a contents p.viii) and "SAT", which the
+search treats as an exact match. Local `site/build.py` + test: 30/30 pass.
