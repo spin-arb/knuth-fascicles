@@ -11,4 +11,4 @@ question = "What does pf3b 7.2.1.4 establish about the majorization (dominance) 
 draws_on = ["ontology-design--exercise-semantics"]
 checkpoint = "claude/exercise-semantics"
 base = "907c51e7c2ae8fcfa43d4bb897a029ba346fcff6"
-released = false
+released = true
