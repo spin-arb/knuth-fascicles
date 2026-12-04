@@ -1,0 +1,14 @@
+id = "errata-resolution--err4f2-targets"
+holder = "claude-code"
+instance = "b1c49593ecbdb7ed"
+session = "0e8f66e2fa11"
+claimed_at = "2026-12-04T11:32:40+00:00"
+expires = "2026-12-04T17:32:40+00:00"
+owned_paths = ["research/errata/err4f2-targets/", "inventory/concepts/cayley-graph.toml", "inventory/concepts/universal-cycle-of-permutations.toml", "inventory/concepts/gray-cycle.toml", "inventory/concepts/gray-path.toml", "inventory/concepts/sims-table.toml", "inventory/concepts/walsh-function.toml", "inventory/concepts/balanced-gray-code.toml", "inventory/concepts/monotonic-gray-code.toml"]
+mechanisms = ["concepts:v4f2-7.2.1-errata-targets"]
+programmes = ["errata-resolution"]
+question = "Record the concepts that err4f2's resolved rows most often affect but that have no record yet (Cayley graphs of permutation groups, universal cycles of permutations, Gray cycles and paths, Sims tables, Walsh functions, balanced and monotonic Gray codes), with locators in v4f2/pf2a/pf2b, evidenced relations and verified external facets, so the err4f2 rows can link them."
+draws_on = ["errata-resolution--err4f2"]
+checkpoint = "claude/err4f2-resolution"
+base = "d49fb92c7250f70d84fa4f9fa97570edc608059a"
+released = false
