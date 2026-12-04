@@ -1,0 +1,18 @@
+{
+  "exact_streams": 1092,
+  "prefix_invariants": 6015,
+  "split_merges": 4923,
+  "nearest_round_cases": 51510,
+  "float_example": {
+    "xs": [
+      1000000000001.0,
+      1000000000002.0,
+      1000000000003.0,
+      1000000000004.0
+    ],
+    "centered_sum_of_squares": 5.0,
+    "raw_moment_subtraction": 0.0,
+    "exact_centered_sum_of_squares": 5
+  },
+  "scope": "finite checks support algebra; not a proof of uniform floating-point accuracy"
+}
