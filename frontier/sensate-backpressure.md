@@ -1,6 +1,6 @@
 # Sensate backpressure
 
-A conceptual note, 28 November 2026. The maintainer called this direction **sensate backpressure**: a swarm sensitive to its own material conditions. This is a name and an interpretation of the existing architecture, not a claim, task, new rule, or proposal to add a coordinator.
+A conceptual note, 28 November 2026, transferred from mibz2 on 4 December 2026 (its examples and PR links are mibz2's). The maintainer called this direction **sensate backpressure**: a swarm sensitive to its own material conditions. This is a name and an interpretation of the existing architecture, not a claim, task, new rule, or proposal to add a coordinator.
 
 ## Sensation without a supervisor
 
@@ -18,19 +18,9 @@ Examples already present in the frontier:
 
 These are principally derived, reversible priorities rather than commands or changes to declared claim priority. The participants encounter the same environmental conditions; no privileged participant needs to translate them into individual assignments. This is negative feedback in the broad sense that a response can remove the condition which elicited it. It also resembles priority inheritance across dependency edges. The analogy does not imply a proven stable control system, continuous pressure values, or a mathematical equivalence to a network backpressure algorithm.
 
-## Proposed extension: performance trade-off pressure
+## In this repository
 
-Owner direction, 1 December 2026: a valid frozen STOP with a substantial valuable gain and a
-disproportionate performance-only veto may expose a gap between experimental classification and
-production value. Derive a reversible signal from exact, structured benchmark evidence and
-the current performance policy; follow the existing eligible assessment/adoption/rescue path,
-rather than treating the number of passed gates as a vote. Respect the value order Wikidata,
-then text, then other workloads according to evidenced relevance. The original verdict never
-changes. A reasoned decision (accept under proper authority, distinct rescue, or defer) discharges
-the observation; missing or stale evidence remains unknown. See
-[performance policy §2a](../docs/team/PERFORMANCE-POLICY.md#2a-sensed-performance-trade-off-pressure-owner-direction-1-december-2026)
-and [implementation claim](claims/performance-tradeoff-pressure.toml). This extension is proposed
-until the mechanical implementation has been independently reviewed and integrated.
+The transferred sensors read this project's own state. Recovery and CODE RED pressure come from its PRs, holds and claims; consolidation from its claims and deltas; convergence from its chains. Workstation, release and result-to-release pressure sense nothing until the project has a workstation queue, released software and a release tag, and must not be imitated by inventing them. Real regulative conditions here are integration obstructions, records waiting on a second reader, and pinned sources that Knuth has since updated (a newer errata file makes the rows resolved against the old one due for re-checking; the claim `source-drift-check` holds the idea of sensing that mechanically). The generative surface contrasts each source unit's inventory coverage with its errata resolution (`surface.tsv`), alongside scoped dead ends and findings in circulation.
 
 ## Generative conditions (2 December 2026)
 

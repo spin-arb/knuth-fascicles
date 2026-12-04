@@ -1,7 +1,7 @@
 # The frontier's optional mirror and courtesy check. Nothing depends on this workflow: STATUS.md is
 # generated locally with `python3 frontier/tools/frontier.py status` (it is gitignored, so parallel
 # PRs never conflict on it), and every agent runs `frontier.py check` itself. This only publishes
-# the page to issue #943 and the Needs Louis list to #944, so they can be read without a checkout,
+# the page to the status issue and the Needs Louis list to their issue (frontier/config.toml), so they can be read without a checkout,
 # and runs the check on every PR.
 name: frontier
 
@@ -39,44 +39,17 @@ jobs:
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
-          if ! git diff --quiet "$BASE_SHA" HEAD -- frontier/tools/ bench/run-queue.sh tests/test_frontier.py .github/workflows/frontier.yml; then
-            python3 tests/test_frontier.py
-          fi
-          if ! git diff --quiet "$BASE_SHA" HEAD -- frontier/tools/ tests/test_swarm.py .github/workflows/frontier.yml; then
-            python3 tests/test_swarm.py
-          fi
-          if ! git diff --quiet "$BASE_SHA" HEAD -- frontier/tools/ tests/test_continuation.py .github/workflows/frontier.yml; then
-            python3 tests/test_continuation.py
-          fi
-          if ! git diff --quiet "$BASE_SHA" HEAD -- frontier/tools/ bench/test_cooperative_acceptance.py .github/workflows/frontier.yml; then
-            python3 bench/test_cooperative_acceptance.py
-          fi
-          if ! git diff --quiet "$BASE_SHA" HEAD -- frontier/tools/ tests/test_pressure_relief.py .github/workflows/frontier.yml; then
-            python3 tests/test_pressure_relief.py
-          fi
-          if ! git diff --quiet "$BASE_SHA" HEAD -- frontier/tools/ frontier/model/ tests/test_model_pressure.py .github/workflows/frontier.yml; then
-            python3 tests/test_model_pressure.py
-          fi
-          if ! git diff --quiet "$BASE_SHA" HEAD -- frontier/tools/ frontier/atlas/ tests/test_permutation_atlas.py .github/workflows/frontier.yml; then
-            python3 tests/test_permutation_atlas.py
-          fi
-          if ! git diff --quiet "$BASE_SHA" HEAD -- frontier/tools/ frontier/editorial/ tests/test_editorial_pressure.py .github/workflows/frontier.yml; then
-            python3 tests/test_editorial_pressure.py
-          fi
-          if ! git diff --quiet "$BASE_SHA" HEAD -- frontier/tools/ frontier/convergence/ tests/test_convergence.py .github/workflows/frontier.yml; then
-            python3 tests/test_convergence.py
-          fi
-          if ! git diff --quiet "$BASE_SHA" HEAD -- frontier/tools/ tests/fixtures/performance_tradeoff/ tests/test_performance_tradeoff.py .github/workflows/frontier.yml; then
-            python3 tests/test_performance_tradeoff.py
-          fi
-          if ! git diff --quiet "$BASE_SHA" HEAD -- frontier/tools/ bench/receipt.sh tests/test_workstation_receipts.py .github/workflows/frontier.yml; then
-            python3 tests/test_workstation_receipts.py
-          fi
-          if ! git diff --quiet "$BASE_SHA" HEAD -- frontier/tools/ tests/test_experiment_lifecycle.py .github/workflows/frontier.yml; then
-            python3 tests/test_experiment_lifecycle.py
-          fi
+          set -euo pipefail
+          for t in frontier swarm continuation pressure_relief convergence ledger ci_checks experiment_lifecycle workstation_receipts transfer; do
+            if ! git diff --quiet "$BASE_SHA" HEAD -- frontier/tools/ frontier/config.toml frontier/flux/ frontier/convergence/ "tests/test_$t.py" .github/workflows/frontier.yml; then
+              python3 "tests/test_$t.py"
+            fi
+          done
           if ! git diff --quiet "$BASE_SHA" HEAD -- .github/coordination/ .github/workflows/frontier.yml; then
             (cd .github/coordination && python3 -m unittest test_coord)
+          fi
+          if ! git diff --quiet "$BASE_SHA" HEAD -- .github/strip_ai_footer.py .github/test_strip_ai_footer.py; then
+            python3 .github/test_strip_ai_footer.py
           fi
 
   mirror:

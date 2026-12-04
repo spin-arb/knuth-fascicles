@@ -8,10 +8,10 @@ Exit status: 0 when the check passes, 1 when it does not, 2 on a usage or networ
 Nothing here posts, edits or deletes anything. GitHub reads go through the REST API
 (GITHUB_TOKEN if set, else unauthenticated).
 
-History: until 2 December 2026 this file also routed and audited the coordinator's messages on
-the channel PR #145 and the role inboxes (route, verify, check, audit, warn), with the
-channel-routing workflow as their tripwire. The coordinator was abolished on 26 November 2026
-and #145 retired on 2 December 2026 (issue #2393); that code is in this file's git history.
+The repository is this checkout's GitHub origin (or $GITHUB_REPOSITORY in Actions), never a
+hard-coded name: transferred from lmmx/mibz2 on 4 December 2026, where it was fixed to that
+repository. Reads use `gh api` when the GitHub CLI is installed (it carries the session's
+credentials, which a private repository needs), else urllib with GH_TOKEN or GITHUB_TOKEN.
 """
 
 import argparse
@@ -19,17 +19,53 @@ import json
 import os
 import pathlib
 import re
+import shutil
+import subprocess
 import sys
+import urllib.parse
 import urllib.request
 
-REPO = "lmmx/mibz2"
-API = f"https://api.github.com/repos/{REPO}"
+API_ROOT = "https://api.github.com/repos/"
+
+
+def repository():
+    """owner/name of this checkout's GitHub origin, or $GITHUB_REPOSITORY; ValueError otherwise."""
+    env = os.environ.get("GITHUB_REPOSITORY", "")
+    if re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", env):
+        return env
+    proc = subprocess.run(["git", "-C", str(pathlib.Path(__file__).resolve().parents[2]),
+                           "remote", "get-url", "origin"], capture_output=True, text=True)
+    remote = proc.stdout.strip()
+    if proc.returncode or not remote:
+        raise ValueError("no origin remote: cannot tell which repository to check")
+    if remote.startswith("git@github.com:"):
+        name = remote.split(":", 1)[1]
+    else:
+        url = urllib.parse.urlsplit(remote)
+        if url.hostname == "github.com":
+            name = url.path.lstrip("/")
+        elif url.hostname in ("localhost", "127.0.0.1", "::1", "local_proxy") and \
+                url.path.startswith("/git/"):
+            name = url.path.removeprefix("/git/")
+        else:
+            raise ValueError(f"origin {remote!r} is not a GitHub repository")
+    name = name.rstrip("/").removesuffix(".git")
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", name):
+        raise ValueError(f"cannot read a repository name from origin {remote!r}")
+    return name
 
 
 def get(url):
+    if shutil.which("gh") and url.startswith("https://api.github.com/"):
+        proc = subprocess.run(["gh", "api", "--hostname", "github.com",
+                               url.removeprefix("https://api.github.com/")],
+                              capture_output=True, text=True, timeout=60)
+        if proc.returncode == 0:
+            return json.loads(proc.stdout)
+        raise OSError(f"gh api failed: {proc.stderr.strip()[:200]}")
     req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json",
-                                               "User-Agent": "mibz2-merge-check"})
-    token = os.environ.get("GITHUB_TOKEN")
+                                               "User-Agent": "frontier-merge-check"})
+    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
     if token:
         req.add_header("Authorization", f"Bearer {token}")
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -45,7 +81,7 @@ def head_sha(pr, sha, merged=False):
     check runs again after the merge with `merged=True`: it passes only if the PR is merged
     and its head, which GitHub keeps as the merged head, is still exactly `sha`.
     """
-    pull = get(f"{API}/pulls/{pr}")
+    pull = get(f"{API_ROOT}{repository()}/pulls/{pr}")
     head = pull["head"]["sha"]
     ok = bool(re.fullmatch(r"[0-9a-f]{40}", sha)) and sha == head
     out = {"pr": pr, "head": head, "given": sha}
@@ -72,9 +108,10 @@ def main(argv=None):
             sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
             from frontier.tools.continuation import summarise_checks
             from frontier.tools.ci_checks import complete_items
-            payload = get(f"{API}/commits/{args.sha}/check-runs?filter=latest&per_page=100")
+            api = API_ROOT + repository()
+            payload = get(f"{api}/commits/{args.sha}/check-runs?filter=latest&per_page=100")
             runs = complete_items(payload, "check_runs")
-            status = get(f"{API}/commits/{args.sha}/status?per_page=100")
+            status = get(f"{api}/commits/{args.sha}/status?per_page=100")
             complete_items(status, "statuses")
             out["validation"] = summarise_checks(runs, status, args.sha)[0]
             out["ok"] = out["validation"] == "success"

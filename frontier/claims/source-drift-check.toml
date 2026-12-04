@@ -1,0 +1,24 @@
+id = "source-drift-check"
+title = "Notice when Knuth publishes a newer version of a pinned source"
+kind = "build"
+zone = "striated"
+needs = ["shell", "web"]
+priority = 3
+status = "idea"
+owned_paths = ["software/source_drift/"]
+mechanisms = ["source-drift-check"]
+needs_louis = ""
+question = """
+Knuth keeps updating the live errata files (err4f7 last changed 7 November 2026). Build a small read-only check that compares each sources/registry.tsv pin with the live file's size, Last-Modified and SHA-256, and reports the sources whose records need re-checking. Software, so it waits until the project starts writing software; until then a participant can do the same comparison by hand.
+"""
+why = """
+Resolved errata rows silently go stale when Knuth amends a file; the frontier should sense that rather than rely on someone remembering.
+"""
+stop_test = """
+PASS iff it reports exactly the changed sources on a fixture with one changed and one unchanged file, writes nothing but its report, and treats an unreachable host as unknown, not unchanged.
+"""
+done_when = """
+The check, its test, and a delta; a sensed drift becomes ordinary errata-resolution work.
+"""
+premises = ["sources/registry.tsv"]
+links = []

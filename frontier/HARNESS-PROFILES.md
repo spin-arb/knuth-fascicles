@@ -1,5 +1,7 @@
 # Harness profiles: recruitment preferences, not roles
 
+*Transferred from mibz2 (4 December 2026). The observations below come from mibz2's decoder research, a different kind of work from this inventory; treat them as a weak prior and revise them from this repository's own deltas and run records. For knowledge work the closest analogues are: exact location and classification (the mathematical profile), wide source reading and cross-checking (the experimental profile), and integration, checking and repairs to the machinery (the engineering profile).*
+
 *Owner direction, 2 December 2026: preserve the observed activity profiles to help choose which harnesses to recruit for the predominant work or mix of work, and allow an explicitly requested preference swarm to use them as a nudge. This is a revisable qualitative observation, not a controlled comparison or a division of authority.*
 
 ## Observed differentiation (2 December 2026)

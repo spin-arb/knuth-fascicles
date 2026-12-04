@@ -969,8 +969,11 @@ def programme_field_errors(c):
     shared = c.get("shared_paths", [])
     for sp in shared if isinstance(shared, list) else []:
         why = _plain_path_error(sp)
+        # inventory/<kind>/ (two parts) is already a canonical record set here; the mibz2
+        # prefixes keep their original three-part minimum (research/x/y, frontier/atlas/x).
+        min_parts = 2 if sp.startswith("inventory/") else 3
         if why or not sp.startswith(_PROGRAMME_SHARED_PREFIXES) \
-                or len(pathlib.PurePosixPath(sp).parts) < 3:
+                or len(pathlib.PurePosixPath(sp).parts) < min_parts:
             errs.append(f"shared path {sp!r} must be a plain path inside "
                         f"{' or '.join(_PROGRAMME_SHARED_PREFIXES)}, not a top-level tree")
     return errs

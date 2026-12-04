@@ -5,9 +5,9 @@
 # Fresh independent sibling sessions to request for one explicit `swarm` or `re-swarm`, each told
 # only `take one`. A launch target, not a pool to refill or a quota of tasks to invent. 0 disables
 # launching peers. Independent of max_live_holds (limits.toml): siblings beyond the hold ceiling
-# consolidate, review, explore or synthesise. Initial knuth-fascicles value (4 December 2026):
-# deliberately conservative, not inherited from mibz2's 80, until Louis sets this project's
-# spending envelope (claim swarm-envelope). Native headroom and other admission gates still apply.
+# consolidate, review, explore or synthesise. Owner direction, 4 December 2026: 8 ("yes 8 is fine,
+# we might increase but it depends on the harness"). Native headroom and other admission gates
+# still apply.
 swarm_size = 8
 
 # Claude Code cloud sibling ceiling per invocation, including siblings launched and archived during
@@ -18,7 +18,7 @@ claude_swarm_size = 8
 
 # Experimental flux: one explicit owner command per bounded run. 0 disables recruitment even
 # during a run; increases never extend a run already started. Attempts are charged before each
-# creation, refusals included. Disabled at transfer: enabling it is Louis's spending decision.
+# creation, refusals included. Off at transfer: turning it on is Louis's decision, since it uses more of his Claude usage.
 flux_enabled = 0
 flux_max_live = 8
 flux_max_launches = 8
@@ -32,7 +32,7 @@ flux_max_rate = 4
 # synchronised generations, each opening only after the previous one has departed and been
 # archived, its work integrated or handed off, and every runnable queued workstation pin has
 # returned exact-pin evidence (this repository has no workstation queue, so that barrier is
-# vacuous). Disabled at transfer: enabling it is Louis's spending decision.
+# vacuous). Off at transfer: turning it on is Louis's decision, since it uses more of his Claude usage.
 pulse_enabled = 0
 pulse_max_concurrent = 1
 pulse_generations = 3

@@ -1,0 +1,29 @@
+id = "classification-crosswalk"
+title = "Place every concept in MSC2020, ACM CCS, OEIS, Wikidata and the niche authorities"
+kind = "build"
+zone = "striated"
+needs = ["shell", "web", "long-context"]
+priority = 2
+status = "open"
+programme = true
+owned_paths = []
+mechanisms = []
+investigation_roots = ["research/crosswalk/"]
+shared_paths = ["inventory/concepts/", "inventory/vocabularies/"]
+needs_louis = ""
+question = """
+Programme: a non-exclusive entry point, never held itself. Each take formulates and atomically acquires one distinct bounded investigation: `frontier.py claim classification-crosswalk --investigation SLUG --mechanism NARROW-ID --question "..."` (add `--path` for each canonical record file or subdirectory you will write, and `--draws-on` for material you compose with). It owns research/crosswalk/SLUG/ and its declared paths and mechanisms only; several investigations run at once. A held mechanism or path is refused: choose another range. Directions below are leads, not compulsory subtasks.
+
+Add facets to concept records (inventory/concepts/) with SKOS match strength, standing and evidence, and keep the vocabulary material they rely on in inventory/vocabularies/<scheme>/ (a pinned extract or link, notes on how the scheme's codes apply to TAOCP's material, recurring judgement calls). Leads: MSC2020 (68R05, 68P05, 68W, 05A, 05B, 05C, 06E, 03B05 and 68T20 are where much of Volume 4 lands, and where the many-concepts-per-code problem is sharpest); ACM CCS 2012 from its published SKOS file; OEIS, whose entries cite TAOCP sections and exercises and so form a reverse index worth mining systematically; Wikidata, which carries MSC, OEIS and ACM CCS crosswalk properties; NIST's Dictionary of Algorithms and Data Structures; nLab, MathWorld, zbMATH and Wikipedia where they have the concept. Mechanism ids name the concept family and scheme, for example facets:msc2020:7.2.2-backtracking or facets:oeis:v4f3. Declare each concept file or vocabulary subdirectory you write.
+"""
+why = """
+MSC2020 alone tells you where knowledge belongs, not what it is; the inventory needs both, and needs the niche authorities where the big schemes are too coarse.
+"""
+stop_test = """
+Per investigation, frozen before work: the concept family and schemes, and the rule: every facet names its scheme, exact code as published by the authority, match strength and evidence; a code not verified in the authority's own pinned file or page is standing provisional or unknown, never observed; no facet is a bare tag. Before integration, re-verify at least 10 facets (or all) against the authority. Finite budget stated in the investigation log.
+"""
+done_when = """
+Integrated facets and vocabulary notes, a delta naming the coverage gained and the codes that could not be settled.
+"""
+premises = ["inventory/README.md"]
+links = ["frontier/claims/ontology-design.toml"]

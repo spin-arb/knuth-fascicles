@@ -1,0 +1,29 @@
+id = "errata-resolution"
+title = "Resolve every erratum: locate, classify, link and summarise each of Knuth's changes"
+kind = "build"
+zone = "striated"
+needs = ["shell", "long-context"]
+priority = 1
+status = "open"
+programme = true
+owned_paths = []
+mechanisms = []
+investigation_roots = ["research/errata/"]
+shared_paths = ["inventory/errata/", "inventory/units/", "inventory/concepts/"]
+needs_louis = ""
+question = """
+Programme: a non-exclusive entry point, never held itself. Each take formulates and atomically acquires one distinct bounded investigation: `frontier.py claim errata-resolution --investigation SLUG --mechanism NARROW-ID --question "..."` (add `--path` for each canonical record file or subdirectory you will write, and `--draws-on` for material you compose with). It owns research/errata/SLUG/ and its declared paths and mechanisms only; several investigations run at once. A held mechanism or path is refused: choose another range. Directions below are leads, not compulsory subtasks.
+
+Resolve the entries of Knuth's errata files into inventory/errata/<source>/<page-range>.tsv rows (schema and meaning of "resolved" in inventory/README.md). Start with the fourteen TeX-form files vendored in sources/knuth/errata/ (about 2,250 \\bugonpage, \\amendpage, \\improvepage and \\planforpage entries; the first entry of each file, page 0.666, is Knuth's worked example, not an erratum). The archival PostScript-only lists (the 2nd-edition and pre-2022 lists, sources/registry.tsv) come after, fetched into sources/cache/ and digest-checked. Take one errata source, or a page range of a large one, per investigation: mechanism errata:<file>:p<first>-<last>, path inventory/errata/<file>/. Record new units and concepts you locate along the way by declaring their paths too, or leave them as findings for fascicle-inventory. Never edit the vendored files: a newer version from Knuth is pinned as a new registry row and the rows it changes are re-checked.
+"""
+why = """
+Knuth's errata are decades of precise, dated corrections and amendments keyed to page and line; resolving them both fixes the inventory's content and reconstructs the page structure of fascicles no participant can read in full.
+"""
+stop_test = """
+Per investigation, frozen before reading: the source file and page range, and the rule: every entry in the range has exactly one row; each row is located (unit and item, or "unknown" with the reason), classified (kind from the macro, nature from the schema vocabulary), linked (concept ids or explicitly none) and summarised in our own words; the vendored file is unmodified (its SHA-256 still matches the registry). Before integration, a re-read of at least 20 rows (or all, if fewer) against the TeX source agrees on location and kind, with any disagreement fixed and counted in the delta. Finite budget stated in the investigation log.
+"""
+done_when = """
+Integrated rows for the range, the surface row's errata-resolved percentage updated with its basis, a delta. A range left part-resolved is handed off with its exact next row.
+"""
+premises = ["inventory/README.md", "sources/registry.tsv", "sources/knuth/errata/"]
+links = ["frontier/claims/fascicle-inventory.toml"]

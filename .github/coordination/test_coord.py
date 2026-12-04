@@ -44,6 +44,14 @@ class HeadSha(unittest.TestCase):
 
 
 
+class Repository(unittest.TestCase):
+    def test_repository_is_the_origin_not_a_fixed_name(self):
+        with mock.patch.dict("os.environ", {"GITHUB_REPOSITORY": "someone/elsewhere"}):
+            self.assertEqual(coord.repository(), "someone/elsewhere")
+        with mock.patch.dict("os.environ", {"GITHUB_REPOSITORY": ""}):
+            self.assertNotEqual(coord.repository(), "lmmx/mibz2")
+
+
 class RetiredRouting(unittest.TestCase):
     def test_only_the_merge_check_remains(self):
         for cmd in ("route", "verify", "check", "audit", "warn"):

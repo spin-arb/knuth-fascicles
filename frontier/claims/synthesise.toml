@@ -1,0 +1,24 @@
+id = "synthesise"
+title = "Synthesis: what the inventory now shows (recurring)"
+kind = "synthesise"
+zone = "smooth"
+needs = ["long-context"]
+priority = 2
+status = "open"
+owned_paths = []
+mechanisms = []
+needs_louis = ""
+question = """
+Read the deltas since the last synthesis delta, the surface and the records they changed, and look for relations no single delta states: concepts recurring across fascicles under different names, errata clusters that reveal a section Knuth substantially rewrote, classification judgements that disagree between investigations, gaps the free sources cannot fill. Re-read the cited evidence cold where a synthesis rests on it. Write the relations up; open the claims they imply at status idea. Recurring: leave it open; it is never marked done.
+"""
+why = """
+The integrative function of a coordinator, as distributed work and not a role.
+"""
+stop_test = """
+None: a synthesis is reported, not gated. Each implied claim brings its own stop test.
+"""
+done_when = """
+A delta naming the deltas and records read and the relations found. New claims at idea.
+"""
+premises = []
+links = []

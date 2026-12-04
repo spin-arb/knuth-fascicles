@@ -1,0 +1,29 @@
+id = "fascicle-inventory"
+title = "Inventory the fascicles: every section, named item and page, located"
+kind = "build"
+zone = "striated"
+needs = ["shell", "long-context"]
+priority = 1
+status = "open"
+programme = true
+owned_paths = []
+mechanisms = []
+investigation_roots = ["research/inventory/"]
+shared_paths = ["inventory/units/", "inventory/concepts/"]
+needs_louis = ""
+question = """
+Programme: a non-exclusive entry point, never held itself. Each take formulates and atomically acquires one distinct bounded investigation: `frontier.py claim fascicle-inventory --investigation SLUG --mechanism NARROW-ID --question "..."` (add `--path` for each canonical record file or subdirectory you will write, and `--draws-on` for material you compose with). It owns research/inventory/SLUG/ and its declared paths and mechanisms only; several investigations run at once. A held mechanism or path is refused: choose another range. Directions below are leads, not compulsory subtasks.
+
+Write unit records (inventory/units/<work>/<section>.toml, schema in inventory/README.md) for Volume 1 Fascicle 1, Volume 4 Fascicles 0-7 and the current pre-fascicles 8a and 9b: section number and title, page span, named algorithms, programs, theorems, exercise ranges, the concepts each section defines and uses, Knuth's own cross-references, and the hardcover section it became (4A, 4B, 4C). Hardcover volume units are in scope where fascicle material moved or errata point to them. Leads: the errata TeX files key every change by work, page and line and often name the exercise, algorithm or step, which reconstructs much of each fascicle's page map without the book; the pre-fascicles and the 2004 MMIX draft are full texts; Knuth's TAOCP page lists the sections planned for 4C onward; the volumes' "Index to Algorithms and Theorems" sheets name every algorithm and theorem of Volumes 1-3; OEIS entries cite TAOCP sections and exercises. Declare the unit directory or file you write with --path, for example --path inventory/units/v4f6/. Mechanism ids name the source range: units:<work> or units:<work>:<section>.
+"""
+why = """
+The inventory's first layer: everything else (concepts, classification, errata location) attaches to located units. Without it, "which parts treat which topics" has no addresses.
+"""
+stop_test = """
+Per investigation, frozen before reading: the range (work and sections), the sources allowed (freely available only, pinned in sources/registry.tsv), and the completeness rule: every section in the range has a record; every named algorithm, theorem and program the sources reveal is listed; every page, exercise count or incorporation not established by a pinned source is "unknown", never guessed; every assertion carries standing and evidence. Before integration, re-check a sample of at least 10 assertions (or all, if fewer) against the cited source and record agreement in the delta. Finite budget stated in the investigation log.
+"""
+done_when = """
+Integrated unit records for the range, the surface row's inventoried percentage updated with its basis, a delta. A range the free sources cannot complete is recorded as a scoped obstruction naming what is missing.
+"""
+premises = ["inventory/README.md", "sources/registry.tsv", "frontier/CAPABILITIES.md"]
+links = ["frontier/claims/errata-resolution.toml", "frontier/claims/classification-crosswalk.toml"]
