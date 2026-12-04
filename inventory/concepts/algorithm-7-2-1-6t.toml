@@ -1,0 +1,24 @@
+id = "algorithm-7-2-1-6t"
+label = "Algorithm 7.2.1.6T (Ternary tree preorder codes, answer 20)"
+aliases = ["Algorithm T (7.2.1.6, answer 20)"]
+type = "algorithm"
+summary = """Answer to exercise 20(b): Algorithm P adapted to list the preorder degree sequences b1...b_{3n+1} of all ternary trees with n internal nodes; Zaks notes index codes z with z_{k-1} < z_k <= 3k-2 are simpler still."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Exercise 20(a), generalising Lemma 2.3.1P: a sequence is the preorder degree sequence of an extended tree iff its running count of 'slots' stays positive until the end (proved by induction).", at = "pf4a:p49", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.49; answer 20 p.49" },
+  { kind = "method", text = "Treat 3 as '(' and 0 as ')': the same right-to-left scan and spread as Algorithm P with stride 3, over N = 3n+1 positions.", at = "pf4a:p49", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.49; answer 20(b) p.49" },
+  { kind = "formula", text = "Ternary trees with n internal nodes number binom(3n,n)/(2n+1) (exercise 36's hint).", at = "pf4a:p36", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.36; exercise 36 p.36" },
+  { kind = "history", text = "S. Zaks, Theoretical Comp. Sci. 10 (1980).", at = "pf4a:p49", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.49" }
+]
+relations = [
+  { rel = "variant-of", to = "algorithm-7-2-1-6p", standing = "observed", evidence = "pf4a answer 20 p.49 (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05C05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "oeis", code = "A001764", match = "relatedMatch", standing = "provisional", evidence = "entry name 'a(n) = binomial(3*n,n)/(2*n+1) (enumerates ternary trees and also noncrossing trees).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q7263850", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Ternary tree' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Ternary tree", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q7263850 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" }
+]
+merged_into = ""

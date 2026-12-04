@@ -1,0 +1,74 @@
+id = "pf4a:7.2.1.6"
+work = "pf4a"
+section = "7.2.1.6"
+title = "Generating all trees"
+parent = "pf4a:7.2.1"
+pages = "0-31"
+exercise_pages = "31-45"
+answer_pages = "46-75"
+index_pages = "76-81"
+editions = ["pf4a pre-fascicle 4a, zeroth printing (revision 15), 28 October 2005 (title verso; copyright 2004)"]
+incorporated_into = "v4a:7.2.1.6"  # provisional; basis: title page 'A draft of Section 7.2.1.6: Generating all trees' and section-number match; Volume 4A pagination not established
+subsections = [
+  { title = "7.2.1.6. Generating all trees", page = "0", level = 1, evidence = "sources/registry.tsv:fasc4a.ps.gz run-in heading p.0" },
+  { title = "*Gray codes for trees", page = "6", level = 1, evidence = "sources/registry.tsv:fasc4a.ps.gz run-in heading p.6" },
+  { title = "The number of trees", page = "10", level = 1, evidence = "sources/registry.tsv:fasc4a.ps.gz run-in heading p.10" },
+  { title = "Random trees", page = "12", level = 1, evidence = "sources/registry.tsv:fasc4a.ps.gz run-in heading p.12" },
+  { title = "*Chains of subsets", page = "17", level = 1, evidence = "sources/registry.tsv:fasc4a.ps.gz run-in heading p.17" },
+  { title = "Oriented trees and forests", page = "21", level = 1, evidence = "sources/registry.tsv:fasc4a.ps.gz run-in heading p.21" },
+  { title = "Spanning trees", page = "22", level = 1, evidence = "sources/registry.tsv:fasc4a.ps.gz run-in heading p.22" },
+  { title = "*Series-parallel graphs", page = "25", level = 1, evidence = "sources/registry.tsv:fasc4a.ps.gz run-in heading p.25" },
+  { title = "*Refinements of Algorithm S", page = "27", level = 1, evidence = "sources/registry.tsv:fasc4a.ps.gz run-in heading p.27" },
+  { title = "A general quasi-Gray code", page = "29", level = 1, evidence = "sources/registry.tsv:fasc4a.ps.gz run-in heading p.29" },
+  { title = "Exercises", page = "31", level = 1, evidence = "sources/registry.tsv:fasc4a.ps.gz exercises begin p.31" }
+]
+algorithms = [
+  { id = "pf4a:7.2.1.6:alg-P", label = "Algorithm P (Nested parentheses in lexicographic order)", page = "3", steps = "P1, P2, P3, P4, P5", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.3" },
+  { id = "pf4a:7.2.1.6:alg-B", label = "Algorithm B (Binary trees)", page = "4", steps = "B1, B2, B3, B4, B5", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.4" },
+  { id = "pf4a:7.2.1.6:alg-N", label = "Algorithm N (Near-perfect nested parentheses)", page = "6", steps = "N1, N2, N3, N4, N5", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.6" },
+  { id = "pf4a:7.2.1.6:alg-L", label = "Algorithm L (Linked binary trees by rotations)", page = "8", steps = "L1, L2, L3, L4, L5", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.8" },
+  { id = "pf4a:7.2.1.6:alg-U", label = "Algorithm U (Unrank a string of nested parentheses)", page = "12", steps = "U1, U2, U3, U4", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.12" },
+  { id = "pf4a:7.2.1.6:alg-W", label = "Algorithm W (Uniformly random strings of nested parentheses)", page = "13", steps = "W1, W2, W3, W4", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.13" },
+  { id = "pf4a:7.2.1.6:alg-R", label = "Algorithm R (Growing a random binary tree)", page = "17", steps = "R1, R2, R3", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.17" },
+  { id = "pf4a:7.2.1.6:alg-H", label = "Algorithm H (Learning a monotone Boolean function)", page = "20", steps = "H1, H2, H3, H4", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.20" },
+  { id = "pf4a:7.2.1.6:alg-O", label = "Algorithm O (Oriented forests)", page = "22", steps = "O1, O2, O3, O4, O5", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.22" },
+  { id = "pf4a:7.2.1.6:alg-S", label = "Algorithm S (All spanning trees)", page = "24-25", steps = "S1, S2, S3, S4, S5, S6, S7, S8, S9", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.24-25" },
+  { id = "pf4a:7.2.1.6:alg-Q", label = "Algorithm Q (Prepostorder successor in a triply linked forest)", page = "30-31", steps = "Q1, Q2, Q3, Q4, Q5, Q6, Q7", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.30-31" },
+  { id = "pf4a:7.2.1.6:alg-Z", label = "Algorithm Z", page = "46", steps = "Z1, Z2, Z3, Z4, Z5", region = "answers", answer = 2, note = "untitled, stated in the answer; index codes z1...zn of nested parentheses (exercise 2, after S. Zaks)", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.46" },
+  { id = "pf4a:7.2.1.6:alg-T", label = "Algorithm T", page = "49", steps = "T1, T2, T3, T4, T5", region = "answers", answer = 20, note = "untitled, stated in the answer; preorder degree sequences of ternary trees (exercise 20(b))", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.49" },
+  { id = "pf4a:7.2.1.6:alg-G", label = "Algorithm G", page = "49", steps = "G1, G2, G3, G4, G5, G6", region = "answers", answer = 21, note = "untitled, stated in the answer; trees with a given degree distribution (exercise 21, Zaks and Richards)", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.49" },
+  { id = "pf4a:7.2.1.6:alg-K", label = "Algorithm K", page = "49-50", steps = "K1, K2, K3, K4, K5, K6", region = "answers", answer = 22, note = "untitled, stated in the answer; binary trees in colex order of run lengths (exercise 22, J. Korsh)", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.49-50" },
+  { id = "pf4a:7.2.1.6:alg-M", label = "Algorithm M", page = "50", steps = "M1, M2, M3, M4, M5", region = "answers", answer = 25, note = "untitled, stated in the answer; prune-and-graft Gray code for binary trees (exercise 25)", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.50" },
+  { id = "pf4a:7.2.1.6:alg-A", label = "Algorithm A", page = "61-62", steps = "A1, A2, A3, A4", region = "answers", answer = 60, note = "untitled, stated in the answer; balanced string to nested string (exercise 60(b))", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.61-62" },
+  { id = "pf4a:7.2.1.6:alg-I", label = "Algorithm I", page = "62", steps = "I1, I2, I3, I4, I5, I6", region = "answers", answer = 60, note = "untitled, stated in the answer; inverse map for balanced strings of given defect (exercise 60(c))", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.62" },
+  { id = "pf4a:7.2.1.6:alg-X", label = "Algorithm X", page = "65", steps = "X1, X2, X3, X4, X5", region = "answers", answer = 77, note = "untitled, stated in the answer; rightmost elements of Christmas tree rows (exercise 77)", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.65" },
+  { id = "pf4a:7.2.1.6:alg-F", label = "Algorithm F", page = "68-69", steps = "F1, F2, F3, F4, F5, F6", region = "answers", answer = 99, note = "untitled, stated in the answer; revolving-door spanning or near trees of series-parallel graphs (exercise 99)", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.68-69" }
+]
+programs = []
+theorems = [
+  { id = "pf4a:7.2.1.6:thm-S", label = "Theorem S (cube of a connected graph is Hamiltonian; Sekanina)", page = "30", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.30" }
+]
+figures = [
+  { id = "pf4a:7.2.1.6:fig-36", page = "13", region = "main" },
+  { id = "pf4a:7.2.1.6:fig-37", page = "14", region = "main" },
+  { id = "pf4a:7.2.1.6:fig-38", page = "15", region = "main" },
+  { id = "pf4a:7.2.1.6:fig-39", page = "33", region = "exercises" },
+  { id = "pf4a:7.2.1.6:fig-40", page = "34", region = "exercises" },
+  { id = "pf4a:7.2.1.6:fig-41", page = "35", region = "exercises" },
+  { id = "pf4a:7.2.1.6:fig-42", page = "45", region = "exercises" }
+]
+tables = [
+  { id = "pf4a:7.2.1.6:table-1", page = "2" },
+  { id = "pf4a:7.2.1.6:table-2", page = "5" },
+  { id = "pf4a:7.2.1.6:table-3", page = "9" },
+  { id = "pf4a:7.2.1.6:table-4", page = "18" },
+  { id = "pf4a:7.2.1.6:table-5", page = "29" }
+]
+exercises = { count = 124, ranges = ["1-124"], numbering_gaps = 0, recommended = 33, research_level = ["17 [M46]", "37 [M40]", "76 [HM46]", "89 [M46]", "100 [40]", "101 [46]", "102 [46]", "108 [HM40]", "109 [M46]", "124 [40]"], sidecar = "inventory/units/pf4a/7.2.1.6.exercises.tsv" }
+equations = { count = 58, ranges = ["1-58"], note = "displayed equation numbers (1)-(58) in the main text, located by page in research/inventory/pf4a-trees/data/structure.json; concept records cite them by number" }
+defines = ["nested-parentheses", "catalan-number", "ballot-number", "forest-binary-tree-correspondence", "worm-walk", "tree-rotation", "tamari-lattice", "kreweras-lattice", "stanley-lattice", "random-binary-tree", "decorated-binary-tree", "raney-cycle-lemma", "christmas-tree-pattern", "sperners-theorem", "monotone-boolean-function", "oriented-forest", "spanning-tree", "series-parallel-graph", "matrix-tree-theorem", "abelian-sandpile", "prepostorder", "schroder-tree", "theorem-7-2-1-6s", "algorithm-7-2-1-6p", "algorithm-7-2-1-6b", "algorithm-7-2-1-6n", "algorithm-7-2-1-6l", "algorithm-7-2-1-6u", "algorithm-7-2-1-6w", "algorithm-7-2-1-6r", "algorithm-7-2-1-6h", "algorithm-7-2-1-6o", "algorithm-7-2-1-6s", "algorithm-7-2-1-6q", "algorithm-7-2-1-6z", "algorithm-7-2-1-6t", "algorithm-7-2-1-6k", "algorithm-7-2-1-6m", "algorithm-7-2-1-6x", "algorithm-7-2-1-6f"]
+uses = ["combination", "near-perfect-combination-scheme", "plain-changes", "gray-binary-code", "restricted-growth-string", "set-partition", "sideways-addition", "dancing-links", "revolving-door-gray-code", "focus-pointers", "loopless-generation", "hamiltonian-cycle-problem"]
+cross_refs = ["algorithm 2.4C", "algorithm 6.2.2T", "algorithm 7.2.1.1H", "algorithm 7.2.1.3L", "eq. 1.2.6-(16)", "eq. 2.3.4.4-(14)", "eq. 5.1.3-(12)", "exercise 2.2.1-4", "exercise 2.3.2-20", "exercise 2.3.2-5", "exercise 2.3.4.2-19", "exercise 2.3.4.4-11", "exercise 2.3.4.4-32", "exercise 2.3.4.4-33", "exercise 2.3.4.5-6", "exercise 5.1.1-7", "exercise 6.4-31", "exercise 7.2.1.1-17", "exercise 7.2.1.4-47", "exercise 7.2.1.4-55", "exercise 7.2.1.5-12", "section 2.3", "section 2.3.2", "section 2.3.4.2", "section 2.3.4.4", "section 6.2.1", "section 6.2.3", "section 7.1", "section 7.2.1.3", "section 7.2.2.1", "theorem 2.3.1A", "theorem 2.3.4.1A", "theorem 5.1.4A"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc4a.ps.gz", "rendering and extraction method: research/inventory/pf4a-trees/LOG.md"]
+notes = """Located from the freely available pre-fascicle 4a on Knuth's site; every page is this draft's own pagination (printed page = PDF page - 6 for pages 0-81), not Volume 4A's. The section opens on p.0 after the chapter's running head. Answer 101 (rated 46) has no printed answer. Algorithms G, A and I in the answers are located but not condensed into concept records."""

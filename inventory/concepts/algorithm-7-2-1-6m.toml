@@ -1,0 +1,21 @@
+id = "algorithm-7-2-1-6m"
+label = "Algorithm 7.2.1.6M (Pruning and grafting, answer 25)"
+aliases = ["Algorithm M (7.2.1.6, answer 25)", "prune-and-graft Gray code"]
+type = "algorithm"
+summary = """Answer to exercise 25: the third 'very nice' Gray code for trees: all preorder link tables with exactly two links changing per step (one becomes zero, another nonzero), making node n a child of n-1 at both ends of each sublist; about 40% slower than Algorithm L in control overhead."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Visits all n-node binary trees in Algorithm B's preorder representation, consecutive ones differing in exactly two links (one link set to zero, one set nonzero).", at = "pf4a:p9", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.9; pp.8-9; exercise 25 p.33" },
+  { kind = "method", text = "Extend each (n-1)-node tree into a list of n-node trees beginning and ending with n as a child of n-1; parent links p_j, left-sibling-or-wraparound links s_j and directions o_j steer node j down through its left siblings and back up ('transfer down/up').", at = "pf4a:p50", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.50; answer 25 p.50" },
+  { kind = "cost", text = "About 40% more time than Algorithm L once the cost of deciding which links to change is included.", at = "pf4a:p9", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.9" }
+]
+relations = [
+  { rel = "variant-of", to = "algorithm-7-2-1-6l", standing = "observed", evidence = "pf4a p.8-9 (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "solves", to = "nested-parentheses", standing = "observed", evidence = "pf4a p.9: all n-node forests (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003628", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

@@ -1,0 +1,20 @@
+id = "algorithm-7-2-1-6x"
+label = "Algorithm 7.2.1.6X (Christmas tree row ends, answer 77)"
+aliases = ["Algorithm X (7.2.1.6, answer 77)"]
+type = "algorithm"
+summary = """Answer to exercise 77: generates the rightmost elements of the Christmas tree pattern's rows in lexicographic order, i.e. the bit strings whose prefixes have at least half ones, with a P-like easy case."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Given n, visits the rightmost elements a1...an of all M_n rows; these are the strings with a1 + ... + ak >= k/2 for 0 <= k <= n.", at = "pf4a:p39", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.39; exercise 77 p.39" },
+  { kind = "method", text = "Maintain x = 1 + 2(a1 + ... + an); fill forced 1s at positions x, x+2, ... up to n, visit, then advance like Algorithm P: an easy last-bit flip, else clear a run of trailing ones and set the next 0 to 1.", at = "pf4a:p65", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.65; answer 77 pp.64-65" }
+]
+relations = [
+  { rel = "solves", to = "christmas-tree-pattern", standing = "observed", evidence = "pf4a exercise 77 p.40 (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-1-6p", standing = "observed", evidence = "pf4a p.19: 'a method analogous to Algorithm P' (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "06A07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

@@ -1,0 +1,29 @@
+id = "catalan-number"
+label = "Catalan numbers C_n"
+aliases = ["C_n", "Catalan sequence"]
+type = "sequence"
+summary = """C_n = binom(2n,n)/(n+1), the number of n-node forests, n-node binary trees and nested strings of n parenthesis pairs; 7.2.1.6 recalls its generating function and asymptotics and uses them to analyse every generator in the section."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "formula", text = "C_n = binom(2n,n)/(n+1) = binom(2n,n) - binom(2n,n-1); values 1, 1, 2, 5, 14, 42, 132, 429, 1430, 4862, 16796, 58786, 208012, 742900 for n = 0..13 (proved earlier as Eq. 2.3.4.4-(14)).", at = "pf4a:p10", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.10; eq. (15)" },
+  { kind = "formula", text = "C_n = 4^n/(sqrt(pi) n^{3/2}) (1 - 9/(8n) + 145/(128n^2) - 1155/(1024n^3) + 36939/(32768n^4) + O(n^-5)); hence C_{n-k}/C_n = 4^-k (1 + 3k/(2n) + O(k^2/n^2)) for |k| <= n/2, and C_{n-1}/C_n = (n+1)/(4n-2) exactly.", at = "pf4a:p10", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.10; eqs. (16)-(17); R: remainder times n^5 stays near -1.13 for n = 50, 100, 1000" },
+  { kind = "formula", text = "C(z) = sum C_n z^n = (1 - sqrt(1-4z))/(2z), and [z^n] C(z)^r = r/(n+r) binom(2n+r-1,n) = binom(2n+r-1,n) - binom(2n+r-1,n-1).", at = "pf4a:p10", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.10; eqs. (18)-(19)" },
+  { kind = "formula", text = "C_{n-1} + C_{n-2} + ... + C_1 = (C_n/3)(1 + 2/n + O(n^-2)); this partial-sum ratio is what makes the inner loops of Algorithms P and B constant on average.", at = "pf4a:p10", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.10; eq. (20); R" },
+  { kind = "theorem", text = "Exercise 40: the ballot number C_pq is odd iff p & (q+1) = 0 (no common 1-bits), so C_n is odd iff n+1 is a power of 2.", at = "pf4a:p36", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.36; exercise 40 p.36; answer 40" },
+  { kind = "construction", text = "Three bijective proofs (exercises 60-62) map 2n-bit strings n+1-to-1, 2n+1-letter strings 2n+1-to-1, and bit strings with n-1 ones n-to-1 onto nested strings, so C_n = binom(2n,n)/(n+1) = binom(2n+1,n)/(2n+1) = binom(2n,n-1)/n (n = 4: 14 = 70/5 = 126/9 = 56/4).", at = "pf4a:p16", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.16" },
+  { kind = "history", text = "Named after Eugene Catalan's papers in Journal de math. 3 (1838) and 4 (1839).", at = "pf4a:p10", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.10" }
+]
+relations = [
+  { rel = "specialises", to = "ballot-number", standing = "observed", evidence = "pf4a p.11: C_n = C_nn on the diagonal of (22) (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A15", match = "broadMatch", standing = "provisional", evidence = "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "11B83", match = "broadMatch", standing = "provisional", evidence = "code and label 'Special sequences and polynomials' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05A16", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Asymptotic enumeration' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003632", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "oeis", code = "A000108", match = "exactMatch", standing = "provisional", evidence = "entry name 'Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q270513", match = "exactMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Catalan number' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Catalan number", match = "exactMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q270513 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" }
+]
+merged_into = ""

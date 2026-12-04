@@ -1,0 +1,29 @@
+id = "worm-walk"
+label = "Worm walk (depth sequence) of a forest"
+aliases = ["outline of a forest", "Dyck path"]
+type = "mathematical-object"
+summary = """The sequence w0...w2n of a worm's depth while it crawls round a forest (+1 at each '(', -1 at each ')'); its plot is the forest's outline, a lattice path that tends to a Brownian excursion, and its statistics give the shape of a random forest."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "w0 = 0, w_m = w_{m-1} + 1 if a_m = '(' and w_{m-1} - 1 if a_m = ')'; nested iff all w_m >= 0 and w_2n = 0. Example (1)-(2) has w = 0121012321234345432321232343210. The outline is the path through (m, w_m).", at = "pf4a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.13; exercise 10 p.31" },
+  { kind = "formula", text = "Pr(w_2m = 2k) = C_(m-k)(m+k) C_(n-m-k)(n-m+k) / C_n ~ (2k+1)^2/(sqrt(pi) (theta(1-theta)n)^{3/2}) e^{-k^2/(theta(1-theta)n)} (1 + O((k+1)/n) + O(k^3/n^2)) for m = theta n, 0 < theta < 1.", at = "pf4a:p14", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.14; eq. (29)" },
+  { kind = "formula", text = "E w_2m = (4m(n-m)+n) binom(2m,m) binom(2n-2m,n-m) / (n binom(2n,n)) - 1 = 4 sqrt(theta(1-theta)n/pi) - 1 + O(n^-1/2); plotted for n = 50 in Fig. 36 (a random 50-node forest is a half-ellipse-like hump).", at = "pf4a:p14", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.14; eq. (30); exercise 57 p.37" },
+  { kind = "theorem", text = "As n grows, the normalised worm walk approaches the Brownian excursion (references Levy 1948, Louchard 1984/1986, Aldous 1998, Warren 1999, Marckert 2004).", at = "pf4a:p14", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.14" },
+  { kind = "construction", text = "Algorithm W samples it directly: at state (p,q) in digraph (28) with p remaining '(' and q remaining ')', step up with probability (q+1)(q-p)/((q+p)(q-p+1)); there q+p = 2n+1-m and q-p = w_{m-1}.", at = "pf4a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.13" }
+]
+relations = [
+  { rel = "requires", to = "nested-parentheses", standing = "observed", evidence = "pf4a p.13 (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "requires", to = "ballot-number", standing = "observed", evidence = "pf4a p.13-14: probabilities from C_pq (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "60C05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05A16", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Asymptotic enumeration' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "60J65", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Brownian motion' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003626", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatoric problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q4976524", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Brownian excursion' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Brownian excursion", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q4976524 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q18888837", match = "broadMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Lattice path' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Lattice path", match = "broadMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q18888837 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" }
+]
+merged_into = ""

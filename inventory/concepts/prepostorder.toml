@@ -1,0 +1,25 @@
+id = "prepostorder"
+label = "Prepostorder and postpreorder traversal"
+aliases = ["prepostorder", "postpreorder"]
+type = "technique"
+summary = """Hybrid forest traversals that visit roots first on even levels and last on odd levels (or vice versa); consecutive nodes are always within distance 3, which gives Theorem S, a loopless successor routine (Algorithm Q) and the lucky/unlucky node theory."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Prepostorder: visit the first tree's root, traverse its subtrees in postpreorder, then the remaining trees in prepostorder; postpreorder: traverse the first tree's subtrees in prepostorder, visit its root, then the remaining trees in postpreorder. Roots come first on even-numbered levels and last on odd-numbered ones.", at = "pf4a:p29", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.29; eq. (58)" },
+  { kind = "theorem", text = "At most two nodes intervene between consecutive nodes (distance <= 3, counting an invisible super-parent), because postpreorder(F) begins with the first root or its leftmost child and prepostorder(F) ends with the last root or its rightmost child.", at = "pf4a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.30" },
+  { kind = "theorem", text = "Exercise 116: label nodes 1..n in prepostorder and call k lucky if adjacent to k+1, unlucky if three steps away (n+1 the super-root); lucky nodes lie on even levels, unlucky ones on odd levels, non-ordinary nodes alternate starting and ending lucky, so lucky = unlucky + 1 for n > 0.", at = "pf4a:p43", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.43; exercise 116 p.43; answer 116" },
+  { kind = "method", text = "A complete traversal is a worm walk around the forest that reports even-level nodes when passing them on the left and odd-level nodes when passing on the right.", at = "pf4a:p31", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.31" }
+]
+relations = [
+  { rel = "requires", to = "worm-walk", standing = "observed", evidence = "pf4a p.31 (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "applied-to", to = "loopless-generation", standing = "observed", evidence = "pf4a p.30 Algorithm Q (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10003634", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q1210082", match = "broadMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Tree traversal' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Tree traversal", match = "broadMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q1210082 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" }
+]
+merged_into = ""

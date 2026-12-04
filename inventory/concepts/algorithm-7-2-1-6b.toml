@@ -1,0 +1,25 @@
+id = "algorithm-7-2-1-6b"
+label = "Algorithm 7.2.1.6B (Binary trees)"
+aliases = ["Algorithm B (7.2.1.6)", "Skarbek's algorithm"]
+type = "algorithm"
+summary = """Generates all n-node binary trees directly as preorder link tables l1..ln, r1..rn (root always node 1), with fewer than 9 memory references per tree on average (W. Skarbek 1988; step B3 from J. Korsh)."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Input n >= 1; visits all C_n binary trees with nodes labelled in preorder, as left links l_k (either k+1 or 0) and right links r_k.", at = "pf4a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.4; R: n <= 8" },
+  { kind = "method", text = "Find the smallest j with l_j != 0 (resetting the nodes before it to a left-going chain); follow right links from y = l_j to the end of its right spine; detach that last node y from its parent (or clear l_j) and splice it in as j's new right child, keeping j's old right subtree as y's right subtree ('promote y').", at = "pf4a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.4; steps B3-B5" },
+  { kind = "method", text = "Operative form: arrays l_1..l_{n+1}, r_1..r_n; start l_k = k+1, r_k = 0 (k < n), l_n = r_n = 0 and sentinel l_{n+1} = 1. After each visit: j <- 1; while l_j = 0 do (r_j <- 0, l_j <- j+1, j <- j+1); stop if j > n. Then y <- l_j, k <- 0; while r_y != 0 do (k <- y, y <- r_y). If k != 0 then r_k <- 0 else l_j <- 0. Finally r_y <- r_j and r_j <- y.", at = "pf4a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.4; steps B1-B5; readback R2" },
+  { kind = "example", text = "n = 4 (Table 2): (l1..l4; r1..r4) runs 2340;0000, then 0340;2000, then 2040;0300, then 2040;3000, then 0040;2300, ..., ending 0000;2340 (the right-going chain).", at = "pf4a:p5", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.5; Table 2; readback R2" },
+  { kind = "cost", text = "Mems between visits are 3j-2 in B3, h+1 in B4 and 4 in B5; summing with ballot numbers gives 8 2/3 + O(1/n) memory references per tree (exercise 44).", at = "pf4a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.4; exercise 44 p.36; answer 44" },
+  { kind = "history", text = "W. Skarbek, Theoretical Computer Science 57 (1988); Table 2 shows its 14 outputs for n = 4 with the child counts e_k and scope s_k.", at = "pf4a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.4; Table 2 p.5" }
+]
+relations = [
+  { rel = "requires", to = "forest-binary-tree-correspondence", standing = "observed", evidence = "pf4a p.4-5 (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "analyses", to = "catalan-number", standing = "observed", evidence = "pf4a answer 44 (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05C05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003628", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

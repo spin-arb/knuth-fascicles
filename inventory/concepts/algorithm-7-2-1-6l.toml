@@ -1,0 +1,27 @@
+id = "algorithm-7-2-1-6l"
+label = "Algorithm 7.2.1.6L (Linked binary trees by rotations)"
+aliases = ["Algorithm L (7.2.1.6)", "Lucas-Roelants van Baronaigien-Ruskey rotation Gray code"]
+type = "algorithm"
+summary = """Generates all n-node binary trees (equivalently forests) so that each is obtained from its predecessor by one rotation, changing three links, at about 9 memory references per tree; node n roams back and forth over each (n-1)-node listing."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Visits all link tables l0 l1...ln, r1...rn of n-node binary trees in symmetric-order labelling (l0 = root), equivalently left-child/right-sibling links of forests in postorder; consecutive outputs differ by one rotation.", at = "pf4a:p8", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.8; R: n <= 8, at most three links change" },
+  { kind = "method", text = "Plain-changes style recursion: given a forest on n-1 nodes with k roots, the k+1 forests with node n last in postorder arise by successively rotating the roots left under n; at the extremes (n rightmost or on top) any rotation of the other nodes is possible, so node n sweeps back and forth. Backpointers k_j and directions o_j drive the sweep.", at = "pf4a:p7", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.7" },
+  { kind = "cost", text = "Total mems: 4n+2 for initialisation, 2C_n + 3(C_{n-1} + ... + C_0) in step L3, and 6C_n - 6 in the rotations, i.e. 9 + O(n^{-1/2}) per tree (exercise 38); two per step could be saved by keeping o_n, l_n, k_n in registers.", at = "pf4a:p8", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.8; exercise 38 p.36; answer 38" },
+  { kind = "data", text = "Table 3 shows the 14 trees for n = 4 with k_j, the preorder permutation q (inverse of Table 1's p), the coforest, its scope coordinates u and the dual forest.", at = "pf4a:p9", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.9; Table 3" },
+  { kind = "method", text = "Operative form: arrays l_0..l_n, r_1..r_n, k_1..k_n, o_0..o_n. Start l_j = 0, r_j = j+1, k_j = j-1, o_j = -1 (1 <= j < n), l_0 = o_0 = 1, l_n = r_n = 0, k_n = n-1, o_n = -1. After each visit set j <- n, p <- 0 and repeat: if o_j > 0, m <- l_j and if m != 0 rotate right: stop if j = 0, else l_j <- r_m, r_m <- j, k_j <- m, x <- k_m, then l_p <- m if x = 0 else r_x <- m, and visit. If o_j < 0, m <- k_j and if m != 0 rotate left: r_m <- l_j, l_j <- m, x <- k_m, k_j <- x, then l_p <- j if x = 0 else r_x <- j, and visit; if m = 0 here set p <- j. Whenever m = 0: o_j <- -o_j, j <- j-1.", at = "pf4a:p8", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.8; steps L1-L5; readback R2" },
+  { kind = "example", text = "n = 4 (Table 3): (l0..l4; r1..r4) runs 10000;2340, 10003;2400, 10002;4300, 40001;2300, 40021;3000, ..., ending 40102;0300.", at = "pf4a:p9", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.9; Table 3; readback R2" },
+  { kind = "limitation", text = "Its links are not comparable with Algorithm B's: L preserves inorder/postorder labelling, B preorder; exercise 25's Algorithm M achieves two link changes per step in preorder convention.", at = "pf4a:p8", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.8" }
+]
+relations = [
+  { rel = "implements", to = "tree-rotation", standing = "observed", evidence = "pf4a p.7-8 (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "implements", to = "plain-changes", standing = "observed", evidence = "pf4a p.7: analogous to Algorithm 7.2.1.2P (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "solves", to = "nested-parentheses", standing = "observed", evidence = "pf4a p.8: all n-node forests (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05C05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003628", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

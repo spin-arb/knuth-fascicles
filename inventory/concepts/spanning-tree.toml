@@ -1,0 +1,33 @@
+id = "spanning-tree"
+label = "Spanning trees of a graph"
+aliases = ["spanning tree enumeration"]
+type = "mathematical-object"
+summary = """Sets of n-1 acyclic edges connecting all n vertices of a (multi)graph; their set obeys the contraction/deletion recursion S(G) = e S(G/e) U S(G\\e), which Feussner (1902) and Smith's revolving-door Algorithm S turn into generators, and their number is given by Laplacian eigenvalues."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "For connected G on n vertices (parallel edges allowed, self-loops excluded), a spanning tree is a set of n-1 edges containing no cycle, equivalently a free tree touching every vertex; a near tree is a cycle-free set of n-2 edges.", at = "pf4a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.22; p.23" },
+  { kind = "formula", text = "S(G) = e S(G/e) U S(G\\e): trees through edge e are e plus trees of the contraction G/e; trees avoiding e are trees of the deletion G\\e (W. Feussner, Annalen der Physik (4) 9 (1902)).", at = "pf4a:p23", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.23; eq. (47)" },
+  { kind = "example", text = "The 4-vertex, 5-edge graph (48) has 8 spanning trees; Smith's order starting from near tree {p,q} lists pqs, pqt, pts, ptr, prs and then rsq, rqt, qts.", at = "pf4a:p23", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.23; eqs. (48)-(50)" },
+  { kind = "formula", text = "The n-cube has 2^{2^n-n-1} prod_{k=1}^{n} k^{binom(n,k)} spanning trees (D. M. Cvetkovic 1971), e.g. 42,467,328 for n = 4.", at = "pf4a:p28", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.28; eq. (57); Table 5; R" },
+  { kind = "data", text = "Table 5 counts: K10 10^8; K5,5 390,625; 4x4 grid 100,352; 5x5 grid 557,568,000; 4x4 cylinder 2,558,976; 5x5 cylinder 38,720,000,000; 4x4 torus and 4-cube 42,467,328; a random 16-vertex multigraph 59,933,756; 16 cities 179,678,881.", at = "pf4a:p29", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.29; Table 5" },
+  { kind = "theorem", text = "Exercise 110: a connected loopless multigraph has more than sqrt((d1-1)...(dn-1)) spanning trees (d_j the degrees).", at = "pf4a:p43", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.43; exercise 110 p.43" }
+]
+relations = [
+  { rel = "requires", to = "matrix-tree-theorem", standing = "observed", evidence = "pf4a exercises 104-109 pp.42-43 (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05C30", match = "broadMatch", standing = "provisional", evidence = "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05C85", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10003634", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10003641", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "oeis", code = "A006237", match = "relatedMatch", standing = "provisional", evidence = "entry name 'Number of spanning trees of n-cube.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "oeis", code = "A007341", match = "relatedMatch", standing = "provisional", evidence = "entry name 'Number of spanning trees in n X n grid.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "oeis", code = "A000272", match = "relatedMatch", standing = "provisional", evidence = "entry name 'Number of trees on n labeled nodes: n^(n-2) with a(0)=1.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q831672", match = "exactMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Spanning tree' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Spanning tree", match = "exactMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q831672 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q65067058", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Deletion–contraction formula' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Deletion–contraction formula", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q65067058 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" }
+]
+merged_into = ""

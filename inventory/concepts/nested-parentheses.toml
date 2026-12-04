@@ -1,0 +1,29 @@
+id = "nested-parentheses"
+label = "Strings of nested parentheses and their encodings"
+aliases = ["properly nested parentheses", "Dyck words", "balanced parentheses", "Catalan objects"]
+type = "mathematical-object"
+summary = """A string a1...a2n with n left and n right parentheses in which the kth '(' precedes the kth ')'; 7.2.1.6 uses it as the master encoding of forests and binary trees and gives five equivalent integer encodings (d, z, p, c and matchings) that all run through C_n values."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "a1...a2n is properly nested iff it has n of each parenthesis and the kth '(' precedes the kth ')' for 1 <= k <= n; with ')' < '(' the lexicographic listing is Algorithm P's order.", at = "pf4a:p2", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.2" },
+  { kind = "construction", text = "Forest view: a worm crawling round the forest's periphery writes '(' on passing a node's left edge and ')' on its right edge, so the nodes are the matched pairs, preorder sorts pairs by their '(' and postorder by their ')'.", at = "pf4a:p1", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.1; eqs. (1)-(3)" },
+  { kind = "formula", text = "Run-length code: the string is ( )^{d1} ( )^{d2} ... ( )^{dn}, each kth '(' followed by d_k right parentheses, with d1+...+dk >= k for 1 <= k < n and d1+...+dn = n; index code z1...zn (positions of the '('s) is an n-combination of {1..2n} with z_{k-1} < zk < 2k (z0 = 0), and dk = z_{k+1} - zk - 1.", at = "pf4a:p3", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.3; eqs. (6)-(9)" },
+  { kind = "formula", text = "Permutation code p1...pn: the kth ')' matches the pk-th '(' (the kth node in postorder is the pk-th in preorder); its inversion table c1...cn has c1 = 0, 0 <= c_{k+1} <= ck + 1, and ck = 2k - 1 - zk is the depth (level) of the kth node in preorder.", at = "pf4a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.4; eqs. (10)-(11); exercise 3 p.31" },
+  { kind = "example", text = "Table 1 lists all 14 strings for n = 4 with their forests, binary trees, d, z, p, c codes and noncrossing handshake matchings of 2n people round a table.", at = "pf4a:p2", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.2; Table 1" },
+  { kind = "definition", text = "Exercise 60 extends to balanced strings (equal counts, not necessarily nested): each factors uniquely into atoms (a') and co-atoms (reversed atoms); the defect is half the total co-atom length and equals the number of k for which the kth ')' precedes the kth '('.", at = "pf4a:p38", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.38; exercise 60 p.38" }
+]
+relations = [
+  { rel = "counts", to = "catalan-number", standing = "observed", evidence = "pf4a p.10 eq. (15): Algorithms P, B, N, L each output C_n objects (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "requires", to = "combination", standing = "observed", evidence = "pf4a p.3 eq. (8): z1...zn is a constrained n-combination of {1..2n} (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "requires", to = "forest-binary-tree-correspondence", standing = "observed", evidence = "pf4a pp.1-2 eqs. (2), (4) (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A15", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003632", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "oeis", code = "A000108", match = "relatedMatch", standing = "provisional", evidence = "entry name 'Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q1268618", match = "closeMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Dyck language' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Dyck language", match = "closeMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q1268618 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" }
+]
+merged_into = ""

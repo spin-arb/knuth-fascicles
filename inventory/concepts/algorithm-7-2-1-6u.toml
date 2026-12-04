@@ -1,0 +1,23 @@
+id = "algorithm-7-2-1-6u"
+label = "Algorithm 7.2.1.6U (Unrank a string of nested parentheses)"
+aliases = ["Algorithm U (7.2.1.6)"]
+type = "algorithm"
+summary = """Computes the Nth output of Algorithm P by walking from node nn to 00 in the ballot digraph, choosing ')' when N fits under C_p(q-1), with ballot numbers updated on the fly instead of a precomputed triangle (F. Ruskey 1978)."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Given n and 1 <= N <= C_n, outputs the string a1...a2n that Algorithm P visits Nth.", at = "pf4a:p12", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.12; R: all N for n <= 8" },
+  { kind = "method", text = "At node pq with 1 <= N <= c = C_pq: compute c' = C_p(q-1) = (q+1)(q-p)c/((q+p)(q-p+1)); if N <= c' emit ')' and move up (q-1); otherwise subtract c' from N, emit '(' and move left (p-1), with c updated to c - c'. The start value C_n is built by c <- (4p-2)c/(p+1).", at = "pf4a:p12", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.12" },
+  { kind = "limitation", text = "Not good for random generation once n exceeds about 32, because C_n then needs multiprecision arithmetic.", at = "pf4a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.13" },
+  { kind = "method", text = "Exercise 50 asks for the inverse (ranking) map.", at = "pf4a:p37", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.37; exercise 50 p.37" }
+]
+relations = [
+  { rel = "solves", to = "nested-parentheses", standing = "observed", evidence = "pf4a p.12 (sources/registry.tsv:fasc4a.ps.gz)" },
+  { rel = "requires", to = "ballot-number", standing = "observed", evidence = "pf4a p.12 digraph (28) (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05A15", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003628", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

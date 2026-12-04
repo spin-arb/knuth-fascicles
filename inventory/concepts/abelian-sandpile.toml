@@ -1,0 +1,22 @@
+id = "abelian-sandpile"
+label = "Abelian sandpile on a digraph"
+aliases = ["sandpile model", "chip firing"]
+type = "mathematical-object"
+summary = """Grains on the vertices of a digraph with a sink V0; any vertex holding at least its out-degree topples, sending one grain along each out-arc; avalanches terminate in a stable state independent of toppling order, and the recurrent states are counted by oriented spanning trees."""
+defined_in = ["pf4a:7.2.1.6"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Exercise 103: vertices V0..Vn, e_ij arcs, out-degree d_i; if x_i >= d_i for some i >= 1, subtract d_i and add e_ij to each x_j; V0 never topples. A state with all x_i < d_i is stable; a stable state is recurrent if it is the result of stabilising some x with all x_i >= d_i.", at = "pf4a:p42", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.42; exercise 103 p.42" },
+  { kind = "theorem", text = "Every avalanche terminates, and the final state depends only on the initial state (toppling increases the vector lexicographically while preserving the total; topplings commute).", at = "pf4a:p69", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.69; answer 103(a) p.69" },
+  { kind = "theorem", text = "x is recurrent iff x is the stabilisation of x + t with t = d - sigma(d); states congruent modulo the toppling vectors a_i form exactly as many classes as there are oriented spanning trees rooted at V0.", at = "pf4a:p42", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.42; exercise 103(c,d) p.42; answer 103" }
+]
+relations = [
+  { rel = "requires", to = "matrix-tree-theorem", standing = "observed", evidence = "pf4a exercise 103(d) p.42 (sources/registry.tsv:fasc4a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C57", match = "broadMatch", standing = "provisional", evidence = "code and label 'Games on graphs (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "82C27", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Dynamic critical phenomena in statistical mechanics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q4666685", match = "exactMatch", standing = "provisional", evidence = "Wikidata item for the English Wikipedia article 'Abelian sandpile model' (Wikidata Query Service, research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement" },
+  { scheme = "wikipedia", code = "en:Abelian sandpile model", match = "exactMatch", standing = "provisional", evidence = "article title confirmed as a sitelink of Q4666685 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement" }
+]
+merged_into = ""
