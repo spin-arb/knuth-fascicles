@@ -338,3 +338,80 @@ unsatisfiable if c > 1.""", [
     ("requires", "implication-digraph", "pf6a p.52"),
 ], facets=[M("68Q87"), M("60C05", "relatedMatch"), M("05C80", "relatedMatch")],
   aliases=["Theorem C (7.2.2.2)", "Chvatal-Reed theorem"])
+
+# ------------------------------------------------------------------ resolution (pp.54-60)
+
+C("resolution-rule", "Resolution (inference rule on clauses)", "technique", """
+From (x OR A') and (~x OR A'') infer the resolvent (A' OR A''); the single rule behind refutation
+proofs, variable elimination and clause learning.""", [
+    ("definition", 54, "Given clauses x OR A' and ~x OR A'' (axioms or already derived), the resolvent is A = A' OR A'', written (x OR A') <> (~x OR A'')."),
+    ("formula", 56, "Hyperresolution, by induction on r: (...((C0 OR x1 OR ... OR xr) <> (C1 OR ~x1)) <> ...) <> (Cr OR ~xr) = C0 OR C1 OR ... OR Cr (eq. (103))."),
+    ("method", 60, "Variable elimination: to remove x from F, resolve every clause x OR A' with every clause ~x OR A'', then discard all clauses containing x or ~x (tautologies vanish); the result F' on the other n - 1 variables is satisfiable iff F is."),
+    ("proof", 60, "F satisfiable implies F' satisfiable because a resolvent is true whenever both parents are. Conversely, a setting satisfying F' satisfies A' for every clause x OR A' or else A'' for every clause ~x OR A'' (otherwise some A' OR A'' in F' would be false), so x = 0 or x = 1 extends it. Equivalently, elimination of an existential quantifier (exercise 248)."),
+    ("example", 60, "The six clauses 1234, 1~2, ~1~2~3, ~13, 2~3, 3~4 on four variables (eq. (112)): eliminating x4, x3, x2, x1 in turn leaves the empty clause, so they are unsatisfiable."),
+    ("cost", 60, "With p clauses containing x and q containing ~x, elimination creates at most pq clauses, so the clause count does not grow when pq <= p + q, i.e. (p-1)(q-1) <= 1: when p = 0 or q = 0 (pure literal), p = 1 or q = 1, or p = q = 2."),
+    ("history", 59, "Introduced for first-order logic by J. A. Robinson, JACM 12 (1965), 23-41; equivalent to Gentzen's cut rule for sequents (Math. Zeitschrift 39 (1935)). Variable elimination by resolution was proposed for hand calculation by E. W. Samson and R. K. Mueller in 1955 (p.60)."),
+], rels=[
+    ("applied-to", "satisfiability-problem", "pf6a p.60"),
+    ("generalises", "pure-literal", "judgement: pure-literal elimination is the case q = 0 of variable elimination (pf6a p.60)"),
+], facets=[M("03B35", "relatedMatch"), M("68V15", "broadMatch"), M("03B05", "relatedMatch"), A(CCS_AUTOREASON, "broadMatch"), A(CCS_THMPROVE, "relatedMatch")],
+  aliases=["resolvent", "variable elimination by resolution", "hyperresolution"])
+
+C("resolution-refutation", "Resolution refutation (proof of unsatisfiability by resolution)", "mathematical-object", """
+A dag, tree or chain of resolution steps deriving the empty clause from the axioms; its size and
+width measure the inherent difficulty of unsatisfiable clause sets.""", [
+    ("definition", 54, "A proof by resolution is a dag whose sources are labelled with axioms and whose other vertices have in-degree 2 and are labelled with the resolvent of their two predecessors; a sink labelled A makes it a proof of A, and a resolution refutation when A is the empty clause."),
+    ("definition", 55, "Expanding the dag by replicating vertices of out-degree > 1 gives a refutation tree; it is regular if no root-to-leaf path resolves on the same variable twice (Fig. 48 refutes Rivest's clauses (6))."),
+    ("theorem", 55, "Backtracking = treelike resolution: the backtrack tree of Algorithm D on unsatisfiable clauses corresponds to a regular refutation tree unless D makes an unnecessary branch (trying both values of x without using their consequences); conversely each regular refutation tree is a possible run of a backtracking solver. Key fact: the empty clause is derivable from F|~x iff x is derivable from F without resolving on x (exercise 224)."),
+    ("limitation", 55, "Hence clause sets without short refutation trees force long runs of Algorithm D, and of Algorithm L despite its lookahead."),
+    ("method", 55, "Prover-Delayer game (Impagliazzo and Pudlak, SODA 11 (2000), 128-136): the Prover names a variable; the Delayer answers 0, 1 or '*' (Prover's choice, Delayer scores a point); the game ends when a clause is falsified. A Delayer strategy guaranteeing m points forces at least 2^m leaves in every refutation tree (exercise 226), so at least 2^m - 1 resolutions and Omega(2^m) work for any backtrack-based solver."),
+    ("definition", 57, "Resolution chain (104): axioms C1...Cm followed by C(m+1)...C(m+r), each Ci = Cj(i) <> Ck(i) with j(i), k(i) < i; a refutation chain if C(m+r) is empty. Width w(alpha) is the length of the longest clause; w(alpha0 |- eps) is the least width and ||alpha0 |- eps|| the least length r of a refutation chain for alpha0."),
+    ("example", 57, "Two refutation chains of Rivest's eight clauses (6): one read off Fig. 48, and chain (105), three steps longer but using only very short clauses after its first few resolvents; short clauses are what short chains need."),
+    ("theorem", 57, "Haken (Theor. Comp. Sci. 39 (1985), 297-308): the pigeonhole clauses (106) (each pigeon 0..m in some hole 1..m) and (107) (no two pigeons share a hole) have no refutation chain of polynomial size, the first clause family shown intractable for general resolution."),
+    ("theorem", 59, "Chvatal and Szemeredi (JACM 35 (1988), 759-768): almost all random 3SAT instances with n variables and floor(alpha n) clauses, alpha fixed, need refutation width linear in n, hence exponential length (exercise 243)."),
+    ("construction", 60, "Extended resolution (Tseytin): adjoin a fresh variable z with clauses (x OR z), (y OR z), (~x OR ~y OR ~z), i.e. z = NAND(x,y); satisfiability is unchanged. It refutes the pigeonhole clauses in O(m^4) steps (exercise 237), but seems not to help on random 3SAT."),
+    ("history", 59, "G. Tseytin gave the first nontrivial lower bounds on resolution proof length (graph-based axioms, exercise 245) in 1966 lectures, published 1968 (English translation by A. O. Slisenko, 1970)."),
+], rels=[
+    ("requires", "resolution-rule", "pf6a p.54"),
+    ("analyses", "algorithm-7-2-2-2d", "pf6a p.55"),
+    ("analyses", "satisfiability-problem", "pf6a pp.55-59"),
+], facets=[M("03F20"), M("68V15", "relatedMatch"), A(CCS_PROOFCX, "broadMatch")],
+  aliases=["refutation chain", "refutation tree", "resolution proof", "extended resolution"])
+
+C("theorem-7-2-2-2r", "Theorem 7.2.2.2R (refutation trees for 'no maximal element' need 2^(m-1) - 1 steps)", "theorem", """
+The clauses asserting a partial order on {1..m} without a maximal element need exponentially large
+refutation trees, although a cubic refutation dag exists.""", [
+    ("construction", 56, "On m^2 variables x_jk ('j < k'): (~x_jj) irreflexive (99); (~x_ij OR ~x_jk OR x_ik) transitive (100); (x_j1 OR ... OR x_jm) every j has a successor (101). Together: a partial ordering of {1..m} with no maximal element, which is impossible."),
+    ("theorem", 56, "Every refutation tree for (99), (100), (101) represents at least 2^(m-1) - 1 resolution steps."),
+    ("proof", 56, "Prover-Delayer game with Lauria's Delayer strategy: keep an ordered set S = {j1,...,js} of 'small' elements (s = score). Query x_jk: if j = k answer 0; if neither is in S answer '*' and add j or k to S according to the Prover's choice; if only j is in S answer 1, if only k is in S answer 0; if both are, answer by their order in S. These answers keep (99) and (100) true and no clause of (101) fails before s = m - 2, when one more '*' is earned: m - 1 points."),
+    ("theorem", 56, "Contrast: the same clauses have a refutation dag of size O(m^3) (G. Stalmarck, Acta Informatica 33 (1996), 277-280), so tree-like resolution (and backtracking) can be exponentially weaker than general resolution."),
+    ("proof", 56, "Stalmarck's dag: with M_jk = x_j1 OR ... OR x_jk and T_ijk, I_j the axioms, M_im <> T_imk = M_i(m-1) OR ~x_mk (102); hyperresolving M_mm with these and then I_m yields M_j(m-1) for 1 <= j < m, reducing m to m - 1 with (m-1)^2 + (m-1)m resolutions; finally M_11 <> I_1 is empty."),
+], rels=[
+    ("analyses", "resolution-refutation", "pf6a p.56"),
+    ("requires", "resolution-rule", "pf6a p.56"),
+], facets=[M("03F20"), A(CCS_PROOFCX)], aliases=["Theorem R (7.2.2.2)"])
+
+C("lemma-7-2-2-2b", "Lemma 7.2.2.2B (Ben-Sasson-Wigderson: wide refutations imply long ones)", "theorem", """
+Refutation length is at least exponential in the square of (refutation width - 1) over 8n,
+when the axioms are narrow.""", [
+    ("theorem", 58, "||alpha0 |- eps|| >= e^((w(alpha0 |- eps) - 1)^2 / (8n)) - 2 for clauses in n >= w(alpha0)^2 variables; so refutation length grows exponentially when w(alpha0) = O(1) and w(alpha0 |- eps) = Omega(n)."),
+    ("proof", 58, "Call a clause fat if its length is at least W (W >= w(alpha0), chosen later). If a shortest refutation has f fat derived clauses, some literal l occurs in at least Wf/(2n) of them, and conditioning the chain on l leaves a refutation of alpha0|l with at most floor(rho f) fat clauses, rho = 1 - W/(2n). Induction on b (and on total clause length): if f < rho^(-b) there is a refutation of width <= W + b; for b > 0 refute alpha0|l within width W + b - 1, reinsert ~l to derive ~l from alpha0 (width +1), derive alpha0|~l from alpha0 and ~l, and refute alpha0|~l within W + b by induction. Choosing W (exercise 238) gives the bound."),
+    ("history", 57, "E. Ben-Sasson and A. Wigderson, JACM 48 (2001), 149-169: a width-based method that simplified Haken's pigeonhole proof and applies to many other axiom sets."),
+], rels=[
+    ("analyses", "resolution-refutation", "pf6a p.58"),
+], facets=[M("03F20"), A(CCS_PROOFCX)], aliases=["Lemma B (7.2.2.2)", "size-width tradeoff"])
+
+C("theorem-7-2-2-2b", "Theorem 7.2.2.2B (restricted pigeonhole axioms need refutation width m/6000)", "theorem", """
+For a bounded-degree bipartite expander G0, the pigeonhole clauses restricted to G0's edges have
+refutation width at least m/6000; with Lemma B this gives exponential refutation length and
+Haken's theorem.""", [
+    ("construction", 58, "Read x_jk as an edge a_j - b_k of a bipartite graph on A = {a0..am}, B = {b1..bm}. Take G0 with every a_j of degree <= 5 and the expansion property (108): every A' subset of A with |A'| <= m/3000 has |boundary(A')| >= |A'|, the boundary being the b_k with exactly one neighbour in A' (such G0 exists, nonconstructively, exercise 240). alpha(G0) is (106)-(107) conditioned on ~x_jk for every non-edge: width <= 5 and at most 5m + 5 variables."),
+    ("theorem", 59, "w(alpha(G0) |- eps) >= m/6000 (eq. (109))."),
+    ("proof", 59, "Measure mu(C) = min{|A'| : A' subset of A and alpha(A') |- C} (110), alpha(A') being the pigeon axioms of A' plus all hole axioms: mu = 1 on pigeon axioms, 0 on hole axioms, and mu(C' <> C'') <= mu(C') + mu(C'') (111). Since mu(empty) > m/3000 by expansion (exercise 241), the first clause with mu >= m/6000 has m/6000 <= mu(C) < m/3000. For a minimal A' and any boundary hole b_k with unique neighbour a_j in A', some assignment satisfies alpha(A' minus a_j) but falsifies C and pigeon j; if C mentioned no variable of hole k, moving pigeon j into hole k would satisfy alpha(A') yet leave C false. So C meets every boundary hole: w(C) >= |boundary(A')| >= |A'| >= m/6000 (assuming m >= 6000)."),
+    ("theorem", 58, "Consequence with Lemma B: every refutation chain of alpha(G0) has length exp(Omega(m)); and since conditioning a refutation of the full pigeonhole clauses on the non-edges gives one of alpha(G0), Haken's exponential lower bound for (106)-(107) follows."),
+    ("history", 58, "Ben-Sasson and Wigderson observed that this 5SAT restriction of the pigeonhole axioms is already intractable."),
+], rels=[
+    ("analyses", "resolution-refutation", "pf6a p.59"),
+    ("requires", "lemma-7-2-2-2b", "pf6a p.58"),
+    ("requires", "bipartite-matching", "judgement: pigeons and holes as a bipartite graph whose matchings are pigeon placements (pf6a p.58)"),
+], facets=[M("03F20"), M("05C70", "relatedMatch"), A(CCS_PROOFCX)], aliases=["Theorem B (7.2.2.2)", "restricted pigeonhole principle"])
