@@ -761,7 +761,9 @@ def observe(*, limit=12, queue_state=None, f=None):
     try:
         state = queue_state if queue_state is not None else f.read_workstation_queue_state(fetch=True)
         ledger = workstation_ledger(state)
-        if ledger.get("state") == "unknown":
+        if state.get("state") == "not-configured":
+            pass  # no workstation queue in this repository: no queue signals, nothing unknown
+        elif ledger.get("state") == "unknown":
             issues.append(f"whole-queue evidence unavailable ({state.get('reason', 'unknown')})")
         else:
             signals.extend(queue_signals(ledger, {}))

@@ -4636,6 +4636,9 @@ def result_to_release(
             continue
         if cid.startswith("release-"):
             continue
+        # A research programme is an entry point, never a contribution with its own result path.
+        if is_programme(c):
+            continue
 
         # 2. Recipe-backed workstation validation claims (including parked/blocked claims!)
         recipe, recipe_err = _claim_recipe(c, entries)
@@ -4824,7 +4827,7 @@ def result_to_release(
                     "id": cid,
                     "stage": "ordinary-ci",
                     "derived_p1": False,
-                    "action": "ordinary CI/native acceptance route (no separate i9 adoption run required)",
+                    "action": "ordinary CI acceptance route (no separate workstation run required)",
                     "blockers": blockers,
                     "evidence": f"PR #{c_prs[0]['number']}" if c_prs else "",
                 }

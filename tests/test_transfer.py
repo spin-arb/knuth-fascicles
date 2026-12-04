@@ -110,6 +110,10 @@ class RepositoryState(unittest.TestCase):
         self.assertNotIn("Workstation replenishment pressure", out)
         self.assertIn("- none: no release tag on origin and no released software", out)
         self.assertNotIn("inventoried 0% vs errata resolved 0%", out)
+        self.assertNotIn("whole-queue evidence unavailable", out)
+        r2r = out.split("## Result-to-release", 1)[1].split("\n## ", 1)[0]
+        for prog in ("fascicle-inventory", "errata-resolution", "classification-crosswalk"):
+            self.assertNotIn(prog, r2r)
         for prog in ("fascicle-inventory", "errata-resolution", "classification-crosswalk",
                      "ontology-design", "explore"):
             self.assertIn(prog, out)
