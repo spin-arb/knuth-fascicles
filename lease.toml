@@ -10,4 +10,4 @@ programmes = ["fascicle-inventory"]
 question = "Condense the corrected 2026 quotient-estimation mathematics of Volume 2 section 4.3.1: assumptions, one- and two-digit estimates, sharp error cases, proof and Algorithm D correction, preserving source index ambiguity and checking small radices exhaustively."
 checkpoint = "work/v2-division-estimates"
 base = "0b1b057f29a94590dfd892512648638eb941b5fb"
-released = false
+released = true
