@@ -1,0 +1,53 @@
+# Theorem J+ (jump-up at most doubles a BDD base)
+
+> Moving one variable to the top of the order (k - 1 adjacent swaps) leaves a BDD base of m functions with fewer than m + 2B nodes, no worse than a single swap.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/concepts/theorem-7-1-4j-plus/
+
+Concept `theorem-7-1-4j-plus`, type theorem.
+
+# Theorem J+ (jump-up at most doubles a BDD base)
+
+Moving one variable to the top of the order (k - 1 adjacent swaps) leaves a BDD base of m functions with fewer than m + 2B nodes, no worse than a single swap.
+
+- **Record**: `theorem-7-1-4j-plus` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/theorem-7-1-4j-plus.toml))
+- **Type**: theorem
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/works/pf1b/7.1.4/), p. 40 (draft pagination); observed): After a jump-up, B(f1^pi, ..., fm^pi) \< m + 2B(f1, ..., fm).
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/sources/#src-fasc1b-ps-gz) p.40
+- **proof** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/works/pf1b/7.1.4/), p. 40 (draft pagination); observed): The extended truth table a1 a2 ... a(2^k) of a source becomes a1 a3 ... a(2^k - 1) a2 a4 ... a(2^k) (a sheep-and-goats permutation, 7.1.3-(81)); each new bead on level j comes from a bead on level j-1 and each old bead spawns at most two half-size beads, so b0' \<= m, bj' \<= 2b(j-1) for j \< k, and lower levels are unchanged.
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/sources/#src-fasc1b-ps-gz) p.40
+
+### History
+
+- **history** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/works/pf1b/7.1.4/), p. 41 (draft pagination); observed): B. Bollig, M. Lobbing and I. Wegener, Information Processing Letters 59 (1996), 233-239.
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/sources/#src-fasc1b-ps-gz) p.41
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/works/pf1b/7.1.4/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → analyses | [Swapping adjacent levels of a BDD base (Rudell's swap in place)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/concepts/bdd-level-swap/) | (observed) | pf1b p.40 ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/sources/#src-fasc1b-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/classifications/msc2020/) | [`68Q25`](https://zbmath.org/classification/?q=cc%3A68Q25) | related | (provisional) | code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/classifications/msc2020/) | [`68P05`](https://zbmath.org/classification/?q=cc%3A68P05) | related | (provisional) | code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

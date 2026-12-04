@@ -1,0 +1,45 @@
+# Focus pointers
+
+> An array f_0..f_n by which a loopless Gray generator finds, in constant time, the next coordinate to change; the pointers encode the binary counter implicitly through invariant relations (pf2a p.10) and drive Algorithms L, H and K.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/concepts/focus-pointers/
+
+Concept `focus-pointers`, type technique.
+
+# Focus pointers
+
+An array f_0..f_n by which a loopless Gray generator finds, in constant time, the next coordinate to change; the pointers encode the binary counter implicitly through invariant relations (pf2a p.10) and drive Algorithms L, H and K.
+
+- **Record**: `focus-pointers` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/focus-pointers.toml))
+- **Type**: technique
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | `v4f2:7.2.1.1` (no unit record yet); same section number recorded in [pf2a §7.2.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/works/pf2a/7.2.1.1/) |
+| defined | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/works/pf2a/7.2.1.1/) |
+| occurs | `pf2a:7.2.1.1:alg-L` (no unit record yet) |
+| occurs | `pf2a:7.2.1.1:alg-H` (no unit record yet) |
+| occurs | `pf2a:7.2.1.1:alg-K` (no unit record yet) |
+| uses (unit record) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/works/pf4a/7.2.1.6/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Loopless generation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/concepts/loopless-generation/) | (provisional) | pf2a p.10 = v4f2 p.10 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) |
+| ← implemented by | [Algorithm 7.2.1.1H (Loopless reflected mixed-radix Gray generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/concepts/algorithm-7-2-1-1h/) | (observed) | pf2a p.20 = v4f2 p.20 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) line 7 |
+| ← implemented by | [Algorithm 7.2.1.1K (Loopless reflected subforest generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/concepts/algorithm-7-2-1-1k/) | (provisional) | pf2a p.21 = v4f2 p.21 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) |
+| ← implemented by | [Algorithm 7.2.1.1L (Loopless Gray binary generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/concepts/algorithm-7-2-1-1l/) | (observed) | pf2a p.10 = v4f2 p.10 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) |
+| ← implemented by | [Algorithm 7.2.1.6F (Spanning and near trees of series-parallel graphs, answer 99)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/concepts/algorithm-7-2-1-6f/) | (observed) | pf4a p.27 and answer 99 ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/sources/#src-fasc4a-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

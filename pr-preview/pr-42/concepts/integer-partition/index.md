@@ -1,0 +1,48 @@
+# Partition of an integer
+
+> A way to write n as a sum of positive integers without regard to order, formally a nonincreasing sequence a_1 >= a_2 >= ... summing to n; the number of nonzero terms is its number of parts (pf3b p.1). Other representations: part counts c_1...c_n (p.3), Ferrers diagrams, conjugates, and the rim as an
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/concepts/integer-partition/
+
+Concept `integer-partition`, type mathematical-object.
+
+# Partition of an integer
+
+A way to write n as a sum of positive integers without regard to order, formally a nonincreasing sequence a_1 >= a_2 >= ... summing to n; the number of nonzero terms is its number of parts (pf3b p.1). Other representations: part counts c_1...c_n (p.3), Ferrers diagrams, conjugates, and the rim as an (n,n)-combination with n inversions (pp.3-5). Five of Stanley's Twelvefold Way entries involve partitions (pp.0-1).
+
+- **Record**: `integer-partition` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/integer-partition.toml))
+- **Type**: mathematical-object
+- **Aliases**: partition, integer partition
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/works/pf3b/7.2.1.4/) |
+| occurs | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/works/pf3b/7.2.1.5/) |
+| uses (unit record) | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/works/pf5b/7.2.2/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → counts | [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/concepts/partition-function/) | (observed) | pf3b p.5: p(n) is the number of partitions of n |
+| → counts | [Partitions of n into m parts](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/concepts/partition-into-m-parts/) | (observed) | pf3b p.9 |
+| ← required by | [Algorithm 7.2.1.4P (Partitions in reverse lexicographic order)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/concepts/algorithm-7-2-1-4p/) | (observed) | pf3b p.2 |
+| ← required by | [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/concepts/ferrers-diagram/) | (observed) | pf3b p.3 |
+| ← required by | [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/concepts/majorization/) | (observed) | pf3b p.22, exercise 54: defined on partitions alpha = a1 a2 ... |
+| ← generalised by | [Partitions of a multiset (multipartitions)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/concepts/multiset-partition/) | (observed) | pf3b p.38: partitions of n are partitions of a multiset of n equal elements |
+| ← required by | [Gray codes for integer partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/concepts/partition-gray-code/) | (observed) | pf3b p.15 |
+| ← required by | [Theorem 7.2.1.4C (Cauchy's formula for doubly bounded partitions)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/concepts/theorem-7-2-1-4c/) | (observed) | pf3b p.13 |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/classifications/wikidata/) | [`Q1082910`](https://www.wikidata.org/wiki/Q1082910) | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'integer partition' |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/classifications/wikipedia/) | [`en:Integer_partition`](https://en.wikipedia.org/wiki/Integer_partition) | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); same notion |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/classifications/msc2020/) | [`05A17`](https://zbmath.org/classification/?q=cc%3A05A17) | broader external class | (observed) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; label names combinatorial aspects of partitions of integers |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/classifications/msc2020/) | [`11P81`](https://zbmath.org/classification/?q=cc%3A11P81) | broader external class | (observed) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; label names the elementary theory of partitions |
+| [OEIS](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-42/classifications/oeis/) | [`A000041`](https://oeis.org/A000041) | related | (observed) | oeis.org A000041 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); the partition numbers count this object; the entry cites Section 7.2.1.4 |
