@@ -1,0 +1,40 @@
+# Theorem 7.2.1.3M (Macaulay's theorem for multicombinations)
+
+> The multiset analogue of Theorem 7.2.1.3K: the N lexicographically smallest t-multicombinations have the smallest shadow (pf3a p.19), going back to F. S. Macaulay; Whipple's proof method (1928) is the one extended to Theorem 7.2.1.3W (p.22).
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-26/concepts/theorem-7-2-1-3m/
+
+Concept `theorem-7-2-1-3m`, type theorem.
+
+# Theorem 7.2.1.3M (Macaulay's theorem for multicombinations)
+
+The multiset analogue of Theorem 7.2.1.3K: the N lexicographically smallest t-multicombinations have the smallest shadow (pf3a p.19), going back to F. S. Macaulay; Whipple's proof method (1928) is the one extended to Theorem 7.2.1.3W (p.22).
+
+- **Record**: `theorem-7-2-1-3m` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/theorem-7-2-1-3m.toml))
+- **Type**: theorem
+- **Aliases**: Macaulay's theorem
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-26/works/pf3a/7.2.1.3/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → proves | [Shadow (and upper shadow) of a set of combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-26/concepts/shadow/) | (observed) | pf3a p.19 |
+| → specialises | [Theorem 7.2.1.3W (Wang-Wang theorem on the discrete torus)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-26/concepts/theorem-7-2-1-3w/) | (observed) | pf3a p.20 |
+| → generalises | [Theorem 7.2.1.3K (Kruskal-Katona theorem)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-26/concepts/theorem-7-2-1-3k/) | (provisional) | pf3a p.19 presents M as K's counterpart for multicombinations; strict generalisation not stated in these words |
+| ← generalised by | [Theorem 7.2.1.3W (Wang-Wang theorem on the discrete torus)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-26/concepts/theorem-7-2-1-3w/) | (observed) | pf3a p.20 |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-26/classifications/msc2020/) | [`05D05`](https://zbmath.org/classification/?q=cc%3A05D05) | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
