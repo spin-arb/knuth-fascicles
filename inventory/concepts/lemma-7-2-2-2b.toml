@@ -1,0 +1,20 @@
+id = "lemma-7-2-2-2b"
+label = "Lemma 7.2.2.2B (Ben-Sasson-Wigderson: wide refutations imply long ones)"
+aliases = ["Lemma B (7.2.2.2)", "size-width tradeoff"]
+type = "theorem"
+summary = """Refutation length is at least exponential in the square of (refutation width - 1) over 8n, when the axioms are narrow."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "||alpha0 |- eps|| >= e^((w(alpha0 |- eps) - 1)^2 / (8n)) - 2 for clauses in n >= w(alpha0)^2 variables; so refutation length grows exponentially when w(alpha0) = O(1) and w(alpha0 |- eps) = Omega(n).", at = "pf6a:p58", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.58" },
+  { kind = "proof", text = "Call a clause fat if its length is at least W (W >= w(alpha0), chosen later). If a shortest refutation has f fat derived clauses, some literal l occurs in at least Wf/(2n) of them, and conditioning the chain on l leaves a refutation of alpha0|l with at most floor(rho f) fat clauses, rho = 1 - W/(2n). Induction on b (and on total clause length): if f < rho^(-b) there is a refutation of width <= W + b; for b > 0 refute alpha0|l within width W + b - 1, reinsert ~l to derive ~l from alpha0 (width +1), derive alpha0|~l from alpha0 and ~l, and refute alpha0|~l within W + b by induction. Choosing W (exercise 238) gives the bound.", at = "pf6a:p58", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.58" },
+  { kind = "history", text = "E. Ben-Sasson and A. Wigderson, JACM 48 (2001), 149-169: a width-based method that simplified Haken's pigeonhole proof and applies to many other axiom sets.", at = "pf6a:p57", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.57" }
+]
+relations = [
+  { rel = "analyses", to = "resolution-refutation", standing = "observed", evidence = "pf6a p.58 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "03F20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003777.10003785", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

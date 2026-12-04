@@ -1,0 +1,31 @@
+id = "resolution-refutation"
+label = "Resolution refutation (proof of unsatisfiability by resolution)"
+aliases = ["refutation chain", "refutation tree", "resolution proof", "extended resolution"]
+type = "mathematical-object"
+summary = """A dag, tree or chain of resolution steps deriving the empty clause from the axioms; its size and width measure the inherent difficulty of unsatisfiable clause sets."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "A proof by resolution is a dag whose sources are labelled with axioms and whose other vertices have in-degree 2 and are labelled with the resolvent of their two predecessors; a sink labelled A makes it a proof of A, and a resolution refutation when A is the empty clause.", at = "pf6a:p54", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.54" },
+  { kind = "definition", text = "Expanding the dag by replicating vertices of out-degree > 1 gives a refutation tree; it is regular if no root-to-leaf path resolves on the same variable twice (Fig. 48 refutes Rivest's clauses (6)).", at = "pf6a:p55", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.55" },
+  { kind = "theorem", text = "Backtracking = treelike resolution: the backtrack tree of Algorithm D on unsatisfiable clauses corresponds to a regular refutation tree unless D makes an unnecessary branch (trying both values of x without using their consequences); conversely each regular refutation tree is a possible run of a backtracking solver. Key fact: the empty clause is derivable from F|~x iff x is derivable from F without resolving on x (exercise 224).", at = "pf6a:p55", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.55" },
+  { kind = "limitation", text = "Hence clause sets without short refutation trees force long runs of Algorithm D, and of Algorithm L despite its lookahead.", at = "pf6a:p55", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.55" },
+  { kind = "method", text = "Prover-Delayer game (Impagliazzo and Pudlak, SODA 11 (2000), 128-136): the Prover names a variable; the Delayer answers 0, 1 or '*' (Prover's choice, Delayer scores a point); the game ends when a clause is falsified. A Delayer strategy guaranteeing m points forces at least 2^m leaves in every refutation tree (exercise 226), so at least 2^m - 1 resolutions and Omega(2^m) work for any backtrack-based solver.", at = "pf6a:p55", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.55" },
+  { kind = "definition", text = "Resolution chain (104): axioms C1...Cm followed by C(m+1)...C(m+r), each Ci = Cj(i) <> Ck(i) with j(i), k(i) < i; a refutation chain if C(m+r) is empty. Width w(alpha) is the length of the longest clause; w(alpha0 |- eps) is the least width and ||alpha0 |- eps|| the least length r of a refutation chain for alpha0.", at = "pf6a:p57", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.57" },
+  { kind = "example", text = "Two refutation chains of Rivest's eight clauses (6): one read off Fig. 48, and chain (105), three steps longer but using only very short clauses after its first few resolvents; short clauses are what short chains need.", at = "pf6a:p57", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.57" },
+  { kind = "theorem", text = "Haken (Theor. Comp. Sci. 39 (1985), 297-308): the pigeonhole clauses (106) (each pigeon 0..m in some hole 1..m) and (107) (no two pigeons share a hole) have no refutation chain of polynomial size, the first clause family shown intractable for general resolution.", at = "pf6a:p57", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.57" },
+  { kind = "theorem", text = "Chvatal and Szemeredi (JACM 35 (1988), 759-768): almost all random 3SAT instances with n variables and floor(alpha n) clauses, alpha fixed, need refutation width linear in n, hence exponential length (exercise 243).", at = "pf6a:p59", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.59" },
+  { kind = "construction", text = "Extended resolution (Tseytin): adjoin a fresh variable z with clauses (x OR z), (y OR z), (~x OR ~y OR ~z), i.e. z = NAND(x,y); satisfiability is unchanged. It refutes the pigeonhole clauses in O(m^4) steps (exercise 237), but seems not to help on random 3SAT.", at = "pf6a:p60", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.60" },
+  { kind = "history", text = "G. Tseytin gave the first nontrivial lower bounds on resolution proof length (graph-based axioms, exercise 245) in 1966 lectures, published 1968 (English translation by A. O. Slisenko, 1970).", at = "pf6a:p59", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.59" }
+]
+relations = [
+  { rel = "requires", to = "resolution-rule", standing = "observed", evidence = "pf6a p.54 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "analyses", to = "algorithm-7-2-2-2d", standing = "observed", evidence = "pf6a p.55 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "analyses", to = "satisfiability-problem", standing = "observed", evidence = "pf6a pp.55-59 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "03F20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68V15", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003777.10003785", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

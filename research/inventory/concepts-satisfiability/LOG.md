@@ -47,3 +47,52 @@ site and the two authority files. Stop on exhaustion with a precise continuation
 completed page range is frozen as the deliverable rather than a thin pass over the whole).
 
 ## Attempts
+
+### Attempt 1 (2026-12-04 ~15:30-16:30Z): pin, convert, read pp.27-77
+
+Pin verified (sha256 a2004921... match, 7082867 B). Ghostscript was not installed in this
+container; installed from the distribution's package mirror (reading aid only). PDF 318 pages;
+printed page = PDF page - 8 (checked on pp.5, 6, 7, 33, 34, 83). Read every page of the range in
+the `-raw` rendering. The text layer drops relation and arrow symbols (<=, >=, |-, <>, overbars),
+so every formula whose relation sign mattered (eqs. (77)-(79), (82)-(83), (86)-(98), Lemma B and
+its proof, Theorem R, (102)-(103), (108)-(110), Table 4 and (127)) was read from a 140-dpi page
+image instead. One correction made from an image before writing: Table 4's parameters are
+psi = 1/6 and theta = 17/16 with thresholds theta^j psi (a text-layer reading had swapped them).
+
+### Attempt 2 (~16:30-17:10Z): condense, check, write
+
+`tools/sat_data.py` holds the condensation (32 concepts, 228 content items: 34 method, 30
+definition, 30 data, 23 theorem, 17 history, 16 construction, 13 example, 13 formula, 11
+assumption, 11 limitation, 11 proof, 8 contract, 6 invariant, 5 cost; 86 relations; 89 facets).
+`tools/write_sat.py` checks every MSC2020 code against the pinned CSV and every ACM CCS code
+against the pinned SKOS file (digests checked; MSC_2020.csv f7c88935..., CCS 49f79117...,
+the same files `pf1a-bitwise` pinned, re-fetched 2026-12-04), every relation target, every
+content page inside pp.27-77, and round-trips the TOML. Six existing stub records
+(satisfiability-problem, algorithm-7-2-2-2{a,b,c,d,l}) are merged, keeping their defined_in,
+relations to Knuth's programs page and Wikipedia facets, and replacing their unverified MSC
+facets with checked ones; their old labels become aliases. `software/validate/validate.py`:
+0 problems.
+
+Records written: algorithms A, B, D, L, X, Y, I, C; theorems C, R, Lemma B, B, G; concepts
+satisfiability-problem, dpll-procedure, pure-literal, autarky, watched-literals,
+unit-propagation, lookahead-sat-solving, random-k-sat, sat-threshold, implication-digraph,
+two-sat, resolution-rule, resolution-refutation, clause-learning,
+conflict-driven-clause-learning, rup-certificate, clause-purging, literal-block-distance,
+sat-restarts. Declared but not written (folded into other records as content): double-lookahead
+(into algorithm-7-2-2-2y), learned-clause-trimming (into clause-learning).
+
+Self-review fixes before the check: the X9 autarky condition is H(l0) = 0 after an exploration
+with w = 0 (first draft said only w = 0); a relation watched-literals applied-to
+unit-propagation was dropped (applied-to targets problems).
+
+**Accuracy check (frozen rule: >= 20 seeded items).** `tools/accuracy_check.py` against the
+independent `-layout` rendering, seeds 20261204 and 4122026, 24 items each: every number of
+every sampled item occurs on its cited page or a neighbour, 48/48, after normalising three
+rendering artifacts found on the first pass (Knuth's decimal point renders as ':', '.999' has
+no leading zero, instance names such as waerden(3,10;97) collapse to digits). The 15 sampled
+items without numbers were located by a key term on the cited page (15/15).
+
+**Out of range, not recorded.** Algorithm P (random walk) begins on p.77 under "Monte Carlo
+methods", after the frozen range; Algorithms W, M, S and the Local Lemma, message passing,
+preprocessing, encodings, symmetry and the 100 test cases (pp.77-132) and the example
+applications (pp.1-26) remain to condense.

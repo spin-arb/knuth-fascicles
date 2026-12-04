@@ -1,0 +1,29 @@
+id = "theorem-7-2-2-2c"
+label = "Theorem 7.2.2.2C (the 2SAT threshold is 1)"
+aliases = ["Theorem C (7.2.2.2)", "Chvatal-Reed theorem"]
+type = "theorem"
+summary = """Random 2SAT with floor(cn) clauses is almost surely satisfiable if c < 1 and almost surely unsatisfiable if c > 1."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "For fixed c, lim_{n -> infinity} S2(floor(cn), n) = 1 if c < 1 and = 0 if c > 1 (eq. (84)).", at = "pf6a:p52", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.52" },
+  { kind = "definition", text = "An s-chain is a sequence of s strictly distinct literals l1...ls (2^s n^(s falling) of them); it stands for the clauses (~l1 OR l2), ..., (~l(s-1) OR ls) (85), i.e. the paths l1 -> ... -> ls and ~ls -> ... -> ~l1 (86).", at = "pf6a:p52", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.52" },
+  { kind = "definition", text = "An s-snare (C,t,u), 1 < t <= s, 1 <= |u| < s, adds to the chain's clauses (lt OR l1) and either (~ls OR lu) for u > 0 or (~ls OR ~l(-u)) for u < 0 (87), i.e. ~lt -> l1 and ls -> l|u| or ls -> ~l|u|; there are 2^(s+1) (s-1)^2 n^(s falling) s-snares.", at = "pf6a:p53", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.53" },
+  { kind = "proof", text = "c < 1, first moment: every unsatisfiable 2SAT formula contains all clauses of some snare (exercise 200); with X(C,t,u) = [all clauses of the snare present] (88), E X(C,t,u) <= m^(s+1) / (2n(n-1))^(s+1) (89), and summing, E X <= sum_{s>=0} 2^(s+1) s(s-1) n^s (m/(2n(n-1)))^(s+1) = (2/n) (m/(n-1-m))^3 (via eq. 1.2.9-(20)). For m = n - n^(3/4) this is O(n^(-1/4)), so S2(floor(n - n^(3/4)), n) >= Pr(X = 0) >= 1 - O(n^(-1/4)) (90).", at = "pf6a:p53", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.53" },
+  { kind = "definition", text = "A t-snake is the snare (C,t,-t) of a (2t-1)-chain with lt in the middle: its 2t clauses, (85) plus (lt OR l1) and (~ls OR ~lt), close into a strong component containing lt and ~lt, so it makes the formula unsatisfiable (example t = 5 on x1...x9: 10 clauses, 20 arcs).", at = "pf6a:p53", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.53" },
+  { kind = "proof", text = "c > 1, second moment: X_C = [each clause of the snake occurs exactly once] (91) has E X_C = f(2t), where f(r) = m^(r falling) (2n(n-1) - r)^(m-r) / (2n(n-1))^m (92) = (m/(2n(n-1)))^r (1 + O(r^2/m) + O(rm/n^2)) (93). Over all R = 2^(2t-1) n^(2t-1 falling) snakes, E X = R f(2t) and E X_C X_D = f(4t - r) when C and D share r clauses (94); so E X^2/(E X)^2 = sum_{r=0}^{2t} p_r (2n(n-1)/m)^r (1 + O(t^2/n)) (95), p_r being the chance that a random snake shares r clauses with a fixed one.", at = "pf6a:p53", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.53" },
+  { kind = "proof", text = "Snake interactions give (2n)^r p_r = O(t^4/n) + O(t)[r >= t] + O(n)[r = 2t] for 1 <= r <= 2t (96, exercise 201); with t = floor(n^(1/5)) and m = floor(n + n^(5/6)) the second moment principle yields S2(floor(n + n^(5/6)), n) = O(n^(-1/30)) (97, exercise 202).", at = "pf6a:p54", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.54" },
+  { kind = "theorem", text = "Sharper window (Bollobas, Borgs, Chayes, Kim and Wilson, Random Structures & Algorithms 18 (2001), 201-256): S2(floor(n - n^(3/4)), n) = exp(-Theta(n^(-1/4))) and S2(floor(n + n^(3/4)), n) = exp(-Theta(n^(1/4))) (eq. (98)).", at = "pf6a:p54", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.54" },
+  { kind = "history", text = "Discovered in 1991 by V. Chvatal and B. Reed (FOCS 33 (1992), 620-627), whose proof uses 'snares and snakes'; obtained independently by A. Goerdt (J. Comp. Syst. Sci. 53 (1996), 469-486) and W. Fernandez de la Vega (Theor. Comp. Sci. 265 (2001), 131-146).", at = "pf6a:p52", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.52" }
+]
+relations = [
+  { rel = "analyses", to = "two-sat", standing = "observed", evidence = "pf6a p.52 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "analyses", to = "sat-threshold", standing = "observed", evidence = "pf6a p.51-52 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "implication-digraph", standing = "observed", evidence = "pf6a p.52 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q87", match = "broadMatch", standing = "provisional", evidence = "code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "60C05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05C80", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Random graphs (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

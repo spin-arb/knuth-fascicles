@@ -1,0 +1,27 @@
+id = "sat-threshold"
+label = "Satisfiability threshold (phase transition of random k-SAT)"
+aliases = ["phase transition", "crossover point", "satisfiability threshold alpha_k"]
+type = "mathematical-object"
+summary = """The clause density alpha_k at which random k-SAT abruptly turns from almost surely satisfiable to almost surely unsatisfiable."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "alpha_k = lim_{n -> infinity} S_{k,n}/n (eq. (81)), where S_{k,n} is the expected stopping time of random kSAT on n variables.", at = "pf6a:p50", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.50" },
+  { kind = "data", text = "Selman, Mitchell and Levesque (Artificial Intelligence 81 (1996), 17-29) observed a dramatic drop in satisfiability of random 3SAT beyond about 4.27n clauses, sharpening as n grows (Fig. 46).", at = "pf6a:p50", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.50" },
+  { kind = "data", text = "Hardness peaks at the threshold: for large n, random 3SAT with 4.3n clauses typically takes orders of magnitude longer than with 4n or 4.6n; rare unsatisfiable instances with about 3.9n clauses are tougher still.", at = "pf6a:p51", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.51" },
+  { kind = "theorem", text = "Proved bounds for k = 3 (eq. (82)): liminf S_{3,n}/n >= 3.52 and limsup S_{3,n}/n <= 4.49 (Kaporis, Kirousis and Lalas, Random Structures & Algorithms 28 (2006); Diaz, Kirousis, Mitsche and Perez-Gimenez, Theor. Comp. Sci. 410 (2009)).", at = "pf6a:p51", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.51" },
+  { kind = "theorem", text = "Sharp threshold (Friedgut, J. Amer. Math. Soc. 12 (1999)): for k >= 2 there are functions alpha_k(n) with S_k(floor((alpha_k(n) - eps) n), n) -> 1 and S_k(floor((alpha_k(n) + eps) n), n) -> 0 for every eps > 0 (eq. (83)); they need not converge and might oscillate like the wobble function of 5.2.2-(47).", at = "pf6a:p51", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.51" },
+  { kind = "data", text = "Estimates: alpha_3 = 4.26675 +- 0.00015 from survey-propagation heuristics (Mertens, Mezard and Zecchina, RSA 28 (2006)); alpha_4 ~ 9.931, alpha_5 ~ 21.12, alpha_6 ~ 43.37, alpha_7 ~ 87.79; alpha_k = Theta(2^k) (exercise 195), and alpha_k is a constant for all sufficiently large k (Ding, Sly and Sun, STOC 47 (2015)).", at = "pf6a:p51", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.51" },
+  { kind = "limitation", text = "As of the draft, the existence of the limit alpha_k is unproved in general (in particular for k = 3) despite overwhelming empirical evidence.", at = "pf6a:p51", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.51" },
+  { kind = "theorem", text = "alpha_2 = 1 (Theorem C); in the author's trial of 1000 random 2SAT problems on a million variables, 999 were satisfiable with 960,000 clauses and none with 1,040,000.", at = "pf6a:p51", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.51" }
+]
+relations = [
+  { rel = "analyses", to = "random-k-sat", standing = "observed", evidence = "pf6a p.50 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "analyses", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.51 (hardness near the threshold) (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q87", match = "closeMatch", standing = "provisional", evidence = "code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "60C05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10010061", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Randomness, geometry and discrete structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

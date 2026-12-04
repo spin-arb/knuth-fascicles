@@ -1,15 +1,28 @@
 id = "algorithm-7-2-2-2b"
-label = "Algorithm 7.2.2.2B (teeny tiny SAT solver)"
-aliases = []
+label = "Algorithm 7.2.2.2B (Satisfiability by watching)"
+aliases = ["Algorithm 7.2.2.2B (teeny tiny SAT solver)"]
 type = "algorithm"
-summary = """Named on Knuth's programs page as 'teeny tiny SAT solver'; his implementation is SAT0W."""
-defined_in = ["v4b:7.2.2.2"]
+summary = """Algorithm A rebuilt on watched literals: one literal field per cell, one watch list per literal, no work at all when backtracking."""
+defined_in = ["pf6a:7.2.2.2", "v4b:7.2.2.2"]
 occurs_in = []
+content = [
+  { kind = "contract", text = "Input: nonempty clauses C1...Cm on x1...xn in the lazy representation. Output: a satisfying assignment iff one exists, with move codes m1...mn as in Algorithm A (codes 0-3 only).", at = "pf6a:p31", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.31" },
+  { kind = "construction", text = "Data: cells hold only L(p); clause j occupies START(j) up to START(j-1)-1; its watched literal is the one at START(j); LINK(j) chains the clauses watching the same literal, from the head W_l.", at = "pf6a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.30" },
+  { kind = "method", text = "At depth d set m_d = [W_2d = 0 or W_2d+1 != 0] and l = 2d + m_d: make x_d true only if some clause watches ~x_d and none watches x_d, i.e. prefer the polarity whose falsified literal is watched by nobody, with ties going to x_d = 0. Making l true, every clause watching ~l must move its watch to a literal that is not false; if some clause cannot, try the other polarity, then backtrack. The emptied list W_~l is cleared and the depth advances.", at = "pf6a:p31", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.31" },
+  { kind = "invariant", text = "Every clause watches a literal that is not false under the current partial assignment.", at = "pf6a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.30" },
+  { kind = "assumption", text = "Ties go to x_d = 0 (as in A), because human-designed instances tend to have solutions made of mostly false literals.", at = "pf6a:p31", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.31" },
+  { kind = "cost", text = "'Almost unbelievably short'; probably the simplest SAT solver that is efficient on problems of modest size. More nodes than A (no pure literals) but much less work per node: more than three times faster than A on langford(5), and on waerden(3,10;97) 6.2 Gmu against A's 150.9 and D's 1430.4.", at = "pf6a:p31", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.31" },
+  { kind = "data", text = "langford(9) (1722 clauses, 3702 cells, 104 variables): A 332.0 Mmu, 1,405,230 nodes; B 53.4 Mmu, 1,654,352 nodes; D 23.4 Mmu, 6093 nodes. langford(13) (5875 clauses, 228 variables): A 2699.1 Gmu, 8.7 giganodes; B 305.2 Gmu, 10.6 giganodes; D 71.7 Gmu, 14.0 meganodes. Satisfiable langford(16) (11494 clauses, 352 variables): A 11262.6 Mmu, 28.8 meganodes; B 932.1 Mmu, 40.9 meganodes; D 4.9 Mmu, 167 nodes.", at = "pf6a:p35", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.35" },
+  { kind = "data", text = "waerden(3,10;97) (2779 unsatisfiable clauses, 97 variables): A 150.9 Gmu, 106.7114 meganodes; B 6.2 Gmu, 106.7116 meganodes; D 1430.4 Gmu, 102.7 meganodes. Satisfiable waerden(3,10;96) (2721 clauses, 96 variables): A 96.9 Mmu, 72.9 kilonodes; B 12.4 Mmu, 207.7 kilonodes; D 57962.8 Mmu, 4447.7 kilonodes.", at = "pf6a:p35", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.35" }
+]
 relations = [
-  { rel = "solves", to = "satisfiability-problem", standing = "observed", evidence = "programs.html entry SAT0W (sources/registry.tsv:programs.html)" }
+  { rel = "solves", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.31 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-2-2a", standing = "observed", evidence = "pf6a p.30 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "watched-literals", standing = "observed", evidence = "pf6a p.30-31 (sources/registry.tsv:fasc6a.ps.gz)" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "68R07", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "broadMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003809.10011254.10011255", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: none

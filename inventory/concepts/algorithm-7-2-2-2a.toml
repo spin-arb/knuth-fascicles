@@ -1,15 +1,32 @@
 id = "algorithm-7-2-2-2a"
-label = "Algorithm 7.2.2.2A (very basic SAT solver)"
-aliases = []
+label = "Algorithm 7.2.2.2A (Satisfiability by backtracking)"
+aliases = ["Algorithm 7.2.2.2A (very basic SAT solver)"]
 type = "algorithm"
-summary = """Named on Knuth's programs page as 'very basic SAT solver'; his implementation is SAT0."""
-defined_in = ["v4b:7.2.2.2"]
+summary = """Backtracking over x1, x2, ... in fixed order with eager doubly linked occurrence lists, choosing the polarity that satisfies more clauses and exploiting pure literals."""
+defined_in = ["pf6a:7.2.2.2", "v4b:7.2.2.2"]
 occurs_in = []
+content = [
+  { kind = "contract", text = "Input: nonempty clauses C1...Cm on variables x1...xn (n > 0). Output: a satisfying assignment if and only if one exists; progress recorded as move codes m1...mn.", at = "pf6a:p28", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.28" },
+  { kind = "construction", text = "Data: every clause is a run of cells START(i)+j, 0 <= j < SIZE(i); cell p holds literal L(p), doubly linked occurrence links F(p), B(p) and clause number C(p); cells 0..2n+1 are list heads, and C(l) for a head is the number of active clauses containing l. Literals sit in decreasing order inside each clause, so the variable being set (always the smallest unset one) is at the right end and is removed or restored just by changing SIZE.", at = "pf6a:p28", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.28" },
+  { kind = "method", text = "At depth d branch on x_d: try first the literal l in {2d, 2d+1} occurring in more active clauses (ties: x_d = 0); remove ~l from active clauses, failing if a clause would become empty; then suppress the clauses containing l (now satisfied) and descend. On failure try the other polarity; when both fail, backtrack, reactivating the clauses and reinstating the literals in reverse order. Success when the chosen literal occurs in all a remaining active clauses.", at = "pf6a:p28", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.28" },
+  { kind = "invariant", text = "a = number of active (unsatisfied) clauses; d - 1 = number of variables already set; occurrence counts C(l) count active clauses only.", at = "pf6a:p28", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.28" },
+  { kind = "definition", text = "Move codes: m_j = 0/1 trying x_j = 1/0 with the other value untried; 2/3 trying x_j = 1/0 after the other failed; 4/5 trying x_j = 1/0 because the complementary literal does not occur (pure literal). The string m1...md increases lexicographically during the run, so it serves as a progress indicator; a solution is read off as x_j = 1 - (m_j & 1).", at = "pf6a:p29", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.29" },
+  { kind = "example", text = "On the satisfiable clauses R' of (7) it goes straight to m1m2m3m4 = 1014 (x = 0101); on the eight unsatisfiable clauses R of (6) it passes through the code strings of (58) and the search tree of Fig. 38.", at = "pf6a:p29", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.29" },
+  { kind = "data", text = "langford(5) (213 clauses, 480 cells, 28 variables): A 5379+108952 mems, 10552 bytes, 705 nodes; B 1206+30789 mems, 4320 bytes, 771 nodes; D 1417+28372 mems, 4589 bytes, 11 nodes (first figure = initialisation mems).", at = "pf6a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.34" },
+  { kind = "data", text = "langford(9) (1722 clauses, 3702 cells, 104 variables): A 332.0 Mmu, 1,405,230 nodes; B 53.4 Mmu, 1,654,352 nodes; D 23.4 Mmu, 6093 nodes. langford(13) (5875 clauses, 228 variables): A 2699.1 Gmu, 8.7 giganodes; B 305.2 Gmu, 10.6 giganodes; D 71.7 Gmu, 14.0 meganodes. Satisfiable langford(16) (11494 clauses, 352 variables): A 11262.6 Mmu, 28.8 meganodes; B 932.1 Mmu, 40.9 meganodes; D 4.9 Mmu, 167 nodes.", at = "pf6a:p35", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.35" },
+  { kind = "data", text = "waerden(3,10;97) (2779 unsatisfiable clauses, 97 variables): A 150.9 Gmu, 106.7114 meganodes; B 6.2 Gmu, 106.7116 meganodes; D 1430.4 Gmu, 102.7 meganodes. Satisfiable waerden(3,10;96) (2721 clauses, 96 variables): A 96.9 Mmu, 72.9 kilonodes; B 12.4 Mmu, 207.7 kilonodes; D 57962.8 Mmu, 4447.7 kilonodes.", at = "pf6a:p35", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.35" },
+  { kind = "cost", text = "Fewer nodes than Algorithm B (pure literals) but much more work per node; Algorithm B is more than three times faster on langford(5).", at = "pf6a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.34" }
+]
 relations = [
-  { rel = "solves", to = "satisfiability-problem", standing = "observed", evidence = "programs.html entry SAT0 (sources/registry.tsv:programs.html)" }
+  { rel = "solves", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.28 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "backtracking", standing = "observed", evidence = "pf6a p.27-28 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "pure-literal", standing = "observed", evidence = "pf6a p.29 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "dancing-links", standing = "provisional", evidence = "judgement: doubly linked lists with deletion and reinstatement 'based on our experience with exact cover problems' (pf6a p.28)" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "68R07", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68W40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "broadMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003809.10011254.10011255", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: none

@@ -1,15 +1,35 @@
 id = "algorithm-7-2-2-2l"
-label = "Algorithm 7.2.2.2L (lookahead 3SAT solver)"
-aliases = []
+label = "Algorithm 7.2.2.2L (Satisfiability by DPLL with lookahead)"
+aliases = ["Algorithm 7.2.2.2L (lookahead 3SAT solver)"]
 type = "algorithm"
-summary = """Named on Knuth's programs page as 'lookahead 3SAT solver'; his implementation is SAT11."""
-defined_in = ["v4b:7.2.2.2"]
+summary = """A DPLL solver for clauses of size <= 3 built on eager binary-implication tables, ternary-pair tables and graded 'degrees of truth', with a lookahead procedure choosing each branch."""
+defined_in = ["pf6a:7.2.2.2", "v4b:7.2.2.2"]
 occurs_in = []
+content = [
+  { kind = "contract", text = "Input: nonempty clauses of size at most 3 on x1...xn (exercise 143 extends the algorithm to longer clauses). Output: a solution iff the clauses are satisfiable.", at = "pf6a:p38", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.38" },
+  { kind = "construction", text = "BIMP(l): the literals implied by l through current binary clauses; a binary clause (u OR v) puts u in BIMP(~v) and v in BIMP(~u); sequential lists of length BSIZE(l), memory allocated by the buddy system.", at = "pf6a:p36", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.36" },
+  { kind = "construction", text = "TIMP(l): pairs (u,v) whose clause (u OR v) becomes binary when l is true; a ternary clause (u OR v OR w) contributes (v,w) to TIMP(~u), (w,u) to TIMP(~v) and (u,v) to TIMP(~w), the three pairs linked cyclically (eq. (61)); allocated once, since no ternary clauses are generated; active pairs are swapped to the first TSIZE(l) slots.", at = "pf6a:p36", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.36" },
+  { kind = "definition", text = "Degrees of truth: x_k is true with degree D if VAL[k] = D and false with degree D if VAL[k] = D+1 (D even). RT = 2^32 - 2 ('real truth'), NT = 2^32 - 4 ('near truth'), PT = 2^32 - 6 ('proto truth'), and lower even degrees down to 2. A literal is fixed in context T iff VAL[|l|] >= T; fixed true if moreover the parity agrees with l.", at = "pf6a:p37", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.37" },
+  { kind = "construction", text = "Stack R0...R_{E-1} (E <= n) of literals given values; free variables kept as the first N entries of a permutation VAR with inverse INX, so fixing is a swap and unfixing just increments N; ISTAMP/IST(l)/ISTACK (eq. (63)) record the old BSIZE(l) once per round so the BIMP tables can be downdated on backtracking.", at = "pf6a:p37", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.37" },
+  { kind = "method", text = "Each node first calls Algorithm X (unless forced literals are pending), which may finish, report a conflict, or force literals and score candidates. The branch literal and all forced literals are propagated through BIMP at near truth; then each nearly true literal is promoted to real truth, scanning its TIMP pairs (u,v): satisfied pairs are ignored, a pair with both literals false is a conflict, one false literal forces the other, and otherwise the new binary clause (u OR v) is added to BIMP, except that if ~v is already in BIMP(~u) then u is forced (both v and ~v would follow from ~u), and nothing is added if the clause already exists. Conflicts undo near truths, then real truths (reactivating TIMP pairs), downdate BIMP sizes, then try the complementary branch or backtrack.", at = "pf6a:p38", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.38" },
+  { kind = "method", text = "Exercise 139 adds 'compensation resolvents', further implications deduced when a binary clause is added.", at = "pf6a:p39", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.39" },
+  { kind = "data", text = "Algorithm D / L0 (L with the trivial branch choice) / L+ (L with all lookahead heuristics): waerden(3,10;97) 1430 Gmu, 103 meganodes / 391 Gmu, 31 meganodes / 772 Mmu, 4672 nodes; langford(13) 71.7 Gmu, 14.0 meganodes / 21.5 Gmu, 10.9 meganodes / 45.7 Gmu, 944 kilonodes; rand(3,420,100,0) 184 Mmu, 34 kilonodes / 34 Mmu, 7489 nodes / 626 kilomems, 19 nodes.", at = "pf6a:p39", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.39" },
+  { kind = "data", text = "The 420 random ternary clauses rand(3,420,100,0) cost Algorithm B 80.1 teramems and a search tree of 4.50 teranodes.", at = "pf6a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.40" },
+  { kind = "cost", text = "Faster propagation alone (L0) makes L about three times faster than D; a sophisticated lookahead gains another factor of 10 or more on significant problems.", at = "pf6a:p39", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.39" },
+  { kind = "data", text = "On rand(3,2062,500,314), 2062 random ternary clauses on 500 variables, L proves unsatisfiability with 684,433,234,661 memory accesses and a search tree of 9,530,489 nodes; none of the other solvers of the section handles such random problems in reasonable time (exercise 173 gives ablations).", at = "pf6a:p46", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.46" },
+  { kind = "history", text = "Degrees of truth follow M. Heule, M. Dufour, J. van Zwieten and H. van Maaren, LNCS 3542 (2005), 345-359.", at = "pf6a:p37", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.37" }
+]
 relations = [
-  { rel = "solves", to = "satisfiability-problem", standing = "observed", evidence = "programs.html entry SAT11 (sources/registry.tsv:programs.html)" }
+  { rel = "solves", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.38 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "dpll-procedure", standing = "observed", evidence = "pf6a p.38 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "unit-propagation", standing = "observed", evidence = "pf6a p.36-37 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "lookahead-sat-solving", standing = "observed", evidence = "pf6a p.39-40 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "algorithm-7-2-2-2x", standing = "observed", evidence = "pf6a p.38 step L2 (sources/registry.tsv:fasc6a.ps.gz)" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "68R07", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68T20", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "broadMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003809.10011254.10011255", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: none

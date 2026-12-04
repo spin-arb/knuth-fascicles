@@ -1,0 +1,26 @@
+id = "clause-learning"
+label = "Clause learning (conflict analysis)"
+aliases = ["learned clause", "conflict clause", "backjumping", "learned-clause minimisation"]
+type = "technique"
+summary = """Turn each conflict into a new clause implied by the current ones, by resolving the conflict clause with the reasons of its latest literals until one literal of the current level remains."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "A conflict clause on level d has the form ~l OR ~a1 OR ... OR ~ak with l and all a_i on the trail, l and at least one a_i on level d, l rightmost on the trail; l is not the decision, so it has a reason l OR ~a'1 OR ... OR ~a'k'.", at = "pf6a:p63", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.63" },
+  { kind = "method", text = "Resolve the conflict clause with the reason of its rightmost level-d literal; while the result still contains more than one literal of level d, repeat. The end result ~l' OR ~b1 OR ... OR ~br has exactly one literal l' on level d and the b's on lower levels.", at = "pf6a:p63", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.63" },
+  { kind = "theorem", text = "The learned clause is implied by the existing clauses and contains none of them: every subclause of it would already have forced something at a lower level. Since only finitely many clauses exist, learning must eventually find a solution or learn the empty clause.", at = "pf6a:p63", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.63" },
+  { kind = "method", text = "Backjump: discard trail levels above d' = the highest level among b1...br and append ~l' to level d' with the learned clause as its reason; propagation resumes as if the clause had always been present. On waerden(3,3;9), the conflict of trail (113) yields the clause 46, and level 2's decision on x9 proves to have been unnecessary (trail (114)).", at = "pf6a:p64", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.64" },
+  { kind = "method", text = "Efficient construction: stamp the literals of the conflict clause with a fresh number s, collect the lower-level ones (above level 0) as the b's, count the stamped level-d literals, and walk back along the trail: at each stamped L_t, if the count exceeds 1, stamp the literals of its reason the same way; when the count reaches 1, L_t is the literal l'.", at = "pf6a:p64", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.64" },
+  { kind = "method", text = "Redundant literals: a literal of the learned clause whose reason's other literals are all already in the clause can be resolved away. A 22-literal clause (115) learned on waerden(3,10;97) shrinks by more than half to (116); there learned clauses averaged 19.9 literals before and 11.2 after, and the solver ran about 33% faster (exercise 257).", at = "pf6a:p65", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.65" },
+  { kind = "assumption", text = "Learned clauses need not contain any decision variable (exercise 255), and may be long even when the input clauses are short.", at = "pf6a:p64", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.64" }
+]
+relations = [
+  { rel = "requires", to = "resolution-rule", standing = "observed", evidence = "pf6a p.63 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "applied-to", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.62-63 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68V15", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "relatedMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

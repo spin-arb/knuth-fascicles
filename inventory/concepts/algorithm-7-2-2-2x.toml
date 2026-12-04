@@ -1,0 +1,36 @@
+id = "algorithm-7-2-2-2x"
+label = "Algorithm 7.2.2.2X (Lookahead for Algorithm L)"
+aliases = []
+type = "algorithm"
+summary = """Algorithm L's per-node lookahead: preselect candidates by iterated scores, nest them in a forest, and explore each by propagation at graded truth degrees, forcing failed literals and scoring the rest."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Called at step L2 with L's data structures. Puts U >= 0 forced literals in FORCE and ends by (i) satisfying all clauses, (ii) finding a contradiction, or (iii) computing scores H(l) from which L3 chooses a branch literal; it may also add binary clauses.", at = "pf6a:p44", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.44" },
+  { kind = "formula", text = "Rough score (64): h(l) = 0.1 + alpha * sum over u in BIMP(l), u not fixed, of h^(u) + sum over (u,v) in TIMP(l) of h^(u) h^(v), with alpha a magic constant (typically 3.5) and h^ = h normalised so that the sum over all free literals is 2N (average 1).", at = "pf6a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.40" },
+  { kind = "formula", text = "Refinement (65): h'(l) = 0.1 + alpha * sum_{u in BIMP(l), u free} h(u)/h_ave + sum_{(u,v) in TIMP(l)} (h(u)/h_ave)(h(v)/h_ave), with h_ave = (1/2N) sum_l h(l). Near the root (d <= 1) start from h = 1 and refine about five times; deeper, start from the parent's scores and refine once.", at = "pf6a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.40" },
+  { kind = "formula", text = "Candidate limit (66): C_max = max(C0, C1/d), typically C0 = 30, C1 = 600.", at = "pf6a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.40" },
+  { kind = "method", text = "Preselection: prefer 'participants' (variables some literal of which played u or v in step L8 above this node) over 'newbies', to keep focus while backtracking; rate x by r(x) = h(x) h(~x); while more than 2 C_max candidates remain, drop those rated above the mean (stop if none are dropped); then keep the top C_max.", at = "pf6a:p41", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.41" },
+  { kind = "formula", text = "Sharper score (67): H(l) = sum of h(u) h(v) over all binary clauses (u OR v) that asserting l would create in step L9; computed by simulating L4-L9 without changing BIMP.", at = "pf6a:p41", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.41" },
+  { kind = "example", text = "waerden(3,3;9) at the root: H(1) = 168.6, H(2) = 157.3, H(3) = 233.4, H(4) = 231.8, H(5) = 284.0 (with symmetry H(6) = H(~6) = H(4), etc.), so the best branch is on x5.", at = "pf6a:p41", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.41" },
+  { kind = "method", text = "Nesting: the candidate literals and their BIMP implications form a dependency digraph; its strong components (Tarjan) give: unsatisfiable if l and ~l share a component, else one representative per component (S <= 2C of them). A spanning subforest (the lookahead forest) lets a literal inherit everything implied by its parent.", at = "pf6a:p42", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.42" },
+  { kind = "construction", text = "Visit the forest in preorder and assert each literal at truth degree twice its postorder rank (eq. (70)); then, during the lookahead on a node, exactly its ancestors' consequences are visible, because u is a proper ancestor of v iff u precedes v in preorder and follows it in postorder (exercise 2.3.2-20).", at = "pf6a:p42", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.42" },
+  { kind = "invariant", text = "On the stack R the truth degrees never increase from bottom to top (eq. (71)): VAL[|R_{j-1}|] | 1 >= VAL[|R_j|] for 1 < j < E; real truths lie at the bottom, then near truths, proto truths and lower degrees.", at = "pf6a:p43", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.43" },
+  { kind = "method", text = "Exploration (72): for each forest literal l0 at degree T, propagate through BIMP, scan the TIMP pairs of each newly true literal, accumulate w = sum h(u)h(v) over pairs with both literals free, propagate pairs with one false literal and record those as windfalls W_i, then add the binary clauses (~l0 OR W_i).", at = "pf6a:p43", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.43" },
+  { kind = "method", text = "Outcomes per literal: a conflict makes ~l0 proto true (forced); when w = 0, step X9 forces l0 if H(l0) = 0 (an autarky) and otherwise adds the clause (l0 OR ~PARENT(l0)) (exercise 166); literals implied by both l0 and ~l0 are forced (exercise 167). The forest is swept repeatedly, BASE rising by 2S per pass and staying below PT, until a full pass forces nothing new.", at = "pf6a:p44", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.44" },
+  { kind = "history", text = "Based on M. Heule's lookahead solver march (2013).", at = "pf6a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.40" }
+]
+relations = [
+  { rel = "implements", to = "lookahead-sat-solving", standing = "observed", evidence = "pf6a p.40-44 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "autarky", standing = "observed", evidence = "pf6a p.44 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "strong-component", standing = "observed", evidence = "pf6a p.41-42 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "algorithm-7-2-2-2l", standing = "observed", evidence = "pf6a p.44 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "algorithm-7-2-2-2y", standing = "observed", evidence = "pf6a p.45 step X10 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68T20", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "relatedMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010147.10010178.10010205.10010206", match = "relatedMatch", standing = "provisional", evidence = "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

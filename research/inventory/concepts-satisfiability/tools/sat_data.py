@@ -76,7 +76,7 @@ satisfiability.""", [
     ("definition", 44, "An autarky for F is a set A = {a1,...,at} of strictly distinct literals such that every clause of F either contains some literal of A or contains no literal of ~A = {~a1,...,~at}: every clause that A touches, A satisfies."),
     ("theorem", 44, "Autarky principle: if A is an autarky, F is satisfiable iff F|A is; so all of A may be asserted without loss."),
     ("proof", 44, "The clauses untouched by A form a subset of F and are satisfiable if F is (and they are exactly F|A); A itself satisfies every touched clause, and the two assignments involve disjoint variables."),
-    ("method", 44, "Lookahead detects autarkies cheaply: if asserting l0 and propagating creates no new binary clause (weight w = 0 in (72)) and no conflict, the literals fixed form an autarky, so l0 is forced (step X9)."),
+    ("method", 44, "Lookahead detects certain autarkies cheaply: when the exploration of l0 yields no new binary-clause weight (w = 0 in (72)) and l0's accumulated score H(l0) is zero, step X9 forces l0 (exercise 166 gives the justification)."),
 ], rels=[
     ("generalises", "pure-literal", "pf6a p.44"),
     ("applied-to", "satisfiability-problem", "pf6a p.44"),
@@ -95,7 +95,6 @@ when it becomes false, and nothing is updated on backtracking.""", [
     ("history", 30, "C. A. Brown and P. W. Purdom, Jr., IEEE Trans. PAMI-4 (1982), 309-316, introduced watched literals."),
 ], rels=[
     ("applied-to", "satisfiability-problem", "pf6a p.30"),
-    ("applied-to", "unit-propagation", "pf6a p.32"),
 ], facets=[M("68P05", "broadMatch"), M("68R07", "relatedMatch"), A(CCS_SAT, "relatedMatch")],
   aliases=["watch lists", "lazy data structure (SAT)", "two-watched-literal scheme"])
 
@@ -231,7 +230,7 @@ rest.""", [
     ("construction", 42, "Visit the forest in preorder and assert each literal at truth degree twice its postorder rank (eq. (70)); then, during the lookahead on a node, exactly its ancestors' consequences are visible, because u is a proper ancestor of v iff u precedes v in preorder and follows it in postorder (exercise 2.3.2-20)."),
     ("invariant", 43, "On the stack R the truth degrees never increase from bottom to top (eq. (71)): VAL[|R_{j-1}|] | 1 >= VAL[|R_j|] for 1 < j < E; real truths lie at the bottom, then near truths, proto truths and lower degrees."),
     ("method", 43, "Exploration (72): for each forest literal l0 at degree T, propagate through BIMP, scan the TIMP pairs of each newly true literal, accumulate w = sum h(u)h(v) over pairs with both literals free, propagate pairs with one false literal and record those as windfalls W_i, then add the binary clauses (~l0 OR W_i)."),
-    ("method", 44, "Outcomes per literal: a conflict makes ~l0 proto true (forced); w = 0 means the consequences of l0 form an autarky, so l0 is forced, or else the clause (l0 OR ~PARENT(l0)) is added (exercise 166); literals implied by both l0 and ~l0 are forced (exercise 167). The forest is swept repeatedly, BASE rising by 2S per pass and staying below PT, until a full pass forces nothing new."),
+    ("method", 44, "Outcomes per literal: a conflict makes ~l0 proto true (forced); when w = 0, step X9 forces l0 if H(l0) = 0 (an autarky) and otherwise adds the clause (l0 OR ~PARENT(l0)) (exercise 166); literals implied by both l0 and ~l0 are forced (exercise 167). The forest is swept repeatedly, BASE rising by 2S per pass and staying below PT, until a full pass forces nothing new."),
     ("history", 40, "Based on M. Heule's lookahead solver march (2013)."),
 ], rels=[
     ("implements", "lookahead-sat-solving", "pf6a p.40-44"),

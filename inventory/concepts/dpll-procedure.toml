@@ -1,0 +1,25 @@
+id = "dpll-procedure"
+label = "DPLL algorithm (SAT by partial assignment and backtracking)"
+aliases = ["DPLL", "Davis-Putnam-Logemann-Loveland procedure"]
+type = "technique"
+summary = """Solve SAT by extending a partial assignment one literal at a time, setting forced literals before any two-way branch, and backtracking when a clause is falsified."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "'DPLL algorithm' now names SAT solving by partial assignment and backtracking in general, after Davis, Putnam, Logemann and Loveland.", at = "pf6a:p32", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.32" },
+  { kind = "method", text = "Recursive skeleton B(F) (eq. (56)): return the empty set if F is empty; return failure if F contains the empty clause; otherwise pick a literal l of F and recurse on F|l, adding l to a successful answer, and if that fails recurse on F|~l, adding ~l; if both fail, fail.", at = "pf6a:p27", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.27" },
+  { kind = "method", text = "The original program recognised clauses shrinking to size 1 and literals no longer occurring in unsatisfied clauses, put their variables on a 'ready list', and fixed them before any two-way branching.", at = "pf6a:p32", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.32" },
+  { kind = "history", text = "First computer SAT solver: M. Davis, G. Logemann and D. Loveland, CACM 5 (1962), 394-397, building on Davis and H. Putnam, JACM 7 (1960), 201-215; memory was so scarce that each search-tree node's data was written to magnetic tape and restored from the latest tape records on backtracking.", at = "pf6a:p32", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.32" }
+]
+relations = [
+  { rel = "specialises", to = "backtracking", standing = "observed", evidence = "pf6a p.27-28 (backtracking applied to clauses) (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "applied-to", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.32 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "unit-propagation", standing = "observed", evidence = "pf6a p.32 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68T20", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "broadMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003809.10011254.10011255", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""
