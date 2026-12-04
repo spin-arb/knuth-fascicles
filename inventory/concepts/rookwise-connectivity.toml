@@ -1,0 +1,15 @@
+id = "rookwise-connectivity"
+label = "Rookwise connectivity"
+aliases = ["4-connectivity"]
+type = "mathematical-object"
+summary = """Connectivity of a pixel set through edge-adjacent cells, as opposed to kingwise (diagonal) adjacency."""
+defined_in = []
+occurs_in = ["pf9b:7.2.2.8"]
+relations = [
+  { rel = "applied-to", to = "discrete-dissection", standing = "observed", evidence = "pf9b:7.2.2.8 p.21 (sources/registry.tsv:fasc9b.ps.gz)" }
+]
+facets = [
+
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

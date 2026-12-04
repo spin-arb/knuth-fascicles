@@ -1,0 +1,15 @@
+id = "union-find"
+label = "Union-find algorithms"
+aliases = []
+type = "algorithm"
+summary = """Maintaining a partition under merging; planned as Section 7.4.1.1 (Knuth's TAOCP page) and indexed in 7.2.2.8's Enigma analysis."""
+defined_in = []
+occurs_in = ["pf9b:7.2.2.8"]
+relations = [
+  { rel = "applied-to", to = "enigma-machine", standing = "provisional", evidence = "pf9b p.7 margin index hints: union-find algorithm" }
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Disjoint-set_data_structure", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

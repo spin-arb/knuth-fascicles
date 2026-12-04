@@ -1,0 +1,15 @@
+id = "bidirected-graph"
+label = "Bidirected graph"
+aliases = []
+type = "mathematical-object"
+summary = """A graph whose edge ends each carry an orientation; 7.2.2.4 defines Hamiltonian cycles for them and studies their reachability."""
+defined_in = []
+occurs_in = ["pf8a:7.2.2.4", "pf8a:7.2.2.4:ex-275", "pf8a:7.2.2.4:ex-281"]
+relations = [
+  { rel = "generalises", to = "directed-graph", standing = "provisional", evidence = "pf8a:7.2.2.4 p.30 (sources/registry.tsv:fasc8a.ps.gz) our reading: digraphs are the special case used by SSDIHAM" }
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Bidirected_graph", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: directed-graph

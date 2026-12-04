@@ -4,7 +4,7 @@ section = "7.2.2.8"
 title = "A potpourri of puzzles"
 parent = "pf9b:7.2.2"
 pages = "1-22"
-exercise_pages = "23-28"
+exercise_pages = "22-28"
 answer_pages = "29-42"
 editions = ["pf9b draft of 05 November 2026"]
 incorporated_into = "unknown"  # a pre-fascicle precedes Volume 4C; not yet incorporated
@@ -15,7 +15,7 @@ subsections = [
   { title = "Perfect digital invariants", page = "11" },
   { title = "Skeleton multiplication puzzles", page = "14" },
   { title = "Discrete dissections", page = "18" },
-  { title = "Exercises", page = "23" }
+  { title = "Exercises", page = "22" }
 ]
 algorithms = [
   { id = "pf9b:7.2.2.8:alg-P", label = "Algorithm P (Perfect digital invariants)", page = "13", steps = "P1, P2, P3, P4, P5, P6, P7", standing = "observed", evidence = "sources/registry.tsv:fasc9b.ps.gz p.13" }

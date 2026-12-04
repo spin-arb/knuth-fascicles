@@ -1,0 +1,15 @@
+id = "zero-suppressed-decision-diagram"
+label = "Zero-suppressed decision diagram (ZDD)"
+aliases = []
+type = "data-structure"
+summary = """BDD variant suited to families of sparse sets; Section 7.1.4."""
+defined_in = ["v4a:7.1.4", "v4f1:7.1.4"]
+occurs_in = []
+relations = [
+  { rel = "variant-of", to = "binary-decision-diagram", standing = "observed", evidence = "programs.html entry BDD15 (sources/registry.tsv:programs.html) (ZDD package for Section 7.1.4)" }
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Zero-suppressed_decision_diagram", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

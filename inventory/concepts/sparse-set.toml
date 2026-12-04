@@ -1,0 +1,16 @@
+id = "sparse-set"
+label = "Sparse-set data structures"
+aliases = []
+type = "data-structure"
+summary = """Paired permutation and inverse arrays that support constant-time deletion and exact undoing during backtracking."""
+defined_in = []
+occurs_in = ["pf8a:7.2.2.4"]
+relations = [
+  { rel = "applied-to", to = "hamiltonian-cycle-problem", standing = "observed", evidence = "programs.html entry SSHAM (sources/registry.tsv:programs.html)" },
+  { rel = "applied-to", to = "exact-cover-problem", standing = "observed", evidence = "programs.html entry SSXCC0 (sources/registry.tsv:programs.html)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68P05", match = "broadMatch", standing = "provisional", evidence = "classification judgement; verify against a pinned MSC2020 file" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

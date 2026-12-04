@@ -1,0 +1,16 @@
+id = "backtracking"
+label = "Backtrack programming"
+aliases = []
+type = "technique"
+summary = """Depth-first search of partial solutions with undoing; Section 7.2.2 and the framework of 7.2.2.1-7.2.2.9."""
+defined_in = ["v4b:7.2.2", "v4f5:7.2.2"]
+occurs_in = ["pf8a:7.2.2.4", "pf9b:7.2.2.8"]
+relations = [
+
+]
+facets = [
+  { scheme = "msc2020", code = "68T20", match = "broadMatch", standing = "provisional", evidence = "classification judgement; verify against a pinned MSC2020 file" },
+  { scheme = "wikipedia", code = "en:Backtracking", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

@@ -60,11 +60,11 @@ PREFACE = {
     "pf9b": {
         "section": "7.2.2.8", "title": "A potpourri of puzzles",
         "parent": "7.2.2", "printing": "draft of 05 November 2026",
-        "pages": "1-22", "exercise_pages": "23-28", "answer_pages": "29-42",
+        "pages": "1-22", "exercise_pages": "22-28", "answer_pages": "29-42",
         "subsections": [("The Enigma", "1"), ("The Bombes", "6"), ("A secret message", "8"),
                         ("Perfect digital invariants", "11"),
                         ("Skeleton multiplication puzzles", "14"),
-                        ("Discrete dissections", "18"), ("Exercises", "23")],
+                        ("Discrete dissections", "18"), ("Exercises", "22")],
         "programs": [],
         "research_listed": [40, 89],
         "unsolved_in_answers_listed": [],

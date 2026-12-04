@@ -1,0 +1,17 @@
+id = "dancing-links"
+label = "Dancing links"
+aliases = ["DLX"]
+type = "technique"
+summary = """Reversible deletion from doubly linked lists, letting a backtrack search undo its choices cheaply; the mechanism of Algorithm 7.2.2.1X."""
+defined_in = ["v4b:7.2.2.1", "v4f5:7.2.2.1"]
+occurs_in = ["pf9b:7.2.2.8"]
+relations = [
+  { rel = "applied-to", to = "exact-cover-problem", standing = "observed", evidence = "programs.html entry DLX1 (sources/registry.tsv:programs.html)" },
+  { rel = "applied-to", to = "discrete-dissection", standing = "provisional", evidence = "pf9b p.20 margin index hints: dancing links" }
+]
+facets = [
+  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "classification judgement; verify against a pinned MSC2020 file" },
+  { scheme = "wikipedia", code = "en:Dancing_Links", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

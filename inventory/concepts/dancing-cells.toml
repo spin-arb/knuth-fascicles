@@ -1,0 +1,16 @@
+id = "dancing-cells"
+label = "Dancing cells"
+aliases = []
+type = "technique"
+summary = """Knuth's sparse-set replacement for dancing links in exact-cover solvers."""
+defined_in = []
+occurs_in = []
+relations = [
+  { rel = "implements", to = "sparse-set", standing = "observed", evidence = "programs.html entry SSXCC0 (sources/registry.tsv:programs.html)" },
+  { rel = "variant-of", to = "dancing-links", standing = "provisional", evidence = "programs.html entry SSXCC0 (sources/registry.tsv:programs.html) ('instead of dancing links'); relation type is our judgement" }
+]
+facets = [
+
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

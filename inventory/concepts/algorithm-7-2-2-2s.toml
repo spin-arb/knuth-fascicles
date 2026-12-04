@@ -1,0 +1,15 @@
+id = "algorithm-7-2-2-2s"
+label = "Algorithm 7.2.2.2S (survey propagation SAT solver)"
+aliases = []
+type = "algorithm"
+summary = """Named on Knuth's programs page as 'survey propagation SAT solver'; his implementation is SAT9."""
+defined_in = ["v4b:7.2.2.2"]
+occurs_in = []
+relations = [
+  { rel = "solves", to = "satisfiability-problem", standing = "observed", evidence = "programs.html entry SAT9 (sources/registry.tsv:programs.html)" }
+]
+facets = [
+
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

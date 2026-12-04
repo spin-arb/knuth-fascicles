@@ -1,0 +1,15 @@
+id = "cegar"
+label = "Counterexample-guided abstraction refinement (CEGAR)"
+aliases = []
+type = "technique"
+summary = """Solve a relaxed problem, inspect the solution for violations, add constraints that exclude them, and repeat."""
+defined_in = []
+occurs_in = ["pf8a:7.2.2.4"]
+relations = [
+  { rel = "applied-to", to = "hamiltonian-cycle-problem", standing = "observed", evidence = "pf8a:7.2.2.4 p.40 (sources/registry.tsv:fasc8a.ps.gz)" }
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Counterexample-guided_abstraction_refinement", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

@@ -1,0 +1,15 @@
+id = "shift-and-save-or-bump-digraph"
+label = "SB(m, n), shift and save or bump"
+aliases = []
+type = "mathematical-object"
+summary = """Digraph on m-ary n-strings with a rotation arc and a rotate-and-increment arc from each vertex; Hamiltonicity studied in exercises."""
+defined_in = ["pf8a:7.2.2.4:ex-223"]
+occurs_in = ["pf8a:7.2.2.4:ex-224", "pf8a:7.2.2.4:ex-225"]
+relations = [
+  { rel = "exemplifies", to = "hamiltonian-cycle-problem", standing = "observed", evidence = "pf8a:7.2.2.4:ex-223 to ex-225 pp.62-63 (sources/registry.tsv:fasc8a.ps.gz)" }
+]
+facets = [
+
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

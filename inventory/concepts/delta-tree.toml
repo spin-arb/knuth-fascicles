@@ -1,0 +1,15 @@
+id = "delta-tree"
+label = "Delta tree"
+aliases = []
+type = "data-structure"
+summary = """Knuth's tree of rotor-offset sequences used to enumerate feasible Enigma settings."""
+defined_in = ["pf9b:7.2.2.8"]
+occurs_in = ["pf9b:7.2.2.8:ex-14", "pf9b:7.2.2.8:ex-15"]
+relations = [
+  { rel = "applied-to", to = "enigma-machine", standing = "observed", evidence = "pf9b:7.2.2.8 p.5 (sources/registry.tsv:fasc9b.ps.gz)" }
+]
+facets = [
+
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

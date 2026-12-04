@@ -1,0 +1,17 @@
+id = "discrete-dissection"
+label = "Discrete dissections"
+aliases = []
+type = "problem"
+summary = """Cut one pixel shape into a few pieces that reassemble into another, e.g. a square into two smaller squares."""
+defined_in = ["pf9b:7.2.2.8"]
+occurs_in = ["pf9b:7.2.2.8:ex-89", "pf9b:7.2.2.8:ex-95", "pf9b:7.2.2.8:ex-96"]
+relations = [
+  { rel = "requires", to = "rookwise-connectivity", standing = "observed", evidence = "pf9b:7.2.2.8 p.21 (sources/registry.tsv:fasc9b.ps.gz)" },
+  { rel = "exemplifies", to = "backtracking", standing = "observed", evidence = "programs.html entry BACK-DISSECT (sources/registry.tsv:programs.html)" },
+  { rel = "requires", to = "bipartite-matching", standing = "provisional", evidence = "pf9b p.19 margin index hints: bipartite matching" }
+]
+facets = [
+  { scheme = "msc2020", code = "52C20", match = "relatedMatch", standing = "provisional", evidence = "classification judgement; verify against a pinned MSC2020 file" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: bipartite-matching

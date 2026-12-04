@@ -1,0 +1,15 @@
+id = "algorithm-7-2-2b"
+label = "Algorithm 7.2.2B"
+aliases = []
+type = "algorithm"
+summary = """The generic backtrack algorithm of Section 7.2.2, cited by both pre-fascicles."""
+defined_in = ["v4b:7.2.2"]
+occurs_in = ["pf8a:7.2.2.4", "pf9b:7.2.2.8"]
+relations = [
+  { rel = "implements", to = "backtracking", standing = "observed", evidence = "pf8a:7.2.2.4 p.37 (sources/registry.tsv:fasc8a.ps.gz) cites Algorithm 7.2.2B" }
+]
+facets = [
+
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

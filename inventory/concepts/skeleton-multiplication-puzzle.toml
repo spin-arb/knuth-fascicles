@@ -1,0 +1,15 @@
+id = "skeleton-multiplication-puzzle"
+label = "Skeleton multiplication puzzles"
+aliases = ["hidden-digit puzzle", "mushikuizan"]
+type = "puzzle"
+summary = """Reconstruct a long multiplication from the positions of a few digits; 7.2.2.8 searches for such puzzles with special digit patterns."""
+defined_in = ["pf9b:7.2.2.8"]
+occurs_in = []
+relations = [
+  { rel = "exemplifies", to = "backtracking", standing = "observed", evidence = "programs.html entry BACK-SKELETON (sources/registry.tsv:programs.html); pf9b:7.2.2.8 p.14 (sources/registry.tsv:fasc9b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "00A08", match = "broadMatch", standing = "provisional", evidence = "classification judgement; verify against a pinned MSC2020 file" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

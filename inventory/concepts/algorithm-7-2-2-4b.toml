@@ -1,0 +1,18 @@
+id = "algorithm-7-2-2-4b"
+label = "Algorithm 7.2.2.4B (All directed or bidirected Hamiltonian cycles)"
+aliases = []
+type = "algorithm"
+summary = """Extends exhaustive Hamiltonian-cycle search to digraphs and bidirected graphs."""
+defined_in = ["pf8a:7.2.2.4:alg-B"]
+occurs_in = []
+relations = [
+  { rel = "solves", to = "hamiltonian-cycle-problem", standing = "observed", evidence = "pf8a:7.2.2.4 p.34 (sources/registry.tsv:fasc8a.ps.gz)" },
+  { rel = "implements", to = "sparse-set", standing = "observed", evidence = "programs.html entry SSBIDIHAM (sources/registry.tsv:programs.html); programs.html entry SSDIHAM (sources/registry.tsv:programs.html)" },
+  { rel = "variant-of", to = "algorithm-7-2-2-4h", standing = "provisional", evidence = "pf8a:7.2.2.4 p.34 (sources/registry.tsv:fasc8a.ps.gz) step names B1-B16 parallel H1-H16 (our reading of the structure)" },
+  { rel = "applied-to", to = "bidirected-graph", standing = "observed", evidence = "pf8a:7.2.2.4 p.30 (sources/registry.tsv:fasc8a.ps.gz) subsection 'Directed and bidirected graphs'" }
+]
+facets = [
+
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

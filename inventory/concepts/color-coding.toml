@@ -1,0 +1,15 @@
+id = "color-coding"
+label = "Color coding"
+aliases = []
+type = "technique"
+summary = """A starred subsection heading of 7.2.2.4 whose body is not yet written in this printing (p.42 holds only a placeholder); what it will cover is unknown from this source."""
+defined_in = []
+occurs_in = ["pf8a:7.2.2.4"]
+relations = [
+  { rel = "applied-to", to = "hamiltonian-cycle-problem", standing = "provisional", evidence = "pf8a:7.2.2.4 p.42 (sources/registry.tsv:fasc8a.ps.gz) placement as a subsection of 7.2.2.4 only; body is a placeholder" }
+]
+facets = [
+  { scheme = "wikipedia", code = "en:Color-coding", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

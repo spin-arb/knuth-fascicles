@@ -1,0 +1,15 @@
+id = "algorithm-7-2-2-2d"
+label = "Algorithm 7.2.2.2D (Davis-Putnam SAT solver)"
+aliases = []
+type = "algorithm"
+summary = """Named on Knuth's programs page as 'Davis-Putnam SAT solver'; his implementation is SAT10."""
+defined_in = ["v4b:7.2.2.2"]
+occurs_in = []
+relations = [
+  { rel = "solves", to = "satisfiability-problem", standing = "observed", evidence = "programs.html entry SAT10 (sources/registry.tsv:programs.html)" }
+]
+facets = [
+  { scheme = "wikipedia", code = "en:DPLL_algorithm", match = "closeMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none

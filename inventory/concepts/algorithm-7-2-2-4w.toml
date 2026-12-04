@@ -1,0 +1,17 @@
+id = "algorithm-7-2-2-4w"
+label = "Algorithm 7.2.2.4W (Warnsdorf's rule)"
+aliases = []
+type = "algorithm"
+summary = """A greedy heuristic that extends a path by moving to a neighbour of least remaining degree, optionally toward target vertices."""
+defined_in = ["pf8a:7.2.2.4:alg-W"]
+occurs_in = []
+relations = [
+  { rel = "applied-to", to = "knights-tour", standing = "observed", evidence = "pf8a:7.2.2.4 p.6 (sources/registry.tsv:fasc8a.ps.gz) subsection 'A greedy heuristic'" },
+  { rel = "solves", to = "hamiltonian-cycle-problem", standing = "provisional", evidence = "pf8a:7.2.2.4 p.7 (sources/registry.tsv:fasc8a.ps.gz) heuristic: may fail to find a path" },
+  { rel = "implements", to = "backtracking", standing = "observed", evidence = "programs.html entry BACK-WARNSDORF (sources/registry.tsv:programs.html) and pf8a:7.2.2.4 p.iv (sources/registry.tsv:fasc8a.ps.gz) preface pairs W with BACK-WARNSDORF" }
+]
+facets = [
+
+]
+merged_into = ""
+# targets not (yet) recorded as concepts: none
