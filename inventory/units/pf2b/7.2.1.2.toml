@@ -1,0 +1,38 @@
+id = "pf2b:7.2.1.2"
+work = "pf2b"
+section = "7.2.1.2"
+title = "Generating all permutations"
+parent = "pf2b:7.2.1"
+pages = "1-37"
+exercise_pages = "26-37"
+answer_pages = "38-57"
+editions = ["pf2b zeroth printing (revision 12), 10 Dec 2004"]
+incorporated_into = "unknown"  # a pre-fascicle precedes its hardcover volume; not yet incorporated
+subsections = [{ title = "Adjacent interchanges", page = "2" }, { title = "Alphametics", page = "6" }, { title = "A general framework", page = "8" }, { title = "Using the general framework", page = "10" }, { title = "Bypassing unwanted blocks", page = "13" }, { title = "*Dual methods (starred)", page = "17" }, { title = "*Ehrlich's swap method (starred)", page = "19" }, { title = "*Using fewer generators (starred)", page = "20" }, { title = "Faster, faster", page = "21" }, { title = "Topological sorting", page = "24" }, { title = "Think twice before you permute", page = "26" }, { title = "Exercises", page = "26" }]
+algorithms = [
+  { id = "pf2b:7.2.1.2:alg-L", label = "Algorithm L (Lexicographic permutation generation)", page = "1", steps = "L1, L2, L3, L4", standing = "observed", evidence = "sources/registry.tsv:fasc2b.ps.gz p.1" },
+  { id = "pf2b:7.2.1.2:alg-P", label = "Algorithm P (Plain changes)", page = "4", steps = "P1, P2, P3, P4, P5, P6, P7", standing = "observed", evidence = "sources/registry.tsv:fasc2b.ps.gz p.4" },
+  { id = "pf2b:7.2.1.2:alg-T", label = "Algorithm T (Plain change transitions)", page = "5", steps = "T1, T2, T3, T4, T5", standing = "observed", evidence = "sources/registry.tsv:fasc2b.ps.gz p.5" },
+  { id = "pf2b:7.2.1.2:alg-G", label = "Algorithm G (General permutation generator)", page = "11", steps = "G1, G2, G3, G4", standing = "observed", evidence = "sources/registry.tsv:fasc2b.ps.gz p.11" },
+  { id = "pf2b:7.2.1.2:alg-X", label = "Algorithm X (Lexicographic permutations with restricted prefixes)", page = "16", steps = "X1, X2, X3, X4, X5, X6", standing = "observed", evidence = "sources/registry.tsv:fasc2b.ps.gz p.16" },
+  { id = "pf2b:7.2.1.2:alg-H", label = "Algorithm H (Dual permutation generator)", page = "17", steps = "H1, H2, H3, H4", standing = "observed", evidence = "sources/registry.tsv:fasc2b.ps.gz p.17" },
+  { id = "pf2b:7.2.1.2:alg-C", label = "Algorithm C (Permutation generation by cyclic shifts)", page = "18", steps = "C1, C2, C3, C4", standing = "observed", evidence = "sources/registry.tsv:fasc2b.ps.gz p.18" },
+  { id = "pf2b:7.2.1.2:alg-E", label = "Algorithm E (Ehrlich swaps)", page = "19", steps = "E1, E2, E3, E4, E5", standing = "observed", evidence = "sources/registry.tsv:fasc2b.ps.gz p.19" },
+  { id = "pf2b:7.2.1.2:alg-V", label = "Algorithm V (All topological sorts)", page = "25", steps = "V1, V2, V3, V4, V5", standing = "observed", evidence = "sources/registry.tsv:fasc2b.ps.gz p.25" }
+]
+programs = [
+
+]
+theorems = [
+  { id = "pf2b:7.2.1.2:lemma-S", label = "Lemma S", page = "9", standing = "observed", evidence = "sources/registry.tsv:fasc2b.ps.gz p.9" },
+  { id = "pf2b:7.2.1.2:thm-R", label = "Theorem R", page = "20", standing = "observed", evidence = "sources/registry.tsv:fasc2b.ps.gz p.20" }
+]
+figures = [{ id = "pf2b:7.2.1.2:fig-18", page = "5" }, { id = "pf2b:7.2.1.2:fig-19", page = "11" }, { id = "pf2b:7.2.1.2:fig-20", page = "14" }, { id = "pf2b:7.2.1.2:fig-21", page = "16" }, { id = "pf2b:7.2.1.2:fig-22", page = "21" }, { id = "pf2b:7.2.1.2:fig-23", page = "31" }, { id = "pf2b:7.2.1.2:fig-24", page = "32" }, { id = "pf2b:7.2.1.2:fig-25", page = "34" }]
+tables = []
+exercises = { count = 112, ranges = ["1-112"], numbering_gaps = 0, recommended = 32, research_level = ["71 [48]", "109 [M47]"], dummies_not_counted = [], sidecar = "inventory/units/pf2b/7.2.1.2.exercises.tsv" }
+defines = []  # concept records for this draft not yet written (see the investigation findings)
+uses = []
+cross_refs = ["algorithm 2.2.3T", "algorithm 5.2.2B", "algorithm 7.2.1.1L", "algorithm 7.2.1.1M", "exercise 2.2.3-14", "exercise 5.1.1-7", "exercise 7.2.1.1-17", "section 1.3.3", "section 2.2.3", "section 5.1.1", "section 5.1.4", "section 5.2.1", "section 7.2.1.1", "section 7.2.1.7", "section 7.5.2", "theorem 5.1.4H", "theorem 6.1S"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc2b.ps.gz", "research/inventory/prefascicles-2a-2b/LOG.md"]
+notes = """Lexicographic generation, plain changes and their transitions, alphametics, a general framework of permutation generators, restricted-prefix lexicographic generation, dual methods, cyclic shifts, Ehrlich swaps, faster methods and topological sorts: nine algorithms (L, P, T, G, X, H, C, E, V); bold sub-steps G2.0-G2.2 (p.13) extend Algorithm G for bypassing unwanted blocks. Figs. 18-25. Pages are this 2004 draft's; the printed Fascicle 2 (2005) carries the same text and exercises 38 pages later and the answers 63 pages later (research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)."""
