@@ -1,0 +1,23 @@
+id = "theorem-7-2-2-2r"
+label = "Theorem 7.2.2.2R (refutation trees for 'no maximal element' need 2^(m-1) - 1 steps)"
+aliases = ["Theorem R (7.2.2.2)"]
+type = "theorem"
+summary = """The clauses asserting a partial order on {1..m} without a maximal element need exponentially large refutation trees, although a cubic refutation dag exists."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "construction", text = "On m^2 variables x_jk ('j < k'): (~x_jj) irreflexive (99); (~x_ij OR ~x_jk OR x_ik) transitive (100); (x_j1 OR ... OR x_jm) every j has a successor (101). Together: a partial ordering of {1..m} with no maximal element, which is impossible.", at = "pf6a:p56", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.56" },
+  { kind = "theorem", text = "Every refutation tree for (99), (100), (101) represents at least 2^(m-1) - 1 resolution steps.", at = "pf6a:p56", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.56" },
+  { kind = "proof", text = "Prover-Delayer game with Lauria's Delayer strategy: keep an ordered set S = {j1,...,js} of 'small' elements (s = score). Query x_jk: if j = k answer 0; if neither is in S answer '*' and add j or k to S according to the Prover's choice; if only j is in S answer 1, if only k is in S answer 0; if both are, answer by their order in S. These answers keep (99) and (100) true and no clause of (101) fails before s = m - 2, when one more '*' is earned: m - 1 points.", at = "pf6a:p56", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.56" },
+  { kind = "theorem", text = "Contrast: the same clauses have a refutation dag of size O(m^3) (G. Stalmarck, Acta Informatica 33 (1996), 277-280), so tree-like resolution (and backtracking) can be exponentially weaker than general resolution.", at = "pf6a:p56", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.56" },
+  { kind = "proof", text = "Stalmarck's dag: with M_jk = x_j1 OR ... OR x_jk and T_ijk, I_j the axioms, M_im <> T_imk = M_i(m-1) OR ~x_mk (102); hyperresolving M_mm with these and then I_m yields M_j(m-1) for 1 <= j < m, reducing m to m - 1 with (m-1)^2 + (m-1)m resolutions; finally M_11 <> I_1 is empty.", at = "pf6a:p56", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.56" }
+]
+relations = [
+  { rel = "analyses", to = "resolution-refutation", standing = "observed", evidence = "pf6a p.56 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "resolution-rule", standing = "observed", evidence = "pf6a p.56 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "03F20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003777.10003785", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

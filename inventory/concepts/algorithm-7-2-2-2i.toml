@@ -1,0 +1,28 @@
+id = "algorithm-7-2-2-2i"
+label = "Algorithm 7.2.2.2I (Satisfiability by clause learning; Cook's Method I)"
+aliases = ["Method I", "Method IA"]
+type = "algorithm"
+summary = """Extend a partial assignment literal by literal; when both values of the newest literal falsify clauses, learn their resolvent and back up to where it bites."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Input: m nonempty clauses on x1...xn. Output: either a proof of unsatisfiability (the empty clause is derived) or strictly distinct literals l1...ln satisfying all clauses; resolvents are appended as new clauses C(m+1), ... along the way.", at = "pf6a:p61", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.61" },
+  { kind = "method", text = "Choose a new literal l_d. If some clause C_i is falsified, flip l_d to ~l_d; if some clause C_j is then falsified, add the resolvent C_i <> C_j (on the variable of l_d) as a new clause, stop if it is empty, otherwise set d to the largest t with ~l_t in the new clause and repeat the test with the new clause in the role of C_i.", at = "pf6a:p61", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.61" },
+  { kind = "invariant", text = "At the flip: ~l_d is in C_i and C_i is a subset of {~l1,...,~ld}, while no clause is contained in {~l1,...,~l(d-1)}.", at = "pf6a:p61", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.61" },
+  { kind = "proof", text = "Termination: each resolvent C_i <> C_j lies inside {~l1,...,~l(d-1)}, so it is subsumed by no earlier clause; hence no clause is generated twice and only finitely many clauses exist.", at = "pf6a:p61", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.61" },
+  { kind = "method", text = "The three 'let' choices (next literal, falsified C_i, falsified C_j) are free, so Algorithm I is a family of algorithms. Cook's Method IA picks the literal occurring most often among the currently unsatisfied clauses that have fewest unspecified literals; on clauses (112) it sets 3, 2, 1, finds ~1~2~3 false, flips to ~1, finds 1~2 false and learns ~2~3.", at = "pf6a:p61", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.61" },
+  { kind = "cost", text = "It handles the anti-maximal-element clauses (99)-(101) in polynomial time (exercise 251), beating every backtrack-based method (Theorem R); Reckhow's experiments (Ph.D. thesis, Toronto, 1976, 81-84) found relatively short refutations.", at = "pf6a:p62", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.62" },
+  { kind = "limitation", text = "On large problems it fills memory with learned clauses and offers no efficient way to manage them, so it was not seen as practical.", at = "pf6a:p62", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.62" },
+  { kind = "history", text = "Shown by Stephen Cook to his students at Toronto in January 1972 ('Method I'); unpublished for more than forty years. Cook aimed to minimise resolution steps, not running time.", at = "pf6a:p61", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.61" }
+]
+relations = [
+  { rel = "solves", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.61 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "clause-learning", standing = "observed", evidence = "pf6a p.61-62 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "resolution-rule", standing = "observed", evidence = "pf6a p.61 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68V15", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "broadMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

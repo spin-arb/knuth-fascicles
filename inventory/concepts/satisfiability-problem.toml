@@ -1,16 +1,26 @@
 id = "satisfiability-problem"
 label = "Satisfiability (SAT)"
-aliases = []
+aliases = ["Satisfiability", "SAT"]
 type = "problem"
-summary = """Decide whether a Boolean formula in conjunctive normal form has a satisfying assignment; the subject of Section 7.2.2.2."""
-defined_in = ["v4b:7.2.2.2", "v4f6:7.2.2.2"]
+summary = """Decide whether a set of clauses (a Boolean formula in conjunctive normal form) has a satisfying assignment; the subject of Section 7.2.2.2."""
+defined_in = ["pf6a:7.2.2.2", "v4b:7.2.2.2", "v4f6:7.2.2.2"]
 occurs_in = ["pf8a:7.2.2.4", "pf9b:7.2.2.8"]
+content = [
+  { kind = "definition", text = "Conditioning: for a set of clauses F and a literal l, F|l ('F given l') deletes every clause containing l and deletes ~l from every clause containing ~l. It commutes: F|l|l' = F|l'|l when l' != ~l; for a set L = {l1,...,lk} of strictly distinct literals, F|L = F|l1|...|lk.", at = "pf6a:p27", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.27" },
+  { kind = "theorem", text = "F is satisfiable iff F|L is the empty set of clauses for some set L of strictly distinct literals; such an L satisfies every clause of F. An instance containing the empty clause is unsatisfiable; the empty instance is trivially satisfiable.", at = "pf6a:p27", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.27" },
+  { kind = "definition", text = "A partial assignment fixes some variables and leaves the rest unknown; it is consistent with F if no clause has all its literals false. Solvers keep the partial assignment consistent and try to extend it to a consistent total assignment.", at = "pf6a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.30" },
+  { kind = "construction", text = "Standard internal encoding used by all the algorithms of the section: variable xk has literals 2k (xk) and 2k+1 (~xk), so ~l = l XOR 1 and |l| = l >> 1; with variables x1...xn the 2n literals occupy 2 <= l <= 2n+1 (eq. (57)).", at = "pf6a:p28", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.28" },
+  { kind = "assumption", text = "3SAT is the 'poster child' of NP-completeness: every problem in NP (yes/no questions of size N whose affirmative answers are checkable in N^O(1) steps) can be recast as an equivalent 3SAT instance without great growth (to be shown in Section 7.9).", at = "pf6a:p27", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.27" },
+  { kind = "limitation", text = "Unsatisfiable instances are the better benchmarks: on satisfiable ones performance varies wildly because a solution may be hit by luck. The unsatisfiable family langford(4k+1), easy to refute by a parity argument (beginning of Chapter 7), is very hard for SAT solvers.", at = "pf6a:p35", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.35" }
+]
 relations = [
-
+  { rel = "reduces-to", to = "exact-cover-problem", standing = "provisional", evidence = "judgement: listed as an application of SAT encodings (pf6a p.5, 'Exact covering'); direction recorded as exact cover encoded in SAT" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68R07", match = "broadMatch", standing = "provisional", evidence = "classification judgement; verify against a pinned MSC2020 file" },
+  { scheme = "msc2020", code = "68R07", match = "exactMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "03B05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "broadMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003790.10003794", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Logic → Automated reasoning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
   { scheme = "wikipedia", code = "en:Boolean_satisfiability_problem", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: none

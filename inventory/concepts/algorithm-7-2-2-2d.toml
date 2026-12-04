@@ -1,15 +1,33 @@
 id = "algorithm-7-2-2-2d"
-label = "Algorithm 7.2.2.2D (Davis-Putnam SAT solver)"
-aliases = []
+label = "Algorithm 7.2.2.2D (Satisfiability by cyclic DPLL)"
+aliases = ["Algorithm 7.2.2.2D (Davis-Putnam SAT solver)"]
 type = "algorithm"
-summary = """Named on Knuth's programs page as 'Davis-Putnam SAT solver'; his implementation is SAT10."""
-defined_in = ["v4b:7.2.2.2"]
+summary = """Watched-literal backtracking that branches only after a cyclic scan of the unset variables finds no unit clause."""
+defined_in = ["pf6a:7.2.2.2", "v4b:7.2.2.2"]
 occurs_in = []
+content = [
+  { kind = "contract", text = "Input: nonempty clauses on x1...xn with watch lists. Output: a solution iff the clauses are satisfiable; progress in indices h1...hn (x_{h_d} is set at depth d) and move codes m0...mn.", at = "pf6a:p33", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.33" },
+  { kind = "construction", text = "Active ring: a circular list, via NEXT, of the unset variables whose watch lists are not both empty, with tail t and head h = NEXT(t) (t = 0 when empty).", at = "pf6a:p32", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.32" },
+  { kind = "method", text = "Walk around the ring from the tail asking, for each variable, whether either of its literals is now a unit (exercise 129's test yields f = [2h unit] + 2[2h+1 unit]). Both units: conflict, backtrack. One unit: set it as a forced move (code 4 or 5). Only if a full circuit finds no unit, branch two ways on the first ring variable with Algorithm B's polarity rule. The chosen variable leaves the ring, its value is set and the watches on its false literal are moved (exercise 130). On backtracking, variables regain the unset state and re-enter the ring at the left when their watch lists are nonempty.", at = "pf6a:p33", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.33" },
+  { kind = "definition", text = "Move codes as in A except that 4 and 5 now mean 'forced by a unit clause'; the number of two-way branch nodes is the number of times a code 0 or 1 is set.", at = "pf6a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.34" },
+  { kind = "example", text = "Trace on waerden(3,3;9) (32 clauses, table (59)): the ring starts as (1234567), since 8 and 9 are not watched; the scan continues cyclically after the last forced variable so that recently examined clauses are not revisited at once.", at = "pf6a:p32", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.32" },
+  { kind = "example", text = "On langford(5) a code string 1255555555555555114545545 occurs (eq. (60)): only four two-way branches among many forced moves.", at = "pf6a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.34" },
+  { kind = "data", text = "langford(5) (213 clauses, 480 cells, 28 variables): A 5379+108952 mems, 10552 bytes, 705 nodes; B 1206+30789 mems, 4320 bytes, 771 nodes; D 1417+28372 mems, 4589 bytes, 11 nodes (first figure = initialisation mems).", at = "pf6a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.34" },
+  { kind = "data", text = "langford(9) (1722 clauses, 3702 cells, 104 variables): A 332.0 Mmu, 1,405,230 nodes; B 53.4 Mmu, 1,654,352 nodes; D 23.4 Mmu, 6093 nodes. langford(13) (5875 clauses, 228 variables): A 2699.1 Gmu, 8.7 giganodes; B 305.2 Gmu, 10.6 giganodes; D 71.7 Gmu, 14.0 meganodes. Satisfiable langford(16) (11494 clauses, 352 variables): A 11262.6 Mmu, 28.8 meganodes; B 932.1 Mmu, 40.9 meganodes; D 4.9 Mmu, 167 nodes.", at = "pf6a:p35", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.35" },
+  { kind = "data", text = "waerden(3,10;97) (2779 unsatisfiable clauses, 97 variables): A 150.9 Gmu, 106.7114 meganodes; B 6.2 Gmu, 106.7116 meganodes; D 1430.4 Gmu, 102.7 meganodes. Satisfiable waerden(3,10;96) (2721 clauses, 96 variables): A 96.9 Mmu, 72.9 kilonodes; B 12.4 Mmu, 207.7 kilonodes; D 57962.8 Mmu, 4447.7 kilonodes.", at = "pf6a:p35", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.35" },
+  { kind = "limitation", text = "Each node is expensive; when unit clauses do not shrink the search tree (waerden(3,10;97), waerden(3,10;96)) D loses badly, e.g. 1430.4 Gmu against B's 6.2 Gmu.", at = "pf6a:p35", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.35" }
+]
 relations = [
-  { rel = "solves", to = "satisfiability-problem", standing = "observed", evidence = "programs.html entry SAT10 (sources/registry.tsv:programs.html)" }
+  { rel = "solves", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.33 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-2-2b", standing = "observed", evidence = "pf6a p.32 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "watched-literals", standing = "observed", evidence = "pf6a p.32 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "unit-propagation", standing = "observed", evidence = "pf6a p.32-33 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "dpll-procedure", standing = "observed", evidence = "pf6a p.32-33 (sources/registry.tsv:fasc6a.ps.gz)" }
 ]
 facets = [
+  { scheme = "msc2020", code = "68R07", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "broadMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003809.10011254.10011255", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
   { scheme = "wikipedia", code = "en:DPLL_algorithm", match = "closeMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: none

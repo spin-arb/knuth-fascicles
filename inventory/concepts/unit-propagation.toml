@@ -1,0 +1,22 @@
+id = "unit-propagation"
+label = "Unit propagation"
+aliases = ["forced moves from unit clauses", "Boolean constraint propagation"]
+type = "technique"
+summary = """Repeatedly assert the remaining literal of any clause whose other literals are all false, before branching."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "A unit clause (l) forces l to be true, so no two-way branch is needed while one exists; a literal is forced when the current assignment L reduces some clause C to C|L = (l).", at = "pf6a:p31", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.31" },
+  { kind = "data", text = "Unit clauses are almost ubiquitous in practice; with forced moves the actual search trees often have only dozens of branch nodes instead of thousands or millions.", at = "pf6a:p31", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.31" },
+  { kind = "method", text = "Eager binary propagation (eq. (62)): units arise from binary clauses, so keep for each literal l the list BIMP(l) of literals implied by l; breadth-first over a stack R: push l, then for each newly stacked literal push every not-yet-fixed member of its BIMP list, jumping to a changeable CONFLICT step if an implied literal is already false.", at = "pf6a:p37", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.37" },
+  { kind = "assumption", text = "Its speed dominates practical performance: high-speed propagation of the consequences of each new value is 'extremely important', which justifies data structures designed for it.", at = "pf6a:p36", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.36" }
+]
+relations = [
+  { rel = "applied-to", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.31 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "watched-literals", standing = "provisional", evidence = "judgement: one of the two mechanisms the pages give (lazy watches, eager BIMP tables)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "relatedMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

@@ -1,0 +1,28 @@
+id = "lookahead-sat-solving"
+label = "Lookahead (for SAT branching)"
+aliases = ["lookahead SAT solver", "failed-literal detection"]
+type = "technique"
+summary = """Before branching, tentatively assert candidate literals and propagate, to find forced literals, conflicts and autarkies and to score how much each choice would simplify the problem."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "assumption", text = "Spending a hundred times as much work per node pays when it shrinks the search tree a thousandfold.", at = "pf6a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.40" },
+  { kind = "method", text = "Three stages: preselecting promising free variables by cheap scores, nesting the candidates so they can share implied computation, and exploring each candidate's immediate consequences.", at = "pf6a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.40" },
+  { kind = "method", text = "Failed literal: if propagating l leads to a contradiction, ~l must hold whenever the clauses are satisfiable; it is forced (made proto true) at once.", at = "pf6a:p42", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.42" },
+  { kind = "method", text = "Windfall: a ternary clause (~L OR u OR v) whose L became true and u false as consequences of asserting l0 yields the binary clause (~l0 OR v) for the current subproblem.", at = "pf6a:p43", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.43" },
+  { kind = "method", text = "Necessary assignment: a literal implied both by l0 (through lookahead) and by ~l0 (through BIMP) is forced.", at = "pf6a:p45", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.45" },
+  { kind = "data", text = "With all lookahead heuristics (L+) against none (L0): waerden(3,10;97) 772 Mmu vs 391 Gmu; rand(3,420,100,0) 19 nodes vs 7489 nodes.", at = "pf6a:p39", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.39" },
+  { kind = "history", text = "The recommended procedure follows Marijn Heule's lookahead solver march as it existed in 2013.", at = "pf6a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.40" }
+]
+relations = [
+  { rel = "applied-to", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.39-40 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "unit-propagation", standing = "observed", evidence = "pf6a p.41 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "autarky", standing = "observed", evidence = "pf6a p.44 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "specialises", to = "backtracking", standing = "provisional", evidence = "judgement: the lookahead idea of Section 7.2.2 (pf5b p.10) specialised to clauses" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68T20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010147.10010178.10010205.10010206", match = "relatedMatch", standing = "provisional", evidence = "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

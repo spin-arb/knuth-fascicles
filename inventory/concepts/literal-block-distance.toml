@@ -1,0 +1,22 @@
+id = "literal-block-distance"
+label = "Literal block distance (signature of a learned clause)"
+aliases = ["LBD", "glue level", "signature (p,q)"]
+type = "mathematical-object"
+summary = """The number of trail levels a clause's literals occupy, split into levels with a true literal (p) and levels with only false ones (q); small values predict useful learned clauses."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "If every literal of C = l1 OR ... OR lr is assigned on the trail, group them by level: p levels contain at least one true l_j, q levels contain only false ones. (p,q) is C's signature and p + q its literal block distance.", at = "pf6a:p72", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.72" },
+  { kind = "assumption", text = "Each trail level is a block of related variables, so a long clause whose literals lie on one or two levels can be more useful than a short one spread over three or more (G. Audemard and L. Simon, IJCAI 21 (2009), 399-404).", at = "pf6a:p72", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.72" },
+  { kind = "example", text = "The first clause learned in the author's waerden(3,10;97) run, (122), has signature (3,1) with respect to the trail at purge time, read off the VAL fields of its literals.", at = "pf6a:p73", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.73" },
+  { kind = "assumption", text = "Ranking: (p,q) is preferable to (p',q') if p <= p' and q <= q' (not both equal); also, for equal p + q, smaller p, since a clause cannot force anything until literals from at least p + 1 levels change sign.", at = "pf6a:p73", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.73" },
+  { kind = "data", text = "waerden(3,10;97), 6240 purgeable clauses tabulated by (p,q) against those later used: e.g. 536 clauses had p = q = 3 and only 86 of them proved useful; small (p,q) raises the useful fraction (Fig. 50).", at = "pf6a:p73", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.73" },
+  { kind = "method", text = "Signatures need every variable assigned: perform a 'full run' that, instead of resolving each conflict immediately, keeps propagating and deciding until every variable is on some level, resolving the conflicts afterwards (A. Goultiaeva and F. Bacchus, LNCS 7317 (2012), 30-43); the VAL fields then pass into OVAL, keeping each block's relationships.", at = "pf6a:p73", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.73" }
+]
+relations = [
+  { rel = "applied-to", to = "clause-purging", standing = "observed", evidence = "pf6a p.72 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

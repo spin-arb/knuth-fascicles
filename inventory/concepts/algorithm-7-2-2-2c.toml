@@ -1,15 +1,36 @@
 id = "algorithm-7-2-2-2c"
-label = "Algorithm 7.2.2.2C (conflict-driven clause learning SAT solver)"
-aliases = []
+label = "Algorithm 7.2.2.2C (Satisfiability by CDCL)"
+aliases = ["Algorithm 7.2.2.2C (conflict-driven clause learning SAT solver)", "Algorithm C (7.2.2.2)"]
 type = "algorithm"
-summary = """Named on Knuth's programs page as 'conflict-driven clause learning SAT solver'; his implementation is SAT13."""
-defined_in = ["v4b:7.2.2.2"]
+summary = """A MiniSAT-style CDCL solver: two watched literals, activity-ordered decisions in a heap, phase saving, conflict analysis with backjumping, and periodic purging of learned clauses and flushing of the trail."""
+defined_in = ["pf6a:7.2.2.2", "v4b:7.2.2.2"]
 occurs_in = []
+content = [
+  { kind = "contract", text = "Input: clauses on x1...xn. Output: a solution L0...L(n-1) iff the clauses are satisfiable; meanwhile M clauses implied by the originals are learned. After M_p learned clauses it purges some and resets M_p; after M_f it flushes part of the trail and resets M_f.", at = "pf6a:p68", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.68" },
+  { kind = "construction", text = "MEM holds every clause of length k > 1 at a position c: literals MEM[c+j], size MEM[c-1], watched literals l0 and l1, the next links of their watch lists in MEM[c-2] and MEM[c-3], purging data in MEM[c-4], MEM[c-5]; learned clauses occupy MINL <= c < MAXL; unit clauses live on level 0 of the trail, not in MEM (after Biere, J. Satisfiability, Boolean Modeling and Comp. 4 (2008), 75-97).", at = "pf6a:p66", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.66" },
+  { kind = "construction", text = "Per variable: stamp S(k), VAL(k), OVAL(k), TLOC(k), HLOC(k), ACT(k). VAL(k) = -1 for a free variable; for a trail literal l = L_t on level d, VAL(|l|) = 2d + (l & 1) and TLOC(|l|) = t (eq. (117)); l is false iff VAL(|l|) >= 0 and VAL(|l|) + l is odd.", at = "pf6a:p66", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.66" },
+  { kind = "invariant", text = "Heap order (118): ACT(HEAP[j]) <= ACT(HEAP[(j-1) >> 1]) for 0 < j < h, so HEAP[0] is a variable of maximum activity, the next decision variable if it is free.", at = "pf6a:p67", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.67" },
+  { kind = "formula", text = "Activity: a variable stamped in conflicts c1, c2, ... out of M so far has score sum rho^(M - ci) for a damping factor rho (say 0.95). Equivalently and cheaply (Een), add rho^(-M) to each stamped variable's score at conflict M; when a score exceeds 10^100 divide all scores (and DEL, the current increment) by 10^100, which preserves the heap.", at = "pf6a:p67", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.67" },
+  { kind = "example", text = "With rho = 0.95, a variable stamped in conflicts 3, 47, 95, 99, 100 and another in 41, 87, 94, 95, 96, 97 have scores rho^0 + rho^1 + rho^5 + rho^53 + rho^97 and rho^3 + rho^4 + rho^5 + rho^6 + rho^13 + rho^59; the first counts as less active unless rho is below about 0.8744.", at = "pf6a:p67", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.67" },
+  { kind = "method", text = "Phase saving ('sticking', 'progress saving'): set OVAL(k) = VAL(k) whenever x_k leaves the trail, and give a new decision the polarity of OVAL's parity (initially odd), since recently forced polarities tend to stay good (Frost and Dechter, AAAI 12 (1994); Pipatsrisawat and Darwiche, LNCS 4501 (2007)).", at = "pf6a:p67", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.67" },
+  { kind = "method", text = "Outline: start from a random heap order and the unit clauses on level 0. Propagate: for each newly true literal visit the clauses watching its complement; a clause with a true first watch is skipped, otherwise a non-false replacement watch is sought, failing which the other watch is forced or a conflict found. With no pending literal, possibly purge or flush, then open a level with the most active free variable in its saved phase. On conflict at level 0 report unsatisfiable; otherwise learn a clause, bump the stamped variables' activities, backjump, assert the learned clause's literal and scale the activity increment by 1/rho.", at = "pf6a:p68", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.68" },
+  { kind = "data", text = "waerden(3,10;97) (97 variables, 2779 clauses): nine runs proved unsatisfiability in 250-300 megamems (median 272 M), more than twice as fast as Algorithm L; about 63 thousand decisions, against 1701 nodes for L and 100 million for A, B and D; about 53 thousand clauses learned, average 11.5 literals (about 19.9 before simplification).", at = "pf6a:p69", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.69" },
+  { kind = "data", text = "fsnark(q), 42q + 3 unsatisfiable clauses on 18q variables (edge 3-colouring of flower snarks, exercise 176): Algorithms A, B, D and L take time proportional to 2^q, over a gigamem at q = 19; Algorithm C finishes q = 99 in about that time, 24 orders of magnitude better, with apparently linear growth (Fig. 49).", at = "pf6a:p69", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.69" },
+  { kind = "limitation", text = "Random choices make its running time more variable than that of A, B, D or L; and no satisfactory theory explains its apparently linear behaviour on fsnark(q).", at = "pf6a:p69", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.69" },
+  { kind = "history", text = "Based on the framework of the pioneering CDCL solver Chaff and its descendant MiniSAT (N. Een and N. Sorensson, LNCS 2919 (2004), 502-518).", at = "pf6a:p67", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.67" }
+]
 relations = [
-  { rel = "solves", to = "satisfiability-problem", standing = "observed", evidence = "programs.html entry SAT13 (sources/registry.tsv:programs.html)" }
+  { rel = "solves", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.68 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "conflict-driven-clause-learning", standing = "observed", evidence = "pf6a p.62-68 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "clause-learning", standing = "observed", evidence = "pf6a p.68 step C7 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "watched-literals", standing = "observed", evidence = "pf6a p.65-66 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "clause-purging", standing = "observed", evidence = "pf6a p.71-75 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "implements", to = "sat-restarts", standing = "observed", evidence = "pf6a p.75-77 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-2-2i", standing = "provisional", evidence = "judgement: both learn clauses by resolution from conflicts (pf6a p.62)" }
 ]
 facets = [
+  { scheme = "msc2020", code = "68R07", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "broadMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
   { scheme = "wikipedia", code = "en:Conflict-driven_clause_learning", match = "closeMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: none

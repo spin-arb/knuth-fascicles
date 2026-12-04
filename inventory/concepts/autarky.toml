@@ -1,0 +1,22 @@
+id = "autarky"
+label = "Autarky"
+aliases = []
+type = "mathematical-object"
+summary = """A set of literals that satisfies every clause it touches; it may be assumed true without loss of satisfiability."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "An autarky for F is a set A = {a1,...,at} of strictly distinct literals such that every clause of F either contains some literal of A or contains no literal of ~A = {~a1,...,~at}: every clause that A touches, A satisfies.", at = "pf6a:p44", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.44" },
+  { kind = "theorem", text = "Autarky principle: if A is an autarky, F is satisfiable iff F|A is; so all of A may be asserted without loss.", at = "pf6a:p44", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.44" },
+  { kind = "proof", text = "The clauses untouched by A form a subset of F and are satisfiable if F is (and they are exactly F|A); A itself satisfies every touched clause, and the two assignments involve disjoint variables.", at = "pf6a:p44", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.44" },
+  { kind = "method", text = "Lookahead detects certain autarkies cheaply: when the exploration of l0 yields no new binary-clause weight (w = 0 in (72)) and l0's accumulated score H(l0) is zero, step X9 forces l0 (exercise 166 gives the justification).", at = "pf6a:p44", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.44" }
+]
+relations = [
+  { rel = "generalises", to = "pure-literal", standing = "observed", evidence = "pf6a p.44 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "applied-to", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.44 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "03B05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

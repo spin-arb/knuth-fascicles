@@ -1,0 +1,26 @@
+id = "clause-purging"
+label = "Purging learned clauses"
+aliases = ["clause deletion", "clause database reduction", "clause activity"]
+type = "technique"
+summary = """Periodically discard about half of the learned clauses, keeping those with small literal block distance and, among ties, high clause activity."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "assumption", text = "Learned clauses steer the search but slow down propagation, since each must be watched; certificates show many are never needed again.", at = "pf6a:p71", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.71" },
+  { kind = "data", text = "waerden(3,10;97): never purging, a run learns about 48 thousand clauses in about 800 megamems; with M_p = 10000 it learns about 50 thousand in about 500 megamems and rarely holds more than 10 thousand in memory.", at = "pf6a:p72", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.72" },
+  { kind = "data", text = "At the first purge (10002 learned, 6252 still present after the discarding of exercise 271), lengths ran from 2 to 24 with median 11; 12 clauses were reasons for trail literals and may not be purged; the target keeps at most 3126, so 3114 of the other 6240 must go.", at = "pf6a:p72", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.72" },
+  { kind = "formula", text = "Ranking (author's implementation): RANGE(c) = min(floor(16(p + alpha q)), 255) from the clause's signature (p,q), 0 <= alpha <= 1 (eq. (123)); RANGE = 0 for reasons and 256 for clauses satisfied at level 0. With m_j clauses of range j and capacity T, take the largest j <= 256 with m_j > 0 and s_j = m_0 + ... + m_(j-1) <= T (124); keep all clauses of range < j plus T - s_j tie-breakers of range j.", at = "pf6a:p74", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.74" },
+  { kind = "example", text = "With alpha = 15/16 (which favours small p + q and, for equal p + q, small p) and the waerden data, clauses with p = 1, 2, 3, 4, 5 are kept when q <= 5, 4, 3, 2, 0: s_95 = 12 + 3069 clauses, 45 short of T = 3126, so 45 tie-breakers are taken from the 59 clauses with RANGE 95, (p,q) = (5,1).", at = "pf6a:p74", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.74" },
+  { kind = "formula", text = "Clause activity (125): ACT(c) = sum over the conflicts i that c helped resolve of varrho^(-i), damping varrho (normally 0.999) independent of the variable-activity factor; in the example the 45 most active of the 59 tie candidates include 8 of the 10 that later proved useful.", at = "pf6a:p74", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.74" },
+  { kind = "formula", text = "Schedule: M_p = Delta_p initially; after each purge Delta_p += delta_p and M_p += Delta_p. With Delta_p = 10000 and delta_p = 100, purges occur after about 10000, 20100, 30300, 40600, ..., k Delta_p + C(k,2) delta_p learned clauses, and the kth round starts with about 2 Delta_p + 2k delta_p = 20000 + 200k clauses (exercise 289).", at = "pf6a:p74", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.74" },
+  { kind = "data", text = "waerden(3,13;160): with purging (Delta_p = 10000, delta_p = 100) 132 gigamems, 9.5 million clauses learned, 503 thousand MEM cells; without purging 7.1 million learned but 4307 gigamems and 102 million cells.", at = "pf6a:p75", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.75" }
+]
+relations = [
+  { rel = "requires", to = "literal-block-distance", standing = "observed", evidence = "pf6a p.72-74 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "applied-to", to = "conflict-driven-clause-learning", standing = "observed", evidence = "pf6a p.71 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "relatedMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

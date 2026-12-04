@@ -1,0 +1,24 @@
+id = "theorem-7-2-2-2g"
+label = "Theorem 7.2.2.2G (learned clauses form a certificate of unsatisfiability)"
+aliases = ["Theorem G (7.2.2.2)"]
+type = "theorem"
+summary = """When Algorithm C reports unsatisfiability, the sequence of clauses it learned is a certificate checkable by unit propagation alone."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "If Algorithm C terminates unsuccessfully, the sequence (C1, C2, ..., Ct) of clauses it learned is a certificate of unsatisfiability in the sense of (119).", at = "pf6a:p70", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.70" },
+  { kind = "proof", text = "Each learned clause C' = ~l' OR ~b1 OR ... OR ~br arises by repeated resolution C' = (...((C <> R_l1) <> R_l2) ...) <> R_ls (120) of the conflict clause C = A0 with reasons R_li = li OR Ai, where all literals of A0 ... As are false, each ~li lies in A0 u ... u A(i-1), and A0 u ... u As = {~l', ~l1, ..., ~ls, ~b1, ..., ~br} (121). Adding the units l', b1, ..., br to the known clauses forces ls through R_ls, then l(s-1), and so on back to a falsified C: unit propagation reaches a contradiction.", at = "pf6a:p70", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.70" },
+  { kind = "assumption", text = "The proof only shows that some unit-propagation path to the empty clause exists for each learned clause; it need not retrace the solver's own reasoning.", at = "pf6a:p71", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.71" },
+  { kind = "history", text = "E. Goldberg and Y. Novikov, Proc. DATE 6,1 (2003), 886-891, observed that CDCL solvers produce such certificates as a byproduct.", at = "pf6a:p70", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.70" }
+]
+relations = [
+  { rel = "analyses", to = "algorithm-7-2-2-2c", standing = "observed", evidence = "pf6a p.70 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "proves", to = "rup-certificate", standing = "observed", evidence = "pf6a p.70 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "unit-propagation", standing = "observed", evidence = "pf6a p.70 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "03F20", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003777.10003785", match = "relatedMatch", standing = "provisional", evidence = "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""

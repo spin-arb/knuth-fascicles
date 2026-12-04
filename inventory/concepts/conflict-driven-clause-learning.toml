@@ -1,0 +1,26 @@
+id = "conflict-driven-clause-learning"
+label = "Conflict-driven clause learning (CDCL)"
+aliases = ["CDCL solver", "trail", "decision level"]
+type = "technique"
+summary = """SAT solving by building a trail of decisions and forced literals, learning a clause from each conflict and backjumping, instead of exploring a backtrack tree."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "A trail L0 L1 ... L(F-1) is a sequence of strictly distinct literals falsifying no clause. A literal forced by a clause l OR ~a1 OR ... OR ~ak whose a's are on the trail is appended with that clause as its reason; otherwise a new literal is chosen heuristically as a decision (reason Lambda). Decisions split the trail into levels with boundaries 0 = i0 <= i1 < i2 < ...; level 0 holds literals forced by unit clauses, and every other level starts with exactly one decision.", at = "pf6a:p62", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.62" },
+  { kind = "definition", text = "l depends directly on l' if the reason of l contains ~l'; 'depends on' is the transitive closure. A literal can depend only on earlier literals, and a literal forced at level d > 0 depends directly on some literal of level d, hence on the d-th decision.", at = "pf6a:p63", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.63" },
+  { kind = "method", text = "On a conflict (some literal and its complement both forced) learn a clause by conflict analysis, backjump to the highest level of the learned clause's other literals, and assert the clause's remaining literal there.", at = "pf6a:p63", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.63" },
+  { kind = "construction", text = "Unit propagation, where most of the time goes, uses two watched literals per clause: a clause need not be examined until one of its first two literals becomes false; then a non-false replacement is sought, and only if none exists does the clause propagate or conflict.", at = "pf6a:p65", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.65" },
+  { kind = "example", text = "waerden(3,3;9): decisions ~6, ~9, ~4 and propagations 3, 5, 8, 2, ~7 lead to forcing both 2 and ~2 (table (113)).", at = "pf6a:p63", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.63" },
+  { kind = "history", text = "The idea of learning from unsuccessful choices, rediscovered in the 1990s, proved revolutionary: significant industrial instances with thousands or millions of variables became feasible.", at = "pf6a:p62", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.62" }
+]
+relations = [
+  { rel = "requires", to = "clause-learning", standing = "observed", evidence = "pf6a p.63 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "unit-propagation", standing = "observed", evidence = "pf6a p.62 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "watched-literals", standing = "observed", evidence = "pf6a p.65-66 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "applied-to", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.62 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "broadMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+]
+merged_into = ""
