@@ -5,11 +5,11 @@
   "custodian": "52aa5f4070b1054f",
   "custody_deadline": "2026-12-05T01:13:48Z",
   "mode": "swarm",
-  "reason": "Owner preference: rebalance TAOCP Volumes 1\u20134, enrich Volumes 1\u20133 with substantive mathematical condensation and precise free-source provenance. Six independent peers started within owner and native bounds; own-clone access and atomic acquisition preflight verified. Bounded native join; no refill or successor. Native archives=0; verified terminal retirements=0; outstanding custody=6.",
+  "reason": "Peer6 verified terminal: PR43 merged; departure audit passed; hold released on origin; no active peer process. Native archives=0; verified terminal retirements=1; outstanding custody=5. Prior telemetry push refused; this checkpoint retries once. No refill or successor.",
   "requested": 8,
   "started": 6,
   "started_at": "2026-12-04T23:13:48Z",
   "state": "active",
   "unarchived": 6,
-  "updated_at": "2026-12-04T23:16:12Z"
+  "updated_at": "2026-12-04T23:24:19Z"
 }
