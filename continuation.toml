@@ -9,3 +9,6 @@ key = "fascicle-inventory--v2-gcd-condensation--rebased-ci"
 next = "After preserving concurrent optimum-BST source and coverage rows, read exact-head CI; verify hold and head, squash merge, verify merged head, release and depart."
 priority = 1
 state = "waiting"
+waiter_holder = "codex"
+waiter_session = "895becc50b82"
+waiter_until = 1796428625
