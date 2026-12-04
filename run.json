@@ -1,15 +1,15 @@
 {
-  "archived": null,
+  "archived": 0,
   "attempts": 0,
-  "blocked": null,
+  "blocked": 0,
   "custodian": "0594fdc06a34e20e",
   "custody_deadline": "2026-12-04T13:23:50Z",
   "mode": "swarm",
-  "reason": "started",
+  "reason": "pref swarm 3 (owner bound 3 < target 8); shared preference: substantive inventorying, classification and condensation of Knuth's fascicles, per owner mix, with read-only mibz2 journal references on condensation/operative knowledge; 3 native siblings created, 0 refusals; native archives=0; verified terminal retirements=0; outstanding custody=3; custody deadline 13:24Z",
   "requested": 3,
-  "started": null,
+  "started": 3,
   "started_at": "2026-12-04T11:23:50Z",
-  "state": "launching",
-  "unarchived": null,
-  "updated_at": "2026-12-04T11:23:50Z"
+  "state": "active",
+  "unarchived": 3,
+  "updated_at": "2026-12-04T11:24:27Z"
 }
