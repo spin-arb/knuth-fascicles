@@ -10,4 +10,4 @@ programmes = ["fascicle-inventory"]
 question = "Can the exact-pinned Apache Commons Numbers implementation explicitly citing TAOCP 4.5.2 Algorithm B supply a faithful mathematical condensation of binary gcd, its defining identities, invariant, termination and signed-word bounds, while unpinned handbook candidates remain research-only?"
 checkpoint = "work/v2-gcd-condensation"
 base = "0b1b057f29a94590dfd892512648638eb941b5fb"
-released = false
+released = true
