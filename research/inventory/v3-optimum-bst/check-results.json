@@ -1,0 +1,18 @@
+{
+  "domain": "n=0..6; all key weights in {0,1,2}; successful searches only",
+  "instances": 1093,
+  "enumerated_tree_scores": 107725,
+  "interval_root_checks": 19956,
+  "quadrangle_checks": 163410,
+  "checks": "cubic and restricted DP tables agree; exhaustive minimum agrees; largest-root monotonicity; extended quadrangle inequality; exhaustive maximum attained by a chain; chain endpoint recurrence agrees",
+  "example": {
+    "weights": [
+      4,
+      3,
+      4
+    ],
+    "minimum_cost": 19,
+    "root_1_based": 2
+  },
+  "scope": "Finite verification, not a proof of the root theorem or Hamilton theorem."
+}

@@ -1,0 +1,23 @@
+id = "optimum-binary-search-tree"
+label = "Weighted binary search tree optimization"
+aliases = ["optimum binary search tree", "optimal BST", "pessimal binary search tree"]
+type = "problem"
+summary = "Choose the shape of an ordered binary search tree to minimize weighted successful-search cost. The same objective can be maximized; Knuth’s Volume 3 erratum reports that a maximum is attained by a chain."
+defined_in = []
+occurs_in = ["v3:p711"]
+standing = "provisional"
+content = [
+  { kind = "definition", text = "Let x1 < ... < xn be distinct keys with nonnegative frequencies w1,...,wn. A search compares with the root and continues into the ordered left or right subtree until equality. With the root at depth zero, C(T)=sum_i wi*(depth_T(xi)+1); minimizing C minimizes the total number of comparisons for the specified successful searches.", at = "unknown", standing = "provisional", evidence = "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24); the explicit depth expression is the equivalent cost model derived from the recurrence" },
+  { kind = "assumption", text = "The tree and frequencies are static, and each visited key costs one comparison. Weights need not sum to one. If W=sum_i wi > 0, average successful-search cost is C/W; with W=0 every tree has cost zero and an average conditioned on a successful search is undefined.", at = "unknown", standing = "provisional", evidence = "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24); normalization and the zero-weight boundary are direct derivations" },
+  { kind = "limitation", text = "This slice does not include unsuccessful searches. Nonzero gap probabilities change the objective and empty-subtree boundary values; the successful-only recurrence cannot be used unchanged for that problem.", at = "unknown", standing = "provisional", evidence = "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24) (input contains only key frequencies); model-domain distinction" },
+  { kind = "example", text = "For ordered key frequencies (4,3,4), the optimum has the middle key at the root and cost 3+2*4+2*4=19. A most-frequent-root rule must choose an endpoint; even its best continuation costs 21. Thus choosing a heaviest key as root is not an exact algorithm.", at = "unknown", standing = "provisional", evidence = "research/inventory/v3-optimum-bst/check.py and check-results.json (independent finite computation); direct enumeration of the five three-key trees" },
+  { kind = "theorem", text = "For the maximum-cost successful-search problem, some degenerate binary search tree is worst. Knuth credits Douglas A. Hamilton and reports that exercise 6.1-14 yields an O(n log n) construction. The replacement answer’s particular instance has THIS at the root, THE at the bottom, and average 22.907 comparisons.", at = "v3:p711", standing = "observed", evidence = "sources/knuth/errata/err3.textxt, page 711 replacement answer 29 dated 2023-11-11; source digest 1f91ba761727086e81681e5f8b747753cf786fe31911d6b9ce0b20e8a947a5cb" },
+  { kind = "formula", text = "Conditional on the chain theorem, maximum cost obeys M(i,j)=sum_{k=i}^j wk + max(M(i+1,j), M(i,j-1)), with M(i,i-1)=0: a chain’s root must be one of the interval’s endpoints. This gives an O(n^2) reference computation, not the O(n log n) method cited by Knuth.", at = "v3:p711", standing = "provisional", evidence = "research/inventory/v3-optimum-bst/check.py and check-results.json (independent finite computation); own derivation from the preceding observed theorem" },
+  { kind = "limitation", text = "The free erratum identifies answer 29 and page 711 but does not identify its section, state the original weights, or supply Hamilton’s proof or the exercise 6.1-14 algorithm. No exact optimum-tree textbook page, Algorithm K identity, theorem letter or exercise correspondence is inferred.", at = "v3:p711", standing = "provisional", evidence = "sources/knuth/errata/err3.textxt p.711; inventory/units/v3/6.2.2.toml only establishes the index-sheet item list" },
+]
+relations = []
+facets = [
+  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv; label verified in the pinned authority extract; mapping is a judgement" },
+  { scheme = "msc2020", code = "68P10", match = "relatedMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv; label verified in the pinned authority extract; mapping is a judgement" },
+]
+merged_into = ""
