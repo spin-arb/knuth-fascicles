@@ -1,0 +1,18 @@
+id = "v2:4.5"
+work = "v2"
+section = "4.5"
+title = "unknown"
+parent = "unknown"
+pages = "unknown"
+editions = ["unknown"]
+incorporated_into = ""
+algorithms = []
+programs = []
+theorems = []
+exercises = { count = "unknown", ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "unknown"
+evidence = ["sources/registry.tsv:err2.textxt"]
+notes = """Placeholder so errata rows can cite this section: the Appendix C index sheet lists no algorithm or theorem here, and no free page-faithful source gives its title or span, so everything else is unknown."""
