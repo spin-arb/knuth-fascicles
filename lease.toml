@@ -11,4 +11,4 @@ question = "Locate Section 7.1.2 (Boolean evaluation) in pre-fascicle 0c and con
 draws_on = ["research/inventory/pf1a-bitwise/tools/repair_glyphs.py@f18c5b9cea16857a4f5f761f6aa1849f3644c3a8"]
 checkpoint = "inv/pf0c-boolean-evaluation"
 base = "f18c5b9cea16857a4f5f761f6aa1849f3644c3a8"
-released = false
+released = true
