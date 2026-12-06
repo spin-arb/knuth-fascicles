@@ -78,6 +78,18 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:81`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-81) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 154, in exercise 245 | exercise | Three fixes in exercise 245: the pictured graphs G' and G'' are swapped in part (a), part (c) adds the condition that the axioms of V' imply C, and part (d)'s bound s/n+8 becomes s/m+8. | (observed) |
+| [`err4f6.textxt:142`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-142) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 228, last line of answer 231 | math | On the last line of answer 231 the resolution step G_mm with I_mm becomes G_mm with I_m. | (observed) |
+| [`err4f6.textxt:143`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-143) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 229, replacement for first two lines of answer 233 | answer | Replaces the first two lines of answer 233 with a corrected sequence of resolution steps C9 through C18 and onward. | (observed) |
+| [`err4f6.textxt:145`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-145) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 229, in answer 237 | math | Corrects the counts in answer 237 (pigeonhole reduction): m+1 pigeons into m holes, 6m(m-1) new clauses and 2m(m-1) new variables, reducing m+1 to m. | (observed) |
+| [`err4f6.textxt:146`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-146) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 231, in answer 245 | answer | Fixes answer 245: conditioning on the negated edge variable deletes the edge, conditioning on the variable also complements, and a conditioned set's literals b, e change polarity. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

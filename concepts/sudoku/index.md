@@ -69,6 +69,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:100`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-100) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 183, row 16, column 39 of the big matrix in exercise 518 | math | Corrects one digit (0 to 2) at row 16, column 39 of the large matrix in exercise 518. | (observed) |
+| [`err4f6.textxt:101`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-101) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 183, line 2 of exercise {518(a)} | notation | Renames three variables on line 2 of exercise 518(a): r, s, t become p, q, r. | (observed) |
+| [`err4f6.textxt:140`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-140) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 225, in answer 212 | notation | In answer 212, 'of the rows' becomes 'with options' and the pointer to the sudoku discussion in Section 7.2.2.1 is dropped. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

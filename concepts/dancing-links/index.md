@@ -84,6 +84,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:165`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-165) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 257, lines 3 and 4 of answer 374 | cross-ref | Answer 374 no longer compares its additional links to those of the exact cover algorithms of Section 7.2.2.1. | (observed) |
+| [`err4f6.textxt:210`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-210) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 291, last lines of answer 525 | history | Replaces the closing remark of answer 525: the instance that defeated all SAT solvers in the 2014 competition is a 3D-matching problem that dancing links (Algorithm 7.2.2.1X) solves almost instantly. | (observed) |
+| [`err4f6.textxt:13`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-13) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. vii, lines 4, 10, 11, 12 | notation | In the same preface exercise, exact-cover 'rows' become 'options' (four places) and 'columns' become 'items' (one), the dancing-links terminology adopted for Fascicle 5. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
