@@ -1,0 +1,56 @@
+# Algorithm 7.5.1H (Maximum bipartite matching)
+
+> Hopcroft and Karp's method, SICOMP 2 (1973). Start from any maximal matching (H1), then repeat rounds: build breadth-first, from the free girls, a layered dag whose paths from the special top node to the bottom node are exactly the current shortest augmenting paths (H2-H10); then dismantle it depth-
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/concepts/algorithm-7-5-1h/
+
+Concept `algorithm-7-5-1h`, type algorithm.
+
+# Algorithm 7.5.1H (Maximum bipartite matching)
+
+Hopcroft and Karp's method, SICOMP 2 (1973). Start from any maximal matching (H1), then repeat rounds: build breadth-first, from the free girls, a layered dag whose paths from the special top node to the bottom node are exactly the current shortest augmenting paths (H2-H10); then dismantle it depth-first, augmenting along vertex-disjoint SAPs and deleting their vertices, which provably loses no other augmenting path of that length (H11-H17; exercise 5). Stop when a round finds none. Input: sparse edge nodes (GTIP, BTIP, GNEXT, BNEXT); output: the GMATE and BMATE tables. On termination the data certify optimality: girls in the final dag plus boys outside it form a maximum independent set. Time O((M+N+E) sqrt(s)) (Corollary 7.5.1K), and in practice close to O(E) because long SAPs are rare (Motwani); empirically better with fewer girls than boys (Stappers). Dinitz's max-flow algorithm, as improved by Even and Itai, is essentially equivalent when a maximum flow is a maximum bipartite matching.
+
+- **Record**: `algorithm-7-5-1h` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/algorithm-7-5-1h.toml))
+- **Type**: algorithm
+- **Aliases**: Hopcroft-Karp algorithm, Hopcroft–Karp algorithm
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | `pf14a:7.5.1:alg-H` (no unit record yet) |
+| defines (unit record) | pf14a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/works/pf14a/7.5.1/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → solves | [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/concepts/bipartite-matching/) | (observed) | pf14a:7.5.1 p.4 ([fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/sources/#src-fasc14a-ps-gz)) |
+| → implements | [Augmenting paths](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/concepts/augmenting-path/) | (observed) | pf14a:7.5.1 p.2 ([fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/sources/#src-fasc14a-ps-gz))-5 |
+| → attributed-to | `person:john-hopcroft` (no concept record yet) | (observed) | pf14a:7.5.1 p.2 ([fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/sources/#src-fasc14a-ps-gz)); exercise 6 (p.8) calls it Hopcroft and Karp's Algorithm H |
+| → attributed-to | `person:richard-m-karp` (no concept record yet) | (observed) | pf14a:7.5.1 p.2 ([fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/sources/#src-fasc14a-ps-gz)) |
+| ← analysed by | [Corollary 7.5.1K (running time of Algorithm H)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/concepts/corollary-7-5-1k/) | (observed) | pf14a:7.5.1 p.5 ([fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/sources/#src-fasc14a-ps-gz)) |
+| ← analysed by | [Theorem 7.5.1H (shortest augmenting paths are good augmenters)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/concepts/theorem-7-5-1h/) | (observed) | pf14a:7.5.1 p.5 ([fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/sources/#src-fasc14a-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [concepts-graph-traversal-matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/research/inventory/concepts-graph-traversal-matching/) | `research/inventory/concepts-graph-traversal-matching/` | 2 observation, 1 oracle, 1 operation, 1 obstruction, 1 conjecture | 2 |
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/classifications/wikidata/) | [`Q1516988`](https://www.wikidata.org/wiki/Q1516988) | exact match | (observed) | Wikidata Q1516988 rev 2569406193 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Hopcroft–Karp algorithm', description 'algorithm for maximum cardinality matching in bipartite graphs' |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/classifications/wikipedia/) | [`en:Hopcroft–Karp_algorithm`](https://en.wikipedia.org/wiki/Hopcroft–Karp_algorithm) | exact match | (observed) | enwiki sitelink of Wikidata Q1516988 (rev 2569406193), title resolved by the Wikipedia API on 2026-12-04 |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/classifications/wikidata/) | [`Q730933`](https://www.wikidata.org/wiki/Q730933) | related | (provisional) | Wikidata Q730933 rev 2569275136 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Dinic's algorithm', description 'algorithm for computing the maximal flow of a network'; pf14a:7.5.1 p.7 ([fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/sources/#src-fasc14a-ps-gz)): Dinitz's algorithm (with Even and Itai's improvements) essentially equivalent in the matching case; our mapping |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/classifications/msc2020/) | [`05C70`](https://zbmath.org/classification/?q=cc%3A05C70) Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.) | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.) |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/classifications/msc2020/) | [`05C85`](https://zbmath.org/classification/?q=cc%3A05C85) Graph algorithms (graph-theoretic aspects) | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects) |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-71/classifications/msc2020/) | [`68R10`](https://zbmath.org/classification/?q=cc%3A68R10) Graph theory (including graph drawing) in computer science | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
