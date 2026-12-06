@@ -1,0 +1,13 @@
+id = "errata-resolution--err4f4-work-column"
+holder = "claude-code"
+instance = "cc9e89c037960ca1"
+session = "8d93c7efa686"
+claimed_at = "2026-12-06T22:19:48+00:00"
+expires = "2026-12-07T00:19:48+00:00"
+owned_paths = ["research/errata/err4f4-work-column/", "inventory/errata/err4f4.textxt/", "research/errata/err4f4-resolution/tools/build_rows.py"]
+mechanisms = ["errata:err4f4:work-column"]
+programmes = ["errata-resolution"]
+question = "Repair the work column of the 72 integrated err4f4 rows (printed v4f2; the errata are to v4f4) at its source and rebuild, changing nothing else."
+draws_on = ["research/errata/err4f6-resolution/findings.tsv@b6c047616066abcbbc79ee4575e04acebf1fb6d4"]
+base = "b6c047616066abcbbc79ee4575e04acebf1fb6d4"
+released = false
