@@ -1,0 +1,21 @@
+function	n	variables	Bmin	Bmax	optimal_orderings	printed_Bmin	printed_Bmax	agreement	optimal_ordering_example	optimal_profile
+Z_n middle bit	1	2	4	4	2	4	-	agree	y1 x1	1 1
+Z_n middle bit	2	4	8	9	8	8	-	agree	y1 x2 y2 x1	1 1 2 2
+Z_n middle bit	3	6	14	24	20	14	-	agree	y2 x2 y1 x3 y3 x1	1 1 2 2 4 2
+Z_n middle bit	4	8	31	71	112	31	-	agree	y3 y2 y1 x2 x3 x4 y4 x1	1 2 4 5 7 4 4 2
+Z_n middle bit	5	10	63	207	240	63	-	agree	y4 y3 y2 x3 x2 x4 y1 x5 y5 x1	1 2 4 6 12 16 10 4 4 2
+Z_n middle bit	6	12	136	649	96	136	-	agree	y4 y3 y2 y1 x4 x3 x5 x6 x2 y5 y6 x1	1 2 4 8 13 23 31 18 20 8 4 2
+Z_n middle bit	7	14	315	2019	96	315	-	agree	y5 y4 y3 y2 x5 x4 x3 y1 x6 x7 x2 y6 y7 x1	1 2 4 8 15 27 52 82 68 20 20 8 4 2
+Z_n middle bit	8	16	756	6791	2880	756	6791	agree	y5 y4 y3 y2 y1 x3 x5 x4 x6 x7 x8 y6 x2 y7 y8 x1	1 2 4 8 16 32 57 108 179 177 68 68 20 8 4 2
+Z_n middle bit	9	18	1717	22185	2880	1717	-	agree	y6 y5 y4 y3 y2 y1 x6 x5 x4 x3 x7 x8 x9 y7 x2 y8 y9 x1	1 2 4 8 16 32 59 113 217 403 464 226 68 68 20 8 4 2
+Z_n middle bit	10	20	4026	71999	20160	4026	-	agree	y7 y6 y5 y4 y3 y2 y1 x6 x5 x4 x7 x8 x9 x10 x3 y8 x2 y9 y10 x1	1 2 4 8 16 32 64 121 235 456 824 1081 654 212 212 68 20 8 4 2
+Z_n middle bit	11	22	9654	245055	20160	9654	-	agree	y7 y6 y5 y4 y3 y2 y1 x7 x6 x5 x4 x3 x8 y8 x9 x10 x11 y9 x2 y10 y11 x1	1 2 4 8 16 32 64 123 241 473 942 1826 2627 2155 740 228 68 68 20 8 4 2
+n x n product base	1	2	4	4	2	-	-	-	y1 x1	1 1
+n x n product base	2	4	15	17	8	-	-	-	y2 x2 y1 x1	3 4 4 2
+n x n product base	3	6	46	59	8	-	-	-	y2 x2 y3 x3 y1 x1	5 9 9 11 8 2
+n x n product base	4	8	143	212	4	-	-	-	y4 y3 y2 y1 x1 x2 x4 x3	5 10 20 38 32 24 10 2
+n x n product base	5	10	414	718	4	-	-	-	y5 y4 y3 y2 y1 x1 x2 x3 x5 x4	6 12 24 48 94 81 79 54 12 2
+n x n product base	6	12	1189	2432	4	-	-	-	y6 y5 y4 y3 y2 y1 x1 x2 x6 x3 x5 x4	7 14 28 56 112 219 191 230 226 90 12 2
+n x n product base	7	14	3416	8260	4	-	-	-	y7 y6 y5 y4 y3 y2 y1 x1 x2 x3 x4 x5 x7 x6	8 16 32 64 128 256 503 448 596 737 516 96 12 2
+n x n product base	8	16	9700	28678	4	9700	28678	agree	y8 y7 y6 y5 y4 y3 y2 y1 x1 x2 x8 x3 x4 x5 x7 x6	9 18 36 72 144 288 576 1133 1027 1455 1935 2137 758 96 12 2
+n x n product base	9	18	27674	98398	4	-	-	-	y9 y8 y7 y6 y5 y4 y3 y2 y1 x1 x2 x9 x3 x4 x5 x6 x8 x7	10 20 40 80 160 320 640 1280 2526 2313 3437 4893 6521 4526 796 96 12 2

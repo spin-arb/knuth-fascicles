@@ -1,0 +1,3 @@
+Table 2 Bmax(Z12,12 base): printed 4224195; printed ordering gives 4209095; 276 transpositions tried
+transpositions reaching the printed size: [((11, 23, 'y5', 'y4'), 4224195)]
+closest: [(0, 4224195, (11, 23, 'y5', 'y4')), (14927, 4209268, (20, 23, 'x6', 'y4')), (15047, 4209148, (12, 13, 'x1', 'x9')), (15082, 4209113, (13, 14, 'x9', 'x10')), (15091, 4209104, (10, 16, 'x7', 'x8'))]
