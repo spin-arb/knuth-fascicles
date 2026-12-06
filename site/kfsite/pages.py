@@ -15,7 +15,7 @@ from collections import Counter, defaultdict
 
 from .emit import REPO_URL, SITE_URL, STANDINGS, Inline, Page, esc, rel, work_family
 from .mathtext import to_html as statement_html
-from .load import Inventory, Item, Unit, Work, section_key, work_sort_key
+from .load import Inventory, Item, Unit, Work, research_refs, section_key, work_sort_key
 from .refs import (
     GITHUB_BLOB,
     compact_steps,
@@ -101,6 +101,16 @@ def semantic_links(v) -> list[tuple[str, str, bool]]:
 
 
 TASK_LABEL = {"open": "open problem"}
+
+
+def investigation_title(t: str) -> str:
+    """An investigation log's heading without its boilerplate (`Investigation log: programme--slug`)."""
+    t = re.sub(r"^(Investigation log|Log)\s*:\s*", "", t.strip())
+    t = re.sub(r":\s*investigation log( \(append-only\))?$", "", t)
+    return re.sub(r"^[a-z]+(?:-[a-z]+)*--", "", t)
+
+
+FINDING_KINDS_NOTE = "An investigation's own kinds: observation, operation (an executed check), counterexample, obstruction, conjecture, oracle, theorem, derivation, gap, next (a stated next step) and others as written."
 
 
 def md_text(s: str) -> str:
@@ -235,6 +245,23 @@ class Site:
                 for rel_, tgt, prov in semantic_links(row.get("links")):
                     if tgt in inv.concepts:
                         self.exercises_by_concept[tgt].append((it, rel_, prov, row))
+        self.research_concepts = defaultdict(list)  # investigation key -> [concept citing it]
+        self.concept_research = defaultdict(list)  # concept -> [investigation key]
+        for c in inv.concepts.values():
+            for k in sorted(research_refs(c.path.read_text(encoding="utf-8"))):
+                if k in inv.investigations:
+                    self.research_concepts[k].append(c)
+                    self.concept_research[c.id].append(k)
+        self.research_units = defaultdict(list)  # investigation key -> [unit citing it]
+        for u in inv.units.values():
+            text = u.path.read_text(encoding="utf-8")
+            for side in (".exercises.tsv", ".exercise-semantics.tsv"):
+                sp = u.path.with_name(u.path.stem + side)
+                if sp.exists():
+                    text += sp.read_text(encoding="utf-8")
+            for k in sorted(research_refs(text)):
+                if k in inv.investigations:
+                    self.research_units[k].append(u)
         self.cited_by = defaultdict(list)  # normalised section -> [(unit, ref)]
         for u in inv.units.values():
             for ref in u.get("cross_refs", []) or []:
@@ -315,6 +342,7 @@ class Site:
             self.concept_page(c)
         self.classifications()
         self.errata()
+        self.research()
         self.lineage()
         self.coverage()
         self.sources()
@@ -986,6 +1014,7 @@ class Site:
 
         self.concept_exercises(p, c)
         self.concept_errata(p, c)
+        self.concept_research_section(p, c)
 
         fac = c.get("facets") or []
         p.h(2, "Classifications", anchor="classifications")
@@ -1050,6 +1079,71 @@ class Site:
         p.h(2, "Errata", anchor="errata")
         p.p("Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.", cls="kf-aside")
         p.table(["Erratum", "Work", "Where", "Nature", "Summary", "Standing"], [[self.erratum_ref(r.get("id", "")), self.wlink(r.get("work", "")), f"p. {r.get('page', '?')}, {r.get('location', '')}", r.get("nature", ""), r.get("summary", ""), self.standing(r.get("standing"))] for r in rows], detail_col=4)
+
+    def concept_research_section(self, p: Page, c):
+        keys = self.concept_research.get(c.id, [])
+        if not keys:
+            return
+        p.h(2, "Research", anchor="research")
+        p.p("Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.", cls="kf-aside")
+        rows = []
+        for k in keys:
+            i = self.inv.investigations[k]
+            kinds = Counter(f.get("kind", "") for f in i.findings)
+            rows.append([f"[{investigation_title(i.title)}](@{i.url})", f"`{i.path}`", ", ".join(f"{n} {kd}" for kd, n in kinds.most_common()) or "–", str(len(i.tools)) if i.tools else "–"])
+        p.table(["Investigation", "Record", "Findings", "Tools"], rows)
+
+    def research(self):
+        invs = sorted(self.inv.investigations.values(), key=lambda i: (i.programme or "~", i.slug))
+        nf = sum(len(i.findings) for i in invs)
+        p = self.page("research/", "Research", f"The inventory's {len(invs)} investigations: their recorded findings ({nf}), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.", kind="research", nav_title="Research")
+        p.h(1, "Research")
+        p.p("The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.")
+        p.meta([("Investigations", str(len(invs))), ("Recorded findings", str(nf)), ("Tool files", str(sum(len(i.tools) for i in invs))), ("Cited by concept records", str(sum(1 for i in invs if self.research_concepts.get(i.key))))])
+        for prog in sorted({i.programme for i in invs}, key=lambda x: (x == "", x)):
+            group = [i for i in invs if i.programme == prog]
+            root = group[0].root
+            p.h(2, prog or f"research/{root}/", anchor=f"programme-{prog or root}")
+            rows = []
+            for i in group:
+                kinds = Counter(f.get("kind", "") for f in i.findings)
+                rows.append([f"[{investigation_title(i.title)}](@{i.url})", ", ".join(f"{n} {kd}" for kd, n in kinds.most_common()) or "–", str(len(i.tools)) if i.tools else "–", str(len(self.research_concepts.get(i.key, []))) if self.research_concepts.get(i.key) else "–"])
+            p.table(["Investigation", "Findings", "Tools", "Concepts citing"], rows, col_cls=["", "", "kf-num", "kf-num"])
+        for i in invs:
+            self.investigation_page(i)
+
+    def investigation_page(self, i):
+        title = investigation_title(i.title)
+        p = self.page(i.url, title, f"Investigation {i.path} of the knuth-fascicles inventory: {len(i.findings)} recorded findings, {len(i.tools)} tool files, and the records that cite it. Independent research, not a canonical record.", kind="investigation", nav_title=title)
+        p.raw(f'<p class="kf-eyebrow">investigation <code>{esc(i.path)}</code></p>', f"Investigation `{i.path}`.")
+        p.h(1, title)
+        pairs = [("Record", f"[`{i.path}`]({REPO_URL}/tree/master/{i.path})"), ("Programme", f"`{i.programme}`" if i.programme else "unknown")]
+        if i.log:
+            pairs.append(("Log", f"[`{i.log}`]({GITHUB_BLOB}{i.log})"))
+        pairs.append(("Data files", str(i.data_files)))
+        p.meta(pairs)
+        p.p("An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.", cls="kf-caveat")
+        cs = self.research_concepts.get(i.key, [])
+        us = self.research_units.get(i.key, [])
+        if cs or us:
+            p.h(2, "Records that cite it", anchor="cited-by")
+            if cs:
+                p.p("Concepts: " + ", ".join(f"[{c.label}](@{c.url})" for c in sorted(cs, key=lambda c: c.label.lower())) + ".")
+            if us:
+                p.p("Sections: " + ", ".join(self.ulink(u, True) for u in sort_units(us)) + ".")
+        if i.findings:
+            p.h(2, "Findings", anchor="findings")
+            p.p(FINDING_KINDS_NOTE + f" From [`{i.path}findings.tsv`]({GITHUB_BLOB}{i.path}findings.tsv); each row has a permalink (`#finding-1`).", cls="kf-aside")
+            rows, ids = [], []
+            for n, f in enumerate(i.findings, 1):
+                ass = (f.get("assumptions") or "").strip()
+                rows.append([f"[{n}](#finding-{n})", f.get("kind", "") or "unknown", f.get("statement", "") or "unknown", evidence_md(f.get("evidence", "")) + (f" — Assumes: {ass}" if ass and ass not in ("none", "-") else "")])
+                ids.append(f"finding-{n}")
+            p.table(["No.", "Kind", "Finding", "Evidence"], rows, ids=ids, cls="kf-table kf-findings", col_cls=["kf-num", "", "", "kf-ev"], detail_col=3)
+        if i.tools:
+            p.h(2, "Tools", anchor="tools")
+            p.p("Executable checks and constructions kept with the investigation; each runs from the repository as its log describes.", cls="kf-aside")
+            p.raw("<ul>" + "".join(f'<li><a href="{GITHUB_BLOB}{esc(t)}" rel="noopener"><code>{esc(t[len(i.path):])}</code></a></li>' for t in i.tools) + "</ul>", "\n".join(f"- [`{t[len(i.path):]}`]({GITHUB_BLOB}{t})" for t in i.tools))
 
     def at_md(self, at: str) -> str:
         """A statement's page locator (`pf5c:p37`) in inline notation: the work, the section whose

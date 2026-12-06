@@ -29,6 +29,7 @@ use a preinstalled Chromium. `site/_build/` is generated and ignored.
 | `kfsite/refs.py` | resolving cross-references by section number to every inventoried edition |
 | `kfsite/mathtext.py` | typesets the plain notation of concept content statements (`x_{l-1}`, `2^(2^d)`, `mu_k`, `<=`) for the HTML without changing what it says; the Markdown copies and JSON keep the record's text |
 | `kfsite/emit.py` | one content model rendered as site HTML-in-Markdown and as clean Markdown |
+| `kfsite/load.py` investigations | `research/<root>/<slug>/` logs, `findings.tsv` and `tools/`, read as working records (never as canonical records) |
 | `kfsite/machine.py` | locator index, `inventory.json`, `concepts.jsonld` (SKOS, mappings reified with standing), `llms.txt` |
 | `assets/` | stylesheet, scripts (`find-core.js` is the locator parser and ranking, shared with the Node test), icons, social card |
 | `overrides/main.html` | link-preview metadata, the controls' sans face, the page's work-family class |
@@ -47,8 +48,12 @@ what its answer establishes (`…/exercises/#ex-12-about`), with typed links to 
 credits and errata; concept pages list the exercises linked to them and the structured errata rows
 that name them; the errata page carries every row with its summary under a permalink
 (`errata/#err4f2-textxt-114`). Codes labelled in a pinned vocabulary (`inventory/vocabularies/`)
-show their label. `exposure.test.py` reads the records directly and fails if any unit, item,
-exercise, semantics row, errata row, concept relation or vocabulary label is missing from its page,
+show their label. `research/` shows each investigation directory (`research/<root>/<slug>/`) as
+independent research, apart from Knuth's text and the canonical records: its findings as recorded
+(`#finding-3`), its tools, and the concepts and sections whose records cite it by path; concept
+pages link back under **Research**, and findings are searchable. `exposure.test.py` reads the records directly and fails if any unit, item,
+exercise, semantics row, errata row, concept relation, vocabulary label, investigation, finding or
+tool is missing from its page,
 or any record from the locator index and JSON export; extend it when the generator learns to show a
 new record kind.
 
@@ -62,7 +67,6 @@ Directions not yet built, for later contributions: richer section-level edition 
 printed-fascicle units exist; errata overlays on item anchors once the errata's printed works have
 section records (rows now show on the errata page, section pages and the concepts they name);
 labels for ACM CCS and other schemes once their vocabularies are pinned in `inventory/vocabularies/`;
-the investigations' public computational evidence (`research/*/*/tools`, `findings.tsv`) as its own
-layer, kept distinct from the records it supports; per-page social cards; whole-formula typesetting of concept
+typesetting of investigation findings, which are shown as plain text; per-page social cards; whole-formula typesetting of concept
 statements, which would need a notation convention in the records (`inventory/README.md`, Content)
 rather than more inference in `kfsite/mathtext.py`.
