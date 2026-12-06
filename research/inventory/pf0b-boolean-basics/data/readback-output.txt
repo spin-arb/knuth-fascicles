@@ -64,4 +64,8 @@ ok   M (92) p.31: Sasaki's formula gives x0 xor ... xor x2 (m = 1; m = 1, 2 are 
 ok   M (92) p.31: Sasaki's formula gives x0 xor ... xor x4 (m = 2; m = 1, 2 are (93), (94))
 ok   M (92) p.31: Sasaki's formula gives x0 xor ... xor x6 (m = 3; m = 1, 2 are (93), (94))
 ok   M (92) p.31: Sasaki's formula gives x0 xor ... xor x8 (m = 4; m = 1, 2 are (93), (94))
+ok   N (22)/(28) pp.6-8: the truth table's true points are the eight strings of (28)
+ok   N (29) p.8: maximal subcubes ['*100', '*111', '0*00', '000*', '11**'] (printed five; asterisks lost in the text layer)
+ok   N p.9: a shortest DNF needs 4 of the 5 prime implicants
+ok   N Corollary C p.23: hull of {c,g,h} by label pattern = by shortest paths = ['c', 'd', 'e', 'g', 'h']
 0 disagreement(s)

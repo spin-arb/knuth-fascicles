@@ -1,0 +1,19 @@
+id = "lemma-7-1-1m"
+label = "Lemma M (intervals of a median algebra)"
+aliases = []
+type = "theorem"
+summary = """Every interval [u..v] of a median algebra is an ideal, and x lies in [u..v] iff x = <uxv>."""
+defined_in = ["pf0b:7.1.1"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Every interval [u..v] is an ideal, and x in [u..v] iff x = <uxv>.", at = "pf0b:p19", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.19" },
+  { kind = "proof", text = "<<xuv><yuv>z> = <<xyz>uv> by (51) and (53); and <xuv> = <u<xuv>v> by (51) and (55).", at = "pf0b:p19", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.19" },
+  { kind = "formula", text = "Consequences (58)-(60): [u..u] = {u}; x in [u..v] implies [u..x] contained in [u..v]; and x in [u..v] implies [u..z] meet [v..z] contained in [x..z] for every z (exercise 72).", at = "pf0b:p19", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.19" }
+]
+relations = [
+  { rel = "requires", to = "median-algebra", standing = "observed", evidence = "pf0b p.19 (sources/registry.tsv:fasc0b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "08A62", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Finitary algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" }
+]
+merged_into = ""

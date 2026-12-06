@@ -78,11 +78,6 @@ def grammar_clauses():
     return one, two, facts, out
 
 
-def fix_terminal_sub(s, x):
-    # helper not needed beyond grammar_clauses; kept for clarity
-    return s.replace("x", x)
-
-
 def algorithm_C(props, clauses):
     """Steps C1-C6 of pf0b p.13-14 with the six fields and the stack."""
     CONCL, COUNT = {}, {}
@@ -698,13 +693,41 @@ def check_M():
         report(okm, f"M (92) p.31: Sasaki's formula gives x0 xor ... xor x{2 * m} (m = {m}; m = 1, 2 are (93), (94))")
 
 
+# ---------------------------------------------------------------- N: subcubes (28)-(30), Corollary C
+def check_N():
+    pts = {"0000", "0001", "0100", "0111", "1100", "1101", "1110", "1111"}  # (28) p.8
+    tt = "1100100100001111"  # (22) p.6, points wxyz in lexicographic order
+    report({format(i, "04b") for i in range(16) if tt[i] == "1"} == pts, "N (22)/(28) pp.6-8: the truth table's true points are the eight strings of (28)")
+    cubes = ["".join(c) for c in itertools.product("01*", repeat=4)]
+    inside = lambda c: all(("".join(b) in pts) for b in itertools.product(*[("0", "1") if ch == "*" else (ch,) for ch in c]))
+    sub = lambda c, d: all(a == b or b == "*" for a, b in zip(c, d))
+    imp = [c for c in cubes if inside(c)]
+    maximal = sorted(c for c in imp if not any(d != c and sub(c, d) for d in imp))
+    report(len(maximal) == 5, f"N (29) p.8: maximal subcubes {maximal} (printed five; asterisks lost in the text layer)")
+    cover = lambda S: set().union(*[{"".join(b) for b in itertools.product(*[("0", "1") if ch == "*" else (ch,) for ch in c])} for c in S]) == pts
+    best = min(k for k in range(1, 6) if any(cover(S) for S in itertools.combinations(maximal, k)))
+    report(best == 4, f"N p.9: a shortest DNF needs {best} of the 5 prime implicants")
+    lab = {"a": "0000000", "b": "1100000", "c": "1000000", "d": "1010000", "e": "1011000", "f": "1011100", "g": "1011010", "h": "1010001"}
+    S = ["c", "g", "h"]
+    fixed = {k: lab[S[0]][k] for k in range(7) if len({lab[v][k] for v in S}) == 1}
+    hull = sorted(v for v in lab if all(lab[v][k] == c for k, c in fixed.items()))
+    adj, _ = tree63()
+    m, D = graph_median(adj)
+    conv = set(S)
+    while True:
+        new = {w for u in conv for v in conv for w in adj if D[u][w] + D[w][v] == D[u][v]} | conv
+        if new == conv: break
+        conv = new
+    report(hull == ["c", "d", "e", "g", "h"] == sorted(conv), f"N Corollary C p.23: hull of {{c,g,h}} by label pattern = by shortest paths = {hull}")
+
+
 def main():
     sys.path.insert(0, __import__("os").path.dirname(__file__))
     check_A(); check_B(); check_C(); check_D(); check_E(); check_F()
     tree, tree2 = check_G()
     check_H(tree, tree2)
     fs, labs = check_I()
-    check_J(); check_K(labs); check_L(); check_M()
+    check_J(); check_K(labs); check_L(); check_M(); check_N()
     print(f"{BAD} disagreement(s)")
 
 

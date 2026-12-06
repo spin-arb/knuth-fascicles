@@ -3,14 +3,16 @@ label = "2SAT"
 aliases = ["2-satisfiability", "2-CNF satisfiability"]
 type = "problem"
 summary = """Satisfiability with clauses of at most two literals: solvable through the implication digraph, with random threshold exactly one clause per variable."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf0b:7.1.1", "pf6a:7.2.2.2"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Instances of SAT all of whose clauses have two literals; every instance corresponds to an implication digraph on the literals.", at = "pf6a:p52", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.52" },
   { kind = "theorem", text = "Decided by strong components: satisfiable iff no variable shares a strong component with its complement (Theorem 7.1.1K).", at = "pf6a:p52", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.52" },
   { kind = "theorem", text = "Random threshold alpha_2 = 1 (Theorem C).", at = "pf6a:p51", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.51" },
   { kind = "data", text = "Random 2SAT on n = 5 variables has expected stopping time 11.60 +- 3.04.", at = "pf6a:p49", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.49" },
-  { kind = "data", text = "Fig. 47: with n = 100 the satisfaction probability stays non-negligible until roughly 180 clauses; the transition around n clauses sharpens for n = 10^4 and 10^6.", at = "pf6a:p52", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.52" }
+  { kind = "data", text = "Fig. 47: with n = 100 the satisfaction probability stays non-negligible until roughly 180 clauses; the transition around n clauses sharpens for n = 10^4 and 10^6.", at = "pf6a:p52", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.52" },
+  { kind = "theorem", text = "Section 7.1.1 introduces 2SAT through Krom clauses and decides it with Theorem K in linear time using Tarjan's strong-component algorithm; median sets are exactly 2SAT solution sets (Theorem S).", at = "pf0b:p11", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.11-16" },
+  { kind = "example", text = "The comedians' festival (37)-(42): 7 variables, 16 Krom clauses, unsatisfiable through the cycle (42); without v it is solved by tuwxyz = 110000.", at = "pf0b:p14", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.14-16" }
 ]
 relations = [
   { rel = "specialises", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.51 (sources/registry.tsv:fasc6a.ps.gz)" },

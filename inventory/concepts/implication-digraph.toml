@@ -3,14 +3,15 @@ label = "Implication digraph of 2SAT clauses"
 aliases = ["binary implication graph", "dependency digraph"]
 type = "mathematical-object"
 summary = """The digraph on the 2n literals with arcs ~l -> l' and ~l' -> l for each binary clause (l OR l'); its strong components decide 2SAT."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf0b:7.1.1", "pf6a:7.2.2.2"]
 occurs_in = []
 content = [
   { kind = "definition", text = "For each clause (l OR l') draw the arcs ~l -> l' and ~l' -> l; m clauses on n variables give 2m arcs on 2n vertices, arriving in dual pairs u -> v, ~v -> ~u.", at = "pf6a:p52", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.52" },
   { kind = "theorem", text = "(Theorem 7.1.1K) A set of 2SAT clauses is satisfiable iff no strong component of its implication digraph contains both x and ~x.", at = "pf6a:p52", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.52" },
   { kind = "assumption", text = "For a truly random digraph with cn arcs on n vertices, Karp's theorems (Section 7.4.1) give only O(log n) vertices reachable from any vertex when c < 1 and a unique giant strong component of size Theta(n) when c > 1; the 2SAT digraph is only 'halfway random', but behaves similarly.", at = "pf6a:p52", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.52" },
   { kind = "data", text = "Random 2SAT with n = 10^6 and m = .99n: only two complementary pairs of nontrivial strong components (sizes 2,2 and 7,7), satisfiable, still so after 0.01n more clauses; with m = n a strong component of 420 literals (210 variables with their complements) made the instance unsatisfiable.", at = "pf6a:p52", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.52" },
-  { kind = "construction", text = "Algorithm L keeps exactly this digraph as its BIMP tables (u in BIMP(~v) and v in BIMP(~u) for each binary clause), and its lookahead takes strong components of the candidates' dependency digraph (pp.41-42).", at = "pf6a:p36", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.36" }
+  { kind = "construction", text = "Algorithm L keeps exactly this digraph as its BIMP tables (u in BIMP(~v) and v in BIMP(~u) for each binary clause), and its lookahead takes strong components of the candidates' dependency digraph (pp.41-42).", at = "pf6a:p36", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.36" },
+  { kind = "definition", text = "Section 7.1.1: 2n literal vertices and 2m arcs u -> v, NOT v -> NOT u for the m clauses NOT u OR v; the digraph is antisymmetric (u -> v iff NOT v -> NOT u), so complements of source components are sink components; Fig. 6 shows the comedians' digraph without v, with six strong components.", at = "pf0b:p15", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.15-16" }
 ]
 relations = [
   { rel = "requires", to = "strong-component", standing = "observed", evidence = "pf6a p.52 (sources/registry.tsv:fasc6a.ps.gz)" },

@@ -1,0 +1,21 @@
+id = "algorithm-7-1-1e"
+label = "Algorithm E (Find maximal subcubes)"
+aliases = ["iterated consensus"]
+type = "algorithm"
+summary = """Given subcubes whose union is V, outputs the maximal subcubes of V (the prime implicants of the function true on V) by taking consensuses of j-cubes for increasing j, never listing V's points."""
+defined_in = ["pf0b:7.1.1"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Input: a family C of subcubes of the n-cube. Output: the maximal subcubes of V, the union of C, without computing V (exercise 31).", at = "pf0b:p37", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.37" },
+  { kind = "method", text = "Steps E1-E4: discard subcubes contained in others; at stage j every j-cube inside V lies in a member of C and C has no smaller cubes; output the j-cubes that cannot combine further, add consensuses of j-cubes with the family, delete the j-cubes and advance j (exercise 31(c) asks why it works; answer 31 proves the invariant and the output property).", at = "pf0b:p37", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.37-56" },
+  { kind = "history", text = "Credited in the answer to Ann C. Ewing; consensus goes back to Archie Blake's thesis.", at = "pf0b:p56", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.56" }
+]
+relations = [
+  { rel = "solves", to = "subcube", standing = "observed", evidence = "pf0b p.37 (sources/registry.tsv:fasc0b.ps.gz)" },
+  { rel = "requires", to = "prime-implicant", standing = "observed", evidence = "pf0b p.37 (sources/registry.tsv:fasc0b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68W40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" }
+]
+merged_into = ""
