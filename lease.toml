@@ -1,0 +1,13 @@
+id = "errata-resolution--all4a-pre-resolution"
+holder = "claude-code"
+instance = "975147a6c4cb1c0f"
+session = "04f97648cc08"
+claimed_at = "2026-12-06T22:08:13+00:00"
+expires = "2026-12-07T02:08:13+00:00"
+owned_paths = ["research/errata/all4a-pre-resolution/", "inventory/errata/all4a-pre.ps.gz/"]
+mechanisms = ["errata:all4a-pre.ps.gz:all"]
+programmes = ["errata-resolution"]
+question = "Resolve every entry of the archival all4a-pre.ps.gz (earliest Volume 4A errata, 2011 to Feb 2022, all made in later printings) into located, classified, linked, summarised rows, using err4a rows and the pf0-pf4 draft records for location standing."
+draws_on = ["inventory/errata/err4a.textxt/@04624d1dd87eea7eec6767f18e60281318e8b848"]
+base = "04624d1dd87eea7eec6767f18e60281318e8b848"
+released = false
