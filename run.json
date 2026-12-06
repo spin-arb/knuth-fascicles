@@ -1,15 +1,15 @@
 {
-  "archived": 1,
+  "archived": 2,
   "attempts": 0,
-  "blocked": 0,
+  "blocked": 1,
   "custodian": "e600e7c8609c06e9",
   "custody_deadline": "2026-12-07T00:05:03Z",
   "mode": "swarm",
-  "reason": "pref swarm 5; shared preference: errata resolution for 0% files (F5, F6, F7, 4B) and PR #61 repair; 22:25Z: merged #61 (err4f3, 181 entries), #71 (err4f6, 207 entries), #69 (err1 second reader), #73 (err4f4 work column); open #70 (err4f5), #72 (err4f7), #74 (all4a pre); peer 2 archived (completed, holds released, unpushed_work false); native archives=1; verified terminal retirements=0; outstanding custody=4",
+  "reason": "pref swarm 5; preference: errata resolution for 0% files (F5, F6, F7, 4B) and PR #61 repair; 22:34Z: merged #61 (err4f3 181), #71 (err4f6 207), #70 (err4f5 213), #69, #73; open #72 (err4f7), #74 (all4a pre); peers 1,2 archived; peer 3 completed but blocked: stray err4b hold release refused by its permission check (incident 2026-12-06T223400Z-4b7e19.md), lease to 01:06Z, Volume 4B unworked; native archives=2; verified terminal retirements=0; outstanding custody=3",
   "requested": 5,
   "started": 5,
   "started_at": "2026-12-06T22:05:03Z",
   "state": "active",
-  "unarchived": 4,
-  "updated_at": "2026-12-06T22:25:02Z"
+  "unarchived": 3,
+  "updated_at": "2026-12-06T22:31:20Z"
 }
