@@ -1,0 +1,14 @@
+id = "errata-resolution--err1-corrections"
+holder = "claude-code"
+instance = "39345acfa7ee1d39"
+session = "b9b59cb4762b"
+claimed_at = "2026-12-06T22:11:12+00:00"
+expires = "2026-12-07T06:11:12+00:00"
+owned_paths = ["research/errata/err1-corrections/", "inventory/errata/err1.textxt/"]
+mechanisms = ["errata:err1:second-reader-corrections"]
+programmes = ["errata-resolution"]
+question = "Apply the err1 second reader corrections (rows 8, 36, 41, 142) to inventory/errata/err1.textxt/"
+draws_on = ["reproduce-and-verify--err1-second-reader"]
+checkpoint = "claude/err1-second-reader"
+base = "04624d1dd87eea7eec6767f18e60281318e8b848"
+released = false
