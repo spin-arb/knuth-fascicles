@@ -30,10 +30,17 @@ Statements in the inventory's own words and notation, each located on a page of 
 - **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf1a/7.1.3/), p. 2 (draft pagination); observed): Sparse x: Wegner's loop nu += 1, y = y & (y-1) until y = 0 (eq. (63)), cost proportional to nu x; dense x: y = y | (y+1) counts zeros. Hardware: Ferranti Mark II/Mercury sideways-add instruction (p.2), MMIX SADD.
   Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/sources/#src-fasc1a-ps-gz) p.2
 
+### Cost and measurements
+
+- **data** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf1a/7.1.3/), p. 11 (draft pagination); provisional): Executed: (62) Gillies-Miller with mu_{6,0..2} and the multiplier (11111111)_256, Wegner's loop (63), the dense-word loop y | (y+1) (counting zeros) and the identities (61) (rho x = 1 + nu(x-1) - nu x on test words; sum of rho k for k \<= n equals n - nu n for every n \<= 5000): all agree with the definition.
+  Evidence: derived by fascicle-inventory--broadword-operative-readback; checked in [`research/inventory/broadword-operative-readback/data/readback-run.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt)
+
 ### Limitations
 
 - **limitation** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf1a/7.1.3/), p. 27 (draft pagination); observed): Open (exercise 129, \[M46\], no answer printed): does sideways addition need Omega(log n) broadword steps? Parity nu x mod 2 and majority \[nu x \> n/2\] are open analogues (p.27; exercises 126-128).
   Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/sources/#src-fasc1a-ps-gz) p.27
+- **limitation** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf1a/7.1.3/), p. 33 (draft pagination); provisional): Not supplied by this draft: broadword rank and select (counting the 1s below a position, or locating the k-th 1). The only 'rank' material is preorder rank in the sideways-heap application (p.33-34) and the rank of a binary matrix (exercise 195, p.68); a full-text search of the repaired text layer finds no select operation. Prefix rank is immediate as nu(x & (2^k - 1)), but the draft does not discuss it.
+  Evidence: full-text search of the pdftotext layer of [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/sources/#src-fasc1a-ps-gz) by fascicle-inventory--broadword-operative-readback
 
 ## Where it is treated
 

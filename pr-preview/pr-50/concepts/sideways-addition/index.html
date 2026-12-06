@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=e0d34c607bd6">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=8e8d705b905c">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -265,6 +265,8 @@
       
         
           
+        
+      
         
       
         
@@ -8066,6 +8068,8 @@
       
         
       
+        
+      
     
     
     
@@ -11510,6 +11514,33 @@
     
   
   Buffered ran_array and ranf_array generators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bytewise-comparison/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Bytewise comparison (SWAR less-than flags)
 
     
   </span>
@@ -15992,6 +16023,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#content-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Cost and measurements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#content-limitations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -18849,6 +18891,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#content-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Cost and measurements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#content-limitations" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -18944,8 +18997,11 @@
 <h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Gillies-Miller method (Wilkes, Wheeler and Gill 1957, for EDSAC; Muller on ILLIAC I 1954), 64-bit form (eq. (62)): <i class="kf-v">y</i> = <i class="kf-v">x</i> − ((<i class="kf-v">x</i> &gt;&gt; 1) &amp; mu0) (2-bit counts); <i class="kf-v">y</i> = (<i class="kf-v">y</i> &amp; mu1) + ((<i class="kf-v">y</i> &gt;&gt; 2) &amp; mu1) (4-bit counts); <i class="kf-v">y</i> = (<i class="kf-v">y</i> + (<i class="kf-v">y</i> &gt;&gt; 4)) &amp; mu2 (byte counts); <i class="kf-v">ν</i> = ((a*<i class="kf-v">y</i>) mod <span class="arithmatex" data-src="2^64">\(2^{64}\)</span>) &gt;&gt; 56 with a = (11111111)<span class="arithmatex" data-src="_256">\({}_{256}\)</span>: the multiplication adds the eight bytes, which cannot overflow 8 bits. Divide and conquer in O(log <i class="kf-v">n</i>) steps.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 11 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.11</span></p></div><div class="kf-stmt kf-stmt--method" id="method-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-2" title="Link to this statement">method</a> Sparse <i class="kf-v">x</i>: Wegner's loop <i class="kf-v">ν</i> += 1, <i class="kf-v">y</i> = <i class="kf-v">y</i> &amp; (<i class="kf-v">y</i>−1) until <i class="kf-v">y</i> = 0 (eq. (63)), cost proportional to <i class="kf-v">ν</i> <i class="kf-v">x</i>; dense <i class="kf-v">x</i>: <i class="kf-v">y</i> = <i class="kf-v">y</i> | (<i class="kf-v">y</i>+1) counts zeros. Hardware: Ferranti Mark II/Mercury sideways-add instruction (p.2), MMIX SADD.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 2 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.2</span></p></div></div>
 
+<h3 id="content-cost">Cost and measurements<a class="headerlink" href="#content-cost" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--data" id="data-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-1" title="Link to this statement">data</a> Executed: (62) Gillies-Miller with <span class="arithmatex" data-src="mu_{6,0..2}">\(\mu_{6,0\ldots 2}\)</span> and the multiplier (11111111)<span class="arithmatex" data-src="_256">\({}_{256}\)</span>, Wegner's loop (63), the dense-word loop <i class="kf-v">y</i> | (<i class="kf-v">y</i>+1) (counting zeros) and the identities (61) (<i class="kf-v">ρ</i> <i class="kf-v">x</i> = 1 + <i class="kf-v">ν</i>(<i class="kf-v">x</i>−1) − <i class="kf-v">ν</i> <i class="kf-v">x</i> on test words; sum of <i class="kf-v">ρ</i> <i class="kf-v">k</i> for <i class="kf-v">k</i> ≤ <i class="kf-v">n</i> equals <i class="kf-v">n</i> − <i class="kf-v">ν</i> <i class="kf-v">n</i> for every <i class="kf-v">n</i> ≤ 5000): all agree with the definition.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 11 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> derived by fascicle-inventory--broadword-operative-readback; checked in <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt" rel="noopener"><code>research/inventory/broadword-operative-readback/data/readback-run.txt</code></a></span></p></div></div>
+
 <h3 id="content-limitations">Limitations<a class="headerlink" href="#content-limitations" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--limitation" id="limitation-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#limitation-1" title="Link to this statement">limitation</a> Open (exercise 129, [M46], no answer printed): does sideways addition need <i class="kf-v">Ω</i>(log <i class="kf-v">n</i>) broadword steps? Parity <i class="kf-v">ν</i> <i class="kf-v">x</i> mod 2 and majority [<i class="kf-v">ν</i> <i class="kf-v">x</i> &gt; <i class="kf-v">n</i>/2] are open analogues (p.27; exercises 126-128).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 27 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.27</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--limitation" id="limitation-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#limitation-1" title="Link to this statement">limitation</a> Open (exercise 129, [M46], no answer printed): does sideways addition need <i class="kf-v">Ω</i>(log <i class="kf-v">n</i>) broadword steps? Parity <i class="kf-v">ν</i> <i class="kf-v">x</i> mod 2 and majority [<i class="kf-v">ν</i> <i class="kf-v">x</i> &gt; <i class="kf-v">n</i>/2] are open analogues (p.27; exercises 126-128).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 27 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.27</span></p></div><div class="kf-stmt kf-stmt--limitation" id="limitation-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#limitation-2" title="Link to this statement">limitation</a> Not supplied by this draft: broadword rank and select (counting the 1<i class="kf-v">s</i> below a position, or locating the k-th 1). The only 'rank' material is preorder rank in the sideways-heap application (p.33-34) and the rank of a binary matrix (exercise 195, p.68); a full-text search of the repaired text layer finds no select operation. Prefix rank is immediate as <i class="kf-v">ν</i>(<i class="kf-v">x</i> &amp; (<span class="arithmatex" data-src="2^k">\(2^{k}\)</span> − 1)), but the draft does not discuss it.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 33 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> full-text search of the pdftotext layer of <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> by fascicle-inventory--broadword-operative-readback</span></p></div></div>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span> <a href="../../works/pf1a/7.1.3/">§7.1.3 Bitwise tricks and techniques</a></td></tr><tr><td>uses (unit record)</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1b</span> <a href="../../works/pf1b/7.1.4/">§7.1.4 Binary decision diagrams</a></td></tr><tr><td>uses (unit record)</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf4a</span> <a href="../../works/pf4a/7.2.1.6/">§7.2.1.6 Generating all trees</a></td></tr></tbody></table></div>
@@ -19089,13 +19145,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=e0d34c607bd6"></script>
+        <script src="../../assets/javascripts/find-core.js?v=8e8d705b905c"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=e0d34c607bd6"></script>
+        <script src="../../assets/javascripts/kf.js?v=8e8d705b905c"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=e0d34c607bd6"></script>
+        <script src="../../assets/javascripts/katex.js?v=8e8d705b905c"></script>
       
     
   </body>

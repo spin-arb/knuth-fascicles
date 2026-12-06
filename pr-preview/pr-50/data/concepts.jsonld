@@ -11808,6 +11808,42 @@
      "kf:at": "pf1a:p11",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.11"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/binary-logarithm-function/#method-2",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Memory-free finish for (56) (answer 107): one more conditional 4-bit reduction leaves 1 <= y < 16, and lambda y is read from a 2-bit-per-entry table packed into the 32-bit constant #ffffaa50, shifted right by 2y; executed, equal to lambda on all test words.",
+     "kf:at": "pf1a:p88",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.88 answer 107; executed in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/binary-logarithm-function/#contract-1",
+     "@type": "kf:Statement",
+     "kf:kind": "contract",
+     "kf:text": "Brodal's Algorithm B (p.22) restated: input 0 < x < 2^n with n = d 2^d. B1 reduces x below 2^(2^d) by conditional halvings of the exponent range, accumulating their sizes in lambda; B2 replicates the residue into d fields of 2^d bits; B3 clears in field j the positions marked by mu_{d,j}; B4 applies Lynch's test (58) in all fields at once, so the high bit of field j is bit j of lambda of the residue, by (96); B5 gathers the d flags into the top d bits with ceil(lg d) shift-adds; B6 adds them. Executed exactly as printed: exhaustive for d = 2 (n = 8) and d = 3 (n = 24), edge and random words for d = 4 (n = 64) and d = 5 (n = 160); answer 109 (rho via Algorithm B on x & -x) also executed.",
+     "kf:at": "pf1a:p22",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.22 Algorithm B; p.88 answers 108-109; executed in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/binary-logarithm-function/#contract-2",
+     "@type": "kf:Statement",
+     "kf:kind": "contract",
+     "kf:text": "Algorithm K (answer 110): for n = 2^(2^e) and 0 <= x < n it forms 2^x in O(e) steps using only constant shifts, with s-bit fields, s = 2^d, d = 2^e - e: stretch the low d bits of x so bit j fills field j (K1), XOR with the minterm masks mu_{d,j} (K2), AND-compress so that one bit 2^(x mod s) survives (K3), then replicate and select by the high bits of x with masks mu_{2^e,j} (K4). Executed as printed for e = 2 (n = 16) and e = 3 (n = 256) on every x, and for e = 4 (n = 65536) on 4696 values of x.",
+     "kf:at": "pf1a:p88",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.88-89 answer 110; executed in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/binary-logarithm-function/#theorem-2",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Lynch's test (58) was executed exhaustively on all pairs of positive 10-bit integers and on random 64-bit pairs, including pairs forced to share lambda. Derived remark: at x = y = 0 the test returns true although lambda 0 is undefined, so a caller must exclude 0.",
+     "kf:at": "pf1a:p11",
+     "kf:standing": "provisional",
+     "kf:evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
     }
    ],
    "kf:relation": [
@@ -13057,6 +13093,187 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "judgement: SWAR is the byte-field case of broadword thinking (pp.19-21)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bytewise-comparison/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/"
+   },
+   "skos:notation": "bytewise-comparison",
+   "skos:prefLabel": "Bytewise comparison (SWAR less-than flags)",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "byte comparison",
+    "SWAR comparison",
+    "multibyte max and min",
+    "bytes, testing relative order of"
+   ],
+   "skos:scopeNote": "Flags t_j = 128[x_j < y_j] (or [x_j <= y_j]) for all eight bytes of two words at once, by a median formula (2008 draft) or Juffa's 6-step average formula (2016); also bytewise max/min, Lamport's mixed test, and the borrow test h & (x - L) & ~x against a constant L, whose flags we characterise exactly.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf1a/7.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf1a:7.1.3"
+   ],
+   "kf:occursInRecord": [],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bytewise-comparison/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Given x = (x7...x0)_256 and y = (y7...y0)_256, compute a test word t with t_j = 128[x_j < y_j] in each byte position, i.e. flags in the high bit of each byte (pf1a p.21; exercise 96 asks also for t_j = 128[x_j <= y_j]). With h = #8080808080808080 and l = #0101010101010101 as in (87)-(88).",
+     "kf:at": "pf1a:p21",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.21 and exercise 96 p.59"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bytewise-comparison/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "2008 draft, 8 steps (eq. (93)): t = h & ~<x ybar z> with z = (x | h) - (y & hbar), where <uvw> is the bitwise median (majority); no borrow crosses a byte because (x_j | 128) - (y_j mod 128) >= 1. With y = l only the high bits matter and the median collapses to x | z, giving (91).",
+     "kf:at": "pf1a:p21",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.21 eq. (93), read from a 150 dpi render (the text layer loses the bars)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bytewise-comparison/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "Answer 96 (2008): for 0 <= x, y < 256 split x = 128 x_h + x_l, y = 128 y_h + y_l; then [x < y] = <xbar_h y_h [x_l < y_l]> (exercise 7.1.1-106) and [x_l < y_l] = [y_l + 127 - x_l >= 128]; hence [x < y] = floor(<xbar y z>/128) with z = (xbar & 127) + (y & 127), so t = h & <xbar y z>, z = (xbar & hbar) + (y & hbar), equivalently h & ~<x ybar zbar> since zbar = (x | h) - (y & hbar) by (18). [x <= y] = 1 - [y < x]: swap x and y and complement, t = h & <xbar y zbar> with z = (x & hbar) + (ybar & hbar).",
+     "kf:at": "pf1a:p86",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz answer 96 p.86, read from a 150 dpi render"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bytewise-comparison/#method-2",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Replacement of (93) in Volume 4A p.153 (change dated 30 Jun 2016): a 6-step formula due to Norbert Juffa (2013), t = ((xbar & y) + (((xbar xor y) >> 1) & hbar)) & h; the shifted term ((xbar xor y) >> 1) & hbar equals ((xbar xor y) & lbar) >> 1, the quantity of the averaging formula (88).",
+     "kf:at": "v4a:p153",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:all4a-pre.ps.gz p.10 (entry 'Page 153 replacement for lines 7-11', 30 Jun 2016), read from a 130 dpi render"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bytewise-comparison/#proof-2",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "New answer 96 in Volume 4A p.598 (30 Jun 2016): for bytes, x < y iff xbar + y >= 256 iff floor((xbar + y)/2) >= 128, so the bytewise average (88) applied to xbar and y, keeping only the high bits, gives the flags. For [x <= y] the swap-and-complement step, with ybar xor x = xbar xor y, complement(u + v) = ubar - v and complement(ybar & x) = xbar | y, gives t = ((xbar | y) - (((xbar xor y) >> 1) & hbar)) & h; before the final & h each byte holds floor((xbar_j + y_j + 1)/2), a rounded-up average (Juffa).",
+     "kf:at": "v4a:p598",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:all4a-pre.ps.gz pp.26-27 (entry 'Page 598 new answer 96', 30 Jun 2016), read from 130 dpi renders"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bytewise-comparison/#method-3",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Bytewise max and min (exercise 98): flag the bytes with x_j < y_j, widen each flag to a byte mask, AND it with x xor y to get v, then max = x xor v, min = y xor v. 2008 answer: 14 steps, evaluating the median of answer 96 in three steps by the footprint method of 7.1.2 because x xor y is known, mask by (t << 1) - (t >> 7). 2016 answer: 13 steps using the new (93), mask by (t - (t >> 7)) + t. MMIX: BDIF t,x,y; ADDU z,y,t; SUBU w,x,t, since min(x,y) = x - (x monus y).",
+     "kf:at": "pf1a:p86",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz answer 98 pp.86-87; sources/registry.tsv:all4a-pre.ps.gz p.27 (new answer 98, 30 Jun 2016)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bytewise-comparison/#method-4",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Lamport's 1975 compiler-optimisation problem (exercise 97): t_j != 0 iff x_j != 0, x_j != '*' and x_j != y_j, and z_j = y_j if x_j = 0, '*' if x_j is neither '*' nor y_j, else x_j. Answer: three nonzero-byte tests in the form of (91) on x, x xor y and x xor '********', a widened mask, and a blend; 20 steps.",
+     "kf:at": "pf1a:p86",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz exercise 97 pp.59-60, answer 97 p.86"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bytewise-comparison/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Borrow test against a constant (answer 94): (x - l)_j = (x_j - 1 - b_j) mod 256 with b_j the borrow from the right, so in (90) t_j != 0 iff (x_j...x0)_256 < (1...1)_256 = (256^(j+1) - 1)/255; hence t_j can be nonzero when x_j is nonzero, never zero when x_j is zero. The answer adds a general clause: for any constant l = (l7...l0)_256, (90) gives t_j != 0 iff (x_j...x0)_256 < (l_j...l0)_256 and x_j < 128. Main text p.21: with l replaced by c*l, 1 <= c <= 128, (90) and (91) test for bytes less than c, and the c need not be equal across positions.",
+     "kf:at": "pf1a:p86",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz answer 94 p.86 (read from a 150 dpi render), p.21"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bytewise-comparison/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Ours, not Knuth's: the general-constant clause of answer 94 is false. Counterexamples at 64 bits: L = 128*l (c = 128, which p.21 allows) and x = 0 give t = #0000000000000080, so bytes 1-7 are unflagged although each x_j = 0 < 128 and (x_j...x0) < (l_j...l0); and any field l_j >= 129 fails already at j = 0 (L = 129, x = 0 gives t = 0). Exhaustive counts: 1069531136 field mismatches over all 2^16 x and all 2^16 L in two bytes; 6011904 in the radix-16 model with 3 fields. No admitted erratum corrects it (err4f1.textxt, all4a-pre.ps.gz, err4a.textxt checked 2026-12-06); the wording of the printed Volume 4A answer is unknown (not freely available).",
+     "kf:at": "pf1a:p86",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/swar-byte-comparison/tools/swar.py, run in data/swar-run.txt; LOG.md attempt 2"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bytewise-comparison/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Ours: for n fields of b bits, h & (x - L) & ~x flags field j iff x_j < 2^(b-1) and 0 < L_j - X_j <= 2^(b-1) * 2^(bj), where X_j = x mod 2^(b(j+1)) and L_j = L mod 2^(b(j+1)). Proof: byte j holds v = x_j - l_j - b_j with b_j = [X_(j-1) < L_(j-1)], -v = ceil((L_j - X_j)/2^(bj)), and the high bit of v mod 2^b with x_j < 2^(b-1) is set iff -2^(b-1) <= v <= -1. Hence Knuth's clause is exact for every x iff each l_j < 2^(b-1) or l_j = 2^(b-1) with all lower fields of L zero (16513 of the 65536 two-byte constants); and the existence test t != 0 iff some x_j < l_j is exact for every x iff every l_j <= 2^(b-1), so the bound c <= 128 on p.21 is sharp (L = #8101, x = #ffffffffffff0001 has x_1 = 0 < 129 but t = 0).",
+     "kf:at": "pf1a:p86",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/swar-byte-comparison/tools/swar.py: exhaustive for (b,n) = (3,3), (4,3), (8,2) over all x and all L, and at 64 bits (data/swar-run.txt)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bytewise-comparison/#limitation-2",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Ours: (91) with l replaced by c*l flags exactly the bytes x_j < c for every c in 1..128 (no borrow occurs because (x_j | 128) >= c); for c = 129 it fails (x = 0 gives t = 0). For constants above 128, or flags exact at every position for an arbitrary L, use (93) with y = L, which is exact for all byte pairs.",
+     "kf:at": "pf1a:p21",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/swar-byte-comparison/tools/swar.py: every byte value at every position with random context, c = 1..129 (data/swar-run.txt)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bytewise-comparison/#data-1",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Ours: every formula above (2008 (93) and answer 96 both forms, 2016 (93) and answer 96, Juffa's rounded-up-average remark, answers 97 and 98 in both versions) executes exactly: exhaustively over all 2^24 word pairs in a radix-16 three-field model, over all 65536 byte pairs at every byte position of 64-bit words with random context, and on 2*10^5 random 64-bit pairs.",
+     "kf:at": "pf1a:p21",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/swar-byte-comparison/tools/swar.py, 59 of 59 checks pass (data/swar-run.txt)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bytewise-comparison/#cost-1",
+     "@type": "kf:Statement",
+     "kf:kind": "cost",
+     "kf:text": "Steps: 8 for (93) as drafted, 6 for Juffa's (93); 14 (2008) or 13 (2016) for bytewise max and min; 20 for Lamport's problem; one MMIX BDIF gives monus directly.",
+     "kf:at": "pf1a:p21",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.21, answers 97-98; sources/registry.tsv:all4a-pre.ps.gz pp.10, 27"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bytewise-comparison/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Juffa found the 6-step comparison in 2013 (Volume 4A change of 30 Jun 2016); Lamport posed the mixed byte test in 1975.",
+     "kf:at": "v4a:p153",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:all4a-pre.ps.gz p.10; sources/registry.tsv:fasc1a.ps.gz exercise 97 p.59"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/swar/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.21 eq. (93) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/zero-byte-test/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.21: (93) reduces to (91) when y = l (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bitwise-boolean-operations/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.21 eq. (93) uses the median <xyz> (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },
@@ -17300,6 +17517,24 @@
      "kf:at": "pf1a:p22",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.22"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/fredman-willard-msb/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "What the 29 steps of (95) hold (answer 106): t1 flags the nonzero g-bit fields of x; y holds the g field flags packed into one g-bit number, copied into every field; t2 compares that number with the field constants of b (2^(g-1), ..., 2, 1), so its flags give lambda of the flag word; m isolates the leading nonzero field; z holds g copies of that field; t3 tests z the same way; the last multiplication by l sums the shifted flag words g-bit-wise, i.e. a sideways addition giving g*lambda(field index) + lambda(field).",
+     "kf:at": "pf1a:p88",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.88 answer 106; formula (95) p.22; executed in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/fredman-willard-msb/#data-1",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Executed literally as printed: correct for every nonzero x when g = 4 (n = 16, all 65535 values) and on edge plus random words for g = 8 (n = 64) and g = 16 (n = 256). Answer 106's left-shift-free variant (t2 + t2 in place of t2 << 1, final line replaced by a multiplication of t3 XOR (t3 >> g), masked with m) returned 2^(lambda x) on the same inputs.",
+     "kf:at": "pf1a:p22",
+     "kf:standing": "provisional",
+     "kf:evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
     }
    ],
    "kf:relation": [
@@ -28055,6 +28290,51 @@
      "kf:at": "pf1a:p8",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.8"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/ruler-function/#contract-1",
+     "@type": "kf:Statement",
+     "kf:kind": "contract",
+     "kf:text": "De Bruijn multiplication (52): with y = x & -x = 2^(rho x), (a*y mod 2^64) >> 58 is the 6-bit window of the multiplier a that starts rho x places below its top bit (zeros entering from the right); a works exactly when the 64 windows for rho = 0..63 are distinct, and decode is then the inverse of the window map. The printed 64-entry table (53) for a = #03f79d71b4ca8b09 was re-derived entry for entry as that inverse, and (52)+(53) returned rho x on all 64 powers of 2 and random words.",
+     "kf:at": "pf1a:p10",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.10 (52)-(53); executed in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/ruler-function/#assumption-1",
+     "@type": "kf:Statement",
+     "kf:kind": "assumption",
+     "kf:text": "x = 0: the mask method (49)/(50) returns 2^d - 1 (63 at 64 bits) and (52) returns decode[0] = 0 (the latter derived by execution). Answer 30 repairs (50) either by a final conditional set of 64 when x = 0, or by replacing its last two mask steps (mu_1, mu_0) with a 4-entry nibble table packed in the constant #300020104 indexed by four times the residual power of 2; for (51) it suffices that rhotab[0] = 8. All three were executed: rho 0 = 64 and rho unchanged elsewhere.",
+     "kf:at": "pf1a:p77",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.77 answer 30; executed in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/ruler-function/#theorem-2",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Derived (not in the source): the number of 2^d-bit multipliers a for which (52) is a valid ruler-function method is 2^(2^(d-1)-d+1); for 64-bit words (d = 6) this is 2^27 = 134,217,728. Proof idea: the 2^d windows are those of the string a followed by d-1 zeros, so a is valid iff that string is a linearised binary de Bruijn sequence of order d; each of the 2^(2^(d-1)-d) de Bruijn cycles (BEST theorem, exercise 2.3.4.2-23) contains the (d-1)-string 0...0 exactly twice, giving two cut points. The two cases are the multipliers whose top d bits are 0^d and those whose top d bits are 0^(d-1)1, in equal numbers. Checked by exhaustive search for d = 2, 3, 4 (2, 4, 32) and depth-first search for d = 5 (4096).",
+     "kf:at": "pf1a:p10",
+     "kf:standing": "provisional",
+     "kf:evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/ruler-function/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Derived finding: the constant the draft attributes to M. H. Martin (#03f79d71b4ca8b09, with reference to exercise 3.2.2-17) is a valid de Bruijn multiplier but is not the greedy prefer-one sequence of order 6 started from 000000 (Martin's 1934 rule as usually stated): the two agree on their leading 47 bits and differ from bit 47 on (prefer-one gives #03f79d71b4cb0a89, also a valid multiplier). The printed cycle is also no rotation of the lexicographically least (FKM, Algorithm F of 7.2.1.1) cycle, its complement, its reversal or its complemented reversal. What exercise 3.2.2-17 says about the constant is unknown here (Volume 2 is not a freely available source).",
+     "kf:at": "pf1a:p10",
+     "kf:standing": "provisional",
+     "kf:evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/ruler-function/#history-2",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Errata: the printed fascicle amends the attribution after (53) (err4f1, amendment for 4f1 p.10 dated 2010-05-26): the technique is credited to Luther Woodrum of IBM in 1967 (unpublished), with many later independent rediscoveries, replacing the draft's credit to Lauter (1997), Leiserson-Prokop-Randall and Seal (1994).",
+     "kf:at": "pf1a:p10",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/knuth/errata/err4f1.textxt (\\amendpage 4f1.10, 10.05.26); draft wording at sources/registry.tsv:fasc1a.ps.gz p.10"
     }
    ],
    "kf:relation": [
@@ -28678,6 +28958,15 @@
      "kf:at": "pf1a:p18",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.18-19"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/scattered-accumulator/#data-1",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Executed: for 4000 random 16-bit masks chi with random alien bits in both operands, ((z & chi) + (z' | ~chi)) & chi equals y + y' mod 2^(nu chi) scattered back under chi. The text's derivation forms (t | ~chi) + t' with t = z & chi, t' = z' & chi, the same sum with the roles of the operands exchanged.",
+     "kf:at": "pf1a:p19",
+     "kf:standing": "provisional",
+     "kf:evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
     }
    ],
    "kf:relation": [
@@ -29316,6 +29605,24 @@
      "kf:at": "pf1a:p27",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.27"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/sideways-addition/#data-1",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Executed: (62) Gillies-Miller with mu_{6,0..2} and the multiplier (11111111)_256, Wegner's loop (63), the dense-word loop y | (y+1) (counting zeros) and the identities (61) (rho x = 1 + nu(x-1) - nu x on test words; sum of rho k for k <= n equals n - nu n for every n <= 5000): all agree with the definition.",
+     "kf:at": "pf1a:p11",
+     "kf:standing": "provisional",
+     "kf:evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/sideways-addition/#limitation-2",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Not supplied by this draft: broadword rank and select (counting the 1s below a position, or locating the k-th 1). The only 'rank' material is preorder rank in the sideways-heap application (p.33-34) and the rank of a binary matrix (exercise 195, p.68); a full-text search of the repaired text layer finds no select operation. Prefix rank is immediate as nu(x & (2^k - 1)), but the draft does not discuss it.",
+     "kf:at": "pf1a:p33",
+     "kf:standing": "provisional",
+     "kf:evidence": "full-text search of the pdftotext layer of sources/registry.tsv:fasc1a.ps.gz by fascicle-inventory--broadword-operative-readback"
     }
    ],
    "kf:relation": [
@@ -30314,7 +30621,7 @@
      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/submask-enumeration/#method-1",
      "@type": "kf:Statement",
      "kf:kind": "method",
-     "kf:text": "Subcube generalisation: patterns such as 10*1*01* given by asterisk code a and bit code b (7.1.1-30); the successor is x' = ((x - (a + b)) & a) + b (eq. (85)); subsets of a set are the case a = chi, b = 0.",
+     "kf:text": "Subcube generalisation: patterns such as *10*1*01 (a = (10010100)_2, b = (01001001)_2) given by asterisk code a and bit code b (7.1.1-30); the successor is x' = ((x - (a + b)) & a) + b (eq. (85)); subsets of a set are the case a = chi, b = 0.",
      "kf:at": "pf1a:p18",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.18"
@@ -30327,6 +30634,15 @@
      "kf:at": "pf1a:p18",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.18"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/submask-enumeration/#method-3",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Going backwards (answer 79): the predecessor of x' among the submasks of chi is (x' - 1) & chi, and among the members of a subcube ((x' - b - 1) & a) + b; recorded there as part of Arndt's 'bit wizardry' routines (2001), origin unknown. Executed: (84) visits every submask of 63 twelve-bit masks in increasing order and wraps to 0 exactly after chi; both predecessor formulas invert their successors; (85) enumerates the worked subcube in increasing order.",
+     "kf:at": "pf1a:p84",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.84 answer 79; (84)-(85) p.18; executed in research/inventory/broadword-operative-readback/data/readback-run.txt"
     }
    ],
    "kf:relation": [
@@ -30820,10 +31136,37 @@
      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/swar/#method-3",
      "@type": "kf:Statement",
      "kf:kind": "method",
-     "kf:text": "Bytewise comparison t_j = 128[x_j < y_j] in 8 steps, via the median <x ~y z> of x, ~y and an auxiliary word z formed from x | h and y & ~h (eq. (93); exercise 96); with y = l it reduces to (91). Turning a flag word t into the byte index j: j = table[((a*t) mod 2^64) >> 56] with a = (2^56 - 1)/(2^7 - 1), or three shift-adds (eq. (94)). Mixed-radix and modulo-m vector arithmetic in exercises 88-93, 100-104.",
+     "kf:text": "Bytewise comparison t_j = 128[x_j < y_j] (eq. (93)): 8 steps in the 2008 draft, t = h & ~<x ybar z> with z = (x | h) - (y & hbar); replaced in Volume 4A (change of 30 Jun 2016) by Juffa's 6-step t = ((xbar & y) + (((xbar xor y) >> 1) & hbar)) & h; details, max/min and the borrow test against a constant in bytewise-comparison. Turning a flag word t into the byte index j: j = table[((a*t) mod 2^64) >> 56] with a = (2^56 - 1)/(2^7 - 1) (eq. (94)). Mixed-radix and modulo-m vector arithmetic in exercises 88-93, 100-104.",
      "kf:at": "pf1a:p21",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.21, p.20"
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.21 (read from a 150 dpi render), p.20; sources/registry.tsv:all4a-pre.ps.gz p.10"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/swar/#method-4",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Bytewise subtraction mod 256 (answer 88): z = (x xor ybar) & h, then z = ((x | h) - (y & hbar)) xor z; setting the high bits of x first means no borrow leaves a byte.",
+     "kf:at": "pf1a:p85",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz answer 88 p.85 (read from a 150 dpi render)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/swar/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Rounding variants of (88): changing its second line to z = (x | y) - z gives ceil((x_j + y_j)/2) (answer 92, Warren, from x + y = ((x | y) << 1) - (x xor y)); inserting z = z | ((x xor y) & l) before or after the second line rounds to odd, which is unbiased (answer 90). Subtraction analogue of (89): x - y = (x xor y) - ((xbar & y) << 1), borrows instead of carries (answer 93).",
+     "kf:at": "pf1a:p86",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz answers 90, 92, 93 p.86"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/swar/#data-1",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Ours: (87), (88), (89), answers 88, 90, 92 and 93 execute exactly over all 2^24 word pairs in a radix-16 three-field model, over all 65536 byte pairs at every byte position of 64-bit words with random context, and on 2*10^5 random 64-bit pairs; the (94) multiplier a = #2040810204081 maps the 256 possible flag words to 256 distinct top bytes, so the 256-byte table is well defined.",
+     "kf:at": "pf1a:p19",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/swar-byte-comparison/tools/swar.py, 59 of 59 checks pass (research/inventory/swar-byte-comparison/data/swar-run.txt)"
     }
    ],
    "kf:relation": [
@@ -30835,6 +31178,15 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf1a p.20 eqs. (90)-(92) (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bytewise-comparison/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a p.21 eq. (93) (sources/registry.tsv:fasc1a.ps.gz)"
     },
     {
      "@type": "kf:Relation",
@@ -35957,6 +36309,33 @@
      "kf:at": "pf1a:p20",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.20"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/zero-byte-test/#data-1",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Executed on words built from adversarial byte values: (90) is zero iff no byte is zero and then rho t = 8j + 7 at the rightmost zero byte; (91) gives exactly 128[x_j = 0] per byte; (91) with c*l (c <= 128) gives exactly 128[x_j < c] per byte (derived reason: (x_j | 128) >= c, so no borrow crosses a byte); (93) gives 128[x_j < y_j] for all byte values and reduces to (91) at y = l; (92) turns 'beaching', 'belching' into 'be*ching'; answer 94's first paragraph (t_j nonzero iff (x_j...x_0)_256 < (1...1)_256) holds.",
+     "kf:at": "pf1a:p20",
+     "kf:standing": "provisional",
+     "kf:evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/zero-byte-test/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Derived about (94): a = (2^56 - 1)/(2^7 - 1) = (1 + 2^7)(1 + 2^14)(1 + 2^28) exactly, so the three shift-and-add steps the text offers are the same multiplication; and for t = sum of f_j 2^(8j+7) the top byte of a*t mod 2^64 is exactly the flag pattern (f_7...f_0)_2, so the 256-byte table is indexed by the flag pattern itself (checked for all 256 patterns).",
+     "kf:at": "pf1a:p21",
+     "kf:standing": "provisional",
+     "kf:evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/zero-byte-test/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Finding: answer 94's general statement (for an arbitrary constant l = (l_7...l_0)_256, t_j is nonzero iff (x_j...x_0)_256 < (l_j...l_0)_256 and x_j < 128) is false as stated. With b_j the borrow from the lower bytes, executing (90) over all 256 x 256 x 2 values of (x_j, l_j, b_j) shows t_j nonzero iff x_j < 128 and x_j < l_j + b_j <= x_j + 128; the printed condition omits the upper bound and disagrees in 16384 of the 131072 cases, all with l_j >= 128 (for l_j = 128 only at x_j = 0 with a borrow). Smallest-shaped counterexample: x = 0, l = #c80a, byte 1. The statement is right when every l_j <= 127, and the main text's use (c*l with c <= 128, testing whether any byte is below c) remains exact. No entry of err4f1 or err4a addresses it (searched 2026-12-06); whether the printed fascicle keeps the statement is unknown.",
+     "kf:at": "pf1a:p86",
+     "kf:standing": "provisional",
+     "kf:evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt; statement read at sources/registry.tsv:fasc1a.ps.gz p.86 (answer 94)"
     }
    ],
    "kf:relation": [

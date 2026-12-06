@@ -40,6 +40,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-5
 - [Branchless computation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/branchless-computation/)
 - [2-adic chains and n-bit broadword chains](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/broadword-chain/)
 - [Broadword computing](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/broadword-computing/)
+- [Bytewise comparison (SWAR less-than flags)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/bytewise-comparison/)
 - [3x3 cellular automaton on a bitmap](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/cellular-automaton-3x3/)
 - [Corollary 7.1.3I (functions no 2-adic chain computes)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/corollary-7-1-3i/)
 - [Corollary 7.1.3L (binary logarithm needs Omega(log log n) steps)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/corollary-7-1-3l/)
@@ -102,7 +103,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-5
 
 ## Declared coverage
 
-- **Inventoried**: 100% of sections (1 of 1: 7.1.3 with 22 run-in subsections, 4 algorithms in the text and 7 in answers, Program R, 10 lemmas/theorems/corollaries, Figs. 11-19, Tables 1-2, 217 exercises in a sidecar; 65 concept records with locators, relations and provisional MSC2020/ACM CCS/OEIS facets); operative readback of the Benes records (permutation-network, bit-permutation-by-delta-swaps, delta-swap): routing procedure, mask recursion and printed mask tables recovered from answers 51-62 and executed (fascicle-inventory--benes-operative-readback); operative readback of Conway's field (nim-multiplication, nim, nim-sum): product, Q_n matrices, MXOR constants, Lenstra division and criterion, second-order nim from exercises 8-13 and answers, 50 executed checks (fascicle-inventory--nim-field-operative)
+- **Inventoried**: 100% of sections (1 of 1: 7.1.3 with 22 run-in subsections, 4 algorithms in the text and 7 in answers, Program R, 10 lemmas/theorems/corollaries, Figs. 11-19, Tables 1-2, 217 exercises in a sidecar; 65 concept records with locators, relations and provisional MSC2020/ACM CCS/OEIS facets); operative readback of the Benes records (permutation-network, bit-permutation-by-delta-swaps, delta-swap): routing procedure, mask recursion and printed mask tables recovered from answers 51-62 and executed (fascicle-inventory--benes-operative-readback); broadword readback: rho, lambda, nu, byte tests, fragmented fields, Fredman-Willard, Algorithms B and K executed (66 checks), answer-94 general-l statement found false (candidate erratum) and de Bruijn multiplier count derived (fascicle-inventory--broadword-operative-readback); operative readback of Conway's field (nim-multiplication, nim, nim-sum): product, Q_n matrices, MXOR constants, Lenstra division and criterion, second-order nim from exercises 8-13 and answers, 50 executed checks (fascicle-inventory--nim-field-operative)
 - **Errata resolved**: unknown (errata are keyed to the printed v4f1; err4f1 not yet aligned with this draft)
 - **State**: provisional record set (fascicle-inventory--pf1a-bitwise)
 

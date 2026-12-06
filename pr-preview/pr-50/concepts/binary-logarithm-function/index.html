@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=e0d34c607bd6">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=8e8d705b905c">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -265,6 +265,8 @@
       
         
           
+        
+      
         
       
         
@@ -8066,6 +8068,8 @@
       
         
       
+        
+      
     
     
     
@@ -11636,6 +11640,33 @@
     
   
   Buffered ran_array and ranf_array generators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bytewise-comparison/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Bytewise comparison (SWAR less-than flags)
 
     
   </span>
@@ -18939,13 +18970,13 @@
 <p class="kf-aside">Statements in the inventory&#x27;s own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.</p>
 
 <h3 id="content-what">What it is<a class="headerlink" href="#content-what" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--definition" id="definition-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-1" title="Link to this statement">definition</a> <i class="kf-v">λ</i> <i class="kf-v">x</i> = floor(lg <i class="kf-v">x</i>), the position of the leftmost 1, defined for positive integers (pf1a p.10; 4.6.3-(6)). Recurrence <i class="kf-v">λ</i> 1 = 0, <i class="kf-v">λ</i>(2<i class="kf-v">x</i>) = <i class="kf-v">λ</i>(2<i class="kf-v">x</i>+1) = <i class="kf-v">λ</i>(<i class="kf-v">x</i>) + 1 (eq. (54)). For a bit set X it gives max X.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 10 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.10</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--definition" id="definition-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-1" title="Link to this statement">definition</a> <i class="kf-v">λ</i> <i class="kf-v">x</i> = floor(lg <i class="kf-v">x</i>), the position of the leftmost 1, defined for positive integers (pf1a p.10; 4.6.3-(6)). Recurrence <i class="kf-v">λ</i> 1 = 0, <i class="kf-v">λ</i>(2<i class="kf-v">x</i>) = <i class="kf-v">λ</i>(2<i class="kf-v">x</i>+1) = <i class="kf-v">λ</i>(<i class="kf-v">x</i>) + 1 (eq. (54)). For a bit set X it gives max X.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 10 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.10</span></p></div><div class="kf-stmt kf-stmt--contract" id="contract-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#contract-1" title="Link to this statement">contract</a> Brodal's Algorithm B (p.22) restated: input 0 &lt; <i class="kf-v">x</i> &lt; <span class="arithmatex" data-src="2^n">\(2^{n}\)</span> with <i class="kf-v">n</i> = <i class="kf-v">d</i> <span class="arithmatex" data-src="2^d">\(2^{d}\)</span>. B1 reduces <i class="kf-v">x</i> below <span class="arithmatex" data-src="2^(2^d)">\(2^{(2^{d})}\)</span> by conditional halvings of the exponent range, accumulating their sizes in <i class="kf-v">λ</i>; B2 replicates the residue into <i class="kf-v">d</i> fields of <span class="arithmatex" data-src="2^d">\(2^{d}\)</span> bits; B3 clears in field <i class="kf-v">j</i> the positions marked by <span class="arithmatex" data-src="mu_{d,j}">\(\mu_{d,j}\)</span>; B4 applies Lynch's test (58) in all fields at once, so the high bit of field <i class="kf-v">j</i> is bit <i class="kf-v">j</i> of <i class="kf-v">λ</i> of the residue, by (96); B5 gathers the <i class="kf-v">d</i> flags into the top <i class="kf-v">d</i> bits with ceil(lg <i class="kf-v">d</i>) shift-adds; B6 adds them. Executed exactly as printed: exhaustive for <i class="kf-v">d</i> = 2 (<i class="kf-v">n</i> = 8) and <i class="kf-v">d</i> = 3 (<i class="kf-v">n</i> = 24), edge and random words for <i class="kf-v">d</i> = 4 (<i class="kf-v">n</i> = 64) and <i class="kf-v">d</i> = 5 (<i class="kf-v">n</i> = 160); answer 109 (<i class="kf-v">ρ</i> via Algorithm B on <i class="kf-v">x</i> &amp; -x) also executed.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 22 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.22 Algorithm B; p.88 answers 108-109; executed in <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt" rel="noopener"><code>research/inventory/broadword-operative-readback/data/readback-run.txt</code></a></span></p></div><div class="kf-stmt kf-stmt--contract" id="contract-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#contract-2" title="Link to this statement">contract</a> Algorithm K (answer 110): for <i class="kf-v">n</i> = <span class="arithmatex" data-src="2^(2^e)">\(2^{(2^{e})}\)</span> and 0 ≤ <i class="kf-v">x</i> &lt; <i class="kf-v">n</i> it forms <span class="arithmatex" data-src="2^x">\(2^{x}\)</span> in O(<i class="kf-v">e</i>) steps using only constant shifts, with s-bit fields, <i class="kf-v">s</i> = <span class="arithmatex" data-src="2^d">\(2^{d}\)</span>, <i class="kf-v">d</i> = <span class="arithmatex" data-src="2^e">\(2^{e}\)</span> − <i class="kf-v">e</i>: stretch the low <i class="kf-v">d</i> bits of <i class="kf-v">x</i> so bit <i class="kf-v">j</i> fills field <i class="kf-v">j</i> (K1), XOR with the minterm masks <span class="arithmatex" data-src="mu_{d,j}">\(\mu_{d,j}\)</span> (K2), AND-compress so that one bit <span class="arithmatex" data-src="2^(x mod s)">\(2^{(x mod s)}\)</span> survives (K3), then replicate and select by the high bits of <i class="kf-v">x</i> with masks <span class="arithmatex" data-src="mu_{2^e,j}">\(\mu_{2^{e},j}\)</span> (K4). Executed as printed for <i class="kf-v">e</i> = 2 (<i class="kf-v">n</i> = 16) and <i class="kf-v">e</i> = 3 (<i class="kf-v">n</i> = 256) on every <i class="kf-v">x</i>, and for <i class="kf-v">e</i> = 4 (<i class="kf-v">n</i> = 65536) on 4696 values of <i class="kf-v">x</i>.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/exercises/">§7.1.3, answers</a>, p. 88 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.88-89 answer 110; executed in <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt" rel="noopener"><code>research/inventory/broadword-operative-readback/data/readback-run.txt</code></a></span></p></div></div>
 
 <h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Computation: float and extract the exponent (MMIX FLOTU, SUB, SR; 6 cycles; eq. (55)); binary reduction on a <span class="arithmatex" data-src="2^d">\(2^{d}\)</span>-bit word: <i class="kf-v">λ</i> += <span class="arithmatex" data-src="2^k">\(2^{k}\)</span> and <i class="kf-v">x</i> &gt;≥ <span class="arithmatex" data-src="2^k">\(2^{k}\)</span> whenever <i class="kf-v">x</i> &gt;&gt; <span class="arithmatex" data-src="2^k">\(2^{k}\)</span> ≠ 0, <i class="kf-v">k</i> = <i class="kf-v">d</i>−1 down to 0, finishing with a 256-entry table (eq. (56)); isolate the leftmost 1 by smearing right <i class="kf-v">y</i> |= <i class="kf-v">y</i> &gt;&gt; <span class="arithmatex" data-src="2^k">\(2^{k}\)</span> (0 ≤ <i class="kf-v">k</i> &lt; <i class="kf-v">d</i>) then <i class="kf-v">y</i> ^ (<i class="kf-v">y</i> &gt;&gt; 1) (eq. (57), Warren). Lynch's test (2006): for unsigned <i class="kf-v">x</i>, <i class="kf-v">y</i>, <i class="kf-v">λ</i> <i class="kf-v">x</i> = <i class="kf-v">λ</i> <i class="kf-v">y</i> iff <i class="kf-v">x</i> ^ <i class="kf-v">y</i> ≤ <i class="kf-v">x</i> &amp; <i class="kf-v">y</i> (eq. (58)). Broadword: Fredman-Willard O(1) with multiplications (eq. (95)); Brodal's multiplication-free O(log log <i class="kf-v">n</i>) Algorithm B, based on <i class="kf-v">λ</i> <i class="kf-v">x</i> = [<i class="kf-v">λ</i> <i class="kf-v">x</i> = <i class="kf-v">λ</i>(<i class="kf-v">x</i> &amp; ~mu0)] + 2[<i class="kf-v">λ</i> <i class="kf-v">x</i> = <i class="kf-v">λ</i>(<i class="kf-v">x</i> &amp; ~mu1)] + … (eq. (96)); Algorithm K (answer 110) computes 1 &lt;&lt; <i class="kf-v">λ</i> <i class="kf-v">x</i> in O(log log <i class="kf-v">n</i>) constant-shift steps.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 10 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.10, p.11, p.2, p.22</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Computation: float and extract the exponent (MMIX FLOTU, SUB, SR; 6 cycles; eq. (55)); binary reduction on a <span class="arithmatex" data-src="2^d">\(2^{d}\)</span>-bit word: <i class="kf-v">λ</i> += <span class="arithmatex" data-src="2^k">\(2^{k}\)</span> and <i class="kf-v">x</i> &gt;≥ <span class="arithmatex" data-src="2^k">\(2^{k}\)</span> whenever <i class="kf-v">x</i> &gt;&gt; <span class="arithmatex" data-src="2^k">\(2^{k}\)</span> ≠ 0, <i class="kf-v">k</i> = <i class="kf-v">d</i>−1 down to 0, finishing with a 256-entry table (eq. (56)); isolate the leftmost 1 by smearing right <i class="kf-v">y</i> |= <i class="kf-v">y</i> &gt;&gt; <span class="arithmatex" data-src="2^k">\(2^{k}\)</span> (0 ≤ <i class="kf-v">k</i> &lt; <i class="kf-v">d</i>) then <i class="kf-v">y</i> ^ (<i class="kf-v">y</i> &gt;&gt; 1) (eq. (57), Warren). Lynch's test (2006): for unsigned <i class="kf-v">x</i>, <i class="kf-v">y</i>, <i class="kf-v">λ</i> <i class="kf-v">x</i> = <i class="kf-v">λ</i> <i class="kf-v">y</i> iff <i class="kf-v">x</i> ^ <i class="kf-v">y</i> ≤ <i class="kf-v">x</i> &amp; <i class="kf-v">y</i> (eq. (58)). Broadword: Fredman-Willard O(1) with multiplications (eq. (95)); Brodal's multiplication-free O(log log <i class="kf-v">n</i>) Algorithm B, based on <i class="kf-v">λ</i> <i class="kf-v">x</i> = [<i class="kf-v">λ</i> <i class="kf-v">x</i> = <i class="kf-v">λ</i>(<i class="kf-v">x</i> &amp; ~mu0)] + 2[<i class="kf-v">λ</i> <i class="kf-v">x</i> = <i class="kf-v">λ</i>(<i class="kf-v">x</i> &amp; ~mu1)] + … (eq. (96)); Algorithm K (answer 110) computes 1 &lt;&lt; <i class="kf-v">λ</i> <i class="kf-v">x</i> in O(log log <i class="kf-v">n</i>) constant-shift steps.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 10 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.10, p.11, p.2, p.22</span></p></div><div class="kf-stmt kf-stmt--method" id="method-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-2" title="Link to this statement">method</a> Memory-free finish for (56) (answer 107): one more conditional 4-bit reduction leaves 1 ≤ <i class="kf-v">y</i> &lt; 16, and <i class="kf-v">λ</i> <i class="kf-v">y</i> is read from a 2-bit-per-entry table packed into the 32-bit constant #ffffaa50, shifted right by 2<i class="kf-v">y</i>; executed, equal to <i class="kf-v">λ</i> on all test words.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/exercises/">§7.1.3, answers</a>, p. 88 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.88 answer 107; executed in <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt" rel="noopener"><code>research/inventory/broadword-operative-readback/data/readback-run.txt</code></a></span></p></div></div>
 
 <h3 id="content-results">Results<a class="headerlink" href="#content-results" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--theorem" id="theorem-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-1" title="Link to this statement">theorem</a> Lower bound: more than lg <i class="kf-v">d</i> nonshift steps when <i class="kf-v">n</i> = <i class="kf-v">d</i> <span class="arithmatex" data-src="2^d">\(2^{d}\)</span> &gt; 2 (Corollary L). No two-operation analogue of <i class="kf-v">x</i> &amp; -x exists for the leftmost 1 (p.11).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 11 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.11</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--theorem" id="theorem-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-1" title="Link to this statement">theorem</a> Lower bound: more than lg <i class="kf-v">d</i> nonshift steps when <i class="kf-v">n</i> = <i class="kf-v">d</i> <span class="arithmatex" data-src="2^d">\(2^{d}\)</span> &gt; 2 (Corollary L). No two-operation analogue of <i class="kf-v">x</i> &amp; -x exists for the leftmost 1 (p.11).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 11 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.11</span></p></div><div class="kf-stmt kf-stmt--theorem" id="theorem-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-2" title="Link to this statement">theorem</a> Lynch's test (58) was executed exhaustively on all pairs of positive 10-bit integers and on random 64-bit pairs, including pairs forced to share <i class="kf-v">λ</i>. Derived remark: at <i class="kf-v">x</i> = <i class="kf-v">y</i> = 0 the test returns true although <i class="kf-v">λ</i> 0 is undefined, so a caller must exclude 0.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 11 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> derived by fascicle-inventory--broadword-operative-readback; checked in <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt" rel="noopener"><code>research/inventory/broadword-operative-readback/data/readback-run.txt</code></a></span></p></div></div>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span> <a href="../../works/pf1a/7.1.3/">§7.1.3 Bitwise tricks and techniques</a></td></tr></tbody></table></div>
@@ -19089,13 +19120,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=e0d34c607bd6"></script>
+        <script src="../../assets/javascripts/find-core.js?v=8e8d705b905c"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=e0d34c607bd6"></script>
+        <script src="../../assets/javascripts/kf.js?v=8e8d705b905c"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=e0d34c607bd6"></script>
+        <script src="../../assets/javascripts/katex.js?v=8e8d705b905c"></script>
       
     
   </body>

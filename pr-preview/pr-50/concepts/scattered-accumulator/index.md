@@ -28,6 +28,11 @@ Statements in the inventory's own words and notation, each located on a page of 
 - **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf1a/7.1.3/), p. 18 (draft pagination); observed): Generalises the submask successor (84) and subcube successor (85) (adding 1 inside the accumulator), and makes the sheep-and-goats untangling unnecessary for such arithmetic (p.18-19).
   Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/sources/#src-fasc1a-ps-gz) p.18-19
 
+### Cost and measurements
+
+- **data** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf1a/7.1.3/), p. 19 (draft pagination); provisional): Executed: for 4000 random 16-bit masks chi with random alien bits in both operands, ((z & chi) + (z' | ~chi)) & chi equals y + y' mod 2^(nu chi) scattered back under chi. The text's derivation forms (t | ~chi) + t' with t = z & chi, t' = z' & chi, the same sum with the roles of the operands exchanged.
+  Evidence: derived by fascicle-inventory--broadword-operative-readback; checked in [`research/inventory/broadword-operative-readback/data/readback-run.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt)
+
 ## Where it is treated
 
 | How | Section |

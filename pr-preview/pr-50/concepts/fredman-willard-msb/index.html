@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=e0d34c607bd6">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=8e8d705b905c">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -265,6 +265,8 @@
       
         
           
+        
+      
         
       
         
@@ -8066,6 +8068,8 @@
       
         
       
+        
+      
     
     
     
@@ -11529,6 +11533,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../bytewise-comparison/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Bytewise comparison (SWAR less-than flags)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../catalan-number/" class="md-nav__link">
         
   
@@ -12919,10 +12950,32 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#content-results" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
         Results
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Cost and measurements
       </span>
     </span>
   </a>
@@ -18816,10 +18869,32 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#content-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        How it works
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#content-results" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
         Results
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Cost and measurements
       </span>
     </span>
   </a>
@@ -18916,8 +18991,14 @@
 <h2 id="content">Content<a class="headerlink" href="#content" title="Permanent link">&para;</a></h2>
 <p class="kf-aside">Statements in the inventory&#x27;s own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.</p>
 
+<h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> What the 29 steps of (95) hold (answer 106): t1 flags the nonzero g-bit fields of <i class="kf-v">x</i>; <i class="kf-v">y</i> holds the <i class="kf-v">g</i> field flags packed into one g-bit number, copied into every field; t2 compares that number with the field constants of <i class="kf-v">b</i> (<span class="arithmatex" data-src="2^(g-1)">\(2^{(g-1)}\)</span>, …, 2, 1), so its flags give <i class="kf-v">λ</i> of the flag word; <i class="kf-v">m</i> isolates the leading nonzero field; <i class="kf-v">z</i> holds <i class="kf-v">g</i> copies of that field; t3 tests <i class="kf-v">z</i> the same way; the last multiplication by <i class="kf-v">l</i> sums the shifted flag words g-bit-wise, i.e. a sideways addition giving <i class="kf-v">g</i>*<i class="kf-v">λ</i>(field index) + <i class="kf-v">λ</i>(field).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/exercises/">§7.1.3, answers</a>, p. 88 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.88 answer 106; formula (95) p.22; executed in <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt" rel="noopener"><code>research/inventory/broadword-operative-readback/data/readback-run.txt</code></a></span></p></div></div>
+
 <h3 id="content-results">Results<a class="headerlink" href="#content-results" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--theorem" id="theorem-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-1" title="Link to this statement">theorem</a> Statement (pf1a p.22, eq. (95)): O(1) broadword steps compute <i class="kf-v">λ</i> <i class="kf-v">x</i> for any nonzero n-bit <i class="kf-v">x</i>, however large <i class="kf-v">n</i>, when <i class="kf-v">n</i> = <span class="arithmatex" data-src="g^2">\(g^{2}\)</span> with <i class="kf-v">g</i> a power of 2 (M. L. Fredman and D. E. Willard). The 29-step scheme treats the word as <i class="kf-v">g</i> fields of <i class="kf-v">g</i> bits: a field-wise nonzero test in the style of (91) (with <i class="kf-v">l</i> = (<span class="arithmatex" data-src="2^n">\(2^{n}\)</span> − 1)/(<span class="arithmatex" data-src="2^g">\(2^{g}\)</span> − 1) and <i class="kf-v">h</i> = <span class="arithmatex" data-src="2^(g-1)">\(2^{(g-1)}\)</span> <i class="kf-v">l</i>), multiplications by constants to gather the field flags into one field and to broadcast, a second field test to locate the leading nonzero field, extraction of that field, and a final combination of the two partial logarithms (exercise 106).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 22 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.22</span></p></div></div>
+
+<h3 id="content-cost">Cost and measurements<a class="headerlink" href="#content-cost" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--data" id="data-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-1" title="Link to this statement">data</a> Executed literally as printed: correct for every nonzero <i class="kf-v">x</i> when <i class="kf-v">g</i> = 4 (<i class="kf-v">n</i> = 16, all 65535 values) and on edge plus random words for <i class="kf-v">g</i> = 8 (<i class="kf-v">n</i> = 64) and <i class="kf-v">g</i> = 16 (<i class="kf-v">n</i> = 256). Answer 106's left-shift-free variant (t2 + t2 in place of t2 &lt;&lt; 1, final line replaced by a multiplication of t3 XOR (t3 &gt;&gt; <i class="kf-v">g</i>), masked with <i class="kf-v">m</i>) returned <span class="arithmatex" data-src="2^(lambda x)">\(2^{(\lambda  x)}\)</span> on the same inputs.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 22 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> derived by fascicle-inventory--broadword-operative-readback; checked in <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt" rel="noopener"><code>research/inventory/broadword-operative-readback/data/readback-run.txt</code></a></span></p></div></div>
 
 <h3 id="content-limitations">Limitations<a class="headerlink" href="#content-limitations" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--limitation" id="limitation-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#limitation-1" title="Link to this statement">limitation</a> Caveat stated in the text: impractical, since five of the 29 steps are multiplications, and multiplication by a constant needs <i class="kf-v">Ω</i>(log <i class="kf-v">n</i>) bitwise steps (Corollary M).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 22 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.22</span></p></div></div>
@@ -19064,13 +19145,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=e0d34c607bd6"></script>
+        <script src="../../assets/javascripts/find-core.js?v=8e8d705b905c"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=e0d34c607bd6"></script>
+        <script src="../../assets/javascripts/kf.js?v=8e8d705b905c"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=e0d34c607bd6"></script>
+        <script src="../../assets/javascripts/katex.js?v=8e8d705b905c"></script>
       
     
   </body>
