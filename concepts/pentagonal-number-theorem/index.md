@@ -39,6 +39,16 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 | pf3b [§7.2.1.4 exercise 22](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-22-about) | uses | prove | (observed) |
 | pf3b [§7.2.1.4 exercise 24](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-24-about) | uses | prove | (observed) |
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f3.textxt:148`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-148) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 113, replacement for first paragraph of answer 23 | answer | Replacement for the first paragraph of answer 23 (solution by Marc van Leeuwen) with a product identity. | (observed) |
+| [`err4f3.textxt:45`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-45) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 42, line 1 | history | Specifies that the Jacobi identity was published in 1829. | (observed) |
+| [`err4f3.textxt:50`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-50) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 43, replacement for lines $-11$ through $-2$ | new-text | Replacement passage deriving the partition generating function via Poisson summation with an explicit Gaussian integral (27)-(29). | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

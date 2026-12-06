@@ -17,7 +17,7 @@ Counts of records actually present, per work, beside each work's declared covera
 | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | Fascicle | 8 | 0 | 0 | 0 | 0 | 96 | provisional page map only: 3 of 3 sections located (7, 7.1.1, 7.1.2) with printed page zones from 13 draft-to-print anchors; item lists, counts and defines/uses unknown |
 | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 116 | 0% (no unit records yet) |
 | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 226 | 0% (no unit records yet) |
-| [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
+| [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 181 | 0% (no unit records yet) |
 | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |

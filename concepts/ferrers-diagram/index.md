@@ -43,6 +43,16 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 | pf3b [§7.2.1.4 exercise 57](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-57-about) | concerns | prove | (observed) |
 | pf3b [§7.2.1.4 exercise 70](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-70-about) | concerns | prove, characterise | (observed) |
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f3.textxt:144`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-144) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 111, replacement for second paragraph of answer 14 | answer | Second paragraph of answer 14 is replaced with a Durfee-rectangle parametrisation of distinct parts. | (observed) |
+| [`err4f3.textxt:39`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-39) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 40, line 5 before {\eq(11)} | wording | Replaces rows-and-columns transposition by reflecting the Ferrers diagram about its main diagonal. | (observed) |
+| [`err4f3.textxt:102`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-102) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 81, line 7 after the illustration | wording | "Ferrers diagram" is replaced by "tableau shape". | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

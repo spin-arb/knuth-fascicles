@@ -31,6 +31,19 @@ The number of partitions of an n-element set, written varpi_n (pf3b p.28); compu
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f3.textxt:86`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-86) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 67, lines 6 and 7 | math | The approximation criterion is restated with absolute-value sums over B and C and the sum over A union C. | (observed) |
+| [`err4f3.textxt:87`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-87) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 67, line 14 | math | The sign of an exponent in an error term is corrected. | (observed) |
+| [`err4f3.textxt:88`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-88) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 67, line $-3$ | math | A big-O exponent is tightened to 9epsilon-2. | (observed) |
+| [`err4f3.textxt:89`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-89) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 68, on the line following {\eq(23)} | wording | Clarifies that the saddle point is for the new integrand. | (observed) |
+| [`err4f3.textxt:90`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-90) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 69, line $-2$ | math | A list of coefficients is replaced by scaled forms b_k/n^k. | (observed) |
+| [`err4f3.textxt:91`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-91) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 72, line $-20$ | cross-ref | Cross-reference moves from equation (47) to (46). | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

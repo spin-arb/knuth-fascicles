@@ -31,6 +31,16 @@ The shadow of a t-combination is the set of its (t-1)-element subsets, and the s
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f3.textxt:22`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-22) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 19, line $-2$ | math | Adds the initial condition on the sequence before the argument in the shadow material. | (observed) |
+| [`err4f3.textxt:23`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-23) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 20, line $-2$ | wording | "In cross order" becomes "in increasing cross order". | (observed) |
+| [`err4f3.textxt:24`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-24) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 22, line $-5$ | wording | Marks the start of the proof explicitly with a proof label. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

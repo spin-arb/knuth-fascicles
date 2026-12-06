@@ -28,6 +28,14 @@ Listings of restricted growth strings that change one digit per step: Gideon Ehr
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f3.textxt:83`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-83) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 63, an explanatory sentence to follow \eq(9) | new-text | Adds a sentence explaining how the sequence starts and which two forms alternate as j decreases. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

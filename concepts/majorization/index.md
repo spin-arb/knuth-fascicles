@@ -102,6 +102,14 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
 | [`err4f0.textxt:66`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-66) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 173, replacement for answer 109(d) | answer | Part (d) of answer 109 is replaced: a distributive mixed-radix majorization lattice, with Stanley's observation that the figure is the order-ideal lattice of a triangular grid. | (observed) |
+| [`err4f3.textxt:162`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-162) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 118, part {(b)} of answer 54 | math | n-kl becomes n+kl in three places. | (observed) |
+| [`err4f3.textxt:163`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-163) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 118, line 3 of answer 54 | math | Subscript a'_k becomes a'_l in line 3. | (observed) |
+| [`err4f3.textxt:164`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-164) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 118, the end of answer 54{(c)} | math | Replaces the inequality chain at the end of part (c) by a corrected min-based chain. | (observed) |
+| [`err4f3.textxt:165`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-165) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 118, in part {(f)} of answer 54 | math | Part (f) is specialised to the join and illustrated with an example from Fig. 52. | (observed) |
+| [`err4f3.textxt:166`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-166) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 118, and 119, simplification of answer {55(a)} | algorithm | Simplifies answer 55(a): defines k, l and m directly and gives the two cases for c. | (observed) |
+| [`err4f3.textxt:76`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-76) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 58, line 1 of exercise 54 | exercise | Exercise 54 now defines majorization of one partition by another before using it. | (observed) |
+| [`err4f3.textxt:77`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-77) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 58, line 9 of exercise 55 | exercise | A condition in exercise 55 is strengthened with a second inequality. | (observed) |
+| [`err4f3.textxt:79`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-79) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 60, line 2 of exercise 57 | exercise | Exercise 57 adds that rows and columns can be permuted into nonincreasing order. | (observed) |
 
 ## Research
 

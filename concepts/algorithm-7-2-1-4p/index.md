@@ -39,6 +39,17 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 | pf3b [§7.2.1.4 exercise 46](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-46-about) | concerns | analyse | (observed) |
 | pf3b [§7.2.1.4 exercise 52](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-52-about) | concerns | compute | (observed) |
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f3.textxt:33`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-33) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 38, line 3 | notation | Adds that a_0 is set to zero. | (observed) |
+| [`err4f3.textxt:34`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-34) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 38, replacement for step P1 | algorithm | Replacement text for step P1: sets a_m to 1 for m>1, then m to 1 and a_0 to 0. | (observed) |
+| [`err4f3.textxt:35`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-35) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 38, replacement for step P4 | algorithm | Replacement for step P4: sets a_q to 1, decrements q, increments m, returns to P3, and notes the resulting tail of ones. | (observed) |
+| [`err4f3.textxt:56`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-56) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 49, two lines before {\eq(52)} | wording | Clarifies where the comparison happens in steps P2 and P6. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

@@ -27,6 +27,20 @@ Visits all partitions of a multiset {n_1*1,...,n_m*m} with a stack of (component
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f3.textxt:182`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-182) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 141, lines 2 and 3 of answer 68 | new-text | Replaces the maximum-level statement with the values of l+1 and b at the maximum and advises ordering multiplicities. | (observed) |
+| [`err4f3.textxt:95`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-95) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 75, replacement for {\eq(57)} | table | Replacement for the worked table (57) of Algorithm M values. | (observed) |
+| [`err4f3.textxt:96`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-96) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 75, line $-2$ | math | Index ranges of c, u, v are extended from n to mn. | (observed) |
+| [`err4f3.textxt:97`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-97) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 76, restatement of step M2 | algorithm | Restates step M2 as an explicit loop with a flag for the case u_k = 0. | (observed) |
+| [`err4f3.textxt:98`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-98) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 76, line 25 | cross-ref | Adds a pointer to exercise 68. | (observed) |
+| [`err4f3.textxt:106`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-106) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 85, line 1 of exercise 68 | exercise | Exercise 68 now asks how large variables l and b get, rated 21 rather than the stack size. | (observed) |
+| [`err4f3.textxt:107`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-107) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 85, line 1 of exercise 69 | exercise | Rating of exercise 69 raised. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

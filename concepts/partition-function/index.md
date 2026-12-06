@@ -55,6 +55,24 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 | pf3b [§7.2.1.4 exercise 65](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-65-about) | concerns | design | (observed) |
 | pf3b [§7.2.1.4 exercise 72](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-72-about) | concerns | prove, derive | (observed) |
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f3.textxt:141`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-141) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 111, line 3 of answer 11 | math | Answer 11 says infinite product with explicit factors for 10^k, 2*10^k, 5*10^k. | (observed) |
+| [`err4f3.textxt:152`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-152) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 114, Replacement for answer 27 | answer | Replacement answer 27 proving the Gaussian-integral formula (28) used in the text. | (observed) |
+| [`err4f3.textxt:158`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-158) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 116, new answer 40 | new-text | New answer 40 (generating function via a q-binomial and theorem C). | (observed) |
+| [`err4f3.textxt:46`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-46) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 42, the line after {\eq(21)} | math | Adds the condition t>0 to the substitution z=e^{-t}. | (observed) |
+| [`err4f3.textxt:47`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-47) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 42, in {\eq(23)} | math | Equation (23) is extended to show its right-hand side as an explicit sum. | (observed) |
+| [`err4f3.textxt:48`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-48) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 43, lines 10 and 11 | wording | Lines 10-11 about a rectangle contour are replaced (new text not on the head line). | (observed) |
+| [`err4f3.textxt:50`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-50) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 43, replacement for lines $-11$ through $-2$ | new-text | Replacement passage deriving the partition generating function via Poisson summation with an explicit Gaussian integral (27)-(29). | (observed) |
+| [`err4f3.textxt:53`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-53) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 47, line 2 before {\eq(47)} | math | Adds an error term to the stated approximation. | (observed) |
+| [`err4f3.textxt:54`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-54) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 48, line 2 after the top illustration | math | Error bound is changed to include a triple-log factor. | (observed) |
+| [`err4f3.textxt:55`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-55) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 48, the line after {\eq(50)} | math | The size condition now applies to both m and n. | (observed) |
+| [`err4f3.textxt:57`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-57) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 49, line $-1$ | math | A constant in an asymptotic bound is corrected. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

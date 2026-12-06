@@ -49,6 +49,21 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 | pf3b [§7.2.1.4 exercise 57](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-57-about) | concerns | prove | (observed) |
 | pf3b [§7.2.1.4 exercise 59](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-59-about) | concerns | characterise, compute | (observed) |
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f3.textxt:139`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-139) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 110, improved answer 6 | answer | Answer 6 is rewritten as an algorithm walking the rim of the diagram, with running-time remark. | (observed) |
+| [`err4f3.textxt:140`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-140) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 110, last line of answer 8 | math | Last line of answer 8 now names the conjugate of the partition. | (observed) |
+| [`err4f3.textxt:39`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-39) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 40, line 5 before {\eq(11)} | wording | Replaces rows-and-columns transposition by reflecting the Ferrers diagram about its main diagonal. | (observed) |
+| [`err4f3.textxt:40`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-40) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 40, line 6 after {\eq(11)} | math | The conjugate formula gets the side condition m<n. | (observed) |
+| [`err4f3.textxt:51`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-51) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 45, line 3 before {\eq(40)} | wording | "By considering" becomes "by transposing". | (observed) |
+| [`err4f3.textxt:58`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-58) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 50, line 10 | math | The conjugate formula gets the side condition m<n. | (observed) |
+| [`err4f3.textxt:61`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-61) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 54, new wording for exercise 8 | exercise | Rewords exercise 8 as asking for the rim representation of the conjugate partition. | (observed) |
+| [`err4f3.textxt:80`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-80) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 60, line 2 of exercise 59 | exercise | Grammar fix in exercise 59 ("the conjugate"). | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

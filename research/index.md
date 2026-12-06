@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 46 investigations: their recorded findings (283), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 47 investigations: their recorded findings (288), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 46
-- **Recorded findings**: 283
-- **Tool files**: 119
+- **Investigations**: 47
+- **Recorded findings**: 288
+- **Tool files**: 121
 - **Cited by concept records**: 24
 
 ## errata-resolution
@@ -24,6 +24,7 @@ The canonical records cite the investigations that established them. Each invest
 | [errata-err4f1: every entry of Knuth's Volume 4 Fascicle 1 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f1/) | 4 observation, 1 operation, 1 counterexample, 1 unknown | 3 | – |
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 | 35 |
 | [err4f2-targets](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2-targets/) | – | – | – |
+| [err4f3: every entry of Knuth's Volume 4 Fascicle 3 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f3/) | 3 observation, 1 counterexample, 1 unknown | 2 | – |
 | [err4f4-resolution: every entry of Knuth's Volume 4 Fascicle 4 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f4-resolution/) | 2 observation, 1 open-question | 3 | – |
 
 ## fascicle-inventory

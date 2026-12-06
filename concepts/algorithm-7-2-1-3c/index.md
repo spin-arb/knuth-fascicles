@@ -27,6 +27,15 @@ Visits all (s,t)-combinations as bit strings in the near-perfect order of Chase'
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f3.textxt:19`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-19) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 13, in step C3 | algorithm | Step C3's repeat-until instruction is recast as a while loop. | (observed) |
+| [`err4f3.textxt:20`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-20) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 13, in steps C4 and C6 | algorithm | In steps C4 and C6 the compound condition r=j>1 is written out as two conditions. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

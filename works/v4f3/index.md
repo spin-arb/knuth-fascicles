@@ -31,12 +31,12 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 | [all4f3.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-all4f3-ps-gz) | [Errata for Volume 4 Fascicle 3, long form](https://www-cs-faculty.stanford.edu/~knuth/all4f3.ps.gz) | PostScript, not counted |
 | [err4f3.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f3-textxt) | [Errata for Volume 4 Fascicle 3, TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4f3.textxt); vendored copy [`sources/knuth/errata/err4f3.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4f3.textxt) | 180 entries (66 bugs, 75 amendments, 39 improvements, 0 plans); dated 05.06.23–10.11.08 |
 
-No structured errata rows yet: Knuth's corrections to this work are not yet located, classified and summarised in the inventory. This does not mean the work has no corrections.
+181 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/errata/#v4f3).
 
 ## Declared coverage
 
 - **Inventoried**: 0% (no unit records yet)
-- **Errata resolved**: 0% (no errata rows yet)
-- **State**: not started (section span provisional)
+- **Errata resolved**: 100% of err4f3.textxt (181 of 181 entries; the 4 page-0.666 worked examples excluded): each located in a v4f3 unit and item through the pf3a/pf3b zone alignment (173 observed, 8 provisional), classified, linked (80 rows to concept records) and summarised; incorporation into v4a from the file's own note; author re-read 20/20, no second reader yet
+- **State**: not started (section span provisional); errata resolved (errata-resolution--err4f3)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).

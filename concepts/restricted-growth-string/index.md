@@ -33,6 +33,14 @@ A string a_1...a_n with a_1 = 0 and a_{j+1} <= 1 + max(a_1..a_j), which encodes 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f3.textxt:32`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-32) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 37, bottom line | bibliography | Adds a pointer to Zoghbi and Stojmenovic (1998) for padding the array with 1s. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

@@ -29,6 +29,16 @@ A t-element submultiset of a multiset (pf3a p.16, the 37 five-ball draws of (51)
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f3.textxt:38`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-38) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 39, line $-16$ | wording | Clarifies "n-multicombinations of N" as "of N things". | (observed) |
+| [`err4f3.textxt:12`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-12) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 2, line 7 | notation | The term "multicombination" is italicised as the defined term and the sentence adds that it is a choice from s+1 kinds of things. | (observed) |
+| [`err4f3.textxt:18`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-18) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 8, near the bottom | wording | Replaces "increasing/decreasing" by "nondecreasing/nonincreasing" where equal elements are allowed. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

@@ -46,6 +46,10 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err4f3.textxt:112`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-112) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 87, last line of answer 6 | math | A binomial coefficient in answer 6 has its upper index corrected. | (observed) |
+| [`err4f3.textxt:134`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-134) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 108, line 2 of answer 107 | math | 3-combinations becomes 2-combinations in answer 107. | (observed) |
+| [`err4f3.textxt:135`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-135) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 109, new answer | new-text | New answer 111 to the added Erdos-Ko-Rado exercise. | (observed) |
+| [`err4f3.textxt:29`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-29) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 35, new exercise | new-exercise | New exercise 111 (Erdos-Ko-Rado theorem for intersecting families of r-combinations, rated M26) added with a hint. | (observed) |
 | [`err4f4.textxt:39`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-39) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 74, new wording for exercise 15 | exercise | Gives a new wording for exercise 15, which counts multicombinations (with repetition) in lexicographic order that begin with a given number j. | (provisional) |
 
 ## Research

@@ -102,18 +102,18 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
 - **Exercise 4** (derive; observed): Problem: Find the lexicographically smallest partition of n whose parts are all at least r (example n = 19, r = 5 gives 766). Result: It is the optimally balanced partition into m = floor(n/r) parts, a_j = floor((n+m-j)/m).
   Links: concerns [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/); uses [Exercise 3](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-3)
   Credits: Gideon Ehrlich, 1974
-  Errata: `err4f3.textxt:137` (no structured row yet)
+  Errata: [`err4f3.textxt:137`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-137)
   At `pf3b:p17; answer pf3b:p51`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.17 (exercise), p.51 (answer)
 - **Exercise 5** (design, analyse; observed): Problem: Generate all partitions in part-count form c_1...c_n in colex order, keeping a linked list of the indices with nonzero counts. Result: A loopless algorithm (steps C1-C7, after E. M. Klimko 1973) that is nevertheless not faster than Algorithm P; its three change steps run p(n-2), 2p(n)-p(n+1)-p(n-2) and p(n+1)-p(n) times.
   Links: concerns [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/); concerns [Loopless generation](https://spin-arb.github.io/knuth-fascicles/concepts/loopless-generation/); uses `pf3b:7.2.1.4:eq-8` (no record yet); refers [Algorithm 7.2.1.4P (Partitions in reverse lexicographic order)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-4p/) (provisional); refers [Exercise 45](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-45)
   Credits: E. M. Klimko (1973); analysis by T. I. Fenner and G. Loizou (1981)
-  Errata: `err4f3.textxt:138` (no structured row yet)
+  Errata: [`err4f3.textxt:138`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-138)
   At `pf3b:p17; answer pf3b:p51`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.17 (exercise), p.51 (answer)
 - **Exercise 6** (design; observed): Problem: Compute the conjugate of a partition given as a_1 a_2 .... Result: One pass using the dual of (11), a_j - a_(j+1) = number of parts j of the conjugate; time proportional to a_1 + b_1, the input plus output length.
   Links: concerns [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/); uses `pf3b:7.2.1.4:eq-11` (no record yet)
-  Errata: `err4f3.textxt:139` (no structured row yet)
+  Errata: [`err4f3.textxt:139`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-139)
   At `pf3b:p18; answer pf3b:p51`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.18 (exercise), p.51 (answer)
 - **Exercise 7** (prove; observed): Problem: Show that conjugation turns lexicographic comparison of conjugates into comparison of the original partitions read from the smallest part upwards. Result: The conjugate is n^(a_n) (n-1)^(a_(n-1)-a_n) ... 1^(a_1-a_2), the dual of (11), from which the order statement follows; the text uses this to present Algorithm H as a dual of Algorithm P.
@@ -122,7 +122,7 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.18 (exercise), p.51 (answer)
 - **Exercise 8** (derive; observed): Problem: Express the conjugate partition in terms of the rim representation (p_1...p_t; q_1...q_t). Result: Transposing the Ferrers diagram reflects and complements the rim bit string, so the p's and q's are exchanged and reversed: the conjugate is (q_t+...+q_1)^(p_1) (q_t+...+q_2)^(p_2) ... (q_t)^(p_t).
   Links: concerns [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/); concerns [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/); concerns rim representation (no concept record yet); uses `pf3b:7.2.1.4:eq-15` (no record yet); uses `pf3b:7.2.1.4:eq-16` (no record yet)
-  Errata: `err4f3.textxt:61` (no structured row yet), `err4f3.textxt:140` (no structured row yet)
+  Errata: [`err4f3.textxt:61`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-61), [`err4f3.textxt:140`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-140)
   At `pf3b:p18; answer pf3b:p51`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.18 (exercise), p.51 (answer)
 - **Exercise 9** (prove; observed): Problem: For conjugate partitions a and b padded to m parts, show that the multisets {a_j + j} and {b_j + j} coincide. Result: Induction on the diagram: adding the dot that raises a_k from l-1 and b_l from k-1 keeps the multisets equal.
@@ -137,7 +137,7 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
 - **Exercise 11** (compute; observed): Problem: Count the ways to pay one euro with 1, 2, 5, 10, 20, 50 and 100 cent coins, and the ways using at most two of each coin. Result: 4563 ways, and 7 with at most two of each coin; more generally, with at most two coins of each value 10^k, 2\*10^k, 5\*10^k, the amount 10^n can be paid in 2^(n+1) - 1 ways and 10^n - 1 in 2^n ways. The draft writes the product over all k \>= 1, which does not give these values (checked numerically: 81 ways for 10); err4f3 corrects it to powers of 10 (08.09.22).
   Links: concerns [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/); uses generating function (no concept record yet); concerns restricted partition (no concept record yet)
   Credits: G. Polya (1956)
-  Errata: `err4f3.textxt:141` (no structured row yet)
+  Errata: [`err4f3.textxt:141`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-141)
   At `pf3b:p18; answer pf3b:p52`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.18 (exercise), p.52 (answer)
 - **Exercise 12** (prove; observed): Problem: Use generating functions to show that partitions of n into distinct parts are equinumerous with partitions into odd parts. Result: prod(1+z^k) = prod(1-z^(2k))/(1-z^k), and cancelling leaves prod 1/(1-z^(2k-1)); alternatively combine the binary identity prod(1+z^(2^j)) = 1/(1-z) at z, z^3, z^5, ....
@@ -148,13 +148,13 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
 - **Exercise 13** (construct; observed): Problem: Biject partitions of n with exactly k part sizes occurring more than once onto partitions of n with exactly k even parts (k = 0 is Euler's theorem). Result: An explicit map pairing off repeated parts into doubled parts and recording the odd leftovers through binary digits r_m = (c_m mod 2) + 2(c_2m mod 2) + 4(c_4m mod 2) + ....
   Links: extends [Exercise 12](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-12); concerns [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/); uses partition bijection (no concept record yet)
   Credits: F. Franklin (1882)
-  Errata: `err4f3.textxt:62` (no structured row yet), `err4f3.textxt:142` (no structured row yet)
+  Errata: [`err4f3.textxt:62`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-62), [`err4f3.textxt:142`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-142)
   At `pf3b:p18; answer pf3b:p52`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.18 (exercise), p.52 (answer)
 - **Exercise 14** (construct; observed): Problem: Biject partitions into distinct parts with exactly k gaps a_j \> a_(j+1) + 1 onto partitions into odd parts with exactly k+1 distinct values; the case k = 0 counts representations of n as sums of consecutive integers by the odd divisors of n. Result: Sylvester's correspondence: centre the odd parts' dots and cut them into disjoint hooks; an explicit decomposition through a Durfee rectangle of size t, illustrated for n = 10.
   Links: extends [Exercise 12](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-12); concerns [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/); uses durfee rectangle (no concept record yet); uses hook (no concept record yet)
   Credits: J. J. Sylvester (1882)
-  Errata: `err4f3.textxt:63` (no structured row yet), `err4f3.textxt:143` (no structured row yet), `err4f3.textxt:144` (no structured row yet)
+  Errata: [`err4f3.textxt:63`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-63), [`err4f3.textxt:143`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-143), [`err4f3.textxt:144`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-144)
   At `pf3b:p18; answer pf3b:p52`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.18 (exercise), p.52 (answer)
 - **Exercise 15** (derive; observed): Problem: Find the generating function for self-conjugate partitions. Result: A self-conjugate partition of trace k corresponds to k distinct odd parts (hooks), so the generating function is prod(1+z^(2k-1)) = sum_k z^(k^2)/((1-z^2)(1-z^4)...(1-z^(2k))).
@@ -164,25 +164,25 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.18 (exercise), p.53 (answer)
 - **Exercise 16** (derive; observed): Problem: Find the generating function for partitions of trace k and sum it over k to obtain an identity. Result: Splitting off the Durfee square leaves two partitions with parts at most k, giving prod_m 1/(1-wz^m) = sum_k w^k z^(k^2)/((1-z)...(1-z^k)(1-wz)...(1-wz^k)); this is the case x = y = 0 of exercise 19.
   Links: concerns [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/); uses durfee square (no concept record yet); uses generating function (no concept record yet); refers [Exercise 19](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-19)
-  Errata: `err4f3.textxt:64` (no structured row yet)
+  Errata: [`err4f3.textxt:64`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-64)
   At `pf3b:p18; answer pf3b:p53`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.18 (exercise), p.53 (answer)
 - **Exercise 17** (derive; observed): Problem: For joint partitions (r ordinary parts plus s distinct parts) find the generating function by parts and distinct parts, then by total number of parts, and deduce an identity. Result: (a) prod(1+uvz^k)/(1-uz^k). (b) Merging both kinds into a generalised Ferrers diagram with marked corner dots makes transposition a bijection, giving ((1+vz)...(1+vz^(t-1)))/((1-z)...(1-z^t)) times (v z^t + z^t) for t parts. (c) A form of the general z-nomial theorem of answer 1.2.6-58.
   Links: concerns joint partition (no concept record yet); concerns [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/); establishes z nomial theorem (no concept record yet); refers “answer 1.2.6-58” (as printed)
   Credits: J. T. Joichi and D. Stanton (1987); S. Corteel and J. Lovejoy (2004); I. Pak (survey)
-  Errata: `err4f3.textxt:65` (no structured row yet), `err4f3.textxt:145` (no structured row yet), `err4f3.textxt:146` (no structured row yet), `err4f3.textxt:147` (no structured row yet)
+  Errata: [`err4f3.textxt:65`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-65), [`err4f3.textxt:145`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-145), [`err4f3.textxt:146`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-146), [`err4f3.textxt:147`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-147)
   At `pf3b:p19; answer pf3b:p53`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.19 (exercise), p.53 (answer)
 - **Exercise 18** (construct, prove; observed): Problem: Show that pairs (a nonincreasing r-sequence, a strictly decreasing s-sequence) correspond one-to-one to pairs (a nonincreasing (r+s)-sequence c, a 0-1 sequence d) under stated multiset equations, and deduce a three-variable identity. Result: Two forced-choice procedures (right-to-left and left-to-right) recover c and d from a and b, with c_(r+s) = min(a_r, b_s); this reproves 17(c), and extensions give a combinatorial proof of Ramanujan's many-parameter summation formula.
   Links: refers [Exercise 17](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-17); establishes z nomial theorem (no concept record yet); concerns ramanujan 1psi1 summation (no concept record yet) (provisional)
   Credits: D. Zeilberger (1987); A. J. Yee (2004); G. H. Hardy, Ramanujan (1940)
-  Errata: `err4f3.textxt:66` (no structured row yet)
+  Errata: [`err4f3.textxt:66`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-66)
   At `pf3b:p19; answer pf3b:p53`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.19 (exercise), p.53 (answer)
 - **Exercise 19** (prove; observed): Problem: Prove Heine's four-parameter identity equating an infinite product in w, x, y, z to a basic hypergeometric sum over k. Result: Evaluate the hinted double sum over k and l in both orders with the identity of exercise 17(c), specialise b = auz so it collapses to a product, then substitute u = wxy, v = 1/(yz), a = 1/x, b = wyz.
   Links: uses [Exercise 17](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-17); concerns basic hypergeometric series (no concept record yet) (provisional)
   Credits: E. Heine (1847)
-  Errata: `err4f3.textxt:67` (no structured row yet)
+  Errata: [`err4f3.textxt:67`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-67)
   At `pf3b:p19; answer pf3b:p54`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.19 (exercise), p.54 (answer)
 - **Exercise 20** (analyse; observed): Problem: Estimate the time to tabulate p(n) for 1 \<= n \<= N with Euler's recurrence (20). Result: Each p(n) adds or subtracts about sqrt(8n/3) earlier values of about sqrt(n) bits, so Theta(n) per value and Theta(N^2) in all; direct use of the generating function (17) would cost Theta(n^(5/2)).
@@ -192,7 +192,7 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
 - **Exercise 21** (derive; observed): Problem: Compute q(n), the number of partitions into distinct parts, from known values p(1), ..., p(n). Result: sum q(n) z^n = prod(1-z^(2k)) P(z), and the pentagonal theorem at z^2 gives q(n) = p(n) - p(n-2) - p(n-4) + p(n-10) + p(n-14) - p(n-24) - ...; a pure recurrence in the q's also exists.
   Links: concerns [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/); uses [Euler's pentagonal number theorem](https://spin-arb.github.io/knuth-fascicles/concepts/pentagonal-number-theorem/); concerns distinct part partition (no concept record yet)
   Credits: L. Euler
-  Errata: `err4f3.textxt:68` (no structured row yet)
+  Errata: [`err4f3.textxt:68`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-68)
   At `pf3b:p19; answer pf3b:p54`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.19 (exercise), p.54 (answer)
 - **Exercise 22** (prove; observed): Problem: Show that the divisor sum sigma(n) obeys Euler's pentagonal recurrence for p(n), with n substituted for a term sigma(0). Result: sum sigma(n) z^n = z d/dz ln P(z), and the pentagonal theorem turns this into a quotient of pentagonal series, which gives the recurrence.
@@ -203,13 +203,13 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
 - **Exercise 23** (prove; observed): Problem: Derive from Jacobi's triple product identity (19) his formula for prod(1-z^k)^3 as an alternating sum of (2n+1) z^(n(n+1)/2). Result: Specialise the triple product so that a factor (1-w) can be divided out, then let w tend to 1.
   Links: uses jacobi triple product (no concept record yet); uses `pf3b:7.2.1.4:eq-19` (no record yet); establishes jacobi cube identity (no concept record yet)
   Credits: C. G. J. Jacobi (1829)
-  Errata: `err4f3.textxt:148` (no structured row yet)
+  Errata: [`err4f3.textxt:148`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-148)
   At `pf3b:p20; answer pf3b:p54`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.20 (exercise), p.54 (answer)
 - **Exercise 24** (prove; observed): Problem: Ramanujan's congruence: show that p(n) is a multiple of 5 when n mod 5 = 4, through the coefficients of prod(1-z^k)^4. Result: Multiply the pentagonal and Jacobi series; when n mod 5 = 4 every contributing term has 2k+1 divisible by 5. Since B(z)^5 is congruent to B(z^5) mod 5, the property passes to A(z)B(z)^5, and B = P gives p(5n+4). Notes record the mod 7 analogue and the Dyson-rank and Garvan statistics that split these partitions into equal classes.
   Links: concerns [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/); uses [Euler's pentagonal number theorem](https://spin-arb.github.io/knuth-fascicles/concepts/pentagonal-number-theorem/); uses [Exercise 23](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-23); establishes ramanujan congruences (no concept record yet); concerns dyson rank (no concept record yet) (provisional); refers “Eq. 4.6.2-(5)” (as printed)
   Credits: S. Ramanujan (1919); F. Dyson; A. O. L. Atkin and H. P. F. Swinnerton-Dyer (1953); F. G. Garvan (1988)
-  Errata: `err4f3.textxt:149` (no structured row yet), `err4f3.textxt:150` (no structured row yet)
+  Errata: [`err4f3.textxt:149`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-149), [`err4f3.textxt:150`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-150)
   At `pf3b:p20; answer pf3b:p55`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.20 (exercise), p.55 (answer)
 - **Exercise 25** (estimate; observed): Problem: Sharpen the estimate (22) of ln P(e^(-t)) as t -\> 0 by Euler's summation formula and by Mellin transforms. Result: (a) Euler summation gives zeta(2)/t + (1/2) ln t + O(1). (b) The Mellin transform gives ln P(e^(-t)) = zeta(2)/t + (1/2) ln(t/(2 pi)) - t/24 + O(t^M) for every M, from the poles at z = 1, 0, -1. The dilogarithm hint is a case of Abel's identity.
@@ -220,19 +220,19 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
 - **Exercise 26** (estimate; observed): Problem: Show that Poisson's summation formula gives a much stronger estimate of sum_k e^(-k^2/n) than the O(n^(-M)) error of exercises 5.2.2-44 and 5.2.2-51. Result: With f(x) = e^(-x^2/n) over all integers the right side of (25) is a rapidly convergent series whose terms beyond the first are exponentially small in n.
   Links: uses poisson summation formula (no concept record yet); uses `pf3b:7.2.1.4:eq-25` (no record yet); refers “exercise 5.2.2-44” (as printed); refers “exercise 5.2.2-51” (as printed)
   Credits: S. D. Poisson
-  Errata: `err4f3.textxt:151` (no structured row yet)
+  Errata: [`err4f3.textxt:151`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-151)
   At `pf3b:p20; answer pf3b:p55`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.20 (exercise), p.55 (answer)
 - **Exercise 27** (derive; observed): Problem: Evaluate (29) and complete the derivation of Theorem D. Result: Express the Fourier cosine integrals through Gaussian terms g_n; the sum reduces to 2 sum g_(2m+1), and pairing g_(6n+1) with g_(6n-1) gives the terms of (30).
   Links: establishes [Theorem 7.2.1.4D (Dedekind's functional equation for P(z))](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4d/); uses `pf3b:7.2.1.4:eq-29` (no record yet); uses `pf3b:7.2.1.4:eq-30` (no record yet); uses poisson summation formula (no concept record yet) (provisional)
   Credits: M. I. Knopp (1970), exposition
-  Errata: `err4f3.textxt:69` (no structured row yet), `err4f3.textxt:152` (no structured row yet)
+  Errata: [`err4f3.textxt:69`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-69), [`err4f3.textxt:152`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-152)
   At `pf3b:p20; answer pf3b:p55`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.20 (exercise), p.55 (answer)
 - **Exercise 28** (prove; observed): Problem: Establish multiplicative and arithmetic properties of the Hardy-Ramanujan-Rademacher coefficients A_k(n) of (34): splitting rules for even and prime-power indices, a size bound, a criterion for nonvanishing via quadratic residues of 1-24n, and the probability that A_k(n) = 0. Result: Cited to Lehmer (1938), who gave explicit formulas for A at prime powers through the Jacobi symbol; the answer also gives the exact probability of nonvanishing as a product over the primes \>= 5 dividing k.
   Links: concerns [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/); concerns hardy ramanujan rademacher formula (no concept record yet); uses `pf3b:7.2.1.4:eq-34` (no record yet); uses jacobi symbol (no concept record yet); refers “exercise 4.5.4-23” (as printed)
   Credits: D. H. Lehmer (1938)
-  Errata: `err4f3.textxt:153` (no structured row yet)
+  Errata: [`err4f3.textxt:153`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-153)
   At `pf3b:p20; answer pf3b:p56`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.20 (exercise), p.56 (answer)
 - **Exercise 29** (derive; observed): Problem: Generalise (41) to the multivariate generating function of z_1^(a_1)...z_m^(a_m) over all a_1 \>= ... \>= a_m \>= 1. Result: z_1 z_2...z_m / ((1-z_1)(1-z_1 z_2)...(1-z_1 z_2...z_m)).
@@ -246,7 +246,7 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
 - **Exercise 31** (derive; observed): Problem: Show |n over 2| = floor(n/2) and |n over 3| = floor((n^2+6)/12), and find a similar formula for |n over 4|. Result: Two methods: the recurrence (39) gives a polynomial for each residue of n modulo k!, and a partial-fraction expansion over roots of unity gives quasi-polynomials; |n over 3| is the nearest integer to n^2/12 and |n over 4| the nearest integer to (n^3 + 3n^2 - 9n\[n odd\])/144.
   Links: concerns [Partitions of n into m parts](https://spin-arb.github.io/knuth-fascicles/concepts/partition-into-m-parts/); uses `pf3b:7.2.1.4:eq-39` (no record yet); uses `pf3b:7.2.1.4:eq-41` (no record yet); uses quasi polynomial (no concept record yet) (provisional)
   Credits: A. De Morgan (1843); G. F. Malfatti (1786); M. Hall Jr. (1967); W. J. A. Colman (1983)
-  Errata: `err4f3.textxt:154` (no structured row yet), `err4f3.textxt:155` (no structured row yet)
+  Errata: [`err4f3.textxt:154`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-154), [`err4f3.textxt:155`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-155)
   At `pf3b:p20; answer pf3b:p56`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.20 (exercise), p.56 (answer)
 - **Exercise 32** (prove; observed): Problem: Show |n over m| \<= p(n-m) and decide when equality holds. Result: Partitions of n into at most m parts number at most p(n), with equality exactly when m \>= n; shifting gives |n over m| \<= p(n-m) with equality iff 2m \>= n.
@@ -255,7 +255,7 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.20 (exercise), p.56 (answer)
 - **Exercise 33** (prove, estimate; observed): Problem: Use the C(n-1,m-1) compositions of n into m parts to bound |n over m| from below, and take m near sqrt(n) for an elementary lower bound on p(n). Result: Each partition into m parts yields at most m! compositions, so C(n-1,m-1) \<= m! |n over m|; with m = floor(sqrt(n)) and Stirling's approximation, ln p(n) \>= 2 sqrt(n) - ln n - O(1).
   Links: concerns [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/); concerns [Partitions of n into m parts](https://spin-arb.github.io/knuth-fascicles/concepts/partition-into-m-parts/); uses composition (no concept record yet); uses stirling approximation (no concept record yet); refers “Eq. 7.2.1.3-(9)” (as printed)
-  Errata: `err4f3.textxt:156` (no structured row yet)
+  Errata: [`err4f3.textxt:156`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-156)
   At `pf3b:p20; answer pf3b:p56`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.20 (exercise), p.56 (answer)
 - **Exercise 34** (prove, estimate; observed): Problem: Show that |n - m(m-1)/2 over m| counts partitions of n into m distinct parts, and derive the asymptotic n^(m-1)/(m!(m-1)!) (1 + O(m^3/n)) for |n over m| when m \<= n^(1/3). Result: Subtracting m-j from the j-th part maps distinct-part partitions to ordinary ones; partitions into m distinct parts give m! compositions each, and with the previous exercise |n over m| lies between C(n-1,m-1)/m! and C(n+m(m-1)/2, m-1)/m!.
@@ -275,12 +275,12 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
 - **Exercise 37** (prove; observed): Problem: Prove the inclusion-exclusion bracketing lemma (48) by counting how often a partition with exactly q distinct parts exceeding m is counted in the r-th partial sum. Result: It is counted (-1)^r C(q-1, r) times in total, so odd partial sums undercount and even ones overcount; the same bracketing holds for the generalised principle of exercise 1.3.3-26.
   Links: uses `pf3b:7.2.1.4:eq-48` (no record yet); concerns bonferroni inequalities (no concept record yet); concerns [Theorem 7.2.1.4E (Erdos-Lehner distribution of the number of parts)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4e/) (provisional); refers “exercise 1.3.3-26” (as printed)
   Credits: C. Bonferroni (1936)
-  Errata: `err4f3.textxt:157` (no structured row yet)
+  Errata: [`err4f3.textxt:157`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-157)
   At `pf3b:p21; answer pf3b:p57`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.21 (exercise), p.57 (answer)
 - **Exercise 38** (derive; observed): Problem: Find the generating function for partitions of n with exactly m parts and largest part l. Result: z^(l+m-1) times the z-nomial coefficient \[l+m-2 over m-1\]_z.
   Links: concerns [Partitions of n into m parts](https://spin-arb.github.io/knuth-fascicles/concepts/partition-into-m-parts/); uses [Theorem 7.2.1.4C (Cauchy's formula for doubly bounded partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4c/); uses gaussian binomial coefficient (no concept record yet)
-  Errata: `err4f3.textxt:70` (no structured row yet)
+  Errata: [`err4f3.textxt:70`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-70)
   At `pf3b:p21; answer pf3b:p57`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.21 (exercise), p.57 (answer)
 - **Exercise 39** (prove; observed): Problem: Generalising Theorem C, show that the coefficient of z^n in (1-z^(l+1))...(1-z^(l+k))/((1-z)...(1-z^m)) counts partitions into at most m parts with a_1 \<= a_(k+1) + l. Result: Classify partitions by the first index where a_1 exceeds a_(j+1) + l; a shift bijection gives the recurrence g_k = g_(k-1) - z^(l+k) g_(k-1).
@@ -291,7 +291,7 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
 - **Exercise 40** (derive; observed): Problem: Find the generating function for partitions into m distinct parts all less than l. Result: (z - z^l)(z^2 - z^l)...(z^m - z^l)/((1-z)(1-z^2)...(1-z^m)), which is z^(m(m+1)/2) times a z-nomial coefficient: essentially the z-nomial theorem of exercise 1.2.6-58.
   Links: concerns distinct part partition (no concept record yet); uses gaussian binomial coefficient (no concept record yet); uses z nomial theorem (no concept record yet); refers “exercise 1.2.6-58” (as printed)
   Credits: A. Cauchy
-  Errata: `err4f3.textxt:71` (no structured row yet), `err4f3.textxt:72` (no structured row yet), `err4f3.textxt:158` (no structured row yet)
+  Errata: [`err4f3.textxt:71`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-71), [`err4f3.textxt:72`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-72), [`err4f3.textxt:158`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-158)
   At `pf3b:p21; answer pf3b:p57`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.21 (exercise), p.57 (answer)
 - **Exercise 41** (derive; observed): Problem: Extend the Hardy-Ramanujan-Rademacher series (32) to partitions of n into at most m parts, none exceeding l. Result: Answered only by citation: G. Almkvist and G. E. Andrews (1991).
@@ -306,7 +306,7 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.21 (exercise), p.58 (answer)
 - **Exercise 43** (derive; observed): Problem: Count the partitions of n whose first k parts are strictly decreasing. Result: Their conjugates contain each of 1, ..., k-1 at least once, so there are p(n - k(k-1)/2); the total includes the cases with a_k = 0.
   Links: concerns [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/); uses [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/); concerns [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/)
-  Errata: `err4f3.textxt:73` (no structured row yet), `err4f3.textxt:159` (no structured row yet)
+  Errata: [`err4f3.textxt:73`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-73), [`err4f3.textxt:159`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-159)
   At `pf3b:p21; answer pf3b:p58`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.21 (exercise), p.58 (answer)
 - **Exercise 44** (derive; observed): Problem: Count the partitions of n whose two smallest parts are equal. Result: 2p(n) - p(n+1), since those with unequal smallest parts (or one part) number p(n+1) - p(n); three equal smallest parts give 3p(n) - p(n+1) - 2p(n+2) + p(n+3).
@@ -325,7 +325,7 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
 - **Exercise 47** (prove; observed): Problem: Prove that a given table-driven random-partition algorithm (steps N1-N5, using p(0), ..., p(n)) produces every partition of n with equal probability. Result: The identity sum_j sum_k k p(m-jk) = m p(m), from differentiating (21) as in exercise 22, makes the probability of each part-count vector 1/p(n) by induction on n.
   Links: concerns [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/); concerns random generation (no concept record yet); uses `pf3b:7.2.1.4:eq-21` (no record yet); uses [Exercise 22](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-22); concerns [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/)
   Credits: A. Nijenhuis and H. S. Wilf (1975)
-  Errata: `err4f3.textxt:74` (no structured row yet)
+  Errata: [`err4f3.textxt:74`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-74)
   At `pf3b:p21; answer pf3b:p58`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.21 (exercise), p.58 (answer)
 - **Exercise 48** (analyse; observed): Problem: Analyse the running time of the random-partition algorithm of exercise 47. Result: A particular j is chosen with probability about 6/(pi^2 j^2), the average jk is of order sqrt(n) and step N4 costs Theta(n) on average, so the average running time is of order n^(3/2); a more precise analysis is left as desirable.
@@ -339,7 +339,7 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
 - **Exercise 50** (prove, derive; observed): Problem: Study c(m) = c_m(2m) from the cost recurrence (56)-(57) of Algorithm H and show c(m) \< 3p(m), completing the bound (58). Result: c_m(m+k) = m - k + c(k); c(m) - m is the total of the second-smallest parts of the partitions of m; a bijection relates second-smallest part k to smallest part k+1; the generating function is (F(z) - F_1(z))/(1-z) + z/(1-z)^2; and (c(m)+1)/p(m) peaks at 2.6 when m = 7, so c(m) \< 3p(m).
   Links: concerns [Algorithm 7.2.1.4H (Partitions into m parts)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-4h/); establishes [Theorem 7.2.1.4H (cost bound for Algorithm H)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4h/); uses `pf3b:7.2.1.4:eq-56` (no record yet); uses `pf3b:7.2.1.4:eq-57` (no record yet); uses `pf3b:7.2.1.4:eq-58` (no record yet); uses [Exercise 49](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-49)
   Credits: B. Fristedt (1993), note
-  Errata: `err4f3.textxt:75` (no structured row yet), `err4f3.textxt:160` (no structured row yet)
+  Errata: [`err4f3.textxt:75`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-75), [`err4f3.textxt:160`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-160)
   At `pf3b:p22; answer pf3b:p59`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.22 (exercise), p.59 (answer)
 - **Exercise 51** (analyse, open problem; observed): Problem: Make a detailed analysis of Algorithm H (research level). Result: unknown
@@ -352,31 +352,31 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.22 (exercise), p.59 (answer)
 - **Exercise 53** (compute; observed): Problem: Find the millionth partition generated by Algorithm H for m = 32 and n = 100. Result: The millionth lexicographic partition with a_1 = 32 is 32 13 12 8 7 6 5 5 1^12, and Algorithm H outputs its conjugate 20 8 8 8 8 6 5 4 3 3 3 3 2 1^19; the draft prints one 8 too few, which err4f3 corrects (07.02.07).
   Links: concerns [Algorithm 7.2.1.4H (Partitions into m parts)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-4h/); concerns [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/); concerns ranking and unranking (no concept record yet) (provisional)
-  Errata: `err4f3.textxt:161` (no structured row yet)
+  Errata: [`err4f3.textxt:161`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-161)
   At `pf3b:p22; answer pf3b:p59`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.22 (exercise), p.59 (answer)
 - **Exercise 54** (decide, prove, design; observed): Problem: For the majorization (dominance) order on partitions of n: relate it to lexicographic order and to conjugation, construct greatest lower and least upper bounds, count their parts, and decide whether distinct parts are preserved. Result: Majorization implies lexicographic order; conjugation reverses majorization; the meet is given by a min-of-prefix-sums recurrence and the join by double conjugation (a max recurrence can fail); meet and join have max(l,m) and min(l,m) parts; distinct parts survive the meet but not always the join (explicit counterexample).
   Links: concerns [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/concepts/majorization/); concerns [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/); concerns [Fig. 32](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/#fig-32)
   Credits: T. Brylawski (1973)
-  Errata: `err4f3.textxt:76` (no structured row yet), `err4f3.textxt:162` (no structured row yet), `err4f3.textxt:163` (no structured row yet), `err4f3.textxt:164` (no structured row yet), `err4f3.textxt:165` (no structured row yet)
+  Errata: [`err4f3.textxt:76`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-76), [`err4f3.textxt:162`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-162), [`err4f3.textxt:163`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-163), [`err4f3.textxt:164`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-164), [`err4f3.textxt:165`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-165)
   At `pf3b:p22; answer pf3b:p59`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.22 (exercise), p.59 (answer)
 - **Exercise 55** (prove, characterise; observed): Problem: Characterise the covering relation of the majorization lattice and its minimal elements, and find shortest and longest maximal chains. Result: Covers are single dot moves between adjacent rows or their conjugates, visible as two substring rewrites of the rim bit string; no partition of n = C(n2,2) + C(n1,1) covers more than n2 - 2 others; minimal elements are those whose conjugate has distinct parts; rewriting is confluent; shortest chains from n to 1^n have length 2n - 4 and longest chains are given in closed form.
   Links: concerns [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/concepts/majorization/); concerns [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/); uses rim representation (no concept record yet); concerns [Fig. 32](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/#fig-32); extends [Exercise 54](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-54)
   Credits: C. Greene and D. J. Kleitman (1986)
-  Errata: `err4f3.textxt:77` (no structured row yet), `err4f3.textxt:166` (no structured row yet)
+  Errata: [`err4f3.textxt:77`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-77), [`err4f3.textxt:166`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-166)
   At `pf3b:p22; answer pf3b:p59`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.22 (exercise), p.59 (answer)
 - **Exercise 56** (design; observed): Problem: Design an algorithm that generates all partitions between two given partitions in the majorization order. Result: An unoptimised algorithm (steps M1-M5) generating them in colex order while maintaining the partition and its conjugate, using the meet of exercise 54(c); applications include partitions with m parts and bounded largest part and Landau's characterisation of round-robin tournament score vectors.
   Links: concerns [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/concepts/majorization/); uses [Exercise 54](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-54); uses [Exercise 3](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-3); concerns [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/); concerns landau tournament theorem (no concept record yet) (provisional)
   Credits: H. G. Landau (1953)
-  Errata: `err4f3.textxt:78` (no structured row yet)
+  Errata: [`err4f3.textxt:78`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-78)
   At `pf3b:p23; answer pf3b:p60`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.23 (exercise), p.60 (answer)
 - **Exercise 57** (prove; observed): Problem: Show that a 0-1 matrix with row sums r and column sums c exists iff the row-sum partition is majorized by the conjugate of the column-sum partition. Result: Necessity by counting ones in the first k rows; sufficiency by starting from the Ferrers-diagram matrix and moving single 1s along covering steps. The notes identify this as the Gale-Ryser theorem and relate the count of such matrices to symmetric functions.
   Links: establishes gale ryser theorem (no concept record yet); concerns [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/concepts/majorization/); concerns [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/); concerns [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/); uses [Exercise 55](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-55)
   Credits: D. Gale (1957); H. J. Ryser (1957); D. E. Littlewood (1936); A. Cayley (1857)
-  Errata: `err4f3.textxt:79` (no structured row yet), `err4f3.textxt:167` (no structured row yet)
+  Errata: [`err4f3.textxt:79`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-79), [`err4f3.textxt:167`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-167)
   At `pf3b:p24; answer pf3b:p61`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.24 (exercise), p.61 (answer)
 - **Exercise 58** (prove; observed): Problem: Show that the symmetric mean of x^alpha dominates that of x^beta for all nonnegative x iff alpha majorizes beta (the arithmetic-geometric mean inequality is a special case). Result: Necessity by letting a block of variables grow; sufficiency by reducing to a covering step, where the difference is a manifestly nonnegative sum. Historical notes trace majorization through Muirhead, Lorenz, Schur and Hardy-Littlewood-Polya.
@@ -386,7 +386,7 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.24 (exercise), p.61 (answer)
 - **Exercise 59** (characterise, compute; observed): Problem: Find all partition Gray paths whose reversal equals the sequence of conjugates. Result: The unique paths for n \<= 4 and n = 6 have the symmetry; there is one for n = 5 and four for n = 7; none exist for n \>= 8, since then at least two self-conjugate partitions exist.
   Links: concerns [Gray codes for integer partitions](https://spin-arb.github.io/knuth-fascicles/concepts/partition-gray-code/); concerns [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/); uses [Exercise 16](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-16); uses `pf3b:7.2.1.4:eq-59` (no record yet)
-  Errata: `err4f3.textxt:80` (no structured row yet), `err4f3.textxt:168` (no structured row yet)
+  Errata: [`err4f3.textxt:80`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-80), [`err4f3.textxt:168`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-168)
   At `pf3b:p24; answer pf3b:p62`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.24 (exercise), p.62 (answer)
 - **Exercise 60** (construct; observed): Problem: Complete the proof of Theorem S by patching L(m,n) and M(m,n) wherever the defective L(4,6) is invoked. Result: Use the modified L'(4,6) and L'(3,5) throughout and splice the two omitted partitions into seven named sublists at stated places.
@@ -408,7 +408,7 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
 - **Exercise 64** (design; observed): Problem: Design a loopless algorithm visiting all partitions of n into powers of 2, each step replacing 2^k + 2^k by 2^(k+1) or the reverse. Result: A recursive Gray path B(n), built from the reversal of B(n-1) extended by a part 1 followed by the doubled B(n/2), with a loopless implementation (steps K1-K5) whose two transformations are involutions.
   Links: concerns binary partition (no concept record yet); concerns [Loopless generation](https://spin-arb.github.io/knuth-fascicles/concepts/loopless-generation/); concerns [Gray codes for integer partitions](https://spin-arb.github.io/knuth-fascicles/concepts/partition-gray-code/) (provisional)
   Credits: T. Colthurst and M. Kleber; L. Euler (1750, counting)
-  Errata: `err4f3.textxt:169` (no structured row yet)
+  Errata: [`err4f3.textxt:169`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-169)
   At `pf3b:p24; answer pf3b:p62`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.24 (exercise), p.62 (answer)
 - **Exercise 65** (design; observed): Problem: Generate all factorizations m = m_1...m_n with each m_j a multiple of m_(j+1) (abelian groups of order m), changing exactly two factors per step. Result: There are p(e_1)...p(e_r) of them for m = p_1^(e_1)...p_r^(e_r); combine a reflected Gray code on r-tuples with a Gray code for partitions of each exponent.
@@ -418,7 +418,7 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
 - **Exercise 66** (derive, design; observed): Problem: For nonnegative m-tuples constrained by a partial order (P-partitions), show they split into one class per topological sort, give their generating function, and say how to generate them. Result: Stable sorting assigns each solution a unique output of Algorithm 7.2.1.2V, descents force strict inequalities, and the generating function is the sum of z^(index) over topological sorts divided by (1-z)...(1-z^m); generate partitions of n minus the index and add the descent offsets.
   Links: concerns p partition (no concept record yet); uses [Algorithm 7.2.1.2V (All topological sorts)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2v/); uses major index (no concept record yet); extends [Exercise 29](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-29)
   Credits: P. A. MacMahon; R. P. Stanley (1972); L. Carlitz (1978)
-  Errata: `err4f3.textxt:170` (no structured row yet)
+  Errata: [`err4f3.textxt:170`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-170)
   At `pf3b:p24; answer pf3b:p63`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.24 (exercise), p.63 (answer)
 - **Exercise 67** (construct, characterise; observed): Problem: Construct the perfect partitions of n (multisets whose submultisets realise each of 0..n exactly once) with fewest elements. Result: Perfect partitions correspond to ordered factorizations n+1 = q_1...q_r (mixed-radix place values); the fewest elements occur exactly when every q_j is prime (n = 11 has three such).
@@ -429,7 +429,7 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
 - **Exercise 68** (derive; observed): Problem: Find the partition of n into m parts with largest product, for m given and for m arbitrary. Result: (a) The optimally balanced partition of exercise 3. (b) Parts 3 with at most two 2s: 3^(n/3), 4 \* 3^((n-4)/3) or 2 \* 3^((n-2)/3) according to n mod 3.
   Links: concerns [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/); uses [Exercise 3](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-3)
   Credits: L. Oettinger and J. Derbes (1859-60); O. Meissner (1907)
-  Errata: `err4f3.textxt:171` (no structured row yet)
+  Errata: [`err4f3.textxt:171`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-171)
   At `pf3b:p25; answer pf3b:p64`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.25 (exercise), p.64 (answer)
 - **Exercise 69** (compute; observed): Problem: Find all n \< 10^9 for which x_1 + ... + x_n = x_1...x_n has exactly one solution in nonincreasing positive integers. Result: A sieve over small multiplicative patterns leaves only n = 2, 3, 4, 6, 24, 114, 174 and 444 below 2^30; ruling out further survivors would need a new idea.
@@ -450,6 +450,6 @@ From the exercise-semantics record [`inventory/units/pf3b/7.2.1.4.exercise-seman
 - **Exercise 72** (prove, derive; observed): Problem: In the list of all partitions of n, relabel the j-th occurrence of each part k as j; show the result permutes the multiset of all parts, and count how often k occurs. Result: Swap the j-th occurrence of k in jk + alpha with the k-th occurrence of j in kj + alpha for every partition alpha of n - jk; k occurs p(n-k) + p(n-2k) + ... times.
   Links: concerns [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/); concerns [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/)
   Credits: A. H. M. Hoare (1986)
-  Errata: `err4f3.textxt:174` (no structured row yet)
+  Errata: [`err4f3.textxt:174`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-174)
   At `pf3b:p25; answer pf3b:p65`
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.25 (exercise), p.65 (answer)

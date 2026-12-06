@@ -42,6 +42,15 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 | pf3b [§7.2.1.4 exercise 51](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-51-about) | concerns | analyse, open problem | (observed) |
 | pf3b [§7.2.1.4 exercise 53](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-53-about) | concerns | compute | (observed) |
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f3.textxt:36`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-36) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 38, line 3 of Algorithm H | algorithm | Adds the remark that a sentinel value is stored just past the last part. | (observed) |
+| [`err4f3.textxt:37`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-37) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 38, better way to state step H4 | algorithm | Step H4 is restated as a while loop with an explanatory parenthetical about what s and j hold afterwards. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
