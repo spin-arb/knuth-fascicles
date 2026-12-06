@@ -65,4 +65,18 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | v1f1 [§1.4.2´ Coroutines](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/works/v1f1/1.4.2-prime/) | section 1.4.1´ |
 | v1f1 [§1.4.3´ Interpretive Routines](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/works/v1f1/1.4.3-prime/) | section 1.4.1´ |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1f1.textxt:55`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/errata/#err1f1-textxt-55) 1f1.52 line 14 (05.09.17) | improvement | 2005-09-17 | v1f1:p52:l14 | wording | 'having less space' becomes 'occupying less space' in the motivation for subroutines. | (observed) |
+| [`err1f1.textxt:56`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/errata/#err1f1-textxt-56) 1f1.53 line 8 (05.09.17) | improvement | 2005-09-17 | v1f1:p53:l8 | wording | 'These MMIX instructions' becomes 'We'll see shortly that these MMIX instructions' (a forward reference). | (observed) |
+| [`err1f1.textxt:57`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/errata/#err1f1-textxt-57) 1f1.54 line $-8$ (23.03.29) | bug | 2023-03-29 | v1f1:p54:l-8 | notation | In the operand pattern '$,n' the n is set as a variable (italic) instead of as literal text. | (provisional) |
+| [`err1f1.textxt:58`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/errata/#err1f1-textxt-58) 1f1.60 line 6 (18.12.17) | bug | 2018-12-17 | v1f1:p60:l6 | wording | 'a PUSHJ subroutine' becomes 'a PUSHJ instruction'. | (observed) |
+| [`err1f1.textxt:59`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/errata/#err1f1-textxt-59) 1f1.60 line $-3$ of {\eq(16)} (05.06.08) | bug | 2005-06-08 | v1f1:1.4.1´:eq-16 | program | Line 3 from the end of the listing (16) uses BN, not BNZ. | (observed) |
+| [`err1f1.textxt:60`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/errata/#err1f1-textxt-60) 1f1.66 line 2 of exercise 13 (23.03.29) | amendment | 2023-03-29 | v1f1:1.4.1´:ex-13 | math | Exercise 13 requires n to be nonnegative. | (observed) |
+| [`err1f1.textxt:61`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/errata/#err1f1-textxt-61) 1f1.65 the rating of exercise 9 (07.01.10) | amendment | 2007-01-10 | v1f1:1.4.1´:ex-9 | exercise | The rating of exercise 9 changes from 20 to 28. | (observed) |
+| [`err1f1.textxt:107`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/errata/#err1f1-textxt-107) 1f1.114 lines 2 and 3 of answer 9 (07.01.07) | bug | 2007-01-07 | v1f1:1.4.1´:ans-9 | program | Answer 9 adds an instruction PUT rJ,$255 before the GET and RESUME pair after the PUSHJ. | (observed) |
+| [`err1f1.textxt:108`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/errata/#err1f1-textxt-108) 1f1.115 last line of answer 16 (09.01.11) | improvement | 2009-01-11 | v1f1:1.4.1´:ans-16 | cross-ref | A reference to equation (15) becomes a reference to exercise 15. | (observed) |
+
 ← [§1.3´ MMIX](@works/v1f1/1.3-prime/) · [v1f1 contents](@works/v1f1/#contents) · [§1.4.2´ Coroutines](@works/v1f1/1.4.2-prime/) →

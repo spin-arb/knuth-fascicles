@@ -70,6 +70,17 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f4.textxt:15`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/errata/#err4f4-textxt-15) | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/works/v4f2/) | p. 25, line 8 | bibliography | Corrects the year of Smith's master's thesis from 1999 to 1997 (draft page 22 gives 1999). | (observed) |
+| [`err4f4.textxt:18`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/errata/#err4f4-textxt-18) | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/works/v4f2/) | p. 31, notational changes in Table 5 | notation | Table 5 row labels switch from the times sign to the Cartesian-product symbol (P_4 x P_4 and so on), in line with the new graph notation of the preface note. | (observed) |
+| [`err4f4.textxt:19`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/errata/#err4f4-textxt-19) | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/works/v4f2/) | p. 31, in the column for Algorithm S in Table 5 | table | Corrects one cell of Table 5's Algorithm S column (draft page 28 shows the old value on the 4-cube row). | (observed) |
+| [`err4f4.textxt:20`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/errata/#err4f4-textxt-20) | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/works/v4f2/) | p. 31, in the column for Algorithm S$'$ in Table 5 | table | Corrects the unit prefix on one time in the S' column of Table 5 (draft page 28 prints 49.09 K). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

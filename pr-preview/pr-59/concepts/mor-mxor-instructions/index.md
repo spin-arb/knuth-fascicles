@@ -45,6 +45,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err1f1.textxt:24`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/errata/#err1f1-textxt-24) | 1f1 | p. 12, near the top | notation | The MOR and MXOR formulas near the top of the page use the new OR symbols (four changes and three more in the matrix-product notation). | (observed) |
+| [`err1f1.textxt:25`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/errata/#err1f1-textxt-25) | 1f1 | p. 12, line 20 | cross-ref | A cross-reference to the exercises about MOR and MXOR is widened from exercises 33-37 to 31-37. | (observed) |
+| [`err1f1.textxt:36`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/errata/#err1f1-textxt-36) | 1f1 | p. 23, lines $-12$ and $-11$ | wording | The remark that commercial machines lack MOR and MXOR is softened (they 'rarely' have them, and the situation is improving). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

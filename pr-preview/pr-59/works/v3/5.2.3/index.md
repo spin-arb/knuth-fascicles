@@ -50,4 +50,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/works/pf5c/7.2.2.1/) | algorithm 5.2.3H |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/works/pf6a/7.2.2.2/) | section 5.2.3 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err3.textxt:42`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-59/errata/#err3-textxt-42) 3.642 in answer 16 (22.05.22) | bug | 2022-05-22 | v3:p642:ans-16 | math | Two lines of the answer's recurrence are corrected: base case A_1=0, and a term 2^(l+1)-2 becomes 2^(l+1)-l-2. | (observed) |
+
 ← [§5.2.2](@works/v3/5.2.2/) · [v3 contents](@works/v3/#contents) · [§5.2.4](@works/v3/5.2.4/) →
