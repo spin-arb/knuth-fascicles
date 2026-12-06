@@ -5,11 +5,11 @@
   "custodian": "2b4c47bb61b567db",
   "custody_deadline": "2026-12-06T20:33:39Z",
   "mode": "swarm",
-  "reason": "checkpoint 6: err1 sibling archived (PR #66 merged 04624d1); 1 remains: err4f3 (PR #61 open, hold live, merge held by red master site build); native archives=7; verified terminal retirements=0; outstanding custody=1; next check armed",
+  "reason": "checkpoint 7: err4f3 sibling unchanged (PR #61 open at 44818d0a, mergeable_state unstable, hold live, session disconnected, unpushed_work false); master site build now green on 04624d1; custody takes no work; native archives=7; verified terminal retirements=0; outstanding custody=1; next check armed",
   "requested": 8,
   "started": 8,
   "started_at": "2026-12-06T18:33:39Z",
   "state": "active",
   "unarchived": 1,
-  "updated_at": "2026-12-06T19:23:01Z"
+  "updated_at": "2026-12-06T19:34:49Z"
 }
