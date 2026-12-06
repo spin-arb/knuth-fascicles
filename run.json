@@ -1,15 +1,15 @@
 {
-  "archived": 0,
+  "archived": 1,
   "attempts": 0,
   "blocked": 0,
   "custodian": "2b4c47bb61b567db",
   "custody_deadline": "2026-12-06T20:33:39Z",
   "mode": "swarm",
-  "reason": "pref swarm: take one with preference for errata resolution, least-covered errata files first; owner asked 12, capped at Claude ceiling 8; native archives=0; verified terminal retirements=0; outstanding custody=8; checkpoint armed",
+  "reason": "checkpoint 1: 1 completed (err4f2 second read, merged) archived; 2 idle review_ready (not archived), 5 working; native archives=1; verified terminal retirements=0; outstanding custody=7; next check armed",
   "requested": 8,
   "started": 8,
   "started_at": "2026-12-06T18:33:39Z",
   "state": "active",
-  "unarchived": 8,
-  "updated_at": "2026-12-06T18:34:20Z"
+  "unarchived": 7,
+  "updated_at": "2026-12-06T18:41:24Z"
 }
