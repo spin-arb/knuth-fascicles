@@ -62,6 +62,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f1.textxt:43`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f1-textxt-43) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f1/) | p. 110, line $-14$ | wording | Rephrases the claim that each bead of level j-1 of f spawns at most two half-size beads. | (observed) |
+| [`err4f1.textxt:44`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f1-textxt-44) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f1/) | p. 112, line 8 | math | Corrects which index a variable has after the move: the original x_k is currently x_{j-1} or x_j. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

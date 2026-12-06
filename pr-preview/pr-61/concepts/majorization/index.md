@@ -101,6 +101,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err4f0.textxt:66`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f0-textxt-66) | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f0/) | p. 173, replacement for answer 109(d) | answer | Part (d) of answer 109 is replaced: a distributive mixed-radix majorization lattice, with Stanley's observation that the figure is the order-ideal lattice of a triangular grid. | (observed) |
 | [`err4f3.textxt:162`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f3-textxt-162) | [v4f3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f3/) | p. 118, part {(b)} of answer 54 | math | n-kl becomes n+kl in three places. | (observed) |
 | [`err4f3.textxt:163`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f3-textxt-163) | [v4f3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f3/) | p. 118, line 3 of answer 54 | math | Subscript a'_k becomes a'_l in line 3. | (observed) |
 | [`err4f3.textxt:164`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f3-textxt-164) | [v4f3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f3/) | p. 118, the end of answer 54{(c)} | math | Replaces the inequality chain at the end of part (c) by a corrected min-based chain. | (observed) |

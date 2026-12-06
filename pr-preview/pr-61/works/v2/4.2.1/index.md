@@ -31,4 +31,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Program A](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v2/4.2.1/#prog-A) | – | 218–219 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-2-appc-ps-gz) (Appendix C index) |
 | [Program M](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v2/4.2.1/#prog-M) | – | 220–221 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-2-appc-ps-gz) (Appendix C index) |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err2.textxt:38`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-38) 2.226 line 17 (23.11.15) | bug | 2023-11-15 | v2:p226:l17 | bibliography | A publisher's place is corrected from Reading, Mass. to Cambridge, Mass. | (provisional) |
+
 ← [§4.1](@works/v2/4.1/) · [v2 contents](@works/v2/#contents) · [§4.2.2](@works/v2/4.2.2/) →

@@ -43,4 +43,14 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf1a/7.1.3/) | algorithm 4.6.1D |
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf5c/7.2.2.1/) | exercise 4.6.1-16 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err2.textxt:60`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-60) 2.423 line 3 of Lemma H (24.08.17) | bug | 2024-08-17 | v2:4.6.1:lemma-H | math | In Lemma H the polynomial u is written u(x). | (observed) |
+| [`err2.textxt:61`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-61) 2.431 in Table 1 (22.11.21) | bug | 2022-11-21 | v2:4.6.1:table-1 | math | Two exponents in rows C1, C0 and D0 of Table 1 are corrected (d_2^3 in C1 and C0; e_1 in D0). | (provisional) |
+| [`err2.textxt:62`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-62) 2.432 three lines before {\eq(23)} (22.12.08) | bug | 2022-12-08 | v2:4.6.1:eq-23 | math | A subscript in a coefficient C is corrected from n_2+n_j-1 to n_2-n_j-1. | (provisional) |
+| [`err2.textxt:99`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-99) 2.673 bottom line (22.12.08) | bug | 2022-12-08 | v2:p673:l-1 | math | The closing formula is replaced by a product of powers of the leading coefficients with exponents defined from degree gaps. | (provisional) |
+| [`err2.textxt:100`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-100) 2.677 line $-2$ of answer 22 (24.08.17) | bug | 2024-08-17 | v2:4.6.1:ans-22 | typo | Coefficients y_j are renamed u_j. | (observed) |
+
 ← [§4.5.4](@works/v2/4.5.4/) · [v2 contents](@works/v2/#contents) · [§4.6.2](@works/v2/4.6.2/) →

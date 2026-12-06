@@ -58,4 +58,17 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf1a/7.1.3/) | section 4.3.1 |
 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf2a/7.2.1.1/) | exercise 4.3.1-9 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err2.textxt:43`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-43) 2.271 replacement for {\eq(2)} and the next two lines (26.05.14) | amendment | 2026-05-14 | v2:4.3.1:eq-2 | math | Equation (2) and its lead-in are restated: the trial quotient divides the two leading digits of u by the leading digit of v, assuming v_{n-1}>0. | (observed) |
+| [`err2.textxt:44`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-44) 2.271 replacement for beginning of Theorem A's proof (26.05.14) | amendment | 2026-05-14 | v2:4.3.1:thm-A | math | The opening of Theorem A's proof is replaced by an inequality bounding the trial quotient below. | (observed) |
+| [`err2.textxt:45`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-45) 2.271 replacement for the bottom eight lines (26.05.14) | amendment | 2026-05-14 | v2:4.3.1:thm-B | new-text | A new Theorem B bounds the trial quotient by q+3 for normalized divisors in any radix, with an equality case for odd radix, and a three-digit variant is added. | (observed) |
+| [`err2.textxt:46`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-46) 2.272 replacement for the first six lines (26.05.14) | amendment | 2026-05-14 | v2:p272 | new-text | The conclusion after Theorems A and B is rewritten: the trial quotient is never more than 3 in error whatever the radix. | (observed) |
+| [`err2.textxt:47`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-47) 2.272 line 2 of step D3 (26.05.14) | bug | 2026-05-14 | v2:4.3.1:alg-D | algorithm | Step D3 gains an odd-radix case: if b is odd and the trial quotient is b+2, set it to b-1 before the usual test. | (observed) |
+| [`err2.textxt:48`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-48) 2.277 and 278, renumbering some equations (26.05.14) | amendment | 2026-05-14 | v2:p277 | notation | Equations (3) through (7) on pp277-278 are renumbered (4) through (8) to make room for the new equation (3). | (observed) |
+| [`err2.textxt:49`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-49) 2.278 line 16 {(or thereabouts)} (26.05.14) | amendment | 2026-05-14 | v2:p278:l16 | history | Credit for the theorems is softened: variants of Theorems A and B were proved by earlier authors. | (observed) |
+| [`err2.textxt:89`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-89) 2.624 last line of answer 7 (26.05.14) | amendment | 2026-05-14 | v2:4.3.1:ans-7 | cross-ref | The equation reference (6) becomes (7), following the renumbering of entry 48. | (observed) |
+
 ← [§4.2.4](@works/v2/4.2.4/) · [v2 contents](@works/v2/#contents) · [§4.3.2](@works/v2/4.3.2/) →

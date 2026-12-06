@@ -12,11 +12,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 0b (dra
 - **Answers**: pp. 51–77 (draft pagination)
 - **Edition**: pf0b pre-fascicle 0b, zeroth printing (revision 14), 30 January 2008 (copyright page); preface dated 05 September 2005
 - **Parent**: `pf0b:7.1` (no unit record yet)
-- **Incorporated into**: `v4a:7.1.1` (no unit record yet) — provisional; basis: title page 'A draft of Section 7.1.1: Boolean basics' and section-number match; p.30 cites Table 2 as 'on page 71' while this draft prints it on p.25; Volume 4A pagination not established
+- **Incorporated into**: `v4a:7.1.1` (no unit record yet); same section number recorded in [v4f0 §7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f0/7.1.1/) — provisional; basis: title page 'A draft of Section 7.1.1: Boolean basics' and section-number match; p.30 cites Table 2 as 'on page 71' while this draft prints it on p.25; Volume 4A pagination not established
 - **Standing**: (observed)
 - **Evidence**: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-fasc0b-ps-gz); [`research/inventory/pf0b-boolean-basics/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/LOG.md)
 
 Pre-fascicle 0b (2008 draft) of Section 7.1.1, with the opening of Section 7.1 on p.1: the sixteen binary operations and their history, basic identities, the multilinear (Zhegalkin) representation and Boole's law of development, full and general DNF/CNF, implicants and prime implicants as maximal subcubes, satisfiability and 3SAT, Horn clauses (Theorem H, Algorithm C) and Krom clauses (2SAT, Theorem K), the median operation, monotone self-dual functions (Theorem P), median algebras and median graphs (Lemma M, Theorems G and C, Algorithm H), median sets and 2CNF (Theorem S), comparator-inverter networks and retracts (Theorem F), threshold functions and Chow parameters (Theorem T), symmetric functions, canalizing functions, and counts of functions of each kind (Tables 3-5). Seven algorithms in all: C and H in the text, X and E in exercise statements, B, P and K in answers. Equation (95) is the list of the 14 classes of three-variable functions.
+
+Same section number in other works: v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f0/7.1.1/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 
@@ -107,9 +109,9 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 
 | Reference as printed | Inventoried candidates (by edition) |
 |---|---|
-| section 1.2.3 | not inventoried |
-| section 1.2.6 | not inventoried |
-| section 2.2.1 | not inventoried |
+| section 1.2.3 | v1 [§1.2.3 Sums and Products](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v1/1.2.3/) |
+| section 1.2.6 | v1 [§1.2.6 Binomial Coefficients](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v1/1.2.6/) |
+| section 2.2.1 | v1 [§2.2.1 Stacks, Queues, and Deques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v1/2.2.1/) |
 | section 2.2.3 | v1 [§2.2.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v1/2.2.3/) |
 | section 2.3.3 | v1 [§2.3.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v1/2.3.3/) |
 | section 3.3.2 | v2 [§3.3.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v2/3.3.2/) |
@@ -119,7 +121,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | chapter 5 | not inventoried |
 | section 5.3.4 | v3 [§5.3.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v3/5.3.4/) |
 | section 6.5 | not inventoried |
-| section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf0c/7.1.2/) |
+| section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf0c/7.1.2/), v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f0/7.1.2/) |
 | section 7.1.3 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf1a/7.1.3/) |
 | section 7.2.3 | not inventoried |
 | section 7.4.1 | pf12a [§7.4.1 Components and traversal](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf12a/7.4.1/) |

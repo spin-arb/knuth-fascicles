@@ -34,4 +34,13 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf5a/mpr/) | section 3.3.2 |
 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf0b/7.1.1/) | section 3.3.2 |
 
-← [§3.2.2](@works/v2/3.2.2/) · [v2 contents](@works/v2/#contents) · [§3.3.3](@works/v2/3.3.3/) →
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err2.textxt:13`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-13) 2.61 line 7 (22.12.14) | amendment | 2022-12-14 | v2:p61:l7 | wording | The number of kinds of empirical test described is raised from eleven to twelve. | (provisional) |
+| [`err2.textxt:14`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-14) 2.61 lines 19 and 26 (24.06.18) | improvement | 2024-06-18 | v2:p61:l19 | notation | Two ranges are stated precisely as half-open intervals [0,1) and [0,d) instead of in words. | (provisional) |
+| [`err2.textxt:15`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-15) 2.61 lines $-11$ and $-10$ (24.09.24) | improvement | 2024-09-24 | v2:p61:l-11 | wording | A remark that d will probably differ between tests is rephrased to say it generally takes different values depending on the test. | (provisional) |
+| [`err2.textxt:85`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-85) 2.572 line 3 (24.06.18) | amendment | 2024-06-18 | v2:p572:l3 | notation | The inequality "m much less than N" is replaced by words. | (provisional) |
+
+← [§3.3.1](@works/v2/3.3.1/) · [v2 contents](@works/v2/#contents) · [§3.3.3](@works/v2/3.3.3/) →

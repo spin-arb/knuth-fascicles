@@ -42,4 +42,13 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf12a [§7.4.1.2 Depth-first search](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf12a/7.4.1.2/) | exercise 2.3.4.2-26 |
 | pf12a [§7.4.1.2 Depth-first search](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf12a/7.4.1.2/) | theorem 2.3.4.2G |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1.textxt:100`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err1-textxt-100) 1.374 line $-2$ (26.04.05) | bug | 2026-04-05 | v1:p374 | bibliography | A volume reference in a citation loses a stray prefix. | (provisional) |
+| [`err1.textxt:101`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err1-textxt-101) 1.376 line 5 (26.01.15) | improvement | 2026-01-15 | v1:p376 | wording | A definition is completed to say the following three conditions hold for all V other than R. | (observed) |
+| [`err1.textxt:102`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err1-textxt-102) 1.376 line 21 (26.01.15) | improvement | 2026-01-15 | v1:p376 | wording | A semicolon after graph becomes an exclamation point. | (observed) |
+| [`err1.textxt:103`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err1-textxt-103) 1.376 line 2 of exercise 1 (23.07.07) | bug | 2023-07-07 | v1:2.3.4.2:ex-1 | exercise | Exercise 1 says oriented path or cycle instead of just path. | (observed) |
+
 ← [§2.3.4.1](@works/v1/2.3.4.1/) · [v1 contents](@works/v1/#contents) · [§2.3.4.3](@works/v1/2.3.4.3/) →

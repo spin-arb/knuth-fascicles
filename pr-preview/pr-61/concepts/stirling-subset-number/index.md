@@ -38,6 +38,15 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 |---|---|---|---|
 | pf3b [§7.2.1.4 exercise 1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf3b/7.2.1.4/exercises/#ex-1-about) | concerns | derive | (observed) |
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4a.textxt:46`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4a-textxt-46) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4a/) | p. 505, line 15 | notation | "Stirling subset numbers" becomes "Stirling partition numbers". | (observed) |
+| [`err4a.textxt:98`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4a-textxt-98) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4a/) | p. 824, line 16 | notation | "Stirling subset number" becomes "Stirling partition number" in the notation index. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

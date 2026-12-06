@@ -87,6 +87,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f0.textxt:21`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f0-textxt-21) | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f0/) | p. 33, new {\eq(60)} to match {\eq(57)} better | math | Adds a new displayed formula (60), a set of exclusive-or and clause constraints arranged to parallel the earlier formula (57). | (provisional) |
+| [`err4f0.textxt:30`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f0-textxt-30) | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f0/) | p. 44, in exercise 119 because of the new {\eq(60)} | math | A literal in the exercise's clause is changed (x3 to x4) to agree with the new formula (60). | (provisional) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

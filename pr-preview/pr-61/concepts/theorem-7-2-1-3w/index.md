@@ -31,6 +31,15 @@ In the discrete torus T(m_1,...,m_n) ordered by cross order, the standard sets (
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4a.textxt:34`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4a-textxt-34) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4a/) | p. 374, a new sentence to be inserted after {\eq(67)} | new-text | New sentence after (67): each bound m_j is assumed to be at least 2 so that no component is identically zero. | (observed) |
+| [`err4a.textxt:35`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4a-textxt-35) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4a/) | p. 376, in Theorem W | math | Hypothesis of Theorem W strengthened from m_1 <= ... <= m_n to 2 <= m_1 <= ... <= m_n. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

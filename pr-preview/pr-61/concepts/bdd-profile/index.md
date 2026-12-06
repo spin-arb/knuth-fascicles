@@ -58,6 +58,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f1.textxt:94`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f1-textxt-94) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f1/) | p. 204, in answer 115 | math | Reverses a correspondence between branches and subtables and changes q_k to q'_k, matching the repaired z-profile inequalities. | (observed) |
+| [`err4f1.textxt:47`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f1-textxt-47) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f1/) | p. 118, replacement for lines $-11$ through $-6$ | math | Replaces (123)-(125) and adds (126): redefines the z-profile inequalities with q' counting only nonzero subtables, giving mutual bounds between BDD and ZDD sizes. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

@@ -42,4 +42,11 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf7a/7.2.2.3/) | algorithm 5.2D |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err3.textxt:40`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err3-textxt-40) 3.615 line $-2$ of answer 45 (22.11.10) | amendment | 2022-11-10 | v3:p615:ans-45 | bibliography | The page range of a 2007 journal citation is added (211-234). | (observed) |
+| [`err3.textxt:41`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err3-textxt-41) 3.618 correction to the Algorithm D$'$ of 21 December 2019 (24.09.03) | bug | 2024-09-03 | v3:5.2:alg-D′ | algorithm | The correction in Algorithm D' (dated Dec 2019) sets COUNT[K_r] to r-1 instead of r. | (observed) |
+
 ← [§5.1.4](@works/v3/5.1.4/) · [v3 contents](@works/v3/#contents) · [§5.2.1](@works/v3/5.2.1/) →

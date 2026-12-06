@@ -59,6 +59,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err3.textxt:53`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err3-textxt-53) | [v3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v3/) | p. 711, replacement for answer 29 | answer | Replacement answer 29: the worst binary search tree is a degenerate one (22.907 comparisons); Hamilton's theorem says some degenerate tree is always worst, so pessimal trees can be found in O(n log n) steps. | (provisional) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

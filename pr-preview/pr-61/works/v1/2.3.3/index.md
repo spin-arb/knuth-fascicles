@@ -39,4 +39,12 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf9b [§7.2.2.8 A potpourri of puzzles](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf9b/7.2.2.8/) | algorithm 2.3.3E |
 | pf12a [§7.4.1.1 Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf12a/7.4.1.1/) | algorithm 2.3.3E |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1.textxt:96`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err1-textxt-96) 1.349 line $-6$ (22.12.01) | improvement | 2022-12-01 | v1:p349 | wording | The completion of an incomplete RLINK is reworded as setting the RLINK of the latest node whose RTAG was blank. | (provisional) |
+| [`err1.textxt:97`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err1-textxt-97) 1.355 rewording of step E3 (23.07.07) | improvement | 2023-07-07 | v1:2.3.3:alg-E | algorithm | Step E3 is rewritten as two explicit loops following PARENT links. | (observed) |
+| [`err1.textxt:176`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err1-textxt-176) 1.576 beginning of answer 14,\thinspace15 (22.11.01) | bug | 2022-11-01 | v1:2.3.3:ans-14 | typo | A name is corrected from Hussain to Hussein Zedan. | (provisional) |
+
 ← [§2.3.2](@works/v1/2.3.2/) · [v1 contents](@works/v1/#contents) · [§2.3.4.1](@works/v1/2.3.4.1/) →

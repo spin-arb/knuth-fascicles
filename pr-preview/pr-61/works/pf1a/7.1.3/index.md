@@ -150,9 +150,9 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | section 3.3 | not inventoried |
 | section 4.3.1 | v2 [§4.3.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v2/4.3.1/) |
 | section 5.2.3 | v3 [§5.2.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v3/5.2.3/) |
-| section 7 | not inventoried |
-| section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf0b/7.1.1/) |
-| section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf0c/7.1.2/) |
+| section 7 | v4f0 [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f0/7/) |
+| section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf0b/7.1.1/), v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f0/7.1.1/) |
+| section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf0c/7.1.2/), v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f0/7.1.2/) |
 | table 1.3.1-1 | not inventoried |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.

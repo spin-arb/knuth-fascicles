@@ -49,4 +49,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf5a/mpr/) | exercise 2.5-39 |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf6a/7.2.2.2/) | algorithm 2.5R |
 
-← [§2.4](@works/v1/2.4/) · [v1 contents](@works/v1/#contents)
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1.textxt:186`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err1-textxt-186) 1.616 last line of answer 40 (23.07.07) | bug | 2023-07-07 | v1:2.5:ans-40 | bibliography | A page range changes from 96-97 to 96-99. | (provisional) |
+
+← [§2.4](@works/v1/2.4/) · [v1 contents](@works/v1/#contents) · [§2.6 History and Bibliography](@works/v1/2.6/) →

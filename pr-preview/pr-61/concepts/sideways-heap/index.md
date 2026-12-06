@@ -54,6 +54,9 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err4f1.textxt:16`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f1-textxt-16) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f1/) | p. 33, line 5 | wording | Adds a remark that descendants of a node in the sideways-heap tree include the node itself. | (observed) |
+| [`err4f1.textxt:17`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f1-textxt-17) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f1/) | p. 33, line $-13$ | wording | Makes the definition of 'ancestor' explicitly inclusive. | (observed) |
+| [`err4f1.textxt:18`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f1-textxt-18) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f1/) | p. 33, line $-2$ | wording | States that ancestor means inclusive ancestor in the following sentence. | (observed) |
 | [`err4f3.textxt:117`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f3-textxt-117) | [v4f3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f3/) | p. 90, addendum to answer 19 | new-text | Adds that the left-child/right-sibling form of the infinite tree is the sideways heap. | (observed) |
 
 ## Classifications

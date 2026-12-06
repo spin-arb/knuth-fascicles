@@ -40,4 +40,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf6a/7.2.2.2/) | section 5.3.4 |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf6a/7.2.2.2/) | theorem 5.3.4Z |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err3.textxt:17`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err3-textxt-17) 3.224 line 1 below Fig.\ 48 [only in 2021 and 2022 printings] (23.03.17) | bug | 2023-03-17 | v3:p224:l1 | typo | A word misspelled in the line below Figure 48 is corrected; the entry says only the 2021 and 2022 printings had the error. | (observed) |
+
 ← [§5.3.3](@works/v3/5.3.3/) · [v3 contents](@works/v3/#contents) · [§5.4.1](@works/v3/5.4.1/) →

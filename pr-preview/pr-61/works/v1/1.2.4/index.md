@@ -33,4 +33,12 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | v1f1 [§1.3.1´ Description of MMIX](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v1f1/1.3.1-prime/) | equation 1.2.4-1 |
 | v1f1 [§1.3.1´ Description of MMIX](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v1f1/1.3.1-prime/) | section 1.2.4 |
 
-← [§1.2.2](@works/v1/1.2.2/) · [v1 contents](@works/v1/#contents) · [§1.2.7](@works/v1/1.2.7/) →
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1.textxt:19`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err1-textxt-19) 1.40 just after {\eq(5)} (25.08.08) | amendment | 2025-08-08 | v1:p40 | math | Adds a sentence deriving x = y + qz from congruence by property (c) of mod. | (observed) |
+| [`err1.textxt:130`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err1-textxt-130) 1.478 line $-3$ of answer 37 (26.05.12) | improvement | 2026-05-12 | v1:1.2.4:ans-37 | wording | This formula would becomes the value of this sum of ceilings would. | (provisional) |
+| [`err1.textxt:131`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err1-textxt-131) 1.479 line 4 (26.04.05) | bug | 2026-04-05 | v1:p479 | bibliography | A stray page-number prefix in a citation is removed. | (provisional) |
+
+← [§1.2.3 Sums and Products](@works/v1/1.2.3/) · [v1 contents](@works/v1/#contents) · [§1.2.5 Permutations and Factorials](@works/v1/1.2.5/) →

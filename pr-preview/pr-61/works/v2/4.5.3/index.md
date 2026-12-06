@@ -40,4 +40,13 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf2a/7.2.1.1/) | exercise 4.5.3-32 |
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf5c/7.2.2.1/) | exercise 4.5.3-42 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err2.textxt:57`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-57) 2.359 line 5 (24.07.29) | improvement | 2024-07-29 | v2:p359:l5 | wording | Pattern that appears becomes "patterns that appear". | (provisional) |
+| [`err2.textxt:93`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-93) 2.649 line 7 of answer 14 (26.05.28) | bug | 2026-05-28 | v2:p649 | math | The claim is narrowed to multiplying many, but not all, regular continued fractions. | (provisional) |
+| [`err2.textxt:94`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-94) 2.650 line 23 (24.07.29) | improvement | 2024-07-29 | v2:p650:l23 | notation | Names the function 2F0 as a hypergeometric function. | (provisional) |
+| [`err2.textxt:95`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-95) 2.651 line $-7$ of answer 16 (26.04.05) | bug | 2026-04-05 | v2:p651 | bibliography | An issue number is dropped from a volume-20 journal citation. | (provisional) |
+
 ← [§4.5.2](@works/v2/4.5.2/) · [v2 contents](@works/v2/#contents) · [§4.5.4](@works/v2/4.5.4/) →

@@ -39,4 +39,11 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf4a/7.2.1.6/) | section 2.3.4.4 |
 | pf9c [§7.2.2.9 Estimating backtrack costs](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf9c/7.2.2.9/) | exercise 2.3.4.4-6 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1.textxt:104`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err1-textxt-104) 1.387 line $-5$ (24.05.20) | improvement | 2024-05-20 | v1:p387 | wording | The text now says the subtrees contain a centroid of the whole free tree. | (provisional) |
+| [`err1.textxt:105`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err1-textxt-105) 1.388 line 4 after {\eq(7)} (23.01.15) | amendment | 2023-01-15 | v1:p388 | math | An inequality is extended to state that s_j is the maximum of the s_i. | (provisional) |
+
 ← [§2.3.4.3](@works/v1/2.3.4.3/) · [v1 contents](@works/v1/#contents) · [§2.3.4.5](@works/v1/2.3.4.5/) →

@@ -28,6 +28,14 @@ Generates all t-combinations in the alternating lexicographic order of the revol
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4a.textxt:33`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4a-textxt-33) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4a/) | p. 363, first line of step R4 | algorithm | First line of step R4 restates c_j = c_(j-1) + 1 as c_(j-1) = c_j - 1. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

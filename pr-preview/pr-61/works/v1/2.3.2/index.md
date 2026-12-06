@@ -38,4 +38,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf4a/7.2.1.6/) | section 2.3.2 |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf7a/7.2.2.3/) | section 2.3.2 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1.textxt:95`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err1-textxt-95) 1.336 lines 29--32 (24.04.26) | amendment | 2024-04-26 | v1:p336 | history | The explanation of how a title is inherited is replaced by a fuller statement of the order of succession. | (provisional) |
+
 ← [§2.3.1](@works/v1/2.3.1/) · [v1 contents](@works/v1/#contents) · [§2.3.3](@works/v1/2.3.3/) →

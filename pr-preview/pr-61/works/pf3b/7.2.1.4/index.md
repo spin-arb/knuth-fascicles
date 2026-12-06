@@ -95,7 +95,7 @@ Basis of the list: concept records: fascicle-inventory--concepts-combinations-pa
 | exercise 5.1.1-20 | not inventoried |
 | exercise 5.1.2-16 | not inventoried |
 | exercise 5.2.2-44 | not inventoried |
-| section 1.2.11.2 | not inventoried |
+| section 1.2.11.2 | v1 [§1.2.11.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v1/1.2.11.2/) |
 | section 1.2.8 | v1 [§1.2.8](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v1/1.2.8/) |
 | section 5.1.4 | v3 [§5.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v3/5.1.4/) |
 | section 7.2.1.3 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf3a/7.2.1.3/) |

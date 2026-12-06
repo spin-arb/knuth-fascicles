@@ -49,4 +49,13 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf2a/7.2.1.1/) | exercise 4.6.4-14 |
 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf2a/7.2.1.1/) | section 4.6.4 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err2.textxt:73`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-73) 2.505 line $-2$ (25.07.17) | bug | 2025-07-17 | v2:p505:l-2 | typo | MacMillan becomes "Macmillan". | (observed) |
+| [`err2.textxt:108`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-108) 2.700 near the end of answer 12 (22.11.10) | amendment | 2022-11-10 | v2:p700 | bibliography | An arXiv preprint citation is replaced by its journal version, Linear Algebra and Its Applications 438 (2013). | (provisional) |
+| [`err2.textxt:109`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-109) 7.715 the end of answer 62 (23.11.10) | amendment | 2023-11-10 | v2:p715 | new-text | Adds a modern reference proving border rank 10 for T(2,2,3) and 14 for T(2,3,3). | (provisional) |
+| [`err2.textxt:110`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err2-textxt-110) 7.715 last line of answer 64 (23.11.10) | amendment | 2023-11-10 | v2:p715 | new-text | The border-rank remark is updated: rank of T(2,2,2) is 7 and that of T(3,3,3) is at least 17. | (provisional) |
+
 ← [§4.6.3](@works/v2/4.6.3/) · [v2 contents](@works/v2/#contents) · [§4.7](@works/v2/4.7/) →

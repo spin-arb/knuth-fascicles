@@ -503,4 +503,12 @@ Authority entry: [https://oeis.org/A319284](https://oeis.org/A319284)
 | [Backtrack tree (search tree) and its profile](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/concepts/backtrack-tree/) | mathematical-object | related | (observed) | profiles of the n-queens backtrack tree; pinned in authorities.tsv (oeis) |
 | [n queens problem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/concepts/n-queens-problem/) | problem | related | (observed) | profiles of the n-queens backtrack tree (triangle); cites pre-fascicle 5B; pinned in authorities.tsv (oeis) |
 
+## A324585
+
+Authority entry: [https://oeis.org/A324585](https://oeis.org/A324585)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem X (Woelfel: the middle bit of multiplication needs exponential BDDs)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/concepts/theorem-7-1-4x/) | theorem | related | (provisional) | entry name 'Minimum BDD size of the middle bit Boolean function of multiplication of two n-bit numbers for optimum orderings of variables.' and terms 4..21931 (identical to pf1b p.47) read in an oeis.org search JSON response, 2026-12-06; a pinned copy was refused by OEIS rate limiting; match strength is a classification judgement |
+
 No label is shown for a code unless the inventory records one from the authority's pinned file; none is pinned yet for this scheme.

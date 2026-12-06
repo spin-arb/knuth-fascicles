@@ -47,6 +47,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f1.textxt:55`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f1-textxt-55) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f1/) | p. 134, line 1 of exercise 110 | math | States the worst-case property as B(f_n) = U_n instead of f_n = U_n. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

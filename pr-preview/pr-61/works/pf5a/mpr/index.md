@@ -63,7 +63,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | exercise 7.2.1.6-36 | pf4a [Exercise 36](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf4a/7.2.1.6/exercises/#ex-36) in §7.2.1.6 |
 | section 1.2 | not inventoried |
 | section 1.2.10 | v1 [§1.2.10](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v1/1.2.10/) |
-| section 1.2.5 | not inventoried |
+| section 1.2.5 | v1 [§1.2.5 Permutations and Factorials](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v1/1.2.5/) |
 | section 3.3.2 | v2 [§3.3.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v2/3.3.2/) |
 | section 3.4.1 | v2 [§3.4.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v2/3.4.1/) |
 | section 5.1.3 | not inventoried |

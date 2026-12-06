@@ -52,7 +52,7 @@ No structured errata rows yet: Knuth's corrections to this work are not yet loca
 ## Declared coverage
 
 - **Inventoried**: 100% of sections in the free 2004 draft (8 of 8: 1.3´, 1.3.1´-1.3.3´, 1.4´, 1.4.1´-1.4.3´ unit records; 3 algorithms/methods, 3 lettered programs, 2 listings, 8 figures, 3 tables, 138 exercises in sidecars; defines/uses pending); pages are the 2004 draft's, agreeing with the 2005-and-later printing on all 38 errata locators tested
-- **Errata resolved**: 0% (no errata rows yet; 38 of 110 err1f1 heads located to an item in research/inventory/v1f1-mmix-draft/data/errata-pagecheck.tsv)
+- **Errata resolved**: 100% of err1f1.textxt (110 of 110 entries; the 4 page-0.666 worked examples excluded): each located in a v1f1 unit and item or page (99 observed, 11 provisional); incorporation unknown
 - **State**: provisional record set (fascicle-inventory--v1f1-mmix-draft)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/coverage/).

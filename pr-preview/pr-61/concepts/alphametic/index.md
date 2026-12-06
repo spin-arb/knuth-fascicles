@@ -33,6 +33,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err4a.textxt:77`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4a-textxt-77) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4a/) | p. 707, append a new sentence at end of answer 27 | new-text | New closing sentence of answer 27: F. Stappers found a six-fold WRITE sum equal to BOOKS. | (observed) |
 | [`err4f2.textxt:126`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f2-textxt-126) | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f2/) | p. 104, in answer 22 | math | Answer 22 (radix b versus b+1 alphametics): the counterexample becomes X + X = XY. | (observed) |
 | [`err4f2.textxt:127`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f2-textxt-127) | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f2/) | p. 105, new sentence for end of answer 27 | new-text | Answer 27 (five-letter pure additive alphametics) adds two further examples credited to Brown, Szabo and Trowbridge. | (observed) |
 | [`err4f2.textxt:128`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f2-textxt-128) | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f2/) | p. 105, new paragraph for answer 31 | new-text | Answer 31 gains part (b), solved by Algorithm X; Volume 4A only. | (observed) |

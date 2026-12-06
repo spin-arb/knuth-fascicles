@@ -50,6 +50,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f1.textxt:74`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err4f1-textxt-74) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f1/) | p. 161, replacement for lines 6--$\infty$ of answer 70 | new-text | Replaces the end of answer 70: when the mask computation stops, minimal masks, and historical notes on compress (Hacker's Delight, a US patent, the BESM-6 instructions). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

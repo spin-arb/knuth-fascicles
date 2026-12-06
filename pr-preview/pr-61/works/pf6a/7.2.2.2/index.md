@@ -204,8 +204,8 @@ Basis of the list: existing concept records named by Knuth's identifier of an al
 | section 6.4 | v3 [§6.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v3/6.4/) |
 | section 6.5 | not inventoried |
 | section 7.1 | not inventoried |
-| section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf0b/7.1.1/) |
-| section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf0c/7.1.2/) |
+| section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf0b/7.1.1/), v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f0/7.1.1/) |
+| section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf0c/7.1.2/), v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f0/7.1.2/) |
 | section 7.1.3 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf1a/7.1.3/) |
 | section 7.2 | pf2a [§7.2 Generating all possibilities](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf2a/7.2/) |
 | section 7.2.1 | pf2a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf2a/7.2.1/) |

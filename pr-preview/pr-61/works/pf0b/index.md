@@ -20,7 +20,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/p
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
-| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7.1.1` (no unit record yet); same section number recorded in [pf0b §7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf0b/7.1.1/)) | (provisional) |
+| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7.1.1` (no unit record yet); same section number recorded in [pf0b §7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf0b/7.1.1/), [v4f0 §7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/v4f0/7.1.1/)) | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/lineage/) for the whole series.
 

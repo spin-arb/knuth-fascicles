@@ -50,4 +50,11 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1f1.textxt:62`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err1f1-textxt-62) 1f1.67 line $-13$ (05.10.24) | improvement | 2005-10-24 | v1f1:p67:l-13 | wording | The explanation of the blank character is restated as the MMIXAL character constant for a space. | (observed) |
+| [`err1f1.textxt:109`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/errata/#err1f1-textxt-109) 1f1.116 answer 4 (23.03.29) | bug | 2023-03-29 | v1f1:1.4.2´:ans-4 | program | Layout: the code of answer 4 is to be indented properly with the GREG lines aligned. | (observed) |
+
 ← [§1.4.1´ Subroutines](@works/v1f1/1.4.1-prime/) · [v1f1 contents](@works/v1f1/#contents) · [§1.4.3´ Interpretive Routines](@works/v1f1/1.4.3-prime/) →
