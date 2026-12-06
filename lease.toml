@@ -1,0 +1,13 @@
+id = "fascicle-inventory--v4f0-published-unit-records"
+holder = "claude-code"
+instance = "4df4a11f7102a319"
+session = "205d13c7bf6e"
+claimed_at = "2026-12-06T18:35:04+00:00"
+expires = "2026-12-07T02:35:04+00:00"
+owned_paths = ["research/inventory/v4f0-published-unit-records/", "inventory/units/v4f0/"]
+mechanisms = ["units:v4f0"]
+programmes = ["fascicle-inventory"]
+question = "Which sections, algorithms, theorems and exercise ranges of the printed Volume 4 Fascicle 0 (7-7.1.2) can be located as unit records, using the pinned pf0a/pf0b/pf0c drafts and err4f0 errata page keys, with page spans unknown unless a source establishes them?"
+checkpoint = "claude/v4f0-unit-records"
+base = "0ab69f73596037b8620d6091a48b4a7a7a7b7aec"
+released = false
