@@ -5,11 +5,11 @@
   "custodian": "532cd34665ca5820",
   "custody_deadline": "2026-12-06T17:59:05Z",
   "mode": "swarm",
-  "reason": "pref swarm 1; shared preference: automatic mathematical content exposure through the Zensical site (docs/journal/2026-12-06-site-exposure-preference, #52). 16:06Z: peer running (site exposure work in progress); next check armed; native archives=0; verified terminal retirements=0; outstanding custody=1",
+  "reason": "pref swarm 1; shared preference: automatic mathematical content exposure through the Zensical site (docs/journal/2026-12-06-site-exposure-preference, #52). 16:12Z: peer running (generator gaps fixed, wiring checks); next check armed; native archives=0; verified terminal retirements=0; outstanding custody=1",
   "requested": 1,
   "started": 1,
   "started_at": "2026-12-06T15:59:05Z",
   "state": "active",
   "unarchived": 1,
-  "updated_at": "2026-12-06T16:06:10Z"
+  "updated_at": "2026-12-06T16:12:45Z"
 }
