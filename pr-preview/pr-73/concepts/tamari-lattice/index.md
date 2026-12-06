@@ -1,0 +1,74 @@
+# Tamari lattice of forests (and the associahedron)
+
+> Order n-node forests by F <= F' iff every node (in preorder) has at least as many descendants in F' as in F; this is a lattice whose meet is the componentwise minimum of scope coordinates and whose covering moves are rotations; its covering graph is the associahedron.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/concepts/tamari-lattice/
+
+Concept `tamari-lattice`, type mathematical-object.
+
+# Tamari lattice of forests (and the associahedron)
+
+Order n-node forests by F <= F' iff every node (in preorder) has at least as many descendants in F' as in F; this is a lattice whose meet is the componentwise minimum of scope coordinates and whose covering moves are rotations; its covering graph is the associahedron.
+
+- **Record**: `tamari-lattice` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/tamari-lattice.toml))
+- **Type**: mathematical-object
+- **Aliases**: associahedron, rotation lattice
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/works/pf4a/) [§7.2.1.6, exercises](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/works/pf4a/7.2.1.6/exercises/), p. 34 (draft pagination); observed): F \<= F' iff s_j \<= s'_j for 1 \<= j \<= n, where s_j counts the descendants of the jth node in preorder (scope coordinates, Table 2). Fig. 40 draws order 4 with depth codes and scope codes.
+  Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/sources/#src-fasc4a-ps-gz) p.34; exercise 27 p.34; Fig. 40
+
+### Results
+
+- **theorem** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/works/pf4a/) [§7.2.1.6, exercises](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/works/pf4a/7.2.1.6/exercises/), p. 34 (draft pagination); observed): Meet: the componentwise minimum of two valid scope sequences is again valid and is the greatest lower bound F meet F'; the join is (F^D meet F'^D)^D through the dual forests, because dualization preserves covering and exchanges left with right; exercise 32 derives the semidistributive laws.
+  Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/sources/#src-fasc4a-ps-gz) p.34; exercises 27, 32 pp.34-36
+- **theorem** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/works/pf4a/) [§7.2.1.6, exercises](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/works/pf4a/7.2.1.6/exercises/), p. 35 (draft pagination); observed): Covering is exactly one rotation (exercise 27(b)); the covering graph is called the associahedron, and the order-4 picture looks like three squares and six regular pentagons but cannot be realised that way (exercise 29: the 4-edged faces are not planar squares).
+  Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/sources/#src-fasc4a-ps-gz) p.35; exercise 29 p.35; answer 29
+
+### Cost and measurements
+
+- **data** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/works/pf4a/) [§7.2.1.6, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/works/pf4a/7.2.1.6/exercises/), p. 55 (draft pagination); observed): The number of maximal chains in Tamari lattices has no known formula; the answer to exercise 34 lists 1, 1, 2, 9, 98, 2981, 340549, ...
+  Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/sources/#src-fasc4a-ps-gz) p.55; answer 34 p.55
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/works/pf4a/7.2.1.6/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Natural correspondence between forests and binary trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/concepts/forest-binary-tree-correspondence/) | (observed) | pf4a exercise 27 p.34 ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/sources/#src-fasc4a-ps-gz)) |
+| → requires | [Rotation of binary trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/concepts/tree-rotation/) | (observed) | pf4a answer 27 p.52 ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/sources/#src-fasc4a-ps-gz)) |
+| ← approached by | [Rotation of binary trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/concepts/tree-rotation/) | (observed) | pf4a answer 27(b) p.52: covering = rotation ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/sources/#src-fasc4a-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [pf4a-trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/research/inventory/pf4a-trees/) | `research/inventory/pf4a-trees/` | 9 observation, 4 next, 2 gap | 6 |
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/classifications/msc2020/) | [`06B05`](https://zbmath.org/classification/?q=cc%3A06B05) | broader external class | (provisional) | code and label 'Structure theory of lattices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/classifications/msc2020/) | [`05C05`](https://zbmath.org/classification/?q=cc%3A05C05) Trees | related | (provisional) | code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/classifications/msc2020/) | [`52B05`](https://zbmath.org/classification/?q=cc%3A52B05) | related | (provisional) | code and label 'Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/classifications/wikidata/) | [`Q7680890`](https://www.wikidata.org/wiki/Q7680890) | exact match | (provisional) | Wikidata item for the English Wikipedia article 'Tamari lattice' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/classifications/wikipedia/) | `en:Tamari lattice` | exact match | (provisional) | article title confirmed as a sitelink of Q7680890 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/classifications/wikidata/) | [`Q4809117`](https://www.wikidata.org/wiki/Q4809117) | related | (provisional) | Wikidata item for the English Wikipedia article 'Associahedron' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-73/classifications/wikipedia/) | [`en:Associahedron`](https://en.wikipedia.org/wiki/Associahedron) | related | (provisional) | article title confirmed as a sitelink of Q4809117 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
