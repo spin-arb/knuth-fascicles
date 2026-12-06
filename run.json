@@ -5,11 +5,11 @@
   "custodian": "2b4c47bb61b567db",
   "custody_deadline": "2026-12-06T20:33:39Z",
   "mode": "swarm",
-  "reason": "checkpoint 3: 4 more completed archived (err2 #67, err4a #65, err4f1 #64, err1f1 #60); 2 remain (idle review_ready, err4f3 and err1); native archives=6; verified terminal retirements=0; outstanding custody=2; next check armed",
+  "reason": "checkpoint 4: 2 remain with live holds: err1 (PR #66 awaiting CI) and err4f3 (PR #61 open, merge held by red master site build owned by public-site claim); not archived; native archives=6; verified terminal retirements=0; outstanding custody=2; next check armed",
   "requested": 8,
   "started": 8,
   "started_at": "2026-12-06T18:33:39Z",
   "state": "active",
   "unarchived": 2,
-  "updated_at": "2026-12-06T18:55:15Z"
+  "updated_at": "2026-12-06T19:01:44Z"
 }
