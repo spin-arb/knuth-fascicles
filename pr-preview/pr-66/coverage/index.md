@@ -8,15 +8,15 @@ Counts of records actually present, per work, beside each work's declared covera
 
 | Work | Kind | Section records | Alg./prog./thm. | Figs./tables | Exercises listed | Sections with concept links | Errata rows | Declared coverage |
 |---|---|---|---|---|---|---|---|---|
-| [v1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v1/) | Volume | 28 (0 titled) | 137 | 0 | 0 | 0 | 186 | unknown (28 sections have item lists from the Appendix C index sheet: 137 items with pages; section count, titles and spans not established) |
+| [v1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v1/) | Volume | 45 (13 titled) | 137 | 0 | 0 | 0 | 186 | unknown (28 sections have item lists from the Appendix C index sheet: 137 items with pages; section count, titles and spans not established) |
 | [v1f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v1f1/) | Fascicle | 8 | 7 | 11 | 138 | 0 | 0 | 100% of sections in the free 2004 draft (8 of 8: 1.3´, 1.3.1´-1.3.3´, 1.4´, 1.4.1´-1.4.3´ unit records; 3 algorithms/methods, 3 lettered programs, 2 listings, 8 figures, 3 tables, 138 exercises in sidecars; defines/uses pending); pages are the 2004 draft's, agreeing with the 2005-and-later printing on all 38 errata locators tested |
 | [v2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/) | Volume | 27 (0 titled) | 188 | 0 | 0 | 4 | 0 | unknown (26 sections have item lists from the Appendix C index sheet: 188 items with pages; section count, titles and spans not established); section 3.6 additionally has 3 provisional operative generator concepts (23 content assertions) from pinned historical author-code copies, without book-page completeness |
-| [v3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v3/) | Volume | 26 (0 titled) | 159 | 0 | 0 | 0 | 0 | unknown (26 sections have item lists from the Appendix C index sheet: 159 items with pages; section count, titles and spans not established) |
+| [v3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v3/) | Volume | 26 (0 titled) | 159 | 0 | 0 | 0 | 55 | unknown (26 sections have item lists from the Appendix C index sheet: 159 items with pages; section count, titles and spans not established) |
 | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4a/) | Volume | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [v4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4b/) | Volume | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
-| [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f0/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
-| [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f1/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
-| [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f2/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 154 | 0% (no unit records yet) |
+| [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f0/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 1 | 0% (no unit records yet) |
+| [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f1/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 116 | 0% (no unit records yet) |
+| [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f2/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 226 | 0% (no unit records yet) |
 | [v4f3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f3/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [v4f4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f4/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f5/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
@@ -50,8 +50,8 @@ Counts of records actually present, per work, beside each work's declared covera
 - **Concept records**: 408
 - **Typed relations**: 767 (705 observed, 62 provisional)
 - **Relation targets without a record**: 45
-- **External mappings**: 1124 (982 provisional, 142 observed)
+- **External mappings**: 1125 (983 provisional, 142 observed)
 - **Concepts with no external mapping**: 22
-- **Section records with concept links**: 22 of 118
+- **Section records with concept links**: 22 of 135
 
 Declared coverage is quoted from [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv), which inventory investigations maintain.

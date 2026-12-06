@@ -45,6 +45,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f1.textxt:89`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f1-textxt-89) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f1/) | p. 186, new answer {(which will actually be on page 244)} | answer | Adds the answer to new exercise 218 (it is printed on page 244 for now): a table-driven algorithm computing a*x^y mod 2^d and a note on the inverse of an odd number mod 2^d. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

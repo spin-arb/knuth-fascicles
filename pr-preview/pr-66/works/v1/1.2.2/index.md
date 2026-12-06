@@ -27,9 +27,9 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err1.textxt:12`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-12) 1.21 line 2 after {\eq(1)} (24.02.07) | amendment | 2024-02-07 | v1:p21:l2 | notation | Adds the remark that a decimal ending in endless 9s can be replaced by endless 0s with 1 added to the digit to the left. | (provisional) |
+| [`err1.textxt:12`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-12) 1.21 line 2 after {\eq(1)} (24.02.07) | amendment | 2024-02-07 | v1:p21 | notation | Adds the remark that a decimal ending in endless 9s can be replaced by endless 0s with 1 added to the digit to the left. | (provisional) |
 | [`err1.textxt:13`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-13) 1.22 top lines (24.02.07) | amendment | 2024-02-07 | v1:p22 | math | Opening of the section is replaced by explicit definitions of b^n, 0^n and (-b)^n for integer n, as new displayed equations (4) and (5). | (provisional) |
-| [`err1.textxt:14`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-14) 1.22 through 26 (24.02.07) | amendment | 2024-02-07 | v1:p22-26:eq | cross-ref | Because new equations (4) and (5) are inserted, the old equations (5) to (19) are renumbered (6) to (20). | (provisional) |
-| [`err1.textxt:124`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-124) 1.469 and 470 (24.02.07) | amendment | 2024-02-07 | v1:p469-470:eq | cross-ref | Equation numbers in the answers are renumbered to match the new equations (4) and (5) in the text. | (provisional) |
+| [`err1.textxt:14`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-14) 1.22 through 26 (24.02.07) | amendment | 2024-02-07 | v1:p22 | cross-ref | Because new equations (4) and (5) are inserted, the old equations (5) to (19) are renumbered (6) to (20). | (provisional) |
+| [`err1.textxt:124`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-124) 1.469 and 470 (24.02.07) | amendment | 2024-02-07 | v1:p469 | cross-ref | Equation numbers in the answers are renumbered to match the new equations (4) and (5) in the text. | (provisional) |
 
-← [§1.2.1](@works/v1/1.2.1/) · [v1 contents](@works/v1/#contents) · [§1.2.4](@works/v1/1.2.4/) →
+← [§1.2.1](@works/v1/1.2.1/) · [v1 contents](@works/v1/#contents) · [§1.2.3 Sums and Products](@works/v1/1.2.3/) →

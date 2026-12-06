@@ -42,6 +42,6 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err1.textxt:95`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-95) 1.336 lines 29--32 (24.04.26) | amendment | 2024-04-26 | v1:p336:l29 | history | The explanation of how a title is inherited is replaced by a fuller statement of the order of succession. | (provisional) |
+| [`err1.textxt:95`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-95) 1.336 lines 29--32 (24.04.26) | amendment | 2024-04-26 | v1:p336 | history | The explanation of how a title is inherited is replaced by a fuller statement of the order of succession. | (provisional) |
 
 ← [§2.3.1](@works/v1/2.3.1/) · [v1 contents](@works/v1/#contents) · [§2.3.3](@works/v1/2.3.3/) →

@@ -29,7 +29,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-6
 | [all4f0.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/sources/#src-all4f0-ps-gz) | [Errata for Volume 4 Fascicle 0, long form](https://www-cs-faculty.stanford.edu/~knuth/all4f0.ps.gz) | PostScript, not counted |
 | [err4f0.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/sources/#src-err4f0-textxt) | [Errata for Volume 4 Fascicle 0, TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4f0.textxt); vendored copy [`sources/knuth/errata/err4f0.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4f0.textxt) | 95 entries (30 bugs, 44 amendments, 21 improvements, 0 plans); dated 08.02.05–10.11.25 |
 
-No structured errata rows yet: Knuth's corrections to this work are not yet located, classified and summarised in the inventory. This does not mean the work has no corrections.
+1 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#v4f0).
 
 ## Declared coverage
 

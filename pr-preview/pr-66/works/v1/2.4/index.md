@@ -37,8 +37,8 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err1.textxt:109`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-109) 1.430 the line after {\eq(8)} (24.05.20) | improvement | 2024-05-20 | v1:p430:eq-8 | wording | A condition is reworded to say at least one of the two is an elementary item, not a group item. | (observed) |
-| [`err1.textxt:110`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-110) 1.433 line 14 (23.07.07) | bug | 2023-07-07 | v1:p433:l14 | bibliography | A cited reference gains a page range, 74-75. | (provisional) |
+| [`err1.textxt:109`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-109) 1.430 the line after {\eq(8)} (24.05.20) | improvement | 2024-05-20 | v1:p430 | wording | A condition is reworded to say at least one of the two is an elementary item, not a group item. | (observed) |
+| [`err1.textxt:110`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-110) 1.433 line 14 (23.07.07) | bug | 2023-07-07 | v1:p433 | bibliography | A cited reference gains a page range, 74-75. | (provisional) |
 | [`err1.textxt:184`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-184) 1.605 in answer 6 (23.11.18) | bug | 2023-11-18 | v1:2.4:ans-6 | algorithm | Step labels B3, B6 and B2 are primed in answer 6. | (observed) |
 | [`err1.textxt:185`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-185) 1.606 in answer 12 (23.07.07) | bug | 2023-07-07 | v1:2.4:ans-12 | algorithm | Step labels B2 to B5 are double-primed in answer 12. | (observed) |
 

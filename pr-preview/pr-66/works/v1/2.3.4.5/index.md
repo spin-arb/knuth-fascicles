@@ -32,6 +32,6 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err1.textxt:180`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-180) 1.597 bottom line (24.06.11) | amendment | 2024-06-11 | v1:p597:l-1 | math | Adds the condition n greater than 0 to a statement. | (provisional) |
+| [`err1.textxt:180`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-180) 1.597 bottom line (24.06.11) | amendment | 2024-06-11 | v1:p597 | math | Adds the condition n greater than 0 to a statement. | (provisional) |
 
-← [§2.3.4.4](@works/v1/2.3.4.4/) · [v1 contents](@works/v1/#contents) · [§2.3.5](@works/v1/2.3.5/) →
+← [§2.3.4.4](@works/v1/2.3.4.4/) · [v1 contents](@works/v1/#contents) · [§2.3.4.6](@works/v1/2.3.4.6/) →

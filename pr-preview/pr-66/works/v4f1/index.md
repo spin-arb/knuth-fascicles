@@ -34,12 +34,12 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-6
 | [all4f1.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/sources/#src-all4f1-ps-gz) | [Errata for Volume 4 Fascicle 1, long form](https://www-cs-faculty.stanford.edu/~knuth/all4f1.ps.gz) | PostScript, not counted |
 | [err4f1.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/sources/#src-err4f1-textxt) | [Errata for Volume 4 Fascicle 1, TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4f1.textxt); vendored copy [`sources/knuth/errata/err4f1.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4f1.textxt) | 117 entries (57 bugs, 44 amendments, 16 improvements, 0 plans); dated 09.01.03–10.11.29 |
 
-No structured errata rows yet: Knuth's corrections to this work are not yet located, classified and summarised in the inventory. This does not mean the work has no corrections.
+116 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#v4f1).
 
 ## Declared coverage
 
 - **Inventoried**: 0% (no unit records yet)
-- **Errata resolved**: 0% (no errata rows yet)
+- **Errata resolved**: 100% of err4f1.textxt (117 of 117 entries; the 4 page-0.666 worked examples excluded): each located in a v4f1 section and item through the pf1a/pf1b page alignment (115 observed, 2 provisional), classified, 50 linked to concept records and summarised; incorporation into v4a from the file's own note (provisional); research/errata/err4f1/README.md
 - **State**: not started (section span provisional)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/coverage/).

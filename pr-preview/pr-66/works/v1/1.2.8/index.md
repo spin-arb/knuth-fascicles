@@ -35,7 +35,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err1.textxt:35`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-35) 1.79 line $-3$ (23.03.29) | bug | 2023-03-29 | v1:p79:l-3 | bibliography | A page number in the historical discussion is corrected by one. | (provisional) |
+| [`err1.textxt:35`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-35) 1.79 line $-3$ (23.03.29) | bug | 2023-03-29 | v1:p79 | bibliography | A page number in the historical discussion is corrected by one. | (provisional) |
 | [`err1.textxt:36`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-36) 1.80 second full paragraph, last line (23.03.29) | bug | 2023-03-29 | v1:p80 | bibliography | A page number in the historical discussion is corrected from 126 to 124. | (provisional) |
 | [`err1.textxt:37`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-37) 1.80 third full paragraph, line 4 (22.04.06) | bug | 2022-04-06 | v1:p80 | math | An existence statement about Fibonacci numbers not exceeding a bound gains the condition k greater than 1. | (provisional) |
 | [`err1.textxt:38`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-38) 1.83 replacement for {\eq(13)} (22.08.07) | amendment | 2022-08-07 | v1:1.2.8:eq-13 | math | Equation (13) is replaced by a displayed statement of the conjugate golden ratio in three equivalent forms. | (observed) |
@@ -46,4 +46,4 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [`err1.textxt:145`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-145) 1.495 line 1 of answer 37 (23.11.15) | bug | 2023-11-15 | v1:1.2.8:ans-37 | bibliography | A journal issue number is added to the citation. | (provisional) |
 | [`err1.textxt:146`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-146) 1.495 replacement for last line of answer 37 (23.03.29) | bug | 2023-03-29 | v1:1.2.8:ans-37 | bibliography | The last line of answer 37 is replaced by a citation of Schwenk in Fibonacci Quarterly. | (provisional) |
 
-← [§1.2.7](@works/v1/1.2.7/) · [v1 contents](@works/v1/#contents) · [§1.2.10](@works/v1/1.2.10/) →
+← [§1.2.7](@works/v1/1.2.7/) · [v1 contents](@works/v1/#contents) · [§1.2.9 Generating Functions](@works/v1/1.2.9/) →

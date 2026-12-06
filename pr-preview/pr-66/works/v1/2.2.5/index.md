@@ -39,7 +39,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err1.textxt:90`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-90) 1.286 second table entry for time 0180, column \.{D2} (23.07.07) | bug | 2023-07-07 | v1:p286:table | table | One entry of a simulation table, time 0180 in column D2, is corrected to 0. | (observed) |
+| [`err1.textxt:90`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-90) 1.286 second table entry for time 0180, column \.{D2} (23.07.07) | bug | 2023-07-07 | v1:p286 | table | One entry of a simulation table, time 0180 in column D2, is corrected to 0. | (observed) |
 | [`err1.textxt:172`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-172) 1.554 lines 1 and 2 of answer 6 (24.05.02) | amendment | 2024-05-02 | v1:2.2.5:ans-6 | algorithm | Steps U2 and U4 of the elevator simulation get a refined condition involving floor, in, out and state. | (provisional) |
 
 ← [§2.2.4](@works/v1/2.2.4/) · [v1 contents](@works/v1/#contents) · [§2.2.6](@works/v1/2.2.6/) →

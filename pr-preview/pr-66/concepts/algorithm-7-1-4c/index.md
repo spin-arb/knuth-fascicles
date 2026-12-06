@@ -63,6 +63,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f1.textxt:90`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f1-textxt-90) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f1/) | p. 188, line 1 of answer 11 | math | Replaces 'all paths' by the number of settings of the remaining variables that lead to the sink. | (observed) |
+| [`err4f1.textxt:33`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f1-textxt-33) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f1/) | p. 76, line 10 after {\eq(12)} | math | Redefines the count c_k used by the solution-counting algorithm: not a number of paths but the number of ways to assign the remaining variables leading from node k to the true sink. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

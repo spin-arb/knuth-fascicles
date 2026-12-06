@@ -49,6 +49,6 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err1.textxt:87`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-87) 1.268 line 5 before the exercises (23.07.07) | bug | 2023-07-07 | v1:p268:l-ex | bibliography | A journal title is changed to its Latin genitive form. | (provisional) |
+| [`err1.textxt:87`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-87) 1.268 line 5 before the exercises (23.07.07) | bug | 2023-07-07 | v1:p268 | bibliography | A journal title is changed to its Latin genitive form. | (provisional) |
 
 ← [§2.2.2](@works/v1/2.2.2/) · [v1 contents](@works/v1/#contents) · [§2.2.4](@works/v1/2.2.4/) →

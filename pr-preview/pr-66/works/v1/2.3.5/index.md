@@ -50,6 +50,6 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err1.textxt:108`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-108) 1.421 line $-16$ (23.07.07) | bug | 2023-07-07 | v1:p421:l-16 | bibliography | A page range cited changes from 338-343 to 338-346. | (provisional) |
+| [`err1.textxt:108`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-108) 1.421 line $-16$ (23.07.07) | bug | 2023-07-07 | v1:p421 | bibliography | A page range cited changes from 338-343 to 338-346. | (provisional) |
 
-← [§2.3.4.5](@works/v1/2.3.4.5/) · [v1 contents](@works/v1/#contents) · [§2.4](@works/v1/2.4/) →
+← [§2.3.4.6](@works/v1/2.3.4.6/) · [v1 contents](@works/v1/#contents) · [§2.4](@works/v1/2.4/) →

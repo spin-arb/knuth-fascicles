@@ -107,9 +107,9 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 
 | Reference as printed | Inventoried candidates (by edition) |
 |---|---|
-| section 1.2.3 | not inventoried |
-| section 1.2.6 | not inventoried |
-| section 2.2.1 | not inventoried |
+| section 1.2.3 | v1 [§1.2.3 Sums and Products](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v1/1.2.3/) |
+| section 1.2.6 | v1 [§1.2.6 Binomial Coefficients](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v1/1.2.6/) |
+| section 2.2.1 | v1 [§2.2.1 Stacks, Queues, and Deques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v1/2.2.1/) |
 | section 2.2.3 | v1 [§2.2.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v1/2.2.3/) |
 | section 2.3.3 | v1 [§2.3.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v1/2.3.3/) |
 | section 3.3.2 | v2 [§3.3.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/3.3.2/) |

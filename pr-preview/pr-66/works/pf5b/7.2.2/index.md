@@ -107,7 +107,7 @@ Basis of the list: every concept record whose defined_in names this unit or one 
 | section 1.2 | not inventoried |
 | section 2.2.2 | v1 [§2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v1/2.2.2/) |
 | section 2.2.6 | v1 [§2.2.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v1/2.2.6/) |
-| section 2.3 | not inventoried |
+| section 2.3 | v1 [§2.3 Trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v1/2.3/) |
 | section 3.4.1 | v2 [§3.4.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/3.4.1/) |
 | section 6.3 | v3 [§6.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v3/6.3/) |
 | section 7.1.4 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/pf1b/7.1.4/) |

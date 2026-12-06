@@ -1,28 +1,33 @@
 # Research
 
-> The inventory's 37 investigations: their recorded findings (245), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 42 investigations: their recorded findings (273), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 37
-- **Recorded findings**: 245
-- **Tool files**: 96
-- **Cited by concept records**: 23
+- **Investigations**: 42
+- **Recorded findings**: 273
+- **Tool files**: 113
+- **Cited by concept records**: 24
 
 ## errata-resolution
 
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
 | [err1: every entry of Knuth's Volume 1 errata (after 2021), resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/research/errata/err1/) | 1 observation, 1 operation, 1 obstruction, 1 counterexample | 2 | – |
+| [err1f1: every entry of Knuth's Volume 1 Fascicle 1 (MMIX) errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/research/errata/err1f1/) | 3 observation, 2 counterexample, 1 operation, 1 lead | 2 | – |
+| [err3: every entry of Knuth's Volume 3 errata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/research/errata/err3/) | 4 observation | 2 | – |
+| [errata-err4f1: every entry of Knuth's Volume 4 Fascicle 1 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/research/errata/err4f1/) | 4 observation, 1 operation, 1 counterexample, 1 unknown | 3 | – |
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/research/errata/err4f2/) | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 | 35 |
 | [err4f2-targets](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/research/errata/err4f2-targets/) | – | – | – |
+| [err4f4-resolution: every entry of Knuth's Volume 4 Fascicle 4 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/research/errata/err4f4-resolution/) | 2 observation, 1 open-question | 3 | – |
 
 ## fascicle-inventory
 
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
+| [bdd-middle-bit-bmin](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/research/inventory/bdd-middle-bit-bmin/) | 3 observation, 2 counterexample, 1 operation, 1 next | 7 | 2 |
 | [benes-operative-readback](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/research/inventory/benes-operative-readback/) | 2 observation, 1 operation, 1 obstruction | 1 | 2 |
 | [broadword-operative-readback](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/research/inventory/broadword-operative-readback/) | 3 observation, 2 operation, 1 obstruction | 1 | 7 |
 | [concept-majorization](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/research/inventory/concept-majorization/) | – | – | 1 |

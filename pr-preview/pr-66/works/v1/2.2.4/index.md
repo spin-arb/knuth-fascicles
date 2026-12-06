@@ -34,7 +34,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err1.textxt:88`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-88) 1.276 line 1 of step A4 (22.12.01) | bug | 2022-12-01 | v1:2.2.4:alg-A:step-A4 | algorithm | In step A4 the order of assigning Q and LINK(Q1) is swapped. | (observed) |
+| [`err1.textxt:88`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-88) 1.276 line 1 of step A4 (22.12.01) | bug | 2022-12-01 | v1:2.2.4:alg-A | algorithm | In step A4 the order of assigning Q and LINK(Q1) is swapped. | (observed) |
 | [`err1.textxt:89`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-89) 1.277 top of page (24.09.20) | amendment | 2024-09-20 | v1:p277 | figure | Figure 10 is moved from page 279 to the top of this page. | (observed) |
 
 ← [§2.2.3](@works/v1/2.2.3/) · [v1 contents](@works/v1/#contents) · [§2.2.5](@works/v1/2.2.5/) →

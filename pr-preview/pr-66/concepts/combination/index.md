@@ -40,6 +40,14 @@ A choice of t of n things, written (s,t)-combination with s = n - t to stress th
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f4.textxt:39`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f4-textxt-39) | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f2/) | p. 74, new wording for exercise 15 | exercise | Gives a new wording for exercise 15, which counts multicombinations (with repetition) in lexicographic order that begin with a given number j. | (provisional) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

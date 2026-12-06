@@ -129,7 +129,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | exercise 7.2.1.4-47 | pf3b [Exercise 47](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/pf3b/7.2.1.4/exercises/#ex-47) in §7.2.1.4 |
 | exercise 7.2.1.4-55 | pf3b [Exercise 55](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/pf3b/7.2.1.4/exercises/#ex-55) in §7.2.1.4 |
 | exercise 7.2.1.5-12 | pf3b [Exercise 12](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/pf3b/7.2.1.5/exercises/#ex-12) in §7.2.1.5 |
-| section 2.3 | not inventoried |
+| section 2.3 | v1 [§2.3 Trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v1/2.3/) |
 | section 2.3.2 | v1 [§2.3.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v1/2.3.2/) |
 | section 2.3.4.2 | v1 [§2.3.4.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v1/2.3.4.2/) |
 | section 2.3.4.4 | v1 [§2.3.4.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v1/2.3.4.4/) |

@@ -45,6 +45,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f1.textxt:89`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f1-textxt-89) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f1/) | p. 186, new answer {(which will actually be on page 244)} | answer | Adds the answer to new exercise 218 (it is printed on page 244 for now): a table-driven algorithm computing a*x^y mod 2^d and a note on the inverse of an odd number mod 2^d. | (observed) |
+| [`err4f1.textxt:31`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f1-textxt-31) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f1/) | p. 70, new exercise | new-exercise | Adds exercise 218 (credit H. P. Selasky, 2009): compute a*x^y mod 2^d for odd x with O(d) bitwise operations and additions and a single multiplication by y. Page 70 is shared with the opening of 7.1.4; the exercise belongs to 7.1.3 because its answer is 7.1.3's. | (provisional) |
+| [`err4f1.textxt:14`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f1-textxt-14) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f1/) | p. 22, just above {\eq(97)} | wording | Narrows the stated use of the technique before (97) from storage allocation in general to finding r contiguous free blocks. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

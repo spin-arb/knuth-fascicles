@@ -40,6 +40,6 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`err1.textxt:91`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-91) 1.297 line 1 of exercise 8 (24.05.02) | bug | 2024-05-02 | v1:2.2.6:ex-8 | bibliography | A page range cited in the exercise changes from 277-292 to 277-291. | (provisional) |
-| [`err1.textxt:92`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-92) 1.300 line 1 (23.07.07) | improvement | 2023-07-07 | v1:p300:l1 | wording | Adds the condition c equals 1 before the reference to formulas (5) and (6). | (provisional) |
+| [`err1.textxt:92`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err1-textxt-92) 1.300 line 1 (23.07.07) | improvement | 2023-07-07 | v1:p300 | wording | Adds the condition c equals 1 before the reference to formulas (5) and (6). | (provisional) |
 
-← [§2.2.5](@works/v1/2.2.5/) · [v1 contents](@works/v1/#contents) · [§2.3.1](@works/v1/2.3.1/) →
+← [§2.2.5](@works/v1/2.2.5/) · [v1 contents](@works/v1/#contents) · [§2.3 Trees](@works/v1/2.3/) →

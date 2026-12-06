@@ -394,7 +394,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Theorem T (Chow: threshold functions are determined by N and Sigma)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/concepts/theorem-7-1-1t/) | theorem | pf0b | 2 | MSC2020 |
 | [Theorem U (worst-case BDD size)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/concepts/theorem-7-1-4u/) | theorem | pf1b | 3 | MSC2020 |
 | [Theorem W (optimal orderings of read-once functions keep subformulas contiguous)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/concepts/theorem-7-1-4w/) | theorem | pf1b | 2 | MSC2020 |
-| [Theorem X (Woelfel: the middle bit of multiplication needs exponential BDDs)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/concepts/theorem-7-1-4x/) | theorem | pf1b | 1 | MSC2020 |
+| [Theorem X (Woelfel: the middle bit of multiplication needs exponential BDDs)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/concepts/theorem-7-1-4x/) | theorem | pf1b | 1 | MSC2020, OEIS |
 | [Theorem Y (any product bit with one constant operand has small BDDs)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/concepts/theorem-7-1-4y/) | theorem | pf1b | 3 | MSC2020 |
 | [Threshold functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/concepts/threshold-function/) | mathematical-object | pf0b | 6 | MSC2020, OEIS |
 | [Tic-tac-toe as a Boolean chain](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/concepts/tic-tac-toe-boolean-player/) | puzzle | pf0c | 2 | MSC2020, Wikidata, Wikipedia |

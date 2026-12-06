@@ -56,4 +56,12 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/pf5c/7.2.2.1/) | exercise 6.2.2-5 |
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/pf5c/7.2.2.1/) | section 6.2.2 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err3.textxt:23`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err3-textxt-23) 3.451 line 2 of step G4 (24.09.30) | amendment | 2024-09-30 | v3:6.2.2:alg-G | algorithm | In step G4 the distance variable l_k is made explicit as the node's LEVEL field. | (observed) |
+| [`err3.textxt:53`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err3-textxt-53) 3.711 replacement for answer 29 (23.11.11) | bug | 2023-11-11 | v3:p711:ans-29 | answer | Replacement answer 29: the worst binary search tree is a degenerate one (22.907 comparisons); Hamilton's theorem says some degenerate tree is always worst, so pessimal trees can be found in O(n log n) steps. | (provisional) |
+| [`err3.textxt:54`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err3-textxt-54) 3.713 line 8 of answer 44 (24.09.30) | amendment | 2024-09-30 | v3:p713:ans-44 | algorithm | The answer's variable j is optionally also given a weight WT(X_j) equal to the sum of its subtree weights. | (provisional) |
+
 ← [§6.2.1](@works/v3/6.2.1/) · [v3 contents](@works/v3/#contents) · [§6.2.3](@works/v3/6.2.3/) →

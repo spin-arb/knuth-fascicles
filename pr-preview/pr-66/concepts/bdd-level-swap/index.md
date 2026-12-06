@@ -60,6 +60,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f1.textxt:40`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f1-textxt-40) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f1/) | p. 108, line $-6$ | wording | Says transmogrified nodes are turned into (circled) 2-nodes. | (observed) |
+| [`err4f1.textxt:41`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f1-textxt-41) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f1/) | p. 108, line $-2$ | wording | Makes the position of a node precise ('above t_2 at the right'). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
