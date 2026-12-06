@@ -1,15 +1,15 @@
 {
-  "archived": 2,
+  "archived": 4,
   "attempts": 0,
   "blocked": 1,
   "custodian": "e600e7c8609c06e9",
   "custody_deadline": "2026-12-07T00:05:03Z",
   "mode": "swarm",
-  "reason": "pref swarm 5; preference: errata resolution for 0% files (F5, F6, F7, 4B) and PR #61 repair; 22:38Z: no change in merges; #72 (err4f7, peer 5 running) and #74 (all4a pre, peer 4 awaiting CI) open; peer 3 blocked on stray err4b hold (incident 2026-12-06T223400Z-4b7e19.md, lease to 01:06Z); native archives=2; verified terminal retirements=0; outstanding custody=3",
+  "reason": "pref swarm 5; preference: errata resolution for 0% files (F5, F6, F7, 4B) and PR #61 repair; 22:44Z: merged #61 (err4f3 181), #71 (err4f6 207), #70 (err4f5 213), #72 (err4f7 337), #74 (all4a pre 461), #69, #73; Volume 4B unstarted; peers 1,2,4,5 archived (holds released, unpushed_work false); peer 3 blocked: stray err4b hold release refused (incident 2026-12-06T223400Z-4b7e19.md), lease to 01:06Z; native archives=4; verified terminal retirements=0; outstanding custody=1",
   "requested": 5,
   "started": 5,
   "started_at": "2026-12-06T22:05:03Z",
   "state": "active",
-  "unarchived": 3,
-  "updated_at": "2026-12-06T22:37:49Z"
+  "unarchived": 1,
+  "updated_at": "2026-12-06T22:44:06Z"
 }
