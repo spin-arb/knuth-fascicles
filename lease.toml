@@ -1,0 +1,13 @@
+id = "errata-resolution--err4b-resolution"
+holder = "claude-code"
+instance = "274b8658e69fb542"
+session = "df91199c4dba"
+claimed_at = "2026-12-06T22:06:39+00:00"
+expires = "2026-12-07T01:06:39+00:00"
+owned_paths = ["research/errata/err4b-resolution/", "inventory/errata/err4b.textxt/"]
+mechanisms = ["errata:err4b.textxt:all"]
+programmes = ["errata-resolution"]
+question = "Locate, classify, link and summarise every entry of err4b.textxt in one row each, using the inventoried alpha-test draft pagination for location standing."
+checkpoint = "errata-err4f6-resolution"
+base = "04624d1dd87eea7eec6767f18e60281318e8b848"
+released = false
