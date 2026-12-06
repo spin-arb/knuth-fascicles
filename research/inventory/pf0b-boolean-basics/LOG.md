@@ -43,3 +43,9 @@ transcribed. Before integration, at least 10 sampled assertions are re-read agai
 
 **Budget.** One session of about 5 hours; computations limited to what finishes in minutes on
 4 cores; no paid services; network only for Knuth's site and OEIS.
+
+**Correction to the heading above (15:20Z).** The rule was written after the main text pp.1-33 had
+been read once for orientation (to choose the concept records and see that Tables 3-5 exist), but
+before any exercise or answer was read and before any number was recomputed. The completeness
+rule, budget and source restriction were not adjusted to what that reading showed. The swarm run
+is 20261206T151504Z-2ef453.

@@ -1,0 +1,67 @@
+ok   A (32) p.10: all eight clauses unsatisfiable
+ok   A (32) p.10: each 7-subset satisfiable in exactly two ways: [2, 2, 2, 2, 2, 2, 2, 2]
+ok   A (32) p.10: first seven clauses force x1x2x3 = 001 (solutions [(0, 0, 1, 0), (0, 0, 1, 1)])
+ok   B (35) p.12: 24*11 + 3*11*11 + 13 = 640 definite Horn clauses (printed 640)
+ok   B p.12: propositions 7*11 + 11*7 + 11*11 = 275 (printed 275)
+ok   B p.13: -E is in the core, hence '(-' can occur
+ok   B p.13: '++' and '*-' are not in the core
+ok   B: core adjacency pairs (88) = pairs seen in 20000 random derivations (88)
+ok   B: core 'X can start/end with x' propositions = those seen in random derivations
+ok   B p.12: a/(-b0-10)+cc*cc is an expression
+ok   B: a++b and a*-b are not expressions (parser)
+     core size 148 of 275 propositions; adjacency pairs 88 of 121
+ok   C (38) p.15: 16 Krom clauses from (37) (printed sixteen)
+ok   C (42) p.15: the full instance is unsatisfiable (SCC test and brute force)
+ok   C p.15: without v, 5 constraints go away and 22 implications remain (printed 5, 22)
+ok   C p.16: tuwxyz = 110000 satisfies every clause without v
+ok   C Fig. 6 p.15: the digraph without v has 6 strong components (printed six)
+ok   C p.16: Tarjan-order assignment satisfies the clauses without v: 110000
+ok   C p.15: dropping one comedian restores satisfiability exactly for {t,u,v,x,y,z}: {'t': True, 'u': True, 'v': True, 'w': False, 'x': True, 'y': True, 'z': True}
+ok   D (47) p.18: repeated medianing identity, s = 2
+ok   D (47) p.18: repeated medianing identity, s = 3
+ok   D (47) p.18: repeated medianing identity, s = 4
+ok   D (47) p.18: repeated medianing identity, s = 5
+ok   D (47) p.18: repeated medianing identity, s = 6
+ok   D p.18: Post's g10 equals the median of five
+ok   D p.18: g10 has 2046 median-of-3 operations as a formula (printed 2,046; recurrence 2 + 2*size)
+ok   D (49) p.18: <vwxyz> = <v<xyz><wx<wyz>>> (4 medians)
+ok   E (50)-(55), (64) pp.19-22: median axioms and both distributive laws hold on bits
+ok   E (65) p.22: Post's nested form equals a median of 2s-1 values, s-1 of them y (s <= 6)
+ok   E (67) p.22: x <v1 y ... y vm><v1 z ... z vm> = <v1 <xyz> ... <xyz> vm> (m = 2, 3)
+ok   F Fig. 7 p.20: [x..y] & [x..z] & [y..z] = {(2, 2, 1)} = <xyz>
+ok   F Theorem G p.20: x in [u..v] iff x lies on a shortest path (sampled pairs, 4x4x4 cube)
+ok   G (63) p.21: tree labels by projection onto edges ac,bc,cd,de,ef,eg,dh
+ok   G p.21: bitwise median of l(b), l(g), l(h) = l(d)
+ok   G p.22: adding g-h leaves a median graph with 6-bit labels (printed six)
+ok   G p.22: labels computed (column order is a convention)
+ok   H Algorithm H pp.23-24 on tree (63) (8 vertices): labels = projection labels, weight = distance
+ok   H Algorithm H pp.23-24 on tree (63) + g-h (8 vertices): labels = projection labels, weight = distance
+ok   H Algorithm H pp.23-24 on 4x4x4 cube (64 vertices): labels = projection labels, weight = distance
+ok   H Algorithm H pp.23-24 on 3x5 grid (15 vertices): labels = projection labels, weight = distance
+ok   H Algorithm H on all 64 test graphs (60 random reduced median sets)
+ok   I Table 2 p.25: 12 monotone self-dual functions of four variables
+ok   I Table 2 p.25: each printed label is truth-table bits 2-8 of its median (zero-one reading of p.25)
+ok   I Table 2: Algorithm H from w reproduces the printed labels up to column order
+ok   I p.25 (ex. 70, 84): degree of each vertex = number of prime implicants
+ok   J (69)-(70) p.27: the network maps all 16 inputs as printed
+ok   J p.27: the map is a homomorphism of the 4-cube (one bit in -> one bit out)
+ok   K (71) p.27: 36 relations among Table 2's columns, pairs as printed (bars read on the page image)
+ok   K (72) p.28: the printed sequence is an antisymmetric topological sort of the relations
+ok   K p.28: the first clusters enforce 1->7, 1->~4, 1->~2, 4->7 as printed (18 clusters in all)
+ok   K Theorem F p.27: the constructed CI-net maps all 128 inputs into the 12 labels and fixes each label
+ok   K Theorem F: the retraction is onto the label set
+ok   L (81)-(82) p.29: <0^a 1^b x1^w1 ... xn^wn> = [w.x >= t] (300 random positive cases); a or b is 0
+ok   L p.30: (82) gives b = 2^20 - 2t = 225028 for t = (01100100100001111110)_2 (printed 225028)
+ok   L (89) p.30: the printed small-weight majority equals the lexicographic test on all 2^20 inputs (median of 2173)
+ok   L (88) p.30: prime weights 2,3,5,7,11,13 = weights 1,2,2,3,4,5
+ok   L (87) p.30: 20 positive threshold functions of 3 variables (printed 20)
+ok   L (87) p.30: 150 positive threshold functions of 4 variables (printed 150)
+ok   L Theorem T p.31: every threshold function of 3 variables has unique Chow parameters
+ok   L Theorem T p.31: every threshold function of 4 variables has unique Chow parameters
+ok   M (91) p.31: the 25-input two-level majority equals S_{2,3,6,8,9}(x1..x12)
+ok   M p.31: number of 1s in the outer majority per weight 0..12: [11, 12, 13, 14, 11, 12, 13, 12, 13, 14, 10, 11, 12]
+ok   M (92) p.31: Sasaki's formula gives x0 xor ... xor x2 (m = 1; m = 1, 2 are (93), (94))
+ok   M (92) p.31: Sasaki's formula gives x0 xor ... xor x4 (m = 2; m = 1, 2 are (93), (94))
+ok   M (92) p.31: Sasaki's formula gives x0 xor ... xor x6 (m = 3; m = 1, 2 are (93), (94))
+ok   M (92) p.31: Sasaki's formula gives x0 xor ... xor x8 (m = 4; m = 1, 2 are (93), (94))
+0 disagreement(s)
