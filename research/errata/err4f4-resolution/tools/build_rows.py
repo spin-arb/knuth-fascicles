@@ -54,7 +54,7 @@ def main():
         key = e["key"].split(" ", 1)[1]
         page = e["page"].rstrip(",")
         row = {"id": "err4f4.textxt:%d" % n, "printed_key": key, "kind": e["kind"],
-               "date": e["date"], "work": "v4f2", "page": page, "location": e["loc"],
+               "date": e["date"], "work": "v4f4", "page": page, "location": e["loc"],
                "unit": a["unit"], "item": a["item"], "nature": a["nature"],
                "concepts": a["concepts"], "incorporated": a["incorporated"],
                "standing": a["standing"],
