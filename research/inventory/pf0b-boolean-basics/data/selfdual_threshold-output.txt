@@ -1,0 +1,7 @@
+n=0: threshold functions of 0 variables 2; every self-dual extension threshold (LP): True; self-dual threshold functions of 1 variables by exhaustive LP: 2
+n=1: threshold functions of 1 variables 4; every self-dual extension threshold (LP): True; self-dual threshold functions of 2 variables by exhaustive LP: 4
+n=2: threshold functions of 2 variables 14; every self-dual extension threshold (LP): True; self-dual threshold functions of 3 variables by exhaustive LP: 14
+n=3: threshold functions of 3 variables 104; every self-dual extension threshold (LP): True; self-dual threshold functions of 4 variables by exhaustive LP: 104
+n=4: threshold functions of 4 variables 1882; every self-dual extension threshold (LP): True
+n=5: threshold functions of 5 variables 94572; every self-dual extension threshold (LP): True
+explicit weights (w, W-2t+1), threshold W-t+1 realise the self-dual extension: True (|w| <= 3, n <= 4)

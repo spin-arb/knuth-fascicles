@@ -1,0 +1,27 @@
+id = "boolean-normal-forms"
+label = "Disjunctive and conjunctive normal forms"
+aliases = ["DNF", "CNF", "full disjunctive normal form", "disjunctive prime form", "conjunctive prime form", "minterm", "minclause", "implicant"]
+type = "mathematical-object"
+summary = """ORs of ANDs of literals (DNF) and ANDs of ORs (CNF); every function has a unique full DNF of minterms and full CNF of minclauses, and a unique disjunctive prime form (all prime implicants), while a shortest DNF may use fewer prime implicants and is NP-hard to find in general."""
+defined_in = ["pf0b:7.1.1"]
+occurs_in = []
+content = [
+  { kind = "formula", text = "Boole's law of development (20): f(x1..xn) = (g AND NOT xn) OR (h AND xn) with g = f(..., 0), h = f(..., 1); iterating it with the distributive law yields the disjunction of minterms (conjunctions in which every variable or its complement occurs), one per 1 in the truth table.", at = "pf0b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.6" },
+  { kind = "definition", text = "Full disjunctive normal form: an OR of minterms, unique up to order; full conjunctive normal form (Peirce 1880): an AND of minclauses, one per 0 of the truth table; 0 is the empty disjunction and 1 the empty conjunction. DNF and CNF in general (names after Bernays 1918) are (24) and (25), with literals x or NOT x.", at = "pf0b:p7", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.7" },
+  { kind = "definition", text = "An implicant is a term of a DNF (its truth implies f); a prime implicant (Quine 1952) is one from which no literal can be dropped. The disjunctive prime form is the OR of all prime implicants; a prime clause and the conjunctive prime form are defined dually.", at = "pf0b:p7", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.7-8" },
+  { kind = "example", text = "The function with truth table 1100 1001 0000 1111 (22) has 8 true points (28) and 5 maximal subcubes (29), hence 5 prime implicants (30); two of them are interchangeable, so a shortest DNF has 4 terms.", at = "pf0b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.6-9" },
+  { kind = "example", text = "Recomputed: the maximal subcubes of (28) are *100, *111, 0*00, 000*, 11** (position order wxyz) and no 3 of them cover the 8 points, so the minimum DNF has exactly 4 terms.", at = "pf0b:p8", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)" },
+  { kind = "limitation", text = "Finding a best DNF is NP-complete (Section 7.9); for small problems see McCluskey (1965) and Fiser and Hlavicka (2003).", at = "pf0b:p9", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.9" },
+  { kind = "construction", text = "3CNF: every clause has three literals; 3SAT is not really easier than SAT (exercise 39). A 3CNF whose clauses each involve three distinct variables is satisfiable if it has at most 7 clauses (each clause kills 1/8 of the points), so interesting instances have at least 8 clauses; Rivest's 8-clause formula (32), from the associative block design of 6.5-(13), is unsatisfiable while any 7 of its clauses have exactly 2 solutions.", at = "pf0b:p10", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.10" },
+  { kind = "data", text = "Executed: (32) is unsatisfiable, each 7-subset has exactly 2 solutions, and the first seven force x1x2x3 = 001.", at = "pf0b:p10", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)" }
+]
+relations = [
+  { rel = "requires", to = "subcube", standing = "observed", evidence = "pf0b p.8 (sources/registry.tsv:fasc0b.ps.gz)" },
+  { rel = "requires", to = "prime-implicant", standing = "observed", evidence = "pf0b p.8 (sources/registry.tsv:fasc0b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "broadMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "03B05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "94C11", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" }
+]
+merged_into = ""

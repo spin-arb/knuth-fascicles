@@ -1,0 +1,21 @@
+id = "theorem-7-1-1g"
+label = "Theorem G (median algebras are connected median graphs)"
+aliases = []
+type = "theorem"
+summary = """The graph (61) of a finite median algebra is connected, and x is in [u..v] iff x lies on a shortest path from u to v."""
+defined_in = ["pf0b:7.1.1"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "If M is a finite median algebra, the graph defined by (61) is connected, and x in [u..v] iff x lies on a shortest u-v path.", at = "pf0b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.20" },
+  { kind = "proof", text = "Take a disconnected pair u, v with smallest interval; any x in [u..v] other than u, v gives strictly smaller intervals [u..x], [x..v] by (59), whose pairs are connected, a contradiction. The path characterisation is exercise 73.", at = "pf0b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.20" },
+  { kind = "theorem", text = "<xyz> lies in [x..y], [x..z] and [y..z] by (55), and exercise 74 shows it is the only point common to all three.", at = "pf0b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.20" }
+]
+relations = [
+  { rel = "requires", to = "lemma-7-1-1m", standing = "observed", evidence = "pf0b p.20 (sources/registry.tsv:fasc0b.ps.gz)" },
+  { rel = "proves", to = "median-graph", standing = "observed", evidence = "pf0b p.20 (sources/registry.tsv:fasc0b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C12", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Distance in graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "08A62", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Finitary algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" }
+]
+merged_into = ""

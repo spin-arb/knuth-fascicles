@@ -1,0 +1,58 @@
+[
+	{
+		"number": 370,
+		"id": "M1287 N0494",
+		"data": "1,2,4,14,222,616126,200253952527184,263735716028826576482466871188128,5609038300883759793482640992086670939164957990135057216103303119630336",
+		"name": "Number of NPN-equivalence classes of Boolean functions of n or fewer variables.",
+		"comment": [
+			"Number of Boolean functions distinct under complementation/permutation."
+		],
+		"reference": [
+			"M. A. Harrison, Introduction to Switching and Automata Theory. McGraw Hill, NY, 1965, p. 153.",
+			"M. A. Harrison, The Number of Transitivity Sets of  Boolean Functions. Journal of the Society for Industrial and Applied Mathematics, Vol. 11, No. 3 (Sep., 1963), pp. 806-828",
+			"D. E. Knuth, The Art of Computer Programming, Vol. 4A, Section 7.1.1, p. 79.",
+			"S. Muroga, Threshold Logic and Its Applications. Wiley, NY, 1971, p. 38, Table 2.3.2. - Row 16.",
+			"N. J. A. Sloane, A Handbook of Integer Sequences, Academic Press, 1973 (includes this sequence).",
+			"N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+		],
+		"link": [
+			"Matthew House, \u003ca href=\"/A000370/b000370.txt\"\u003eTable of n, a(n) for n = 0..11\u003c/a\u003e",
+			"Michael A. Harrison, \u003ca href=\"https://doi.org/10.1109/PGEC.1963.263656\"\u003eThe number of equivalence classes of Boolean functions under groups containing negation\u003c/a\u003e, IEEE Trans. Electron. Comput. 12 (1963), 559-561.",
+			"Michael A. Harrison, \u003ca href=\"/A000370/a000370.pdf\"\u003eThe number of equivalence classes of Boolean functions under groups containing negation\u003c/a\u003e, IEEE Trans. Electron. Comput. 12 (1963), 559-561. [Annotated scanned copy]",
+			"Michael A. Harrison, \u003ca href=\"https://doi.org/10.1145/321312.321325\"\u003eOn asymptotic estimates in switching and automata theory\u003c/a\u003e, J. ACM, 13(1) (Jan. 1966), 151-157.",
+			"Saburo Muroga, \u003ca href=\"/A000371/a000371.pdf\"\u003eThreshold Logic and Its Applications\u003c/a\u003e, Wiley, NY, 1971 [Annotated scans of a few pages]",
+			"Saburo Muroga, Teiìchi Tsuboi, and Charles R. Baugh, \u003ca href=\"/A002077/a002077.pdf\"\u003eEnumeration of threshold functions of eight variables\u003c/a\u003e, IEEE Trans. Computers, 19 (1970), 818-825. [Annotated scanned copy]",
+			"Gorgi Pavlov, \u003ca href=\"https://arxiv.org/abs/2605.01637\"\u003eThe Banach-Butterfly Invariant: Influence-Adaptive Walsh Geometry for Ternary Polynomial Threshold Functions\u003c/a\u003e, arXiv:2605.01637 [cs.LG], 2026. See pp. 3, 16.",
+			"Juling Zhang, Guowu Yang, William N. N. Hung, Tian Liu, Xiaoyu Song, and Marek A. Perkowski, \u003ca href=\"https://doi.org/10.1007/s00224-018-9903-0\"\u003eA Group Algebraic Approach to NPN Classification of Boolean Functions\u003c/a\u003e, Theory of Computing Systems (2018), 1-20.",
+			"\u003ca href=\"/index/Bo#Boolean\"\u003eIndex entries for sequences related to Boolean functions\u003c/a\u003e"
+		],
+		"formula": [
+			"a(n) is asymptotic to 2^{2^n} / ( n! * 2^{n+1} ) as n -\u003e oo. This follows from a theorem of Michael Harrison.  See Theorem 3 in Harrison (JACM, 1966). - Eric Bach, Aug 07 2017",
+			"a(n) = (A000610(n)+A000616(n)) / 2. - _Gregory Morse_, Dec 23 2024"
+		],
+		"program": [
+			"(Python)",
+			"def partition_lin(n, d, depth=0):",
+			"  if d == depth:",
+			"    if n==0: yield ()",
+			"  else: yield from (item + (i,) for i in range(n+1) for item in partition_lin(n-i*(depth+1), d, depth=depth+1))",
+			"def get_num_equiv_bool_func(n, sc=False):",
+			"  import math, operator, functools",
+			"  from sympy import mobius",
+			"  def e(k): return sum((1\u003c\u003cd)*mobius(k//d) for d in range(1, k+1) if k % d == 0)//k",
+			"  def g(two_k): return sum((1\u003c\u003c(d//2))*mobius(two_k//d) for d in range(1, two_k+1) if two_k % d == 0 and two_k//2 % d != 0)//two_k",
+			"  return sum(math.factorial(n)*(1\u003c\u003cn)//functools.reduce(operator.mul, (math.factorial(ji)*(2*(n-i))**ji for i, ji in enumerate(j)), 1)*sum(functools.reduce(operator.mul, (0 if sc and d\u00261 else 1\u003c\u003cx for d, x in a), 1) for a in ([[(1,1)]] if n==0 else functools.reduce(lambda x, y: [[(math.lcm(p, q), math.gcd(p, q)*ip*jq) for p, ip in a for q, jq in b] for a in x for b in y], ([[(d, e(d)) for d in range(1, i+1) if i % d ==0], [(d, g(d)) for d in range(1, 2*i+1) if 2*i % d == 0 and i % d != 0]] for i in range(1, n+1) for _ in range(j[n-i]))))) for j in partition_lin(n, n))//(math.factorial(n)*(1\u003c\u003cn))",
+			"[(get_num_equiv_bool_func(n)+get_num_equiv_bool_func(n,True))//2 for n in range(0,10)] # _Gregory Morse_, Dec 23 2024"
+		],
+		"keyword": "nonn,nice",
+		"offset": "0,2",
+		"author": "_N. J. A. Sloane_",
+		"ext": [
+			"More terms from _Vladeta Jovovic_, Feb 23 2000"
+		],
+		"references": 16,
+		"revision": 78,
+		"time": "2026-05-09T11:12:36-04:00",
+		"created": "1991-04-30T03:00:00-04:00"
+	}
+]

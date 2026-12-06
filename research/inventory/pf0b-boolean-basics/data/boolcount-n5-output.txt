@@ -1,0 +1,10 @@
+threshold list: 94572 functions, 1720 S5-orbits, 63 NPN-orbits
+n=5 self-dual  functions 65536  S5-orbits 1088  NPN-orbits 83
+n=5 monotone   functions 7581  S5-orbits 210  NPN-orbits 0
+n=5 both       functions 81  S5-orbits 7  NPN-orbits 0
+n=5 Horn       functions 2771104  S5-orbits 29328  NPN-orbits 0
+n=5 Krom       functions 224716  S5-orbits 3028  NPN-orbits 0
+n=5 symmetric  functions 64  S5-orbits 0  NPN-orbits 0
+n=5 canalizing functions 1292276  S5-orbits 15774  NPN-orbits 402
+
+threshold5.py: n=5: monotone 7581, positive threshold 3287, threshold 94572; integer weights |w| <= 4 give 62572 (not all); |w| <= 5 give 94572, equal to the LP set

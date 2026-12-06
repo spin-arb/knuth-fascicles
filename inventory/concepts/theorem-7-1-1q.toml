@@ -1,0 +1,20 @@
+id = "theorem-7-1-1q"
+label = "Theorem Q (shortest DNF of a monotone function)"
+aliases = ["Quine's theorem"]
+type = "theorem"
+summary = """The shortest disjunctive normal form of a monotone Boolean function is its disjunctive prime form."""
+defined_in = ["pf0b:7.1.1"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "For monotone f the shortest DNF is the OR of all its prime implicants.", at = "pf0b:p9", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.9" },
+  { kind = "proof", text = "A prime implicant of a monotone f has no complemented literal (dropping it would leave an implicant); setting exactly its variables to 1 makes f true while every other prime implicant is false, so each prime implicant occurs in every shortest DNF. Quine, Bol. Soc. Mat. Mexicana 10 (1953).", at = "pf0b:p9", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.9" },
+  { kind = "definition", text = "Monotone (positive): f(x) <= f(y) whenever x <= y bitwise; equivalently f is constant or expressible with AND and OR alone (exercise 21).", at = "pf0b:p9", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.9" }
+]
+relations = [
+  { rel = "requires", to = "monotone-boolean-function", standing = "observed", evidence = "pf0b p.9 (sources/registry.tsv:fasc0b.ps.gz)" },
+  { rel = "requires", to = "boolean-normal-forms", standing = "observed", evidence = "pf0b p.9 (sources/registry.tsv:fasc0b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "broadMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" }
+]
+merged_into = ""

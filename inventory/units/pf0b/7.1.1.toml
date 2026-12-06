@@ -1,0 +1,72 @@
+id = "pf0b:7.1.1"
+work = "pf0b"
+section = "7.1.1"
+title = "Boolean basics"
+parent = "pf0b:7.1"
+pages = "1-33"
+exercise_pages = "33-50"
+answer_pages = "51-77"
+editions = ["pf0b pre-fascicle 0b, zeroth printing (revision 14), 30 January 2008 (copyright page); preface dated 05 September 2005"]
+incorporated_into = "v4a:7.1.1"  # provisional; basis: title page 'A draft of Section 7.1.1: Boolean basics' and section-number match; p.30 cites Table 2 as 'on page 71' while this draft prints it on p.25; Volume 4A pagination not established
+subsections = [
+  { title = "7.1. Zeros and ones (opening of Section 7.1, with its epigraphs)", page = "1", level = 0, evidence = "sources/registry.tsv:fasc0b.ps.gz p.1" },
+  { title = "7.1.1. Boolean basics (section heading)", page = "1", level = 1, evidence = "sources/registry.tsv:fasc0b.ps.gz p.1" },
+  { title = "Basic identities", page = "4", level = 1, evidence = "sources/registry.tsv:fasc0b.ps.gz p.4 (bold run-in heading)" },
+  { title = "Functions of n variables", page = "5", level = 1, evidence = "sources/registry.tsv:fasc0b.ps.gz p.5 (bold run-in heading)" },
+  { title = "Satisfiability", page = "9", level = 1, evidence = "sources/registry.tsv:fasc0b.ps.gz p.9 (bold run-in heading)" },
+  { title = "Simple special cases", page = "11", level = 1, evidence = "sources/registry.tsv:fasc0b.ps.gz p.11 (bold run-in heading)" },
+  { title = "Medians", page = "16", level = 1, evidence = "sources/registry.tsv:fasc0b.ps.gz p.16 (bold run-in heading)" },
+  { title = "*Median algebras and median graphs", page = "18", level = 1, evidence = "sources/registry.tsv:fasc0b.ps.gz p.18 (bold run-in heading)" },
+  { title = "*Median labels", page = "21", level = 1, evidence = "sources/registry.tsv:fasc0b.ps.gz p.21 (bold run-in heading)" },
+  { title = "*Median sets", page = "26", level = 1, evidence = "sources/registry.tsv:fasc0b.ps.gz p.26 (bold run-in heading)" },
+  { title = "Threshold functions", page = "29", level = 1, evidence = "sources/registry.tsv:fasc0b.ps.gz p.29 (bold run-in heading)" },
+  { title = "Symmetric Boolean functions", page = "31", level = 1, evidence = "sources/registry.tsv:fasc0b.ps.gz p.31 (bold run-in heading)" },
+  { title = "Canalizing functions", page = "32", level = 1, evidence = "sources/registry.tsv:fasc0b.ps.gz p.32 (bold run-in heading)" },
+  { title = "Quantitative considerations", page = "32", level = 1, evidence = "sources/registry.tsv:fasc0b.ps.gz p.32 (bold run-in heading)" },
+  { title = "Exercises", page = "33", level = 1, evidence = "sources/registry.tsv:fasc0b.ps.gz p.33" }
+]
+algorithms = [
+  { id = "pf0b:7.1.1:alg-C", label = "Algorithm C (Core computation for definite Horn clauses)", page = "13-14", steps = "C1, C2, C3, C4, C5, C6", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.13-14" },
+  { id = "pf0b:7.1.1:alg-H", label = "Algorithm H (Median labels)", page = "23-24", steps = "H1, H2, H3; Subroutine I (Process descendants of r): I1-I10", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.23-24" },
+  { id = "pf0b:7.1.1:alg-X", label = "Algorithm X", page = "36", steps = "X1, X2, X3", region = "exercises", exercise = 27, note = "untitled algorithm X(F, G) in the statement of exercise 27: decides whether a monotone CNF and a monotone DNF define the same function, returning a distinguishing vector otherwise", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.36 (exercise 27)" },
+  { id = "pf0b:7.1.1:alg-E", label = "Algorithm E (Find maximal subcubes)", page = "37", steps = "E1, E2, E3, E4", region = "exercises", exercise = 31, note = "titled algorithm in the statement of exercise 31: maximal subcubes of a union of subcubes by consensus, without listing the points", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.37 (exercise 31)" },
+  { id = "pf0b:7.1.1:alg-B", label = "Algorithm B", page = "55", steps = "B1, B2, B3, B4, B5, B6, B7", region = "answers", answer = 29, note = "untitled, stated in the answer to exercise 29", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.55 (answer 29)" },
+  { id = "pf0b:7.1.1:alg-P", label = "Algorithm P", page = "55", steps = "P1, P2, P3", region = "answers", answer = 30, note = "untitled, stated in the answer to exercise 30: all prime implicants from the list of true points, by subcube buddy scans", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.55 (answer 30)" },
+  { id = "pf0b:7.1.1:alg-K", label = "Algorithm K", page = "69", steps = "K1, K2, K3, K4, K5, K6", region = "answers", answer = 104, note = "untitled, stated in the answer to exercise 104: visits the prime implicants (exponent vectors) of a positive threshold function by backtracking", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.69 (answer 104)" }
+]
+programs = []  # no MMIX or other program in this draft
+theorems = [
+  { id = "pf0b:7.1.1:thm-Q", label = "Theorem Q", page = "9", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.9" },
+  { id = "pf0b:7.1.1:cor-Q", label = "Corollary Q", page = "9", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.9" },
+  { id = "pf0b:7.1.1:thm-H", label = "Theorem H", page = "11", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.11" },
+  { id = "pf0b:7.1.1:thm-K", label = "Theorem K", page = "16", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.16" },
+  { id = "pf0b:7.1.1:thm-P", label = "Theorem P", page = "17", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.17" },
+  { id = "pf0b:7.1.1:lemma-M", label = "Lemma M", page = "19", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.19" },
+  { id = "pf0b:7.1.1:thm-G", label = "Theorem G", page = "20", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.20" },
+  { id = "pf0b:7.1.1:thm-C", label = "Theorem C", page = "22", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.22" },
+  { id = "pf0b:7.1.1:cor-C", label = "Corollary C", page = "23", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.23" },
+  { id = "pf0b:7.1.1:thm-S", label = "Theorem S", page = "26", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.26" },
+  { id = "pf0b:7.1.1:thm-F", label = "Theorem F", page = "27", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.27" },
+  { id = "pf0b:7.1.1:cor-F", label = "Corollary F", page = "28", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.28" },
+  { id = "pf0b:7.1.1:thm-T", label = "Theorem T", page = "31", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.31" }
+]
+figures = [
+  { id = "pf0b:7.1.1:fig-6", page = "15", region = "main" },
+  { id = "pf0b:7.1.1:fig-7", page = "20", region = "main" },
+  { id = "pf0b:7.1.1:fig-8", page = "47", region = "exercises" }
+]
+tables = [
+  { id = "pf0b:7.1.1:table-1", page = "3", note = "the sixteen logical operations on two variables" },
+  { id = "pf0b:7.1.1:table-2", page = "25", note = "labels for the free median algebra on four generators" },
+  { id = "pf0b:7.1.1:table-3", page = "33", note = "Boolean functions of n variables" },
+  { id = "pf0b:7.1.1:table-4", page = "33", note = "distinct under permutation of variables" },
+  { id = "pf0b:7.1.1:table-5", page = "33", note = "distinct under complementation/permutation" }
+]
+exercises = { count = 133, ranges = ["1-133"], numbering_gaps = 0, recommended = 39, research_level = ["68 [46]", "91 [46]", "92 [46]", "119 [M48]", "123 [46]"], no_answer_printed = [92], sidecar = "inventory/units/pf0b/7.1.1.exercises.tsv" }
+equations = { count = 95, ranges = ["1-95"], note = "displayed equation numbers (1)-(95) in the main text; figures are numbered from 6 (Figs. 1-5 belong to earlier parts of Chapter 7)" }
+defines = ["boolean-normal-forms", "multilinear-representation", "subcube", "horn-function", "krom-function", "median-algebra", "median-graph", "self-dual-boolean-function", "threshold-function", "symmetric-boolean-function", "boolean-function-classification", "algorithm-7-1-1c", "algorithm-7-1-1h", "algorithm-7-1-1e", "theorem-7-1-1q", "corollary-7-1-1q", "theorem-7-1-1h", "theorem-7-1-1k", "theorem-7-1-1p", "lemma-7-1-1m", "theorem-7-1-1g", "theorem-7-1-1c", "corollary-7-1-1c", "theorem-7-1-1s", "theorem-7-1-1f", "corollary-7-1-1f", "theorem-7-1-1t", "prime-implicant", "monotone-boolean-function", "two-sat", "implication-digraph"]
+uses = ["satisfiability-problem", "strong-component", "union-find", "bitwise-boolean-operations", "sideways-addition"]
+cross_refs = ["section 1.2.3", "section 1.2.6", "section 2.2.1", "section 2.2.3", "section 2.3.3", "section 3.3.2", "section 4.6", "section 4.6.1", "section 4.6.4", "chapter 5", "section 5.3.4", "section 6.5", "section 7.1.2", "section 7.1.3", "section 7.2.3", "section 7.4.1", "section 7.9"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc0b.ps.gz", "research/inventory/pf0b-boolean-basics/LOG.md"]
+notes = """Pre-fascicle 0b (2008 draft) of Section 7.1.1, with the opening of Section 7.1 on p.1: the sixteen binary operations and their history, basic identities, the multilinear (Zhegalkin) representation and Boole's law of development, full and general DNF/CNF, implicants and prime implicants as maximal subcubes, satisfiability and 3SAT, Horn clauses (Theorem H, Algorithm C) and Krom clauses (2SAT, Theorem K), the median operation, monotone self-dual functions (Theorem P), median algebras and median graphs (Lemma M, Theorems G and C, Algorithm H), median sets and 2CNF (Theorem S), comparator-inverter networks and retracts (Theorem F), threshold functions and Chow parameters (Theorem T), symmetric functions, canalizing functions, and counts of functions of each kind (Tables 3-5). Seven algorithms in all: C and H in the text, X and E in exercise statements, B, P and K in answers. Equation (95) is the list of the 14 classes of three-variable functions."""

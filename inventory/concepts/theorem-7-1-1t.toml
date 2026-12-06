@@ -1,0 +1,20 @@
+id = "theorem-7-1-1t"
+label = "Theorem T (Chow: threshold functions are determined by N and Sigma)"
+aliases = ["Chow's theorem", "Chow parameters"]
+type = "theorem"
+summary = """If f is a threshold function and g has the same number of true points and the same vector sum of true points, then g = f."""
+defined_in = ["pf0b:7.1.1"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "N(f) is the number of x with f(x) = 1 and Sigma(f) their vector sum; for x1 OR x2, N = 3 and Sigma = (2, 2) (C. K. Chow, FOCS 2 (1961)).", at = "pf0b:p30", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.30" },
+  { kind = "theorem", text = "If N(f) = N(g), Sigma(f) = Sigma(g) and f is a threshold function, then f = g.", at = "pf0b:p31", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.31" },
+  { kind = "proof", text = "The k points where f = 1, g = 0 and the k where f = 0, g = 1 have equal sums; with f = [w.x >= t], w applied to the first sum is at least kt and to the second less than kt, so k = 0.", at = "pf0b:p31", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.31" },
+  { kind = "data", text = "Checked exhaustively: every threshold function of 3 and of 4 variables has Chow parameters shared by no other function.", at = "pf0b:p31", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)" }
+]
+relations = [
+  { rel = "proves", to = "threshold-function", standing = "observed", evidence = "pf0b p.31 (sources/registry.tsv:fasc0b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "broadMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" }
+]
+merged_into = ""

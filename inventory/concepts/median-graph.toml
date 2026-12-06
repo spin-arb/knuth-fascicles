@@ -1,0 +1,25 @@
+id = "median-graph"
+label = "Median graphs"
+aliases = ["median labels", "partial cube", "hypercube retract", "convex set in a median graph"]
+type = "mathematical-object"
+summary = """Graphs in which any three vertices have exactly one vertex on shortest paths between each pair; they are exactly the graphs of finite median algebras, their vertices carry unique bit-vector labels (Hamming distance = graph distance), and they are the retracts of hypercubes."""
+defined_in = ["pf0b:7.1.1"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "From a median algebra: u - v iff u != v and <xuv> is u or v for all x (61), i.e. [u..v] = {u, v}. From a graph: [u..v] is the set of points on shortest u-v paths; a finite graph is a median graph if [x..y], [x..z], [y..z] meet in exactly one vertex, taken as <xyz> (exercise 75 shows the axioms hold).", at = "pf0b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.20-21" },
+  { kind = "example", text = "Free trees, n1 x ... x nm hyperrectangles and Cartesian products of median graphs are median graphs; Fig. 7 shows three intervals in the 4x4x4 cube with x = (0,2,1), y = (3,3,3), z = (2,0,0) meeting only in <xyz> = (2,2,1).", at = "pf0b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.20-21" },
+  { kind = "construction", text = "Labels: project each vertex onto every edge interval and write 0 or 1 according to the nearer end, normalised so a chosen vertex is 0..0; identical columns are merged. In the eight-vertex tree of (63) (edges ac, bc, cd, de, ef, eg, dh) l(b) = 1100000 and the bitwise median of l(b), l(g), l(h) is l(d); adding edge g-h makes columns eg and dh equivalent and gh equivalent to de, giving six-bit labels.", at = "pf0b:p21", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.21-22" },
+  { kind = "theorem", text = "Edges u-x and v-y of a 4-cycle u-x-v-y-u give the same label coordinate; two edges give equivalent projections iff a chain of such 4-cycle equivalences joins them (exercise 77). The label length is the number of classes, labels are unique once the zero vertex is fixed, the weight of l(v) is the distance from that vertex, and graph distance is Hamming distance.", at = "pf0b:p23", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.23-25" },
+  { kind = "theorem", text = "Every set of t-bit median labels is a retract of the t-cube (Theorem F) and every hypercube retract is a median graph (exercise 94); retracts are isometric subgraphs (exercise 93; Hell 1974). A median graph on n vertices has O(n log n) edges (exercise 79).", at = "pf0b:p24", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.24-28" },
+  { kind = "example", text = "Recomputed: the labels of (63), the hull and median examples, Fig. 7's median and the interval/shortest-path equivalence on the 4x4x4 cube.", at = "pf0b:p20", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)" }
+]
+relations = [
+  { rel = "requires", to = "median-algebra", standing = "observed", evidence = "pf0b p.20 (sources/registry.tsv:fasc0b.ps.gz)" },
+  { rel = "requires", to = "theorem-7-1-1g", standing = "observed", evidence = "pf0b p.20 (sources/registry.tsv:fasc0b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C75", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Structural characterization of families of graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05C12", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Distance in graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "08A62", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Finitary algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" }
+]
+merged_into = ""

@@ -1,0 +1,6 @@
+ok   A000609 (Number of threshold functions of n or fewer variables.; offset 0,1): Table 3 threshold, n = 0..6: equal to terms 0..6 of the data list
+ok   A000370 (Number of NPN-equivalence classes of Boolean functions of n or fewer v; offset 0,2): Table 5 arbitrary, n = 0..6: equal to terms 0..6 of the data list
+ok   A008840 (Number of monotone self-dual Boolean functions of n variables that are; offset 0,4): Table 4 both (monotone self-dual), n = 1..6 against terms 1..6: equal to terms 1..6 of the data list
+ok   A001532 (Number of NP-equivalence classes of self-dual threshold functions of n; offset 1,3): Table 5 both, n = 1..6, then answer 123's 135 (n = 7) and 2470 (n = 8): equal to terms 0..7 of the data list
+ok   A102896 (Number of ACI algebras (or semilattices) on n generators with no annih; offset 0,2): half of Table 3 Horn, n = 0..6 (Horn = 2 x Moore families): equal to terms 0..6 of the data list
+     A000609 term for n = 9 (threshold functions of 9 variables): 144130531453121108

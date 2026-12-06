@@ -1,0 +1,17 @@
+id = "corollary-7-1-1q"
+label = "Corollary Q (recognising a monotone prime form)"
+aliases = []
+type = "theorem"
+summary = """A DNF is the disjunctive prime form of a monotone function iff it has no complemented literals and no implicant contains another."""
+defined_in = ["pf0b:7.1.1"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "A DNF is the disjunctive prime form of a monotone function iff it uses no complemented literal and none of its implicants is contained in another.", at = "pf0b:p9", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.9" }
+]
+relations = [
+  { rel = "requires", to = "theorem-7-1-1q", standing = "observed", evidence = "pf0b p.9 (sources/registry.tsv:fasc0b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "broadMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" }
+]
+merged_into = ""
