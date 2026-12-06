@@ -9,4 +9,4 @@ mechanisms = ["errata:err4b:all"]
 programmes = ["errata-resolution"]
 question = "Resolve every err4b.textxt entry into inventory/errata/err4b.textxt/ rows located, classified, linked, summarised"
 base = "0ab69f73596037b8620d6091a48b4a7a7a7b7aec"
-released = false
+released = true
