@@ -1,0 +1,12 @@
+id = "errata-resolution--err4b"
+holder = "claude-code"
+instance = "060e75925c77ad8a"
+session = "0205a11d89f1"
+claimed_at = "2026-12-06T18:36:02+00:00"
+expires = "2026-12-07T02:36:02+00:00"
+owned_paths = ["research/errata/err4b/", "inventory/errata/err4b.textxt"]
+mechanisms = ["errata:err4b:all"]
+programmes = ["errata-resolution"]
+question = "Resolve every err4b.textxt entry into inventory/errata/err4b.textxt/ rows located, classified, linked, summarised"
+base = "0ab69f73596037b8620d6091a48b4a7a7a7b7aec"
+released = false
