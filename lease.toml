@@ -10,4 +10,4 @@ programmes = ["reproduce-and-verify"]
 question = "Does a seeded independent sample of the err1.textxt inventory rows agree with the vendored TeX on key, kind, date, page, location, and are unit placements consistent with the Appendix C index anchors?"
 draws_on = ["inventory/errata/err1.textxt/@04624d1dd87eea7eec6767f18e60281318e8b848"]
 base = "04624d1dd87eea7eec6767f18e60281318e8b848"
-released = false
+released = true
