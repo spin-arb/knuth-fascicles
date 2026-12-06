@@ -1,15 +1,15 @@
 {
-  "archived": 3,
+  "archived": 4,
   "attempts": 0,
   "blocked": 0,
   "custodian": "da2aaec365be617b",
   "custody_deadline": "2026-12-06T20:27:34Z",
   "mode": "swarm",
-  "reason": "first 3 peers created without a repo source ended immediately with no work and were archived; 3 replacements created with the repo as source; custody checkpoint armed",
+  "reason": "peer 1b merged its errata PR and was archived; 2b and 3b still working on CI",
   "requested": 8,
   "started": 6,
   "started_at": "2026-12-06T18:27:34Z",
   "state": "launching",
-  "unarchived": 3,
-  "updated_at": "2026-12-06T18:34:03Z"
+  "unarchived": 2,
+  "updated_at": "2026-12-06T18:47:14Z"
 }
