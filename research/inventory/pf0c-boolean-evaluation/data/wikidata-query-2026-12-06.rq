@@ -1,0 +1,5 @@
+SELECT ?title ?item ?itemLabel WHERE {
+  VALUES ?title { "Boolean circuit"@en "Circuit complexity"@en "Adder (electronics)"@en "Binary decoder"@en "Don't-care term"@en "Functional decomposition"@en "Seven-segment display"@en "Tic-tac-toe"@en "Priority encoder"@en "S-box"@en }
+  ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?title .
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

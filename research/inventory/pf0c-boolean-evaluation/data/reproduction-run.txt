@@ -1,0 +1,142 @@
+== chains4 (exact costs <= 6, full and canalizing operator sets)
+nodes 17336690
+nodes 3398312
+== footprint (Algorithm U of answer 11)
+== analyse_n4 (Table 1, Cm, answer 20)
+classes under permutation/complementation of variables and complementation: 222
+ok   Table 1 C 
+ok   Table 1 L 
+ok   Table 1 D 
+footprint bound U equals exact C for every function: True
+classes with Cm != C (C, Cm): count {(6, 7): 8, (5, 6): 5} total 13
+Cm distribution (classes, functions) [not printed in pf0c]: {0: (2, 10), 1: (2, 60), 2: (5, 456), 3: (20, 2474), 4: (34, 10624), 5: (70, 22840), 6: (69, 24080), 7: (20, 4992)}
+function (18): C, Cm, L = 6 7 6
+ok   ans.20 Uc 
+ok   ans.20 Lc 
+ok   ans.20 Dc 
+ok   ans.20 Cc for Cc <= 6 (exact by enumeration) 
+functions with Cc > 6: computed 44866 printed 44866
+classes (C <= 6) whose minimum-cost chains all exceed minimum depth: 32
+   rep 006b C=5 D=3 least depth at cost C=4
+   rep 017e C=6 D=3 least depth at cost C=4
+   rep 019a C=5 D=3 least depth at cost C=4
+   rep 01be C=5 D=3 least depth at cost C=4
+   rep 01bf C=5 D=3 least depth at cost C=4
+   rep 036b C=5 D=3 least depth at cost C=4
+   rep 037e C=5 D=3 least depth at cost C=4
+   rep 03d6 C=5 D=3 least depth at cost C=4
+   rep 03d9 C=5 D=3 least depth at cost C=4
+   rep 03dc C=4 D=3 least depth at cost C=4
+   rep 0672 C=6 D=3 least depth at cost C=4
+   rep 0679 C=6 D=3 least depth at cost C=4
+   rep 0697 C=6 D=3 least depth at cost C=4
+   rep 06b0 C=6 D=3 least depth at cost C=4
+   rep 06b5 C=6 D=3 least depth at cost C=4
+   rep 06b9 C=5 D=3 least depth at cost C=4
+   rep 06f1 C=5 D=3 least depth at cost C=4
+   rep 077e C=6 D=3 least depth at cost C=4
+   rep 07b4 C=5 D=3 least depth at cost C=4
+   rep 07e1 C=6 D=3 least depth at cost C=4
+   rep 07e2 C=6 D=3 least depth at cost C=4
+   rep 07e3 C=6 D=3 least depth at cost C=4
+   rep 07e6 C=6 D=3 least depth at cost C=4
+   rep 07f1 C=5 D=3 least depth at cost C=4
+   rep 07f2 C=4 D=3 least depth at cost C=4
+   rep 166e C=6 D=3 least depth at cost C=4
+   rep 167e C=6 D=3 least depth at cost C=4
+   rep 1699 C=5 D=3 least depth at cost C=4
+   rep 169e C=5 D=3 least depth at cost C=4
+   rep 177e C=6 D=3 least depth at cost C=4
+   rep 1798 C=6 D=4 least depth at cost C=5
+   rep 19e1 C=6 D=3 least depth at cost C=4
+classes with C = 7 (depth at cost 7 not resolved by the 6-step enumeration): ['0116', '0117', '066b', '0779', '166a', '1681', '168b', '168e', '1698', '169b', '16ac', '179a'] [3, 3, 3, 3, 4, 3, 4, 4, 3, 4, 3, 4]
+ALL PRINTED VALUES REPRODUCED
+== table3 (Table 3, d = 0..16 by c = 0..7)
+d=0 10 60 456 2474 10624 24184 25008 2720
+d=1 160 960 7296 35040 131904 227296 119072 2560
+d=2 1200 7200 52736 221840 700512 816448 166144 0
+d=3 5600 33600 228992 831232 2045952 1381952 60192 0
+d=4 18200 108816 666528 2034408 3505344 1118128 3296 0
+d=5 43680 257472 1367776 3351488 3491648 433568 32 0
+d=6 80080 455616 2015072 3648608 1914800 86016 0 0
+d=7 114400 606944 2115648 2474688 533568 12032 0 0
+d=8 128660 604756 1528808 960080 71520 896 0 0
+d=9 114080 440960 707488 197632 4160 0 0 0
+d=10 78960 224144 189248 20160 0 0 0 0
+d=11 41440 72064 25472 800 0 0 0 0
+d=12 15480 12360 1280 0 0 0 0 0
+d=13 3680 800 0 0 0 0 0 0
+d=14 480 0 0 0 0 0 0 0
+d=15 32 0 0 0 0 0 0 0
+d=16 1 0 0 0 0 0 0 0
+== mixed_n4 (top-down + bottom-up versus exact)
+classes where top-down + bottom-up exceeds C: 1 [('01e9', 6, 7)]
+matches the text (one class, that of (19), C = 6 but 7 without special chains): True
+== checks_text (printed chains, formulas and small tables)
+ok   p.0 (2): both chains give the mux | computed (True, True) | printed (True, True)
+ok   p.2 (6) evaluates the function of (5) | computed 1100100100001111 | printed 1100100100001111
+ok   p.2: C of that function at most 4 (exact C) | computed 4 | printed 4
+ok   p.2 (7) step truth tables | computed {5: '0011 0011 1100 1100', 6: '0000 1111 1111 0000', 7: '0110 0110 0110 0110', 8: '0011 1111 1111 1100', 9: '0110 1001 1001 0110', 10: '0001 0110 0110 1000'} | printed {5: '0011 0011 1100 1100', 6: '0000 1111 1111 0000', 7: '0110 0110 0110 0110', 8: '0011 1111 1111 1100', 9: '0110 1001 1001 0110', 10: '0001 0110 0110 1000'}
+ok   p.2 (7) result is S2 | computed 5736 | printed 5736
+ok   p.2 (8) equals S2 | computed 5736 | printed 5736
+ok   p.3: C(S2), L(S2) | computed (6, 7) | printed (6, 7)
+ok   p.3: symmetric S_K (0 not in K) whose cost-C chains all exceed depth D | computed ['12', '23'] | printed ['12', '23']
+ok   p.3 (9): D(S23) = 3 | computed 3 | printed 3
+ok   p.5 (13): registers after the four steps | computed ('00111100', '00000011', '00010111') | printed ('00111100', '00000011', '00010111')
+ok   p.7 (18) formula equals the function | computed 30857 | printed 30857
+ok   p.8 (19) computes the function and it has cost 6 | computed (True, 6) | printed (True, 6)
+ok   p.11 (23): full adder | computed (True, True) | printed (True, True)
+ok   p.12 (28): s(1..20) | computed [0, 2, 5, 9, 12, 17, 20, 26, 29, 34, 37, 44, 47, 52, 55, 63, 66, 71, 74, 81] | printed [0, 2, 5, 9, 12, 17, 20, 26, 29, 34, 37, 44, 47, 52, 55, 63, 66, 71, 74, 81]
+ok   p.12: s(n) < 5n for n <= 20 | computed True | printed True
+ok   p.12: s(15) + 7 = 62 | computed 62 | printed 62
+info p.13 (30): (t(n) - 2^n) / 2^(n/2) at n = 10, 20, 30, 40: [3.0, 2.188, 2.029, 2.004] (bounded, consistent with O(2^(n/2)))
+ok   p.14 (36): prime array rows | computed ['0011010100010100', '0101000100000101', '0000010001010001', '0000010000010100'] | printed ['0011010100010100', '0101000100000101', '0000010001010001', '0000010000010100']
+ok   p.17: C(a..g) | computed {'a': 5, 'b': 6, 'c': 6, 'd': 6, 'e': 5, 'f': 5, 'g': 4} | printed {'a': 5, 'b': 6, 'c': 6, 'd': 6, 'e': 5, 'f': 5, 'g': 4}
+ok   p.18: costs with don't-cares | computed {'a': 3, 'b': 2, 'c': 2, 'd': 5, 'e': 2, 'f': 3, 'g': 4} | printed {'a': 3, 'b': 2, 'c': 2, 'd': 5, 'e': 2, 'f': 3, 'g': 4}
+ok   p.17 (43): 22 steps give a..g (a..f complemented) | computed {'a': '1011011111100011', 'b': '1111100111100100', 'c': '1101111111110100', 'd': '1011011011011110', 'e': '1010001010111111', 'f': '1000111111110011', 'g': '0011111011111111'} | printed {'a': '1011011111100011', 'b': '1111100111100100', 'c': '1101111111110100', 'd': '1011011011011110', 'e': '1010001010111111', 'f': '1000111111110011', 'g': '0011111011111111'}
+ok   p.18 (45): 13 steps match every specified value of (44) | computed {'a': True, 'b': True, 'c': True, 'd': True, 'e': True, 'f': True, 'g': True} | printed {'a': True, 'b': True, 'c': True, 'd': True, 'e': True, 'f': True, 'g': True}
+ok   answer 57 (p.48): truth tables of x5..x17 in hex | computed ['0ff0', '2222', '33cc', '0d0d', '7777', '5d5d', '3ec1', '6b94', '4914', '4804', '060b', '2020', '7007'] | printed ['0ff0', '2222', '33cc', '0d0d', '7777', '5d5d', '3ec1', '6b94', '4914', '4804', '060b', '2020', '7007']
+ok   p.17: footprint of e | computed ['x1^x4', 'x2&~x3', 'x2|x3'] | printed ['x1^x4', 'x2&~x3', 'x2|x3']
+ok   p.17: footprint of a | computed ['x1^x3', 'x2&x3'] | printed ['x1^x3', 'x2&x3']
+ok   ex.59 (p.33): coordinate truth tables | computed ['179a', '63e8', '5b26', '3e29'] | printed ['179a', '63e8', '5b26', '3e29']
+ok   ex.59: each coordinate has cost 7 | computed [7, 7, 7, 7] | printed [7, 7, 7, 7]
+ok   answer 59 (p.49): 17-step chain gives f1..f4 up to complement | computed [True, True, True, True] | printed [True, True, True, True]
+ok   answer 48(a) (p.47): r(n), n = 1..16 | computed [1, 1, 2, 3, 5, 9, 16, 29, 54, 99, 184, 343, 639, 1196, 2246, 4229] | printed [1, 1, 2, 3, 5, 9, 16, 29, 54, 99, 184, 343, 639, 1196, 2246, 4229]
+ok   answer 46 (p.47): bounds on alpha(11), alpha(12), alpha(13) from (32) | computed ['7.6e7', '4.2e-6', '1.2e-38'] | printed ['7.6e7', '4.2e-6', '1.2e-38']
+29 checks, 0 disagreements
+== sat_depth (least depth of cost-7 chains)
+validate 1798: C=6 enumeration depth 5, SAT depth 5, no 5-step chain: True
+validate 03dc: C=4 enumeration depth 4, SAT depth 4, no 3-step chain: True
+validate 017e: C=6 enumeration depth 4, SAT depth 4, no 5-step chain: True
+validate 1669: C=6 enumeration depth 3, SAT depth 3, no 5-step chain: True
+class 0116: C=7, D=3, least depth of a 7-step chain 3
+class 0117: C=7, D=3, least depth of a 7-step chain 3
+class 066b: C=7, D=3, least depth of a 7-step chain 3
+class 0779: C=7, D=3, least depth of a 7-step chain 3
+class 166a: C=7, D=4, least depth of a 7-step chain 4
+class 1681: C=7, D=3, least depth of a 7-step chain 3
+class 168b: C=7, D=4, least depth of a 7-step chain 4
+class 168e: C=7, D=4, least depth of a 7-step chain 4
+class 1698: C=7, D=3, least depth of a 7-step chain 3
+class 169b: C=7, D=4, least depth of a 7-step chain 4
+class 16ac: C=7, D=3, least depth of a 7-step chain 3
+class 179a: C=7, D=4, least depth of a 7-step chain 4
+C = 7 classes whose minimum-cost chains exceed minimum depth: 0
+== cost_depth (independent cost-depth table)
+classes by depth penalty of minimum-cost chains: {0: 190, 1: 32} functions: {0: 54080, 1: 11456}
+classes by extra cost needed to reach minimum depth: {0: 190, 1: 30, 2: 2}
+penalised classes by cost: {4: 2, 5: 14, 6: 16}
+== sbox58 (exercise 58), then the restricted-group variants
+normalized balanced cost-7 functions: 480 (all balanced cost-7 functions: 960)
+  class with least truth table 0779
+  class with least truth table 169b
+  class with least truth table 179a
+classes: 3
+S-boxes as sorted normalized coordinate sets: 890880 (ordered S-boxes: 342097920)
+classes under permutation/complementation of inputs and outputs: 2338
+Burnside check: sum of fixed points / 384 = 2338 remainder 0
+classes under permutation/complementation of inputs and outputs: 37130
+classes under permutation/complementation of inputs and outputs: 55680
+== chains5 (Table 2: C <= 5 and D <= 4 function counts)
+C counts (functions, complements included): 12 100 1140 11570 109826 995240
+D counts (functions): 12 100 5350 6702242; depth 4 by complement: 4288259592
