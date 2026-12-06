@@ -1,0 +1,98 @@
+5|v4a:preface|v4a:pv:l-6|observed|wording|none|The preface sentence on how fast problems grow is reworded to say that a combinatorial problem can become more than 100,000 times larger when a parameter n increases by just 1.
+6|v4a:preface|v4a:pix:l4|observed|new-text|binary-decision-diagram,zero-suppressed-decision-diagram,simpath|New paragraph pointing to Knuth's programs web page, singling out the BDD14 and BDD15 toolkits for BDDs and ZDDs and the SIMPATH program of exercise 7.1.4-225.
+7|v4a:preface|v4a:px:l-3|observed|math|sideways-addition|The worked example of the nu, lambda, rho notation changes its argument from 10 to 18, giving nu=2, lambda=4, rho=1 (lambda was 3).
+8|v4a:notes-on-exercises|v4a:pxiv:l4|observed|wording|none|One word of the Boswell quotation is changed to the older spelling (shown becomes shewn).
+9|v4a:7|v4a:p31:l14|observed|wording|none|"Pixel density" becomes "level of gray".
+10|v4a:7|v4a:p33:l4|observed|new-text|none|The hypergraph definition gains the proviso that the vertex set and edge set are disjoint.
+11|v4a:7|v4a:7:eq-61|observed|notation|none|Just before formula (61), "all w not in W" is rewritten as "all w in V minus W", naming the universe explicitly.
+12|v4a:7|v4a:7:ex-80|observed|exercise|none|Exercise 80 now says the graph must have two or more vertices.
+13|v4a:7.1.1|v4a:p48:l8|observed|typo|none|Title in a literary attribution is hyphenated (Looking-Glass).
+14|v4a:7.1.1|v4a:7.1.1:alg-C|observed|algorithm|algorithm-7-1-1c|Bug in the setup step of Algorithm C: the start index of each clause's hypothesis list must be recorded (START(c) set to l) before l advances by k.
+15|v4a:7.1.1|v4a:7.1.1:alg-C|observed|algorithm|algorithm-7-1-1c|Supplies new steps C3 and C5: C3 skips to the next clause when the conclusion is already true and otherwise restores the clause's start index and hypothesis count; C5 marks the conclusion true and pushes it on the stack.
+16|v4a:7.1.2|v4a:p98:l8|observed|wording|none|"Complexity" becomes "cost" in a sentence about Boolean functions.
+17|v4a:7.1.2|v4a:p112:l4|observed|new-text|none|Adds a bracketed note that S. A. Lozhkin (2022) improved the upper bound from 3 lg n to lg n + lg lg n.
+18|v4a:7.1.2|v4a:7.1.2:eq-43|observed|new-text|boolean-chain,footprint-heuristic|Replaces the end of the discussion of formula (43): a 22-step chain is superseded by Oliver Runge's 19-step chain found by a footprint-based "hungry search", listed in full for the seven outputs a-g.
+19|v4a:7.1.2|v4a:p115:l6|observed|wording|none|"Telephone dial" becomes "telephone keypad".
+20|v4a:7.1.2|v4a:7.1.2:ex-11|observed|exercise|none|The difficulty rating of exercise 11 rises from 22 to 23.
+21|v4a:7.1.2|v4a:7.1.2:ex-38|observed|wording|none|Exercise 38's statement drops the explicit set of functions and says only that the functions can be computed in O(n) steps.
+22|v4a:7.1.3|v4a:p133|observed|new-text|none|The section's opening epigraph (a dialogue) is replaced by another quotation of the same kind.
+23|v4a:7.1.3|v4a:p142:l6|observed|math|none|"64 substrings" becomes "64 truncated shifts".
+24|v4a:7.1.3|v4a:7.1.3:ex-23|observed|exercise|none|Three fixes in exercise 23: a parenthesis direction, the example bit string changed from (001101)_2 = 13 to (110010)_2 = 50, and the bound "nu x <= 32" restated as "m < 32".
+25|v4a:7.1.3|v4a:7.1.3:ex-167|observed|typo|none|"life histories" is capitalised to "Life histories" at the start of a sentence.
+26|v4a:7.1.3|v4a:p200:l2|observed|notation|none|Modulus notation in an exercise is respaced and separated: mod (x^N+1) and mod 2 become mod (x^N+1) mod 2.
+27|v4a:7.1.4|v4a:7.1.4:eq-34|observed|wording|none|The line before (34) says "We can make M_k compute" instead of "Then M_k computes".
+28|v4a:7.1.4|v4a:7.1.4:ex-45|observed|exercise|theorem-7-1-4m|Exercise 45 is replaced by a new rated [25] version asking for precise Boolean module specifications for the three-in-a-row function of (33) and (34) and a proof that the network is well defined.
+29|v4a:7.1.4|v4a:7.1.4:ex-47|observed|exercise|none|The rating of exercise 47 changes from M21 to M26.
+30|v4a:7.1.4|v4a:7.1.4:ex-206|observed|exercise|none|The rating of exercise 206 changes from M46 to M40.
+31|v4a:7.2.1.1|v4a:p299:l1|observed|new-text|none|A statement about a sequence gains the hypothesis that its digits change by plus or minus 1.
+32|v4a:7.2.1.2|v4a:p334:l21|observed|bibliography|none|Page range of an Information Processing Letters 17 (1983) citation corrected from 231-234 to 231-233.
+33|v4a:7.2.1.3|v4a:7.2.1.3:alg-R|observed|algorithm|algorithm-7-2-1-3r|First line of step R4 restates c_j = c_(j-1) + 1 as c_(j-1) = c_j - 1.
+34|v4a:7.2.1.3|v4a:7.2.1.3:eq-67|observed|new-text|theorem-7-2-1-3w|New sentence after (67): each bound m_j is assumed to be at least 2 so that no component is identically zero.
+35|v4a:7.2.1.3|v4a:7.2.1.3:thm-W|observed|math|theorem-7-2-1-3w|Hypothesis of Theorem W strengthened from m_1 <= ... <= m_n to 2 <= m_1 <= ... <= m_n.
+36|v4a:7.2.1.3|v4a:7.2.1.3:ex-1|observed|notation|none|In exercise 1 the expression infinity*n - t is parenthesised as infinity*(n-t).
+37|v4a:7.2.1.3|v4a:7.2.1.3:ex-110|observed|exercise|none|Exercise 110's card-game scoring is restated for a four-card hand plus a fifth starter card, scored over subsets of the hand (with the four-card flush rule), instead of choosing a starter from five cards.
+38|v4a:7.2.1.5|v4a:p425:l14|observed|bibliography|none|Year of a Duke Mathematical Journal 25 citation corrected from 1957 to 1958.
+39|v4a:7.2.1.5|v4a:7.2.1.5:alg-P|observed|new-text|random-set-partition|New Algorithm P (uniformly random set partitions from Peirce's triangle, using stacks S, T and B) inserted mid-page, with a rewording and a pointer to exercise 67 for the earlier method.
+40|v4a:7.2.1.6|v4a:p453:l6|observed|wording|worm-walk|"Forests that lie above it" becomes "forest whose worm walk lies below it".
+41|v4a:7.2.1.6|v4a:p462|observed|history|none|New paragraph before the spanning-trees subsection citing E. F. Harding (1971) on generating the k-th oriented binary tree.
+42|v4a:7.2.1.6|v4a:7.2.1.6:alg-S|observed|wording|algorithm-7-2-1-6s|Line 2 of Algorithm S becomes two lines, adding that the trees come in revolving-door Gray code order.
+43|v4a:7.2.1.6|v4a:p466:l7|observed|math|none|"Nodes of degree 1" becomes "inner nodes of degree 1".
+44|v4a:7.2.1.6|v4a:7.2.1.6:ex-122|observed|exercise|none|The last two lines of exercise 122 are replaced by a short grammar for numerals (number is a digit string, a point plus digit string, or two digit strings around a point).
+45|v4a:7.2.1.7|v4a:p499:l-4|observed|history|none|The English rendering of the title of an old Indian mathematics text changes to "Mathematics Illuminated".
+46|v4a:7.2.1.7|v4a:p505:l15|observed|notation|stirling-subset-number|"Stirling subset numbers" becomes "Stirling partition numbers".
+47|v4a:7.2.1.7|v4a:p505|observed|history|integer-partition|New opening of the integer-partitions subsection: partitions already appear in Chapter 12, Part 4 of the Bhagavati Sutra, a Jain canonical text completed before AD 500, replacing an earlier attribution.
+48|v4a:7.2.1.7|v4a:p507:l-5|observed|bibliography|none|A comma is added in a German book title.
+49|v4a:7|v4a:7:ans-3|provisional|answer|none|The first answer 3 is replaced by a new set of references: Poincare 1904, Bing 1958 and Perelman 2002 (arXiv).
+50|v4a:7|v4a:7:ans-9|provisional|wording|exact-cover-problem|Last line of answer 9: "132 rows" becomes "132 options".
+51|v4a:7|v4a:7:ans-13|provisional|typo|none|Last line of answer 13: a stray "(2)" before the bold 50 is removed.
+52|v4a:7|v4a:7:ans-23|provisional|new-text|none|End of answer 23 gains a remark on coding-theory notation: a code with distance d is written (n+r,b^n,d)_b, so orthogonal arrays of depth m are (m,b^2,m-1)_b codes, with a Hamming reference.
+53|v4a:7|v4a:7:ans-26|provisional|answer|none|Answer 26 is replaced by a new text composed entirely of five-letter words.
+54|v4a:7|v4a:7:ans-47|provisional|bibliography|none|Year of the Geometrie der Gewebe citation corrected from 1937 to 1938.
+55|v4a:7|v4a:7:ans-54|provisional|bibliography|none|A Word Ways citation is corrected: author list reduced to Francis and Cohen, volumes 9 (1976) and 10 (1977), pages 241 and 46-47.
+56|v4a:7|v4a:7:ans-59|provisional|answer|none|Part (c) of answer 59 opens "Yes, up to isomorphism" instead of "Yes".
+57|v4a:7.1.2|v4a:7.1.2:ans-11|observed|answer|footprint-heuristic|First part of answer 11 replaced: the subtle point is that j must decrease in step U3 so all cost r-1 cases are found before list r-1 is examined; normal functions x_(n+1)..x_m may also be given at cost 0.
+58|v4a:7.1.2|v4a:7.1.2:ans-51|provisional|notation|none|Answer 51's formula (a union of conditions on the binary values of x5x6 and x1..x4) is rewritten with systematic notation.
+59|v4a:7.1.2|v4a:7.1.2:ans-54|provisional|answer|boolean-chain,footprint-heuristic|Opening lines of answer 54 replaced: Runge's hungry search gives a 13-step chain, listed, in place of the earlier greedy-footprint discussion.
+60|v4a:7.1.2|v4a:7.1.2:ans-55|provisional|math|none|Cost "29" in answer 55 becomes "28".
+61|v4a:7.1.2|v4a:7.1.2:ans-59|provisional|answer|boolean-chain,footprint-heuristic|First lines of answer 59 replaced: greedy footprints give a 17-step chain and Runge's hungry search gives 15 steps, with the chain listed.
+62|v4a:7.1.3|v4a:7.1.3:ans-22|provisional|program|none|The instruction ADDU k,k,2 is deleted from an MMIX fragment in answer 22, leaving the SRU step.
+63|v4a:7.1.3|v4a:7.1.3:ans-23|provisional|answer|two-adic-integers|New answer 23 spanning pages 586-587: closed forms for alternating-bit and block patterns, and a 2-adic-constant solution for part (b).
+64|v4a:7.1.3|v4a:7.1.3:ans-172|provisional|figure|levialdi-shrinking|The illustration in answer 172 is replaced by a redrawn figure.
+65|v4a:7.1.3|v4a:7.1.3:ans-172|provisional|wording|levialdi-shrinking|Line 3 of answer 172 gains a note that the light-coloured pixels were originally black.
+66|v4a:7.1.3|v4a:7.1.3:ans-191|provisional|wording|none|"mod" becomes "modulo" in answer 191.
+67|v4a:7.1.4|v4a:7.1.4:ans-45|observed|answer|theorem-7-1-4m|First lines of answer 45 replaced: module M_1 gets only three inputs and three outputs, M_(n-1) lacks a z input and u output, and M_n is similarly trimmed, matching the new exercise 45.
+68|v4a:7.1.4|v4a:7.1.4:ans-55|provisional|wording|none|Lines 2-3 of answer 55 restated: "every vertex except 1 has a smaller neighbor".
+69|v4a:7.1.4|v4a:7.1.4:ans-160|provisional|wording|none|"The most symmetric solution" becomes "one of the most symmetric".
+70|v4a:7.1.4|v4a:7.1.4:ans-160|provisional|figure|none|Bug: formula (A0) on line 2 is replaced by a new figure.
+71|v4a:7.1.4|v4a:7.1.4:ans-185|provisional|notation|none|"The function S_n" becomes "the function Sigma_n".
+72|v4a:7.1.4|v4a:7.1.4:ans-198|provisional|cross-ref|none|Two references to "answer 200" become "answer 201".
+73|v4a:7.1.4|v4a:7.1.4:ans-206|observed|answer|none|New answer 206: the five BDD routines are fast in practice but can be exponentially slow in the worst case (meet and join can simulate the hidden weighted bit function), with a 2024 reference.
+74|v4a:7.1.4|v4a:7.1.4:ans-237|provisional|math|none|"Are unknown" becomes "are exponential" in answer 237.
+75|v4a:7.1.4|v4a:7.1.4:ans-241|provisional|cross-ref|none|Part (d) of answer 241 now opens with a pointer to (C6) and (C7).
+76|v4a:7.2.1.1|v4a:7.2.1.1:ans-10|provisional|bibliography|none|Misspelt Latin title (De Viribus Quantitatis) corrected.
+77|v4a:7.2.1.2|v4a:7.2.1.2:ans-27|observed|new-text|alphametic|New closing sentence of answer 27: F. Stappers found a six-fold WRITE sum equal to BOOKS.
+78|v4a:7.2.1.2|v4a:7.2.1.2:ans-89|provisional|new-text|none|New bracketed paragraph before part (e) of answer 89: applying the procedure to (48) actually increases the value of M found in (b).
+79|v4a:7.2.1.3|v4a:7.2.1.3:ans-1|provisional|wording|none|Answer 1 now says to list the distinct elements first, in increasing order.
+80|v4a:7.2.1.3|v4a:7.2.1.3:ans-55|provisional|math|none|Condition "t>0" in part (b) of answer 55 becomes "0<t<=16".
+81|v4a:7.2.1.3|v4a:7.2.1.3:ans-56|provisional|bibliography|none|Final reference of answer 56 replaced by Merino, Micka and Mutze (SICOMP 2022) and a 2024 Notices AMS article by Mutze.
+82|v4a:7.2.1.3|v4a:7.2.1.3:ans-71|observed|wording|theorem-7-2-1-3k|The graph in answer 71 is named as the one defined in Theorem K.
+83|v4a:7.2.1.3|v4a:7.2.1.3:ans-74|provisional|notation|none|"10 P_N5" becomes "(10) P_N5" in answer 74.
+84|v4a:7.2.1.3|v4a:7.2.1.3:ans-77|provisional|math|none|Answer 77: "find M+N" becomes "find M and N".
+85|v4a:7.2.1.3|v4a:7.2.1.3:ans-110|observed|answer|none|First line of answer 110 now states there are 5 times C(52,5) = 52 times C(51,4) cases because each card of a 5-card selection can be the starter.
+86|v4a:7.2.1.3|v4a:7.2.1.3:ans-110|observed|answer|none|A sentence in answer 110 about a four-card flush in the crib is replaced to match the new starter-card formulation.
+87|v4a:7.2.1.4|v4a:7.2.1.4:ans-24|provisional|bibliography|none|Year of a citation corrected from 1953 to 1954.
+88|v4a:7.2.1.5|v4a:7.2.1.5:ans-8|provisional|math|none|"k cycles" becomes "m cycles" in the last line of answer 8.
+89|v4a:7.2.1.5|v4a:7.2.1.5:ans-30|provisional|cross-ref|none|Answer 30 gains a pointer to answer 1.2.6-62, where the q-factorial n!_q is defined.
+90|v4a:7.2.1.6|v4a:7.2.1.6:ans-30|provisional|notation|none|In answers 30(d) and 31(d) a conjunction between product expressions in f_1..f_(n-1) is retyped as a Boolean AND (and the matching disjunction).
+91|v4a:7.2.1.6|v4a:7.2.1.6:ans-122|observed|math|none|Beginning of answer 122(c): the count "rises dramatically" now states the value 9,875,514,240.
+92|v4a:7.2.1.6|v4a:7.2.1.6:ans-122|observed|math|none|A count near the end of answer 122 changes from 739,361,319 to 586,220,150.
+93|v4a:7.2.1.6|v4a:7.2.1.6:ans-123|observed|math|none|New counts in answer 123 (pages 810-811): 85597 becomes 116222 and 17722 becomes 19768.
+94|v4a:7.2.1.7|v4a:7.2.1.7:ans-32|provisional|new-text|integer-partition|Answer 32 gains an appended note on partitions into parts from a given set of integers.
+95|v4a:appendix-a|v4a:p821|observed|new-text|none|Lines 4-6 of the quotation from Weiner are replaced by a corrected passage about places of accuracy and significant figures.
+96|v4a:appendix-b|v4a:p824:l8|observed|math|none|Gamma(x+k)/Gamma(k) becomes Gamma(x+k)/Gamma(x) in a notation entry.
+97|v4a:appendix-b|v4a:p824:l-4|observed|wording|none|"Saturated subtraction" becomes "saturating subtraction".
+98|v4a:appendix-b|v4a:p824:l16|observed|notation|stirling-subset-number|"Stirling subset number" becomes "Stirling partition number" in the notation index.
+99|v4a:appendix-c|v4a:p829|observed|index|none|New index-of-algorithms entry for Algorithm 7.2.1.5P (page 428), in the rightmost column.
+100|v4a:appendix-d|v4a:p831|observed|index|none|In the Independent Set entry "no-three-on-a-line problem" becomes "no-three-in-line problem".
+101|v4a:appendix-d|v4a:p831|observed|typo|none|In the Clique entry the complement notation ~G is replaced by an overlined G.
+102|v4a:index|v4a:p834|observed|index|none|Pointer note that miscellaneous changes to the Volume 4A index (corrections, amendments, entries for new material) are collected from page 834 on; deleted entries are usually not marked.

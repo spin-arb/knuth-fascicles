@@ -1,0 +1,95 @@
+5|v4f0:cover|unknown|typo|none|not applicable (fascicle-only)|Back-cover blurb: a missing space after a full stop is restored.|
+6|v4f0:preface|v4f0:piii:l15|wording|none|not applicable (fascicle-only)|Preface now says the book is about combinatorial searching rather than combinatorial algorithms.|
+7|v4f0:preface|v4f0:piii:l-10|typo|none|not applicable (fascicle-only)|Verb form corrected ("underly" to "underlie").|
+8|v4f0:preface|v4f0:piv:l15|wording|none|not applicable (fascicle-only)|Rewords the offer of the $2.56 finder's fee.|
+9|v4f0:preface|v4f0:piv:l19|wording|none|not applicable (fascicle-only)|Rewords the promise of immortal glory to readers who report errors.|
+10|v4f0:front-matter|v4f0:pix:l9|wording|none|v4a 1st printing (file note)|Reward wording changed from "pay" to "award".|
+11|v4f0:front-matter|v4f0:pix:l17|bibliography|none|v4a 1st printing (file note)|A cited publication year is corrected (1995 to 1994).|
+12|v4f0:front-matter|v4f0:px:l4|bibliography|none|v4a 1st printing (file note)|A cited publication year is corrected (1968 to 1969).|
+13|v4f0:7|v4f0:p3:l-13|history|none|v4a 1st printing (file note)|New bracketed note on the epigraph's source explaining that the missing accents in the cited title are not an error (the 1770 edition first used them).|
+14|v4f0:7|v4f0:p8:l20|bibliography|none|v4a 1st printing (file note)|Journal citation completed with its series number (Annals of Math., series 2).|
+15|v4f0:7|v4f0:p8:l22|wording|none|v4a 1st printing (file note)|A research field is renamed in the text (discrete geometry and error-correcting codes in place of coding and cryptography).|
+16|v4f0:7|v4f0:p13:l-8|notation|none|v4a 1st printing (file note)|Replaces the bullet defining the cycle graph C_n: its edges, valid for n>=1, a true graph only for n>=3, a multigraph for n=1,2.|cycle graph
+17|v4f0:7|v4f0:p24:l5|math|none|v4a 1st printing (file note)|Corrects the neighbourhood-graph criterion: the condition is that some circle through u and v encloses no other point, not that the smallest such circle does.|relative neighbourhood and Gabriel graphs
+18|v4f0:7|v4f0:7:eq-51|notation|none|v4a 1st printing (file note)|In the hypercube-as-product formula, the factors K_2 are written P_2.|Cartesian product of graphs
+19|v4f0:7|v4f0:7:alg-H|algorithm|none|v4a 1st printing (file note)|Gives a corrected, more robust version of Algorithm H (realising a degree sequence as a graph): all four steps are reprinted.|Havel-Hakimi degree-sequence realisation
+20|v4f0:7|v4f0:p32:l8|bibliography|none|v4a 1st printing (file note)|A cited publication year is corrected (1993 to 1994).|
+21|v4f0:7|v4f0:7:eq-60|math|satisfiability-problem|v4a 1st printing (file note)|Adds a new displayed formula (60), a set of exclusive-or and clause constraints arranged to parallel the earlier formula (57).|
+22|v4f0:7|v4f0:7:ex-2|exercise|none|v4a 1st printing (file note)|Difficulty rating of exercise 2 raised from 18 to 20.|
+23|v4f0:7|v4f0:7:ex-18|exercise|none|v4a 1st printing (file note)|Difficulty rating of exercise 18 raised from M23 to M26.|
+24|v4f0:7|v4f0:7:ex-23|exercise|none|v4a 1st printing (file note)|Difficulty rating of exercise 23 raised from M21 to M23.|
+25|v4f0:7|v4f0:7:ex-43|figure|none|v4a 1st printing (file note)|Warns that some copies show a stray ink blot on the rightmost illustration of exercise 43.|
+26|v4f0:7|v4f0:7:ex-72|wording|none|v4a 1st printing (file note)|Ancestors become inclusive ancestors (a node counts as its own ancestor).|
+27|v4f0:7|v4f0:7:ex-75|notation|none|v4a 1st printing (file note)|An assignment is written with the assignment arrow instead of an equals sign.|
+28|v4f0:7|v4f0:7:ex-78|exercise|none|v4a 1st printing (file note)|Difficulty rating of exercise 78 raised from M26 to M27.|
+29|v4f0:7|v4f0:7:ex-105|exercise|none|v4a 1st printing (file note)|Difficulty rating of exercise 105 raised from M34 to M38.|
+30|v4f0:7|v4f0:7:ex-119|math|satisfiability-problem|v4a 1st printing (file note)|A literal in the exercise's clause is changed (x3 to x4) to agree with the new formula (60).|
+31|v4f0:7.1.1|v4f0:7.1.1:table-1|table|boolean-function-classification|v4a 1st printing (file note)|Heading of Table 1 (the sixteen two-variable operations) now announces new and old notations.|
+32|v4f0:7.1.1|v4f0:7.1.1:table-1|table|boolean-function-classification|v4a 1st printing (file note)|Table 1 gains the names first dictator and second dictator for the left and right projection rows.|dictator function
+33|v4f0:7.1.1|v4f0:p52:l16|notation|multilinear-representation|v4a 1st printing (file note)|The multilinear representation is also named the exclusive normal form.|
+34|v4f0:7.1.1|v4f0:p55:l7|wording|boolean-normal-forms|v4a 1st printing (file note)|"Best" disjunctive normal form becomes "shortest".|
+35|v4f0:7.1.1|v4f0:p55:l8|wording|boolean-normal-forms|v4a 1st printing (file note)|A complexity claim is softened from NP-complete to NP-hard.|
+36|v4f0:7.1.1|v4f0:p56:l11|typo|none|v4a 1st printing (file note)|"2^n truth tables" corrected to 2^n-bit truth tables.|
+37|v4f0:7.1.1|v4f0:p60:l22|bibliography|horn-function,algorithm-7-1-1c|v4a 1st printing (file note)|A single vague journal reference on linear-time Horn satisfiability is replaced by two named papers (Dowling and Gallier 1984; Scutella 1990).|
+38|v4f0:7.1.1|v4f0:7.1.1:eq-42|notation|none|v4a 1st printing (file note)|Adds sentence-ending punctuation after the second u in formula (42).|
+39|v4f0:7.1.1|v4f0:p62:l-10|bibliography|none|v4a 1st printing (file note)|A cited publication year is corrected (1993 to 1994).|
+40|v4f0:7.1.1|v4f0:p62|wording|median-algebra|v4a 1st printing (file note)|New bracketed note explaining the pun on co-medians that the index records as resisted on this page.|
+41|v4f0:7.1.1|v4f0:p63:l16|wording|median-algebra|v4a 1st printing (file note)|Rephrases a conditional clause ("if that was our preference" becomes "if we wanted to").|
+42|v4f0:7.1.1|v4f0:p75:l21|typo|threshold-function|v4a 1st printing (file note)|Spelling of McCulloch (of the McCulloch-Pitts threshold model) corrected.|
+43|v4f0:7.1.1|v4f0:7.1.1:ex-79|math|median-graph|v4a 1st printing (file note)|The subgraph in the definition becomes an induced subgraph.|
+44|v4f0:7.1.1|v4f0:7.1.1:ex-80|math|median-graph|v4a 1st printing (file note)|The requested subgraph becomes an induced subgraph.|
+45|v4f0:7.1.1|v4f0:7.1.1:ex-83|exercise|median-graph|v4a 1st printing (file note)|Difficulty rating of exercise 83 raised from 28 to 38.|
+46|v4f0:7.1.1|v4f0:p92:l-2|math|none|v4a 1st printing (file note)|A range of k is tightened from all k>=0 to 0<=k<=n.|
+47|v4f0:7.1.2|v4f0:p102:l-17|cross-ref|none|v4a 1st printing (file note)|Adds a pointer to Section 7.1.3, formula (83), after a displayed quantity.|
+48|v4f0:7.1.2|v4f0:p104:l18|history|none|v4a 1st printing (file note)|Rewrites the account of the Harvard vacuum-tube cost model: four gate kinds with their costs, why a function and its complement can differ in cost, 402 equivalence classes of 4-variable functions instead of 222, and the hardest class evaluated with 20 control grids.|vacuum-tube circuit cost model
+49|v4f0:7.1.2|v4f0:7.1.2:eq-43|algorithm|boolean-chain|v4a 1st printing (file note)|Replaces formula (43) and the line before it: the seven-segment-style chain of 22 steps is now said to improve to 21 steps when one variable is chosen non-greedily (David Stevenson), with the new chain printed.|seven-segment decoder chain
+50|v4f0:7.1.2|v4f0:7.1.2:ex-37|math|none|v4a 1st printing (file note)|Adds two missing hypotheses: part (b) fixes the parameter m and part (c) requires n>1.|
+51|v4f0:7.1.2|v4f0:7.1.2:ex-42|math|none|v4a 1st printing (file note)|Swaps subscripts in one conjunction (u/v roles interchanged) in line 3.|
+52|v4f0:7.1.2|v4f0:7.1.2:ex-43|math|none|v4a 1st printing (file note)|Sharpens two hypotheses: k>=1 odd in part (a); transducer with two states in part (b).|
+53|v4f0:7.1.2|v4f0:7.1.2:ex-67|wording|tic-tac-toe-boolean-player|v4a 1st printing (file note)|The goal of the player is restated: legal and minimising the opponent's worst-case outcome.|
+54|v4f0:7.1.2|v4f0:7.1.2:ex-76|math|none|v4a 1st printing (file note)|An Iverson-bracket comparison in part (c) is reversed (j>l becomes j<l).|
+55|v4f0:7|v4f0:7:ans-7|notation|none|v4a 1st printing (file note)|The printed sequence in answer 7 is named as d_0..d_2n before its description.|
+56|v4f0:7|v4f0:7:ans-43|math|none|v4a 1st printing (file note)|End of answer 43: girth 4 corrected to girth 3.|
+57|v4f0:7|v4f0:7:ans-60|wording|none|v4a 1st printing (file note)|"Set A" becomes "Let A" at the start of the answer.|
+58|v4f0:7|v4f0:7:ans-78|math|none|v4a 1st printing (file note)|A stated divisibility condition is weakened from multiples of 4 to even numbers.|
+59|v4f0:7|v4f0:7:ans-104|wording|none|v4a 1st printing (file note)|Describes the roles of variables i and r more accurately (they delimit the available rows).|Havel-Hakimi degree-sequence realisation
+60|v4f0:7|v4f0:7:ans-105|math|none|v4a 1st printing (file note)|Replaces all but the first paragraph of answer 105 with a corrected proof about Algorithm H.|Havel-Hakimi degree-sequence realisation
+61|v4f0:7|v4f0:7:ans-108|algorithm|none|v4a 1st printing (file note)|Replaces the first paragraph of answer 108: the digraph version of Algorithm H is described as a list of changes to its steps.|Havel-Hakimi degree-sequence realisation
+62|v4f0:7|v4f0:7:ans-133|history|none|v4a 1st printing (file note)|Open question replaced by a result: Chimani (2009, branch-and-cut) proved fewer than 12 crossings is impossible.|crossing number
+63|v4f0:7.1.1|v4f0:7.1.1:ans-68|answer|prime-implicant|v4a 1st printing (file note)|Answer 68 is replaced: a new 15-stone example with 59 black stones, and the list of optimum counts for n=1..15 (2 to 59), noting ZDDs represent the prime implicants compactly.|
+64|v4f0:7.1.1|v4f0:7.1.1:ans-81|math|median-graph|v4a 1st printing (file note)|Subgraph becomes induced subgraph in answer 81.|
+65|v4f0:7.1.1|v4f0:7.1.1:ans-83|answer|median-graph,monotone-boolean-function,self-dual-boolean-function|v4a 1st printing (file note)|Answer 83 is replaced by a new construction of an optimum recursive function that is self-dual and monotone, so Theorem P applies to median graphs.|
+66|v4f0:7.1.1|v4f0:7.1.1:ans-109|answer|majorization|v4a 1st printing (file note)|Part (d) of answer 109 is replaced: a distributive mixed-radix majorization lattice, with Stanley's observation that the figure is the order-ideal lattice of a triangular grid.|order ideals of a poset
+67|v4f0:7.1.1|v4f0:p174:l2|wording|none|v4a 1st printing (file note)|A connective at the top of the page ("Then") becomes "Thus".|
+68|v4f0:7.1.1|v4f0:7.1.1:ans-111|wording|none|v4a 1st printing (file note)|Part (c) clarifies that the function is derived from larger probabilities as in part (a).|
+69|v4f0:7.1.1|v4f0:7.1.1:ans-111|typo|none|v4a 1st printing (file note)|A missing comma in F_k(p,...,p) is restored.|
+70|v4f0:7.1.1|v4f0:7.1.1:ans-121|wording|none|v4a 1st printing (file note)|Rephrases the introduction of the ten cases for m=3, n=6.|
+71|v4f0:7.1.1|v4f0:7.1.1:ans-132|answer|none|v4a 1st printing (file note)|Part (c) of answer 132 is replaced by a new proof that a bent function's Fourier/Hadamard transform is bent, and of the converse.|bent function
+72|v4f0:7.1.1|v4f0:7.1.1:ans-132|math|none|v4a 1st printing (file note)|Final paragraph of answer 132: an exponent and an operand are corrected and a later result by Kavut and Yucel (n=9) is cited.|bent function
+73|v4f0:7.1.2|v4f0:7.1.2:ans-4|history|none|v4a 1st printing (file note)|Closing bracket of answer 4 now cites Doerr's improvement of an exponent to -1/lg(sqrt3-1).|
+74|v4f0:7.1.2|v4f0:p182:l1|wording|footprint-heuristic|v4a 1st printing (file note)|"Appropriate bit vector of weight 1" becomes the function's unique footprint vector.|
+75|v4f0:7.1.2|v4f0:7.1.2:alg-U|algorithm|footprint-heuristic|v4a 1st printing (file note)|Step U6 of Algorithm U is replaced, now treating a missing, larger or equal footprint value separately.|
+76|v4f0:7.1.2|v4f0:7.1.2:ans-12|math|none|v4a 1st printing (file note)|One chain equation is corrected (x5 uses x4, not x2).|
+77|v4f0:7.1.2|v4f0:7.1.2:ans-21|history|footprint-heuristic,boolean-chain|v4a 1st printing (file note)|Adds an addendum: a vacuum-tube variant of the footprint method shows the hardest 4-variable function has cost at most 18, with a printed circuit.|vacuum-tube circuit cost model
+78|v4f0:7.1.2|v4f0:7.1.2:ans-36|math|none|v4a 1st printing (file note)|Restates the depth claim and proof in terms of per-output depths D(y_j) and removes a proof sentence.|
+79|v4f0:7.1.2|v4f0:7.1.2:ans-36|algorithm|none|v4a 1st printing (file note)|Rewrites the construction for n=2^m+1: Q_(2n+1) is built from Q_(2n) plus one conjunction.|
+80|v4f0:7.1.2|v4f0:7.1.2:ans-37|math|none|v4a 1st printing (file note)|Part (c): adds the condition n>2 and says the minimum has minimal cost.|
+81|v4f0:7.1.2|v4f0:7.1.2:ans-37|math|none|v4a 1st printing (file note)|Final formula of part (c): the logarithm now covers the floor expression.|
+82|v4f0:7.1.2|v4f0:7.1.2:ans-43|math|none|v4a 1st printing (file note)|Index shift in the transducer recurrence is corrected in two formulas.|
+83|v4f0:7.1.2|v4f0:7.1.2:ans-43|math|none|v4a 1st printing (file note)|Base case b_1=a_1 added to the recurrence for b_j.|
+84|v4f0:7.1.2|v4f0:7.1.2:ans-43|math|none|v4a 1st printing (file note)|Last line replaced: correct count 6p_(n-1)+(n-1)=28 and depth 4 rather than 5, with remark that a simple chain solves part (a) at lower cost but greater depth.|
+85|v4f0:7.1.2|v4f0:7.1.2:ans-44|math|none|v4a 1st printing (file note)|Corrects cost and depth statement (depth 6, occurring at z_3) and notes the conditional-sum comparison has depth 2m+1.|
+86|v4f0:7.1.2|v4f0:7.1.2:ans-52|math|none|v4a 1st printing (file note)|Last line replaced by exact small values of C(n) for n=1..5 and the bound C(n+1)<=2C(n)+2 giving C(6)<=26, C(7)<=54.|
+87|v4f0:7.1.2|v4f0:7.1.2:ans-57|figure|none|v4a 1st printing (file note)|Last line replaced: the mapping from four-bit inputs 1010..1111 to digit images 0..5 is reprinted with figures.|
+88|v4f0:7.1.2|v4f0:7.1.2:ans-54|algorithm|footprint-heuristic,boolean-chain|v4a 1st printing (file note)|First six lines replaced by a greedy-footprint chain of length 14 printed in full.|
+89|v4f0:7.1.2|v4f0:7.1.2:ans-55|math|none|v4a 1st printing (file note)|Two small fixes: a count 30 becomes 29 and an operand index in one equation is corrected.|
+90|v4f0:7.1.2|v4f0:7.1.2:ans-57|algorithm|boolean-chain|v4a 1st printing (stated)|Adds Stevenson's alternative 13-step chain with its truth tables, and an open question about 16 distinct outputs; the file says this change appears only in the hardcover.|
+91|v4f0:7.1.2|v4f0:7.1.2:ans-59|algorithm|boolean-chain|v4a 1st printing (file note)|Lines 2-6 of answer 59 replaced by a new printed chain.|
+92|v4f0:7.1.2|v4f0:7.1.2:ans-61|new-text|full-adder|v4a 1st printing (file note)|New solution to exercise 61: a 17-gate circuit (Stevenson) generalising to 8m+1 gates for addition mod 2^m+1, plus Lee's alternative.|modular addition circuit
+93|v4f0:7.1.2|v4f0:7.1.2:ans-66|figure|tic-tac-toe-boolean-player|v4a 1st printing (file note)|A printed board position is corrected (to either of two given variants).|
+94|v4f0:7.1.2|v4f0:7.1.2:ans-67|history|tic-tac-toe-boolean-player|v4a 1st printing (file note)|First paragraph replaced: best known solution is Stevenson's 818-gate circuit (2010), with the online source and an outline of how its special positions are combined.|
+95|v4f0:7.1.2|v4f0:7.1.2:ans-68|math|boolean-complexity-lower-bounds|v4a 1st printing (file note)|A stated cost is corrected from 2^n times a polynomial to Omega(n 2^n).|
+96|v4f0:7.1.2|v4f0:7.1.2:ans-76|math|none|v4a 1st printing (file note)|A sign is flipped in an asymptotic term (2^m+O(m) becomes 2^m-O(m)).|
+97|v4f0:7.1.2|v4f0:7.1.2:ans-80|wording|none|v4a 1st printing (file note)|Editorial: part label (a) is inserted and the journal citation moved to the end.|
+98|v4f0:7.1.2|v4f0:p199:l-3|typo|none|v4a 1st printing (file note)|"fewer then" corrected to "fewer than".|
+99|v4f0:index|v4f0:p201|index|none|not applicable (fascicle-only)|Collected corrections and additions to the fascicle's index from page 201 on; its lines also index this errata list.|
