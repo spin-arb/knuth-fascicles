@@ -20,6 +20,7 @@ Algorithms that maintain a partition of a set under merging of blocks and answer
 |---|---|
 | occurs | pf9b [§7.2.2.8 A potpourri of puzzles](https://spin-arb.github.io/knuth-fascicles/works/pf9b/7.2.2.8/) |
 | occurs | pf12a [§7.4.1.1 Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1.1/) |
+| uses (unit record) | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) |
 
 ## Neighbourhood
 
@@ -27,6 +28,7 @@ Algorithms that maintain a partition of a set under merging of blocks and answer
 |---|---|---|---|
 | → applied-to | [Enigma machine](https://spin-arb.github.io/knuth-fascicles/concepts/enigma-machine/) | (provisional) | pf9b p.7 margin index hints: union-find algorithm |
 | → applied-to | [Connected component (of a graph)](https://spin-arb.github.io/knuth-fascicles/concepts/connected-component/) | (observed) | pf12a:7.4.1.1 p.1 ([fasc12a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc12a-ps-gz)): Algorithm 2.3.3E regarded as an algorithm to determine the connected components of a graph given as individual equivalences |
+| ← required by | [Algorithm H (Median labels)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-1h/) | (observed) | pf0b p.23 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
 | ← required by | [Enigma machine](https://spin-arb.github.io/knuth-fascicles/concepts/enigma-machine/) | (provisional) | pf9b p.7 margin index hints: equivalence algorithm; union-find algorithm |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.

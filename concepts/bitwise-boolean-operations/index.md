@@ -39,6 +39,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) |
+| uses (unit record) | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) |
+| uses (unit record) | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/) |
 | uses (unit record) | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/) |
 | uses (unit record) | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |
 
@@ -49,11 +51,13 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → requires | [2-adic integers (as the domain of bitwise arithmetic)](https://spin-arb.github.io/knuth-fascicles/concepts/two-adic-integers/) | (observed) | pf1a p.2 (operators defined on 2-adic numbers) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | ← implemented by | [Algorithm 7.1.3R (Reachability via bit sets)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3r/) | (observed) | pf1a p.28 ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | ← required by | [Bit extraction (compress) by delta-shifts](https://spin-arb.github.io/knuth-fascicles/concepts/bit-extraction-by-delta-shifts/) | (observed) | pf1a p.16 eq. (79) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
+| ← required by | [Boolean chain (straight-line Boolean computation)](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-chain/) | (observed) | pf0c p.4 ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz)) |
 | ← required by | [Branchless computation](https://spin-arb.github.io/knuth-fascicles/concepts/branchless-computation/) | (observed) | pf1a p.49 eq. (174) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | ← required by | [2-adic chains and n-bit broadword chains](https://spin-arb.github.io/knuth-fascicles/concepts/broadword-chain/) | (observed) | pf1a p.23 eq. (99) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | ← required by | [Bytewise comparison (SWAR less-than flags)](https://spin-arb.github.io/knuth-fascicles/concepts/bytewise-comparison/) | (observed) | pf1a p.21 eq. (93) uses the median <xyz> ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | ← required by | [Delta-swap](https://spin-arb.github.io/knuth-fascicles/concepts/delta-swap/) | (observed) | pf1a p.13 eq. (69) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | ← required by | [Moody-Hollis bitwise maximal-clique algorithm](https://spin-arb.github.io/knuth-fascicles/concepts/moody-hollis-maximal-cliques/) | (observed) | pf1a exercise 132 p.62 ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
+| ← required by | [Multilinear representation (Zhegalkin polynomial)](https://spin-arb.github.io/knuth-fascicles/concepts/multilinear-representation/) | (observed) | pf0b p.4 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
 | ← specialised by | [Nim sum (bitwise exclusive or)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-sum/) | (observed) | pf1a p.2 (x ^ y is called the nim sum) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | ← required by | [Packing and unpacking of fields ('fractional precision')](https://spin-arb.github.io/knuth-fascicles/concepts/packing-and-unpacking/) | (observed) | pf1a p.4 eq. (24) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | ← required by | [Pixel algebra on bitmaps (one-pixel shifts and custering)](https://spin-arb.github.io/knuth-fascicles/concepts/pixel-algebra/) | (observed) | pf1a p.40 ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |

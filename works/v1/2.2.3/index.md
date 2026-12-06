@@ -38,6 +38,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Section | Reference as printed |
 |---|---|
+| pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) | section 2.2.3 |
 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) | algorithm 2.2.3T |
 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) | exercise 2.2.3-14 |
 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) | section 2.2.3 |

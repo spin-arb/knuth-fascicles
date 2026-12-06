@@ -6,6 +6,14 @@ Source page: https://spin-arb.github.io/knuth-fascicles/classifications/wikidata
 
 Wikidata: an entity graph; an item is a thing, not a category.
 
+## Q1055112
+
+Authority entry: [https://www.wikidata.org/wiki/Q1055112](https://www.wikidata.org/wiki/Q1055112)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Boolean chain (straight-line Boolean computation)](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-chain/) | mathematical-object | related | (provisional) | Wikidata Query Service 2026-12-06: the English Wikipedia article 'Circuit complexity' is about Q1055112 ('circuit complexity') ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+
 ## Q1065144
 
 Authority entry: [https://www.wikidata.org/wiki/Q1065144](https://www.wikidata.org/wiki/Q1065144)
@@ -328,6 +336,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q202805](https://www.wikidata.or
 |---|---|---|---|---|
 | [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/) | mathematical-object | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); label 'combination', described as a selection where order does not matter |
 
+## Q210339
+
+Authority entry: [https://www.wikidata.org/wiki/Q210339](https://www.wikidata.org/wiki/Q210339)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Tic-tac-toe as a Boolean chain](https://spin-arb.github.io/knuth-fascicles/concepts/tic-tac-toe-boolean-player/) | puzzle | related | (provisional) | Wikidata Query Service 2026-12-06: the English Wikipedia article 'Tic-tac-toe' is about Q210339 ('tic-tac-toe') ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+
 ## Q2130898
 
 Authority entry: [https://www.wikidata.org/wiki/Q2130898](https://www.wikidata.org/wiki/Q2130898)
@@ -586,6 +602,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q3607994](https://www.wikidata.o
 |---|---|---|---|---|
 | [Binomial tree T_n](https://spin-arb.github.io/knuth-fascicles/concepts/binomial-tree/) | data-structure | close match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'binomial tree' with the same recursive shape (B_k's root has children B_{k-1}, ..., B_0); our record also carries the combination labelling |
 
+## Q376953
+
+Authority entry: [https://www.wikidata.org/wiki/Q376953](https://www.wikidata.org/wiki/Q376953)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Full adder, half adder and sideways addition chains](https://spin-arb.github.io/knuth-fascicles/concepts/full-adder/) | mathematical-object | close match | (provisional) | Wikidata Query Service 2026-12-06: the English Wikipedia article 'Adder (electronics)' is about Q376953 ('binary adder') ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+
 ## Q380172
 
 Authority entry: [https://www.wikidata.org/wiki/Q380172](https://www.wikidata.org/wiki/Q380172)
@@ -723,6 +747,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q5150829](https://www.wikidata.o
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/concepts/combinatorial-number-system/) | notation | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item labelled 'Combinatorial number system' |
+
+## Q5215396
+
+Authority entry: [https://www.wikidata.org/wiki/Q5215396](https://www.wikidata.org/wiki/Q5215396)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Functional (Ashenhurst-Curtis) decomposition](https://spin-arb.github.io/knuth-fascicles/concepts/functional-decomposition/) | technique | related | (provisional) | Wikidata Query Service 2026-12-06: the English Wikipedia article 'Functional decomposition' is about Q5215396 ('functional decomposition') ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
 
 ## Q5249753
 
@@ -910,6 +942,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q730933](https://www.wikidata.or
 |---|---|---|---|---|
 | [Algorithm 7.5.1H (Maximum bipartite matching)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-5-1h/) | algorithm | related | (provisional) | Wikidata Q730933 rev 2569275136 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Dinic's algorithm', description 'algorithm for computing the maximal flow of a network'; pf14a:7.5.1 p.7 ([fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc14a-ps-gz)): Dinitz's algorithm (with Even and Itai's improvements) essentially equivalent in the matching case; our mapping |
 
+## Q745243
+
+Authority entry: [https://www.wikidata.org/wiki/Q745243](https://www.wikidata.org/wiki/Q745243)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [n-to-2^n binary decoder (all minterms)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-decoder/) | mathematical-object | close match | (provisional) | Wikidata Query Service 2026-12-06: the English Wikipedia article 'Binary decoder' is about Q745243 ('decoder') ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+
 ## Q7454787
 
 Authority entry: [https://www.wikidata.org/wiki/Q7454787](https://www.wikidata.org/wiki/Q7454787)
@@ -917,6 +957,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q7454787](https://www.wikidata.o
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Series-parallel graphs and their decomposition trees](https://spin-arb.github.io/knuth-fascicles/concepts/series-parallel-graph/) | mathematical-object | exact match | (provisional) | Wikidata item for the English Wikipedia article 'Series–parallel graph' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q748364
+
+Authority entry: [https://www.wikidata.org/wiki/Q748364](https://www.wikidata.org/wiki/Q748364)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [4 x 4-bit S-boxes whose coordinates all have cost 7](https://spin-arb.github.io/knuth-fascicles/concepts/cost-seven-s-box/) | mathematical-object | narrower external class | (provisional) | Wikidata Query Service 2026-12-06: the English Wikipedia article 'S-box' is about Q748364 ('substitution box') ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
 
 ## Q751292
 
@@ -998,6 +1046,22 @@ Authority entry: [https://www.wikidata.org/wiki/Q831672](https://www.wikidata.or
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/concepts/spanning-tree/) | mathematical-object | exact match | (provisional) | Wikidata item for the English Wikipedia article 'Spanning tree' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q837479
+
+Authority entry: [https://www.wikidata.org/wiki/Q837479](https://www.wikidata.org/wiki/Q837479)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Boolean chain (straight-line Boolean computation)](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-chain/) | mathematical-object | close match | (provisional) | Wikidata Query Service 2026-12-06: the English Wikipedia article 'Boolean circuit' is about Q837479 ('Boolean circuit') ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+
+## Q849185
+
+Authority entry: [https://www.wikidata.org/wiki/Q849185](https://www.wikidata.org/wiki/Q849185)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Partial Boolean function (don't-cares)](https://spin-arb.github.io/knuth-fascicles/concepts/partial-boolean-function/) | mathematical-object | close match | (provisional) | Wikidata Query Service 2026-12-06: the English Wikipedia article 'Don't-care term' is about Q849185 ('don't-care term') ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
 
 ## Q859174
 

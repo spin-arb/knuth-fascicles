@@ -29,6 +29,8 @@ Statements in the inventory's own words and notation, each located on a page of 
   Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.52
 - **theorem** ([pf6a](https://spin-arb.github.io/knuth-fascicles/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/), p. 51 (draft pagination); observed): Random threshold alpha_2 = 1 (Theorem C).
   Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.51
+- **theorem** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 11 (draft pagination); observed): Section 7.1.1 introduces 2SAT through Krom clauses and decides it with Theorem K in linear time using Tarjan's strong-component algorithm; median sets are exactly 2SAT solution sets (Theorem S).
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.11-16
 
 ### Cost and measurements
 
@@ -37,10 +39,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 - **data** ([pf6a](https://spin-arb.github.io/knuth-fascicles/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/), p. 52 (draft pagination); observed): Fig. 47: with n = 100 the satisfaction probability stays non-negligible until roughly 180 clauses; the transition around n clauses sharpens for n = 10^4 and 10^6.
   Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.52
 
+### Examples
+
+- **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 14 (draft pagination); observed): The comedians' festival (37)-(42): 7 variables, 16 Krom clauses, unsatisfiable through the cycle (42); without v it is solved by tuwxyz = 110000.
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.14-16
+
 ## Where it is treated
 
 | How | Section |
 |---|---|
+| defined | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) |
 | defined | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
 
 ## Neighbourhood
@@ -50,6 +58,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → specialises | [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/satisfiability-problem/) | (observed) | pf6a p.51 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 | → requires | [Implication digraph of 2SAT clauses](https://spin-arb.github.io/knuth-fascicles/concepts/implication-digraph/) | (observed) | pf6a p.52 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 | ← approached by | [Implication digraph of 2SAT clauses](https://spin-arb.github.io/knuth-fascicles/concepts/implication-digraph/) | (observed) | pf6a p.52 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
+| ← approached by | [Krom clauses and Krom functions (2CNF)](https://spin-arb.github.io/knuth-fascicles/concepts/krom-function/) | (observed) | pf0b p.11 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
+| ← solved by | [Theorem K (2SAT via strong components)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1k/) | (observed) | pf0b p.16 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
 | ← analysed by | [Theorem 7.2.2.2C (the 2SAT threshold is 1)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2c/) | (observed) | pf6a p.52 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.

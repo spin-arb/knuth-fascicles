@@ -23,8 +23,8 @@ Counts of records actually present, per work, beside each work's declared covera
 | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |
-| [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |
-| [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |
+| [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | Pre-fascicle | 1 | 20 | 8 | 133 | 1 | 0 | 100% of sections (1 of 1: 7.1.1 with the 7.1 opening, 13 run-in subsections, 2 algorithms in the text, 2 in exercises and 3 in answers, 13 theorems/lemmas/corollaries, Figs. 6-8, Tables 1-5, 133 exercises in a sidecar; 27 new concept records and 4 enriched, with operative content; every printed count of Tables 3-5 for n <= 5 and most n = 6 entries recomputed exactly) |
+| [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | Pre-fascicle | 1 | 6 | 5 | 88 | 1 | 0 | 100% of sections (1 of 1: 7.1.2 with 16 run-in subsections, Algorithm L in the text, Algorithm U in answer 11 and step algorithms in exercises 37 and 43, Theorems S and L, Figs. 9-10, Tables 1-3, 88 exercises in a sidecar; 14 concept records; Tables 1 and 3, answer 20 and parts of Table 2 recomputed exactly; answer 58 not reproduced) |
 | [pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) | Pre-fascicle | 1 | 22 | 11 | 217 | 1 | 0 | 100% of sections (1 of 1: 7.1.3 with 22 run-in subsections, 4 algorithms in the text and 7 in answers, Program R, 10 lemmas/theorems/corollaries, Figs. 11-19, Tables 1-2, 217 exercises in a sidecar; 65 concept records with locators, relations and provisional MSC2020/ACM CCS/OEIS facets); operative readback of the Benes records (permutation-network, bit-permutation-by-delta-swaps, delta-swap): routing procedure, mask recursion and printed mask tables recovered from answers 51-62 and executed (fascicle-inventory--benes-operative-readback); broadword readback: rho, lambda, nu, byte tests, fragmented fields, Fredman-Willard, Algorithms B and K executed (66 checks), answer-94 general-l statement found false (candidate erratum) and de Bruijn multiplier count derived (fascicle-inventory--broadword-operative-readback); operative readback of Conway's field (nim-multiplication, nim, nim-sum): product, Q_n matrices, MXOR constants, Lenstra division and criterion, second-order nim from exercises 8-13 and answers, 50 executed checks (fascicle-inventory--nim-field-operative) |
 | [pf1b](https://spin-arb.github.io/knuth-fascicles/works/pf1b/) | Pre-fascicle | 1 | 26 | 11 | 264 | 1 | 0 | 100% of sections (1 of 1: 7.1.4 with 23 run-in subsections, 6 algorithms in the text and 7 in answers, 13 theorems/corollaries, Figs. 21-29, Tables 1-2, 264 exercises in a sidecar; 45 concept records with 198 located content statements, relations and provisional MSC2020/ACM CCS/OEIS/Wikidata facets) |
 | [pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) | Pre-fascicle | 3 | 16 | 8 | 112 | 1 | 0 | 100% of sections (3 of 3: 7.2, 7.2.1, 7.2.1.1 unit records; 10 algorithms, 6 theorems/corollaries/definitions, Table 1, Figs. 10-17, 112 exercises in a sidecar; defines/uses pending) |
@@ -47,11 +47,11 @@ Counts of records actually present, per work, beside each work's declared covera
 
 ## Concepts and classifications
 
-- **Concept records**: 367
-- **Typed relations**: 694 (633 observed, 61 provisional)
+- **Concept records**: 408
+- **Typed relations**: 767 (705 observed, 62 provisional)
 - **Relation targets without a record**: 45
-- **External mappings**: 1019 (877 provisional, 142 observed)
+- **External mappings**: 1124 (982 provisional, 142 observed)
 - **Concepts with no external mapping**: 22
-- **Section records with concept links**: 20 of 116
+- **Section records with concept links**: 22 of 118
 
 Declared coverage is quoted from [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv), which inventory investigations maintain.

@@ -1,0 +1,74 @@
+# Algorithm C (Core computation for definite Horn clauses)
+
+> Computes the core of a set of definite Horn clauses by counting the unasserted hypotheses of each clause and propagating newly true propositions from a stack through per-proposition lists of hypothesis occurrences.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-1c/
+
+Concept `algorithm-7-1-1c`, type algorithm.
+
+# Algorithm C (Core computation for definite Horn clauses)
+
+Computes the core of a set of definite Horn clauses by counting the unasserted hypotheses of each clause and propagating newly true propositions from a stack through per-proposition lists of hypothesis occurrences.
+
+- **Record**: `algorithm-7-1-1c` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/algorithm-7-1-1c.toml))
+- **Type**: algorithm
+- **Aliases**: Horn core, forward chaining, unit propagation for definite Horn clauses
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **contract** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 13 (draft pagination); observed): Input: propositions P and clauses u1 AND ... AND uk =\> v with k \>= 0 (36). Output: the set Q of propositions true whenever all clauses are true (the core).
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.13
+
+### How it works
+
+- **method** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 13 (draft pagination); observed): Fields: CONCLUSION(c), COUNT(c) (hypotheses not yet asserted), TRUTH(p), LAST(p) (last hypothesis record naming p), CLAUSE(h), PREV(h) (previous hypothesis naming the same proposition); a stack of propositions known true but not yet asserted. Initialise: facts (k = 0) go true onto the stack; every hypothesis gets a record linked into its proposition's list. Then pop p and walk p's hypothesis list, decrementing COUNT of each clause; a clause reaching 0 makes its conclusion true and stacked if it was not already.
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.13-14
+
+### Results
+
+- **theorem** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 14 (draft pagination); observed): Algorithm 2.2.3T (topological sorting) is the special case in which every proposition is the conclusion of exactly one clause; the order in which C brings propositions into the core is a topological sort (exercise 47; answer 47 on p.59).
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.14
+
+### Cost and measurements
+
+- **cost** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 13 (draft pagination); observed): O(N + n) for clauses of total length N on n propositions, with no searching for progress.
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.13
+
+### Examples
+
+- **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 14 (draft pagination); provisional): Readback: implemented literally from steps C1-C6; on the grammar clauses (35) it reproduces answer 46's 88 adjacency pairs and the text's -E true, ++ and \*- false.
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py)
+
+### History
+
+- **history** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 14 (draft pagination); observed): Dowling and Gallier, J. Logic Programming 1 (1984), discuss Horn satisfiability further; exercise 48 adapts C to non-definite Horn clauses.
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.14
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → solves | [Horn clauses and Horn functions](https://spin-arb.github.io/knuth-fascicles/concepts/horn-function/) | (observed) | pf0b p.13 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
+| → requires | [Horn clauses and Horn functions](https://spin-arb.github.io/knuth-fascicles/concepts/horn-function/) | (observed) | pf0b p.12 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68R07`](https://zbmath.org/classification/?q=cc%3A68R07) | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68W40`](https://zbmath.org/classification/?q=cc%3A68W40) | related | (provisional) | code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`03B05`](https://zbmath.org/classification/?q=cc%3A03B05) | related | (provisional) | code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

@@ -34,8 +34,8 @@ An independent reference to Donald Knuth's volumes, fascicles and preliminary dr
 - [Volume 4, Fascicle 7: Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) (v4f7, 2025; not yet inventoried)
 
 - [Pre-fascicle 0a: Introduction to combinatorial searching (older pre-fascicle draft)](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) (pf0a; not yet inventoried)
-- [Pre-fascicle 0b: Boolean basics (older pre-fascicle draft)](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) (pf0b; not yet inventoried)
-- [Pre-fascicle 0c: Boolean evaluation (older pre-fascicle draft)](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) (pf0c; not yet inventoried)
+- [Pre-fascicle 0b: Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) (pf0b, 2008; inventoried)
+- [Pre-fascicle 0c: Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) (pf0c, 2008; inventoried)
 - [Pre-fascicle 1a: Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) (pf1a, 2008; inventoried)
 - [Pre-fascicle 1b: Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/) (pf1b, 2008; inventoried)
 - [Pre-fascicle 2a: Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) (pf2a, 2004; inventoried)

@@ -32,5 +32,6 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|
 | pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/) | exercise 3.3.2-10 |
 | pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/) | section 3.3.2 |
+| pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) | section 3.3.2 |
 
 ← [§3.2.2](@works/v2/3.2.2/) · [v2 contents](@works/v2/#contents) · [§3.3.3](@works/v2/3.3.3/) →

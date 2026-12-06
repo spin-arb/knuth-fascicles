@@ -17,6 +17,8 @@ No section records yet. This page lists what is known about the work from the so
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
+| incorporates (from draft) | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) records `incorporated_into = v4a:7.1.1` | (provisional) |
+| incorporates (from draft) | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/) records `incorporated_into = v4a:7.1.2` | (provisional) |
 | incorporates (from draft) | [pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) records `incorporated_into = v4a:7.1.3` | (provisional) |
 | incorporates (from draft) | [pf1b](https://spin-arb.github.io/knuth-fascicles/works/pf1b/) | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/) records `incorporated_into = v4a:7.1.4` | (provisional) |
 | incorporates (from draft) | [pf4a](https://spin-arb.github.io/knuth-fascicles/works/pf4a/) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) records `incorporated_into = v4a:7.2.1.6` | (provisional) |

@@ -22,6 +22,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **definition** ([pf6a](https://spin-arb.github.io/knuth-fascicles/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/), p. 52 (draft pagination); observed): For each clause (l OR l') draw the arcs ~l -\> l' and ~l' -\> l; m clauses on n variables give 2m arcs on 2n vertices, arriving in dual pairs u -\> v, ~v -\> ~u.
   Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.52
+- **definition** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 15 (draft pagination); observed): Section 7.1.1: 2n literal vertices and 2m arcs u -\> v, NOT v -\> NOT u for the m clauses NOT u OR v; the digraph is antisymmetric (u -\> v iff NOT v -\> NOT u), so complements of source components are sink components; Fig. 6 shows the comedians' digraph without v, with six strong components.
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.15-16
 - **assumption** ([pf6a](https://spin-arb.github.io/knuth-fascicles/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/), p. 52 (draft pagination); observed): For a truly random digraph with cn arcs on n vertices, Karp's theorems (Section 7.4.1) give only O(log n) vertices reachable from any vertex when c \< 1 and a unique giant strong component of size Theta(n) when c \> 1; the 2SAT digraph is only 'halfway random', but behaves similarly.
   Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.52
 
@@ -44,6 +46,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 | How | Section |
 |---|---|
+| defined | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) |
 | defined | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
 
 ## Neighbourhood
@@ -52,6 +55,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|---|---|
 | → requires | [Strong component](https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/) | (observed) | pf6a p.52 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 | → applied-to | [2SAT](https://spin-arb.github.io/knuth-fascicles/concepts/two-sat/) | (observed) | pf6a p.52 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
+| ← required by | [Theorem K (2SAT via strong components)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1k/) | (observed) | pf0b p.16 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
 | ← required by | [Theorem 7.2.2.2C (the 2SAT threshold is 1)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2c/) | (observed) | pf6a p.52 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 | ← required by | [2SAT](https://spin-arb.github.io/knuth-fascicles/concepts/two-sat/) | (observed) | pf6a p.52 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 

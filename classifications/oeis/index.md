@@ -89,6 +89,14 @@ Authority entry: [https://oeis.org/A000272](https://oeis.org/A000272)
 |---|---|---|---|---|
 | [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/concepts/spanning-tree/) | mathematical-object | related | (provisional) | entry name 'Number of trees on n labeled nodes: n^(n-2) with a(0)=1.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
 
+## A000370
+
+Authority entry: [https://oeis.org/A000370](https://oeis.org/A000370)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Counting Boolean functions by class (Tables 3-5)](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-function-classification/) | mathematical-object | related | (provisional) | entry name 'Number of NPN-equivalence classes of Boolean functions of n or fewer variables.' read in the OEIS JSON response of 2026-12-06 ([`research/inventory/pf0b-boolean-basics/data/oeis/A000370.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/oeis/A000370.json)); terms compared in data/oeis_match-output.txt; match strength is a judgement |
+
 ## A000372
 
 Authority entry: [https://oeis.org/A000372](https://oeis.org/A000372)
@@ -105,6 +113,14 @@ Authority entry: [https://oeis.org/A000523](https://oeis.org/A000523)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Binary logarithm lambda x = floor(lg x)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/) | mathematical-object | exact match | (provisional) | OEIS A000523 name read 2026-12-04: 'a(n) = floor(log_2(n)).'; match strength is a judgement |
+
+## A000609
+
+Authority entry: [https://oeis.org/A000609](https://oeis.org/A000609)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Threshold functions](https://spin-arb.github.io/knuth-fascicles/concepts/threshold-function/) | mathematical-object | related | (provisional) | entry name 'Number of threshold functions of n or fewer variables.' read in the OEIS JSON response of 2026-12-06 ([`research/inventory/pf0b-boolean-basics/data/oeis/A000609.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/oeis/A000609.json)); terms compared in data/oeis_match-output.txt; match strength is a judgement |
 
 ## A000695
 
@@ -153,6 +169,14 @@ Authority entry: [https://oeis.org/A001511](https://oeis.org/A001511)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Ruler function rho x](https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/) | mathematical-object | close match | (provisional) | OEIS A001511 name read 2026-12-04: 'The ruler function: exponent of the highest power of 2 dividing 2n. Equivalently, the 2-adic valuation of 2n.'; match strength is a judgement |
+
+## A001532
+
+Authority entry: [https://oeis.org/A001532](https://oeis.org/A001532)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Counting Boolean functions by class (Tables 3-5)](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-function-classification/) | mathematical-object | related | (provisional) | entry name 'Number of NP-equivalence classes of self-dual threshold functions of n or fewer variables;' read in the OEIS JSON response of 2026-12-06 ([`research/inventory/pf0b-boolean-basics/data/oeis/A001532.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/oeis/A001532.json)); terms compared in data/oeis_match-output.txt; match strength is a judgement |
 
 ## A001764
 
@@ -275,6 +299,15 @@ Authority entry: [https://oeis.org/A008284](https://oeis.org/A008284)
 |---|---|---|---|---|
 | [Partitions of n into m parts](https://spin-arb.github.io/knuth-fascicles/concepts/partition-into-m-parts/) | sequence | close match | (observed) | oeis.org A008284 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); triangle of partitions of n with greatest part k (equal by conjugation, pf3b p.4); the entry cites Section 7.2.1.4 |
 
+## A008840
+
+Authority entry: [https://oeis.org/A008840](https://oeis.org/A008840)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Counting Boolean functions by class (Tables 3-5)](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-function-classification/) | mathematical-object | related | (provisional) | entry name 'Number of monotone self-dual Boolean functions of n variables that are inequivalent under ' read in the OEIS JSON response of 2026-12-06 ([`research/inventory/pf0b-boolean-basics/data/oeis/A008840.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/oeis/A008840.json)); terms compared in data/oeis_match-output.txt; match strength is a judgement |
+| [Self-dual Boolean functions](https://spin-arb.github.io/knuth-fascicles/concepts/self-dual-boolean-function/) | mathematical-object | related | (provisional) | entry name 'Number of monotone self-dual Boolean functions of n variables that are inequivalent under ' read in the OEIS JSON response of 2026-12-06 ([`research/inventory/pf0b-boolean-basics/data/oeis/A008840.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/oeis/A008840.json)); terms compared in data/oeis_match-output.txt; match strength is a judgement |
+
 ## A009766
 
 Authority entry: [https://oeis.org/A009766](https://oeis.org/A009766)
@@ -362,6 +395,14 @@ Authority entry: [https://oeis.org/A095988](https://oeis.org/A095988)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Gray codes for integer partitions](https://spin-arb.github.io/knuth-fascicles/concepts/partition-gray-code/) | mathematical-object | related | (observed) | oeis.org A095988 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); number of Gray codes for partitions of n; data 52, 652, 298896, 2291100484 for n = 7..10 agree with pf3b p.15 |
+
+## A102896
+
+Authority entry: [https://oeis.org/A102896](https://oeis.org/A102896)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Horn clauses and Horn functions](https://spin-arb.github.io/knuth-fascicles/concepts/horn-function/) | mathematical-object | related | (provisional) | entry name 'Number of ACI algebras (or semilattices) on n generators with no annihilator.' read in the OEIS JSON response of 2026-12-06 ([`research/inventory/pf0b-boolean-basics/data/oeis/A102896.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/oeis/A102896.json)); terms compared in data/oeis_match-output.txt; match strength is a judgement |
 
 ## A107739
 

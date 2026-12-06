@@ -51,6 +51,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | defined | `v4f6:7.2.2.2` (no unit record yet); same section number recorded in [pf6a §7.2.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
 | occurs | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/) |
 | occurs | pf9b [§7.2.2.8 A potpourri of puzzles](https://spin-arb.github.io/knuth-fascicles/works/pf9b/7.2.2.8/) |
+| uses (unit record) | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) |
 | uses (unit record) | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |
 
 ## Neighbourhood

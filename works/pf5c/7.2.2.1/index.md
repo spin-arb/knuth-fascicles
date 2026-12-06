@@ -169,7 +169,7 @@ Basis of the list: concepts introduced or given their operative definition here 
 | section 7.4.1 | pf12a [§7.4.1 Components and traversal](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1/) |
 | section 7.5.3 | not inventoried |
 | section 7.5.5 | not inventoried |
-| theorem 7.1.1S | not inventoried |
+| theorem 7.1.1S | pf0b [Theorem S](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/#thm-S) in §7.1.1 |
 | theorem 7.2.2E | pf5b [Theorem E](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#thm-E) in §7.2.2 |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.

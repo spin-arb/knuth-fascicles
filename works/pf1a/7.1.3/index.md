@@ -145,14 +145,14 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | exercise 4.4-9 | not inventoried |
 | exercise 4.5.4-8 | not inventoried |
 | exercise 4.6.4-14 | not inventoried |
-| exercise 7.1.1-30 | not inventoried |
+| exercise 7.1.1-30 | pf0b [Exercise 30](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/exercises/#ex-30) in §7.1.1 |
 | section 2.3.5 | v1 [§2.3.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.5/) |
 | section 3.3 | not inventoried |
 | section 4.3.1 | v2 [§4.3.1](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/) |
 | section 5.2.3 | v3 [§5.2.3](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.3/) |
 | section 7 | not inventoried |
-| section 7.1.1 | not inventoried |
-| section 7.1.2 | not inventoried |
+| section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) |
+| section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/) |
 | table 1.3.1-1 | not inventoried |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.
@@ -161,6 +161,7 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 
 | Section | Reference as printed |
 |---|---|
+| pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) | section 7.1.3 |
 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/) | section 7.1.3 |
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) | algorithm 7.1.3R |
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) | exercise 7.1.3-8 |

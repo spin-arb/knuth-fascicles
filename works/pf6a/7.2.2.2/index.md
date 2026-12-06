@@ -192,7 +192,7 @@ Basis of the list: existing concept records named by Knuth's identifier of an al
 | Reference as printed | Inventoried candidates (by edition) |
 |---|---|
 | algorithm 2.5R | v1 [Algorithm R](https://spin-arb.github.io/knuth-fascicles/works/v1/2.5/#alg-R) in §2.5 |
-| algorithm 7.1.1C | not inventoried |
+| algorithm 7.1.1C | pf0b [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/#alg-C) in §7.1.1 |
 | algorithm 7.2.1.2V | pf2b [Algorithm V](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-V) in §7.2.1.2 |
 | algorithm 7.2.1.3R | pf3a [Algorithm R](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/#alg-R) in §7.2.1.3 |
 | algorithm 7.2.2.1D | not inventoried |
@@ -204,8 +204,8 @@ Basis of the list: existing concept records named by Knuth's identifier of an al
 | section 6.4 | v3 [§6.4](https://spin-arb.github.io/knuth-fascicles/works/v3/6.4/) |
 | section 6.5 | not inventoried |
 | section 7.1 | not inventoried |
-| section 7.1.1 | not inventoried |
-| section 7.1.2 | not inventoried |
+| section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) |
+| section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/) |
 | section 7.1.3 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) |
 | section 7.2 | pf2a [§7.2 Generating all possibilities](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2/) |
 | section 7.2.1 | pf2a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/) |
@@ -223,7 +223,7 @@ Basis of the list: existing concept records named by Knuth's identifier of an al
 | section 7.9 | not inventoried |
 | theorem 5.1.2B | v3 [Theorem B](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.2/#thm-B) in §5.1.2 |
 | theorem 5.3.4Z | v3 [Theorem Z](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.4/#thm-Z) in §5.3.4 |
-| theorem 7.1.1K | not inventoried |
+| theorem 7.1.1K | pf0b [Theorem K](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/#thm-K) in §7.1.1 |
 | theorem 7.5.1L | not inventoried |
 | theorem 7.5.1M | not inventoried |
 

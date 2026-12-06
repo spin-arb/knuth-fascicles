@@ -18,12 +18,24 @@ Boolean functions nondecreasing in every variable; along each Christmas-tree row
 
 Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
 
+### What it is
+
+- **definition** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 9 (draft pagination); observed): Section 7.1.1: f(x) \<= f(y) whenever x \<= y bitwise; equivalently constant or expressible with AND and OR only (exercise 21); prime implicants then have no complemented literals (Theorem Q).
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.9
+
 ### Results
 
 - **theorem** ([pf4a](https://spin-arb.github.io/knuth-fascicles/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/), p. 20 (draft pagination); observed): On any chain sigma1 \<= ... \<= sigma_s of the Christmas tree pattern, 0 \<= f(sigma1) \<= ... \<= f(sigma_s) \<= 1, so each row m has a threshold t(m) with f(sigma) = 1 iff nu(sigma) \>= t(r(sigma)), r(sigma) the row of sigma.
   Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4a-ps-gz) p.20; eqs. (40), (43)
 - **theorem** ([pf4a](https://spin-arb.github.io/knuth-fascicles/works/pf4a/) [§7.2.1.6, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/), p. 40 (draft pagination); observed): Exercise 83 (G. Hansel): there are at most 3^{M_n} monotone Boolean functions of n variables, since step H4 has at most three outcomes per row (two for rows of size 1); the exact counts are the Dedekind numbers (answer 83 cites exercise 5.3.4-31).
   Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4a-ps-gz) p.40; exercise 83 p.40; answer 83
+
+### Cost and measurements
+
+- **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 33 (draft pagination); observed): Table 3: 2, 3, 6, 20, 168, 7581, 7828354 monotone functions for n = 0..6; Table 4: 2, 3, 5, 10, 30, 210, 16353 up to permutation.
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.33
+- **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 33 (draft pagination); provisional): Recomputed: up to n = 5 exhaustively (7581 in 210 classes) and 7828354 at n = 6 as the number of pairs f0 \<= f1 of monotone 5-variable functions.
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/burnside-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/burnside-output.txt); data/boolcount-n5-output.txt
 
 ### Limitations
 
@@ -34,6 +46,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 | How | Section |
 |---|---|
+| defined | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) |
 | defined | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) |
 
 ## Neighbourhood
@@ -43,6 +56,10 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → requires | [Christmas tree pattern](https://spin-arb.github.io/knuth-fascicles/concepts/christmas-tree-pattern/) | (observed) | pf4a p.20 ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4a-ps-gz)) |
 | → requires | [Sideways addition nu x (population count)](https://spin-arb.github.io/knuth-fascicles/concepts/sideways-addition/) | (observed) | pf4a p.20 eq. (43): nu(sigma) ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4a-ps-gz)) |
 | ← solved by | [Algorithm 7.2.1.6H (Learning a monotone Boolean function)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-6h/) | (observed) | pf4a p.20 ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4a-ps-gz)) |
+| ← required by | [Counting Boolean functions by class (Tables 3-5)](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-function-classification/) | (observed) | pf0b p.33 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
+| ← required by | [Self-dual Boolean functions](https://spin-arb.github.io/knuth-fascicles/concepts/self-dual-boolean-function/) | (observed) | pf0b p.17 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
+| ← required by | [Theorem Q (shortest DNF of a monotone function)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1q/) | (observed) | pf0b p.9 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
+| ← specialised by | [Threshold functions](https://spin-arb.github.io/knuth-fascicles/concepts/threshold-function/) | (provisional) | positive threshold functions are monotone (pf0b p.29); the relation holds for the positive ones only |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

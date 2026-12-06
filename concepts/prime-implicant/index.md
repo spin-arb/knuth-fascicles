@@ -22,11 +22,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **definition** ([pf1b](https://spin-arb.github.io/knuth-fascicles/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/), p. 53 (draft pagination); observed): By Theorem 7.1.1Q a monotone f has a unique shortest OR-of-ANDs, the disjunction of its prime implicants; x(i1) AND ... AND x(is) is a prime implicant iff e(i1) join ... join e(is) is a minimal solution (f(x') = 1 and x' \<= x imply x' = x). A shorter implicant absorbs a longer one.
   Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz) p.53
+- **definition** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 8 (draft pagination); observed): Origin of the notion in Section 7.1.1: an implicant from which no literal can be removed (Quine 1952); geometrically a maximal subcube inside f's true points; the disjunctive prime form is the OR of all of them, and for monotone f it is the unique shortest DNF (Theorem Q).
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.8-9
 
 ### How it works
 
 - **method** ([pf1b](https://spin-arb.github.io/knuth-fascicles/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/), p. 54 (draft pagination); observed): BDD nodes (for f) and ZDD nodes (for PI) can coexist in one base, sharing identical (V, LO, HI) nodes, provided memos record which kind of fact they state and variables are not reordered.
   Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz) p.54
+- **method** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1, answers](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/exercises/), p. 55 (draft pagination); observed): Answer 30 (Algorithm P, after Morreale 1967-68) lists all prime implicants from the m true points by j-buddy scans on sorted lists, in time about mn plus the number of subcubes of V; Algorithm E (exercise 31) works from subcubes by consensus.
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.55
 
 ### Results
 
@@ -47,6 +51,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 | How | Section |
 |---|---|
+| defined | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) |
 | defined | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/) |
 
 ## Neighbourhood
@@ -55,6 +60,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|---|---|
 | → requires | [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/) | (observed) | pf1b p.54 ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz)) |
 | → requires | [Family algebra (join, meet, delta of set families)](https://spin-arb.github.io/knuth-fascicles/concepts/family-algebra/) | (observed) | pf1b p.53 ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz)) |
+| ← required by | [Algorithm E (Find maximal subcubes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-1e/) | (observed) | pf0b p.37 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
+| ← required by | [Disjunctive and conjunctive normal forms](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-normal-forms/) | (observed) | pf0b p.8 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
 | ← required by | [Sweet Boolean function](https://spin-arb.github.io/knuth-fascicles/concepts/sweet-boolean-function/) | (observed) | pf1b p.54 ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz)) |
 | ← required by | [Theorem S (characterisation of sweet functions)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4s/) | (observed) | pf1b p.54 ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz)) |
 

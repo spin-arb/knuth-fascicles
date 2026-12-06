@@ -37,6 +37,18 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/abelian-sandpile/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-1c/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-1e/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-1h/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-2l/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3b/</loc>
       </url>
       <url>
@@ -373,6 +385,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/binary-decision-diagram/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/binary-decoder/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/</loc>
       </url>
       <url>
@@ -401,6 +416,18 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/bombe/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/boolean-chain/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/boolean-complexity-lower-bounds/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/boolean-function-classification/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/boolean-normal-forms/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/boolean-programming-problem/</loc>
@@ -466,6 +493,15 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/connected-component/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-1c/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-1f/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-1q/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3i/</loc>
       </url>
       <url>
@@ -488,6 +524,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-5-1k/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/cost-seven-s-box/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/cycle-cover/</loc>
@@ -553,13 +592,22 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/focus-pointers/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/footprint-heuristic/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/forest-binary-tree-correspondence/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/fredman-willard-msb/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/full-adder/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/fullswap/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/functional-decomposition/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/gospers-hack/</loc>
@@ -592,6 +640,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/hidden-weighted-bit-function/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/horn-function/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/implication-digraph/</loc>
       </url>
       <url>
@@ -604,6 +655,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/kreweras-lattice/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/krom-function/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/lagged-generator-stream-separation/</loc>
       </url>
       <url>
@@ -611,6 +665,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-1m/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-3a/</loc>
@@ -664,6 +721,12 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/mcc-problem/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/median-algebra/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/median-graph/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/memo-cache/</loc>
       </url>
       <url>
@@ -671,6 +734,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/minimal-excludant/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/minimum-memory-computation/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/mixed-radix-gray-code/</loc>
@@ -692,6 +758,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/mrv-heuristic/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/multilinear-representation/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/</loc>
@@ -752,6 +821,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/packing-and-unpacking/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/partial-boolean-function/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/</loc>
@@ -886,6 +958,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/schroder-tree/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/self-dual-boolean-function/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/series-parallel-graph/</loc>
       </url>
       <url>
@@ -940,6 +1015,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/subcube/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/submask-enumeration/</loc>
       </url>
       <url>
@@ -958,6 +1036,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/sweet-boolean-function/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/symmetric-boolean-function/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/tamari-lattice/</loc>
       </url>
       <url>
@@ -965,6 +1046,39 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1c/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1f/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1g/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1h/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1k/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1p/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1q/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1s/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1t/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-2l/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-2s/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3p-prime/</loc>
@@ -1078,6 +1192,15 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-5-1h/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/threshold-function/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/tic-tac-toe-boolean-player/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/top-down-bottom-up-chain-search/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/transfer-matrix-method/</loc>
       </url>
       <url>
@@ -1168,7 +1291,19 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/works/pf0b/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/exercises/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/works/pf0c/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/exercises/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/works/pf12a/</loc>

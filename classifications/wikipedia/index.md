@@ -12,6 +12,14 @@ Wikipedia: an encyclopedia article that treats the concept.
 |---|---|---|---|---|
 | [Abelian sandpile on a digraph](https://spin-arb.github.io/knuth-fascicles/concepts/abelian-sandpile/) | mathematical-object | exact match | (provisional) | article title confirmed as a sitelink of Q4666685 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
 
+## en:Adder_(electronics)
+
+Authority entry: [https://en.wikipedia.org/wiki/Adder_(electronics)](https://en.wikipedia.org/wiki/Adder_(electronics))
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Full adder, half adder and sideways addition chains](https://spin-arb.github.io/knuth-fascicles/concepts/full-adder/) | mathematical-object | close match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+
 ## en:Antichain
 
 Authority entry: [https://en.wikipedia.org/wiki/Antichain](https://en.wikipedia.org/wiki/Antichain)
@@ -88,6 +96,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Binary_decision_diagram](https:/
 |---|---|---|---|---|
 | [Binary decision diagram (BDD)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-decision-diagram/) | data-structure | exact match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
+## en:Binary_decoder
+
+Authority entry: [https://en.wikipedia.org/wiki/Binary_decoder](https://en.wikipedia.org/wiki/Binary_decoder)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [n-to-2^n binary decoder (all minterms)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-decoder/) | mathematical-object | close match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+
 ## en:Binary_logarithm
 
 Authority entry: [https://en.wikipedia.org/wiki/Binary_logarithm](https://en.wikipedia.org/wiki/Binary_logarithm)
@@ -151,6 +167,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Boole's_expansion_theorem](https
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Ternary BDD operations (MUX, ANDAND)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-ternary-operations/) | technique | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## en:Boolean_circuit
+
+Authority entry: [https://en.wikipedia.org/wiki/Boolean_circuit](https://en.wikipedia.org/wiki/Boolean_circuit)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Boolean chain (straight-line Boolean computation)](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-chain/) | mathematical-object | close match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
 
 ## en:Boolean_differential_calculus
 
@@ -225,6 +249,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Change_ringing](https://en.wikip
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Plain changes](https://spin-arb.github.io/knuth-fascicles/concepts/plain-changes/) | technique | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q461406); pf2b p.5 = v4f2 p.43 ([fasc2b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2b-ps-gz); page zone offset +38, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) Fig. 18 |
+
+## en:Circuit_complexity
+
+Authority entry: [https://en.wikipedia.org/wiki/Circuit_complexity](https://en.wikipedia.org/wiki/Circuit_complexity)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Boolean chain (straight-line Boolean computation)](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-chain/) | mathematical-object | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
 
 ## en:Clique_problem
 
@@ -382,6 +414,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Dominance_order](https://en.wiki
 |---|---|---|---|---|
 | [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/concepts/majorization/) | mathematical-object | exact match | (observed) | enwiki sitelink of Q5290288 ([`research/inventory/concept-majorization/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concept-majorization/data/authority-pins.tsv)) |
 
+## en:Don't-care_term
+
+Authority entry: [https://en.wikipedia.org/wiki/Don't-care_term](https://en.wikipedia.org/wiki/Don't-care_term)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Partial Boolean function (don't-cares)](https://spin-arb.github.io/knuth-fascicles/concepts/partial-boolean-function/) | mathematical-object | close match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+
 ## en:Dyck language
 
 | Concept | Type | Match | Standing | Evidence |
@@ -458,6 +498,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Function_composition](https://en
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Functional composition of BDDs (COMPOSE)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-functional-composition/) | technique | broader external class | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## en:Functional_decomposition
+
+Authority entry: [https://en.wikipedia.org/wiki/Functional_decomposition](https://en.wikipedia.org/wiki/Functional_decomposition)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Functional (Ashenhurst-Curtis) decomposition](https://spin-arb.github.io/knuth-fascicles/concepts/functional-decomposition/) | technique | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
 
 ## en:Graph power
 
@@ -887,6 +935,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Read-once_function](https://en.w
 |---|---|---|---|---|
 | [Read-once function](https://spin-arb.github.io/knuth-fascicles/concepts/read-once-function/) | mathematical-object | exact match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
+## en:S-box
+
+Authority entry: [https://en.wikipedia.org/wiki/S-box](https://en.wikipedia.org/wiki/S-box)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [4 x 4-bit S-boxes whose coordinates all have cost 7](https://spin-arb.github.io/knuth-fascicles/concepts/cost-seven-s-box/) | mathematical-object | narrower external class | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+
 ## en:SWAR
 
 Authority entry: [https://en.wikipedia.org/wiki/SWAR](https://en.wikipedia.org/wiki/SWAR)
@@ -1028,6 +1084,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Three-valued_logic](https://en.w
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Łukasiewicz three-valued logic (bitwise encoding)](https://spin-arb.github.io/knuth-fascicles/concepts/lukasiewicz-three-valued-logic/) | mathematical-object | broader external class | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## en:Tic-tac-toe
+
+Authority entry: [https://en.wikipedia.org/wiki/Tic-tac-toe](https://en.wikipedia.org/wiki/Tic-tac-toe)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Tic-tac-toe as a Boolean chain](https://spin-arb.github.io/knuth-fascicles/concepts/tic-tac-toe-boolean-player/) | puzzle | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
 
 ## en:Topological_skeleton
 

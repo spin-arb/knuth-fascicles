@@ -57,7 +57,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | exercise 4.6.1-16 | not inventoried |
 | exercise 6.2.2-36 | not inventoried |
 | exercise 6.2.2-6 | not inventoried |
-| exercise 7.1.1-12 | not inventoried |
+| exercise 7.1.1-12 | pf0b [Exercise 12](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/exercises/#ex-12) in §7.1.1 |
 | exercise 7.1.4-25 | pf1b [Exercise 25](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/exercises/#ex-25) in §7.1.4 |
 | exercise 7.2.1.5-63 | pf3b [Exercise 63](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/exercises/#ex-63) in §7.2.1.5 |
 | exercise 7.2.1.6-36 | pf4a [Exercise 36](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-36) in §7.2.1.6 |
