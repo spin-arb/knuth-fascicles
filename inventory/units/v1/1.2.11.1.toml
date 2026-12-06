@@ -1,0 +1,18 @@
+id = "v1:1.2.11.1"
+work = "v1"
+section = "1.2.11.1"
+title = "unknown"
+parent = "unknown"
+pages = "unknown"
+editions = ["unknown"]
+incorporated_into = ""
+algorithms = []
+programs = []
+theorems = []
+exercises = { count = "unknown", ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["research/errata/err1/README.md"]
+notes = """Stub created so that errata rows of err1.textxt have a unit to point at. Title unknown from free sources. Span and contents unknown; no text is free."""
