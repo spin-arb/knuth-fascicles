@@ -69,6 +69,21 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:119`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-119) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 226, append new paragraph to answer 12 | answer | Answer 12: new paragraph extending the printout to colours for Algorithm C. | (observed) |
+| [`err4f5.textxt:131`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-131) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 241, in the table for answer 80, to match page 87 | table | Table in answer 80: LEN(x) also names TOP(x), and COLOR entries for six spacer nodes should be zero, to match page 87. | (observed) |
+| [`err4f5.textxt:48`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-48) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 87, line 4 after {\eq(49)} | cross-ref | Line 4 after (49): a field is never examined except in printouts (pointing to answer 12). | (observed) |
+| [`err4f5.textxt:49`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-49) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 87, line 7 of Table 2 | table | Table 2, line 7: the LEN(x) row label also names TOP(x). | (provisional) |
+| [`err4f5.textxt:50`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-50) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 87, new line for nodes $x=0, 1, 2, 3, 4, 5, 6$ in Table 2 | table | Table 2: adds a COLOR(x) row for header nodes 0-6 (dashes, with 0 for node 6). | (provisional) |
+| [`err4f5.textxt:51`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-51) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 88, in first line of {\eq(55)} | algorithm | Equation (55), first line: adds setting COLOR(i) to c before following DLINK(i). | (provisional) |
+| [`err4f5.textxt:52`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-52) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 88, third line of step C5 | wording | Algorithm C step C5: 'covers' becomes 'commits'. | (observed) |
+| [`err4f5.textxt:53`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-53) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 88, third line of step C6 | wording | Algorithm C step C6: 'uncovers' becomes 'uncommits'. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

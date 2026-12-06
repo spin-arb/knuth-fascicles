@@ -19,7 +19,7 @@ Counts of records actually present, per work, beside each work's declared covera
 | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 154 | 0% (no unit records yet) |
 | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 181 | 0% (no unit records yet) |
 | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 72 | 0% (no unit records yet) |
-| [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
+| [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 213 | 0% (no unit records yet) |
 | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 207 | 0% (no unit records yet) |
 | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |

@@ -58,6 +58,20 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:181`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-181) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 318, in answer 337 | figure | Answer 337: two new rear-view illustrations to clarify the first paragraph. | (observed) |
+| [`err4f5.textxt:182`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-182) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 318, line $-6$ of answer 337 | figure | Answer 337, line -6: illustrations made darker (thicker lines). | (observed) |
+| [`err4f5.textxt:187`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-187) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 325, line 13 | typo | 'planar places' becomes 'planar pieces'. | (observed) |
+| [`err4f5.textxt:196`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-196) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 335, line 4 of answer 383 | wording | Answer 383: specifies the dissection is of a 92x92x92 cube. | (observed) |
+| [`err4f5.textxt:81`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-81) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 164, in exercise 337 | wording | Exercise 337: swaps 'right-handed' and 'left-handed' on lines 4-5. | (observed) |
+| [`err4f5.textxt:82`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-82) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 165, the illustrations in exercise {341(a)} and 345 | figure | Exercises 341(a) and 345: darker cubies should be much darker in the illustrations (as in the colour draft). | (observed) |
+| [`err4f5.textxt:85`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-85) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 172, append new sentence to exercise 387 | new-text | Exercise 387: adds that mirror reflection is not a legal polycube symmetry (L-twist differs from R-twist). | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

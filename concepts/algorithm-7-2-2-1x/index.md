@@ -85,6 +85,9 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err4f5.textxt:118`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-118) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 226, line 2 of answer 12 | wording | Answer 12, line 2: quotes the printed NAME(TOP(q)) output form. | (observed) |
+| [`err4f5.textxt:124`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-124) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 234, replacement for answer 52 | answer | Replaces answer 52 (Stappers): the hardest 'world's hardest sudoku' by Algorithm X tree size, with estimated search-tree size and running time. | (observed) |
+| [`err4f5.textxt:43`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-43) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 66, first line of cover$(i)$ | wording | First line of the cover(i) routine: rewords the note on local variables (undeclared variables like p, l, r are local). | (provisional) |
 | [`err4f6.textxt:210`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-210) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 291, last lines of answer 525 | history | Replaces the closing remark of answer 525: the instance that defeated all SAT solvers in the 2014 competition is a 3D-matching problem that dancing links (Algorithm 7.2.2.1X) solves almost instantly. | (observed) |
 
 ## Research

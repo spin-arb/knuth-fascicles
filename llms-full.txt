@@ -867,13 +867,13 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 | [all4f5.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-all4f5-ps-gz) | [Errata for Volume 4 Fascicle 5, long form](https://www-cs-faculty.stanford.edu/~knuth/all4f5.ps.gz) | PostScript, not counted |
 | [err4f5.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f5-textxt) | [Errata for Volume 4 Fascicle 5, TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4f5.textxt); vendored copy [`sources/knuth/errata/err4f5.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4f5.textxt) | 212 entries (94 bugs, 93 amendments, 25 improvements, 0 plans); dated 19.09.17–22.07.25 |
 
-No structured errata rows yet: Knuth's corrections to this work are not yet located, classified and summarised in the inventory. This does not mean the work has no corrections.
+213 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/errata/#v4f5).
 
 ## Declared coverage
 
 - **Inventoried**: 0% (no unit records yet)
-- **Errata resolved**: 0% (no errata rows yet)
-- **State**: not started (section span provisional); its alpha-test draft predecessors pf5a-pf5c inventoried in draft pagination
+- **Errata resolved**: 100% of err4f5.textxt (213 of 213 entries; the 4 page-0.666 worked examples excluded): each located in a v4f5 unit and item (169 observed against the pf5a/pf5b/pf5c drafts by old wording or aligned numbered item, 44 provisional page-zone locations), classified, 69 linked to concept records and summarised; author-checked only
+- **State**: errata column: provisional record set (errata-resolution--err4f5-resolution); inventory not started (section span provisional); its alpha-test draft predecessors pf5a-pf5c inventoried in draft pagination
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).
 
@@ -19907,6 +19907,21 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:119`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-119) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 226, append new paragraph to answer 12 | answer | Answer 12: new paragraph extending the printout to colours for Algorithm C. | (observed) |
+| [`err4f5.textxt:131`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-131) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 241, in the table for answer 80, to match page 87 | table | Table in answer 80: LEN(x) also names TOP(x), and COLOR entries for six spacer nodes should be zero, to match page 87. | (observed) |
+| [`err4f5.textxt:48`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-48) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 87, line 4 after {\eq(49)} | cross-ref | Line 4 after (49): a field is never examined except in printouts (pointing to answer 12). | (observed) |
+| [`err4f5.textxt:49`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-49) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 87, line 7 of Table 2 | table | Table 2, line 7: the LEN(x) row label also names TOP(x). | (provisional) |
+| [`err4f5.textxt:50`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-50) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 87, new line for nodes $x=0, 1, 2, 3, 4, 5, 6$ in Table 2 | table | Table 2: adds a COLOR(x) row for header nodes 0-6 (dashes, with 0 for node 6). | (provisional) |
+| [`err4f5.textxt:51`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-51) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 88, in first line of {\eq(55)} | algorithm | Equation (55), first line: adds setting COLOR(i) to c before following DLINK(i). | (provisional) |
+| [`err4f5.textxt:52`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-52) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 88, third line of step C5 | wording | Algorithm C step C5: 'covers' becomes 'commits'. | (observed) |
+| [`err4f5.textxt:53`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-53) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 88, third line of step C6 | wording | Algorithm C step C6: 'uncovers' becomes 'uncommits'. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
@@ -20088,6 +20103,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → attributed-to | `person:wei-hwa-huang` (no concept record yet) | (observed) | pf5c:7.2.2.1 p.59 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): independent 2007 generalisation of Algorithm X that preceded the current form |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:54`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-54) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 96, line 1 | wording | 'partially covers' becomes 'commits', in line with the new term. | (observed) |
+| [`err4f5.textxt:55`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-55) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 96, line 4 of step M7 | wording | Algorithm M step M7: 'uncovers' becomes 'uncovers or uncommits'. | (provisional) |
 
 ## Research
 
@@ -20346,6 +20370,9 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err4f5.textxt:118`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-118) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 226, line 2 of answer 12 | wording | Answer 12, line 2: quotes the printed NAME(TOP(q)) output form. | (observed) |
+| [`err4f5.textxt:124`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-124) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 234, replacement for answer 52 | answer | Replaces answer 52 (Stappers): the hardest 'world's hardest sudoku' by Algorithm X tree size, with estimated search-tree size and running time. | (observed) |
+| [`err4f5.textxt:43`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-43) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 66, first line of cover$(i)$ | wording | First line of the cover(i) routine: rewords the note on local variables (undeclared variables like p, l, r are local). | (provisional) |
 | [`err4f6.textxt:210`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-210) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 291, last lines of answer 525 | history | Replaces the closing remark of answer 525: the instance that defeated all SAT solvers in the 2014 competition is a 3D-matching problem that dancing links (Algorithm 7.2.2.1X) solves almost instantly. | (observed) |
 
 ## Research
@@ -20423,6 +20450,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → specialises | [Algorithm 7.2.2.1C$ (min-cost covers)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c-dollar/) | (observed) | pf5c:7.2.2.1 p.49 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): the modifications converting X to X$ also convert C to C$ |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:157`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-157) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 284, replacement for answer 232 | answer | Replaces answer 232: rounding errors make Algorithm X$ find wrong minimum-cost solutions; the figure was prepared with scaled integer costs. | (observed) |
 
 ## Classifications
 
@@ -21816,6 +21851,18 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → implements | [Sparse-set data structures](https://spin-arb.github.io/knuth-fascicles/concepts/sparse-set/) | (provisional) | pf5b:7.2.2 pp.12-13, 18: sequential lists with inverse lists and permutation-preserving deletion, the structure the sparse-set record names (our identification; Knuth's term here is 'sequential allocation redux') ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:107`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-107) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 212, line 1 of answer 44 | algorithm | Answer 44, line 1: an initial value m+1 becomes 5. | (observed) |
+| [`err4f5.textxt:108`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-108) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 213, line $-5$ of answer 45 | algorithm | Answer 45, line -5: a jump target C6 becomes C5. | (observed) |
+| [`err4f5.textxt:25`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-25) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 40, line 5 after the table | math | Line 5 after the table of memory offsets: adds an S3OFF term and corrects the CLOFF formula to include a factor 4. | (provisional) |
+| [`err4f5.textxt:26`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-26) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 43, line 2 | algorithm | Corrects the stated consequence: we mustn't proceed, rather than we must backtrack. | (observed) |
+| [`err4f5.textxt:27`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-27) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 44, line 2 of step C6 | algorithm | Algorithm C step C6: the update of f is an increment, not a decrement. | (provisional) |
 
 ## Research
 
@@ -23680,6 +23727,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← required by | [Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2e/) | (observed) | pf5b:7.2.2 pp.19-20 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:19`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-19) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 30, line 2 | wording | Backtrack tree discussion: specifies 'level 5 below the root'. | (observed) |
 
 ## Research
 
@@ -26357,6 +26412,32 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:102`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-102) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 211, line 7 of answer 37 | math | Answer 37, line 7: corrects the recurrence for b_{e+1} (b_e a_e b_e). | (observed) |
+| [`err4f5.textxt:103`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-103) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 211, line 1 of step O3 | typo | Answer 37, step O3: removes a stray space in less(j-1). | (observed) |
+| [`err4f5.textxt:104`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-104) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 211, in step O4 | algorithm | Answer 37, step O4: index j becomes i in two assignments. | (observed) |
+| [`err4f5.textxt:105`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-105) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 211, line 3 of step O5 | algorithm | Answer 37, step O5: the loop bound n becomes 2n. | (observed) |
+| [`err4f5.textxt:106`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-106) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 212, line 2 of answer 38 | math | Answer 38, line 2: z_2 becomes z_{k-1}. | (observed) |
+| [`err4f5.textxt:107`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-107) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 212, line 1 of answer 44 | algorithm | Answer 44, line 1: an initial value m+1 becomes 5. | (observed) |
+| [`err4f5.textxt:108`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-108) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 213, line $-5$ of answer 45 | algorithm | Answer 45, line -5: a jump target C6 becomes C5. | (observed) |
+| [`err4f5.textxt:109`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-109) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 213, replacement for last paragraph of answer 46 | history | Answer 46: new last paragraph reporting Windsor's 2021 SAT-solver binary commafree code for n=12 missing one cycle class. | (observed) |
+| [`err4f5.textxt:110`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-110) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 213, line 8 of answer 47 | math | Answer 47, line 8: corrects one codeword in a listed code (2201 becomes 1102). | (observed) |
+| [`err4f5.textxt:111`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-111) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 214, replacement for answer 48 | answer | Replaces answer 48: Algorithm C is too slow, but Windsor's 2021 SAT computation found a size-139 code and ruled out 140 (and an optimum ternary n=6 code of 113). | (observed) |
+| [`err4f5.textxt:20`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-20) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 35, lines $-19$ and $-17$ | wording | Commafree codes: 'words' becomes 'codewords' and 'words of the set' becomes 'strings of the set' (lines -19 and -17). | (observed) |
+| [`err4f5.textxt:21`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-21) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 36, lines 2 and 3 | wording | Commafree codes: 'word(s)' becomes 'string(s)' on lines 2-3, including 'aperiodic strings'. | (observed) |
+| [`err4f5.textxt:22`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-22) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 37, line 15 | math | Qualifies a nonexistence statement: no commafree code of length (m^4-m^2)/4, i.e. of maximum size. | (observed) |
+| [`err4f5.textxt:23`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-23) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 39, new copy for two lines after {\eq(23)} | bibliography | After equation (23): adds that the data-structuring technique is called a sparse-set representation, citing Briggs and Torczon (1993). | (provisional) |
+| [`err4f5.textxt:24`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-24) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 39, line 10 | wording | Qualifies a statement to commafree codes 'of maximum length'. | (observed) |
+| [`err4f5.textxt:25`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-25) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 40, line 5 after the table | math | Line 5 after the table of memory offsets: adds an S3OFF term and corrects the CLOFF formula to include a factor 4. | (provisional) |
+| [`err4f5.textxt:26`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-26) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 43, line 2 | algorithm | Corrects the stated consequence: we mustn't proceed, rather than we must backtrack. | (observed) |
+| [`err4f5.textxt:27`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-27) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 44, line 2 of step C6 | algorithm | Algorithm C step C6: the update of f is an increment, not a decrement. | (provisional) |
+| [`err4f5.textxt:36`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-36) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 56, new rating for exercise 46 | exercise | Exercise 46: rating raised from M30 to M35. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
@@ -27565,6 +27646,12 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err4f5.textxt:117`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-117) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 224, replacement for lines 1--6 of answer 2 | answer | Replaces lines 1-6 of answer 2 with X. Lou's proof that undeletion restores every LLINK and RLINK correctly. | (observed) |
+| [`err4f5.textxt:41`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-41) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 65, replacement for the third bullet point in {\eq(9)} | algorithm | Replaces the third bullet of the recursive exact-cover procedure (9): for each deleted option containing i, cover its other items and recursively extend solutions. | (provisional) |
+| [`err4f5.textxt:42`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-42) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 66, just before Table 1 | wording | Just before Table 1: unused fields 'can contain anything'. | (observed) |
+| [`err4f5.textxt:43`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-43) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 66, first line of cover$(i)$ | wording | First line of the cover(i) routine: rewords the note on local variables (undeclared variables like p, l, r are local). | (provisional) |
+| [`err4f5.textxt:61`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-61) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 122, last two lines of exercise 2 | exercise | Exercise 2: rewords its last two lines to say the deleted elements a_1..a_k are undeleted in exactly the same order. | (observed) |
+| [`err4f5.textxt:76`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-76) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 152, line 2 of exercise 252 | algorithm | Exercise 252, line 2: ROOT(0) becomes RLINK(0). | (observed) |
 | [`err4f6.textxt:165`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-165) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 257, lines 3 and 4 of answer 374 | cross-ref | Answer 374 no longer compares its additional links to those of the exact cover algorithms of Section 7.2.2.1. | (observed) |
 | [`err4f6.textxt:210`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-210) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 291, last lines of answer 525 | history | Replaces the closing remark of answer 525: the instance that defeated all SAT solvers in the 2014 competition is a 3D-matching problem that dancing links (Algorithm 7.2.2.1X) solves almost instantly. | (observed) |
 | [`err4f6.textxt:13`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-13) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. vii, lines 4, 10, 11, 12 | notation | In the same preface exercise, exact-cover 'rows' become 'options' (four places) and 'columns' become 'items' (one), the dancing-links terminology adopted for Fascicle 5. | (observed) |
@@ -28663,6 +28750,9 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
 | [`err4a.textxt:50`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-50) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 516, last line of answer 9 | wording | Last line of answer 9: "132 rows" becomes "132 options". | (provisional) |
+| [`err4f5.textxt:163`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-163) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 293, lines 1 and 2 | wording | Lines 1-2 of page 293: 'exact problem' becomes 'exact cover problem'. | (provisional) |
+| [`err4f5.textxt:40`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-40) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 64, line 2 before {\eq(5)} | wording | Line 2 before (5): the task is to find all subsets rather than a subset (of options forming an exact cover). | (provisional) |
+| [`err4f5.textxt:41`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-41) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 65, replacement for the third bullet point in {\eq(9)} | algorithm | Replaces the third bullet of the recursive exact-cover procedure (9): for each deleted option containing i, cover its other items and recursively extend solutions. | (provisional) |
 | [`err4f6.textxt:107`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-107) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 186, in answer 12 | notation | In answer 12, exact-cover 'columns' become 'items' (three places). | (observed) |
 | [`err4f6.textxt:108`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-108) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 186, in answer 13 | notation | In answer 13, exact-cover 'rows' become 'options' (two places). | (observed) |
 | [`err4f6.textxt:140`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-140) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 225, in answer 212 | notation | In answer 212, 'of the rows' becomes 'with options' and the pointer to the sudoku discussion in Section 7.2.2.1 is dropped. | (observed) |
@@ -28984,6 +29074,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → applied-to | [Polyominoes (and their packing as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/) | (observed) | pf5c:7.2.2.1 p.20 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): trominoes and monomino on the chessboard; isolated pentomino region |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:58`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-58) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 107, line 19 | wording | Deletes a sentence claiming further simplifications arise. | (provisional) |
+| [`err4f5.textxt:59`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-59) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 110, line 1 after {\eq(108)} | wording | Line 1 after (108): the period ending a statement about Sigma_1 and Sigma_2 becomes an exclamation mark. | (provisional) |
 
 ## Classifications
 
@@ -32596,6 +32695,14 @@ In a bipartite graph every edge joins the two parts (equivalently, a binary rela
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:62`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-62) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 126, in exercise 49 | figure | Exercise 49: the bipartite graph in the illustration should have an edge between u_7 and v_1. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
@@ -33076,6 +33183,17 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← solved by | [Algorithm 7.2.2.1X$ (min-cost exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x-dollar/) | (observed) | pf5c:7.2.2.1 p.48 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:157`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-157) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 284, replacement for answer 232 | answer | Replaces answer 232: rounding errors make Algorithm X$ find wrong minimum-cost solutions; the figure was prepared with scaled integer costs. | (observed) |
+| [`err4f5.textxt:158`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-158) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 286, in answer 239 | math | Answer 239: an exponent i becomes j on line 3 and a book title gains its final 's' on line 9. | (observed) |
+| [`err4f5.textxt:159`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-159) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 286, line 8 of answer 239 | wording | Answer 239, line 8: clarifies 'smaller additional cost'. | (observed) |
+| [`err4f5.textxt:75`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-75) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 150, in exercise 235 | math | Exercise 235: a cost formula gains a factor 4 ($4d(i,j)^4). | (observed) |
 
 ## Classifications
 
@@ -33647,6 +33765,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:29`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-29) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 48, line 19 | typo | 'shaky grounds' becomes 'shaky ground'. | (observed) |
+| [`err4f5.textxt:30`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-30) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 48, line 2 before {\eq(34)} | bibliography | Line 2 before equation (34): reorders the cited authors as Chatterjee and Diaconis. | (observed) |
+| [`err4f5.textxt:31`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-31) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 48, and 49 | notation | Pages 48-49: the estimate notation Q_N is replaced by chi-hat_N, to agree with the future Section 7.2.2.9. | (provisional) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
@@ -33953,6 +34081,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:142`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-142) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 250, new copy following the displayed solutions in answer 109 | answer | Answer 109: adds Windsor's suggestion of an empty-cell item E, so MCC solutions with a bounded number of E's are connected or contain a cycle. | (observed) |
+| [`err4f5.textxt:211`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-211) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 355, line 14 of answer 445 | typo | Answer 445: fixes the font span on 'MCC problem'. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
@@ -34125,6 +34262,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← approached by | [Primary and secondary items](https://spin-arb.github.io/knuth-fascicles/concepts/primary-and-secondary-items/) | (observed) | pf5c:7.2.2.1 pp.6-8 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:100`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-100) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 207, replacement for answer 15 | answer | Replaces answer 15: the n-queens constant sigma = e^{1-alpha}, with Simkin's 2021 analysis and Nobel-Agrawal-Boyd's computation of alpha. | (observed) |
+| [`err4f5.textxt:33`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-33) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 53, replacement for exercise 15 | new-exercise | Replaces exercise 15 with an HM42 statement of Simkin's 2021 result that the n-queens count Q(n) grows like sigma^n n! with sigma about 0.389. | (observed) |
 
 ## Research
 
@@ -35470,6 +35616,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
 | [`err4f3.textxt:93`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-93) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 74, line $-8$ | wording | Phrase "different multisets" becomes "types of multisets". | (observed) |
+| [`err4f5.textxt:72`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-72) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 144, rewording of exercise 177 | exercise | Exercise 177 [M21] reworded: generate partitions (and distinct-part multipartitions) of a multiset with s singletons and t doubletons via Algorithm 7.2.1.5M. | (observed) |
 
 ## Research
 
@@ -35688,6 +35835,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → named-after | `person:solomon-w-golomb` (no concept record yet) | (observed) | pf5c:7.2.2.1 p.15 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): Golomb's terms and his trademark letter |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:78`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-78) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 155, line 3 of exercise 284 | exercise | Exercise 284: the two named pentomino sets change to {O,P,U,V} and {P,R,T,U}. | (observed) |
 
 ## Research
 
@@ -36146,6 +36301,20 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:181`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-181) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 318, in answer 337 | figure | Answer 337: two new rear-view illustrations to clarify the first paragraph. | (observed) |
+| [`err4f5.textxt:182`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-182) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 318, line $-6$ of answer 337 | figure | Answer 337, line -6: illustrations made darker (thicker lines). | (observed) |
+| [`err4f5.textxt:187`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-187) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 325, line 13 | typo | 'planar places' becomes 'planar pieces'. | (observed) |
+| [`err4f5.textxt:196`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-196) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 335, line 4 of answer 383 | wording | Answer 383: specifies the dissection is of a 92x92x92 cube. | (observed) |
+| [`err4f5.textxt:81`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-81) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 164, in exercise 337 | wording | Exercise 337: swaps 'right-handed' and 'left-handed' on lines 4-5. | (observed) |
+| [`err4f5.textxt:82`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-82) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 165, the illustrations in exercise {341(a)} and 345 | figure | Exercises 341(a) and 345: darker cubies should be much darker in the illustrations (as in the colour draft). | (observed) |
+| [`err4f5.textxt:85`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-85) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 172, append new sentence to exercise 387 | new-text | Exercise 387: adds that mirror reflection is not a legal polycube symmetry (L-twist differs from R-twist). | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
@@ -36233,6 +36402,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← exemplified by | [Pentominoes](https://spin-arb.github.io/knuth-fascicles/concepts/pentomino/) | (observed) | pf5c:7.2.2.1 p.15 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:74`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-74) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 150, in exercise 225 | wording | Exercise 225: specifies the 'one-sided' 6x15 case. | (observed) |
 
 ## Research
 
@@ -39519,6 +39696,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err4f5.textxt:23`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-23) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 39, new copy for two lines after {\eq(23)} | bibliography | After equation (23): adds that the data-structuring technique is called a sparse-set representation, citing Briggs and Torczon (1993). | (provisional) |
 | [`err4f6.textxt:126`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-126) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 211, line 7 of answer 137 | algorithm | Adds the missing assignment p' <- t after LINK(t) <- p'' on line 7 of answer 137. | (observed) |
 | [`err4f6.textxt:127`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-127) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 211, last line of answer 137 | cross-ref | Appends to answer 137 that these swapping techniques are sparse-set representations, citing 7.2.2-(16) through (23). | (observed) |
 
@@ -39780,6 +39958,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 |---|---|---|---|---|---|
 | [`err4a.textxt:46`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-46) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 505, line 15 | notation | "Stirling subset numbers" becomes "Stirling partition numbers". | (observed) |
 | [`err4a.textxt:98`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-98) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 824, line 16 | notation | "Stirling subset number" becomes "Stirling partition number" in the notation index. | (observed) |
+| [`err4f5.textxt:70`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-70) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 136, in exercise 123 | math | Exercise 123: 'into m parts' becomes 'into parts', and a missing plus sign is restored in a sum of Stirling-number terms. | (observed) |
 
 ## Research
 
@@ -39879,6 +40058,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
 | [`err4f4.textxt:9`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-9) | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | p. 5, line 4 | algorithm | Adds a parenthetical note that a_0 serves as a sentinel in step P4 (draft page 2 sets a_0 in step P1). | (observed) |
+| [`err4f5.textxt:171`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-171) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 304, replacement for first paragraph of answer 303 | answer | Replaces the first paragraph of answer 303: a bijection from nested parentheses to parallominoes via boundary steps. | (observed) |
 
 ## Research
 
@@ -40252,6 +40432,10 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err4f5.textxt:124`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-124) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 234, replacement for answer 52 | answer | Replaces answer 52 (Stappers): the hardest 'world's hardest sudoku' by Algorithm X tree size, with estimated search-tree size and running time. | (observed) |
+| [`err4f5.textxt:126`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-126) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 237, bottom line | answer | Bottom line of page 237: swap D and U in the top row of the SUDOKU answer. | (provisional) |
+| [`err4f5.textxt:63`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-63) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 127, last sentence of exercise 53 | exercise | Exercise 53: makes the final request precise: show that exactly 13 essentially different 4-clue shidoku puzzles have a unique solution. | (observed) |
+| [`err4f5.textxt:64`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-64) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 127, line 1 of exercise 57 | math | Exercise 57: a count stated as exactly 27 becomes 'at most'. | (observed) |
 | [`err4f6.textxt:100`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-100) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 183, row 16, column 39 of the big matrix in exercise 518 | math | Corrects one digit (0 to 2) at row 16, column 39 of the large matrix in exercise 518. | (observed) |
 | [`err4f6.textxt:101`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-101) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 183, line 2 of exercise {518(a)} | notation | Renames three variables on line 2 of exercise 518(a): r, s, t become p, q, r. | (observed) |
 | [`err4f6.textxt:140`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-140) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 225, in answer 212 | notation | In answer 212, 'of the rows' becomes 'with options' and the pointer to the sudoku discussion in Section 7.2.2.1 is dropped. | (observed) |
@@ -50242,7 +50426,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/errata/
 
 Knuth publishes dated corrections and amendments for every volume and fascicle. The inventory records each as a structured row once it is located in a section and item, classified and summarised in our own words; until then the sources below are pinned but unresolved. Entry counts are of the heads in Knuth's TeX errata files (vendored unmodified), by his four macros; the worked example on page 0.666 that opens each file is excluded.
 
-- **Structured errata rows**: 1386
+- **Structured errata rows**: 1599
 - **Entries in the vendored TeX errata files**: 2167
 - **Located by investigations (draft alignment and page checks)**: 373 heads examined; provisional
 
@@ -50382,7 +50566,7 @@ Located by an investigation: [102 heads examined](https://spin-arb.github.io/knu
 | [all4f5.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-all4f5-ps-gz) | [Errata for Volume 4 Fascicle 5, long form](https://www-cs-faculty.stanford.edu/~knuth/all4f5.ps.gz) | PostScript, not counted |
 | [err4f5.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f5-textxt) | [Errata for Volume 4 Fascicle 5, TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4f5.textxt); vendored copy [`sources/knuth/errata/err4f5.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4f5.textxt) | 212 entries (94 bugs, 93 amendments, 25 improvements, 0 plans); dated 19.09.17–22.07.25 |
 
-No structured errata rows yet: Knuth's corrections to this work are not yet located, classified and summarised in the inventory. This does not mean the work has no corrections.
+213 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/errata/#v4f5).
 
 ## Volume 4, Fascicle 6: Volume 4 Fascicle 6: satisfiability
 
@@ -51522,6 +51706,224 @@ Each row locates one of Knuth's errata heads in a section and item, classifies i
 | [`err4f4.textxt:26`](#err4f4-textxt-26) 4f4.45 new parts to exercise 105 (07.04.05) | `v4f4:7.2.1.6:ex-105` | amendment, new-exercise | 2007-04-05 | – | (observed) | Adds parts (h) and (i) to exercise 105 (odd and lexicographic products of regular graphs) and raises its rating from HM37 to HM38. Incorporated: v4a 1st printing (file note). |
 | [`err4f4.textxt:27`](#err4f4-textxt-27) 4f4.46 the rating of exercise 121 (06.05.29) | `v4f4:7.2.1.6:ex-121` | amendment, exercise | 2006-05-29 | – | (observed) | Changes the rating of exercise 121 from M32 to M34 (draft rating M32). Incorporated: v4a 1st printing (file note). |
 
+### Rows for v4f5
+
+| Erratum | Where | Kind | Date | Concepts | Standing | Summary |
+|---|---|---|---|---|---|---|
+| [`err4f5.textxt:87`](#err4f5-textxt-87) 4f5.183 last line of answer 2 (21.08.26) | `v4f5:mpr:ans-2` | amendment, bibliography | 2021-08-26 | – | (observed) | Answer 2, last line: adds a citation to Komisarski, AMM 128 (2021). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:88`](#err4f5-textxt-88) 4f5.185 replacement for lines 3 and 4 of answer 21 (22.07.11) | `v4f5:mpr:ans-21` | bug, answer | 2022-07-11 | – | (observed) | Answer 21, lines 3-4: corrects the counterexample's probabilities and expectations. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:89`](#err4f5-textxt-89) 4f5.185 in answer 24 (20.10.18) | `v4f5:mpr:ans-24` | amendment, answer | 2020-10-18 | – | (observed) | Answer 24: a new derivative formula for B'_{m,n}(x) on line 2, a condition a>0 on line 7, and 'increases' becomes 'is nondecreasing' on line 12. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:90`](#err4f5-textxt-90) 4f5.186 last line of answer 24 (22.07.24) | `v4f5:mpr:ans-24` | amendment, bibliography | 2022-07-24 | – | (observed) | Answer 24, last line: adds a reference to Janson, Statistics and Probability Letters 171 (2021). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:91`](#err4f5-textxt-91) 4f5.191 new answer 63 (20.08.16) | `v4f5:mpr:ans-63` | improvement, answer | 2020-08-16 | – | (observed) | New answer 63: conditions on the transition probabilities for a conditional-expectation (martingale) property. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:92`](#err4f5-textxt-92) 4f5.193 first line of answer 72 (22.06.21) | `v4f5:mpr:ans-72` | amendment, wording | 2022-06-21 | – | (observed) | Answer 72, first line: 'all paths' becomes 'all paths to (r,b)'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:93`](#err4f5-textxt-93) 4f5.194 in answer 83 (20.08.16) | `v4f5:mpr:ans-83` | bug, math | 2020-08-16 | – | (observed) | Answer 83: line 2 defines a truncated N'_n in place of min(m,N), and S_n becomes S_N on line 3. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:94`](#err4f5-textxt-94) 4f5.196 in answer 101 (22.06.09) | `v4f5:mpr:ans-101` | amendment, answer | 2022-06-09 | – | (observed) | Answer 101: inserts a justification (an inequality on p_k ln(1-t/p_k)) before the appeal to 1.2.10-(25). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:95`](#err4f5-textxt-95) 4f5.200 lines 7 and 8 of answer 114 (22.01.05) | `v4f5:mpr:ans-114` | amendment, answer | 2022-01-05 | – | (observed) | Answer 114, lines 7-8: a different argument, eliminating bad subsets one at a time by removing an element from an oversized S_j. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:96`](#err4f5-textxt-96) 4f5.205 line 4 of answer 133 (22.07.06) | `v4f5:mpr:ans-133` | bug, math | 2022-07-06 | – | (provisional) | Answer 133, line 4: the induction is over distinct columns, not rows. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:97`](#err4f5-textxt-97) 4f5.205 new answer 135 (21.09.18) | `v4f5:mpr:ans-135` | amendment, new-text | 2021-09-18 | – | (provisional) | New answer 135 entry pointing to page 384 for the answers to the new exercises. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:98`](#err4f5-textxt-98) 4f5.206 lines 4 and 5 of answer 10 (20.12.22) | `v4f5:7.2.2:ans-10` | bug, algorithm | 2020-12-22 | – | (observed) | Answer 10, lines 4-5: corrects the index shift in three update assignments (a, b, c at level l+1). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:99`](#err4f5-textxt-99) 4f5.207 line 2 of answer 12 (20.10.11) | `v4f5:7.2.2:ans-12` | bug, math | 2020-10-11 | – | (observed) | Answer 12, line 2: rewords a congruence about the sum 1+...+n. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:100`](#err4f5-textxt-100) 4f5.207 replacement for answer 15 (21.12.19) | `v4f5:7.2.2:ans-15` | amendment, answer | 2021-12-19 | [n queens problem](https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/) | (observed) | Replaces answer 15: the n-queens constant sigma = e^{1-alpha}, with Simkin's 2021 analysis and Nobel-Agrawal-Boyd's computation of alpha. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:101`](#err4f5-textxt-101) 4f5.208 line 3 of answer 24 (20.04.22) | `v4f5:7.2.2:ans-24` | bug, math | 2020-04-22 | – | (observed) | Answer 24, line 3: the word x_3 becomes x_l. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:102`](#err4f5-textxt-102) 4f5.211 line 7 of answer 37 (20.12.22) | `v4f5:7.2.2:ans-37` | bug, math | 2020-12-22 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (observed) | Answer 37, line 7: corrects the recurrence for b_{e+1} (b_e a_e b_e). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:103`](#err4f5-textxt-103) 4f5.211 line 1 of step O3 (20.12.22) | `v4f5:7.2.2:ans-37` | bug, typo | 2020-12-22 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (observed) | Answer 37, step O3: removes a stray space in less(j-1). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:104`](#err4f5-textxt-104) 4f5.211 in step O4 (20.12.22) | `v4f5:7.2.2:ans-37` | bug, algorithm | 2020-12-22 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (observed) | Answer 37, step O4: index j becomes i in two assignments. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:105`](#err4f5-textxt-105) 4f5.211 line 3 of step O5 (19.12.18) | `v4f5:7.2.2:ans-37` | bug, algorithm | 2019-12-18 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (observed) | Answer 37, step O5: the loop bound n becomes 2n. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:106`](#err4f5-textxt-106) 4f5.212 line 2 of answer 38 (20.12.22) | `v4f5:7.2.2:ans-38` | bug, math | 2020-12-22 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (observed) | Answer 38, line 2: z_2 becomes z_{k-1}. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:107`](#err4f5-textxt-107) 4f5.212 line 1 of answer 44 (20.05.30) | `v4f5:7.2.2:ans-44` | bug, algorithm | 2020-05-30 | [Algorithm 7.2.2C (Four-letter commafree codes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2c/), [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (observed) | Answer 44, line 1: an initial value m+1 becomes 5. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:108`](#err4f5-textxt-108) 4f5.213 line $-5$ of answer 45 (20.05.30) | `v4f5:7.2.2:ans-45` | bug, algorithm | 2020-05-30 | [Algorithm 7.2.2C (Four-letter commafree codes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2c/), [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (observed) | Answer 45, line -5: a jump target C6 becomes C5. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:109`](#err4f5-textxt-109) 4f5.213 replacement for last paragraph of answer 46 (21.02.08) | `v4f5:7.2.2:ans-46` | amendment, history | 2021-02-08 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (observed) | Answer 46: new last paragraph reporting Windsor's 2021 SAT-solver binary commafree code for n=12 missing one cycle class. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:110`](#err4f5-textxt-110) 4f5.213 line 8 of answer 47 (20.05.30) | `v4f5:7.2.2:ans-47` | bug, math | 2020-05-30 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (observed) | Answer 47, line 8: corrects one codeword in a listed code (2201 becomes 1102). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:111`](#err4f5-textxt-111) 4f5.214 replacement for answer 48 (21.02.08) | `v4f5:7.2.2:ans-48` | amendment, answer | 2021-02-08 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (observed) | Replaces answer 48: Algorithm C is too slow, but Windsor's 2021 SAT computation found a size-139 code and ruled out 140 (and an optimum ternary n=6 code of 113). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:112`](#err4f5-textxt-112) 4f5.217 line $-3$ of answer 61 (21.09.18) | `v4f5:7.2.2:ans-61` | amendment, bibliography | 2021-09-18 | – | (observed) | Answer 61, line -3: adds page numbers 1-16 to a citation. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:113`](#err4f5-textxt-113) 4f5.221 line 3 of answer 73 (19.12.12) | `v4f5:7.2.2:ans-73` | bug, typo | 2019-12-12 | – | (observed) | Answer 73, line 3: a word 'roots' becomes 'roofs'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:114`](#err4f5-textxt-114) 4f5.222 line 1 of step R6 (20.05.12) | `v4f5:p222` | bug, algorithm | 2020-05-12 | – | (observed) | Answer on page 222, step R6: also sets v to v_i. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:115`](#err4f5-textxt-115) 4f5.222 in step R2' (20.02.05) | `v4f5:p222` | bug, algorithm | 2020-02-05 | – | (provisional) | Answer on page 222, step R2': the test on p becomes a test on w. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:116`](#err4f5-textxt-116) 4f5.223 line 19 (20.04.09) | `v4f5:p223:l19` | bug, math | 2020-04-09 | – | (provisional) | Corrects one term of a generating-function polynomial (z^2z^4 becomes w^2z^4). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:117`](#err4f5-textxt-117) 4f5.224 replacement for lines 1--6 of answer 2 (20.10.24) | `v4f5:7.2.2.1:ans-2` | bug, answer | 2020-10-24 | [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/) | (observed) | Replaces lines 1-6 of answer 2 with X. Lou's proof that undeletion restores every LLINK and RLINK correctly. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:118`](#err4f5-textxt-118) 4f5.226 line 2 of answer 12 (21.07.30) | `v4f5:7.2.2.1:ans-12` | improvement, wording | 2021-07-30 | [Algorithm 7.2.2.1X (exact cover via dancing links)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x/) | (observed) | Answer 12, line 2: quotes the printed NAME(TOP(q)) output form. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:119`](#err4f5-textxt-119) 4f5.226 append new paragraph to answer 12 (20.03.27) | `v4f5:7.2.2.1:ans-12` | amendment, answer | 2020-03-27 | [Algorithm 7.2.2.1C (exact covering with colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/) | (observed) | Answer 12: new paragraph extending the printout to colours for Algorithm C. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:120`](#err4f5-textxt-120) 4f5.229 last line of answer 27 (21.08.06) | `v4f5:7.2.2.1:ans-27` | bug, answer | 2021-08-06 | – | (observed) | Answer 27, last line: restores a missing 8 in a listed sequence. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:121`](#err4f5-textxt-121) 4f5.229 last line of answer 29 (19.12.14) | `v4f5:7.2.2.1:ans-29` | bug, answer | 2019-12-14 | – | (observed) | Answer 29: a set {1,2} becomes {0,1}, and two-row patterns 01/10 are swapped in several lines of the matrix. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:122`](#err4f5-textxt-122) 4f5.231 last line of answer 37 (21.03.03) | `v4f5:7.2.2.1:ans-37` | amendment, bibliography | 2021-03-03 | – | (observed) | Answer 37, last line: 'to appear' becomes the published citation (Combinatorics 27 (2020), #P1.52). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:123`](#err4f5-textxt-123) 4f5.231 replacement for step G3 in answer 38 (21.02.07) | `v4f5:7.2.2.1:ans-38` | amendment, algorithm | 2021-02-07 | – | (observed) | Answer 38: replaces step G3 of an algorithm in the answer with a revised 'Found?' test. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:124`](#err4f5-textxt-124) 4f5.234 replacement for answer 52 (19.12.14) | `v4f5:7.2.2.1:ans-52` | amendment, answer | 2019-12-14 | [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/), [Algorithm 7.2.2.1X (exact cover via dancing links)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x/) | (observed) | Replaces answer 52 (Stappers): the hardest 'world's hardest sudoku' by Algorithm X tree size, with estimated search-tree size and running time. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:125`](#err4f5-textxt-125) 4f5.236 lines 6 and 7 (21.02.05) | `v4f5:p236` | bug, answer | 2021-02-05 | – | (observed) | Answer on page 236, lines 6-7: adds an item to an option and corrects the solution count to four (two up to transposition). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:126`](#err4f5-textxt-126) 4f5.237 bottom line (22.06.29) | `v4f5:p237:l-1` | bug, answer | 2022-06-29 | [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/) | (provisional) | Bottom line of page 237: swap D and U in the top row of the SUDOKU answer. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:127`](#err4f5-textxt-127) 4f5.239 last line of answer 70 (21.05.25) | `v4f5:7.2.2.1:ans-70` | bug, typo | 2021-05-25 | – | (observed) | Answer 70, last line: removes a stray bracket after 63. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:128`](#err4f5-textxt-128) 4f5.239 line $-3$ of answer 72 (20.07.04) | `v4f5:7.2.2.1:ans-72` | bug, math | 2020-07-04 | – | (observed) | Answer 72, line -3: a packing count 1292687 becomes 1292697. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:129`](#err4f5-textxt-129) 4f5.240 replacement for last line of answer 74 (21.12.18) | `v4f5:7.2.2.1:ans-74` | amendment, bibliography | 2021-12-18 | – | (observed) | Answer 74: replaces the last line with a reference URL at solitairelaboratory.com. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:130`](#err4f5-textxt-130) 4f5.241 line 2 of answer 77 (20.03.02) | `v4f5:7.2.2.1:ans-77` | bug, math | 2020-03-02 | – | (observed) | Answer 77, line 2: 'each pair of vertices' becomes 'each pair of edges'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:131`](#err4f5-textxt-131) 4f5.241 in the table for answer 80, to match page 87 (20.03.27) | `v4f5:7.2.2.1:ans-80` | bug, table | 2020-03-27 | [Algorithm 7.2.2.1C (exact covering with colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/) | (observed) | Table in answer 80: LEN(x) also names TOP(x), and COLOR entries for six spacer nodes should be zero, to match page 87. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:132`](#err4f5-textxt-132) 4f5.241 line 2 of answer 83 (20.01.01) | `v4f5:7.2.2.1:ans-83` | bug, math | 2020-01-01 | – | (observed) | Answer 83, line 2: N becomes N_1 in a test. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:133`](#err4f5-textxt-133) 4f5.242 line 6 of answer 87 (21.05.25) | `v4f5:7.2.2.1:ans-87` | amendment, notation | 2021-05-25 | – | (observed) | Answer 87, line 6: a primed item-name notation changes to a different mark. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:134`](#err4f5-textxt-134) 4f5.243 in answer 90 (21.04.18) | `v4f5:7.2.2.1:ans-90` | bug, answer | 2021-04-18 | – | (observed) | Answer 90: corrects three words in a word-puzzle solution (GIVES to GIVEN, BONES to TONES, WHILE to WHOLE). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:135`](#err4f5-textxt-135) 4f5.244 in answer 91 (21.06.06) | `v4f5:7.2.2.1:ans-91` | amendment, answer | 2021-06-06 | – | (observed) | Answer 91: 'the shortest' becomes 'an optimum', and FALLS becomes WALLS. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:136`](#err4f5-textxt-136) 4f5.244 line 2 of answer 92 (21.05.25) | `v4f5:7.2.2.1:ans-92` | amendment, notation | 2021-05-25 | – | (observed) | Answer 92, line 2: the primed name w' becomes the new mark. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:137`](#err4f5-textxt-137) 4f5.245 near the top (21.05.25) | `v4f5:p245` | amendment, notation | 2021-05-25 | – | (provisional) | Top of page 245: two more occurrences of the primed name notation changed to the new mark. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:138`](#err4f5-textxt-138) 4f5.247 and 248, replacement for first paragraph of answer {103(e)} (22.03.30) | `v4f5:7.2.2.1:ans-103(e)` | bug, answer | 2022-03-30 | – | (observed) | Replaces the first paragraph of answer 103(e) (pages 247-248) on symmetries of solutions, citing Stong and noting an incorrect claim of Gilbert's. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:139`](#err4f5-textxt-139) 4f5.248 last line of answer 103 (22.03.30) | `v4f5:7.2.2.1:ans-103` | bug, math | 2022-03-30 | – | (observed) | Answer 103, last line: a multiplier 5 becomes 7 (5x^QR to 7x^QR). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:140`](#err4f5-textxt-140) 4f5.248 line 1 of answer 104 (19.12.16) | `v4f5:7.2.2.1:ans-104` | bug, wording | 2019-12-16 | – | (observed) | Answer 104, line 1: labels the first part (a). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:141`](#err4f5-textxt-141) 4f5.249 lines 6, 7, 10, 15, 16, 17 of answer 109 (21.05.25) | `v4f5:7.2.2.1:ans-109` | improvement, answer | 2021-05-25 | – | (observed) | Answer 109: each option on several lines should be enclosed in single quotes. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:142`](#err4f5-textxt-142) 4f5.250 new copy following the displayed solutions in answer 109 (21.09.16) | `v4f5:7.2.2.1:ans-109` | amendment, answer | 2021-09-16 | [Multiple covering with colors (MCC)](https://spin-arb.github.io/knuth-fascicles/concepts/mcc-problem/) | (observed) | Answer 109: adds Windsor's suggestion of an empty-cell item E, so MCC solutions with a bounded number of E's are connected or contain a cycle. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:143`](#err4f5-textxt-143) 4f5.253 replacement for line $-3$ (21.10.15) | `v4f5:p253:l-3` | bug, figure | 2021-10-15 | – | (provisional) | Line -3 of page 253: replaced by a corrected picture. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:144`](#err4f5-textxt-144) 4f5.256 line $-5$ (21.10.21) | `v4f5:p256:l-5` | bug, answer | 2021-10-21 | – | (observed) | Line -5 of page 256: an option '13:a' becomes '-13:a'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:145`](#err4f5-textxt-145) 4f5.259 replacement for $Q$ in answer 136, line 16 (20.10.27) | `v4f5:7.2.2.1:ans-136` | amendment, math | 2020-10-27 | – | (observed) | Answer 136, line 16: corrects signs in the 3x3 matrix Q (entries in phi). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:146`](#err4f5-textxt-146) 4f5.260 line 9 of answer 138 (20.07.23) | `v4f5:7.2.2.1:ans-138` | bug, math | 2020-07-23 | – | (observed) | Answer 138, line 9: 96/6 equals 16 cases, not 12. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:147`](#err4f5-textxt-147) 4f5.263 line $-4$ of answer 143 (21.10.21) | `v4f5:7.2.2.1:ans-143` | bug, math | 2021-10-21 | – | (observed) | Answer 143, line -4: a tuple (5,1,1,0) becomes (12,12,1,0). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:148`](#err4f5-textxt-148) 4f5.263  line 5 of answer 145 (20.07.24) | `v4f5:7.2.2.1:ans-145` | bug, typo | 2020-07-24 | – | (observed) | Answer 145, line 5: removes a duplicated word ('3 three odd'). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:149`](#err4f5-textxt-149) 4f5.267 line 2 of answer 152 (22.07.22) | `v4f5:7.2.2.1:ans-152` | bug, answer | 2022-07-22 | – | (observed) | Answer 152, line 2: adds a blank pattern of multiplicity 1. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:150`](#err4f5-textxt-150) 4f5.268 updated URL for last line of answer 154 (22.07.11) | `v4f5:7.2.2.1:ans-154` | amendment, bibliography | 2022-07-11 | – | (observed) | Answer 154: updates the URL to erich-friedman.github.io. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:151`](#err4f5-textxt-151) 4f5.275 line 3 of answer 176 (22.07.11) | `v4f5:7.2.2.1:ans-176` | bug, typo | 2022-07-11 | – | (observed) | Answer 176, line 3: adds a space between two option tokens. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:152`](#err4f5-textxt-152) 4f5.277 replacement for answer 189{(a)} (19.12.19) | `v4f5:7.2.2.1:ans-189(a)` | bug, math | 2019-12-19 | – | (observed) | Replaces answer 189(a) with corrected moduli of e^{e^z} and e^{-e^z}. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:153`](#err4f5-textxt-153) 4f5.278 line 2 of answer 198 (22.07.11) | `v4f5:7.2.2.1:ans-198` | bug, math | 2022-07-11 | – | (observed) | Answer 198, line 2: an inequality a_j <= s becomes a_j >= s. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:154`](#err4f5-textxt-154) 4f5.280 line $-4$ of answer 207 (20.11.06) | `v4f5:7.2.2.1:ans-207` | amendment, answer | 2020-11-06 | – | (observed) | Answer 207, line -4: revised running time and search-tree size (92 G-mems, 54 meganodes). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:155`](#err4f5-textxt-155) 4f5.280 line 7 of answer 208 (21.11.17) | `v4f5:7.2.2.1:ans-208` | bug, algorithm | 2021-11-17 | – | (observed) | Answer 208, line 7: corrects the list of items inserted (V_ij first, H_ij added). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:156`](#err4f5-textxt-156) 4f5.281 in answer 215 (22.02.17) | `v4f5:7.2.2.1:ans-215` | bug, answer | 2022-02-17 | – | (observed) | Answer 215: rewrites part (e) on line 11 and corrects a count factor on line 15. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:157`](#err4f5-textxt-157) 4f5.284 replacement for answer 232 (20.10.18) | `v4f5:7.2.2.1:ans-232` | bug, answer | 2020-10-18 | [Minimum-cost exact cover (and min-cost XCC)](https://spin-arb.github.io/knuth-fascicles/concepts/min-cost-exact-cover/), [Algorithm 7.2.2.1X$ (min-cost exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x-dollar/) | (observed) | Replaces answer 232: rounding errors make Algorithm X$ find wrong minimum-cost solutions; the figure was prepared with scaled integer costs. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:158`](#err4f5-textxt-158) 4f5.286 in answer 239 (19.11.26) | `v4f5:7.2.2.1:ans-239` | bug, math | 2019-11-26 | [Minimum-cost exact cover (and min-cost XCC)](https://spin-arb.github.io/knuth-fascicles/concepts/min-cost-exact-cover/) | (observed) | Answer 239: an exponent i becomes j on line 3 and a book title gains its final 's' on line 9. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:159`](#err4f5-textxt-159) 4f5.286 line 8 of answer 239 (19.11.28) | `v4f5:7.2.2.1:ans-239` | improvement, wording | 2019-11-28 | [Minimum-cost exact cover (and min-cost XCC)](https://spin-arb.github.io/knuth-fascicles/concepts/min-cost-exact-cover/) | (observed) | Answer 239, line 8: clarifies 'smaller additional cost'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:160`](#err4f5-textxt-160) 4f5.288 line 3 of answer 249 (20.01.26) | `v4f5:7.2.2.1:ans-249` | bug, notation | 2020-01-26 | – | (observed) | Answer 249, line 3: equalities become assignments. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:161`](#err4f5-textxt-161) 4f5.288 line 4 of answer 249 (21.12.08) | `v4f5:7.2.2.1:ans-249` | bug, algorithm | 2021-12-08 | – | (observed) | Answer 249, line 4: adds an initialisation y <- 0. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:162`](#err4f5-textxt-162) 4f5.290 line 2 of answer {261(b)} (22.07.11) | `v4f5:7.2.2.1:ans-261(b)` | bug, math | 2022-07-11 | – | (observed) | Answer 261(b): index bound k becomes m in two sets. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:163`](#err4f5-textxt-163) 4f5.293 lines 1 and 2 (20.08.28) | `v4f5:p293:l1` | bug, wording | 2020-08-28 | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/) | (provisional) | Lines 1-2 of page 293: 'exact problem' becomes 'exact cover problem'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:164`](#err4f5-textxt-164) 4f5.294 line 5 of answer 270 (21.12.19) | `v4f5:7.2.2.1:ans-270` | bug, notation | 2021-12-19 | – | (observed) | Answer 270, line 5: '90 rotated' becomes '90-degree-rotated'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:165`](#err4f5-textxt-165) 4f5.294 line 2 of answer 271  (21.12.19) | `v4f5:7.2.2.1:ans-271` | bug, math | 2021-12-19 | – | (observed) | Answer 271, line 2: a count 1152 becomes 152. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:166`](#err4f5-textxt-166) 4f5.298 line 2 of answer 283 (20.09.02) | `v4f5:7.2.2.1:ans-283` | bug, cross-ref | 2020-09-02 | – | (observed) | Answer 283, line 2: reference 365(b) becomes 282(b). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:167`](#err4f5-textxt-167) 4f5.301 line 6 needs a 42-cell container (21.12.27) | `v4f5:p301:l6` | bug, figure | 2021-12-27 | – | (provisional) | Line 6 of page 301: an inline picture should show a 42-cell container. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:168`](#err4f5-textxt-168) 4f5.302 line $-5$ of answer 298 (21.05.25) | `v4f5:7.2.2.1:ans-298` | amendment, bibliography | 2021-05-25 | – | (observed) | Answer 298, line -5: fuller citation for a 1936 Supplement (volume 2, issue 16). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:169`](#err4f5-textxt-169) 4f5.303 last paragraph of answer 300 (21.12.28) | `v4f5:7.2.2.1:ans-300` | improvement, wording | 2021-12-28 | – | (observed) | Answer 300: 'shadow(s)' becomes 'ghost(s)' in three places. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:170`](#err4f5-textxt-170) 4f5.303 updated URL for last line of answer 300 (21.12.27) | `v4f5:7.2.2.1:ans-300` | amendment, bibliography | 2021-12-27 | – | (observed) | Answer 300: updates the final URL to erich-friedman.github.io. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:171`](#err4f5-textxt-171) 4f5.304 replacement for first paragraph of answer 303 (20.02.06) | `v4f5:7.2.2.1:ans-303` | bug, answer | 2020-02-06 | [Strings of nested parentheses and their encodings](https://spin-arb.github.io/knuth-fascicles/concepts/nested-parentheses/) | (observed) | Replaces the first paragraph of answer 303: a bijection from nested parentheses to parallominoes via boundary steps. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:172`](#err4f5-textxt-172) 4f5.304 replacement for lines 6, 7, 8 of part {(b)} (20.01.19) | `v4f5:7.2.2.1:ans-303` | bug, math | 2020-01-19 | – | (observed) | Answer 303(b), lines 6-8: corrected example and continued-fraction form for G(w,x,y). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:173`](#err4f5-textxt-173) 4f5.306 four lines after the first display (21.08.21) | `v4f5:p306` | bug, wording | 2021-08-21 | – | (provisional) | Page 306: start a new paragraph for the answer to part (e). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:174`](#err4f5-textxt-174) 4f5.307 line 2--4 of answer 308 (22.01.24) | `v4f5:7.2.2.1:ans-308` | amendment, math | 2022-01-24 | – | (observed) | Answer 308, lines 2-4: corrected coordinate maps for triangles and normalisation of the shape. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:175`](#err4f5-textxt-175) 4f5.312 and many nearby pages (22.06.13) | `v4f5:p312` | amendment, notation | 2022-06-13 | – | (provisional) | Page 312 and nearby: a convention note that solution counts are written y.x with y the amplification factor; affects many answers (e.g. 2.236 not 236.2). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:176`](#err4f5-textxt-176) 4f5.313 lines $-3$ and $-2$ of answer 322 (21.05.25) | `v4f5:7.2.2.1:ans-322` | bug, history | 2021-05-25 | – | (observed) | Answer 322: drops 'in the 1940s' after Dawson. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:177`](#err4f5-textxt-177) 4f5.314 line 2 of answer 325 (22.03.11) | `v4f5:7.2.2.1:ans-325` | improvement, wording | 2022-03-11 | – | (observed) | Answer 325, line 2: rewords how the tee and claw are restricted. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:178`](#err4f5-textxt-178) 4f5.314 line 19 of answer 325 (21.11.11) | `v4f5:7.2.2.1:ans-325` | amendment, cross-ref | 2021-11-11 | – | (observed) | Answer 325, line 19: refines Section 7.1.4 to 7.1.4.2. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:179`](#err4f5-textxt-179) 4f5.314 last lines of answer 325 (21.06.30) | `v4f5:7.2.2.1:ans-325` | amendment, answer | 2021-06-30 | – | (observed) | Answer 325, last lines: five special cases become seven, with two added labels. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:180`](#err4f5-textxt-180) 4f5.315 in last paragraph of answer 327 (19.12.22) | `v4f5:7.2.2.1:ans-327` | amendment, answer | 2019-12-22 | – | (observed) | Answer 327: adds 'piano' to the lists of shapes credited to Hall and Morgan. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:181`](#err4f5-textxt-181) 4f5.318 in answer 337 (22.06.07) | `v4f5:7.2.2.1:ans-337` | amendment, figure | 2022-06-07 | [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/) | (observed) | Answer 337: two new rear-view illustrations to clarify the first paragraph. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:182`](#err4f5-textxt-182) 4f5.318 line $-6$ of answer 337 (19.12.14) | `v4f5:7.2.2.1:ans-337` | amendment, figure | 2019-12-14 | [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/) | (observed) | Answer 337, line -6: illustrations made darker (thicker lines). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:183`](#err4f5-textxt-183) 4f5.322 line 7 (19.12.25) | `v4f5:p322:l7` | bug, bibliography | 2019-12-25 | – | (observed) | Corrects a journal-name spelling (Budapestinensis). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:184`](#err4f5-textxt-184) 4f5.322 lines $-3$ and $-2$ of answer 346 (19.12.14) | `v4f5:7.2.2.1:ans-346` | amendment, bibliography | 2019-12-14 | – | (observed) | Answer 346: 'online 18 June 2018' becomes the published volume 61 (2019), 271-284. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:185`](#err4f5-textxt-185) 4f5.322 replacement for line $-2$ of answer 349 (20.10.18) | `v4f5:7.2.2.1:ans-349` | amendment, figure | 2020-10-18 | – | (observed) | Answer 349: line -2 replaced by a row of pictures. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:186`](#err4f5-textxt-186) 4f5.322 replacement for line $-3$ of answer 350 (20.10.18) | `v4f5:7.2.2.1:ans-350` | amendment, figure | 2020-10-18 | – | (observed) | Answer 350: line -3 replaced by a row of pictures. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:187`](#err4f5-textxt-187) 4f5.325 line 13 (20.09.25) | `v4f5:p325:l13` | bug, typo | 2020-09-25 | [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/) | (observed) | 'planar places' becomes 'planar pieces'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:188`](#err4f5-textxt-188) 4f5.326 replacement for the display after line 3 of part {(d)} (22.04.14) | `v4f5:p326` | bug, math | 2022-04-14 | – | (provisional) | Page 326: replaces the display after line 3 of part (d) with corrected arrays. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:189`](#err4f5-textxt-189) 4f5.326 line 4 of answer 357 (20.09.28) | `v4f5:7.2.2.1:ans-357` | bug, typo | 2020-09-28 | – | (observed) | Answer 357: restores 'if' in 'if and only if'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:190`](#err4f5-textxt-190) 4f5.330 and 331, replacement for answer 372 (21.09.18) | `v4f5:7.2.2.1:ans-372` | amendment, answer | 2021-09-18 | – | (observed) | Replaces answer 372 (pages 330-331) to match the new floorplan exercise: diagonal and antidiagonal orders, bound counts from descents and ascents. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:191`](#err4f5-textxt-191) 4f5.332 and 333, in answer 375 (20.02.10) | `v4f5:7.2.2.1:ans-375` | amendment, wording | 2020-02-10 | – | (observed) | Answer 375 (pages 332-333): 'perimeter' becomes 'semiperimeter' throughout. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:192`](#err4f5-textxt-192) 4f5.333 in answer 375{(b)} (20.02.10) | `v4f5:7.2.2.1:ans-375(b)` | bug, math | 2020-02-10 | – | (observed) | Answer 375(b): h_4 becomes h_5 in four places. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:193`](#err4f5-textxt-193) 4f5.333 line 4 of answer 376 (20.02.09) | `v4f5:7.2.2.1:ans-376` | bug, math | 2020-02-09 | – | (observed) | Answer 376, line 4: corrects the formula for d in terms of w. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:194`](#err4f5-textxt-194) 4f5.333 line 3 of answer 378 (21.08.21) | `v4f5:7.2.2.1:ans-378` | improvement, wording | 2021-08-21 | – | (observed) | Answer 378, line 3: 'a subset' becomes 'a finite subset'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:195`](#err4f5-textxt-195) 4f5.334 in answer 379 (21.05.25) | `v4f5:7.2.2.1:ans-379` | bug, math | 2021-05-25 | – | (observed) | Answer 379: h becomes 5 on line 2 and a disjunct is deleted on lines 6-7. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:196`](#err4f5-textxt-196) 4f5.335 line 4 of answer 383 (19.11.30) | `v4f5:7.2.2.1:ans-383` | improvement, wording | 2019-11-30 | [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/) | (observed) | Answer 383: specifies the dissection is of a 92x92x92 cube. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:197`](#err4f5-textxt-197) 4f5.336 lines 5 and 8 (21.05.25) | `v4f5:p336` | amendment, figure | 2021-05-25 | – | (provisional) | Page 336, lines 5 and 8: illustrations made darker. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:198`](#err4f5-textxt-198) 4f5.340 last line of answer 398 (20.03.30) | `v4f5:7.2.2.1:ans-398` | amendment, history | 2020-03-30 | – | (observed) | Answer 398: the publisher named is Ryuoh Yano, not Tatsuo Yano. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:199`](#err4f5-textxt-199) 4f5.341 lines 2 and 5 of answer 401 (21.05.25) | `v4f5:7.2.2.1:ans-401` | amendment, figure | 2021-05-25 | – | (observed) | Answer 401: illustrations made darker. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:200`](#err4f5-textxt-200) 4f5.344 replacement for answer 413 (19.12.23) | `v4f5:7.2.2.1:ans-413` | amendment, answer | 2019-12-23 | – | (observed) | Replaces answer 413 (simplified by Molinari): MATE and INNER fields and a fragment counter for building paths with exact cover. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:201`](#err4f5-textxt-201) 4f5.346 additional material for answer 416 (21.12.21) | `v4f5:7.2.2.1:ans-416` | amendment, answer | 2021-12-21 | – | (observed) | Answer 416: adds Beluhov's upper bound 11/16 for beta(2) and Mebane's 24-clue 2-homogeneous puzzle. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:202`](#err4f5-textxt-202) 4f5.346 replacement for answer 420 (21.12.20) | `v4f5:7.2.2.1:ans-420` | amendment, answer | 2021-12-20 | – | (observed) | Replaces answer 420 with Mebane's parity proof (each 2 has exactly two inside neighbours). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:203`](#err4f5-textxt-203) 4f5.346 {(originally page 347)} line $-3$ of answer 421 (20.03.30) | `v4f5:7.2.2.1:ans-421` | amendment, history | 2020-03-30 | – | (observed) | Answer 421, line -3: Ryuoh Yano, not Tatsuo Yano. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:204`](#err4f5-textxt-204) 4f5.346 {(originally page 347)} last line of answer 421 (19.12.24) | `v4f5:7.2.2.1:ans-421` | bug, bibliography | 2019-12-24 | – | (provisional) | Answer 421, last line: volume 89 becomes 90. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:205`](#err4f5-textxt-205) 4f5.348 in answer 424 (22.03.30) | `v4f5:7.2.2.1:ans-424` | bug, answer | 2022-03-30 | – | (observed) | Answer 424: corrects a signature count (93659 to 93859, with a sharper condition) and a 24-bit example. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:206`](#err4f5-textxt-206) 4f5.348 replacement for lines 3--5 of answer 425 (19.12.25) | `v4f5:7.2.2.1:ans-425` | amendment, answer | 2019-12-25 | – | (observed) | Answer 425, lines 3-5: existence results for k=2..6 (credits to Ho and Goh) and Goh's constructions for k=7..10. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:207`](#err4f5-textxt-207) 4f5.348 lines 4 and 5 of answer 426 (20.03.30) | `v4f5:7.2.2.1:ans-426` | improvement, answer | 2020-03-30 | – | (observed) | Answer 426: drops the second forbidden configuration. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:208`](#err4f5-textxt-208) 4f5.349 in Fig.~A--5 (22.03.30) | `v4f5:7.2.2.1:fig-A-5` | bug, figure | 2022-03-30 | – | (provisional) | Fig. A-5: flip diagrams (ii) and (iii) vertically so their clues are subsets of (i). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:209`](#err4f5-textxt-209) 4f5.349 replacement for {(xx), (xxi), (xxii)} in Fig.~A--5 (19.12.24) | `v4f5:7.2.2.1:fig-A-5` | bug, figure | 2019-12-24 | – | (provisional) | Fig. A-5: replaces diagrams (xx)-(xxii). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:210`](#err4f5-textxt-210) 4f5.353 last line of answer 438 (21.11.11) | `v4f5:7.2.2.1:ans-438` | amendment, cross-ref | 2021-11-11 | – | (observed) | Answer 438: refines Section 7.1.4 to 7.1.4.2. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:211`](#err4f5-textxt-211) 4f5.355 line 14 of answer 445 (19.12.04) | `v4f5:7.2.2.1:ans-445` | bug, typo | 2019-12-04 | [Multiple covering with colors (MCC)](https://spin-arb.github.io/knuth-fascicles/concepts/mcc-problem/) | (observed) | Answer 445: fixes the font span on 'MCC problem'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:212`](#err4f5-textxt-212) 4f5.356 three new lines for the end of answer 449 (20.02.07) | `v4f5:7.2.2.1:ans-449` | amendment, answer | 2020-02-07 | – | (observed) | Answer 449: adds McDonald's 2019 record literary hitori nugget (12x5, from Martin Chuzzlewit). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:213`](#err4f5-textxt-213) 4f5.359 two new answers for exercise 416 (21.12.21) | `v4f5:7.2.2.1:ans-416` | amendment, answer | 2021-12-21 | – | (provisional) | Page 359: two new answers (pictures) for exercise 416. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:214`](#err4f5-textxt-214) 4f5.360 include a missing answer (21.05.25) | `v4f5:p360` | amendment, figure | 2021-05-25 | – | (provisional) | Page 360: includes a missing answer picture, captioned with a pointer to answer 431; which answer it belongs to is not stated. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:215`](#err4f5-textxt-215) 4f5.361 and following (19.09.17) | `v4f5:p361` | amendment, index | 2019-09-17 | – | (provisional) | Index (page 361 onward): changes to index entries occasioned by the errata. Incorporated: not applicable (fascicle-only). |
+| [`err4f5.textxt:216`](#err4f5-textxt-216) 4f5.384 a new section following the index (21.09.18) | `v4f5:p384` | amendment, new-text | 2021-09-18 | – | (provisional) | New 'Breaking News' section after the index (page 384) with answers to recently added MPR exercises, starting with 135. Incorporated: not applicable (fascicle-only). |
+| [`err4f5.textxt:217`](#err4f5-textxt-217) 4f5.384 new answer (21.09.26) | `v4f5:mpr:ans-136` | amendment, answer | 2021-09-26 | – | (provisional) | Breaking News: answer 136, the bound on x ln x holds for y <= x+1/2 and fails for x<1/2, y=1. Incorporated: not applicable (fascicle-only). |
+| [`err4f5.textxt:19`](#err4f5-textxt-19) 4f5.30 line 2 (20.11.14) | `v4f5:p30:l2` | improvement, wording | 2020-11-14 | [Backtrack tree (search tree) and its profile](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-tree/) | (observed) | Backtrack tree discussion: specifies 'level 5 below the root'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:20`](#err4f5-textxt-20) 4f5.35 lines $-19$ and $-17$ (20.05.15) | `v4f5:p35:l-19` | improvement, wording | 2020-05-15 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (observed) | Commafree codes: 'words' becomes 'codewords' and 'words of the set' becomes 'strings of the set' (lines -19 and -17). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:21`](#err4f5-textxt-21) 4f5.36 lines 2 and 3 (20.05.15) | `v4f5:p36:l2` | improvement, wording | 2020-05-15 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (observed) | Commafree codes: 'word(s)' becomes 'string(s)' on lines 2-3, including 'aperiodic strings'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:22`](#err4f5-textxt-22) 4f5.37 line 15 (20.11.14) | `v4f5:p37:l15` | improvement, math | 2020-11-14 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (observed) | Qualifies a nonexistence statement: no commafree code of length (m^4-m^2)/4, i.e. of maximum size. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:23`](#err4f5-textxt-23) 4f5.39 new copy for two lines after {\eq(23)} (20.08.16) | `v4f5:7.2.2:eq-23` | amendment, bibliography | 2020-08-16 | [Sparse-set data structures](https://spin-arb.github.io/knuth-fascicles/concepts/sparse-set/), [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (provisional) | After equation (23): adds that the data-structuring technique is called a sparse-set representation, citing Briggs and Torczon (1993). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:24`](#err4f5-textxt-24) 4f5.39 line 10 (20.08.16) | `v4f5:p39:l10` | improvement, wording | 2020-08-16 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (observed) | Qualifies a statement to commafree codes 'of maximum length'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:25`](#err4f5-textxt-25) 4f5.40 line 5 after the table (20.05.30) | `v4f5:p40` | bug, math | 2020-05-30 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/), [Algorithm 7.2.2C (Four-letter commafree codes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2c/) | (provisional) | Line 5 after the table of memory offsets: adds an S3OFF term and corrects the CLOFF formula to include a factor 4. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:26`](#err4f5-textxt-26) 4f5.43 line 2 (20.05.30) | `v4f5:p43:l2` | bug, algorithm | 2020-05-30 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/), [Algorithm 7.2.2C (Four-letter commafree codes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2c/) | (observed) | Corrects the stated consequence: we mustn't proceed, rather than we must backtrack. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:27`](#err4f5-textxt-27) 4f5.44 line 2 of step C6 (20.05.30) | `v4f5:7.2.2:alg-C` | bug, algorithm | 2020-05-30 | [Algorithm 7.2.2C (Four-letter commafree codes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2c/), [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (provisional) | Algorithm C step C6: the update of f is an increment, not a decrement. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:28`](#err4f5-textxt-28) 4f5.47 line 6 (20.06.05) | `v4f5:p47:l6` | bug, math | 2020-06-05 | – | (provisional) | Corrects the start of an index sequence from y_1y_2... to y_0y_1... Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:29`](#err4f5-textxt-29) 4f5.48 line 19 (20.11.14) | `v4f5:p48:l19` | improvement, typo | 2020-11-14 | [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-cost-estimation/) | (observed) | 'shaky grounds' becomes 'shaky ground'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:30`](#err4f5-textxt-30) 4f5.48 line 2 before {\eq(34)} (20.01.19) | `v4f5:7.2.2:eq-34` | amendment, bibliography | 2020-01-19 | [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-cost-estimation/) | (observed) | Line 2 before equation (34): reorders the cited authors as Chatterjee and Diaconis. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:31`](#err4f5-textxt-31) 4f5.48 and 49 (20.01.19) | `v4f5:p48` | amendment, notation | 2020-01-19 | [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-cost-estimation/) | (provisional) | Pages 48-49: the estimate notation Q_N is replaced by chi-hat_N, to agree with the future Section 7.2.2.9. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:32`](#err4f5-textxt-32) 4f5.51 line $-16$ (21.10.27) | `v4f5:p51:l-16` | amendment, history | 2021-10-27 | – | (observed) | Historical remark: a person described as a student is now described as a telegraph engineer. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:33`](#err4f5-textxt-33) 4f5.53 replacement for exercise 15 (21.12.19) | `v4f5:7.2.2:ex-15` | amendment, new-exercise | 2021-12-19 | [n queens problem](https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/) | (observed) | Replaces exercise 15 with an HM42 statement of Simkin's 2021 result that the n-queens count Q(n) grows like sigma^n n! with sigma about 0.389. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:34`](#err4f5-textxt-34) 4f5.54 new rating for exercise 19 (20.11.14) | `v4f5:7.2.2:ex-19` | amendment, exercise | 2020-11-14 | – | (observed) | Exercise 19: rating lowered from M19 to M10. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:35`](#err4f5-textxt-35) 4f5.55 line 9 of exercise 37 (20.12.22) | `v4f5:7.2.2:ex-37` | bug, math | 2020-12-22 | – | (observed) | Exercise 37: corrects a pattern of strict and weak inequalities among consecutive x_k. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:36`](#err4f5-textxt-36) 4f5.56 new rating for exercise 46 (20.08.17) | `v4f5:7.2.2:ex-46` | amendment, exercise | 2020-08-17 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (observed) | Exercise 46: rating raised from M30 to M35. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:37`](#err4f5-textxt-37) 4f5.58 new rating for exercise 69 (19.12.05) | `v4f5:7.2.2:ex-69` | amendment, exercise | 2019-12-05 | – | (observed) | Exercise 69: rating raised from 40 to 41. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:38`](#err4f5-textxt-38) 4f5.59 in {9(D)} of Table 666 (20.10.24) | `v4f5:7.2.2:table-666` | bug, table | 2020-10-24 | – | (observed) | Table 666 (in the exercises), entry 9(D): an interval [61..67] becomes [59..67]. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:39`](#err4f5-textxt-39) 4f5.60 in lines 4 and 6 of exercise 77 (21.06.01) | `v4f5:7.2.2:ex-77` | amendment, notation | 2021-06-01 | – | (observed) | Exercise 77: the notation for the oriented path in a Cartesian product P3 x P3 is changed to the oriented-graph symbol. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:40`](#err4f5-textxt-40) 4f5.64 line 2 before {\eq(5)} (20.08.17) | `v4f5:7.2.2.1:eq-5` | amendment, wording | 2020-08-17 | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/) | (provisional) | Line 2 before (5): the task is to find all subsets rather than a subset (of options forming an exact cover). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:41`](#err4f5-textxt-41) 4f5.65, replacement for the third bullet point in {\eq(9)} (20.08.17) | `v4f5:7.2.2.1:eq-9` | amendment, algorithm | 2020-08-17 | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/), [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/) | (provisional) | Replaces the third bullet of the recursive exact-cover procedure (9): for each deleted option containing i, cover its other items and recursively extend solutions. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:42`](#err4f5-textxt-42) 4f5.66 just before Table 1 (20.01.01) | `v4f5:7.2.2.1:table-1` | improvement, wording | 2020-01-01 | [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/) | (observed) | Just before Table 1: unused fields 'can contain anything'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:43`](#err4f5-textxt-43) 4f5.66 first line of cover$(i)$ (20.01.01) | `v4f5:p66` | improvement, wording | 2020-01-01 | [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/), [Algorithm 7.2.2.1X (exact cover via dancing links)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x/) | (provisional) | First line of the cover(i) routine: rewords the note on local variables (undeclared variables like p, l, r are local). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:44`](#err4f5-textxt-44) 4f5.71 line 6 (19.11.29) | `v4f5:p71:l6` | improvement, wording | 2019-11-29 | – | (observed) | 'amendment of' becomes 'amendment to'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:45`](#err4f5-textxt-45) 4f5.78 line 6 before {\eq(37)} (20.11.21) | `v4f5:7.2.2.1:eq-37` | improvement, wording | 2020-11-21 | – | (observed) | Line 6 before (37): specifies consecutive letters from O to Z. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:46`](#err4f5-textxt-46) 4f5.84 line 24 (21.06.22) | `v4f5:p84:l24` | bug, math | 2021-06-22 | – | (provisional) | Corrects one digit group in a displayed string (000 becomes 001). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:47`](#err4f5-textxt-47) 4f5.84 line $-2$ (19.12.21) | `v4f5:p84:l-2` | amendment, cross-ref | 2019-12-21 | – | (observed) | Widens a cross-reference range from exercises 325-345 to 324-350. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:48`](#err4f5-textxt-48) 4f5.87 line 4 after {\eq(49)} (20.03.27) | `v4f5:7.2.2.1:eq-49` | amendment, cross-ref | 2020-03-27 | [Algorithm 7.2.2.1C (exact covering with colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/) | (observed) | Line 4 after (49): a field is never examined except in printouts (pointing to answer 12). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:49`](#err4f5-textxt-49) 4f5.87 line 7 of Table 2 (21.09.19) | `v4f5:7.2.2.1:table-2` | amendment, table | 2021-09-19 | [Algorithm 7.2.2.1C (exact covering with colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/) | (provisional) | Table 2, line 7: the LEN(x) row label also names TOP(x). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:50`](#err4f5-textxt-50) 4f5.87 new line for nodes $x=0, 1, 2, 3, 4, 5, 6$ in Table 2 (20.03.27) | `v4f5:7.2.2.1:table-2` | amendment, table | 2020-03-27 | [Algorithm 7.2.2.1C (exact covering with colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/) | (provisional) | Table 2: adds a COLOR(x) row for header nodes 0-6 (dashes, with 0 for node 6). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:51`](#err4f5-textxt-51) 4f5.88 in first line of {\eq(55)} (20.03.27) | `v4f5:7.2.2.1:eq-55` | amendment, algorithm | 2020-03-27 | [Algorithm 7.2.2.1C (exact covering with colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/) | (provisional) | Equation (55), first line: adds setting COLOR(i) to c before following DLINK(i). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:52`](#err4f5-textxt-52) 4f5.88 third line of step C5 (20.07.15) | `v4f5:7.2.2.1:alg-C` | amendment, wording | 2020-07-15 | [Algorithm 7.2.2.1C (exact covering with colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/) | (observed) | Algorithm C step C5: 'covers' becomes 'commits'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:53`](#err4f5-textxt-53) 4f5.88 third line of step C6 (20.07.15) | `v4f5:7.2.2.1:alg-C` | amendment, wording | 2020-07-15 | [Algorithm 7.2.2.1C (exact covering with colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/) | (observed) | Algorithm C step C6: 'uncovers' becomes 'uncommits'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:54`](#err4f5-textxt-54) 4f5.96 line 1 (20.07.15) | `v4f5:p96:l1` | amendment, wording | 2020-07-15 | [Algorithm 7.2.2.1M (covering with multiplicities and colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1m/) | (observed) | 'partially covers' becomes 'commits', in line with the new term. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:55`](#err4f5-textxt-55) 4f5.96 line 4 of step M7 (20.07.15) | `v4f5:7.2.2.1:alg-M` | amendment, wording | 2020-07-15 | [Algorithm 7.2.2.1M (covering with multiplicities and colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1m/) | (provisional) | Algorithm M step M7: 'uncovers' becomes 'uncovers or uncommits'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:56`](#err4f5-textxt-56) 4f5.100 line 9 (22.07.11) | `v4f5:p100:l9` | bug, cross-ref | 2022-07-11 | – | (observed) | Corrects a cross-reference from exercise 188 to 189. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:57`](#err4f5-textxt-57) 4f5.102 line 6 (21.07.10) | `v4f5:p102:l6` | bug, typo | 2021-07-10 | – | (observed) | Spelling: 'evenually' becomes 'eventually'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:58`](#err4f5-textxt-58) 4f5.107 line 19 (20.03.07) | `v4f5:p107:l19` | bug, wording | 2020-03-07 | [Factoring an exact cover problem](https://spin-arb.github.io/knuth-fascicles/concepts/factoring-an-exact-cover-problem/) | (provisional) | Deletes a sentence claiming further simplifications arise. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:59`](#err4f5-textxt-59) 4f5.110 line 1 after {\eq(108)} (21.12.23) | `v4f5:7.2.2.1:eq-108` | amendment, wording | 2021-12-23 | [Factoring an exact cover problem](https://spin-arb.github.io/knuth-fascicles/concepts/factoring-an-exact-cover-problem/) | (provisional) | Line 1 after (108): the period ending a statement about Sigma_1 and Sigma_2 becomes an exclamation mark. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:60`](#err4f5-textxt-60) 4f5.113 line 7 (22.02.26) | `v4f5:p113:l7` | bug, typo | 2022-02-26 | – | (observed) | 'belongs of' becomes 'belongs to'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:61`](#err4f5-textxt-61) 4f5.122 last two lines of exercise 2 (20.10.24) | `v4f5:7.2.2.1:ex-2` | improvement, exercise | 2020-10-24 | [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/) | (observed) | Exercise 2: rewords its last two lines to say the deleted elements a_1..a_k are undeleted in exactly the same order. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:62`](#err4f5-textxt-62) 4f5.126 in exercise 49 (21.08.09) | `v4f5:7.2.2.1:ex-49` | bug, figure | 2021-08-09 | [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/) | (observed) | Exercise 49: the bipartite graph in the illustration should have an edge between u_7 and v_1. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:63`](#err4f5-textxt-63) 4f5.127 last sentence of exercise 53 (22.03.21) | `v4f5:7.2.2.1:ex-53` | amendment, exercise | 2022-03-21 | [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/) | (observed) | Exercise 53: makes the final request precise: show that exactly 13 essentially different 4-clue shidoku puzzles have a unique solution. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:64`](#err4f5-textxt-64) 4f5.127 line 1 of exercise 57 (21.09.10) | `v4f5:7.2.2.1:ex-57` | bug, math | 2021-09-10 | [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/) | (observed) | Exercise 57: a count stated as exactly 27 becomes 'at most'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:65`](#err4f5-textxt-65) 4f5.130 last line of exercise 76 (21.09.19) | `v4f5:7.2.2.1:ex-76` | amendment, wording | 2021-09-19 | – | (observed) | Exercise 76: 'an identity element' becomes 'the identity element 0'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:66`](#err4f5-textxt-66) 4f5.130 an additional sentence in exercise 77 (20.03.02) | `v4f5:7.2.2.1:ex-77` | amendment, new-text | 2020-03-02 | – | (observed) | Exercise 77: adds a sentence defining when graph G is said to be embedded in H. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:67`](#err4f5-textxt-67) 4f5.133 in exercise {103(b) } (22.03.30) | `v4f5:7.2.2.1:ex-103(b)` | amendment, wording | 2022-03-30 | – | (observed) | Exercise 103(b): asks for the number of inequivalent solutions. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:68`](#err4f5-textxt-68) 4f5.135 line 1 of exercise 116 (21.05.25) | `v4f5:7.2.2.1:ex-116` | amendment, wording | 2021-05-25 | – | (observed) | Exercise 116, line 1: names the graph G. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:69`](#err4f5-textxt-69) 4f5.135 better illustrations in exercise 116 (20.02.19) | `v4f5:7.2.2.1:ex-116` | amendment, figure | 2020-02-19 | – | (observed) | Exercise 116: better illustrations for the patterns M_2, M_3, M_4. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:70`](#err4f5-textxt-70) 4f5.136 in exercise 123 (21.12.23) | `v4f5:7.2.2.1:ex-123` | bug, math | 2021-12-23 | [Stirling numbers of the second kind (set partitions into m blocks)](https://spin-arb.github.io/knuth-fascicles/concepts/stirling-subset-number/) | (observed) | Exercise 123: 'into m parts' becomes 'into parts', and a missing plus sign is restored in a sum of Stirling-number terms. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:71`](#err4f5-textxt-71) 4f5.144 correction to puzzle {(ii)} in exercise 173 (19.12.04) | `v4f5:7.2.2.1:ex-173` | bug, figure | 2019-12-04 | – | (observed) | Exercise 173: corrects puzzle diagram (ii) and the stated counts of given and deducible cells. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:72`](#err4f5-textxt-72) 4f5.144 rewording of exercise 177 (21.11.17) | `v4f5:7.2.2.1:ex-177` | bug, exercise | 2021-11-17 | [Partitions of a multiset (multipartitions)](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-partition/) | (observed) | Exercise 177 [M21] reworded: generate partitions (and distinct-part multipartitions) of a multiset with s singletons and t doubletons via Algorithm 7.2.1.5M. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:73`](#err4f5-textxt-73) 4f5.148 in exercise 208 (21.12.19) | `v4f5:7.2.2.1:ex-208` | improvement, wording | 2021-12-19 | – | (observed) | Exercise 208: swaps the order in which two example option strings are listed. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:74`](#err4f5-textxt-74) 4f5.150 in exercise 225 (21.12.08) | `v4f5:7.2.2.1:ex-225` | amendment, wording | 2021-12-08 | [Polyominoes (and their packing as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/) | (observed) | Exercise 225: specifies the 'one-sided' 6x15 case. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:75`](#err4f5-textxt-75) 4f5.150 in exercise 235 (20.10.18) | `v4f5:7.2.2.1:ex-235` | bug, math | 2020-10-18 | [Minimum-cost exact cover (and min-cost XCC)](https://spin-arb.github.io/knuth-fascicles/concepts/min-cost-exact-cover/) | (observed) | Exercise 235: a cost formula gains a factor 4 ($4d(i,j)^4). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:76`](#err4f5-textxt-76) 4f5.152 line 2 of exercise 252 (22.07.25) | `v4f5:7.2.2.1:ex-252` | bug, algorithm | 2022-07-25 | [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/) | (observed) | Exercise 252, line 2: ROOT(0) becomes RLINK(0). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:77`](#err4f5-textxt-77) 4f5.155 line 1 of exercise 281 (20.09.02) | `v4f5:7.2.2.1:ex-281` | bug, typo | 2020-09-02 | – | (observed) | Exercise 281: restores a missing parenthesis in (2n+1)x(2n+1). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:78`](#err4f5-textxt-78) 4f5.155 line 3 of exercise 284 (21.05.25) | `v4f5:7.2.2.1:ex-284` | improvement, exercise | 2021-05-25 | [Pentominoes](https://spin-arb.github.io/knuth-fascicles/concepts/pentomino/) | (observed) | Exercise 284: the two named pentomino sets change to {O,P,U,V} and {P,R,T,U}. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:79`](#err4f5-textxt-79) 4f5.161 replacement for lines 4--6 of exercise 139 (22.02.08) | `v4f5:7.2.2.1:ex-319` | bug, figure | 2022-02-08 | – | (observed) | Polyaboloes exercise on page 161 (its head says exercise 139; page and draft show exercise 319): replaces lines 4-6 with corrected diabolo pictures and notes that each n-abolo scaled by sqrt 2 is a 2n-abolo. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:80`](#err4f5-textxt-80) 4f5.161 changes to exercise 322 (22.06.07) | `v4f5:7.2.2.1:ex-322` | amendment, figure | 2022-06-07 | – | (observed) | Exercise 322: new wording counting monosticks, disticks and tristicks shown in white around the sixteen tetrasticks, with a recoloured illustration. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:81`](#err4f5-textxt-81) 4f5.164 in exercise 337 (22.03.17) | `v4f5:7.2.2.1:ex-337` | bug, wording | 2022-03-17 | [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/) | (observed) | Exercise 337: swaps 'right-handed' and 'left-handed' on lines 4-5. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:82`](#err4f5-textxt-82) 4f5.165 the illustrations in exercise {341(a)} and 345 (21.05.25) | `v4f5:7.2.2.1:ex-341(a)` | bug, figure | 2021-05-25 | [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/) | (observed) | Exercises 341(a) and 345: darker cubies should be much darker in the illustrations (as in the colour draft). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:83`](#err4f5-textxt-83) 4f5.169 and 170, replacement for exercise 372 (21.09.10) | `v4f5:7.2.2.1:ex-372` | amendment, new-exercise | 2021-09-10 | – | (observed) | Replaces exercise 372 with an M35 exercise on floorplans: adjacency relations of rooms and bounds, and the twin-tree representation. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:84`](#err4f5-textxt-84) 4f5.170 and 171, in exercise 375 (20.02.10) | `v4f5:7.2.2.1:ex-375` | amendment, wording | 2020-02-10 | – | (observed) | Exercise 375 (pages 170-171): 'perimeter' becomes 'semiperimeter (height plus width)'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:85`](#err4f5-textxt-85) 4f5.172, append new sentence to exercise 387 (20.10.27) | `v4f5:7.2.2.1:ex-387` | amendment, new-text | 2020-10-27 | [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/) | (observed) | Exercise 387: adds that mirror reflection is not a legal polycube symmetry (L-twist differs from R-twist). Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:86`](#err4f5-textxt-86) 4f5.180 corrected diagram in exercise 433 (21.05.25) | `v4f5:7.2.2.1:ex-433` | bug, figure | 2021-05-25 | – | (observed) | Exercise 433: corrected diagram. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:5`](#err4f5-textxt-5) 4f5.ii line $-4$ (20.02.10) | `v4f5:pii:l-4` | amendment, bibliography | 2020-02-10 | – | (provisional) | Copyright page: updates the publisher's permissions URL from the pearsoned.com host to pearson.com. Incorporated: not applicable (fascicle-only). |
+| [`err4f5.textxt:6`](#err4f5-textxt-6) 4f5.iv line 19 (20.02.09) | `v4f5:piv:l19` | amendment, wording | 2020-02-09 | – | (provisional) | Preface: a claim that the methods 'will solve the' problems is softened to 'will solve many' of them. Incorporated: not applicable (fascicle-only). |
+| [`err4f5.textxt:7`](#err4f5-textxt-7) 4f5.viii new contents item (21.09.18) | `v4f5:pviii` | amendment, new-text | 2021-09-18 | – | (provisional) | Contents: adds an entry for the new 'Breaking News' section on page 384. Incorporated: not applicable (fascicle-only). |
+| [`err4f5.textxt:8`](#err4f5-textxt-8) 4f5.4 line $-7$ (21.07.26) | `v4f5:p4:l-7` | improvement, notation | 2021-07-26 | – | (provisional) | MPR text: makes explicit that the complementary probability q equals 1-p. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:9`](#err4f5-textxt-9) 4f5.11 line $-6$ (22.06.21) | `v4f5:p11:l-6` | amendment, new-text | 2022-06-21 | – | (provisional) | MPR text: adds a remark after an equation that a certain event is asymptotically almost sure. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:10`](#err4f5-textxt-10) 4f5.13 in exercise {5(b)} (21.02.08) | `v4f5:mpr:ex-5` | improvement, exercise | 2021-02-08 | – | (observed) | Exercise 5(b): recasts the two random variables A and B as taking even-indexed and odd-indexed values with given probabilities, independently, zero otherwise. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:11`](#err4f5-textxt-11) 4f5.14 new rating for exercise 24 (20.10.27) | `v4f5:mpr:ex-24` | amendment, exercise | 2020-10-27 | – | (observed) | Exercise 24: difficulty rating raised from HM27 to HM28. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:12`](#err4f5-textxt-12) 4f5.18 line 3 of exercise 63 (20.08.16) | `v4f5:mpr:ex-63` | improvement, wording | 2020-08-16 | – | (observed) | Exercise 63: says 'those nine probabilities' to make the count explicit. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:13`](#err4f5-textxt-13) 4f5.19 new rating for exercise 72 (22.06.21) | `v4f5:mpr:ex-72` | amendment, exercise | 2022-06-21 | – | (observed) | Exercise 72: rating raised from M21 to M23 and the exercise marked as recommended. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:14`](#err4f5-textxt-14) 4f5.23 line 6 of exercise 112 (20.02.26) | `v4f5:mpr:ex-112` | bug, math | 2020-02-26 | – | (observed) | Exercise 112: corrects the index set of a minimum, ranging over a in A rather than a in pi. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:15`](#err4f5-textxt-15) 4f5.24 line 4 of exercise 121 (21.05.31) | `v4f5:mpr:ex-121` | amendment, math | 2021-05-31 | – | (observed) | Exercise 121: swaps the roles of X and Y in the named 'divergence of X from Y'. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:16`](#err4f5-textxt-16) 4f5.26 bottom line (21.05.06) | `v4f5:p26:l-1` | bug, math | 2021-05-06 | – | (provisional) | Bottom line of page 26 (an exercise on unimodality): corrects the right-hand index of a peak condition from p_{k-1} to p_{k+1}. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:17`](#err4f5-textxt-17) 4f5.27 new exercise (21.09.18) | `v4f5:mpr:ex-135` | amendment, new-exercise | 2021-09-18 | – | (provisional) | Adds exercise 135 [HM30] on counting Baxter permutations, defined by a forbidden index pattern on a permutation and its inverse. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+| [`err4f5.textxt:18`](#err4f5-textxt-18) 4f5.27 new exercise (21.09.26) | `v4f5:mpr:ex-136` | amendment, new-exercise | 2021-09-26 | – | (provisional) | Adds exercise 136 [HM20]: prove or disprove a bound on differences of x ln x, the convex function underlying entropy. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
+
 ### Rows for v4f6
 
 | Erratum | Where | Kind | Date | Concepts | Standing | Summary |
@@ -51859,15 +52261,15 @@ Each row locates one of Knuth's errata heads in a section and item, classifies i
 
 # Research
 
-> The inventory's 50 investigations: their recorded findings (294), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 51 investigations: their recorded findings (298), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 50
-- **Recorded findings**: 294
-- **Tool files**: 128
+- **Investigations**: 51
+- **Recorded findings**: 298
+- **Tool files**: 133
 - **Cited by concept records**: 24
 
 ## errata-resolution
@@ -51886,6 +52288,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err4f3: every entry of Knuth's Volume 4 Fascicle 3 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f3/) | 3 observation, 1 counterexample, 1 unknown | 2 | – |
 | [err4f4-resolution: every entry of Knuth's Volume 4 Fascicle 4 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f4-resolution/) | 2 observation, 1 open-question | 3 | – |
 | [err4f4-work-column: repair the work column of the err4f4 rows](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f4-work-column/) | – | – | – |
+| [err4f5-resolution: every entry of Knuth's Volume 4 Fascicle 5 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f5-resolution/) | 4 observation | 5 | – |
 | [err4f6-resolution: every entry of Knuth's Volume 4 Fascicle 6 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f6-resolution/) | 5 observation, 1 open-question | 4 | – |
 
 ## fascicle-inventory
@@ -52372,6 +52775,47 @@ Investigation `research/errata/err4f4-work-column/`.
 - **Data files**: 0
 
 An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.
+
+
+---
+
+# err4f5-resolution: every entry of Knuth's Volume 4 Fascicle 5 errata, resolved
+
+> Investigation research/errata/err4f5-resolution/ of the knuth-fascicles inventory: 4 recorded findings, 5 tool files, and the records that cite it. Independent research, not a canonical record.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/research/errata/err4f5-resolution/
+
+Investigation `research/errata/err4f5-resolution/`.
+
+# err4f5-resolution: every entry of Knuth's Volume 4 Fascicle 5 errata, resolved
+
+- **Record**: [`research/errata/err4f5-resolution/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/errata/err4f5-resolution/)
+- **Programme**: `errata-resolution`
+- **Log**: [`research/errata/err4f5-resolution/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f5-resolution/README.md)
+- **Data files**: 2
+
+An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.
+
+## Findings
+
+An investigation's own kinds: observation, operation (an executed check), counterexample, obstruction, conjecture, oracle, theorem, derivation, gap, next (a stated next step) and others as written. From [`research/errata/err4f5-resolution/findings.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f5-resolution/findings.tsv); each row has a permalink (`#finding-1`).
+
+| No. | Kind | Finding | Evidence |
+|---|---|---|---|
+| [1](#finding-1) | observation | All 213 err4f5 errata resolved into rows; 169 observed against the pf5a-c drafts, 44 provisional | [`inventory/errata/err4f5.textxt/`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/errata/err4f5.textxt/); data/standing.tsv |
+| [2](#finding-2) | observation | Printed v4f5 = draft + 0 (MPR text/exercises), +155 (MPR answers), +26 (7.2.2 text/exercises), +170 (7.2.2 answers), +62 (7.2.2.1 text/exercises), +104 (7.2.2.1 answers) | README anchors via tools/draftfind.py |
+| [3](#finding-3) | observation | err4f5 ordinal 79 head names exercise 139 on page 161; the content is exercise 319 (pf5c draft p.99) | sources/knuth/errata/err4f5.textxt line ~617; sources/cache/fasc5c.txt |
+| [4](#finding-4) | observation | inventory/errata/err4f4.textxt rows carry work = v4f2 although the file is the Fascicle 4 errata (build_rows.py hard-codes it) | [`research/errata/err4f4-resolution/tools/build_rows.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f4-resolution/tools/build_rows.py) work field |
+
+## Tools
+
+Executable checks and constructions kept with the investigation; each runs from the repository as its log describes.
+
+- [`tools/answer_at.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f5-resolution/tools/answer_at.py)
+- [`tools/build_rows.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f5-resolution/tools/build_rows.py)
+- [`tools/draftfind.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f5-resolution/tools/draftfind.py)
+- [`tools/entries.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f5-resolution/tools/entries.py)
+- [`tools/make_annotations.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f5-resolution/tools/make_annotations.py)
 
 
 ---
@@ -54501,7 +54945,7 @@ Counts of records actually present, per work, beside each work's declared covera
 | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 154 | 0% (no unit records yet) |
 | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 181 | 0% (no unit records yet) |
 | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 72 | 0% (no unit records yet) |
-| [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
+| [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 213 | 0% (no unit records yet) |
 | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 207 | 0% (no unit records yet) |
 | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |

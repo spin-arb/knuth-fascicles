@@ -37,6 +37,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
 | [`err4f3.textxt:93`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-93) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 74, line $-8$ | wording | Phrase "different multisets" becomes "types of multisets". | (observed) |
+| [`err4f5.textxt:72`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-72) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 144, rewording of exercise 177 | exercise | Exercise 177 [M21] reworded: generate partitions (and distinct-part multipartitions) of a multiset with s singletons and t doubletons via Algorithm 7.2.1.5M. | (observed) |
 
 ## Research
 

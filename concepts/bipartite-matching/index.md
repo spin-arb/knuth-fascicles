@@ -34,6 +34,14 @@ In a bipartite graph every edge joins the two parts (equivalently, a binary rela
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:62`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-62) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 126, in exercise 49 | figure | Exercise 49: the bipartite graph in the illustration should have an edge between u_7 and v_1. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

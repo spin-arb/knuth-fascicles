@@ -77,6 +77,32 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:102`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-102) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 211, line 7 of answer 37 | math | Answer 37, line 7: corrects the recurrence for b_{e+1} (b_e a_e b_e). | (observed) |
+| [`err4f5.textxt:103`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-103) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 211, line 1 of step O3 | typo | Answer 37, step O3: removes a stray space in less(j-1). | (observed) |
+| [`err4f5.textxt:104`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-104) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 211, in step O4 | algorithm | Answer 37, step O4: index j becomes i in two assignments. | (observed) |
+| [`err4f5.textxt:105`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-105) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 211, line 3 of step O5 | algorithm | Answer 37, step O5: the loop bound n becomes 2n. | (observed) |
+| [`err4f5.textxt:106`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-106) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 212, line 2 of answer 38 | math | Answer 38, line 2: z_2 becomes z_{k-1}. | (observed) |
+| [`err4f5.textxt:107`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-107) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 212, line 1 of answer 44 | algorithm | Answer 44, line 1: an initial value m+1 becomes 5. | (observed) |
+| [`err4f5.textxt:108`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-108) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 213, line $-5$ of answer 45 | algorithm | Answer 45, line -5: a jump target C6 becomes C5. | (observed) |
+| [`err4f5.textxt:109`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-109) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 213, replacement for last paragraph of answer 46 | history | Answer 46: new last paragraph reporting Windsor's 2021 SAT-solver binary commafree code for n=12 missing one cycle class. | (observed) |
+| [`err4f5.textxt:110`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-110) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 213, line 8 of answer 47 | math | Answer 47, line 8: corrects one codeword in a listed code (2201 becomes 1102). | (observed) |
+| [`err4f5.textxt:111`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-111) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 214, replacement for answer 48 | answer | Replaces answer 48: Algorithm C is too slow, but Windsor's 2021 SAT computation found a size-139 code and ruled out 140 (and an optimum ternary n=6 code of 113). | (observed) |
+| [`err4f5.textxt:20`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-20) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 35, lines $-19$ and $-17$ | wording | Commafree codes: 'words' becomes 'codewords' and 'words of the set' becomes 'strings of the set' (lines -19 and -17). | (observed) |
+| [`err4f5.textxt:21`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-21) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 36, lines 2 and 3 | wording | Commafree codes: 'word(s)' becomes 'string(s)' on lines 2-3, including 'aperiodic strings'. | (observed) |
+| [`err4f5.textxt:22`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-22) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 37, line 15 | math | Qualifies a nonexistence statement: no commafree code of length (m^4-m^2)/4, i.e. of maximum size. | (observed) |
+| [`err4f5.textxt:23`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-23) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 39, new copy for two lines after {\eq(23)} | bibliography | After equation (23): adds that the data-structuring technique is called a sparse-set representation, citing Briggs and Torczon (1993). | (provisional) |
+| [`err4f5.textxt:24`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-24) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 39, line 10 | wording | Qualifies a statement to commafree codes 'of maximum length'. | (observed) |
+| [`err4f5.textxt:25`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-25) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 40, line 5 after the table | math | Line 5 after the table of memory offsets: adds an S3OFF term and corrects the CLOFF formula to include a factor 4. | (provisional) |
+| [`err4f5.textxt:26`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-26) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 43, line 2 | algorithm | Corrects the stated consequence: we mustn't proceed, rather than we must backtrack. | (observed) |
+| [`err4f5.textxt:27`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-27) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 44, line 2 of step C6 | algorithm | Algorithm C step C6: the update of f is an increment, not a decrement. | (provisional) |
+| [`err4f5.textxt:36`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-36) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 56, new rating for exercise 46 | exercise | Exercise 46: rating raised from M30 to M35. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

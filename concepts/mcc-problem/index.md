@@ -63,6 +63,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:142`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-142) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 250, new copy following the displayed solutions in answer 109 | answer | Answer 109: adds Windsor's suggestion of an empty-cell item E, so MCC solutions with a bounded number of E's are connected or contain a cycle. | (observed) |
+| [`err4f5.textxt:211`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-211) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 355, line 14 of answer 445 | typo | Answer 445: fixes the font span on 'MCC problem'. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
