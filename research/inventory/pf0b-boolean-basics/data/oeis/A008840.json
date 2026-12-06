@@ -1,0 +1,32 @@
+[
+	{
+		"number": 8840,
+		"data": "0,1,1,2,3,7,30,716,6001501",
+		"name": "Number of monotone self-dual Boolean functions of n variables that are inequivalent under the symmetric group.",
+		"reference": [
+			"D. E. Knuth, The Art of Computer Programming, Vol. 4A, Section 7.1.1, p. 79."
+		],
+		"link": [
+			"Daniel Elliott Loeb, \u003ca href=\"http://www.labri.u-bordeaux.fr/~loeb\"\u003eHome page\u003c/a\u003e",
+			"Bartłomiej Pawelski, \u003ca href=\"https://bip.ug.edu.pl/st-tyt_nauk/117481/bartlomiej_pawelski\"\u003eCounting and generating monotone Boolean functions\u003c/a\u003e, Doctoral Diss., Univ. Gdańsk, (Poland, 2024). See pp. 12, 15, 58, 67, 73. (Abstract in Polish.)",
+			"\u003ca href=\"/index/Bo#Boolean\"\u003eIndex entries for sequences related to Boolean functions\u003c/a\u003e"
+		],
+		"formula": [
+			"a(n) = Sum_{k=1..n} A107765(k): a self-dual monotone function of n variables depends on exactly k of them for some k (constants are not self-dual), and up to permutation it is determined by the class of its restriction to those k variables. - _James Guillochon_, Sep 27 2026"
+		],
+		"xref": [
+			"Cf. A003180, A057132, A108803.",
+			"First differences give A107765."
+		],
+		"keyword": "nonn,hard,nice,more",
+		"offset": "0,4",
+		"author": "_Daniel E. Loeb_",
+		"ext": [
+			"a(8) from Bartłomiej Pawelski's thesis (with Andrzej Szepietowski) added by _James Guillochon_, Sep 27 2026"
+		],
+		"references": 3,
+		"revision": 35,
+		"time": "2026-10-18T23:08:16-04:00",
+		"created": "1996-03-15T03:00:00-05:00"
+	}
+]
