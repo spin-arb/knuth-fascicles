@@ -1,0 +1,13 @@
+id = "errata-resolution--err1f1"
+holder = "claude-code"
+instance = "3b7eb2d03a749d52"
+session = "82b7bea5900f"
+claimed_at = "2026-12-06T18:34:51+00:00"
+expires = "2026-12-06T21:34:51+00:00"
+owned_paths = ["research/errata/err1f1/"]
+mechanisms = ["errata:err1f1:all"]
+programmes = ["errata-resolution"]
+question = "Resolve every entry of err1f1.textxt (Volume 1 Fascicle 1, MMIX) into inventory/errata/err1f1.textxt rows: located by unit and item through the 2004 draft page map, classified, linked, summarised."
+draws_on = ["research/inventory/v1f1-mmix-draft@0ab69f73596037b8620d6091a48b4a7a7a7b7aec"]
+base = "0ab69f73596037b8620d6091a48b4a7a7a7b7aec"
+released = false
