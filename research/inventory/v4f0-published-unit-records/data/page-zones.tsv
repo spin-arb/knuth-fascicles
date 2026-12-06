@@ -1,0 +1,9 @@
+zone	printed_v4f0_pages	region	draft	draft_pages	offset_print_minus_draft	anchors	standing
+z1	1-35	Section 7 text	pf0a (fasc0a.ps.gz)	1-35	0 (p.8 errata anchor sits on draft p.5: local shift of 3, text revised)	err4f0 p.3 Ozanam note = pf0a p.3; p.24 circle wording = pf0a p.24; p.30 Algorithm H = pf0a p.30	provisional
+z2	36-46	Section 7 exercises	pf0a	36-46	0	exercise ratings at p.36 (ex 2) .. p.44 (ex 119); pf0a EXERCISES heading on p.36, ex 119 on p.44	provisional
+z3	47-96	Section 7.1 opening, 7.1.1 text and exercises	pf0b (fasc0b.ps.gz)	1-50	46	err4f0 p.49 Table 1 = pf0b p.3; p.75 McCullough/McCulloch = pf0b p.29	provisional
+z4	97-134	7.1.2 text and exercises (start of text between 96 and 97 unknown)	pf0c (fasc0c.ps.gz)	1-38	96 (+-1)	err4f0 p.127 exercise 37 = pf0c p.31; 7.1.2 text start unestablished	provisional
+z5	135-155	answers for Section 7	pf0a answers	48-66	87	err4f0 p.150 answer 133 = pf0a p.63 (answer 133 is printed there)	provisional
+z6	156-180	answers for 7.1.1	pf0b answers	52-76	103-104	err4f0 p.169 answer 83 = pf0b p.66; p.179-180 answer 132 = pf0b p.76	provisional
+z7	181-200	answers for 7.1.2	pf0c answers	38-56	143	err4f0 p.182 step U6 = pf0c p.39; p.199 'fewer then' = pf0c p.56	provisional
+z8	201-	index changes (errata list says 'and following')	pf0a/pf0b/pf0c index parts	-	unknown	err4f0 p.201 heading only	unknown

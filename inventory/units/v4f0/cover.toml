@@ -1,0 +1,21 @@
+id = "v4f0:cover"
+work = "v4f0"
+section = "cover"
+title = "Cover"
+parent = "v4f0"
+pages = "unknown"
+editions = ["v4f0 printed fascicle 2008 (err4f0 page keys, final errata 2010-11)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f0.textxt"]
+notes = """Located by err4f0 rows as the cover (distinct from the back cover); contents unknown."""
