@@ -1,0 +1,13 @@
+id = "reproduce-and-verify--err4f2-second-reader"
+holder = "claude-code"
+instance = "0a5f04c25bb8665a"
+session = "090a05aa5fe4"
+claimed_at = "2026-12-06T18:37:04+00:00"
+expires = "2026-12-07T02:37:04+00:00"
+owned_paths = ["research/verify/err4f2-second-reader/"]
+mechanisms = ["verify:err4f2:second-reader"]
+programmes = ["reproduce-and-verify"]
+question = "Independent second reading of inventory/errata/err4f2.textxt rows: re-read a seeded random sample of 40 of 154 rows against the vendored TeX and the draft pages, record agreement and corrections per row, fix disagreements in a visible way."
+draws_on = ["errata-resolution--err4f2@7e5d7a8edb7f38feb4de5f89082074d1939ab9b8"]
+base = "0ab69f73596037b8620d6091a48b4a7a7a7b7aec"
+released = false
