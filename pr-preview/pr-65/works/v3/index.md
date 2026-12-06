@@ -57,7 +57,7 @@ These records list the algorithms, programs and theorems that Knuth's *Index to 
 | [all3.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/sources/#src-all3-ps-gz) | [Errata for Volume 3 (after 2021), long form](https://www-cs-faculty.stanford.edu/~knuth/all3.ps.gz) | PostScript, not counted |
 | [err3.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/sources/#src-err3-textxt) | [Errata for Volume 3 (after 2021), TeX form](https://www-cs-faculty.stanford.edu/~knuth/err3.textxt); vendored copy [`sources/knuth/errata/err3.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err3.textxt) | 55 entries (24 bugs, 19 amendments, 12 improvements, 0 plans); dated 22.02.01–26.05.19 |
 
-No structured errata rows yet: Knuth's corrections to this work are not yet located, classified and summarised in the inventory. This does not mean the work has no corrections.
+55 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/errata/#v3).
 
 ## Sources
 
@@ -70,7 +70,7 @@ No structured errata rows yet: Knuth's corrections to this work are not yet loca
 ## Declared coverage
 
 - **Inventoried**: unknown (26 sections have item lists from the Appendix C index sheet: 159 items with pages; section count, titles and spans not established)
-- **Errata resolved**: 0% (no errata rows yet)
+- **Errata resolved**: 100% of err3.textxt (55 of 55 entries; the 4 page-0.666 worked examples excluded): classified and summarised; 21 located in a section unit (17 observed), 34 at work level pending a page-to-section table
 - **State**: item lists; 3 provisional weighted-search prerequisite concepts, anchored by the p.711 pessimal-tree erratum; exact optimum-tree section attachment unknown
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/coverage/).

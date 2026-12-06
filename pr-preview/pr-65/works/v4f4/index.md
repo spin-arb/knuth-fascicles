@@ -34,7 +34,7 @@ No structured errata rows yet: Knuth's corrections to this work are not yet loca
 ## Declared coverage
 
 - **Inventoried**: 0% (no unit records yet)
-- **Errata resolved**: 0% (no errata rows yet)
-- **State**: not started (section span provisional)
+- **Errata resolved**: 100% of err4f4.textxt (72 of 72 entries; the 4 page-0.666 worked examples excluded): each located in a v4f4 unit and item (43 observed against the pf4a draft or numbered items, 29 provisional page-zone locations, mainly 7.2.1.7), classified, 15 linked to concept records and summarised; author-checked only
+- **State**: errata column: provisional record set (errata-resolution--err4f4-resolution); inventory still not started (section span provisional)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/coverage/).

@@ -67,7 +67,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-6
 | [all4f2.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/sources/#src-all4f2-ps-gz) | [Errata for Volume 4 Fascicle 2, long form](https://www-cs-faculty.stanford.edu/~knuth/all4f2.ps.gz) | PostScript, not counted |
 | [err4f2.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/sources/#src-err4f2-textxt) | [Errata for Volume 4 Fascicle 2, TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4f2.textxt); vendored copy [`sources/knuth/errata/err4f2.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4f2.textxt) | 153 entries (55 bugs, 52 amendments, 46 improvements, 0 plans); dated 05.02.03–10.11.11 |
 
-154 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/errata/#v4f2).
+226 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/errata/#v4f2).
 
 ## Declared coverage
 

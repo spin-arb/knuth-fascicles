@@ -29,4 +29,12 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Theorem L](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/works/v3/5.3.3/#thm-L) | – | 214 | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/sources/#src-3-appc-ps-gz) (Appendix C index) |
 | [Theorem S](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/works/v3/5.3.3/#thm-S) | – | 209–210 | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/sources/#src-3-appc-ps-gz) (Appendix C index) |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err3.textxt:14`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/errata/#err3-textxt-14) 3.207 first line of section 5.3.3 (26.05.15) | improvement | 2026-05-15 | v3:p207:l1 | wording | The opening line of Section 5.3.3 says n distinct elements instead of n elements. | (observed) |
+| [`err3.textxt:15`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/errata/#err3-textxt-15) 3.214 clarifications to proof of Theorem L (25.08.11) | improvement | 2025-08-11 | v3:5.3.3:thm-L | math | Five clarifying line edits in the proof of Theorem L (merge insertion bound): distinctness of elements, induction on n rather than q, and the numerical side condition. | (observed) |
+| [`err3.textxt:16`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/errata/#err3-textxt-16) 3.215 caption to Fig.\ 41 (26.05.15) | improvement | 2026-05-15 | v3:p215 | figure | The caption of Figure 41 is reworded to name a partial ordering in the selection. | (observed) |
+
 ← [§5.3.2](@works/v3/5.3.2/) · [v3 contents](@works/v3/#contents) · [§5.3.4](@works/v3/5.3.4/) →

@@ -61,6 +61,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f4.textxt:15`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/errata/#err4f4-textxt-15) | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/works/v4f2/) | p. 25, line 8 | bibliography | Corrects the year of Smith's master's thesis from 1999 to 1997 (draft page 22 gives 1999). | (observed) |
+| [`err4f4.textxt:16`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/errata/#err4f4-textxt-16) | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/works/v4f2/) | p. 25, line $-9$ | notation | Writes a one-edge set as {q} instead of the bare q in the spanning-tree discussion (draft page 22 has the bare q). | (observed) |
+| [`err4f4.textxt:18`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/errata/#err4f4-textxt-18) | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/works/v4f2/) | p. 31, notational changes in Table 5 | notation | Table 5 row labels switch from the times sign to the Cartesian-product symbol (P_4 x P_4 and so on), in line with the new graph notation of the preface note. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
