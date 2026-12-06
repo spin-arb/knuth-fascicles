@@ -1,0 +1,14 @@
+id = "fascicle-inventory--bdd-middle-bit-bmin"
+holder = "claude-code"
+instance = "3f75d0bbdc12e11c"
+session = "17449fb3ae80"
+claimed_at = "2026-12-06T15:17:12+00:00"
+expires = "2026-12-06T19:17:12+00:00"
+owned_paths = ["research/inventory/bdd-middle-bit-bmin/", "research/verify/bdd-middle-bit-bmin/", "inventory/concepts/theorem-7-1-4x.toml", "inventory/concepts/master-profile-chart.toml"]
+mechanisms = ["bmin-middle-bit-multiplication"]
+programmes = ["fascicle-inventory", "reproduce-and-verify"]
+question = "Recompute Bmin(Z_n) (middle bit of n x n multiplication, pf1b p.47) exactly for n beyond 4 by an independent subset DP over subfunction counts, confirm or refute the printed 63..21931, and pursue what the exact optima reveal (optimal orderings vs Table 1, Bmax, ratio to 2^(6n/5))."
+draws_on = ["research/inventory/pf1b-bdd@f18c5b9cea16857a4f5f761f6aa1849f3644c3a8"]
+checkpoint = "inventory/bdd-middle-bit-bmin"
+base = "f18c5b9cea16857a4f5f761f6aa1849f3644c3a8"
+released = false
