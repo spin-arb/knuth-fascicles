@@ -1,0 +1,13 @@
+ok  p.38 Bmin(h25): printed 2090; pi_j = rank of x_j gives 2090; list read as root-first sequence gives 6957
+ok  p.38 Bmax(h25): printed 35441; pi_j = rank of x_j gives 35441; list read as root-first sequence gives 13865
+ok  Table 1 Bmin(Z8): printed 756; printed ordering gives 756
+ok  Table 1 Bmax(Z8): printed 6791; printed ordering gives 6791
+BAD Table 2 Bmin(Z8,8 base): printed 9700; printed ordering gives 9944
+ok  Table 2 Bmax(Z8,8 base): printed 28678; printed ordering gives 28678
+ok  Table 1 Bmin(Z12): printed 21931; printed ordering gives 21931
+ok  Table 1 Bmax(Z12): printed 866283; printed ordering gives 866283
+ok  Table 2 Bmin(Z12,12 base): printed 648957; printed ordering gives 648957
+BAD Table 2 Bmax(Z12,12 base): printed 4224195; printed ordering gives 4209095
+ok  Table 2 Bmin(Z16,8 base): printed 157061; printed ordering gives 157061
+ok  Table 2 Bmax(Z16,8 base): printed 1236251; printed ordering gives 1236251
+2 disagreement(s)
