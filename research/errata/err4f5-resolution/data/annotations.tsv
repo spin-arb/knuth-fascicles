@@ -1,0 +1,214 @@
+ord	unit	item	nature	concepts	draft	phrase	summary
+5	v4f5:front-matter	v4f5:pii:l-4	bibliography	none			Copyright page: updates the publisher's permissions URL from the pearsoned.com host to pearson.com.
+6	v4f5:preface	v4f5:piv:l19	wording	none	5a	will solve the	Preface: a claim that the methods 'will solve the' problems is softened to 'will solve many' of them.
+7	v4f5:front-matter	v4f5:pviii	new-text	none			Contents: adds an entry for the new 'Breaking News' section on page 384.
+8	v4f5:mpr	v4f5:p4:l-7	notation	none			MPR text: makes explicit that the complementary probability q equals 1-p.
+9	v4f5:mpr	v4f5:p11:l-6	new-text	none			MPR text: adds a remark after an equation that a certain event is asymptotically almost sure.
+10	v4f5:mpr	v4f5:mpr:ex-5	exercise	none	5a	Suppose A and B	Exercise 5(b): recasts the two random variables A and B as taking even-indexed and odd-indexed values with given probabilities, independently, zero otherwise.
+11	v4f5:mpr	v4f5:mpr:ex-24	exercise	none			Exercise 24: difficulty rating raised from HM27 to HM28.
+12	v4f5:mpr	v4f5:mpr:ex-63	wording	none	5a	those probabilities	Exercise 63: says 'those nine probabilities' to make the count explicit.
+13	v4f5:mpr	v4f5:mpr:ex-72	exercise	none			Exercise 72: rating raised from M21 to M23 and the exercise marked as recommended.
+14	v4f5:mpr	v4f5:mpr:ex-112	math	none			Exercise 112: corrects the index set of a minimum, ranging over a in A rather than a in pi.
+15	v4f5:mpr	v4f5:mpr:ex-121	math	none			Exercise 121: swaps the roles of X and Y in the named 'divergence of X from Y'.
+16	v4f5:mpr	v4f5:p26:l-1	math	none			Bottom line of page 26 (an exercise on unimodality): corrects the right-hand index of a peak condition from p_{k-1} to p_{k+1}.
+17	v4f5:mpr	v4f5:mpr:ex-135	new-exercise	none			Adds exercise 135 [HM30] on counting Baxter permutations, defined by a forbidden index pattern on a permutation and its inverse.
+18	v4f5:mpr	v4f5:mpr:ex-136	new-exercise	none			Adds exercise 136 [HM20]: prove or disprove a bound on differences of x ln x, the convex function underlying entropy.
+19	v4f5:7.2.2	v4f5:p30:l2	wording	backtrack-tree	5b	level 5	Backtrack tree discussion: specifies 'level 5 below the root'.
+20	v4f5:7.2.2	v4f5:p35:l-19	wording	commafree-code	5b	four-letter words	Commafree codes: 'words' becomes 'codewords' and 'words of the set' becomes 'strings of the set' (lines -19 and -17).
+21	v4f5:7.2.2	v4f5:p36:l2	wording	commafree-code	5b	aperiodic words	Commafree codes: 'word(s)' becomes 'string(s)' on lines 2-3, including 'aperiodic strings'.
+22	v4f5:7.2.2	v4f5:p37:l15	math	commafree-code	5b	no commafree code	Qualifies a nonexistence statement: no commafree code of length (m^4-m^2)/4, i.e. of maximum size.
+23	v4f5:7.2.2	v4f5:7.2.2:eq-23	bibliography	sparse-set,commafree-code			After equation (23): adds that the data-structuring technique is called a sparse-set representation, citing Briggs and Torczon (1993).
+24	v4f5:7.2.2	v4f5:p39:l10	wording	commafree-code	5b	codes is not	Qualifies a statement to commafree codes 'of maximum length'.
+25	v4f5:7.2.2	v4f5:p40	math	commafree-code,algorithm-7-2-2c			Line 5 after the table of memory offsets: adds an S3OFF term and corrects the CLOFF formula to include a factor 4.
+26	v4f5:7.2.2	v4f5:p43:l2	algorithm	commafree-code,algorithm-7-2-2c	5b	we must backtrack	Corrects the stated consequence: we mustn't proceed, rather than we must backtrack.
+27	v4f5:7.2.2	v4f5:7.2.2:alg-C	algorithm	algorithm-7-2-2c,commafree-code			Algorithm C step C6: the update of f is an increment, not a decrement.
+28	v4f5:7.2.2	v4f5:p47:l6	math	none			Corrects the start of an index sequence from y_1y_2... to y_0y_1...
+29	v4f5:7.2.2	v4f5:p48:l19	typo	backtrack-cost-estimation	5b	shaky grounds	'shaky grounds' becomes 'shaky ground'.
+30	v4f5:7.2.2	v4f5:7.2.2:eq-34	bibliography	backtrack-cost-estimation	5b	Diaconis and S. Chatterjee	Line 2 before equation (34): reorders the cited authors as Chatterjee and Diaconis.
+31	v4f5:7.2.2	v4f5:p48	notation	backtrack-cost-estimation			Pages 48-49: the estimate notation Q_N is replaced by chi-hat_N, to agree with the future Section 7.2.2.9.
+32	v4f5:7.2.2	v4f5:p51:l-16	history	none	5b	a student named	Historical remark: a person described as a student is now described as a telegraph engineer.
+33	v4f5:7.2.2	v4f5:7.2.2:ex-15	new-exercise	n-queens-problem			Replaces exercise 15 with an HM42 statement of Simkin's 2021 result that the n-queens count Q(n) grows like sigma^n n! with sigma about 0.389.
+34	v4f5:7.2.2	v4f5:7.2.2:ex-19	exercise	none			Exercise 19: rating lowered from M19 to M10.
+35	v4f5:7.2.2	v4f5:7.2.2:ex-37	math	none			Exercise 37: corrects a pattern of strict and weak inequalities among consecutive x_k.
+36	v4f5:7.2.2	v4f5:7.2.2:ex-46	exercise	commafree-code			Exercise 46: rating raised from M30 to M35.
+37	v4f5:7.2.2	v4f5:7.2.2:ex-69	exercise	none			Exercise 69: rating raised from 40 to 41.
+38	v4f5:7.2.2	v4f5:7.2.2:table-666	table	none	5b	61 . . 67	Table 666 (in the exercises), entry 9(D): an interval [61..67] becomes [59..67].
+39	v4f5:7.2.2	v4f5:7.2.2:ex-77	notation	none			Exercise 77: the notation for the oriented path in a Cartesian product P3 x P3 is changed to the oriented-graph symbol.
+40	v4f5:7.2.2.1	v4f5:7.2.2.1:eq-5	wording	exact-cover-problem	5c	find a subset	Line 2 before (5): the task is to find all subsets rather than a subset (of options forming an exact cover).
+41	v4f5:7.2.2.1	v4f5:7.2.2.1:eq-9	algorithm	exact-cover-problem,dancing-links			Replaces the third bullet of the recursive exact-cover procedure (9): for each deleted option containing i, cover its other items and recursively extend solutions.
+42	v4f5:7.2.2.1	v4f5:7.2.2.1:table-1	wording	dancing-links	5c	are unused.	Just before Table 1: unused fields 'can contain anything'.
+43	v4f5:7.2.2.1	v4f5:p66	wording	dancing-links,algorithm-7-2-2-1x			First line of the cover(i) routine: rewords the note on local variables (undeclared variables like p, l, r are local).
+44	v4f5:7.2.2.1	v4f5:p71:l6	wording	none	5c	amendment of	'amendment of' becomes 'amendment to'.
+45	v4f5:7.2.2.1	v4f5:7.2.2.1:eq-37	wording	none	5c	consecutive letters.	Line 6 before (37): specifies consecutive letters from O to Z.
+46	v4f5:7.2.2.1	v4f5:p84:l24	math	none			Corrects one digit group in a displayed string (000 becomes 001).
+47	v4f5:7.2.2.1	v4f5:p84:l-2	cross-ref	none	5c	Exercises 325	Widens a cross-reference range from exercises 325-345 to 324-350.
+48	v4f5:7.2.2.1	v4f5:7.2.2.1:eq-49	cross-ref	algorithm-7-2-2-1c	5c	never examined.	Line 4 after (49): a field is never examined except in printouts (pointing to answer 12).
+49	v4f5:7.2.2.1	v4f5:7.2.2.1:table-2	table	algorithm-7-2-2-1c			Table 2, line 7: the LEN(x) row label also names TOP(x).
+50	v4f5:7.2.2.1	v4f5:7.2.2.1:table-2	table	algorithm-7-2-2-1c			Table 2: adds a COLOR(x) row for header nodes 0-6 (dashes, with 0 for node 6).
+51	v4f5:7.2.2.1	v4f5:7.2.2.1:eq-55	algorithm	algorithm-7-2-2-1c			Equation (55), first line: adds setting COLOR(i) to c before following DLINK(i).
+52	v4f5:7.2.2.1	v4f5:7.2.2.1:alg-C	wording	algorithm-7-2-2-1c	5c	This covers	Algorithm C step C5: 'covers' becomes 'commits'.
+53	v4f5:7.2.2.1	v4f5:7.2.2.1:alg-C	wording	algorithm-7-2-2-1c	5c	This uncovers	Algorithm C step C6: 'uncovers' becomes 'uncommits'.
+54	v4f5:7.2.2.1	v4f5:p96:l1	wording	algorithm-7-2-2-1m	5c	partially covers	'partially covers' becomes 'commits', in line with the new term.
+55	v4f5:7.2.2.1	v4f5:7.2.2.1:alg-M	wording	algorithm-7-2-2-1m			Algorithm M step M7: 'uncovers' becomes 'uncovers or uncommits'.
+56	v4f5:7.2.2.1	v4f5:p100:l9	cross-ref	none	5c	see exercise 188	Corrects a cross-reference from exercise 188 to 189.
+57	v4f5:7.2.2.1	v4f5:p102:l6	typo	none	5c	evenually	Spelling: 'evenually' becomes 'eventually'.
+58	v4f5:7.2.2.1	v4f5:p107:l19	wording	factoring-an-exact-cover-problem	5c	Further simplifications now arise	Deletes a sentence claiming further simplifications arise.
+59	v4f5:7.2.2.1	v4f5:7.2.2.1:eq-108	wording	factoring-an-exact-cover-problem			Line 1 after (108): the period ending a statement about Sigma_1 and Sigma_2 becomes an exclamation mark.
+60	v4f5:7.2.2.1	v4f5:p113:l7	typo	none	5c	belongs of	'belongs of' becomes 'belongs to'.
+61	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-2	exercise	dancing-links			Exercise 2: rewords its last two lines to say the deleted elements a_1..a_k are undeleted in exactly the same order.
+62	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-49	figure	bipartite-matching			Exercise 49: the bipartite graph in the illustration should have an edge between u_7 and v_1.
+63	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-53	exercise	sudoku			Exercise 53: makes the final request precise: show that exactly 13 essentially different 4-clue shidoku puzzles have a unique solution.
+64	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-57	math	sudoku			Exercise 57: a count stated as exactly 27 becomes 'at most'.
+65	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-76	wording	none	5c	an identity element	Exercise 76: 'an identity element' becomes 'the identity element 0'.
+66	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-77	new-text	none			Exercise 77: adds a sentence defining when graph G is said to be embedded in H.
+67	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-103(b)	wording	none			Exercise 103(b): asks for the number of inequivalent solutions.
+68	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-116	wording	none	5c	Given a graph on vertices	Exercise 116, line 1: names the graph G.
+69	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-116	figure	none			Exercise 116: better illustrations for the patterns M_2, M_3, M_4.
+70	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-123	math	stirling-subset-number			Exercise 123: 'into m parts' becomes 'into parts', and a missing plus sign is restored in a sum of Stirling-number terms.
+71	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-173	figure	none			Exercise 173: corrects puzzle diagram (ii) and the stated counts of given and deducible cells.
+72	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-177	exercise	multiset-partition			Exercise 177 [M21] reworded: generate partitions (and distinct-part multipartitions) of a multiset with s singletons and t doubletons via Algorithm 7.2.1.5M.
+73	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-208	wording	none			Exercise 208: swaps the order in which two example option strings are listed.
+74	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-225	wording	polyomino			Exercise 225: specifies the 'one-sided' 6x15 case.
+75	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-235	math	min-cost-exact-cover			Exercise 235: a cost formula gains a factor 4 ($4d(i,j)^4).
+76	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-252	algorithm	dancing-links			Exercise 252, line 2: ROOT(0) becomes RLINK(0).
+77	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-281	typo	none			Exercise 281: restores a missing parenthesis in (2n+1)x(2n+1).
+78	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-284	exercise	pentomino			Exercise 284: the two named pentomino sets change to {O,P,U,V} and {P,R,T,U}.
+79	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-319	figure	none	5c	there are three diaboloes	Polyaboloes exercise on page 161 (its head says exercise 139; page and draft show exercise 319): replaces lines 4-6 with corrected diabolo pictures and notes that each n-abolo scaled by sqrt 2 is a 2n-abolo.
+80	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-322	figure	none			Exercise 322: new wording counting monosticks, disticks and tristicks shown in white around the sixteen tetrasticks, with a recoloured illustration.
+81	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-337	wording	polycube			Exercise 337: swaps 'right-handed' and 'left-handed' on lines 4-5.
+82	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-341(a)	figure	polycube			Exercises 341(a) and 345: darker cubies should be much darker in the illustrations (as in the colour draft).
+83	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-372	new-exercise	none			Replaces exercise 372 with an M35 exercise on floorplans: adjacency relations of rooms and bounds, and the twin-tree representation.
+84	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-375	wording	none	5c	smallest possible perimeter	Exercise 375 (pages 170-171): 'perimeter' becomes 'semiperimeter (height plus width)'.
+85	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-387	new-text	polycube			Exercise 387: adds that mirror reflection is not a legal polycube symmetry (L-twist differs from R-twist).
+86	v4f5:7.2.2.1	v4f5:7.2.2.1:ex-433	figure	none			Exercise 433: corrected diagram.
+87	v4f5:mpr	v4f5:mpr:ans-2	bibliography	none	5a	156.]	Answer 2, last line: adds a citation to Komisarski, AMM 128 (2021).
+88	v4f5:mpr	v4f5:mpr:ans-21	answer	none	5a	Then E XY	Answer 21, lines 3-4: corrects the counterexample's probabilities and expectations.
+89	v4f5:mpr	v4f5:mpr:ans-24	answer	none			Answer 24: a new derivative formula for B'_{m,n}(x) on line 2, a condition a>0 on line 7, and 'increases' becomes 'is nondecreasing' on line 12.
+90	v4f5:mpr	v4f5:mpr:ans-24	bibliography	none	5a	332.]	Answer 24, last line: adds a reference to Janson, Statistics and Probability Letters 171 (2021).
+91	v4f5:mpr	v4f5:mpr:ans-63	answer	none			New answer 63: conditions on the transition probabilities for a conditional-expectation (martingale) property.
+92	v4f5:mpr	v4f5:mpr:ans-72	wording	none	5a	all paths	Answer 72, first line: 'all paths' becomes 'all paths to (r,b)'.
+93	v4f5:mpr	v4f5:mpr:ans-83	math	none			Answer 83: line 2 defines a truncated N'_n in place of min(m,N), and S_n becomes S_N on line 3.
+94	v4f5:mpr	v4f5:mpr:ans-101	answer	none	5a	By 1.2.10	Answer 101: inserts a justification (an inequality on p_k ln(1-t/p_k)) before the appeal to 1.2.10-(25).
+95	v4f5:mpr	v4f5:mpr:ans-114	answer	none			Answer 114, lines 7-8: a different argument, eliminating bad subsets one at a time by removing an element from an oversized S_j.
+96	v4f5:mpr	v4f5:mpr:ans-133	math	none			Answer 133, line 4: the induction is over distinct columns, not rows.
+97	v4f5:mpr	v4f5:mpr:ans-135	new-text	none			New answer 135 entry pointing to page 384 for the answers to the new exercises.
+98	v4f5:7.2.2	v4f5:7.2.2:ans-10	algorithm	none			Answer 10, lines 4-5: corrects the index shift in three update assignments (a, b, c at level l+1).
+99	v4f5:7.2.2	v4f5:7.2.2:ans-12	math	none			Answer 12, line 2: rewords a congruence about the sum 1+...+n.
+100	v4f5:7.2.2	v4f5:7.2.2:ans-15	answer	n-queens-problem			Replaces answer 15: the n-queens constant sigma = e^{1-alpha}, with Simkin's 2021 analysis and Nobel-Agrawal-Boyd's computation of alpha.
+101	v4f5:7.2.2	v4f5:7.2.2:ans-24	math	none			Answer 24, line 3: the word x_3 becomes x_l.
+102	v4f5:7.2.2	v4f5:7.2.2:ans-37	math	commafree-code			Answer 37, line 7: corrects the recurrence for b_{e+1} (b_e a_e b_e).
+103	v4f5:7.2.2	v4f5:7.2.2:ans-37	typo	commafree-code			Answer 37, step O3: removes a stray space in less(j-1).
+104	v4f5:7.2.2	v4f5:7.2.2:ans-37	algorithm	commafree-code			Answer 37, step O4: index j becomes i in two assignments.
+105	v4f5:7.2.2	v4f5:7.2.2:ans-37	algorithm	commafree-code			Answer 37, step O5: the loop bound n becomes 2n.
+106	v4f5:7.2.2	v4f5:7.2.2:ans-38	math	commafree-code			Answer 38, line 2: z_2 becomes z_{k-1}.
+107	v4f5:7.2.2	v4f5:7.2.2:ans-44	algorithm	algorithm-7-2-2c,commafree-code			Answer 44, line 1: an initial value m+1 becomes 5.
+108	v4f5:7.2.2	v4f5:7.2.2:ans-45	algorithm	algorithm-7-2-2c,commafree-code			Answer 45, line -5: a jump target C6 becomes C5.
+109	v4f5:7.2.2	v4f5:7.2.2:ans-46	history	commafree-code			Answer 46: new last paragraph reporting Windsor's 2021 SAT-solver binary commafree code for n=12 missing one cycle class.
+110	v4f5:7.2.2	v4f5:7.2.2:ans-47	math	commafree-code	5b	2201	Answer 47, line 8: corrects one codeword in a listed code (2201 becomes 1102).
+111	v4f5:7.2.2	v4f5:7.2.2:ans-48	answer	commafree-code			Replaces answer 48: Algorithm C is too slow, but Windsor's 2021 SAT computation found a size-139 code and ruled out 140 (and an optimum ternary n=6 code of 113).
+112	v4f5:7.2.2	v4f5:7.2.2:ans-61	bibliography	none			Answer 61, line -3: adds page numbers 1-16 to a citation.
+113	v4f5:7.2.2	v4f5:7.2.2:ans-73	typo	none	5b	roots	Answer 73, line 3: a word 'roots' becomes 'roofs'.
+114	v4f5:7.2.2	v4f5:p222	algorithm	none	5b	i ← il	Answer on page 222, step R6: also sets v to v_i.
+115	v4f5:7.2.2	v4f5:p222	algorithm	none			Answer on page 222, step R2': the test on p becomes a test on w.
+116	v4f5:7.2.2	v4f5:p223:l19	math	none			Corrects one term of a generating-function polynomial (z^2z^4 becomes w^2z^4).
+117	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-2	answer	dancing-links			Replaces lines 1-6 of answer 2 with X. Lou's proof that undeletion restores every LLINK and RLINK correctly.
+118	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-12	wording	algorithm-7-2-2-1x			Answer 12, line 2: quotes the printed NAME(TOP(q)) output form.
+119	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-12	answer	algorithm-7-2-2-1c			Answer 12: new paragraph extending the printout to colours for Algorithm C.
+120	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-27	answer	none			Answer 27, last line: restores a missing 8 in a listed sequence.
+121	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-29	answer	none			Answer 29: a set {1,2} becomes {0,1}, and two-row patterns 01/10 are swapped in several lines of the matrix.
+122	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-37	bibliography	none			Answer 37, last line: 'to appear' becomes the published citation (Combinatorics 27 (2020), #P1.52).
+123	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-38	algorithm	none			Answer 38: replaces step G3 of an algorithm in the answer with a revised 'Found?' test.
+124	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-52	answer	sudoku,algorithm-7-2-2-1x			Replaces answer 52 (Stappers): the hardest 'world's hardest sudoku' by Algorithm X tree size, with estimated search-tree size and running time.
+125	v4f5:7.2.2.1	v4f5:p236	answer	none	5c	There are only two solutions	Answer on page 236, lines 6-7: adds an item to an option and corrects the solution count to four (two up to transposition).
+126	v4f5:7.2.2.1	v4f5:p237:l-1	answer	sudoku			Bottom line of page 237: swap D and U in the top row of the SUDOKU answer.
+127	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-70	typo	none	5c	63];	Answer 70, last line: removes a stray bracket after 63.
+128	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-72	math	none	5c	1292687	Answer 72, line -3: a packing count 1292687 becomes 1292697.
+129	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-74	bibliography	none			Answer 74: replaces the last line with a reference URL at solitairelaboratory.com.
+130	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-77	math	none			Answer 77, line 2: 'each pair of vertices' becomes 'each pair of edges'.
+131	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-80	table	algorithm-7-2-2-1c			Table in answer 80: LEN(x) also names TOP(x), and COLOR entries for six spacer nodes should be zero, to match page 87.
+132	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-83	math	none			Answer 83, line 2: N becomes N_1 in a test.
+133	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-87	notation	none			Answer 87, line 6: a primed item-name notation changes to a different mark.
+134	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-90	answer	none			Answer 90: corrects three words in a word-puzzle solution (GIVES to GIVEN, BONES to TONES, WHILE to WHOLE).
+135	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-91	answer	none			Answer 91: 'the shortest' becomes 'an optimum', and FALLS becomes WALLS.
+136	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-92	notation	none			Answer 92, line 2: the primed name w' becomes the new mark.
+137	v4f5:7.2.2.1	v4f5:p245	notation	none			Top of page 245: two more occurrences of the primed name notation changed to the new mark.
+138	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-103(e)	answer	none			Replaces the first paragraph of answer 103(e) (pages 247-248) on symmetries of solutions, citing Stong and noting an incorrect claim of Gilbert's.
+139	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-103	math	none			Answer 103, last line: a multiplier 5 becomes 7 (5x^QR to 7x^QR).
+140	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-104	wording	none			Answer 104, line 1: labels the first part (a).
+141	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-109	answer	none			Answer 109: each option on several lines should be enclosed in single quotes.
+142	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-109	answer	mcc-problem			Answer 109: adds Windsor's suggestion of an empty-cell item E, so MCC solutions with a bounded number of E's are connected or contain a cycle.
+143	v4f5:7.2.2.1	v4f5:p253:l-3	figure	none			Line -3 of page 253: replaced by a corrected picture.
+144	v4f5:7.2.2.1	v4f5:p256:l-5	answer	none	5c	13:a	Line -5 of page 256: an option '13:a' becomes '-13:a'.
+145	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-136	math	none			Answer 136, line 16: corrects signs in the 3x3 matrix Q (entries in phi).
+146	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-138	math	none			Answer 138, line 9: 96/6 equals 16 cases, not 12.
+147	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-143	math	none			Answer 143, line -4: a tuple (5,1,1,0) becomes (12,12,1,0).
+148	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-145	typo	none	5c	three odd	Answer 145, line 5: removes a duplicated word ('3 three odd').
+149	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-152	answer	none			Answer 152, line 2: adds a blank pattern of multiplicity 1.
+150	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-154	bibliography	none			Answer 154: updates the URL to erich-friedman.github.io.
+151	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-176	typo	none			Answer 176, line 3: adds a space between two option tokens.
+152	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-189(a)	math	none			Replaces answer 189(a) with corrected moduli of e^{e^z} and e^{-e^z}.
+153	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-198	math	none			Answer 198, line 2: an inequality a_j <= s becomes a_j >= s.
+154	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-207	answer	none			Answer 207, line -4: revised running time and search-tree size (92 G-mems, 54 meganodes).
+155	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-208	algorithm	none			Answer 208, line 7: corrects the list of items inserted (V_ij first, H_ij added).
+156	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-215	answer	none			Answer 215: rewrites part (e) on line 11 and corrects a count factor on line 15.
+157	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-232	answer	min-cost-exact-cover,algorithm-7-2-2-1x-dollar			Replaces answer 232: rounding errors make Algorithm X$ find wrong minimum-cost solutions; the figure was prepared with scaled integer costs.
+158	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-239	math	min-cost-exact-cover	5c	Graphs and Algorithm	Answer 239: an exponent i becomes j on line 3 and a book title gains its final 's' on line 9.
+159	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-239	wording	min-cost-exact-cover			Answer 239, line 8: clarifies 'smaller additional cost'.
+160	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-249	notation	none			Answer 249, line 3: equalities become assignments.
+161	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-249	algorithm	none			Answer 249, line 4: adds an initialisation y <- 0.
+162	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-261(b)	math	none			Answer 261(b): index bound k becomes m in two sets.
+163	v4f5:7.2.2.1	v4f5:p293:l1	wording	exact-cover-problem			Lines 1-2 of page 293: 'exact problem' becomes 'exact cover problem'.
+164	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-270	notation	none	5c	90 rotated	Answer 270, line 5: '90 rotated' becomes '90-degree-rotated'.
+165	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-271	math	none			Answer 271, line 2: a count 1152 becomes 152.
+166	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-283	cross-ref	none	5c	365(b)	Answer 283, line 2: reference 365(b) becomes 282(b).
+167	v4f5:7.2.2.1	v4f5:p301:l6	figure	none			Line 6 of page 301: an inline picture should show a 42-cell container.
+168	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-298	bibliography	none			Answer 298, line -5: fuller citation for a 1936 Supplement (volume 2, issue 16).
+169	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-300	wording	none	5c	shadow	Answer 300: 'shadow(s)' becomes 'ghost(s)' in three places.
+170	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-300	bibliography	none			Answer 300: updates the final URL to erich-friedman.github.io.
+171	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-303	answer	nested-parentheses			Replaces the first paragraph of answer 303: a bijection from nested parentheses to parallominoes via boundary steps.
+172	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-303	math	none			Answer 303(b), lines 6-8: corrected example and continued-fraction form for G(w,x,y).
+173	v4f5:7.2.2.1	v4f5:p306	wording	none			Page 306: start a new paragraph for the answer to part (e).
+174	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-308	math	none			Answer 308, lines 2-4: corrected coordinate maps for triangles and normalisation of the shape.
+175	v4f5:7.2.2.1	v4f5:p312	notation	none			Page 312 and nearby: a convention note that solution counts are written y.x with y the amplification factor; affects many answers (e.g. 2.236 not 236.2).
+176	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-322	history	none	5c	Dawson in the 1940s	Answer 322: drops 'in the 1940s' after Dawson.
+177	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-325	wording	none			Answer 325, line 2: rewords how the tee and claw are restricted.
+178	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-325	cross-ref	none	5c	Section 7.1.4	Answer 325, line 19: refines Section 7.1.4 to 7.1.4.2.
+179	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-325	answer	none			Answer 325, last lines: five special cases become seven, with two added labels.
+180	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-327	answer	none	5c	Hall (clip	Answer 327: adds 'piano' to the lists of shapes credited to Hall and Morgan.
+181	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-337	figure	polycube			Answer 337: two new rear-view illustrations to clarify the first paragraph.
+182	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-337	figure	polycube			Answer 337, line -6: illustrations made darker (thicker lines).
+183	v4f5:7.2.2.1	v4f5:p322:l7	bibliography	none	5c	Budapestiensis	Corrects a journal-name spelling (Budapestinensis).
+184	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-346	bibliography	none			Answer 346: 'online 18 June 2018' becomes the published volume 61 (2019), 271-284.
+185	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-349	figure	none			Answer 349: line -2 replaced by a row of pictures.
+186	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-350	figure	none			Answer 350: line -3 replaced by a row of pictures.
+187	v4f5:7.2.2.1	v4f5:p325:l13	typo	polycube	5c	planar places	'planar places' becomes 'planar pieces'.
+188	v4f5:7.2.2.1	v4f5:p326	math	none			Page 326: replaces the display after line 3 of part (d) with corrected arrays.
+189	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-357	typo	none	5c	if and only the	Answer 357: restores 'if' in 'if and only if'.
+190	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-372	answer	none			Replaces answer 372 (pages 330-331) to match the new floorplan exercise: diagonal and antidiagonal orders, bound counts from descents and ascents.
+191	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-375	wording	none			Answer 375 (pages 332-333): 'perimeter' becomes 'semiperimeter' throughout.
+192	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-375(b)	math	none			Answer 375(b): h_4 becomes h_5 in four places.
+193	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-376	math	none			Answer 376, line 4: corrects the formula for d in terms of w.
+194	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-378	wording	none			Answer 378, line 3: 'a subset' becomes 'a finite subset'.
+195	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-379	math	none			Answer 379: h becomes 5 on line 2 and a disjunct is deleted on lines 6-7.
+196	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-383	wording	polycube			Answer 383: specifies the dissection is of a 92x92x92 cube.
+197	v4f5:7.2.2.1	v4f5:p336	figure	none			Page 336, lines 5 and 8: illustrations made darker.
+198	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-398	history	none	5c	Tatsuo Yano	Answer 398: the publisher named is Ryuoh Yano, not Tatsuo Yano.
+199	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-401	figure	none			Answer 401: illustrations made darker.
+200	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-413	answer	none			Replaces answer 413 (simplified by Molinari): MATE and INNER fields and a fragment counter for building paths with exact cover.
+201	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-416	answer	none			Answer 416: adds Beluhov's upper bound 11/16 for beta(2) and Mebane's 24-clue 2-homogeneous puzzle.
+202	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-420	answer	none			Replaces answer 420 with Mebane's parity proof (each 2 has exactly two inside neighbours).
+203	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-421	history	none	5c	Tatsuo Yano	Answer 421, line -3: Ryuoh Yano, not Tatsuo Yano.
+204	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-421	bibliography	none			Answer 421, last line: volume 89 becomes 90.
+205	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-424	answer	none	5c	93659	Answer 424: corrects a signature count (93659 to 93859, with a sharper condition) and a 24-bit example.
+206	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-425	answer	none			Answer 425, lines 3-5: existence results for k=2..6 (credits to Ho and Goh) and Goh's constructions for k=7..10.
+207	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-426	answer	none			Answer 426: drops the second forbidden configuration.
+208	v4f5:7.2.2.1	v4f5:7.2.2.1:fig-A-5	figure	none			Fig. A-5: flip diagrams (ii) and (iii) vertically so their clues are subsets of (i).
+209	v4f5:7.2.2.1	v4f5:7.2.2.1:fig-A-5	figure	none			Fig. A-5: replaces diagrams (xx)-(xxii).
+210	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-438	cross-ref	none	5c	Section 7.1.4	Answer 438: refines Section 7.1.4 to 7.1.4.2.
+211	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-445	typo	mcc-problem			Answer 445: fixes the font span on 'MCC problem'.
+212	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-449	answer	none			Answer 449: adds McDonald's 2019 record literary hitori nugget (12x5, from Martin Chuzzlewit).
+213	v4f5:7.2.2.1	v4f5:7.2.2.1:ans-416	answer	none			Page 359: two new answers (pictures) for exercise 416.
+214	v4f5:7.2.2.1	v4f5:p360	figure	none			Page 360: includes a missing answer picture, captioned with a pointer to answer 431; which answer it belongs to is not stated.
+215	v4f5:index	v4f5:p361	index	none			Index (page 361 onward): changes to index entries occasioned by the errata.
+216	v4f5:mpr	v4f5:p384	new-text	none			New 'Breaking News' section after the index (page 384) with answers to recently added MPR exercises, starting with 135.
+217	v4f5:mpr	v4f5:mpr:ans-136	answer	none			Breaking News: answer 136, the bound on x ln x holds for y <= x+1/2 and fails for x<1/2, y=1.
