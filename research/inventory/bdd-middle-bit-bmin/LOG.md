@@ -139,3 +139,21 @@ The exact h25 run (`bmin hwb 25`, 2^25 subsets) shared the 4 cores with Z_12 and
 it can't finish before the lease ends. The printed h25 pair stays checked only as *attained* (2090 and
 35441 for the printed orderings, attempt 3). Whether these are the exact minimum and maximum over all
 25! orderings is not checked here. Z_12 now has all 4 cores.
+
+## Attempt 5 (18:45Z): Z_12 exact run stopped unfinished
+
+`bmin mid 12` (24 variables) ran 3 h 12 min wall time (7 h 19 min CPU, 1.8 GB) without finishing.
+Z_11 had taken 12 min. It was stopped at 18:45Z to leave time to integrate before the lease ends.
+So Bmin(Z_12) = 21931 is reproduced only as *attained* by Table 1's printed ordering. That Bmax(Z_12)
+is exactly 866283 is not established here either. Both stay open: see the `next` row of
+findings.tsv.
+
+## Outcome
+
+Confirmed exactly: p.47's Bmin(Z_n) for n = 1..11; Table 1's four orderings; Table 2's 8x8 Bmin and
+Bmax; eight of Table 2's ten printed orderings (plus the four Table 1 orderings and the p.38 h25
+pair as attained values).
+Two Table 2 orderings do not attain their printed sizes. For each, a one-step repair reaches the
+printed size: 8x8 best (reverse the second operand's row) and 12x12 worst (swap x11 x23).
+New exact data, computed here: Bmax(Z_n) and the optimal-ordering counts for n <= 11, and the n x n
+base Bmin and Bmax for n <= 9.
