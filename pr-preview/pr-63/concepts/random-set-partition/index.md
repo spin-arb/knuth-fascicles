@@ -1,0 +1,47 @@
+# Random set partitions
+
+> The typical shape of a uniformly random partition of an n-set (pf3b pp.36-38, Fig. 35): the numbers of k-blocks behave roughly like independent counts with small variance, and the largest block and the block containing element 1 have simple limiting laws (Haigh, Sachkov, Yakubovich, Pittel); A. J. S
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/random-set-partition/
+
+Concept `random-set-partition`, type mathematical-object.
+
+# Random set partitions
+
+The typical shape of a uniformly random partition of an n-set (pf3b pp.36-38, Fig. 35): the numbers of k-blocks behave roughly like independent counts with small variance, and the largest block and the block containing element 1 have simple limiting laws (Haigh, Sachkov, Yakubovich, Pittel); A. J. Stam's 1983 method samples one by drawing a number M of urns and n uniform digits below M (p.38).
+
+- **Record**: `random-set-partition` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/random-set-partition.toml))
+- **Type**: mathematical-object
+- **Aliases**: Stam's method
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/pf3b/7.2.1.5/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Partition of a set](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/set-partition/) | (observed) | pf3b p.36 |
+| → requires | [Bell numbers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/bell-number/) | (observed) | pf3b p.38: Stam's urn probabilities sum to 1 by Dobinski's formula |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [concepts-combinations-partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/research/inventory/concepts-combinations-partitions/) | `research/inventory/concepts-combinations-partitions/` | 3 observation, 1 oracle, 1 operation, 1 obstruction | 2 |
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/classifications/msc2020/) | [`60C05`](https://zbmath.org/classification/?q=cc%3A60C05) Combinatorial probability | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/classifications/msc2020/) | [`05A18`](https://zbmath.org/classification/?q=cc%3A05A18) Partitions of sets | related | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

@@ -1,0 +1,55 @@
+# MMIX MOR and MXOR (8x8 Boolean matrix multiplication)
+
+> MMIX instructions that multiply 8x8 bit matrices over (OR, AND) or GF(2), giving one-instruction byte tests, bit and byte permutations, fast shuffles and GF(2^k) arithmetic.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/mor-mxor-instructions/
+
+Concept `mor-mxor-instructions`, type machine.
+
+# MMIX MOR and MXOR (8x8 Boolean matrix multiplication)
+
+MMIX instructions that multiply 8x8 bit matrices over (OR, AND) or GF(2), giving one-instruction byte tests, bit and byte permutations, fast shuffles and GF(2^k) arithmetic.
+
+- **Record**: `mor-mxor-instructions` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/mor-mxor-instructions.toml))
+- **Type**: machine
+- **Aliases**: MOR, MXOR, Boolean matrix multiplication instruction
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/pf1a/7.1.3/), p. 50 (draft pagination); observed): MMIX instructions treating an octabyte as an 8x8 bit matrix (pf1a p.50): for a byte a, MOR t,x,a sets t to the OR of the bytes x_j with a_j = 1, MXOR to their XOR; for a general octabyte y, byte t_j is that result for y_j, i.e. a Boolean (OR-AND) or GF(2) (XOR-AND) matrix product.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-fasc1a-ps-gz) p.50
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/pf1a/7.1.3/), p. 20 (draft pagination); observed): Uses in the section: with x = -1, MOR flags nonzero bytes in one instruction (replacing seven operations of (92)); two MORs reverse a word (eq. (66)); with permutation-matrix constants, MOR permutes bytes (t_j = x_{j pi}) or the bits inside every byte; four MORs and a MUX do a perfect shuffle in six cycles (eqs. (175)-(178)); XOR and MXOR implement addition and multiplication in GF(2^k), k \<= 8 (exercise 1.3.1-37); MXOR carries the matrix steps of fast CRC computation (eq. (183)).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-fasc1a-ps-gz) p.20, p.12, p.50, p.51
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/pf1a/7.1.3/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → applied-to | [Perfect shuffle and the zipper function x zip y](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/perfect-shuffle/) | (observed) | pf1a p.50 eq. (178) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-fasc1a-ps-gz)) |
+| → applied-to | [Bit reversal x^R](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/bit-reversal/) | (observed) | pf1a p.12 eq. (66) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-fasc1a-ps-gz)) |
+| → applied-to | [Cyclic redundancy check (CRC-16) by MXOR](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/cyclic-redundancy-check/) | (observed) | pf1a p.51 eq. (183) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-fasc1a-ps-gz)) |
+| ← implemented by | [Cyclic redundancy check (CRC-16) by MXOR](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/cyclic-redundancy-check/) | (observed) | pf1a p.51 eq. (183) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-fasc1a-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/classifications/msc2020/) | [`68M07`](https://zbmath.org/classification/?q=cc%3A68M07) Mathematical problems of computer architecture | related | (provisional) | code and label 'Mathematical problems of computer architecture' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/classifications/msc2020/) | [`12E20`](https://zbmath.org/classification/?q=cc%3A12E20) Finite fields (field-theoretic aspects) | related | (provisional) | code and label 'Finite fields (field-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

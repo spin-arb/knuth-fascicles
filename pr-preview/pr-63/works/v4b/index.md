@@ -1,0 +1,61 @@
+# Volume 4B: Combinatorial algorithms part 2
+
+> Volume 4B of The Art of Computer Programming (v4b): Combinatorial algorithms part 2. Bibliographic record and sources; its sections are not yet inventoried.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v4b/
+
+- **Identifier**: `v4b`
+- **Kind**: Volume
+- **Section span**: 7.2.2–7.2.2.2
+- **Title source**: [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)
+
+## Contents
+
+No section records yet. This page lists what is known about the work from the source register and the coverage surface; its contents will appear here when an inventory investigation records them.
+
+## Other editions and drafts
+
+| Relation | Work | Basis | Standing |
+|---|---|---|---|
+| incorporates | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v4f5/) | coverage surface: “Volume 4B: combinatorial algorithms part 2 (incorporates fascicles 5-6)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
+| incorporates | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v4f6/) | coverage surface: “Volume 4B: combinatorial algorithms part 2 (incorporates fascicles 5-6)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
+
+See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/lineage/) for the whole series.
+
+## Concepts recorded here
+
+- [Algorithm 7.2.2.1C (exact covering with colors)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/algorithm-7-2-2-1c/)
+- [Algorithm 7.2.2.1C$ (min-cost covers)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/algorithm-7-2-2-1c-dollar/)
+- [Algorithm 7.2.2.1M (covering with multiplicities and colors)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/algorithm-7-2-2-1m/)
+- [Algorithm 7.2.2.1X (exact cover via dancing links)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/algorithm-7-2-2-1x/)
+- [Algorithm 7.2.2.1Z (dancing with ZDDs)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/algorithm-7-2-2-1z/)
+- [Algorithm 7.2.2.2A (Satisfiability by backtracking)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/algorithm-7-2-2-2a/)
+- [Algorithm 7.2.2.2B (Satisfiability by watching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/algorithm-7-2-2-2b/)
+- [Algorithm 7.2.2.2C (Satisfiability by CDCL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/algorithm-7-2-2-2c/)
+- [Algorithm 7.2.2.2D (Satisfiability by cyclic DPLL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/algorithm-7-2-2-2d/)
+- [Algorithm 7.2.2.2L (Satisfiability by DPLL with lookahead)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/algorithm-7-2-2-2l/)
+- [Algorithm 7.2.2.2S (survey propagation SAT solver)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/algorithm-7-2-2-2s/)
+- [Algorithm 7.2.2.2W (WalkSAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/algorithm-7-2-2-2w/)
+- [Algorithm 7.2.2B (Basic backtrack)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/algorithm-7-2-2b/)
+- [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/backtracking/)
+- [Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/dancing-links/)
+- [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/exact-cover-problem/)
+- [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/concepts/satisfiability-problem/)
+
+## Errata
+
+| Source | Title | Entries (heads counted) |
+|---|---|---|
+| [err4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-err4b-ps-gz) | [Errata for Volume 4B (1st ed.)](https://www-cs-faculty.stanford.edu/~knuth/err4b.ps.gz) | PostScript, not counted |
+| [all4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-all4b-ps-gz) | [Errata for Volume 4B (1st ed.), long form](https://www-cs-faculty.stanford.edu/~knuth/all4b.ps.gz) | PostScript, not counted |
+| [err4b.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-err4b-textxt) | [Errata for Volume 4B (1st ed.), TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4b.textxt); vendored copy [`sources/knuth/errata/err4b.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4b.textxt) | 239 entries (113 bugs, 104 amendments, 22 improvements, 0 plans); dated 22.07.23–26.04.07 |
+
+No structured errata rows yet: Knuth's corrections to this work are not yet located, classified and summarised in the inventory. This does not mean the work has no corrections.
+
+## Declared coverage
+
+- **Inventoried**: 0% (no unit records yet)
+- **Errata resolved**: 0% (no errata rows yet)
+- **State**: not started (section span provisional)
+
+As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/coverage/).

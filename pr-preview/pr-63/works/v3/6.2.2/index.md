@@ -1,0 +1,59 @@
+# §6.2.2 · v3
+
+> Section 6.2.2 in Volume 3 (v3) of The Art of Computer Programming: 4 algorithms, 2 programs, 8 theorems, with sources and standing.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v3/6.2.2/
+
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §6.2.2. Inventory record v3:6.2.2: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v3/6.2.2/
+
+- **Record**: `v3:6.2.2` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v3/6.2.2.toml))
+- **Pages**: unknown
+- **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
+- **Parent**: `unknown` (no unit record yet)
+- **Title note**: the index sheet names items, not sections
+- **Standing**: (observed)
+- **Evidence**: [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-3-appc-ps-gz)
+
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+
+## Algorithms
+
+| Item | Label | Page | Steps | Standing | Evidence |
+|---|---|---|---|---|---|
+| [Algorithm D](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v3/6.2.2/#alg-D) | – | 432,435 | – | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-3-appc-ps-gz) (Appendix C index) |
+| [Algorithm G](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v3/6.2.2/#alg-G) | – | 451 | – | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-3-appc-ps-gz) (Appendix C index) |
+| [Algorithm K](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v3/6.2.2/#alg-K) | – | 439 | – | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-3-appc-ps-gz) (Appendix C index) |
+| [Algorithm T](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v3/6.2.2/#alg-T) | – | 427–428 | – | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-3-appc-ps-gz) (Appendix C index) |
+
+## Programs
+
+| Item | Label | Page | Standing | Evidence |
+|---|---|---|---|---|
+| [Sub C](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v3/6.2.2/#sub-C) | Subroutine 6.2.2C | 452 | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-3-appc-ps-gz) (Appendix C index) |
+| [Program T](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v3/6.2.2/#prog-T) | – | 429 | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-3-appc-ps-gz) (Appendix C index) |
+
+## Theorems, lemmas and corollaries
+
+| Item | Label | Page | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem B](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v3/6.2.2/#thm-B) | – | 444–445 | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-3-appc-ps-gz) (Appendix C index) |
+| [Lemma E](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v3/6.2.2/#lemma-E) | – | 444 | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-3-appc-ps-gz) (Appendix C index) |
+| [Theorem H](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v3/6.2.2/#thm-H) | – | 432–434 | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-3-appc-ps-gz) (Appendix C index) |
+| [Theorem M](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v3/6.2.2/#thm-M) | – | 445–446 | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-3-appc-ps-gz) (Appendix C index) |
+| [Lemma W](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v3/6.2.2/#lemma-W) | – | 447 | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-3-appc-ps-gz) (Appendix C index) |
+| [Lemma X](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v3/6.2.2/#lemma-X) | – | 447 | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-3-appc-ps-gz) (Appendix C index) |
+| [Lemma Y](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v3/6.2.2/#lemma-Y) | – | 447,449 | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-3-appc-ps-gz) (Appendix C index) |
+| [Lemma Z](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/v3/6.2.2/#lemma-Z) | – | 449 | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/sources/#src-3-appc-ps-gz) (Appendix C index) |
+
+## Cited from
+
+| Section | Reference as printed |
+|---|---|
+| pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/pf5a/mpr/) | exercise 6.2.2-36 |
+| pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/pf5a/mpr/) | exercise 6.2.2-6 |
+| pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/pf4a/7.2.1.6/) | algorithm 6.2.2T |
+| pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/pf5c/7.2.2.1/) | algorithm 6.2.2T |
+| pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/pf5c/7.2.2.1/) | exercise 6.2.2-5 |
+| pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-63/works/pf5c/7.2.2.1/) | section 6.2.2 |
+
+← [§6.2.1](@works/v3/6.2.1/) · [v3 contents](@works/v3/#contents) · [§6.2.3](@works/v3/6.2.3/) →
