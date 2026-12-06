@@ -1,0 +1,21 @@
+id = "v4f0:index"
+work = "v4f0"
+section = "index"
+title = "Index"
+parent = "v4f0"
+pages = "201-"
+editions = ["v4f0 printed fascicle 2008 (err4f0 page keys, final errata 2010-11)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f0.textxt"]
+notes = """err4f0 p.201 'and following' collects changes to the existing index; the span's end is unknown."""

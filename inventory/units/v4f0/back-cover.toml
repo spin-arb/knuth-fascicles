@@ -1,0 +1,21 @@
+id = "v4f0:back-cover"
+work = "v4f0"
+section = "back-cover"
+title = "Back cover"
+parent = "v4f0"
+pages = "unknown"
+editions = ["v4f0 printed fascicle 2008 (err4f0 page keys, final errata 2010-11)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f0.textxt"]
+notes = """Referenced by the first err4f0 head (4f0 back cover line 10) and by err4f1 row 5; contents unknown."""

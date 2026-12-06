@@ -1,0 +1,21 @@
+id = "v4f0:preface"
+work = "v4f0"
+section = "preface"
+title = "Preface"
+parent = "v4f0"
+pages = "iii-x"
+editions = ["v4f0 printed fascicle 2008 (err4f0 page keys, final errata 2010-11)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f0.textxt"]
+notes = """Roman page keys iii, iv, ix, x appear in err4f0 heads (7 entries); the printed span is not otherwise established. Unit exists so errata rows can locate preface changes."""
