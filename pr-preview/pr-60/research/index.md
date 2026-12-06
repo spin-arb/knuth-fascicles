@@ -1,0 +1,68 @@
+# Research
+
+> The inventory's 36 investigations: their recorded findings (248), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/
+
+The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
+
+- **Investigations**: 36
+- **Recorded findings**: 248
+- **Tool files**: 96
+- **Cited by concept records**: 23
+
+## errata-resolution
+
+| Investigation | Findings | Tools | Concepts citing |
+|---|---|---|---|
+| [err1f1: every entry of Knuth's Volume 1 Fascicle 1 (MMIX) errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/errata/err1f1/) | 3 observation, 2 counterexample, 1 operation, 1 lead | 2 | – |
+| [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/errata/err4f2/) | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 | 35 |
+| [err4f2-targets](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/errata/err4f2-targets/) | – | – | – |
+
+## fascicle-inventory
+
+| Investigation | Findings | Tools | Concepts citing |
+|---|---|---|---|
+| [benes-operative-readback](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/benes-operative-readback/) | 2 observation, 1 operation, 1 obstruction | 1 | 2 |
+| [broadword-operative-readback](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/broadword-operative-readback/) | 3 observation, 2 operation, 1 obstruction | 1 | 7 |
+| [concept-majorization](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/concept-majorization/) | – | – | 1 |
+| [concept-seed](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/concept-seed/) | – | – | – |
+| [concepts-backtracking](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/concepts-backtracking/) | 2 observation, 1 operation, 1 obstruction, 1 conjecture | – | 15 |
+| [concepts-combinations-partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/concepts-combinations-partitions/) | 3 observation, 1 oracle, 1 operation, 1 obstruction | 2 | 42 |
+| [concepts-dancing-links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/concepts-dancing-links/) | 4 observation, 1 operation, 1 obstruction, 1 conjecture, 1 unknown | – | 10 |
+| [concepts-graph-traversal-matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/concepts-graph-traversal-matching/) | 2 observation, 1 oracle, 1 operation, 1 obstruction, 1 conjecture | 2 | 14 |
+| [concepts-satisfiability](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/concepts-satisfiability/) | 3 observation, 1 operation | 3 | – |
+| [debruijn-operative-readback](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/debruijn-operative-readback/) | 4 observation, 1 counterexample | 1 | 6 |
+| [exercise-content-7-2-2: what the 7.2.2 exercises establish](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/exercise-content-7-2-2/) | 2 observation, 1 operation | – | – |
+| [initial-research-surface](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/initial-research-surface/) | 23 observation, 5 operation, 4 oracle, 4 counterexample, 3 conjecture, 2 obstruction, 1 unknown | 5 | 6 |
+| [nim-field-operative](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/nim-field-operative/) | 1 observation, 1 obstruction, 1 operation, 1 conjecture | 1 | 2 |
+| [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/pf0b-boolean-basics/) | 6 observation, 4 next, 2 operation | 12 | 20 |
+| [pf0c-boolean-evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/pf0c-boolean-evaluation/) | 5 observation, 3 next, 1 finding, 1 disagreement | 14 | 13 |
+| [pf1a-bitwise](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/pf1a-bitwise/) | 6 observation, 3 next, 1 obstruction | 9 | 30 |
+| [pf1b-bdd](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/pf1b-bdd/) | 9 observation, 4 next, 1 obstruction | 5 | 27 |
+| [pf2-concept-links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/pf2-concept-links/) | – | – | – |
+| [pf4a-trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/pf4a-trees/) | 9 observation, 4 next, 2 gap | 6 | 21 |
+| [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/prefascicles-2a-2b/) | 4 observation, 1 operation, 1 conjecture | 3 | 22 |
+| [prefascicles-3a-3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/prefascicles-3a-3b/) | 3 observation, 1 counterexample, 1 operation | 3 | – |
+| [prefascicles-5-7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/prefascicles-5-7/) | 5 observation, 4 operation, 1 obstruction, 1 oracle, 1 unknown | 6 | – |
+| [prefascicles-8b-9c-12a-14a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/prefascicles-8b-9c-12a-14a/) | 4 observation, 2 operation, 2 counterexample, 1 conjecture | 3 | – |
+| [swar-byte-comparison](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/swar-byte-comparison/) | 1 counterexample, 1 theorem, 1 errata-candidate, 1 observation, 1 derivation, 1 next | 1 | 2 |
+| [v1f1-mmix-draft](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/v1f1-mmix-draft/) | 7 observation, 2 operation, 2 counterexample, 2 conjecture, 1 obstruction | 4 | – |
+| [Volume 2 quotient estimates](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/v2-division-estimates/) | 1 observation, 1 counterexample, 1 operation | – | 4 |
+| [Investigation log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/v2-gcd-condensation/) | 2 observation, 1 operation, 1 obstruction | 2 | 2 |
+| [Volume 2 lagged generators](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/v2-lagged-generators/) | – | 1 | 1 |
+| [Multiple-precision Newton division](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/v2-newton-division/) | – | – | – |
+| [Volume 2 stable statistics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/v2-stable-statistics/) | 2 observation, 1 counterexample, 1 unknown | – | 2 |
+| [Optimum binary search trees: bounded investigation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/inventory/v3-optimum-bst/) | 2 observation, 2 operation, 1 obstruction | – | 3 |
+
+## ontology-design
+
+| Investigation | Findings | Tools | Concepts citing |
+|---|---|---|---|
+| [exercise-semantics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/ontology/exercise-semantics/) | 2 observation, 1 schema, 1 operation | 2 | – |
+
+## reproduce-and-verify
+
+| Investigation | Findings | Tools | Concepts citing |
+|---|---|---|---|
+| [Verify err4f7 heads 24-25: graceful digraphs (v4f7 pp.25-26)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-60/research/verify/graceful-digraphs-err4f7/) | 4 observation, 1 oracle, 1 operation | 4 | – |
