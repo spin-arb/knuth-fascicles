@@ -85,6 +85,8 @@ jobs:
         run: python3 site/build.py --post
       - name: Check links, anchors, metadata, llms.txt, sitemap and exports
         run: python3 site/tests/check_site.py
+      - name: Every canonical record reaches its page, search and exports
+        run: python3 site/tests/exposure.test.py
       - uses: actions/upload-artifact@v4
         with:
           name: site

@@ -10,7 +10,7 @@ import re
 
 from .emit import SITE_URL
 from .load import Inventory, work_sort_key
-from .pages import KIND_LABEL, SCHEMES, Site, clean_title, statement_anchors, work_short
+from .pages import KIND_LABEL, SCHEMES, Site, clean_title, erratum_anchor, split_list, statement_anchors, work_short
 from .refs import item_name, item_url
 
 
@@ -42,6 +42,9 @@ def locator_index(site: Site) -> dict:
                 rec["n"] = str(d.get("n", letter))
                 rec["k"] = [it.id]
                 rec["x"] = f"rating {d.get('rating', '?')}, answer p.{d.get('answer_page') or '?'}"
+                sem = u.semantics.get(it.id)
+                if sem:  # what the exercise asks and establishes is searchable with it
+                    rec["x"] += " · " + ", ".join(split_list(sem.get("task"))) + ": " + " ".join(" ".join(str(sem.get(k, "")).split()) for k in ("problem", "result"))
             else:
                 rec["c"] = pre  # alg, prog, thm, lemma, cor, fig, table, def ...
                 rec["n"] = letter
@@ -61,7 +64,7 @@ def locator_index(site: Site) -> dict:
             page = r.get("printed_page") or r.get("page") or ""
             recs.append({"t": "erratum", "id": r.get("id", ""), "w": al["printed"], "l": f"{r.get('id', '')}: {r.get('printed_key', '')}", "u": f"lineage/{al['printed']}/", "p": page, "k": [r.get("id", "")], "x": f"{('draft ' + r['draft'] + ', ') if r.get('draft') else ''}verdict {r.get('verdict', '')}"})
     for r in inv.errata_rows:
-        recs.append({"t": "erratum", "id": r.get("id", ""), "w": r.get("work", ""), "l": f"{r.get('id')}: {r.get('printed_key', '')}", "u": "errata/", "p": r.get("page", ""), "k": [r.get("id", "")], "x": r.get("summary", "")})
+        recs.append({"t": "erratum", "id": r.get("id", ""), "w": r.get("work", ""), "l": f"{r.get('id')}: {r.get('printed_key', '')}", "u": f"errata/#{erratum_anchor(r.get('id', ''))}", "p": r.get("page", ""), "k": [r.get("id", "")], "x": r.get("summary", "")})
     return {"generated_from": inv.master_sha, "records": recs}
 
 
@@ -74,6 +77,8 @@ def inventory_json(site: Site) -> dict:
         d["_comments"] = u.comments
         if u.exercises:
             d["exercise_rows"] = u.exercises
+        if u.semantics:
+            d["exercise_semantics"] = list(u.semantics.values())
         return d
 
     return {
@@ -104,7 +109,7 @@ def concepts_jsonld(site: Site) -> dict:
         node["kf:occursInRecord"] = list(c.get("occurs_in") or [])
         maps = []
         for f in c.get("facets") or []:
-            maps.append({"@type": "kf:Mapping", "kf:scheme": f.get("scheme"), "kf:code": f.get("code"), "kf:match": "skos:" + f.get("match", ""), "kf:standing": f.get("standing"), "kf:evidence": f.get("evidence")})
+            maps.append({"@type": "kf:Mapping", "kf:scheme": f.get("scheme"), "kf:code": f.get("code"), **({"kf:label": lab} if (lab := (inv.vocabularies.get(f.get("scheme")) or {}).get(f.get("code"))) else {}), "kf:match": "skos:" + f.get("match", ""), "kf:standing": f.get("standing"), "kf:evidence": f.get("evidence")})
             if f.get("standing") == "observed":
                 node.setdefault("skos:" + f.get("match", "relatedMatch"), []).append(f"{f.get('scheme')}:{f.get('code')}")
         if maps:

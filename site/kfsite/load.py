@@ -126,6 +126,8 @@ class Unit:
     exercises: list[dict] = field(default_factory=list)
     exercise_columns: list[str] = field(default_factory=list)
     items: list[Item] = field(default_factory=list)
+    semantics: dict[str, dict] = field(default_factory=dict)  # exercise item id -> exercise-semantics row
+    semantics_path: str = ""
 
     @property
     def section(self) -> str:
@@ -252,6 +254,7 @@ class Inventory:
     errata_rows: list[dict]
     errata_heads: dict[str, dict]  # vendored errata TeX file -> counts by kind
     alignments: list[dict]  # investigation tables mapping printed errata locators to drafts
+    vocabularies: dict[str, dict[str, str]] = field(default_factory=dict)  # scheme -> code -> label (inventory/vocabularies/)
     master_sha: str | None = None
 
 
@@ -300,6 +303,13 @@ def load_units() -> tuple[dict[str, Unit], dict[str, dict]]:
                 seen.add(iid)
                 u.exercises.append(r)
                 u.items.append(Item(id=iid, kind="exercise", unit=u, data=r))
+        semantics = path.with_name(path.name[: -len(".toml")] + ".exercise-semantics.tsv")
+        if semantics.exists():
+            _, rows = read_tsv(semantics)
+            u.semantics_path = str(semantics.relative_to(ROOT))
+            for r in rows:
+                if r.get("item"):
+                    u.semantics[r["item"]] = r
         units[u.id] = u
     return units, work_records
 
@@ -323,6 +333,15 @@ def load_errata_rows() -> list[dict]:
             r["_file"] = str(path.relative_to(ROOT))
             rows.append(r)
     return rows
+
+
+def load_vocabularies() -> dict[str, dict[str, str]]:
+    """Labels of the codes the inventory uses, from each pinned vocabulary's `codes.tsv`."""
+    out: dict[str, dict[str, str]] = {}
+    for path in sorted((INV / "vocabularies").glob("*/codes.tsv")):
+        _, rows = read_tsv(path)
+        out[path.parent.name] = {r["code"]: r["text"] for r in rows if r.get("code") and r.get("text")}
+    return out
 
 
 HEAD = re.compile(r"^\\(bugonpage|amendpage|improvepage|planforpage)\s+(\S+)\s+(.*?)\s*\((\d\d\.\d\d\.\d\d)\)\s*$")
@@ -449,6 +468,7 @@ def load() -> Inventory:
         errata_rows=load_errata_rows(),
         errata_heads=count_errata_heads(),
         alignments=load_alignments(),
+        vocabularies=load_vocabularies(),
         master_sha=master_sha(),
     )
 

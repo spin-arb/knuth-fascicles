@@ -32,6 +32,8 @@ DEFAULT_PAGES = [
     "works/pf6a/7.2.2.2/",
     "works/pf5c/7.2.2.1/",
     "works/pf5c/7.2.2.1/exercises/",
+    "works/pf3b/7.2.1.4/exercises/",
+    "concepts/algorithm-7-2-1-4h/",
     "works/v1/2.3.1/",
     "concepts/dancing-links/",
     "concepts/algorithm-7-2-2-1x/",
