@@ -1,0 +1,22 @@
+id = "theorem-7-1-2s"
+label = "Theorem S (almost every Boolean function costs more than 2^n/n)"
+aliases = ["Shannon counting bound", "Riordan-Shannon bound"]
+type = "theorem"
+summary = """Counting permuted chains shows that the number c(n, r) of functions of cost <= r satisfies (r-1)! c(n, r) <= 2^(2r+1) (n+r-1)^(2r); with r = floor(2^n/n) almost all functions need more."""
+defined_in = ["pf0c:7.1.2"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "If c(n, r) functions of n variables have complexity <= r, then (r - 1)! c(n, r) <= 2^(2r+1) (n + r - 1)^(2r) (eq. (32)); hence the cost of almost every f exceeds 2^n/n.", at = "pf0c:p13", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.13" },
+  { kind = "proof", text = "Pad to exactly r steps; for a chain whose intermediate steps are all used, the (r-1)! permutations fixing the inputs and the output relabel it into distinct permuted chains computing the same function (eqs. (33)-(34)), whose operands may now come in either order and from later steps; counting four operator choices and n+r-1 choices for each operand bounds the number of such normal chains by 4^r (n+r-1)^(2r) (p.14). The permutation technique is J. E. Savage's (The Complexity of Computing, 1976, Theorem 3.4.1; answer 45).", at = "pf0c:p13", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.13-14; answer 45 pp.46-47" },
+  { kind = "data", text = "Exercise 48: the least r with (r-1)! 2^(2^n) <= 2^(2r+1) (n+r-1)^(2r) is r(n) = 1, 1, 2, 3, 5, 9, 16, 29, 54, 99, 184, 343, 639, 1196, 2246, 4229 for n = 1..16, a crude lower bound on C(n) for small n; by bootstrapping, r(n) = (2^n/n)(1 + (lg n - 2 - 1/ln 2)/n + O(log n/n^2)).", at = "pf0c:p47", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.47; answer 48 p.47 (read on a page render); r(1..16) recomputed by research/inventory/pf0c-boolean-evaluation/tools/checks_text.py" },
+  { kind = "data", text = "Answer 46: the fraction alpha(n) of functions with C(f) <= 2^n/n is at most (n/(4e))^(-2^n/n + O(n/log n)); from (32), alpha(11) < 7.6 x 10^7, alpha(12) < 4.2 x 10^-6, alpha(13) < 1.2 x 10^-38. The n = 11 value exceeds 1, so (32) first says something at n = 12.", at = "pf0c:p47", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.47; answer 46 p.47 (page render); the three bounds recomputed from (32) with r = floor(2^n/n) by research/inventory/pf0c-boolean-evaluation/tools/checks_text.py (7.57e7, 4.16e-6, 1.19e-38)" },
+  { kind = "theorem", text = "Formulas (exercise 49): almost all f have L(f) > 2^n/lg n - 2^(n+2)/(lg n)^2 (Riordan and Shannon 1942 for series-parallel networks; Krichevsky; Lupanov gave the matching upper bound).", at = "pf0c:p33", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.33; answer 49 p.47" }
+]
+relations = [
+  { rel = "analyses", to = "boolean-chain", standing = "observed", evidence = "pf0c p.13 (sources/registry.tsv:fasc0c.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q17", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68Q06", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" }
+]
+merged_into = ""

@@ -1,0 +1,23 @@
+id = "median-algebra"
+label = "Median algebras and the median operation"
+aliases = ["median", "majority function", "<xyz>", "zero-one principle for medians", "interval [u..v]", "ideal of a median algebra"]
+type = "mathematical-object"
+summary = """The ternary median <xyz> = (x AND y) OR (y AND z) OR (x AND z); a median algebra is any set with a ternary operation obeying the majority, commutative and associative laws, and then every identity true for bits is true in all median algebras."""
+defined_in = ["pf0b:7.1.1"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "<xyz> = (x AND y) OR (y AND z) OR (x AND z) = (x OR y) AND (y OR z) AND (x OR z) (43); for ordered values with AND = min and OR = max it is the middle value (44); x AND y = <x0y> and x OR y = <x1y> (45).", at = "pf0b:p16", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.16-17" },
+  { kind = "definition", text = "A median algebra is a set with a ternary operation satisfying <xxy> = x (50), full commutativity (51) and <xw<ywz>> = <<xwy>wz> (52). These imply the distributive laws <<xyz>uv> = <x<yuv><zuv>> (53) and <<xyz>uv> = <<xuv><yuv><zuv>> (54) (exercises 75, 76), of which (52) is a special case; (55) <<xyz>yz> = <xyz>.", at = "pf0b:p19", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.19" },
+  { kind = "definition", text = "An ideal C satisfies <xyz> in C for x, y in C and any z (56); the interval [u..v] is {<xuv> : x in M} (57).", at = "pf0b:p19", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.19" },
+  { kind = "theorem", text = "Zero-one principle: every median algebra is represented by labels (bit vectors with componentwise median), so an identity in <xyz> follows from (50)-(52) iff it holds for bits; e.g. <xw<ywz>> = <<xwy>wz> = <xwywz> (64), a median of five.", at = "pf0b:p22", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.22" },
+  { kind = "formula", text = "If u-v is an edge, x -> <xuv> is a homomorphism onto the two-element interval, f(<xyz>) = <f(x)f(y)f(z)> by (54) (62); projecting on every edge gives the labels.", at = "pf0b:p21", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.21" },
+  { kind = "data", text = "Checked on bits exhaustively: (50)-(55), (64), (65) for s <= 6 and (67) for m = 2, 3.", at = "pf0b:p19", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)" }
+]
+relations = [
+  { rel = "requires", to = "lemma-7-1-1m", standing = "observed", evidence = "pf0b p.19 (sources/registry.tsv:fasc0b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "08A62", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Finitary algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" }
+]
+merged_into = ""

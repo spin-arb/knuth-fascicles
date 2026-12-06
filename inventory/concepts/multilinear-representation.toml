@@ -1,0 +1,21 @@
+id = "multilinear-representation"
+label = "Multilinear representation (Zhegalkin polynomial)"
+aliases = ["algebraic normal form", "Reed-Muller expansion", "Zhegalkin polynomial"]
+type = "mathematical-object"
+summary = """Every Boolean function is uniquely a sum modulo 2 of some of the 2^n monomials x_{i1}...x_{ik}, obtained by repeatedly splitting f = g XOR (h AND xn) with g = f(...,0) and h = f(...,0) XOR f(...,1)."""
+defined_in = ["pf0b:7.1.1"]
+occurs_in = []
+content = [
+  { kind = "formula", text = "(16)-(17), after Zhegalkin (1928): f(x1..xn) = g(x1..x(n-1)) XOR (h(x1..x(n-1)) AND xn) with g = f(..., 0) and h = f(..., 0) XOR f(..., 1), where AND binds tighter than XOR.", at = "pf0b:p5", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.5" },
+  { kind = "theorem", text = "Recursing on g and h down to constants and using x AND 0 = 0, x AND 1 = x XOR 0 = x gives a unique polynomial, linear in each variable, over the 2^n terms 1, x1, x2, x1x2, x3, ...; the constant 0 is needed only for f = 0 and the constant 1 only when f(0..0) = 1.", at = "pf0b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.6" },
+  { kind = "example", text = "Worked instance: f(x,y,z) = (1 + xy + xz + yz + xyz) mod 2.", at = "pf0b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.6" },
+  { kind = "formula", text = "x XOR y = (x + y) mod 2 (5), so XOR and AND are addition and multiplication in the two-element field; XOR is associative, x XOR x = 0, and (x XOR y) AND z = (x AND z) XOR (y AND z) (6).", at = "pf0b:p4", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.4" }
+]
+relations = [
+  { rel = "requires", to = "bitwise-boolean-operations", standing = "observed", evidence = "pf0b p.4 (sources/registry.tsv:fasc0b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "broadMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "94C11", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" }
+]
+merged_into = ""

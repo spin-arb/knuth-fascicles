@@ -1,0 +1,62 @@
+PASS (87) add [b=4 n=3 exhaustive, 2^24 pairs]
+PASS answer 88 subtract [b=4 n=3 exhaustive, 2^24 pairs]
+PASS (88) floor average [b=4 n=3 exhaustive, 2^24 pairs]
+PASS answer 92 ceil average [b=4 n=3 exhaustive, 2^24 pairs]
+PASS answer 90 round-to-odd average [b=4 n=3 exhaustive, 2^24 pairs]
+PASS (93) 2008 median form [x<y] [b=4 n=3 exhaustive, 2^24 pairs]
+PASS answer 96 2008 first form [x<y] [b=4 n=3 exhaustive, 2^24 pairs]
+PASS answer 96 2008 [x<=y] [b=4 n=3 exhaustive, 2^24 pairs]
+PASS (93) 2016 Juffa [x<y] [b=4 n=3 exhaustive, 2^24 pairs]
+PASS answer 96 2016 [x<=y] [b=4 n=3 exhaustive, 2^24 pairs]
+PASS answer 96 2016 inner word = floor((xbar_j+y_j+1)/2) [b=4 n=3 exhaustive, 2^24 pairs]
+PASS answer 98 2008 max/min [b=4 n=3 exhaustive, 2^24 pairs]
+PASS answer 98 2016 max/min [b=4 n=3 exhaustive, 2^24 pairs]
+PASS a4pre note: ((xbar^y)>>1)&hbar == ((xbar^y)&lbar)>>1 [b=4 n=3 exhaustive, 2^24 pairs]
+PASS (89) x+y = (x^y) + ((x&y)<<1) [b=4 n=3 exhaustive, 2^24 pairs]
+PASS answer 93 x-y = (x^y) - ((xbar&y)<<1) [b=4 n=3 exhaustive, 2^24 pairs]
+PASS all 65536 byte pairs x every byte position x 16 random contexts (64-bit)
+PASS (87) add [64-bit, 2*10^5 random pairs]
+PASS answer 88 subtract [64-bit, 2*10^5 random pairs]
+PASS (88) floor average [64-bit, 2*10^5 random pairs]
+PASS answer 92 ceil average [64-bit, 2*10^5 random pairs]
+PASS answer 90 round-to-odd average [64-bit, 2*10^5 random pairs]
+PASS (93) 2008 median form [x<y] [64-bit, 2*10^5 random pairs]
+PASS answer 96 2008 first form [x<y] [64-bit, 2*10^5 random pairs]
+PASS answer 96 2008 [x<=y] [64-bit, 2*10^5 random pairs]
+PASS (93) 2016 Juffa [x<y] [64-bit, 2*10^5 random pairs]
+PASS answer 96 2016 [x<=y] [64-bit, 2*10^5 random pairs]
+PASS answer 96 2016 inner word = floor((xbar_j+y_j+1)/2) [64-bit, 2*10^5 random pairs]
+PASS answer 98 2008 max/min [64-bit, 2*10^5 random pairs]
+PASS answer 98 2016 max/min [64-bit, 2*10^5 random pairs]
+PASS a4pre note: ((xbar^y)>>1)&hbar == ((xbar^y)&lbar)>>1 [64-bit, 2*10^5 random pairs]
+PASS (89) x+y = (x^y) + ((x&y)<<1) [64-bit, 2*10^5 random pairs]
+PASS answer 93 x-y = (x^y) - ((xbar&y)<<1) [64-bit, 2*10^5 random pairs]
+PASS answer 97 (Lamport) t and z, all byte pairs x positions x contexts
+PASS answer 95 distinct-bytes test (planted equal pairs at every distance, random words)
+PASS (94) ((a*t) mod 2^64) >> 56 distinguishes all 256 flag words: a = #2040810204081, 256 distinct keys
+PASS OURS flag characterisation of h&(x-L)&~x [b=4 n=3, all 4096 x all 4096 L]: 0 field mismatches
+PASS answer 94 general-L clause as printed is refuted [b=4 n=3, all 4096 x all 4096 L]: 6011904 field mismatches; first counterexample (L, x, field) = (9, 0, 0)
+PASS answer 94 first paragraph (L = l): t_j != 0 iff X_j < (1...1) [b=4 n=3, all 4096 x all 4096 L]
+PASS OURS: clause exact for all x iff every l_j < 2^(b-1) or (l_j = 2^(b-1), lower L zero) [b=4 n=3, all 4096 x all 4096 L]: 0 L disagree
+PASS OURS: existence test (t != 0 iff some x_j < l_j) right iff every l_j <= 2^(b-1) [b=4 n=3, all 4096 x all 4096 L]: 3367 constants fail
+PASS OURS flag characterisation of h&(x-L)&~x [b=3 n=3, all 512 x all 512 L]: 0 field mismatches
+PASS answer 94 general-L clause as printed is refuted [b=3 n=3, all 512 x all 512 L]: 88960 field mismatches; first counterexample (L, x, field) = (5, 0, 0)
+PASS answer 94 first paragraph (L = l): t_j != 0 iff X_j < (1...1) [b=3 n=3, all 512 x all 512 L]
+PASS OURS: clause exact for all x iff every l_j < 2^(b-1) or (l_j = 2^(b-1), lower L zero) [b=3 n=3, all 512 x all 512 L]: 0 L disagree
+PASS OURS: existence test (t != 0 iff some x_j < l_j) right iff every l_j <= 2^(b-1) [b=3 n=3, all 512 x all 512 L]: 387 constants fail
+PASS OURS flag characterisation of h&(x-L)&~x [b=8 n=2, all 65536 x all 65536 L]: 0 field mismatches
+PASS answer 94 general-L clause as printed is refuted [b=8 n=2, all 65536 x all 65536 L]: 1069531136 field mismatches; first counterexample (L, x, field) = (129, 0, 0)
+PASS answer 94 first paragraph (L = l): t_j != 0 iff X_j < (1...1) [b=8 n=2, all 65536 x all 65536 L]
+PASS OURS: clause exact for all x iff every l_j < 2^(b-1) or (l_j = 2^(b-1), lower L zero) [b=8 n=2, all 65536 x all 65536 L]: 0 L disagree
+PASS OURS: existence test (t != 0 iff some x_j < l_j) right iff every l_j <= 2^(b-1) [b=8 n=2, all 65536 x all 65536 L]: 48895 constants fail
+PASS 64-bit counterexample: x = 0, L = 128*l gives t = #0000000000000080 (only byte 0 flagged): t = #0000000000000080; the printed clause predicts all 8 bytes flagged
+PASS 64-bit: L = #8101 (l_1 = 129), x = #ffffffffffff0001 has x_1 = 0 < 129 but t = 0: t = #0000000000000000
+PASS (91) with l -> c*l flags exactly the bytes x_j < c, every c in 1..128 (all byte values x positions)
+PASS (91) with c = 129 fails: x = 0 gives t != h: t = #0000000000000000
+PASS OURS P[leftmost flag of (90) != leftmost zero] [b=2 n=4 exhaustive]: 37 of 256 words; formula gives 37
+PASS OURS P[leftmost flag of (90) != leftmost zero] [b=3 n=4 exhaustive]: 169 of 4096 words; formula gives 169
+PASS OURS P[leftmost flag of (90) != leftmost zero] [b=4 n=4 exhaustive]: 721 of 65536 words; formula gives 721
+PASS OURS P[leftmost flag of (90) != leftmost zero] [b=2 n=8 exhaustive]: 14197 of 65536 words; formula gives 14197
+INFO OURS P for 8 uniform bytes = 1947384830818561/18446744073709551616 ~= 1.055679e-04
+INFO OURS: 16513 of 65536 two-byte constants L make the printed clause exact for every x
+59 of 59 checks pass

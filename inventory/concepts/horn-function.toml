@@ -1,0 +1,29 @@
+id = "horn-function"
+label = "Horn clauses and Horn functions"
+aliases = ["Horn clause", "definite Horn clause", "definite Horn function", "core of a definite Horn function"]
+type = "mathematical-object"
+summary = """A Horn clause has at most one unnegated literal; a function is a conjunction of Horn clauses iff its set of true points is closed under bitwise AND; definite Horn functions have a least solution (the core), computable in linear time."""
+defined_in = ["pf0b:7.1.1"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "A Horn clause is an OR of literals with at most one unbarred literal, so it reads u1 AND ... AND uk => v (or => false); parameterised Horn clauses underlie Prolog.", at = "pf0b:p11", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.11" },
+  { kind = "theorem", text = "Theorem H: f is a conjunction of Horn clauses iff f(x) = f(y) = 1 implies f(x AND y) = 1 (33).", at = "pf0b:p11", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.11" },
+  { kind = "definition", text = "Horn function: f satisfying (33); definite if moreover f(1..1) = 1, which for a conjunction of Horn clauses means every clause has exactly one unbarred literal. A definite Horn function has a least true vector, the bitwise AND of all solutions; its core is the set of variables true there, which are true whenever f is.", at = "pf0b:p12", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.12" },
+  { kind = "example", text = "Adjacency in the expression grammar (34): propositions Xx (X can end with x), xX (X can start with x) and xy (x can be followed by y), 7*11 + 11*7 + 11*11 = 275 of them, and the schematic clauses (35) expand to 24*11 + 3*11*11 + 13 = 640 definite Horn clauses whose core is the set of true propositions; -E is in it, so '(-' can occur, while '++' and '*-' cannot.", at = "pf0b:p12", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.12-13" },
+  { kind = "data", text = "Answer 46: Algorithm C puts 88 pairs xy in the core for this grammar.", at = "pf0b:p59", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.59" },
+  { kind = "data", text = "Executed: Algorithm C on the 640 clauses yields a core of 148 of the 275 propositions, 88 of them adjacency pairs, and these pairs (and the start/end propositions) coincide with those seen in 20,000 random derivations from each nonterminal of (34); a++b and a*-b are rejected by a parser of (34).", at = "pf0b:p13", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)" },
+  { kind = "cost", text = "Satisfiability of Horn clauses, definite or not, is decidable in O(N) steps for formulas of length N (a slight change to Algorithm C, exercise 48).", at = "pf0b:p11", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.11-14" },
+  { kind = "data", text = "Table 3 counts Horn functions: 2, 4, 14, 122, 4960, 2771104, 151947502948 for n = 0..6; Table 4 counts them up to permutation: 2, 4, 10, 38, 368, 29328, 216591692.", at = "pf0b:p33", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.33" },
+  { kind = "theorem", text = "Derived and checked: the true-point sets of Horn functions are the AND-closed families of points; a nonempty AND-closed family either contains 1..1 or stays AND-closed when 1..1 is added, so Horn(n) = 2 * M(n), M(n) the number of AND-closed families containing 1..1 (Moore families); Table 3's Horn row halved equals OEIS A102896 for n = 0..6, and the n <= 5 values were recomputed exhaustively.", at = "pf0b:p33", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/oeis_match-output.txt; data/tables_small-output.txt, data/boolcount-n5-output.txt, data/burnside-output.txt" }
+]
+relations = [
+  { rel = "requires", to = "boolean-normal-forms", standing = "observed", evidence = "pf0b p.11 (sources/registry.tsv:fasc0b.ps.gz)" },
+  { rel = "requires", to = "theorem-7-1-1h", standing = "observed", evidence = "pf0b p.11 (sources/registry.tsv:fasc0b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "03B05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "06E30", match = "broadMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "oeis", code = "A102896", match = "relatedMatch", standing = "provisional", evidence = "entry name 'Number of ACI algebras (or semilattices) on n generators with no annihilator.' read in the OEIS JSON response of 2026-12-06 (research/inventory/pf0b-boolean-basics/data/oeis/A102896.json); terms compared in data/oeis_match-output.txt; match strength is a judgement" }
+]
+merged_into = ""

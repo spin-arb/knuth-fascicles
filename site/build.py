@@ -61,6 +61,7 @@ def nav_toml(site: Site, pages) -> str:
         lib.append("{ " + toml_str(vol_names.get(vol, vol)) + " = [" + ", ".join(items) + "] }")
     concepts = ['"concepts/index.md"'] + [entry(p.nav_title, p.path) for p in pages if p.kind == "concept"]
     classes = ['"classifications/index.md"'] + [entry(p.nav_title, p.path) for p in pages if p.kind == "scheme"]
+    research = ['"research/index.md"'] + [entry(p.nav_title, p.path) for p in pages if p.kind == "investigation"]
     lineage = ['"lineage/index.md"'] + [entry(p.nav_title, p.path) for p in pages if p.kind == "alignment"]
     nav = [
         "{ \"Library\" = [" + ", ".join(lib) + "] }",
@@ -68,6 +69,7 @@ def nav_toml(site: Site, pages) -> str:
         "{ \"Classifications\" = [" + ", ".join(classes) + "] }",
         "{ \"Lineage\" = [" + ", ".join(lineage) + "] }",
         entry("Errata", "errata/"),
+        "{ \"Research\" = [" + ", ".join(research) + "] }",
         entry("Coverage", "coverage/"),
         entry("Find", "find/"),
         "{ \"About\" = [" + ", ".join([toml_str("about/index.md"), entry("Sources", "sources/"), entry("Data", "data/")]) + "] }",

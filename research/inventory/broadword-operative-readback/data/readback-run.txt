@@ -1,0 +1,72 @@
+PASS | rho(x - y) = rho(x ^ y) (45) | p.8 (45) | 
+PASS | rho x = 1 + nu(x-1) - nu x (61) | p.11 (61) | 
+PASS | sum_{k<=n} rho k = n - nu n (61), n <= 5000 | p.11 (61) | 
+PASS | rho by magic masks (49) = rho | p.9 (49) | 
+PASS | (49) gives 2^d - 1 = 63 at x = 0 (anomaly stated) | p.9 | 
+PASS | MMIX (50) = rho on nonzero words | p.9 (50) | 
+PASS | MMIX (50) gives 63 at x = 0 | p.9 (50) | 
+PASS | answer 30 fix 1: CSZ rho,x,64 makes rho 0 = 64 | p.77 ans 30 | 
+PASS | answer 30 fix 2: nibble table #300020104 = rho, and rho 0 = 64 | p.77 ans 30 | x=0 -> 64
+PASS | (51) with a 129-byte rhotab, 8 entries used, = rho | p.9 (51) | 
+PASS | answer 30: rhotab[0] = 8 makes (51) give 64 at x = 0 | p.77 ans 30 | 
+PASS | Martin's #03f79d71b4ca8b09 has 64 distinct windows (52) | p.10 | 
+PASS | decode table derived from Martin's constant equals printed (53) | p.10 (53) | 
+PASS | (52)+(53) = rho on all 64 powers of 2 and random words | p.10 (52) | 
+PASS | (52) at x = 0 gives decode[0] = 0 (anomaly; derived) | p.10 | 
+PASS | prefer-one (Martin 1934 greedy) order-6 sequence is itself a valid (52) multiplier (derived) | derived | #03f79d71b4cb0a89
+PASS | FINDING (derived): the printed 'Martin's constant' is NOT the prefer-one sequence; they agree on the leading 47 bits only | p.10 | first difference at bit index 47 from the left
+PASS | derived: Martin's cycle is no rotation of the FKM cycle (7.2.1.1 Alg. F), its complement, reversal or complemented reversal, nor of the prefer-one cycle | 7.2.1.1 Alg. F via debruijn-operative-readback | matches: []
+PASS | derived: #multipliers for 2^2-bit (52) = 2^(2^(d-1)-d+1) = 2 | derived | bruteforce 2, dfs 2
+PASS | derived: #multipliers for 2^3-bit (52) = 2^(2^(d-1)-d+1) = 4 | derived | bruteforce 4, dfs 4
+PASS | derived: #multipliers for 2^4-bit (52) = 2^(2^(d-1)-d+1) = 32 | derived | bruteforce 32, dfs 32
+PASS | derived: #multipliers for 32-bit (52) = 2^12 | derived | dfs 4096
+PASS | derived: d=3 multipliers split evenly: leading window 0 vs 1 | derived | 2/2 of 4
+PASS | derived: d=4 multipliers split evenly: leading window 0 vs 1 | derived | 16/16 of 32
+PASS | (56) binary reduction + 256-entry table = lambda | p.10 (56) | 
+PASS | answer 107 mem-less last line (#ffffaa50) = lambda | p.88 ans 107 | 
+PASS | (57) smearing isolates the leftmost 1 | p.11 (57) | 
+PASS | Lynch (58) exhaustive on 10-bit pairs | p.11 (58) | 
+PASS | Lynch (58) on random 64-bit pairs incl. equal-lambda pairs | p.11 (58) | 
+PASS | Lynch (58) at x = y = 0 holds (0 <= 0) though lambda 0 undefined (derived) | derived | 
+PASS | Gillies-Miller (62) = nu | p.11 (62) | 
+PASS | Wegner (63) = nu | p.12 (63) | 
+PASS | dense loop y|(y+1) counts zeros | p.12 | 
+PASS | (90) zero iff no zero byte | p.20 (90) | 
+PASS | (90) rho t = 8j+7 at the rightmost zero byte | p.20 | 
+PASS | (91) t_j = 128[x_j = 0] exactly | p.20 (91) | 
+PASS | answer 94 para 1: t_j != 0 iff (x_j..x_0)_256 < (1..1)_256 (2-byte exhaustive + 8-byte random) | p.86 ans 94 | 
+PASS | FINDING (derived): answer 94's general-l statement fails; all failures have l_j >= 128 | p.86 ans 94 | 16384 of 131072 (x_j,l_j,b_j) cases disagree; l_j=128 only at x_j=0,b_j=1
+PASS | derived: corrected per-byte rule t_j != 0 iff x_j < 128 and x_j < l_j + b_j <= x_j + 128 (exhaustive) | derived | 
+PASS | counterexample: x = 0, l = #c80a: byte 1 has x_1 = 0 < 128 and (x_1 x_0) < (l_1 l_0) but t_1 = 0 | derived | 
+PASS | derived corrected rule holds on random 64-bit x and arbitrary l (borrow chain included) | derived | 
+PASS | p.21 existence use of (90) with c*l (c <= 128) is still exact: t != 0 iff some byte < c (2-byte exhaustive, 15 c) | p.21 | 
+PASS | p.21: (91) with c*l flags bytes < c, c <= 128 | p.21 | 
+PASS | (93) t_j = 128[x_j < y_j] for all byte values | p.21 (93) | 
+PASS | (93) reduces to (91) at y = l (median identity <x (-1) z> = x | z) | p.21 | 
+PASS | (92) 'beaching','belching' -> 'be*ching' | p.20 (92) | 
+PASS | derived: (94) maps the 256 flag words t injectively; top byte = flag bits in order (table index = f) | p.21 (94) | 
+PASS | derived: a = (1+2^7)(1+2^14)(1+2^28), so the three shift-adds equal the multiplication exactly | p.21 (94) | 
+PASS | (84) visits all submasks in increasing order; x' = 0 iff x = chi; answer 79 inverts it | p.18 (84); p.84 ans 79 | 
+PASS | (85) subcube a=(10010100), b=(01001001) is pattern *10*1*01 and is enumerated in order | p.18 (85) | 
+PASS | answer 79 (85)-predecessor ((x-b-1)&a)+b inverts (85) | p.84 ans 79 | 
+PASS | (86) scattered sum = scatter((y + y') mod 2^s) | p.19 (86) | 
+PASS | (95) Fredman-Willard, g=4, n=16, exhaustive | p.22 (95) | 
+PASS | answer 106: 2^lambda variant without left shifts, g=4 exhaustive | p.88 ans 106 | 
+PASS | (95) Fredman-Willard, g=8, n=64, edge + random | p.22 (95) | 
+PASS | answer 106 2^lambda variant, g=8 | p.88 ans 106 | 
+PASS | (95) Fredman-Willard, g=16, n=256, edge + random | p.22 (95) | 
+PASS | answer 106 2^lambda variant, g=16 | p.88 ans 106 | 
+PASS | Algorithm B, d=2 (n=8), exhaustive | p.22 Alg. B | 
+PASS | Algorithm B, d=3 (n=24), exhaustive | p.22 Alg. B | 
+PASS | Algorithm B, d=4 (n=64), edge + random | p.22 Alg. B | 
+PASS | Algorithm B, d=5 (n=160), edge + random | p.22 Alg. B | 
+PASS | answer 109: rho via Algorithm B on x & -x, d=4 | p.88 ans 109 | 
+PASS | Algorithm K, e=2 (n=16): 1 << x for all 0 <= x < 16 | p.88-89 ans 110 | 
+PASS | Algorithm K, e=3 (n=256): 1 << x for all 0 <= x < 256 | p.88-89 ans 110 | 
+PASS | Algorithm K, e=4 (n=65536): 1 << x on 4696 values | p.88-89 ans 110 | 
+
+66 checks, 0 failed
+
+real	0m38.200s
+user	0m37.837s
+sys	0m0.024s

@@ -1,0 +1,21 @@
+id = "boolean-complexity-lower-bounds"
+label = "Lower bounds on combinational complexity"
+aliases = ["circuit lower bounds", "Stockmeyer-Meyer bound", "gate elimination"]
+type = "theorem"
+summary = """No explicit single-output family is known to need more than 3n + O(1) gates (Blum 1984), although almost all functions need 2^n/n; Red'kin's restriction method gives linear bounds, Stockmeyer and Meyer an astronomically large bound for a non-explicit logic function, and Razborov superpolynomial bounds for monotone chains."""
+defined_in = ["pf0c:7.1.2"]
+occurs_in = []
+content = [
+  { kind = "limitation", text = "No explicit family (truth table computable in 2^(cn) time) is known with combinational complexity above 3n + O(1) [N. Blum, Theor. Comp. Sci. 28 (1984)]; no bound as strong as n log log log n is proved.", at = "pf0c:p26", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.26" },
+  { kind = "method", text = "Red'kin (1970): fix x_n to 0 or 1 in an optimum chain; the reduced chains for the two subfunctions lose every gate fed by x_n, and a canalizing gate (operator other than XOR and its complement) becomes constant for one setting, so lower bounds on subfunctions lift (exercises 77-81).", at = "pf0c:p26", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.26-27" },
+  { kind = "theorem", text = "Stockmeyer and Meyer (JACM 49 (2002)): a function deciding the true sentences of weak monadic second-order logic with one successor (WS1S), encoded in 6n bits with a 63-character alphabet, has C(f) > 2^(r-5) whenever n >= 460 + 0.302r + 5.08 ln r and r > 36 (eq. (71)); for n = 621, C(f) > 2^426 > 10^128.", at = "pf0c:p28", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.28" },
+  { kind = "theorem", text = "Razborov (1985): AND-OR chains deciding whether a 0-1 permanent is nonzero (bipartite matching) need n^Omega(log n) steps, although matching is solvable in O(n^2.5) with negation allowed.", at = "pf0c:p29", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.29" }
+]
+relations = [
+  { rel = "analyses", to = "boolean-chain", standing = "observed", evidence = "pf0c p.26 (sources/registry.tsv:fasc0c.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q17", match = "closeMatch", standing = "provisional", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68Q06", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" }
+]
+merged_into = ""

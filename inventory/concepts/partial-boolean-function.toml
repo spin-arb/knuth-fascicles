@@ -1,0 +1,22 @@
+id = "partial-boolean-function"
+label = "Partial Boolean function (don't-cares)"
+aliases = ["don't-care", "incompletely specified function"]
+type = "mathematical-object"
+summary = """A truth table with asterisks where the output does not matter; its cost is the least cost over all completions. For n = 4 the full table of costs by number of don't-cares (Table 3) shows large but bounded savings."""
+defined_in = ["pf0c:7.1.2"]
+occurs_in = []
+content = [
+  { kind = "data", text = "Table 3: numbers of 4-variable truth tables with d don't-cares and cost c, d = 0..16, c = 0..7; e.g. d = 3 has C(16,3) 2^13 = 4587520 tables, 69% of cost <= 4 against 21% without don't-cares; every table with >= 14 don't-cares costs 0 (a constant or a variable or its complement, exercise 56).", at = "pf0c:p18", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.18-19; all 17 rows recomputed by research/inventory/pf0c-boolean-evaluation/tools/table3.c from the exact costs (equal entry for entry)" },
+  { kind = "theorem", text = "Sholomov (1969): a random partial function with 2^n c cares has cost about 2^n c/n: almost all exceed it (exercise 62) and all are at most (2^n c/n)(1 + O(n^-1 log n)) (exercise 63, using Nechiporuk's covering lemma, with Stein's random bound). So 30% don't-cares save only about 30%.", at = "pf0c:p33", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.33; answers 62-63 p.49" },
+  { kind = "example", text = "Seven-segment display restricted to decimal inputs (44): separate costs fall from 37 to 21 and one 13-step chain (45) computes all seven (the digits shown for inputs 10-15 are those of answer 57, whose last line the Fascicle 0 errata replace).", at = "pf0c:p18", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.18; answer 57 p.48 truth tables of x5..x17 recomputed by research/inventory/pf0c-boolean-evaluation/tools/checks_text.py; sources/knuth/errata/err4f0.textxt line 828 (4f0.191, 09.08.17)" }
+]
+relations = [
+  { rel = "generalises", to = "boolean-chain", standing = "observed", evidence = "pf0c p.17 (sources/registry.tsv:fasc0c.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "94C11", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q849185", match = "closeMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-06: the English Wikipedia article 'Don't-care term' is about Q849185 ('don't-care term') (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Don't-care_term", match = "closeMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement" }
+]
+merged_into = ""

@@ -1,0 +1,23 @@
+id = "functional-decomposition"
+label = "Functional (Ashenhurst-Curtis) decomposition"
+aliases = ["disjoint decomposition", "Shen-McKellar-Weiner test"]
+type = "technique"
+summary = """Writing f(x) = g(y, h(z)) for a partition (Y, Z) of the variables; it exists iff the 2^|Y| x 2^|Z| truth-table array has at most two distinct columns, and random probes yielding Horn-clause implications find candidate partitions in about O(n^2) steps."""
+defined_in = ["pf0c:7.1.2"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Ashenhurst (1952; Annals Comp. Lab. Harvard 29 (1957)): f = g(x1..xk, h(x(k+1)..xn)) iff the columns of the 2^k x 2^(n-k) array have at most two distinct values; once a nontrivial decomposition is found f may be reduced at once. Curtis (JACM 1961): f = g(y, h1(z), ..., hr(z)) iff at most 2^r distinct columns.", at = "pf0c:p21", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.21,24" },
+  { kind = "method", text = "Shen, McKellar and Weiner (IEEE Trans. C-20, 1971): for x_i, x_j in Z and x_m in Y, evaluate f at x xor delta_l for the 8 settings of (i, j, m) (eq. (58)); bad pairs (three or more distinct column values) prove the implication x_i, x_j in Z => x_m in Z (eq. (59)). Only 88 of 256 patterns are good, so a random f shows bad pairs after about 1.5 probes; the implications are Horn clauses (exercise 74).", at = "pf0c:p22", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.22" },
+  { kind = "example", text = "The 9-variable pi function is indecomposable (170 of 252 cases decided at once); (det X) mod 2 for a 3 x 3 Boolean matrix gives 198 implications (60), with 8 distinct columns when Z = {x4..x9}, i.e. cofactor expansion; [per X > 0] gives 180; the comparison (x1x2x3x4)_2 >= (x5x6x7x8)_2 + x9 has three decompositions.", at = "pf0c:p22", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.22-24" },
+  { kind = "construction", text = "Partial functions: a decomposition exists iff the incompatibility graph of the columns is bipartite (Hight 1973; Boros, Gurvich, Hammer, Ibaraki, Kogan 1995), or (2^r-)colorable for Curtis's form; Ashenhurst's theorem no longer applies, so all decompositions must be explored.", at = "pf0c:p24", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.24" }
+]
+relations = [
+  { rel = "applied-to", to = "boolean-chain", standing = "observed", evidence = "pf0c p.21 (sources/registry.tsv:fasc0c.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "94C11", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q5215396", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-06: the English Wikipedia article 'Functional decomposition' is about Q5215396 ('functional decomposition') (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Functional_decomposition", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement" }
+]
+merged_into = ""

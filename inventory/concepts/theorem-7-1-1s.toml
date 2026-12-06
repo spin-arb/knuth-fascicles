@@ -1,0 +1,21 @@
+id = "theorem-7-1-1s"
+label = "Theorem S (Schaefer: 2CNF functions are median-closed)"
+aliases = ["Schaefer's characterisation of 2SAT"]
+type = "theorem"
+summary = """A Boolean function is a conjunction of Krom clauses iff its true points are closed under componentwise median."""
+defined_in = ["pf0b:7.1.1"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "f is a conjunction of Krom clauses iff f(x) = f(y) = f(z) = 1 implies f(<x1y1z1>, ..., <xnynzn>) = 1 (68).", at = "pf0b:p26", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.26" },
+  { kind = "proof", text = "Necessity by checking a clause x1 OR x2 at sorted x1 <= y1 <= z1; sufficiency: a prime clause u1 OR ... OR uk with k >= 3 has witnesses x(j) true for f with only uj true, and the median of three of them falsifies the clause. Schaefer, STOC 10 (1978), Lemma 3.1B.", at = "pf0b:p26", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.26" },
+  { kind = "data", text = "Checked: median-closed sets equal 2-clause-definable sets for n <= 3 and the median-closure counts reproduce Table 3's Krom row for n <= 5.", at = "pf0b:p26", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/tables_small-output.txt; data/boolcount-n5-output.txt" }
+]
+relations = [
+  { rel = "proves", to = "krom-function", standing = "observed", evidence = "pf0b p.26 (sources/registry.tsv:fasc0b.ps.gz)" },
+  { rel = "requires", to = "median-algebra", standing = "observed", evidence = "pf0b p.26 (sources/registry.tsv:fasc0b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "06E30", match = "broadMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" }
+]
+merged_into = ""

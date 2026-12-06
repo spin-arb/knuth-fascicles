@@ -1,0 +1,57 @@
+id = "pf0c:7.1.2"
+work = "pf0c"
+section = "7.1.2"
+title = "Boolean evaluation"
+parent = "pf0c:7.1"
+pages = "0-28"
+exercise_pages = "29-37"
+answer_pages = "38-57"
+editions = ["pf0c pre-fascicle 0c, zeroth printing (revision 8), 30 January 2008 (copyright page; copyright 2006)"]
+incorporated_into = "v4a:7.1.2"  # provisional; basis: title page 'A draft of Section 7.1.2: Boolean evaluation' and section-number match; Fascicle 0 (2008) and Volume 4A (2011) pagination not established
+subsections = [
+  { title = "Section heading 7.1.2, epigraphs (Curtis 1962, Thoreau 1854) and Boolean chains", page = "0", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz p.0" },
+  { title = "Optimum chains for n = 4", page = "3", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz run-in heading p.3" },
+  { title = "*Evaluation with minimum memory", page = "5", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz run-in heading p.5" },
+  { title = "*Determining the minimum cost", page = "7", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz run-in heading p.7" },
+  { title = "Historical notes", page = "8", level = 2, evidence = "sources/registry.tsv:fasc0c.ps.gz italic run-in p.8" },
+  { title = "The case n = 5", page = "9", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz run-in heading p.9" },
+  { title = "Multiple outputs", page = "11", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz run-in heading p.11" },
+  { title = "Asymptotic facts", page = "13", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz run-in heading p.13" },
+  { title = "Synthesizing a good chain", page = "16", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz run-in heading p.16" },
+  { title = "Partial functions", page = "17", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz run-in heading p.17" },
+  { title = "Tic-tac-toe", page = "18", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz run-in heading p.18" },
+  { title = "*Functional decomposition", page = "21", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz run-in heading p.21" },
+  { title = "*Decomposition of partial functions", page = "24", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz run-in heading p.24" },
+  { title = "Larger values of n", page = "25", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz run-in heading p.25" },
+  { title = "Lower bounds", page = "26", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz run-in heading p.26" },
+  { title = "*For further reading", page = "28", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz run-in heading p.28" },
+  { title = "Exercises", page = "29", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz p.29" }
+]
+algorithms = [
+  { id = "pf0c:7.1.2:alg-L", label = "Algorithm L (Find normal lengths)", page = "4", steps = "L1, L2, L3, L4, L5, L6", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.4" },
+  { id = "pf0c:7.1.2:alg-U", label = "Algorithm U", page = "38-39", steps = "U1, U2, U3, U4, U5, U6", region = "answers", answer = 11, note = "untitled, stated in the answer; Algorithm L modified to compute upper bounds U(f) and footprints (the footprint heuristic)", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz pp.38-39 (answer 11)" },
+  { id = "pf0c:7.1.2:alg-S", label = "Algorithm S", page = "31", steps = "S1, S2, S3", region = "exercises", exercise = 37, note = "untitled, stated in exercise 37 (Snir, 1986); a prefix-computation algorithm with upward, downward and extension loops", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.31 (exercise 37)" },
+  { id = "pf0c:7.1.2:alg-T", label = "Algorithm T", page = "32", steps = "T1, T2, T3, T4", region = "exercises", exercise = 43, note = "untitled, stated in exercise 43; the operation of a finite state transducer", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.32 (exercise 43)" }
+]
+programs = []  # no MMIX program in the section
+theorems = [
+  { id = "pf0c:7.1.2:thm-S", label = "Theorem S", page = "13", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.13" },
+  { id = "pf0c:7.1.2:thm-L", label = "Theorem L", page = "15", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.15" }
+]
+figures = [
+  { id = "pf0c:7.1.2:fig-9", page = "3", region = "main" },
+  { id = "pf0c:7.1.2:fig-10", page = "10", region = "main" }
+]
+tables = [
+  { id = "pf0c:7.1.2:table-1", page = "5" },
+  { id = "pf0c:7.1.2:table-2", page = "9" },
+  { id = "pf0c:7.1.2:table-3", page = "19" }
+]
+exercises = { count = 88, ranges = ["1-88"], numbering_gaps = 0, recommended = 28, research_level = ["20 [40]", "21 [46]", "24 [47]", "67 [40]", "88 [40]"], sidecar = "inventory/units/pf0c/7.1.2.exercises.tsv" }
+equations = { count = 71, ranges = ["1-71"], note = "displayed equation numbers (1)-(71) in the main text, pp.0-28; concept records cite them as eq. (N) with the page" }
+defines = ["algorithm-7-1-2l", "binary-decoder", "boolean-chain", "boolean-complexity-lower-bounds", "cost-seven-s-box", "footprint-heuristic", "full-adder", "functional-decomposition", "minimum-memory-computation", "partial-boolean-function", "theorem-7-1-2l", "theorem-7-1-2s", "tic-tac-toe-boolean-player", "top-down-bottom-up-chain-search"]
+uses = ["bitwise-boolean-operations", "multiplexer-function", "sideways-addition"]
+cross_refs = ["section 4.6.4", "section 7.1.1", "section 7.1.4", "section 7.4.1", "section 7.5.1", "section 7.10", "section 5.3.4", "exercise 7.2.1.2-20", "exercise 7.1.1-125", "exercise 7.1.1-132", "exercise 7.1.1-32", "exercise 4.3.1-39", "exercise 2.3.4.4-7", "table 7.1.1-1", "table 7.1.1-5"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc0c.ps.gz", "research/inventory/pf0c-boolean-evaluation/LOG.md"]
+notes = """Pre-fascicle 0c (2008 draft) of Section 7.1.2: Boolean chains and their cost, length and depth; normal chains and Algorithm L; footprints; minimum-memory evaluation and the backward principle; exact costs of all 4- and 5-variable functions (Tables 1-2, Figs. 9-10) via top-down, bottom-up and special chains; multiple outputs (adders, sideways sums, decoders, multiplexers); Theorems S and L (Shannon-Lupanov); greedy-footprint synthesis (seven-segment display), partial functions (Table 3), tic-tac-toe, functional decomposition, local improvement, lower bounds (Red'kin, Blum, Stockmeyer-Meyer, Razborov). Page 0 holds the section heading; the 2008 pages differ from the printed Fascicle 0 and from Volume 4A, so err4f0 entries are aligned only where a concept record says so."""

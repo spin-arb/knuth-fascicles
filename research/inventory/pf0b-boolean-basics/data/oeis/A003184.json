@@ -1,0 +1,38 @@
+[
+	{
+		"number": 3184,
+		"id": "M3492",
+		"data": "1,0,1,1,4,14,114,2335,172958,52805196",
+		"name": "Number of NP-equivalence classes of self-dual threshold functions of exactly n variables.",
+		"reference": [
+			"H. M. Gurk and J. R. Isbell. 1959. Simple Solutions. In A. W. Tucker and R. D. Luce (eds.) Contributions to the Theory of Games, Volume 4. Princeton, NJ: Princeton University Press, pp. 247-265. Case n=6.",
+			"S. Muroga, Threshold Logic and Its Applications. Wiley, NY, 1971, p. 38, Table 2.3.2. - Row 24. (Cases n\u003e7.)",
+			"J. von Neumann and O. Morgenstern, Theory of games and economic behavior, Princeton University Press, New Jersey, 1944. Cases n=1 to 5.",
+			"N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+		],
+		"link": [
+			"J. R. Isbell, \u003ca href=\"https://doi.org/10.1090/S0025-5718-1959-0103129-5\"\u003eOn the enumeration of majority games\u003c/a\u003e, MTAC, v. 13, 1959, pp. 21-28. (Case n=7.)",
+			"Alastair D. King, \u003ca href=\"/A002080/a002080.pdf\"\u003eComments on A002080 and related sequences based on threshold functions\u003c/a\u003e, Mar 17 2023.",
+			"S. Muroga, \u003ca href=\"/A000371/a000371.pdf\"\u003eThreshold Logic and Its Applications\u003c/a\u003e, Wiley, NY, 1971 [Annotated scans of a few pages]",
+			"S. Muroga, T. Tsuboi and C. R. Baugh, \u003ca href=\"/A002077/a002077.pdf\"\u003eEnumeration of threshold functions of eight variables\u003c/a\u003e, IEEE Trans. Computers, 19 (1970), 818-825. [Annotated scanned copy]",
+			"\u003ca href=\"/index/Bo#Boolean\"\u003eIndex entries for sequences related to Boolean functions\u003c/a\u003e"
+		],
+		"formula": [
+			"a(n) = A001532(n) - A001532(n-1), for n \u003e 1. - _Evgeny Luttsev_, Sep 09 2014"
+		],
+		"xref": [
+			"Cf. A000619, A001532, A002077-A002080."
+		],
+		"keyword": "nonn,more",
+		"offset": "1,5",
+		"author": "_N. J. A. Sloane_",
+		"ext": [
+			"a(9) from _Evgeny Luttsev_, Sep 09 2014",
+			"Better description and new offset from Alastair King, Mar 17 2023"
+		],
+		"references": 1,
+		"revision": 58,
+		"time": "2026-05-30T16:39:44-04:00",
+		"created": "1991-04-30T03:00:00-04:00"
+	}
+]

@@ -1,0 +1,5 @@
+n=1: 4 threshold functions; count needing max|w| = B: {0: 2, 1: 2}; positive example needing 1: weights (1,), threshold 1, truth table 0x2
+n=2: 14 threshold functions; count needing max|w| = B: {0: 2, 1: 12}; positive example needing 1: weights (1, 1), threshold 2, truth table 0x8
+n=3: 104 threshold functions; count needing max|w| = B: {0: 2, 1: 54, 2: 48}; positive example needing 2: weights (2, 1, 1), threshold 3, truth table 0xa8
+n=4: 1882 threshold functions; count needing max|w| = B: {0: 2, 1: 216, 2: 768, 3: 896}; positive example needing 3: weights (3, 2, 1, 1), threshold 5, truth table 0xa888
+n=5: 94572 threshold functions; count needing max|w| = B: {0: 2, 1: 810, 2: 7520, 3: 24480, 4: 29760, 5: 32000}; positive example needing 5: weights (5, 3, 2, 2, 1), threshold 9, truth table 0xa888a880

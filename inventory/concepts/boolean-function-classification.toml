@@ -1,0 +1,32 @@
+id = "boolean-function-classification"
+label = "Counting Boolean functions by class (Tables 3-5)"
+aliases = ["NPN equivalence", "NP equivalence", "canalizing function", "forcing function", "Boolean function equivalence classes"]
+type = "mathematical-object"
+summary = """Counts of arbitrary, self-dual, monotone, monotone self-dual, Horn, Krom, threshold, symmetric and canalizing functions of n <= 6 variables, as functions, up to permutation of variables, and up to complementation and permutation; all printed values are reproducible exactly from the definitions."""
+defined_in = ["pf0b:7.1.1"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Canalizing (forcing) functions: n = 0, or some variable xj whose value 0 or whose value 1 makes f constant; introduced by Stuart Kauffman (1972, 1974), important in chemistry and biology (exercises 125-129).", at = "pf0b:p32", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.32" },
+  { kind = "data", text = "Table 3 counts functions of n = 0..6 variables by class, Table 4 classes under permutation of variables, Table 5 classes under permutation, complementation of variables and complementation of the function; under the last, the 256 functions of three variables fall into 14 classes, listed with representatives and class sizes in (95).", at = "pf0b:p32", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.32-33" },
+  { kind = "data", text = "Recomputed: every printed value of Tables 3-5 for n <= 5 and (95)'s class sizes, from the definitions (exhaustively over all 2^32 functions at n = 5); for n = 6 every arbitrary, self-dual and canalizing entry of Tables 3-5 (Burnside's lemma over conjugacy classes, with canalizing functions by inclusion-exclusion over the 2n constant-cofactor events and a parity union-find), Table 3's monotone and both entries, and Table 5's both entry. No disagreement.", at = "pf0b:p33", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/tables_small-output.txt, data/boolcount-n5-output.txt, data/burnside-output.txt; data/table5_both-output.txt" },
+  { kind = "data", text = "The row 'both' means different things in different tables: in Tables 3 and 4 it counts monotone self-dual functions (2646 and 30 at n = 6, OEIS A008840 for Table 4), but in Table 5 it counts self-dual threshold functions (21 classes at n = 6, OEIS A001532, which continues with answer 123's 135 and 2470). The two readings agree for n <= 5 and split at n = 6, where 1684 of the 2646 monotone self-dual functions are threshold, in 21 classes. Answer 123 supports the Table 5 reading.", at = "pf0b:p33", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/table5_both-output.txt; data/oeis_match-output.txt" },
+  { kind = "formula", text = "Horn(n) = 2 M(n), M the number of Moore families (OEIS A102896), and the Table 3 and Table 5 arbitrary rows equal OEIS A000609 (threshold) and A000370 (NPN classes) terms.", at = "pf0b:p33", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/oeis_match-output.txt" },
+  { kind = "limitation", text = "Not recomputed here: the n = 6 entries for Horn, Krom and threshold functions in Tables 3 and 4, monotone in Table 4, threshold in Table 5 (the threshold and Horn n = 6 values match OEIS terms only).", at = "pf0b:p33", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/LOG.md" }
+]
+relations = [
+  { rel = "requires", to = "self-dual-boolean-function", standing = "observed", evidence = "pf0b p.33 (sources/registry.tsv:fasc0b.ps.gz)" },
+  { rel = "requires", to = "horn-function", standing = "observed", evidence = "pf0b p.33 (sources/registry.tsv:fasc0b.ps.gz)" },
+  { rel = "requires", to = "krom-function", standing = "observed", evidence = "pf0b p.33 (sources/registry.tsv:fasc0b.ps.gz)" },
+  { rel = "requires", to = "threshold-function", standing = "observed", evidence = "pf0b p.33 (sources/registry.tsv:fasc0b.ps.gz)" },
+  { rel = "requires", to = "symmetric-boolean-function", standing = "observed", evidence = "pf0b p.33 (sources/registry.tsv:fasc0b.ps.gz)" },
+  { rel = "requires", to = "monotone-boolean-function", standing = "observed", evidence = "pf0b p.33 (sources/registry.tsv:fasc0b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "broadMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05A15", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05E18", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Group actions on combinatorial structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "oeis", code = "A000370", match = "relatedMatch", standing = "provisional", evidence = "entry name 'Number of NPN-equivalence classes of Boolean functions of n or fewer variables.' read in the OEIS JSON response of 2026-12-06 (research/inventory/pf0b-boolean-basics/data/oeis/A000370.json); terms compared in data/oeis_match-output.txt; match strength is a judgement" },
+  { scheme = "oeis", code = "A001532", match = "relatedMatch", standing = "provisional", evidence = "entry name 'Number of NP-equivalence classes of self-dual threshold functions of n or fewer variables;' read in the OEIS JSON response of 2026-12-06 (research/inventory/pf0b-boolean-basics/data/oeis/A001532.json); terms compared in data/oeis_match-output.txt; match strength is a judgement" },
+  { scheme = "oeis", code = "A008840", match = "relatedMatch", standing = "provisional", evidence = "entry name 'Number of monotone self-dual Boolean functions of n variables that are inequivalent under ' read in the OEIS JSON response of 2026-12-06 (research/inventory/pf0b-boolean-basics/data/oeis/A008840.json); terms compared in data/oeis_match-output.txt; match strength is a judgement" }
+]
+merged_into = ""

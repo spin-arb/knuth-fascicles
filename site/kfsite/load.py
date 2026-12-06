@@ -126,6 +126,8 @@ class Unit:
     exercises: list[dict] = field(default_factory=list)
     exercise_columns: list[str] = field(default_factory=list)
     items: list[Item] = field(default_factory=list)
+    semantics: dict[str, dict] = field(default_factory=dict)  # exercise item id -> exercise-semantics row
+    semantics_path: str = ""
 
     @property
     def section(self) -> str:
@@ -242,6 +244,33 @@ class Work:
 
 
 @dataclass
+class Investigation:
+    """An investigation's working record under research/<root>/<slug>/: independent research, not a
+    canonical record. Its findings keep the investigation's own kinds; the site shows them as such."""
+
+    root: str  # research/<root>/
+    slug: str
+    programme: str  # the programme claim whose investigation_roots holds it, or ''
+    title: str
+    log: str  # LOG.md or README.md, repository-relative, or ''
+    findings: list[dict] = field(default_factory=list)
+    tools: list[str] = field(default_factory=list)  # repository-relative files under tools/ or code/
+    data_files: int = 0
+
+    @property
+    def key(self) -> str:
+        return f"{self.root}/{self.slug}"
+
+    @property
+    def path(self) -> str:
+        return f"research/{self.root}/{self.slug}/"
+
+    @property
+    def url(self) -> str:
+        return f"research/{self.root}/{self.slug}/"
+
+
+@dataclass
 class Inventory:
     works: dict[str, Work]
     units: dict[str, Unit]
@@ -252,6 +281,8 @@ class Inventory:
     errata_rows: list[dict]
     errata_heads: dict[str, dict]  # vendored errata TeX file -> counts by kind
     alignments: list[dict]  # investigation tables mapping printed errata locators to drafts
+    vocabularies: dict[str, dict[str, str]] = field(default_factory=dict)  # scheme -> code -> label (inventory/vocabularies/)
+    investigations: dict[str, Investigation] = field(default_factory=dict)  # "<root>/<slug>" -> investigation
     master_sha: str | None = None
 
 
@@ -300,6 +331,13 @@ def load_units() -> tuple[dict[str, Unit], dict[str, dict]]:
                 seen.add(iid)
                 u.exercises.append(r)
                 u.items.append(Item(id=iid, kind="exercise", unit=u, data=r))
+        semantics = path.with_name(path.name[: -len(".toml")] + ".exercise-semantics.tsv")
+        if semantics.exists():
+            _, rows = read_tsv(semantics)
+            u.semantics_path = str(semantics.relative_to(ROOT))
+            for r in rows:
+                if r.get("item"):
+                    u.semantics[r["item"]] = r
         units[u.id] = u
     return units, work_records
 
@@ -323,6 +361,54 @@ def load_errata_rows() -> list[dict]:
             r["_file"] = str(path.relative_to(ROOT))
             rows.append(r)
     return rows
+
+
+RESEARCH_REF = re.compile(r"\bresearch/([a-z0-9-]+)/([A-Za-z0-9._-]+)/")
+
+
+def load_investigations() -> dict[str, Investigation]:
+    """Every investigation directory research/<root>/<slug>/ with its log's title, findings rows and
+    tools. The programme is the claim whose `investigation_roots` contains the root."""
+    programmes = {}
+    for path in sorted((ROOT / "frontier/claims").glob("*.toml")):
+        try:
+            c = tomllib.loads(path.read_text(encoding="utf-8"))
+        except (OSError, tomllib.TOMLDecodeError):
+            continue
+        for r in c.get("investigation_roots") or []:
+            programmes[r.strip("/").split("/")[-1]] = c.get("id", "")
+    out: dict[str, Investigation] = {}
+    for d in sorted((ROOT / "research").glob("*/*/")):
+        if not d.is_dir():
+            continue
+        log = next((d / n for n in ("LOG.md", "README.md") if (d / n).exists()), None)
+        title = ""
+        if log:
+            first = next((ln for ln in log.read_text(encoding="utf-8").splitlines() if ln.strip()), "")
+            title = first.lstrip("#").strip()
+        inv = Investigation(root=d.parent.name, slug=d.name, programme=programmes.get(d.parent.name, ""), title=title or d.name, log=str(log.relative_to(ROOT)) if log else "")
+        if (d / "findings.tsv").exists():
+            _, inv.findings = read_tsv(d / "findings.tsv")
+        for sub in ("tools", "code"):
+            if (d / sub).is_dir():
+                inv.tools += [str(p.relative_to(ROOT)) for p in sorted((d / sub).rglob("*")) if p.is_file() and "__pycache__" not in p.parts]
+        inv.data_files = sum(1 for p in d.rglob("*") if p.is_file() and p.parent != d and not any(x in p.parts for x in ("tools", "code", "__pycache__")))
+        out[inv.key] = inv
+    return out
+
+
+def research_refs(text: str) -> set[str]:
+    """Investigation keys ("<root>/<slug>") that a record's text cites by path."""
+    return {f"{a}/{b}" for a, b in RESEARCH_REF.findall(text or "")}
+
+
+def load_vocabularies() -> dict[str, dict[str, str]]:
+    """Labels of the codes the inventory uses, from each pinned vocabulary's `codes.tsv`."""
+    out: dict[str, dict[str, str]] = {}
+    for path in sorted((INV / "vocabularies").glob("*/codes.tsv")):
+        _, rows = read_tsv(path)
+        out[path.parent.name] = {r["code"]: r["text"] for r in rows if r.get("code") and r.get("text")}
+    return out
 
 
 HEAD = re.compile(r"^\\(bugonpage|amendpage|improvepage|planforpage)\s+(\S+)\s+(.*?)\s*\((\d\d\.\d\d\.\d\d)\)\s*$")
@@ -449,6 +535,8 @@ def load() -> Inventory:
         errata_rows=load_errata_rows(),
         errata_heads=count_errata_heads(),
         alignments=load_alignments(),
+        vocabularies=load_vocabularies(),
+        investigations=load_investigations(),
         master_sha=master_sha(),
     )
 

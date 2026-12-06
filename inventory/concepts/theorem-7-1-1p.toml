@@ -1,0 +1,24 @@
+id = "theorem-7-1-1p"
+label = "Theorem P (Post: monotone self-dual functions are median compositions)"
+aliases = ["Post's median theorem"]
+type = "theorem"
+summary = """Every monotone self-dual Boolean function can be written using the median operation alone; the proof builds it by nesting medians over the prime implicants."""
+defined_in = ["pf0b:7.1.1"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Every monotone self-dual f(x1..xn) can be expressed entirely with <xyz> (Emil Post, thesis 1920; Annals of Math. Studies 5 (1941)).", at = "pf0b:p17", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.17" },
+  { kind = "formula", text = "(47): <x1 y <x2 y ... y <x(s-1) y xs>...>> = ((x1 OR ... OR xs) AND y) OR (x1 AND ... AND xs), by induction on s; (65) the same nest is the median of 2s-1 values of which s-1 equal y.", at = "pf0b:p18", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.18" },
+  { kind = "construction", text = "With prime implicants t1..tm (Corollary Q; any two share a variable, else self-duality fails), set g0 = x1 and gj = h(variables of tj; g(j-1)) with h the nest of (47) (48); then f <= gm and both are self-dual, so f = gm.", at = "pf0b:p18", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.18" },
+  { kind = "example", text = "For the median of five, <vwxyz>, the ten prime implicants give g10 with 2,046 median-of-3 operations, while (49) <vwxyz> = <v <xyz> <wx <wyz>>> needs four (Miiller and Winder 1962).", at = "pf0b:p18", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.18" },
+  { kind = "example", text = "Executed: the nested construction equals <vwxyz> on all 32 inputs and, as a formula, has 2046 = 2^11 - 2 median nodes (each step costs 2 + 2*size of the previous one); (49), (47) for s <= 6 and (65) checked exhaustively.", at = "pf0b:p18", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)" }
+]
+relations = [
+  { rel = "proves", to = "self-dual-boolean-function", standing = "observed", evidence = "pf0b p.17 (sources/registry.tsv:fasc0b.ps.gz)" },
+  { rel = "requires", to = "corollary-7-1-1q", standing = "observed", evidence = "pf0b p.18 (sources/registry.tsv:fasc0b.ps.gz)" },
+  { rel = "requires", to = "median-algebra", standing = "observed", evidence = "pf0b p.17 (sources/registry.tsv:fasc0b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "06E30", match = "broadMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "08A40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Operations and polynomials in algebraic structures, primal algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" }
+]
+merged_into = ""

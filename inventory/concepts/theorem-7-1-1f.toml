@@ -1,0 +1,25 @@
+id = "theorem-7-1-1f"
+label = "Theorem F (median labels are retracts by comparator-inverter networks)"
+aliases = ["CI-net", "comparator-inverter network", "Feder's retraction"]
+type = "theorem"
+summary = """For every set X of t-bit median labels there is a network of comparators and inverters on t lines that maps every t-bit input into X and fixes each element of X; it is built by enforcing the order relations between columns in a fixed topological sequence."""
+defined_in = ["pf0b:7.1.1"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "A comparator sends (x, y) to (x AND y, x OR y) on its upper and lower lines; an inverter complements one line. Every module changes exactly one output bit when one input bit changes, so a CI-net computes a homomorphism of the t-cube; the example network (69) maps 0010 to 0111 and acts on all 16 inputs as listed in (70).", at = "pf0b:p26", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.26-27" },
+  { kind = "theorem", text = "Every set X of t-bit median labels is realised by a CI-net computing f with f(x) in X for all x and f(x) = x for x in X (Feder, Memoirs AMS 555 (1995), Lemma 3.37; Wiedemann, thesis 1986).", at = "pf0b:p27", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.27" },
+  { kind = "construction", text = "For columns i < j at least three of 00, 01, 10, 11 occur; a missing 00, 01, 10 or 11 gives the relation NOT j -> i, j -> i, i -> j or i -> NOT j (with contrapositives). The relations on the 2t literals are acyclic, so sort them topologically into u1..u2t with u(2t+1-j) = NOT uj (72); then for d = 2t-2 down to 1 and k = 1..t - ceil(d/2), if uk <= u(k+d) relates columns i < j, append to lines i, j a comparator, wrapped in inverters on each line whose literal is complemented (73). Exercise 89 shows each cluster keeps earlier relations and enforces a new one; by Theorem S the output lies in X.", at = "pf0b:p27", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.27-28" },
+  { kind = "example", text = "Table 2's labels give the relations (71) (none between columns 3 and 5) and the sort (72); the first clusters enforce 1 -> 7, 1 -> NOT 4, 1 -> NOT 2 and 4 -> 7, giving network (74).", at = "pf0b:p27", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.27-28" },
+  { kind = "theorem", text = "A retraction of G onto X is a homomorphism onto X fixing X (Hell 1974); Theorem F makes every set of t-dimensional median labels a retract of the t-cube.", at = "pf0b:p28", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.28" },
+  { kind = "example", text = "Readback: from Table 2's 12 labels the construction yields 36 literal relations (pairs as in (71)), accepts (72) as an antisymmetric topological sort, emits 18 comparator clusters beginning as printed, and the network maps all 128 inputs onto exactly the 12 labels, fixing each; (69) reproduces all 16 values of (70).", at = "pf0b:p28", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)" }
+]
+relations = [
+  { rel = "requires", to = "median-graph", standing = "observed", evidence = "pf0b p.27 (sources/registry.tsv:fasc0b.ps.gz)" },
+  { rel = "requires", to = "theorem-7-1-1s", standing = "observed", evidence = "pf0b p.28 (sources/registry.tsv:fasc0b.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q06", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05C60", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Isomorphism problems in graph theory (reconstruction conjecture, etc.) and homomorphisms (subgraph embedding, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "94C11", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement" }
+]
+merged_into = ""
