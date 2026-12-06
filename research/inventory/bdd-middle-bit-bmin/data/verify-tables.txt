@@ -1,0 +1,11 @@
+ok  Table 1 Bmin(Z8): printed 756, MSB-first reading 756, LSB-first reading 1853
+ok  Table 1 Bmax(Z8): printed 6791, MSB-first reading 6791, LSB-first reading 2180
+BAD Table 2 Bmin(Z8,8 base): printed 9700, MSB-first reading 9944, LSB-first reading 10678
+ok  Table 2 Bmax(Z8,8 base): printed 28678, MSB-first reading 28678, LSB-first reading 27425
+ok  Table 1 Bmin(Z12): printed 21931, MSB-first reading 21931, LSB-first reading 128200
+ok  Table 1 Bmax(Z12): printed 866283, MSB-first reading 866283, LSB-first reading 188417
+ok  Table 2 Bmin(Z12,12 base): printed 648957, MSB-first reading 648957, LSB-first reading 706592
+BAD Table 2 Bmax(Z12,12 base): printed 4224195, MSB-first reading 4209095, LSB-first reading 4018938
+ok  Table 2 Bmin(Z16,8 base): printed 157061, MSB-first reading 157061, LSB-first reading 259899
+ok  Table 2 Bmax(Z16,8 base): printed 1236251, MSB-first reading 1236251, LSB-first reading 1028534
+2 disagreement(s) in total (8x8 best, 12x12 worst); run 2026-12-06 in two parts (Z8, then Z12 and Z16)
