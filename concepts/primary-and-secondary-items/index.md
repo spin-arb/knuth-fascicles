@@ -60,6 +60,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f7.textxt:122`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-122) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 161, line $-3$ of answer 20 | answer | Strengthens 'could be secondary' to 'should be secondary' in answer 20. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

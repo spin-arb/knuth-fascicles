@@ -89,6 +89,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f6.textxt:143`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-143) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 229, replacement for first two lines of answer 233 | answer | Replaces the first two lines of answer 233 with a corrected sequence of resolution steps C9 through C18 and onward. | (observed) |
 | [`err4f6.textxt:145`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-145) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 229, in answer 237 | math | Corrects the counts in answer 237 (pigeonhole reduction): m+1 pigeons into m holes, 6m(m-1) new clauses and 2m(m-1) new variables, reducing m+1 to m. | (observed) |
 | [`err4f6.textxt:146`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-146) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 231, in answer 245 | answer | Fixes answer 245: conditioning on the negated edge variable deletes the edge, conditioning on the variable also complements, and a conditioned set's literals b, e change polarity. | (observed) |
+| [`err4f7.textxt:333`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-333) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 285, more for that new section | answer | Adds a supplementary answer for exercise 231 (solution by S. Li): a linear refutation using the multivalued encoding of 3-colouring. | (provisional) |
 
 ## Classifications
 

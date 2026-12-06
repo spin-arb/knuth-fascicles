@@ -34,6 +34,17 @@ Hopcroft and Karp's method, SICOMP 2 (1973). Start from any maximal matching (H1
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f7.textxt:12`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-12) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. ix, near the bottom | algorithm | Changes two data-structure ranges in the Hopcroft-Karp foretaste: one index now starts at 0, and the level stack STACK[l] is replaced by an array BOY[l] indexed from 1 to min(M,N). | (observed) |
+| [`err4f7.textxt:13`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-13) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. x, line 3 | algorithm | Adds GLINK to the list of arrays that describe the bipartite graph for Algorithm H. | (observed) |
+| [`err4f7.textxt:14`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-14) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. x, in line 13 and step H12 | algorithm | Renames the array STACK to BOY in line 13 of page x and in step H12 of Algorithm H. | (observed) |
+| [`err4f7.textxt:15`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-15) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. xi, in steps H15, H16, H17 | algorithm | Renames STACK to BOY at six places in steps H15-H17 of Algorithm H. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

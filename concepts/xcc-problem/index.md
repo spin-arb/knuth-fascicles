@@ -70,6 +70,17 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f7.textxt:38`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-38) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 54, line $-9$ | wording | Rewords 'secondary items of o union o-prime' as the secondary items of o and of o-prime. | (observed) |
+| [`err4f7.textxt:45`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-45) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 72, line $-12$ | math | Changes the index range of the array SS from s < T0 to s <= T0. | (provisional) |
+| [`err4f7.textxt:339`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-339) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 289, more for that new section | answer | Adds the answer to new exercise 487 and an 8 by 8 puzzle on which Algorithm S needs 93 megamems against 59 gigamems for Algorithm C+. | (provisional) |
+| [`err4f7.textxt:340`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-340) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 289, still more for that new section | answer | Adds the answer to new exercise 488 (a large win for Algorithm S and domain consistency), a Latin-square fillomino and another solution to exercise 297. | (provisional) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

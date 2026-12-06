@@ -75,6 +75,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 |---|---|---|---|---|---|
 | [`all4a-pre.ps.gz:66`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-66) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 59, beginning at line 3 after (36) and continuing into page 60 | algorithm | The description of the data structures for Algorithm C (core computation for Horn clauses) and the algorithm itself are rewritten, with fields CONCLUSION, COUNT, TRUTH, LAST, PREV, START, an array MEM and a stack, in six steps C1-C6. | (observed) |
 | [`err4f0.textxt:37`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-37) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 60, line 22 and 23 | bibliography | A single vague journal reference on linear-time Horn satisfiability is replaced by two named papers (Dowling and Gallier 1984; Scutella 1990). | (observed) |
+| [`err4f7.textxt:241`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-241) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 216, lines 7--9 of answer 272 | answer | Replaces lines 7-9 of answer 272 with corrected counts (34 values ruled out immediately, 17 further Horn-core deductions) and example implications. | (observed) |
 
 ## Research
 

@@ -68,6 +68,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
 | [`err4f5.textxt:74`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-74) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 150, in exercise 225 | wording | Exercise 225: specifies the 'one-sided' 6x15 case. | (observed) |
+| [`err4f7.textxt:256`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-256) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 222, line $-6$ | wording | Qualifies 'polyominoes without' as 'reasonable' polyominoes on line -6 of page 222. | (observed) |
 
 ## Research
 

@@ -69,6 +69,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 |---|---|---|---|---|---|
 | [`all4a-pre.ps.gz:438`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-438) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 790, new paragraph appended to answer 36 | history | Answer 36 adds that the Fuss-Catalan numbers were first studied by N. Fuss (1791). | (provisional) |
 | [`err4f4.textxt:11`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-11) | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | p. 12, line 8 | bibliography | Corrects the end page of Catalan's 1838 Journal de math. article (draft page 9 gives 508-515). | (observed) |
+| [`err4f7.textxt:337`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-337) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 287, 288, and 289, more for that new section | answer | Adds a supplementary answer for exercise 306 (pages 287-289): generating-function analysis based on Catalan numbers. | (provisional) |
 
 ## Research
 

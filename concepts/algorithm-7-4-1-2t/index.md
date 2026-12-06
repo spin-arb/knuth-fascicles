@@ -34,6 +34,17 @@ Tarjan's one-pass method: a depth-first search that keeps the inactive but unset
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f7.textxt:7`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-7) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. viii, line 13 | cross-ref | Renumbers a forward reference to an exercise of Section 7.4.1.2 (from 50 to 60) in the strong-components foretaste. | (observed) |
+| [`err4f7.textxt:8`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-8) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. viii, line $-11$ | algorithm | Drops ROOT from the list of vertex pointer variables used by Tarjan's strong-components algorithm (Algorithm T). | (observed) |
+| [`err4f7.textxt:9`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-9) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. viii, line $-4$ | algorithm | Removes the assignment to ROOT from a step of Algorithm T, leaving only the moves to w and the PARENT sentinel. | (observed) |
+| [`err4f7.textxt:10`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-10) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. ix, lines 3 and 4 | algorithm | Replaces the comparison with ROOT by a comparison with w in the step of Algorithm T that tests for the last component, completing the removal of ROOT. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

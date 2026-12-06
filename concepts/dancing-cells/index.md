@@ -26,6 +26,14 @@ No locations recorded yet.
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f7.textxt:42`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-42) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 63, near the top | cross-ref | Adds exercise 315 to a cross-reference near the top of page 63 and adds 'at a dangerous time' to a statement about domains becoming empty. | (observed) |
+
 ## Classifications
 
 No external classifications recorded yet.

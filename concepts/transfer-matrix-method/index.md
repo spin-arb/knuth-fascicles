@@ -28,6 +28,15 @@ Enumeration by propagating counts over a finite set of boundary states, column b
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f7.textxt:147`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-147) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 170, line 8 of answer {55(c)} | math | Corrects an exponent in a trace formula in line 8 of answer 55(c). | (observed) |
+| [`err4f7.textxt:151`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-151) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 172, in answer 62 | math | Corrects a subscript and the coefficients of a recurrence for c_{n+1}(0,1) in answer 62. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

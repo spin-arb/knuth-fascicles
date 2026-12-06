@@ -70,6 +70,8 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 |---|---|---|---|---|---|
 | [`err4f1.textxt:100`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-100) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 214, in answer 152 | new-text | Adds results on sifting for the hundred-variable case (node counts before and after) and a record ordering found by F. Stappers in 2010. | (observed) |
 | [`err4f1.textxt:45`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-45) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 113, line 11 after {\eq(107)} | typo | Adds the missing 'has' in 'has been entirely computed'. | (observed) |
+| [`err4f7.textxt:43`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-43) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 68, at the left of {\eq(123)} | notation | Changes the equality sign at the left of (123) to an assignment arrow for the quantity FR(i). | (observed) |
+| [`err4f7.textxt:271`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-271) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 230, lines $-3$ and $-2$ of answer 331 | algorithm | Rewrites the end of answer 331 with explicit updates of TRY(i) and the failure rate FR(i) in steps C7+ and later, replacing a reference to step C8+. | (observed) |
 
 ## Research
 

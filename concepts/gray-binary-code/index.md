@@ -68,6 +68,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f2.textxt:15`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-15) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 6, line 4 | cross-ref | Placeholder reference to the ruler function, 7.1-(00), resolved to equation 7.1.3-(44). | (observed) |
 | [`err4f2.textxt:33`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-33) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 29, last line of exercise 17 | wording | Exercise 17 (Karnaugh map): "changes" made precise as "position changes". | (observed) |
 | [`err4f2.textxt:36`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-36) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 31, replacement for line 4 of exercise 29 | math | Exercise 29 (average numerical error of Gray-coded transmission): the averaged quantity is corrected to \|g^{-1}(g(k) XOR p) - k\| over 0 <= k < 2^n, normalised by 2^n. | (observed) |
+| [`err4f7.textxt:175`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-175) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 183, replacement for answer {109(a)} | answer | Replaces answer 109(a) with a corrected parity argument on the reflected Gray code that relates labels at positions differing by 2^(n-1)+2^(n-2). | (observed) |
 
 ## Research
 
