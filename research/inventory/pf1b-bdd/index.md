@@ -9,7 +9,7 @@ Investigation `research/inventory/pf1b-bdd/`.
 # pf1b-bdd
 
 - **Record**: [`research/inventory/pf1b-bdd/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/pf1b-bdd/)
-- **Programme**: `fascicle-inventory`
+- **Programme**: unknown
 - **Log**: [`research/inventory/pf1b-bdd/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/LOG.md)
 - **Data files**: 3
 

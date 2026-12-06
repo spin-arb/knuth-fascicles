@@ -9,7 +9,7 @@ Investigation `research/inventory/pf1a-bitwise/`.
 # pf1a-bitwise
 
 - **Record**: [`research/inventory/pf1a-bitwise/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/pf1a-bitwise/)
-- **Programme**: `fascicle-inventory`
+- **Programme**: unknown
 - **Log**: [`research/inventory/pf1a-bitwise/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/LOG.md)
 - **Data files**: 1
 

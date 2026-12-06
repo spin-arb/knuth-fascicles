@@ -9,7 +9,7 @@ Investigation `research/inventory/pf0b-boolean-basics/`.
 # pf0b-boolean-basics
 
 - **Record**: [`research/inventory/pf0b-boolean-basics/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/pf0b-boolean-basics/)
-- **Programme**: `fascicle-inventory`
+- **Programme**: unknown
 - **Log**: [`research/inventory/pf0b-boolean-basics/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/LOG.md)
 - **Data files**: 14
 

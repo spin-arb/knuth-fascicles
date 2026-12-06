@@ -9,7 +9,7 @@ Investigation `research/inventory/v2-stable-statistics/`.
 # Volume 2 stable statistics
 
 - **Record**: [`research/inventory/v2-stable-statistics/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/v2-stable-statistics/)
-- **Programme**: `fascicle-inventory`
+- **Programme**: unknown
 - **Log**: [`research/inventory/v2-stable-statistics/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-stable-statistics/README.md)
 - **Data files**: 0
 

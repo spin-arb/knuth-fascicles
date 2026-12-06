@@ -9,7 +9,7 @@ Investigation `research/inventory/pf0c-boolean-evaluation/`.
 # pf0c-boolean-evaluation
 
 - **Record**: [`research/inventory/pf0c-boolean-evaluation/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/pf0c-boolean-evaluation/)
-- **Programme**: `fascicle-inventory`
+- **Programme**: unknown
 - **Log**: [`research/inventory/pf0c-boolean-evaluation/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/LOG.md)
 - **Data files**: 4
 

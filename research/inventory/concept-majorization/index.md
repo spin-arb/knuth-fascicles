@@ -9,7 +9,7 @@ Investigation `research/inventory/concept-majorization/`.
 # concept-majorization
 
 - **Record**: [`research/inventory/concept-majorization/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/concept-majorization/)
-- **Programme**: `fascicle-inventory`
+- **Programme**: unknown
 - **Data files**: 3
 
 An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.

@@ -9,7 +9,7 @@ Investigation `research/inventory/concepts-graph-traversal-matching/`.
 # concepts-graph-traversal-matching
 
 - **Record**: [`research/inventory/concepts-graph-traversal-matching/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/concepts-graph-traversal-matching/)
-- **Programme**: `fascicle-inventory`
+- **Programme**: unknown
 - **Log**: [`research/inventory/concepts-graph-traversal-matching/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/LOG.md)
 - **Data files**: 2
 

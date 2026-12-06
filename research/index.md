@@ -18,7 +18,13 @@ The canonical records cite the investigations that established them. Each invest
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 | 35 |
 | [err4f2-targets](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2-targets/) | – | – | – |
 
-## fascicle-inventory
+## ontology-design
+
+| Investigation | Findings | Tools | Concepts citing |
+|---|---|---|---|
+| [exercise-semantics](https://spin-arb.github.io/knuth-fascicles/research/ontology/exercise-semantics/) | 2 observation, 1 schema, 1 operation | 2 | – |
+
+## research/inventory/
 
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
@@ -33,6 +39,7 @@ The canonical records cite the investigations that established them. Each invest
 | [concepts-satisfiability](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-satisfiability/) | 3 observation, 1 operation | 3 | – |
 | [debruijn-operative-readback](https://spin-arb.github.io/knuth-fascicles/research/inventory/debruijn-operative-readback/) | 4 observation, 1 counterexample | 1 | 6 |
 | [exercise-content-7-2-2: what the 7.2.2 exercises establish](https://spin-arb.github.io/knuth-fascicles/research/inventory/exercise-content-7-2-2/) | 2 observation, 1 operation | – | – |
+| [Verify err4f7 heads 24-25: graceful digraphs (v4f7 pp.25-26)](https://spin-arb.github.io/knuth-fascicles/research/verify/graceful-digraphs-err4f7/) | 4 observation, 1 oracle, 1 operation | 4 | – |
 | [initial-research-surface](https://spin-arb.github.io/knuth-fascicles/research/inventory/initial-research-surface/) | 23 observation, 5 operation, 4 oracle, 4 counterexample, 3 conjecture, 2 obstruction, 1 unknown | 5 | 6 |
 | [nim-field-operative](https://spin-arb.github.io/knuth-fascicles/research/inventory/nim-field-operative/) | 1 observation, 1 obstruction, 1 operation, 1 conjecture | 1 | 2 |
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | 6 observation, 4 next, 2 operation | 12 | 20 |
@@ -53,15 +60,3 @@ The canonical records cite the investigations that established them. Each invest
 | [Multiple-precision Newton division](https://spin-arb.github.io/knuth-fascicles/research/inventory/v2-newton-division/) | – | – | – |
 | [Volume 2 stable statistics](https://spin-arb.github.io/knuth-fascicles/research/inventory/v2-stable-statistics/) | 2 observation, 1 counterexample, 1 unknown | – | 2 |
 | [Optimum binary search trees: bounded investigation](https://spin-arb.github.io/knuth-fascicles/research/inventory/v3-optimum-bst/) | 2 observation, 2 operation, 1 obstruction | – | 3 |
-
-## ontology-design
-
-| Investigation | Findings | Tools | Concepts citing |
-|---|---|---|---|
-| [exercise-semantics](https://spin-arb.github.io/knuth-fascicles/research/ontology/exercise-semantics/) | 2 observation, 1 schema, 1 operation | 2 | – |
-
-## reproduce-and-verify
-
-| Investigation | Findings | Tools | Concepts citing |
-|---|---|---|---|
-| [Verify err4f7 heads 24-25: graceful digraphs (v4f7 pp.25-26)](https://spin-arb.github.io/knuth-fascicles/research/verify/graceful-digraphs-err4f7/) | 4 observation, 1 oracle, 1 operation | 4 | – |

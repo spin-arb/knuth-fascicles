@@ -9,7 +9,7 @@ Investigation `research/inventory/concepts-dancing-links/`.
 # concepts-dancing-links
 
 - **Record**: [`research/inventory/concepts-dancing-links/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/concepts-dancing-links/)
-- **Programme**: `fascicle-inventory`
+- **Programme**: unknown
 - **Log**: [`research/inventory/concepts-dancing-links/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/LOG.md)
 - **Data files**: 2
 

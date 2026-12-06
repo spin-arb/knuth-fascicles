@@ -9,7 +9,7 @@ Investigation `research/inventory/v3-optimum-bst/`.
 # Optimum binary search trees: bounded investigation
 
 - **Record**: [`research/inventory/v3-optimum-bst/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/v3-optimum-bst/)
-- **Programme**: `fascicle-inventory`
+- **Programme**: unknown
 - **Log**: [`research/inventory/v3-optimum-bst/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v3-optimum-bst/README.md)
 - **Data files**: 0
 

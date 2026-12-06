@@ -9,7 +9,7 @@ Investigation `research/verify/graceful-digraphs-err4f7/`.
 # Verify err4f7 heads 24-25: graceful digraphs (v4f7 pp.25-26)
 
 - **Record**: [`research/verify/graceful-digraphs-err4f7/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/verify/graceful-digraphs-err4f7/)
-- **Programme**: `reproduce-and-verify`
+- **Programme**: unknown
 - **Log**: [`research/verify/graceful-digraphs-err4f7/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/graceful-digraphs-err4f7/README.md)
 - **Data files**: 32
 

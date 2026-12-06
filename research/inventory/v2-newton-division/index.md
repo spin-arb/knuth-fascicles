@@ -9,7 +9,7 @@ Investigation `research/inventory/v2-newton-division/`.
 # Multiple-precision Newton division
 
 - **Record**: [`research/inventory/v2-newton-division/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/v2-newton-division/)
-- **Programme**: `fascicle-inventory`
+- **Programme**: unknown
 - **Log**: [`research/inventory/v2-newton-division/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-newton-division/README.md)
 - **Data files**: 0
 

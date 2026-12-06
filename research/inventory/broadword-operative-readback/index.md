@@ -9,7 +9,7 @@ Investigation `research/inventory/broadword-operative-readback/`.
 # broadword-operative-readback
 
 - **Record**: [`research/inventory/broadword-operative-readback/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/broadword-operative-readback/)
-- **Programme**: `fascicle-inventory`
+- **Programme**: unknown
 - **Log**: [`research/inventory/broadword-operative-readback/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/LOG.md)
 - **Data files**: 1
 
