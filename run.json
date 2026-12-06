@@ -5,11 +5,11 @@
   "custodian": "e600e7c8609c06e9",
   "custody_deadline": "2026-12-07T00:05:03Z",
   "mode": "swarm",
-  "reason": "started",
+  "reason": "pref swarm 5 (owner bound 5 < target 8); shared preference: errata resolution for the files still at 0% (Fascicles 5, 6, 7 and Volume 4B), and repairing Fascicle 3's PR #61; launching",
   "requested": 5,
   "started": null,
   "started_at": "2026-12-06T22:05:03Z",
-  "state": "launching",
+  "state": "active",
   "unarchived": null,
-  "updated_at": "2026-12-06T22:05:03Z"
+  "updated_at": "2026-12-06T22:05:08Z"
 }
