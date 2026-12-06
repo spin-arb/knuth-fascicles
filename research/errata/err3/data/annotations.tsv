@@ -1,0 +1,56 @@
+ord	unit	item	nature	concepts	standing	summary
+5	v3	v3:p46	figure	none	provisional	Figure 4 is replaced by a high-resolution version (the replacement figure file is named levy.471); page 46 falls between the 5.1.2 and 5.1.4 item pages of the index sheet, so the section is not fixed.
+6	v3:5.1.4	v3:p64	new-text	none	observed	A sentence is appended after equation (53) reporting that the asymptotic expansion has been computed to a much higher order by Ekhad, Kauers and Zeilberger (2024 arXiv paper).
+7	v3:5.2.1	v3:p93	table	none	observed	One timing entry of Table 5 (increments 4 2 1) is changed in its last digit (274.42u to 274.41u).
+8	v3:5.2.1	v3:p93:l-5	math	none	observed	Two lines are replaced by a statement that the increment sequence 1,5,19,41,109,209,505,... combines two Sedgewick-type sequences with a proven O(N^(4/3)) worst case.
+9	v3:5.2.1	v3:p95:l-5	math	none	observed	The description of the increment rule is replaced by an explicit floor formula for h_s (a 4/5 times 9/4-power form) instead of the 2.25h_s variant.
+10	v3	v3:p170:l9	bibliography	none	provisional	A citation year (1929) is expanded to a London 1929-1930 publication; page 170 lies between the 5.2.4 and 5.2.5 item pages.
+11	v3	v3:p179	history	none	provisional	A new epigraph is added mid-page: Gessner's 1548 Pandectae recipe for making an index by cutting slips and sorting them (with a free translation in the entry).
+12	v3	v3:p192:l16	bibliography	none	provisional	The volume number of a Russian computational-mathematics journal citation changes from 62 to 61.
+13	v3	v3:p197	new-exercise	none	provisional	New exercise 37 (rating HM39, Stanley 1981): a log-concavity inequality for entries of a graph matrix defined after equation (33); its answer is added on page 658 (entry 47).
+14	v3:5.3.3	v3:p207:l1	wording	none	observed	The opening line of Section 5.3.3 says n distinct elements instead of n elements.
+15	v3:5.3.3	v3:5.3.3:thm-L	math	none	observed	Five clarifying line edits in the proof of Theorem L (merge insertion bound): distinctness of elements, induction on n rather than q, and the numerical side condition.
+16	v3:5.3.3	v3:p215	figure	none	observed	The caption of Figure 41 is reworded to name a partial ordering in the selection.
+17	v3:5.3.4	v3:p224:l1	typo	none	observed	A word misspelled in the line below Figure 48 is corrected; the entry says only the 2021 and 2022 printings had the error.
+18	v3	v3:p246:ex-67	exercise	none	provisional	The difficulty rating of exercise 67 is lowered from M48 to M46; page 246 is after the last 5.3.4 item page and before the first 5.4.1 item page.
+19	v3	v3:p296:l12	math	none	provisional	A sign factor (-1)^m is added to the value of q_m(+-2); page 296 lies between 5.4.2 and 5.4.4 item pages.
+20	v3	v3:p369:l-19	typo	none	provisional	The words to be are restored in a sentence about something needing to be replenished; page 369 is inside the 5.4.9 item range but the line is unattached to an item.
+21	v3	v3:p379:ex-27	math	none	provisional	In exercise 27 the hashing-like scheme throws a single ball into one urn per step rather than m_k balls; page 379 is past the last 5.4.9 item page.
+22	v3:6.1	v3:p400:l9	bibliography	none	observed	A publisher's place in a reference changes from Reading, Mass. to Cambridge, Mass.
+23	v3:6.2.2	v3:6.2.2:alg-G	algorithm	none	observed	In step G4 the distance variable l_k is made explicit as the node's LEVEL field.
+24	v3	v3:p457:ex-29	exercise	none	provisional	The rating of exercise 29 is lowered from 40 to 30 (a solved research-level problem); page 457 lies between 6.2.2 and 6.2.3 item pages.
+25	v3	v3:p478:l-14	bibliography	none	provisional	A cited page range is corrected at its end (540-546 to 540-545); page 478 lies between 6.2.3 and 6.3 item pages.
+26	v3	v3:p480:ex-21	exercise	none	provisional	A condition that N is positive is added to exercise 21.
+27	v3:6.3	v3:6.3:prog-T	program	none	provisional	Register letters in three lines of a program change (Q to X) on pages 493-494. The head names Program P while the index sheet puts Program 6.3T on these pages, so the item is the page-matched candidate.
+28	v3	v3:p510:ex-43	exercise	none	provisional	The rating of exercise 43 is raised from HM40 to HM42; page 510 is after the last 6.3 item page and before the first 6.4 item page.
+29	v3:6.4	v3:p518:l12	bibliography	none	observed	A cited page range is corrected at its end (461-471 to 461-472).
+30	v3:6.4	v3:p527:l-4	figure	none	observed	A damaged display in equation (21) (a shaded array of cells) is replaced by the intact version; the entry says some recent printings had it damaged.
+31	v3:6.4	v3:p531:l-1	wording	none	observed	The line before equation (31) says M is prime and greater than, instead of prime greater than.
+32	v3:6.4	v3:6.4:alg-R	algorithm	none	observed	A termination sentence is replaced by one that decrements N and then terminates; the page 534 lies inside Algorithm R's pages 533-534.
+33	v3	v3:p562:l-11	math	none	provisional	A passage on inverted lists is rewritten: a list for any one attribute occupies at most a million bits, i.e. at most 34 tracks; page 562 is past the last 6.4 item.
+34	v3	v3:p584:ans-2	new-text	none	provisional	A new answer 2 to the Notes on the Exercises: such exercises often extend the main text's material.
+35	v3	v3:p594:ans-16	new-text	none	provisional	The answer is amplified with a definition of q-factorials and the q-exponential.
+36	v3	v3:p594:ans-20	typo	none	provisional	A stray parenthesised marker '(2)' before a bold number in line 2 of the answer is removed.
+37	v3	v3:p595	answer	none	provisional	A paragraph of an answer (continuing to page 596) pointing to a later section is removed.
+38	v3	v3:p610:ans-22	answer	none	provisional	The first two lines of the answer are rewritten: zero ways when m exceeds N, otherwise pad the shape with zeros.
+39	v3:5.1.4	v3:p612:ans-33	bibliography	none	provisional	A cited page range start changes (40-70 to 49-70); the page also holds 5.1.4's Algorithm H answer, so the unit is the page-matched section.
+40	v3:5.2	v3:p615:ans-45	bibliography	none	observed	The page range of a 2007 journal citation is added (211-234).
+41	v3:5.2	v3:5.2:alg-D′	algorithm	none	observed	The correction in Algorithm D' (dated Dec 2019) sets COUNT[K_r] to r-1 instead of r.
+42	v3:5.2.3	v3:p642:ans-16	math	none	observed	Two lines of the answer's recurrence are corrected: base case A_1=0, and a term 2^(l+1)-2 becomes 2^(l+1)-l-2.
+43	v3	v3:p649:ans-18	wording	none	provisional	Two words are swapped (element becomes key) in line -10 of the answer.
+44	v3	v3:p657:ans-28	wording	none	provisional	The word optimal is changed to optimum in line 2 of the answer.
+45	v3	v3:p657:ans-31	answer	none	provisional	Replacement for the answer's tail: a 2023 comparison-exchange tree by Filip Stappers achieves the stated bound, with average 7 comparison-exchanges.
+46	v3	v3:p657:ans-32	new-text	none	provisional	New answer 32: Stappers showed S_e(n)=S(n) for n=6 and 7.
+47	v3	v3:p658:ans-37	new-text	none	provisional	New answer to exercise 37 (added on page 197): the log-concavity has an algebraic proof (JCT A31, 1981) but no combinatorial one is known.
+48	v3	v3:p659:ans-12	math	none	provisional	Two subscripts in answer 12 are corrected (X_{n-k} to X_{n+1-k}; X_{r-k} to X_{r+k}).
+49	v3	v3:p660:ans-18	bibliography	none	provisional	A new answer 18 is a Kollar citation (Computers and Artificial Intelligence 5, 1986), moved from answer 22.
+50	v3	v3:p680:ans-1	figure	none	provisional	The bottom illustration of answer 1 (a numbered grid) is replaced because it was damaged in some recent printings.
+51	v3	v3:p690:ans-25	cross-ref	none	provisional	A reference to exercise 22(c) becomes exercise 23(c).
+52	v3	v3:p697:ans-15	wording	none	provisional	The end of answer 15 is reworded to say if we need k stops.
+53	v3:6.2.2	v3:p711:ans-29	answer	optimum-binary-search-tree	provisional	Replacement answer 29: the worst binary search tree is a degenerate one (22.907 comparisons); Hamilton's theorem says some degenerate tree is always worst, so pessimal trees can be found in O(n log n) steps.
+54	v3:6.2.2	v3:p713:ans-44	algorithm	none	provisional	The answer's variable j is optionally also given a weight WT(X_j) equal to the sum of its subtree weights.
+55	v3	v3:p719:ans-1	math	none	provisional	A figure value in the root node of answers 1 and 2 changes from 223 to 233.
+56	v3	v3:p727:ans-34	math	none	provisional	Parts of the answer are replaced by a longer argument comparing two sums via exponential bounds; Burnol (arXiv, 2026) is cited.
+57	v3	v3:p736:ans-43	math	none	provisional	The asymptotic C_N is corrected to 1+1 over 8 rho.
+58	v3	v3:p752	index	none	observed	The Where-defined column of Appendix C (Index to Algorithms and Theorems), pages 752-756, is converted to section-sign form (1.1 becomes section 1.1).
+59	v3	v3:p759	index	none	observed	A collected list of index changes to Volume 3 beginning on page 759 (new entries and corrections); the entry says deletions are usually not marked.
