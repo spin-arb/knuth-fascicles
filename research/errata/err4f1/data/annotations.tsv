@@ -1,5 +1,5 @@
 ord	unit	item	nature	concepts	incorporated	standing	summary	unrecorded_targets
-5	v4f0:back-cover	v4f0:back-cover:l10	typo	none	not applicable (fascicle-only)	observed	Restores the missing space after a full stop in Fascicle 0's back-cover blurb (the entry is filed in the Fascicle 1 errata; the head's page token is a font glyph, so the location is the back cover).	
+5	v4f0:back-cover	unknown	typo	none	not applicable (fascicle-only)	observed	Restores the missing space after a full stop in Fascicle 0's back-cover blurb (the entry is filed in the Fascicle 1 errata; the head's page token is a font glyph, so the location is the back cover).	
 6	v4f1:preface	v4f1:pii:l-14	wording	none	not applicable (fascicle-only)	observed	Changes the year in the imprint's copyright line to a roman-numeral form.	
 7	v4f1:preface	v4f1:piii:l-7	typo	none	not applicable (fascicle-only)	observed	Corrects the spelling of 'subsection' in the front matter.	
 8	v4f1:preface	v4f1:pvi:l5	wording	none	not applicable (fascicle-only)	observed	Renames the # symbol in the preface as 'number sign or hash mark' instead of 'sharp sign'.	
@@ -115,4 +115,4 @@ ord	unit	item	nature	concepts	incorporated	standing	summary	unrecorded_targets
 118	v4f1:7.1.4	v4f1:7.1.4:ans-260	math	none	v4a 1st printing (file note)	observed	Corrects a value (n=10 becomes n=100).	
 119	v4f1:7.1.4	v4f1:p243:l6	bibliography	none	v4a 1st printing (file note)	provisional	Corrects an end page (2042-2047 becomes 2042-2048) in a 1996 IEEE Transactions IT citation at the end of answer 264; page 243 also holds displaced material, so the line is provisional.	
 120	v4f1:7.1.4	v4f1:7.1.4:ans-265	answer	binary-decision-diagram	v4a 1st printing (file note)	observed	Adds the answer to new exercise 265: counts c_j bottom-up as in Algorithm C, then a top-down selection of the m-th solution.	
-121	v4f1:index	v4f1:pindex	index	none	not applicable (fascicle-only)	observed	Collects miscellaneous changes to the fascicle's index, including new entries caused by the amendments; the index lines serve as an index to this errata document.	
+121	v4f1:index	v4f1:p244	index	none	not applicable (fascicle-only)	observed	Collects miscellaneous changes to the fascicle's index, including new entries caused by the amendments; the index lines serve as an index to this errata document.	

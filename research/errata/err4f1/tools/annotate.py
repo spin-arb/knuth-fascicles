@@ -16,7 +16,7 @@ def a(n, unit, item, nature, concepts, inc, standing, summary, unrec=""):
     R.append((n, unit, item, nature, concepts, inc, standing, summary, unrec))
 
 
-a(5, "v4f0:back-cover", "v4f0:back-cover:l10", "typo", "none", NA, O, "Restores the missing space after a full stop in Fascicle 0's back-cover blurb (the entry is filed in the Fascicle 1 errata; the head's page token is a font glyph, so the location is the back cover).")
+a(5, "v4f0:back-cover", "unknown", "typo", "none", NA, O, "Restores the missing space after a full stop in Fascicle 0's back-cover blurb (the entry is filed in the Fascicle 1 errata; the head's page token is a font glyph, so the location is the back cover).")
 a(6, P, "v4f1:pii:l-14", "wording", "none", NA, O, "Changes the year in the imprint's copyright line to a roman-numeral form.")
 a(7, P, "v4f1:piii:l-7", "typo", "none", NA, O, "Corrects the spelling of 'subsection' in the front matter.")
 a(8, P, "v4f1:pvi:l5", "wording", "none", NA, O, "Renames the # symbol in the preface as 'number sign or hash mark' instead of 'sharp sign'.")
@@ -132,7 +132,7 @@ a(117, T4, "v4f1:7.1.4:ans-260", "math", "none", V4A, O, "Widens a range of n fr
 a(118, T4, "v4f1:7.1.4:ans-260", "math", "none", V4A, O, "Corrects a value (n=10 becomes n=100).")
 a(119, T4, "v4f1:p243:l6", "bibliography", "none", V4A, PR, "Corrects an end page (2042-2047 becomes 2042-2048) in a 1996 IEEE Transactions IT citation at the end of answer 264; page 243 also holds displaced material, so the line is provisional.")
 a(120, T4, "v4f1:7.1.4:ans-265", "answer", "binary-decision-diagram", V4A, O, "Adds the answer to new exercise 265: counts c_j bottom-up as in Algorithm C, then a top-down selection of the m-th solution.")
-a(121, IX, "v4f1:pindex", "index", "none", NA, O, "Collects miscellaneous changes to the fascicle's index, including new entries caused by the amendments; the index lines serve as an index to this errata document.")
+a(121, IX, "v4f1:p244", "index", "none", NA, O, "Collects miscellaneous changes to the fascicle's index, including new entries caused by the amendments; the index lines serve as an index to this errata document.")
 
 assert [r[0] for r in R] == list(range(5, 122)), "ordinals"
 os.makedirs(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"), exist_ok=True)
