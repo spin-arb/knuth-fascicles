@@ -1,0 +1,59 @@
+# Theorem J- (jump-down can square a BDD base)
+
+> Moving the top variable down k - 1 levels leaves fewer than B^2 nodes, and nearly quadratic growth does occur; consequently a jump-up can shrink a base to about its square root while a jump-down cannot shrink it below about half.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/concepts/theorem-7-1-4j-minus/
+
+Concept `theorem-7-1-4j-minus`, type theorem.
+
+# Theorem J- (jump-down can square a BDD base)
+
+Moving the top variable down k - 1 levels leaves fewer than B^2 nodes, and nearly quadratic growth does occur; consequently a jump-up can shrink a base to about its square root while a jump-down cannot shrink it below about half.
+
+- **Record**: `theorem-7-1-4j-minus` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/theorem-7-1-4j-minus.toml))
+- **Type**: theorem
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/pf1b/7.1.4/), p. 40 (draft pagination); observed): After a jump-down, B(f1^pi, ..., fm^pi) \< B(f1, ..., fm)^2.
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/sources/#src-fasc1b-ps-gz) p.40
+- **proof** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/pf1b/7.1.4/), p. 40 (draft pagination); observed): The extended truth table becomes the zipper of its halves, a1 a(2^(k-1)+1) a2 a(2^(k-1)+2) ... (7.1.3-(76)); each new bead is identified with an ordered pair of old subfunctions, as in melding (e.g. 12345678 -\> 15263748, bead 1526 = meld of 12 and 56).
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/sources/#src-fasc1b-ps-gz) p.40
+
+### Examples
+
+- **example** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/pf1b/7.1.4/), p. 41 (draft pagination); observed): f = x1 ? M_m(x2..x(m+1); x(2m+2)..xn) : M_m(x(m+2)..x(2m+1); NOT x(2m+2)..NOT xn), n = 1 + 2m + 2^m (eq. (103), complements read on the page image): a jump-down of 2m levels turns B(f) = 4n - 8m - 3 into B(f^pi) = 2n^2 - 8m(n - m) - 2(n - 2m) + 1, which the draft calls approximately (1/2)B(f)^2.
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/sources/#src-fasc1b-ps-gz) p.41
+
+### History
+
+- **history** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/pf1b/7.1.4/), p. 41 (draft pagination); observed): Bollig, Lobbing and Wegener (1996); see also exercise 149.
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/sources/#src-fasc1b-ps-gz) p.41
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/pf1b/7.1.4/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → analyses | [Swapping adjacent levels of a BDD base (Rudell's swap in place)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/concepts/bdd-level-swap/) | (observed) | pf1b p.40 ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/sources/#src-fasc1b-ps-gz)) |
+| → requires | [Melding of BDDs](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/concepts/bdd-melding/) | (observed) | pf1b p.40 ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/sources/#src-fasc1b-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/classifications/msc2020/) | [`68Q25`](https://zbmath.org/classification/?q=cc%3A68Q25) Analysis of algorithms and problem complexity | related | (provisional) | code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/classifications/msc2020/) | [`68P05`](https://zbmath.org/classification/?q=cc%3A68P05) Data structures | related | (provisional) | code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
