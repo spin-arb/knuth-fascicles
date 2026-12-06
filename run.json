@@ -1,15 +1,15 @@
 {
-  "archived": 0,
+  "archived": 1,
   "attempts": 0,
   "blocked": 0,
   "custodian": "532cd34665ca5820",
   "custody_deadline": "2026-12-06T17:59:05Z",
   "mode": "swarm",
-  "reason": "pref swarm 1; shared preference: automatic mathematical content exposure through the Zensical site (docs/journal/2026-12-06-site-exposure-preference, #52). 16:24Z: peer running (#53, #55 merged; #56 in CI; live-deploy check); next check armed; native archives=0; verified terminal retirements=0; outstanding custody=1",
+  "reason": "pref swarm 1 complete (preference: automatic mathematical content exposure through the Zensical site, docs/journal/2026-12-06-site-exposure-preference, #52): peer merged #53 (public-site reopened), #55 (exercise semantics, errata rows, MSC labels, record-driven exposure.test.py: 1414 gaps before, 0 after) and #56 (research layer: 33 investigations, findings, tools, distinct from canonical records); hold released, unpushed_work false, natively archived 16:31Z; open directions left on records: v4f2 section records for item-level errata, pinned ACM CCS vocabulary, findings notation; native archives=1; verified terminal retirements=0; outstanding custody=0; incidents none; closed before 17:59Z deadline; no refill or successor",
   "requested": 1,
   "started": 1,
   "started_at": "2026-12-06T15:59:05Z",
-  "state": "active",
-  "unarchived": 1,
-  "updated_at": "2026-12-06T16:24:44Z"
+  "state": "stopped",
+  "unarchived": 0,
+  "updated_at": "2026-12-06T16:31:09Z"
 }
