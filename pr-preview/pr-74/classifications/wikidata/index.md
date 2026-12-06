@@ -1,0 +1,1115 @@
+# Wikidata
+
+> The inventory's concepts mapped to Wikidata, grouped by code, with match strength, standing and evidence for each mapping.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/classifications/wikidata/
+
+Wikidata: an entity graph; an item is a thing, not a category.
+
+## Q1055112
+
+Authority entry: [https://www.wikidata.org/wiki/Q1055112](https://www.wikidata.org/wiki/Q1055112)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Boolean chain (straight-line Boolean computation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/boolean-chain/) | mathematical-object | related | (provisional) | Wikidata Query Service 2026-12-06: the English Wikipedia article 'Circuit complexity' is about Q1055112 ('circuit complexity') ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+
+## Q1065144
+
+Authority entry: [https://www.wikidata.org/wiki/Q1065144](https://www.wikidata.org/wiki/Q1065144)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/bipartite-matching/) | problem | broader external class | (observed) | Wikidata Q1065144 rev 2548945871 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'matching', description 'set of edges without common vertices'; matching as an edge set; Knuth's record is the optimisation problem |
+
+## Q1082910
+
+Authority entry: [https://www.wikidata.org/wiki/Q1082910](https://www.wikidata.org/wiki/Q1082910)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/integer-partition/) | mathematical-object | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'integer partition' |
+
+## Q10854318
+
+Authority entry: [https://www.wikidata.org/wiki/Q10854318](https://www.wikidata.org/wiki/Q10854318)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Natural correspondence between forests and binary trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/forest-binary-tree-correspondence/) | technique | close match | (provisional) | Wikidata item for the English Wikipedia article 'Left-child right-sibling binary tree' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q110612946
+
+Authority entry: [https://www.wikidata.org/wiki/Q110612946](https://www.wikidata.org/wiki/Q110612946)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/weak-component/) | mathematical-object | exact match | (observed) | Wikidata Q110612946 rev 1567649210 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Weak component', description 'partition of vertices of a directed graph' |
+
+## Q1144819
+
+Authority entry: [https://www.wikidata.org/wiki/Q1144819](https://www.wikidata.org/wiki/Q1144819)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Polyominoes (and their packing as exact cover)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/polyomino/) | mathematical-object | exact match | (observed) | Wikidata Q1144819 rev 2535912279 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'polyomino', description 'polyform whose cells are squares' |
+
+## Q1182161
+
+Authority entry: [https://www.wikidata.org/wiki/Q1182161](https://www.wikidata.org/wiki/Q1182161)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem 7.2.1.4D (Dedekind's functional equation for P(z))](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/theorem-7-2-1-4d/) | theorem | related | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Dedekind eta function; pf3b p.8 says Dedekind wrote eta for z^(1/24)/P(z) |
+
+## Q1196873
+
+Authority entry: [https://www.wikidata.org/wiki/Q1196873](https://www.wikidata.org/wiki/Q1196873)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Moody-Hollis bitwise maximal-clique algorithm](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/moody-hollis-maximal-cliques/) | algorithm | broader external class | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Clique problem' is about Q1196873 ('clique problem') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q1210082
+
+Authority entry: [https://www.wikidata.org/wiki/Q1210082](https://www.wikidata.org/wiki/Q1210082)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Prepostorder and postpreorder traversal](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/prepostorder/) | technique | broader external class | (provisional) | Wikidata item for the English Wikipedia article 'Tree traversal' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q1259393
+
+Authority entry: [https://www.wikidata.org/wiki/Q1259393](https://www.wikidata.org/wiki/Q1259393)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/union-find/) | algorithm | close match | (observed) | Wikidata Q1259393 rev 2575457396 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'disjoint-set data structure', description 'data structure that keeps track of a set of elements partitioned into a number of disjoint (nonoverlapping) subsets'; the item is the data structure; Knuth's record is the family of algorithms operating on it |
+
+## Q1268618
+
+Authority entry: [https://www.wikidata.org/wiki/Q1268618](https://www.wikidata.org/wiki/Q1268618)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Strings of nested parentheses and their encodings](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/nested-parentheses/) | mathematical-object | close match | (provisional) | Wikidata item for the English Wikipedia article 'Dyck language' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q1291626
+
+Authority entry: [https://www.wikidata.org/wiki/Q1291626](https://www.wikidata.org/wiki/Q1291626)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Prime implicants as a ZDD family](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/prime-implicant/) | mathematical-object | close match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Implicant' is about Q1291626 ('implicant') ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q1317394
+
+Authority entry: [https://www.wikidata.org/wiki/Q1317394](https://www.wikidata.org/wiki/Q1317394)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/polycube/) | mathematical-object | exact match | (observed) | Wikidata Q1317394 rev 2563908534 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'polycube', description 'shape made from cubes joined together' |
+
+## Q1332573
+
+Authority entry: [https://www.wikidata.org/wiki/Q1332573](https://www.wikidata.org/wiki/Q1332573)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Alphametic](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/alphametic/) | puzzle | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Verbal_arithmetic; title and scope judgement |
+
+## Q1333055
+
+Authority entry: [https://www.wikidata.org/wiki/Q1333055](https://www.wikidata.org/wiki/Q1333055)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Bottom-up BDD evaluation over a distributive algebra (fully elaborated truth table)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/bdd-semiring-evaluation/) | technique | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Semiring' is about Q1333055 ('semiring') ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q135766
+
+Authority entry: [https://www.wikidata.org/wiki/Q135766](https://www.wikidata.org/wiki/Q135766)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Perfect shuffle and the zipper function x zip y](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/perfect-shuffle/) | technique | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Z-order curve' is about Q135766 ('Z-order curve') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q1361526
+
+Authority entry: [https://www.wikidata.org/wiki/Q1361526](https://www.wikidata.org/wiki/Q1361526)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Reachability problem in a digraph](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/reachability-problem/) | problem | exact match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Reachability' is about Q1361526 ('reachability') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q1376168
+
+Authority entry: [https://www.wikidata.org/wiki/Q1376168](https://www.wikidata.org/wiki/Q1376168)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Memo cache (computed table) for BDD operations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/memo-cache/) | data-structure | broader external class | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Memoization' is about Q1376168 ('memoization') ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q138865
+
+Authority entry: [https://www.wikidata.org/wiki/Q138865](https://www.wikidata.org/wiki/Q138865)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/polycube/) | mathematical-object | narrower external class | (observed) | Wikidata Q138865 rev 2505894162 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'Soma cube', description 'mechanical puzzle'; the Soma cube is treated within this record |
+
+## Q1501387
+
+Authority entry: [https://www.wikidata.org/wiki/Q1501387](https://www.wikidata.org/wiki/Q1501387)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Reachability problem in a digraph](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/reachability-problem/) | problem | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Transitive closure' is about Q1501387 ('transitive closure') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q1516988
+
+Authority entry: [https://www.wikidata.org/wiki/Q1516988](https://www.wikidata.org/wiki/Q1516988)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.5.1H (Maximum bipartite matching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/algorithm-7-5-1h/) | algorithm | exact match | (observed) | Wikidata Q1516988 rev 2569406193 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Hopcroft–Karp algorithm', description 'algorithm for maximum cardinality matching in bipartite graphs' |
+
+## Q15264444
+
+Authority entry: [https://www.wikidata.org/wiki/Q15264444](https://www.wikidata.org/wiki/Q15264444)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Schroder trees and Schroder numbers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/schroder-tree/) | mathematical-object | close match | (provisional) | Wikidata item for the English Wikipedia article 'Schröder–Hipparchus number' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q1539564
+
+Authority entry: [https://www.wikidata.org/wiki/Q1539564](https://www.wikidata.org/wiki/Q1539564)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/backtrack-cost-estimation/) | technique | broader external class | (provisional) | Wikidata search API 2026-12-04: 'importance sampling' ([`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv)); entity not pinned |
+| [Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/theorem-7-2-2e/) | theorem | broader external class | (provisional) | Wikidata search API 2026-12-04: 'importance sampling', 'distribution estimation technique'; Knuth calls the method a special case of importance sampling (pf5b p.26); entity not pinned |
+
+## Q15846551
+
+Authority entry: [https://www.wikidata.org/wiki/Q15846551](https://www.wikidata.org/wiki/Q15846551)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/partition-function/) | sequence | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'partition function', number of partitions of an integer, with OEIS ID (P829) A000041 |
+
+## Q16254296
+
+Authority entry: [https://www.wikidata.org/wiki/Q16254296](https://www.wikidata.org/wiki/Q16254296)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [NegaFibonacci number system](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/negafibonacci-number-system/) | notation | exact match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Negafibonacci coding' is about Q16254296 ('NegaFibonacci coding') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q16769588
+
+Authority entry: [https://www.wikidata.org/wiki/Q16769588](https://www.wikidata.org/wiki/Q16769588)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Commafree codes](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/commafree-code/) | mathematical-object | exact match | (provisional) | Wikidata search API 2026-12-04: 'comma-free code', 'block code in which no concatenation of two codewords...' ([`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv)); entity not pinned |
+
+## Q1687147
+
+Authority entry: [https://www.wikidata.org/wiki/Q1687147](https://www.wikidata.org/wiki/Q1687147)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Minimal excludant mex](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/minimal-excludant/) | mathematical-object | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Sprague–Grundy theorem' is about Q1687147 ('Sprague–Grundy theorem') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+| [Nim (game)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/nim/) | puzzle | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Sprague–Grundy theorem' is about Q1687147 ('Sprague–Grundy theorem') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q1759539
+
+Authority entry: [https://www.wikidata.org/wiki/Q1759539](https://www.wikidata.org/wiki/Q1759539)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Preprocessing exact cover options (blocking and forcing)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/option-preprocessing/) | technique | broader external class | (observed) | Wikidata Q1759539 rev 2573981617 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'kernelization', description 'technique for designing efficient algorithms that achieve their efficiency by a preprocessing stage...'; Knuth names the paradigm kernelization (p.44) |
+
+## Q185443
+
+Authority entry: [https://www.wikidata.org/wiki/Q185443](https://www.wikidata.org/wiki/Q185443)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Łukasiewicz three-valued logic (bitwise encoding)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/lukasiewicz-three-valued-logic/) | mathematical-object | broader external class | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Three-valued logic' is about Q185443 ('three-valued logic') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q1878827
+
+Authority entry: [https://www.wikidata.org/wiki/Q1878827](https://www.wikidata.org/wiki/Q1878827)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Prime string](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/prime-string/) | mathematical-object | exact match | (observed) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Lyndon_word; pf2a p.26 = v4f2 p.26 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) equates prime strings with Lyndon words |
+
+## Q18888837
+
+Authority entry: [https://www.wikidata.org/wiki/Q18888837](https://www.wikidata.org/wiki/Q18888837)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Worm walk (depth sequence) of a forest](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/worm-walk/) | mathematical-object | broader external class | (provisional) | Wikidata item for the English Wikipedia article 'Lattice path' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q189156
+
+Authority entry: [https://www.wikidata.org/wiki/Q189156](https://www.wikidata.org/wiki/Q189156)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [3x3 cellular automaton on a bitmap](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/cellular-automaton-3x3/) | mathematical-object | broader external class | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Cellular automaton' is about Q189156 ('cellular automaton') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q189434
+
+Authority entry: [https://www.wikidata.org/wiki/Q189434](https://www.wikidata.org/wiki/Q189434)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [2^m-way multiplexer M_m](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/multiplexer-function/) | mathematical-object | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Multiplexer' is about Q189434 ('multiplexer') ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q1934233
+
+Authority entry: [https://www.wikidata.org/wiki/Q1934233](https://www.wikidata.org/wiki/Q1934233)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Walsh functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/walsh-function/) | mathematical-object | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Walsh_function; title and scope judgement |
+
+## Q1953457
+
+Authority entry: [https://www.wikidata.org/wiki/Q1953457](https://www.wikidata.org/wiki/Q1953457)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/de-bruijn-cycle/) | mathematical-object | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:De_Bruijn_sequence; title and scope judgement |
+
+## Q1972285
+
+Authority entry: [https://www.wikidata.org/wiki/Q1972285](https://www.wikidata.org/wiki/Q1972285)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.4.1.2T (Strong components)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/algorithm-7-4-1-2t/) | algorithm | exact match | (observed) | Wikidata Q1972285 rev 2569474036 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Tarjan's strongly connected components algorithm', description 'graph theory algorithm' |
+
+## Q1992074
+
+Authority entry: [https://www.wikidata.org/wiki/Q1992074](https://www.wikidata.org/wiki/Q1992074)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Packing and unpacking of fields ('fractional precision')](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/packing-and-unpacking/) | technique | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Bit array' is about Q1992074 ('bit array') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q1994695
+
+Authority entry: [https://www.wikidata.org/wiki/Q1994695](https://www.wikidata.org/wiki/Q1994695)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/majorization/) | mathematical-object | broader external class | (observed) | Wikidata SPARQL ([`research/inventory/concept-majorization/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concept-majorization/data/authority-pins.tsv)): item 'majorization', a preorder on real vectors, of which the partition order is the integer case |
+
+## Q2003238
+
+Authority entry: [https://www.wikidata.org/wiki/Q2003238](https://www.wikidata.org/wiki/Q2003238)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Strong component](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/strong-component/) | mathematical-object | exact match | (observed) | Wikidata Q2003238 rev 2541428628 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'strongly connected component', description 'subgraph of a directed graph containing paths in both directions between each pair of vertices' |
+
+## Q20202373
+
+Authority entry: [https://www.wikidata.org/wiki/Q20202373](https://www.wikidata.org/wiki/Q20202373)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/ferrers-diagram/) | notation | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'Ferrers diagram' |
+
+## Q202805
+
+Authority entry: [https://www.wikidata.org/wiki/Q202805](https://www.wikidata.org/wiki/Q202805)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/combination/) | mathematical-object | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); label 'combination', described as a selection where order does not matter |
+
+## Q210339
+
+Authority entry: [https://www.wikidata.org/wiki/Q210339](https://www.wikidata.org/wiki/Q210339)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Tic-tac-toe as a Boolean chain](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/tic-tac-toe-boolean-player/) | puzzle | related | (provisional) | Wikidata Query Service 2026-12-06: the English Wikipedia article 'Tic-tac-toe' is about Q210339 ('tic-tac-toe') ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+
+## Q2130898
+
+Authority entry: [https://www.wikidata.org/wiki/Q2130898](https://www.wikidata.org/wiki/Q2130898)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Range minimum query problem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/range-minimum-query/) | problem | exact match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Range minimum query' is about Q2130898 ('Range Minimum Query') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q214728
+
+Authority entry: [https://www.wikidata.org/wiki/Q214728](https://www.wikidata.org/wiki/Q214728)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Squine (quadratic Bezier spline)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/squine/) | mathematical-object | broader external class | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Bézier curve' is about Q214728 ('Bézier curve') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q2226691
+
+Authority entry: [https://www.wikidata.org/wiki/Q2226691](https://www.wikidata.org/wiki/Q2226691)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Matrix tree theorem and graph aspects (Laplacian eigenvalues)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/matrix-tree-theorem/) | theorem | exact match | (provisional) | Wikidata item for the English Wikipedia article 'Kirchhoff's theorem' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q2226786
+
+Authority entry: [https://www.wikidata.org/wiki/Q2226786](https://www.wikidata.org/wiki/Q2226786)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Sperner's theorem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/sperners-theorem/) | theorem | exact match | (provisional) | Wikidata item for the English Wikipedia article 'Sperner's theorem' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q2253746
+
+Authority entry: [https://www.wikidata.org/wiki/Q2253746](https://www.wikidata.org/wiki/Q2253746)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Ballot numbers C_pq (Catalan triangle)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/ballot-number/) | sequence | related | (provisional) | Wikidata item for the English Wikipedia article 'Bertrand's ballot theorem' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q2277040
+
+Authority entry: [https://www.wikidata.org/wiki/Q2277040](https://www.wikidata.org/wiki/Q2277040)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Ternary BDD operations (MUX, ANDAND)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/bdd-ternary-operations/) | technique | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Boole's expansion theorem' is about Q2277040 ('Shannon's expansion') ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q2345603
+
+Authority entry: [https://www.wikidata.org/wiki/Q2345603](https://www.wikidata.org/wiki/Q2345603)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Hidden weighted bit function h_n](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/hidden-weighted-bit-function/) | mathematical-object | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Plastic ratio' is about Q2345603 ('plastic ratio') ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q2374485
+
+Authority entry: [https://www.wikidata.org/wiki/Q2374485](https://www.wikidata.org/wiki/Q2374485)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Packing and unpacking of fields ('fractional precision')](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/packing-and-unpacking/) | technique | close match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Bit field' is about Q2374485 ('bit field') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q2392819
+
+Authority entry: [https://www.wikidata.org/wiki/Q2392819](https://www.wikidata.org/wiki/Q2392819)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Nim multiplication (Conway's field)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/nim-multiplication/) | mathematical-object | broader external class | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Nimber' is about Q2392819 ('nimber') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+| [Nim sum (bitwise exclusive or)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/nim-sum/) | mathematical-object | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Nimber' is about Q2392819 ('nimber') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q2393251
+
+Authority entry: [https://www.wikidata.org/wiki/Q2393251](https://www.wikidata.org/wiki/Q2393251)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/dancing-links/) | technique | exact match | (observed) | Wikidata Q2393251 rev 2572548392 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'Dancing Links', description 'a technique for reverting a deleted node from a circular doubly linked list' |
+
+## Q244615
+
+Authority entry: [https://www.wikidata.org/wiki/Q244615](https://www.wikidata.org/wiki/Q244615)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [3x3 cellular automaton on a bitmap](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/cellular-automaton-3x3/) | mathematical-object | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Conway's Game of Life' is about Q244615 ('Conway's Game of Life') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q244761
+
+Authority entry: [https://www.wikidata.org/wiki/Q244761](https://www.wikidata.org/wiki/Q244761)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Functional composition of BDDs (COMPOSE)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/bdd-functional-composition/) | technique | broader external class | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Function composition' is about Q244761 ('function composition') ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q245471
+
+Authority entry: [https://www.wikidata.org/wiki/Q245471](https://www.wikidata.org/wiki/Q245471)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Cyclic redundancy check (CRC-16) by MXOR](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/cyclic-redundancy-check/) | algorithm | broader external class | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Cyclic redundancy check' is about Q245471 ('cyclic redundancy check') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q247406
+
+Authority entry: [https://www.wikidata.org/wiki/Q247406](https://www.wikidata.org/wiki/Q247406)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Pentominoes](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/pentomino/) | puzzle | exact match | (observed) | Wikidata Q247406 rev 2555638403 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'pentomino', description 'a polygon in the plane made of 5 equal-sized squares connected edge-to-edge...' |
+
+## Q25305410
+
+Authority entry: [https://www.wikidata.org/wiki/Q25305410](https://www.wikidata.org/wiki/Q25305410)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Read-once function](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/read-once-function/) | mathematical-object | exact match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Read-once function' is about Q25305410 ('Read-once function') ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q25439959
+
+Authority entry: [https://www.wikidata.org/wiki/Q25439959](https://www.wikidata.org/wiki/Q25439959)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Biconnected component (bicomponent)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/biconnected-component/) | mathematical-object | exact match | (provisional) | Wikidata Q25439959 rev 2476350979 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'biconnected component', description 'maximal biconnected subgraph'; Knuth gives no definition yet; the identification rests on the name |
+
+## Q2601117
+
+Authority entry: [https://www.wikidata.org/wiki/Q2601117](https://www.wikidata.org/wiki/Q2601117)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Stirling numbers of the second kind (set partitions into m blocks)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/stirling-subset-number/) | sequence | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'Stirling number of the second kind' with OEIS ID (P829) A008277 |
+
+## Q260928
+
+Authority entry: [https://www.wikidata.org/wiki/Q260928](https://www.wikidata.org/wiki/Q260928)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Filling contours from horizontal edge vectors](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/edge-parity-filling/) | technique | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Jordan curve theorem' is about Q260928 ('Jordan curve theorem') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q270513
+
+Authority entry: [https://www.wikidata.org/wiki/Q270513](https://www.wikidata.org/wiki/Q270513)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Catalan numbers C_n](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/catalan-number/) | sequence | exact match | (provisional) | Wikidata item for the English Wikipedia article 'Catalan number' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q272735
+
+Authority entry: [https://www.wikidata.org/wiki/Q272735](https://www.wikidata.org/wiki/Q272735)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Oriented forests and trees (unordered rooted)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/oriented-forest/) | mathematical-object | broader external class | (provisional) | Wikidata item for the English Wikipedia article 'Tree (graph theory)' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q282649
+
+Authority entry: [https://www.wikidata.org/wiki/Q282649](https://www.wikidata.org/wiki/Q282649)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Euler's pentagonal number theorem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/pentagonal-number-theorem/) | theorem | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'pentagonal number theorem' |
+
+## Q28405345
+
+Authority entry: [https://www.wikidata.org/wiki/Q28405345](https://www.wikidata.org/wiki/Q28405345)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Perfect shuffle and the zipper function x zip y](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/perfect-shuffle/) | technique | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Moser–de Bruijn sequence' is about Q28405345 ('Moser–De Bruijn sequence') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q2997928
+
+Authority entry: [https://www.wikidata.org/wiki/Q2997928](https://www.wikidata.org/wiki/Q2997928)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Connected component (of a graph)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/connected-component/) | mathematical-object | exact match | (observed) | Wikidata Q2997928 rev 2538172054 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'connected component of a graph', description 'maximal subgraph of a given node-link graph within which every two vertices may be connected by a path' |
+
+## Q311627
+
+Authority entry: [https://www.wikidata.org/wiki/Q311627](https://www.wikidata.org/wiki/Q311627)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [2-adic integers (as the domain of bitwise arithmetic)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/two-adic-integers/) | mathematical-object | broader external class | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'P-adic number' is about Q311627 ('p-adic number') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q3136397
+
+Authority entry: [https://www.wikidata.org/wiki/Q3136397](https://www.wikidata.org/wiki/Q3136397)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Surroundedness tree of a bitmap's components](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/surroundedness-tree/) | mathematical-object | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Connected-component labeling' is about Q3136397 ('connected-component labeling') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q332772
+
+Authority entry: [https://www.wikidata.org/wiki/Q332772](https://www.wikidata.org/wiki/Q332772)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.1.6N (Near-perfect nested parentheses)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/algorithm-7-2-1-6n/) | algorithm | broader external class | (provisional) | Wikidata item for the English Wikipedia article 'Gray code' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+| [Gray binary code](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/gray-binary-code/) | mathematical-object | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Gray_code; title and scope judgement |
+
+## Q3366087
+
+Authority entry: [https://www.wikidata.org/wiki/Q3366087](https://www.wikidata.org/wiki/Q3366087)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Unique table](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/unique-table/) | data-structure | close match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Hash consing' is about Q3366087 ('Hash consing') ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q339338
+
+Authority entry: [https://www.wikidata.org/wiki/Q339338](https://www.wikidata.org/wiki/Q339338)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Big-endian and little-endian conventions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/endianness/) | notation | exact match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Endianness' is about Q339338 ('endianness') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q3460296
+
+Authority entry: [https://www.wikidata.org/wiki/Q3460296](https://www.wikidata.org/wiki/Q3460296)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [SWAR: SIMD within a register](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/swar/) | technique | exact match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'SWAR' is about Q3460296 ('SWAR') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q3503249
+
+Authority entry: [https://www.wikidata.org/wiki/Q3503249](https://www.wikidata.org/wiki/Q3503249)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Langford pairs](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/langford-pairs/) | problem | exact match | (provisional) | Wikidata search API 2026-12-04: label 'Langford pairing' ([`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv)); entity not pinned |
+
+## Q3527102
+
+Authority entry: [https://www.wikidata.org/wiki/Q3527102](https://www.wikidata.org/wiki/Q3527102)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem 7.2.1.3K (Kruskal-Katona theorem)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/theorem-7-2-1-3k/) | theorem | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item labelled 'Kruskal-Katona theorem' (en dash), on face numbers of simplicial complexes |
+
+## Q3607994
+
+Authority entry: [https://www.wikidata.org/wiki/Q3607994](https://www.wikidata.org/wiki/Q3607994)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Binomial tree T_n](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/binomial-tree/) | data-structure | close match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'binomial tree' with the same recursive shape (B_k's root has children B_{k-1}, ..., B_0); our record also carries the combination labelling |
+
+## Q376953
+
+Authority entry: [https://www.wikidata.org/wiki/Q376953](https://www.wikidata.org/wiki/Q376953)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Full adder, half adder and sideways addition chains](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/full-adder/) | mathematical-object | close match | (provisional) | Wikidata Query Service 2026-12-06: the English Wikipedia article 'Adder (electronics)' is about Q376953 ('binary adder') ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+
+## Q380172
+
+Authority entry: [https://www.wikidata.org/wiki/Q380172](https://www.wikidata.org/wiki/Q380172)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Natural correspondence between forests and binary trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/forest-binary-tree-correspondence/) | technique | related | (provisional) | Wikidata item for the English Wikipedia article 'Binary tree' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q381060
+
+Authority entry: [https://www.wikidata.org/wiki/Q381060](https://www.wikidata.org/wiki/Q381060)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Partition of a set](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/set-partition/) | mathematical-object | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'partition of a set' |
+
+## Q388260
+
+Authority entry: [https://www.wikidata.org/wiki/Q388260](https://www.wikidata.org/wiki/Q388260)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/exact-cover-problem/) | problem | close match | (observed) | Wikidata Q388260 rev 1941414171 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'exact cover', description 'disjoint family of sets, drawn from a larger collection, with the same union...'; the item describes the covering family rather than the search problem |
+
+## Q3998567
+
+Authority entry: [https://www.wikidata.org/wiki/Q3998567](https://www.wikidata.org/wiki/Q3998567)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Bell numbers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/bell-number/) | sequence | related | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Bell triangle, the same array as Peirce's triangle (12) |
+
+## Q4312352
+
+Authority entry: [https://www.wikidata.org/wiki/Q4312352](https://www.wikidata.org/wiki/Q4312352)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.1.3V (Nearest common ancestors, Schieber-Vishkin)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/algorithm-7-1-3v/) | algorithm | broader external class | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Lowest common ancestor' is about Q4312352 ('lowest common ancestor') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+| [Nearest common ancestor problem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/nearest-common-ancestor-problem/) | problem | exact match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Lowest common ancestor' is about Q4312352 ('lowest common ancestor') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q431937
+
+Authority entry: [https://www.wikidata.org/wiki/Q431937](https://www.wikidata.org/wiki/Q431937)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Sperner's theorem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/sperners-theorem/) | theorem | related | (provisional) | Wikidata item for the English Wikipedia article 'Antichain' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q44914
+
+Authority entry: [https://www.wikidata.org/wiki/Q44914](https://www.wikidata.org/wiki/Q44914)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/sudoku/) | puzzle | close match | (observed) | Wikidata Q44914 rev 2558013907 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'sudoku', description 'logic-based number-placement puzzle'; the puzzle in general, this record its exact cover formulation |
+
+## Q4666685
+
+Authority entry: [https://www.wikidata.org/wiki/Q4666685](https://www.wikidata.org/wiki/Q4666685)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Abelian sandpile on a digraph](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/abelian-sandpile/) | mathematical-object | exact match | (provisional) | Wikidata item for the English Wikipedia article 'Abelian sandpile model' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q4809117
+
+Authority entry: [https://www.wikidata.org/wiki/Q4809117](https://www.wikidata.org/wiki/Q4809117)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Tamari lattice of forests (and the associahedron)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/tamari-lattice/) | mathematical-object | related | (provisional) | Wikidata item for the English Wikipedia article 'Associahedron' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q48970419
+
+Authority entry: [https://www.wikidata.org/wiki/Q48970419](https://www.wikidata.org/wiki/Q48970419)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Basic RAM (abstract reduced-instruction-set computer)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/basic-ram/) | machine | close match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Word RAM' is about Q48970419 ('Word RAM') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q4918660
+
+Authority entry: [https://www.wikidata.org/wiki/Q4918660](https://www.wikidata.org/wiki/Q4918660)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Bit reversal x^R](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/bit-reversal/) | technique | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Bit-reversal permutation' is about Q4918660 ('bit-reversal permutation') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q4925248
+
+Authority entry: [https://www.wikidata.org/wiki/Q4925248](https://www.wikidata.org/wiki/Q4925248)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.1.2P (Plain changes)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/algorithm-7-2-1-2p/) | algorithm | close match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Steinhaus–Johnson–Trotter_algorithm; title and scope judgement |
+| [Plain changes](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/plain-changes/) | technique | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Steinhaus–Johnson–Trotter_algorithm; title and scope judgement |
+
+## Q4976524
+
+Authority entry: [https://www.wikidata.org/wiki/Q4976524](https://www.wikidata.org/wiki/Q4976524)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Worm walk (depth sequence) of a forest](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/worm-walk/) | mathematical-object | related | (provisional) | Wikidata item for the English Wikipedia article 'Brownian excursion' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q498186
+
+Authority entry: [https://www.wikidata.org/wiki/Q498186](https://www.wikidata.org/wiki/Q498186)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Nim sum (bitwise exclusive or)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/nim-sum/) | mathematical-object | broader external class | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Exclusive or' is about Q498186 ('exclusive or') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q5047286
+
+Authority entry: [https://www.wikidata.org/wiki/Q5047286](https://www.wikidata.org/wiki/Q5047286)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Range minimum query problem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/range-minimum-query/) | problem | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Cartesian tree' is about Q5047286 ('Cartesian tree') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q5051208
+
+Authority entry: [https://www.wikidata.org/wiki/Q5051208](https://www.wikidata.org/wiki/Q5051208)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Ballot numbers C_pq (Catalan triangle)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/ballot-number/) | sequence | exact match | (provisional) | Wikidata item for the English Wikipedia article 'Catalan's triangle' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q5150829
+
+Authority entry: [https://www.wikidata.org/wiki/Q5150829](https://www.wikidata.org/wiki/Q5150829)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/combinatorial-number-system/) | notation | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item labelled 'Combinatorial number system' |
+
+## Q5215396
+
+Authority entry: [https://www.wikidata.org/wiki/Q5215396](https://www.wikidata.org/wiki/Q5215396)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Functional (Ashenhurst-Curtis) decomposition](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/functional-decomposition/) | technique | related | (provisional) | Wikidata Query Service 2026-12-06: the English Wikipedia article 'Functional decomposition' is about Q5215396 ('functional decomposition') ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+
+## Q5249753
+
+Authority entry: [https://www.wikidata.org/wiki/Q5249753](https://www.wikidata.org/wiki/Q5249753)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Monotone Boolean functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/monotone-boolean-function/) | mathematical-object | related | (provisional) | Wikidata item for the English Wikipedia article 'Dedekind number' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+| [Monotone-function function mu_n](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/monotone-function-function/) | mathematical-object | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Dedekind number' is about Q5249753 ('Dedekind number') ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q5290288
+
+Authority entry: [https://www.wikidata.org/wiki/Q5290288](https://www.wikidata.org/wiki/Q5290288)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/majorization/) | mathematical-object | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concept-majorization/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concept-majorization/data/authority-pins.tsv)): item 'dominance order', described as a partial order on the partitions of a positive integer |
+
+## Q5316364
+
+Authority entry: [https://www.wikidata.org/wiki/Q5316364](https://www.wikidata.org/wiki/Q5316364)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/ferrers-diagram/) | notation | related | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Durfee square, defined on the same page |
+
+## Q536640
+
+Authority entry: [https://www.wikidata.org/wiki/Q536640](https://www.wikidata.org/wiki/Q536640)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Marriage theorem (Hall)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/halls-marriage-theorem/) | theorem | exact match | (observed) | Wikidata Q536640 rev 2396181860 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Hall's marriage theorem', description 'theorem that a finite bipartite graph has a perfect matching iff any subset of vertices from one group has a neighbourhood of equal or greater size' |
+
+## Q540627
+
+Authority entry: [https://www.wikidata.org/wiki/Q540627](https://www.wikidata.org/wiki/Q540627)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Rightmost-bit operations (x & (x-1), x & -x and relatives)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/rightmost-bit-operations/) | technique | broader external class | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Bit manipulation' is about Q540627 ('Bit manipulation') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q541347
+
+Authority entry: [https://www.wikidata.org/wiki/Q541347](https://www.wikidata.org/wiki/Q541347)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Rotation of binary trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/tree-rotation/) | technique | exact match | (provisional) | Wikidata item for the English Wikipedia article 'Tree rotation' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q5449888
+
+Authority entry: [https://www.wikidata.org/wiki/Q5449888](https://www.wikidata.org/wiki/Q5449888)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Binary logarithm lambda x = floor(lg x)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/binary-logarithm-function/) | mathematical-object | broader external class | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Find first set' is about Q5449888 ('find first set and related operations') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+| [Ruler function rho x](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/ruler-function/) | mathematical-object | broader external class | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Find first set' is about Q5449888 ('find first set and related operations') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q5458529
+
+Authority entry: [https://www.wikidata.org/wiki/Q5458529](https://www.wikidata.org/wiki/Q5458529)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem 7.2.1.6S (Sekanina: the cube of a connected graph is Hamiltonian)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/theorem-7-2-1-6s/) | theorem | related | (provisional) | Wikidata item for the English Wikipedia article 'Fleischner's theorem' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q552367
+
+Authority entry: [https://www.wikidata.org/wiki/Q552367](https://www.wikidata.org/wiki/Q552367)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Augmenting paths](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/augmenting-path/) | technique | related | (observed) | Wikidata Q552367 rev 2454571347 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Berge's lemma', description 'theorem in graph theory'; Berge's lemma is the theorem that a matching is maximum iff it has no augmenting path; the item is the theorem, this record the technique |
+
+## Q5597091
+
+Authority entry: [https://www.wikidata.org/wiki/Q5597091](https://www.wikidata.org/wiki/Q5597091)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem 7.2.1.6S (Sekanina: the cube of a connected graph is Hamiltonian)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/theorem-7-2-1-6s/) | theorem | related | (provisional) | Wikidata item for the English Wikipedia article 'Graph power' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q5645805
+
+Authority entry: [https://www.wikidata.org/wiki/Q5645805](https://www.wikidata.org/wiki/Q5645805)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Sideways addition nu x (population count)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/sideways-addition/) | mathematical-object | exact match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Hamming weight' is about Q5645805 ('Hamming weight') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q581168
+
+Authority entry: [https://www.wikidata.org/wiki/Q581168](https://www.wikidata.org/wiki/Q581168)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Binary logarithm lambda x = floor(lg x)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/binary-logarithm-function/) | mathematical-object | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Binary logarithm' is about Q581168 ('binary logarithm') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q6424025
+
+Authority entry: [https://www.wikidata.org/wiki/Q6424025](https://www.wikidata.org/wiki/Q6424025)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.2.1X (exact cover via dancing links)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/algorithm-7-2-2-1x/) | algorithm | exact match | (observed) | Wikidata Q6424025 rev 2570665542 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'Knuth's Algorithm X', description 'Algorithm for exact cover problem' |
+
+## Q65067058
+
+Authority entry: [https://www.wikidata.org/wiki/Q65067058](https://www.wikidata.org/wiki/Q65067058)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/spanning-tree/) | mathematical-object | related | (provisional) | Wikidata item for the English Wikipedia article 'Deletion–contraction formula' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q65088751
+
+Authority entry: [https://www.wikidata.org/wiki/Q65088751](https://www.wikidata.org/wiki/Q65088751)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/bipartite-matching/) | problem | broader external class | (observed) | Wikidata Q65088751 rev 2461590346 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'maximum cardinality matching', description 'a graph theory problem'; the item is maximum cardinality matching in general graphs; Knuth's problem is its bipartite case |
+
+## Q6675889
+
+Authority entry: [https://www.wikidata.org/wiki/Q6675889](https://www.wikidata.org/wiki/Q6675889)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Loopless generation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/loopless-generation/) | technique | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Loopless_algorithm; title and scope judgement |
+
+## Q6825699
+
+Authority entry: [https://www.wikidata.org/wiki/Q6825699](https://www.wikidata.org/wiki/Q6825699)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Minimal excludant mex](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/minimal-excludant/) | mathematical-object | exact match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Mex (mathematics)' is about Q6825699 ('mex') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q7049245
+
+Authority entry: [https://www.wikidata.org/wiki/Q7049245](https://www.wikidata.org/wiki/Q7049245)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Kreweras lattice of forests (noncrossing partitions)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/kreweras-lattice/) | mathematical-object | close match | (provisional) | Wikidata item for the English Wikipedia article 'Noncrossing partition' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q7100400
+
+Authority entry: [https://www.wikidata.org/wiki/Q7100400](https://www.wikidata.org/wiki/Q7100400)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Pentagrid (right-angled pentagon tiling of the hyperbolic plane)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/pentagrid/) | mathematical-object | close match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Order-4 pentagonal tiling' is about Q7100400 ('Order-4 pentagonal tiling') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q724409
+
+Authority entry: [https://www.wikidata.org/wiki/Q724409](https://www.wikidata.org/wiki/Q724409)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Nim (game)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/nim/) | puzzle | exact match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Nim' is about Q724409 ('Nim') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q7254398
+
+Authority entry: [https://www.wikidata.org/wiki/Q7254398](https://www.wikidata.org/wiki/Q7254398)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Reliability polynomial (multilinear representation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/reliability-polynomial/) | mathematical-object | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Pseudo-Boolean function' is about Q7254398 ('Pseudo-Boolean function') ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q7263850
+
+Authority entry: [https://www.wikidata.org/wiki/Q7263850](https://www.wikidata.org/wiki/Q7263850)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.1.6T (Ternary tree preorder codes, answer 20)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/algorithm-7-2-1-6t/) | algorithm | related | (provisional) | Wikidata item for the English Wikipedia article 'Ternary tree' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q730933
+
+Authority entry: [https://www.wikidata.org/wiki/Q730933](https://www.wikidata.org/wiki/Q730933)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.5.1H (Maximum bipartite matching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/algorithm-7-5-1h/) | algorithm | related | (provisional) | Wikidata Q730933 rev 2569275136 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Dinic's algorithm', description 'algorithm for computing the maximal flow of a network'; pf14a:7.5.1 p.7 ([fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/sources/#src-fasc14a-ps-gz)): Dinitz's algorithm (with Even and Itai's improvements) essentially equivalent in the matching case; our mapping |
+
+## Q745243
+
+Authority entry: [https://www.wikidata.org/wiki/Q745243](https://www.wikidata.org/wiki/Q745243)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [n-to-2^n binary decoder (all minterms)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/binary-decoder/) | mathematical-object | close match | (provisional) | Wikidata Query Service 2026-12-06: the English Wikipedia article 'Binary decoder' is about Q745243 ('decoder') ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+
+## Q7454787
+
+Authority entry: [https://www.wikidata.org/wiki/Q7454787](https://www.wikidata.org/wiki/Q7454787)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Series-parallel graphs and their decomposition trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/series-parallel-graph/) | mathematical-object | exact match | (provisional) | Wikidata item for the English Wikipedia article 'Series–parallel graph' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q748364
+
+Authority entry: [https://www.wikidata.org/wiki/Q748364](https://www.wikidata.org/wiki/Q748364)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [4 x 4-bit S-boxes whose coordinates all have cost 7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/cost-seven-s-box/) | mathematical-object | narrower external class | (provisional) | Wikidata Query Service 2026-12-06: the English Wikipedia article 'S-box' is about Q748364 ('substitution box') ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+
+## Q751292
+
+Authority entry: [https://www.wikidata.org/wiki/Q751292](https://www.wikidata.org/wiki/Q751292)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Uniformly random binary trees and forests: shape](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/random-binary-tree/) | mathematical-object | close match | (provisional) | Wikidata item for the English Wikipedia article 'Random binary tree' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q7680890
+
+Authority entry: [https://www.wikidata.org/wiki/Q7680890](https://www.wikidata.org/wiki/Q7680890)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Tamari lattice of forests (and the associahedron)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/tamari-lattice/) | mathematical-object | exact match | (provisional) | Wikidata item for the English Wikipedia article 'Tamari lattice' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q772067
+
+Authority entry: [https://www.wikidata.org/wiki/Q772067](https://www.wikidata.org/wiki/Q772067)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Matrix tree theorem and graph aspects (Laplacian eigenvalues)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/matrix-tree-theorem/) | theorem | related | (provisional) | Wikidata item for the English Wikipedia article 'Laplacian matrix' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q786441
+
+Authority entry: [https://www.wikidata.org/wiki/Q786441](https://www.wikidata.org/wiki/Q786441)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Guo-Hall thinning automaton](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/guo-hall-thinning/) | algorithm | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Topological skeleton' is about Q786441 ('topological skeleton') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q798554
+
+Authority entry: [https://www.wikidata.org/wiki/Q798554](https://www.wikidata.org/wiki/Q798554)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/backtracking/) | technique | exact match | (provisional) | Wikidata search API 2026-12-04: label 'backtracking', description 'class of algorithm' ([`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv)); entity not pinned |
+
+## Q8069463
+
+Authority entry: [https://www.wikidata.org/wiki/Q8069463](https://www.wikidata.org/wiki/Q8069463)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/zero-suppressed-decision-diagram/) | data-structure | exact match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Zero-suppressed decision diagram' is about Q8069463 ('Zero-suppressed decision diagram') ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q8080919
+
+Authority entry: [https://www.wikidata.org/wiki/Q8080919](https://www.wikidata.org/wiki/Q8080919)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Łukasiewicz three-valued logic (bitwise encoding)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/lukasiewicz-three-valued-logic/) | mathematical-object | broader external class | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Łukasiewicz logic' is about Q8080919 ('Łukasiewicz logic') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q816063
+
+Authority entry: [https://www.wikidata.org/wiki/Q816063](https://www.wikidata.org/wiki/Q816063)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Bell numbers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/bell-number/) | sequence | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'Bell number' with OEIS ID (P829) A000110 |
+
+## Q816319
+
+Authority entry: [https://www.wikidata.org/wiki/Q816319](https://www.wikidata.org/wiki/Q816319)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.4.1.2D (Depth-first search)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/algorithm-7-4-1-2d/) | algorithm | close match | (provisional) | Wikidata Q816319 rev 2576314042 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'depth-first search', description 'algorithm for traversing or searching tree or graph data structures'; the item is the technique; this is Knuth's formulation of it |
+| [Depth-first search](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/depth-first-search/) | technique | exact match | (observed) | Wikidata Q816319 rev 2576314042 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'depth-first search', description 'algorithm for traversing or searching tree or graph data structures' |
+
+## Q831672
+
+Authority entry: [https://www.wikidata.org/wiki/Q831672](https://www.wikidata.org/wiki/Q831672)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/spanning-tree/) | mathematical-object | exact match | (provisional) | Wikidata item for the English Wikipedia article 'Spanning tree' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
+
+## Q837479
+
+Authority entry: [https://www.wikidata.org/wiki/Q837479](https://www.wikidata.org/wiki/Q837479)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Boolean chain (straight-line Boolean computation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/boolean-chain/) | mathematical-object | close match | (provisional) | Wikidata Query Service 2026-12-06: the English Wikipedia article 'Boolean circuit' is about Q837479 ('Boolean circuit') ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+
+## Q849185
+
+Authority entry: [https://www.wikidata.org/wiki/Q849185](https://www.wikidata.org/wiki/Q849185)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Partial Boolean function (don't-cares)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/partial-boolean-function/) | mathematical-object | close match | (provisional) | Wikidata Query Service 2026-12-06: the English Wikipedia article 'Don't-care term' is about Q849185 ('don't-care term') ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+
+## Q859174
+
+Authority entry: [https://www.wikidata.org/wiki/Q859174](https://www.wikidata.org/wiki/Q859174)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Cayley graph](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/cayley-graph/) | mathematical-object | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Cayley_graph; title and scope judgement |
+
+## Q864155
+
+Authority entry: [https://www.wikidata.org/wiki/Q864155](https://www.wikidata.org/wiki/Q864155)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Binary decision diagram (BDD)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/binary-decision-diagram/) | data-structure | exact match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Binary decision diagram' is about Q864155 ('binary decision diagram') ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q864457
+
+Authority entry: [https://www.wikidata.org/wiki/Q864457](https://www.wikidata.org/wiki/Q864457)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.1.3F (Filling a rucksack)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/algorithm-7-2-1-3f/) | algorithm | related | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); knapsack problem; pf3a p.7 distinguishes it from Algorithm F's all-feasible-subsets task |
+
+## Q879126
+
+Authority entry: [https://www.wikidata.org/wiki/Q879126](https://www.wikidata.org/wiki/Q879126)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Bitwise Boolean operations on integers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/bitwise-boolean-operations/) | mathematical-object | close match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Bitwise operation' is about Q879126 ('bitwise operation') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q893021
+
+Authority entry: [https://www.wikidata.org/wiki/Q893021](https://www.wikidata.org/wiki/Q893021)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Boolean quantifiers and the Boolean difference on BDDs](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/boolean-quantification/) | technique | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Boolean differential calculus' is about Q893021 ('Boolean differential calculus') ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q907955
+
+Authority entry: [https://www.wikidata.org/wiki/Q907955](https://www.wikidata.org/wiki/Q907955)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.4.1.2Q (Quick digraph search)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/algorithm-7-4-1-2q/) | algorithm | broader external class | (provisional) | Wikidata Q907955 rev 2484891731 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'graph traversal', description 'checking and/or changing each vertex in a graph'; graph traversal is broader; our judgement |
+| [Digraph search (visiting every vertex and arc)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-74/concepts/graph-search/) | problem | close match | (observed) | Wikidata Q907955 rev 2484891731 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'graph traversal', description 'checking and/or changing each vertex in a graph'; checking each vertex; Knuth's task also visits every arc |
+
+No label is shown for a code unless the inventory records one from the authority's pinned file; none is pinned yet for this scheme.
