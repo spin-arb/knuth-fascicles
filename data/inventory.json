@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "b6c047616066abcbbc79ee4575e04acebf1fb6d4",
+ "generated_from": "6b1fe3006c7a0825fc595855c4e00315de07675d",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -96946,7 +96946,7 @@
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
    "standing": "observed",
-   "summary": "The line listing values of the partition-number function is replaced by an explicit list of p(0) through p(5).",
+   "summary": "Line -14 is replaced by an explicit list of the partition numbers p(0) through p(5).",
    "_file": "inventory/errata/err1.textxt/p1-185.tsv"
   },
   {
@@ -97422,7 +97422,7 @@
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
    "standing": "provisional",
-   "summary": "A page number in the historical discussion is corrected from 126 to 124.",
+   "summary": "A page number on the last line of the second full paragraph is corrected from 126 to 124.",
    "_file": "inventory/errata/err1.textxt/p1-185.tsv"
   },
   {
@@ -97506,7 +97506,7 @@
    "nature": "exercise",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "observed",
+   "standing": "provisional",
    "summary": "Exercise 31's formula gains the condition n at least 0.",
    "_file": "inventory/errata/err1.textxt/p1-185.tsv"
   },
@@ -99224,7 +99224,7 @@
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
    "standing": "provisional",
-   "summary": "Answer 20 is shortened by dropping its closing citation.",
+   "summary": "Answer 20 is shortened to end at 239, dropping the text that ran on to 321.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
   {
@@ -122779,6 +122779,19 @@
     "research/ontology/exercise-semantics/tools/rows_pf3b_7214.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/ontology/exercise-semantics/"
+  },
+  {
+   "path": "research/verify/err1-second-reader/",
+   "programme": "reproduce-and-verify",
+   "title": "reproduce-and-verify--err1-second-reader: second reading of the err1 errata rows",
+   "log": "research/verify/err1-second-reader/README.md",
+   "findings": [],
+   "tools": [
+    "research/verify/err1-second-reader/tools/anchors.py",
+    "research/verify/err1-second-reader/tools/dump.py",
+    "research/verify/err1-second-reader/tools/sample.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/err1-second-reader/"
   },
   {
    "path": "research/verify/err4f2-second-reader/",

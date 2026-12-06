@@ -151,7 +151,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v1/
 ## Declared coverage
 
 - **Inventoried**: unknown (28 sections have item lists from the Appendix C index sheet: 137 items with pages; section count, titles and spans not established)
-- **Errata resolved**: 100% of err1.textxt (186 of 186 rows; the 4 page-0.666 worked examples excluded): classified and summarised; units 34 observed, 145 provisional, 7 unknown (Volume 1 section page spans not freely available); incorporation from the file's note; no second reader yet
+- **Errata resolved**: 100% of err1.textxt (186 of 186 rows; the 4 page-0.666 worked examples excluded): classified and summarised; units 33 observed, 146 provisional, 7 unknown (Volume 1 section page spans not freely available); incorporation from the file's note; second reader: 50-row seeded sample, 46 agree, 4 corrected (research/verify/err1-second-reader)
 - **State**: item lists only (index sheet)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).
@@ -2935,7 +2935,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`err1.textxt:7`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-7) 1.11 replacement for displayed equation {\eq(2)} (25.01.18) | improvement | 2025-01-18 | v1:1.2.1:eq-2 | math | Equation (2), the sum of the first n odd numbers, is rewritten to say it is a sum of n terms. | (observed) |
-| [`err1.textxt:8`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-8) 1.12 replacement for line $-14$ (23.03.29) | amendment | 2023-03-29 | v1:p12 | math | The line listing values of the partition-number function is replaced by an explicit list of p(0) through p(5). | (observed) |
+| [`err1.textxt:8`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-8) 1.12 replacement for line $-14$ (23.03.29) | amendment | 2023-03-29 | v1:p12 | math | Line -14 is replaced by an explicit list of the partition numbers p(0) through p(5). | (observed) |
 | [`err1.textxt:9`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-9) 1.13 add a sentence following line $-7$ (23.12.05) | amendment | 2023-12-05 | v1:p13 | wording | A sentence is added noting that the base case P(0) happens to hold here, though the exercise did not require proving it. | (observed) |
 | [`err1.textxt:10`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-10) 1.16 line 18 (22.02.18) | improvement | 2022-02-18 | v1:p16 | wording | The passage on key assertions now says they are usually called inductive assertions because they are proved by induction on computation length. | (provisional) |
 | [`err1.textxt:11`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-11) 1.17 lines 20 and 21 (23.11.17) | amendment | 2023-11-17 | v1:p17 | history | The history of induction is rewritten to cite Levi ben Gershon (1321) and Maurolico (1557) as early examples. | (provisional) |
@@ -3211,7 +3211,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [`err1.textxt:33`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-33) 1.77 the line before {\eq(10)} (22.03.01) | amendment | 2022-03-01 | v1:p77 | math | The recurrence's starting value is corrected to S_0 = 0. | (observed) |
 | [`err1.textxt:34`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-34) 1.77 line $-7$ (22.03.01) | amendment | 2022-03-01 | v1:1.2.7:thm-A | math | Theorem A's hypothesis gains n at least 0. | (observed) |
 | [`err1.textxt:141`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-141) 1.492 replacement for answer 9 (22.03.01) | bug | 2022-03-01 | v1:1.2.7:ans-9 | answer | Answer 9 is replaced by a conditional expression that is 0 for n = 0 and -1/n otherwise. | (provisional) |
-| [`err1.textxt:142`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-142) 1.492 shorten answer 20 (26.03.03) | amendment | 2026-03-03 | v1:1.2.7:ans-20 | answer | Answer 20 is shortened by dropping its closing citation. | (provisional) |
+| [`err1.textxt:142`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-142) 1.492 shorten answer 20 (26.03.03) | amendment | 2026-03-03 | v1:1.2.7:ans-20 | answer | Answer 20 is shortened to end at 239, dropping the text that ran on to 321. | (provisional) |
 | [`err1.textxt:143`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-143) 1.493 new answer for end of section 1.2.7 (22.03.01) | amendment | 2022-03-01 | v1:1.2.7:ans-25 | new-text | A new answer 25 shows how the generalised harmonic numbers specialise, with a citation to Euler. | (observed) |
 
 ← [§1.2.6 Binomial Coefficients](@works/v1/1.2.6/) · [v1 contents](@works/v1/#contents) · [§1.2.8](@works/v1/1.2.8/) →
@@ -3257,12 +3257,12 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`err1.textxt:35`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-35) 1.79 line $-3$ (23.03.29) | bug | 2023-03-29 | v1:p79 | bibliography | A page number in the historical discussion is corrected by one. | (provisional) |
-| [`err1.textxt:36`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-36) 1.80 second full paragraph, last line (23.03.29) | bug | 2023-03-29 | v1:p80 | bibliography | A page number in the historical discussion is corrected from 126 to 124. | (provisional) |
+| [`err1.textxt:36`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-36) 1.80 second full paragraph, last line (23.03.29) | bug | 2023-03-29 | v1:p80 | bibliography | A page number on the last line of the second full paragraph is corrected from 126 to 124. | (provisional) |
 | [`err1.textxt:37`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-37) 1.80 third full paragraph, line 4 (22.04.06) | bug | 2022-04-06 | v1:p80 | math | An existence statement about Fibonacci numbers not exceeding a bound gains the condition k greater than 1. | (provisional) |
 | [`err1.textxt:38`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-38) 1.83 replacement for {\eq(13)} (22.08.07) | amendment | 2022-08-07 | v1:1.2.8:eq-13 | math | Equation (13) is replaced by a displayed statement of the conjugate golden ratio in three equivalent forms. | (observed) |
 | [`err1.textxt:39`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-39) 1.85 in exercises 22 and 23 (22.04.06) | bug | 2022-04-06 | v1:1.2.8:ex-22 | exercise | Exercises 22 and 23 gain the condition n at least 0, and exercise 25 should too. | (provisional) |
 | [`err1.textxt:40`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-40) 1.85 in exercise 29{(a)} (23.03.29) | improvement | 2023-03-29 | v1:1.2.8:ex-29a | exercise | The range in exercise 29(a) is restated as 0 at most k and n at most 6. | (provisional) |
-| [`err1.textxt:41`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-41) 1.86 in exercise 31 (22.04.06) | bug | 2022-04-06 | v1:1.2.8:ex-31 | exercise | Exercise 31's formula gains the condition n at least 0. | (observed) |
+| [`err1.textxt:41`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-41) 1.86 in exercise 31 (22.04.06) | bug | 2022-04-06 | v1:1.2.8:ex-31 | exercise | Exercise 31's formula gains the condition n at least 0. | (provisional) |
 | [`err1.textxt:144`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-144) 1.494 new answer for exercise 31 (23.03.29) | amendment | 2023-03-29 | v1:1.2.8:ans-31 | new-text | Answer 31 is added: use exercise 11. | (provisional) |
 | [`err1.textxt:145`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-145) 1.495 line 1 of answer 37 (23.11.15) | bug | 2023-11-15 | v1:1.2.8:ans-37 | bibliography | A journal issue number is added to the citation. | (provisional) |
 | [`err1.textxt:146`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-146) 1.495 replacement for last line of answer 37 (23.03.29) | bug | 2023-03-29 | v1:1.2.8:ans-37 | bibliography | The last line of answer 37 is replaced by a citation of Schwenk in Fibonacci Quarterly. | (provisional) |
@@ -50415,7 +50415,7 @@ Each row locates one of Knuth's errata heads in a section and item, classifies i
 | [`err1.textxt:5`](#err1-textxt-5) 1.1 line $-5$ (25.11.03) | [§1.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.1/) `v1:p1` | amendment, wording | 2025-11-03 | – | (provisional) | One word in the chapter's opening paragraph is swapped for a different body of water. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:6`](#err1-textxt-6) 1.8 lines 9--10 after {\eq(2)} (24.09.07) | [§1.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.1/) `v1:p8` | amendment, notation | 2024-09-07 | – | (provisional) | Adds a sentence saying that the string notation x1x2...xn denotes the empty string when n is 0 and in general a string of length n. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:7`](#err1-textxt-7) 1.11 replacement for displayed equation {\eq(2)} (25.01.18) | [§1.2.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.1/) `v1:1.2.1:eq-2` | improvement, math | 2025-01-18 | – | (observed) | Equation (2), the sum of the first n odd numbers, is rewritten to say it is a sum of n terms. Incorporated: later v1 printings (file note: most already made). |
-| [`err1.textxt:8`](#err1-textxt-8) 1.12 replacement for line $-14$ (23.03.29) | [§1.2.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.1/) `v1:p12` | amendment, math | 2023-03-29 | – | (observed) | The line listing values of the partition-number function is replaced by an explicit list of p(0) through p(5). Incorporated: later v1 printings (file note: most already made). |
+| [`err1.textxt:8`](#err1-textxt-8) 1.12 replacement for line $-14$ (23.03.29) | [§1.2.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.1/) `v1:p12` | amendment, math | 2023-03-29 | – | (observed) | Line -14 is replaced by an explicit list of the partition numbers p(0) through p(5). Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:9`](#err1-textxt-9) 1.13 add a sentence following line $-7$ (23.12.05) | [§1.2.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.1/) `v1:p13` | amendment, wording | 2023-12-05 | – | (observed) | A sentence is added noting that the base case P(0) happens to hold here, though the exercise did not require proving it. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:10`](#err1-textxt-10) 1.16 line 18 (22.02.18) | [§1.2.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.1/) `v1:p16` | improvement, wording | 2022-02-18 | – | (provisional) | The passage on key assertions now says they are usually called inductive assertions because they are proved by induction on computation length. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:11`](#err1-textxt-11) 1.17 lines 20 and 21 (23.11.17) | [§1.2.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.1/) `v1:p17` | amendment, history | 2023-11-17 | – | (provisional) | The history of induction is rewritten to cite Levi ben Gershon (1321) and Maurolico (1557) as early examples. Incorporated: later v1 printings (file note: most already made). |
@@ -50443,12 +50443,12 @@ Each row locates one of Knuth's errata heads in a section and item, classifies i
 | [`err1.textxt:33`](#err1-textxt-33) 1.77 the line before {\eq(10)} (22.03.01) | [§1.2.7](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.7/) `v1:p77` | amendment, math | 2022-03-01 | – | (observed) | The recurrence's starting value is corrected to S_0 = 0. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:34`](#err1-textxt-34) 1.77 line $-7$ (22.03.01) | [Theorem A](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.7/#thm-A) | amendment, math | 2022-03-01 | – | (observed) | Theorem A's hypothesis gains n at least 0. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:35`](#err1-textxt-35) 1.79 line $-3$ (23.03.29) | [§1.2.8](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) `v1:p79` | bug, bibliography | 2023-03-29 | – | (provisional) | A page number in the historical discussion is corrected by one. Incorporated: later v1 printings (file note: most already made). |
-| [`err1.textxt:36`](#err1-textxt-36) 1.80 second full paragraph, last line (23.03.29) | [§1.2.8](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) `v1:p80` | bug, bibliography | 2023-03-29 | – | (provisional) | A page number in the historical discussion is corrected from 126 to 124. Incorporated: later v1 printings (file note: most already made). |
+| [`err1.textxt:36`](#err1-textxt-36) 1.80 second full paragraph, last line (23.03.29) | [§1.2.8](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) `v1:p80` | bug, bibliography | 2023-03-29 | – | (provisional) | A page number on the last line of the second full paragraph is corrected from 126 to 124. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:37`](#err1-textxt-37) 1.80 third full paragraph, line 4 (22.04.06) | [§1.2.8](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) `v1:p80` | bug, math | 2022-04-06 | – | (provisional) | An existence statement about Fibonacci numbers not exceeding a bound gains the condition k greater than 1. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:38`](#err1-textxt-38) 1.83 replacement for {\eq(13)} (22.08.07) | [§1.2.8](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) `v1:1.2.8:eq-13` | amendment, math | 2022-08-07 | – | (observed) | Equation (13) is replaced by a displayed statement of the conjugate golden ratio in three equivalent forms. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:39`](#err1-textxt-39) 1.85 in exercises 22 and 23 (22.04.06) | [§1.2.8](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) `v1:1.2.8:ex-22` | bug, exercise | 2022-04-06 | – | (provisional) | Exercises 22 and 23 gain the condition n at least 0, and exercise 25 should too. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:40`](#err1-textxt-40) 1.85 in exercise 29{(a)} (23.03.29) | [§1.2.8](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) `v1:1.2.8:ex-29a` | improvement, exercise | 2023-03-29 | – | (provisional) | The range in exercise 29(a) is restated as 0 at most k and n at most 6. Incorporated: later v1 printings (file note: most already made). |
-| [`err1.textxt:41`](#err1-textxt-41) 1.86 in exercise 31 (22.04.06) | [§1.2.8](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) `v1:1.2.8:ex-31` | bug, exercise | 2022-04-06 | – | (observed) | Exercise 31's formula gains the condition n at least 0. Incorporated: later v1 printings (file note: most already made). |
+| [`err1.textxt:41`](#err1-textxt-41) 1.86 in exercise 31 (22.04.06) | [§1.2.8](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) `v1:1.2.8:ex-31` | bug, exercise | 2022-04-06 | – | (provisional) | Exercise 31's formula gains the condition n at least 0. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:42`](#err1-textxt-42) 1.88 line $-10$ (22.08.09) | [§1.2.9](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.9/) `v1:p88` | amendment, wording | 2022-08-09 | – | (provisional) | Simplest example becomes simplest nontrivial example. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:43`](#err1-textxt-43) 1.92 replacement for {\eq(33)} (24.01.14) | [§1.2.9](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.9/) `v1:1.2.9:eq-33` | amendment, math | 2024-01-14 | – | (provisional) | Equation (33), defining the complete symmetric functions, is replaced by a version with explicit index ordering and h_0 = 1. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:44`](#err1-textxt-44) 1.93 replacement for {\eq(39)} (23.03.12) | [§1.2.9](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.9/) `v1:1.2.9:eq-39` | bug, math | 2023-03-12 | – | (provisional) | Equation (39), the recurrence for the h_m in terms of power sums, is replaced by a corrected statement valid for m at least 1. Incorporated: later v1 printings (file note: most already made). |
@@ -50549,7 +50549,7 @@ Each row locates one of Knuth's errata heads in a section and item, classifies i
 | [`err1.textxt:139`](#err1-textxt-139) 1.489 line 1 of answer 58 (23.03.29) | [§1.2.6](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.6/) `v1:1.2.6:ans-58` | bug, bibliography | 2023-03-29 | – | (provisional) | A cited journal gains its volume number 2. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:140`](#err1-textxt-140) 1.490 line 8 of answer 62 (23.03.29) | [§1.2.6](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.6/) `v1:1.2.6:ans-62` | bug, bibliography | 2023-03-29 | – | (provisional) | A page range changes from 285-289 to 284-289. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:141`](#err1-textxt-141) 1.492 replacement for answer 9 (22.03.01) | [§1.2.7](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.7/) `v1:1.2.7:ans-9` | bug, answer | 2022-03-01 | – | (provisional) | Answer 9 is replaced by a conditional expression that is 0 for n = 0 and -1/n otherwise. Incorporated: later v1 printings (file note: most already made). |
-| [`err1.textxt:142`](#err1-textxt-142) 1.492 shorten answer 20 (26.03.03) | [§1.2.7](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.7/) `v1:1.2.7:ans-20` | amendment, answer | 2026-03-03 | – | (provisional) | Answer 20 is shortened by dropping its closing citation. Incorporated: later v1 printings (file note: most already made). |
+| [`err1.textxt:142`](#err1-textxt-142) 1.492 shorten answer 20 (26.03.03) | [§1.2.7](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.7/) `v1:1.2.7:ans-20` | amendment, answer | 2026-03-03 | – | (provisional) | Answer 20 is shortened to end at 239, dropping the text that ran on to 321. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:143`](#err1-textxt-143) 1.493 new answer for end of section 1.2.7 (22.03.01) | [§1.2.7](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.7/) `v1:1.2.7:ans-25` | amendment, new-text | 2022-03-01 | – | (observed) | A new answer 25 shows how the generalised harmonic numbers specialise, with a citation to Euler. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:144`](#err1-textxt-144) 1.494 new answer for exercise 31 (23.03.29) | [§1.2.8](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) `v1:1.2.8:ans-31` | amendment, new-text | 2023-03-29 | – | (provisional) | Answer 31 is added: use exercise 11. Incorporated: later v1 printings (file note: most already made). |
 | [`err1.textxt:145`](#err1-textxt-145) 1.495 line 1 of answer 37 (23.11.15) | [§1.2.8](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) `v1:1.2.8:ans-37` | bug, bibliography | 2023-11-15 | – | (provisional) | A journal issue number is added to the citation. Incorporated: later v1 printings (file note: most already made). |
@@ -51854,15 +51854,15 @@ Each row locates one of Knuth's errata heads in a section and item, classifies i
 
 # Research
 
-> The inventory's 48 investigations: their recorded findings (294), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 49 investigations: their recorded findings (294), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 48
+- **Investigations**: 49
 - **Recorded findings**: 294
-- **Tool files**: 125
+- **Tool files**: 128
 - **Cited by concept records**: 24
 
 ## errata-resolution
@@ -51930,6 +51930,7 @@ The canonical records cite the investigations that established them. Each invest
 
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
+| [err1-second-reader: second reading of the err1 errata rows](https://spin-arb.github.io/knuth-fascicles/research/verify/err1-second-reader/) | – | 3 | – |
 | [err4f2-second-reader: second reading of the err4f2 errata rows](https://spin-arb.github.io/knuth-fascicles/research/verify/err4f2-second-reader/) | – | – | – |
 | [Verify err4f7 heads 24-25: graceful digraphs (v4f7 pp.25-26)](https://spin-arb.github.io/knuth-fascicles/research/verify/graceful-digraphs-err4f7/) | 4 observation, 1 oracle, 1 operation | 4 | – |
 
@@ -53833,6 +53834,34 @@ Executable checks and constructions kept with the investigation; each runs from 
 
 - [`tools/build.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/ontology/exercise-semantics/tools/build.py)
 - [`tools/rows_pf3b_7214.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/ontology/exercise-semantics/tools/rows_pf3b_7214.py)
+
+
+---
+
+# err1-second-reader: second reading of the err1 errata rows
+
+> Investigation research/verify/err1-second-reader/ of the knuth-fascicles inventory: 0 recorded findings, 3 tool files, and the records that cite it. Independent research, not a canonical record.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/research/verify/err1-second-reader/
+
+Investigation `research/verify/err1-second-reader/`.
+
+# err1-second-reader: second reading of the err1 errata rows
+
+- **Record**: [`research/verify/err1-second-reader/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/verify/err1-second-reader/)
+- **Programme**: `reproduce-and-verify`
+- **Log**: [`research/verify/err1-second-reader/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/err1-second-reader/README.md)
+- **Data files**: 0
+
+An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.
+
+## Tools
+
+Executable checks and constructions kept with the investigation; each runs from the repository as its log describes.
+
+- [`tools/anchors.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/err1-second-reader/tools/anchors.py)
+- [`tools/dump.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/err1-second-reader/tools/dump.py)
+- [`tools/sample.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/err1-second-reader/tools/sample.py)
 
 
 ---
