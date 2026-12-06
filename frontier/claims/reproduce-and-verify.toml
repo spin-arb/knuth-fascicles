@@ -11,10 +11,12 @@ mechanisms = []
 investigation_roots = ["research/verify/"]
 shared_paths = []
 needs_louis = ""
-question = "" Current leads (owner direction, 6 December 2026): the derived-BWT campaign, https://github.com/lmmx/mibz2/blob/master/docs/journal/2026-12-05-algebra-of-computational-structures/derived-bwt-campaign-opportunities.md, leads 18-20; they ask for material that sharpens reasoning about derived Burrows-Wheeler columns, and are leads, not assignments."
+question = """
 Programme: a non-exclusive entry point, never held itself. Each take formulates and atomically acquires one bounded investigation: `frontier.py claim reproduce-and-verify --investigation SLUG --mechanism verify:<work>:<locator> --question "..."` (for example verify:pf8a:ans-37 or verify:err4f7:24). It owns research/verify/SLUG/ and the named mechanisms only.
 
 TAOCP's fascicles are dense with computed claims: counts (pf8a answer 37's 62,176 tours of the 4x8 board), tables, generating functions, running-time measurements in mems, and Knuth's own corrections of such numbers in the errata (err4f7 heads 24-25 correct a count of labelings from 156 to 1872 and 844161 to 844164). Pick one located claim or a coherent family, implement the computation independently (or run Knuth's CWEB program as the oracle against an independent implementation: research/inventory/initial-research-surface/data/programs-oracle.tsv maps programs to algorithms), and record agreement, disagreement or infeasibility with code, inputs, outputs and their hashes. Cross-check counting results against OEIS where the sequence is indexed there, pinning the entry. Leads: research/inventory/initial-research-surface/findings.tsv (rows naming reproducible values), the exercise sidecars inventory/units/*/*.exercises.tsv, and the corrected values in the errata heads index.
+
+Current leads (owner direction, 6 December 2026): the derived-BWT campaign, https://github.com/lmmx/mibz2/blob/master/docs/journal/2026-12-05-algebra-of-computational-structures/derived-bwt-campaign-opportunities.md, leads 18-20; they ask for material that sharpens reasoning about derived Burrows-Wheeler columns, and are leads, not assignments."
 """
 why = """
 A located number that an independent computation confirms becomes checked knowledge; one that disagrees is a candidate correction (and possibly a finder's-fee report), and either way the implementation becomes a reusable capability for open-questions work.
