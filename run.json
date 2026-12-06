@@ -5,11 +5,11 @@
   "custodian": "e600e7c8609c06e9",
   "custody_deadline": "2026-12-07T00:05:03Z",
   "mode": "swarm",
-  "reason": "pref swarm 5; preference: errata resolution for 0% files (F5, F6, F7, 4B) and PR #61 repair; 23:44Z: unchanged; merged #61, #70, #71, #72, #74, #69, #73; Volume 4B unstarted; peer 3 blocked on stray err4b hold (incident 2026-12-06T223400Z-4b7e19.md), lease to 01:06Z; native archives=4; verified terminal retirements=0; outstanding custody=1",
+  "reason": "pref swarm 5; preference: errata resolution for 0% files (F5, F6, F7, 4B) and PR #61 repair; 23:50Z: unchanged; merged #61, #70, #71, #72, #74, #69, #73; Volume 4B unstarted; peer 3 blocked on stray err4b hold (incident 2026-12-06T223400Z-4b7e19.md), lease to 01:06Z; native archives=4; verified terminal retirements=0; outstanding custody=1",
   "requested": 5,
   "started": 5,
   "started_at": "2026-12-06T22:05:03Z",
   "state": "active",
   "unarchived": 1,
-  "updated_at": "2026-12-06T23:44:44Z"
+  "updated_at": "2026-12-06T23:51:05Z"
 }
