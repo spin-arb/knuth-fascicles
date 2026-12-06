@@ -1,0 +1,5 @@
+kind	statement	evidence	next
+observation	All 213 err4f5 errata resolved into rows; 169 observed against the pf5a-c drafts, 44 provisional	inventory/errata/err4f5.textxt/; data/standing.tsv	a second reader; err4b comparison for incorporation
+observation	Printed v4f5 = draft + 0 (MPR text/exercises), +155 (MPR answers), +26 (7.2.2 text/exercises), +170 (7.2.2 answers), +62 (7.2.2.1 text/exercises), +104 (7.2.2.1 answers)	README anchors via tools/draftfind.py	fascicle-inventory can use these offsets for v4f5 unit records
+observation	err4f5 ordinal 79 head names exercise 139 on page 161; the content is exercise 319 (pf5c draft p.99)	sources/knuth/errata/err4f5.textxt line ~617; sources/cache/fasc5c.txt	none
+observation	inventory/errata/err4f4.textxt rows carry work = v4f2 although the file is the Fascicle 4 errata (build_rows.py hard-codes it)	research/errata/err4f4-resolution/tools/build_rows.py work field	correct to v4f4 in a repair under errata-resolution
