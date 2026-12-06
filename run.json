@@ -1,15 +1,15 @@
 {
-  "archived": 6,
+  "archived": 7,
   "attempts": 0,
   "blocked": 0,
   "custodian": "2b4c47bb61b567db",
   "custody_deadline": "2026-12-06T20:33:39Z",
   "mode": "swarm",
-  "reason": "checkpoint 4: 2 remain with live holds: err1 (PR #66 awaiting CI) and err4f3 (PR #61 open, merge held by red master site build owned by public-site claim); not archived; native archives=6; verified terminal retirements=0; outstanding custody=2; next check armed",
+  "reason": "checkpoint 6: err1 sibling archived (PR #66 merged 04624d1); 1 remains: err4f3 (PR #61 open, hold live, merge held by red master site build); native archives=7; verified terminal retirements=0; outstanding custody=1; next check armed",
   "requested": 8,
   "started": 8,
   "started_at": "2026-12-06T18:33:39Z",
   "state": "active",
-  "unarchived": 2,
-  "updated_at": "2026-12-06T19:01:44Z"
+  "unarchived": 1,
+  "updated_at": "2026-12-06T19:23:01Z"
 }
