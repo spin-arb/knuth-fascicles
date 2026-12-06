@@ -40,6 +40,15 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f2.textxt:96`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-96) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 89, in answer 73 | notation | Answer 73's monotonic Gray code construction has steps renamed R1-R5 to X1-X5 and S1-S10 to Y1-Y10 (Algorithm S becomes Algorithm Y). | (observed) |
 | [`err4f2.textxt:97`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-97) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 89, line 4 of answer 74 | math | Answer 74 (Savage-Winkler distances in monotonic Gray codes): estimate 3*2^n/sqrt(2 pi n) corrected to 3*2^{n+1}/sqrt(2 pi n). | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
+| [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-2a-2b/) | `research/inventory/prefascicles-2a-2b/` | 4 observation, 1 operation, 1 conjecture | 3 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

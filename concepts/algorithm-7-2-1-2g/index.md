@@ -44,6 +44,15 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f2.textxt:50`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-50) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 51, in step G2.1 | algorithm | Bypass step G2.1 restated as a while loop. | (observed) |
 | [`err4f2.textxt:51`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-51) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 52, line 6 after the illustration | math | In the tree view of the general permutation generator, the move to a right sibling goes from c_{n-1}..c_{k+1}(j-1) to c_{n-1}..c_{k+1}j (indices shifted by one). | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
+| [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-2a-2b/) | `research/inventory/prefascicles-2a-2b/` | 4 observation, 1 operation, 1 conjecture | 3 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

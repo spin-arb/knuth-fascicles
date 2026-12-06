@@ -49,6 +49,14 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f2.textxt:119`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-119) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 102, replacement for line 2 of answer 7 | math | Answer 7: line 2's expansion of the mean comparison count is replaced by a corrected series. | (observed) |
 | [`err4f2.textxt:45`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-45) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 39, or 40, in step L4 | algorithm | Step L4's reversal loop is restated as a while loop. | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

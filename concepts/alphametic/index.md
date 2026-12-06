@@ -39,6 +39,14 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f2.textxt:130`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-130) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 106, line 1 of answer 34 | answer | Answer 34 (EVEN + ODD + PRIME): the doubly true sum is shown term by term. | (observed) |
 | [`err4f2.textxt:57`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-57) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 67, replacement for exercise 31 in Volume 4A | exercise | Exercise 31 (Yoshigahara's fraction puzzle) gains a part (b) on digit strings whose prefixes are divisible by their lengths; Volume 4A only. | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

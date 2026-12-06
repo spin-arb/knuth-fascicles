@@ -78,6 +78,15 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f2.textxt:28`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-28) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 24, line $-10$ | wording | The two cycles consumed by separate coroutines in the recursive de Bruijn construction "may be" identical rather than "are". | (observed) |
 | [`err4f2.textxt:42`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-42) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 37, replacement for lines 1--4 of exercise 96 | exercise | Exercise 96 restated: coroutines R, D and S build a de Bruijn cycle with S as base case n = 2 and D for even n > 2; part (a) asks how many coroutines of each type; re-rated M28. | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
+| [debruijn-operative-readback](https://spin-arb.github.io/knuth-fascicles/research/inventory/debruijn-operative-readback/) | `research/inventory/debruijn-operative-readback/` | 4 observation, 1 counterexample | 1 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

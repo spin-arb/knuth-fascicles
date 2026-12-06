@@ -45,6 +45,15 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f2.textxt:46`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-46) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 42, bottom line | history | The attribution under the Tintinnalogia quotation gains initials: R. Duckworth and F. Stedman. | (observed) |
 | [`err4f2.textxt:47`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-47) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 43, line $-21$ | wording | Algorithm P is viewed from a "musical" standpoint only (dropping "or mathematical"). | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
+| [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-2a-2b/) | `research/inventory/prefascicles-2a-2b/` | 4 observation, 1 operation, 1 conjecture | 3 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

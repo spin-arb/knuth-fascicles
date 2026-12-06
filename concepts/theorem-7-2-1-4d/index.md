@@ -36,6 +36,14 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 |---|---|---|---|
 | pf3b [§7.2.1.4 exercise 27](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-27-about) | establishes | derive | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [concepts-combinations-partitions](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-combinations-partitions/) | `research/inventory/concepts-combinations-partitions/` | 3 observation, 1 oracle, 1 operation, 1 obstruction | 2 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

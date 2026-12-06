@@ -49,6 +49,14 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f2.textxt:64`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-64) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 72, line 1 of exercise 75 | notation | Exercise 75: the directed torus is written with oriented-cycle symbols. | (observed) |
 | [`err4f2.textxt:67`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-67) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 75, replacement for exercise 112 | new-exercise | Exercise 112 replaced by Williams's (2007) explicit universal cycles of permutations via Hamiltonian cycles in a two-generator Cayley graph; the old 112 becomes exercise 113 (HM43). | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

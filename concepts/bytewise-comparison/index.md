@@ -81,6 +81,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [swar-byte-comparison](https://spin-arb.github.io/knuth-fascicles/research/inventory/swar-byte-comparison/) | `research/inventory/swar-byte-comparison/` | 1 counterexample, 1 theorem, 1 errata-candidate, 1 observation, 1 derivation, 1 next | 1 |
+
 ## Classifications
 
 No external classifications recorded yet.

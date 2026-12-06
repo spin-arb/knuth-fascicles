@@ -79,6 +79,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [nim-field-operative](https://spin-arb.github.io/knuth-fascicles/research/inventory/nim-field-operative/) | `research/inventory/nim-field-operative/` | 1 observation, 1 obstruction, 1 operation, 1 conjecture | 1 |
+| [pf1a-bitwise](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf1a-bitwise/) | `research/inventory/pf1a-bitwise/` | 6 observation, 3 next, 1 obstruction | 9 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

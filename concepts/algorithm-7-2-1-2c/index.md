@@ -26,6 +26,14 @@ Visits all permutations using only cyclic left shifts of prefixes a_1..a_k; Lang
 
 ## Neighbourhood
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

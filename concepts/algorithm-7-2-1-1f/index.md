@@ -70,6 +70,16 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f2.textxt:110`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-110) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 98, in answer 106 | notation | The decreasing-order prime/preprime algorithm in answer 106 has steps renamed B1-B5 to E1-E5. | (observed) |
 | [`err4f2.textxt:43`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-43) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 38, in exercise 107 | exercise | Exercise 107 asks for Algorithm F's running time for fixed m as n grows. | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
+| [debruijn-operative-readback](https://spin-arb.github.io/knuth-fascicles/research/inventory/debruijn-operative-readback/) | `research/inventory/debruijn-operative-readback/` | 4 observation, 1 counterexample | 1 |
+| [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-2a-2b/) | `research/inventory/prefascicles-2a-2b/` | 4 observation, 1 operation, 1 conjecture | 3 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

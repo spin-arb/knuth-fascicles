@@ -44,6 +44,15 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f2.textxt:157`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-157) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 120, and 121, changes to old answer 112 | answer | The old answer 112 becomes answer 113 (counting universal cycles), shortened by two edits. | (observed) |
 | [`err4f2.textxt:67`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-67) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 75, replacement for exercise 112 | new-exercise | Exercise 112 replaced by Williams's (2007) explicit universal cycles of permutations via Hamiltonian cycles in a two-generator Cayley graph; the old 112 becomes exercise 113 (HM43). | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
+| [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-2a-2b/) | `research/inventory/prefascicles-2a-2b/` | 4 observation, 1 operation, 1 conjecture | 3 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

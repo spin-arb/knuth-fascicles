@@ -58,6 +58,14 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f2.textxt:73`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-73) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 78, in answer 15 | notation | The loopless algorithm in answer 15 has steps renamed T1-T6 to J1-J6. | (observed) |
 | [`err4f2.textxt:101`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-101) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 93, and 94, in answer 91 | notation | The loopless zigzag-tuple algorithm in answer 91 has steps renamed Q1-Q7 to U1-U7. | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

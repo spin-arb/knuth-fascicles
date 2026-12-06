@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "638d7673d67b7a67d0f46f5c00de2fc53ed0a28e",
+ "generated_from": "ae595cd592eae61d5bf9b83de505fd1b7d407666",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -98552,6 +98552,1916 @@
    "standing": "observed",
    "summary": "Exercise 107 asks for Algorithm F's running time for fixed m as n grows.",
    "_file": "inventory/errata/err4f2.textxt/piii-38.tsv"
+  }
+ ],
+ "investigations": [
+  {
+   "path": "research/errata/err4f2/",
+   "programme": "errata-resolution",
+   "title": "errata-resolution--err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved",
+   "log": "research/errata/err4f2/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "err4f2.textxt has 158 entry heads: 4 worked examples on page 0.666 (one per macro, including \\planforpage and \\improvepage) and 154 errata: 56 bugs, 52 amendments, 46 improvements, 0 plans; all 154 now resolved in inventory/errata/err4f2.textxt/.",
+     "evidence": "sources/knuth/errata/err4f2.textxt; research/errata/err4f2/tools/entries.py",
+     "assumptions": "none"
+    },
+    {
+     "kind": "counterexample",
+     "statement": "inventory/README.md says each errata file's first entry (page 0.666) is the worked example; err4f2 has four such entries, so a resolver keyed on 'skip the first entry' would emit three bogus rows. Skip every page-0.666 entry instead.",
+     "evidence": "err4f2.textxt:1-4",
+     "assumptions": "assumes other files follow the same preamble; check per file"
+    },
+    {
+     "kind": "operation",
+     "statement": "Resolving a printed fascicle's errata from free drafts: parse heads (tools/entries.py), map each printed page to its draft page with the alignment's zone offsets (tools/draftpage.py), read the draft text around the line, annotate unit/item/nature/concepts/summary in a TSV, and merge with tools/build_rows.py, which checks the pin, coverage, vocabulary and concept links. err4f3 with pf3a/pf3b (research/inventory/prefascicles-3a-3b/data/errata-align-4f3.tsv) is the direct next application.",
+     "evidence": "research/errata/err4f2/tools/",
+     "assumptions": "draft pages coincide with the printed ones up to a per-zone offset (93 of 102 testable locators exact)"
+    },
+    {
+     "kind": "counterexample",
+     "statement": "The relation vocabulary has no edge from a generation algorithm to the class of objects it visits (Algorithm 7.2.1.1G and the Gray binary code, 7.2.1.2P and plain changes as an object, 7.2.1.1F and prime strings); concept records here express it only in summaries and occurs_in. A 'generates' (algorithm -> mathematical object) relation would capture the core of all of Section 7.2; an ontology-design decision, additive, invalidates no record.",
+     "evidence": "inventory/concepts/algorithm-7-2-1-1g.toml; inventory/README.md relation table",
+     "assumptions": "additive extension"
+    },
+    {
+     "kind": "counterexample",
+     "statement": "The unit/item id forms have no place for front matter, the index, a chapter opening page, or an unheaded step list (v4f2 p.11 steps W1-W4); rows use v4f2:preface, v4f2:index, v4f2:7 and page locators v4f2:p11 meanwhile.",
+     "evidence": "inventory/errata/err4f2.textxt/piii-38.tsv rows 5-10, 18-19",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "Entry 74's printed key reads '472.78' where every other entry reads '4f2.'; it is Knuth's typo for 4f2.78 (answer 16, matched exactly by the alignment). Parsers keyed on the work prefix will misfile it.",
+     "evidence": "err4f2.textxt:74",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "Exercise 31(b) of 7.2.1.2 (prefix-divisible digit strings, solved by Algorithm X) exists only in Volume 4A, not in any printing of the fascicle, by Knuth's own note.",
+     "evidence": "err4f2.textxt:57, err4f2.textxt:128",
+     "assumptions": "none"
+    },
+    {
+     "kind": "unknown",
+     "statement": "Where each err4f2 change landed is known only from the file's note that it covers nearly every fascicle-to-4A difference; per-row confirmation needs Volume 4A pages or err4a.textxt entries keyed to 4A pages.",
+     "evidence": "inventory/errata/err4f2.textxt/ incorporated column",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "Most frequent subjects of err4f2 rows without a concept record: Langdon's cyclic-shift method / MMIX (45)-(46) (4 rows), bitwise tricks of 7.1.3 (5), perfect matchings of the n-cube (4), Gray permutation (3), topswops, Paley functions, octacode, Karnaugh map, boustrophedon product, bit-reversal permutation, polydivisible numbers (2 each).",
+     "evidence": "research/errata/err4f2/data/annotations.tsv unrecorded_targets column",
+     "assumptions": "none"
+    }
+   ],
+   "tools": [
+    "research/errata/err4f2/tools/build_rows.py",
+    "research/errata/err4f2/tools/draftpage.py",
+    "research/errata/err4f2/tools/entries.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/"
+  },
+  {
+   "path": "research/errata/err4f2-targets/",
+   "programme": "errata-resolution",
+   "title": "errata-resolution--err4f2-targets",
+   "log": "research/errata/err4f2-targets/README.md",
+   "findings": [],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2-targets/"
+  },
+  {
+   "path": "research/inventory/benes-operative-readback/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--benes-operative-readback",
+   "log": "research/inventory/benes-operative-readback/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Operative readback of the Benes records exposed seven decisions the records left to the reader (permutation direction, line-to-bit wiring, crossbar-to-mask bit, inner-mask composition, base case and cycle choice, full example settings, test vectors); pf1a supplies all but the full example settings and a step-numbered procedure, mostly in exercise statements and answers 51-62 rather than in the section text.",
+     "evidence": "research/inventory/benes-operative-readback/LOG.md; sources/registry.tsv:fasc1a.ps.gz pp.13-16, 56-57, 80-82",
+     "assumptions": "readback by one implementer; another reader may hit other gaps"
+    },
+    {
+     "kind": "operation",
+     "statement": "A permutation of 2^d bits becomes 2d-1 delta-swap masks by two-colouring the alternating input-pair/output-pair cycles (even/odd inner network), reading the outer columns off the colouring, recursing on the two half-size output lists and interleaving their masks by the zipper (answer 51(b)); executed on all 8-bit and random 16- to 64-bit permutations.",
+     "evidence": "inventory/concepts/permutation-network.toml; research/inventory/benes-operative-readback/tools/benes.py; data/readback-run.txt",
+     "assumptions": "procedure is an editorial reconstruction (provisional); the odd-line placement of the primed sequence is derived from (76)"
+    },
+    {
+     "kind": "observation",
+     "statement": "The printed mask tables of answers 51(a), 52(a)-(d) and 53 all execute correctly through (71) and serve as test vectors; the damaged text layer misleads on 52(a) theta_5 and 52(c) theta_4/theta_5, so mu-form formulas must be read from page renders and executed, not only read.",
+     "evidence": "research/inventory/benes-operative-readback/LOG.md attempt 2; data/readback-run.txt",
+     "assumptions": "pdftotext of the glyph-repaired PostScript"
+    },
+    {
+     "kind": "obstruction",
+     "statement": "Still absent from the inventory after this readback: a printed (rather than derived) complete switch setting for any example; exercise 61 (no answer); the mapping-module generalisation of exercise 75 (delta-map) and the bounds of exercise 76, which need a mapping-network concept record.",
+     "evidence": "research/inventory/benes-operative-readback/LOG.md residual gaps",
+     "assumptions": "scope of this investigation was the three Benes records only"
+    }
+   ],
+   "tools": [
+    "research/inventory/benes-operative-readback/tools/benes.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/benes-operative-readback/"
+  },
+  {
+   "path": "research/inventory/broadword-operative-readback/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--broadword-operative-readback",
+   "log": "research/inventory/broadword-operative-readback/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Readback of nine broadword records exposed six gaps (decode rule and x=0 behaviour of de Bruijn rho; Algorithm B, Algorithm K and answer 107 absent; Fredman-Willard constants absent; (93)/(94) and answer 94 absent; no inverse for (84)/(85); rank/select status unstated); pf1a supplies all but rank/select",
+     "evidence": "LOG.md attempt 1; sources/registry.tsv:fasc1a.ps.gz pp.8-22, 77-89",
+     "assumptions": "records as on master f18c5b9"
+    },
+    {
+     "kind": "operation",
+     "statement": "Every printed broadword algorithm in the neighbourhood ((49)-(53), (56)-(58), (61)-(63), (84)-(86), (90)-(95), Algorithm B, answers 30, 79, 94, 106-110) executes correctly as printed at its stated widths; 66 checks, 0 failures",
+     "evidence": "data/readback-run.txt; tools/broadword.py",
+     "assumptions": "formulas read from page renders where the text layer drops operators"
+    },
+    {
+     "kind": "obstruction",
+     "statement": "Answer 94 (p.86) general-l characterisation of (90) is false: correct rule t_j != 0 iff x_j < 128 and x_j < l_j + b_j <= x_j + 128; 16384 of 131072 per-byte cases disagree, all with l_j >= 128; counterexample x = 0, l = #c80a; no err4f1/err4a entry",
+     "evidence": "data/readback-run.txt (FINDING lines); inventory/concepts/zero-byte-test.toml",
+     "assumptions": "assumes printed v4f1 status unknown; candidate erratum only"
+    },
+    {
+     "kind": "operation",
+     "statement": "Number of 2^d-bit multipliers valid for de Bruijn rho (52) is 2^(2^(d-1)-d+1) (2^27 at 64 bits), split evenly by top window 0^d vs 0^(d-1)1; proof via linearised de Bruijn strings and BEST count",
+     "evidence": "data/readback-run.txt; inventory/concepts/ruler-function.toml",
+     "assumptions": "derived, not in the source; checked d = 2..5"
+    },
+    {
+     "kind": "observation",
+     "statement": "The constant pf1a p.10 calls Martin's agrees with the prefer-one (Martin 1934 greedy) order-6 sequence on 47 leading bits only and is no rotation of the FKM cycle or its complement/reversal",
+     "evidence": "data/readback-run.txt; research/inventory/debruijn-operative-readback/tools/readback.py",
+     "assumptions": "what exercise 3.2.2-17 says is unknown"
+    },
+    {
+     "kind": "observation",
+     "statement": "err4f1 amends the attribution of (52)/(53) (4f1 p.10, 2010-05-26) to Luther Woodrum 1967; the draft's Lauter/LPR/Seal credit is superseded in print",
+     "evidence": "sources/knuth/errata/err4f1.textxt",
+     "assumptions": "draft and printed p.10 assumed to correspond, as the errata locator states"
+    }
+   ],
+   "tools": [
+    "research/inventory/broadword-operative-readback/tools/broadword.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/broadword-operative-readback/"
+  },
+  {
+   "path": "research/inventory/concept-majorization/",
+   "programme": "fascicle-inventory",
+   "title": "concept-majorization",
+   "log": "",
+   "findings": [],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/concept-majorization/"
+  },
+  {
+   "path": "research/inventory/concept-seed/",
+   "programme": "fascicle-inventory",
+   "title": "concept-seed",
+   "log": "",
+   "findings": [],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/concept-seed/"
+  },
+  {
+   "path": "research/inventory/concepts-backtracking/",
+   "programme": "fascicle-inventory",
+   "title": "Log: concepts-backtracking",
+   "log": "research/inventory/concepts-backtracking/LOG.md",
+   "findings": [
+    {
+     "kind": "operation",
+     "statement": "Concept records may carry an optional `content` array of located statements (kinds definition, contract, method, invariant, formula, theorem, proof, assumption, cost, data, construction, example, limitation, history), each with `at`, `standing` and `evidence`; 15 records for Section 7.2.2 use it (101 items).",
+     "evidence": "inventory/README.md section 'Content: the concept's mathematics, condensed'; inventory/concepts/algorithm-7-2-2e.toml",
+     "assumptions": "records without `content` remain valid; the public site does not yet render it"
+    },
+    {
+     "kind": "observation",
+     "statement": "MSC2020 codes 00A08 05A05 05A15 65C05 68P05 68R05 68T20 68W20 68W40 94A45 94B50 exist with the labels used in the 7.2.2 concept records.",
+     "evidence": "research/inventory/concepts-backtracking/authorities.tsv (msc2020.org/MSC_2020.csv, sha256 f7c88935...)",
+     "assumptions": "the CSV served on 2026-12-04 is the current MSC2020"
+    },
+    {
+     "kind": "observation",
+     "statement": "OEIS A000170, A319283, A319235 and A140518 agree term-for-term with the n-queens counts, backtrack-tree sizes, 8-queens profile and 8x8 king-path count printed in pf5b pp.3-5, 23; A014552 counts Langford pairings up to reversal (half of Knuth's count).",
+     "evidence": "research/inventory/concepts-backtracking/authorities.tsv; sources/registry.tsv:fasc5b.ps.gz pp.3-6, 23",
+     "assumptions": "OEIS JSON as retrieved 2026-12-04"
+    },
+    {
+     "kind": "obstruction",
+     "statement": "Wikidata entity JSON could not be fetched (repeated HTTP 429 from wbgetentities/wbsearchentities after a few requests), so Wikidata facets from this session are search hits only, provisional; ACM CCS (dl.acm.org) returned 403, so no CCS codes could be verified.",
+     "evidence": "research/inventory/concepts-backtracking/LOG.md step 4",
+     "assumptions": "rate limit is on the shared egress, not permanent"
+    },
+    {
+     "kind": "conjecture",
+     "statement": "The 7.2.2.1 'MRV heuristic' and 7.2.2's 'dynamic ordering of choices' (fewest remaining choices, Golomb and Baumert 1965) are one technique; a separate mrv-heuristic record should relate to, or merge into, dynamic-variable-ordering.",
+     "evidence": "inventory/concepts/dynamic-variable-ordering.toml (pf5b p.26)",
+     "assumptions": "7.2.2.1 uses the term for the same rule"
+    }
+   ],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-backtracking/"
+  },
+  {
+   "path": "research/inventory/concepts-combinations-partitions/",
+   "programme": "fascicle-inventory",
+   "title": "concepts-combinations-partitions: investigation log (append-only)",
+   "log": "research/inventory/concepts-combinations-partitions/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Sections 7.2.1.3-7.2.1.5 define 42 recorded concepts (9 algorithms, 12 theorems, 13 objects, 4 sequences, 3 notations, 1 data structure), each page-located in the free 2005 drafts pf3a/pf3b, with 54 typed relations and 100 facets",
+     "evidence": "inventory/concepts/*.toml (defined_in pf3a:7.2.1.3, pf3b:7.2.1.4, pf3b:7.2.1.5); research/inventory/concepts-combinations-partitions/LOG.md",
+     "assumptions": "pages are the drafts'"
+    },
+    {
+     "kind": "oracle",
+     "statement": "OEIS reverse index for 7.2.1.3-7.2.1.5: 69 OEIS entries that cite these sections, with the citation as OEIS gives it (often a Volume 4A page, e.g. A000041 -> 7.2.1.4 p.396, A000110 -> 7.2.1.5 p.418)",
+     "evidence": "research/inventory/concepts-combinations-partitions/data/oeis-reverse-index.tsv",
+     "assumptions": "OEIS's citations are secondary and unchecked; search paging may be incomplete"
+    },
+    {
+     "kind": "operation",
+     "statement": "Wikidata search API and Wikipedia APIs return HTTP 429 through the shared proxy; the Wikidata SPARQL endpoint and Special:EntityData work, and enwiki titles can be verified as Wikidata sitelinks",
+     "evidence": "research/inventory/concepts-combinations-partitions/data/wikidata-*.rq; authority-pins.tsv",
+     "assumptions": "observed 2026-12-04 from this container"
+    },
+    {
+     "kind": "observation",
+     "statement": "None of the 19 Wikidata items matched to these concepts (combination, integer partition, set partition, Bell number, Kruskal-Katona theorem, ...) carries an MSC2020 (P3285) or ACM CCS (P2179) value, so Wikidata cannot serve as an MSC crosswalk for this family; three carry OEIS IDs (P829) agreeing with our facets",
+     "evidence": "research/inventory/concepts-combinations-partitions/data/wikidata-sitelinks.rq and authority-pins.tsv",
+     "assumptions": ""
+    },
+    {
+     "kind": "obstruction",
+     "statement": "The relation vocabulary cannot express exhaustive generation (algorithm visits every instance of a family in an order) or bijective representation, the two dominant facts of Section 7.2.1; proposed additive relations generates and encodes",
+     "evidence": "research/inventory/concepts-combinations-partitions/LOG.md (vocabulary obstruction)",
+     "assumptions": "inventory/README.md was held by another investigation"
+    },
+    {
+     "kind": "observation",
+     "statement": "MSC2020 classes whose labels name a concept directly cover only 6 of 60 MSC facets here (05A17, 11P81, 11P82, 05A18, 11B73); generation algorithms, Gray codes and the extremal theorems sit under broad classes (68R05, 94B25, 05D05) by judgement only",
+     "evidence": "MSC_2020.csv pinned in authority-pins.tsv",
+     "assumptions": ""
+    }
+   ],
+   "tools": [
+    "research/inventory/concepts-combinations-partitions/tools/build_concepts.py",
+    "research/inventory/concepts-combinations-partitions/tools/check_concepts.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-combinations-partitions/"
+  },
+  {
+   "path": "research/inventory/concepts-dancing-links/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--concepts-dancing-links",
+   "log": "research/inventory/concepts-dancing-links/LOG.md",
+   "findings": [
+    {
+     "kind": "operation",
+     "statement": "check_formulas.py reproduces, from the recurrences as read, every 7.2.2.1 value whose text layer is garbled: the doomsday table D(0..21) and its t=4 maximum, answer 181's closed form, the extreme-problem update count x_n (3^n coefficient 2/3), the K_{2q+1}/K_{2q} update ratios 8.2436/10.0534, and the Algorithm Z sizes (F_{N+1} cache entries; 99 and 10,228 ZDD nodes). Reusable as an oracle by anyone reading pf5c pp.34-39, 55-58.",
+     "evidence": "research/inventory/concepts-dancing-links/check_formulas.py (python3 -I, stdlib); pf5c pp.35-39, 57-58 (sources/registry.tsv:fasc5c.ps.gz)",
+     "assumptions": "the recurrences are transcribed correctly; agreement with the printed tables is the test"
+    },
+    {
+     "kind": "observation",
+     "statement": "The doomsday function D(n) of Theorem 7.2.2.1E (1,1,2,4,5,6,10,13,17,22,31,41,53,69,94,125,...) has no OEIS entry; neither, apparently, does Eppstein's lower-bound node count (5*7^n-3)/2.",
+     "evidence": "OEIS JSON search for 1,2,4,5,6,10,13,17,22,31,41,53,69,94 returned no result (2026-12-04); research/inventory/concepts-dancing-links/LOG.md",
+     "assumptions": "OEIS search by terms is complete for a 14-term prefix"
+    },
+    {
+     "kind": "observation",
+     "statement": "For the 7.2.2 concept layer: pf5c 7.2.2.1 encodes Langford pairs as exact cover (options 'i s_j s_k', k=i+j+1; p.6) and n queens with secondary diagonal items (pp.6-8), and gives counts that agree with OEIS A014552 (n=16: 326,721,800 up to reversal) and A000170 (16 queens: 14,772,512). Wikidata: Langford pairing Q3503249 (rev 2336042988), Eight queens puzzle Q623317 (rev 2559598561). These belong on langford-pairs / n-queens-problem as 'reduces-to exact-cover-problem' or 'exemplifies'.",
+     "evidence": "pf5c pp.6-8 (sources/registry.tsv:fasc5c.ps.gz); oeis.org JSON 2026-12-04; research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json",
+     "assumptions": "the 7.2.2 sibling's ids are langford-pairs and n-queens-problem as declared in its hold"
+    },
+    {
+     "kind": "observation",
+     "statement": "For the 7.2.1.5 concept layer: pf5c p.37 identifies the solutions of the extreme exact cover problem (all 2^n-1 options) with set partitions; the a_{n,1} column is the Gould numbers (A040027 shifted by one), counting set partitions whose last block is a singleton, with Gould/Bell -> Euler-Gompertz constant 0.59634736... (A073003; Wikidata Q17018254 rev 2422410978).",
+     "evidence": "pf5c pp.37-38 (sources/registry.tsv:fasc5c.ps.gz); research/inventory/concepts-dancing-links/check_formulas.py; oeis.org JSON 2026-12-04",
+     "assumptions": "the sibling concepts-combinations-partitions owns set-partition and bell-number"
+    },
+    {
+     "kind": "observation",
+     "statement": "No Wikidata item among dancing links (Q2393251), Knuth's Algorithm X (Q6424025), exact cover (Q388260), sudoku, polyomino, pentomino, polycube, Soma cube, kernelization carries an MSC (P3285), OEIS (P829) or ACM CCS (P2179) statement, so Wikidata gives no crosswalk for the dancing-links layer; MSC placements here are our judgements against the pinned MSC2020 file.",
+     "evidence": "research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04)",
+     "assumptions": "SPARQL results reflect the live items at query time"
+    },
+    {
+     "kind": "obstruction",
+     "statement": "Wikimedia action APIs (wikidata.org/w/api.php, en.wikipedia.org/w/api.php) answered HTTP 429 to every request from this container on 2026-12-04 under swarm load, including single batched calls after 30 s waits; query.wikidata.org SPARQL answered normally and is the working route (it also returns revision ids and enwiki sitelinks).",
+     "evidence": "research/inventory/concepts-dancing-links/LOG.md",
+     "assumptions": "rate limits are per shared egress, not per request content"
+    },
+    {
+     "kind": "conjecture",
+     "statement": "Knuth's program DLX-PRE ('A preprocessor for DLX data', March 2017) implements Algorithm 7.2.2.1P; the programs page does not say so, and pf5c p.59 dates Algorithm M's current form to January 2017, consistent with a 2017 preprocessor.",
+     "evidence": "research/inventory/initial-research-surface/data/programs-oracle.tsv; pf5c pp.44-46 (sources/registry.tsv:fasc5c.ps.gz)",
+     "assumptions": "reading DLX-PRE's CWEB source would settle it; not fetched here"
+    },
+    {
+     "kind": "unknown",
+     "statement": "Whether the 2019 draft's numbering survived into print: Algorithm/Theorem letters (X, C, M, P, Z, E, D, S) and exercise numbers in these records are pf5c's; v4b/v4f5 page and number correspondence is not established by any free source used here.",
+     "evidence": "inventory/units/pf5c/7.2.2.1.toml incorporated_into (provisional); research/inventory/prefascicles-5-7/LOG.md",
+     "assumptions": "errata err4f5/err4b keyed to printed pages could test it"
+    }
+   ],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-dancing-links/"
+  },
+  {
+   "path": "research/inventory/concepts-graph-traversal-matching/",
+   "programme": "fascicle-inventory",
+   "title": "concepts-graph-traversal-matching: investigation log (append-only)",
+   "log": "research/inventory/concepts-graph-traversal-matching/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Knuth's \"weak component\" (pf12a 7.4.1.2 p.11) is the transitive closure of \"mutually reachable or mutually unreachable\", totally ordered by reachability; the components of the underlying undirected graph, which MathWorld calls weakly connected components, he calls undirected components. English Wikipedia's \"Weak component\" (Q110612946) follows Knuth's sense.",
+     "evidence": "inventory/concepts/weak-component.toml; pf12a p.11 (sources/registry.tsv:fasc12a.ps.gz); mathworld WeaklyConnectedComponent read 2026-12-04",
+     "assumptions": "anyone mapping \"weakly connected\" from other sources to this record must check which sense they mean"
+    },
+    {
+     "kind": "observation",
+     "statement": "Pre-fascicle 14a uses the label Theorem 7.5.1H for two statements: the printed head on p.5 (a matching is within L/(L+1) of maximum when the length-(2L-1) SAP dag is exhausted) and, per the placeholder on p.6, the marriage theorem as cited by other sections.",
+     "evidence": "inventory/concepts/theorem-7-5-1h.toml; inventory/concepts/halls-marriage-theorem.toml; pf14a pp.5-6 (sources/registry.tsv:fasc14a.ps.gz)",
+     "assumptions": "the draft is \"ridiculously preliminary\"; a cross-reference to Theorem 7.5.1H elsewhere in TAOCP means the marriage theorem"
+    },
+    {
+     "kind": "oracle",
+     "statement": "All 17 MSC2020 codes used by any record in inventory/concepts/ (as of this investigation) exist in the authority's MSC_2020.csv; codes.tsv lists them with the file's labels and the concepts using each.",
+     "evidence": "inventory/vocabularies/msc2020/codes.tsv; inventory/vocabularies/msc2020/README.md (pin)",
+     "assumptions": "verifies the codes' existence only; the match strengths remain judgements (provisional)"
+    },
+    {
+     "kind": "operation",
+     "statement": "When the Wikidata search API rate-limits (429), exact QIDs for concepts with an English Wikipedia article come from one Wikipedia API call (action=query&prop=pageprops&ppprop=wikibase_item&titles=A|B|...), and each item can then be read from Special:EntityData/<QID>.json with a few seconds' spacing.",
+     "evidence": "research/inventory/concepts-graph-traversal-matching/tools/reverify_facets.py; data/wikidata-entities.json",
+     "assumptions": "needs an article whose title is known; check the item's description against the concept before mapping"
+    },
+    {
+     "kind": "obstruction",
+     "statement": "ACM CCS 2012 cannot be verified from this environment: dl.acm.org/ccs answers 403. The only CCS code in these records (10010917 on algorithm-7-4-1-2t) comes from Wikidata P2179 and stays provisional.",
+     "evidence": "LOG.md Attempt 2",
+     "assumptions": "a reachable copy of the CCS 2012 SKOS file published by ACM would lift this"
+    },
+    {
+     "kind": "conjecture",
+     "statement": "Lead outside this range: 14a exercise 11 (Tchoukaillon solitaire) prints the sequence 1, 2, 4, 6, 10, 12, 18, 22, 30, 34, 42, 48, 58, 60, 78, 82, 102, 108 (least number of stones that needs pit n); this looks like OEIS A002491, not yet checked against OEIS.",
+     "evidence": "pf14a p.8 (sources/registry.tsv:fasc14a.ps.gz)",
+     "assumptions": "a concept record for Tchoukaillon and its OEIS facet would need the exercise range and an OEIS check"
+    }
+   ],
+   "tools": [
+    "research/inventory/concepts-graph-traversal-matching/tools/build_concepts.py",
+    "research/inventory/concepts-graph-traversal-matching/tools/reverify_facets.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-graph-traversal-matching/"
+  },
+  {
+   "path": "research/inventory/concepts-satisfiability/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--concepts-satisfiability",
+   "log": "research/inventory/concepts-satisfiability/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Pre-fascicle 6a pp.27-77 define eight solvers forming one design line: A (eager occurrence lists, pure literals), B (watched literals, nothing to undo), D (B plus a cyclic scan for units), L (BIMP/TIMP tables and degrees of truth) with lookahead X and double lookahead Y, Cook's 1972 Method I, and C (MiniSAT-style CDCL with purging and flushing).",
+     "evidence": "inventory/concepts/algorithm-7-2-2-2{a,b,d,l,x,y,i,c}.toml",
+     "assumptions": "pages are the 2015 alpha-test draft's"
+    },
+    {
+     "kind": "observation",
+     "statement": "The draft's measurements make the trade-offs concrete: on waerden(3,10;97) A/B/D take 150.9/6.2/1430.4 gigamems, L with full lookahead 772 megamems, C about 272 megamems; on fsnark(99) C wins by 24 orders of magnitude over A, B, D and L.",
+     "evidence": "pf6a pp.35, 39, 69 (sources/registry.tsv:fasc6a.ps.gz)",
+     "assumptions": "figures are Knuth's own runs as printed"
+    },
+    {
+     "kind": "observation",
+     "statement": "Five proved results are condensed with statements and proof ideas: Theorem C (2SAT threshold 1, snares and snakes, first and second moment), Theorem R (2^(m-1)-1 lower bound for refutation trees of the no-maximal-element clauses, against Stalmarck's O(m^3) dag), Lemma B (Ben-Sasson-Wigderson size-width), Theorem B (restricted pigeonhole width m/6000), Theorem G (learned clauses are a RUP certificate).",
+     "evidence": "inventory/concepts/theorem-7-2-2-2{c,r,b,g}.toml, lemma-7-2-2-2b.toml",
+     "assumptions": "formulas read from page images where the text layer lost relation signs"
+    },
+    {
+     "kind": "operation",
+     "statement": "Reading Knuth's PostScript drafts for formulas: the Poppler text layer of the glyph-repaired file keeps letters and digits but drops relation, arrow and overbar glyphs; render the page with pdftoppm -r 140 and read the formula from the image before recording any inequality or direction.",
+     "evidence": "research/inventory/concepts-satisfiability/LOG.md attempt 1",
+     "assumptions": "applies to the dvips bitmap-font drafts pinned in sources/registry.tsv"
+    }
+   ],
+   "tools": [
+    "research/inventory/concepts-satisfiability/tools/accuracy_check.py",
+    "research/inventory/concepts-satisfiability/tools/sat_data.py",
+    "research/inventory/concepts-satisfiability/tools/write_sat.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-satisfiability/"
+  },
+  {
+   "path": "research/inventory/debruijn-operative-readback/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--debruijn-operative-readback",
+   "log": "research/inventory/debruijn-operative-readback/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Before this investigation the five de Bruijn/prime-string records of 7.2.1.1 carried no content: a reader could learn that the constructions exist but could not run any of them (Attempt 0 table).",
+     "evidence": "research/inventory/debruijn-operative-readback/LOG.md Attempt 0; base 879be2221361",
+     "assumptions": "the records as integrated at that base"
+    },
+    {
+     "kind": "observation",
+     "statement": "41 located content entries now make Algorithm F, prime concatenation, Algorithms R, D, S, A, Duval factorization and (54)/(55) executable from the inventory; an independent execution written from them reproduces every printed worked value checked (31 of 31).",
+     "evidence": "research/inventory/debruijn-operative-readback/readback-output.txt; tools/readback.py",
+     "assumptions": "pf2a draft text; reproduced values are those printed in pf2a"
+    },
+    {
+     "kind": "counterexample",
+     "statement": "err4f2.textxt:27 independently confirmed: Table 1's draft pair (s,t) = (1,7) for n = 22 is not primitive (Algorithm A's run closes after 262141 of 4194304 vectors); s = 1 alone works.",
+     "evidence": "tools/readback.py check 'n=22'; readback-output.txt",
+     "assumptions": "Case 2 implemented from step A5 and validated on the Table 1 Case 2 entries n = 8, 12, 13, 14, 16"
+    },
+    {
+     "kind": "observation",
+     "statement": "Execution exposed bridges the source leaves implicit: initial t, t' in R and D are never read before being set; (55)'s x1 is the oldest digit of the window; (61) is printed column-major.",
+     "evidence": "LOG.md Attempt 1; tools/readback.py",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "Operative readback of a constructive neighbourhood costs about one session when a free source and printed worked values exist; printed traces doubled as a check on glyphs lost by text extraction.",
+     "evidence": "LOG.md",
+     "assumptions": "single instance"
+    }
+   ],
+   "tools": [
+    "research/inventory/debruijn-operative-readback/tools/readback.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/debruijn-operative-readback/"
+  },
+  {
+   "path": "research/inventory/exercise-content-7-2-2/",
+   "programme": "fascicle-inventory",
+   "title": "fascicle-inventory--exercise-content-7-2-2: what the 7.2.2 exercises establish",
+   "log": "research/inventory/exercise-content-7-2-2/LOG.md",
+   "findings": [
+    {
+     "kind": "operation",
+     "statement": "Exercise semantics can be recorded without a schema change: a research table (task type, observed concept links, provisional links, missing-concept targets, own-words description) plus exercise-located content items in the concept records (at = exercise page, evidence = exercise and answer page). 79/79 pf5b 7.2.2 exercises done this way; 41 results promoted.",
+     "evidence": "research/inventory/exercise-content-7-2-2/exercises.tsv; research/inventory/exercise-content-7-2-2/promote.py",
+     "assumptions": "the canonical exercise-semantics form (ontology-design--exercise-semantics) may differ; the table keeps every field it would need"
+    },
+    {
+     "kind": "observation",
+     "statement": "Concepts that 7.2.2 exercises need but that have no record yet: Instant Insanity (exercises 62-65, NP-complete via exact cover), Eastman commafree construction (Algorithm O, exercise 37), connected-subset generation (Algorithm R, exercises 75-78), self-referential questionnaires (71-72), dynamic shortest distances (58), Cayley binary-partition sequence (61).",
+     "evidence": "research/inventory/exercise-content-7-2-2/exercises.tsv targets column",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "Answer 22 of pf5b states that loose Langford pairs have no solutions when n mod 4 = 3 by a parity argument, and separately that n = 15 was proved impossible by search (397 million nodes, 9.93 gigamems).",
+     "evidence": "sources/registry.tsv:fasc5b.ps.gz p.38 (answer 22)",
+     "assumptions": "the search may be confirmation rather than a misprinted residue; not checked against 4B"
+    }
+   ],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/exercise-content-7-2-2/"
+  },
+  {
+   "path": "research/inventory/initial-research-surface/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--initial-research-surface",
+   "log": "research/inventory/initial-research-surface/LOG.md",
+   "findings": [
+    {
+     "kind": "operation",
+     "statement": "Pre-fascicle structure extractor: gs ps->pdf, pdftotext -bbox, words with x>=430pt are Knuth's margin index hints, the rest is the main column; locates folios, exercises (number, rating, recommended), answers, Algorithm headers and steps, figures, tables and TAOCP cross-references",
+     "evidence": "research/inventory/initial-research-surface/tools/prefascicle.py; validated on pf8a and pf9b (research/inventory/initial-research-surface/LOG.md)",
+     "assumptions": "A4 pages with sidenotes at x~442.6pt; Knuth's recommended-exercise triangle renders through manfnt as a lone 'x' at x<70pt"
+    },
+    {
+     "kind": "operation",
+     "statement": "Appendix C index parser for Volumes 1-3: recovers en dashes ('{'), primes (trailing or next-line '0'), lost 'fi' ligature and wrapped page lists",
+     "evidence": "research/inventory/initial-research-surface/tools/appc_index.py -> research/inventory/initial-research-surface/data/appc-index.tsv",
+     "assumptions": "pdftotext -raw output of the pinned 1-appc/2-appc/3-appc.ps.gz"
+    },
+    {
+     "kind": "operation",
+     "statement": "Errata head indexer: all 2232 head lines of the 14 vendored TeX errata files parse (multi-line heads and nonstandard dates included); century follows Knuth's own \\date macro (yy<97 -> \\hundred=20, else 19)",
+     "evidence": "research/inventory/initial-research-surface/tools/errata_heads.py -> research/inventory/initial-research-surface/data/errata-heads.tsv, errata-refs.tsv",
+     "assumptions": "the vendored files are read only"
+    },
+    {
+     "kind": "operation",
+     "statement": "Programs-page parser: programs.html has unclosed and unopened <dt> elements (HAMSAT has only </dt>); splitting on <dt> then </dd> pairs every program with its description",
+     "evidence": "research/inventory/initial-research-surface/tools/programs_oracle.py -> research/inventory/initial-research-surface/data/programs-oracle.tsv",
+     "assumptions": "programs.html as pinned 2026-08-09"
+    },
+    {
+     "kind": "operation",
+     "statement": "Open-question locator: a phrase scan (open, unknown, conjecture, unsolved, not known ...) over exercises and answers points to candidate unsettled questions; recall is low (it misses 3 of the 4 answers pf8a's preface names as posing unsolved questions), so it is a reading aid only",
+     "evidence": "research/inventory/initial-research-surface/tools/prefascicle.py OPEN_MARKERS; open_markers column of inventory/units/pf8a/7.2.2.4.exercises.tsv and inventory/units/pf9b/7.2.2.8.exercises.tsv",
+     "assumptions": "a hit is a pointer to read, never a finding that a question is open"
+    },
+    {
+     "kind": "oracle",
+     "statement": "Every algorithm, program, theorem, lemma, corollary, law and definition that Knuth's Appendix C index sheets name for Volumes 1-3: 484 entries in 80 sections (248 algorithms, 78 programs, 100 theorems, 29 lemmas, 14 definitions, 7 corollaries, 4 laws, 2 subroutines, 2 coroutines), with pages",
+     "evidence": "research/inventory/initial-research-surface/data/appc-index.tsv; inventory/units/v1|v2|v3/*.toml; sources/registry.tsv:1-appc.ps.gz, 2-appc.ps.gz, 3-appc.ps.gz",
+     "assumptions": "the sheets are undated (Last-Modified 2011-01-07); page numbers are of the printing they index"
+    },
+    {
+     "kind": "oracle",
+     "statement": "Knuth's own implementation map: 276 program files on programs.html; 17 name a TAOCP algorithm (7.2.2.1X/C/M/C$/Z = DLX1/2/3/5/6; 7.2.2.2A/B/W/S/D/L/C = SAT0/SAT0W/SAT8/SAT9/SAT10/SAT11/SAT13; 7.2.2.4E, E+ = DYNAHAM(P); 7.2.2.4C = HAMSAT; 7.2.1.1R, D = CO-DEBRUIJN; 6.2.2G = GARSIA-WACHS), 8 more a section or exercise",
+     "evidence": "research/inventory/initial-research-surface/data/programs-oracle.tsv; sources/registry.tsv:programs.html",
+     "assumptions": "interpretation: a reference implementation to test any reimplementation against"
+    },
+    {
+     "kind": "oracle",
+     "statement": "pf8a preface pairs every main algorithm of 7.2.2.4 with a program: B = SSBIDIHAM (and SSDIHAM for digraphs), C = HAMSAT, E = DYNAHAM, E+ = DYNAHAMP, F = HAM-EULER, H = SSHAM, W = BACK-WARNSDORF; benchmark graphs of Table 1 are in programs/ham-benchmarks.tgz",
+     "evidence": "pf8a preface pp.iii-iv; inventory/units/pf8a/7.2.2.4.toml programs",
+     "assumptions": ""
+    },
+    {
+     "kind": "oracle",
+     "statement": "Index of every errata head: 2176 dated changes (928 bugs, 921 amendments, 327 improvements, 0 plans) plus 56 worked-example heads (four per file, page 0.666); per file err1 186, err1f1 110, err2 111, err3 55, err4a 98, err4b 240, err4f0 95, err4f1 117, err4f2 154, err4f3 181, err4f4 72, err4f5 213, err4f6 207, err4f7 337",
+     "evidence": "research/inventory/initial-research-surface/data/errata-heads.tsv",
+     "assumptions": "head lines only; unit/item location is errata-resolution's work"
+    },
+    {
+     "kind": "observation",
+     "statement": "pf8a's contents page locates the preceding sections: Chapter 7 at 4A p.1; 7.2 and 7.2.1 at 4A p.281; 7.2.2 at 4B p.30; 7.2.2.1 at 4B p.65; 7.2.2.2 at 4B p.185; 7.2.2.3 at Fascicle 7 p.1",
+     "evidence": "pf8a contents page (front matter); toc_locates in inventory/units/pf8a/7.2.2.4.toml",
+     "assumptions": "first-page anchors for v4a, v4b and v4f7 unit records"
+    },
+    {
+     "kind": "observation",
+     "statement": "pf8a 7.2.2.4 spans pp.1-48 with run-in subsections at pp.2, 6, 9, 11, 18, 21, 30, 37, 42 (*Color coding) and 43 (History); exercises pp.49-71, answers pp.72-125; six algorithms with printed headers: W p.7, F p.10, H p.14, E p.26, B p.34, C p.40",
+     "evidence": "inventory/units/pf8a/7.2.2.4.toml",
+     "assumptions": ""
+    },
+    {
+     "kind": "observation",
+     "statement": "pf9b 7.2.2.8 spans pp.1-22: The Enigma p.1, The Bombes p.6, A secret message p.8, Perfect digital invariants p.11 (Algorithm P p.13), Skeleton multiplication puzzles p.14, Discrete dissections p.18; exercises pp.22-28, answers pp.29-42",
+     "evidence": "inventory/units/pf9b/7.2.2.8.toml",
+     "assumptions": ""
+    },
+    {
+     "kind": "observation",
+     "statement": "The drafts print only some exercise numbers: pf8a has 215 exercises numbered within 1-375 (160 numbers absent), pf9b 70 within 1-96 (26 absent); both end with a placeholder exercise 999 [M00]",
+     "evidence": "inventory/units/pf8a/7.2.2.4.exercises.tsv; inventory/units/pf9b/7.2.2.8.exercises.tsv",
+     "assumptions": "absent numbers are absent from the printing itself (checked in the raw text), not extraction losses"
+    },
+    {
+     "kind": "observation",
+     "statement": "The '*Color coding' subsection of pf8a (p.42) is a placeholder in this printing: its body says only that more is to come",
+     "evidence": "pf8a p.42",
+     "assumptions": "its eventual content is unknown"
+    },
+    {
+     "kind": "observation",
+     "statement": "Exercise ratings: pf8a has 63 recommended exercises, pf9b 22; ratings in both run from 05 to 46. Research-level (>=46) exercises are exactly those the prefaces list: pf8a 161, 205, 210, 225; pf9b 40, 89. Term-project level (40-45): pf8a 163 [40], 275 [41]; pf9b 95 [40], 96 [40]",
+     "evidence": "inventory/units/pf8a/7.2.2.4.exercises.tsv; inventory/units/pf9b/7.2.2.8.exercises.tsv; pf8a preface p.iii; pf9b preface p.iii",
+     "assumptions": "the prefaces' lists end with '. . .'"
+    },
+    {
+     "kind": "observation",
+     "statement": "Algorithm 7.2.2.4C (CEGAR cuts) is implemented as an extension of Algorithm 7.2.2.2C (CDCL SAT solving)",
+     "evidence": "pf8a p.47",
+     "assumptions": ""
+    },
+    {
+     "kind": "observation",
+     "statement": "Algorithm 7.2.2.4E counts Hamiltonian cycles by the approach the History calls the transfer-matrix method, storing frontier classes in a trie (arrays MEM and WT)",
+     "evidence": "pf8a pp.24-26, 45",
+     "assumptions": ""
+    },
+    {
+     "kind": "observation",
+     "statement": "Algorithm 7.2.2.4B's sixteen step names repeat Algorithm 7.2.2.4H's (Initialize ... Advance at root level), while its title extends the search to directed and bidirected graphs",
+     "evidence": "pf8a pp.14-15, 34-35; inventory/units/pf8a/7.2.2.4.toml",
+     "assumptions": "interpretation: B is H's generalisation; recorded as a provisional variant-of relation"
+    },
+    {
+     "kind": "observation",
+     "statement": "Sparse-set data structures carry both 7.2.2.4's exhaustive Hamiltonian searches (SSHAM, SSDIHAM, SSBIDIHAM) and Knuth's 'dancing cells' rewrites of the exact-cover solvers (SSXCC0, SSXCC, SSMCC, XCCDC)",
+     "evidence": "sources/registry.tsv:programs.html entries named",
+     "assumptions": "interpretation: one data-structure technique shared across 7.2.2.1, 7.2.2.3 and 7.2.2.4"
+    },
+    {
+     "kind": "observation",
+     "statement": "New exercises added in the errata at research or project level: err4b ordinal 86 (4B p.317) ex 5 [HM47]; err4f2 38 (4f2 p.33) ex 45 [M40] and 48 [HM48]; err4f2 67 (4f2 p.75) ex 113 [HM43]; err4f5 33 (4f5 p.53) ex 15 [HM42]; err3 13 (V3 p.197) ex 37 [HM39]",
+     "evidence": "research/inventory/initial-research-surface/data/errata-heads.tsv new_exercise column; sources/knuth/errata",
+     "assumptions": "the replacement exercises' later incorporation into hardcovers is unknown here"
+    },
+    {
+     "kind": "observation",
+     "statement": "Errata entries quoting corrected computed values, e.g. err4f7 ordinal 24 (4f7 p.25: a count of labelings corrected from 156 to 1872) and 25 (4f7 p.26: 844161 corrected to 844164 of 1540944)",
+     "evidence": "sources/knuth/errata/err4f7.textxt heads 24-25",
+     "assumptions": "interpretation: corrected numbers are reproducible targets for independent computation"
+    },
+    {
+     "kind": "observation",
+     "statement": "Errata activity by year of the effective date: 2005-2010 cluster (fascicles 0-4), quiet 2011-2015, rising from 2016 to 382 entries dated 2026 (mostly err4f7, the live fascicle)",
+     "evidence": "research/inventory/initial-research-surface/data/errata-heads.tsv date column",
+     "assumptions": ""
+    },
+    {
+     "kind": "observation",
+     "statement": "pf8a answer 37: Flye Sainte-Marie (1877) and a stated total of 62,176 tours of the 4x8 board, all open",
+     "evidence": "pf8a ans 37 (answers pp.72-125)",
+     "assumptions": "interpretation: a reproducible count for a reproduction programme"
+    },
+    {
+     "kind": "observation",
+     "statement": "Knuth's research problem pf8a ex 161 [46]: can a closed n x n knight's tour have fewer than 12n+O(1) intersections? Ex 160 [39] asks for the fewest intersections on 8x8; its answer reports Jelliss's tour with 76 and his view that the minimum is a task for computers",
+     "evidence": "pf8a ex 160-161 p.58; ans 160",
+     "assumptions": "interpretation: an exact 8x8 minimum looks reachable by SAT or exact cover with crossing constraints (Algorithms 7.2.2.4C, 7.2.2.1C$); untested"
+    },
+    {
+     "kind": "observation",
+     "statement": "Knuth's research problem pf8a ex 210 [HM46]: with S_m(z), S+_m(z) the generating functions of closed and open m x n knight's tours (rational by the periodicity of Algorithms E and E+), prove or disprove that the denominator Q+_m is a multiple of Q_m^3 for m>=5",
+     "evidence": "pf8a ex 210 p.61",
+     "assumptions": "interpretation: computing the rational functions for m=5,6 with a transfer-matrix implementation (DYNAHAM/DYNAHAMP as oracle) would give evidence, not proof; untested"
+    },
+    {
+     "kind": "observation",
+     "statement": "Knuth's research problem pf8a ex 225 [46]: construct a Hamiltonian cycle in the shift-and-save-or-bump digraph SB(m,3) for all m>1 (ex 223 defines SB(m,n); ex 224 [M35] shows non-Hamiltonicity when m mod 4 = 3 and n is even)",
+     "evidence": "pf8a ex 223-225 p.63",
+     "assumptions": "interpretation: cycles for small m found by Algorithm B or SAT might suggest a uniform construction; untested"
+    },
+    {
+     "kind": "observation",
+     "statement": "Knuth's research problem pf8a ex 205 [HM46]: the average total number of pointers when exercise 204's method builds a compact trie from n random marked involutions",
+     "evidence": "pf8a ex 205 p.61",
+     "assumptions": "interpretation: simulation could suggest the asymptotics; untested"
+    },
+    {
+     "kind": "observation",
+     "statement": "pf8a's preface says the answers to exercises 281, 369, 370 and 375 (list partial) implicitly pose further unsolved questions; ans 281 concerns reachability in bidirected graphs, ans 375 a Monte Carlo cycle-length distribution",
+     "evidence": "pf8a preface p.iii; answers pp.72-125",
+     "assumptions": "which question each answer poses is not yet read out: unknown"
+    },
+    {
+     "kind": "observation",
+     "statement": "Knuth's research problem pf9b ex 40 [HM46]: are there infinitely many radices m for which x = pi_m x has (a) exactly 2 (b) more than 2 solutions? Answer 40: empirical results for m<=180 support (b) strongly and (a) mildly (citing B. L. Schwartz, 1970)",
+     "evidence": "pf9b ex 39-40 p.24; ans 40",
+     "assumptions": "interpretation: extending the search beyond m=180 (Algorithm 7.2.2.8P, BACK-PDI) is a bounded computation; untested"
+    },
+    {
+     "kind": "observation",
+     "statement": "Knuth's research problem pf9b ex 89 [M46]: for which Pythagorean triples (u,v,w) are the exercise's square dissections possible? Answer 89: Shisheng Li's exhaustive searches settle all w<100; the smallest unsolved cases are (56,90,106), (60,91,109), (80,84,116)",
+     "evidence": "pf9b ex 89 p.27; ans 89",
+     "assumptions": "interpretation: three explicit, finite search targets for exact cover with connectivity; untested"
+    },
+    {
+     "kind": "observation",
+     "statement": "pf9b ex 95 [40] asks whether the 8x8 square dissects into the 9x9 Sierpinski carpet with at most six rookwise connected pieces; ex 96 [40] asks for dissection algorithms that rule out disconnected pieces early instead of generating all dissections first",
+     "evidence": "pf9b ex 95-96 pp.27-28",
+     "assumptions": "interpretation: ex 96 is the same lazy-constraint pattern as Algorithm 7.2.2.4C's cycle cuts (see the conjecture row)"
+    },
+    {
+     "kind": "observation",
+     "statement": "Attribution requests: pf8a's preface asks who deserves credit for 51 listed exercises (36 ... 372, partial) and whether exercise 79 (credited to unpublished work of Nikolai Beluhov) has appeared in print; pf9b's for 16 (2 ... 65) and whether the 'tagging algorithm' of its answer 39 was published",
+     "evidence": "pf8a preface pp.iii-iv; pf9b preface p.iv; knuth_lists column of inventory/units/pf8a/7.2.2.4.exercises.tsv and inventory/units/pf9b/7.2.2.8.exercises.tsv",
+     "assumptions": "interpretation: bounded literature searches"
+    },
+    {
+     "kind": "counterexample",
+     "statement": "inventory/README.md says each errata file's first entry is a worked example; in fact the first four heads of every file are (one per macro, all page 0.666) and their dates use a locally redefined century (\\hundred{17}, {19})",
+     "evidence": "sources/knuth/errata/*.textxt preambles, e.g. err4f7.textxt lines 107-140",
+     "assumptions": "an ontology-design edit to the README's errata section"
+    },
+    {
+     "kind": "counterexample",
+     "statement": "inventory/README.md dates two-digit years before about 60 as 20xx; Knuth's \\date macro uses 97 as the threshold. No current non-example entry falls between, so no row differs",
+     "evidence": "sources/knuth/errata/err1.textxt lines 61-66",
+     "assumptions": "an ontology-design edit"
+    },
+    {
+     "kind": "counterexample",
+     "statement": "Errata heads whose work code differs from their file: err1f1 46 and 63 ('141.'), err2 53-54 ('3.'), err2 109-111 ('7.'), err4b 186 ('a4b.'), err4f1 5 ('4f0.'), err4f2 74 ('472.'), err4f6 43 and 124 ('46.'); nonstandard dates at err4b 151 ('23.3.16'), err4f6 187-188 ('16.4.04'), err4f7 234 ('226.09.13')",
+     "evidence": "research/inventory/initial-research-surface/data/errata-heads.tsv anomaly column",
+     "assumptions": "reported as printed; whether a typo or a deliberate cross-reference is for errata-resolution to settle"
+    },
+    {
+     "kind": "counterexample",
+     "statement": "The unit schema has no place for per-exercise rows (rating, recommended, answer page, Knuth's lists); this investigation adds a sidecar <section>.exercises.tsv beside the unit TOML and an optional subsections/toc_locates/exercise_pages field set",
+     "evidence": "inventory/units/pf8a/7.2.2.4.exercises.tsv; inventory/units/pf9b/7.2.2.8.exercises.tsv; inventory/units/pf8a/7.2.2.4.toml",
+     "assumptions": "additive; no existing record is invalidated; ontology-design may adopt or reshape it"
+    },
+    {
+     "kind": "obstruction",
+     "statement": "Fascicles 0-7 and Volumes 4A/4B are not freely available as text: their section titles, page spans and named items can be located only indirectly (errata keys and bodies, pre-fascicle contents and cross-references, Knuth's programs page, publisher previews); this investigation wrote no v4* unit records",
+     "evidence": "frontier/CAPABILITIES.md (freely available copies only); sources/registry.tsv",
+     "assumptions": "the next lever is errata-body references plus publisher previews, pinned"
+    },
+    {
+     "kind": "obstruction",
+     "statement": "Margin index hints are Knuth's own and 'often flaky' (pf8a and pf9b title-page note); relations resting only on them are recorded as provisional",
+     "evidence": "pf8a and pf9b first page",
+     "assumptions": ""
+    },
+    {
+     "kind": "unknown",
+     "statement": "The 2004 MMIX fascicle draft (fasc1.ps.gz, pinned) is a full free text but not the 2005 printing of v1f1; whether to inventory it as its own work id is an open schema decision",
+     "evidence": "sources/registry.tsv:fasc1.ps.gz",
+     "assumptions": "ontology-design"
+    },
+    {
+     "kind": "conjecture",
+     "statement": "Lazy constraint generation recurs: 7.2.2.4C adds cycle-cutting clauses only when a solver's answer contains short cycles; pf9b ex 96 asks for the same treatment of connectivity in dissections, and SB(m,3) or knight-tour crossing searches could use it too",
+     "evidence": "pf8a p.40, p.47; pf9b ex 96",
+     "assumptions": "interpretation, untested: a shared CEGAR-style connectivity module could serve 7.2.2.4 and 7.2.2.8"
+    },
+    {
+     "kind": "conjecture",
+     "statement": "Two independent counting routes exist for Hamiltonian paths: transfer-matrix dynamic programming (Algorithm 7.2.2.4E/E+) and ZDD construction (SIMPATH with its Hamiltonian-path change file); agreement between them is a cheap correctness oracle for either",
+     "evidence": "pf8a p.26; programs.html SIMPATH",
+     "assumptions": "interpretation, untested"
+    },
+    {
+     "kind": "conjecture",
+     "statement": "7.2.2.8 reuses the earlier solvers as black boxes: the Enigma message is attacked by exact cover or SAT, the dissections by dancing links and bipartite matching",
+     "evidence": "pf9b margin hints pp.9, 19-20",
+     "assumptions": "provisional: rests on index hints, not yet on reading the paragraphs"
+    }
+   ],
+   "tools": [
+    "research/inventory/initial-research-surface/tools/appc_index.py",
+    "research/inventory/initial-research-surface/tools/build_records.py",
+    "research/inventory/initial-research-surface/tools/errata_heads.py",
+    "research/inventory/initial-research-surface/tools/prefascicle.py",
+    "research/inventory/initial-research-surface/tools/programs_oracle.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/initial-research-surface/"
+  },
+  {
+   "path": "research/inventory/nim-field-operative/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--nim-field-operative",
+   "log": "research/inventory/nim-field-operative/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "The Conway-field records gave the definition and field claim but no way to compute: the operative machinery (F (x) F = 3F/2, the Q_n matrix recursion, seven one-instruction MXOR multipliers, Lenstra's halving division and product criterion, second-order nim) sits entirely in answers 10-13, not in the section text.",
+     "evidence": "research/inventory/nim-field-operative/LOG.md attempts 1-2; sources/registry.tsv:fasc1a.ps.gz pp.52, 71-73",
+     "assumptions": "readback by one implementer"
+    },
+    {
+     "kind": "obstruction",
+     "statement": "The printed Q_n recursion does not state whether the matrices act on row or column vectors and its only worked instance (Q_1) is symmetric; only the row-vector reading (MXOR layout) yields x (x) 2^n, fixed by execution.",
+     "evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt",
+     "assumptions": "pdf renders at 150 dpi"
+    },
+    {
+     "kind": "operation",
+     "statement": "All printed nim data execute: six small products, Q_1-Q_3, q_1-q_7 (byte i of q_j = 2^i (x) 2^j, derived), Lenstra's division and criterion, exercise 13's unique winning move; 50 checks, 0 failures.",
+     "evidence": "research/inventory/nim-field-operative/data/readback-run.txt",
+     "assumptions": "finite exhaustive ranges plus random 64-bit samples"
+    },
+    {
+     "kind": "conjecture",
+     "statement": "Second-order nim's losing positions with piles below F = 2^(2^r) form a linear [k, k-2, 3] MDS code over GF(F) for k - 2 < F; minimum distance 3 is the statement that no move joins two losing positions. Verified for (k,F) = (4,16), (5,16), (5,4); literature status unknown.",
+     "evidence": "inventory/concepts/nim.toml; research/inventory/nim-field-operative/tools/nimfield.py",
+     "assumptions": "interpretation (ours), not in pf1a"
+    }
+   ],
+   "tools": [
+    "research/inventory/nim-field-operative/tools/nimfield.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/nim-field-operative/"
+  },
+  {
+   "path": "research/inventory/pf0b-boolean-basics/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--pf0b-boolean-basics",
+   "log": "research/inventory/pf0b-boolean-basics/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Pre-fascicle 0b (revision 14, 30 Jan 2008) prints the opening of Section 7.1 and Section 7.1.1 on pp.1-33, 13 run-in subsections, exercises 1-133 on pp.33-50, answers pp.51-77, index pp.78-84; printed page = PDF page - 4; Figs. 6-8 and Tables 1-5.",
+     "evidence": "inventory/units/pf0b/7.1.1.toml; sources/registry.tsv:fasc0b.ps.gz",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "Seven algorithms: C (Horn core) and H (median labels, with recursive Subroutine I) in the text; X (exercise 27) and E (exercise 31) in exercise statements; B, P, K untitled in answers 29, 30, 104.",
+     "evidence": "inventory/units/pf0b/7.1.1.toml",
+     "assumptions": "owner = last head before the step block"
+    },
+    {
+     "kind": "operation",
+     "statement": "Every printed value of Tables 3-5 for n <= 5 and the class sizes of (95) are recomputed exactly from the class definitions (all 2^32 functions at n = 5); at n = 6 the arbitrary, self-dual and canalizing rows of all three tables, Table 3's monotone and both, and Table 5's both. No disagreement.",
+     "evidence": "research/inventory/pf0b-boolean-basics/data/{tables_small,boolcount-n5,burnside,table5_both}-output.txt",
+     "assumptions": "threshold decided by LP with margin 1, cross-checked by integer weights"
+    },
+    {
+     "kind": "observation",
+     "statement": "The row 'both' counts monotone self-dual functions in Tables 3 and 4 but self-dual threshold functions in Table 5; the readings coincide for n <= 5 and split at n = 6 (30 versus 21 classes; 1684 of 2646 monotone self-dual functions are threshold). Answer 123 and OEIS A001532/A008840 agree.",
+     "evidence": "data/table5_both-output.txt; data/oeis_match-output.txt",
+     "assumptions": "reading: 'both' refers to the two rows above it"
+    },
+    {
+     "kind": "operation",
+     "statement": "65 constructions and claims of the main text execute as printed: Algorithm C on the 640 grammar clauses (88 pairs, answer 46), Theorem K on the comedians, Post's construction (2046 medians), median laws, Fig. 7, labels (63), Corollary C, Algorithm H as printed on 64 median graphs, Table 2, network (69)-(70), Theorem F's construction on Table 2 (a retraction onto the 12 labels), (81)-(89), Theorem T, (91), Sasaki (92) for m <= 4.",
+     "evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt",
+     "assumptions": "(74) compared by behaviour and first four clusters only"
+    },
+    {
+     "kind": "observation",
+     "statement": "Minimal integer weights: the least B with every threshold function of n variables realisable by |wj| <= B is 1, 1, 2, 3, 5 for n = 1..5 (32000 functions need 5 at n = 5, e.g. [5x1+3x2+2x3+2x4+x5 >= 9]).",
+     "evidence": "data/min_weights-output.txt",
+     "assumptions": "independent extension, not in pf0b"
+    },
+    {
+     "kind": "observation",
+     "statement": "Exercise 123 [46] (self-dual threshold functions of 10 variables) reduces to counting threshold functions of 9 variables: f -> f(x,1) is a bijection with explicit inverse weights (w, W-2t+1), threshold W-t+1; checked for n <= 5. OEIS A000609 gives 144130531453121108 for n = 9.",
+     "evidence": "data/selfdual_threshold-output.txt; data/oeis/A000609.json",
+     "assumptions": "derivation ours; the n = 9 count is a literature value, not recomputed"
+    },
+    {
+     "kind": "observation",
+     "statement": "Horn(n) = 2 x number of Moore families (AND-closed families containing 1..1); Table 3's Horn row halved equals OEIS A102896 for n = 0..6.",
+     "evidence": "data/oeis_match-output.txt",
+     "assumptions": "derivation ours"
+    },
+    {
+     "kind": "next",
+     "statement": "Concept records for the answer algorithms X (exercise 27, monotone CNF/DNF duality), B, P (prime implicants by buddy scans, Morreale) and K (prime implicants of a positive threshold function), and an operative readback of them on the draft's examples.",
+     "evidence": "inventory/units/pf0b/7.1.1.toml",
+     "assumptions": "none"
+    },
+    {
+     "kind": "next",
+     "statement": "Recompute the n = 6 Horn, Krom and threshold entries (Tables 3-5) and Table 4's monotone n = 6 (16353), e.g. NextClosure for Horn/Krom and LP over the 7.8M monotone 6-variable functions for threshold.",
+     "evidence": "data/burnside-output.txt",
+     "assumptions": "needs a compiled LP or weight-bounded enumeration"
+    },
+    {
+     "kind": "next",
+     "statement": "Regenerate inventory/vocabularies/msc2020/codes.tsv with the ten MSC codes first used here (research/inventory/pf1a-bitwise/tools/msc_codes.py).",
+     "evidence": "inventory/vocabularies/msc2020/codes.tsv",
+     "assumptions": "needs that path declared"
+    },
+    {
+     "kind": "next",
+     "statement": "Resolve err4f0.textxt entries for 7.1.1 against this draft by equation, exercise and step number.",
+     "evidence": "sources/knuth/errata",
+     "assumptions": "err4f0 pinned?"
+    }
+   ],
+   "tools": [
+    "research/inventory/pf0b-boolean-basics/tools/boolcount.c",
+    "research/inventory/pf0b-boolean-basics/tools/build_unit.py",
+    "research/inventory/pf0b-boolean-basics/tools/burnside.py",
+    "research/inventory/pf0b-boolean-basics/tools/concept_data.py",
+    "research/inventory/pf0b-boolean-basics/tools/min_weights.py",
+    "research/inventory/pf0b-boolean-basics/tools/oeis_match.py",
+    "research/inventory/pf0b-boolean-basics/tools/readback.py",
+    "research/inventory/pf0b-boolean-basics/tools/selfdual_threshold.py",
+    "research/inventory/pf0b-boolean-basics/tools/table5_both.py",
+    "research/inventory/pf0b-boolean-basics/tools/tables_small.py",
+    "research/inventory/pf0b-boolean-basics/tools/threshold5.py",
+    "research/inventory/pf0b-boolean-basics/tools/write_concepts.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/"
+  },
+  {
+   "path": "research/inventory/pf0c-boolean-evaluation/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--pf0c-boolean-evaluation",
+   "log": "research/inventory/pf0c-boolean-evaluation/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Pre-fascicle 0c (revision 8, 30 Jan 2008) prints Section 7.1.2 as pp.0-28 of main text, 16 run-in subsections, exercises 1-88 on pp.29-37, answers pp.38-57, index pp.58-61; printed page = PDF page - 6 after glyph repair.",
+     "evidence": "inventory/units/pf0c/7.1.2.toml; sources/registry.tsv:fasc0c.ps.gz",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "Table 1 (n = 4 costs, lengths, depths by class and function), Table 3 (don't-care costs, 17 rows) and answer 20's canalizing columns are reproduced entry for entry by an exhaustive canonical chain enumeration independent of the footprint and special-chain method.",
+     "evidence": "research/inventory/pf0c-boolean-evaluation/data/reproduction-run.txt",
+     "assumptions": "canonical-order completeness argument in tools/chains4.c"
+    },
+    {
+     "kind": "observation",
+     "statement": "Algorithm U as read from answer 11 gives U(f) = C(f) for all 65536 four-variable functions, confirming the text's claim that the footprint heuristic is exact for n = 4.",
+     "evidence": "research/inventory/pf0c-boolean-evaluation/tools/footprint.c; data/reproduction-run.txt",
+     "assumptions": "our reading of steps U1-U6"
+    },
+    {
+     "kind": "finding",
+     "statement": "New: for n = 4, 32 of 222 classes (11456 functions) have no minimum-cost chain of minimum depth; the penalty is exactly one level; minimum depth costs C+1 for 30 classes and C+2 for 06b9 and 07f1; all 12 cost-7 classes attain minimum depth.",
+     "evidence": "research/inventory/pf0c-boolean-evaluation/data/cost-depth-n4.tsv",
+     "assumptions": "SAT models decoded and executed; lower bounds from enumeration"
+    },
+    {
+     "kind": "disagreement",
+     "statement": "Answer 58 prints 9656 classes of 4x4 S-boxes whose four coordinates all have cost 7; exact enumeration gives 890880 normalized coordinate sets and 2338 classes under permutation/complementation of inputs and outputs (Burnside-confirmed). Restricted groups give 37130 and 55680. Cause unknown.",
+     "evidence": "research/inventory/pf0c-boolean-evaluation/tools/sbox58.c; data/reproduction-run.txt; inventory/concepts/cost-seven-s-box.toml",
+     "assumptions": "our reading of the stated equivalence"
+    },
+    {
+     "kind": "observation",
+     "statement": "Answer 46's alpha(11) < 7.6 x 10^7 is what (32) gives (7.57e7); the bound is vacuous at n = 11, not a sign error; alpha(12) and alpha(13) also match.",
+     "evidence": "research/inventory/pf0c-boolean-evaluation/tools/checks_text.py",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "Volume 4A errata replace answer 59's 17-step greedy chain for the cost-7 S-box with a 15-step chain by Runge's hungry search (4a.572, 25.03.24) and change a cost in line 2 of answer 55 from 29 to 28 (4a.571).",
+     "evidence": "sources/knuth/errata/err4a.textxt",
+     "assumptions": "alignment of 4A answers 55 and 59 with draft answers 55 and 59 by number and content"
+    },
+    {
+     "kind": "next",
+     "statement": "Exercise 58's count: read the printed Fascicle 0 (2008) or Volume 4A answer to see whether 9656 survives and what equivalence it uses; our enumeration tools/sbox58.c can test any stated reading in seconds.",
+     "evidence": "inventory/concepts/cost-seven-s-box.toml",
+     "assumptions": "needs a freely available copy of the printed answer"
+    },
+    {
+     "kind": "next",
+     "statement": "Pre-fascicle 0b (Section 7.1.1, Boolean basics) is pinned and uninventoried; 7.1.2 relies on it (Table 7.1.1-1 operators, Table 7.1.1-5 class counts, normal forms).",
+     "evidence": "sources/registry.tsv:fasc0b.ps.gz",
+     "assumptions": "same glyph repair likely needed"
+    },
+    {
+     "kind": "next",
+     "statement": "Table 2 (n = 5) beyond C <= 5: the canonical enumeration reaches C <= 6 at roughly 200x the cost; class counts need 5-variable NPN canonical forms; answer 18's minimum-memory tally for n = 5 is a natural target for the backward principle with 2^31-entry tables.",
+     "evidence": "research/inventory/pf0c-boolean-evaluation/tools/chains5.c",
+     "assumptions": "memory about 2 GB per byte table"
+    }
+   ],
+   "tools": [
+    "research/inventory/pf0c-boolean-evaluation/tools/accuracy_check.py",
+    "research/inventory/pf0c-boolean-evaluation/tools/analyse_n4.py",
+    "research/inventory/pf0c-boolean-evaluation/tools/build_unit.py",
+    "research/inventory/pf0c-boolean-evaluation/tools/chains4.c",
+    "research/inventory/pf0c-boolean-evaluation/tools/chains5.c",
+    "research/inventory/pf0c-boolean-evaluation/tools/checks_text.py",
+    "research/inventory/pf0c-boolean-evaluation/tools/cost_depth.py",
+    "research/inventory/pf0c-boolean-evaluation/tools/footprint.c",
+    "research/inventory/pf0c-boolean-evaluation/tools/mixed_n4.py",
+    "research/inventory/pf0c-boolean-evaluation/tools/run_all.sh",
+    "research/inventory/pf0c-boolean-evaluation/tools/sat_depth.py",
+    "research/inventory/pf0c-boolean-evaluation/tools/sbox58.c",
+    "research/inventory/pf0c-boolean-evaluation/tools/table3.c",
+    "research/inventory/pf0c-boolean-evaluation/tools/write_concepts.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0c-boolean-evaluation/"
+  },
+  {
+   "path": "research/inventory/pf1a-bitwise/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--pf1a-bitwise",
+   "log": "research/inventory/pf1a-bitwise/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Pre-fascicle 1a (revision 6, 22 Dec 2008) prints Section 7.1.3 as pp.1-51 of main text with 22 run-in subsections, exercises 1-217 on pp.52-70 and answers on pp.71-108; printed page = PDF page - 5.",
+     "evidence": "inventory/units/pf1a/7.1.3.toml; sources/registry.tsv:fasc1a.ps.gz",
+     "assumptions": "pages are the draft's own, not Volume 4A's"
+    },
+    {
+     "kind": "observation",
+     "statement": "Seven algorithms are stated only in answers, untitled, by step letter: K (answer 110), M with subroutine Q (132), S (149, preprocessing for Algorithm V), C (168, toroidal 3x3 automaton), I (179, surroundedness tree), N (195, rank over GF(2)).",
+     "evidence": "inventory/units/pf1a/7.1.3.toml algorithms with region = answers",
+     "assumptions": "labels are Knuth's step letters; no title printed"
+    },
+    {
+     "kind": "observation",
+     "statement": "Exercises 61 [46] and 129 [M46] have no printed answer (gaps between answers 60/62 on p.82 and 128/130 on p.91); 13 exercises are rated 40 or more.",
+     "evidence": "inventory/units/pf1a/7.1.3.exercises.tsv",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "The dvips glyph-name defect that drops lowercase c (first seen in pf6a/pf7a) also affects pf1a; repaired by renaming the encoding vector in a derived local copy (tools/repair_glyphs.py).",
+     "evidence": "LOG.md attempt 1",
+     "assumptions": "likely affects the other 2008 pre-fascicles (0a-0c, 1b) too: untested"
+    },
+    {
+     "kind": "obstruction",
+     "statement": "The text layer loses bars, minus signs and shift arrows in displayed formulas; records cite equations by number and state formulas only where checked against a rendered page image or forced by the surrounding argument. Unchecked: internals of (93), (95), (98), B4, (153), (183).",
+     "evidence": "LOG.md attempts 2-3",
+     "assumptions": "a second reader with page images can upgrade these"
+    },
+    {
+     "kind": "observation",
+     "statement": "Wikidata search API and Special:ItemByTitle answered HTTP 429 to this client on 2026-12-04, but one Wikidata Query Service (SPARQL) request resolving exact English Wikipedia titles answered 200; 38 of 42 titles exist; 40 Wikidata and 40 Wikipedia facets recorded for 30 concepts.",
+     "evidence": "data/wikidata-enwiki-titles-2026-12-04.json; LOG.md attempt 4",
+     "assumptions": "the SPARQL endpoint may be a usable route when search is rate-limited"
+    },
+    {
+     "kind": "next",
+     "statement": "Crosswalk follow-up: Wikidata items for the 35 pf1a concepts without one, by searching labels (not exact titles) when the search API answers; candidates without English articles (Gosper's hack, Beneš network, the pentagrid as navigation scheme) may have items without articles.",
+     "evidence": "data/wikidata-enwiki-titles-2026-12-04.json",
+     "assumptions": "never record a QID that was not returned by Wikidata"
+    },
+    {
+     "kind": "next",
+     "statement": "Second reading: check the formulas listed as unchecked against page images, raise relation standings where a page states them, and compare with the printed v4f1 (2009) via err4f1 locators as research/inventory/v1f1-mmix-draft did for v1f1.",
+     "evidence": "sources/knuth/errata/err4f1.textxt (vendored)",
+     "assumptions": "errata are keyed to the printed fascicle"
+    },
+    {
+     "kind": "next",
+     "statement": "Section 7.1.4 (binary decision diagrams) is in the companion pre-fascicle 1b (pinned, not inventoried); the existing concept binary-decision-diagram could then gain a defined_in locator.",
+     "evidence": "sources/registry.tsv:fasc1b.ps.gz",
+     "assumptions": "same glyph repair probably needed"
+    },
+    {
+     "kind": "observation",
+     "statement": "The shared MSC2020 extract inventory/vocabularies/msc2020/codes.tsv had fallen behind the records (17 listed, 74 used) after three concept layers were integrated; regenerated by tools/msc_codes.py, which any later layer can rerun.",
+     "evidence": "inventory/vocabularies/msc2020/codes.tsv; tools/msc_codes.py",
+     "assumptions": "none"
+    }
+   ],
+   "tools": [
+    "research/inventory/pf1a-bitwise/tools/accuracy_check.py",
+    "research/inventory/pf1a-bitwise/tools/build_unit.py",
+    "research/inventory/pf1a-bitwise/tools/concept_data.py",
+    "research/inventory/pf1a-bitwise/tools/msc_codes.py",
+    "research/inventory/pf1a-bitwise/tools/repair_glyphs.py",
+    "research/inventory/pf1a-bitwise/tools/split_content.py",
+    "research/inventory/pf1a-bitwise/tools/summaries.py",
+    "research/inventory/pf1a-bitwise/tools/wikidata_facets.py",
+    "research/inventory/pf1a-bitwise/tools/write_concepts.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/pf1a-bitwise/"
+  },
+  {
+   "path": "research/inventory/pf1b-bdd/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--pf1b-bdd",
+   "log": "research/inventory/pf1b-bdd/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Pre-fascicle 1b (revision 6, 22 Dec 2008) prints Section 7.1.4 as pp.0-56 of main text (p.0 holds the heading, epigraph and opening), 23 run-in subsections, exercises 1-264 on pp.57-78, answers on pp.79-135, index pp.136-145; printed page = PDF page - 8.",
+     "evidence": "inventory/units/pf1b/7.1.4.toml; sources/registry.tsv:fasc1b.ps.gz",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "Seven algorithms are stated only in answers, untitled, by step letter: I (answer 10, BDD equality), A (30, max reliability contribution), K (38, canalizing status), N (102, composition caching), H (124, hidden-weighted-bit profiles), E (138, QDD level packing), T (147, Rudell swap in place).",
+     "evidence": "inventory/units/pf1b/7.1.4.toml",
+     "assumptions": "owner = last answer head before the step block"
+    },
+    {
+     "kind": "observation",
+     "statement": "Exercise 179 [M47] (is Bmin(Zn) = Theta(2^(6n/5))?) has no printed answer; nine exercises are rated 40 or more; answers 169, 184, 215 state conjectures, 178 'not yet known', 237 'unknown'.",
+     "evidence": "inventory/units/pf1b/7.1.4.exercises.tsv",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "The dvips lowercase-c glyph defect affects pf1b as pf1a predicted; the same derived-copy repair works.",
+     "evidence": "LOG.md attempt 1",
+     "assumptions": "none"
+    },
+    {
+     "kind": "obstruction",
+     "statement": "The text layer drops overbars, operator glyphs and some relation symbols in displayed formulas; one case changed a recomputed value (the function of (92)) and one a proof condition (k >= n/2 in Theorem A); every recorded formula with complements or special operators was read on a page image.",
+     "evidence": "LOG.md attempt 2",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "51 values reported in the draft were recomputed from their definitions with no disagreement, including Bmin(Zn) for n <= 4 over all orderings, B(u_m), B(v_m) against (115), the worst-case profile (77) and Theorem U's closed form for n = 2..24.",
+     "evidence": "research/inventory/pf1b-bdd/data/verify_numbers-output-2026-12-04.txt",
+     "assumptions": "small cases only; asymptotic and large-n claims are recorded as stated"
+    },
+    {
+     "kind": "observation",
+     "statement": "Draft values match OEIS terms: Dedekind numbers A000372, domino tilings A004003, corner-to-corner grid paths A007764, grid cycles A140517, grid spanning trees A007341 (including the 8x8 count as the z^63 coefficient of the P8xP8 connectivity generating function); C_n kernels and independent sets are Perrin A001608 and Lucas A000032 numbers (Perrin(100) = 1,630,580,875,002 as on p.7).",
+     "evidence": "research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "ACM CCS 2012 has no BDD-specific concept: 'Decision diagrams' lies under Probability and statistics (probabilistic representations), so BDD-family records use it only as relatedMatch, with 'Representation of Boolean functions' as BDD's broadMatch.",
+     "evidence": "research/inventory/pf1b-bdd/tools/concept_data.py; pinned CCS SKOS",
+     "assumptions": "classification judgement"
+    },
+    {
+     "kind": "observation",
+     "statement": "Knuth's errata for the printed Fascicle 1 correct nine statements this investigation recorded from the 2008 draft (symmetric-function bound, Algorithm C's count wording, (67)-(70), Theorem K's (99), Algorithm J's moving variable, z-profile inequalities (123)-(126), a citation year); each affected content item states both versions with the errata line.",
+     "evidence": "sources/knuth/errata/err4f1.textxt lines 375-524; LOG.md attempt 3",
+     "assumptions": "the draft's text is the printed fascicle's predecessor at those places"
+    },
+    {
+     "kind": "observation",
+     "statement": "The jump-down example (103) states B(f) = 4n - 8m - 3 and B(f^pi) = 2n^2 - 8m(n-m) - 2(n-2m) + 1 and calls the latter approximately (1/2)B(f)^2; with B(f) about 4n the ratio is about 1/8. err4f1 has no entry for it; whether the printed fascicle differs is unknown.",
+     "evidence": "pf1b p.41 (page image); our arithmetic",
+     "assumptions": "n = 1 + 2m + 2^m with m large"
+    },
+    {
+     "kind": "next",
+     "statement": "Resolve err4f1 for 7.1.4 against this draft: the remaining entries (4f1.74-4f1.126 main text and the answers) map here by equation, step and exercise number although pages differ (4f1.76 is draft p.6, 4f1.118 is draft p.48).",
+     "evidence": "sources/knuth/errata/err4f1.textxt",
+     "assumptions": "err4f1 covers 7.1.4"
+    },
+    {
+     "kind": "next",
+     "statement": "Regenerate inventory/vocabularies/msc2020/codes.tsv (research/inventory/pf1a-bitwise/tools/msc_codes.py): five codes used here (03B05, 16Y60, 62N05, 90B25, 90C39) are new to it.",
+     "evidence": "inventory/vocabularies/msc2020/codes.tsv",
+     "assumptions": "needs that path declared"
+    },
+    {
+     "kind": "next",
+     "statement": "Concept layer for answers and exercises not read here (for example 55 connectivity BDD construction, 147 swap in place, 203 family algebra in full, 225-226 SIMPATH, 246 sweetness proof); link the existing simpath record to zero-suppressed-decision-diagram.",
+     "evidence": "inventory/units/pf1b/7.1.4.exercises.tsv",
+     "assumptions": "none"
+    },
+    {
+     "kind": "next",
+     "statement": "Pre-fascicles 0b (7.1.1 Boolean basics) and 0c (7.1.2 Boolean evaluation) are pinned and uninventoried; 7.1.4 cites them throughout (median, multilinear representation, symmetric functions, Theorem 7.1.1Q).",
+     "evidence": "sources/registry.tsv:fasc0b.ps.gz; fasc0c.ps.gz",
+     "assumptions": "same glyph repair likely needed"
+    }
+   ],
+   "tools": [
+    "research/inventory/pf1b-bdd/tools/accuracy_check.py",
+    "research/inventory/pf1b-bdd/tools/build_unit.py",
+    "research/inventory/pf1b-bdd/tools/concept_data.py",
+    "research/inventory/pf1b-bdd/tools/verify_numbers.py",
+    "research/inventory/pf1b-bdd/tools/write_concepts.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/pf1b-bdd/"
+  },
+  {
+   "path": "research/inventory/pf2-concept-links/",
+   "programme": "fascicle-inventory",
+   "title": "fascicle-inventory--pf2-concept-links",
+   "log": "research/inventory/pf2-concept-links/README.md",
+   "findings": [],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/pf2-concept-links/"
+  },
+  {
+   "path": "research/inventory/pf4a-trees/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--pf4a-trees",
+   "log": "research/inventory/pf4a-trees/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Pre-fascicle 4a (revision 15, 28 Oct 2005) prints Section 7.2.1.6 as pp.0-31 of main text with 10 run-in subsections, exercises 1-124 on pp.31-45 and answers on pp.46-75; printed page = PDF page - 6.",
+     "evidence": "inventory/units/pf4a/7.2.1.6.toml; research/inventory/pf4a-trees/data/structure.json",
+     "assumptions": "pages are the draft's own, not Volume 4A's"
+    },
+    {
+     "kind": "observation",
+     "statement": "Nine algorithms are stated only in answers, untitled, by step letter: Z (answer 2), T (20), G (21), K (22), M (25), A and I (60), X (77), F (99); answer 101 [46] is not printed.",
+     "evidence": "inventory/units/pf4a/7.2.1.6.toml algorithms with region = answers",
+     "assumptions": "labels are Knuth's step letters"
+    },
+    {
+     "kind": "observation",
+     "statement": "initial-research-surface/tools/prefascicle.py finds no folios in this draft's running heads, so its region map (and ex_heads.py downstream) fails; tools/structure.py reads the raw text with the fixed PDF offset instead.",
+     "evidence": "research/inventory/pf4a-trees/LOG.md attempt 1",
+     "assumptions": "other 2004-2005 pre-fascicles (4b) may share the running-head form"
+    },
+    {
+     "kind": "observation",
+     "statement": "Re-implementations of Algorithms P, B, N, L, U, O, R, the Christmas tree pattern and Hansel's relative complement behave as the records state for small n (67/67 checks).",
+     "evidence": "research/inventory/pf4a-trees/tools/reproduce.py",
+     "assumptions": "small-n checks, not proofs"
+    },
+    {
+     "kind": "observation",
+     "statement": "The aspect (Laplacian eigenvalue) products of answer 106 reproduce Table 5's spanning-tree counts for the 4x4 and 5x5 grids, the 4x4 cylinder and the 4x4 torus exactly; (57) reproduces the 4-cube's.",
+     "evidence": "research/inventory/pf4a-trees/LOG.md attempt 2",
+     "assumptions": "aspects of P_n and C_n read as 4 sin^2(j pi/(2n)) and 4 sin^2(j pi/n)"
+    },
+    {
+     "kind": "observation",
+     "statement": "Eq. (16)'s asymptotic series for C_n is confirmed numerically: the remainder times n^5 is about -1.11 to -1.13 for n = 50, 100, 1000.",
+     "evidence": "research/inventory/pf4a-trees/tools/reproduce.py",
+     "assumptions": ""
+    },
+    {
+     "kind": "next",
+     "statement": "Regenerate inventory/vocabularies/msc2020/codes.tsv: these records use codes not yet listed there (15 codes: 05A19 05C30 05C50 05C57 05C75 05C76 05C80 06B05 06D05 11B83 52B05 60J65 68Q32 82C27 94C15); not in this investigation's declared paths.",
+     "evidence": "inventory/concepts/*.toml (pf4a:7.2.1.6)",
+     "assumptions": "the shared extract is regenerated by whichever investigation declares it"
+    },
+    {
+     "kind": "next",
+     "statement": "Pre-fascicle 4b (7.2.1.7, history of combinatorial generation) is pinned and uninventoried; pre-fascicles 0b, 0c (7.1.1-7.1.2) and 1b (7.1.4) likewise.",
+     "evidence": "sources/registry.tsv",
+     "assumptions": ""
+    },
+    {
+     "kind": "next",
+     "statement": "err4a errata touching 7.2.1.6 could be aligned with this draft's locators (Volume 4A pagination differs; a page map would be needed).",
+     "evidence": "sources/knuth/errata/err4a.textxt",
+     "assumptions": ""
+    },
+    {
+     "kind": "next",
+     "statement": "Algorithms G, A and I (answers 21, 60) are located in the unit record but not condensed; exercises 17, 76, 89, 101, 102, 109 are Knuth's open (rated 46) problems and could be linked to the open-questions programme.",
+     "evidence": "inventory/units/pf4a/7.2.1.6.exercises.tsv",
+     "assumptions": ""
+    },
+    {
+     "kind": "observation",
+     "statement": "Readback from the records alone (tools/readback.py, written only from the operative-form, example and invariant statements): Algorithms B, N, L, O, H and W reproduce the counts, Table 2/3 rows, A000081 values, exact learning and exact uniformity stated elsewhere in the records; 44/44 checks, with four explicit reader guesses printed.",
+     "evidence": "research/inventory/pf4a-trees/LOG.md attempt 4",
+     "assumptions": "the reader also wrote the records, so the readback is not independent"
+    },
+    {
+     "kind": "gap",
+     "statement": "Algorithm 7.2.1.6S (spanning trees) is not operative from the records alone: the arc-list shrink/unshrink surgery (steps S3, S7) is described by role only, and the initial spanning tree (answer 94) and bridge test (answer 95) are not condensed.",
+     "evidence": "inventory/concepts/algorithm-7-2-1-6s.toml",
+     "assumptions": "a reader would have to reconstruct the contraction bookkeeping"
+    },
+    {
+     "kind": "gap",
+     "statement": "Algorithms 7.2.1.6M (prune and graft) and 7.2.1.6F (series-parallel revolving door) give mechanism and invariant but not the full control rule (M's transfer-up case; F's passivation rule in step F6).",
+     "evidence": "inventory/concepts/algorithm-7-2-1-6m.toml; algorithm-7-2-1-6f.toml",
+     "assumptions": ""
+    },
+    {
+     "kind": "observation",
+     "statement": "The Algorithm S gap above is closed: six role-organised statements in algorithm-7-2-1-6s suffice for a readback implementation that visits 8, 16, 125, 10, 1, 192, 100352 and 5 spanning trees of (48), K4, K5, C10, P10, the 3x3 and 4x4 grids and a doubled-edge multigraph, in revolving-door order, restoring the graph exactly.",
+     "evidence": "research/inventory/pf4a-trees/LOG.md attempt 5; tools/readback.py",
+     "assumptions": "same reader as writer; DFS start tree implemented from an outline"
+    },
+    {
+     "kind": "observation",
+     "statement": "Run on the arc table printed for graph (48) on p.24, Algorithm S visits prt, prs, qrs, qrt, qst, pqt, pqs, pst; the text's order for (48) illustrates Smith's recursion from near tree {p,q}, not this run.",
+     "evidence": "research/inventory/pf4a-trees/tools/readback.py",
+     "assumptions": ""
+    }
+   ],
+   "tools": [
+    "research/inventory/pf4a-trees/tools/accuracy_check.py",
+    "research/inventory/pf4a-trees/tools/build.py",
+    "research/inventory/pf4a-trees/tools/concept_data.py",
+    "research/inventory/pf4a-trees/tools/readback.py",
+    "research/inventory/pf4a-trees/tools/reproduce.py",
+    "research/inventory/pf4a-trees/tools/structure.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/pf4a-trees/"
+  },
+  {
+   "path": "research/inventory/prefascicles-2a-2b/",
+   "programme": "fascicle-inventory",
+   "title": "prefascicles-2a-2b: investigation log (append-only)",
+   "log": "research/inventory/prefascicles-2a-2b/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Pre-fascicle 2a (rev. 14, 10 Dec 2004) holds 7.2, 7.2.1 and 7.2.1.1 Generating all n-tuples (pp.1-39; 10 algorithms M, G, L, H, K, S, A, R, D, F; Theorems D, P, Q, Corollary B, Definitions P, Q; Table 1; Figs. 10-17; 112 exercises); pre-fascicle 2b (rev. 12, 10 Dec 2004) holds 7.2.1.2 Generating all permutations (pp.1-37; 9 algorithms L, P, T, G, X, H, C, E, V; Lemma S, Theorem R; Figs. 18-25; 112 exercises)",
+     "evidence": "inventory/units/pf2a/*.toml; inventory/units/pf2b/7.2.1.2.toml",
+     "assumptions": "pages are the drafts'"
+    },
+    {
+     "kind": "observation",
+     "statement": "The 2004 drafts' pages map onto the printed Fascicle 2 (2005) with one constant offset per zone: 7.2.1.1 text and exercises +0, 7.2.1.2 text and exercises +38, 7.2.1.1 answers +36, 7.2.1.2 answers +63; 93 of 102 err4f2 locators land exactly, 7 within two pages (mostly items continuing onto the next page), 2 name an algorithm absent from the draft",
+     "evidence": "research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv",
+     "assumptions": "agreement on tested items; untested pages can differ"
+    },
+    {
+     "kind": "observation",
+     "statement": "The printed Fascicle 2's page 11 has an algorithm with steps W1 and W2 (err4f2 heads 4f2.11) for which pre-fascicle 2a has no algorithm head; pf2a's p.10-11 hold Algorithm L",
+     "evidence": "research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv; inventory/units/pf2a/7.2.1.1.toml",
+     "assumptions": "the draft predates the algorithm or it is labelled differently; which is unknown"
+    },
+    {
+     "kind": "observation",
+     "statement": "Knuth's preface lists of research problems (rated 46 or higher) agree exactly with the exercises' printed ratings in both drafts: pf2a 43, 46, 47, 53, 55, 62; pf2b 71, 109",
+     "evidence": "inventory/units/pf2a/7.2.1.1.exercises.tsv; inventory/units/pf2b/7.2.1.2.exercises.tsv",
+     "assumptions": ""
+    },
+    {
+     "kind": "operation",
+     "statement": "errata_align.py: offsets between a draft's pagination and a printed fascicle from the heads of Knuth's errata (exercise, answer, step locators), reusable for pre-fascicles 0a-4b against err4f0-err4f4",
+     "evidence": "research/inventory/prefascicles-2a-2b/tools/errata_align.py",
+     "assumptions": "heads parsed by research/inventory/initial-research-surface/tools/errata_heads.py"
+    },
+    {
+     "kind": "conjecture",
+     "statement": "Lead (not verified): with the zone offsets, every err4f2 row that names only a page and line can be placed in a draft page of pf2a/pf2b (and so in a section and usually an item), which starts errata-resolution for v4f2 without the printed book",
+     "evidence": "research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv",
+     "assumptions": "offsets hold on untested pages within one page"
+    }
+   ],
+   "tools": [
+    "research/inventory/prefascicles-2a-2b/tools/errata_align.py",
+    "research/inventory/prefascicles-2a-2b/tools/records_2.py",
+    "research/inventory/prefascicles-2a-2b/tools/structure_pages.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-2a-2b/"
+  },
+  {
+   "path": "research/inventory/prefascicles-3a-3b/",
+   "programme": "fascicle-inventory",
+   "title": "prefascicles-3a-3b: investigation log (append-only)",
+   "log": "research/inventory/prefascicles-3a-3b/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Pre-fascicle 3a (rev. 11, 31 Mar 2005) holds 7.2.1.3 Generating all combinations (pp.1-35; Algorithms L, T, F, R, C; Theorems L, N, P, K, M, W, Lemma S, Corollary C; Tables 1-3; Figs. 26-27; 110 exercises); 3b (rev. 15, 31 Mar 2005) holds 7.2.1.4 Generating all partitions (pp.0-25; Algorithms P, H; Theorems D, E, C, H, S; Tables 1-3; Figs. 28-32; 72 exercises) and 7.2.1.5 Generating all set partitions (pp.25-50; Algorithms H, M; Table 1; Figs. 33-35; 82 exercises)",
+     "evidence": "inventory/units/pf3a/7.2.1.3.toml; inventory/units/pf3b/*.toml",
+     "assumptions": "pages are the drafts'"
+    },
+    {
+     "kind": "observation",
+     "statement": "The 2005 drafts' pages map onto the printed Fascicle 3 (2005) with one offset per zone (+0, +36, +51, +59): 91 of 102 err4f3 locators exact, 9 off by one, 1 renumbered answer, 1 unexplained (4f3.35 exercise 34, six pages from the draft's)",
+     "evidence": "research/inventory/prefascicles-3a-3b/data/errata-align-4f3.tsv",
+     "assumptions": "untested pages can differ"
+    },
+    {
+     "kind": "observation",
+     "statement": "Knuth's preface lists of research problems equal the exercises rated 46 or higher: pf3a 53, 56, 67, 83; pf3b 7.2.1.4-51, 62, 63, 71 and 7.2.1.5-18, 66, 74, 77. With pf2a/pf2b (8/8), 20 of 20 across four drafts",
+     "evidence": "inventory/units/pf3a/7.2.1.3.exercises.tsv; inventory/units/pf3b/*.exercises.tsv",
+     "assumptions": ""
+    },
+    {
+     "kind": "counterexample",
+     "statement": "Tables are numbered per section within one draft: pf3b has Tables 1-3 in 7.2.1.4 and a separate Table 1 in 7.2.1.5; the unit-scoped id <unit>:table-<n> keeps them apart (as for v1f1)",
+     "evidence": "inventory/units/pf3b/7.2.1.4.toml; inventory/units/pf3b/7.2.1.5.toml",
+     "assumptions": ""
+    },
+    {
+     "kind": "operation",
+     "statement": "align_zones.py: classifies errata_align.py rows against per-zone offsets (printed page range -> draft, offset), giving exact / off-by-k / no-draft-item verdicts",
+     "evidence": "research/inventory/prefascicles-3a-3b/tools/align_zones.py",
+     "assumptions": "zones chosen from the dominant offsets, stated in LOG.md"
+    }
+   ],
+   "tools": [
+    "research/inventory/prefascicles-3a-3b/tools/align_zones.py",
+    "research/inventory/prefascicles-3a-3b/tools/records_3.py",
+    "research/inventory/prefascicles-3a-3b/tools/structure_pages.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-3a-3b/"
+  },
+  {
+   "path": "research/inventory/prefascicles-5-7/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--prefascicles-5-7",
+   "log": "research/inventory/prefascicles-5-7/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Knuth's site still serves the alpha-test pre-fascicles for Volume 4 Fascicles 0-7, which the initial research surface recorded as not freely available: on 2026-12-04 fasc0a/0b/0c, fasc1a/1b, fasc2a/2b, fasc3a/3b, fasc4a/4b, fasc5a/5b/5c, fasc6a, fasc7a, fasc8b and fasc9c returned 200 (fasc2c, fasc6b, fasc7b, fasc9a returned 404). Only 5a/5b/5c/6a/7a are pinned and inventoried here; 0a-4b, 8b and 9c are open for other investigations.",
+     "evidence": "HEAD requests to https://www-cs-faculty.stanford.edu/~knuth/fascNN.ps.gz, 2026-12-04 (sizes and Last-Modified in research/inventory/prefascicles-5-7/LOG.md); sources/registry.tsv rows fasc5a..fasc7a",
+     "assumptions": "a served alpha-test draft is a freely available copy; drafts predate and differ from the printed fascicles"
+    },
+    {
+     "kind": "obstruction",
+     "statement": "The pre-fascicles give the drafts' pagination, not the printed fascicles': a v4f5/v4f6/v4f7 unit cannot take its pages from pf5a-pf7a. Section structure, item names and exercise numbering are the drafts'; whether they survived into print is unknown from these sources (errata keyed to printed pages could test it).",
+     "evidence": "research/inventory/prefascicles-5-7/LOG.md; inventory/units/pf5a..pf7a",
+     "assumptions": "none"
+    },
+    {
+     "kind": "operation",
+     "statement": "dvips glyph-name repair: dvips names bitmap glyphs by base-36 of (code+360), so code 99 ('c') is named 'cr', which Poppler maps to a carriage return (every lowercase c vanishes) and ligature codes 11-15 vanish. A derived copy whose IEn encoding names glyphs gNNN and codes 11-15 ff/fi/fl/ffi/ffl reads correctly; the pinned file stays unmodified.",
+     "evidence": "research/inventory/prefascicles-5-7/LOG.md (Attempt 1, failure 1); applied to fasc6a and fasc7a",
+     "assumptions": "Computer Modern text fonts encode letters as ASCII"
+    },
+    {
+     "kind": "operation",
+     "statement": "Run-in subsection headings from the PostScript: dvips labels each bitmap font (%DVIPSBitmapFont: Fx cmbx10 10), so bold runs can be read per page from the page stream even though every PDF Type 3 font is anonymous; split pages only where '%%Page:' is followed by 'TeXDict begin' (embedded EPS figures carry their own %%Page comments).",
+     "evidence": "research/inventory/prefascicles-5-7/tools/psbold.py, subheads.py",
+     "assumptions": "drafts produced by dvips with bitmap fonts"
+    },
+    {
+     "kind": "operation",
+     "statement": "Algorithms inside exercises and answers are printed without a titled header; locating maximal step blocks L1, L2, ... (including starred steps such as B1*) recovers them. Against the drafts' own indexes: pf7a 18 of the 20 indexed 7.2.2.3 algorithms and pf6a 15 of 19 7.2.2.2 algorithms located by step blocks or titled headers; the rest (C+, O+, A', F, L', P') are modifications without a full step list, taken from the index.",
+     "evidence": "research/inventory/prefascicles-5-7/tools/stepblocks.py; pf6a p.292, pf7a p.262",
+     "assumptions": "an index page is Knuth's own list"
+    },
+    {
+     "kind": "operation",
+     "statement": "Exercise heads by three methods (line grouping, word scan with a 3 pt baseline tolerance, layout-text scan), merged: complete 1..max numbering in all five drafts (131, 79, 450, 526, 486). The line-grouping method alone missed 57 heads in pf7a, 25 in pf6a and #14 in pf5b because the rating bracket sits up to 2 pt off the number's baseline or the exercises start part-way down the last text page.",
+     "evidence": "research/inventory/prefascicles-5-7/tools/ex_heads.py; build_units.py",
+     "assumptions": "none"
+    },
+    {
+     "kind": "oracle",
+     "statement": "pf6a and pf7a print an 'Index to Algorithms and Theorems' (pf6a p.292, pf7a p.262); every main-text algorithm, theorem, lemma, corollary and definition located by extraction appears there with the same page.",
+     "evidence": "inventory/units/pf6a/7.2.2.2.toml, inventory/units/pf7a/7.2.2.3.toml; LOG.md Attempt 2",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "pf6a prints Algorithm Y (double lookahead for Algorithm X) on p.46 with steps Y1-Y8, but its own Index to Algorithms and Theorems (p.292) has no entry for it.",
+     "evidence": "inventory/units/pf6a/7.2.2.2.toml alg-Y; sources/registry.tsv:fasc6a.ps.gz p.46, p.292",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "pf7a's preface prints 'foretastes' of Sections 7.4.1.2 (Depth-first search: Lemma S, Corollary S, Theorem T, Algorithm T for strong components, pp.vi-ix) and 7.5.1 (Bipartite matching: Algorithm H, Theorem H, Corollary K, pp.ix-xi), and names a pre-fascicle 12a for 7.4.1.2 at cs.stanford.edu/~knuth/fasc12a.ps.gz (not pinned here).",
+     "evidence": "inventory/units/pf7a/7.4.1.2.toml, 7.5.1.toml; sources/registry.tsv:fasc7a.ps.gz pp.vi-xi",
+     "assumptions": "the planned titles are Knuth's 'according to present plans'"
+    },
+    {
+     "kind": "observation",
+     "statement": "Knuth's research-problem lists in the prefaces equal the exercises rated 46 or more in each printing exactly: pf5b {15}, pf5c 7, pf6a 8, pf7a 13 (pf5a lists none and has none). The pf5b and pf6a lists end with '. . .' (partial by Knuth's statement) yet still match; pf6a's preface adds exercise 223 as unsolved although rated 40.",
+     "evidence": "inventory/units/pf5b..pf7a *.exercises.tsv (knuth_lists, research_level)",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "pf5a, the draft of the unnumbered 'Mathematical Preliminaries Redux' (abbreviated MPR, Volume 4B's opening), prints no named algorithms or theorems; its structure is five run-in subsections (Inequalities p.3, Martingales p.6, Tail inequalities from martingales p.8, Applications p.9, Statements that are almost sure, or even quite sure p.11) and 131 exercises.",
+     "evidence": "inventory/units/pf5a/mpr.toml",
+     "assumptions": "none"
+    },
+    {
+     "kind": "unknown",
+     "statement": "Concept records for the 7.2.2.1 and 7.2.2.2 algorithms say their section and page in Volume 4B are unknown from the free sources; the drafts now locate them (draft pagination). Updating inventory/concepts/ (occurs_in, summaries) was outside this investigation's declared paths and is left as a next step.",
+     "evidence": "inventory/concepts/algorithm-7-2-2-1x.toml etc.; inventory/units/pf5c, pf6a defines",
+     "assumptions": "the draft's Algorithm X is the same named item as the printed 7.2.2.1X (Knuth's label)"
+    }
+   ],
+   "tools": [
+    "research/inventory/prefascicles-5-7/tools/accuracy_check.py",
+    "research/inventory/prefascicles-5-7/tools/build_units.py",
+    "research/inventory/prefascicles-5-7/tools/ex_heads.py",
+    "research/inventory/prefascicles-5-7/tools/psbold.py",
+    "research/inventory/prefascicles-5-7/tools/stepblocks.py",
+    "research/inventory/prefascicles-5-7/tools/subheads.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-5-7/"
+  },
+  {
+   "path": "research/inventory/prefascicles-8b-9c-12a-14a/",
+   "programme": "fascicle-inventory",
+   "title": "prefascicles-8b-9c-12a-14a: investigation log (append-only)",
+   "log": "research/inventory/prefascicles-8b-9c-12a-14a/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Knuth's site serves four current pre-fascicles not previously pinned: 8b (7.2.2.5 Cliques, revision -98, 26 Mar 2020), 9c (7.2.2.9 Estimating backtrack costs, revision -88, 31 Oct 2026), 12a (7.4 Graph algorithms, 7.4.1 Components and traversal, 7.4.1.1 Union-find algorithms, 7.4.1.2 Depth-first search; revision -76, 18 Sep 2026), 14a (7.5 Graphs and optimization, 7.5.1 Bipartite matching; revision -88, 18 Sep 2026)",
+     "evidence": "sources/registry.tsv rows fasc8b, fasc9c, fasc12a, fasc14a",
+     "assumptions": "retrieved 2026-12-04; Knuth revises these files"
+    },
+    {
+     "kind": "observation",
+     "statement": "Knuth's site still serves free full drafts of every section of Volume 4 Fascicles 0-4: pre-fascicles 0a (7), 0b (7.1.1), 0c (7.1.2), 1a (7.1.3), 1b (7.1.4), 2a (7.2.1.1), 2b (7.2.1.2), 3a (7.2.1.3), 3b (7.2.1.4-5), 4a (7.2.1.6), 4b (7.2.1.7), dated 2004-2008 by Last-Modified; the surface treated v4f0-v4f4 as having no free text",
+     "evidence": "sources/registry.tsv rows fasc0a ... fasc4b; title pages read 2026-12-04",
+     "assumptions": "these are pre-publication drafts: pages and exercise numbers can differ from the printed fascicles and from Volume 4A; the errata (keyed to the printed fascicles) can test the alignment, as for v1f1"
+    },
+    {
+     "kind": "operation",
+     "statement": "Pre-fascicle structure reader on pdftotext -raw cropped to the main column (x < 430pt): sections, exercises (rating, recommended mark), answers, algorithms with steps, figures, tables, running-head folios; finds exercise heads the bbox reader drops",
+     "evidence": "research/inventory/prefascicles-8b-9c-12a-14a/tools/prefascicle2.py",
+     "assumptions": "modern dvips pre-fascicles on A4 with sidenotes right of 430pt"
+    },
+    {
+     "kind": "operation",
+     "statement": "Bold-head locator for compressed dvips pre-fascicles without font-name comments: the text-size bold font is calibrated as the font that sets \"Algorithm\" at a line start; its runs are Knuth's run-in heads, algorithm names, theorem/lemma/corollary heads and step labels",
+     "evidence": "research/inventory/prefascicles-8b-9c-12a-14a/tools/psheads.py",
+     "assumptions": "a draft with no algorithm head (pf8b) yields nothing; pass the font code by hand there"
+    },
+    {
+     "kind": "counterexample",
+     "statement": "The pf8a and pf9b exercise sidecars list Knuth's temporary dummy exercise 999 (\"[M00] this is a temporary exercise (for dummies)\") as an ordinary exercise row (pf8a 216 rows against count 215, pf9b 71 rows against count 70, so the counts appear to exclude it while the rows do not mark it); the new records leave 99 and 999 out of the sidecars and list them as dummies_not_counted",
+     "evidence": "inventory/units/pf8a/7.2.2.4.exercises.tsv (ex-999); inventory/units/pf9b/7.2.2.8.exercises.tsv (ex-999); pf9c p.15 and pf8b p.2 show the dummy wording",
+     "assumptions": "assumes a fascicle-inventory repair of pf8a/pf9b (their owner released the claim)"
+    },
+    {
+     "kind": "counterexample",
+     "statement": "The bbox pre-fascicle extractor used for pf8a and pf9b drops exercise heads whose baselines group with neighbouring lines (pf9c: 2, 3, 30, 31, 34 of 29) and the first exercise of some sets; pf8a's 215 and pf9b's 70 exercises may therefore be undercounts",
+     "evidence": "research/inventory/prefascicles-8b-9c-12a-14a/LOG.md (attempt 1 vs attempt 3)",
+     "assumptions": "re-running tools/prefascicle2.py on pf8a/pf9b would settle it"
+    },
+    {
+     "kind": "observation",
+     "statement": "pf12a cites Algorithm 7.4.1.2B (for bicomponents) and pf14a's historical remarks name Theorems 7.5.1H, 7.5.1E and 7.5.1L as labels for classical results, none with a head in these drafts; pf14a's Theorem H head (p.5) is about Algorithm H's result",
+     "evidence": "inventory/units/pf12a/7.4.1.2.toml; inventory/units/pf14a/7.5.1.toml",
+     "assumptions": "how the cited 7.5.1H relates to the p.5 head is unsettled"
+    },
+    {
+     "kind": "observation",
+     "statement": "The pf12a preface names CWEB programs TARJAN-STRONG and TARJAN-STRONG-AND-WEAK as experimental implementations of Algorithms 7.4.1.2T and 7.4.1.2W; pf14a exercise 6 calls Algorithm H \"Hopcroft and Karp's\", and Knuth's programs page lists HOPCROFT-KARP, which pf14a does not cite",
+     "evidence": "inventory/units/pf12a/7.4.1.2.toml; inventory/units/pf14a/7.5.1.toml; sources/registry.tsv:programs.html",
+     "assumptions": ""
+    },
+    {
+     "kind": "conjecture",
+     "statement": "Lead (not verified): concept candidates with defining locations: pi graph (pf8b 7.2.2.5 p.1), path sampling and Chen subset sampling, stratified tree (pf9c 7.2.2.9), union-find (pf12a 7.4.1.1; a union-find concept record exists), depth-first search, strong/weak/biconnected components (pf12a 7.4.1.2), bipartite matching, augmenting path, Hopcroft-Karp algorithm (pf14a 7.5.1)",
+     "evidence": "inventory/units/pf8b, pf9c, pf12a, pf14a",
+     "assumptions": "assumes a concept-seed investigation"
+    }
+   ],
+   "tools": [
+    "research/inventory/prefascicles-8b-9c-12a-14a/tools/prefascicle2.py",
+    "research/inventory/prefascicles-8b-9c-12a-14a/tools/psheads.py",
+    "research/inventory/prefascicles-8b-9c-12a-14a/tools/records_pf.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-8b-9c-12a-14a/"
+  },
+  {
+   "path": "research/inventory/swar-byte-comparison/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--swar-byte-comparison",
+   "log": "research/inventory/swar-byte-comparison/LOG.md",
+   "findings": [
+    {
+     "kind": "counterexample",
+     "statement": "pf1a answer 94's general clause (for any constant l, (90) flags byte j iff (x_j...x0)_256 < (l_j...l0)_256 and x_j < 128) is false: L = 128*l, x = 0 gives t = #0000000000000080; L = 129, x = 0 gives t = 0; 1069531136 field mismatches over all two-byte x and L.",
+     "evidence": "research/inventory/swar-byte-comparison/data/swar-run.txt (tools/swar.py)",
+     "assumptions": "clause read from a 150 dpi render of pf1a p.86; the 2011 printed Volume 4A answer is not freely available, so whether it repeats the clause is unknown"
+    },
+    {
+     "kind": "theorem",
+     "statement": "Ours: h & (x - L) & ~x flags field j iff x_j < 2^(b-1) and 0 < (L - x) mod 2^(b(j+1)) taken as L_j - X_j lies in (0, 2^(b-1) 2^(bj)]; Knuth's clause is exact for all x iff every l_j < 2^(b-1) or l_j = 2^(b-1) with lower L zero; the existence test is exact iff every l_j <= 2^(b-1) (p.21's c <= 128 is sharp).",
+     "evidence": "research/inventory/swar-byte-comparison/data/swar-run.txt; proof in inventory/concepts/bytewise-comparison.toml",
+     "assumptions": "exhaustive only for (b,n) in {(3,3),(4,3),(8,2)}; the proof covers all b, n"
+    },
+    {
+     "kind": "errata-candidate",
+     "statement": "No admitted erratum corrects answer 94's general clause (err4f1.textxt, err4a.textxt, all4a-pre.ps.gz checked 2026-12-06). If the printed Volume 4A answer repeats it, it is a reportable error; reporting to Knuth is the owner's decision.",
+     "evidence": "research/inventory/swar-byte-comparison/LOG.md attempt 1",
+     "assumptions": "the printed answer's wording is unknown"
+    },
+    {
+     "kind": "observation",
+     "statement": "The Volume 4A change of 30 Jun 2016 replaces the draft's 8-step median (93) by Juffa's 6-step average-based formula and rewrites answers 96 and 98; both generations execute exactly.",
+     "evidence": "sources/registry.tsv:all4a-pre.ps.gz pp.10, 26-27; data/swar-run.txt",
+     "assumptions": ""
+    },
+    {
+     "kind": "derivation",
+     "statement": "Ours, for (90) with L = l: P[leftmost flag != leftmost zero] for n uniform radix-R digits = sum_{i=0}^{n-2} R^-2 ((R-1)/R)^i (eight bytes: 1947384830818561/2^64 ~ 1.0557e-4), exactly the words whose leftmost zero digit has a 1 directly above it.",
+     "evidence": "data/swar-run.txt (exhaustive (2,4),(3,4),(4,4),(2,8))",
+     "assumptions": "belongs in zero-byte-test.toml, held by fascicle-inventory--broadword-operative-readback at this time; left here for that record's owner or a later reader"
+    },
+    {
+     "kind": "next",
+     "statement": "MSC/CCS/Wikidata facets for bytewise-comparison (adding an MSC code needs inventory/vocabularies/msc2020/codes.tsv regenerated, outside this hold); exercises 99-104 (mixed-radix, BCD, mod-5 polynomial, date validation) executed the same way; a second reader for the derived theorem.",
+     "evidence": "inventory/concepts/bytewise-comparison.toml",
+     "assumptions": ""
+    }
+   ],
+   "tools": [
+    "research/inventory/swar-byte-comparison/tools/swar.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/swar-byte-comparison/"
+  },
+  {
+   "path": "research/inventory/v1f1-mmix-draft/",
+   "programme": "fascicle-inventory",
+   "title": "v1f1-mmix-draft: investigation log (append-only)",
+   "log": "research/inventory/v1f1-mmix-draft/LOG.md",
+   "findings": [
+    {
+     "kind": "operation",
+     "statement": "Page-text reader for the 2004 MMIX draft: pdfium text of the gs-rendered PDF with the Type 3 font defects repaired (code 13 is c or the fl ligature, told apart by glyph height against neighbouring x-height letters; ff, fi, ffi, bullet, prime, closing bracket and @ restored)",
+     "evidence": "research/inventory/v1f1-mmix-draft/tools/pagetext.py",
+     "assumptions": "the pinned fasc1.ps.gz rendered with gs pdfwrite; other dvips bitmap-font drafts likely share the same defects but are untested"
+    },
+    {
+     "kind": "operation",
+     "statement": "Bold-head locator from dvips PostScript: follows the font switches declared by %DVIPSBitmapFont comments and emits only runs in cmbx/cmbxti/cmssbx fonts, i.e. Knuth's section, run-in paragraph, algorithm, program, step, figure and exercise-number heads; an independent path to the exercise count",
+     "evidence": "research/inventory/v1f1-mmix-draft/tools/psfonts.py -> research/inventory/v1f1-mmix-draft/data/v1f1-structure.json (bold_heads)",
+     "assumptions": "dvips output with bitmap fonts; PS sheets do not map one-to-one onto PDF pages (figure inserts are separate sheets), so heads are placed by text match, not sheet order"
+    },
+    {
+     "kind": "observation",
+     "statement": "Volume 1 Fascicle 1 draft (revision 15, 15 Feb 2004) has 8 sections: 1.3´ (p.2), 1.3.1´ (2-28), 1.3.2´ (28-51), 1.3.3´ (51, placeholder), 1.4´ (52), 1.4.1´ (52-66), 1.4.2´ (66-73), 1.4.3´ (73-93); answers 94-126; index 127-134",
+     "evidence": "inventory/units/v1f1/*.toml; draft contents page p.1 and section heads",
+     "assumptions": "pages are the draft's"
+    },
+    {
+     "kind": "observation",
+     "statement": "138 exercises: 1.3.1´ 58, 1.3.2´ 35 (two sets: 1-16 from p.43, 17-35 from p.45, continuous numbering), 1.4.1´ 16, 1.4.2´ 7, 1.4.3´ 22; 48 marked recommended; no numbering gaps; the bold exercise-number heads in the PostScript give the same counts",
+     "evidence": "inventory/units/v1f1/*.exercises.tsv; data/v1f1-structure.json",
+     "assumptions": "the triangle marking a recommended exercise reaches the text as a lone character before the number (checked on rendered pp.24, 73)"
+    },
+    {
+     "kind": "observation",
+     "statement": "The draft's pagination agrees with the 2005-and-later printing on every testable errata locator: 38 of 38 err1f1.textxt heads naming an exercise, answer, algorithm step or program line land on the same draft page (36 on the exact head page, 2 on an answer continuing from the previous page); 72 heads name only lines or pages and were not testable this way",
+     "evidence": "research/inventory/v1f1-mmix-draft/data/errata-pagecheck.tsv",
+     "assumptions": "errata heads parsed by research/inventory/initial-research-surface/tools/errata_heads.py; agreement on tested pages does not show agreement on untested ones"
+    },
+    {
+     "kind": "observation",
+     "statement": "Section 1.3.3´ exists in the draft only as a one-paragraph placeholder (p.51) announcing that the MIX programs of the former 1.3.3 and of Chapters 2-6 will be converted to MMIX; it is not on the contents page",
+     "evidence": "inventory/units/v1f1/1.3.3´.toml; draft p.1 and p.51",
+     "assumptions": ""
+    },
+    {
+     "kind": "observation",
+     "statement": "Figure numbers in the draft run 13-19 and then 22; Figs. 20 and 21 occur nowhere in the text",
+     "evidence": "inventory/units/v1f1/1.4.2´.toml; text search of all pages",
+     "assumptions": "the reason (numbering kept from the MIX-era Volume 1, or figures dropped) is unknown"
+    },
+    {
+     "kind": "observation",
+     "statement": "No answer head is printed for exercises 1.3.1´-45 (checked on the rendered p.97: 44 is followed by 46) and, by the text extractor only, 1.3.1´-58, 1.3.2´-16, 1.3.2´-28, 1.3.2´-35, 1.4.2´-7",
+     "evidence": "inventory/units/v1f1/*.exercises.tsv (answer_page unknown)",
+     "assumptions": "the five extractor-only cases could still be heads the extractor missed"
+    },
+    {
+     "kind": "observation",
+     "statement": "Algorithms in the draft: 1.3.2´P (Print table of 500 primes, steps P1-P11, p.32, with Program P and the flow chart Fig. 14) and 1.3.2´E (Date of Easter, steps E1-E8, stated in exercise 32, p.49); exercise 30 has an unlabelled method with steps H1-H4. Lettered programs: 1.3.2´M, H, P. Unlettered listings: the coroutine example (lines 01-72, pp.68-70) and the simplified MMIX simulator (lines 001-309 pp.77-87, 500-594 pp.89-90)",
+     "evidence": "inventory/units/v1f1/1.3.2´.toml, 1.4.2´.toml, 1.4.3´.toml",
+     "assumptions": ""
+    },
+    {
+     "kind": "counterexample",
+     "statement": "Schema: unit items assume lettered programs (:prog-<L>); the draft's two long listings (coroutine example, MMIX simulator) are unlettered, recorded with id \"unknown\" and a page and line span. A form such as <unit>:prog-p<first page> would give them stable ids",
+     "evidence": "inventory/units/v1f1/1.4.2´.toml; inventory/units/v1f1/1.4.3´.toml",
+     "assumptions": "assumes an ontology-design edit"
+    },
+    {
+     "kind": "counterexample",
+     "statement": "Schema: table numbers restart per section in this work (1.3.1´ Tables 1, 2 and 1.4.3´ Table 1, all called Table 1/2 in the text; cross-references read \"Table 1.3.1´-1\"); the unit-scoped id <unit>:table-<n> already disambiguates, so no change is needed; algorithms stated inside an exercise are recorded with an additive in_exercise field",
+     "evidence": "inventory/units/v1f1/1.3.1´.toml; inventory/units/v1f1/1.4.3´.toml; inventory/units/v1f1/1.3.2´.toml",
+     "assumptions": ""
+    },
+    {
+     "kind": "obstruction",
+     "statement": "The 2005 Addison-Wesley printing itself is not freely available, so differences between it and the 2004 draft beyond what the errata name remain unknown; records carry the draft's edition explicitly",
+     "evidence": "sources/registry.tsv:fasc1.ps.gz (marked no longer maintained by Knuth)",
+     "assumptions": ""
+    },
+    {
+     "kind": "conjecture",
+     "statement": "Lead (not verified): concept candidates for this work, each with a defining location in the draft: MMIX machine (1.3.1´), MMIXAL (1.3.2´), register stack and PUSHJ/POP linkage (1.4.1´), subroutine linkage (1.4.1´), coroutine linkage (1.4.2´), multipass algorithm (1.4.2´ Fig. 22), interpretive routine and the MMIX simulator (1.4.3´), Algorithm 1.3.2´P, Algorithm 1.3.2´E (Easter), magic square and Josephus problem (1.3.2´ exercises, Figs. 16-17)",
+     "evidence": "inventory/units/v1f1/*.toml",
+     "assumptions": "assumes a concept-seed investigation with --path for inventory/concepts/"
+    },
+    {
+     "kind": "conjecture",
+     "statement": "Lead (not verified): every err1f1 row can now be given a unit by page alone (2-28 -> 1.3.1´, 28-51 -> 1.3.2´ (p.28 and 51 split by line), 52-66 -> 1.4.1´, 66-73 -> 1.4.2´, 73-93 -> 1.4.3´, 94-126 -> answers by section, 127+ -> index), and 38 rows also get an item (data/errata-pagecheck.tsv)",
+     "evidence": "research/inventory/v1f1-mmix-draft/data/errata-pagecheck.tsv",
+     "assumptions": "boundary pages need the line number; for errata-resolution"
+    }
+   ],
+   "tools": [
+    "research/inventory/v1f1-mmix-draft/tools/build_v1f1.py",
+    "research/inventory/v1f1-mmix-draft/tools/pagetext.py",
+    "research/inventory/v1f1-mmix-draft/tools/psfonts.py",
+    "research/inventory/v1f1-mmix-draft/tools/records_v1f1.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/v1f1-mmix-draft/"
+  },
+  {
+   "path": "research/inventory/v2-division-estimates/",
+   "programme": "fascicle-inventory",
+   "title": "Volume 2 quotient estimates",
+   "log": "research/inventory/v2-division-estimates/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "The May 2026 replacement for Volume 2 Theorem B permits trial-quotient error three in odd radices and changes D3 for h=b+2.",
+     "evidence": "sources/registry.tsv:err2.textxt, 2.271–272 (26.05.14); inventory/concepts/theorem-4-3-1b.toml",
+     "assumptions": "one quotient digit; normalized divisor"
+    },
+    {
+     "kind": "counterexample",
+     "statement": "The literal v_1 equality restriction fails for b=3,n=3,u=45,v=16: q=2,h=5,v_1=2; the leading digit v_2=1 satisfies the intended condition.",
+     "evidence": "research/inventory/v2-division-estimates/check.py; check-result.json; LOG.md",
+     "assumptions": "leading-digit repair is provisional, not a published erratum"
+    },
+    {
+     "kind": "operation",
+     "statement": "Both normalized quotient estimates and a directly derived correction loop pass 627601 exact divisions; proofs establish general bounds beyond the finite grid.",
+     "evidence": "research/inventory/v2-division-estimates/check.py; check-result.json; LOG.md",
+     "assumptions": "all n=2 cases in radices 2..11; all n=3 cases in radices 2..7; no whole-algorithm complexity claim"
+    }
+   ],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/v2-division-estimates/"
+  },
+  {
+   "path": "research/inventory/v2-gcd-condensation/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log",
+   "log": "research/inventory/v2-gcd-condensation/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Apache Commons Numbers explicitly identifies its binary-gcd implementation as modified TAOCP 4.5.2 Algorithm B; the primary index locates B on p.338 but not its internal implementation details.",
+     "evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c lines 39-41, 113-116; sources/registry.tsv:2-appc.ps.gz",
+     "assumptions": "secondary source identification; no reading of Knuth p.338"
+    },
+    {
+     "kind": "operation",
+     "statement": "Negative-magnitude representation accommodates the signed minimum input; only the final gcd being 2^(w-1) causes nonnegative-result overflow.",
+     "evidence": "inventory/concepts/binary-gcd-algorithm.toml; sources/registry.tsv:apache-arithmetic-utils-509c72c lines 68-108, 142-191",
+     "assumptions": "w=32 or 64; ordinary signed-word contract, not constant-time guarantee"
+    },
+    {
+     "kind": "observation",
+     "statement": "In odd subtraction the product of positive operands more than halves, yielding fewer than 2n iterations for n-bit inputs and O(n^2) bit operations under linear-time basic arithmetic.",
+     "evidence": "inventory/concepts/binary-gcd-algorithm.toml; research/inventory/v2-gcd-condensation/tools/check_math.py",
+     "assumptions": "independent mathematical derivation, provisional; not claimed as a Knuth statement"
+    },
+    {
+     "kind": "obstruction",
+     "statement": "Author-hosted HAC chapters are search-readable but raw PDF bytes could not be retrieved; no PDF digest or canonical content record was invented.",
+     "evidence": "https://cacr.uwaterloo.ca/hac/about/chap14.pdf; research/inventory/v2-gcd-condensation/LOG.md",
+     "assumptions": "workspace HTTP 403 observed; source-byte pin remains unknown"
+    }
+   ],
+   "tools": [
+    "research/inventory/v2-gcd-condensation/tools/build_records.py",
+    "research/inventory/v2-gcd-condensation/tools/check_math.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/v2-gcd-condensation/"
+  },
+  {
+   "path": "research/inventory/v2-lagged-generators/",
+   "programme": "fascicle-inventory",
+   "title": "Volume 2 lagged generators",
+   "log": "research/inventory/v2-lagged-generators/README.md",
+   "findings": [],
+   "tools": [
+    "research/inventory/v2-lagged-generators/tools/check.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/v2-lagged-generators/"
+  },
+  {
+   "path": "research/inventory/v2-newton-division/",
+   "programme": "fascicle-inventory",
+   "title": "Multiple-precision Newton division",
+   "log": "research/inventory/v2-newton-division/README.md",
+   "findings": [],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/v2-newton-division/"
+  },
+  {
+   "path": "research/inventory/v2-stable-statistics/",
+   "programme": "fascicle-inventory",
+   "title": "Volume 2 stable statistics",
+   "log": "research/inventory/v2-stable-statistics/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Knuth's 2024 p.232 correction uses both old and new mean in the product added to the running centered sum of squares.",
+     "evidence": "sources/registry.tsv:err2.textxt amendment 2.232 (2024-09-23)",
+     "assumptions": "Floating-point operator order matters; the exact square form is not numerically identical."
+    },
+    {
+     "kind": "observation",
+     "statement": "The p.234 correction bounds rounding error using min(abs(x),abs(round(x))), yielding both forward and inverse relative-error forms.",
+     "evidence": "sources/registry.tsv:err2.textxt bug 2.234 (2026-05-15); derivations.md §5-6",
+     "assumptions": "The source formula is observed; the explicit normalized-model proof and consequences are provisional derivations."
+    },
+    {
+     "kind": "counterexample",
+     "statement": "For samples 10^12+1 through 10^12+4, binary64 raw-moment subtraction returns 0 instead of centered sum 5; the corrected online update returns 5.",
+     "evidence": "research/inventory/v2-stable-statistics/check-results.json",
+     "assumptions": "One finite experiment, not a uniform numerical-stability theorem."
+    },
+    {
+     "kind": "unknown",
+     "statement": "Compensated summation was not inventoried because a byte-pinned freely accessible source could not be retrieved in this environment.",
+     "evidence": "research/inventory/v2-stable-statistics/README.md",
+     "assumptions": "Search snippets do not establish the complete theorem or substitute for a source pin."
+    }
+   ],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/v2-stable-statistics/"
+  },
+  {
+   "path": "research/inventory/v3-optimum-bst/",
+   "programme": "fascicle-inventory",
+   "title": "Optimum binary search trees: bounded investigation",
+   "log": "research/inventory/v3-optimum-bst/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Volume 3 p.711 replacement answer 29 supplies a primary-source maximum-cost counterpart to optimum BSTs: some worst tree is degenerate, with an O(n log n) construction cited via exercise 6.1-14.",
+     "evidence": "sources/knuth/errata/err3.textxt p.711, dated 2023-11-11",
+     "assumptions": "The erratum does not identify answer 29's section or reproduce its original input."
+    },
+    {
+     "kind": "operation",
+     "statement": "Retain successful-search empty intervals at zero, root-key removal in the recurrence, and a consistent largest-minimizer tie rule; the generic split recurrence in Knuth optimization is not an interchangeable implementation template.",
+     "evidence": "inventory/concepts/optimum-bst-dynamic-programming.toml; inventory/concepts/optimum-bst-monotone-roots.toml; source-pins.json",
+     "assumptions": "Nonnegative static key weights; unsuccessful-search gaps excluded."
+    },
+    {
+     "kind": "observation",
+     "statement": "Cubic and restricted interval DPs agree with exhaustive tree minima on 1093 small weight vectors; all 19956 interval roots obey monotonicity under the largest-minimizer convention.",
+     "evidence": "research/inventory/v3-optimum-bst/check.py; research/inventory/v3-optimum-bst/check-results.json",
+     "assumptions": "n=0..6 and weights in {0,1,2}; finite evidence, not a general proof."
+    },
+    {
+     "kind": "obstruction",
+     "statement": "Exact hardcover optimum-tree pages, Algorithm K identity and the full specialized root theorem proof were not established by admitted byte-pinned sources; the Knuth paper was web-readable but its original bytes could not be retrieved under current network grants.",
+     "evidence": "research/inventory/v3-optimum-bst/README.md; inventory/units/v3/6.2.2.toml",
+     "assumptions": "No source digest invented; index-sheet item locators alone do not identify mathematics."
+    },
+    {
+     "kind": "operation",
+     "statement": "An independently derived four-case interval-root proof supplies the successful-search quadrangle inequality including empty overlaps; largest-minimizer exchange comparisons then establish both monotone-root bounds.",
+     "evidence": "research/inventory/v3-optimum-bst/monotonicity-proof.md; check-results.json (163410 finite inequalities)",
+     "assumptions": "Nonnegative key weights, exact arithmetic, successful searches only. Provisional independent derivation, not an identification of Knuth's printed proof."
+    }
+   ],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/v3-optimum-bst/"
+  },
+  {
+   "path": "research/ontology/exercise-semantics/",
+   "programme": "ontology-design",
+   "title": "exercise-semantics: investigation log (append-only)",
+   "log": "research/ontology/exercise-semantics/LOG.md",
+   "findings": [
+    {
+     "kind": "schema",
+     "statement": "An exercise's semantics fits a ten-column sidecar beside the located table (task, problem, result, typed links to concepts/terms/items/printed refs, attribution, errata, at, standing, evidence) without touching any existing record; all 72 exercises of pf3b 7.2.1.4 fitted it",
+     "evidence": "inventory/units/pf3b/7.2.1.4.exercise-semantics.tsv; research/ontology/exercise-semantics/tools/build.py",
+     "assumptions": "one row per exercise is fine-grained enough; multi-part exercises are summarised in one row"
+    },
+    {
+     "kind": "observation",
+     "statement": "`term:` link targets rank the concepts a section's exercises need but the inventory lacks: 49 for 7.2.1.4, led by majorization (6), generating-function (5), z-nomial-theorem and distinct-part-partition (3 each)",
+     "evidence": "inventory/units/pf3b/7.2.1.4.exercise-semantics.tsv links column",
+     "assumptions": "term names are this reader's; a second reader may merge or split them"
+    },
+    {
+     "kind": "observation",
+     "statement": "Two of the draft's answers are wrong as printed (answer 53's conjugate partition; answer 11's product range); both errors were found by recomputation before consulting the errata, and Knuth's err4f3 entries 161 and 141 make exactly those corrections",
+     "evidence": "research/ontology/exercise-semantics/LOG.md (Attempt 1); err4f3.textxt:141, :161",
+     "assumptions": "none"
+    },
+    {
+     "kind": "operation",
+     "statement": "Attaching printed-fascicle errata to pre-fascicle exercises by exercise/answer number within the aligned page zones links 35 of 72 exercises to 56 errata entries mechanically",
+     "evidence": "research/ontology/exercise-semantics/tools/build.py",
+     "assumptions": "draft and print share exercise numbering up to the 2009 insertion (answer 73 formerly 72)"
+    }
+   ],
+   "tools": [
+    "research/ontology/exercise-semantics/tools/build.py",
+    "research/ontology/exercise-semantics/tools/rows_pf3b_7214.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/ontology/exercise-semantics/"
+  },
+  {
+   "path": "research/verify/graceful-digraphs-err4f7/",
+   "programme": "reproduce-and-verify",
+   "title": "Verify err4f7 heads 24-25: graceful digraphs (v4f7 pp.25-26)",
+   "log": "research/verify/graceful-digraphs-err4f7/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "err4f7.textxt:24 (v4f7 p.25 line -6) agrees: the graceful labeling of Fig. 109(b) (set-inclusion digraph of a 3-element universe, 12 arcs, q = 13) has an equivalence class of exactly 1872 labelings, by closure under the generators (A1) and by partitioning all 7488 graceful labelings into 4 classes of 1872 (A2). The uncorrected 156 equals 13 x 12, the class under translation and unit multiplication alone, i.e. without the 12 automorphisms and antiautomorphisms (6 + 6).",
+     "evidence": "research/verify/graceful-digraphs-err4f7/code/claim_a.py; data_claim_a.txt; pf7a p.25-26 (fasc7a.ps.gz, display (44))",
+     "assumptions": "labeling (b) read from pf7a (44) LO and NAME arrays; equivalence as defined on pf7a p.25 (i)-(iv)"
+    },
+    {
+     "kind": "observation",
+     "statement": "The set-inclusion digraph of Fig. 109(a) has exactly 7488 graceful labelings mod 13, forming 4 equivalence classes of 1872 each.",
+     "evidence": "research/verify/graceful-digraphs-err4f7/data_claim_a.txt",
+     "assumptions": "equivalence as on pf7a p.25"
+    },
+    {
+     "kind": "oracle",
+     "statement": "Per-arc-count numbers of graceful digraphs among the 1540944 nonisomorphic six-vertex digraphs (m = 0..30), under both readings of the definition, agreed by two independent methods (nauty geng|directg plus backtracking; label-side generation plus own isomorphism-class marking): research/verify/graceful-digraphs-err4f7/data_b2.txt, data_b2_exempt.txt, data_b1/.",
+     "evidence": "research/verify/graceful-digraphs-err4f7/README.md (Results)",
+     "assumptions": "pf7a p.24 definition; A000273(6) = 1540944 reproduced as a control (authorities/oeis-A000273.json)"
+    },
+    {
+     "kind": "operation",
+     "statement": "Graceful-digraph counting on n <= 6 vertices without nauty: generate labeled graceful digraphs from 0-containing label sets (one arc per difference), set bits in a 2^30 bitset, count classes by marking all 720 relabelings of each unmarked mask; about one CPU-minute and 256 MB.",
+     "evidence": "research/verify/graceful-digraphs-err4f7/code/b2_count.c",
+     "assumptions": "n = 6 only as written (30-bit masks)"
+    },
+    {
+     "kind": "observation",
+     "statement": "err4f7.textxt:25 (v4f7 p.26 line -11): among the 1540944 nonisomorphic six-vertex digraphs, 844164 are graceful when isolated vertices need no label (matching the corrected value exactly), and 844114 when all six vertices must carry distinct labels in 0..m as the pf7a p.24 definition literally requires; the 50 difference is exactly the digraphs with 0-4 arcs. Two independent methods agree for every arc count.",
+     "evidence": "research/verify/graceful-digraphs-err4f7/README.md (Results); data_b1/, data_b2.txt, data_b2_exempt.txt; SHA256SUMS",
+     "assumptions": "pf7a p.24 definition and p.26 isolated-vertex convention; nauty for B1 only"
+    },
+    {
+     "kind": "observation",
+     "statement": "No OEIS sequence contains 844164, 844161 or 844114 (search 2026-12-04), so the graceful-digraph counts are not indexed there.",
+     "evidence": "research/verify/graceful-digraphs-err4f7/README.md",
+     "assumptions": "OEIS search API at query time"
+    }
+   ],
+   "tools": [
+    "research/verify/graceful-digraphs-err4f7/code/b1_test.c",
+    "research/verify/graceful-digraphs-err4f7/code/b2_count.c",
+    "research/verify/graceful-digraphs-err4f7/code/claim_a.py",
+    "research/verify/graceful-digraphs-err4f7/code/run_b1.sh"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/graceful-digraphs-err4f7/"
   }
  ]
 }

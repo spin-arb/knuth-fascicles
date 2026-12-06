@@ -95,6 +95,14 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 | pf3b [§7.2.1.4 exercise 58](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-58-about) | concerns | prove | (observed) |
 | pf3b [§7.2.1.4 exercise 63](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-63-about) | concerns | open problem | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [concept-majorization](https://spin-arb.github.io/knuth-fascicles/research/inventory/concept-majorization/) | `research/inventory/concept-majorization/` | – | – |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

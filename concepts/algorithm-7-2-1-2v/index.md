@@ -46,6 +46,14 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f2.textxt:56`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-56) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 63, line 4 of Algorithm V | algorithm | Algorithm V's convention is extended so that both a_0 and the inverse's a'_0 are 0. | (observed) |
 | [`err4f2.textxt:66`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-66) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 73, line 1 of exercise 89 | cross-ref | Exercise 89 refers to numbers t_j "defined before" (51) rather than "in" (51). | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

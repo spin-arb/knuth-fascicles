@@ -56,6 +56,15 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f2.textxt:24`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-24) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 19, line 4 | wording | coordinate becomes "component" (decimal odometer analogy of the reflected Gray code). | (observed) |
 | [`err4f2.textxt:41`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-41) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 36, in exercise 85 | notation | Exercise 85 (Richards' product of string sequences): the product symbol becomes Knuth's boustrophedon-product sign; answers 85-87 change with it. | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
+| [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-2a-2b/) | `research/inventory/prefascicles-2a-2b/` | 4 observation, 1 operation, 1 conjecture | 3 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
