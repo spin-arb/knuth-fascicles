@@ -9,5 +9,5 @@ mechanisms = ["errata:err4f6:all"]
 programmes = ["errata-resolution"]
 question = "Resolve all 207 entries of err4f6.textxt (Volume 4 Fascicle 6, satisfiability, 7.2.2.2): locate each in a v4f6 unit and item via the pf6a draft alignment, classify, link, summarise."
 base = "04624d1dd87eea7eec6767f18e60281318e8b848"
-released = false
+released = true
 checkpoint = "claude/err4f6-resolution"
