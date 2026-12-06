@@ -1,15 +1,15 @@
 {
-  "archived": null,
+  "archived": 0,
   "attempts": 0,
-  "blocked": null,
+  "blocked": 0,
   "custodian": "da2aaec365be617b",
   "custody_deadline": "2026-12-06T20:27:34Z",
   "mode": "swarm",
-  "reason": "started",
+  "reason": "preference swarm of 3 (take one with preference for derived-BWT campaign leads 15-17); custody checkpoint armed",
   "requested": 8,
-  "started": null,
+  "started": 3,
   "started_at": "2026-12-06T18:27:34Z",
   "state": "launching",
-  "unarchived": null,
-  "updated_at": "2026-12-06T18:27:34Z"
+  "unarchived": 3,
+  "updated_at": "2026-12-06T18:27:52Z"
 }
