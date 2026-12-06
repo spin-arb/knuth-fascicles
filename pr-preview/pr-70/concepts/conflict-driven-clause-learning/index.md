@@ -62,6 +62,17 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:44`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-44) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 65, replacement for last line of Table 3 | table | Replaces the last line of Table 3 with a note spelling out the previously learned clause denoted ** (seventeen literals). | (observed) |
+| [`err4f6.textxt:46`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-46) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 66, new sentence at bottom of page | new-text | Adds a sentence at the bottom of page 66: the 'reason' for a literal's current value is kept in a variable R_l. | (observed) |
+| [`err4f6.textxt:48`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-48) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 68, line $-2$ | algorithm | Corrects an assignment on the last lines of page 68 (Algorithm C): the trail gets the complemented literal, and the variable's VAL is set to 2d plus the literal's sign bit. | (observed) |
+| [`err4f6.textxt:64`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-64) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 129, line 11 | typo | In the history, the adjective 'conflict-driven' loses its hyphen. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

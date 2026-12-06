@@ -78,6 +78,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:33`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-33) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 44, in step X2 | algorithm | Step X2 of Algorithm X now assigns N <- n - F as a separate action and explicitly zeroes VAL[l] for each free literal before computing its rough score h(l) by (65). | (observed) |
+| [`err4f6.textxt:34`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-34) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 44, line 6 of step X3 | algorithm | Reverses a comparison in step X3 of Algorithm X: candidates are those whose rating is less than, not greater than, the threshold. | (observed) |
+| [`err4f6.textxt:35`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-35) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 44, line 3 of step X7 | algorithm | Adds a warning '(beware of overflow)' to the test BASE + 2S >= PT in step X7 of Algorithm X. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

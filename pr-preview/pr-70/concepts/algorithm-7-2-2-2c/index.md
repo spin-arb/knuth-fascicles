@@ -87,6 +87,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:91`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-91) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 169, in exercise 386 | exercise | Four fixes to exercise 386: rating M25 becomes M31, the algorithm returns to C5 (not C2) and HLOC joins the maintained data structures, a 'helpful round' is qualified as helpful for C and l, and the final bound mu ln n ln ln n becomes mu n ln n. | (observed) |
+| [`err4f6.textxt:48`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-48) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 68, line $-2$ | algorithm | Corrects an assignment on the last lines of page 68 (Algorithm C): the trail gets the complemented literal, and the variable's VAL is set to 2d plus the literal's sign bit. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

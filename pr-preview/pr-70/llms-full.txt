@@ -916,13 +916,13 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-7
 | [all4f6.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/sources/#src-all4f6-ps-gz) | [Errata for Volume 4 Fascicle 6, long form](https://www-cs-faculty.stanford.edu/~knuth/all4f6.ps.gz) | PostScript, not counted |
 | [err4f6.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/sources/#src-err4f6-textxt) | [Errata for Volume 4 Fascicle 6, TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4f6.textxt); vendored copy [`sources/knuth/errata/err4f6.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4f6.textxt) | 203 entries (95 bugs, 79 amendments, 29 improvements, 0 plans); dated 06.03.19–22.07.21 |
 
-No structured errata rows yet: Knuth's corrections to this work are not yet located, classified and summarised in the inventory. This does not mean the work has no corrections.
+207 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#v4f6).
 
 ## Declared coverage
 
 - **Inventoried**: 0% (no unit records yet)
-- **Errata resolved**: 0% (no errata rows yet)
-- **State**: not started (section span provisional); its alpha-test draft predecessor pf6a inventoried in draft pagination
+- **Errata resolved**: 100% of err4f6.textxt (207 of 207 entries; the 4 page-0.666 worked examples excluded): each located in a v4f6 unit and item (200 observed against the pf6a draft, whose pagination matches the printed fascicle at every named anchor; 7 provisional: title page, 3 preface lines, 3 text lines), classified, 54 linked to concept records and summarised; author-checked only
+- **State**: errata column: provisional record set (errata-resolution--err4f6-resolution); inventory still not started (section span provisional); its alpha-test draft predecessor pf6a inventoried in draft pagination
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/coverage/).
 
@@ -20373,6 +20373,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f5.textxt:118`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f5-textxt-118) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f5/) | p. 226, line 2 of answer 12 | wording | Answer 12, line 2: quotes the printed NAME(TOP(q)) output form. | (observed) |
 | [`err4f5.textxt:124`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f5-textxt-124) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f5/) | p. 234, replacement for answer 52 | answer | Replaces answer 52 (Stappers): the hardest 'world's hardest sudoku' by Algorithm X tree size, with estimated search-tree size and running time. | (observed) |
 | [`err4f5.textxt:43`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f5-textxt-43) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f5/) | p. 66, first line of cover$(i)$ | wording | First line of the cover(i) routine: rewords the note on local variables (undeclared variables like p, l, r are local). | (provisional) |
+| [`err4f6.textxt:210`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-210) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 291, last lines of answer 525 | history | Replaces the closing remark of answer 525: the instance that defeated all SAT solvers in the 2014 competition is a 3D-matching problem that dancing links (Algorithm 7.2.2.1X) solves almost instantly. | (observed) |
 
 ## Research
 
@@ -20808,6 +20809,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:91`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-91) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 169, in exercise 386 | exercise | Four fixes to exercise 386: rating M25 becomes M31, the algorithm returns to C5 (not C2) and HLOC joins the maintained data structures, a 'helpful round' is qualified as helpful for C and l, and the final bound mu ln n ln ln n becomes mu n ln n. | (observed) |
+| [`err4f6.textxt:48`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-48) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 68, line $-2$ | algorithm | Corrects an assignment on the last lines of page 68 (Algorithm C): the trail gets the complemented literal, and the variable's VAL is set to 2d plus the literal's sign bit. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
@@ -20895,6 +20905,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← analysed by | [Resolution refutation (proof of unsatisfiability by resolution)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/resolution-refutation/) | (observed) | pf6a p.55 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/sources/#src-fasc6a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:125`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-125) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 209, replacement for answer 128 | answer | Replaces answer 128 with a corrected trace table (active ring, values of x1-x4, units, choice and changed clauses). | (observed) |
 
 ## Classifications
 
@@ -21114,6 +21132,14 @@ Named on Knuth's programs page as 'survey propagation SAT solver'; his implement
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:54`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-54) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 94, new paragraph at bottom of page | new-text | Adds a paragraph: results improve further if step S8 may backtrack, resetting less-biased variables, citing Marino, Parisi and Ricci-Tersenghi (Nature Communications, 2016). | (observed) |
+
 ## Classifications
 
 No external classifications recorded yet.
@@ -21150,6 +21176,14 @@ Named on Knuth's programs page as 'WalkSAT'; his implementation is SAT8.
 | → solves | [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/satisfiability-problem/) | (observed) | programs.html entry SAT8 ([programs.html](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/sources/#src-programs-html)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:160`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-160) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 242, in answer 302 | algorithm | Replaces the end of answer 302 with a rewritten step W4 [Choose l] of Algorithm W, computing the choice with g <- [U >= p] and a running minimum. | (observed) |
 
 ## Classifications
 
@@ -21242,6 +21276,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:33`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-33) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 44, in step X2 | algorithm | Step X2 of Algorithm X now assigns N <- n - F as a separate action and explicitly zeroes VAL[l] for each free literal before computing its rough score h(l) by (65). | (observed) |
+| [`err4f6.textxt:34`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-34) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 44, line 6 of step X3 | algorithm | Reverses a comparison in step X3 of Algorithm X: candidates are those whose rating is less than, not greater than, the threshold. | (observed) |
+| [`err4f6.textxt:35`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-35) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 44, line 3 of step X7 | algorithm | Adds a warning '(beware of overflow)' to the test BASE + 2S >= PT in step X7 of Algorithm X. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
@@ -21315,6 +21359,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← required by | [Algorithm 7.2.2.2X (Lookahead for Algorithm L)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/algorithm-7-2-2-2x/) | (observed) | pf6a p.45 step X10 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/sources/#src-fasc6a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:36`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-36) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 46, line 1 of step Y3 | algorithm | Step Y3 of Algorithm Y indexes LL and LO by the hatted subscript (j-hat) rather than j. | (observed) |
+| [`err4f6.textxt:37`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-37) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 46, in step Y7 | algorithm | Step Y7 of Algorithm Y is relabelled '[Assume also l.]' (instead of making l-hat-0 false) and no longer resets l, only T <- DT. | (observed) |
+| [`err4f6.textxt:38`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-38) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 46, in step Y8 | algorithm | Step Y8 of Algorithm Y must also restore BASE <- LBASE before setting CONFLICT <- X13 and exiting. | (observed) |
 
 ## Classifications
 
@@ -23580,6 +23634,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← exemplified by | [Word rectangles](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/word-rectangle/) | (observed) | pf5b:7.2.2 pp.8-9 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/sources/#src-fasc5b-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:14`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-14) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. viii, line 5 | wording | The table of contents renames Section 7.2.2 from 'Basic Backtrack' to 'Backtrack Programming'. | (observed) |
+| [`err4f6.textxt:60`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-60) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 121, lines $-15$ through $-13$ | history | Revises a comparison on page 121: the reference method becomes the backtrack method of exercise 7.2.2-21 instead of dancing links, and its timings change (7.2 to 4 teramems, 90 to 50 minutes). | (observed) |
 
 ## Research
 
@@ -26007,6 +26070,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:103`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-103) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 184, line 2 of exercise 521 | exercise | Reverses the instruction on line 2 of exercise 521: a learned clause is to be kept, not forgotten. | (observed) |
+| [`err4f6.textxt:44`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-44) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 65, replacement for last line of Table 3 | table | Replaces the last line of Table 3 with a note spelling out the previously learned clause denoted ** (seventeen literals). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
@@ -26451,6 +26523,17 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← approached by | [Literal flushing and restarts in CDCL](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/sat-restarts/) | (observed) | pf6a p.75 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/sources/#src-fasc6a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:44`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-44) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 65, replacement for last line of Table 3 | table | Replaces the last line of Table 3 with a note spelling out the previously learned clause denoted ** (seventeen literals). | (observed) |
+| [`err4f6.textxt:46`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-46) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 66, new sentence at bottom of page | new-text | Adds a sentence at the bottom of page 66: the 'reason' for a literal's current value is kept in a variable R_l. | (observed) |
+| [`err4f6.textxt:48`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-48) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 68, line $-2$ | algorithm | Corrects an assignment on the last lines of page 68 (Algorithm C): the trail gets the complemented literal, and the variable's VAL is set to 2d plus the literal's sign bit. | (observed) |
+| [`err4f6.textxt:64`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-64) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 129, line 11 | typo | In the history, the adjective 'conflict-driven' loses its hyphen. | (observed) |
 
 ## Classifications
 
@@ -27569,6 +27652,9 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f5.textxt:43`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f5-textxt-43) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f5/) | p. 66, first line of cover$(i)$ | wording | First line of the cover(i) routine: rewords the note on local variables (undeclared variables like p, l, r are local). | (provisional) |
 | [`err4f5.textxt:61`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f5-textxt-61) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f5/) | p. 122, last two lines of exercise 2 | exercise | Exercise 2: rewords its last two lines to say the deleted elements a_1..a_k are undeleted in exactly the same order. | (observed) |
 | [`err4f5.textxt:76`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f5-textxt-76) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f5/) | p. 152, line 2 of exercise 252 | algorithm | Exercise 252, line 2: ROOT(0) becomes RLINK(0). | (observed) |
+| [`err4f6.textxt:165`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-165) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 257, lines 3 and 4 of answer 374 | cross-ref | Answer 374 no longer compares its additional links to those of the exact cover algorithms of Section 7.2.2.1. | (observed) |
+| [`err4f6.textxt:210`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-210) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 291, last lines of answer 525 | history | Replaces the closing remark of answer 525: the instance that defeated all SAT solvers in the 2014 competition is a 3D-matching problem that dancing links (Algorithm 7.2.2.1X) solves almost instantly. | (observed) |
+| [`err4f6.textxt:13`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-13) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. vii, lines 4, 10, 11, 12 | notation | In the same preface exercise, exact-cover 'rows' become 'options' (four places) and 'columns' become 'items' (one), the dancing-links terminology adopted for Fascicle 5. | (observed) |
 
 ## Research
 
@@ -28667,6 +28753,14 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f5.textxt:163`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f5-textxt-163) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f5/) | p. 293, lines 1 and 2 | wording | Lines 1-2 of page 293: 'exact problem' becomes 'exact cover problem'. | (provisional) |
 | [`err4f5.textxt:40`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f5-textxt-40) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f5/) | p. 64, line 2 before {\eq(5)} | wording | Line 2 before (5): the task is to find all subsets rather than a subset (of options forming an exact cover). | (provisional) |
 | [`err4f5.textxt:41`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f5-textxt-41) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f5/) | p. 65, replacement for the third bullet point in {\eq(9)} | algorithm | Replaces the third bullet of the recursive exact-cover procedure (9): for each deleted option containing i, cover its other items and recursively extend solutions. | (provisional) |
+| [`err4f6.textxt:107`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-107) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 186, in answer 12 | notation | In answer 12, exact-cover 'columns' become 'items' (three places). | (observed) |
+| [`err4f6.textxt:108`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-108) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 186, in answer 13 | notation | In answer 13, exact-cover 'rows' become 'options' (two places). | (observed) |
+| [`err4f6.textxt:140`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-140) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 225, in answer 212 | notation | In answer 212, 'of the rows' becomes 'with options' and the pointer to the sudoku discussion in Section 7.2.2.1 is dropped. | (observed) |
+| [`err4f6.textxt:209`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-209) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 290, or 291 {(in third paragraph of answer 525)} | notation | In answer 525, the exact cover problem is described in items and options (3n items, 5n options, five options per item, three items per option) instead of rows and columns. | (observed) |
+| [`err4f6.textxt:210`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-210) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 291, last lines of answer 525 | history | Replaces the closing remark of answer 525: the instance that defeated all SAT solvers in the 2014 competition is a 3D-matching problem that dancing links (Algorithm 7.2.2.1X) solves almost instantly. | (observed) |
+| [`err4f6.textxt:12`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-12) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. vii, lines 3 and 11 | exercise | The Section 7.2.2.1 exercise printed in the preface for future inclusion in Fascicle 5 (Langford pairs as exact cover) gets its final number 15 in place of the placeholder 00, in two places. | (observed) |
+| [`err4f6.textxt:13`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-13) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. vii, lines 4, 10, 11, 12 | notation | In the same preface exercise, exact-cover 'rows' become 'options' (four places) and 'columns' become 'items' (one), the dancing-links terminology adopted for Fascicle 5. | (observed) |
+| [`err4f6.textxt:18`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-18) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 5, bottom and page 6 top | notation | In the exact-covering example at the bottom of page 5 and top of page 6, 'row(s)' become 'option(s)' and 'column(s)' become 'item(s)' (twelve changes), matching Fascicle 5's terminology. | (observed) |
 
 ## Research
 
@@ -31097,6 +31191,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:12`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-12) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. vii, lines 3 and 11 | exercise | The Section 7.2.2.1 exercise printed in the preface for future inclusion in Fascicle 5 (Langford pairs as exact cover) gets its final number 15 in place of the placeholder 00, in two places. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
@@ -31949,6 +32051,19 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← implemented by | [Algorithm 7.2.2.2Y (Double lookahead for Algorithm X)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/algorithm-7-2-2-2y/) | (observed) | pf6a p.45 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/sources/#src-fasc6a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:134`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-134) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 214, in answer 153 | algorithm | Refines the heap advice in answer 153: index from 0, with the heap condition r(CAND[k]) <= min of its two children CAND[2k+1], CAND[2k+2], citing Section 5.2.3. | (observed) |
+| [`err4f6.textxt:28`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-28) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 41, line 8 after {\eq(67)} | math | In the worked heuristic-score computation after (67), the product h(3)h(6) becomes h(4)h(6). | (observed) |
+| [`err4f6.textxt:29`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-29) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 41, lines 4--8 after {\eq(67)} | math | Lines 4-8 after (67): the products in the worked heuristic computation take complemented literals (h(2-bar)h(3-bar), h(3-bar)h(5-bar), ...) and an equals sign becomes approximately-equals. | (observed) |
+| [`err4f6.textxt:30`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-30) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 42, line 5 after {\eq(70)} | math | Adds a missing term h(3-bar)h(4-bar) to the heuristic sum five lines after (70). | (observed) |
+| [`err4f6.textxt:31`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-31) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 43, in {\eq(71)} | math | Corrects the index range in display (71): the condition 1 < j < E becomes 1 <= j < E. | (observed) |
+| [`err4f6.textxt:32`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-32) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 43, line 1 after {\eq(71)} | typo | Plural fix on the line after (71): 'proto truth' becomes 'proto truths'. | (observed) |
 
 ## Classifications
 
@@ -37032,6 +37147,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:103`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-103) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 184, line 2 of exercise 521 | exercise | Reverses the instruction on line 2 of exercise 521: a learned clause is to be kept, not forgotten. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
@@ -37185,6 +37308,17 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← analysed by | [Satisfiability threshold (phase transition of random k-SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/sat-threshold/) | (observed) | pf6a p.50 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/sources/#src-fasc6a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:136`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-136) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 221, replacement for last line of answer 195 | bibliography | Replaces the last line of answer 195 with a citation of Coja-Oghlan and Panagiotou, Advances in Math. 288 (2016), 985-1068. | (observed) |
+| [`err4f6.textxt:39`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-39) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 51, the line after {\eq(82)} | bibliography | Adds a citation (M. Hajiaghayi and G. B. Sorkin, arXiv math/0310193, 2003) ahead of Kaporis et al. in the bracketed references after (82) on random 3SAT thresholds. | (observed) |
+| [`err4f6.textxt:40`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-40) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 51, line $-9$ | bibliography | Fills in the page numbers (59-68) for a STOC 2015 paper previously cited as 'to appear'. | (observed) |
+| [`err4f6.textxt:51`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-51) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 80, line 22 | wording | Extends a sentence about the problem being tackled to cover also the case N = infinity. | (observed) |
 
 ## Classifications
 
@@ -37768,6 +37902,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:43`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-43) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 57, line 10 | math | Swaps the order of two clauses in a list on page 57 (1-bar 2-bar 3-bar and 1-bar 2 4-bar); Knuth's head misprints the work code as '46' for '4f6'. | (provisional) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
@@ -37862,6 +38004,18 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← analysed by | [Theorem 7.2.2.2R (refutation trees for 'no maximal element' need 2^(m-1) - 1 steps)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/theorem-7-2-2-2r/) | (observed) | pf6a p.56 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/sources/#src-fasc6a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:81`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-81) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 154, in exercise 245 | exercise | Three fixes in exercise 245: the pictured graphs G' and G'' are swapped in part (a), part (c) adds the condition that the axioms of V' imply C, and part (d)'s bound s/n+8 becomes s/m+8. | (observed) |
+| [`err4f6.textxt:142`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-142) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 228, last line of answer 231 | math | On the last line of answer 231 the resolution step G_mm with I_mm becomes G_mm with I_m. | (observed) |
+| [`err4f6.textxt:143`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-143) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 229, replacement for first two lines of answer 233 | answer | Replaces the first two lines of answer 233 with a corrected sequence of resolution steps C9 through C18 and onward. | (observed) |
+| [`err4f6.textxt:145`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-145) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 229, in answer 237 | math | Corrects the counts in answer 237 (pigeonhole reduction): m+1 pigeons into m holes, 6m(m-1) new clauses and 2m(m-1) new variables, reducing m+1 to m. | (observed) |
+| [`err4f6.textxt:146`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-146) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 231, in answer 245 | answer | Fixes answer 245: conditioning on the negated edge variable deletes the edge, conditioning on the variable also complements, and a conditioned set's literals b, e change polarity. | (observed) |
 
 ## Classifications
 
@@ -38478,6 +38632,12 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 |---|---|---|---|---|---|
 | [`err4f0.textxt:21`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f0-textxt-21) | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f0/) | p. 33, new {\eq(60)} to match {\eq(57)} better | math | Adds a new displayed formula (60), a set of exclusive-or and clause constraints arranged to parallel the earlier formula (57). | (provisional) |
 | [`err4f0.textxt:30`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f0-textxt-30) | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f0/) | p. 44, in exercise 119 because of the new {\eq(60)} | math | A literal in the exercise's clause is changed (x3 to x4) to agree with the new formula (60). | (provisional) |
+| [`err4f6.textxt:77`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-77) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 150, replacement for exercise 204 | new-exercise | Replaces exercise 204 (rating 28): any set of m ternary clauses can be mechanically transformed into an equally numerous-in-solutions ternary set on O(m) variables with each variable occurring at most four times, in three guided parts. | (observed) |
+| [`err4f6.textxt:78`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-78) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 150, replacement for exercise 205 | new-exercise | Replaces exercise 205 (rating 26): defines a combination of clause sets via a new splitting variable that preserves unsatisfiability, then asks for 16 unsatisfiable ternary clauses on 15 variables with at most four occurrences each, and an unsatisfiable 4SAT instance with at most five. | (observed) |
+| [`err4f6.textxt:137`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-137) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 223, replacement for answer 204{(b,c,d)} | answer | Replaces parts (b)-(d) of answer 204 to fit the new exercise 204: E. Wynn's 44 ternary clauses on 35 variables forced all-false, and how to use them. | (observed) |
+| [`err4f6.textxt:138`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-138) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 223, and 224, replacement for answer 205 | answer | Replaces answer 205 to fit the new exercise 205: a sequence of combined clause sets built from the empty clause, with the new variable put into the four shortest clauses, giving the requested instance. | (observed) |
+| [`err4f6.textxt:15`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-15) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 3, line $-11$ | wording | Says a binary clause 'can be replaced by' two ternary clauses rather than 'is equivalent to' them. | (observed) |
+| [`err4f6.textxt:16`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-16) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 3, line $-9$ | wording | Says a k-ary clause is equivalent to the AND of two (k+1)-ary clauses, making the conjunction explicit. | (observed) |
 
 ## Classifications
 
@@ -38557,6 +38717,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← analysed by | [Theorem 7.2.2.2C (the 2SAT threshold is 1)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/theorem-7-2-2-2c/) | (observed) | pf6a p.51-52 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/sources/#src-fasc6a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:136`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-136) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 221, replacement for last line of answer 195 | bibliography | Replaces the last line of answer 195 with a citation of Coja-Oghlan and Panagiotou, Advances in Math. 288 (2016), 985-1068. | (observed) |
+| [`err4f6.textxt:39`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-39) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 51, the line after {\eq(82)} | bibliography | Adds a citation (M. Hajiaghayi and G. B. Sorkin, arXiv math/0310193, 2003) ahead of Kaporis et al. in the bracketed references after (82) on random 3SAT thresholds. | (observed) |
+| [`err4f6.textxt:40`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-40) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 51, line $-9$ | bibliography | Fills in the page numbers (59-68) for a STOC 2015 paper previously cited as 'to appear'. | (observed) |
 
 ## Classifications
 
@@ -39527,6 +39697,8 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
 | [`err4f5.textxt:23`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f5-textxt-23) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f5/) | p. 39, new copy for two lines after {\eq(23)} | bibliography | After equation (23): adds that the data-structuring technique is called a sparse-set representation, citing Briggs and Torczon (1993). | (provisional) |
+| [`err4f6.textxt:126`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-126) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 211, line 7 of answer 137 | algorithm | Adds the missing assignment p' <- t after LINK(t) <- p'' on line 7 of answer 137. | (observed) |
+| [`err4f6.textxt:127`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-127) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 211, last line of answer 137 | cross-ref | Appends to answer 137 that these swapping techniques are sparse-set representations, citing 7.2.2-(16) through (23). | (observed) |
 
 ## Classifications
 
@@ -40264,6 +40436,9 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f5.textxt:126`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f5-textxt-126) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f5/) | p. 237, bottom line | answer | Bottom line of page 237: swap D and U in the top row of the SUDOKU answer. | (provisional) |
 | [`err4f5.textxt:63`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f5-textxt-63) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f5/) | p. 127, last sentence of exercise 53 | exercise | Exercise 53: makes the final request precise: show that exactly 13 essentially different 4-clue shidoku puzzles have a unique solution. | (observed) |
 | [`err4f5.textxt:64`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f5-textxt-64) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f5/) | p. 127, line 1 of exercise 57 | math | Exercise 57: a count stated as exactly 27 becomes 'at most'. | (observed) |
+| [`err4f6.textxt:100`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-100) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 183, row 16, column 39 of the big matrix in exercise 518 | math | Corrects one digit (0 to 2) at row 16, column 39 of the large matrix in exercise 518. | (observed) |
+| [`err4f6.textxt:101`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-101) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 183, line 2 of exercise {518(a)} | notation | Renames three variables on line 2 of exercise 518(a): r, s, t become p, q, r. | (observed) |
+| [`err4f6.textxt:140`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-140) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 225, in answer 212 | notation | In answer 212, 'of the rows' becomes 'with options' and the pointer to the sudoku discussion in Section 7.2.2.1 is dropped. | (observed) |
 
 ## Research
 
@@ -41930,6 +42105,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → proves | [Exploiting local equivalence (bipairs)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/local-equivalence/) | (observed) | pf5c:7.2.2.1 p.44 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/sources/#src-fasc5c-ps-gz)): Theorem S justifies excluding one half of each canonical bipair |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:193`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-193) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 276, new line for answer 465 | cross-ref | Adds to answer 465 a pointer to the more general Theorem 7.2.2.1S. | (observed) |
 
 ## Classifications
 
@@ -44647,6 +44830,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← approached by | [Watched literals (lazy clause data structure)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/watched-literals/) | (observed) | pf6a p.32 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/sources/#src-fasc6a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:169`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-169) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 261, line 1 of answer 385 | math | Line 1 of answer 385 adds the condition 'when l in C' to the unit-propagation derivation of the empty clause. | (observed) |
 
 ## Classifications
 
@@ -50235,7 +50426,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/
 
 Knuth publishes dated corrections and amendments for every volume and fascicle. The inventory records each as a structured row once it is located in a section and item, classified and summarised in our own words; until then the sources below are pinned but unresolved. Entry counts are of the heads in Knuth's TeX errata files (vendored unmodified), by his four macros; the worked example on page 0.666 that opens each file is excluded.
 
-- **Structured errata rows**: 1392
+- **Structured errata rows**: 1599
 - **Entries in the vendored TeX errata files**: 2167
 - **Located by investigations (draft alignment and page checks)**: 373 heads examined; provisional
 
@@ -50385,7 +50576,7 @@ No structured errata rows yet: Knuth's corrections to this work are not yet loca
 | [all4f6.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/sources/#src-all4f6-ps-gz) | [Errata for Volume 4 Fascicle 6, long form](https://www-cs-faculty.stanford.edu/~knuth/all4f6.ps.gz) | PostScript, not counted |
 | [err4f6.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/sources/#src-err4f6-textxt) | [Errata for Volume 4 Fascicle 6, TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4f6.textxt); vendored copy [`sources/knuth/errata/err4f6.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4f6.textxt) | 203 entries (95 bugs, 79 amendments, 29 improvements, 0 plans); dated 06.03.19–22.07.21 |
 
-No structured errata rows yet: Knuth's corrections to this work are not yet located, classified and summarised in the inventory. This does not mean the work has no corrections.
+207 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#v4f6).
 
 ## Volume 4, Fascicle 7: Volume 4 Fascicle 7: constraint satisfaction
 
@@ -51728,6 +51919,218 @@ Each row locates one of Knuth's errata heads in a section and item, classifies i
 | [`err4f5.textxt:17`](#err4f5-textxt-17) 4f5.27 new exercise (21.09.18) | `v4f5:mpr:ex-135` | amendment, new-exercise | 2021-09-18 | – | (provisional) | Adds exercise 135 [HM30] on counting Baxter permutations, defined by a forbidden index pattern on a permutation and its inverse. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
 | [`err4f5.textxt:18`](#err4f5-textxt-18) 4f5.27 new exercise (21.09.26) | `v4f5:mpr:ex-136` | amendment, new-exercise | 2021-09-26 | – | (provisional) | Adds exercise 136 [HM20]: prove or disprove a bound on differences of x ln x, the convex function underlying entropy. Incorporated: v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say). |
 
+### Rows for v4f6
+
+| Erratum | Where | Kind | Date | Concepts | Standing | Summary |
+|---|---|---|---|---|---|---|
+| [`err4f6.textxt:68`](#err4f6-textxt-68) 4f6.133 line 19 (20.07.16) | `v4f6:p133:l19` | improvement, wording | 2020-07-16 | – | (observed) | Rewords the sentence on where the next breakthrough may come from ('The next future breakthrough'). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:69`](#err4f6-textxt-69) 4f6.134 better wording in exercise 15 (16.05.14) | `v4f6:7.2.2.2:ex-15` | improvement, exercise | 2016-05-14 | – | (observed) | Rewords exercise 15 to say the order is a given number n >= 3 rather than 'an arbitrary order'. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:70`](#err4f6-textxt-70) 4f6.135 new rating for exercise 24 (17.02.15) | `v4f6:7.2.2.2:ex-24` | amendment, exercise | 2017-02-15 | – | (observed) | Raises the rating of exercise 24 from M32 to M34. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:71`](#err4f6-textxt-71) 4f6.135 line 3 of exercise 31 (22.04.21) | `v4f6:7.2.2.2:ex-31` | bug, math | 2022-04-21 | – | (observed) | Corrects F_t(n) to F_t(r) on line 3 of exercise 31, matching the function's definition. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:72`](#err4f6-textxt-72) 4f6.136 end of exercise 38 (17.05.10) | `v4f6:7.2.2.2:ex-38` | improvement, exercise | 2017-05-10 | – | (observed) | Ends exercise 38 with a question mark rather than a full stop, making it a question. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:73`](#err4f6-textxt-73) 4f6.136 line 3 of exercise 43 (18.01.21) | `v4f6:7.2.2.2:ex-43` | amendment, math | 2018-01-21 | – | (observed) | Changes the binary-palindrome condition in exercise 43 to use 2n digits rather than m+n. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:74`](#err4f6-textxt-74) 4f6.138 last line of exercise 70 (20.06.01) | `v4f6:7.2.2.2:ex-70` | bug, math | 2020-06-01 | – | (observed) | Corrects the order of a three-step cycle of pictured configurations on the last line of exercise 70 (7 to 4 to 3 to 7, not 7 to 3 to 4 to 7). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:75`](#err4f6-textxt-75) 4f6.145 new rating for exercise 150 (19.12.15) | `v4f6:7.2.2.2:ex-150` | amendment, exercise | 2019-12-15 | – | (observed) | Raises the rating of exercise 150 from 21 to 24. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:76`](#err4f6-textxt-76) 4f6.147 last lines of exercise 176 (22.05.26) | `v4f6:7.2.2.2:ex-176` | amendment, exercise | 2022-05-26 | – | (observed) | Makes the end of exercise 176 explicit: unit clauses (b11), (c12), (d13) fix the colours of b1, c1, d1 to 1, 2, 3, in place of an appeal to (17). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:77`](#err4f6-textxt-77) 4f6.150 replacement for exercise 204 (19.05.01) | `v4f6:7.2.2.2:ex-204` | amendment, new-exercise | 2019-05-01 | [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/satisfiability-problem/) | (observed) | Replaces exercise 204 (rating 28): any set of m ternary clauses can be mechanically transformed into an equally numerous-in-solutions ternary set on O(m) variables with each variable occurring at most four times, in three guided parts. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:78`](#err4f6-textxt-78) 4f6.150 replacement for exercise 205 (19.05.01) | `v4f6:7.2.2.2:ex-205` | amendment, new-exercise | 2019-05-01 | [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/satisfiability-problem/) | (observed) | Replaces exercise 205 (rating 26): defines a combination of clause sets via a new splitting variable that preserves unsatisfiability, then asks for 16 unsatisfiable ternary clauses on 15 variables with at most four occurrences each, and an unsatisfiable 4SAT instance with at most five. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:79`](#err4f6-textxt-79) 4f6.151 new rating for exercise 215 (18.07.09) | `v4f6:7.2.2.2:ex-215` | amendment, exercise | 2018-07-09 | – | (observed) | Raises the rating of exercise 215 from HM23 to HM28. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:80`](#err4f6-textxt-80) 4f6.154 the displayed equation on line 13 (18.07.17) | `v4f6:p154:l13` | bug, notation | 2018-07-17 | – | (observed) | In the displayed equation on line 13 of page 154 (Tseytin's graph-parity axioms), the script ell(v) becomes the italic l(v) used for the vertex label. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:81`](#err4f6-textxt-81) 4f6.154 in exercise 245 (20.08.30) | `v4f6:7.2.2.2:ex-245` | bug, exercise | 2020-08-30 | [Resolution refutation (proof of unsatisfiability by resolution)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/resolution-refutation/) | (observed) | Three fixes in exercise 245: the pictured graphs G' and G'' are swapped in part (a), part (c) adds the condition that the axioms of V' imply C, and part (d)'s bound s/n+8 becomes s/m+8. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:82`](#err4f6-textxt-82) 4f6.154 line 3 of exercise 246 (22.04.03) | `v4f6:7.2.2.2:ex-246` | improvement, notation | 2022-04-03 | – | (observed) | Italicises the term 'extended' on line 3 of exercise 246 to mark it as being defined. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:83`](#err4f6-textxt-83) 4f6.159 new rating for exercise 305 (17.05.17) | `v4f6:7.2.2.2:ex-305` | amendment, exercise | 2017-05-17 | – | (observed) | Changes the rating of exercise 305 from M25 to HM29. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:84`](#err4f6-textxt-84) 4f6.165 line 7 of exercise 356 (17.08.17) | `v4f6:7.2.2.2:ex-356` | bug, cross-ref | 2017-08-17 | – | (observed) | Exercise 356 should cite Theorems M and S, not M and K. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:85`](#err4f6-textxt-85) 4f6.166 line $-5$ of exercise 363 (20.03.21) | `v4f6:7.2.2.2:ex-363` | bug, cross-ref | 2020-03-21 | – | (observed) | A back-reference within exercise 363 is to the sets of part (f), not part (d). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:86`](#err4f6-textxt-86) 4f6.167 new rating for exercise 372 (22.07.21) | `v4f6:7.2.2.2:ex-372` | amendment, exercise | 2022-07-21 | – | (observed) | Raises the rating of exercise 372 from 25 to 30. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:87`](#err4f6-textxt-87) 4f6.167 last line of exercise 374 (22.07.13) | `v4f6:7.2.2.2:ex-374` | amendment, exercise | 2022-07-13 | – | (observed) | The last line of exercise 374 speaks of a literal x-bar in C instead of a general literal l in C. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:88`](#err4f6-textxt-88) 4f6.167 new rating for exercise 376 (22.07.21) | `v4f6:7.2.2.2:ex-376` | amendment, exercise | 2022-07-21 | – | (observed) | Raises the rating of exercise 376 from 32 to 36. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:89`](#err4f6-textxt-89) 4f6.167 line 3 of exercise 379 (22.01.25) | `v4f6:7.2.2.2:ex-379` | bug, math | 2022-01-25 | – | (observed) | In exercise 379 on blocked self-subsumption, the clause named on line 3 is (a or b or c), not (b or c or d). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:90`](#err4f6-textxt-90) 4f6.168 in exercise {385(b)} (22.06.21) | `v4f6:7.2.2.2:ex-385` | improvement, typo | 2022-06-21 | – | (observed) | In exercise 385(b) the reference to (7) is set as an equation reference. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:91`](#err4f6-textxt-91) 4f6.169 in exercise 386 (22.06.09) | `v4f6:7.2.2.2:ex-386` | bug, exercise | 2022-06-09 | [Algorithm 7.2.2.2C (Satisfiability by CDCL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/algorithm-7-2-2-2c/) | (observed) | Four fixes to exercise 386: rating M25 becomes M31, the algorithm returns to C5 (not C2) and HLOC joins the maintained data structures, a 'helpful round' is qualified as helpful for C and l, and the final bound mu ln n ln ln n becomes mu n ln n. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:92`](#err4f6-textxt-92) 4f6.170 line 1 of exercise {392(c)} (22.06.21) | `v4f6:7.2.2.2:ex-392` | improvement, typo | 2022-06-21 | – | (observed) | Sets only 'SAT' in small caps in 'SAT solver' in exercise 392(c). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:93`](#err4f6-textxt-93) 4f6.172 lines 2 and 3 of exercise 404 (22.06.21) | `v4f6:7.2.2.2:ex-404` | amendment, exercise | 2022-06-21 | – | (observed) | Lines 2-3 of exercise 404 now ask for an encoding using d+1-a clauses of length at most 4 and no auxiliary variables. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:94`](#err4f6-textxt-94) 4f6.173  line 2 of exercise 417 (16.02.23) | `v4f6:7.2.2.2:ex-417` | bug, cross-ref | 2016-02-23 | – | (observed) | Exercise 417 should refer to (173), not (174), for the translation of branching programs. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:95`](#err4f6-textxt-95) 4f6.174 last line of exercise 428 (16.03.26) | `v4f6:7.2.2.2:ex-428` | amendment, math | 2016-03-26 | – | (observed) | Corrects the last line of exercise 428: M and N cannot both be (rather than cannot be) the stated value. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:96`](#err4f6-textxt-96) 4f6.174 exercise 433 (22.06.04) | `v4f6:7.2.2.2:ex-433` | amendment, exercise | 2022-06-04 | – | (observed) | Marks exercise 433 as recommended (a triangle before its number). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:97`](#err4f6-textxt-97) 4f6.178 first line of exercise 474 (20.03.18) | `v4f6:7.2.2.2:ex-474` | amendment, notation | 2020-03-18 | – | (observed) | Exercise 474 now names the signed permutation sigma and italicises 'symmetry' as a defined term. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:98`](#err4f6-textxt-98) 4f6.179 line 2 of exercise 481 (16.08.01) | `v4f6:7.2.2.2:ex-481` | improvement, typo | 2016-08-01 | – | (observed) | Adds a thin space in the product (x xor y) y in exercise 481. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:99`](#err4f6-textxt-99) 4f6.179 replacement for final paragraph of exercise 483 (19.05.25) | `v4f6:7.2.2.2:ex-483` | amendment, exercise | 2019-05-25 | – | (observed) | Replaces the final paragraph of exercise 483 with an invitation to try the scheme on the Mycielski graphs of exercise 7.2.2.1-116. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:100`](#err4f6-textxt-100) 4f6.183 row 16, column 39 of the big matrix in exercise 518 (16.01.11) | `v4f6:7.2.2.2:ex-518` | bug, math | 2016-01-11 | [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/sudoku/) | (observed) | Corrects one digit (0 to 2) at row 16, column 39 of the large matrix in exercise 518. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:101`](#err4f6-textxt-101) 4f6.183 line 2 of exercise {518(a)} (16.01.11) | `v4f6:7.2.2.2:ex-518` | improvement, notation | 2016-01-11 | [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/sudoku/) | (observed) | Renames three variables on line 2 of exercise 518(a): r, s, t become p, q, r. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:102`](#err4f6-textxt-102) 4f6.184 line 2 of exercise 520 (19.12.23) | `v4f6:7.2.2.2:ex-520` | bug, typo | 2019-12-23 | – | (observed) | Spelling: 'feasability' becomes 'feasibility' in exercise 520. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:103`](#err4f6-textxt-103) 4f6.184 line 2 of exercise 521 (22.06.21) | `v4f6:7.2.2.2:ex-521` | bug, exercise | 2022-06-21 | [Clause learning (conflict analysis)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/clause-learning/), [Purging learned clauses](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/clause-purging/) | (observed) | Reverses the instruction on line 2 of exercise 521: a learned clause is to be kept, not forgotten. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:104`](#err4f6-textxt-104) 4f6.185 lines 4 and 5 of answer 5 (19.08.22) | `v4f6:7.2.2.2:ans-5` | amendment, bibliography | 2019-08-22 | – | (observed) | Fills in the citation of Bloom's result in answer 5 (J. London Math. Society (2) 93, 2016, 643-663). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:105`](#err4f6-textxt-105) 4f6.185 line 6 of answer 6 (17.06.02) | `v4f6:7.2.2.2:ans-6` | bug, cross-ref | 2017-06-02 | – | (observed) | Answer 6 should appeal to Theorem L, not Theorem J. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:106`](#err4f6-textxt-106) 4f6.186 replacement for lines 3--7 of answer 11 (16.02.04) | `v4f6:7.2.2.2:ans-11` | amendment, answer | 2016-02-04 | – | (observed) | Rewrites lines 3-7 of answer 11: the argument that a perfect matching forces each clause's satisfiability triple and the true triples of its literal, hence a satisfying assignment. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:107`](#err4f6-textxt-107) 4f6.186 in answer 12 (17.05.31) | `v4f6:7.2.2.2:ans-12` | amendment, notation | 2017-05-31 | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/exact-cover-problem/) | (observed) | In answer 12, exact-cover 'columns' become 'items' (three places). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:108`](#err4f6-textxt-108) 4f6.186 in answer 13 (17.05.31) | `v4f6:7.2.2.2:ans-13` | amendment, notation | 2017-05-31 | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/exact-cover-problem/) | (observed) | In answer 13, exact-cover 'rows' become 'options' (two places). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:109`](#err4f6-textxt-109) 4f6.186 last line of answer 13 (22.06.21) | `v4f6:7.2.2.2:ans-13` | bug, wording | 2022-06-21 | – | (observed) | The last line of answer 13 counts 3600 literals, not 3600 cells. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:110`](#err4f6-textxt-110) 4f6.186 line 1 of answer 16 (21.04.05) | `v4f6:7.2.2.2:ans-16` | amendment, math | 2021-04-05 | – | (observed) | Strengthens the claim at the start of answer 16 from n >= 5 to all n >= 3. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:111`](#err4f6-textxt-111) 4f6.186 or 187 at end of answer 16 (19.05.30) | `v4f6:7.2.2.2:ans-16` | bug, bibliography | 2019-05-30 | – | (observed) | Corrects the citation at the end of answer 16: the author is Laurière and the Artificial Intelligence volume is 10, not 14. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:112`](#err4f6-textxt-112) 4f6.187 line 1 of answer 17 (22.06.21) | `v4f6:7.2.2.2:ans-17` | bug, answer | 2022-06-21 | – | (observed) | Answer 17 must add clauses (18) as well as (19). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:113`](#err4f6-textxt-113) 4f6.189 simplifying the formula for $f$ in answer 24 (17.02.15) | `v4f6:7.2.2.2:ans-24` | amendment, math | 2017-02-15 | – | (observed) | Simplifies the recurrence for f in answer 24 to a sum of two terms using monus, dropping a case split. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:114`](#err4f6-textxt-114) 4f6.190 line 2 of answer 33 (19.07.28) | `v4f6:7.2.2.2:ans-33` | bug, math | 2019-07-28 | – | (observed) | Corrects a clause on line 2 of answer 33: it contains all of v_{j+1} through v_k, not just v_k. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:115`](#err4f6-textxt-115) 4f6.191 line 2 of answer 35 (15.12.23) | `v4f6:7.2.2.2:ans-35` | amendment, math | 2015-12-23 | – | (observed) | In answer 35, the wheel W_6 becomes W_5 and the cycle C_{n-1} becomes C_n. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:116`](#err4f6-textxt-116) 4f6.192 in answer 43 (18.01.21) | `v4f6:7.2.2.2:ans-43` | bug, answer | 2018-01-21 | – | (observed) | Answer 43 now says such cases are not rare at all, giving one 32-bit example out of 293 instances, instead of calling them rare. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:117`](#err4f6-textxt-117) 4f6.192 in answer 46 (19.12.18) | `v4f6:7.2.2.2:ans-46` | amendment, history | 2019-12-18 | – | (observed) | Replaces the remark at the end of answer 46 with M. Coriand's method for finding all n-bit square binary palindromes by examining only O(2^{n/4}) cases (halves of a number nearly forced by quarters of its square). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:118`](#err4f6-textxt-118) 4f6.194 line 6 of answer 56 (22.06.21) | `v4f6:7.2.2.2:ans-56` | bug, wording | 2022-06-21 | – | (observed) | Clarifies line 6 of answer 56: the variables on the left are u_k and those on the right are v_l. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:119`](#err4f6-textxt-119) 4f6.196 lines 17--18 (16.12.15) | `v4f6:p196:l17` | amendment, bibliography | 2016-12-15 | – | (observed) | Updates a citation on page 196 from an arXiv preprint (1410.2736, 2014) to its publication in LNCS 9136 (2015), 167-176. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:120`](#err4f6-textxt-120) 4f6.199 lines $-11$ and $-7$ (17.04.08) | `v4f6:p199:l-11` | improvement, wording | 2017-04-08 | – | (observed) | 'tarnishing' becomes 'tainting' in two places on page 199. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:121`](#err4f6-textxt-121) 4f6.200 line 2 (17.04.08) | `v4f6:p200:l2` | amendment, math | 2017-04-08 | – | (observed) | Sharpens a size statement on page 200: instead of 'less than 16 x 18' the sizes are 15 x 18 or 16 x 17. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:122`](#err4f6-textxt-122) 4f6.202 line $-3$ of answer 85 (21.03.03) | `v4f6:7.2.2.2:ans-85` | amendment, bibliography | 2021-03-03 | – | (observed) | Completes a 2013 citation in answer 85 (drops the month, adds pages 1-19 to article #P16). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:123`](#err4f6-textxt-123) 4f6.204 bottom line and top lines of page 205 (16.01.11) | `v4f6:p204:l-1` | bug, answer | 2016-01-11 | – | (observed) | Corrects the characterisation and count at the foot of page 204 and top of page 205: the nonzero first row and column has a stated antisymmetric pattern of entries, giving the answer as a sum over k of floor(k/2-1)(m+1-k)(n+1-k), doubled. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:124`](#err4f6-textxt-124) 46.205 line 4 of answer {105(e)} (22.06.21) | `v4f6:7.2.2.2:ans-105` | bug, math | 2022-06-21 | – | (observed) | Answer 105(e) gives its values for m = n = 5, 7, 9 rather than n alone; Knuth's head misprints the work code as '46' for '4f6'. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:125`](#err4f6-textxt-125) 4f6.209 replacement for answer 128 (16.02.10) | `v4f6:7.2.2.2:ans-128` | bug, answer | 2016-02-10 | [Algorithm 7.2.2.2D (Satisfiability by cyclic DPLL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/algorithm-7-2-2-2d/) | (observed) | Replaces answer 128 with a corrected trace table (active ring, values of x1-x4, units, choice and changed clauses). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:126`](#err4f6-textxt-126) 4f6.211 line 7 of answer 137 (18.03.04) | `v4f6:7.2.2.2:ans-137` | bug, algorithm | 2018-03-04 | [Sparse-set data structures](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/sparse-set/) | (observed) | Adds the missing assignment p' <- t after LINK(t) <- p'' on line 7 of answer 137. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:127`](#err4f6-textxt-127) 4f6.211 last line of answer 137 (20.08.16) | `v4f6:7.2.2.2:ans-137` | amendment, cross-ref | 2020-08-16 | [Sparse-set data structures](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/sparse-set/) | (observed) | Appends to answer 137 that these swapping techniques are sparse-set representations, citing 7.2.2-(16) through (23). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:128`](#err4f6-textxt-128) 4f6.212 append new line to end of answer 143 (22.05.10) | `v4f6:7.2.2.2:ans-143` | amendment, new-text | 2022-05-10 | – | (observed) | Appends to answer 143 that the ParamILS tuner advises changing alpha in (195) from 3.5 to 0.001. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:129`](#err4f6-textxt-129) 4f6.212 line 3 of answer 145 (19.04.27) | `v4f6:7.2.2.2:ans-145` | improvement, math | 2019-04-27 | – | (observed) | An equals sign on line 3 of answer 145 becomes approximately-equals. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:130`](#err4f6-textxt-130) 4f6.212 recomputed values for the bottom three lines (18.08.13) | `v4f6:p212:l-3` | amendment, table | 2018-08-13 | – | (observed) | Replaces the numerical vectors on the bottom three lines of page 212 with recomputed values. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:131`](#err4f6-textxt-131) 4f6.213 recomputed values for lines 2 and 3 (19.04.27) | `v4f6:p213:l2` | amendment, table | 2019-04-27 | – | (observed) | Replaces the two numerical vectors on lines 2-3 of page 213 with recomputed values. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:132`](#err4f6-textxt-132) 4f6.213 in answer 150 (19.10.01) | `v4f6:7.2.2.2:ans-150` | bug, math | 2019-10-01 | – | (observed) | In answer 150, the clauses 147 and 369 should be the negated clauses 1-bar 4-bar 7-bar and 3-bar 6-bar 9-bar. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:133`](#err4f6-textxt-133) 4f6.214 line 4 of answer 152 (20.01.14) | `v4f6:7.2.2.2:ans-152` | bug, notation | 2020-01-14 | – | (observed) | Answer 152 refers to x2 and x3 being true, not b and c. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:134`](#err4f6-textxt-134) 4f6.214 in answer 153 (20.11.11) | `v4f6:7.2.2.2:ans-153` | amendment, algorithm | 2020-11-11 | [Lookahead (for SAT branching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/lookahead-sat-solving/) | (observed) | Refines the heap advice in answer 153: index from 0, with the heap condition r(CAND[k]) <= min of its two children CAND[2k+1], CAND[2k+2], citing Section 5.2.3. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:135`](#err4f6-textxt-135) 4f6.214 line 6 of answer 155 (21.11.11) | `v4f6:7.2.2.2:ans-155` | bug, cross-ref | 2021-11-11 | – | (observed) | A cross-reference in answer 155 is narrowed from Section 7.4.1 to Section 7.4.1.2. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:136`](#err4f6-textxt-136) 4f6.221 replacement for last line of answer 195 (19.08.12) | `v4f6:7.2.2.2:ans-195` | amendment, bibliography | 2019-08-12 | [Satisfiability threshold (phase transition of random k-SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/sat-threshold/), [Random k-SAT](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/random-k-sat/) | (observed) | Replaces the last line of answer 195 with a citation of Coja-Oghlan and Panagiotou, Advances in Math. 288 (2016), 985-1068. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:137`](#err4f6-textxt-137) 4f6.223 replacement for answer 204{(b,c,d)} (19.04.26) | `v4f6:7.2.2.2:ans-204` | amendment, answer | 2019-04-26 | [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/satisfiability-problem/) | (observed) | Replaces parts (b)-(d) of answer 204 to fit the new exercise 204: E. Wynn's 44 ternary clauses on 35 variables forced all-false, and how to use them. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:138`](#err4f6-textxt-138) 4f6.223 and 224, replacement for answer 205 (19.05.01) | `v4f6:7.2.2.2:ans-205` | amendment, answer | 2019-05-01 | [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/satisfiability-problem/) | (observed) | Replaces answer 205 to fit the new exercise 205: a sequence of combined clause sets built from the empty clause, with the new variable put into the four shortest clauses, giving the requested instance. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:139`](#err4f6-textxt-139) 4f6.224 line $-2$ (17.05.08) | `v4f6:p224:l-2` | amendment, bibliography | 2017-05-08 | – | (observed) | Updates a citation from SODA 22 (2011) to its journal version, JACM 63 (2016), article 43. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:140`](#err4f6-textxt-140) 4f6.225 in answer 212 (17.05.31) | `v4f6:7.2.2.2:ans-212` | amendment, notation | 2017-05-31 | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/exact-cover-problem/), [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/sudoku/) | (observed) | In answer 212, 'of the rows' becomes 'with options' and the pointer to the sudoku discussion in Section 7.2.2.1 is dropped. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:141`](#err4f6-textxt-141) 4f6.226 replacement for lines 8 and 9 of answer 215 (18.07.09) | `v4f6:7.2.2.2:ans-215` | bug, math | 2018-07-09 | – | (observed) | Replaces lines 8-9 of answer 215 with a corrected asymptotic ratio P_{L+k}/P_L, a new constant gamma depending on alpha and t_alpha (at L = 2 t_alpha n), and the resulting expected tree size by trading tails. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:142`](#err4f6-textxt-142) 4f6.228 last line of answer 231 (20.04.19) | `v4f6:7.2.2.2:ans-231` | bug, math | 2020-04-19 | [Resolution refutation (proof of unsatisfiability by resolution)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/resolution-refutation/) | (observed) | On the last line of answer 231 the resolution step G_mm with I_mm becomes G_mm with I_m. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:143`](#err4f6-textxt-143) 4f6.229 replacement for first two lines of answer 233 (20.04.19) | `v4f6:7.2.2.2:ans-233` | bug, answer | 2020-04-19 | [Resolution refutation (proof of unsatisfiability by resolution)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/resolution-refutation/) | (observed) | Replaces the first two lines of answer 233 with a corrected sequence of resolution steps C9 through C18 and onward. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:144`](#err4f6-textxt-144) 4f6.229 line 2 of answer 235 (22.06.21) | `v4f6:7.2.2.2:ans-235` | bug, math | 2022-06-21 | – | (observed) | Answer 235 speaks of m stages, not k stages. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:145`](#err4f6-textxt-145) 4f6.229 in answer 237 (20.08.13) | `v4f6:7.2.2.2:ans-237` | bug, math | 2020-08-13 | [Resolution refutation (proof of unsatisfiability by resolution)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/resolution-refutation/) | (observed) | Corrects the counts in answer 237 (pigeonhole reduction): m+1 pigeons into m holes, 6m(m-1) new clauses and 2m(m-1) new variables, reducing m+1 to m. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:146`](#err4f6-textxt-146) 4f6.231 in answer 245 (20.08.30) | `v4f6:7.2.2.2:ans-245` | bug, answer | 2020-08-30 | [Resolution refutation (proof of unsatisfiability by resolution)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/resolution-refutation/) | (observed) | Fixes answer 245: conditioning on the negated edge variable deletes the edge, conditioning on the variable also complements, and a conditioned set's literals b, e change polarity. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:147`](#err4f6-textxt-147) 4f6.231 lines $-4$ and $-3$ of answer 245 (20.04.21) | `v4f6:7.2.2.2:ans-245` | improvement, wording | 2020-04-21 | – | (observed) | Says the relevant graphs can be found by the algorithms of the Stanford GraphBase rather than being part of it. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:148`](#err4f6-textxt-148) 4f6.231 lines 9 and 10 of answer 246 (20.04.21) | `v4f6:7.2.2.2:ans-246` | bug, notation | 2020-04-21 | – | (observed) | Lines 9-10 of answer 246 use italic l(v) for the vertex label instead of script ell(v) (cf. the exercise fix on page 154). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:149`](#err4f6-textxt-149) 4f6.231 line 14 of answer 246 (20.04.21) | `v4f6:7.2.2.2:ans-246` | bug, math | 2020-04-21 | – | (observed) | A range on line 14 of answer 246 runs over k, not v: 0 <= k <= d. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:150`](#err4f6-textxt-150) 4f6.232 line 3 (20.04.21) | `v4f6:p232:l3` | bug, notation | 2020-04-21 | – | (observed) | On line 3 of page 232 (continuing answer 246), script ell(v) becomes italic l(v). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:151`](#err4f6-textxt-151) 4f6.233 line 10 of answer 257 (18.03.15) | `v4f6:7.2.2.2:ans-257` | bug, math | 2018-03-15 | – | (observed) | In answer 257, the quantity red applies to the complemented literal: red(l-bar) rather than red(l). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:152`](#err4f6-textxt-152) 4f6.234 line 8 of answer 263 (19.04.21) | `v4f6:7.2.2.2:ans-263` | bug, algorithm | 2019-04-21 | – | (observed) | Line 8 of answer 263 indexes TLOC by the absolute value of l_0 rather than of l_1. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:153`](#err4f6-textxt-153) 4f6.234 line 14 of answer 263 (19.04.21) | `v4f6:7.2.2.2:ans-263` | bug, algorithm | 2019-04-21 | – | (observed) | Line 14 of answer 263 drops the absolute-value bars in the level test lev(b_j) < d'. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:154`](#err4f6-textxt-154) 4f6.235 second line of $(**)$ (21.12.23) | `v4f6:p235` | bug, algorithm | 2021-12-23 | – | (observed) | On the second line of the routine (**) on page 235, l_0 is taken from L_H rather than R_H. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:155`](#err4f6-textxt-155) 4f6.236 line $-2$ of answer 271 (18.03.15) | `v4f6:7.2.2.2:ans-271` | bug, algorithm | 2018-03-15 | – | (observed) | Adds the lower bound 0 <= VAL(abs l_j) to the test on the second-last line of answer 271. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:156`](#err4f6-textxt-156) 4f6.239 line 8 of answer 288 (18.03.15) | `v4f6:7.2.2.2:ans-288` | bug, algorithm | 2018-03-15 | – | (observed) | Answer 288 first sets v <- VAL(abs l_k) before testing v < 2. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:157`](#err4f6-textxt-157) 4f6.240 line 2 of answer 293 (19.12.05) | `v4f6:7.2.2.2:ans-293` | bug, algorithm | 2019-12-05 | – | (observed) | Answer 293 gains the update M_f <- M_f + v_f before the test. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:158`](#err4f6-textxt-158) 4f6.241 line 2 (16.09.14) | `v4f6:p241:l2` | amendment, math | 2016-09-14 | – | (observed) | Conditions the tail bound on page 241 on termination: Pr(T >= N given that the algorithm terminates) <= n/N. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:159`](#err4f6-textxt-159) 4f6.241 line 5 of answer 299, in the denominator (16.09.14) | `v4f6:7.2.2.2:ans-299` | bug, math | 2016-09-14 | – | (observed) | In the denominator on line 5 of answer 299, the ceiling of x^{3/2} becomes (ceiling of x)^{3/2}. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:160`](#err4f6-textxt-160) 4f6.242 in answer 302 (20.06.22) | `v4f6:7.2.2.2:ans-302` | amendment, algorithm | 2020-06-22 | [Algorithm 7.2.2.2W (WalkSAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/algorithm-7-2-2-2w/) | (observed) | Replaces the end of answer 302 with a rewritten step W4 [Choose l] of Algorithm W, computing the choice with g <- [U >= p] and a running minimum. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:161`](#err4f6-textxt-161) 4f6.243 line 10 of answer 304 (17.05.17) | `v4f6:7.2.2.2:ans-304` | amendment, math | 2017-05-17 | – | (observed) | Adds the exclusion a != n/2 to the range a <= n-2 in answer 304. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:162`](#err4f6-textxt-162) 4f6.243 lines 23--30 of answer 304 (17.05.17) | `v4f6:7.2.2.2:ans-304` | bug, math | 2017-05-17 | – | (observed) | Replaces lines 23-30 of answer 304: functions t_k and u_k defined as in MPR-105 with new recurrences, and closed generating functions T(w), U(w). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:163`](#err4f6-textxt-163) 4f6.249 last line of answer 333 (20.05.29) | `v4f6:7.2.2.2:ans-333` | amendment, bibliography | 2020-05-29 | – | (observed) | Replaces the reference at the end of answer 333 with fuller citations (Discrete Mathematics 14, 1976; Manuscripta Mathematica 19, 1976) and adds R. Fröberg (Math. Scandinavica 37, 1975). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:164`](#err4f6-textxt-164) 4f6.253 line $-2$ (20.03.21) | `v4f6:p253:l-2` | bug, math | 2020-03-21 | – | (observed) | A value on the second-last line of page 253 is 2n, not 2. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:165`](#err4f6-textxt-165) 4f6.257 lines 3 and 4 of answer 374 (17.05.31) | `v4f6:7.2.2.2:ans-374` | amendment, cross-ref | 2017-05-31 | [Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/dancing-links/) | (observed) | Answer 374 no longer compares its additional links to those of the exact cover algorithms of Section 7.2.2.1. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:166`](#err4f6-textxt-166) 4f6.258 line 1 of answer {374(b)} (20.07.15) | `v4f6:7.2.2.2:ans-374` | bug, math | 2020-07-15 | – | (observed) | Answer 374(b) requires the literal l to be in C. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:167`](#err4f6-textxt-167) 4f6.258 replacement for answer {374(c)} (22.07.13) | `v4f6:7.2.2.2:ans-374` | amendment, answer | 2022-07-13 | – | (observed) | Replaces answer 374(c): reuse (b) with a modified starting pointer and signature mask for x versus x-bar, and patch the detailed test after each u <- L(q). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:168`](#err4f6-textxt-168) 4f6.259 in answer 376 (22.07.21) | `v4f6:7.2.2.2:ans-376` | bug, algorithm | 2022-07-21 | – | (observed) | Four fixes in answer 376: a test admits the codes FF, FT or EQ (not just nonzero), TALLY is checked for l-bar, the 'subsumption stack' is the exploitation stack, and a flag's meaning is restated. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:169`](#err4f6-textxt-169) 4f6.261 line 1 of answer 385 (22.03.18) | `v4f6:7.2.2.2:ans-385` | improvement, math | 2022-03-18 | [Unit propagation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/unit-propagation/) | (observed) | Line 1 of answer 385 adds the condition 'when l in C' to the unit-propagation derivation of the empty clause. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:170`](#err4f6-textxt-170) 4f6.261 in answer 386 (22.03.18) | `v4f6:7.2.2.2:ans-386` | bug, answer | 2022-03-18 | – | (observed) | Three fixes on page 261 of answer 386: the level is during the helpful round, a triple becomes the pair (c-bar, l-bar), and one product of fractions loses a factor 1/6. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:171`](#err4f6-textxt-171) 4f6.262 in answer 386 (22.03.18) | `v4f6:7.2.2.2:ans-386` | bug, math | 2022-03-18 | – | (observed) | On page 262 of answer 386, decisions are plural and the quantity is upper-bounded by, rather than equal to, a geometric distribution. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:172`](#err4f6-textxt-172) 4f6.262 in answer 389 (20.03.02) | `v4f6:7.2.2.2:ans-389` | bug, answer | 2020-03-02 | – | (observed) | Answer 389 is 'similar to' rather than identical with a known construction, adds an arc E to blank, and allows v' = w' when v != w provided labels match. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:173`](#err4f6-textxt-173) 4f6.262 second paragraph of answer 389 (19.01.19) | `v4f6:7.2.2.2:ans-389` | improvement, wording | 2019-01-19 | – | (observed) | 'needs less than' becomes 'needs fewer than' in answer 389. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:174`](#err4f6-textxt-174) 4f6.262 and 263, new answer 390 {(but last paragraph remains as before)} (16.02.09) | `v4f6:7.2.2.2:ans-390` | bug, answer | 2016-02-09 | – | (observed) | Replaces answer 390 (except its last paragraph) with a distance-based encoding: variables v_j recording d(u,v) <= j via neighbours w of v. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:175`](#err4f6-textxt-175) 4f6.263 line $-3$ of answer 391 (22.05.29) | `v4f6:7.2.2.2:ans-391` | bug, math | 2022-05-29 | – | (observed) | A value on line -3 of answer 391 becomes k - 2^{l-1} rather than k. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:176`](#err4f6-textxt-176) 4f6.264 line $-3$ of answer 396 (20.01.31) | `v4f6:7.2.2.2:ans-396` | bug, math | 2020-01-31 | – | (observed) | In a formula on line -3 of answer 396, an OR between the two conjunctive parts becomes an AND. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:177`](#err4f6-textxt-177) 4f6.265 line $-3$ of answer 397 (22.05.08) | `v4f6:7.2.2.2:ans-397` | amendment, wording | 2022-05-08 | – | (observed) | 'but with' becomes 'but combined with' in answer 397. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:178`](#err4f6-textxt-178) 4f6.265 line $-3$ of answer 399 (19.04.26) | `v4f6:7.2.2.2:ans-399` | bug, cross-ref | 2019-04-26 | – | (observed) | A page reference in answer 399 narrows from 521-523 to 521-522 (Knuth notes these are the pages mentioning preclusion). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:179`](#err4f6-textxt-179) 4f6.266 new answer for exercise 404 (22.06.21) | `v4f6:7.2.2.2:ans-404` | amendment, answer | 2022-06-21 | – | (observed) | Gives a new answer 404 matching the revised exercise: a conjunction of 4-literal clauses over j = 0..d-a, omitting literals with superscript 0 or d. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:180`](#err4f6-textxt-180) 4f6.267 lines $-5$ and $-4$ (18.07.17) | `v4f6:p267:l-5` | bug, math | 2018-07-17 | – | (provisional) | Reverses two inequalities on page 267: delta <= w_ij and delta <= w_i'j' (not >=). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:181`](#err4f6-textxt-181) 4f6.269 append to answer 415 (18.11.15) | `v4f6:7.2.2.2:ans-415` | amendment, bibliography | 2018-11-15 | – | (observed) | Appends to answer 415 that clauses (169) are due to K. Sakallah (Handbook of Satisfiability, 2009, chapter 10, (10.32)). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:182`](#err4f6-textxt-182) 4f6.269 line 2 of answer 417 (16.02.23) | `v4f6:7.2.2.2:ans-417` | bug, cross-ref | 2016-02-23 | – | (observed) | Answer 417 should refer to (173), not (174) (companion of the fix to exercise 417). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:183`](#err4f6-textxt-183) 4f6.269 line 3 of answer 418 (16.02.23) | `v4f6:7.2.2.2:ans-418` | bug, cross-ref | 2016-02-23 | – | (observed) | Answer 418 should refer to (173), not (174). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:184`](#err4f6-textxt-184) 4f6.269 line 1 of answer 423 (16.04.04) | `v4f6:7.2.2.2:ans-423` | amendment, history | 2016-04-04 | – | (observed) | Inserts into answer 423 the result of Abío, Gange, Mayer-Eichberger and Stuckey (LNCS 9676, 2016) that adding one ternary clause to (173) always achieves weak forcing. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:185`](#err4f6-textxt-185) 4f6.270 line 7 of answer 426 (16.04.05) | `v4f6:7.2.2.2:ans-426` | amendment, wording | 2016-04-05 | – | (observed) | Answer 426 speaks of the elimination of an auxiliary variable rather than of variable elimination in general. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:186`](#err4f6-textxt-186) 4f6.270 line 6 of answer 428 (20.03.30) | `v4f6:7.2.2.2:ans-428` | bug, math | 2020-03-30 | – | (observed) | A range in answer 428 starts at t = 0, not t = 1. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:187`](#err4f6-textxt-187) 4f6.271 line 6 of answer 436 (16.4.04) | `v4f6:7.2.2.2:ans-436` | amendment, math | 2016-04-04 | – | (observed) | Line 6 of answer 436 adds the quantifier 'for a in A, q' in Q' to the clause family and restructures the reference to (vi). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:188`](#err4f6-textxt-188) 4f6.271 replacement for lines 18--23 of answer 436 (16.4.04) | `v4f6:7.2.2.2:ans-436` | bug, answer | 2016-04-04 | – | (observed) | Replaces lines 18-23 of answer 436 with a worked example: the language L_2 of exercise 434 yields 20n+4 clauses in 8n+3 auxiliary variables, listed in full; Knuth's head prints the date as 16.4.04. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:189`](#err4f6-textxt-189) 4f6.272 lines 6 and 10 of answer 440 (16.04.03) | `v4f6:7.2.2.2:ans-440` | bug, notation | 2016-04-03 | – | (observed) | Corrects a variable name twice in answer 440: QR_hik becomes QP_hik. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:190`](#err4f6-textxt-190) 4f6.274  end of answer 448 (19.08.17) | `v4f6:7.2.2.2:ans-448` | amendment, history | 2019-08-17 | – | (observed) | Ends answer 448 with Horsley's 2015 proof of a closed formula for the Zarankiewicz numbers Z(m,n) in the cases considered, replacing a note that the result was in preparation. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:191`](#err4f6-textxt-191) 4f6.275 line 1 of answer 455 (17.01.10) | `v4f6:7.2.2.2:ans-455` | bug, math | 2017-01-10 | – | (observed) | A bit string on line 1 of answer 455 is 1011, not 1101. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:192`](#err4f6-textxt-192) 4f6.275 line 1 of answer 457 (22.06.21) | `v4f6:7.2.2.2:ans-457` | bug, math | 2022-06-21 | – | (observed) | Corrects an order of magnitude in answer 457: 51.3 x 10^15, not 10^16. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:193`](#err4f6-textxt-193) 4f6.276 new line for answer 465 (18.05.14) | `v4f6:7.2.2.2:ans-465` | amendment, cross-ref | 2018-05-14 | [Theorem 7.2.2.1S (strong solutions exist)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/theorem-7-2-2-1s/) | (observed) | Adds to answer 465 a pointer to the more general Theorem 7.2.2.1S. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:194`](#err4f6-textxt-194) 4f6.276 line 8 of answer 466 (22.03.29) | `v4f6:7.2.2.2:ans-466` | bug, math | 2022-03-29 | – | (observed) | Corrects the range of j on line 8 of answer 466 to 1 <= j <= min(i, m-i, n/2). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:195`](#err4f6-textxt-195) 4f6.279 lines 4 and 5 of answer 479{(d)} (18.07.17) | `v4f6:7.2.2.2:ans-479` | bug, math | 2018-07-17 | – | (observed) | Swaps two subscripts in answer 479(d): S_2 = x_11 and S_3 = x_12. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:196`](#err4f6-textxt-196) 4f6.280 line 17 (19.05.09) | `v4f6:p280:l17` | bug, cross-ref | 2019-05-09 | – | (observed) | A range of exercises cited on page 280 is 477-479, not 477-480. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:197`](#err4f6-textxt-197) 4f6.281 replacement for second paragraph of answer 483 (19.05.25) | `v4f6:7.2.2.2:ans-483` | amendment, answer | 2019-05-25 | – | (observed) | Replaces the second paragraph of answer 483: Mycielski graphs M_c can be c-coloured without symmetry breaking, with an M_12 instance of about 2.4 million clauses in 36852 variables solved quickly (companion of the revised exercise 483). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:198`](#err4f6-textxt-198) 4f6.281 line 4 of answer 484 (20.03.22) | `v4f6:7.2.2.2:ans-484` | bug, notation | 2020-03-22 | – | (observed) | A subscript on line 4 of answer 484 is l, not k (s-bar_{t,l}). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:199`](#err4f6-textxt-199) 4f6.281 line 2 of answer 485 (20.03.22) | `v4f6:7.2.2.2:ans-485` | bug, notation | 2020-03-22 | – | (observed) | A subscript on line 2 of answer 485 is k, not l (q_{t',k}). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:200`](#err4f6-textxt-200) 4f6.283 replacement for Fig.~A--11{(e)} {(formerly Fig.~A--9(e))} (19.04.27) | `v4f6:p283` | amendment, figure | 2019-04-27 | – | (observed) | Replaces part (e) of the answer illustration printed as Fig. A-9 (now Fig. A-11) on page 283. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:201`](#err4f6-textxt-201) 4f6.283 replacement for the paragraph after the illustration (19.04.27) | `v4f6:p283` | amendment, new-text | 2019-04-27 | – | (observed) | Replaces the paragraph after that illustration: the maximum army sizes for 3 <= n <= 13 (OEIS A250000) and the cases where an extra black queen fits. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:202`](#err4f6-textxt-202) 4f6.283 replacement for the final lines of answer 488 (19.08.12) | `v4f6:7.2.2.2:ans-488` | amendment, bibliography | 2019-08-12 | – | (observed) | Replaces the final lines of answer 488 with a citation of Smith, Petrie and Gent's CSP results (LNCS 3011, 2004) and the problem's origin in S. Ainley's Mathematical Puzzles (1977). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:203`](#err4f6-textxt-203) 4f6.283 line 5 of answer 491 (20.03.21) | `v4f6:7.2.2.2:ans-491` | bug, typo | 2020-03-21 | – | (observed) | Deletes a stray article: 'is a written as' becomes 'is written as'. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:204`](#err4f6-textxt-204) 4f6.284 line 1 of answer 494 (18.07.17) | `v4f6:7.2.2.2:ans-494` | bug, cross-ref | 2018-07-17 | – | (observed) | Answer 494 should cite exercise 475(d), not 504(b). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:205`](#err4f6-textxt-205) 4f6.286 line 1 of answer 513 (20.03.17) | `v4f6:7.2.2.2:ans-513` | bug, typo | 2020-03-17 | – | (observed) | Tense fix in answer 513: 'choose the values' becomes 'chose the values'. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:206`](#err4f6-textxt-206) 4f6.288 lines 3 and 7 (16.02.09) | `v4f6:p288:l3` | improvement, notation | 2016-02-09 | – | (observed) | Parenthesises the unit clauses on lines 3 and 7 of page 288 so that they read as clauses (S_1kk), (Z-bar_11), (Z_12) and so on. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:207`](#err4f6-textxt-207) 4f6.288 in answer 516 (21.02.04) | `v4f6:7.2.2.2:ans-516` | amendment, wording | 2021-02-04 | – | (observed) | In answer 516, 'there exists' becomes 'we can know' and 'no randomized' becomes 'no knowable randomized'. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:208`](#err4f6-textxt-208) 4f6.288 replacement for answer 517{(a)} (16.01.11) | `v4f6:7.2.2.2:ans-517` | amendment, answer | 2016-01-11 | – | (observed) | Replaces answer 517(a) with Günter Rote's solution: each ternary clause becomes three ternary equations in four new variables. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:209`](#err4f6-textxt-209) 4f6.290 or 291 {(in third paragraph of answer 525)} (22.06.21) | `v4f6:7.2.2.2:ans-525` | amendment, notation | 2022-06-21 | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/exact-cover-problem/) | (observed) | In answer 525, the exact cover problem is described in items and options (3n items, 5n options, five options per item, three items per option) instead of rows and columns. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:210`](#err4f6-textxt-210) 4f6.291 last lines of answer 525 (22.02.09) | `v4f6:7.2.2.2:ans-525` | amendment, history | 2022-02-09 | [Algorithm 7.2.2.1X (exact cover via dancing links)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/algorithm-7-2-2-1x/), [Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/dancing-links/), [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/exact-cover-problem/) | (observed) | Replaces the closing remark of answer 525: the instance that defeated all SAT solvers in the 2014 competition is a 3D-matching problem that dancing links (Algorithm 7.2.2.1X) solves almost instantly. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:211`](#err4f6-textxt-211) 4f6.293 and following (06.03.19) | `v4f6:p293` | amendment, index | 2006-03-19 | – | (observed) | Introduces Knuth's collected changes to the fascicle's index (corrected and new entries) from page 293 on; the head's date 06.03.19 predates the 2015 fascicle and is reported as printed. Incorporated: not applicable (fascicle-only). |
+| [`err4f6.textxt:5`](#err4f6-textxt-5) 4f6.0 throughout (19.07.28) | `v4f6:p0` | bug, figure | 2019-07-28 | – | (observed) | Renumbers every figure in the fascicle once Fascicle 5 was complete: text figures 33-56 become 76-99 and answer figures A-5 to A-10 become A-7 to A-12 (Knuth keys this whole-fascicle change to page 0). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:6`](#err4f6-textxt-6) 4f6.i line $-2$ (16.05.11) | `v4f6:pi:l-2` | bug, typo | 2016-05-11 | – | (provisional) | Fixes the misplaced tilde in the publisher city São Paulo on the title page (the draft's page i is a different note, so the line was not seen). Incorporated: not applicable (fascicle-only). |
+| [`err4f6.textxt:7`](#err4f6-textxt-7) 4f6.iii line 18 (19.07.26) | `v4f6:piii:l18` | amendment, wording | 2019-07-26 | – | (observed) | In the preface, 'combinatorial algorithms' becomes 'combinatorial searching'. Incorporated: not applicable (fascicle-only). |
+| [`err4f6.textxt:8`](#err4f6-textxt-8) 4f6.v line 7 (19.07.26) | `v4f6:pv:l7` | bug, wording | 2019-07-26 | – | (observed) | The acknowledgment to Stanford's Information Systems Laboratory is renamed to its later name, InfoLab. Incorporated: not applicable (fascicle-only). |
+| [`err4f6.textxt:9`](#err4f6-textxt-9) 4f6.v line 20 (16.01.17) | `v4f6:pv:l20` | bug, typo | 2016-01-17 | – | (provisional) | Corrects a web address for the Fascicle 5 draft (fasc5a) to include Knuth's home directory; the draft's page v has no such line, so the printed preface differs from the draft here. Incorporated: not applicable (fascicle-only). |
+| [`err4f6.textxt:10`](#err4f6-textxt-10) 4f6.v replacement for lines 18--23 (19.12.16) | `v4f6:pv:l18` | amendment, cross-ref | 2019-12-16 | – | (provisional) | Rewrites lines 18-23 of the preface to say that the companion section, with the introduction to backtracking and dancing links, is now in Fascicle 5 of Volume 4. Incorporated: not applicable (fascicle-only). |
+| [`err4f6.textxt:11`](#err4f6-textxt-11) 4f6.vi line 4 (18.10.04) | `v4f6:pvi:l4` | improvement, cross-ref | 2018-10-04 | – | (provisional) | Makes the reference for notation defined in Section 1.3.1´ point to Volume 1, Fascicle 1 (MMIX). Incorporated: not applicable (fascicle-only). |
+| [`err4f6.textxt:12`](#err4f6-textxt-12) 4f6.vii lines 3 and 11 (19.12.16) | `v4f6:pvii:l3` | amendment, exercise | 2019-12-16 | [Langford pairs](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/langford-pairs/), [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/exact-cover-problem/) | (observed) | The Section 7.2.2.1 exercise printed in the preface for future inclusion in Fascicle 5 (Langford pairs as exact cover) gets its final number 15 in place of the placeholder 00, in two places. Incorporated: not applicable (fascicle-only). |
+| [`err4f6.textxt:13`](#err4f6-textxt-13) 4f6.vii lines 4, 10, 11, 12 (17.05.31) | `v4f6:pvii:l4` | amendment, notation | 2017-05-31 | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/exact-cover-problem/), [Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/dancing-links/) | (observed) | In the same preface exercise, exact-cover 'rows' become 'options' (four places) and 'columns' become 'items' (one), the dancing-links terminology adopted for Fascicle 5. Incorporated: not applicable (fascicle-only). |
+| [`err4f6.textxt:14`](#err4f6-textxt-14) 4f6.viii line 5 (19.07.26) | `v4f6:pviii:l5` | amendment, wording | 2019-07-26 | [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/backtracking/) | (observed) | The table of contents renames Section 7.2.2 from 'Basic Backtrack' to 'Backtrack Programming'. Incorporated: not applicable (fascicle-only). |
+| [`err4f6.textxt:15`](#err4f6-textxt-15) 4f6.3 line $-11$ (19.12.19) | `v4f6:p3:l-11` | improvement, wording | 2019-12-19 | [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/satisfiability-problem/) | (observed) | Says a binary clause 'can be replaced by' two ternary clauses rather than 'is equivalent to' them. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:16`](#err4f6-textxt-16) 4f6.3 line $-9$ (19.12.19) | `v4f6:p3:l-9` | improvement, wording | 2019-12-19 | [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/satisfiability-problem/) | (observed) | Says a k-ary clause is equivalent to the AND of two (k+1)-ary clauses, making the conjunction explicit. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:17`](#err4f6-textxt-17) 4f6.4 line $-8$ (17.02.15) | `v4f6:p4:l-8` | improvement, math | 2017-02-15 | – | (observed) | In the van der Waerden discussion, adds '(or both)' after 'equally spaced 1s', making the alternative inclusive. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:18`](#err4f6-textxt-18) 4f6.5 bottom and page 6 top (17.05.31) | `v4f6:p5` | amendment, notation | 2017-05-31 | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/exact-cover-problem/) | (observed) | In the exact-covering example at the bottom of page 5 and top of page 6, 'row(s)' become 'option(s)' and 'column(s)' become 'item(s)' (twelve changes), matching Fascicle 5's terminology. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:19`](#err4f6-textxt-19) 4f6.9 line $-18$ (16.04.10) | `v4f6:p9:l-18` | bug, wording | 2016-04-10 | – | (observed) | Corrects the Davis-Putnam (1958) epigraph to read 'into the conjunctive normal form' with the closing punctuation moved, matching the original quotation. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:20`](#err4f6-textxt-20) 4f6.14 line 15 (18.07.17) | `v4f6:p14:l15` | improvement, typo | 2018-07-17 | – | (observed) | Adds a serial comma (and spacing) in the list of the three fault names R23^46, R23^46,1 and R23^46,2 in the fault-testing example. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:21`](#err4f6-textxt-21) 4f6.16 insert new paragraph 10 lines before {\eq(32)} (21.08.22) | `v4f6:7.2.2.2:eq-32` | amendment, new-text | 2021-08-22 | – | (observed) | Inserts a paragraph before (32) reporting D. Morgenstern's much simpler three-term formula that also matches Table 2, noting it is further than (27) from the true function revealed in exercise 53. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:22`](#err4f6-textxt-22) 4f6.19 line $-5$ (17.04.08) | `v4f6:p19:l-5` | improvement, wording | 2017-04-08 | – | (observed) | In the Game of Life discussion, a pattern that recurs is called 'repetitive' rather than 'predictable' before being named stable. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:23`](#err4f6-textxt-23) 4f6.28 line 4 after {\eq(57)} (19.05.17) | `v4f6:7.2.2.2:eq-57` | amendment, wording | 2019-05-17 | – | (observed) | Qualifies the definition of the clause list C(l) after (57): it applies to a literal l whose value has not yet been fixed. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:24`](#err4f6-textxt-24) 4f6.30 line 23 (18.05.24) | `v4f6:p30:l23` | amendment, wording | 2018-05-24 | – | (observed) | Changes 'we can assume that' to 'we can adjust the data so that', about the lazy data structures for backtracking. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:25`](#err4f6-textxt-25) 4f6.32 line $-11$ (15.11.22) | `v4f6:p32:l-11` | bug, table | 2015-11-22 | – | (provisional) | Corrects one literal in the trace display ending at (59) on page 32: a three-literal entry whose last literal was 4-bar now ends in 7-bar. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:26`](#err4f6-textxt-26) 4f6.33 replacement for Fig.~82 {(formerly Fig.~39)} (16.02.10) | `v4f6:7.2.2.2:fig-39` | bug, figure | 2016-02-10 | – | (observed) | Replaces the illustration at page 33, printed as Fig. 39 and now numbered Fig. 82, with a corrected drawing. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:27`](#err4f6-textxt-27) 4f6.34 line 2 after {\eq(60)} (16.07.05) | `v4f6:7.2.2.2:eq-60` | improvement, wording | 2016-07-05 | – | (observed) | Adds '(the 4s and the 5s)' after 'moves' two lines below (60) to say which moves are meant. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:28`](#err4f6-textxt-28) 4f6.41 line 8 after {\eq(67)} (18.08.13) | `v4f6:7.2.2.2:eq-67` | bug, math | 2018-08-13 | [Lookahead (for SAT branching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/lookahead-sat-solving/) | (observed) | In the worked heuristic-score computation after (67), the product h(3)h(6) becomes h(4)h(6). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:29`](#err4f6-textxt-29) 4f6.41 lines 4--8 after {\eq(67)} (19.04.27) | `v4f6:7.2.2.2:eq-67` | bug, math | 2019-04-27 | [Lookahead (for SAT branching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/lookahead-sat-solving/) | (observed) | Lines 4-8 after (67): the products in the worked heuristic computation take complemented literals (h(2-bar)h(3-bar), h(3-bar)h(5-bar), ...) and an equals sign becomes approximately-equals. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:30`](#err4f6-textxt-30) 4f6.42 line 5 after {\eq(70)} (19.10.01) | `v4f6:7.2.2.2:eq-70` | bug, math | 2019-10-01 | [Lookahead (for SAT branching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/lookahead-sat-solving/) | (observed) | Adds a missing term h(3-bar)h(4-bar) to the heuristic sum five lines after (70). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:31`](#err4f6-textxt-31) 4f6.43 in {\eq(71)} (20.10.21) | `v4f6:7.2.2.2:eq-71` | bug, math | 2020-10-21 | [Lookahead (for SAT branching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/lookahead-sat-solving/) | (observed) | Corrects the index range in display (71): the condition 1 < j < E becomes 1 <= j < E. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:32`](#err4f6-textxt-32) 4f6.43 line 1 after {\eq(71)} (20.07.09) | `v4f6:7.2.2.2:eq-71` | bug, typo | 2020-07-09 | [Lookahead (for SAT branching)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/lookahead-sat-solving/) | (observed) | Plural fix on the line after (71): 'proto truth' becomes 'proto truths'. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:33`](#err4f6-textxt-33) 4f6.44 in step X2 (20.07.09) | `v4f6:7.2.2.2:alg-X` | bug, algorithm | 2020-07-09 | [Algorithm 7.2.2.2X (Lookahead for Algorithm L)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/algorithm-7-2-2-2x/) | (observed) | Step X2 of Algorithm X now assigns N <- n - F as a separate action and explicitly zeroes VAL[l] for each free literal before computing its rough score h(l) by (65). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:34`](#err4f6-textxt-34) 4f6.44 line 6 of step X3 (20.01.14) | `v4f6:7.2.2.2:alg-X` | bug, algorithm | 2020-01-14 | [Algorithm 7.2.2.2X (Lookahead for Algorithm L)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/algorithm-7-2-2-2x/) | (observed) | Reverses a comparison in step X3 of Algorithm X: candidates are those whose rating is less than, not greater than, the threshold. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:35`](#err4f6-textxt-35) 4f6.44 line 3 of step X7 (20.11.07) | `v4f6:7.2.2.2:alg-X` | amendment, algorithm | 2020-11-07 | [Algorithm 7.2.2.2X (Lookahead for Algorithm L)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/algorithm-7-2-2-2x/) | (observed) | Adds a warning '(beware of overflow)' to the test BASE + 2S >= PT in step X7 of Algorithm X. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:36`](#err4f6-textxt-36) 4f6.46 line 1 of step Y3 (20.01.30) | `v4f6:7.2.2.2:alg-Y` | bug, algorithm | 2020-01-30 | [Algorithm 7.2.2.2Y (Double lookahead for Algorithm X)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/algorithm-7-2-2-2y/) | (observed) | Step Y3 of Algorithm Y indexes LL and LO by the hatted subscript (j-hat) rather than j. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:37`](#err4f6-textxt-37) 4f6.46 in step Y7 (20.11.11) | `v4f6:7.2.2.2:alg-Y` | bug, algorithm | 2020-11-11 | [Algorithm 7.2.2.2Y (Double lookahead for Algorithm X)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/algorithm-7-2-2-2y/) | (observed) | Step Y7 of Algorithm Y is relabelled '[Assume also l.]' (instead of making l-hat-0 false) and no longer resets l, only T <- DT. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:38`](#err4f6-textxt-38) 4f6.46 in step Y8 (20.01.30) | `v4f6:7.2.2.2:alg-Y` | bug, algorithm | 2020-01-30 | [Algorithm 7.2.2.2Y (Double lookahead for Algorithm X)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/algorithm-7-2-2-2y/) | (observed) | Step Y8 of Algorithm Y must also restore BASE <- LBASE before setting CONFLICT <- X13 and exiting. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:39`](#err4f6-textxt-39) 4f6.51 the line after {\eq(82)} (19.08.12) | `v4f6:7.2.2.2:eq-82` | amendment, bibliography | 2019-08-12 | [Random k-SAT](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/random-k-sat/), [Satisfiability threshold (phase transition of random k-SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/sat-threshold/) | (observed) | Adds a citation (M. Hajiaghayi and G. B. Sorkin, arXiv math/0310193, 2003) ahead of Kaporis et al. in the bracketed references after (82) on random 3SAT thresholds. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:40`](#err4f6-textxt-40) 4f6.51 line $-9$ (18.04.05) | `v4f6:p51:l-9` | amendment, bibliography | 2018-04-05 | [Random k-SAT](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/random-k-sat/), [Satisfiability threshold (phase transition of random k-SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/sat-threshold/) | (observed) | Fills in the page numbers (59-68) for a STOC 2015 paper previously cited as 'to appear'. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:41`](#err4f6-textxt-41) 4f6.52 line 6 after {\eq(84)} (21.11.11) | `v4f6:7.2.2.2:eq-84` | bug, cross-ref | 2021-11-11 | – | (observed) | Corrects a forward reference to Karp's theorems from Section 7.4.1 to Section 7.4.4. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:42`](#err4f6-textxt-42) 4f6.55 replacement for Fig.~91 {(formerly Fig.~48)} (16.02.10) | `v4f6:7.2.2.2:fig-48` | bug, figure | 2016-02-10 | – | (observed) | Replaces the illustration at page 55, printed as Fig. 48 and now numbered Fig. 91, with a corrected drawing. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:43`](#err4f6-textxt-43) 46.57 line 10 (20.04.22) | `v4f6:p57:l10` | amendment, math | 2020-04-22 | [Resolution (inference rule on clauses)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/resolution-rule/) | (provisional) | Swaps the order of two clauses in a list on page 57 (1-bar 2-bar 3-bar and 1-bar 2 4-bar); Knuth's head misprints the work code as '46' for '4f6'. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:44`](#err4f6-textxt-44) 4f6.65 replacement for last line of Table 3 (22.06.21) | `v4f6:7.2.2.2:table-3` | bug, table | 2022-06-21 | [Conflict-driven clause learning (CDCL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/conflict-driven-clause-learning/), [Clause learning (conflict analysis)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/clause-learning/) | (observed) | Replaces the last line of Table 3 with a note spelling out the previously learned clause denoted ** (seventeen literals). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:45`](#err4f6-textxt-45) 4f6.66 line $-2$ or $-1$ (19.06.16) | `v4f6:p66:l-2` | bug, cross-ref | 2019-06-16 | – | (observed) | Corrects a cross-reference at the foot of page 66 from exercise 261 to exercise 265. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:46`](#err4f6-textxt-46) 4f6.66 new sentence at bottom of page (18.03.15) | `v4f6:p66` | amendment, new-text | 2018-03-15 | [Conflict-driven clause learning (CDCL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/conflict-driven-clause-learning/) | (observed) | Adds a sentence at the bottom of page 66: the 'reason' for a literal's current value is kept in a variable R_l. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:47`](#err4f6-textxt-47) 4f6.67 lines 10 and 22 (18.05.06) | `v4f6:p67:l10` | improvement, notation | 2018-05-06 | – | (observed) | Names the conflict count M = 100 explicitly in two places, writing rho^-M = rho^-100 for the scaling factor. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:48`](#err4f6-textxt-48) 4f6.68 line $-2$ (19.04.21) | `v4f6:7.2.2.2:alg-C` | bug, algorithm | 2019-04-21 | [Algorithm 7.2.2.2C (Satisfiability by CDCL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/algorithm-7-2-2-2c/), [Conflict-driven clause learning (CDCL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/conflict-driven-clause-learning/) | (observed) | Corrects an assignment on the last lines of page 68 (Algorithm C): the trail gets the complemented literal, and the variable's VAL is set to 2d plus the literal's sign bit. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:49`](#err4f6-textxt-49) 4f6.74 in {\eq(124)} (19.12.16) | `v4f6:7.2.2.2:eq-124` | amendment, math | 2019-12-16 | – | (observed) | Deletes the condition 'm_j > 0 and' from display (124). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:50`](#err4f6-textxt-50) 4f6.80 line 14 (17.05.17) | `v4f6:p80:l14` | amendment, wording | 2017-05-17 | – | (observed) | Says the method focuses on clauses whose variables need attention, rather than on the variables themselves. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:51`](#err4f6-textxt-51) 4f6.80 line 22 (17.05.17) | `v4f6:p80:l22` | amendment, wording | 2017-05-17 | [Random k-SAT](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/random-k-sat/) | (observed) | Extends a sentence about the problem being tackled to cover also the case N = infinity. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:52`](#err4f6-textxt-52) 4f6.86 line 2 of the proof of Theorem F (22.06.21) | `v4f6:7.2.2.2:thm-F` | bug, math | 2022-06-21 | – | (observed) | Fixes line 2 of the proof of Theorem F: both sides of the trace-sum identity gain the product factors (alpha-beta on the left, gamma on the right) that had been dropped. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:53`](#err4f6-textxt-53) 4f6.86 bottom line (17.02.02) | `v4f6:p86:l-1` | bug, typo | 2017-02-02 | – | (observed) | At the bottom of page 86, '(this is,' becomes '(that is,'. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:54`](#err4f6-textxt-54) 4f6.94 new paragraph at bottom of page (19.04.28) | `v4f6:p94` | amendment, new-text | 2019-04-28 | [Algorithm 7.2.2.2S (survey propagation SAT solver)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/algorithm-7-2-2-2s/) | (observed) | Adds a paragraph: results improve further if step S8 may backtrack, resetting less-biased variables, citing Marino, Parisi and Ricci-Tersenghi (Nature Communications, 2016). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:55`](#err4f6-textxt-55) 4f6.95 line $-5$ (21.03.14) | `v4f6:p95:l-5` | improvement, typo | 2021-03-14 | – | (observed) | 'so-called because' loses its hyphen. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:56`](#err4f6-textxt-56) 4f6.96 bottom two lines (18.07.03) | `v4f6:p96:l-2` | improvement, wording | 2018-07-03 | – | (observed) | Rewrites the last two lines of page 96 to say the cited paper introduced important special cases letting many of the pq potential clauses be omitted. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:57`](#err4f6-textxt-57) 4f6.113 line 5 (18.07.17) | `v4f6:7.2.2.2:eq-192` | bug, math | 2018-07-17 | – | (observed) | In the conditions just after (192), the strict inequalities i_k < j_k become i_k <= j_k. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:58`](#err4f6-textxt-58) 4f6.114 problem D5 (18.07.17) | `v4f6:p114` | improvement, notation | 2018-07-17 | – | (observed) | In the description of test problem D5, the symbol x-prime becomes a plain times sign. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:59`](#err4f6-textxt-59) 4f6.118 line 27 (17.05.17) | `v4f6:p118:l27` | amendment, wording | 2017-05-17 | – | (observed) | Specifies the parameters (N = 50n, p = .4) of the tests on page 118. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:60`](#err4f6-textxt-60) 4f6.121 lines $-15$ through $-13$ (17.05.31) | `v4f6:p121:l-15` | amendment, history | 2017-05-31 | [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/backtracking/) | (observed) | Revises a comparison on page 121: the reference method becomes the backtrack method of exercise 7.2.2-21 instead of dancing links, and its timings change (7.2 to 4 teramems, 90 to 50 minutes). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:61`](#err4f6-textxt-61) 4f6.121 line $-12$ (18.07.17) | `v4f6:p121:l-12` | improvement, wording | 2018-07-17 | – | (observed) | Changes the verb 'trumps' to 'trounces' in the comparison of solvers on page 121. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:62`](#err4f6-textxt-62) 4f6.125 the line after {\eq(193)} (19.05.25) | `v4f6:7.2.2.2:eq-193` | improvement, wording | 2019-05-25 | – | (observed) | On the line after (193), 'these defaults' becomes 'those defaults' (parameter tuning). Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:63`](#err4f6-textxt-63) 4f6.126 line 16 (18.07.17) | `v4f6:p126:l16` | bug, notation | 2018-07-17 | – | (observed) | Drops the subscripts i from the tuple of tuned parameters (alpha, rho, ..., psi) on page 126. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:64`](#err4f6-textxt-64) 4f6.129 line 11 (21.02.07) | `v4f6:p129:l11` | improvement, typo | 2021-02-07 | [Conflict-driven clause learning (CDCL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/concepts/conflict-driven-clause-learning/) | (observed) | In the history, the adjective 'conflict-driven' loses its hyphen. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:65`](#err4f6-textxt-65) 4f6.130 line $-18$ (21.02.07) | `v4f6:p130:l-18` | improvement, typo | 2021-02-07 | – | (observed) | 'first order logic' gains a hyphen: 'first-order logic'. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:66`](#err4f6-textxt-66) 4f6.131 line $-14$ (16.07.09) | `v4f6:p131:l-14` | bug, history | 2016-07-09 | – | (observed) | Corrects the history: the 1992 benchmarks were problems, not programs. Incorporated: unknown (the file gives no incorporation note). |
+| [`err4f6.textxt:67`](#err4f6-textxt-67) 4f6.132 line 23 (16.08.23) | `v4f6:p132:l23` | bug, history | 2016-08-23 | – | (observed) | Corrects the name of a branching heuristic in the history to 'Independent Decaying Sum' (it had been printed 'Independent Decreasing Sum'). Incorporated: unknown (the file gives no incorporation note). |
+
 ### Rows for 141
 
 | Erratum | Where | Kind | Date | Concepts | Standing | Summary |
@@ -51853,15 +52256,15 @@ Each row locates one of Knuth's errata heads in a section and item, classifies i
 
 # Research
 
-> The inventory's 48 investigations: their recorded findings (292), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 49 investigations: their recorded findings (298), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 48
-- **Recorded findings**: 292
-- **Tool files**: 126
+- **Investigations**: 49
+- **Recorded findings**: 298
+- **Tool files**: 130
 - **Cited by concept records**: 24
 
 ## errata-resolution
@@ -51880,6 +52283,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err4f3: every entry of Knuth's Volume 4 Fascicle 3 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/research/errata/err4f3/) | 3 observation, 1 counterexample, 1 unknown | 2 | – |
 | [err4f4-resolution: every entry of Knuth's Volume 4 Fascicle 4 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/research/errata/err4f4-resolution/) | 2 observation, 1 open-question | 3 | – |
 | [err4f5-resolution: every entry of Knuth's Volume 4 Fascicle 5 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/research/errata/err4f5-resolution/) | 4 observation | 5 | – |
+| [err4f6-resolution: every entry of Knuth's Volume 4 Fascicle 6 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/research/errata/err4f6-resolution/) | 5 observation, 1 open-question | 4 | – |
 
 ## fascicle-inventory
 
@@ -52385,6 +52789,48 @@ Executable checks and constructions kept with the investigation; each runs from 
 - [`tools/draftfind.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f5-resolution/tools/draftfind.py)
 - [`tools/entries.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f5-resolution/tools/entries.py)
 - [`tools/make_annotations.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f5-resolution/tools/make_annotations.py)
+
+
+---
+
+# err4f6-resolution: every entry of Knuth's Volume 4 Fascicle 6 errata, resolved
+
+> Investigation research/errata/err4f6-resolution/ of the knuth-fascicles inventory: 6 recorded findings, 4 tool files, and the records that cite it. Independent research, not a canonical record.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/research/errata/err4f6-resolution/
+
+Investigation `research/errata/err4f6-resolution/`.
+
+# err4f6-resolution: every entry of Knuth's Volume 4 Fascicle 6 errata, resolved
+
+- **Record**: [`research/errata/err4f6-resolution/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/errata/err4f6-resolution/)
+- **Programme**: `errata-resolution`
+- **Log**: [`research/errata/err4f6-resolution/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f6-resolution/README.md)
+- **Data files**: 1
+
+An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.
+
+## Findings
+
+An investigation's own kinds: observation, operation (an executed check), counterexample, obstruction, conjecture, oracle, theorem, derivation, gap, next (a stated next step) and others as written. From [`research/errata/err4f6-resolution/findings.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f6-resolution/findings.tsv); each row has a permalink (`#finding-1`).
+
+| No. | Kind | Finding | Evidence |
+|---|---|---|---|
+| [1](#finding-1) | observation | err4f6.textxt has 211 entry heads: 4 worked examples on page 0.666 and 207 errata (98 bugs including one \bugoverall, 80 amendments, 29 improvements, 0 plans); all 207 are resolved in inventory/errata/err4f6.textxt/. | sources/knuth/errata/err4f6.textxt; [`research/errata/err4f6-resolution/tools/entries.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f6-resolution/tools/entries.py) |
+| [2](#finding-2) | observation | The pf6a alpha-test draft (23 Sep 2015) has the same pagination as the printed v4f6 for every anchor the errata name: 125 exercise/answer citations, 10 equations, 6 algorithm steps, Theorem F, Table 3, Figs. 39 and 48 and problem D5 all fall on the cited draft page; old exercise ratings in 7 rating changes match the pf6a sidecar. The front matter differs (draft pages i and v are not the printed ones). | [`research/errata/err4f6-resolution/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f6-resolution/README.md) (Pagination); [`inventory/units/pf6a/7.2.2.2.exercises.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/pf6a/7.2.2.2.exercises.tsv) — Assumes: assumes the pdftotext rendering is faithful; one reader |
+| [3](#finding-3) | observation | Two err4f6 heads print the date (16.4.04) with a one-digit month; err4f4-resolution's entries.py merges those two entries into one; the err4f6 parser accepts one- or two-digit month and day. | sources/knuth/errata/err4f6.textxt lines 1392, 1399; [`research/errata/err4f6-resolution/tools/entries.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f6-resolution/tools/entries.py) |
+| [4](#finding-4) | observation | All 72 integrated rows of inventory/errata/err4f4.textxt/ carry work = v4f2; the errata are to v4f4 (every printed key begins 4f4.). The cause is a literal "v4f2" in research/errata/err4f4-resolution/tools/build_rows.py. Fix: change that literal to "v4f4" and rebuild. | [`inventory/errata/err4f4.textxt/*.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/errata/err4f4.textxt/*.tsv) column 5; [`research/errata/err4f4-resolution/tools/build_rows.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f4-resolution/tools/build_rows.py) |
+| [5](#finding-5) | observation | research/inventory/initial-research-surface/data/errata-heads.tsv maps the worked-example dates 76.07.04 and 89.07.14 to 2076 and 2089 (all files); real errata dates are unaffected. | [`research/inventory/initial-research-surface/data/errata-heads.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/initial-research-surface/data/errata-heads.tsv) rows *:1, *:2 |
+| [6](#finding-6) | open-question | Which err4f6 changes reached Volume 4B's first printing (2022)? err4f6 states no incorporation; comparing with err4b.textxt (no entry for a corrected passage) or with a printed 4B would settle the incorporated column for 197 rows. | [`inventory/errata/err4f6.textxt/`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/errata/err4f6.textxt/) incorporated column |
+
+## Tools
+
+Executable checks and constructions kept with the investigation; each runs from the repository as its log describes.
+
+- [`tools/build_rows.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f6-resolution/tools/build_rows.py)
+- [`tools/draftpage.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f6-resolution/tools/draftpage.py)
+- [`tools/entries.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f6-resolution/tools/entries.py)
+- [`tools/expand.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f6-resolution/tools/expand.py)
 
 
 ---
@@ -54445,7 +54891,7 @@ Counts of records actually present, per work, beside each work's declared covera
 | [v4f3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f3/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 181 | 0% (no unit records yet) |
 | [v4f4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f4/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f5/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 213 | 0% (no unit records yet) |
-| [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
+| [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 207 | 0% (no unit records yet) |
 | [v4f7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f7/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [pf0a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/pf0a/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |
 | [pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/pf0b/) | Pre-fascicle | 1 | 20 | 8 | 133 | 1 | 0 | 100% of sections (1 of 1: 7.1.1 with the 7.1 opening, 13 run-in subsections, 2 algorithms in the text, 2 in exercises and 3 in answers, 13 theorems/lemmas/corollaries, Figs. 6-8, Tables 1-5, 133 exercises in a sidecar; 27 new concept records and 4 enriched, with operative content; every printed count of Tables 3-5 for n <= 5 and most n = 6 entries recomputed exactly) |

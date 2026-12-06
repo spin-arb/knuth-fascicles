@@ -28,6 +28,14 @@ Named on Knuth's programs page as 'WalkSAT'; his implementation is SAT8.
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:160`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-160) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 242, in answer 302 | algorithm | Replaces the end of answer 302 with a rewritten step W4 [Choose l] of Algorithm W, computing the choice with g <- [U >= p] and a running minimum. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

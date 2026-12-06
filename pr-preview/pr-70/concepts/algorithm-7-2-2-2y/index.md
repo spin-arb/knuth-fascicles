@@ -58,6 +58,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:36`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-36) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 46, line 1 of step Y3 | algorithm | Step Y3 of Algorithm Y indexes LL and LO by the hatted subscript (j-hat) rather than j. | (observed) |
+| [`err4f6.textxt:37`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-37) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 46, in step Y7 | algorithm | Step Y7 of Algorithm Y is relabelled '[Assume also l.]' (instead of making l-hat-0 false) and no longer resets l, only T <- DT. | (observed) |
+| [`err4f6.textxt:38`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-38) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 46, in step Y8 | algorithm | Step Y8 of Algorithm Y must also restore BASE <- LBASE before setting CONFLICT <- X13 and exiting. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

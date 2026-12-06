@@ -66,6 +66,17 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:136`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-136) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 221, replacement for last line of answer 195 | bibliography | Replaces the last line of answer 195 with a citation of Coja-Oghlan and Panagiotou, Advances in Math. 288 (2016), 985-1068. | (observed) |
+| [`err4f6.textxt:39`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-39) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 51, the line after {\eq(82)} | bibliography | Adds a citation (M. Hajiaghayi and G. B. Sorkin, arXiv math/0310193, 2003) ahead of Kaporis et al. in the bracketed references after (82) on random 3SAT thresholds. | (observed) |
+| [`err4f6.textxt:40`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-40) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 51, line $-9$ | bibliography | Fills in the page numbers (59-68) for a STOC 2015 paper previously cited as 'to appear'. | (observed) |
+| [`err4f6.textxt:51`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-51) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 80, line 22 | wording | Extends a sentence about the problem being tackled to cover also the case N = infinity. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

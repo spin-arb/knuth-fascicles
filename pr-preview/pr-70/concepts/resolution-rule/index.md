@@ -71,6 +71,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:43`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/errata/#err4f6-textxt-43) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-70/works/v4f6/) | p. 57, line 10 | math | Swaps the order of two clauses in a list on page 57 (1-bar 2-bar 3-bar and 1-bar 2 4-bar); Knuth's head misprints the work code as '46' for '4f6'. | (provisional) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
