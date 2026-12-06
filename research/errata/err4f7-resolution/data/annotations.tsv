@@ -1,0 +1,338 @@
+ord	unit	item	nature	concepts	incorporated	standing	summary	unrecorded_targets
+5	v4f7:preface	v4f7:pv	new-text	none	unknown	provisional	Adds a sentence to the preface acknowledgments crediting one contributor with many improvements in 2026.	
+6	v4f7:7.4.1.2	v4f7:pvi:l5	cross-ref	none	unknown	provisional	Updates the pointer to pre-fascicle 12a from its PostScript file name to the PDF file name.	
+7	v4f7:7.4.1.2	v4f7:pviii:l13	cross-ref	algorithm-7-4-1-2t	unknown	observed	Renumbers a forward reference to an exercise of Section 7.4.1.2 (from 50 to 60) in the strong-components foretaste.	
+8	v4f7:7.4.1.2	v4f7:pviii:l-11	algorithm	algorithm-7-4-1-2t	unknown	observed	Drops ROOT from the list of vertex pointer variables used by Tarjan's strong-components algorithm (Algorithm T).	
+9	v4f7:7.4.1.2	v4f7:pviii:l-4	algorithm	algorithm-7-4-1-2t	unknown	observed	Removes the assignment to ROOT from a step of Algorithm T, leaving only the moves to w and the PARENT sentinel.	
+10	v4f7:7.4.1.2	v4f7:pix:l3	algorithm	algorithm-7-4-1-2t	unknown	observed	Replaces the comparison with ROOT by a comparison with w in the step of Algorithm T that tests for the last component, completing the removal of ROOT.	
+11	v4f7:7.5.1	v4f7:pix:l20	cross-ref	none	unknown	provisional	Updates the pointer to pre-fascicle 14a from its PostScript file name to the PDF file name.	
+12	v4f7:7.5.1	v4f7:pix:l-9	algorithm	algorithm-7-5-1h	unknown	observed	Changes two data-structure ranges in the Hopcroft-Karp foretaste: one index now starts at 0, and the level stack STACK[l] is replaced by an array BOY[l] indexed from 1 to min(M,N).	
+13	v4f7:7.5.1	v4f7:px:l3	algorithm	algorithm-7-5-1h	unknown	observed	Adds GLINK to the list of arrays that describe the bipartite graph for Algorithm H.	
+14	v4f7:7.5.1	v4f7:7.5.1:alg-H	algorithm	algorithm-7-5-1h	unknown	observed	Renames the array STACK to BOY in line 13 of page x and in step H12 of Algorithm H.	
+15	v4f7:7.5.1	v4f7:7.5.1:alg-H	algorithm	algorithm-7-5-1h	unknown	observed	Renames STACK to BOY at six places in steps H15-H17 of Algorithm H.	
+16	v4f7:front-matter	v4f7:pxiii	new-text	none	unknown	provisional	Adds a contents entry for a new back-matter section, 'Breaking News', on page 283.	
+17	v4f7:7.2.2.3	v4f7:p3:l-10	math	none	unknown	provisional	Replaces seven lines about constant relations with a corrected example: a structure with one constant binary relation on two special vertices, whose homomorphisms to a two-element equality/inequality structure decide reachability-type properties.	
+18	v4f7:7.2.2.3	v4f7:p10:l-15	wording	none	unknown	observed	Inserts 'the' before 'adjacent faces' in the line-labeling discussion.	
+19	v4f7:7.2.2.3	v4f7:7.2.2.3:eq-22	math	none	unknown	observed	Corrects one pair in a listed set of two-letter labels five lines after (22) (bc becomes bd).	
+20	v4f7:7.2.2.3	v4f7:7.2.2.3:eq-30	math	none	unknown	observed	Repairs a geometric argument after (30): three non-parallel planes need not meet in a point, so the text now argues via their pairwise intersection lines meeting at a common point.	
+21	v4f7:7.2.2.3	v4f7:p17:l-18	wording	none	unknown	observed	Changes 'including' isolated vertices to 'appending' them in the graph-labeling discussion.	
+22	v4f7:7.2.2.3	v4f7:7.2.2.3:eq-40	math	none	unknown	observed	Replaces the symmetry-breaking inequalities of display (40) by a corrected chain on the first column and comparisons of x11 with every last-column variable.	
+23	v4f7:7.2.2.3	v4f7:p22:l-15	math	none	unknown	provisional	Corrects the cyclic neighbour index in an absolute-difference constraint from (j-1) mod r to (j mod r)+1.	
+24	v4f7:7.2.2.3	v4f7:p25:l-6	math	none	unknown	observed	Corrects the number of equivalent labelings of the example graceful digraph from 156 to 1872; independently confirmed by research/verify/graceful-digraphs-err4f7.	graceful-labeling
+25	v4f7:7.2.2.3	v4f7:p26:l-11	math	none	unknown	observed	Corrects the count of graceful digraphs among the 1540944 six-vertex digraphs from 844161 to 844164; recomputed in research/verify/graceful-digraphs-err4f7, which finds the new value assumes isolated vertices need no label.	graceful-labeling
+26	v4f7:7.2.2.3	v4f7:7.2.2.3:eq-50	math	none	unknown	observed	Strengthens a claim four lines above (50) from subgraph to induced subgraph of the fivefold Cartesian power of K26.	
+27	v4f7:7.2.2.3	v4f7:p36:l7	math	none	unknown	observed	Reverses the direction of two mapping phrases on lines 7 and 22 of page 36 (s to v, and s to u with t to v).	
+28	v4f7:7.2.2.3	v4f7:p36:l-8	math	none	unknown	observed	Corrects a count of other targets from 17 to 20.	
+29	v4f7:7.2.2.3	v4f7:p37	bibliography	none	unknown	provisional	Extends a citation with a later journal paper (Artificial Intelligence 352, 2026).	
+30	v4f7:7.2.2.3	v4f7:p41:l17	math	none	unknown	observed	Corrects the subscripts of a quadruple of variables in the CSP-to-SAT discussion (u0u1v0v1 becomes u2u1v2v1).	
+31	v4f7:7.2.2.3	v4f7:p42:l-6	wording	none	unknown	observed	Qualifies a statement about running times: most, rather than all, of the timings improve.	
+32	v4f7:7.2.2.3	v4f7:p43:l9	notation	none	unknown	observed	Moves a subscript-2 marker inside the parentheses of a quoted major deduction.	
+33	v4f7:7.2.2.3	v4f7:p44:l-16	math	none	unknown	provisional	Corrects a reported running time from 249 to 240 megamems.	
+34	v4f7:7.2.2.3	v4f7:p45	math	none	unknown	provisional	Corrects an estimated node count on the bottom line from about 10^17 to about 10^27.	
+35	v4f7:7.2.2.3	v4f7:p48:l8	math	satisfiability-problem	unknown	provisional	Replaces lines 8-10 of page 48 with a corrected count of preclusion clauses and a revised display (86) of the two extra clauses in a SAT encoding of a general relation.	
+36	v4f7:7.2.2.3	v4f7:p50:l-12	new-text	none	unknown	observed	Adds a sentence defining when a binding is called active.	
+37	v4f7:7.2.2.3	v4f7:p54:l7	math	none	unknown	provisional	Corrects a node count from 193,021,021 to 193,032,021.	
+38	v4f7:7.2.2.3	v4f7:p54:l-9	wording	xcc-problem	unknown	observed	Rewords 'secondary items of o union o-prime' as the secondary items of o and of o-prime.	
+39	v4f7:7.2.2.3	v4f7:p55:l13	cross-ref	none	unknown	observed	Corrects a cross-reference from exercise 95 to exercise 100.	
+40	v4f7:7.2.2.3	v4f7:p55:l-5	math	none	unknown	provisional	Removes the value 4 from a listed domain {0,...,4}.	
+41	v4f7:7.2.2.3	v4f7:p56:l-8	bibliography	none	unknown	observed	Replaces the URL of the radio-link frequency assignment (RLFAP) benchmark archive with a newer host.	
+42	v4f7:7.2.2.3	v4f7:p63:l3	cross-ref	dancing-cells	unknown	observed	Adds exercise 315 to a cross-reference near the top of page 63 and adds 'at a dangerous time' to a statement about domains becoming empty.	
+43	v4f7:7.2.2.3	v4f7:7.2.2.3:eq-123	notation	dynamic-variable-ordering	unknown	observed	Changes the equality sign at the left of (123) to an assignment arrow for the quantity FR(i).	
+44	v4f7:7.2.2.3	v4f7:p69:l-13	math	none	unknown	observed	Adjusts three reported figures on page 69: node count, speed-up factor and the upper end of a time range.	
+45	v4f7:7.2.2.3	v4f7:p72:l-12	math	xcc-problem	unknown	provisional	Changes the index range of the array SS from s < T0 to s <= T0.	
+46	v4f7:7.2.2.3	v4f7:7.2.2.3:eq-130	table	none	unknown	observed	Replaces two 'best FC' entries in the benchmark table (130) with new heuristic, time and node figures.	
+47	v4f7:7.2.2.3	v4f7:p73	cross-ref	none	unknown	observed	Revises the footnote's reference to heuristics in Algorithm B: they modify Algorithm B as in (125) rather than (120).	
+48	v4f7:7.2.2.3	v4f7:p74:l12	table	none	unknown	observed	Corrects the lists of benchmark problem letters on three lines near the middle of page 74.	
+49	v4f7:7.2.2.3	v4f7:p78:l16	typo	none	unknown	observed	Fixes 'a small as possible' to 'as small as possible'.	
+50	v4f7:7.2.2.3	v4f7:p79:l4	typo	none	unknown	observed	Unhyphenates 'no-three-in-a-line' to 'no three in a line'.	
+51	v4f7:7.2.2.3	v4f7:7.2.2.3:eq-140	math	none	unknown	observed	Adds the condition that the chosen domain element must not lie in a bad component, in the line before (140) on max-closed constraints.	
+52	v4f7:7.2.2.3	v4f7:7.2.2.3:eq-140	wording	none	unknown	observed	Changes 'connection' to 'correspondence' (alongside 'two-fan') three lines after (140).	
+53	v4f7:7.2.2.3	v4f7:p84:l5	wording	none	unknown	observed	Replaces the quoted phrase 'blow up' by the plain word 'explode'.	
+54	v4f7:7.2.2.3	v4f7:7.2.2.3:thm-R	math	none	unknown	observed	Corrects the statement of Theorem R: after achieving path consistency one must also delete all-zero rows and columns of the constraint matrices.	
+55	v4f7:7.2.2.3	v4f7:7.2.2.3:thm-R	new-text	none	unknown	observed	Replaces the paragraph after the proof of Theorem R with a worked example: a three-variable CSP on the domain {0,1,2} whose three binary constraint matrices are given explicitly.	
+56	v4f7:7.2.2.3	v4f7:p86:l-3	history	none	unknown	observed	Corrects the programming language named in a footnote from ML to CPL.	
+57	v4f7:7.2.2.3	v4f7:p89:l2	typo	none	unknown	observed	Fixes 'that fact that' to 'the fact that'.	
+58	v4f7:7.2.2.3	v4f7:7.2.2.3:eq-161	math	none	unknown	observed	Restricts a count of the form k times d factorial, two lines before (161), to the case d > 2.	
+59	v4f7:7.2.2.3	v4f7:p92:l-5	math	none	unknown	observed	Corrects the ground set in the definition of a polarity closure (x ranges over A rather than X).	
+60	v4f7:7.2.2.3	v4f7:p100:l2	math	none	unknown	observed	Corrects the term 'uniform polymorphism' to 'unanimity polymorphism'.	
+61	v4f7:7.2.2.3	v4f7:7.2.2.3:lemma-M	cross-ref	none	unknown	observed	Corrects a forward reference after the proof of Lemma M: the construction is for use in Algorithm M, not Theorem M.	
+62	v4f7:7.2.2.3	v4f7:p104	new-text	none	unknown	observed	Replaces a loosely stated condition after Lemma M with a new definition: a Maltsev stub is called compact when it has no more tuples than forkings, a local condition that keeps it polynomially small.	compact-maltsev-stub
+63	v4f7:7.2.2.3	v4f7:7.2.2.3:eq-202	math	none	unknown	observed	Replaces the set P'_3 displayed in (202) with a corrected list of eleven 9-digit ternary tuples.	
+64	v4f7:7.2.2.3	v4f7:p108:l-10	wording	none	unknown	observed	Softens 'rho stands for' to 'rho suggests' in the history section.	
+65	v4f7:7.2.2.3	v4f7:p109	history	none	unknown	observed	Extends a historical remark about per-(variable, value) data with the reason: it replaces lists of supported values and simplifies the implementation.	
+66	v4f7:7.2.2.3	v4f7:p110:l-8	bibliography	none	unknown	observed	Corrects the page ranges of two 1969 Kibernetika articles cited in the history section.	
+67	v4f7:7.2.2.3	v4f7:p111:l26	history	none	unknown	observed	Adds a sentence crediting the definition of compact Maltsev stub to a 2026 proposal by Shisheng Li.	compact-maltsev-stub
+68	v4f7:7.2.2.3	v4f7:p112:l-19	math	none	unknown	provisional	Corrects three integer ranges on line -19 of page 112 ([1..4], [1..1], [3..4] become [1..6], [1..3], [4..6]).	
+69	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-12	notation	none	unknown	observed	Changes G_k(z) to calligraphic G_k(z) twice in exercise 12(d).	
+70	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-21	exercise	none	unknown	observed	Raises the difficulty rating of exercise 21 from 21 to 22.	
+71	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-22	exercise	none	unknown	observed	Reorders a five-number tuple in line 4 of exercise 22.	
+72	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-28	exercise	none	unknown	observed	Raises the rating of exercise 28 from M27 to M37.	
+73	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-29	exercise	none	unknown	observed	Raises the rating of exercise 29 from 24 to 34.	
+74	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-39	exercise	none	unknown	observed	Corrects a geometric condition near the start of exercise 39: distance from v0 to faces of X not containing v0, rather than to other vertices.	
+75	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-47	exercise	none	unknown	observed	Corrects the argument order of the second alternative on the last line of exercise 47 (Y(c,b,a) instead of Y(a,b,c)).	
+76	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-62	exercise	none	unknown	observed	Rewrites two small arithmetic illustrations in exercise 62 (30 as 6 times 5; 25 as a palindromic sum of 1 to 5 and back).	
+77	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-74	exercise	none	unknown	observed	Restates exercise 74 for 2m points instead of n points.	
+78	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-78	exercise	none	unknown	observed	Raises the rating of exercise 78 from 21 to 22 and changes its two questions from cases of r to cases of n (n = 6 and n > 6).	
+79	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-104	exercise	none	unknown	observed	Adds the upper bound m > k to the hypothesis k >= m/2 in exercise 104(f).	
+80	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-106	exercise	none	unknown	observed	Lowers the rating of exercise 106 from HM46 to HM43.	
+81	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-109	exercise	none	unknown	observed	Revises exercise 109: rating M23 becomes M25, the n-cube is named G, the cited equation of 7.2.1.1 changes from (4) to (9), and the index 2^n becomes 2^e in the stated assumption.	
+82	v4f7:7.2.2.3	v4f7:p123:l3	math	none	unknown	provisional	Reorders three expressions in a list on line 3 of page 123.	
+83	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-137	exercise	none	unknown	observed	Corrects the indices of the differences counted in exercise 137(d) (a_i - a_j for i != j).	
+84	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-154	exercise	none	unknown	observed	Raises the rating of exercise 154 from 18 to 19.	
+85	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-163	exercise	none	unknown	observed	Adds the hypothesis m > 2 to exercise 163.	
+86	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-168	new-exercise	none	unknown	observed	Replaces exercises 168 and 169 with new versions about embedding a graph via its subdivided acyclic digraph (whether G embeds in H iff their subdivision digraphs do).	
+87	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-173	new-exercise	none	unknown	observed	Replaces exercise 173 with a question on why a reduced target graph from BRAIN83 with two halves joined by two edges almost rules out embedding Chvatal's graph (52).	
+88	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-175	exercise	none	unknown	observed	Rewrites the last two lines of exercise 175 with the full list of edge families (modulo k/3) defining the graph, identifying (52) as Chvatal's graph.	
+89	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-185	exercise	strong-component	unknown	observed	Restates the conclusion of exercise 185: the strong component containing y_j contains neither x_i nor bottom.	
+90	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-193	new-exercise	none	unknown	observed	Replaces exercise 193 with a question on the meaning of the supplemental label for a path pattern and on expressing degrees in the square of G.	
+91	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-196	exercise	none	unknown	observed	Replaces line 2 of exercise 196 with two cases given by small pictured patterns S and values of k.	
+92	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-201	exercise	none	unknown	observed	Raises the rating of exercise 201 from 22 to 24.	
+93	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-205	exercise	none	unknown	observed	Raises the rating of exercise 205 from 22 to 24.	
+94	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-213	exercise	none	unknown	observed	Lowers the rating of exercise 213 from 34 to 30.	
+95	v4f7:7.2.2.3	v4f7:p135	exercise	none	unknown	observed	Reshuffles exercises 213-215: deletes the feedback-vertex-set exercise 215, renumbers 214 as 215 and splits 213(f) off as a new exercise 214 (with knock-on changes to answers on pages 205-206).	
+96	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-223	exercise	none	unknown	observed	Adds the hypothesis n > 1 to exercise 223.	
+97	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-227	exercise	none	unknown	observed	Marks exercise 227 with Knuth's x flag (the bug/attention marker) before its number.	
+98	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-231	exercise	none	unknown	observed	Lowers the rating of exercise 231 from M46 to M30.	
+99	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-237	exercise	none	unknown	observed	Adds the assumption d > 2 at the end of exercise 237.	
+100	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-238	exercise	none	unknown	observed	Corrects a subscript at the end of exercise 238(b) from n+1 to n.	
+101	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-278	new-exercise	none	unknown	observed	Replaces exercise 278 with a symmetry question: the expected cost of the improved algorithm of exercise 277(b) on random d by d' matrices is symmetric in d and d'.	
+102	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-279	cross-ref	none	unknown	observed	Corrects a cross-reference in exercise 279 from exercise 268 to 269.	
+103	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-280	exercise	binary-decision-diagram	unknown	observed	Adds a part (d) to exercise 280 relating a count to thin BDDs (exercise 7.1.4-174).	
+104	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-290	exercise	none	unknown	observed	Changes 'until reaching' to 'until just before reaching' in exercise 290.	
+105	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-293	exercise	none	unknown	observed	Raises the rating of exercise 293 from 24 to 29.	
+106	v4f7:7.2.2.3	v4f7:p143:l5	math	none	unknown	observed	Corrects a subscript on line 5 of page 143 (a_{t+1} becomes a_{l+1}).	
+107	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-339	typo	none	unknown	observed	Inserts the missing 'be' in 'can be accompanied' in exercise 339.	
+108	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-339	exercise	none	unknown	observed	Corrects an index in exercise 339 (SIZE(23) becomes SIZE(24)), consistent with a shifted item position.	
+109	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-344	exercise	none	unknown	observed	Renames the 'trigger stack' of an option to its 'fixit stack' in exercise 344.	
+110	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-381	exercise	none	unknown	observed	Adds Knuth's x flag in front of exercise 381 (rating unchanged at M24).	
+111	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-383	exercise	none	unknown	observed	Removes the x flag from exercise 383 and changes its rating from 40 to 41.	
+112	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-396	typo	none	unknown	observed	Fixes the article 'a n-ary relation' to 'an n-ary relation' in exercise 396.	
+113	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-401	exercise	none	unknown	observed	Restricts exercise 401 to ternary polymorphisms rather than all polymorphisms.	
+114	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-404	exercise	none	unknown	observed	Ties exercise 404 explicitly to display (153).	
+115	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-405	exercise	none	unknown	observed	Ties exercise 405 explicitly to display (155).	
+116	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-461	exercise	none	unknown	observed	Corrects 'unary operations' to 'unary relations' in exercise 461.	
+117	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-487	new-exercise	none	unknown	observed	Adds new exercise 487 (rated 28, credited to Johan de Ruiter, 2026) about a 6 by 6 fillomino puzzle that is invariant under 180-degree rotation with digits swapped.	fillomino
+118	v4f7:7.2.2.3	v4f7:7.2.2.3:ex-488	new-exercise	none	unknown	observed	Adds new exercise 488 (rated 32, credited to Johan de Ruiter, 2026): construct a fillomino puzzle whose clues are the first 32 digits of pi.	fillomino
+119	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-2	answer	none	unknown	observed	Corrects a solution count in answer 2(b) from 48 to 45.	
+120	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-12	answer	none	unknown	observed	Revises answer 12: a new opening definition (w = z^B) in part (a), calligraphic G_k in part (d), and corrected formulas for two normalized vectors.	
+121	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-13	answer	none	unknown	observed	Replaces the first paragraph of answer 13 with corrected solution counts for the two models of the puzzle (2624 solutions, four satisfying (14); 20,358 for the second model) and an explicit smallest solution.	
+122	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-20	answer	primary-and-secondary-items	unknown	observed	Strengthens 'could be secondary' to 'should be secondary' in answer 20.	
+123	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-20	answer	none	unknown	observed	Corrects the list of items in an option shown on the last line of answer 20.	
+124	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-21	answer	none	unknown	observed	Corrects the list of items in an option shown on the next-to-last line of answer 21.	
+125	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-27	answer	none	unknown	observed	Replaces the last seven lines of answer 27 with a corrected case analysis of when faces meet badly at a vertex, listing four good cases.	
+126	v4f7:7.2.2.3	v4f7:7.2.2.3:alg-Q	algorithm	none	unknown	observed	Clarifies the tuple described after step Q3 of Algorithm Q: the coordinate x_q is omitted rather than set to zero.	
+127	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-28	answer	none	unknown	observed	Replaces the end of answer 28 with the exact 54-digit count of the 8 by 8 matrices sought, obtained by about 2.3 teramems of computation.	
+128	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-29	answer	none	unknown	observed	Corrects two expressions in answer 29 (a bound in terms of t rather than n, and a sign in a final index).	
+129	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-29	answer	none	unknown	observed	Replaces the main display and the rest of answer 29 with a new 8 by 8 example matrix and picture of its histoscape, with vertex and face counts.	
+130	v4f7:7.2.2.3	v4f7:p163	math	none	unknown	provisional	Corrects the last dimension of a (2m+1) by (2n+1) by (2t+1) array to 2t-1, on the bottom line of page 163 (answer 29 or 30).	
+131	v4f7:7.2.2.3	v4f7:p164:l2	answer	none	unknown	provisional	Replaces lines 2-10 of page 164 with a corrected procedure for marking the visible faces of cubies in a 3D array.	
+132	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-30	wording	none	unknown	observed	Changes 'square torus' to 'square doughnut' in answer 30.	
+133	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-31	answer	none	unknown	observed	Reverses a truth value (True becomes False) in line 5 of answer 31.	
+134	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-32	answer	none	unknown	observed	Replaces most of answer 32 with a corrected counting method over falling-factorial choices of distinct values per subroutine stage, with a worked size example.	
+135	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-33	math	none	unknown	observed	Corrects a subtracted term and an error bound in answer 33(c).	
+136	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-37	answer	none	unknown	observed	Updates answer 37: 14 rather than 13 signed realizations, and the follow-up question asks about more than six.	
+137	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-38	answer	none	unknown	observed	Corrects a numeric range in answer 38 from 85-120 to 149-176.	
+138	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-38	notation	none	unknown	observed	Corrects a radix in answer 38: (o1o2o3) in base 2, not base 8.	
+139	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-39	answer	none	unknown	observed	Replaces answer 39(b) with a corrected rule for computing a dihedral angle from cross products, including the sign choice for reflex interior angles.	
+140	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-40	answer	none	unknown	observed	Corrects the collinearity condition in answer 40: noncollinear edges must not satisfy both of two proportionality equations.	
+141	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-43	cross-ref	none	unknown	observed	Changes a cross-reference in answer 43 from exercise 56 to exercises 272-274.	
+142	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-47	answer	none	unknown	observed	Corrects the p = 4 condition in answer 47(b): at least three of the four sigmas must be equal.	
+143	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-47	answer	none	unknown	observed	Appends to answer 47 that two particular labelled forms (W(a,b,c) and Y(a,b,c)) are excluded.	
+144	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-44	math	none	unknown	observed	Corrects a count in answer 44 from t+6v to 4t+6v.	
+145	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-50	answer	none	unknown	observed	Adds a precondition to the free-boundary-testing algorithm of answer 50: no inner line may have both endpoints on the boundary cycle.	
+146	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-55	answer	none	unknown	observed	Corrects answer 55(c): M becomes 'M or XMX' on its first line, and n becomes q five times in the last three lines.	
+147	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-55	math	transfer-matrix-method	unknown	observed	Corrects an exponent in a trace formula in line 8 of answer 55(c).	
+148	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-58	math	none	unknown	observed	Corrects the arguments of W in the definition of w_k in answer 58.	
+149	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-59	answer	none	unknown	observed	Revises answer 59: a new illustration that is only 80% squashed replaces a 90% one, and the attribution sentence about a cube alignment is rewritten.	
+150	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-61	math	none	unknown	observed	Corrects a variable in a barycentric expression in answer 61 (z becomes x).	
+151	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-62	math	transfer-matrix-method	unknown	observed	Corrects a subscript and the coefficients of a recurrence for c_{n+1}(0,1) in answer 62.	
+152	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-63	typo	none	unknown	observed	Fixes 'will corresponds' to 'will correspond' in answer 63.	
+153	v4f7:7.2.2.3	v4f7:p172	figure	none	unknown	provisional	Corrects the third and fourth column labels of the chart at the bottom of page 172 (which of B and C contains m, and the order relation).	
+154	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-68	math	none	unknown	observed	Corrects an edge endpoint in answer 68 from 1 to 0.	
+155	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-73	algorithm	none	unknown	observed	Corrects the initialization in step P1 described in answer 73 (p starts at 1).	
+156	v4f7:7.2.2.3	v4f7:7.2.2.3:alg-P	algorithm	none	unknown	observed	Corrects steps of Algorithm P near the top of page 175: the jump target is step P5 itself, and the initial assignments are reordered with LOC set to 2 and z to 3.	
+157	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-74	answer	none	unknown	observed	Replaces answer 74 with a new proof for 2m points on a line, using perturbation to distinct coordinates and an alternating order.	
+158	v4f7:7.2.2.3	v4f7:p176:l2	math	none	unknown	provisional	Corrects a parameter in a (d, m-2d+2)-set to (d, m-2d), now on line -2 of page 175 after the preceding replacement.	
+159	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-78	answer	none	unknown	observed	Extends the case list in answer 78 with new cases (vi) and, in part (b), (vii), and says which levels each reaches.	
+160	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-80	answer	none	unknown	observed	Corrects a level number in answer 80 from 16 to 15.	
+161	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-81	answer	none	unknown	observed	Replaces answer 81 with the counts 1, 177, 12754, 164273 for n = 1-4, a pointer to an example in Fig. 108, and a note that n cannot be large (page 283).	
+162	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-85	answer	none	unknown	observed	Appends to answer 85 that when n = r = 3 the matrix may also be transposed, since K3 = C3.	
+163	v4f7:7.2.2.3	v4f7:p177:l2	math	none	unknown	provisional	Corrects one number in each of two rows of a numeric display (22 becomes 23, 39 becomes 38), now ending page 176.	
+164	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-89	answer	none	unknown	observed	Replaces a claim in answer 89: almost every graph with four edges and at most five vertices is graceful, the sole exception being K3 plus K2.	graceful-labeling
+165	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-92	answer	none	unknown	observed	Replaces the end of answer 92 with a corrected sequence of ratios.	
+166	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-93	answer	none	unknown	observed	Updates the status note in answer 93 to 2026: the open cases are (200,16) and (243,18), and the case (192,16) has been proved impossible by Shisheng Li.	
+167	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-94	answer	none	unknown	observed	Corrects a number and adds a missing graph (4C3 plus C4) to a list in answer 94.	
+168	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-94	answer	none	unknown	observed	Reverses the order of a nine-term count sequence at the end of answer 94.	
+169	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-95	bibliography	none	unknown	observed	Corrects the year of a Janos Bolyai colloquium volume cited in answer 95 from 1976 to 1978.	
+170	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-95	answer	none	unknown	observed	Corrects a label set at the end of answer 95 and replaces its accompanying illustration.	
+171	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-97	answer	none	unknown	observed	Corrects two graph names near the end of answer 97 and replaces one graph in its array by a new one.	
+172	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-100	answer	none	unknown	observed	Corrects three array names in answer 100's description of a data structure (which of lt, lu, lv, vt is meant).	
+173	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-101	figure	none	unknown	observed	Replaces the illustration in answer 101(a).	
+174	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-106	answer	none	unknown	observed	Replaces answer 106: attributes tau(n) to Kotzig (by hand for n <= 6, 1984), gives values up to n = 8 and points to an asymptotic formula outlined on page 283.	
+175	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-109	answer	gray-binary-code	unknown	observed	Replaces answer 109(a) with a corrected parity argument on the reflected Gray code that relates labels at positions differing by 2^(n-1)+2^(n-2).	
+176	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-111	answer	none	unknown	observed	Inserts a missing vertex 6 into a path written on line 7 of answer 111.	
+177	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-114	answer	none	unknown	observed	Corrects a transformation in answer 114 (rotate by 45 degrees and shrink by root 2, not rotate by 90 degrees) and swaps the named corners.	
+178	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-115	notation	none	unknown	observed	Names the quantity m_{s+t+1} explicitly as m in line 3 of answer 115.	
+179	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-116	answer	none	unknown	observed	Adds S to the list of letters to which a remark in answer 116 applies.	
+180	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-120	answer	none	unknown	observed	Corrects 'arc labels' to 'vertex labels' in answer 120.	
+181	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-127	answer	none	unknown	observed	Corrects answer 127: the cited part is 123(a), one listed value changes from 48 to 24, and the condition d = 4 becomes d in {2,4}.	
+182	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-128	figure	none	unknown	observed	Replaces the diagram for answer 128 with one whose arcs are all reversed.	
+183	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-137	notation	none	unknown	observed	Corrects a matrix identity on line 8 of answer 137 (the transpose equals B-prime, not B).	
+184	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-137	answer	none	unknown	observed	Restates the closing claim of answer 137: no cyclic difference sets with lambda = 2 exist for 9 < n <= 10^10 except possibly for six listed values of n.	
+185	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-138	answer	none	unknown	observed	Corrects a parameter quadruple and one graph in a list in answer 138.	
+186	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-142	answer	none	unknown	observed	Deletes an erroneous comment about 43 copies of K7 from answer 142.	
+187	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-151	math	none	unknown	observed	Corrects the edge count on line 1 of answer 151 to n1...nr(n1+...+nr-r)/2 and notes the graph is (n1+...+nr-r)-regular.	
+188	v4f7:7.2.2.3	v4f7:p191:l1	math	none	unknown	provisional	Corrects an exponent in a set on line 1 of page 191 (p^3 becomes p^e).	
+189	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-151	answer	none	unknown	observed	Adds the condition y_j != z_j to a case on line 5 of answer 151.	
+190	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-155	answer	none	unknown	observed	Replaces the last paragraph of answer 155 with a pointer to new information on page 284.	
+191	v4f7:7.2.2.3	v4f7:p193:l7	math	none	unknown	provisional	Corrects a subscript on line 7 of page 193 (x_{ih} becomes x_{hk}).	
+192	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-157	math	none	unknown	observed	Corrects a set expression in answer 157 (a union of unsubscripted pairs becomes an intersection of k-subscripted pairs).	
+193	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-159	answer	none	unknown	observed	Replaces answer 159(b) with an explicit list of the five other essentially different labelings.	
+194	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-159	answer	none	unknown	observed	Corrects two symbol pairs in answer 159(f) (an ordered pair of replacement symbols, and a transition pattern 10 becomes 01).	
+195	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-164	math	none	unknown	observed	Corrects an edge count on the first line of answer 164 from 6n + C(n,2) to 6n + 2C(n,2).	
+196	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-164	math	none	unknown	observed	Makes the same edge-count correction (6n + 2C(n,2)) on the last line of answer 164.	
+197	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-168	answer	none	unknown	observed	Shortens the opening of answer 168 to fit the replaced exercise 168.	
+198	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-169	answer	none	unknown	observed	Replaces answer 169: one direction is clear, the converse fails for G = P3 and H = K3.	
+199	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-172	notation	none	unknown	observed	Renames delta to epsilon throughout answer 172 (nine changes).	
+200	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-173	answer	none	unknown	observed	Replaces the last line of answer 173 by a pointer to page 284.	
+201	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-181	math	none	unknown	observed	Corrects a product on line 2 of answer 181 from 4 times 9 to 4 times 3.	
+202	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-182	math	none	unknown	observed	Corrects a Cartesian-product factor in answer 182 from P0 to P1.	
+203	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-184	notation	none	unknown	observed	Changes a strict-embedding symbol to plain embedding in answer 184 (a pictured graph into USA).	
+204	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-185	math	none	unknown	observed	Corrects a membership statement on line -2 of answer 185: an arc from x_i to y_{j_i} is in T, not x_i itself.	
+205	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-186	math	none	unknown	observed	Corrects the ground set in answer 186(e) from {1..n} to {1..m}.	
+206	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-186	answer	none	unknown	observed	Adds the case of j belonging to no domain to the end of answer 186(g).	
+207	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-186	math	none	unknown	observed	Corrects an arc on line -9 of answer 186 (x_i to x_j, not x_i to y_j).	
+208	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-190	math	none	unknown	observed	Corrects a product in the first line of answer 190 (32 times 1 becomes 16 times 2).	
+209	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-193	answer	none	unknown	observed	Corrects the end of answer 193: the degree lies anywhere between two bounds given by the P2 and P3 supplemental labels, rather than a fixed formula.	
+210	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-194	math	none	unknown	observed	Corrects the last component of tuple (vi) in answer 194 from 2 to 0.	
+211	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-200	math	none	unknown	observed	Reverses two mapping directions in answer 200 (s to v, t to w).	
+212	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-201	algorithm	none	unknown	observed	Corrects the backtracking procedure in answer 201(b) by adding an array s with s_0 = 0 and s_l = max(s_{l-1}, l), and rewrites the remark about restoring arrays on backtrack.	
+213	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-203	math	none	unknown	observed	Corrects two graph names in answer 203 (H^S becomes G^S on lines 8 and 18).	
+214	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-205	answer	none	unknown	observed	Corrects two lists in answer 205(a) and adds a citation to N. Beluhov's 2025 arXiv generalization to leapers.	
+215	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-205	answer	none	unknown	observed	Replaces answers 205(a) and 205(b) with pointers to cases (vii)-(xv) of Fig. A-14 for extremal and n = 20 solutions.	
+216	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-205	answer	none	unknown	observed	Replaces the start of answer 205(f): case (xviii) is one of three embeddings for n = 2 and the only strict one.	
+217	v4f7:7.2.2.3	v4f7:p202:l-11	answer	none	unknown	observed	Corrects lines -11 and -10 of page 202: the zigzag path gives an optimum (not all optima) for 13 <= t <= 16.	
+218	v4f7:7.2.2.3	v4f7:7.2.2.3:fig-A-14	figure	none	unknown	observed	Replaces part (xiv) of Fig. A-14.	
+219	v4f7:7.2.2.3	v4f7:7.2.2.3:fig-A-15	figure	none	unknown	observed	Replaces the middle top grid of Fig. A-15 with a corrected numbered grid.	
+220	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-207	math	none	unknown	observed	Corrects two solution counts before the displayed solutions in answer 207 (4 times 23 becomes 8 times 22; 32 times 991 becomes 32 times 999).	
+221	v4f7:7.2.2.3	v4f7:p204:l1	math	none	unknown	observed	Corrects a transposed-digit number on line 1 of page 204 (171569126 becomes 171569216).	
+222	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-210	math	none	unknown	observed	Corrects a sum in answer 210 (1+1+2+2+2 becomes 1+2+2+2+2).	
+223	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-211	answer	none	unknown	observed	Updates the credits and edge counts of record constructions in answer 211 (S. Li with 41 edges replaces F. Stappers with 45), pointing to page 285.	
+224	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-212	answer	none	unknown	observed	Restricts the digraph in answer 212 to an acyclic digraph.	
+225	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-213	answer	none	unknown	observed	Replaces answer 213(a): the answer is unique up to automorphisms of S and T, shown by a new illustration.	
+226	v4f7:7.2.2.3	v4f7:p206	program	none	unknown	observed	Changes two row labels in the first two lines of the sol matrix on page 206 to the typewriter names UERT and VERT.	
+227	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-214	math	none	unknown	observed	Corrects a star graph in answer 214 from K_{1,12} to K_{1,11}.	
+228	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-223	answer	none	unknown	observed	Replaces the last paragraph of answer 223 with coordinates for moving from a triangle's representation to its vertices and for the corner points.	
+229	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-227	answer	none	unknown	observed	Replaces answer 227 with a solution by F. Stappers and S. Li that classifies spanning subgraphs by an eight-valued corner-colouring type.	
+230	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-231	answer	none	unknown	observed	Replaces answer 231: no, a linear refutation exists (details on page 285).	
+231	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-233	answer	none	unknown	observed	Replaces answer 233 with an explicit set of nine removable edges and a 2026 result of S. Li and A. Windsor on removing any 10 edges.	
+232	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-240	math	none	unknown	observed	Corrects a variable in answer 240 (d external nodes, not j).	
+233	v4f7:7.2.2.3	v4f7:p210:l4	math	satisfiability-problem	unknown	provisional	Corrects the first literal index of a clause on line 4 of page 210 (v_1 becomes v_0).	
+234	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-241	math	satisfiability-problem	unknown	observed	Corrects a clause and two index sets in the last three lines of answer 241; the head's date is printed as (226.09.13), read as 2026-09-13.	
+235	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-247	math	none	unknown	observed	Corrects a running time in answer 247 for n = 8 from 105 to 10 megamems.	
+236	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-254	wording	none	unknown	observed	Corrects 'reduced encoding' to 'direct encoding' on the last line of answer 254.	
+237	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-255	math	none	unknown	observed	Corrects the variables of a clause in answer 255 (u becomes v).	
+238	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-267	answer	none	unknown	observed	Restates a condition in answer 267 using the STAMP field (STAMP(c) = 0) instead of 'c is unary'.	
+239	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-268	algorithm	none	unknown	observed	Rewrites the data-structure description in answer 268: a stack holds removed bindings, with original and current domain sizes distinguished, and the initialization changes accordingly.	
+240	v4f7:7.2.2.3	v4f7:7.2.2.3:alg-H	algorithm	none	unknown	observed	Corrects step H5 of the answers' Algorithm H: push beta on the stack, decrement D(w), and terminate with unsatisfiability when D(w) becomes 0.	
+241	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-272	answer	horn-function	unknown	observed	Replaces lines 7-9 of answer 272 with corrected counts (34 values ruled out immediately, 17 further Horn-core deductions) and example implications.	
+242	v4f7:7.2.2.3	v4f7:p217:l7	math	none	unknown	provisional	Corrects a summand on line 7 of page 217 in an expected-cost formula (1-pq^j)^d becomes 1-(1-pq^j)^d.	
+243	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-277	answer	none	unknown	observed	Replaces answer 277(b) with an improved two-loop procedure and attributes it to M. R. C. van Dongen's Ph.D. thesis.	
+244	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-277	table	none	unknown	observed	Corrects one entry of the 'mean cost (a)' table in answer 277(c) from 210 to 220.	
+245	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-278	answer	none	unknown	observed	Replaces answer 278 with a pointer to a rewritten algorithm on page 285 that exposes its hidden symmetry, plus Marc van Dongen's remark on optimality.	
+246	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-279	cross-ref	none	unknown	observed	Corrects a cross-reference in answer 279(e) from answer 268 to answer 269.	
+247	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-280	answer	binary-decision-diagram	unknown	observed	Appends part (d) to answer 280, pointing to a one-to-many correspondence discussed on page 286.	
+248	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-281	answer	none	unknown	observed	Replaces answer 281 with Svante Janson's 2024 asymptotic formula for C_{m,n} (Random Structures and Algorithms 64) and the sandwich bound with C_{2,n}.	
+249	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-282	answer	none	unknown	observed	Replaces answer 282 with a difference-sequence argument giving the count d times a sum of binomial coefficients C(n, dk).	
+250	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-283	math	none	unknown	observed	Corrects a domain in answer 283 from {x_j, x_{j+1}} to {x_j, x_j+1}.	
+251	v4f7:7.2.2.3	v4f7:p220:l16	answer	none	unknown	observed	Restates a bound on page 220 as holding for d in every solution rather than as a sharper bound.	
+252	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-293	answer	none	unknown	observed	Replaces the opening of answer 293 and its gallery: symmetry removal saves a factor of about 8 in enumerating fillomino puzzles by deleting clues one at a time.	fillomino
+253	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-293	answer	none	unknown	observed	Appends to answer 293 that example (xiii) was a case the author overlooked at first.	fillomino
+254	v4f7:7.2.2.3	v4f7:p221:l-2	math	none	unknown	provisional	Corrects an expression on line -2 of page 221 by adding an Iverson-bracket term for odd m.	
+255	v4f7:7.2.2.3	v4f7:p222:l3	wording	none	unknown	observed	Drops the condition delta = 0 from an example on line 3 of page 222.	
+256	v4f7:7.2.2.3	v4f7:p222:l-6	wording	polyomino	unknown	observed	Qualifies 'polyominoes without' as 'reasonable' polyominoes on line -6 of page 222.	
+257	v4f7:7.2.2.3	v4f7:p223:l2	answer	none	unknown	provisional	Replaces lines 2-6 of page 223 with a new display of small fillomino-style patterns for several values of d.	fillomino
+258	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-297	answer	none	unknown	observed	Replaces answer 297 with its history: Thomas Snyder's 2014 construction on Grandmaster Puzzles and a 2026 example by Johan de Ruiter.	fillomino
+259	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-296	answer	none	unknown	observed	Raises the lower bounds for d = 3 and d = 4 at the end of answer 296 (to 18/35 and 4/7) and notes many delta_d values are now known exactly (page 287).	
+260	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-299	math	none	unknown	observed	Corrects two subscripts in a bracketed sequence on line -2 of answer 299.	
+261	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-305	algorithm	none	unknown	observed	Removes the SIZE_j > 1 restriction from a loop over domain values in answer 305.	
+262	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-306	answer	none	unknown	observed	Replaces an empirical estimate in answer 306(e) with the exact asymptotic max X = (6/11)m^2 + O(m).	
+263	v4f7:7.2.2.3	v4f7:7.2.2.3:alg-G	algorithm	none	unknown	observed	Corrects the assignment in step G3 of Algorithm G (k gets s_t, not M_{ja}).	
+264	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-306	answer	none	unknown	observed	Replaces the last four lines of answer 306(f) with a remark on the savings of backmarking and a pointer to generating-function asymptotics.	
+265	v4f7:7.2.2.3	v4f7:7.2.2.3:alg-I	algorithm	none	unknown	observed	Corrects the end of step I3 of Algorithm I (s gets ACTIVE+1).	
+266	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-320	math	none	unknown	observed	Simplifies a comparison on the last line of answer 320 to i' >= i instead of comparing POS values.	
+267	v4f7:7.2.2.3	v4f7:7.2.2.3:alg-B	algorithm	none	unknown	observed	Adds the initialization LS[0] = 0 to step B1 of Algorithm B.	
+268	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-326	math	none	unknown	observed	Corrects the indices of four row and column names in answer 326.	
+269	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-326	math	none	unknown	observed	Corrects a row name on the last line of answer 326 (r5 becomes r6).	
+270	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-331	algorithm	none	unknown	observed	Corrects an index in answer 331: increase WT(ITEM[k]) rather than WT(ITEM[i]).	
+271	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-331	algorithm	dynamic-variable-ordering	unknown	observed	Rewrites the end of answer 331 with explicit updates of TRY(i) and the failure rate FR(i) in steps C7+ and later, replacing a reference to step C8+.	
+272	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-338	answer	none	unknown	observed	Completes a list of option links in answer 338 with a new option o''' and its S entries.	
+273	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-345	answer	none	unknown	observed	Corrects which option and item lack support on the last line of answer 345.	
+274	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-348	typo	none	unknown	observed	Deletes a stray comma in a quoted option on line 13 of answer 348.	
+275	v4f7:7.2.2.3	v4f7:7.2.2.3:alg-F	algorithm	none	unknown	observed	Changes s to s' five times in step F3 of Algorithm F (in the answers).	
+276	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-353	answer	none	unknown	observed	Changes s to s' three times in answer 353.	
+277	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-357	typo	none	unknown	observed	Deletes a stray comma in a quoted option on line 10 of answer 357.	
+278	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-363	math	none	unknown	observed	Swaps the two arguments of S on line 9 of answer 363.	
+279	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-365	math	none	unknown	observed	Corrects line 8 of answer 365: minimum rather than maximum, and i-j rather than j-i.	
+280	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-365	math	none	unknown	observed	Corrects 'the case i > j' to 'the case i < j' in answer 365.	
+281	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-366	typo	none	unknown	observed	Fixes 'value what' to 'value that' in answer 366.	
+282	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-383	answer	none	unknown	observed	Replaces answer 383 with a negative result: branching on the median of a domain and assuming solutions lie on one side fails.	
+283	v4f7:7.2.2.3	v4f7:p242:l4	notation	none	unknown	observed	Corrects the arguments of a generating function from Q(m,n) to Q(w,z).	
+284	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-387	bibliography	none	unknown	observed	Corrects one OEIS A-number cited in answer 387 (A008409 becomes A008459).	
+285	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-388	math	none	unknown	observed	Corrects an argument (m becomes n) in line 3 of answer 388.	
+286	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-390	answer	none	unknown	observed	Adds a missing value to each of two lists in answer 390.	
+287	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-392	math	none	unknown	observed	Corrects answer 392: shifts are added rather than subtracted modulo d, k < m becomes k <= m, and the final example's shifts are fixed.	
+288	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-401	answer	none	unknown	observed	Merges two paragraphs of answer 401 into a sharper argument that exactly one case equals 1, forcing [xyz] = z.	
+289	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-401	answer	none	unknown	observed	Replaces the final paragraph of answer 401 with the extension to d > 3 and the result that idempotent k-ary polymorphisms of x != y for k != d are projections.	
+290	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-402	answer	none	unknown	observed	Fixes a garbled condition in lines 2-3 of answer 402 and replaces a remark about a redundant option on line 6.	
+291	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-405	math	none	unknown	observed	Corrects a count of variables in answer 405 from thirteen to eleven.	
+292	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-406	answer	none	unknown	observed	Replaces a bracketed remark in answer 406: only two constraints of I_4({R}) are needed and the other 623 can be discarded.	
+293	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-410	math	none	unknown	observed	Corrects one element of a set on the last line of answer 410 (41 becomes 40).	
+294	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-412	math	none	unknown	observed	Corrects index offsets in answer 412 (z_m becomes z_{m-1}; the relation-power recurrence is restated with m and m-1).	
+295	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-413	answer	none	unknown	observed	Appends to answer 413 that the equality relation is not potent unless d = 1.	
+296	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-417	answer	none	unknown	observed	Revises answer 417(c) with a new definition of E(M) (zero or rational multiples of M) and restates the equivalence test and a closing formula in its terms.	
+297	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-417	math	none	unknown	observed	Corrects the polarity definitions in answer 417(e) (stated without sup/inf) and extends a union of intervals.	
+298	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-417	answer	none	unknown	observed	Replaces the final paragraph of answer 417 with a pointer to page 289.	
+299	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-421	algorithm	none	unknown	observed	Reorders the increment and termination test on line -2 of answer 421.	
+300	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-425	notation	none	unknown	observed	Replaces t by mu_d twice in answer 425(a).	
+301	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-428	answer	none	unknown	observed	Corrects answer 428: exactly 928767 of the 1918040 clones of ternary near-unanimity operations have the stated property.	
+302	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-429	answer	none	unknown	observed	Adds a justification step to answer 429 (P is contained in R because O is a clone).	
+303	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-435	answer	none	unknown	observed	Replaces answer 435 with the six solutions sigma listed explicitly.	
+304	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-432	answer	none	unknown	observed	Replaces answer 432(a) with an m-fold tensor product of D.	
+305	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-436	math	none	unknown	observed	Corrects item (iv) of answer 436 to coordinate permutations of products.	
+306	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-439	answer	none	unknown	observed	Replaces part of the third paragraph of answer 439: the 60 include all thirteen intractable relations (x != y, six equivalent to the shortcut relation (159), six with five off-diagonal 1s), with a citation to Bang-Jensen.	
+307	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-444	math	none	unknown	observed	Corrects an inequality in answer 444 (s <= k-s becomes s <= k+1-s).	
+308	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-451	math	none	unknown	observed	Corrects the argument pattern of t on the last line of answer 451.	
+309	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-454	math	none	unknown	observed	Corrects the arity of a Boolean relation in answer 454 from k to k-1.	
+310	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-463	notation	none	unknown	observed	Changes an equality to an assignment on the last line of answer 463.	
+311	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-467	answer	none	unknown	observed	Corrects answer 467: the tuple lies in the generated set of R', and the compactness argument is restated in terms of forkings added by single and double insertions.	compact-maltsev-stub
+312	v4f7:7.2.2.3	v4f7:p258:l8	typo	none	unknown	observed	Inserts the missing 'the' in 'on the other hand'.	
+313	v4f7:7.2.2.3	v4f7:p258:l12	math	none	unknown	observed	Removes two entries (one a duplicate) from a list of 9-digit ternary tuples on line 12 of page 258.	
+314	v4f7:7.2.2.3	v4f7:7.2.2.3:alg-M	algorithm	none	unknown	observed	Revises Algorithm M (in the answers): new initial tuples in step M1, step M5 restricted to the first q levels, and step M7 refers to the generated set of S'.	
+315	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-475	answer	connected-component	unknown	observed	Prepends to answer 475 the advice to treat each connected component of variables and constraints separately.	
+316	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-482	answer	none	unknown	observed	Replaces the main displayed rewriting rule in answer 482.	
+317	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-483	math	none	unknown	observed	Complements two of the four quantities set to n'-1 in answer 483(e).	
+318	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-483	math	none	unknown	observed	Corrects a negated label on line -3 of answer 483(f).	
+319	v4f7:7.2.2.3	v4f7:7.2.2.3:ans-487	answer	none	unknown	observed	Adds answer 487 for the new exercise, pointing to page 289.	fillomino
+320	v4f7:index-to-algorithms	v4f7:p262	index	none	unknown	observed	Adds an entry for the new Algorithm 7.2.2.3L (page 285) to the index to algorithms and theorems.	
+321	v4f7:answers-to-puzzles	v4f7:p263	answer	none	unknown	provisional	Adds a new answer to the puzzles posed in the answers: grids of fillomino-style patterns for several values of d.	fillomino
+322	v4f7:answers-to-puzzles	v4f7:p263	answer	none	unknown	provisional	Replaces the former answer to the puzzle in answer 297 with new 9 by 9 grids.	fillomino
+323	v4f7:answers-to-puzzles	v4f7:p263	answer	none	unknown	provisional	Adds another new answer to the puzzles in the answers: an 8 by 8 grid connected with answer 487.	fillomino
+324	v4f7:answers-to-puzzles	v4f7:p263	answer	none	unknown	provisional	Adds a further new answer to the puzzles in the answers: a 10 by 10 grid.	fillomino
+325	v4f7:index	v4f7:p264	index	none	unknown	provisional	Collects miscellaneous corrections, amendments and new entries for the index (from page 264 on), occasioned by the new material.	
+326	v4f7:breaking-news	v4f7:p283	new-text	none	unknown	provisional	Introduces a new back-matter section, 'Breaking News', after the index, for information learned since the February 2025 first printing, keyed to exercise numbers.	
+327	v4f7:breaking-news	v4f7:p283	answer	none	unknown	provisional	Adds a supplementary answer for exercise 81: Shisheng Li's proof that K_n times P_4 is not graceful for n >= 11.	graceful-labeling
+328	v4f7:breaking-news	v4f7:p283	answer	none	unknown	provisional	Adds a supplementary answer for exercise 106 (pages 283-284): bounds relating tau(n) to the Whitty numbers, proved by Filip Stappers with two AI systems, with an explicit constant kappa near 0.4214.	whitty-number
+329	v4f7:breaking-news	v4f7:p284	answer	none	unknown	provisional	Adds a supplementary answer for exercise 155 showing that natural conjectures about tied-path graphs fail, via an explicit family M_9.	
+330	v4f7:breaking-news	v4f7:p284	answer	none	unknown	provisional	Adds a supplementary answer for exercise 173 (solution by S. Li): Chvatal's graph must embed within the 14 left-brain vertices of the BRAIN83 target.	
+331	v4f7:breaking-news	v4f7:p285	answer	satisfiability-problem	unknown	provisional	Adds a supplementary answer for exercise 211: Li's 6-universal graph on 14 vertices, found with the SAT solver Kissat, listed edge by edge.	
+332	v4f7:breaking-news	v4f7:p285	answer	none	unknown	provisional	Adds a supplementary answer for exercise 227: a recursive paste construction of the Sierpinski-type graphs and recurrences for the type sets A_n(T).	
+333	v4f7:breaking-news	v4f7:p285	answer	resolution-refutation	unknown	provisional	Adds a supplementary answer for exercise 231 (solution by S. Li): a linear refutation using the multivalued encoding of 3-colouring.	
+334	v4f7:breaking-news	v4f7:p285	algorithm	none	unknown	provisional	Adds a supplementary answer for exercise 278 (pages 285-286): a reformulated Algorithm L using mate arrays instead of the matrix m, based on ideas of S. Li.	
+335	v4f7:breaking-news	v4f7:p286	answer	binary-decision-diagram	unknown	provisional	Adds a supplementary answer for exercise 280 (pages 286-287): polarized BDDs and their correspondence with chain problems for m = 2.	
+336	v4f7:breaking-news	v4f7:p287	answer	none	unknown	provisional	Adds a supplementary answer for exercise 296: Shisheng Li's proof that delta_1 = 3/8, via a red/green cell argument.	
+337	v4f7:breaking-news	v4f7:p287	answer	catalan-number	unknown	provisional	Adds a supplementary answer for exercise 306 (pages 287-289): generating-function analysis based on Catalan numbers.	
+338	v4f7:breaking-news	v4f7:p289	answer	none	unknown	provisional	Adds a supplementary answer for exercise 417, continuing part (f): the closed subsets in two algebraic-number settings.	
+339	v4f7:breaking-news	v4f7:p289	answer	xcc-problem	unknown	provisional	Adds the answer to new exercise 487 and an 8 by 8 puzzle on which Algorithm S needs 93 megamems against 59 gigamems for Algorithm C+.	fillomino
+340	v4f7:breaking-news	v4f7:p289	answer	xcc-problem	unknown	provisional	Adds the answer to new exercise 488 (a large win for Algorithm S and domain consistency), a Latin-square fillomino and another solution to exercise 297.	fillomino
+341	v4f7:breaking-news	v4f7:p289	new-text	none	unknown	provisional	Adds a new quotation with pictures at the bottom of page 289.	
