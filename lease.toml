@@ -11,4 +11,4 @@ question = "Apply the err1 second reader corrections (rows 8, 36, 41, 142) to in
 draws_on = ["reproduce-and-verify--err1-second-reader"]
 checkpoint = "claude/err1-second-reader"
 base = "04624d1dd87eea7eec6767f18e60281318e8b848"
-released = false
+released = true
