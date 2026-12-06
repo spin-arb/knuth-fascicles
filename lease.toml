@@ -7,4 +7,4 @@ expires = "2026-12-06T20:03:16+00:00"
 owned_paths = ["zensical.toml", "site/", ".github/workflows/site.yml"]
 mechanisms = ["public-site"]
 base = "569dc2a3e515f4ddac1087e5dffc98e937776617"
-released = false
+released = true
