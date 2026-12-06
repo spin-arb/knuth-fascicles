@@ -11,4 +11,4 @@ question = "Make the SWAR arithmetic and bytewise comparison of pf1a 7.1.3 (eqs.
 draws_on = ["research/inventory/pf1a-bitwise@f18c5b9cea16857a4f5f761f6aa1849f3644c3a8"]
 checkpoint = "inventory/swar-byte-comparison"
 base = "f18c5b9cea16857a4f5f761f6aa1849f3644c3a8"
-released = false
+released = true
