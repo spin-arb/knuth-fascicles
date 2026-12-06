@@ -1,0 +1,53 @@
+# Algorithm 7.2.1.6F (Spanning and near trees of series-parallel graphs, answer 99)
+
+> Answer to exercise 99: a revolving-door Gray code for all spanning trees (or near trees) of a series-parallel graph, using focus pointers over the uneasy branch nodes and changing designated children cyclically.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/algorithm-7-2-1-6f/
+
+Concept `algorithm-7-2-1-6f`, type algorithm.
+
+# Algorithm 7.2.1.6F (Spanning and near trees of series-parallel graphs, answer 99)
+
+Answer to exercise 99: a revolving-door Gray code for all spanning trees (or near trees) of a series-parallel graph, using focus pointers over the uneasy branch nodes and changing designated children cyclically.
+
+- **Record**: `algorithm-7-2-1-6f` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/algorithm-7-2-1-6f.toml))
+- **Type**: algorithm
+- **Aliases**: Algorithm F (7.2.1.6, answer 99)
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### How it works
+
+- **method** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf4a/) [§7.2.1.6, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf4a/7.2.1.6/exercises/), p. 68 (draft pagination); observed): Branch nodes numbered 1..m in preorder; leaves are passive; each step selects an active uneasy node p through focus pointers f, advances its designated child to the right sibling cyclically, then propagates new v values down the old and new designated paths, so exactly one leaf leaves and one enters the config.
+  Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/sources/#src-fasc4a-ps-gz) p.68; answer 99 p.68
+- **construction** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf4a/) [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf4a/7.2.1.6/), p. 27 (draft pagination); observed): Combined with Algorithm S's reductions (parallel edges and degree-2 vertices become superedges, degree-1 vertices forced) it yields Algorithm S', visiting all N spanning trees in O(m + n + N) steps and about 18-19 mems per tree on dense examples (exercise 100 asks for the implementation).
+  Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/sources/#src-fasc4a-ps-gz) p.27; pp.27-29; exercise 100 p.41
+- **invariant** ([pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf4a/) [§7.2.1.6, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf4a/7.2.1.6/exercises/), p. 68 (draft pagination); observed): Focus pointers follow the rule f_p = p except for a passive uneasy node whose nearest uneasy node to the right is active, which points to the nearest active uneasy node on its left (as in Section 7.2.1.1's loopless Gray codes).
+  Evidence: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/sources/#src-fasc4a-ps-gz) p.68; answer 99 p.68
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/works/pf4a/7.2.1.6/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → solves | [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/spanning-tree/) | (observed) | pf4a exercise 99 p.42 ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/sources/#src-fasc4a-ps-gz)) |
+| → requires | [Series-parallel graphs and their decomposition trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/series-parallel-graph/) | (observed) | pf4a exercise 99 ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/sources/#src-fasc4a-ps-gz)) |
+| → implements | [Focus pointers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/concepts/focus-pointers/) | (observed) | pf4a p.27 and answer 99 ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/sources/#src-fasc4a-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/classifications/msc2020/) | [`05C85`](https://zbmath.org/classification/?q=cc%3A05C85) | broader external class | (provisional) | code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-50/classifications/acm-ccs-2012/) | `10002950.10003624.10003633.10010917` | broader external class | (provisional) | concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
