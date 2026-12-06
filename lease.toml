@@ -1,0 +1,13 @@
+id = "errata-resolution--err4f4-resolution"
+holder = "claude-code"
+instance = "8bf99c0269687eb7"
+session = "a51bbfe47d57"
+claimed_at = "2026-12-06T18:34:59+00:00"
+expires = "2026-12-07T02:34:59+00:00"
+owned_paths = ["research/errata/err4f4-resolution/", "inventory/errata/err4f4.textxt/"]
+mechanisms = ["errata:err4f4.textxt:all"]
+programmes = ["errata-resolution"]
+question = "Resolve every entry of err4f4.textxt (Fascicle 4 trees/history): located via pf4a draft alignment, classified, linked, summarised; first pass on a 0% errata row, per coverage balance."
+checkpoint = "claude/err4f4-resolution"
+base = "0ab69f73596037b8620d6091a48b4a7a7a7b7aec"
+released = false
