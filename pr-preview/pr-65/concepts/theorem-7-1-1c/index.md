@@ -1,0 +1,66 @@
+# Theorem C (convex hulls in a median graph)
+
+> The convex hull of v1..vm in a median graph is the set of all medians <v1 x v2 x ... x vm>, and x is in it iff x equals that median, which is also the point of the hull closest to x.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/concepts/theorem-7-1-1c/
+
+Concept `theorem-7-1-1c`, type theorem.
+
+# Theorem C (convex hulls in a median graph)
+
+The convex hull of v1..vm in a median graph is the set of all medians <v1 x v2 x ... x vm>, and x is in it iff x equals that median, which is also the point of the hull closest to x.
+
+- **Record**: `theorem-7-1-1c` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/theorem-7-1-1c.toml))
+- **Type**: theorem
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/works/pf0b/7.1.1/), p. 22 (draft pagination); observed): C is convex if \[u..v\] is contained in C for u, v in C (the geometric name for an ideal); the convex hull is the smallest convex set containing given vertices; \[u..v\] is the hull of {u, v}.
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/sources/#src-fasc0b-ps-gz) p.22
+
+### Results
+
+- **theorem** ([pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/works/pf0b/7.1.1/), p. 22 (draft pagination); observed): The convex hull of {v1..vm} is {\<v1 x v2 x ... x vm\> : x in M} (66), and x is in it iff x = \<v1 x v2 x ... x vm\>.
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/sources/#src-fasc0b-ps-gz) p.22
+- **proof** ([pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/works/pf0b/7.1.1/), p. 22 (draft pagination); observed): By the zero-one principle, \<x \<v1 y ... y vm\> \<v1 z ... z vm\>\> = \<v1 \<xyz\> v2 \<xyz\> ... \<xyz\> vm\> (67), so the set is convex; with x = y the median is the point of the hull closest to x and lies in \[x..z\] for every z of the hull.
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/sources/#src-fasc0b-ps-gz) p.22
+
+### Cost and measurements
+
+- **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/works/pf0b/7.1.1/), p. 22 (draft pagination); provisional): (67) checked on bits for m = 2, 3.
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py)
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/works/pf0b/7.1.1/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Median graphs](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/concepts/median-graph/) | (observed) | pf0b p.22 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/sources/#src-fasc0b-ps-gz)) |
+| ← specialised by | [Corollary C (convex hulls from labels)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/concepts/corollary-7-1-1c/) | (observed) | pf0b p.23 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/sources/#src-fasc0b-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-65/classifications/msc2020/) | [`05C12`](https://zbmath.org/classification/?q=cc%3A05C12) | related | (provisional) | code and label 'Distance in graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
