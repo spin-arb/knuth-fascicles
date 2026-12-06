@@ -55,6 +55,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:420`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-420) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 755, a better solution to answer 54(b) | answer | A better solution to answer 54(b): via the Ferrers diagram, majorization implies an inequality between sums of min(k, a_j) and min(k, b_j), proved for all k. | (provisional) |
 | [`err4f3.textxt:139`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-139) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 110, improved answer 6 | answer | Answer 6 is rewritten as an algorithm walking the rim of the diagram, with running-time remark. | (observed) |
 | [`err4f3.textxt:140`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-140) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 110, last line of answer 8 | math | Last line of answer 8 now names the conjugate of the partition. | (observed) |
 | [`err4f3.textxt:39`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-39) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 40, line 5 before {\eq(11)} | wording | Replaces rows-and-columns transposition by reflecting the Ferrers diagram about its main diagonal. | (observed) |

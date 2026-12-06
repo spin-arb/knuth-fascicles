@@ -46,6 +46,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:458`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-458) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 826, new entry to follow `elementary family' | index | A new entry for the universal family (all subsets of a given universe) follows the elementary family. | (observed) |
+| [`all4a-pre.ps.gz:459`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-459) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 826, line -6 or -7 (for the minimal elements) | index | The arrow symbol in the minimal-elements entry of the index to notations is corrected. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

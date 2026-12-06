@@ -52,6 +52,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:149`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-149) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 272, append a hint to exercise 187 | exercise | Exercise 187 gains a hint: as a BDD comes from a QDD by removing nodes with HI = LO, a ZDD comes by removing nodes whose HI is the bottom sink. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

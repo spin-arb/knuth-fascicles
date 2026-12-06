@@ -37,6 +37,8 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:170`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-170) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 315, rewording of exercise 74 | new-exercise | Exercise 74 is reworded as [HM25] (Savage and Winkler): adjacent n-cube vertices are at most O(2^n/sqrt n) apart in a monotonic Gray code. | (observed) |
+| [`all4a-pre.ps.gz:416`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-416) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 735, new answer 56 | answer | A new answer 56 reports the resolution of the middle levels conjecture, describing Gray paths through middle-weight strings by a shifted delta sequence and citing Mutze and others (2016-2021); exercise 56's rating changed from M49 to M41. | (observed) |
 | [`err4f2.textxt:96`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-96) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 89, in answer 73 | notation | Answer 73's monotonic Gray code construction has steps renamed R1-R5 to X1-X5 and S1-S10 to Y1-Y10 (Algorithm S becomes Algorithm Y). | (observed) |
 | [`err4f2.textxt:97`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-97) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 89, line 4 of answer 74 | math | Answer 74 (Savage-Winkler distances in monotonic Gray codes): estimate 3*2^n/sqrt(2 pi n) corrected to 3*2^{n+1}/sqrt(2 pi n). | (observed) |
 

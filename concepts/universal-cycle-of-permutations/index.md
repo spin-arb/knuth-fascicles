@@ -38,6 +38,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:412`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-412) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 722, line 8 of answer 111 | history | Answer 111 adds that C. Bachet presented a similar idea for n = 4 in his Problemes plaisans et delectables (1612), with two half-cycles. | (provisional) |
 | [`err4f2.textxt:154`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-154) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 120, line 5 of answer 111 | cross-ref | Answer 111 (universal cycles of permutations): the theorem cited is 2.3.4.2G, not 2.3.4.2D. | (observed) |
 | [`err4f2.textxt:155`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-155) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 120, line $-2$ of answer 111 | typo | Answer 111: "Eulerian trials" corrected to "Eulerian trails". | (observed) |
 | [`err4f2.textxt:156`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-156) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 120, new answer 112 | new-text | New answer 112: Ruskey and Williams's (2010) recursive sigma/rho construction of explicit universal cycles of permutations, with the n = 4 example. | (observed) |

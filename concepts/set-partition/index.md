@@ -41,6 +41,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:196`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-196) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 418, line -14 | cross-ref | A list of exercises 26-31 adds exercise 33. | (observed) |
 | [`err4f3.textxt:31`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-31) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 37, line 12 | wording | Set partitions are said to be into nonempty, disjoint subsets. | (observed) |
 | [`err4f3.textxt:82`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-82) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 62, line 18 | wording | Adds "of nonnegative integers" to a description of the sequences. | (observed) |
 | [`err4f3.textxt:92`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-92) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 74, line 18 | wording | Phrase "k-block partition" replaced by "set partition that has k blocks". | (observed) |

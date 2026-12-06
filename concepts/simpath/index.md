@@ -32,6 +32,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:150`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-150) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 275, exercise 225 | exercise | Exercise 225 names the requested algorithm SIMPATH. | (observed) |
 | [`err4a.textxt:6`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-6) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. ix, new paragraph to follow line 4 | new-text | New paragraph pointing to Knuth's programs web page, singling out the BDD14 and BDD15 toolkits for BDDs and ZDDs and the SIMPATH program of exercise 7.1.4-225. | (observed) |
 
 ## Classifications

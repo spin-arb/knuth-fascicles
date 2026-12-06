@@ -26,6 +26,14 @@ Visits all permutations using only cyclic left shifts of prefixes a_1..a_k; Lang
 
 ## Neighbourhood
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:178`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-178) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 336, step C4 | algorithm | Step C4 of Algorithm C adds otherwise stop. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

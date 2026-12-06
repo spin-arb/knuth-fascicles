@@ -70,12 +70,12 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 | [all4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-all4a-ps-gz) | [Errata for Volume 4A (after 2021), long form](https://www-cs-faculty.stanford.edu/~knuth/all4a.ps.gz) | PostScript, not counted |
 | [err4a.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4a-textxt) | [Errata for Volume 4A (after 2021), TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4a.textxt); vendored copy [`sources/knuth/errata/err4a.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4a.textxt) | 98 entries (23 bugs, 58 amendments, 17 improvements, 0 plans); dated 11.01.01–25.09.19 |
 
-98 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/errata/#v4a).
+559 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/errata/#v4a).
 
 ## Declared coverage
 
 - **Inventoried**: 0% (no unit records yet)
-- **Errata resolved**: 100% of err4a.textxt (98 of 98 entries after the 4 page-0.666 worked examples; 102 heads): each located by the Volume 4A contents page ranges (62 observed) or, for answers, by numbering and cross-references (36 provisional), classified, linked (26 rows to concept records) and summarised; incorporation per row unknown (research/errata/err4a/README.md)
+- **Errata resolved**: 100% of err4a.textxt (98 of 98 entries after the 4 page-0.666 worked examples; 102 heads): each located by the Volume 4A contents page ranges (62 observed) or, for answers, by numbering and cross-references (36 provisional), classified, linked (26 rows to concept records) and summarised; incorporation per row unknown (research/errata/err4a/README.md); plus 100% of the archival all4a-pre.ps.gz (461 of 461 entries, 2011 to Feb 2022, all made in later printings; 465 heads with the 4 worked examples): kind from the list's typography, located by the same page ranges (258 observed) or, for answers, by numbering restarts (203 provisional), linked (131 rows) and summarised (research/errata/all4a-pre-resolution/README.md)
 - **State**: not started (section span provisional)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).

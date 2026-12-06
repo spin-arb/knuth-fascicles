@@ -77,6 +77,9 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:60`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-60) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 49, three entries in Table 1 | notation | Three entries in Table 1 of Boolean functions replace a negated-relation notation with the corresponding notation using a vertical bar. | (observed) |
+| [`all4a-pre.ps.gz:61`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-61) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 49, in Table 1 for truth table 0010 | wording | In Table 1, the English name for truth table 0010 adds and not alongside but not. | (observed) |
+| [`all4a-pre.ps.gz:62`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-62) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 52, line 2 | math | A definition is completed by saying the constants come together with the variables x_1 to x_n. | (observed) |
 | [`err4f0.textxt:34`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-34) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 55, line 7 | wording | Best disjunctive normal form becomes "shortest". | (observed) |
 | [`err4f0.textxt:35`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-35) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 55, line 8 | wording | A complexity claim is softened from NP-complete to NP-hard. | (observed) |
 

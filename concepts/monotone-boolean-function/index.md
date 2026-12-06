@@ -69,6 +69,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:464`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-464) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 831, line 3 of the paragraph for Covering | new-text | The Covering paragraph of Appendix D adds an equivalent formulation: find an implicant of a monotone Boolean function given its clauses. | (observed) |
 | [`err4f0.textxt:65`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-65) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 169, replacement for answer 83 | answer | Answer 83 is replaced by a new construction of an optimum recursive function that is self-dual and monotone, so Theorem P applies to median graphs. | (observed) |
 
 ## Research

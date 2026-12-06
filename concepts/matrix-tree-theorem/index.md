@@ -48,6 +48,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:216`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-216) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 482, new copy after line 5 of exercise 104 | new-text | Exercise 104 adds that the matrix is called the Laplacian of G, with a pointer to answer 2.3.4.2-19. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

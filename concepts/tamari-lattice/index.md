@@ -51,6 +51,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:212`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-212) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 475, replacement for exercise 30 | new-exercise | Exercise 30 is replaced by an [M33] exercise on the canopy of a forest (which preorder nodes are not leaves), including a characterization of complements in the Tamari lattice. | (observed) |
+| [`all4a-pre.ps.gz:436`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-436) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 788, replacement for answer 30 | answer | Answer 30 is replaced to match the new canopy exercise: canopy of the dual, an enumeration formula with an example value 114044694, and the complement criterion, crediting Lakser and Viennot. | (observed) |
+| [`all4a-pre.ps.gz:437`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-437) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 788, replacement for answer 31 | answer | Answer 31 is replaced: on degenerate forests the Kreweras and Tamari lattices become the Boolean lattice of subsets, citing George Markowsky (1992). | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

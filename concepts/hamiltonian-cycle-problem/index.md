@@ -44,6 +44,16 @@ Find, list or count paths or cycles that visit every vertex of a graph exactly o
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:26`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-26) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 15, lines -19 and -18 | notation | The terms spanning path and spanning cycle are given their symbols P_n and C_n. | (observed) |
+| [`all4a-pre.ps.gz:28`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-28) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 15, line -11 | wording | A phrase calling something the combinatorial problem of all is changed to call it a problem of graph theory. | (observed) |
+| [`all4a-pre.ps.gz:29`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-29) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 15, line -10 | cross-ref | A forward reference to Section 7.3.3 is retargeted to Section 7.2.2.4 (Hamiltonian paths and cycles). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

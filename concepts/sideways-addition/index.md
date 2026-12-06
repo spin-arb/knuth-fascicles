@@ -72,6 +72,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:455`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-455) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 825, new entry to follow the ruler function | index | A new entry for the sideways sum nu n, defined as a sum of bits of n, follows the ruler function in the index to notations. | (observed) |
 | [`err1f1.textxt:22`](https://spin-arb.github.io/knuth-fascicles/errata/#err1f1-textxt-22) | 1f1 | p. 11, near the top | notation | The formulas for MUX and SADD use the new bitwise symbols, and the sum in the SADD formula is rewritten with the one-bit count function nu. | (observed) |
 | [`err4a.textxt:7`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-7) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. x, line $-3$ | math | The worked example of the nu, lambda, rho notation changes its argument from 10 to 18, giving nu=2, lambda=4, rho=1 (lambda was 3). | (observed) |
 | [`err4f1.textxt:70`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-70) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 157, replacement for lines 9--12 of answer 44 | program | Replaces four lines by a faster MMIX solution of J. Dallos that uses the built-in sideways-addition instruction. | (observed) |

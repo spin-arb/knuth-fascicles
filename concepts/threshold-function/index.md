@@ -78,6 +78,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:79`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-79) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 93, replacement for part (d) of exercise 110 | exercise | Part (d) of exercise 110 is replaced: for a pure majority (threshold) function, ordered signature values imply ordered weights. | (observed) |
 | [`err4f0.textxt:42`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-42) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 75, line 21 | typo | Spelling of McCulloch (of the McCulloch-Pitts threshold model) corrected. | (observed) |
 
 ## Research

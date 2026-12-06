@@ -57,6 +57,9 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:345`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-345) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 621, new answer | answer | New answer 219 (for the new exercise 219): the loop sorts the bits, turning x into 2^{nu x} - 1. | (observed) |
+| [`all4a-pre.ps.gz:105`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-105) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 140, in (36), (39), (42), (43) | math | In formulas (36), (39), (42) and (43), the word remove is changed to replace by zero. | (observed) |
+| [`all4a-pre.ps.gz:123`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-123) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 202, new exercise | new-exercise | A new [20] exercise 219 asks what a short loop does that repeatedly subtracts a shifted value while x AND (x+1) is nonzero. | (observed) |
 | [`err4f1.textxt:9`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-9) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 10, replacement for three lines following {\eq(53)} | history | Replaces the credit after the de Bruijn lookup method of (52)-(53): the draft's Lauter/Leiserson-Prokop-Randall/Seal attribution gives way to an unpublished 1967 invention by Luther Woodrum, with later independent rediscoveries. | (observed) |
 
 ## Research

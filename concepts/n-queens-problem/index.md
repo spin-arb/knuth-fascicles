@@ -83,6 +83,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:365`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-365) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 672, line 3 | typo | Hyphen removed: 8-queens problem becomes 8 queens problem. | (provisional) |
 | [`err4f5.textxt:100`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-100) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 207, replacement for answer 15 | answer | Replaces answer 15: the n-queens constant sigma = e^{1-alpha}, with Simkin's 2021 analysis and Nobel-Agrawal-Boyd's computation of alpha. | (observed) |
 | [`err4f5.textxt:33`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-33) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 53, replacement for exercise 15 | new-exercise | Replaces exercise 15 with an HM42 statement of Simkin's 2021 result that the n-queens count Q(n) grows like sigma^n n! with sigma about 0.389. | (observed) |
 

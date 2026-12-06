@@ -48,6 +48,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:108`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-108) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 157, replacement for the display in the proof of Theorem R | math | A display in the proof of Theorem R is corrected (a set of powers of 2 that misses a vector set V). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

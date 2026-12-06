@@ -40,6 +40,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:405`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-405) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 719, improvement to answer 95 | answer | Answer 95 now generates up-down permutations by Algorithm V with an explicit set of relations. | (provisional) |
 | [`err4f2.textxt:147`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-147) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 116, line 3 | math | Answer 89 (Peczarski's estimate on topological sorts): strict inequality j > 1. | (observed) |
 | [`err4f2.textxt:148`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-148) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 116, line 8 | typo | Answer 89: malformed summation subscript j+1 corrected to j=1. | (observed) |
 | [`err4f2.textxt:149`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-149) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 116, line 9 | math | Answer 89: sign of the (-1)^j F_{r+1-j} term corrected from + to -. | (observed) |

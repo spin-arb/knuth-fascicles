@@ -40,6 +40,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:50`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-50) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 35, lines 15{17 | cross-ref | A forward reference about vertex covers is expanded: Sections 7.5.1 and 7.5.5 will show that minimum vertex covers are easy in bipartite graphs and in hypergraphs dual to graphs. | (observed) |
 | [`err4f5.textxt:62`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-62) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 126, in exercise 49 | figure | Exercise 49: the bipartite graph in the illustration should have an edge between u_7 and v_1. | (observed) |
 
 ## Research

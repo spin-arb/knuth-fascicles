@@ -34,6 +34,8 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:186`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-186) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 363, line 11 | algorithm | The input condition of Algorithm R allows n >= t and mentions an auxiliary variable c. | (observed) |
+| [`all4a-pre.ps.gz:187`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-187) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 363, last line of Algorithm R | algorithm | The last line of Algorithm R adds that the algorithm otherwise terminates. | (observed) |
 | [`err4a.textxt:33`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-33) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 363, first line of step R4 | algorithm | First line of step R4 restates c_j = c_(j-1) + 1 as c_(j-1) = c_j - 1. | (observed) |
 
 ## Research

@@ -52,6 +52,8 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:261`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-261) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 536, line 8 | wording | A sentence on page 536 is rewritten to describe the latter expansion, with k stars, as a k-variable form. | (provisional) |
+| [`all4a-pre.ps.gz:280`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-280) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 556, lines 4{6 | answer | Lines 4-6 of page 556 are replaced by an explicit example function whose Walsh-type coefficients are all zero but one, with the leading term of its multilinear representation. | (provisional) |
 | [`err4f0.textxt:33`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-33) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 52, lines 16--17 | notation | The multilinear representation is also named the exclusive normal form. | (observed) |
 
 ## Classifications

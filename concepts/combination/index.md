@@ -46,6 +46,11 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:182`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-182) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 357, after Table 1 | wording | After Table 1, positions is glossed as subscripts, and leftmost position refers to (13). | (observed) |
+| [`all4a-pre.ps.gz:183`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-183) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 358, line -13 | wording | This algorithm generates becomes This algorithm visits. | (observed) |
+| [`all4a-pre.ps.gz:184`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-184) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 359, line 18 | math | A condition t < n is corrected to 0 < t < n. | (observed) |
+| [`all4a-pre.ps.gz:185`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-185) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 361, line 19 | wording | This algorithm generates becomes This algorithm visits. | (observed) |
+| [`all4a-pre.ps.gz:188`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-188) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 365, line 13 | typo | Typographic change to genlex methods. | (observed) |
 | [`err4f3.textxt:112`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-112) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 87, last line of answer 6 | math | A binomial coefficient in answer 6 has its upper index corrected. | (observed) |
 | [`err4f3.textxt:134`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-134) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 108, line 2 of answer 107 | math | 3-combinations becomes 2-combinations in answer 107. | (observed) |
 | [`err4f3.textxt:135`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-135) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 109, new answer | new-text | New answer 111 to the added Erdos-Ko-Rado exercise. | (observed) |

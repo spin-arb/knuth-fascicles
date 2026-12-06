@@ -54,6 +54,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:128`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-128) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 214, append a sentence to the paragraph preceding Theorem M | new-text | A sentence crediting Kenneth McMillan with an upper bound for computations in this general setup is appended before Theorem M. | (observed) |
 | [`err4a.textxt:67`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-67) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 627, first lines of answer 45 | answer | First lines of answer 45 replaced: module M_1 gets only three inputs and three outputs, M_(n-1) lacks a z input and u output, and M_n is similarly trimmed, matching the new exercise 45. | (observed) |
 | [`err4a.textxt:28`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-28) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 262, replacement for exercise 45 | exercise | Exercise 45 is replaced by a new rated [25] version asking for precise Boolean module specifications for the three-in-a-row function of (33) and (34) and a proof that the network is well defined. | (observed) |
 

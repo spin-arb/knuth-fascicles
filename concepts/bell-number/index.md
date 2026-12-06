@@ -37,6 +37,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:197`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-197) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 418, line -3 | math | An asymptotic Theta(n/log n) is corrected to Theta(n/ln n). | (observed) |
 | [`err4f3.textxt:86`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-86) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 67, lines 6 and 7 | math | The approximation criterion is restated with absolute-value sums over B and C and the sum over A union C. | (observed) |
 | [`err4f3.textxt:87`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-87) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 67, line 14 | math | The sign of an exponent in an error term is corrected. | (observed) |
 | [`err4f3.textxt:88`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-88) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 67, line $-3$ | math | A big-O exponent is tightened to 9epsilon-2. | (observed) |

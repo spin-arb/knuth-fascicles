@@ -59,6 +59,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:285`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-285) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 562, replacement for lines 2{8 of answer 15 | answer | Lines 2-8 of answer 15 are replaced by minimum-memory evaluation sequences for the four parts of the new exercise 15. | (observed) |
+| [`all4a-pre.ps.gz:88`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-88) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 114, replacement for (45) and the line above it | math | Display (45) and the line above are replaced by an 11-step chain with fewer than 1.6 operations per output, found by Corey Plover in 2011, which chooses x_7 non-greedily. | (observed) |
+| [`all4a-pre.ps.gz:94`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-94) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 126, replacement for exercise 15 | new-exercise | Exercise 15 is replaced by a [28] exercise asking for short minimum-memory evaluations of four specific symmetric Boolean functions and the function in (18). | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
