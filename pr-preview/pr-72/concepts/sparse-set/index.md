@@ -32,6 +32,16 @@ Paired permutation and inverse arrays that support constant-time deletion and ex
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:23`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f5-textxt-23) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | p. 39, new copy for two lines after {\eq(23)} | bibliography | After equation (23): adds that the data-structuring technique is called a sparse-set representation, citing Briggs and Torczon (1993). | (provisional) |
+| [`err4f6.textxt:126`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f6-textxt-126) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f6/) | p. 211, line 7 of answer 137 | algorithm | Adds the missing assignment p' <- t after LINK(t) <- p'' on line 7 of answer 137. | (observed) |
+| [`err4f6.textxt:127`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f6-textxt-127) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f6/) | p. 211, last line of answer 137 | cross-ref | Appends to answer 137 that these swapping techniques are sparse-set representations, citing 7.2.2-(16) through (23). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

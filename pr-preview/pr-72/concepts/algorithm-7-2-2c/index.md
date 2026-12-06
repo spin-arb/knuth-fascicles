@@ -65,6 +65,18 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:107`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f5-textxt-107) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | p. 212, line 1 of answer 44 | algorithm | Answer 44, line 1: an initial value m+1 becomes 5. | (observed) |
+| [`err4f5.textxt:108`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f5-textxt-108) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | p. 213, line $-5$ of answer 45 | algorithm | Answer 45, line -5: a jump target C6 becomes C5. | (observed) |
+| [`err4f5.textxt:25`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f5-textxt-25) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | p. 40, line 5 after the table | math | Line 5 after the table of memory offsets: adds an S3OFF term and corrects the CLOFF formula to include a factor 4. | (provisional) |
+| [`err4f5.textxt:26`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f5-textxt-26) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | p. 43, line 2 | algorithm | Corrects the stated consequence: we mustn't proceed, rather than we must backtrack. | (observed) |
+| [`err4f5.textxt:27`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f5-textxt-27) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | p. 44, line 2 of step C6 | algorithm | Algorithm C step C6: the update of f is an increment, not a decrement. | (provisional) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

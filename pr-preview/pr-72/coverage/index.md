@@ -16,11 +16,11 @@ Counts of records actually present, per work, beside each work's declared covera
 | [v4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4b/) | Volume | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f0/) | Fascicle | 8 | 0 | 0 | 0 | 0 | 96 | provisional page map only: 3 of 3 sections located (7, 7.1.1, 7.1.2) with printed page zones from 13 draft-to-print anchors; item lists, counts and defines/uses unknown |
 | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f1/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 116 | 0% (no unit records yet) |
-| [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f2/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 226 | 0% (no unit records yet) |
+| [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f2/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 154 | 0% (no unit records yet) |
 | [v4f3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f3/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 181 | 0% (no unit records yet) |
-| [v4f4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f4/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
-| [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
-| [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f6/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
+| [v4f4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f4/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 72 | 0% (no unit records yet) |
+| [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 213 | 0% (no unit records yet) |
+| [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f6/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 207 | 0% (no unit records yet) |
 | [v4f7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f7/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 337 | 0% (no unit records yet) |
 | [pf0a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/pf0a/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |
 | [pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/pf0b/) | Pre-fascicle | 1 | 20 | 8 | 133 | 1 | 0 | 100% of sections (1 of 1: 7.1.1 with the 7.1 opening, 13 run-in subsections, 2 algorithms in the text, 2 in exercises and 3 in answers, 13 theorems/lemmas/corollaries, Figs. 6-8, Tables 1-5, 133 exercises in a sidecar; 27 new concept records and 4 enriched, with operative content; every printed count of Tables 3-5 for n <= 5 and most n = 6 entries recomputed exactly) |

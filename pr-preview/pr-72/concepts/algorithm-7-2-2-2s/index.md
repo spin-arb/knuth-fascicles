@@ -28,6 +28,14 @@ Named on Knuth's programs page as 'survey propagation SAT solver'; his implement
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:54`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f6-textxt-54) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f6/) | p. 94, new paragraph at bottom of page | new-text | Adds a paragraph: results improve further if step S8 may backtrack, resetting less-biased variables, citing Marino, Parisi and Ricci-Tersenghi (Nature Communications, 2016). | (observed) |
+
 ## Classifications
 
 No external classifications recorded yet.

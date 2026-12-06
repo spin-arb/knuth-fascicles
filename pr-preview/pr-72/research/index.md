@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 48 investigations: their recorded findings (294), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 52 investigations: their recorded findings (304), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 48
-- **Recorded findings**: 294
-- **Tool files**: 125
+- **Investigations**: 52
+- **Recorded findings**: 304
+- **Tool files**: 138
 - **Cited by concept records**: 24
 
 ## errata-resolution
@@ -26,7 +26,10 @@ The canonical records cite the investigations that established them. Each invest
 | [err4f2-targets](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/research/errata/err4f2-targets/) | – | – | – |
 | [err4f3: every entry of Knuth's Volume 4 Fascicle 3 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/research/errata/err4f3/) | 3 observation, 1 counterexample, 1 unknown | 2 | – |
 | [err4f4-resolution: every entry of Knuth's Volume 4 Fascicle 4 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/research/errata/err4f4-resolution/) | 2 observation, 1 open-question | 3 | – |
-| [err4f7-resolution: every entry of Knuth's Volume 4 Fascicle 7 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/research/errata/err4f7-resolution/) | 4 observation, 1 counterexample, 1 open-question | 4 | – |
+| [err4f4-work-column: repair the work column of the err4f4 rows](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/research/errata/err4f4-work-column/) | – | – | – |
+| [err4f5-resolution: every entry of Knuth's Volume 4 Fascicle 5 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/research/errata/err4f5-resolution/) | 4 observation | 5 | – |
+| [err4f6-resolution: every entry of Knuth's Volume 4 Fascicle 6 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/research/errata/err4f6-resolution/) | 5 observation, 1 open-question | 4 | – |
+| [err4f7-resolution: every entry of Knuth's Volume 4 Fascicle 7 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/research/errata/err4f7-resolution/) | 4 observation, 1 counterexample, 1 open-question | 5 | – |
 
 ## fascicle-inventory
 
@@ -76,5 +79,6 @@ The canonical records cite the investigations that established them. Each invest
 
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
+| [err1-second-reader: second reading of the err1 errata rows](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/research/verify/err1-second-reader/) | – | 3 | – |
 | [err4f2-second-reader: second reading of the err4f2 errata rows](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/research/verify/err4f2-second-reader/) | – | – | – |
 | [Verify err4f7 heads 24-25: graceful digraphs (v4f7 pp.25-26)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/research/verify/graceful-digraphs-err4f7/) | 4 observation, 1 oracle, 1 operation | 4 | – |

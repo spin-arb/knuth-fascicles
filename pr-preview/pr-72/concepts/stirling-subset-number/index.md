@@ -46,6 +46,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 |---|---|---|---|---|---|
 | [`err4a.textxt:46`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4a-textxt-46) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4a/) | p. 505, line 15 | notation | "Stirling subset numbers" becomes "Stirling partition numbers". | (observed) |
 | [`err4a.textxt:98`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4a-textxt-98) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4a/) | p. 824, line 16 | notation | "Stirling subset number" becomes "Stirling partition number" in the notation index. | (observed) |
+| [`err4f5.textxt:70`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f5-textxt-70) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | p. 136, in exercise 123 | math | Exercise 123: 'into m parts' becomes 'into parts', and a missing plus sign is restored in a sum of Stirling-number terms. | (observed) |
 
 ## Research
 

@@ -64,6 +64,19 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f6.textxt:134`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f6-textxt-134) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f6/) | p. 214, in answer 153 | algorithm | Refines the heap advice in answer 153: index from 0, with the heap condition r(CAND[k]) <= min of its two children CAND[2k+1], CAND[2k+2], citing Section 5.2.3. | (observed) |
+| [`err4f6.textxt:28`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f6-textxt-28) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f6/) | p. 41, line 8 after {\eq(67)} | math | In the worked heuristic-score computation after (67), the product h(3)h(6) becomes h(4)h(6). | (observed) |
+| [`err4f6.textxt:29`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f6-textxt-29) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f6/) | p. 41, lines 4--8 after {\eq(67)} | math | Lines 4-8 after (67): the products in the worked heuristic computation take complemented literals (h(2-bar)h(3-bar), h(3-bar)h(5-bar), ...) and an equals sign becomes approximately-equals. | (observed) |
+| [`err4f6.textxt:30`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f6-textxt-30) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f6/) | p. 42, line 5 after {\eq(70)} | math | Adds a missing term h(3-bar)h(4-bar) to the heuristic sum five lines after (70). | (observed) |
+| [`err4f6.textxt:31`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f6-textxt-31) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f6/) | p. 43, in {\eq(71)} | math | Corrects the index range in display (71): the condition 1 < j < E becomes 1 <= j < E. | (observed) |
+| [`err4f6.textxt:32`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f6-textxt-32) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f6/) | p. 43, line 1 after {\eq(71)} | typo | Plural fix on the line after (71): 'proto truth' becomes 'proto truths'. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

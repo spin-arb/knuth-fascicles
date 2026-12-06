@@ -38,12 +38,12 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-7
 | [all4f5.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/sources/#src-all4f5-ps-gz) | [Errata for Volume 4 Fascicle 5, long form](https://www-cs-faculty.stanford.edu/~knuth/all4f5.ps.gz) | PostScript, not counted |
 | [err4f5.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/sources/#src-err4f5-textxt) | [Errata for Volume 4 Fascicle 5, TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4f5.textxt); vendored copy [`sources/knuth/errata/err4f5.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4f5.textxt) | 212 entries (94 bugs, 93 amendments, 25 improvements, 0 plans); dated 19.09.17–22.07.25 |
 
-No structured errata rows yet: Knuth's corrections to this work are not yet located, classified and summarised in the inventory. This does not mean the work has no corrections.
+213 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#v4f5).
 
 ## Declared coverage
 
 - **Inventoried**: 0% (no unit records yet)
-- **Errata resolved**: 0% (no errata rows yet)
-- **State**: not started (section span provisional); its alpha-test draft predecessors pf5a-pf5c inventoried in draft pagination
+- **Errata resolved**: 100% of err4f5.textxt (213 of 213 entries; the 4 page-0.666 worked examples excluded): each located in a v4f5 unit and item (169 observed against the pf5a/pf5b/pf5c drafts by old wording or aligned numbered item, 44 provisional page-zone locations), classified, 69 linked to concept records and summarised; author-checked only
+- **State**: errata column: provisional record set (errata-resolution--err4f5-resolution); inventory not started (section span provisional); its alpha-test draft predecessors pf5a-pf5c inventoried in draft pagination
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/coverage/).

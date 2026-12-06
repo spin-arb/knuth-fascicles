@@ -84,6 +84,22 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:117`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f5-textxt-117) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | p. 224, replacement for lines 1--6 of answer 2 | answer | Replaces lines 1-6 of answer 2 with X. Lou's proof that undeletion restores every LLINK and RLINK correctly. | (observed) |
+| [`err4f5.textxt:41`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f5-textxt-41) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | p. 65, replacement for the third bullet point in {\eq(9)} | algorithm | Replaces the third bullet of the recursive exact-cover procedure (9): for each deleted option containing i, cover its other items and recursively extend solutions. | (provisional) |
+| [`err4f5.textxt:42`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f5-textxt-42) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | p. 66, just before Table 1 | wording | Just before Table 1: unused fields 'can contain anything'. | (observed) |
+| [`err4f5.textxt:43`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f5-textxt-43) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | p. 66, first line of cover$(i)$ | wording | First line of the cover(i) routine: rewords the note on local variables (undeclared variables like p, l, r are local). | (provisional) |
+| [`err4f5.textxt:61`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f5-textxt-61) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | p. 122, last two lines of exercise 2 | exercise | Exercise 2: rewords its last two lines to say the deleted elements a_1..a_k are undeleted in exactly the same order. | (observed) |
+| [`err4f5.textxt:76`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f5-textxt-76) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | p. 152, line 2 of exercise 252 | algorithm | Exercise 252, line 2: ROOT(0) becomes RLINK(0). | (observed) |
+| [`err4f6.textxt:165`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f6-textxt-165) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f6/) | p. 257, lines 3 and 4 of answer 374 | cross-ref | Answer 374 no longer compares its additional links to those of the exact cover algorithms of Section 7.2.2.1. | (observed) |
+| [`err4f6.textxt:210`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f6-textxt-210) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f6/) | p. 291, last lines of answer 525 | history | Replaces the closing remark of answer 525: the instance that defeated all SAT solvers in the 2014 competition is a 3D-matching problem that dancing links (Algorithm 7.2.2.1X) solves almost instantly. | (observed) |
+| [`err4f6.textxt:13`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f6-textxt-13) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f6/) | p. vii, lines 4, 10, 11, 12 | notation | In the same preface exercise, exact-cover 'rows' become 'options' (four places) and 'columns' become 'items' (one), the dancing-links terminology adopted for Fascicle 5. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

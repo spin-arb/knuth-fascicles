@@ -81,7 +81,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v
 ## Declared coverage
 
 - **Inventoried**: unknown (28 sections have item lists from the Appendix C index sheet: 137 items with pages; section count, titles and spans not established)
-- **Errata resolved**: 100% of err1.textxt (186 of 186 rows; the 4 page-0.666 worked examples excluded): classified and summarised; units 34 observed, 145 provisional, 7 unknown (Volume 1 section page spans not freely available); incorporation from the file's note; no second reader yet
+- **Errata resolved**: 100% of err1.textxt (186 of 186 rows; the 4 page-0.666 worked examples excluded): classified and summarised; units 33 observed, 146 provisional, 7 unknown (Volume 1 section page spans not freely available); incorporation from the file's note; second reader: 50-row seeded sample, 46 agree, 4 corrected (research/verify/err1-second-reader)
 - **State**: item lists only (index sheet)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/coverage/).

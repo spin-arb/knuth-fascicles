@@ -77,6 +77,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f5.textxt:100`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f5-textxt-100) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | p. 207, replacement for answer 15 | answer | Replaces answer 15: the n-queens constant sigma = e^{1-alpha}, with Simkin's 2021 analysis and Nobel-Agrawal-Boyd's computation of alpha. | (observed) |
+| [`err4f5.textxt:33`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f5-textxt-33) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | p. 53, replacement for exercise 15 | new-exercise | Replaces exercise 15 with an HM42 statement of Simkin's 2021 result that the n-queens count Q(n) grows like sigma^n n! with sigma about 0.389. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

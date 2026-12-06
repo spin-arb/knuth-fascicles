@@ -75,7 +75,8 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`err4f4.textxt:9`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f4-textxt-9) | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f2/) | p. 5, line 4 | algorithm | Adds a parenthetical note that a_0 serves as a sentinel in step P4 (draft page 2 sets a_0 in step P1). | (observed) |
+| [`err4f4.textxt:9`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f4-textxt-9) | [v4f4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f4/) | p. 5, line 4 | algorithm | Adds a parenthetical note that a_0 serves as a sentinel in step P4 (draft page 2 sets a_0 in step P1). | (observed) |
+| [`err4f5.textxt:171`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/errata/#err4f5-textxt-171) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-72/works/v4f5/) | p. 304, replacement for first paragraph of answer 303 | answer | Replaces the first paragraph of answer 303: a bijection from nested parentheses to parallominoes via boundary steps. | (observed) |
 
 ## Research
 
