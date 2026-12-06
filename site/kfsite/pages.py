@@ -76,6 +76,9 @@ def statement_anchors(content: list[dict]) -> list[str]:
     return out
 
 
+ERRATA_CHUNK = 200  # rows per errata table on the errata page (search-index section cap)
+
+
 def erratum_anchor(eid: str) -> str:
     """A structured erratum row's anchor on the errata page: `err4f2.textxt:114` -> `err4f2-textxt-114`."""
     return re.sub(r"[^a-z0-9]+", "-", str(eid).lower()).strip("-")
@@ -929,14 +932,23 @@ class Site:
         if self.inv.errata_rows:
             p.h(2, "All structured rows", anchor="rows")
             p.p("Each row locates one of Knuth's errata heads in a section and item, classifies it and summarises it in the inventory's own words, and says which later printing incorporates it; the correction itself is in his errata file. Where is the item the head names, as recorded (a work without section records yet shows the record's locator). Concepts are those the row names. Each row has a permalink (`errata/#err4f2-textxt-114`).", cls="kf-aside")
-            # one table per work under its own heading: the search index caps a section's text size
+            # one table per work and errata source, in chunks of at most ERRATA_CHUNK rows, each
+            # under its own heading: the search index caps a section's text size (128 KiB)
             groups = {}
             for r in self.inv.errata_rows:
-                groups.setdefault(r.get('work', 'unknown'), []).append(r)
+                src = str(r.get('id', '')).rsplit(':', 1)[0]
+                groups.setdefault(r.get('work', 'unknown'), {}).setdefault(src, []).append(r)
+            chunks = []
             for wid in sorted(groups, key=work_sort_key):
+                for src, rs in groups[wid].items():
+                    for k in range(0, len(rs), ERRATA_CHUNK):
+                        part = f" (rows {k + 1}-{min(k + ERRATA_CHUNK, len(rs))})" if len(rs) > ERRATA_CHUNK else ""
+                        anchor = f"rows-{wid}" if not chunks or chunks[-1][0] != wid else erratum_anchor(f"rows-{wid}-{src}-{k // ERRATA_CHUNK + 1}")
+                        chunks.append((wid, f"Rows for {wid}: {src}{part}", anchor, rs[k:k + ERRATA_CHUNK]))
+            for wid, title, anchor, chunk in chunks:
               trows, ids = [], []
-              p.h(3, f"Rows for {wid}", anchor=f"rows-{wid}")
-              for r in groups[wid]:
+              p.h(3, title, anchor=anchor)
+              for r in chunk:
                 it = self.inv.items.get(r.get("item", ""))
                 u = self.inv.units.get(r.get("unit", ""))
                 where = f"[{item_name(it)}](@{item_url(it)})" if it else f"[§{u.section}](@{u.url}) `{r.get('item')}`" if u else (f"`{r.get('item')}`" if r.get("item") not in (None, "", "unknown") else (f"`{r.get('unit')}`" if r.get("unit") not in (None, "", "unknown") else "unknown"))

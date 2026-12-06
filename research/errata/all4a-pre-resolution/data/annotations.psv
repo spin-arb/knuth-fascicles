@@ -1,0 +1,461 @@
+5|p|math|none|The preface's Chambers example is recomputed: with a 10-letter alphabet the number becomes 11,111,111,110, and only 3905 when the parameter is reduced to 5.
+6|p|cross-ref|none|A forward reference in the preface's plan of Volume 4 is retargeted from Section 7.4.1 to Section 7.4.1.3.
+7|p|cross-ref|none|A forward reference in the preface is retargeted from Section 7.2 to Section 7.2.2.
+8|p|wording|none|The preface's description of a later section drops covering, leaving coloring and packing.
+9|p|typo|none|The given name Oystein is corrected to begin with the Norwegian slashed O.
+10|p|wording|none|In the explanation of exercise ratings an example rating of 45 is changed to 40.
+11|p|new-text|none|A sentence is added to the rating explanation: exercises rated 46 or more are open research problems, rated by how many attacks they have resisted.
+12|p|history|none|A date in the chapter's opening is corrected from 1927 to 1926.
+13|p|math|none|An access count in the opening of Chapter 7 is changed from 3200 to 3500 memory accesses.
+14|eq-4|math|langford-pairs|Display (4), a long letter sequence used as an opening example, is replaced by a corrected sequence.
+15|p|history|none|A historical year is corrected from 1725 to 1723.
+16|p|cross-ref|none|In the 6th printing only, an unresolved figure reference prints as ??; it should be Fig. 1.
+17|p|cross-ref|none|A forward reference to Section 7.2.3 is corrected to Section 7.2.2.
+18|p|bibliography|none|The title of a cited article is corrected from a question beginning Can toy problems to Are toy problems useful.
+19|p|typo|none|Capitalization fix in a quotation: good society becomes good Society.
+20|p|cross-ref|none|A page reference to the front matter is corrected from page ii to page iv.
+21|p|cross-ref|none|A forward reference after (10) is corrected from Section 7.2.2.2 to Section 7.2.2.1.
+22|p|bibliography|none|A reference to the author's books about TeX and METAFONT is made specific: The TeXbook and The METAFONTbook.
+23|eq-13|math|none|Display (13), a word ladder from chaos to peace, is replaced by a corrected chain of words.
+24|p|wording|none|A parenthetical definition is extended to say that repeated edges are allowed as well (multigraphs).
+25|p|cross-ref|none|In the 6th printing only, three unresolved figure references print as ??; they should be Figure 2.
+26|p|notation|hamiltonian-cycle-problem|The terms spanning path and spanning cycle are given their symbols P_n and C_n.
+27|p|math|none|A statement about polyhedra is restricted to convex polyhedra.
+28|p|wording|hamiltonian-cycle-problem|A phrase calling something the combinatorial problem of all is changed to call it a problem of graph theory.
+29|p|cross-ref|hamiltonian-cycle-problem|A forward reference to Section 7.3.3 is retargeted to Section 7.2.2.4 (Hamiltonian paths and cycles).
+30|p|math|none|A statement of odds in a word-ladder discussion is qualified to the case of changing two different letters.
+31|p|math|none|A list of word-pair counts is corrected: 1198 becomes 1186.
+32|p|typo|none|Missing word inserted: out be becomes out to be.
+33|p|history|none|The attribution of a combinatorial problem is pushed back: Joseph Gergonne had already posed and solved it for k points in the plane in 1811, citing his paper in the Annales.
+34|p|cross-ref|none|In the 6th printing only, an unresolved figure reference prints as ??; it should be Figure 3.
+35|fig-3|history|none|A name in Fig. 3 is given in full as Hector Willard MacQueen.
+36|fig-3|typo|none|A name in Fig. 3 is respelled Cyrus Bethman Hardman.
+37|p|wording|none|A description of a graph construction is clarified to speak of v's location plus k times something.
+38|p|cross-ref|none|A forward reference is retargeted from Section 7.4.1 to Section 7.4.1.2.
+39|p|typo|none|Hyphenation: cross references becomes cross-references.
+40|p|program|none|The parameter list of a plane lisa graph (Stanford GraphBase) is corrected by merging two trailing parameters.
+41|p|cross-ref|none|In the 6th printing only, an unresolved figure reference prints as ??; it should be Fig. 4.
+42|p|notation|none|Separators in a list of coordinates are changed from commas to periods.
+43|p|cross-ref|none|In the 6th printing only, an unresolved figure reference prints as ??; it should be Fig. 5.
+44|p|wording|none|The definition of the line graph L(G) is clarified to say two edges of G are adjacent in L(G).
+45|p|math|none|An argument that a degree sequence is graphical gains its reason: a simple graph cannot have two edges between the same vertices.
+46|p|program|none|The same plane lisa parameter correction as on page 24 is made in a second occurrence.
+47|p|math|none|In a description of a circuit, the roles of gates Z45 and R0.7 are swapped: R0.7's value feeds Z45, not the reverse.
+48|p|math|none|A Stanford GraphBase generator call is corrected from risc(16) to risc(8).
+49|p|math|none|A coloring statement is restricted to colorings with at most k colors.
+50|p|cross-ref|halls-marriage-theorem,bipartite-matching|A forward reference about vertex covers is expanded: Sections 7.5.1 and 7.5.5 will show that minimum vertex covers are easy in bipartite graphs and in hypergraphs dual to graphs.
+51|ex-5|exercise|langford-pairs|Exercise 5's condition is reworded: exactly k entries that are not k appear between the two k's (instead of saying the two k's are k positions apart).
+52|ex-88|new-exercise|none|Exercise 88 is replaced by a new [M20] exercise counting the cycles contained in the wheel graph W_n with n spokes.
+53|ex-107|exercise|none|A subscript condition in exercise 107 is corrected.
+54|ex-114|exercise|none|Exercise 114 speaks of a bipartite multigraph rather than a bipartite graph.
+55|ex-137|exercise|none|In exercise 137, underlying graph is replaced by numbering scheme.
+56|ex-140|exercise|none|In exercise 140, the wheel W_8 is corrected to W_7.
+57|ex-142|exercise|none|The last line of exercise 142 is replaced by a hint expressing (n-3) times the number of triangles in terms of counts of the order-4 subgraphs of exercise 90.
+58|p|wording|none|The text before (1) of Section 7.1.1 says the notation is normal English for disjoint sets.
+59|p|typo|none|In the first printing the whole of page 49 was printed shifted about 1 cm to the left.
+60|table-1|notation|boolean-normal-forms|Three entries in Table 1 of Boolean functions replace a negated-relation notation with the corresponding notation using a vertical bar.
+61|table-1|wording|boolean-normal-forms|In Table 1, the English name for truth table 0010 adds and not alongside but not.
+62|p|math|boolean-normal-forms|A definition is completed by saying the constants come together with the variables x_1 to x_n.
+63|eq-30|wording|none|The line before (30) is clarified to speak of the terms of (23).
+64|p|cross-ref|satisfiability-problem|A forward reference to Section 7.9 is replaced by an example reference to Section 7.2.2.2 (satisfiability).
+65|eq-32|math|satisfiability-problem|The eight clauses of display (32) are rearranged, and first seven on line -2 becomes last seven.
+66|alg-C|algorithm|algorithm-7-1-1c,horn-function|The description of the data structures for Algorithm C (core computation for Horn clauses) and the algorithm itself are rewritten, with fields CONCLUSION, COUNT, TRUTH, LAST, PREV, START, an array MEM and a stack, in six steps C1-C6.
+67|p|typo|none|An accent in the name Scutella is corrected from acute to grave.
+68|p|cross-ref|none|A forward reference is retargeted from Section 7.4.1 to Section 7.4.1.2.
+69|p|math|none|Labels described as seven-bit are corrected to eight-bit.
+70|p|math|none|A substitution is corrected from setting x = y to setting y = x.
+71|alg-I|algorithm|none|Step I4 of Algorithm I adds a second alternative to its test: MARK(u) differs from s or RANK(u) differs from 1.
+72|thm-F|math|theorem-7-1-1f|Theorem F names the bit vector: for all bit vectors x = x_1...x_t.
+73|p|math|none|A relation u_k <= u_{k+d} is corrected to an arrow u_k -> u_{k+d}.
+74|eq-74|wording|none|Twice after (74), inequalities becomes relations.
+75|ex-26|exercise|none|Exercise 26 asks to efficiently exhibit the object instead of simply exhibit it.
+76|ex-35|exercise|none|Exercise 35 adds in that order before we get.
+77|ex-39|exercise|none|Exercise 39 requires N > 0 internal nodes.
+78|ex-67|exercise|none|The two parts of exercise 67 are swapped, (b) becoming (a) and (a) becoming (b).
+79|ex-110|exercise|threshold-function|Part (d) of exercise 110 is replaced: for a pure majority (threshold) function, ordered signature values imply ordered weights.
+80|p|notation|none|A sequence of indices A_{n0},...,A_{0n} is corrected to run with m: A_{m0},...,A_{0m}.
+81|7.1.2:p?|math|none|A statement for all vectors z is restricted to all n-bit vectors z.
+82|p|wording|boolean-chain|A definition is extended to chains in which each step x_i is normal.
+83|p|wording|boolean-chain|The phrase cannot obviously be shortened is reworded as cannot be shortened in an obvious way.
+84|eq-28|wording|boolean-chain|After (28), needed to compute becomes that will compute.
+85|p|math|boolean-chain|A three-term formula for S on page 109 has its complements moved to the correct operands.
+86|p|cross-ref|none|A reference to exercise 79 is corrected to exercise 78.
+87|p|bibliography|none|The transliteration of the Russian journal title Isvestiia is corrected to Izvestiia.
+88|eq-45|math|boolean-chain,minimum-memory-computation|Display (45) and the line above are replaced by an 11-step chain with fewer than 1.6 operations per output, found by Corey Plover in 2011, which chooses x_7 non-greedily.
+89|eq-56|math|none|In (56), two OR signs are corrected to AND signs.
+90|eq-56|math|none|The gate count after (56) is corrected from 396 to 394.
+91|p|typo|none|Spelling: humungous becomes humongous.
+92|p|cross-ref|none|A forward reference is retargeted from Section 7.4.1 to Section 7.4.1.2.
+93|ex-4|new-exercise|boolean-chain|Exercise 4 is replaced by an [M28] exercise bounding minimum depth against formula length via the constant 1/lg of the plastic constant, about 2.465, with a hint.
+94|ex-15|new-exercise|minimum-memory-computation|Exercise 15 is replaced by a [28] exercise asking for short minimum-memory evaluations of four specific symmetric Boolean functions and the function in (18).
+95|ex-42|exercise|none|The rating of exercise 42 is raised from 25 to 30.
+96|ex-58|bibliography|none|In exercise 58, the word Russian is replaced by USSR All-Union in a conference name.
+97|ex-76|exercise|none|The rating of exercise 76 is raised from M25 to M26.
+98|ex-76|math|none|An asymptotic bound in exercise 76 is corrected from O(n^2/log n) to O(n^2).
+99|ex-76|exercise|none|Exercise 76 adds that a one-bit quantity built from two comparisons is ANDed with each component of x XOR y.
+100|ex-78|math|none|A formula in exercise 78 is corrected from 2k S_k - 2 to 2|S| - 2.
+101|ex-80|exercise|none|The rating of exercise 80 is raised from M27 to M29.
+102|7.1.2:ex-86|exercise|none|Exercise 86 adds a hint to use the first formula, and an exponent r-1 becomes r+1.
+103|7.1.2:ex-87|exercise|none|The rating of exercise 87 is raised from M20 to M22.
+104|p|wording|broadword-computing|The opening of Section 7.1.3 calls the technique a mature trick.
+105|eq-36|math|rightmost-bit-operations|In formulas (36), (39), (42) and (43), the word remove is changed to replace by zero.
+106|eq-44|math|ruler-function|Line -3 of page 140 is replaced by formula (44) defining the ruler function recursively on even and odd arguments.
+107|eq-93|new-text|bytewise-comparison,broadword-computing|Lines 7-11 of page 153 are replaced by a new 6-step broadword formula (93) comparing bytes even when c exceeds 128, credited to Norbert Juffa in 2013.
+108|thm-R|math|theorem-7-1-3r|A display in the proof of Theorem R is corrected (a set of powers of 2 that misses a vector set V).
+109|fig-14|bibliography|none|The caption of Fig. 14 gains a citation to H. A. Schwarz in Crelle 75 (1873).
+110|fig-15|cross-ref|none|The line before Fig. 15 points explicitly to Fig. 15(b).
+111|eq-158|wording|none|The line before (158) speaks of paths that begin with rather than lead from something.
+112|fig-16|math|none|After Fig. 16, at least two is corrected to one, two, or three.
+113|ex-25|exercise|none|Exercise 25 specifies that the pages are printed in English.
+114|ex-71|exercise|none|The rating of exercise 71 is raised from 17 to 20.
+115|ex-127|typo|broadword-computing|Misspelling boardword corrected to broadword in exercise 127.
+116|ex-173|exercise|pixel-algebra|Line 6 of exercise 173 is replaced by definitions of two closure-type operators on a set X, via the closed supersets and the open subsets.
+117|ex-176|exercise|connected-component|Exercise 176 explains that two pixels joined in G' lie in the same component.
+118|ex-184|exercise|none|Exercise 184 gains a hint that there is a simple answer.
+119|ex-185|exercise|none|The rating of exercise 185 is raised from 22 to 23.
+120|ex-189|exercise|none|Exercise 189 specifies counterclockwise rotation.
+121|ex-196|math|none|In exercise 196 an equality is changed to an assignment.
+122|ex-203|exercise|mor-mxor-instructions|Exercise 203 credits Jozsef Dallos (2018) and replaces a two-instruction XOR/AND sequence by a single MOR instruction.
+123|7.1.3:ex-219|new-exercise|rightmost-bit-operations|A new [20] exercise 219 asks what a short loop does that repeatedly subtracts a shifted value while x AND (x+1) is nonzero.
+124|p|wording|binary-decision-diagram|Article inserted: is best possible becomes is the best possible.
+125|eq-12|wording|binary-decision-diagram|The top of page 208 is reworded so as not to imply that (12) contains three BDDs.
+126|p|wording|binary-decision-diagram|A sentence about setting x_1 = 0 with probability 13/18 is reordered.
+127|alg-B|wording|algorithm-7-1-4b|Step B3 of Algorithm B is reworded to introduce its computation with do the following.
+128|thm-M|new-text|theorem-7-1-4m|A sentence crediting Kenneth McMillan with an upper bound for computations in this general setup is appended before Theorem M.
+129|p|notation|binary-decision-diagram|A notation change: subscripts v on f, g, h (the BDD node functions) become o, everywhere except in (72) and answer 7.1.4-93, a total of 104 changes.
+130|eq-86|cross-ref|none|The line before (86) cites (85) instead of (84).
+131|eq-90|notation|none|Above and below (90) a Greek letter is replaced six times by rho (the plastic constant).
+132|p|math|binary-decision-diagram|A displayed quantity involving B(f) on line 5 is corrected.
+133|p|wording|none|Consists of applying becomes applies.
+134|p|math|none|An exponent n/2 in a bound 3 times 2^(n/2) is corrected to (n+1)/2.
+135|eq-122|wording|binary-decision-diagram|Before (122), a node branches to becomes the node's HI points to.
+136|p|wording|none|Unlike to exist becomes unlike to be helpful.
+137|fig-28|wording|zero-suppressed-decision-diagram|The caption of Fig. 28 says omitted from this ZDD diagram.
+138|thm-S|math|theorem-7-1-4s,zero-suppressed-decision-diagram|In Theorem S, x_1 is corrected to e_1 in a set-union formula.
+139|p|wording|none|One subtree becomes one subforest.
+140|p|typo|none|Complete different becomes completely different.
+141|p|typo|none|Patrician trees corrected to Patricia trees.
+142|p|bibliography|none|An institute name is corrected to Centre d'Etudes de Recherche Operationelle.
+143|ex-76|exercise|none|Exercise 76 makes the sets explicit as subsets of {0,1,...,n-1}.
+144|ex-77|exercise|none|The rating of exercise 77 is raised from M30 to M35.
+145|ex-111|exercise|none|The rating of exercise 111 is raised from M21 to M22.
+146|ex-130|math|none|An asymptotic lower bound in exercise 130 is corrected (the exponent m/3 gets an O(sqrt m) correction).
+147|ex-131|exercise|none|Exercise 131 drops however from Prove, however, that.
+148|ex-172|exercise|none|New ratings: exercise 172 from M27 to M28 and exercise 173 from HM28 to HM33.
+149|ex-187|exercise|zero-suppressed-decision-diagram,quasi-bdd|Exercise 187 gains a hint: as a BDD comes from a QDD by removing nodes with HI = LO, a ZDD comes by removing nodes whose HI is the bottom sink.
+150|ex-225|exercise|simpath|Exercise 225 names the requested algorithm SIMPATH.
+151|ex-253|math|prime-implicant|In exercise 253, PI(f2) is corrected to PI(f1).
+152|p|wording|gray-binary-code|Two clarifications describing a rotary encoder: a rotating mechanical disk with four fixed optical sensors.
+153|p|history|gray-binary-code|The puzzle name is given as tarrying irons as well as tiring irons.
+154|p|wording|gray-binary-code|The Gray code generation is said to start with 00...0.
+155|alg-G|algorithm|gray-binary-code|Algorithm G is amended to keep an odd parity bit a_{-1} (suggested by G. Rote), with display (14) and steps G1, G3, G4 changed to match.
+156|alg-G|algorithm|gray-binary-code|Correction to the previous amendment of Algorithm G: the parity bit is even, (14) becomes a_{-1} = a_{n-1}, and step G1 simply zeros a_j for -1 <= j < n.
+157|p|typo|walsh-function|Typographic change to the words The Walsh transform before (20).
+158|alg-W|math|none|A test in step W1 is corrected (a final complemented m becomes complemented z).
+159|alg-W|math|none|A shift amount in step W1 is corrected from 2^5 to 2^4.
+160|p|wording|none|Of unnecessary work becomes of work.
+161|alg-D|algorithm|de-bruijn-cycle|The input conditions of Algorithm D are corrected: n >= 2 zeros, and the two cycles must be identical.
+162|eq-58|math|de-bruijn-cycle|In (58) the range of r starts at 1 instead of 0.
+163|eq-59|math|none|The counting formula for L_m(n) after (59) cites the Mobius function along with exercise 4.5.3-28(a).
+164|ex-5|exercise|none|The rating of exercise 5 is raised from 20 to 22.
+165|ex-12|notation|none|In exercise 12(a), s_j becomes s_t.
+166|ex-13|notation|none|In exercise 13, s_j becomes s_t twice.
+167|ex-28|notation|none|In exercise 28, alpha_kj is corrected to a_kj.
+168|ex-40|math|none|An exponent in exercise 40 is corrected from 5j to 5j+5.
+169|ex-43|exercise|none|The rating of exercise 43 is changed from 47 to 41 (no longer an open problem).
+170|ex-74|new-exercise|monotonic-gray-code|Exercise 74 is reworded as [HM25] (Savage and Winkler): adjacent n-cube vertices are at most O(2^n/sqrt n) apart in a monotonic Gray code.
+171|ex-95|exercise|none|The rating of exercise 95 is raised from M23 to M24.
+172|7.2.1.2:p|cross-ref|none|A reference to Section 7.4.1 is retargeted to 7.4.1.3; the head places line 4 of answer 133 on page 321, which lies in the text of 7.2.1.2, not in the Answers (p.514 on), so the printed page may be in error.
+173|p|history|alphametic|The history of alphametic solvers adds R. M. Burstall (Comp. J. 1969) as an early program before John Beidler.
+174|p|typo|none|Quotation marks are moved in a phrase about an image.
+175|p|bibliography|none|A cited title is corrected from Computational Methods to Computational Problems.
+176|p|bibliography|none|A citation is changed from M. C. Er (Comp. J. 1987) to J. S. Rohl (Inf. Proc. Letters 1983).
+177|p|cross-ref|none|A reference to (32) is corrected to (33).
+178|alg-C|algorithm|algorithm-7-2-1-2c|Step C4 of Algorithm C adds otherwise stop.
+179|p|wording|none|Total ordering is glossed as also called a linear ordering.
+180|ex-71|exercise|none|The rating of exercise 71 is changed from 48 to 41 (solved).
+181|ex-101|exercise|none|The rating of exercise 101 is raised from 21 to 28.
+182|table-1|wording|combination|After Table 1, positions is glossed as subscripts, and leftmost position refers to (13).
+183|p|wording|combination|This algorithm generates becomes This algorithm visits.
+184|p|math|combination|A condition t < n is corrected to 0 < t < n.
+185|p|wording|combination|This algorithm generates becomes This algorithm visits.
+186|alg-R|algorithm|algorithm-7-2-1-3r|The input condition of Algorithm R allows n >= t and mentions an auxiliary variable c.
+187|alg-R|algorithm|algorithm-7-2-1-3r|The last line of Algorithm R adds that the algorithm otherwise terminates.
+188|p|typo|combination|Typographic change to genlex methods.
+189|ex-23|exercise|none|The rating of exercise 23 is raised from M23 to M24.
+190|ex-56|exercise|none|The rating of exercise 56 is changed from M49 to M41 (solved).
+191|p|typo|none|Missing word: if and only becomes if and only if.
+192|ex-111|typo|none|The number of exercise 111 should not stick out into the left margin.
+193|p|bibliography|none|A Philosophical Magazine citation gains its series number (4).
+194|p|bibliography|integer-partition|An O(n^{1/2}) statement gains a citation to the Handbook of Combinatorics 2 (MIT Press, 1995).
+195|ex-58|exercise|none|Exercise 58 names the inequality used as the arithmetic mean dominates the geometric mean.
+196|p|cross-ref|set-partition|A list of exercises 26-31 adds exercise 33.
+197|p|math|bell-number|An asymptotic Theta(n/log n) is corrected to Theta(n/ln n).
+198|p|cross-ref|none|A reference to (29) is corrected to (26).
+199|ex-34|exercise|none|The rating of exercise 34 is changed from 14 to 34.
+200|eq-5|wording|none|After (5), the description is turned into active verbs: it scans from the right and replaces.
+201|alg-L|notation|none|In the introduction to Algorithm L, the subscripts k are changed to j, and kth node to jth node.
+202|table-3|table|none|The dual forests in the rightmost column of Table 3 were almost all wrong in early printings and are replaced.
+203|p|wording|decorated-binary-tree|Lines -3 and -2 of page 456 spell out the numbering of the root and the left and right children of branch nodes.
+204|eq-33|wording|none|A sentence adds that L corresponds to x in (33).
+205|p|new-text|christmas-tree-pattern|A new paragraph cites P. Gregor, O. Micka and T. Mutze (arXiv 2019) for a reordering of the Christmas tree pattern that reads as a Gray code for binary n-tuples.
+206|p|algorithm|none|A sentence adds that the algorithm sets p_0 to -1.
+207|alg-S|wording|algorithm-7-2-1-6s|The text before Algorithm S adds that everything is arranged in memory so that the following holds.
+208|ex-20|math|none|A range in exercise 20 is corrected from 1 <= k <= N to 0 <= k <= N.
+209|ex-21|wording|none|An extra and is removed in exercise 21.
+210|fig-61|figure|none|The caption of Fig. 61 names the node depths c_1c_2c_3c_4 and descendant counts s_1s_2s_3s_4.
+211|fig-62|figure|none|The caption of Fig. 62 names the node depths c_1c_2c_3c_4.
+212|ex-30|new-exercise|tamari-lattice|Exercise 30 is replaced by an [M33] exercise on the canopy of a forest (which preorder nodes are not leaves), including a characterization of complements in the Tamari lattice.
+213|ex-31|math|none|A height n-1 in exercise 31 is corrected to n.
+214|ex-71|notation|none|In exercise 71, subscripts tn and 1n gain separating commas.
+215|ex-85|exercise|none|The rating of exercise 85 is lowered from M35 to M30.
+216|ex-104|new-text|matrix-tree-theorem|Exercise 104 adds that the matrix is called the Laplacian of G, with a pointer to answer 2.3.4.2-19.
+217|p|history|none|The title Hakhmoni of a historical commentary is supplied.
+218|p|history|none|A historical passage is rewritten: the author knew how many permutations there should be and sketched a rolling method to extend his list to the 5040 of seven letters.
+219|p|typo|none|Alternatively alive, dead becomes alternately alive, dead.
+220|p|wording|none|A list of attributes is reworded to say in that order.
+221|eq-20|typo|none|An ellipsis is to be inserted at the start of each line of display (20).
+222|p|history|none|The rhythm syllables quoted are corrected in punctuation.
+223|p|history|none|Lines about a famous book are rewritten: Bernoulli did not intend to publish the pages; the proofreader included them to gratify curiosity.
+224|p|history|none|Arima's Shuki Sanpo (1769) is described as five volumes, and the problem located on pages 32-35 of volume 2 rather than as Problem 56.
+225|p|bibliography|none|A collected-papers volume number is corrected from 4 to 9.
+226|p|bibliography|none|A Philosophical Magazine citation gains its series number (4).
+227|notes-on-exercises:ans-2|answer|none|The first answer 2 (the answers to the Notes on the Exercises come first) adds that the reader is assumed suitably sagacious.
+228|notes-on-exercises:ans-3|bibliography|none|The Perelman references in the first answer 3 get a new format with arXiv identifiers and page counts.
+229|7:p|math|none|A statement about 2^30+1 adds the reason, a comparison between 2^49 and 2^60-1.
+230|7:ans-8|wording|exact-cover-problem|In answer 8, nonprimary columns becomes nonprimary items (the newer exact cover terminology).
+231|7:ans-8|cross-ref|exact-cover-problem|In answer 8, a reference to exercise 7.2.2.1-00 (in the 10th printing, -26) becomes 7.2.2.1-27.
+232|7:ans-8|cross-ref|langford-pairs|In answer 8, Skolem's variant of the problem becomes the problem of exercise 2.
+233|7:ans-10|bibliography|none|The end of answer 10 now cites Lars D. Andersen's history of latin squares in Combinatorics: Ancient and Modern (2013), Chapter 11.
+234|7:ans-17|answer|exact-cover-problem|Answer 17 is replaced by explicit hypergraph constructions: (a) 3n vertices and n^2 triples from a latin square, (b) 4n^2 vertices and n^3-n^2+n quadruples for a pair of squares.
+235|7:p|math|none|A latin-square condition is made precise: L with entries in {1,...,n} is a latin square.
+236|7:ans-47|history|none|Answer 47 adds that Blaschke and Bol called K_{3,3} Thomsen's three corners in Geometrie der Gewebe (1937).
+237|7:ans-49|math|none|In answer 49, the graph C_6 is also identified as K_2 times K_3.
+238|7:ans-54|history|none|A new remark in answer 54 says the digraph was first considered by Darryl Francis, Philip Cohen and A. Ross Eckler in Word Ways (1976-77).
+239|7:ans-63|math|none|In answer 63 a range 1 <= k < t is corrected to 1 <= k <= t.
+240|7:ans-71|program|none|In answer 71 a parameter ASIZE IS 24 is corrected to 20.
+241|7:p|new-text|none|The graph at the bottom of page 524 is given its name, the bull.
+242|7:ans-88!|answer|none|Answer 88 is replaced to match the new exercise on wheels: one cycle avoids the hub, n(n-1) use it (one per ordered pair of rim vertices), and n+1 are induced.
+243|7:ans-90|cross-ref|none|In answer 90, cographs by (47) becomes by (39).
+244|7:ans-90|math|none|In answer 90, the cograph boundary among wheels moves down by one: W_4 is a cograph but not W_5.
+245|7:ans-97|math|none|The chain of equalities between graph products and the line graph L(K_{m,n}) at the end of answer 97 is reordered correctly.
+246|7:ans-101|math|none|In answer 101, shortest cycle becomes shortest odd cycle.
+247|7:ans-105|math|none|In answer 105 a superfluous condition is dropped, leaving u = C_t.
+248|7:p|math|none|An inequality on a_j at the top of page 528 is reversed.
+249|7:ans-108|algorithm|none|Answer 108 changes its instructions for modifying step H4 so that, if j > 0, it sets m and creates the arc from m to n.
+250|7:ans-110|math|none|In answer 110, d = 2k is required to be positive.
+251|7:ans-114!|answer|none|Answer 114 speaks of a bipartite multigraph, matching the change to exercise 114.
+252|7:ans-122|answer|none|In answer 122, other three colors becomes other three vertices.
+253|7:ans-126|bibliography|none|A year in answer 126 is corrected from 1978 to 1979.
+254|7:ans-131|cross-ref|none|In answer 131, a reference to 68(a) is corrected to 68(b).
+255|7:ans-135|math|none|In answer 135 a root of unity e^{2 pi i/6} becomes e^{2 pi i/12} and a matrix expression on line 5 is corrected.
+256|7:ans-138|answer|none|Answer 138 lists the six neighbors of (u,v) explicitly and notes that 3D space can be tiled with 20-element subsets of a 3x3x3 cube.
+257|7:ans-140!|answer|none|The first line of answer 140 now counts triangles and 3-paths in the wheel W_n, with a special value for W_7.
+258|7:ans-142|cross-ref|none|In answer 142, the previous answer becomes answer 140.
+259|7:ans-145|bibliography|none|Answer 145 adds a citation to Alonso and Reingold, Information Processing Letters 113 (2013).
+260|7.1.1:ans-7|cross-ref|none|In answer 7, a reference to Section 7.2.3 becomes Section 7.2.2.1.
+261|7.1.1:p|wording|multilinear-representation|A sentence on page 536 is rewritten to describe the latter expansion, with k stars, as a k-variable form.
+262|7.1.1:ans-30|math|none|A running-time statement in answer 30 is weakened to at most proportional to mn for step P1, plus n times another quantity.
+263|7.1.1:ans-31|history|prime-implicant|Answer 31 credits Archie Blake's 1937 Chicago dissertation (page 25) with the first definition, under the name syllogistic result.
+264|7.1.1:p|math|prime-implicant|Lines 2-3 of page 540 replace an iff condition with a statement that this subcube is the only possible generalized consensus.
+265|7.1.1:ans-33|cross-ref|none|A remark at the end of answer 33 points to Eq. 1.2.6-(24).
+266|7.1.1:ans-34|math|none|In answer 34(c), lg lg lg n becomes ln lg lg n.
+267|7.1.1:ans-39|answer|satisfiability-problem|Lines 5-8 of answer 39 are replaced by clauses expressing y = l op r for each gate, plus a clause forcing f = 1.
+268|7.1.1:ans-41|answer|none|Answer 41 notes that only the first and last of four clauses are actually needed.
+269|7.1.1:ans-54|answer|two-sat,implication-digraph|Answer 54 is replaced by a short argument that a strong component containing x and not-x is closed under complementation.
+270|7.1.1:p|new-text|satisfiability-problem|A sentence on page 544 notes that the number of t variables can be reduced as in exercise 7.2.2.2-12.
+271|7.1.1:p|cross-ref|none|A section number 5.24 is corrected to 5.2.4.
+272|7.1.1:ans-67!|answer|none|Answer 67(a) is rewritten for the reordered exercise 67: a black Y in t forces one in the dual t*, and conversely.
+273|7.1.1:p|math|none|A substitution x = y is corrected to y = x.
+274|7.1.1:ans-77|answer|median-graph|Lines 16-18 of answer 77 are replaced by a corrected rank argument for the vertex x = <svw>.
+275|7.1.1:ans-88|answer|none|Answer 88 adds Omid Etesami's observation that O(t) delay suffices if clusters with equal d are rearranged.
+276|7.1.1:ans-102|cross-ref|none|In answer 102, (1) and (2) become (11) and (12).
+277|7.1.1:ans-111|wording|none|In answer 111, set becomes choose.
+278|7.1.1:ans-111|answer|self-dual-boolean-function|Near the end of answer 111 the justification becomes that f_k is self-dual.
+279|7.1.1:ans-112|math|none|Answer 112(c) sums over n = 2^m instead of 2^m.
+280|7.1.1:p|answer|multilinear-representation,walsh-function|Lines 4-6 of page 556 are replaced by an explicit example function whose Walsh-type coefficients are all zero but one, with the leading term of its multilinear representation.
+281|7.1.1:ans-127|math|none|In answer 127, x_j becomes x_j or its complement.
+282|7.1.1:ans-132|math|none|Answer 132(b) adds a variable y_0 to the given vector and to two formulas.
+283|7.1.1:ans-132|bibliography|none|The end of answer 132 cites K.-U. Schmidt, J. Combinatorial Theory A164 (2019), for asymptotically optimum results through odd n.
+284|7.1.2:ans-4!|answer|boolean-chain|Lines 3-10 of answer 4 are replaced by a proof of the new exercise 4's depth bound via a recurrence related to Perrin numbers, with references to Spira; Brent, Kuck and Maruyama; and Muller and Preparata.
+285|7.1.2:ans-15!|answer|minimum-memory-computation|Lines 2-8 of answer 15 are replaced by minimum-memory evaluation sequences for the four parts of the new exercise 15.
+286|7.1.2:p|typo|none|In some copies of the third printing, pages 563 and 564 were replaced by duplicates of pages 565 and 566; correct pages are posted on Knuth's site.
+287|7.1.2:p|cross-ref|none|A reference to (14) is added after performed.
+288|7.1.2:ans-20|math|none|In answer 20, is the complement of (20) becomes is equivalent to (20).
+289|7.1.2:ans-21|answer|boolean-chain|Lines 3-6 of answer 21 are replaced: the cost of the hardest function (20) is still unknown, but David Stevenson showed V(f) <= 17 with an explicit formula.
+290|7.1.2:ans-23|math|symmetric-boolean-function|In answer 23, S_1 is corrected to S_5.
+291|7.1.2:ans-28|math|none|Answer 28 replaces one Greek letter by another on lines 1 and 3 and starts a range at 0 instead of 1.
+292|7.1.2:ans-28|math|none|A sign factor (-1)^j is inserted into a sum in answer 28.
+293|7.1.2:ans-29|answer|none|Answer 29's depth estimate is corrected, with actual depths 101, 118 and 133 for n = 10^7, 10^8, 10^9.
+294|7.1.2:ans-31|cross-ref|none|Answer 31 adds that exercise 7.2.2.2-481 improves 5n to 4.5n.
+295|7.1.2:ans-42|math|none|In answer 42, l = 2 is corrected to l = 3.
+296|7.1.2:ans-57|answer|boolean-chain|Answer 57 is replaced, giving truth tables for the seven-segment chain and Corey Plover's 12-step chain with a non-greedy step in which nondigits never look like digits, plus his classification of 11-step solutions.
+297|7.1.2:ans-62|notation|none|In answer 62, t(n,r) is corrected to c(n,r).
+298|7.1.2:ans-67|notation|none|In answer 67 the operation ANDN is renamed BUTNOT.
+299|7.1.2:ans-69|math|none|A bit pattern in answer 69 is corrected from 110 to 011.
+300|7.1.2:ans-76!|math|none|A bound in answer 76 is corrected from O(n/log n) to O(n), matching the change to exercise 76.
+301|7.1.2:p|math|none|The bottom line of page 576 starts the chain at x_{n+1} rather than x_1.
+302|7.1.2:p|answer|none|The first 10 lines of page 577 are replaced by a corrected case analysis (cases 4.1 and 4.2) of a lower-bound proof.
+303|7.1.2:ans-78!|math|none|In answer 78, k S k is corrected to |S| twice, matching exercise 78.
+304|7.1.2:ans-80!|math|none|In case 3 of answer 80 an equality is corrected to an inequality.
+305|7.1.2:ans-80!|history|none|Answer 80 drops a parenthetical remark and adds a paragraph on an unpublished idea of L. Adleman (about 1978) giving cost 2n + O(sqrt n) for S_{>=2}.
+306|7.1.2:ans-86!|answer|none|Parts (e)-(g) of answer 86 are corrected and partly rewritten, with an explicit graph-closure algorithm and revised lower bounds.
+307|7.1.2:p|table|boolean-function-classification|Counts of function classes with cost 6 and 7 near the top of page 581 are corrected (353 to 354 and 99 to 98, with their sizes), crediting E. Testa's 2019 verification.
+308|7.1.3:p|math|none|An operator in a formula on line 8 of page 583 is corrected.
+309|7.1.3:ans-10|math|none|In answer 10, a range starts at 0 and the constant q = 8040201008040201 (hex) is added.
+310|7.1.3:ans-13|math|none|Answer 13 adds a condition relating x XOR y and the primed values to a != b.
+311|7.1.3:ans-34|answer|none|An improved proof of exercise 34(c) by Liviu Lalescu is given.
+312|7.1.3:ans-38|program|mor-mxor-instructions|Answer 38 adds J. Dallos's 5-instruction MMIX solution using MOR, SRU and ANDN, and a 2-instruction way to extract leading bits per byte.
+313|7.1.3:ans-41|math|none|A sum in answer 41 is corrected.
+314|7.1.3:ans-58|math|none|In answer 58, k > 1 becomes k > 0.
+315|7.1.3:ans-71|math|none|A quantity theta_k in answer 71 is shifted left by 2.
+316|7.1.3:ans-72|cross-ref|none|Answer 72 cites exercises 5.3.4-11 and 58(f) for a membership claim.
+317|7.1.3:ans-72|math|none|A binary constant theta_1 in answer 72 is corrected from 10010010 to 10010011.
+318|7.1.3:ans-75|math|none|A sequence of variables in answer 75 gains a missing x_3.
+319|7.1.3:ans-87|program|mor-mxor-instructions|Answer 87 adds J. Dallos's MMIX solution saving one instruction.
+320|7.1.3:ans-96!|answer|bytewise-comparison|A new answer 96 justifies the bytewise less-than test via complements and derives a companion formula, with N. Juffa's observation about rounded-up averages.
+321|7.1.3:ans-98|answer|bytewise-comparison|A new answer 98 gives a 13-step bytewise min/max swap using (93), and a 3-instruction MMIX alternative with BDIF.
+322|7.1.3:ans-99|cross-ref|none|Answer 99 refers to formulas analogous to (91) instead of answer 96.
+323|7.1.3:ans-124|math|none|A set of powers of 2 in answer 124 is corrected to start at 2^0.
+324|7.1.3:ans-141|history|none|Answer 141's discussion of Ulam numbers is rewritten with new data: U_n/n near 13.52, Wilson's clusters, Steinerberger's mod-lambda observation, and Gibbs and McCranie's computation of 25 billion terms in 2015.
+325|7.1.3:ans-153|bibliography|none|Answer 153 adds a citation to Darwish, Elmasry and Katajainen, ACM Transactions on Algorithms 17 (2021).
+326|7.1.3:p|math|none|An operation count is corrected from six to seven.
+327|7.1.3:ans-159|answer|none|Answer 159 becomes a 19-step procedure with a simpler update for z.
+328|7.1.3:ans-159|math|none|A two-assignment step near the end of answer 159 is corrected.
+329|7.1.3:ans-161|wording|none|Answer 161 adds y mod 2 to a description of strips.
+330|7.1.3:ans-168|algorithm|none|Step C1 in answer 168 is replaced so that it initializes a row and loops step C2 over k = 1..N before going to C5.
+331|7.1.3:ans-168|answer|none|Lines -4 and -3 of answer 168 explain that many tori, like (157), (159) and (161), are equivalent to an (M-1) x (N-1) array surrounded by zeros.
+332|7.1.3:ans-173|bibliography|pixel-algebra|Answer 173 adds a reference to J. Serra, Image Analysis and Mathematical Morphology (1982).
+333|7.1.3:ans-176|answer|none|Line 3 of answer 176 is replaced by a part (b) about a vertex adjacent or equal to every vertex of two neighborhoods, with four cases.
+334|7.1.3:p|algorithm|surroundedness-tree|Lines 12-14 of page 612 are replaced by explicit pointer updates using CHILD, SIB and PARENT depending on whether P equals P'.
+335|7.1.3:p|algorithm|surroundedness-tree|Line 4 of a step I4 on page 612 drops an assignment, leaving R set to SIB(R).
+336|7.1.3:ans-181|math|none|In answer 181, two floor expressions get an added one-half (twice each).
+337|7.1.3:ans-185|cross-ref|none|In answer 185, see exercise 183 becomes see exercise 184.
+338|7.1.3:p|math|none|Two strict inequalities > 0 at the top of page 615 become >= 0.
+339|7.1.3:ans-192|math|none|A divisibility statement in answer 192 is corrected, with the quotient factored into the polynomials f_2 f_3 ... f_r.
+340|7.1.3:p|math|none|A strict inequality lcm(c_1,...,c_r) < n becomes <=.
+341|7.1.3:ans-203!|program|mor-mxor-instructions|In answer 203 the constant b changes from 0f0f... to 0804020108040201, matching the MOR-based revision of exercise 203.
+342|7.1.3:ans-214|answer|mor-mxor-instructions|Answer 214 is replaced by Adam P. Goucher's solution: a 28-instruction MMIX sequence based on an addition chain inverts a nonsingular 8x8 bit matrix X using MXOR.
+343|7.1.3:ans-218|answer|none|Answer 218 is improved: line 4 assumes t_k = 2^k for k >= d/2 and loops only while j < d/2 - 1, with new closing sentences.
+344|7.1.3:p|answer|none|The first four lines of page 621 are replaced by a procedure computing the constants t_k, setting t_k = 1<<k for the upper half and deriving the rest in decreasing order.
+345|7.1.3:ans-219!|answer|rightmost-bit-operations|New answer 219 (for the new exercise 219): the loop sorts the bits, turning x into 2^{nu x} - 1.
+346|7.1.4:ans-4|cross-ref|none|In answer 4, the parenthetical reference to 7.1.3-(93) is deleted.
+347|7.1.4:ans-15!|answer|none|Answer 15 is replaced: the two recurrences give the Lucas numbers and the Perrin numbers, with references to Lucas, Perrin and Furedi; the 7.1.2 answer 4 replacement cites the Perrin numbers of exercise 7.1.4-15.
+348|7.1.4:ans-77|answer|none|Answer 77 adds the initial terms of the sequence (c_0, c_1, ...) = (1,1,2,1,5,3,5,1,19,...).
+349|7.1.4:ans-77|math|none|An index in answer 77 is corrected from n to n-1.
+350|7.1.4:ans-125|notation|none|In answer 125 the symbol for the plastic constant is changed to rho.
+351|7.1.4:ans-133|math|none|A set definition in answer 133 adds the range 1 <= x <= n.
+352|7.1.4:ans-138|wording|none|In answer 138, method for m = 1 becomes simply method.
+353|7.1.4:ans-169|history|none|Answer 169 drops a sentence about a paper from a curious research group.
+354|7.1.4:ans-171|math|read-once-function|Answer 171 adds the hypothesis that g and h are read-once and regular.
+355|7.1.4:ans-183|math|none|In answer 183, k > 0 becomes k > 1.
+356|7.1.4:ans-215|bibliography|none|A journal article number #R126 gains its page range 1-20.
+357|7.1.4:p|typo|none|A garbled phrase with neglible is corrected to and uses negligible.
+358|7.1.4:ans-218|wording|none|In answer 218, the matrix becomes the incidence matrix.
+359|7.1.4:ans-232|answer|knights-tour|The second paragraph of answer 232 is replaced: essentially only two king's tours reach length 8+56 sqrt 2, and Nikolai Beluhov proved the longest n x n king's tours for even n have length n + n(n-1) sqrt 2.
+360|7.1.4:p|cross-ref|none|On page 670, as in (52) becomes as explained in answer 198.
+361|7.1.4:p|algorithm|zero-suppressed-decision-diagram|In a ZDD routine on page 670, a case is added: if f_o > g_o, cache and return the AND of two recursive NONSUB results; otherwise continue. The head prints a day and year but no month.
+362|7.1.4:p|algorithm|zero-suppressed-decision-diagram|On page 670 an equality v = f_o is changed to an assignment.
+363|7.1.4:p|algorithm|zero-suppressed-decision-diagram|On page 670 the operation NONSUP is corrected to BUTNOT.
+364|7.1.4:p|typo|none|Quotation marks are added around a membership expression on page 670.
+365|7.1.4:p|typo|n-queens-problem|Hyphen removed: 8-queens problem becomes 8 queens problem.
+366|7.1.4:ans-241|bibliography|none|In answer 241(c), the periodical is cited as Tit-Bits 33 (1 January 1898).
+367|7.1.4:ans-241|bibliography|none|A journal citation in answer 241 gains issue, pages and a note on corrigenda.
+368|7.1.4:ans-242|math|none|In answer 242, 3-regular hypergraph becomes 3-uniform hypergraph.
+369|7.1.4:ans-242|wording|none|In answer 242, of an 8-point kernel becomes of 8-point kernels.
+370|7.1.4:ans-262|notation|none|In answer 262, C(a) is corrected to C(f).
+371|7.2.1.1:ans-8|answer|gray-binary-code|Answer 8 names the parity bit a_{-1} at the right, matching the amended Algorithm G.
+372|7.2.1.1:ans-10|history|gray-binary-code|In answer 10, Arima's Shuki Sanpo is cited as volume 2 (1769), pages 20-21, and a phrase about a number of steps is dropped.
+373|7.2.1.1:ans-10|history|gray-binary-code|A new paragraph in answer 10 reports A. M. Hinz's discovery that G. C. Lichtenberg published similar results on the ring puzzle in 1769.
+374|7.2.1.1:ans-10|history|gray-binary-code|The final paragraph of answer 10 is replaced by a history of the Chinese ring puzzle: Pacioli (c. 1500), Cardano (1550), and Wallis (1693), citing Heeffer and Hinz (2017).
+375|7.2.1.1:ans-12|algorithm|none|Algorithm C in answer 12 is replaced by a four-step version with separate odd and even steps on a sequence s_1...s_t.
+376|7.2.1.1:p|algorithm|none|Lines 4-7 of page 680 are replaced by new odd and even steps B3 and B4.
+377|7.2.1.1:ans-13|notation|none|In answer 13, subscript j becomes t in six places.
+378|7.2.1.1:ans-33|answer|walsh-function|Lines 3-7 of answer 33 are replaced by a corrected derivation of the Walsh functions as products of Rademacher functions on the two halves of the interval.
+379|7.2.1.1:ans-33|history|walsh-function|Answer 33 adds that Felix Hausdorff had discovered the Rademacher functions independently in 1915 without publishing them.
+380|7.2.1.1:ans-39|bibliography|none|A Philosophical Magazine citation in answer 39(b) gains its series number (4).
+381|7.2.1.1:ans-39|bibliography|none|Answer 39 adds the prior work of T. P. Kirkman in the Philosophical Magazine (1848-1850).
+382|7.2.1.1:ans-43|history|none|Answer 43 reports Haanpaa and Ostergard's 2011 computation of the exact value d(6) of a Gray-path count, via symmetry and gluing paths.
+383|7.2.1.1:ans-68|typo|none|Missing article: take the (n-1)-trit modular code.
+384|7.2.1.1:ans-73|algorithm|none|Step X4 in answer 73 is replaced by a corrected computation of a permutation array p'.
+385|7.2.1.1:ans-74|math|none|An equality in answer 74 becomes an upper bound <=.
+386|7.2.1.1:ans-74|cross-ref|none|A forward reference 7.10-00 at the end of answer 74 becomes 7.5.6-00.
+387|7.2.1.1:ans-84|typo|none|In the eBook only, a typographic error in line 1 of answer 84 is fixed.
+388|7.2.1.1:ans-91|bibliography|none|A journal citation in answer 91 gains its issue number.
+389|7.2.1.1:ans-91|answer|none|The last three lines of answer 91 are replaced by the remark that k maps to g(2k) gives a bijection between n-bit strings with no adjacent 1s and (n+1)-bit strings with no odd runs.
+390|7.2.1.1:ans-95|answer|de-bruijn-cycle|Lines 7-8 of answer 95 are rewritten to relate two cycles with x changed, leading to an even shift between the a and b sequences.
+391|7.2.1.1:ans-99|math|none|Lines 6-9 of answer 99 are corrected, giving explicit formulas for l/2 in two cases.
+392|7.2.1.1:ans-105|answer|prime-string|Answer 105(b) is corrected with an added condition and a new argument comparing a_j and a_{j+r}.
+393|7.2.1.1:ans-108|answer|prime-string|Answer 108 adds two missing justifications on lines 1 and 8.
+394|7.2.1.1:ans-108|bibliography|prime-string|Answer 108 adds references to E. Moreno and D. Perrin, Advances in Applied Mathematics (2004, 2015).
+395|7.2.1.1:ans-109|history|de-bruijn-cycle|Answer 109 adds that binary examples were first studied by Reed and Stewart (1962) as perfect maps, and cites MacWilliams and Sloane (1976).
+396|7.2.1.1:ans-110|math|none|A subscript in answer 110 is corrected from (i-1)/2 to (i+1)/2.
+397|7.2.1.2:ans-17|math|none|Two equalities in answer 17 are changed to assignments.
+398|7.2.1.2:ans-20|math|none|In answer 20, octahedral group becomes hyperoctahedral group B_n.
+399|7.2.1.2:ans-30|typo|none|A missing period after Math in a citation in answer 30.
+400|7.2.1.2:ans-55|math|none|The last line of answer 55 is corrected to say which powers fix n.
+401|7.2.1.2:ans-71!|answer|none|Answer 71 is replaced: yes, including one with a simple succession rule (Sawada and Williams, ACM TALG 2020), matching the new rating 41 of exercise 71.
+402|7.2.1.2:ans-77|typo|none|An accent is corrected in a la Heap.
+403|7.2.1.2:p|wording|none|Line 2 of page 717 is reworded to match the typographic style of (45).
+404|7.2.1.2:p|math|none|An inequality on page 718 gains its reason: the interval is not a chain.
+405|7.2.1.2:ans-95|answer|algorithm-7-2-1-2v|Answer 95 now generates up-down permutations by Algorithm V with an explicit set of relations.
+406|7.2.1.2:ans-100|notation|none|In answer 100, l[q] becomes l_q.
+407|7.2.1.2:p|algorithm|none|The top three lines of page 720 are replaced by a new step Y3 that decreases k and prepares the next change.
+408|7.2.1.2:p|math|none|An operation count on page 720 is corrected to 9a_n + 12t_n, with a generating function for a_n and the asymptotic a_n ~ sqrt(pi/2) t_n.
+409|7.2.1.2:ans-104|math|none|The first term of a sequence at the end of answer 104 is corrected from 0 to 1.
+410|7.2.1.2:ans-104|bibliography|none|Answer 104 adds a reference to E. I. Marshall, Sankhya B56 (1994).
+411|7.2.1.2:ans-105|typo|none|A missing closing parenthesis is added in answer 105.
+412|7.2.1.2:ans-111|history|universal-cycle-of-permutations|Answer 111 adds that C. Bachet presented a similar idea for n = 4 in his Problemes plaisans et delectables (1612), with two half-cycles.
+413|7.2.1.3:ans-23|answer|none|Lines 1-3 of answer 23 are replaced by a corrected condition depending on the parity of t-r.
+414|7.2.1.3:ans-53|bibliography|none|Answer 53 says what reference 46 provides: solutions to some small cases.
+415|7.2.1.3:ans-53|history|none|Answer 53 adds that T. Verhoeff (2017) found structural information giving a general solution for d = 1 and probably all d.
+416|7.2.1.3:ans-56!|answer|revolving-door-gray-code,monotonic-gray-code|A new answer 56 reports the resolution of the middle levels conjecture, describing Gray paths through middle-weight strings by a shifted delta sequence and citing Mutze and others (2016-2021); exercise 56's rating changed from M49 to M41.
+417|7.2.1.3:ans-109|typo|none|A missing space before a parenthesized sequence in answer 109.
+418|7.2.1.4:ans-25|math|none|A term in answer 25 is corrected to its negative half.
+419|7.2.1.4:ans-27|typo|none|A typographic correction to a reference to (29) in answer 27.
+420|7.2.1.4:ans-54|answer|majorization,ferrers-diagram,conjugate-partition|A better solution to answer 54(b): via the Ferrers diagram, majorization implies an inequality between sums of min(k, a_j) and min(k, b_j), proved for all k.
+421|7.2.1.4:ans-64|history|integer-partition|The end of answer 64 credits the construction to T. Colthurst and M. Kleber (arXiv) and notes that Euler counted such partitions in 1750.
+422|7.2.1.4:ans-73|bibliography|integer-partition|Answer 73 notes a generalization by N. J. Fine (1959), citing R. A. Gilbert, AMM 122 (2015).
+423|7.2.1.5:ans-19|bibliography|none|Answer 19(a) adds the source: Kurschak's Matematikai versenytetelek (1929), problem 2 of the 1928 Eotvos competition.
+424|7.2.1.5:ans-27|bibliography|none|A journal article number #R15 in answer 27 gains pages 1-32.
+425|7.2.1.5:ans-34|math|none|In answer 34, at most three times becomes at most four times.
+426|7.2.1.5:ans-34|wording|none|In answer 34, the methods all used coalescences of the objects.
+427|7.2.1.5:ans-43|math|none|In answer 43, |t| > pi becomes |t| >= pi.
+428|7.2.1.5:ans-53|typo|none|A bracket is removed before See in answer 53.
+429|7.2.1.5:ans-62|bibliography|none|A citation in answer 62 gets corrected article-page numbering and an added 2005 reference.
+430|7.2.1.5:ans-63|bibliography|none|A page range in answer 63 is corrected from 297-303 to 279-303.
+431|7.2.1.5:ans-66|answer|none|Answer 66 is replaced: the maximum of (48) for n = 100 is attained by exactly three listed partitions.
+432|7.2.1.5:ans-72|cross-ref|none|In the eBook only, an unresolved table reference in answer 72 should be Table A-1.
+433|7.2.1.5:ans-82|history|none|The final note of answer 82 is replaced: special cases with common sums 5/2 and 10 were noticed earlier by H. E. Dudeney in the Strand (1924).
+434|7.2.1.6:ans-18|cross-ref|none|In answer 18, answer 19 becomes answer 17.
+435|7.2.1.6:ans-22|bibliography|none|Answer 22 adds a 2011 reference showing that this algorithm, Algorithm P and Algorithm B extend to t-ary trees.
+436|7.2.1.6:ans-30!|answer|tamari-lattice|Answer 30 is replaced to match the new canopy exercise: canopy of the dual, an enumeration formula with an example value 114044694, and the complement criterion, crediting Lakser and Viennot.
+437|7.2.1.6:ans-31!|answer|tamari-lattice,kreweras-lattice|Answer 31 is replaced: on degenerate forests the Kreweras and Tamari lattices become the Boolean lattice of subsets, citing George Markowsky (1992).
+438|7.2.1.6:ans-36|history|catalan-number|Answer 36 adds that the Fuss-Catalan numbers were first studied by N. Fuss (1791).
+439|7.2.1.6:ans-71!|notation|none|In answer 71, subscripts tn and (2)n gain commas, matching the same change in exercise 71.
+440|7.2.1.6:ans-72|notation|none|In answer 72, subscript sn gains a comma.
+441|7.2.1.6:ans-74|notation|none|In answer 74, double subscripts of M get commas instead of parentheses (M_{p+1,n}, M_{0,29}, and so on).
+442|7.2.1.6:ans-75|notation|none|The same comma-for-parentheses change to subscripts of M is made in answer 75.
+443|7.2.1.6:ans-85!|answer|none|Lines 1-10 of answer 85 are replaced by Gunter Rote's solution, representing the vector space as the kernel of a matrix with nonzero columns and reducing to exercise 84; exercise 85's rating dropped from M35 to M30.
+444|7.2.1.6:ans-90|answer|none|Answer 90 adds that if p_j'' = 0, the next node is the second centroid.
+445|7.2.1.6:ans-91|bibliography|random-binary-tree|Answer 91 adds a reference on random free trees: H. S. Wilf, Journal of Algorithms 2 (1981).
+446|7.2.1.7:ans-8|history|none|Answer 8 adds that Leibniz had discovered the rule in an unpublished manuscript of 12 January 1684, citing E. Knobloch (1974).
+447|7.2.1.7:ans-15|math|none|The sum totalling 252 at the end of answer 15 is corrected to different terms (126 + 70 + 35 + 15 + 5 + 1).
+448|7.2.1.7:ans-32|math|none|The chain of equalities in the first line of answer 32 writes explicit coefficients 1 in each term.
+449|7.2.1.7:p|wording|none|Not an error: the absence of text above the authors' names in the quotations on page 817 is intentional.
+450|appendix-a:table-3|table|none|In Table 3 of Appendix A, the value of B_1 is changed from -1/2 to 1/2.
+451|appendix-b:p|wording|none|In Appendix B, in a previous volume becomes in another volume.
+452|appendix-b:p|index|none|A new entry for G minus a vertex set U (G with the vertices of U removed) is added to the index to notations before G minus v.
+453|appendix-b:p|index|none|In the index to notations, a binomial coefficient entry is corrected from n over k to x over k.
+454|appendix-b:p|index|none|The index-to-notations entry for negation lists a third symbol for not p.
+455|appendix-b:p|index|sideways-addition|A new entry for the sideways sum nu n, defined as a sum of bits of n, follows the ruler function in the index to notations.
+456|appendix-b:p|index|none|The Bernoulli-number entry in the index to notations changes its generating-function denominator from e^z - 1 to 1 - e^{-z}.
+457|appendix-b:p|index|none|A new entry for the converse of a digraph G (arcs reversed), pointing to Section 7.2.2.3.
+458|appendix-b:p|index|family-algebra|A new entry for the universal family (all subsets of a given universe) follows the elementary family.
+459|appendix-b:p|index|family-algebra|The arrow symbol in the minimal-elements entry of the index to notations is corrected.
+460|appendix-b:p|index|none|New index-to-notations entries for graph invariants: independence, domination, vertex and edge connectivity, matching, chromatic and clique numbers, and number of spanning trees.
+461|appendix-b:p|new-text|none|A new closing quotation from Terence Tao (2010) about guessing the meaning of notation is added at the bottom of page 827.
+462|appendix-d:p|wording|exact-cover-problem|In Appendix D, the description of a Boolean function of index variables (i,j) is corrected so that 0 represents FALSE and 1 TRUE.
+463|appendix-d:p|math|none|In Appendix D, negated literal is corrected to nonnegated literal x_j.
+464|appendix-d:p|new-text|monotone-boolean-function|The Covering paragraph of Appendix D adds an equivalent formulation: find an implicant of a monotone Boolean function given its clauses.
+465|index:p|index|none|Changes to the index of Volume 4A: corrected and amended entries and new ones for the new material, which also serve as an index to the errata document; deleted entries are usually not shown.
