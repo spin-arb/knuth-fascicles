@@ -1,0 +1,33 @@
+# §4.2.2 · v2
+
+> Section 4.2.2 in Volume 2 (v2) of The Art of Computer Programming: 5 theorems, with sources and standing.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/works/v2/4.2.2/
+
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.2.2. Inventory record v2:4.2.2: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/works/v2/4.2.2/
+
+- **Record**: `v2:4.2.2` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v2/4.2.2.toml))
+- **Pages**: unknown
+- **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
+- **Parent**: `unknown` (no unit record yet)
+- **Title note**: the index sheet names items, not sections
+- **Standing**: (observed)
+- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/sources/#src-2-appc-ps-gz); [err2.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/sources/#src-err2-textxt) (2.232 and 2.234)
+
+The concept links are provisional section placements based on subject and the neighbouring indexed theorems; the corrections establish pages, not section headings. They additionally condense the published corrections at pp.232 and 234; independently derived explanations in those records are provisional and do not establish unobserved book text. Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+
+## Theorems, lemmas and corollaries
+
+| Item | Label | Page | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem A](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/works/v2/4.2.2/#thm-A) | – | 235 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/sources/#src-2-appc-ps-gz) (Appendix C index) |
+| [Theorem B](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/works/v2/4.2.2/#thm-B) | – | 236 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/sources/#src-2-appc-ps-gz) (Appendix C index) |
+| [Theorem C](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/works/v2/4.2.2/#thm-C) | – | 236 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/sources/#src-2-appc-ps-gz) (Appendix C index) |
+| [Theorem D](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/works/v2/4.2.2/#thm-D) | – | 237 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/sources/#src-2-appc-ps-gz) (Appendix C index) |
+| [Lemma T](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/works/v2/4.2.2/#lemma-T) | – | 235 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/sources/#src-2-appc-ps-gz) (Appendix C index) |
+
+## Concepts
+
+- **Defines**: [Online mean and variance](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/concepts/online-mean-and-variance/), [Floating-point rounding and relative error](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/concepts/floating-point-rounding/)
+
+← [§4.2.1](@works/v2/4.2.1/) · [v2 contents](@works/v2/#contents) · [§4.2.3](@works/v2/4.2.3/) →
