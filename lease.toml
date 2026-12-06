@@ -1,0 +1,13 @@
+id = "errata-resolution--err4a"
+holder = "claude-code"
+instance = "81397dd058768808"
+session = "be0f85b5bbf9"
+claimed_at = "2026-12-06T18:35:43+00:00"
+expires = "2026-12-06T22:35:43+00:00"
+owned_paths = ["research/errata/err4a/", "inventory/errata/err4a.textxt/"]
+mechanisms = ["errata:err4a.textxt:all"]
+programmes = ["errata-resolution"]
+question = "Resolve all entries of err4a.textxt (Vol 4A errata, 7-7.2.1 hardcover) into located, classified, linked, summarised rows."
+draws_on = ["research/errata/err4f2@0ab69f73596037b8620d6091a48b4a7a7a7b7aec"]
+base = "0ab69f73596037b8620d6091a48b4a7a7a7b7aec"
+released = false
