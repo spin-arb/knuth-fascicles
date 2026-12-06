@@ -1,0 +1,13 @@
+id = "errata-resolution--err2"
+holder = "claude-code"
+instance = "f97971d1acc70e13"
+session = "c67ec45e84e1"
+claimed_at = "2026-12-06T18:35:48+00:00"
+expires = "2026-12-07T02:35:48+00:00"
+owned_paths = ["research/errata/err2/", "inventory/errata/err2.textxt/"]
+mechanisms = ["errata:err2.textxt:all"]
+programmes = ["errata-resolution"]
+question = "Resolve every entry of err2.textxt into inventory/errata/err2.textxt/ rows: located, classified, linked, summarised."
+checkpoint = "claude/err-resolution"
+base = "0ab69f73596037b8620d6091a48b4a7a7a7b7aec"
+released = false
