@@ -10,4 +10,4 @@ programmes = ["fascicle-inventory"]
 question = "Which sections, algorithms, theorems and exercise ranges of the printed Volume 4 Fascicle 0 (7-7.1.2) can be located as unit records, using the pinned pf0a/pf0b/pf0c drafts and err4f0 errata page keys, with page spans unknown unless a source establishes them?"
 checkpoint = "claude/v4f0-unit-records"
 base = "0ab69f73596037b8620d6091a48b4a7a7a7b7aec"
-released = false
+released = true
