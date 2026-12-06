@@ -46,4 +46,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 - **Uses**: [Greatest common divisor](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/concepts/greatest-common-divisor/), [Binary gcd algorithm](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/concepts/binary-gcd-algorithm/)
 
-← [§4.4](@works/v2/4.4/) · [v2 contents](@works/v2/#contents) · [§4.5.3](@works/v2/4.5.3/) →
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err2.textxt:56`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err2-textxt-56) 2.354 replacement for exercise 11 (24.07.29) | improvement | 2024-07-29 | v2:4.5.2:ex-11 | exercise | Exercise 11 is replaced: probability that gcd of two random integers is at most 3, and the average gcd. | (observed) |
+
+← [§4.5](@works/v2/4.5/) · [v2 contents](@works/v2/#contents) · [§4.5.3](@works/v2/4.5.3/) →

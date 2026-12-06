@@ -77,6 +77,21 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4a.textxt:59`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4a-textxt-59) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4a/) | p. 571, replacement for opening lines of answer 54 | answer | Opening lines of answer 54 replaced: Runge's hungry search gives a 13-step chain, listed, in place of the earlier greedy-footprint discussion. | (provisional) |
+| [`err4a.textxt:61`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4a-textxt-61) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4a/) | p. 572, replacement for first lines of answer 59 | answer | First lines of answer 59 replaced: greedy footprints give a 17-step chain and Runge's hungry search gives 15 steps, with the chain listed. | (provisional) |
+| [`err4a.textxt:18`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4a-textxt-18) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4a/) | p. 113, replacement for {\eq(43)} and preceding lines | new-text | Replaces the end of the discussion of formula (43): a 22-step chain is superseded by Oliver Runge's 19-step chain found by a footprint-based "hungry search", listed in full for the seven outputs a-g. | (observed) |
+| [`err4f0.textxt:77`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f0-textxt-77) | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f0/) | p. 184, addendum to answer 21 | history | Adds an addendum: a vacuum-tube variant of the footprint method shows the hardest 4-variable function has cost at most 18, with a printed circuit. | (observed) |
+| [`err4f0.textxt:88`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f0-textxt-88) | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f0/) | p. 191, replacement for first six lines of answer 54 | algorithm | First six lines replaced by a greedy-footprint chain of length 14 printed in full. | (observed) |
+| [`err4f0.textxt:90`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f0-textxt-90) | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f0/) | p. 191, additional material for answer 57 | algorithm | Adds Stevenson's alternative 13-step chain with its truth tables, and an open question about 16 distinct outputs; the file says this change appears only in the hardcover. | (observed) |
+| [`err4f0.textxt:91`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f0-textxt-91) | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f0/) | p. 192, replacement for lines 2--6 of answer 59 | algorithm | Lines 2-6 of answer 59 replaced by a new printed chain. | (observed) |
+| [`err4f0.textxt:49`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f0-textxt-49) | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f0/) | p. 113, replacement for {\eq(43)} and the preceding line | algorithm | Replaces formula (43) and the line before it: the seven-segment-style chain of 22 steps is now said to improve to 21 steps when one variable is chosen non-greedily (David Stevenson), with the new chain printed. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

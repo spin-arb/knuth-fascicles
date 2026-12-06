@@ -95,6 +95,14 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 | pf3b [§7.2.1.4 exercise 58](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/pf3b/7.2.1.4/exercises/#ex-58-about) | concerns | prove | (observed) |
 | pf3b [§7.2.1.4 exercise 63](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/pf3b/7.2.1.4/exercises/#ex-63-about) | concerns | open problem | (observed) |
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f0.textxt:66`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f0-textxt-66) | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f0/) | p. 173, replacement for answer 109(d) | answer | Part (d) of answer 109 is replaced: a distributive mixed-radix majorization lattice, with Stanley's observation that the figure is the order-ideal lattice of a triangular grid. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

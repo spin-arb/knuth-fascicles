@@ -15,6 +15,8 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §index. I
 
 Stub created so that errata rows of err1.textxt have a unit to point at. Title from the publisher section list (informit.com), which gives no pages. Span and contents unknown; no text is free.
 
+Same section number in other works: v4f0 [§index Index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f0/index/). A shared number is a navigation aid, not an established correspondence of pages or items.
+
 ## Errata
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |

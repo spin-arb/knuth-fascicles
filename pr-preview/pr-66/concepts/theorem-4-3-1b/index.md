@@ -56,6 +56,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err2.textxt:45`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err2-textxt-45) | [v2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/) | p. 271, replacement for the bottom eight lines | new-text | A new Theorem B bounds the trial quotient by q+3 for normalized divisors in any radix, with an equality case for odd radix, and a three-digit variant is added. | (observed) |
+| [`err2.textxt:49`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err2-textxt-49) | [v2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/) | p. 278, line 16 {(or thereabouts)} | history | Credit for the theorems is softened: variants of Theorems A and B were proved by earlier authors. | (observed) |
+| [`err2.textxt:114`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err2-textxt-114) | [v2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/) | p. 735, the page number for Theorem 4.3.1B | index | The listed page for Theorem 4.3.1B changes from 272 to 271. | (provisional) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

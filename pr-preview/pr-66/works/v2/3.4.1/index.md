@@ -40,4 +40,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/pf5a/mpr/) | section 3.4.1 |
 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/pf5b/7.2.2/) | section 3.4.1 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err2.textxt:16`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err2-textxt-16) 2.140 line 2 of exercise 25 (24.08.17) | amendment | 2024-08-17 | v2:3.4.1:ex-25 | exercise | Exercise 25 is extended to consider the bitwise OR and AND operations. | (provisional) |
+
 ← [§3.3.4](@works/v2/3.3.4/) · [v2 contents](@works/v2/#contents) · [§3.4.2](@works/v2/3.4.2/) →

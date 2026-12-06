@@ -58,4 +58,14 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Lemma T](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/3.5/#lemma-T) | – | 163 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/sources/#src-2-appc-ps-gz) (Appendix C index) |
 | [Theorem W](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/3.5/#thm-W) | – | 164–165 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/sources/#src-2-appc-ps-gz) (Appendix C index) |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err2.textxt:17`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err2-textxt-17) 2.149 lines 20 and 21 (24.06.30) | amendment | 2024-06-30 | v2:p149:l20 | bibliography | A citation of a probability textbook is replaced by the original German title of von Mises's book (Vienna: Springer, 1928). | (provisional) |
+| [`err2.textxt:18`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err2-textxt-18) 2.155 lines 8 and 9 (24.06.30) | amendment | 2024-06-30 | v2:p155:l8 | math | The index pairs in the statement about a deficient region are shifted by one (U_2n,U_2n+1 then U_2n+1,U_2n+2). | (observed) |
+| [`err2.textxt:19`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err2-textxt-19) 2.162 line $-16$ (25.10.05) | bug | 2025-10-05 | v2:p162:l-16 | math | A bound on n is tightened from n>=k-1 to n>=k. | (observed) |
+| [`err2.textxt:20`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err2-textxt-20) 2.172 addendum to the statement of Lemma P4 (24.06.30) | amendment | 2024-06-30 | v2:3.5:lemma-P4 | new-text | The statement of Lemma P4 is completed to say that T(f) and T(g) are the running times to compute f and g. | (observed) |
+| [`err2.textxt:21`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err2-textxt-21) 2.182 replacement for lines 4 and 5 of exercise 26 (24.09.23) | bug | 2024-09-23 | v2:3.5:ex-26 | exercise | Replaces the two-case table defining (V_2n,V_2n+1) from (U_2n,U_2n+1) according to membership in G. | (provisional) |
+
 ← [§3.4.2](@works/v2/3.4.2/) · [v2 contents](@works/v2/#contents) · [§3.6](@works/v2/3.6/) →

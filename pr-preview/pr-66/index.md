@@ -24,7 +24,7 @@ An independent reference to Donald Knuth's volumes, fascicles and preliminary dr
 - [Volume 4A: Combinatorial algorithms part 1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4a/) (v4a; not yet inventoried)
 - [Volume 4B: Combinatorial algorithms part 2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4b/) (v4b; not yet inventoried)
 
-- [Volume 4, Fascicle 0: Introduction to combinatorial algorithms and Boolean functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f0/) (v4f0, 2008; not yet inventoried)
+- [Volume 4, Fascicle 0: Introduction to Combinatorial Algorithms and Boolean Functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f0/) (v4f0, 2008; inventoried)
 - [Volume 4, Fascicle 1: Bitwise tricks and techniques; binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f1/) (v4f1, 2009; not yet inventoried)
 - [Volume 4, Fascicle 2: Generating all tuples and permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f2/) (v4f2, 2005; not yet inventoried)
 - [Volume 4, Fascicle 3: Generating all combinations and partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f3/) (v4f3, 2005; not yet inventoried)

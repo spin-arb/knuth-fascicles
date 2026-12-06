@@ -29,6 +29,14 @@ The typical shape of a uniformly random partition of an n-set (pf3b pp.36-38, Fi
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4a.textxt:39`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4a-textxt-39) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4a/) | p. 428, insert new algorithm in the middle of the page | new-text | New Algorithm P (uniformly random set partitions from Peirce's triangle, using stacks S, T and B) inserted mid-page, with a rewording and a pointer to exercise 67 for the earlier method. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

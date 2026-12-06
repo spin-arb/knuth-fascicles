@@ -1,6 +1,6 @@
 # Volume 2: Seminumerical algorithms, 3rd ed.
 
-> Volume 2 of The Art of Computer Programming (v2): Seminumerical algorithms, 3rd ed.. 27 section records with their named items, exercises and sources.
+> Volume 2 of The Art of Computer Programming (v2): Seminumerical algorithms, 3rd ed.. 29 section records with their named items, exercises and sources.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/
 
@@ -16,6 +16,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v
 | [§3.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/3.1/) | title not recorded | unknown | 1 | – | unknown | (observed) |
 | [§3.2.1.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/3.2.1.2/) | title not recorded | unknown | – | 7 | unknown | (observed) |
 | [§3.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/3.2.2/) | title not recorded | unknown | 5 | – | unknown | (observed) |
+| [§3.3.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/3.3.1/) | title not recorded | unknown | – | – | unknown | (unknown) |
 | [§3.3.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/3.3.2/) | title not recorded | unknown | 5 | – | unknown | (observed) |
 | [§3.3.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/3.3.3/) | title not recorded | unknown | 1 | 4 | unknown | (observed) |
 | [§3.3.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/3.3.4/) | title not recorded | unknown | 2 | 2 | unknown | (observed) |
@@ -32,6 +33,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v
 | [§4.3.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/4.3.2/) | title not recorded | unknown | – | 2 | unknown | (observed) |
 | [§4.3.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/4.3.3/) | title not recorded | unknown | 2 | 2 | unknown | (observed) |
 | [§4.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/4.4/) | title not recorded | unknown | 1 | – | unknown | (observed) |
+| [§4.5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/4.5/) | title not recorded | unknown | – | – | unknown | (unknown) |
 | [§4.5.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/4.5.2/) | title not recorded | unknown | 8 | 1 | unknown | (provisional) |
 | [§4.5.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/4.5.3/) | title not recorded | unknown | 1 | 5 | unknown | (observed) |
 | [§4.5.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/4.5.4/) | title not recorded | unknown | 9 | 3 | unknown | (observed) |
@@ -68,7 +70,7 @@ These records list the algorithms, programs and theorems that Knuth's *Index to 
 | [all2.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/sources/#src-all2-ps-gz) | [Errata for Volume 2 (after 2021), long form](https://www-cs-faculty.stanford.edu/~knuth/all2.ps.gz) | PostScript, not counted |
 | [err2.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/sources/#src-err2-textxt) | [Errata for Volume 2 (after 2021), TeX form](https://www-cs-faculty.stanford.edu/~knuth/err2.textxt); vendored copy [`sources/knuth/errata/err2.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err2.textxt) | 111 entries (30 bugs, 66 amendments, 15 improvements, 0 plans); dated 22.02.01–26.05.31 |
 
-No structured errata rows yet: Knuth's corrections to this work are not yet located, classified and summarised in the inventory. This does not mean the work has no corrections.
+111 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#v2).
 
 ## Sources
 
@@ -82,7 +84,7 @@ No structured errata rows yet: Knuth's corrections to this work are not yet loca
 ## Declared coverage
 
 - **Inventoried**: unknown (26 sections have item lists from the Appendix C index sheet: 188 items with pages; section count, titles and spans not established); section 3.6 additionally has 3 provisional operative generator concepts (23 content assertions) from pinned historical author-code copies, without book-page completeness
-- **Errata resolved**: 0% (no errata rows yet)
+- **Errata resolved**: 100% of err2.textxt (111 of 111 entries; the 4 page-0.666 worked examples excluded): each with a row in inventory/errata/err2.textxt/, classified, linked (11 rows to concept records) and summarised; only 33 rows have an observed section (index-page bracket or named item), 78 are provisional and 20 have unit unknown for want of a free page-faithful Volume 2; incorporation per printing unknown
 - **State**: item lists plus 2 mathematical concepts (online statistics and rounding; primary errata with explicitly provisional derivations); 3 provisional operative generator concepts; 4.5.2 has two provisional gcd concepts with 19 mathematical content assertions from exact-pinned Apache implementation and checked derivations; full-text section/exercise coverage remains unknown
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/coverage/).

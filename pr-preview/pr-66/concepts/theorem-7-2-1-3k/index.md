@@ -31,6 +31,14 @@ Among families of N t-combinations, the first N in lexicographic order have the 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4a.textxt:82`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4a-textxt-82) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4a/) | p. 738, line 3 of answer 71 | wording | The graph in answer 71 is named as the one defined in Theorem K. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

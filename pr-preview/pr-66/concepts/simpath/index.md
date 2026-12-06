@@ -26,6 +26,14 @@ No locations recorded yet.
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4a.textxt:6`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4a-textxt-6) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4a/) | p. ix, new paragraph to follow line 4 | new-text | New paragraph pointing to Knuth's programs web page, singling out the BDD14 and BDD15 toolkits for BDDs and ZDDs and the SIMPATH program of exercise 7.1.4-225. | (observed) |
+
 ## Classifications
 
 No external classifications recorded yet.

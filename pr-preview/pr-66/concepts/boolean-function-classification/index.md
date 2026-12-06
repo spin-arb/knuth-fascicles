@@ -61,6 +61,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f0.textxt:31`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f0-textxt-31) | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f0/) | p. 49, in the heading line of Table 1 | table | Heading of Table 1 (the sixteen two-variable operations) now announces new and old notations. | (observed) |
+| [`err4f0.textxt:32`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f0-textxt-32) | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f0/) | p. 49, in Table 1 | table | Table 1 gains the names first dictator and second dictator for the left and right projection rows. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

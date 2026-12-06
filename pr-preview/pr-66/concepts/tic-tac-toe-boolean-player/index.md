@@ -48,6 +48,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f0.textxt:93`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f0-textxt-93) | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f0/) | p. 193, line 5 of answer 66 | figure | A printed board position is corrected (to either of two given variants). | (observed) |
+| [`err4f0.textxt:94`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f0-textxt-94) | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f0/) | p. 194, replacement for the first paragraph of answer 67 | history | First paragraph replaced: best known solution is Stevenson's 818-gate circuit (2010), with the online source and an outline of how its special positions are combined. | (observed) |
+| [`err4f0.textxt:53`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err4f0-textxt-53) | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v4f0/) | p. 130, line 4 of exercise 67 | wording | The goal of the player is restated: legal and minimising the opponent's worst-case outcome. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

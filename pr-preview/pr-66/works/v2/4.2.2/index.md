@@ -30,4 +30,12 @@ The concept links are provisional section placements based on subject and the ne
 
 - **Defines**: [Online mean and variance](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/concepts/online-mean-and-variance/), [Floating-point rounding and relative error](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/concepts/floating-point-rounding/)
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err2.textxt:39`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err2-textxt-39) 2.232 replacement for {\eq(15), \eq(16)} and the following reference (24.09.23) | amendment | 2024-09-23 | v2:4.2.2:eq-15 | math | Equations (15) and (16), the running mean and sum-of-squares recurrences, are replaced with versions written in rounded operations, citing Welford and van Reeken. | (provisional) |
+| [`err2.textxt:40`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err2-textxt-40) 2.234 replacement for the two lines following {\eq(37)} (26.05.15) | bug | 2026-05-15 | v2:4.2.2:eq-37 | math | The two lines after (37) are replaced by a bound abs(x-round(x)) <= half an ulp times min(abs(x),abs(round(x))). | (provisional) |
+| [`err2.textxt:41`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err2-textxt-41) 2.245 line $-6$ of exercise 28 (25.02.12) | improvement | 2025-02-12 | v2:4.2.2:ex-28 | wording | In exercise 28 "precision" becomes "fraction size". | (provisional) |
+
 ← [§4.2.1](@works/v2/4.2.1/) · [v2 contents](@works/v2/#contents) · [§4.2.3](@works/v2/4.2.3/) →

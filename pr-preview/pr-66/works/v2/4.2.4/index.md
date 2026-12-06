@@ -23,4 +23,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Theorem F](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/4.2.4/#thm-F) | – | 260–262 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/sources/#src-2-appc-ps-gz) (Appendix C index) |
 | [Lemma Q](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/works/v2/4.2.4/#lemma-Q) | – | 258–259 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/sources/#src-2-appc-ps-gz) (Appendix C index) |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err2.textxt:42`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-66/errata/#err2-textxt-42) 2.263 line $-4$ of exercise 12 (24.06.18) | amendment | 2024-06-18 | v2:4.2.4:ex-12 | notation | In exercise 12 "max" becomes "sup". | (provisional) |
+
 ← [§4.2.3](@works/v2/4.2.3/) · [v2 contents](@works/v2/#contents) · [§4.3.1](@works/v2/4.3.1/) →
