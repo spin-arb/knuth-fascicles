@@ -59,6 +59,9 @@ def locator_index(site: Site) -> dict:
         for e, a in zip(content, statement_anchors(content)):
             work, _, pg = str(e.get("at", "")).partition(":")
             recs.append({"t": "statement", "id": f"{c.id}#{a}", "cid": c.id, "w": work, "l": f"{c.label}: {e.get('kind', '')}", "u": f"{c.url}#{a}", "p": pg[1:] if pg.startswith("p") else "", "k": [], "c": e.get("kind", ""), "x": " ".join(str(e.get("text", "")).split())})
+    for i in inv.investigations.values():
+        for n, f in enumerate(i.findings, 1):
+            recs.append({"t": "finding", "id": f"{i.path}#finding-{n}", "l": f"{i.slug}: {f.get('kind', '')}", "u": f"{i.url}#finding-{n}", "k": [], "c": f.get("kind", ""), "x": " ".join(str(f.get("statement", "")).split())})
     for al in inv.alignments:
         for r in al["rows"]:
             page = r.get("printed_page") or r.get("page") or ""
@@ -89,6 +92,7 @@ def inventory_json(site: Site) -> dict:
         "units": [unit(u) for u in sorted(inv.units.values(), key=lambda u: (work_sort_key(u.work), u.sort_key))],
         "concepts": [{**c.data, "_url": SITE_URL + c.url} for c in inv.concepts.values()],
         "errata": inv.errata_rows,
+        "investigations": [{"path": i.path, "programme": i.programme, "title": i.title, "log": i.log, "findings": i.findings, "tools": i.tools, "_url": SITE_URL + i.url} for i in inv.investigations.values()],
     }
 
 

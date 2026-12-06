@@ -206,7 +206,7 @@
     return s;
   }
 
-  var TYPE_ORDER = { work: 0, section: 1, algorithm: 2, program: 3, theorem: 4, exercise: 5, figure: 6, table: 7, subsection: 8, concept: 9, statement: 10, erratum: 11 };
+  var TYPE_ORDER = { work: 0, section: 1, algorithm: 2, program: 3, theorem: 4, exercise: 5, figure: 6, table: 7, subsection: 8, concept: 9, statement: 10, erratum: 11, finding: 12 };
 
   function search(index, q, limit) {
     var p = parse(q);

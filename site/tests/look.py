@@ -44,6 +44,8 @@ DEFAULT_PAGES = [
     "lineage/",
     "lineage/v4f2/",
     "errata/",
+    "research/",
+    "research/inventory/swar-byte-comparison/",
     "coverage/",
     "find/?q=7.2.2.1X",
     "find/?q=Gompertz",

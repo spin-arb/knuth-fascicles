@@ -16,6 +16,9 @@ used only for the URL scheme (unit slugs, item anchors). Then, in the built site
   record is linked from it;
 - every facet code that the pinned vocabulary labels shows that label on its concept page and its
   scheme page;
+- every investigation directory research/<root>/<slug>/ has its page, every findings.tsv row its
+  `#finding-N` anchor with the statement in the Markdown copy, every tool file a link, and every
+  concept record that cites the investigation by path links to that page;
 - the locator index (data/locators.json) has a record for every unit, item, concept, errata row and
   content statement, and an exercise's record carries its semantics' problem text;
 - data/inventory.json carries every exercise-semantics and errata row.
@@ -81,7 +84,7 @@ def main() -> int:
         return 2
     inv = load()
     fails: list[str] = []
-    counts = {k: 0 for k in ("units", "items", "exercises", "semantics", "errata", "concepts", "relations", "labels", "locators")}
+    counts = {k: 0 for k in ("units", "items", "exercises", "semantics", "errata", "concepts", "relations", "labels", "investigations", "findings", "locators")}
 
     # ---------------------------------------------------------------- units, items, exercises
     raw_units = {}
@@ -191,12 +194,41 @@ def main() -> int:
             if flat(lab) not in flat(read(f"classifications/{f['scheme']}/index.md")):
                 fails.append(f"classifications/{f['scheme']}/: label of {f['code']} missing")
 
+    # ---------------------------------------------------------------- investigations
+    research_ref = re.compile(r"\bresearch/([a-z0-9-]+)/([A-Za-z0-9._-]+)/")
+    dirs = [d for d in sorted((ROOT / "research").glob("*/*/")) if d.is_dir()]
+    finding_ids = []
+    for d in dirs:
+        counts["investigations"] += 1
+        page = f"research/{d.parent.name}/{d.name}/"
+        if not read(page + "index.html"):
+            fails.append(f"{page}: no investigation page")
+            continue
+        md = flat(read(page + "index.md"))
+        if (d / "findings.tsv").exists():
+            for n, r in enumerate(tsv(d / "findings.tsv"), 1):
+                counts["findings"] += 1
+                finding_ids.append(f"{page}#finding-{n}")
+                if not has_id(page, f"finding-{n}"):
+                    fails.append(f"{page}: no #finding-{n}")
+                if r.get("statement") and flat(r["statement"]) not in md:
+                    fails.append(f"{page}: finding {n}'s statement missing from the Markdown copy")
+        for sub in ("tools", "code"):
+            for t in sorted((d / sub).rglob("*")) if (d / sub).is_dir() else []:
+                if t.is_file() and "__pycache__" not in t.parts and str(t.relative_to(ROOT)) not in read(page + "index.html"):
+                    fails.append(f"{page}: tool {t.relative_to(ROOT)} not linked")
+    for cid in raw_concepts:
+        text = (INV / "concepts" / f"{cid}.toml").read_text(encoding="utf-8")
+        for a, b in sorted(set(research_ref.findall(text))):
+            if (ROOT / "research" / a / b).is_dir() and not links_to(f"concepts/{cid}/", f"research/{a}/{b}/"):
+                fails.append(f"{cid}: cites research/{a}/{b}/ but does not link its page")
+
     # ---------------------------------------------------------------- search index and exports
     loc = json.loads(read("data/locators.json") or "{}")
     by_id: dict[str, list[dict]] = {}
     for rec in loc.get("records", []):
         by_id.setdefault(rec.get("id", ""), []).append(rec)
-    want = list(raw_units) + [it.id for it in inv.items.values()] + list(raw_concepts) + [r.get("id", "") for r in raw_errata]
+    want = finding_ids + list(raw_units) + [it.id for it in inv.items.values()] + list(raw_concepts) + [r.get("id", "") for r in raw_errata]
     for cid, d in raw_concepts.items():
         seen: dict[str, int] = {}
         for e in d.get("content") or []:
