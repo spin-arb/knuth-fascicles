@@ -58,8 +58,8 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`err4f4.textxt:54`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-54) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 98, line 3 {(not line 2)} of step F4 in answer 99 | algorithm | Answer 99, step F4: the assignment to v_q uses k, dropping the xor with 1; the line is 3, not 2. | (observed) |
-| [`err4f4.textxt:17`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-17) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 28, replacement for {\eq(54)} | figure | Replaces displayed equation (54), which defines four labelled graphs by picture, with corrected pictures (draft page 26). | (observed) |
+| [`err4f4.textxt:54`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-54) | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | p. 98, line 3 {(not line 2)} of step F4 in answer 99 | algorithm | Answer 99, step F4: the assignment to v_q uses k, dropping the xor with 1; the line is 3, not 2. | (observed) |
+| [`err4f4.textxt:17`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-17) | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | p. 28, replacement for {\eq(54)} | figure | Replaces displayed equation (54), which defines four labelled graphs by picture, with corrected pictures (draft page 26). | (observed) |
 
 ## Research
 

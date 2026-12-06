@@ -67,8 +67,8 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`err4f4.textxt:51`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-51) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 88, new sentence for the end of answer 45 | new-text | Appends a pointer from answer 45 to the addendum on page 105 (Skarbek's improvement, entry 66). | (observed) |
-| [`err4f4.textxt:66`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-66) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 105, new copy for bottom of page | new-text | Adds Skarbek's improved Algorithm B* (generates binary trees in reverse order with an auxiliary table) with its mem count and citation to Fundamenta Informaticae 75 (2007). | (observed) |
+| [`err4f4.textxt:51`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-51) | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | p. 88, new sentence for the end of answer 45 | new-text | Appends a pointer from answer 45 to the addendum on page 105 (Skarbek's improvement, entry 66). | (observed) |
+| [`err4f4.textxt:66`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-66) | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | p. 105, new copy for bottom of page | new-text | Adds Skarbek's improved Algorithm B* (generates binary trees in reverse order with an auxiliary table) with its mem count and citation to Fundamenta Informaticae 75 (2007). | (observed) |
 
 ## Classifications
 

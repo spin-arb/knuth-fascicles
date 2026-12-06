@@ -75,7 +75,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`err4f4.textxt:9`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-9) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 5, line 4 | algorithm | Adds a parenthetical note that a_0 serves as a sentinel in step P4 (draft page 2 sets a_0 in step P1). | (observed) |
+| [`err4f4.textxt:9`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-9) | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | p. 5, line 4 | algorithm | Adds a parenthetical note that a_0 serves as a sentinel in step P4 (draft page 2 sets a_0 in step P1). | (observed) |
 
 ## Research
 

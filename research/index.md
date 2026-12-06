@@ -1,12 +1,12 @@
 # Research
 
-> The inventory's 49 investigations: their recorded findings (294), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 50 investigations: their recorded findings (294), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 49
+- **Investigations**: 50
 - **Recorded findings**: 294
 - **Tool files**: 128
 - **Cited by concept records**: 24
@@ -26,6 +26,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err4f2-targets](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2-targets/) | – | – | – |
 | [err4f3: every entry of Knuth's Volume 4 Fascicle 3 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f3/) | 3 observation, 1 counterexample, 1 unknown | 2 | – |
 | [err4f4-resolution: every entry of Knuth's Volume 4 Fascicle 4 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f4-resolution/) | 2 observation, 1 open-question | 3 | – |
+| [err4f4-work-column: repair the work column of the err4f4 rows](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f4-work-column/) | – | – | – |
 | [err4f6-resolution: every entry of Knuth's Volume 4 Fascicle 6 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f6-resolution/) | 5 observation, 1 open-question | 4 | – |
 
 ## fascicle-inventory
