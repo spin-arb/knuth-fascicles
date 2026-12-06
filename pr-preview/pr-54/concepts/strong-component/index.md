@@ -1,0 +1,52 @@
+# Strong component
+
+> Vertices u and v of a digraph are in the same strong component when each is reachable from the other; a digraph with one strong component is strongly connected. Loops and forward arcs do not affect them. Shrinking oriented cycles to points until none remain leaves the strong components as the vertic
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/concepts/strong-component/
+
+Concept `strong-component`, type mathematical-object.
+
+# Strong component
+
+Vertices u and v of a digraph are in the same strong component when each is reachable from the other; a digraph with one strong component is strongly connected. Loops and forward arcs do not affect them. Shrinking oriented cycles to points until none remain leaves the strong components as the vertices of an acyclic digraph, which always has a sink component with no arcs leaving it; removing a sink component and recursing gives the components, and Tarjan's method (Algorithm 7.4.1.2T) recognizes sink components on the fly during depth-first search. Strong components are partially ordered by reachability; weak components are the coarser, totally ordered counterpart. Term 'strongly connected' from Harary (1955), after Robbins (1939) and Luce (1952).
+
+- **Record**: `strong-component` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/strong-component.toml))
+- **Type**: mathematical-object
+- **Aliases**: strongly connected component, SCC, strong equivalence class
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf12a [§7.4.1.2 Depth-first search](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/works/pf12a/7.4.1.2/) |
+| uses (unit record) | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/works/pf0b/7.1.1/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → generalises | [Connected component (of a graph)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/concepts/connected-component/) | (provisional) | pf12a:7.4.1.2 p.3 ([fasc12a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/sources/#src-fasc12a-ps-gz)) treats an undirected graph as a digraph with each edge as two opposite arcs, so mutual reachability there is reachability; the relation is our reading |
+| → attributed-to | `person:frank-harary` (no concept record yet) | (observed) | pf12a:7.4.1.2 p.16 ([fasc12a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/sources/#src-fasc12a-ps-gz)): the term 'strongly connected' introduced by Harary (1955) |
+| ← implemented by | [Algorithm 7.2.2.2X (Lookahead for Algorithm L)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/concepts/algorithm-7-2-2-2x/) | (observed) | pf6a p.41-42 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/sources/#src-fasc6a-ps-gz)) |
+| ← solved by | [Algorithm 7.4.1.2T (Strong components)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/concepts/algorithm-7-4-1-2t/) | (observed) | pf12a:7.4.1.2 p.10 ([fasc12a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/sources/#src-fasc12a-ps-gz)) |
+| ← solved by | [Algorithm 7.4.1.2W (Weak components)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/concepts/algorithm-7-4-1-2w/) | (observed) | pf12a:7.4.1.2 p.14 ([fasc12a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/sources/#src-fasc12a-ps-gz)): identifies the weak components while still finding the strong ones |
+| ← required by | [Corollary 7.4.1.2S (strong components as forest pieces)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/concepts/corollary-7-4-1-2s/) | (observed) | pf12a:7.4.1.2 p.9 ([fasc12a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/sources/#src-fasc12a-ps-gz)) |
+| ← required by | [Implication digraph of 2SAT clauses](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/concepts/implication-digraph/) | (observed) | pf6a p.52 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/sources/#src-fasc6a-ps-gz)) |
+| ← required by | [Lemma 7.4.1.2S (structure of the unsettled vertices)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/concepts/lemma-7-4-1-2s/) | (observed) | pf12a:7.4.1.2 p.8 ([fasc12a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/sources/#src-fasc12a-ps-gz)) |
+| ← required by | [Theorem K (2SAT via strong components)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/concepts/theorem-7-1-1k/) | (observed) | pf0b p.16 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/sources/#src-fasc0b-ps-gz)) |
+| ← required by | [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/concepts/weak-component/) | (observed) | pf12a:7.4.1.2 p.11 ([fasc12a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/sources/#src-fasc12a-ps-gz)): weak equivalence is built from strong equivalence and mutual unreachability |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/classifications/wikidata/) | [`Q2003238`](https://www.wikidata.org/wiki/Q2003238) | exact match | (observed) | Wikidata Q2003238 rev 2541428628 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'strongly connected component', description 'subgraph of a directed graph containing paths in both directions between each pair of vertices' |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/classifications/wikipedia/) | [`en:Strongly_connected_component`](https://en.wikipedia.org/wiki/Strongly_connected_component) | exact match | (observed) | enwiki sitelink of Wikidata Q2003238 (rev 2541428628), title resolved by the Wikipedia API on 2026-12-04 |
+| [MathWorld](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/classifications/mathworld/) | `StronglyConnectedComponent` | exact match | (observed) | https://mathworld.wolfram.com/StronglyConnectedComponent.html read 2026-12-04 (page description): maximal subdigraph with a directed path between every ordered pair of distinct vertices |
+| [NIST DADS](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/classifications/nist-dads/) | `stronglyConnectedCompo` | exact match | (observed) | https://xlinux.nist.gov/dads/HTML/stronglyConnectedCompo.html read 2026-12-04 (Definition): maximal subgraph in which every vertex is reachable from every other |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/classifications/msc2020/) | [`05C40`](https://zbmath.org/classification/?q=cc%3A05C40) | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-54/classifications/msc2020/) | [`05C20`](https://zbmath.org/classification/?q=cc%3A05C20) | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C20 Directed graphs (digraphs), tournaments |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
