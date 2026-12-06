@@ -1,15 +1,15 @@
 {
-  "archived": 1,
+  "archived": 2,
   "attempts": 0,
   "blocked": 0,
   "custodian": "2b4c47bb61b567db",
   "custody_deadline": "2026-12-06T20:33:39Z",
   "mode": "swarm",
-  "reason": "checkpoint 1: 1 completed (err4f2 second read, merged) archived; 2 idle review_ready (not archived), 5 working; native archives=1; verified terminal retirements=0; outstanding custody=7; next check armed",
+  "reason": "checkpoint 2: err3 sibling completed (PR #57 merged) archived; 5 idle review_ready, 1 running; native archives=2; verified terminal retirements=0; outstanding custody=6; next check armed",
   "requested": 8,
   "started": 8,
   "started_at": "2026-12-06T18:33:39Z",
   "state": "active",
-  "unarchived": 7,
-  "updated_at": "2026-12-06T18:41:24Z"
+  "unarchived": 6,
+  "updated_at": "2026-12-06T18:48:02Z"
 }
