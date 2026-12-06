@@ -66,6 +66,24 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err1f1.textxt:71`](https://spin-arb.github.io/knuth-fascicles/errata/#err1f1-textxt-71) | 1f1 | p. 82, line 6 | notation | A flag test uses the new bitwise AND symbol. | (provisional) |
+| [`err1f1.textxt:72`](https://spin-arb.github.io/knuth-fascicles/errata/#err1f1-textxt-72) | 1f1 | p. 82, lines {\it142--144\/} of the program | notation | At program lines 142-144 the AND with #ff uses the new symbol. | (observed) |
+| [`err1f1.textxt:74`](https://spin-arb.github.io/knuth-fascicles/errata/#err1f1-textxt-74) | 1f1 | p. 83, line {\it158\/} of the program | notation | At program line 158 the AND with #ffffff uses the new symbol. | (observed) |
+| [`err1f1.textxt:78`](https://spin-arb.github.io/knuth-fascicles/errata/#err1f1-textxt-78) | 1f1 | p. 89, line {\it505\/} of the program | notation | At program line 505 the exception-flag OR uses the new symbol. | (observed) |
+| [`err1f1.textxt:113`](https://spin-arb.github.io/knuth-fascicles/errata/#err1f1-textxt-113) | 1f1 | p. 125, line 2 of answer 19 | notation | The bitwise AND in the ring-buffer address expression uses the new symbol. | (observed) |
+| [`err1f1.textxt:21`](https://spin-arb.github.io/knuth-fascicles/errata/#err1f1-textxt-21) | 1f1 | p. 10, lines $-17$ through $-4$ | notation | Sixteen occurrences of the bitwise AND and OR symbols are changed to new dedicated symbols. | (observed) |
+| [`err1f1.textxt:22`](https://spin-arb.github.io/knuth-fascicles/errata/#err1f1-textxt-22) | 1f1 | p. 11, near the top | notation | The formulas for MUX and SADD use the new bitwise symbols, and the sum in the SADD formula is rewritten with the one-bit count function nu. | (observed) |
+| [`err1f1.textxt:24`](https://spin-arb.github.io/knuth-fascicles/errata/#err1f1-textxt-24) | 1f1 | p. 12, near the top | notation | The MOR and MXOR formulas near the top of the page use the new OR symbols (four changes and three more in the matrix-product notation). | (observed) |
+| [`err1f1.textxt:29`](https://spin-arb.github.io/knuth-fascicles/errata/#err1f1-textxt-29) | 1f1 | p. 14, lines $-18$ through $-7$ | notation | Eight occurrences of the bitwise AND and OR symbols are changed to the new symbols. | (provisional) |
+| [`err1f1.textxt:32`](https://spin-arb.github.io/knuth-fascicles/errata/#err1f1-textxt-32) | 1f1 | p. 19, line 5 | notation | The interrupt condition 'rK and rQ nonzero' uses the new bitwise AND symbol. | (observed) |
+| [`err1f1.textxt:37`](https://spin-arb.github.io/knuth-fascicles/errata/#err1f1-textxt-37) | 1f1 | p. 25, line $-2$ | notation | An exercise on set operations uses the new bitwise AND and OR symbols. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

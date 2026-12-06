@@ -16,4 +16,10 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, Fascicle 1
 
 A placeholder only in this draft, and absent from its contents page: a short note on p.51 says the MIX programs of the former Section 1.3.3 (and of Chapters 2-6) will be converted to MMIX, inviting readers to join the MMIXmasters. No algorithms, programs or exercises.
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1f1.textxt:54`](https://spin-arb.github.io/knuth-fascicles/errata/#err1f1-textxt-54) 1f1.51 line $-3$ (13.09.01) | amendment | 2013-09-01 | v1f1:p51:l-3 | cross-ref | The placeholder for Section 1.3.3´ says MMIX conversions will appear in Section 1.4.4 as well as in the chapters. | (observed) |
+
 ← [§1.3.2´ The MMIX Assembly Language](@works/v1f1/1.3.2-prime/) · [v1f1 contents](@works/v1f1/#contents) · [§1.3´ MMIX](@works/v1f1/1.3-prime/) →
