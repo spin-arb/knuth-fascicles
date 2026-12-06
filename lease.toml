@@ -10,4 +10,4 @@ programmes = ["errata-resolution"]
 question = "Repair the work column of the 72 integrated err4f4 rows (printed v4f2; the errata are to v4f4) at its source and rebuild, changing nothing else."
 draws_on = ["research/errata/err4f6-resolution/findings.tsv@b6c047616066abcbbc79ee4575e04acebf1fb6d4"]
 base = "b6c047616066abcbbc79ee4575e04acebf1fb6d4"
-released = false
+released = true
