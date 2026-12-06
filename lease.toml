@@ -11,4 +11,4 @@ question = "Operative inventory of pre-fascicle 0b (Section 7.1.1 Boolean basics
 draws_on = ["research/inventory/pf1b-bdd@f18c5b9cea16857a4f5f761f6aa1849f3644c3a8"]
 checkpoint = "inventory/pf0c-boolean-evaluation"
 base = "f18c5b9cea16857a4f5f761f6aa1849f3644c3a8"
-released = false
+released = true
