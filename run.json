@@ -1,15 +1,15 @@
 {
   "archived": 7,
   "attempts": 0,
-  "blocked": 0,
+  "blocked": 1,
   "custodian": "cd69594013a0c38e",
   "custody_deadline": "2026-12-06T17:15:04Z",
   "mode": "swarm",
-  "reason": "pref swarm 8: 8 created, 6 started, 2 start-refused (incident 2026-12-06T151600Z-0f023b) and archived unstarted. Merged: #48 broadword readback, #49 SWAR byte comparison, #50 nim field, #51 pf0c 7.1.2 Boolean evaluation, #54 pf0b 7.1.1 Boolean basics (peers 1,2,3,4,6 archived; holds released; unpushed_work false). Peer 5 (bdd-middle-bit-bmin, exact runs) remains with live hold. native archives=7; verified terminal retirements=0; outstanding custody=1",
+  "reason": "pref swarm 8 closed at 17:15Z custody deadline. 8 created, 6 started, 2 start-refused (incident 2026-12-06T151600Z-0f023b) archived unstarted. Merged: #48 broadword readback, #49 SWAR byte comparison, #50 nim field, #51 pf0c 7.1.2 Boolean evaluation, #54 pf0b 7.1.1 Boolean basics; peers 1,2,3,4,6 archived (holds released, unpushed_work false). Unresolved exception: peer 5 (fascicle-inventory--bdd-middle-bit-bmin) left running, not archived: live lease to 19:17Z, idle between turns awaiting background exact runs (Z12, h25), checkpoint pushed at inventory/bdd-middle-bit-bmin dc983a27d, unpushed_work false; it owns its own integration and departure. native archives=7; verified terminal retirements=0; outstanding custody=1 (peer 5, unresolved at deadline)",
   "requested": 8,
   "started": 6,
   "started_at": "2026-12-06T15:15:04Z",
-  "state": "active",
+  "state": "stopped",
   "unarchived": 1,
-  "updated_at": "2026-12-06T16:12:58Z"
+  "updated_at": "2026-12-06T17:14:56Z"
 }
