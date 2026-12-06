@@ -1,0 +1,111 @@
+ordinal	unit	item	nature	concepts	incorporated	probe_page	probe	summary
+5	v1f1	v1f1:pii	new-text	none	unknown			A trademark acknowledgement for Unicode is added to the copyright page.
+6	v1f1	v1f1:pii:l-15	wording	none	unknown	ii	mmixmasters.sourceforge.net	The MMIX web address on the copyright page is replaced by the new MMIX home page address.
+7	v1f1	v1f1:piii:l-11	wording	none	unknown	iii	2.56	The preface's reward for finding errors is reworded as one hexadecimal dollar, equal to $2.56.
+8	v1f1	v1f1:piv:l7	typo	none	unknown	iv	MixMaster	'MixMaster' becomes 'Mixmaster' (capitalisation of the second word).
+9	v1f1	v1f1:pv:l20	wording	none	unknown	v	mmixmasters.sourceforge.net	The MMIX masters web address in the preface is replaced by its new location.
+10	v1f1	v1f1:pv	new-text	none	unknown	v		A news note is inserted before the preface quotation reporting that the first phase of the MMIX masters project (converting MIX code in Volumes 1-3) was completed in 2012, and pointing to Ruckert's MMIX Supplement.
+11	v1f1	v1f1:p1	figure	none	2017 printing (stated)	1		Page layout error: in the 2017 printing the first page and all following ones were set with odd and even page numbers on the wrong sides.
+12	v1f1:1.3.1´	v1f1:p2:l24	wording	none	unknown	2	natural	An adjective is added to the description of MMIX as a natural computer.
+13	v1f1:1.3.1´	v1f1:p3:l1	typo	none	unknown	3	256th	The unit name in the epigraph attribution gets a capital letter (Squadron).
+14	v1f1:1.3.1´	v1f1:p3:l-11	history	none	unknown	3	Unicode	The sentence on the origin of the 16-bit character code is reworded to say it 'has also been developed', naming it Unicode.
+15	v1f1:1.3.1´	v1f1:p3:l-1	history	none	unknown	3	Unicode	A bracketed note says the mature Unicode standard has outgrown 16 bits, with encodings in 8, 16 or 32 bits (referring to Section 7.1.3), though its 16-bit basic plane covers most common characters.
+16	v1f1:1.3.1´	v1f1:p4:l2	wording	none	unknown	4	Unicode	'Unicode' becomes 'Unicode's basic plane' where wydes are motivated.
+17	v1f1:1.3.1´	v1f1:p6:l13	wording	none	unknown	6	too large	The condition for an assignment to fail is restated in terms of the representation needing too many bits.
+18	v1f1:1.3.1´	v1f1:p7:l-7	wording	none	unknown	7	Overflow is possible	'Overflow is possible if' becomes 'Overflow occurs if' in the store-instruction examples.
+19	v1f1:1.3.1´	v1f1:p9:l5	typo	none	unknown	9	divisor	The divisor is named as register $Z rather than left unnamed in the division discussion.
+20	v1f1:1.3.1´	v1f1:p10:l6	notation	none	unknown	10	mod 2	In four lines of the conditional-set list, the parity condition is written with the register contents rather than as a signed value (s($Y) mod 2 becomes $Y mod 2).
+21	v1f1:1.3.1´	v1f1:p10:l-17	notation	bitwise-boolean-operations	unknown	10	binary operations	Sixteen occurrences of the bitwise AND and OR symbols are changed to new dedicated symbols.
+22	v1f1:1.3.1´	v1f1:p11	notation	bitwise-boolean-operations,sideways-addition	unknown	11	rM	The formulas for MUX and SADD use the new bitwise symbols, and the sum in the SADD formula is rewritten with the one-bit count function nu.
+23	v1f1:1.3.1´	v1f1:p11:l15	wording	none	unknown	11	saturating subtraction	Saturating subtraction is also named 'dot minus' and 'monus'.
+24	v1f1:1.3.1´	v1f1:p12	notation	bitwise-boolean-operations,mor-mxor-instructions	unknown	12	MXOR	The MOR and MXOR formulas near the top of the page use the new OR symbols (four changes and three more in the matrix-product notation).
+25	v1f1:1.3.1´	v1f1:p12:l20	cross-ref	mor-mxor-instructions	unknown	12	Exercises 33	A cross-reference to the exercises about MOR and MXOR is widened from exercises 33-37 to 31-37.
+26	v1f1:1.3.1´	v1f1:p12:l-11	wording	none	unknown	12	denormal	'denormal' becomes 'subnormal' in the floating point format description.
+27	v1f1:1.3.1´	v1f1:p14:l2	wording	none	unknown	14	by the number	The immediate operand Z is described as a nonnegative number (first printing).
+28	v1f1:1.3.1´	v1f1:p14:l5	new-text	none	later printing (stated)	14	SRU	A second example is added to the immediate-operand discussion: NEG with an immediate Z (first printing).
+29	v1f1:1.3.1´	v1f1:p14:l-18	notation	bitwise-boolean-operations	unknown			Eight occurrences of the bitwise AND and OR symbols are changed to the new symbols.
+30	v1f1:1.3.1´	v1f1:p15:l-14	notation	none	unknown	15	mod 2	Three branch descriptions write the parity condition on the register contents rather than as a signed value.
+31	v1f1:1.3.1´	v1f1:p16:l3	notation	none	unknown	16	mod 2	One probable-branch description writes the parity condition on the register contents rather than as a signed value.
+32	v1f1:1.3.1´	v1f1:p19:l5	notation	bitwise-boolean-operations	unknown	19	rQ	The interrupt condition 'rK and rQ nonzero' uses the new bitwise AND symbol.
+33	v1f1:1.3.1´	v1f1:p19:l-4	new-text	none	unknown	19	clock register	The list of special registers drops the clock register and names a continuation register rC (for stack overflow) and a failure register rF (for hardware error diagnosis).
+34	v1f1:1.3.1´	v1f1:p20:l-10	typo	none	unknown	20	increases by 1	The usage counter is said to 'increase' rather than 'increase by 1' when specified opcodes execute.
+35	v1f1:1.3.1´	v1f1:p21:l6	table	none	unknown	21	cycle counter	The name of special register rC in Table 2 changes from cycle counter to continuation register.
+36	v1f1:1.3.1´	v1f1:p23:l-12	wording	mor-mxor-instructions	unknown	23	MOR	The remark that commercial machines lack MOR and MXOR is softened (they 'rarely' have them, and the situation is improving).
+37	v1f1:1.3.1´	v1f1:p25:l-2	notation	bitwise-boolean-operations	unknown	25	set union	An exercise on set operations uses the new bitwise AND and OR symbols.
+38	v1f1:1.3.2´	v1f1:1.3.2´:prog-M	program	none	unknown	29	55 00	A hexadecimal word in the assembled listing of Program M is corrected (one byte).
+39	v1f1:1.3.2´	v1f1:p29	new-text	none	unknown	29		A two-line bracketed note is added at the bottom explaining why programs start at location #100 (lower locations are used for trip handlers and other special purposes).
+40	v1f1:1.3.2´	v1f1:p30:l20	cross-ref	none	unknown	30	Program M	A forward reference is added: the setting of register 2 to 100 uses principles explained in Section 1.4.1´.
+41	v1f1:1.3.2´	v1f1:p32:l10	figure	none	unknown	32	0002	Layout correction: lines of the printed table of primes are to be indented so that one column aligns.
+42	v1f1:1.3.2´	v1f1:1.3.2´:alg-P	wording	none	unknown	32		The remark on the role of the variables in step P1's program is reworded to say n runs through the odd candidates and j tracks the primes found.
+43	v1f1:1.3.2´	v1f1:p34:l7	program	none	unknown	34	Initialize m	The comment on the initialisation of m in Program P now says m is set to -2.
+44	v1f1:1.3.2´	v1f1:p37:l-17	wording	none	unknown	37	hash mark	The name of the # symbol becomes 'number sign or hash mark'.
+45	v1f1:1.3.2´	v1f1:p39:l-12	math	none	unknown	39	global register	The MMIXAL rule for GREG's expression is corrected: x names a global register that holds x at start; nonzero x is a base address and zero or a new base allocates a fresh register.
+46	v1f1:1.3.2´	v1f1:p40:l11	program	none	unknown	40	Halt	A semicolon is added after the TRAP 0,Halt,0 line of a program example.
+47	v1f1:1.3.2´	v1f1:p42:l5	wording	none	unknown	42	an error	'an error' becomes 'a serious error' in the description of a failed file operation.
+48	v1f1:1.3.2´	v1f1:1.3.2´:ex-12	typo	none	unknown	44		A symbol name in line 2 of exercise 12 is corrected (Blank becomes Blanks).
+49	v1f1:1.3.2´	v1f1:1.3.2´:ex-13	typo	none	unknown	44		Line 2 of exercise 13 is replaced by a new rendering of the Arabic title string.
+50	v1f1:1.3.2´	v1f1:1.3.2´:ex-30	math	none	unknown	48		Exercise 30's formula is flagged as not valid for arbitrary x.
+51	v1f1:1.3.2´	v1f1:p50:l7	wording	none	unknown	50	two-bit	In exercise 34 (traffic signals) 'two-bit codes' becomes 'individual codes'.
+52	v1f1:1.3.2´	v1f1:p50:l8	table	none	unknown	50	amber	The bit patterns for amber and red in the traffic-light code are swapped to match RGB-style codes.
+53	v1f1:1.3.2´	v1f1:1.3.2´:ex-34	wording	none	unknown	50	clock register	In exercise 34 the interrupting register is the interval counter rI, which decreases, not the clock register rC, which increases.
+54	v1f1:1.3.3´	v1f1:p51:l-3	cross-ref	none	unknown	51	Chapters	The placeholder for Section 1.3.3´ says MMIX conversions will appear in Section 1.4.4 as well as in the chapters.
+55	v1f1:1.4.1´	v1f1:p52:l14	wording	none	unknown	52	less space	'having less space' becomes 'occupying less space' in the motivation for subroutines.
+56	v1f1:1.4.1´	v1f1:p53:l8	wording	none	unknown	53	These MMIX	'These MMIX instructions' becomes 'We'll see shortly that these MMIX instructions' (a forward reference).
+57	v1f1:1.4.1´	v1f1:p54:l-8	notation	none	unknown	54		In the operand pattern '$,n' the n is set as a variable (italic) instead of as literal text.
+58	v1f1:1.4.1´	v1f1:p60:l6	wording	none	unknown	60	PUSHJ	'a PUSHJ subroutine' becomes 'a PUSHJ instruction'.
+59	v1f1:1.4.1´	v1f1:1.4.1´:eq-16	program	none	unknown	60	BNZ	Line 3 from the end of the listing (16) uses BN, not BNZ.
+60	v1f1:1.4.1´	v1f1:1.4.1´:ex-13	math	none	unknown	66		Exercise 13 requires n to be nonnegative.
+61	v1f1:1.4.1´	v1f1:1.4.1´:ex-9	exercise	none	unknown	65		The rating of exercise 9 changes from 20 to 28.
+62	v1f1:1.4.2´	v1f1:p67:l-13	wording	none	unknown	67	ASCII code	The explanation of the blank character is restated as the MMIXAL character constant for a space.
+63	v1f1:1.4.3´	v1f1:p74:l22	typo	none	unknown	74	interpreter	A hyphen is dropped from 'type-(b) interpreter'.
+64	v1f1:1.4.3´	v1f1:p74:l26	typo	none	unknown	74	multiple	'multiple precision' arithmetic gets a hyphen as a compound modifier.
+65	v1f1:1.4.3´	v1f1:p75:l14	typo	none	unknown	75	simulator	The words simulator and emulator change from slanted to italic type.
+66	v1f1:1.4.3´	v1f1:p76:l-17	wording	none	unknown	76	simulated clock	The sentence saying one simulated special register is the clock rC is dropped.
+67	v1f1:1.4.3´	v1f1:p76:l-15	wording	none	unknown	76	simulated	'simulated rC' becomes 'simulated clock' in two places.
+68	v1f1:1.4.3´	v1f1:p80	program	none	unknown	80		The comment at program line 062 of the MMIX simulator reads 'clock' instead of 'cycle counter, rC'.
+69	v1f1:1.4.3´	v1f1:p79:l-9	math	none	unknown	79	But eight	A count is corrected from eight to seven.
+70	v1f1:1.4.3´	v1f1:p80	program	none	unknown	80		The comment at program line 068 of the MMIX simulator is reworded as a plain sentence about setting t negative for a local register.
+71	v1f1:1.4.3´	v1f1:p82:l6	notation	bitwise-boolean-operations	unknown			A flag test uses the new bitwise AND symbol.
+72	v1f1:1.4.3´	v1f1:p82	notation	bitwise-boolean-operations	unknown	82		At program lines 142-144 the AND with #ff uses the new symbol.
+73	v1f1:1.4.3´	v1f1:p83	figure	none	unknown	83		Layout: the whole page is to be shifted right so the page number aligns with the others.
+74	v1f1:1.4.3´	v1f1:p83	notation	bitwise-boolean-operations	unknown	83		At program line 158 the AND with #ffffff uses the new symbol.
+75	v1f1:1.4.3´	v1f1:p84	program	none	unknown	84		The comment on program line 227 is removed and line 228 is to say it branches if op is a load instruction.
+76	v1f1:1.4.3´	v1f1:p85	wording	none	unknown	85		The comments on program lines 254-255 say 'the clock' instead of rC (twice).
+77	v1f1:1.4.3´	v1f1:p88:l-2	wording	none	unknown	88	deduced	'easily deduced' becomes 'easy to infer'.
+78	v1f1:1.4.3´	v1f1:p89	notation	bitwise-boolean-operations	unknown	89		At program line 505 the exception-flag OR uses the new symbol.
+79	v1f1:1.4.3´	v1f1:p89:l-6	wording	none	unknown	89	denormal	'denormal' becomes 'subnormal'.
+80	v1f1:1.4.3´	v1f1:p89:l-4	wording	none	unknown	89	clocks	'clocks' becomes 'clocks and counters'.
+81	v1f1:1.4.3´	v1f1:p90:l1	wording	none	unknown	90	rC	'clock, rC' becomes 'clock'.
+82	v1f1:1.4.3´	v1f1:p90:l5	math	none	unknown	90	RESUME	The sign convention in the description of setting t is corrected to use the magnitude of t.
+83	v1f1:1.4.3´	v1f1:p90	program	none	unknown	90		At program lines 580-584 the constant #90 becomes #f0 in four places.
+84	v1f1:1.4.3´	v1f1:p91:l4	program	none	unknown			The constant #90 becomes #f0 in the text.
+85	v1f1:1.4.3´	v1f1:1.4.3´:ex-12	wording	none	unknown	92		The final line of exercise 12 says 'clocks and counters' for 'clocks'.
+86	v1f1:1.3.1´	v1f1:1.3.1´:ans-4	history	none	unknown	94		Answer 4 adds the SI prefixes ronna- and quetta- (1000 YB = 1 RB; 1000 RB = 1 QB), citing the 2022 General Conference on Weights and Measures.
+87	v1f1:1.3.1´	v1f1:1.3.1´:ans-4	new-text	none	unknown	94		A note says the binary-prefix standard is deliberately not discussed, with a pointer to Knuth's web comments.
+88	v1f1:1.3.1´	v1f1:1.3.1´:ans-4	wording	none	unknown	94		The parenthetical on the binary nature of memory sizes is extended to say the usage stays friendly to the English language.
+89	v1f1:1.3.1´	v1f1:1.3.1´:ans-9	new-text	none	unknown	94		A sentence is added explaining the convention that X=Y compares register names while $X=$Y compares contents.
+90	v1f1:1.3.1´	v1f1:1.3.1´:ans-15	math	none	unknown	95		The first lines of answer 15 are rewritten to relate signed and unsigned values explicitly in the double-length product.
+91	v1f1:1.3.1´	v1f1:1.3.1´:ans-19	math	none	unknown	95		An inequality bound on epsilon becomes non-strict at zero.
+92	v1f1:1.3.1´	v1f1:1.3.1´:ans-19	bibliography	none	unknown	95		A reference to Granlund and Montgomery's SIGPLAN Notices paper (1994) on division by invariant integers is added.
+93	v1f1:1.3.1´	v1f1:1.3.1´:ans-29	program	none	unknown	95		The NOR/BDIF/NOR sequence in answer 29 is rewritten to write directly to $X rather than via $0.
+94	v1f1:1.3.1´	v1f1:1.3.1´:ans-37	math	none	unknown	96		A sentence is added saying the construction works because the polynomial used is primitive modulo 2, referring to Section 3.2.2.
+95	v1f1:1.3.1´	v1f1:1.3.1´:ans-42	program	none	unknown	97		An instruction in answer 42 is changed from NEGU to NEG.
+96	v1f1:1.3.1´	v1f1:p97:l-2	typo	none	unknown	97	marginal	A missing dollar sign is added so the marginal register is written $X.
+97	v1f1:1.3.2´	v1f1:1.3.2´:ans-8	answer	none	unknown	99		Answer 8 gets more ways to align the location to a multiple of 16.
+98	v1f1:1.3.2´	v1f1:1.3.2´:ans-12	typo	none	unknown	100		A symbol name in line 1 of answer 12 is corrected (Blank becomes Blanks).
+99	v1f1:1.3.2´	v1f1:1.3.2´:ans-13	answer	none	unknown	100		Lines 6-9 of answer 13 are replaced to show the Arabic title as printed bidirectionally versus the logical-order character sequence in the file.
+100	v1f1:1.3.2´	v1f1:p104:l7	program	none	unknown	104	PBP	An instruction in a listing is changed from PBP to PBNN.
+101	v1f1:1.3.2´	v1f1:p105:l2	cross-ref	none	unknown	105	website	A reference to website information on page ii becomes a reference to page v.
+102	v1f1:1.3.2´	v1f1:1.3.2´:ans-22	typo	none	unknown	105		The spelling of a French word in a citation is corrected (lower-case, one fewer letter).
+103	v1f1:1.3.2´	v1f1:1.3.2´:ans-30	math	none	unknown	110		The last formula of answer 30 is rewritten in terms of reciprocals.
+104	v1f1:1.3.2´	v1f1:p111:l10	history	none	unknown	111	Aquitania	The Easter-date attribution corrects the spelling of Victorius's region (Aquitaine).
+105	v1f1:1.3.2´	v1f1:1.3.2´:ans-34	program	none	unknown	111		Answer 34 (traffic signal problem) is replaced by a new program that uses the interval counter rI and a Delay subroutine.
+106	v1f1:1.3.2´	v1f1:1.3.2´:ans-34	program	none	unknown			The third-last line of the replacement program uses register delta, not delay.
+107	v1f1:1.4.1´	v1f1:1.4.1´:ans-9	program	none	unknown	114		Answer 9 adds an instruction PUT rJ,$255 before the GET and RESUME pair after the PUSHJ.
+108	v1f1:1.4.1´	v1f1:1.4.1´:ans-16	cross-ref	none	unknown	115		A reference to equation (15) becomes a reference to exercise 15.
+109	v1f1:1.4.2´	v1f1:1.4.2´:ans-4	program	none	unknown	116		Layout: the code of answer 4 is to be indented properly with the GREG lines aligned.
+110	v1f1:1.4.3´	v1f1:p118:l1	cross-ref	none	unknown	118	line 309	'line 309 of the text' becomes 'line 309 of the code'.
+111	v1f1:1.4.3´	v1f1:1.4.3´:ans-8	program	none	unknown	118		A STOU line in the answer's program is to be deleted.
+112	v1f1:1.4.3´	v1f1:1.4.3´:ans-9	math	none	unknown	119		A comparison in a branch comment is reversed (G greater than z instead of less than).
+113	v1f1:1.4.3´	v1f1:1.4.3´:ans-19	notation	bitwise-boolean-operations	unknown	125		The bitwise AND in the ring-buffer address expression uses the new symbol.
+114	v1f1	v1f1:p127	index	none	unknown	127		A collected list of changed and new entries for the fascicle's index (many new names such as rC, rF, Ruckert, Quettabyte).
