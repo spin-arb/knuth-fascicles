@@ -11,4 +11,4 @@ question = "Recompute Bmin(Z_n) (middle bit of n x n multiplication, pf1b p.47) 
 draws_on = ["research/inventory/pf1b-bdd@f18c5b9cea16857a4f5f761f6aa1849f3644c3a8"]
 checkpoint = "inventory/bdd-middle-bit-bmin"
 base = "f18c5b9cea16857a4f5f761f6aa1849f3644c3a8"
-released = false
+released = true
