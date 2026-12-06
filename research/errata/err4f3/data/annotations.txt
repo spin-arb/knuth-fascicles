@@ -1,0 +1,183 @@
+# ord|item|nature|concepts|summary   (unit = item prefix; optional 6th field incorporated, 7th standing)
+# item forms: v4f3:<unit>:ex-N ans-N alg-X eq-N fig-N pP pP:lK (lines; negative from the bottom). units: preface 7 7.2.1.3 7.2.1.4 7.2.1.5 index
+5|v4f3:preface:pii:l19|typo|none|The ISBN printed in the front matter (and again near the bottom) starts with the wrong first digit; corrected.|not applicable (fascicle-only)
+6|v4f3:preface:piv:l20|wording|none|Rewords the sentence offering the finder's fee so it reads as an offer rather than a promise to pay.|not applicable (fascicle-only)
+7|v4f3:preface:piv:l24|wording|none|Replaces the closing phrase about rewarding finders with "immortal glory" by a softer promise to try.|not applicable (fascicle-only)
+8|v4f3:preface:piv:l-12|wording|none|Spelling change in the preface: the plural of "index" becomes "indexes".|not applicable (fascicle-only)
+9|v4f3:7:p0:l3|new-text|none|Chapter-opening sentence now names Fascicles 0 and 1 of Volume 4 (2008, 2009) as holding the earlier sections of the chapter.|not applicable (fascicle-only)|provisional
+10|v4f3:7.2.1.3:p1:l-8|wording|none|Replaces "The latter representation" by "The string representation" for clarity.
+11|v4f3:7.2.1.3:p2:headline|typo|none|The running headline names the fascicle as F2; it should read F3 (on pages 2, 4, 6, 8 and so on).|not applicable (fascicle-only)|provisional
+12|v4f3:7.2.1.3:p2:l7|notation|multiset-combination|The term "multicombination" is italicised as the defined term and the sentence adds that it is a choice from s+1 kinds of things.
+13|v4f3:7.2.1.3:p4:l10|cross-ref|none|A placeholder cross-reference (7.1--00) is replaced by a reference to exercise 20 of Section 7.1.3.
+14|v4f3:7.2.1.3:p4:l-7|wording|algorithm-7-2-1-3l|Replaces an instruction to "repeat until" a condition by a statement that the condition will eventually occur.
+15|v4f3:7.2.1.3:alg-T|algorithm|algorithm-7-2-1-3t|Step T4's second line is restated as "repeat step T4" instead of a repeat-until-clause.
+16|v4f3:7.2.1.3:eq-23|math|none|The inequality in (23) gains a nonnegativity condition on the bound.
+17|v4f3:7.2.1.3:p8:l-13|history|none|Credit for the discovery is changed to J. E. Miller (Columbia thesis, 1971) first, with D. T. Tang as an independent rediscoverer.
+18|v4f3:7.2.1.3:p8:l-3|wording|multiset-combination|Replaces "increasing/decreasing" by "nondecreasing/nonincreasing" where equal elements are allowed.
+19|v4f3:7.2.1.3:alg-C|algorithm|algorithm-7-2-1-3c|Step C3's repeat-until instruction is recast as a while loop.
+20|v4f3:7.2.1.3:alg-C|algorithm|algorithm-7-2-1-3c|In steps C4 and C6 the compound condition r=j>1 is written out as two conditions.
+21|v4f3:7.2.1.3:fig-46|figure|none|All figure numbers shift up by 20 (Fig. 26 becomes 46); one duplicated number is handled by separate entries.|not applicable (fascicle-only)
+22|v4f3:7.2.1.3:p19:l-2|math|shadow|Adds the initial condition on the sequence before the argument in the shadow material.
+23|v4f3:7.2.1.3:p20:l-2|wording|shadow|"In cross order" becomes "in increasing cross order".
+24|v4f3:7.2.1.3:p22:l-5|wording|shadow|Marks the start of the proof explicitly with a proof label.
+25|v4f3:7.2.1.3:ex-20|wording|none|Exercise 20 is reworded from "Find" to "Devise".
+26|v4f3:7.2.1.3:ex-21|history|none|Credits Joan E. Miller (1971) in exercise 21.
+27|v4f3:7.2.1.3:p35:headline|typo|none|Running headline on page 35 says PARTITIONS; it should say COMBINATIONS.|not applicable (fascicle-only)
+28|v4f3:7.2.1.3:ex-34|math|none|An example list of binary strings in exercise 34 is missing a string; one is inserted.|v4a 1st printing (file note)|provisional
+29|v4f3:7.2.1.3:ex-111|new-exercise|combination|New exercise 111 (Erdos-Ko-Rado theorem for intersecting families of r-combinations, rated M26) added with a hint.
+30|v4f3:7.2.1.4:p36:l4|history|stanley-lattice|Adds the source of the twelvefold table: a lecture series by Gian-Carlo Rota.
+31|v4f3:7.2.1.4:p37:l12|wording|set-partition|Set partitions are said to be into nonempty, disjoint subsets.
+32|v4f3:7.2.1.4:p37:l-1|bibliography|restricted-growth-string|Adds a pointer to Zoghbi and Stojmenovic (1998) for padding the array with 1s.
+33|v4f3:7.2.1.4:p38:l3|notation|algorithm-7-2-1-4p|Adds that a_0 is set to zero.
+34|v4f3:7.2.1.4:alg-P|algorithm|algorithm-7-2-1-4p|Replacement text for step P1: sets a_m to 1 for m>1, then m to 1 and a_0 to 0.
+35|v4f3:7.2.1.4:alg-P|algorithm|algorithm-7-2-1-4p|Replacement for step P4: sets a_q to 1, decrements q, increments m, returns to P3, and notes the resulting tail of ones.
+36|v4f3:7.2.1.4:alg-H|algorithm|algorithm-7-2-1-4h|Adds the remark that a sentinel value is stored just past the last part.
+37|v4f3:7.2.1.4:alg-H|algorithm|algorithm-7-2-1-4h|Step H4 is restated as a while loop with an explanatory parenthetical about what s and j hold afterwards.
+38|v4f3:7.2.1.4:p39:l-16|wording|multiset-combination|Clarifies "n-multicombinations of N" as "of N things".
+39|v4f3:7.2.1.4:p40:l-5|wording|conjugate-partition,ferrers-diagram|Replaces rows-and-columns transposition by reflecting the Ferrers diagram about its main diagonal.
+40|v4f3:7.2.1.4:p40:l6|math|conjugate-partition|The conjugate formula gets the side condition m<n.
+41|v4f3:7.2.1.4:p40:l-3|bibliography|combinatorial-number-system|Adds Comet (1959) as a reference for the representation just defined.
+42|v4f3:7.2.1.4:p41:l1|math|none|A path is stated to have length 2n.
+43|v4f3:7.2.1.4:p41:l10|wording|integer-partition|Rephrases the definition of t as the number of distinct parts.
+44|v4f3:7.2.1.4:p41:l18|typo|none|A given name is respelled (Philipp becomes Philippe).
+45|v4f3:7.2.1.4:p42:l1|history|pentagonal-number-theorem|Specifies that the Jacobi identity was published in 1829.
+46|v4f3:7.2.1.4:p42:l-after-eq-21|math|partition-function|Adds the condition t>0 to the substitution z=e^{-t}.
+47|v4f3:7.2.1.4:eq-23|math|partition-function|Equation (23) is extended to show its right-hand side as an explicit sum.
+48|v4f3:7.2.1.4:p43:l10|wording|partition-function|Lines 10-11 about a rectangle contour are replaced (new text not on the head line).
+49|v4f3:7.2.1.4:p43:l15|cross-ref|none|The cited theorem number in an outside reference is corrected.
+50|v4f3:7.2.1.4:p43:l-11|new-text|partition-function,pentagonal-number-theorem|Replacement passage deriving the partition generating function via Poisson summation with an explicit Gaussian integral (27)-(29).
+51|v4f3:7.2.1.4:p45:l3|wording|conjugate-partition|"By considering" becomes "by transposing".
+52|v4f3:7.2.1.4:p46:l-after-table-2|notation|none|Spelling of Erdos adjusted to match the cited paper.
+53|v4f3:7.2.1.4:p47:l-before-eq-47|math|partition-function|Adds an error term to the stated approximation.
+54|v4f3:7.2.1.4:p48:l-after-illustration|math|partition-function|Error bound is changed to include a triple-log factor.
+55|v4f3:7.2.1.4:p48:l-after-eq-50|math|partition-function|The size condition now applies to both m and n.
+56|v4f3:7.2.1.4:p49:l-before-eq-52|wording|algorithm-7-2-1-4p|Clarifies where the comparison happens in steps P2 and P6.
+57|v4f3:7.2.1.4:p49:l-1|math|partition-function|A constant in an asymptotic bound is corrected.
+58|v4f3:7.2.1.4:p50:l10|math|conjugate-partition|The conjugate formula gets the side condition m<n.
+59|v4f3:7.2.1.4:p51:l-after-table-3|notation|integer-partition|Subscript range of the partition notation is replaced by an open-ended form.
+60|v4f3:7.2.1.4:p53:l-1|math|none|List of indices l_2 l_4 l_5 l_7 is missing l_6.
+61|v4f3:7.2.1.4:ex-8|exercise|conjugate-partition|Rewords exercise 8 as asking for the rim representation of the conjugate partition.
+62|v4f3:7.2.1.4:ex-13|exercise|integer-partition|Rewords exercise 13 (Franklin, 1882) as a bijection between partitions with k repeated parts and with k even parts, with an example.
+63|v4f3:7.2.1.4:ex-14|exercise|none|Rating of exercise 14 raised.
+64|v4f3:7.2.1.4:ex-16|exercise|none|Reformulates exercise 16 as asking for a generating function in two variables of partitions by trace.
+65|v4f3:7.2.1.4:ex-17|exercise|none|Adds an example answer for t=2 at the end of part (b).
+66|v4f3:7.2.1.4:ex-18|exercise|none|Replaces the last line of exercise 18 by a two-sided generating-function identity.
+67|v4f3:7.2.1.4:ex-19|exercise|none|Rating of exercise 19 changed by one.
+68|v4f3:7.2.1.4:ex-21|exercise|none|Exercise 21 states that the partitions are of n.
+69|v4f3:7.2.1.4:ex-27|exercise|none|Exercise 27 is changed to prove (28) and its rating lowered.
+70|v4f3:7.2.1.4:ex-38|exercise|none|Rewords exercise 38 as enumerating partitions with m parts and largest part l; points to (51).
+71|v4f3:7.2.1.4:ex-40|exercise|none|Rating of exercise 40 lowered.
+72|v4f3:7.2.1.4:ex-40|exercise|none|Exercise 40 now continues exercise 38; a note says exercises 39 and 40 swap in Volume 4A.|v4a 1st printing (stated)|provisional
+73|v4f3:7.2.1.4:ex-43|exercise|none|Rating of exercise 43 lowered.
+74|v4f3:7.2.1.4:ex-47|exercise|none|In exercise 47, a list is made open-ended and a sum's upper limit becomes infinity.
+75|v4f3:7.2.1.4:ex-50|exercise|none|Exercise 50's condition becomes for all m>=0.
+76|v4f3:7.2.1.4:ex-54|exercise|majorization|Exercise 54 now defines majorization of one partition by another before using it.
+77|v4f3:7.2.1.4:ex-55|exercise|majorization|A condition in exercise 55 is strengthened with a second inequality.
+78|v4f3:7.2.1.4:ex-56|exercise|none|Rating of exercise 56 raised.
+79|v4f3:7.2.1.4:ex-57|exercise|majorization|Exercise 57 adds that rows and columns can be permuted into nonincreasing order.
+80|v4f3:7.2.1.4:ex-59|exercise|conjugate-partition|Grammar fix in exercise 59 ("the conjugate").
+81|v4f3:7.2.1.4:ex-72|new-exercise|integer-partition|New exercise 72 (Bulgarian solitaire: partitions with no predecessor); the old 72 becomes 73.
+82|v4f3:7.2.1.5:p62:l18|wording|set-partition|Adds "of nonnegative integers" to a description of the sequences.
+83|v4f3:7.2.1.5:p63:l-after-eq-9|new-text|set-partition-gray-code|Adds a sentence explaining how the sequence starts and which two forms alternate as j decreases.
+84|v4f3:7.2.1.5:p64:l-9|bibliography|none|A journal citation gains its series designation (2).
+85|v4f3:7.2.1.5:p67:l2|math|none|The complex-norm expression is changed to use absolute values of the real and imaginary parts.
+86|v4f3:7.2.1.5:p67:l6|math|bell-number|The approximation criterion is restated with absolute-value sums over B and C and the sum over A union C.
+87|v4f3:7.2.1.5:p67:l14|math|bell-number|The sign of an exponent in an error term is corrected.
+88|v4f3:7.2.1.5:p67:l-3|math|bell-number|A big-O exponent is tightened to 9epsilon-2.
+89|v4f3:7.2.1.5:p68:l-after-eq-23|wording|bell-number|Clarifies that the saddle point is for the new integrand.
+90|v4f3:7.2.1.5:p69:l-2|math|bell-number|A list of coefficients is replaced by scaled forms b_k/n^k.
+91|v4f3:7.2.1.5:p72:l-20|cross-ref|bell-number|Cross-reference moves from equation (47) to (46).
+92|v4f3:7.2.1.5:p74:l18|wording|set-partition|Phrase "k-block partition" replaced by "set partition that has k blocks".
+93|v4f3:7.2.1.5:p74:l-8|wording|multiset-partition|Phrase "different multisets" becomes "types of multisets".
+94|v4f3:7.2.1.5:p75:l22|wording|none|"Simple" softened to "fairly simple".
+95|v4f3:7.2.1.5:eq-57|table|algorithm-7-2-1-5m|Replacement for the worked table (57) of Algorithm M values.
+96|v4f3:7.2.1.5:p75:l-2|math|algorithm-7-2-1-5m|Index ranges of c, u, v are extended from n to mn.
+97|v4f3:7.2.1.5:alg-M|algorithm|algorithm-7-2-1-5m|Restates step M2 as an explicit loop with a flag for the case u_k = 0.
+98|v4f3:7.2.1.5:p76:l25|cross-ref|algorithm-7-2-1-5m|Adds a pointer to exercise 68.
+99|v4f3:7.2.1.5:fig-56|figure|none|A figure number inside the text of the exercises changes from 35 to 56.|not applicable (fascicle-only)|provisional
+100|v4f3:7.2.1.5:fig-56|figure|none|Caption of the same figure changes from 35 to 56.|not applicable (fascicle-only)|provisional
+101|v4f3:7.2.1.5:fig-56|figure|none|A reference to the figure after it changes from 35 to 56.|not applicable (fascicle-only)|provisional
+102|v4f3:7.2.1.5:p81:l7|wording|ferrers-diagram|"Ferrers diagram" is replaced by "tableau shape".
+103|v4f3:7.2.1.5:ex-29|exercise|none|Two corrections in exercise 29: a nonnegativity condition on the last part and the exponent of y.
+104|v4f3:7.2.1.5:ex-29|exercise|none|Multisets in exercise 29's last line are rewritten with shifts a_j+j instead of a_j+m-j+1.
+105|v4f3:7.2.1.5:ex-63|exercise|none|A factor (1-z) in exercise 63 becomes (z-1).
+106|v4f3:7.2.1.5:ex-68|exercise|algorithm-7-2-1-5m|Exercise 68 now asks how large variables l and b get, rated 21 rather than the stack size.
+107|v4f3:7.2.1.5:ex-69|exercise|algorithm-7-2-1-5m|Rating of exercise 69 raised.
+108|v4f3:7.2.1.5:ex-82|figure|none|Replacement for the domino displays in exercise 82.
+109|v4f3:7.2.1.3:ans-2|figure|none|Replaces the second line of answer 2 with a new figure and adds a sentence about reading off the representations.
+110|v4f3:7.2.1.3:ans-3|algorithm|none|Renames the steps of the algorithm in answer 3 (F1-F5 become N1-N5).
+111|v4f3:7.2.1.3:ans-5|math|none|Last index in a sequence in answer 5 is changed from 1 to 0.
+112|v4f3:7.2.1.3:ans-6|math|combination|A binomial coefficient in answer 6 has its upper index corrected.
+113|v4f3:7.2.1.3:ans-7|algorithm|none|Step S4 of answer 7 loses its repeat-until clause.
+114|v4f3:7.2.1.3:ans-12|cross-ref|none|A cross-reference to a numbered item in answer 12(b) is corrected to A10.
+115|v4f3:7.2.1.3:ans-9|algorithm|none|Step V4 of answer 9 is simplified (the repeat clause is removed).
+116|v4f3:7.2.1.3:ans-19|answer|none|Replacement answer 19 giving the binary representation of post(1000000) with the recurrence.
+117|v4f3:7.2.1.3:ans-19|new-text|sideways-heap|Adds that the left-child/right-sibling form of the infinite tree is the sideways heap.
+118|v4f3:7.2.1.3:ans-21|bibliography|none|Adds a page reference to Miller's thesis.
+119|v4f3:7.2.1.3:ans-25|typo|none|A missing comma in a set listing in answer 25 is added.
+120|v4f3:7.2.1.3:ans-29|math|none|A bound in answer 29 changes from t to s.
+121|v4f3:7.2.1.3:ans-30|math|none|A set expression in answer 30 gains a reversal superscript.
+122|v4f3:7.2.1.3:ans-43|new-text|none|Adds a remark expressing two functions s and p through a helper function f using bit operations.
+123|v4f3:7.2.1.3:ans-55|typo|none|Opening of answer 55 gets a part label (a).
+124|v4f3:7.2.1.3:ans-55|math|none|An index in answer 55 changes from i to j.
+125|v4f3:7.2.1.3:p98:l5|bibliography|none|Adds Williams (2009) on loopless generation by prefix rotations of multiset permutations.
+126|v4f3:7.2.1.3:ans-60|math|none|An equality sign in answer 60 becomes an assignment arrow.
+127|v4f3:7.2.1.3:ans-60|algorithm|none|Step Q2 of answer 60 loses its repeat clause.
+128|v4f3:7.2.1.3:ans-62|math|none|Two bounds in answer 62 are replaced.
+129|v4f3:7.2.1.3:ans-62|typo|none|Part (e) of answer 62 should start a paragraph.
+130|v4f3:7.2.1.3:ans-70|answer|none|Opening of answer 70 reworded to use a property of t>=3.
+131|v4f3:7.2.1.3:ans-70|math|none|A factor 1/t becomes 1/(t-1) in answer 70.
+132|v4f3:7.2.1.3:ans-77|math|none|A binomial coefficient's lower index in answer 77 is corrected.
+133|v4f3:7.2.1.3:ans-97|math|none|A second term in answer 97's example pair is corrected.
+134|v4f3:7.2.1.3:ans-107|math|combination|3-combinations becomes 2-combinations in answer 107.
+135|v4f3:7.2.1.3:ans-111|new-text|combination|New answer 111 to the added Erdos-Ko-Rado exercise.
+136|v4f3:7.2.1.4:p110:headline|typo|none|Running headline on page 110 says 7.2.1.3; it should say 7.2.1.4.|not applicable (fascicle-only)
+137|v4f3:7.2.1.4:ans-4|answer|none|Answer 4 now starts by assuming 1<=r<=n.
+138|v4f3:7.2.1.4:ans-5|algorithm|none|Step C4 of answer 5 is simplified with a bracket expression and a typo (c2 to c_2) fixed.
+139|v4f3:7.2.1.4:ans-6|answer|conjugate-partition|Answer 6 is rewritten as an algorithm walking the rim of the diagram, with running-time remark.
+140|v4f3:7.2.1.4:ans-8|math|conjugate-partition|Last line of answer 8 now names the conjugate of the partition.
+141|v4f3:7.2.1.4:ans-11|math|partition-function|Answer 11 says infinite product with explicit factors for 10^k, 2*10^k, 5*10^k.
+142|v4f3:7.2.1.4:ans-13|answer|integer-partition|Replacement answer 13: an explicit bijection with a worked example and 1882 citation.
+143|v4f3:7.2.1.4:ans-14|wording|none|Wording fix about odd parts being centered in answer 14.
+144|v4f3:7.2.1.4:ans-14|answer|ferrers-diagram|Second paragraph of answer 14 is replaced with a Durfee-rectangle parametrisation of distinct parts.
+145|v4f3:7.2.1.4:ans-17|bibliography|none|Citation of a survey now gives volume and pages in Ramanujan Journal.
+146|v4f3:7.2.1.4:ans-17|math|none|A variable r=0 becomes s=0.
+147|v4f3:7.2.1.4:ans-17|typo|none|Stray punctuation after b_1<t removed.
+148|v4f3:7.2.1.4:ans-23|answer|pentagonal-number-theorem|Replacement for the first paragraph of answer 23 (solution by Marc van Leeuwen) with a product identity.
+149|v4f3:7.2.1.4:ans-24|math|none|The summation range in answer 24 limits k to nonnegative.
+150|v4f3:7.2.1.4:ans-24|math|none|An exponent is added in a denominator in answer 24.
+151|v4f3:7.2.1.4:ans-26|math|none|Exponent of e in answer 26 is corrected.
+152|v4f3:7.2.1.4:ans-27|answer|partition-function|Replacement answer 27 proving the Gaussian-integral formula (28) used in the text.
+153|v4f3:7.2.1.4:ans-28|math|none|Variable n becomes k and an exponent condition changes from =1 to >1 in answer 28.
+154|v4f3:7.2.1.4:ans-31|notation|none|Subscript f_{pq} written as f_{p,q}.
+155|v4f3:7.2.1.4:ans-31|math|none|A bound m/q is replaced by its floor.
+156|v4f3:7.2.1.4:ans-33|math|none|m=sqrt n becomes m=floor of sqrt n.
+157|v4f3:7.2.1.4:ans-37|bibliography|none|Italian journal name is corrected in answer 37.
+158|v4f3:7.2.1.4:ans-40|new-text|partition-function|New answer 40 (generating function via a q-binomial and theorem C).
+159|v4f3:7.2.1.4:ans-43|new-text|none|New answer 43: the number is p(n minus k(k-1)/2).
+160|v4f3:7.2.1.4:ans-50|answer|none|Part (e) of answer 50 now explicitly continues the previous exercise.
+161|v4f3:7.2.1.4:ans-53|math|none|A listed partition in answer 53 is missing an 8; one is added.
+162|v4f3:7.2.1.4:ans-54|math|majorization|n-kl becomes n+kl in three places.
+163|v4f3:7.2.1.4:ans-54|math|majorization|Subscript a'_k becomes a'_l in line 3.
+164|v4f3:7.2.1.4:ans-54|math|majorization|Replaces the inequality chain at the end of part (c) by a corrected min-based chain.
+165|v4f3:7.2.1.4:ans-54|math|majorization|Part (f) is specialised to the join and illustrated with an example from Fig. 52.
+166|v4f3:7.2.1.4:ans-55|algorithm|majorization|Simplifies answer 55(a): defines k, l and m directly and gives the two cases for c.
+167|v4f3:7.2.1.4:ans-57|cross-ref|none|Page range 40-70 becomes 49-70.
+168|v4f3:7.2.1.4:ans-59|cross-ref|none|Reference to exercise 16 becomes exercise 15.
+169|v4f3:7.2.1.4:ans-64|bibliography|none|Adds an arXiv reference for a forthcoming paper.
+170|v4f3:7.2.1.4:ans-66|wording|none|Clarifies the count refers to the number of such objects.
+171|v4f3:7.2.1.4:ans-68|math|none|Adds the hypothesis n>1.
+172|v4f3:7.2.1.4:p124:l12|history|integer-partition|Records that the Bulgarian solitaire problem is said to come from Russia via Bulgaria and Sweden.
+173|v4f3:7.2.1.4:ans-72|new-text|integer-partition|New answer 72 for the Bulgarian solitaire exercise, with a Hopkins-Sellers reference; former 72 becomes 73.
+174|v4f3:7.2.1.4:ans-73|history|none|Credits R. Stanley (1972, unpublished) in answer 73, formerly 72.
+175|v4f3:7.2.1.5:ans-7|bibliography|none|Citation in answer 7 completed with Discrete Math. volume and pages.
+176|v4f3:7.2.1.5:p131:l5|bibliography|none|Replaces a forthcoming preprint citation by the Transactions AMS reference.
+177|v4f3:7.2.1.5:ans-27|bibliography|none|Adds Berele (1986) before Fomin in answer 27.
+178|v4f3:7.2.1.5:ans-29|figure|none|Reference to a figure changes from 35 to 56.|not applicable (fascicle-only)
+179|v4f3:7.2.1.5:ans-29|wording|none|Adds an emphasized "Notes:" label before a remark.
+180|v4f3:7.2.1.5:ans-35|bibliography|none|Journal year 1954 corrected to 1952.
+181|v4f3:7.2.1.5:ans-53|bibliography|none|Opening bracket added before Chebyshev's citation.
+182|v4f3:7.2.1.5:ans-68|new-text|algorithm-7-2-1-5m|Replaces the maximum-level statement with the values of l+1 and b at the maximum and advises ordering multiplicities.
+183|v4f3:7.2.1.5:ans-76|cross-ref|none|Exercise 75 becomes 73.
+184|v4f3:7.2.1.5:ans-82|figure|none|Replacement for domino displays in answer 82.
+185|v4f3:index:p144|index|none|Lists corrections and additions to the fascicle's index (many entries).|not applicable (fascicle-only)|provisional
