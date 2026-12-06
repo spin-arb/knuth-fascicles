@@ -1,0 +1,14 @@
+id = "fascicle-inventory--broadword-operative-readback"
+holder = "claude-code"
+instance = "eb0c2426db0d8382"
+session = "f240d1df5391"
+claimed_at = "2026-12-06T15:17:06+00:00"
+expires = "2026-12-06T19:17:06+00:00"
+owned_paths = ["research/inventory/broadword-operative-readback/", "inventory/concepts/sideways-addition.toml", "inventory/concepts/ruler-function.toml", "inventory/concepts/fredman-willard-msb.toml", "inventory/concepts/zero-byte-test.toml", "inventory/concepts/scattered-accumulator.toml", "inventory/concepts/submask-enumeration.toml", "inventory/concepts/rightmost-bit-operations.toml", "inventory/concepts/broadword-computing.toml", "inventory/concepts/binary-logarithm-function.toml"]
+mechanisms = ["pf1a-broadword-operative"]
+programmes = ["fascicle-inventory"]
+question = "Can a reader execute the broadword repertoire of pre-fascicle 1a (sideways addition, ruler rho, leftmost-bit lambda incl. Fredman-Willard, zero-byte tests, scattered/fragmented-field arithmetic, submask enumeration) from the inventory alone, with every printed formula executed and checked exhaustively or randomly at 64 bits; and what follows mathematically from the de Bruijn-multiplication rho trick connected to the de Bruijn records of 7.2.1.1?"
+draws_on = ["research/inventory/pf1a-bitwise@f18c5b9cea16857a4f5f761f6aa1849f3644c3a8", "research/inventory/debruijn-operative-readback@f18c5b9cea16857a4f5f761f6aa1849f3644c3a8"]
+checkpoint = "inventory/broadword-operative"
+base = "f18c5b9cea16857a4f5f761f6aa1849f3644c3a8"
+released = false
