@@ -4,7 +4,7 @@
 Head fields (printed_key, kind, date, page, location) come mechanically from
 sources/knuth/errata/err4f3.textxt via entries.py; located and interpreted fields (unit, item,
 nature, concepts, incorporated, standing, summary) from research/errata/err4f3/data/annotations.txt
-(ord|item|nature|concepts|summary[|incorporated[|standing]]; unit = first two item parts).
+(ord|item|nature|concepts|summary[|incorporated[|standing]]; unit = first two item parts, or the prefix of a page-form item written <unit>@v4f3:pN[:lK]).
 Ordinals 1-4 are Knuth's worked examples on page 0.666 and get no row. Checks: the vendored
 file's SHA-256 against sources/registry.tsv, every non-example ordinal annotated exactly once,
 every concept id an existing record, every page-form item agrees with the head's page.
@@ -64,11 +64,14 @@ def main():
         assert nature in NATURES, (n, nature)
         for c in cons.split(","):
             assert c == "none" or c in concepts, (n, c)
-        parts = item.split(":")
-        assert parts[0] == "v4f3", (n, item)
-        unit = ":".join(parts[:2])
+        if "@" in item:  # page-form item: <unit>@v4f3:pN[:lK]
+            unit_id, item = item.split("@", 1)
+            unit = "v4f3:" + unit_id
+        else:
+            unit = ":".join(item.split(":")[:2])
+        assert item.startswith("v4f3:"), (n, item)
         page = e["page"].rstrip(",")
-        m = re.search(r":p(\d+|ii|iv)(:|$)", item)
+        m = re.match(r"v4f3:p(\d+|ii|iv)(:|$)", item)
         if m:
             assert m.group(1) == page, (n, item, page)
         row = {"id": "err4f3.textxt:%d" % n, "printed_key": e["key"].split(" ", 1)[1],
