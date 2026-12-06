@@ -25,8 +25,12 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 ### Results
 
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, answers](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 71 (draft pagination); observed): Mex characterisation behind Nim (answer 9): a nonnegative k \< x XOR y exists iff there is i \< x with i XOR y \< x XOR y or j \< y with x XOR j \< x XOR y; so piles x and y are equivalent to one pile x XOR y, and k piles to one pile a_1 XOR ... XOR a_k.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.71 (answer 9)
 - **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 2 (draft pagination); observed): Algebra: associative, commutative, x ^ x = 0, x ^ 0 = x; the additive group of Conway's field (exercise 10).
   Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.2
+- **proof** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, answers](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 71 (draft pagination); observed): Exercise 8 (Sprague-Grundy rule): x XOR y is not in (S XOR y) U (x XOR T) since x not in S, y not in T; and for k \< x XOR y, compare binary strings at the leftmost bit where k and x XOR y differ: that bit is 1 in exactly one of x, y, say x, and then k XOR y \< x, so k XOR y lies in S and k in S XOR y. Credited to Sprague (Tohoku Math. J. 41, 1936) and Grundy (Eureka 2, 1939).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.71 (answer 8)
 
 ## Where it is treated
 

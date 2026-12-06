@@ -22884,7 +22884,7 @@
     "Conway's field",
     "On_2"
    ],
-   "skos:scopeNote": "Conway's recursive nim product, defined with mex and nim sums, which with nim addition makes the nonnegative integers a field with subfields of order 2^(2^n).",
+   "skos:scopeNote": "Conway's recursive nim product, defined with mex and nim sums, which with nim addition makes the nonnegative integers a field with subfields of order 2^(2^n); computed by Fermat-power splitting, by Knuth's recursive GF(2) matrices Q_n or by one MXOR per power of two, with Lenstra's halving division and his criterion for when the nim and ordinary products agree.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
    ],
@@ -22943,6 +22943,114 @@
      "kf:at": "pf1a:p52",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.52, p.71"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "Field laws, in the order answer 10 builds them (writing xy, x+y for nim product and sum): (i) commutativity, 0y = 0, 1y = y; (ii) for x' < x, y' < y the mex definition forces xy + xy' + x'y + x'y' != 0, so xy != 0 when x, y != 0, and more generally xy = mex{xj + iy + ij : i in S, j in T} whenever x = mex S, y = mex T for arbitrary finite S, T; (iii) distributivity (x+y)z = xz + yz by induction on the ordinary sum x + y + z, giving cancellation xz = yz => x = y or z = 0; (iv) associativity by a similar induction. (Our gloss: inverses then exist inside each finite subfield by cancellation, since x -> xz is injective there.)",
+     "kf:at": "pf1a:p71",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz pp.71-72 (answer 10 (i)-(iv))"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "With F = 2^(2^n): if 0 <= x, y < F then x (x) y < F (so {0..F-1} is a subfield of order 2^(2^n)); F (x) y = F y (ordinary product) for y < F; and F (x) F = (3/2) F. Proof idea: reduce to x = 2^a, y = 2^b by distributivity, split a = 2^p + a', b = 2^q + b' and induct on n; for F (x) y choose x' per y' to exclude each block [F y', F(y'+1) - 1]; for F (x) F use that x (x) x = y (x) y forces x = y and that msb(x (x) x) = msb(x).",
+     "kf:at": "pf1a:p72",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.72 (answer 10 (v))"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Consequences used for computation (derived by us from answer 10 (v), checked by execution): for x = a F + b, y = c F + d with a, b, c, d < F = 2^(2^n), F (x) F = F + F/2 gives x (x) y = ((ac + ad + bc) F) XOR (bd + ac (x) 2^(2^n - 1)), all products of half-width operands being nim products; recursing on halves down to single bits (where F (x) F = 3 = F XOR 1) gives a complete multiplier using four half-width products plus one product by the constant 2^(2^n - 1) per level. Also every 2^(8k) is the ordinary product of distinct Fermat 2-powers, so x (x) c = XOR_k (x_k (x) c) 2^(8k) for a byte c and bytes x_k: multiplication by a byte constant acts bytewise.",
+     "kf:at": "pf1a:p72",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt (mex table == recursion for x, y < 64; field laws on 0..255 and 300 random 64-bit triples)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Inside {0..15}, distributivity reduces x (x) y to sums of x (x) 1, 2, 4, 8, with 2 (x) 2 = 3, 2 (x) 4 = 8, 4 (x) 4 = 6, and 8 = 2 (x) 4 so 2 (x) 8 = 12, 4 (x) 8 = 11, 8 (x) 8 = 13. Reproduced by the literal mex definition, which also reproduces the first 55 terms of OEIS A051775.",
+     "kf:at": "pf1a:p72",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.72; reproduced by research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Multiplication by 2^n as a GF(2) matrix: write n = 2^m + r with 0 <= r < 2^m; Q_n is 2^(m+1) x 2^(m+1) and acts independently on every block of 2^(m+1) bits. Q_0 = R_0 = (1); Q_(2^m + r) = [[I, R_m], [I, 0]] times the block diagonal of copies of Q_r; R_(m+1) = [[R_m, R_m^2], [R_m, 0]] = Q_(2^(m+1) - 1). Printed values: Q_1 = ((1,1),(1,0)), so (...x1 x0) (x) 2 has y0 = x1, y1 = x1 XOR x0, y2 = x3, y3 = x3 XOR x2, ...; Q_2 = (1011, 0110, 1000, 0100) and Q_3 = Q_2 diag(Q_1, Q_1) = (1101, 1011, 1100, 1000) = R_2 (rows listed top to bottom).",
+     "kf:at": "pf1a:p72",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.72 (answer 10)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/#assumption-1",
+     "@type": "kf:Statement",
+     "kf:kind": "assumption",
+     "kf:text": "Convention not stated in the source and fixed by execution: block bits are listed most significant first and Q_n multiplies ROW vectors (y = x Q_n), so row i of Q_n is the image of the i-th most significant bit of the block, the same layout as an MXOR matrix operand. The column-vector reading y = Q_n x agrees for the symmetric Q_1 but fails from Q_2 on. Under the row-vector reading the recursion reproduces x (x) 2^n for all n < 32 on random 64-bit words.",
+     "kf:at": "pf1a:p72",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt (first attempt failed under the column reading; see LOG.md)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/#construction-2",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "One MMIX instruction per power of two: for any 64-bit x and 1 <= j <= 7, MXOR y,q_j,x gives y = x (x) 2^j with q_1 = #c08030200c080302, q_2 = #b06080400b060804, q_3 = #d0b0c0800d0b0c08, q_4 = #8d4b2c1880402010, q_5 = #c68d342cc0803020, q_6 = #b9678d4bb0608040, q_7 = #deb9c68dd0b0c080. Executed: all seven correct on every byte and 500 random octabytes.",
+     "kf:at": "pf1a:p73",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.73 (answer 10); executed by research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/#formula-2",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Why the constants are what they are (derived by us): byte i of q_j is 2^i (x) 2^j, i.e. q_j is the 8 x 8 GF(2) matrix of multiplication by 2^j on a byte, and MXOR applies it to every byte of x at once (valid because byte constants act bytewise, see above). The same recipe, byte i = 2^i (x) c, gives a single-MXOR multiplier for any byte constant c (checked for all 256 c).",
+     "kf:at": "pf1a:p73",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/#theorem-2",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Lenstra's characterisation (exercise 11 [M26], H. W. Lenstra 1978): for m = 2^(a_s) + ... + 2^(a_1) and n = 2^(b_t) + ... + 2^(b_1) (distinct exponents), m (x) n = mn (ordinary product) iff (a_s | ... | a_1) & (b_t | ... | b_1) = 0: the bitwise OR of m's exponents and that of n's exponents share no bit.",
+     "kf:at": "pf1a:p73",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.52 (exercise 11), p.73 (answer 11); checked for all 1 <= m, n < 256 and 3000 random 20-bit pairs by research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Division (exercise 12 [M26]; answer 12, due to H. W. Lenstra, Jr., Seminaire de Theorie des Nombres, Bordeaux 1977-1978, expose 11, exercise 5): for x = F a + b with F = 2^(2^n) and a, b < F, the conjugate-like product x' = x (x) (x XOR a) lies below F, and x' = (2^(2^n - 1) (x) a (x) a) XOR (b (x) (a XOR b)). So 1/x = (1/x') (x) (x XOR a): one multiplication halves the width, and recursion reaches a bit. Exercise 12's hint states the same bound as x (x) (x XOR (x >> 2^n)) < 2^(2^n) for x < 2^(2^(n+1)).",
+     "kf:at": "pf1a:p73",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.52 (exercise 12), p.73 (answer 12)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/#data-1",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Checks of the division method (ours): x' < F and both expressions for x' agree for every x < 2^16; x (x) (1/x) = 1 for all 0 < x < 2^16 and 500 random 64-bit x; the result equals x^(2^64 - 2) computed by repeated squaring in GF(2^64) for 60 random x.",
+     "kf:at": "pf1a:p73",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Conway, On Numbers and Games (1976), Chapter 6, shows that these definitions give an algebraically closed field over the ordinal numbers (cited in answer 10).",
+     "kf:at": "pf1a:p73",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.73"
     }
    ],
    "kf:relation": [
@@ -23056,6 +23164,24 @@
      "kf:at": "pf1a:p2",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.2"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-sum/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "Exercise 8 (Sprague-Grundy rule): x XOR y is not in (S XOR y) U (x XOR T) since x not in S, y not in T; and for k < x XOR y, compare binary strings at the leftmost bit where k and x XOR y differ: that bit is 1 in exactly one of x, y, say x, and then k XOR y < x, so k XOR y lies in S and k in S XOR y. Credited to Sprague (Tohoku Math. J. 41, 1936) and Grundy (Eureka 2, 1939).",
+     "kf:at": "pf1a:p71",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.71 (answer 8)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-sum/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Mex characterisation behind Nim (answer 9): a nonnegative k < x XOR y exists iff there is i < x with i XOR y < x XOR y or j < y with x XOR j < x XOR y; so piles x and y are equivalent to one pile x XOR y, and k piles to one pile a_1 XOR ... XOR a_k.",
+     "kf:at": "pf1a:p71",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.71 (answer 9)"
     }
    ],
    "kf:relation": [
@@ -23100,7 +23226,7 @@
    "skos:altLabel": [
     "game of Nim"
    ],
-   "skos:scopeNote": "The take-away game on several piles, won by the player to move exactly when the nim sum of the pile sizes is nonzero.",
+   "skos:scopeNote": "The take-away game on several piles, won by the player to move exactly when the nim sum of the pile sizes is nonzero; its second-order extension is decided by two linear equations over Conway's field.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
    ],
@@ -23167,6 +23293,60 @@
      "kf:at": "pf1a:p52",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.52, p.71, p.2"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim/#definition-2",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Second-order nim (exercise 13 [M32]): as Nim on piles a_1..a_k, but a move may instead reduce some a_j and simultaneously replace an earlier pile a_i (i < j) by any nonnegative integer whatever. Introduced by Berlekamp, Conway and Guy, Winning Ways, end of Chapter 14 (per answer 13).",
+     "kf:at": "pf1a:p52",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.52 (exercise 13), p.73 (answer 13)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "The player to move in second-order nim can force a win iff a_2 XOR ... XOR a_k != 0 or a_1 != a_3 XOR (2 (x) a_4) XOR ... XOR ((k - 2) (x) a_k), with (x) the nim product of Conway's field. Losing positions are thus those satisfying both nim-linear equations.",
+     "kf:at": "pf1a:p52",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.52 (exercise 13)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "From a losing position no move keeps both equations: a move changes at most two piles, and keeping both would need x XOR y = x' XOR y' together with (a (x) x) XOR (b (x) y) = (a (x) x') XOR (b (x) y') for distinct coefficients a != b, which forces (x, y) = (x', y'). From a winning position: if the first sum is nonzero, reduce some a_j (j >= 2) to zero it and set a_1 to the required value; otherwise if a_1 is too large reduce it; otherwise pick j >= 3 and a smaller a_j' and use the mex definition of nim multiplication to find i < j with 2 <= i, setting a_j <- a_j' and a_i <- a_i XOR a_j XOR a_j'.",
+     "kf:at": "pf1a:p73",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.73 (answer 13)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "With k = 4 and (a_1, a_2, a_3, a_4) = (7, 5, 0, 5): 5 XOR 0 XOR 5 = 0 but a_3 XOR (2 (x) 5) = 10 != 7, so the mover wins, and the only winning move is to (7, 5, 6, 3). Reproduced by exhaustive move enumeration (replacement values below 16 suffice, since a larger replaced pile breaks one of the equations).",
+     "kf:at": "pf1a:p52",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.52 (exercise 13); reproduced by research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim/#data-1",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Checks (ours): the characterisation is inductively consistent (every move from a losing position reaches a winning one; every winning position has a move to a losing one) on all 65536 four-pile positions with piles below 16 (256 losing) and all 32768 five-pile positions with piles below 8.",
+     "kf:at": "pf1a:p52",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Interpretation (ours, not in pf1a): the losing positions with piles below F = 2^(2^r) are the kernel of a 2 x k matrix over the subfield GF(F) whose columns (0,1), (1,0), (1,1), (1,2), ..., (1,k-2) are distinct points of the projective line over GF(F); any two are independent, so the losing positions form a linear [k, k-2, 3] MDS code over GF(F) when k - 2 < F (|P| = F^(k-2), closed under nim sum and nim scaling, minimum Hamming distance 3 = no single move joins two losing positions). Checked for (k, F) = (4, 16), (5, 16), (5, 4); with k = 6 and F = 4 the coefficient 4 lies outside GF(4) and every losing position has a_6 = 0. Literature status of this reading not established here.",
+     "kf:at": "pf1a:p52",
+     "kf:standing": "provisional",
+     "kf:evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt"
     }
    ],
    "kf:relation": [
@@ -23187,6 +23367,15 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf1a answer 9 p.71 (sources/registry.tsv:fasc1a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf1a exercise 13 p.52; answer 13 p.73 (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ]
   },

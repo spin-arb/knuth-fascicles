@@ -242,8 +242,8 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Near-perfect (and homogeneous, perfect) schemes for combinations](https://spin-arb.github.io/knuth-fascicles/concepts/near-perfect-combination-scheme/) | mathematical-object | pf3a | 5 | MSC2020 |
 | [Nearest common ancestor problem](https://spin-arb.github.io/knuth-fascicles/concepts/nearest-common-ancestor-problem/) | problem | pf1a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [NegaFibonacci number system](https://spin-arb.github.io/knuth-fascicles/concepts/negafibonacci-number-system/) | notation | pf1a | 3 | MSC2020, OEIS, Wikidata, Wikipedia |
-| [Nim (game)](https://spin-arb.github.io/knuth-fascicles/concepts/nim/) | puzzle | pf1a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
-| [Nim multiplication (Conway's field)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/) | mathematical-object | pf1a | 3 | MSC2020, OEIS, Wikidata, Wikipedia |
+| [Nim (game)](https://spin-arb.github.io/knuth-fascicles/concepts/nim/) | puzzle | pf1a | 5 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
+| [Nim multiplication (Conway's field)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/) | mathematical-object | pf1a | 4 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Nim sum (bitwise exclusive or)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-sum/) | mathematical-object | pf1a | 5 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Online mean and variance](https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/) | technique | v2 | 1 | – |
 | [Oriented forests and trees (unordered rooted)](https://spin-arb.github.io/knuth-fascicles/concepts/oriented-forest/) | mathematical-object | pf4a | 2 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |

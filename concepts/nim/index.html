@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="The take-away game on several piles, won by the player to move exactly when the nim sum of the pile sizes is nonzero.">
+        <meta name="description" content="The take-away game on several piles, won by the player to move exactly when the nim sum of the pile sizes is nonzero; its second-order extension is decided by two linear equations over Conway's field.">
       
       
         <meta name="author" content="knuth-fascicles">
@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=d32400d688c9">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=34211874e3e1">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -78,7 +78,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TAOCP inventory">
   <meta property="og:title" content="Nim (game)">
-  <meta property="og:description" content="The take-away game on several piles, won by the player to move exactly when the nim sum of the pile sizes is nonzero.">
+  <meta property="og:description" content="The take-away game on several piles, won by the player to move exactly when the nim sum of the pile sizes is nonzero; its second-order extension is decided by two linear equations over Conway's field.">
   <meta property="og:url" content="https://spin-arb.github.io/knuth-fascicles/concepts/nim/">
   <meta property="og:image" content="https://spin-arb.github.io/knuth-fascicles/assets/social.png">
   <meta property="og:image:type" content="image/png">
@@ -87,7 +87,7 @@
   <meta property="og:image:alt" content="The Art of Computer Programming: an inventory">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Nim (game)">
-  <meta name="twitter:description" content="The take-away game on several piles, won by the player to move exactly when the nim sum of the pile sizes is nonzero.">
+  <meta name="twitter:description" content="The take-away game on several piles, won by the player to move exactly when the nim sum of the pile sizes is nonzero; its second-order extension is decided by two linear equations over Conway's field.">
   <meta name="twitter:image" content="https://spin-arb.github.io/knuth-fascicles/assets/social.png">
 
   </head>
@@ -14526,6 +14526,39 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#content-results" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Results
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Cost and measurements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Examples
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -18846,6 +18879,39 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#content-results" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Results
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Cost and measurements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Examples
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -18916,7 +18982,7 @@
 
 <h1>Nim (game)</h1>
 
-<p class="kf-summary">The take-away game on several piles, won by the player to move exactly when the nim sum of the pile sizes is nonzero.</p>
+<p class="kf-summary">The take-away game on several piles, won by the player to move exactly when the nim sum of the pile sizes is nonzero; its second-order extension is decided by two linear equations over Conway&#x27;s field.</p>
 
 <p class="kf-cite"><button type="button" class="kf-copy" data-copy="Nim (game). knuth-fascicles inventory concept nim: https://spin-arb.github.io/knuth-fascicles/concepts/nim/">Copy citation</button></p>
 
@@ -18926,15 +18992,24 @@
 <p class="kf-aside">Statements in the inventory&#x27;s own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.</p>
 
 <h3 id="content-what">What it is<a class="headerlink" href="#content-what" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--definition" id="definition-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-1" title="Link to this statement">definition</a> <i class="kf-v">k</i> piles of sticks; a move removes any positive number of sticks from one pile; a player with no move loses (pf1a exercise 9, p.52). The player to move can force a win iff a1 ^ … ^ ak ≠ 0 (answer 9, p.71, citing Bouton 1901-02): by the Sprague-Grundy rule of exercise 8 the piles are equivalent to a single pile of size a1 ^ … ^ ak. The game gives the nim sum its name (p.2).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/exercises/">§7.1.3, exercises</a>, p. 52 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.52, p.71, p.2</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--definition" id="definition-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-1" title="Link to this statement">definition</a> <i class="kf-v">k</i> piles of sticks; a move removes any positive number of sticks from one pile; a player with no move loses (pf1a exercise 9, p.52). The player to move can force a win iff a1 ^ … ^ ak ≠ 0 (answer 9, p.71, citing Bouton 1901-02): by the Sprague-Grundy rule of exercise 8 the piles are equivalent to a single pile of size a1 ^ … ^ ak. The game gives the nim sum its name (p.2).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/exercises/">§7.1.3, exercises</a>, p. 52 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.52, p.71, p.2</span></p></div><div class="kf-stmt kf-stmt--definition" id="definition-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-2" title="Link to this statement">definition</a> Second-order nim (exercise 13 [M32]): as Nim on piles <span class="arithmatex" data-src="a_1">\(a_{1}\)</span>…<span class="arithmatex" data-src="a_k">\(a_{k}\)</span>, but a move may instead reduce some <span class="arithmatex" data-src="a_j">\(a_{j}\)</span> and simultaneously replace an earlier pile <span class="arithmatex" data-src="a_i">\(a_{i}\)</span> (<i class="kf-v">i</i> &lt; <i class="kf-v">j</i>) by any nonnegative integer whatever. Introduced by Berlekamp, Conway and Guy, Winning Ways, end of Chapter 14 (per answer 13).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/exercises/">§7.1.3, exercises</a>, p. 52 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.52 (exercise 13), p.73 (answer 13)</span></p></div></div>
+
+<h3 id="content-results">Results<a class="headerlink" href="#content-results" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--theorem" id="theorem-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-1" title="Link to this statement">theorem</a> The player to move in second-order nim can force a win iff <span class="arithmatex" data-src="a_2">\(a_{2}\)</span> XOR … XOR <span class="arithmatex" data-src="a_k">\(a_{k}\)</span> ≠ 0 or <span class="arithmatex" data-src="a_1">\(a_{1}\)</span> ≠ <span class="arithmatex" data-src="a_3">\(a_{3}\)</span> XOR (2 (<i class="kf-v">x</i>) <span class="arithmatex" data-src="a_4">\(a_{4}\)</span>) XOR … XOR ((<i class="kf-v">k</i> − 2) (<i class="kf-v">x</i>) <span class="arithmatex" data-src="a_k">\(a_{k}\)</span>), with (<i class="kf-v">x</i>) the nim product of Conway's field. Losing positions are thus those satisfying both nim-linear equations.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/exercises/">§7.1.3, exercises</a>, p. 52 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.52 (exercise 13)</span></p></div><div class="kf-stmt kf-stmt--formula" id="formula-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#formula-1" title="Link to this statement">formula</a> Interpretation (ours, not in pf1a): the losing positions with piles below F = <span class="arithmatex" data-src="2^(2^r)">\(2^{(2^{r})}\)</span> are the kernel of a 2 <i class="kf-v">x</i> <i class="kf-v">k</i> matrix over the subfield GF(F) whose columns (0,1), (1,0), (1,1), (1,2), …, (1,<i class="kf-v">k</i>−2) are distinct points of the projective line over GF(F); any two are independent, so the losing positions form a linear [<i class="kf-v">k</i>, <i class="kf-v">k</i>−2, 3] MDS code over GF(F) when <i class="kf-v">k</i> − 2 &lt; F (|P| = <span class="arithmatex" data-src="F^(k-2)">\(F^{(k-2)}\)</span>, closed under nim sum and nim scaling, minimum Hamming distance 3 = no single move joins two losing positions). Checked for (<i class="kf-v">k</i>, F) = (4, 16), (5, 16), (5, 4); with <i class="kf-v">k</i> = 6 and F = 4 the coefficient 4 lies outside GF(4) and every losing position has <span class="arithmatex" data-src="a_6">\(a_{6}\)</span> = 0. Literature status of this reading not established here.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/exercises/">§7.1.3, exercises</a>, p. 52 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/nim-field-operative/tools/nimfield.py" rel="noopener"><code>research/inventory/nim-field-operative/tools/nimfield.py</code></a>; data/readback-run.txt</span></p></div><div class="kf-stmt kf-stmt--proof" id="proof-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#proof-1" title="Link to this statement">proof</a> From a losing position no move keeps both equations: a move changes at most two piles, and keeping both would need <i class="kf-v">x</i> XOR <i class="kf-v">y</i> = <i class="kf-v">x</i>' XOR <i class="kf-v">y</i>' together with (a (<i class="kf-v">x</i>) <i class="kf-v">x</i>) XOR (<i class="kf-v">b</i> (<i class="kf-v">x</i>) <i class="kf-v">y</i>) = (a (<i class="kf-v">x</i>) <i class="kf-v">x</i>') XOR (<i class="kf-v">b</i> (<i class="kf-v">x</i>) <i class="kf-v">y</i>') for distinct coefficients a ≠ <i class="kf-v">b</i>, which forces (<i class="kf-v">x</i>, <i class="kf-v">y</i>) = (<i class="kf-v">x</i>', <i class="kf-v">y</i>'). From a winning position: if the first sum is nonzero, reduce some <span class="arithmatex" data-src="a_j">\(a_{j}\)</span> (<i class="kf-v">j</i> ≥ 2) to zero it and set <span class="arithmatex" data-src="a_1">\(a_{1}\)</span> to the required value; otherwise if <span class="arithmatex" data-src="a_1">\(a_{1}\)</span> is too large reduce it; otherwise pick <i class="kf-v">j</i> ≥ 3 and a smaller <span class="arithmatex" data-src="a_j">\(a_{j}\)</span>' and use the mex definition of nim multiplication to find <i class="kf-v">i</i> &lt; <i class="kf-v">j</i> with 2 ≤ <i class="kf-v">i</i>, setting <span class="arithmatex" data-src="a_j">\(a_{j}\)</span> ← <span class="arithmatex" data-src="a_j">\(a_{j}\)</span>' and <span class="arithmatex" data-src="a_i">\(a_{i}\)</span> ← <span class="arithmatex" data-src="a_i">\(a_{i}\)</span> XOR <span class="arithmatex" data-src="a_j">\(a_{j}\)</span> XOR <span class="arithmatex" data-src="a_j">\(a_{j}\)</span>'.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/exercises/">§7.1.3, answers</a>, p. 73 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.73 (answer 13)</span></p></div></div>
+
+<h3 id="content-cost">Cost and measurements<a class="headerlink" href="#content-cost" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--data" id="data-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-1" title="Link to this statement">data</a> Checks (ours): the characterisation is inductively consistent (every move from a losing position reaches a winning one; every winning position has a move to a losing one) on all 65536 four-pile positions with piles below 16 (256 losing) and all 32768 five-pile positions with piles below 8.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/exercises/">§7.1.3, exercises</a>, p. 52 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/nim-field-operative/tools/nimfield.py" rel="noopener"><code>research/inventory/nim-field-operative/tools/nimfield.py</code></a>; data/readback-run.txt</span></p></div></div>
+
+<h3 id="content-examples">Examples<a class="headerlink" href="#content-examples" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--example" id="example-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#example-1" title="Link to this statement">example</a> With <i class="kf-v">k</i> = 4 and (<span class="arithmatex" data-src="a_1">\(a_{1}\)</span>, <span class="arithmatex" data-src="a_2">\(a_{2}\)</span>, <span class="arithmatex" data-src="a_3">\(a_{3}\)</span>, <span class="arithmatex" data-src="a_4">\(a_{4}\)</span>) = (7, 5, 0, 5): 5 XOR 0 XOR 5 = 0 but <span class="arithmatex" data-src="a_3">\(a_{3}\)</span> XOR (2 (<i class="kf-v">x</i>) 5) = 10 ≠ 7, so the mover wins, and the only winning move is to (7, 5, 6, 3). Reproduced by exhaustive move enumeration (replacement values below 16 suffice, since a larger replaced pile breaks one of the equations).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/exercises/">§7.1.3, exercises</a>, p. 52 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.52 (exercise 13); reproduced by <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/nim-field-operative/tools/nimfield.py" rel="noopener"><code>research/inventory/nim-field-operative/tools/nimfield.py</code></a>; data/readback-run.txt</span></p></div></div>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span> <a href="../../works/pf1a/7.1.3/">§7.1.3 Bitwise tricks and techniques</a></td></tr></tbody></table></div>
 
 <h2 id="neighbourhood">Neighbourhood<a class="headerlink" href="#neighbourhood" title="Permanent link">&para;</a></h2>
-<figure class="kf-atlas"><svg viewBox="0 0 760 280" role="img" aria-labelledby="atlas-t atlas-d" xmlns="http://www.w3.org/2000/svg"><title id="atlas-t">Local neighbourhood of Nim (game)</title><desc id="atlas-d">5 recorded relations and locations around Nim (game); the same relations are listed in the table below.</desc><defs><marker id="kf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="kf-atlas__arrow"/></marker></defs><line x1="380" y1="122" x2="380" y2="42" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="78" class="kf-atlas__rel" text-anchor="middle">requires</text><a href="../nim-sum/"><title>Nim sum (bitwise exclusive or) (requires, observed)</title><rect x="316" y="15" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="32" text-anchor="middle" class="kf-atlas__label">Nim sum (bitwise exclu…</text></a><line x1="447" y1="134" x2="608" y2="110" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="527" y="118" class="kf-atlas__rel" text-anchor="middle">requires</text><a href="../minimal-excludant/"><title>Minimal excludant mex (requires, observed)</title><rect x="601" y="92" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="665" y="109" text-anchor="middle" class="kf-atlas__label">Minimal excludant mex</text></a><line x1="521" y1="219" x2="421" y2="155" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="471" y="183" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../minimal-excludant/"><title>Minimal excludant mex (applied-to, observed)</title><rect x="492" y="218" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="556" y="235" text-anchor="middle" class="kf-atlas__label">Minimal excludant mex</text></a><line x1="239" y1="219" x2="339" y2="155" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="289" y="183" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../nim-sum/"><title>Nim sum (bitwise exclusive or) (applied-to, observed)</title><rect x="140" y="218" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="204" y="235" text-anchor="middle" class="kf-atlas__label">Nim sum (bitwise exclu…</text></a><line x1="313" y1="134" x2="152" y2="110" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="233" y="118" class="kf-atlas__rel" text-anchor="middle">defined in</text><a href="../../works/pf1a/7.1.3/"><title>pf1a §7.1.3 (defined in, observed)</title><rect x="31" y="92" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="95" y="109" text-anchor="middle" class="kf-atlas__label">pf1a §7.1.3</text></a><rect x="300" y="122" width="160" height="36" rx="18" class="kf-atlas__centre"/><text x="380" y="145" text-anchor="middle" class="kf-atlas__clabel">Nim (game)</text></svg><figcaption>Recorded relations only, labelled by type; arrows point from subject to object; dashed edges are provisional; square nodes are sections. Select a node to go to its record.</figcaption></figure>
+<figure class="kf-atlas"><svg viewBox="0 0 760 360" role="img" aria-labelledby="atlas-t atlas-d" xmlns="http://www.w3.org/2000/svg"><title id="atlas-t">Local neighbourhood of Nim (game)</title><desc id="atlas-d">6 recorded relations and locations around Nim (game); the same relations are listed in the table below.</desc><defs><marker id="kf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="kf-atlas__arrow"/></marker></defs><line x1="380" y1="162" x2="380" y2="42" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="98" class="kf-atlas__rel" text-anchor="middle">requires</text><a href="../nim-sum/"><title>Nim sum (bitwise exclusive or) (requires, observed)</title><rect x="316" y="15" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="32" text-anchor="middle" class="kf-atlas__label">Nim sum (bitwise exclu…</text></a><line x1="441" y1="171" x2="588" y2="111" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="514" y="137" class="kf-atlas__rel" text-anchor="middle">requires</text><a href="../minimal-excludant/"><title>Minimal excludant mex (requires, observed)</title><rect x="576" y="91" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="640" y="108" text-anchor="middle" class="kf-atlas__label">Minimal excludant mex</text></a><line x1="441" y1="189" x2="588" y2="249" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="514" y="215" class="kf-atlas__rel" text-anchor="middle">requires</text><a href="../nim-multiplication/"><title>Nim multiplication (Conway&#x27;s field) (requires, observed)</title><rect x="576" y="243" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="640" y="260" text-anchor="middle" class="kf-atlas__label">Nim multiplication (Co…</text></a><line x1="380" y1="318" x2="380" y2="198" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="254" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../minimal-excludant/"><title>Minimal excludant mex (applied-to, observed)</title><rect x="316" y="319" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="336" text-anchor="middle" class="kf-atlas__label">Minimal excludant mex</text></a><line x1="172" y1="249" x2="319" y2="189" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="246" y="215" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../nim-sum/"><title>Nim sum (bitwise exclusive or) (applied-to, observed)</title><rect x="56" y="243" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="120" y="260" text-anchor="middle" class="kf-atlas__label">Nim sum (bitwise exclu…</text></a><line x1="319" y1="171" x2="172" y2="111" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="246" y="137" class="kf-atlas__rel" text-anchor="middle">defined in</text><a href="../../works/pf1a/7.1.3/"><title>pf1a §7.1.3 (defined in, observed)</title><rect x="56" y="91" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="120" y="108" text-anchor="middle" class="kf-atlas__label">pf1a §7.1.3</text></a><rect x="300" y="162" width="160" height="36" rx="18" class="kf-atlas__centre"/><text x="380" y="185" text-anchor="middle" class="kf-atlas__clabel">Nim (game)</text></svg><figcaption>Recorded relations only, labelled by type; arrows point from subject to object; dashed edges are provisional; square nodes are sections. Select a node to go to its record.</figcaption></figure>
 
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>→ requires</td><td><a href="../nim-sum/">Nim sum (bitwise exclusive or)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a exercise 9 p.52 (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr><tr><td>→ requires</td><td><a href="../minimal-excludant/">Minimal excludant mex</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a answer 9 p.71 (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr><tr><td>← approached by</td><td><a href="../minimal-excludant/">Minimal excludant mex</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a answer 9 p.71 (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr><tr><td>← approached by</td><td><a href="../nim-sum/">Nim sum (bitwise exclusive or)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a exercise 9 p.52; answer 9 p.71 (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>→ requires</td><td><a href="../nim-sum/">Nim sum (bitwise exclusive or)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a exercise 9 p.52 (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr><tr><td>→ requires</td><td><a href="../minimal-excludant/">Minimal excludant mex</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a answer 9 p.71 (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr><tr><td>→ requires</td><td><a href="../nim-multiplication/">Nim multiplication (Conway&#x27;s field)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a exercise 13 p.52; answer 13 p.73 (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr><tr><td>← approached by</td><td><a href="../minimal-excludant/">Minimal excludant mex</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a answer 9 p.71 (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr><tr><td>← approached by</td><td><a href="../nim-sum/">Nim sum (bitwise exclusive or)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a exercise 9 p.52; answer 9 p.71 (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr></tbody></table></div>
 
 <p class="kf-aside">Outgoing relations (→) are recorded in this concept&#x27;s record; incoming ones (←) in the other concept&#x27;s. Dashed lines in the diagram are provisional.</p>
 
@@ -19070,13 +19145,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=d32400d688c9"></script>
+        <script src="../../assets/javascripts/find-core.js?v=34211874e3e1"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=d32400d688c9"></script>
+        <script src="../../assets/javascripts/kf.js?v=34211874e3e1"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=d32400d688c9"></script>
+        <script src="../../assets/javascripts/katex.js?v=34211874e3e1"></script>
       
     
   </body>
