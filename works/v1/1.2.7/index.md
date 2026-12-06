@@ -28,4 +28,15 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|
 | v1f1 [§1.3.2´ The MMIX Assembly Language](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.2-prime/) | section 1.2.7 |
 
-← [§1.2.4](@works/v1/1.2.4/) · [v1 contents](@works/v1/#contents) · [§1.2.8](@works/v1/1.2.8/) →
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1.textxt:32`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-32) 1.75 the line before {\eq(3)} (25.03.19) | improvement | 2025-03-19 | v1:p75 | math | The formula introduced before equation (3) is qualified as holding when n is positive. | (provisional) |
+| [`err1.textxt:33`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-33) 1.77 the line before {\eq(10)} (22.03.01) | amendment | 2022-03-01 | v1:p77 | math | The recurrence's starting value is corrected to S_0 = 0. | (observed) |
+| [`err1.textxt:34`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-34) 1.77 line $-7$ (22.03.01) | amendment | 2022-03-01 | v1:1.2.7:thm-A | math | Theorem A's hypothesis gains n at least 0. | (observed) |
+| [`err1.textxt:141`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-141) 1.492 replacement for answer 9 (22.03.01) | bug | 2022-03-01 | v1:1.2.7:ans-9 | answer | Answer 9 is replaced by a conditional expression that is 0 for n = 0 and -1/n otherwise. | (provisional) |
+| [`err1.textxt:142`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-142) 1.492 shorten answer 20 (26.03.03) | amendment | 2026-03-03 | v1:1.2.7:ans-20 | answer | Answer 20 is shortened by dropping its closing citation. | (provisional) |
+| [`err1.textxt:143`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-143) 1.493 new answer for end of section 1.2.7 (22.03.01) | amendment | 2022-03-01 | v1:1.2.7:ans-25 | new-text | A new answer 25 shows how the generalised harmonic numbers specialise, with a citation to Euler. | (observed) |
+
+← [§1.2.6 Binomial Coefficients](@works/v1/1.2.6/) · [v1 contents](@works/v1/#contents) · [§1.2.8](@works/v1/1.2.8/) →

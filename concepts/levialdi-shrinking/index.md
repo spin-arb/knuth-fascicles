@@ -42,6 +42,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4a.textxt:64`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-64) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 610, replacement for the illustration in answer 172 | figure | The illustration in answer 172 is replaced by a redrawn figure. | (provisional) |
+| [`err4a.textxt:65`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-65) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 610, line 3 of answer 172 | wording | Line 3 of answer 172 gains a note that the light-coloured pixels were originally black. | (provisional) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

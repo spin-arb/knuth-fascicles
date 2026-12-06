@@ -79,6 +79,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err2.textxt:39`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-39) | [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | p. 232, replacement for {\eq(15), \eq(16)} and the following reference | math | Equations (15) and (16), the running mean and sum-of-squares recurrences, are replaced with versions written in rounded operations, citing Welford and van Reeken. | (provisional) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

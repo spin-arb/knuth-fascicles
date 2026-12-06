@@ -71,6 +71,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f0.textxt:34`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-34) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 55, line 7 | wording | Best disjunctive normal form becomes "shortest". | (observed) |
+| [`err4f0.textxt:35`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-35) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 55, line 8 | wording | A complexity claim is softened from NP-complete to NP-hard. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

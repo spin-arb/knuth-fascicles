@@ -81,6 +81,18 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4a.textxt:6`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-6) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. ix, new paragraph to follow line 4 | new-text | New paragraph pointing to Knuth's programs web page, singling out the BDD14 and BDD15 toolkits for BDDs and ZDDs and the SIMPATH program of exercise 7.1.4-225. | (observed) |
+| [`err4f1.textxt:94`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-94) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 204, in answer 115 | math | Reverses a correspondence between branches and subtables and changes q_k to q'_k, matching the repaired z-profile inequalities. | (observed) |
+| [`err4f1.textxt:110`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-110) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 230, last three lines of answer 217 | math | Replaces the stated count of strongly separated coverings and notes the ZDD size and effort needed; backtracking is faster. | (observed) |
+| [`err4f1.textxt:116`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-116) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 240, line $-1$ of answer 255 | bibliography | Corrects the page range of the Minato-Arimura workshop citation (3-10 becomes 4-11). | (observed) |
+| [`err4f1.textxt:47`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-47) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 118, replacement for lines $-11$ through $-6$ | math | Replaces (123)-(125) and adds (126): redefines the z-profile inequalities with q' counting only nonzero subtables, giving mutual bounds between BDD and ZDD sizes. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

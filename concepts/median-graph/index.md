@@ -61,6 +61,18 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f0.textxt:64`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-64) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 168, line 1 of answer 81 | math | Subgraph becomes induced subgraph in answer 81. | (observed) |
+| [`err4f0.textxt:65`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-65) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 169, replacement for answer 83 | answer | Answer 83 is replaced by a new construction of an optimum recursive function that is self-dual and monotone, so Theorem P applies to median graphs. | (observed) |
+| [`err4f0.textxt:43`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-43) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 90, line 1 of exercise 79 | math | The subgraph in the definition becomes an induced subgraph. | (observed) |
+| [`err4f0.textxt:44`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-44) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 90, line 6 of exercise 80 | math | The requested subgraph becomes an induced subgraph. | (observed) |
+| [`err4f0.textxt:45`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-45) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 91, the rating of exercise 83 | exercise | Difficulty rating of exercise 83 raised from 28 to 38. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

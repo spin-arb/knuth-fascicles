@@ -30,4 +30,11 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Theorem A](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.3/#thm-A) | – | 296 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 | [Theorem B](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.3/#thm-B) | – | 302 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err2.textxt:50`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-50) 2.304 in several places (25.10.06) | amendment | 2025-10-06 | v2:p304 | math | Three fixes in a mixed-radix passage: a bound w_j<=m_j becomes strict, a redundant mod m_1 is dropped, and operation counts r become r-1. | (observed) |
+| [`err2.textxt:51`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-51) 2.311 in the Harvey / van der Hoeven reference (22.11.10) | bug | 2022-11-10 | v2:p311 | bibliography | Volume number of the Harvey and van der Hoeven citation changed to (2) 193. | (observed) |
+
 ← [§4.3.2](@works/v2/4.3.2/) · [v2 contents](@works/v2/#contents) · [§4.4](@works/v2/4.4/) →

@@ -23,4 +23,12 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Algorithm E](https://spin-arb.github.io/knuth-fascicles/works/v1/1.1/#alg-E) | – | 2,4 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz) (Appendix C index) |
 | [Algorithm F](https://spin-arb.github.io/knuth-fascicles/works/v1/1.1/#alg-F) | – | 466 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz) (Appendix C index) |
 
-[v1 contents](@works/v1/#contents) · [§1.2.1](@works/v1/1.2.1/) →
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1.textxt:5`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-5) 1.1 line $-5$ (25.11.03) | amendment | 2025-11-03 | v1:p1 | wording | One word in the chapter's opening paragraph is swapped for a different body of water. | (provisional) |
+| [`err1.textxt:6`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-6) 1.8 lines 9--10 after {\eq(2)} (24.09.07) | amendment | 2024-09-07 | v1:p8 | notation | Adds a sentence saying that the string notation x1x2...xn denotes the empty string when n is 0 and in general a string of length n. | (provisional) |
+| [`err1.textxt:123`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-123) 1.467 replacement for lines 5--7 of answer 9 (25.09.04) | bug | 2025-09-04 | v1:1.1:ans-9 | answer | Parts (b) and (c) of answer 9 are replaced by corrected statements about iterated functions and membership in the output set. | (provisional) |
+
+← [§index Index and Glossary](@works/v1/index/) · [v1 contents](@works/v1/#contents) · [§1.2.1](@works/v1/1.2.1/) →

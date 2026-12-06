@@ -18,6 +18,7 @@ No section records yet. This page lists what is known about the work from the so
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
 | incorporates (from draft) | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) records `incorporated_into = v4a:7.1.1` | (provisional) |
+| incorporates (from draft) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/) records `incorporated_into = v4a:7.1.1` | (provisional) |
 | incorporates (from draft) | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/) records `incorporated_into = v4a:7.1.2` | (provisional) |
 | incorporates (from draft) | [pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) records `incorporated_into = v4a:7.1.3` | (provisional) |
 | incorporates (from draft) | [pf1b](https://spin-arb.github.io/knuth-fascicles/works/pf1b/) | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/) records `incorporated_into = v4a:7.1.4` | (provisional) |
@@ -69,12 +70,12 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 | [all4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-all4a-ps-gz) | [Errata for Volume 4A (after 2021), long form](https://www-cs-faculty.stanford.edu/~knuth/all4a.ps.gz) | PostScript, not counted |
 | [err4a.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4a-textxt) | [Errata for Volume 4A (after 2021), TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4a.textxt); vendored copy [`sources/knuth/errata/err4a.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4a.textxt) | 98 entries (23 bugs, 58 amendments, 17 improvements, 0 plans); dated 11.01.01–25.09.19 |
 
-No structured errata rows yet: Knuth's corrections to this work are not yet located, classified and summarised in the inventory. This does not mean the work has no corrections.
+98 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/errata/#v4a).
 
 ## Declared coverage
 
 - **Inventoried**: 0% (no unit records yet)
-- **Errata resolved**: 0% (no errata rows yet)
+- **Errata resolved**: 100% of err4a.textxt (98 of 98 entries after the 4 page-0.666 worked examples; 102 heads): each located by the Volume 4A contents page ranges (62 observed) or, for answers, by numbering and cross-references (36 provisional), classified, linked (26 rows to concept records) and summarised; incorporation per row unknown (research/errata/err4a/README.md)
 - **State**: not started (section span provisional)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).

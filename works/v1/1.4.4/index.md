@@ -35,4 +35,4 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Program B](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.4/#prog-B) | – | 223 | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz) (Appendix C index) |
 | [Program R](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.4/#prog-R) | – | 223 | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz) (Appendix C index) |
 
-← [§1.3.3](@works/v1/1.3.3/) · [v1 contents](@works/v1/#contents) · [§2.1](@works/v1/2.1/) →
+← [§1.4.3.1](@works/v1/1.4.3.1/) · [v1 contents](@works/v1/#contents) · [§1.4.5 History and Bibliography](@works/v1/1.4.5/) →

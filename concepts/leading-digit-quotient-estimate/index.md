@@ -61,6 +61,17 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err2.textxt:43`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-43) | [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | p. 271, replacement for {\eq(2)} and the next two lines | math | Equation (2) and its lead-in are restated: the trial quotient divides the two leading digits of u by the leading digit of v, assuming v_{n-1}>0. | (observed) |
+| [`err2.textxt:44`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-44) | [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | p. 271, replacement for beginning of Theorem A's proof | math | The opening of Theorem A's proof is replaced by an inequality bounding the trial quotient below. | (observed) |
+| [`err2.textxt:46`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-46) | [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | p. 272, replacement for the first six lines | new-text | The conclusion after Theorems A and B is rewritten: the trial quotient is never more than 3 in error whatever the radix. | (observed) |
+| [`err2.textxt:47`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-47) | [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | p. 272, line 2 of step D3 | algorithm | Step D3 gains an odd-radix case: if b is odd and the trial quotient is b+2, set it to b-1 before the usual test. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

@@ -31,4 +31,14 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Program M](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3.2/#prog-M) | – | 145 | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz) (Appendix C index) |
 | [Program P](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3.2/#prog-P) | – | 148–149 | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz) (Appendix C index) |
 
-← [§1.2.11.3](@works/v1/1.2.11.3/) · [v1 contents](@works/v1/#contents) · [§1.3.3](@works/v1/1.3.3/) →
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1.textxt:73`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-73) 1.144 line 15 or 16 (22.11.03) | amendment | 2022-11-03 | v1:p144 | wording | A bound stated as always greater than 100 becomes always 0100 or more. | (provisional) |
+| [`err1.textxt:74`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-74) 1.148 line {\it 05\/} of Program P (22.08.28) | bug | 2022-08-28 | v1:1.3.2:prog-P | program | Program P's line 05 constant changes from -1 to 99, because of exercise 1.3.1-26. | (observed) |
+| [`err1.textxt:75`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-75) 1.149 line $-7$ (26.03.27) | bug | 2026-03-27 | v1:p149 | math | A count in the discussion after Program P changes from 499 to 599. | (provisional) |
+| [`err1.textxt:160`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-160) 1.518 line 19 (25.01.18) | amendment | 2025-01-18 | v1:p518 | bibliography | A sentence on calendrical calculation gains a citation to Neri and Schneider on optimised algorithms. | (provisional) |
+| [`err1.textxt:161`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-161) 1.520 line $-3$ of answer 19 (23.03.29) | bug | 2023-03-29 | v1:1.3.2:ans-19 | typo | A journal name is respelled philomatique. | (provisional) |
+
+← [§1.3.1 Description of MIX](@works/v1/1.3.1/) · [v1 contents](@works/v1/#contents) · [§1.3.3](@works/v1/1.3.3/) →

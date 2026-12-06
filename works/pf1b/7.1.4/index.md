@@ -131,9 +131,9 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | section 2.3.5 | v1 [§2.3.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.5/) |
 | section 4.3.2 | v2 [§4.3.2](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.2/) |
 | section 5.3.4 | v3 [§5.3.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.4/) |
-| section 7 | not inventoried |
-| section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) |
-| section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/) |
+| section 7 | v4f0 [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/) |
+| section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/) |
+| section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/), v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/) |
 | section 7.1.3 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) |
 | section 7.2.1.6 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) |
 | section 7.5.1 | pf14a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5.1/), pf7a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.5.1/) |

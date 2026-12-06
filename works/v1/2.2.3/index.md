@@ -45,4 +45,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/) | algorithm 2.2.3T |
 | pf12a [§7.4.1.2 Depth-first search](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1.2/) | algorithm 2.2.3T |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1.textxt:87`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-87) 1.268 line 5 before the exercises (23.07.07) | bug | 2023-07-07 | v1:p268 | bibliography | A journal title is changed to its Latin genitive form. | (provisional) |
+
 ← [§2.2.2](@works/v1/2.2.2/) · [v1 contents](@works/v1/#contents) · [§2.2.4](@works/v1/2.2.4/) →

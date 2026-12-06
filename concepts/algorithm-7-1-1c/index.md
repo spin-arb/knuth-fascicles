@@ -63,6 +63,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4a.textxt:14`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-14) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 60, line 2 | algorithm | Bug in the setup step of Algorithm C: the start index of each clause's hypothesis list must be recorded (START(c) set to l) before l advances by k. | (observed) |
+| [`err4a.textxt:15`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-15) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 60, new steps C3 and C5 | algorithm | Supplies new steps C3 and C5: C3 skips to the next clause when the conclusion is already true and otherwise restores the clause's start index and hypothesis count; C5 marks the conclusion true and pushes it on the stack. | (observed) |
+| [`err4f0.textxt:37`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-37) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 60, line 22 and 23 | bibliography | A single vague journal reference on linear-time Horn satisfiability is replaced by two named papers (Dowling and Gallier 1984; Scutella 1990). | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

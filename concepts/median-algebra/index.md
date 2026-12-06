@@ -58,6 +58,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f0.textxt:40`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-40) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 62, {(not an error)} | wording | New bracketed note explaining the pun on co-medians that the index records as resisted on this page. | (observed) |
+| [`err4f0.textxt:41`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-41) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 63, lines 16 and 17 | wording | Rephrases a conditional clause ("if that was our preference" becomes "if we wanted to"). | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

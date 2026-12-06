@@ -46,4 +46,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) | section 2.3.5 |
 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/) | section 2.3.5 |
 
-← [§2.3.4.5](@works/v1/2.3.4.5/) · [v1 contents](@works/v1/#contents) · [§2.4](@works/v1/2.4/) →
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1.textxt:108`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-108) 1.421 line $-16$ (23.07.07) | bug | 2023-07-07 | v1:p421 | bibliography | A page range cited changes from 338-343 to 338-346. | (provisional) |
+
+← [§2.3.4.6](@works/v1/2.3.4.6/) · [v1 contents](@works/v1/#contents) · [§2.4](@works/v1/2.4/) →

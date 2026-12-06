@@ -51,4 +51,14 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) | exercise 4.5.4-8 |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | section 4.5.4 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err2.textxt:58`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-58) 2.409 changes to accommodate the new world record prime (24.12.10) | amendment | 2024-12-10 | v2:p409 | new-text | The Mersenne-prime exponent list gains 136279841 (found in 2024 by a network of computers) with surrounding sentences rewritten. | (observed) |
+| [`err2.textxt:59`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-59) 2.409 lines $-17$ and $-16$ (26.05.31) | amendment | 2026-05-31 | v2:p409:l-17 | new-text | The exponent-checking bound is updated to all exponents below 80 million as of May 2026. | (observed) |
+| [`err2.textxt:96`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-96) 2.664 line 1 (24.07.29) | bug | 2024-07-29 | v2:p664:l1 | math | The list "55182" becomes "54792, 55182". | (observed) |
+| [`err2.textxt:97`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-97) 2.667 in the last paragraph of answer 41 (22.12.29) | amendment | 2022-12-29 | v2:4.5.4:ans-41 | new-text | Replaces the closing sentence with the 2022 record pi(10^29) by Baugh and Walisch, and OEIS A006880. | (observed) |
+| [`err2.textxt:98`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-98) 2.667 at the end of answer 41 (22.12.30) | amendment | 2022-12-30 | v2:4.5.4:ans-41 | bibliography | Adds an elementary method of Hirsch, Kessler and Mendlovic (arXiv 2212.09857) at the end of answer 41. | (observed) |
+
 ← [§4.5.3](@works/v2/4.5.3/) · [v2 contents](@works/v2/#contents) · [§4.6.1](@works/v2/4.6.1/) →

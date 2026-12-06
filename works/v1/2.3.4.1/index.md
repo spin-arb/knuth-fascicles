@@ -30,4 +30,12 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) | theorem 2.3.4.1A |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | theorem 2.3.4.1A |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1.textxt:98`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-98) 1.371 line 1 of exercise 11 (23.11.17) | amendment | 2023-11-17 | v1:2.3.4.1:ex-11 | exercise | A parenthetical citation to Prim is deleted from exercise 11. | (provisional) |
+| [`err1.textxt:99`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-99) 1.371 line $-4$ of exercise 11 (23.07.07) | improvement | 2023-07-07 | v1:2.3.4.1:ex-11 | wording | Minimal cost tree becomes minimum cost tree. | (provisional) |
+| [`err1.textxt:177`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-177) 1.579 new paragraph at end of answer 11 (23.11.17) | amendment | 2023-11-17 | v1:2.3.4.1:ans-11 | bibliography | A reference paragraph citing Jarnik and Prim is added at the end of answer 11. | (provisional) |
+
 ← [§2.3.3](@works/v1/2.3.3/) · [v1 contents](@works/v1/#contents) · [§2.3.4.2](@works/v1/2.3.4.2/) →

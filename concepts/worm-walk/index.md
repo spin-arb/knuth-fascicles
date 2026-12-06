@@ -54,6 +54,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4a.textxt:40`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-40) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 453, line 6 above Figure 57 | wording | "Forests that lie above it" becomes "forest whose worm walk lies below it". | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

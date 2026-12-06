@@ -49,6 +49,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f1.textxt:21`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-21) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 47, line 20 | math | Corrects the first coordinate in the worked example of the three-register conic algorithm's path ((5,9),(5,10) becomes (6,9),(6,10)). | (observed) |
+| [`err4f1.textxt:22`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-22) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 47, replacement for lines 22--25 | algorithm | Replaces the lines on carrying out moves in steps T8 and T10: the H vector is updated by XOR with shifted bit masks, and a new display (172) gives the update for step T10. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

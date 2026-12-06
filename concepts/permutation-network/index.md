@@ -79,6 +79,22 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f1.textxt:72`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-72) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 159, line 3 of answer {58(d)} | new-text | Fixes two glyphs and adds a remark on the Sylow 2-subgroup T of permutations realisable by whole-block switching, which includes bit reversal and cyclic shifts. | (observed) |
+| [`err4f1.textxt:73`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-73) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 160, new paragraph for end of answer 58 | answer | Adds the answer to the new part (f) of exercise 58. | (observed) |
+| [`err4f1.textxt:75`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-75) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 161, replacement for answers 72 and 73 | answer | Replaces answers 72 and 73 for the rewritten exercises: gather-flip as a cyclic shift of a bitonic permutation, mask computation, and the radix-sort argument for d steps. | (observed) |
+| [`err4f1.textxt:10`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-10) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 14, lines 4--5 | new-text | Adds the base case of the recursive crossbar construction (P(2) is a single crossbar) and reinforces the claim that every setting of the crossbars gives a permutation. | (observed) |
+| [`err4f1.textxt:12`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-12) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 17, replacement for the paragraph containing {\eq(81)} | new-text | Rewrites the paragraph around (81): presents the sheep-and-goats (grouping) operation, introduces the gather-flip variant (81') as easier to implement, and says d steps of either give any permutation of 2^d bits (exercises 72-73); the layout shift moves lines from page 16 to 15 and alters the index. | (observed) |
+| [`err4f1.textxt:26`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-26) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 56, line 5 of exercise 58 | wording | Gives 'inverse butterfly' as a second name for the Omega router. | (observed) |
+| [`err4f1.textxt:27`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-27) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 57, new part for exercise 58 | exercise | Adds part (f) to exercise 58: a permutation is Omega-routable iff Batcher's bitonic sorting network sorts it. | (observed) |
+| [`err4f1.textxt:28`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-28) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 57, replacement for exercise 72 | exercise | Replaces exercise 72: now asks to show gather-flip is Omega-routable, crediting Hilewitz and Lee. | (observed) |
+| [`err4f1.textxt:29`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-29) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 58, replacement for exercise 73 | exercise | Replaces exercise 73: d well-chosen sheep-and-goats or gather-flip steps implement any 2^d-bit permutation. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

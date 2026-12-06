@@ -30,4 +30,11 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|
 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) | section 2.2.2 |
 
-← [§2.1](@works/v1/2.1/) · [v1 contents](@works/v1/#contents) · [§2.2.3](@works/v1/2.2.3/) →
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1.textxt:86`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-86) 1.245 line 5 (24.05.02) | amendment | 2024-05-02 | v1:p245 | math | A condition is added that M is greater than 1. | (provisional) |
+| [`err1.textxt:171`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-171) 1.542 (and top line of p.~543) new beginning for answer 12 (24.09.20) | amendment | 2024-09-20 | v1:2.2.2:ans-12 | math | Answer 12 gets a new beginning with a binomial-sum average computation, running onto page 543. | (provisional) |
+
+← [§2.2.1 Stacks, Queues, and Deques](@works/v1/2.2.1/) · [v1 contents](@works/v1/#contents) · [§2.2.3](@works/v1/2.2.3/) →

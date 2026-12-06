@@ -25,4 +25,4 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/v1/2.1/#alg-C) | – | 535 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz) (Appendix C index) |
 | [Algorithm D](https://spin-arb.github.io/knuth-fascicles/works/v1/2.1/#alg-D) | – | 535 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz) (Appendix C index) |
 
-← [§1.4.4](@works/v1/1.4.4/) · [v1 contents](@works/v1/#contents) · [§2.2.2](@works/v1/2.2.2/) →
+← [§1.4.5 History and Bibliography](@works/v1/1.4.5/) · [v1 contents](@works/v1/#contents) · [§2.2.1 Stacks, Queues, and Deques](@works/v1/2.2.1/) →

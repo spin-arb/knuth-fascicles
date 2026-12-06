@@ -40,4 +40,13 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) | exercise 3.2.2-17 |
 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/) | exercise 3.2.2-21 |
 
-← [§3.2.1.2](@works/v2/3.2.1.2/) · [v2 contents](@works/v2/#contents) · [§3.3.2](@works/v2/3.3.2/) →
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err2.textxt:7`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-7) 2.27 line 20 (24.12.23) | bug | 2024-12-23 | v2:p27:l20 | wording | Middle square method is hyphenated as a compound adjective. | (provisional) |
+| [`err2.textxt:8`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-8) 2.34 line 18 (24.06.18) | amendment | 2024-06-18 | v2:p34:l18 | wording | Adds the condition that m equals the word size to the sentence leading to the result. | (observed) |
+| [`err2.textxt:9`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-9) 2.35 lines 11 and 12 (24.12.23) | bug | 2024-12-23 | v2:p35:l11 | bibliography | Author order of a joint citation becomes O. Taussky and J. Todd. | (provisional) |
+| [`err2.textxt:10`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-10) 2.39 line $-4$ (24.06.18) | amendment | 2024-06-18 | v2:p39:l-4 | notation | The inequality "lambda much greater than k" is replaced by the words "lambda greatly exceeds k". | (provisional) |
+
+← [§3.2.1.2](@works/v2/3.2.1.2/) · [v2 contents](@works/v2/#contents) · [§3.3.1](@works/v2/3.3.1/) →

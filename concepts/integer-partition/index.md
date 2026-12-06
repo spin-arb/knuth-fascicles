@@ -59,6 +59,15 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 | pf3b [§7.2.1.4 exercise 69](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-69-about) | concerns | compute | (observed) |
 | pf3b [§7.2.1.4 exercise 72](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-72-about) | concerns | prove, derive | (observed) |
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4a.textxt:47`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-47) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 505, new intro to the subsection on integer partitions | history | New opening of the integer-partitions subsection: partitions already appear in Chapter 12, Part 4 of the Bhagavati Sutra, a Jain canonical text completed before AD 500, replacing an earlier attribution. | (observed) |
+| [`err4a.textxt:94`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-94) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 816, append to answer 32 | new-text | Answer 32 gains an appended note on partitions into parts from a given set of integers. | (provisional) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

@@ -94,6 +94,19 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4a.textxt:6`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-6) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. ix, new paragraph to follow line 4 | new-text | New paragraph pointing to Knuth's programs web page, singling out the BDD14 and BDD15 toolkits for BDDs and ZDDs and the SIMPATH program of exercise 7.1.4-225. | (observed) |
+| [`err4f1.textxt:120`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-120) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 243, new answer | answer | Adds the answer to new exercise 265: counts c_j bottom-up as in Algorithm C, then a top-down selection of the m-th solution. | (observed) |
+| [`err4f1.textxt:32`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-32) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 74, line 21 | wording | Replaces 'list all solutions' by 'generate all solutions'. | (observed) |
+| [`err4f1.textxt:36`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-36) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 99, beginning at line 21 | new-text | Supplants the old text from (67) to the top of page 100 by simpler copy: defines IND and KER, the adjacency of kernels through a count of changed entries, isolated kernels via quantification, and sizes for the 49-state map example. | (observed) |
+| [`err4f1.textxt:56`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-56) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 134, line 1 of exercise 113 | wording | Specifies that the variant diagram has two sink nodes. | (observed) |
+| [`err4f1.textxt:62`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-62) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 148, new exercise | new-exercise | Adds exercise 265: from a BDD for f, find the m-th smallest solution of f(x)=1 in lexicographic order in O(nB(f)+n^2) steps. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

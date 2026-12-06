@@ -56,4 +56,11 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) | theorem 2.3.1A |
 | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/) | theorem 2.3.1A |
 
-← [§2.2.6](@works/v1/2.2.6/) · [v1 contents](@works/v1/#contents) · [§2.3.2](@works/v1/2.3.2/) →
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1.textxt:94`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-94) 1.330 third line of the quotation (24.05.22) | bug | 2024-05-22 | v1:p330 | typo | Word order in the third line of the chapter or section quotation is corrected. | (provisional) |
+| [`err1.textxt:174`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-174) 1.565 line 4 of answer 13 (23.07.07) | bug | 2023-07-07 | v1:2.3.1:ans-13 | algorithm | Go on to T6 becomes go on to T6 prime, naming the primed variant of the algorithm. | (observed) |
+
+← [§2.3 Trees](@works/v1/2.3/) · [v1 contents](@works/v1/#contents) · [§2.3.2](@works/v1/2.3.2/) →

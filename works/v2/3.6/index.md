@@ -27,4 +27,11 @@ The freely accessible historical author-program copies explicitly name section 3
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err2.textxt:22`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-22) 2.184 line $-9$ (26.03.30) | improvement | 2026-03-30 | v2:p184:l-9 | wording | Ensures high potency becomes "maximizes the potency". | (provisional) |
+| [`err2.textxt:23`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-23) 2.185 line 2 of point {(v)} (24.06.30) | improvement | 2024-06-30 | v2:p185:l2 | wording | Drops the qualifier "when m is the computer's word size" from a gcd-with-m recommendation. | (provisional) |
+
 ← [§3.5](@works/v2/3.5/) · [v2 contents](@works/v2/#contents) · [§4.1](@works/v2/4.1/) →
