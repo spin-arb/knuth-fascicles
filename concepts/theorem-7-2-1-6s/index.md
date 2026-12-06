@@ -56,6 +56,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f4.textxt:21`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-21) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 32, line 16 | bibliography | Corrects the end page of Sekanina's 1960 Brno citation (draft page 29 gives 137-142). | (observed) |
+| [`err4f4.textxt:22`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-22) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 32, lines 19--21 | typo | States that the text of Theorem S should be set in slanted type. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

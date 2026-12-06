@@ -53,4 +53,13 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) | exercise 6.4-31 |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | section 6.4 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err3.textxt:29`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-29) 3.518 line 12 (22.11.01) | bug | 2022-11-01 | v3:p518:l12 | bibliography | A cited page range is corrected at its end (461-471 to 461-472). | (observed) |
+| [`err3.textxt:30`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-30) 3.527 line $-4$ {(was damaged in some recent printings)} (24.11.27) | bug | 2024-11-27 | v3:p527:l-4 | figure | A damaged display in equation (21) (a shaded array of cells) is replaced by the intact version; the entry says some recent printings had it damaged. | (observed) |
+| [`err3.textxt:31`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-31) 3.531 the line before {\eq(31)} (24.11.03) | improvement | 2024-11-03 | v3:p531:l-1 | wording | The line before equation (31) says M is prime and greater than, instead of prime greater than. | (observed) |
+| [`err3.textxt:32`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-32) 3.534 line 2 (22.02.06) | amendment | 2022-02-06 | v3:6.4:alg-R | algorithm | A termination sentence is replaced by one that decrements N and then terminates; the page 534 lies inside Algorithm R's pages 533-534. | (observed) |
+
 ← [§6.3](@works/v3/6.3/) · [v3 contents](@works/v3/#contents)

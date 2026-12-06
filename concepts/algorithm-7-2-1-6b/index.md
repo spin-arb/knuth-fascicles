@@ -61,6 +61,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f4.textxt:51`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-51) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 88, new sentence for the end of answer 45 | new-text | Appends a pointer from answer 45 to the addendum on page 105 (Skarbek's improvement, entry 66). | (observed) |
+| [`err4f4.textxt:66`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-66) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 105, new copy for bottom of page | new-text | Adds Skarbek's improved Algorithm B* (generates binary trees in reverse order with an auxiliary table) with its mem count and citation to Fundamenta Informaticae 75 (2007). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
