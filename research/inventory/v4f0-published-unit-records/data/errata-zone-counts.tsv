@@ -1,0 +1,11 @@
+zone	printed_pages	err4f0_entries	basis
+front matter and cover	iii-x, back cover	8	heads of err4f0.textxt with non-numeric or roman pages (4f0.{tenbsy1} back cover, iii, iv, ix, x)
+z1	1-35	9	numeric page in range
+z2	36-46	9	numeric page in range
+z3	47-96	16	numeric page in range
+z4	97-134	8	numeric page in range
+z5	135-155	8	numeric page in range
+z6	156-180	10	numeric page in range
+z7	181-200	26	numeric page in range
+index	201-	1	4f0.201 and following
+total	-	95	99 heads minus the 4 page-0.666 worked examples (one per kind, as in err4f2)

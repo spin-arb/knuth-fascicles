@@ -1,0 +1,23 @@
+id = "v4f0:7.1.2"
+work = "v4f0"
+section = "7.1.2"
+title = "Boolean evaluation"
+parent = "v4f0"
+pages = "97-126"  # provisional zone bounds, +-1 page; see research/inventory/v4f0-published-unit-records/data/page-zones.tsv
+exercise_pages = "127-134"
+answer_pages = "181-200"
+editions = ["v4f0 printed fascicle 2008 (err4f0 page keys, final errata 2010-11)"]
+incorporated_into = "v4a:7.1.2"  # provisional; section-number match
+subsections = []
+algorithms = []  # printed lettering not established beyond the draft: see the draft unit pf0c:7.1.2
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = "unknown", ranges = [] }
+defines = []
+uses = []
+cross_refs = ["pf0c:7.1.2"]
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f0.textxt", "research/inventory/v4f0-published-unit-records/data/page-zones.tsv"]
+notes = """Printed zone from pf0c offset 96 (text) and 143 (answers); the text/exercise boundary is the draft's, shifted, and unestablished in print; 8 errata entries on pages 102-131 and 26 on answers pages 181-199."""
