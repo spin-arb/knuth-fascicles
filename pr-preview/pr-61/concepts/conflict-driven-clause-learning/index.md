@@ -1,0 +1,72 @@
+# Conflict-driven clause learning (CDCL)
+
+> SAT solving by building a trail of decisions and forced literals, learning a clause from each conflict and backjumping, instead of exploring a backtrack tree.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/concepts/conflict-driven-clause-learning/
+
+Concept `conflict-driven-clause-learning`, type technique.
+
+# Conflict-driven clause learning (CDCL)
+
+SAT solving by building a trail of decisions and forced literals, learning a clause from each conflict and backjumping, instead of exploring a backtrack tree.
+
+- **Record**: `conflict-driven-clause-learning` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/conflict-driven-clause-learning.toml))
+- **Type**: technique
+- **Aliases**: CDCL solver, trail, decision level
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf6a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf6a/7.2.2.2/), p. 62 (draft pagination); observed): A trail L0 L1 ... L(F-1) is a sequence of strictly distinct literals falsifying no clause. A literal forced by a clause l OR ~a1 OR ... OR ~ak whose a's are on the trail is appended with that clause as its reason; otherwise a new literal is chosen heuristically as a decision (reason Lambda). Decisions split the trail into levels with boundaries 0 = i0 \<= i1 \< i2 \< ...; level 0 holds literals forced by unit clauses, and every other level starts with exactly one decision.
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-fasc6a-ps-gz) p.62
+- **definition** ([pf6a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf6a/7.2.2.2/), p. 63 (draft pagination); observed): l depends directly on l' if the reason of l contains ~l'; 'depends on' is the transitive closure. A literal can depend only on earlier literals, and a literal forced at level d \> 0 depends directly on some literal of level d, hence on the d-th decision.
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-fasc6a-ps-gz) p.63
+
+### How it works
+
+- **method** ([pf6a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf6a/7.2.2.2/), p. 63 (draft pagination); observed): On a conflict (some literal and its complement both forced) learn a clause by conflict analysis, backjump to the highest level of the learned clause's other literals, and assert the clause's remaining literal there.
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-fasc6a-ps-gz) p.63
+- **construction** ([pf6a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf6a/7.2.2.2/), p. 65 (draft pagination); observed): Unit propagation, where most of the time goes, uses two watched literals per clause: a clause need not be examined until one of its first two literals becomes false; then a non-false replacement is sought, and only if none exists does the clause propagate or conflict.
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-fasc6a-ps-gz) p.65
+
+### Examples
+
+- **example** ([pf6a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf6a/7.2.2.2/), p. 63 (draft pagination); observed): waerden(3,3;9): decisions ~6, ~9, ~4 and propagations 3, 5, 8, 2, ~7 lead to forcing both 2 and ~2 (table (113)).
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-fasc6a-ps-gz) p.63
+
+### History
+
+- **history** ([pf6a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf6a/7.2.2.2/), p. 62 (draft pagination); observed): The idea of learning from unsuccessful choices, rediscovered in the 1990s, proved revolutionary: significant industrial instances with thousands or millions of variables became feasible.
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-fasc6a-ps-gz) p.62
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf6a/7.2.2.2/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Clause learning (conflict analysis)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/concepts/clause-learning/) | (observed) | pf6a p.63 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-fasc6a-ps-gz)) |
+| → requires | [Unit propagation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/concepts/unit-propagation/) | (observed) | pf6a p.62 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-fasc6a-ps-gz)) |
+| → requires | [Watched literals (lazy clause data structure)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/concepts/watched-literals/) | (observed) | pf6a p.65-66 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-fasc6a-ps-gz)) |
+| → applied-to | [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/concepts/satisfiability-problem/) | (observed) | pf6a p.62 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-fasc6a-ps-gz)) |
+| ← implemented by | [Algorithm 7.2.2.2C (Satisfiability by CDCL)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/concepts/algorithm-7-2-2-2c/) | (observed) | pf6a p.62-68 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-fasc6a-ps-gz)) |
+| ← approached by | [Purging learned clauses](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/concepts/clause-purging/) | (observed) | pf6a p.71 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-fasc6a-ps-gz)) |
+| ← approached by | [Literal flushing and restarts in CDCL](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/concepts/sat-restarts/) | (observed) | pf6a p.75 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-fasc6a-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/classifications/msc2020/) | [`68R07`](https://zbmath.org/classification/?q=cc%3A68R07) Computational aspects of satisfiability | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/classifications/acm-ccs-2012/) | `10010583.10010717.10010721.10010727` | broader external class | (provisional) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

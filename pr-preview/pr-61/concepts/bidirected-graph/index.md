@@ -1,0 +1,39 @@
+# Bidirected graph
+
+> A graph whose edge ends each carry an orientation; 7.2.2.4 defines Hamiltonian cycles for them and studies their reachability.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/concepts/bidirected-graph/
+
+Concept `bidirected-graph`, type mathematical-object.
+
+# Bidirected graph
+
+A graph whose edge ends each carry an orientation; 7.2.2.4 defines Hamiltonian cycles for them and studies their reachability.
+
+- **Record**: `bidirected-graph` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/bidirected-graph.toml))
+- **Type**: mathematical-object
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| occurs | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/works/pf8a/7.2.2.4/) |
+| occurs | `pf8a:7.2.2.4:ex-275` (no unit record yet) |
+| occurs | `pf8a:7.2.2.4:ex-281` (no unit record yet) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → generalises | `directed-graph` (no concept record yet) | (provisional) | pf8a:7.2.2.4 p.30 ([fasc8a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-fasc8a-ps-gz)) our reading: digraphs are the special case used by SSDIHAM |
+| ← approached by | [Algorithm 7.2.2.4B (All directed or bidirected Hamiltonian cycles)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/concepts/algorithm-7-2-2-4b/) | (observed) | pf8a:7.2.2.4 p.30 ([fasc8a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/sources/#src-fasc8a-ps-gz)) subsection 'Directed and bidirected graphs' |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-61/classifications/wikipedia/) | [`en:Bidirected_graph`](https://en.wikipedia.org/wiki/Bidirected_graph) | exact match | (provisional) | title judgement; verify the article exists and matches |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
