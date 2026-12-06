@@ -81,8 +81,8 @@ second reader's. Rows 24 and 25 cite the independent recomputation in
 ## Reproduce
 
 Render pf7a: `zcat sources/cache/fasc7a.ps.gz` (digest-checked), apply the glyph-name repair of
-`research/inventory/prefascicles-5-7/LOG.md` (failure 1: replace the `IEn` base-36 glyph names by
-code-derived names), `gs -sDEVICE=pdfwrite`, `pdftotext -layout`. Then
+`research/inventory/prefascicles-5-7/LOG.md` (failure 1) with
+`tools/fix_glyph_names.py IN.ps OUT.ps` (a local copy, never committed), `gs -sDEVICE=pdfwrite`, `pdftotext -layout`. Then
 `python3 research/errata/err4f7-resolution/tools/workbench.py sources/knuth/errata/err4f7.textxt PF7A.txt | cut -f1-6 > research/errata/err4f7-resolution/data/workbench.tsv`,
 `python3 research/errata/err4f7-resolution/tools/build_rows.py`, and
 `python3 research/errata/err4f7-resolution/tools/reparse_check.py`.
