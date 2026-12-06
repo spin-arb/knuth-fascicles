@@ -5,11 +5,11 @@
   "custodian": "e600e7c8609c06e9",
   "custody_deadline": "2026-12-07T00:05:03Z",
   "mode": "swarm",
-  "reason": "pref swarm 5; shared preference: errata resolution for 0% files (F5, F6, F7, 4B) and PR #61 repair; 22:11Z: all 5 running; err4f5/err4f6/err4f7/err4b holds live; err4f3 (PR #61) still held by earlier run 37cfe2 peer; native archives=0; verified terminal retirements=0; outstanding custody=5",
+  "reason": "pref swarm 5; shared preference: errata resolution for 0% files (F5, F6, F7, 4B) and PR #61 repair; 22:18Z: PRs #70 (err4f5), #71 (err4f6), #72 (err4f7) open, peer working PR #61 integration; 3 peers idle awaiting CI between their own wakeups, 2 running; none archived; native archives=0; verified terminal retirements=0; outstanding custody=5",
   "requested": 5,
   "started": 5,
   "started_at": "2026-12-06T22:05:03Z",
   "state": "active",
   "unarchived": 5,
-  "updated_at": "2026-12-06T22:11:56Z"
+  "updated_at": "2026-12-06T22:18:20Z"
 }
