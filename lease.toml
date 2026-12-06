@@ -11,4 +11,4 @@ question = "Can a reader execute the broadword repertoire of pre-fascicle 1a (si
 draws_on = ["research/inventory/pf1a-bitwise@f18c5b9cea16857a4f5f761f6aa1849f3644c3a8", "research/inventory/debruijn-operative-readback@f18c5b9cea16857a4f5f761f6aa1849f3644c3a8"]
 checkpoint = "inventory/broadword-operative"
 base = "f18c5b9cea16857a4f5f761f6aa1849f3644c3a8"
-released = false
+released = true
