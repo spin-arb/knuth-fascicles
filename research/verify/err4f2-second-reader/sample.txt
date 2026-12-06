@@ -1,0 +1,348 @@
+### err4f2.textxt:6 | improvement wording | unit=v4f2:preface item=v4f2:piv:l20 | std=observed
+KEY: 4f2.iv line 20 (08.10.28)
+SUM: Rewords the sentence offering the $2.56 finder's fee.
+TEX: \improvepage 4f2.iv line 20 (08.10.28)
+I shall happily pay a finder's fee of \$2.56 \becomes
+I happily offer a ``finder's fee'' of \$2.56
+\endchange
+
+### err4f2.textxt:9 | amendment new-text | unit=v4f2:7 item=v4f2:p0:l3 | std=provisional
+KEY: 4f2.0 replacement for lines 3 and 4 (08.10.11)
+SUM: Lines 3-4 of page 0 replaced by a note that the chapter's opening sections are in Fascicles 0 and 1 (2008, 2009).
+TEX: \amendpage 4f2.0 replacement for lines 3 and 4 (08.10.11)
+\begingroup\noindent\sl The opening sections of this chapter can be found in
+Volume~4, Fascicle~0, and
+Volume~4, Fascicle~1, published in 2008 and 2009.
+
+\endgroup
+\endchange
+
+### err4f2.textxt:17 | amendment cross-ref | unit=v4f2:7.2.1.1 item=v4f2:p9:l-7 | std=observed
+KEY: 4f2.9 line $-7$ (06.10.18)
+SUM: The reference to bit tricks learned in "Section 7.1" is narrowed to Section 7.1.3.
+TEX: \amendpage 4f2.9 line $-7$ (06.10.18)
+Section 7.1 \becomes Section 7.1.3
+\endchange
+
+### err4f2.textxt:18 | amendment notation | unit=v4f2:7.2.1.1 item=v4f2:p11 | std=observed
+KEY: 4f2.11 in step W1 (06.10.18)
+SUM: In step W1 of the five-letter word-swap procedure (steps W1-W4, no algorithm heading in the draft) AND is written with the bitwise operator, and the placeholder 7.1-(00) becomes 7.1.3-(90).
+TEX: \amendpage 4f2.11 in step W1 (06.10.18)
+line 2: $\bigl((z-m)\oplus z\oplus m\bigr)\land m'\ne0$ \becomes
+$\bigl((z-m)\oplus z\oplus m\bigr)\band m'\ne0$\nl
+line 4: 7.1--\eq(00); it \becomes 7.1.3--\eq(90). It
+\endchange
+
+### err4f2.textxt:19 | amendment notation | unit=v4f2:7.2.1.1 item=v4f2:p11 | std=observed
+KEY: 4f2.11 lines 1--2 of step W2 (05.05.19)
+SUM: Step W2's five masks m_0..m_4 are written out in full with the bitwise AND operator.
+TEX: \amendpage 4f2.11 lines 1--2 of step W2 (05.05.19)
+$m_0\gets z\land(2^5-1)$, \dots\ $m_4\gets z\land(2^{25}-2^{20})$ \becomes
+$m_0\gets z\band(2^5-1)$,
+$m_1\gets z\band(2^{10}-2^5)$, $m_2\gets z\band(2^{15}-2^{10})$,
+$m_3\gets z\band(2^{20}-2^{15})$, and $m_4\gets z\band(2^{25}-2^{20})$
+\endchange
+
+### err4f2.textxt:23 | improvement wording | unit=v4f2:7.2.1.1 item=v4f2:p18:l-6 | std=observed
+KEY: 4f2.18 line $-6$ (09.04.19)
+SUM: with coordinates becomes "with integer components" in the opening of the nonbinary Gray codes discussion.
+TEX: \improvepage 4f2.18 line $-6$ (09.04.19)
+with coordinates \becomes with integer components
+\endchange
+
+### err4f2.textxt:29 | bug algorithm | unit=v4f2:7.2.1.1 item=v4f2:7.2.1.1:alg-D | std=observed
+KEY: 4f2.25 line 12 (09.04.19)
+SUM: In the commentary on Algorithm D a reference to step D6 should be to step D5.
+TEX: \bugonpage 4f2.25 line 12 (09.04.19)
+{\tenthinbf step D6 \becomes step D5}
+\endchange
+
+### err4f2.textxt:37 | amendment notation | unit=v4f2:7.2.1.1 item=v4f2:7.2.1.1:ex-40 | std=observed
+KEY: 4f2.32 line 2 of exercise 40 (09.03.02)
+SUM: Exercise 40's alternative masks for step W2 use z (not x) and the bitwise AND operator.
+TEX: \amendpage 4f2.32 line 2 of exercise 40 (09.03.02)
+\ninepoint $m_j=x\land(2\raise.7ex\hbox{$\scriptstyle5j$}-1)$ \becomes
+$m_j=z\band(2\raise.7ex\hbox{$\scriptstyle5j$}-1)$
+\endchange
+
+### err4f2.textxt:40 | amendment exercise | unit=v4f2:7.2.1.1 item=v4f2:7.2.1.1:ex-55 | std=observed
+KEY: 4f2.33 new rating for exercise 55 (07.08.28)
+SUM: Exercise 55 (Ruskey and Savage's question on extending matchings of the n-cube to Gray cycles) is re-rated from 47 to 35; new answer 55 (entry 92) cites Fink (2007).
+TEX: \amendpage 4f2.33 new rating for exercise 55 (07.08.28)
+\ninepoint[{\it47\/}] \becomes [{\it35\/}]
+\endchange
+
+### err4f2.textxt:42 | amendment exercise | unit=v4f2:7.2.1.1 item=v4f2:7.2.1.1:ex-96 | std=observed
+KEY: 4f2.37 replacement for lines 1--4 of exercise 96 (10.01.19)
+SUM: Exercise 96 restated: coroutines R, D and S build a de Bruijn cycle with S as base case n = 2 and D for even n > 2; part (a) asks how many coroutines of each type; re-rated M28.
+TEX: \amendpage 4f2.37 replacement for lines 1--4 of exercise 96 (10.01.19)
+\ninepoint
+\EX 96. [M28] Suppose a family of coroutines has been set up to generate a
+de~Bruijn cycle of length $m^n$ using Algorithms R and~D, based recursively
+on simple coroutines like Algorithm~S for the base case $n=2$, and using
+Algorithm~D when $n>2$ is even.
+
+\item{a)} How many coroutines $(R_n, D_n, S_n)$ of each type will there be?
+\endchange
+
+### err4f2.textxt:50 | improvement algorithm | unit=v4f2:7.2.1.2 item=v4f2:7.2.1.2:alg-G | std=observed
+KEY: 4f2.51 in step G2.1 (09.08.10)
+SUM: Bypass step G2.1 restated as a while loop.
+TEX: \improvepage 4f2.51 in step G2.1 (09.08.10)
+If $c_k=k$, apply $\sigma(k,k)^-$ to
+$a_0\ldots a_{n-1}$, set $c_k\gets0$, $k\gets k+1$, and repeat until
+$c_k<k$. \becomes
+While $c_k=k$, apply $\sigma(k,k)^-$ to
+$a_0\ldots a_{n-1}$ and set $c_k\gets0$, $k\gets k+1$.
+\endchange
+
+### err4f2.textxt:59 | improvement math | unit=v4f2:7.2.1.2 item=v4f2:7.2.1.2:ex-69 | std=observed
+KEY: 4f2.70 lines $-3$ and $-2$ (09.10.24)
+SUM: Step Z1 of exercise 69's three-involution generator restricts the initial a_j assignments to j >= 1.
+TEX: \improvepage 4f2.70 lines $-3$ and $-2$ (09.10.24)
+\ninepoint
+$a_j\gets2j$ for $j\le n/2$ and $a_{n-j}\gets2j+1$ for $j<n/2$.\ \becomes
+$a_j\gets2j$ for $1\le j\le n/2$ and $a_{n-j}\gets2j+1$ for $1\le j<n/2$.
+\endchange
+
+### err4f2.textxt:60 | bug math | unit=v4f2:7.2.1.2 item=v4f2:7.2.1.2:ex-69 | std=observed
+KEY: 4f2.71 replacement for line 8 (09.10.11)
+SUM: Step Z2 of exercise 69: the formulas recovering the two elements just swapped by Algorithm P's step P5 exchange their bracketed o_j conditions.
+TEX: \bugonpage 4f2.71 replacement for line 8 (09.10.11)
+\ninepoint
+$$x\gets a_{@j-c_j+s+[o_j=+1]},\qquad y\gets a_{@j-c_j+s-[o_j=-1]};$$
+\endchange
+
+### err4f2.textxt:65 | improvement notation | unit=v4f2:7.2.1.2 item=v4f2:7.2.1.2:ex-76 | std=observed
+KEY: 4f2.72 line 3 of exercise 76 (05.02.17)
+SUM: Exercise 76 (northeasterly knight's tour on a torus): the step relation is a congruence, not an equality.
+TEX: \improvepage 4f2.72 line 3 of exercise 76 (05.02.17)
+\ninepoint
+$(x_{k+1},y_{k+1})=(x_k+2,y_k+1)$ \becomes
+$(x_{k+1},y_{k+1})\equiv(x_k+2,y_k+1)$
+\endchange
+
+### err4f2.textxt:66 | improvement cross-ref | unit=v4f2:7.2.1.2 item=v4f2:7.2.1.2:ex-89 | std=observed
+KEY: 4f2.73 line 1 of exercise 89 (10.03.22)
+SUM: Exercise 89 refers to numbers t_j "defined before" (51) rather than "in" (51).
+TEX: \improvepage 4f2.73 line 1 of exercise 89 (10.03.22)
+\ninepoint in \eq(51) \becomes defined before \eq(51)
+\endchange
+
+### err4f2.textxt:67 | amendment new-exercise | unit=v4f2:7.2.1.2 item=v4f2:7.2.1.2:ex-112 | std=observed
+KEY: 4f2.75 replacement for exercise 112 (08.02.03)
+SUM: Exercise 112 replaced by Williams's (2007) explicit universal cycles of permutations via Hamiltonian cycles in a two-generator Cayley graph; the old 112 becomes exercise 113 (HM43).
+TEX: \amendpage 4f2.75 replacement for exercise 112 (08.02.03)
+\begingroup \advance\parindent by 4pt % for them BIG exercise numbers
+\EX 112. [M30] (A. Williams, 2007.) Continuing exercise 111, construct
+{\it explicit\/}~cycles:\breathe
+\item{a)} Show that a universal cycle of permutations is equivalent
+to a Hamiltonian cycle on the Cayley graph with two generators
+$\rho=(1\ 2\ \ldots\ n{-}1)$ and $\sigma=(1\ 2\ \ldots\ n)$.
+\item{b)} Prove that any Hamiltonian path in that graph is
+actually a Hamilt
+
+### err4f2.textxt:73 | improvement notation | unit=v4f2:7.2.1.1 item=v4f2:7.2.1.1:ans-15 | std=observed
+KEY: 4f2.78 in answer 15 (10.01.30)
+SUM: The loopless algorithm in answer 15 has steps renamed T1-T6 to J1-J6.
+TEX: \improvepage 4f2.78 in answer 15 (10.01.30)
+[change the step numbers T1, T2, T3, T4, T5, T6
+ respectively to J1, J2, J3, J4, J5, J6]
+\endchange
+
+### err4f2.textxt:76 | bug bibliography | unit=v4f2:7.2.1.1 item=v4f2:7.2.1.1:ans-18 | std=observed
+KEY: 4f2.78 line 2 of answer 18 (07.08.26)
+SUM: Answer 18 (Lee weight): the journal is IRE Transactions, not IEEE Transactions.
+TEX: \bugonpage 4f2.78 line 2 of answer 18 (07.08.26)
+{\sl IEEE Trans.} \becomes {\sl IRE Trans.}
+\endchange
+
+### err4f2.textxt:77 | amendment cross-ref | unit=v4f2:7.2.1.1 item=v4f2:7.2.1.1:ans-25 | std=observed
+KEY: 4f2.80 line 1 (06.10.18)
+SUM: Answer 25: placeholder 7.1-00 resolved to exercise 7.1.3-3.
+TEX: \amendpage 4f2.80 line 1 (06.10.18)
+7.1--00 \becomes 7.1.3--3
+\endchange
+
+### err4f2.textxt:79 | amendment bibliography | unit=v4f2:7.2.1.1 item=v4f2:7.2.1.1:ans-25 | std=observed
+KEY: 4f2.80 last line of answer 25 (05.09.17)
+SUM: Answer 25 extended: the analogous bound ceil(m^t/(m^2-1)) for modular m-ary Gray codes, also for reflected ones when m is even, with van Zanten and Suparta (2003) references.
+TEX: \amendpage 4f2.80 last line of answer 25 (05.09.17)
+596.] \becomes 596. The analogous
+bound for the modular $m$-ary Gray code is
+$\lceil m^t/(m^2-1)\rceil$, and this formula holds also for
+the reflected $m$-ary Gray code when $m$ is even; see van Zanten and
+Suparta, {\sl IEEE Trans.\ \bf IT-49} (2003), 485--487;
+{\sl Proc.\ South East Asian Math.\ Soc.\ Conf.\ }(Yogyakarta:\ Gadjah Mada
+University, 2003), 98--105.]
+\endchange
+
+### err4f2.textxt:80 | bug math | unit=v4f2:7.2.1.1 item=v4f2:7.2.1.1:ans-30 | std=observed
+KEY: 4f2.81 line 3 of answer 30 (07.03.23)
+SUM: Answer 30 (in-place Gray permutation of an array): subscript b_{j+l+1} corrected to b_{j+2^l}.
+TEX: \bugonpage 4f2.81 line 3 of answer 30 (07.03.23)
+$b_{j+l+1}$ \becomes $b_{j+2^{@l}}$
+\endchange
+
+### err4f2.textxt:81 | amendment notation | unit=v4f2:7.2.1.1 item=v4f2:7.2.1.1:ans-30 | std=observed
+KEY: 4f2.81 in answer 30 (05.05.19)
+SUM: Answer 30: AND written with the bitwise operator in lines 11 and 13, and placeholder 7.1-00 resolved to 7.1.3-79.
+TEX: \amendpage 4f2.81 in answer 30 (05.05.19)
+line 11: $r\gets(r-1)\land m$ \becomes $r\gets(r-1)\band m$\nl
+line 11: 7.1--00 \becomes 7.1.3--79\nl
+line 13: $m\gets 2m+\[t\land(t-1)\ne0]$ \becomes $m\gets 2m+\[t\band(t-1)\ne0]$
+\endchange
+
+### err4f2.textxt:84 | amendment wording | unit=v4f2:7.2.1.1 item=v4f2:7.2.1.1:ans-35 | std=observed
+KEY: 4f2.82, line 6 of answer 35 (07.04.03)
+SUM: Answer 35 (Paley matrix): "Kronecker product" becomes "direct product".
+TEX: \amendpage 4f2.82, line 6 of answer 35 (07.04.03)
+Kronecker product \becomes direct product
+\endchange
+
+### err4f2.textxt:87 | bug typo | unit=v4f2:7.2.1.1 item=v4f2:7.2.1.1:ans-39 | std=observed
+KEY: 4f2.82 line 1 of answer 39 (06.01.22)
+SUM: Answer 39 (Sylvester's orthogonal matrices): first paragraph labelled (a).
+TEX: \bugonpage 4f2.82 line 1 of answer 39 (06.01.22)
+Let's \becomes (a) Let's
+\endchange
+
+### err4f2.textxt:91 | amendment new-text | unit=v4f2:7.2.1.1 item=v4f2:7.2.1.1:ans-51 | std=observed
+KEY: 4f2.85 replacement for answer 51 (05.09.18)
+SUM: Answer 51 replaced by an explicit proof of Corollary B via Theorem D, with the history of balanced Gray codes (Bakos 1950s, Adam 1968, Pollak, Robinson and Cohn 1981).
+TEX: \amendpage 4f2.85 replacement for answer 51 (05.09.18)
+\ans51. Let $c_j=2\lfloor(2^{n-1}+j)/n\rfloor$ and
+$c'_j=2\lfloor(2^{n+1}+j)/(n+2)\rfloor$. If $n\ne3$, it is not difficult to
+verify that $4c_j\ge8\lfloor2^{n-1}\!/n\rfloor>2\lceil2^{n+1}\!/(n+2)\rceil
+\ge c'_k$ for $0\le j<n$ and $0\le k<n+2$. Therefore we can apply Theorem~D
+to any $n$-bit Gray cycle with transition counts~$c_j$, underlining $b_j$
+copies of~$j$ and putting an underlined digit~0 last, where
+$b\losub j=2c\losub j-\half c'_{
+
+### err4f2.textxt:97 | bug math | unit=v4f2:7.2.1.1 item=v4f2:7.2.1.1:ans-74 | std=observed
+KEY: 4f2.89 line 4 of answer 74 (09.04.16)
+SUM: Answer 74 (Savage-Winkler distances in monotonic Gray codes): estimate 3*2^n/sqrt(2 pi n) corrected to 3*2^{n+1}/sqrt(2 pi n).
+TEX: \bugonpage 4f2.89 line 4 of answer 74 (09.04.16)
+$3\cdot2^n\!/\sqrt{2\pi n}$ \becomes $3\cdot2^{n+1}\!/\sqrt{2\pi n}$
+\endchange
+
+### err4f2.textxt:99 | bug math | unit=v4f2:7.2.1.1 item=v4f2:7.2.1.1:ans-78 | std=observed
+KEY: 4f2.90 line 3 of answer 78 (09.04.25)
+SUM: Answer 78 (reflected mixed-radix conversion formulas): condition b_j < m_j corrected to b_j < m_j - 1.
+TEX: \bugonpage 4f2.90 line 3 of answer 78 (09.04.25)
+if $b_j<m_j$ \becomes if $b_j<m_j-1$
+\endchange
+
+### err4f2.textxt:101 | improvement notation | unit=v4f2:7.2.1.1 item=v4f2:7.2.1.1:ans-91 | std=observed
+KEY: 4f2.93 and 94, in answer 91 (10.01.30)
+SUM: The loopless zigzag-tuple algorithm in answer 91 has steps renamed Q1-Q7 to U1-U7.
+TEX: \improvepage 4f2.93 and 94, in answer 91 (10.01.30)
+[change the step numbers Q1, Q2, \dots, Q7 respectively to U1, U2, \dots, U7]
+\endchange
+
+### err4f2.textxt:113 | improvement algorithm | unit=v4f2:7.2.1.2 item=v4f2:7.2.1.2:ans-1 | std=observed
+KEY: 4f2.101 in step L2.2$@'$ of answer 1 (09.08.10)
+SUM: Step L2.2' of the streamlined Algorithm L in answer 1 restated as a while loop.
+TEX: \improvepage 4f2.101 in step L2.2$@'$ of answer 1 (09.08.10)
+If $y\ge x$, set $j\gets j-1$, $x\gets y$, $y\gets a_j$, and repeat until
+$y<x$. \becomes
+While $y\ge x$, set $j\gets j-1$, $x\gets y$, and $y\gets a_j$.
+\endchange
+
+### err4f2.textxt:115 | improvement algorithm | unit=v4f2:7.2.1.2 item=v4f2:7.2.1.2:ans-1 | std=observed
+KEY: 4f2.101 in step L4.1$'$ of answer 1 (09.08.10)
+SUM: Step L4.1' of answer 1 restated as a while loop.
+TEX: \improvepage 4f2.101 in step L4.1$'$ of answer 1 (09.08.10)
+Then, if $k<l$, interchange $a_k\swap a_{@l}$,
+set $k\gets k+1$, $l\gets l-1$, and repeat until $k\ge l$. \becomes
+Then, while $k<l$, interchange $a_k\swap a_{@l}$
+and set $k\gets k+1$, $l\gets l-1$.
+\endchange
+
+### err4f2.textxt:118 | bug math | unit=v4f2:7.2.1.2 item=v4f2:7.2.1.2:ans-6 | std=observed
+KEY: 4f2.102 line 2 of answer 6(b) (05.02.03)
+SUM: Answer 6(b) (comparisons in Algorithm L on multisets): the Iverson bracket is [n_l > n'_l], not <.
+TEX: \bugonpage 4f2.102 line 2 of answer 6(b) (05.02.03)
+$\sum_{1\le k<l\le t}(n\losub k-n_k')\[n\losub l<n_l']$ \becomes
+$\sum_{1\le k<l\le t}(n\losub k-n_k')\[n\losub l>n_l']$
+\endchange
+
+### err4f2.textxt:128 | amendment new-text | unit=v4f2:7.2.1.2 item=v4f2:7.2.1.2:ans-31 | std=observed
+KEY: 4f2.105 new paragraph for answer 31 (10.10.02)
+SUM: Answer 31 gains part (b), solved by Algorithm X; Volume 4A only.
+TEX: \amendpage 4f2.105 new paragraph for answer 31 (10.10.02)
+(b) $\.{ABCDEFGHI}=381654729$, via Algorithm~X in 10 K$\mu$.
+\par\noindent[\em Note: Also introduce line 1 of the answer with `(a)'.
+The answer to part (b) appears only the hardcopy Volume 4A,
+not in the paperback fascicle.]
+\endchange
+
+### err4f2.textxt:130 | amendment answer | unit=v4f2:7.2.1.2 item=v4f2:7.2.1.2:ans-34 | std=observed
+KEY: 4f2.106 line 1 of answer 34 (10.10.20)
+SUM: Answer 34 (EVEN + ODD + PRIME): the doubly true sum is shown term by term.
+TEX: \amendpage 4f2.106 line 1 of answer 34 (10.10.20)
+$=100000$. \becomes $=1014+255+98731=100000$.
+\endchange
+
+### err4f2.textxt:132 | bug math | unit=v4f2:7.2.1.2 item=v4f2:7.2.1.2:ans-37 | std=observed
+KEY: 4f2.106 in answer 37 (10.10.20)
+SUM: Answer 37 (number of Sims tables usable with Algorithms G and H): count corrected to k!^k ways and A_n restated as a product with A_10 ~ 1.148 x 10^170.
+TEX: \bugonpage 4f2.106 in answer 37 (10.10.20)
+line 1: $k!^{k-1}$ ways \becomes $k!^k$ ways\nl
+line 3: $A_n=$ \dots $10^{148}$. \becomes
+$A_n=\prod_{k=1}^{n-1}k!^{k+1}=
+n!^{n+1\choose2}\!/\prod_{k=1}^n k^{k+1\choose2}$. For example, $A_{10}\approx
+1.148\times10^{170}$.
+\endchange
+
+### err4f2.textxt:136 | improvement typo | unit=v4f2:7.2.1.2 item=v4f2:7.2.1.2:ans-60 | std=observed
+KEY: 4f2.109 line 1 of answer 60 (06.02.26)
+SUM: Answer 60 (Gray cycles for permutations) is labelled "(a, b)".
+TEX: \improvepage 4f2.109 line 1 of answer 60 (06.02.26)
+There \becomes (a,\thinspace b) There
+\endchange
+
+### err4f2.textxt:142 | improvement typo | unit=v4f2:7.2.1.2 item=v4f2:7.2.1.2:ans-75 | std=observed
+KEY: 4f2.112 line $-1$ (08.03.24)
+SUM: Answer 75: Erdős is spelled with an umlaut, as in the cited paper.
+TEX: \improvepage 4f2.112 line $-1$ (08.03.24)
+Erd\H{o}s \becomes Erd\"os \qquad[to agree with the English spelling
+in the paper cited]
+\endchange
+
+### err4f2.textxt:147 | bug math | unit=v4f2:7.2.1.2 item=v4f2:7.2.1.2:ans-89 | std=observed
+KEY: 4f2.116 line 3 (06.12.02)
+SUM: Answer 89 (Peczarski's estimate on topological sorts): strict inequality j > 1.
+TEX: \bugonpage 4f2.116 line 3 (06.12.02)
+$j\ge1$ \becomes $j>1$.
+\endchange
+
+### err4f2.textxt:151 | bug typo | unit=v4f2:7.2.1.2 item=v4f2:7.2.1.2:ans-105 | std=observed
+KEY: 4f2.118 line 4 of answer 105 (06.03.29)
+SUM: Answer 105 (weak orders): closing quotation punctuation fixed.
+TEX: \bugonpage 4f2.118 line 4 of answer 105 (06.03.29)
+ments; \becomes ments'';
+\endchange
+
+### err4f2.textxt:155 | bug typo | unit=v4f2:7.2.1.2 item=v4f2:7.2.1.2:ans-111 | std=observed
+KEY: 4f2.120 line $-2$ of answer 111 (06.04.21)
+SUM: Answer 111: "Eulerian trials" corrected to "Eulerian trails".
+TEX: \bugonpage 4f2.120 line $-2$ of answer 111 (06.04.21)
+Eulerian trials \becomes Eulerian trails
+\endchange
+
+### err4f2.textxt:158 | amendment index | unit=v4f2:index item=v4f2:p122 | std=observed
+KEY: 4f2.122 and following (05.02.07)
+SUM: Collected changes to the fascicle's index occasioned by the corrections and new material.
+TEX: \amendpage 4f2.122 and following (05.02.07)
+Miscellaneous changes to the existing index of Volume~4 Fascicle~2
+are collected here,
+including corrections and amendments to the old entries as well as new entries
+that are occasioned by the new material. Thus, the lines of the full index
+that have changed serve also as an index to the present document. However,
+when a correction or amendment has caused an old index entry to be deleted,
+the deletion is usually not indicated.
+
+\input exotic
+\begindoub
+
