@@ -1,12 +1,12 @@
 # Research
 
-> The inventory's 35 investigations: their recorded findings (241), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 36 investigations: their recorded findings (241), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 35
+- **Investigations**: 36
 - **Recorded findings**: 241
 - **Tool files**: 94
 - **Cited by concept records**: 23
@@ -64,4 +64,5 @@ The canonical records cite the investigations that established them. Each invest
 
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
+| [err4f2-second-reader: second reading of the err4f2 errata rows](https://spin-arb.github.io/knuth-fascicles/research/verify/err4f2-second-reader/) | – | – | – |
 | [Verify err4f7 heads 24-25: graceful digraphs (v4f7 pp.25-26)](https://spin-arb.github.io/knuth-fascicles/research/verify/graceful-digraphs-err4f7/) | 4 observation, 1 oracle, 1 operation | 4 | – |

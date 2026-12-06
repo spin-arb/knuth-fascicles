@@ -47672,13 +47672,13 @@ Each row locates one of Knuth's errata heads in a section and item, classifies i
 
 # Research
 
-> The inventory's 35 investigations: their recorded findings (241), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 36 investigations: their recorded findings (241), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 35
+- **Investigations**: 36
 - **Recorded findings**: 241
 - **Tool files**: 94
 - **Cited by concept records**: 23
@@ -47736,6 +47736,7 @@ The canonical records cite the investigations that established them. Each invest
 
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
+| [err4f2-second-reader: second reading of the err4f2 errata rows](https://spin-arb.github.io/knuth-fascicles/research/verify/err4f2-second-reader/) | – | – | – |
 | [Verify err4f7 heads 24-25: graceful digraphs (v4f7 pp.25-26)](https://spin-arb.github.io/knuth-fascicles/research/verify/graceful-digraphs-err4f7/) | 4 observation, 1 oracle, 1 operation | 4 | – |
 
 
@@ -49177,6 +49178,26 @@ Executable checks and constructions kept with the investigation; each runs from 
 
 - [`tools/build.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/ontology/exercise-semantics/tools/build.py)
 - [`tools/rows_pf3b_7214.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/ontology/exercise-semantics/tools/rows_pf3b_7214.py)
+
+
+---
+
+# err4f2-second-reader: second reading of the err4f2 errata rows
+
+> Investigation research/verify/err4f2-second-reader/ of the knuth-fascicles inventory: 0 recorded findings, 0 tool files, and the records that cite it. Independent research, not a canonical record.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/research/verify/err4f2-second-reader/
+
+Investigation `research/verify/err4f2-second-reader/`.
+
+# err4f2-second-reader: second reading of the err4f2 errata rows
+
+- **Record**: [`research/verify/err4f2-second-reader/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/verify/err4f2-second-reader/)
+- **Programme**: `reproduce-and-verify`
+- **Log**: [`research/verify/err4f2-second-reader/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/err4f2-second-reader/README.md)
+- **Data files**: 0
+
+An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.
 
 
 ---

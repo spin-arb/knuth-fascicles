@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "0ab69f73596037b8620d6091a48b4a7a7a7b7aec",
+ "generated_from": "696fe55b720992c2bcb9f2668addf44d31644a3c",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -100411,6 +100411,15 @@
     "research/ontology/exercise-semantics/tools/rows_pf3b_7214.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/ontology/exercise-semantics/"
+  },
+  {
+   "path": "research/verify/err4f2-second-reader/",
+   "programme": "reproduce-and-verify",
+   "title": "reproduce-and-verify--err4f2-second-reader: second reading of the err4f2 errata rows",
+   "log": "research/verify/err4f2-second-reader/README.md",
+   "findings": [],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/err4f2-second-reader/"
   },
   {
    "path": "research/verify/graceful-digraphs-err4f7/",
