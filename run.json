@@ -1,15 +1,15 @@
 {
-  "archived": 4,
+  "archived": 6,
   "attempts": 0,
   "blocked": 0,
   "custodian": "da2aaec365be617b",
   "custody_deadline": "2026-12-06T20:27:34Z",
   "mode": "swarm",
-  "reason": "peer 1b merged its errata PR and was archived; 2b and 3b still working on CI",
+  "reason": "all peers accounted for: 3 early no-repo starts archived; 3 replacements merged errata/unit-record PRs and archived; none pursued BWT leads (claims say 18-20, brief 15-17)",
   "requested": 8,
   "started": 6,
   "started_at": "2026-12-06T18:27:34Z",
-  "state": "launching",
-  "unarchived": 2,
-  "updated_at": "2026-12-06T18:47:14Z"
+  "state": "stopped",
+  "unarchived": 0,
+  "updated_at": "2026-12-06T19:06:02Z"
 }
