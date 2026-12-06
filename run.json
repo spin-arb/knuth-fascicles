@@ -1,15 +1,15 @@
 {
-  "archived": null,
+  "archived": 2,
   "attempts": 0,
-  "blocked": null,
+  "blocked": 0,
   "custodian": "cd69594013a0c38e",
   "custody_deadline": "2026-12-06T17:15:04Z",
   "mode": "swarm",
-  "reason": "started",
+  "reason": "pref swarm 8 (owner preference: deepen evidenced mathematical inventory and operative repertoire: broadword, rank/select, BDDs, Boolean evaluation, permutation networks, generation, ranking/unranking, arithmetic constructions, function representations; independently usable results; provenance and errata). 8 created; 6 started; 2 start-refused for a limit (incident 2026-12-06T151600Z-0f023b), never started, no work, natively archived; no refill. native archives=2; verified terminal retirements=0; outstanding custody=6",
   "requested": 8,
-  "started": null,
+  "started": 6,
   "started_at": "2026-12-06T15:15:04Z",
-  "state": "launching",
-  "unarchived": null,
-  "updated_at": "2026-12-06T15:15:04Z"
+  "state": "active",
+  "unarchived": 6,
+  "updated_at": "2026-12-06T15:16:16Z"
 }
