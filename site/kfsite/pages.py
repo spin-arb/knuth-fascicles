@@ -929,15 +929,21 @@ class Site:
         if self.inv.errata_rows:
             p.h(2, "All structured rows", anchor="rows")
             p.p("Each row locates one of Knuth's errata heads in a section and item, classifies it and summarises it in the inventory's own words, and says which later printing incorporates it; the correction itself is in his errata file. Where is the item the head names, as recorded (a work without section records yet shows the record's locator). Concepts are those the row names. Each row has a permalink (`errata/#err4f2-textxt-114`).", cls="kf-aside")
-            trows, ids = [], []
+            # one table per work under its own heading: the search index caps a section's text size
+            groups = {}
             for r in self.inv.errata_rows:
+                groups.setdefault(r.get('work', 'unknown'), []).append(r)
+            for wid in sorted(groups, key=work_sort_key):
+              trows, ids = [], []
+              p.h(3, f"Rows for {wid}", anchor=f"rows-{wid}")
+              for r in groups[wid]:
                 it = self.inv.items.get(r.get("item", ""))
                 u = self.inv.units.get(r.get("unit", ""))
                 where = f"[{item_name(it)}](@{item_url(it)})" if it else f"[§{u.section}](@{u.url}) `{r.get('item')}`" if u else (f"`{r.get('item')}`" if r.get("item") not in (None, "", "unknown") else (f"`{r.get('unit')}`" if r.get("unit") not in (None, "", "unknown") else "unknown"))
                 inc = r.get("incorporated", "") or "unknown"
                 trows.append([f"[`{r.get('id')}`](#{erratum_anchor(r.get('id', ''))}) {r.get('printed_key', '')}", where, f"{r.get('kind', '')}, {r.get('nature', '')}", r.get("date", ""), ", ".join(self.concept_link(x) for x in split_list(r.get("concepts"))) or "–", self.standing(r.get("standing")), f"{r.get('summary', '') or 'unknown'} Incorporated: {inc}."])
                 ids.append(erratum_anchor(r.get("id", "")))
-            p.table(["Erratum", "Where", "Kind", "Date", "Concepts", "Standing", "Summary"], trows, ids=ids, cls="kf-table kf-errata", detail_col=6)
+              p.table(["Erratum", "Where", "Kind", "Date", "Concepts", "Standing", "Summary"], trows, ids=ids, cls="kf-table kf-errata", detail_col=6)
 
     # ------------------------------------------------------------------ concepts
 
