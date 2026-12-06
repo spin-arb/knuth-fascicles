@@ -10,4 +10,4 @@ programmes = ["reproduce-and-verify"]
 question = "Independent second reading of inventory/errata/err4f2.textxt rows: re-read a seeded random sample of 40 of 154 rows against the vendored TeX and the draft pages, record agreement and corrections per row, fix disagreements in a visible way."
 draws_on = ["errata-resolution--err4f2@7e5d7a8edb7f38feb4de5f89082074d1939ab9b8"]
 base = "0ab69f73596037b8620d6091a48b4a7a7a7b7aec"
-released = false
+released = true
