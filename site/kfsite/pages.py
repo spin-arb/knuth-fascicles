@@ -76,6 +76,33 @@ def statement_anchors(content: list[dict]) -> list[str]:
     return out
 
 
+def erratum_anchor(eid: str) -> str:
+    """A structured erratum row's anchor on the errata page: `err4f2.textxt:114` -> `err4f2-textxt-114`."""
+    return re.sub(r"[^a-z0-9]+", "-", str(eid).lower()).strip("-")
+
+
+def split_list(v) -> list[str]:
+    """A record's comma-separated list column, with `none`, `unknown` and blanks dropped."""
+    return [x.strip() for x in str(v or "").split(",") if x.strip() and x.strip() not in ("none", "unknown")]
+
+
+def semantic_links(v) -> list[tuple[str, str, bool]]:
+    """An exercise-semantics `links` cell as (relation, target, provisional) triples: `rel:target`
+    pairs separated by `; `, a leading `~` marking a reading judgement (inventory/README.md)."""
+    out = []
+    for part in str(v or "").split(";"):
+        part = part.strip()
+        if not part or part in ("none", "unknown"):
+            continue
+        prov = part.startswith("~")
+        rel_, _, tgt = part.lstrip("~").partition(":")
+        out.append((rel_.strip(), tgt.strip(), prov))
+    return out
+
+
+TASK_LABEL = {"open": "open problem"}
+
+
 def md_text(s: str) -> str:
     """A record's text for the Markdown copy: exact up to line breaks, with only the characters that
     Markdown would otherwise read as markup escaped."""
@@ -193,6 +220,21 @@ class Site:
         for c in inv.concepts.values():
             for r in c.get("relations", []) or []:
                 self.incoming[r.get("to")].append((c, r))
+        self.errata_by_concept = defaultdict(list)  # concept -> [errata row]
+        self.errata_by_id = {}
+        for r in inv.errata_rows:
+            self.errata_by_id[r.get("id", "")] = r
+            for cid in split_list(r.get("concepts")):
+                self.errata_by_concept[cid].append(r)
+        self.exercises_by_concept = defaultdict(list)  # concept -> [(exercise item, relation, provisional, semantics row)]
+        for u in inv.units.values():
+            for iid, row in u.semantics.items():
+                it = inv.items.get(iid)
+                if not it:
+                    continue
+                for rel_, tgt, prov in semantic_links(row.get("links")):
+                    if tgt in inv.concepts:
+                        self.exercises_by_concept[tgt].append((it, rel_, prov, row))
         self.cited_by = defaultdict(list)  # normalised section -> [(unit, ref)]
         for u in inv.units.values():
             for ref in u.get("cross_refs", []) or []:
@@ -743,8 +785,54 @@ class Site:
             attrs.append(f'data-cite="{esc(self.citation(u, it))}"')
         hdr = ["No."] + (["Set"] if has_set else []) + ["Page", "Rating", "Answer p.", "Marks", "Standing", "Evidence"]
         cc = ["kf-id"] + (["kf-num"] if has_set else []) + ["kf-num", "kf-num", "kf-num", "", "", "kf-ev"]
+        if u.semantics:
+            exs = [i for i in u.items if i.kind == "exercise"]
+            for row, it in zip(rows, exs):
+                sem = u.semantics.get(it.id)
+                row.insert(1, f"[{', '.join(TASK_LABEL.get(t, t) for t in split_list(sem.get('task'))) or 'unknown'}](#{it.anchor}-about)" if sem else "–")
+            hdr.insert(1, "Asks")
+            cc.insert(1, "")
         p.table(hdr, rows, cls="kf-table kf-ex", ids=ids, col_cls=cc, row_attrs=attrs)
         p.p(f"Sidecar record: [`{u.get('exercises', {}).get('sidecar', '')}`]({GITHUB_BLOB}{u.get('exercises', {}).get('sidecar', '')}).", cls="kf-aside")
+        self.exercise_semantics(p, u)
+
+    def exercise_semantics(self, p: Page, u: Unit):
+        """What each exercise asks and establishes, from the unit's exercise-semantics sidecar: the
+        problem and result in the inventory's own words, typed links to concepts and items, credits
+        and errata, each with the row's standing and evidence."""
+        if not u.semantics:
+            return
+        p.h(2, "What the exercises are about", anchor="about")
+        p.p(f"From the exercise-semantics record [`{u.semantics_path}`]({GITHUB_BLOB}{u.semantics_path}): what each exercise asks and what its answer establishes, summarised in the inventory's own words with formulas and values stated exactly; the exercises and answers themselves are Knuth's and are not reproduced. A link marked provisional is a reading judgement.", cls="kf-aside")
+        site, md = [], []
+        for it in [i for i in u.items if i.kind == "exercise"]:
+            row = u.semantics.get(it.id)
+            if not row:
+                continue
+            aid = f"{it.anchor}-about"
+            task = ", ".join(TASK_LABEL.get(t, t) for t in split_list(row.get("task"))) or "unknown"
+            links = [f"{rel_} {self.semantic_target_md(tgt)}" + (" (provisional)" if prov else "") for rel_, tgt, prov in semantic_links(row.get("links"))]
+            errs = [self.erratum_ref(e) for e in split_list(row.get("errata"))]
+            att = row.get("attribution", "")
+            st = (row.get("standing") or "unknown").strip() or "unknown"
+            ev = evidence_md(row.get("evidence", ""))
+            at = row.get("at", "")
+            parts_site = [f'<p class="kf-stmt__text"><a class="kf-stmt__kind" href="#{aid}" title="Link to this exercise\'s summary">exercise {esc(str(it.data.get("n", "")))}</a> <span class="kf-stmt__task">{esc(task)}</span></p>',
+                          f'<p class="kf-stmt__text"><strong>Problem.</strong> {statement_html(row.get("problem", "") or "unknown")}</p>',
+                          f'<p class="kf-stmt__text"><strong>Result.</strong> {statement_html(row.get("result", "") or "unknown")}</p>']
+            meta = []
+            if links:
+                meta.append("Links: " + "; ".join(links))
+            if att and att not in ("none", "unknown"):
+                meta.append("Credits: " + att)
+            if errs:
+                meta.append("Errata: " + ", ".join(errs))
+            if at:
+                meta.append(f"At `{at}`")
+            parts_site.append(f'<p class="kf-stmt__src">{p.inline.html(" · ".join(meta + [self.standing(st)]))}' + (f'<span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> {p.inline.html(ev)}</span>' if ev else "") + "</p>")
+            site.append(f'<div class="kf-stmt kf-stmt--exercise" id="{aid}">' + "".join(parts_site) + "</div>")
+            md.append(f"- **Exercise {it.data.get('n')}** ({task}; {st}): Problem: {md_text(row.get('problem', '') or 'unknown')} Result: {md_text(row.get('result', '') or 'unknown')}" + "".join(f"\n  {Inline.md(m)}" for m in meta) + (f"\n  Evidence: {Inline.md(ev)}" if ev else ""))
+        p.raw('<div class="kf-stmts">' + "".join(site) + "</div>", "\n".join(md))
 
     # ------------------------------------------------------------------ errata
 
@@ -779,7 +867,7 @@ class Site:
             return
         p.h(2, "Errata", anchor="errata")
         if rows:
-            p.table(["Erratum", "Kind", "Date", "Item", "Nature", "Summary", "Standing"], [[f"`{r.get('id')}` {r.get('printed_key', '')}", r.get("kind", ""), r.get("date", ""), r.get("item", ""), r.get("nature", ""), r.get("summary", ""), self.standing(r.get("standing"))] for r in rows])
+            p.table(["Erratum", "Kind", "Date", "Item", "Nature", "Summary", "Standing"], [[f"{self.erratum_ref(r.get('id', ''))} {r.get('printed_key', '')}", r.get("kind", ""), r.get("date", ""), r.get("item", ""), r.get("nature", ""), r.get("summary", ""), self.standing(r.get("standing"))] for r in rows])
         if al_rows:
             al = al_rows[0][0]
             n_exact = sum(1 for _, r in al_rows if r.get("verdict") == "exact")
@@ -812,7 +900,16 @@ class Site:
                 p.p(f"Located by an investigation: [{len(a['rows'])} heads examined]({'@lineage/' + wid + '/'}) — " + ", ".join(f"{v} {k}" for k, v in stats.most_common()) + ".", cls="kf-aside")
         if self.inv.errata_rows:
             p.h(2, "All structured rows", anchor="rows")
-            p.table(["Erratum", "Work", "Unit", "Kind", "Nature", "Date", "Standing"], [[f"`{r.get('id')}`", self.wlink(r.get("work", "")), self.unit_ref(r.get("unit", "")) if r.get("unit") not in (None, "", "unknown") else "unknown", r.get("kind", ""), r.get("nature", ""), r.get("date", ""), self.standing(r.get("standing"))] for r in self.inv.errata_rows])
+            p.p("Each row locates one of Knuth's errata heads in a section and item, classifies it and summarises it in the inventory's own words, and says which later printing incorporates it; the correction itself is in his errata file. Where is the item the head names, as recorded (a work without section records yet shows the record's locator). Concepts are those the row names. Each row has a permalink (`errata/#err4f2-textxt-114`).", cls="kf-aside")
+            trows, ids = [], []
+            for r in self.inv.errata_rows:
+                it = self.inv.items.get(r.get("item", ""))
+                u = self.inv.units.get(r.get("unit", ""))
+                where = f"[{item_name(it)}](@{item_url(it)})" if it else f"[§{u.section}](@{u.url}) `{r.get('item')}`" if u else (f"`{r.get('item')}`" if r.get("item") not in (None, "", "unknown") else (f"`{r.get('unit')}`" if r.get("unit") not in (None, "", "unknown") else "unknown"))
+                inc = r.get("incorporated", "") or "unknown"
+                trows.append([f"[`{r.get('id')}`](#{erratum_anchor(r.get('id', ''))}) {r.get('printed_key', '')}", where, f"{r.get('kind', '')}, {r.get('nature', '')}", r.get("date", ""), ", ".join(self.concept_link(x) for x in split_list(r.get("concepts"))) or "–", self.standing(r.get("standing")), f"{r.get('summary', '') or 'unknown'} Incorporated: {inc}."])
+                ids.append(erratum_anchor(r.get("id", "")))
+            p.table(["Erratum", "Where", "Kind", "Date", "Concepts", "Standing", "Summary"], trows, ids=ids, cls="kf-table kf-errata", detail_col=6)
 
     # ------------------------------------------------------------------ concepts
 
@@ -887,6 +984,9 @@ class Site:
                 p.table(["Relation", "Concept", "Standing", "Evidence"], trows, cls="kf-table kf-rels", detail_col=3)
                 p.p("Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.", cls="kf-aside")
 
+        self.concept_exercises(p, c)
+        self.concept_errata(p, c)
+
         fac = c.get("facets") or []
         p.h(2, "Classifications", anchor="classifications")
         if fac:
@@ -896,12 +996,60 @@ class Site:
                 code = f.get("code", "")
                 u = external_url(sc, code, f.get("standing", ""))
                 code_md = f"[`{code}`]({u})" if u else f"`{code}`"
+                lab = self.code_label(sc, code)
+                if lab:
+                    code_md += f" {lab}"
                 rows.append([f"[{SCHEMES.get(sc, (sc,))[0]}](@classifications/{sc}/)", code_md, MATCH_LABEL.get(f.get("match", ""), f.get("match", "")), self.standing(f.get("standing")), evidence_md(f.get("evidence", ""))])
             p.table(["Scheme", "Code", "Match", "Standing", "Evidence"], rows, cls="kf-table kf-facets", col_cls=["kf-id", "kf-id", "", "", "kf-ev"], detail_col=4)
             if any(f.get("standing") != "observed" for f in fac):
                 p.p("A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.", cls="kf-aside")
         else:
             p.p("No external classifications recorded yet.", cls="kf-caveat")
+
+    def code_label(self, scheme: str, code: str) -> str:
+        """The pinned vocabulary's label for a code (inventory/vocabularies/<scheme>/codes.tsv), or ''."""
+        return (self.inv.vocabularies.get(scheme) or {}).get(code, "")
+
+    def semantic_target_md(self, tgt: str) -> str:
+        """An exercise-semantics link target: a concept, an item of a unit, a named notion with no
+        concept record yet (`term:`), or a reference as printed."""
+        if tgt in self.inv.concepts:
+            return self.concept_link(tgt)
+        if tgt.startswith("term:"):
+            return f"{tgt[5:].replace('-', ' ')} (no concept record yet)"
+        if tgt.startswith("printed:"):
+            return f"“{tgt[8:]}” (as printed)"
+        it = self.inv.items.get(tgt)
+        if it:
+            return f"[{item_name(it)}](@{item_url(it)})"
+        return f"`{tgt}` (no record yet)"
+
+    def erratum_ref(self, eid: str) -> str:
+        if eid in self.errata_by_id:
+            return f"[`{eid}`](@errata/#{erratum_anchor(eid)})"
+        return f"`{eid}` (no structured row yet)"
+
+    def concept_exercises(self, p: Page, c):
+        """Exercises whose semantic sidecar rows link to this concept."""
+        rows = self.exercises_by_concept.get(c.id, [])
+        if not rows:
+            return
+        p.h(2, "Exercises", anchor="exercises")
+        p.p("Exercises that the inventory's exercise-semantics records link to this concept, with what each asks. Problems and results are summarised on the exercise pages, in the inventory's own words.", cls="kf-aside")
+        trows = []
+        for it, rel_, prov, row in sorted(rows, key=lambda x: (work_sort_key(x[0].unit.work), x[0].unit.sort_key, int(x[0].data.get("n") or 0) if str(x[0].data.get("n") or "").isdigit() else 0)):
+            st = "provisional" if prov else row.get("standing")
+            trows.append([f"{{w:{it.unit.work}}} [§{it.unit.section} exercise {it.data.get('n')}](@{it.unit.url}exercises/#{it.anchor}-about)", rel_, ", ".join(TASK_LABEL.get(t, t) for t in split_list(row.get("task"))) or "unknown", self.standing(st)])
+        p.table(["Exercise", "Link", "Task", "Standing"], trows)
+
+    def concept_errata(self, p: Page, c):
+        """Structured errata rows whose `concepts` name this concept."""
+        rows = self.errata_by_concept.get(c.id, [])
+        if not rows:
+            return
+        p.h(2, "Errata", anchor="errata")
+        p.p("Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.", cls="kf-aside")
+        p.table(["Erratum", "Work", "Where", "Nature", "Summary", "Standing"], [[self.erratum_ref(r.get("id", "")), self.wlink(r.get("work", "")), f"p. {r.get('page', '?')}, {r.get('location', '')}", r.get("nature", ""), r.get("summary", ""), self.standing(r.get("standing"))] for r in rows], detail_col=4)
 
     def at_md(self, at: str) -> str:
         """A statement's page locator (`pf5c:p37`) in inline notation: the work, the section whose
@@ -1031,11 +1179,12 @@ class Site:
             for code in sorted(codes):
                 u = external_url(key, code, "provisional")
                 anchor = "code-" + re.sub(r"[^A-Za-z0-9]+", "-", code).strip("-").lower()
-                q.h(2, code, anchor=anchor)
+                lab = self.code_label(key, code)
+                q.h(2, f"{code} {lab}" if lab else code, anchor=anchor)
                 if u:
-                    q.p(f"Authority entry: [{u}]({u})", cls="kf-aside")
+                    q.p(f"Authority entry: [{u}]({u})" + (f"; label from the pinned vocabulary [`inventory/vocabularies/{key}/codes.tsv`]({GITHUB_BLOB}inventory/vocabularies/{key}/codes.tsv)" if lab else ""), cls="kf-aside")
                 q.table(["Concept", "Type", "Match", "Standing", "Evidence"], [[f"[{c.label}](@{c.url})", f"{{k:{c.get('type', '')}}}", MATCH_LABEL.get(f.get("match", ""), f.get("match", "")), self.standing(f.get("standing")), evidence_md(f.get("evidence", ""))] for c, f in sorted(codes[code], key=lambda x: x[0].label.lower())], detail_col=4)
-            q.p("No label is shown for a code unless the inventory records one from the authority's pinned file; none is pinned yet.", cls="kf-aside")
+            q.p("No label is shown for a code unless the inventory records one from the authority's pinned file" + (f" ([`inventory/vocabularies/{key}/`]({GITHUB_BLOB}inventory/vocabularies/{key}/README.md)); a code without a label there is not in that file's list of codes the inventory uses." if key in self.inv.vocabularies else "; none is pinned yet for this scheme."), cls="kf-aside")
 
     # ------------------------------------------------------------------ lineage
 
