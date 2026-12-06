@@ -1,0 +1,5 @@
+kind	statement	evidence	assumptions
+observation	err3.textxt has 59 entry heads: 4 page-0.666 worked examples and 55 errata (24 bugs, 19 amendments, 12 improvements, 0 plans); all 55 resolved in inventory/errata/err3.textxt/.	sources/knuth/errata/err3.textxt; research/errata/err3/tools/entries.py	none
+observation	The err4f2 counterexample holds: err3 also has four page-0.666 examples, so skip by page 0.666, not by first entry.	err3.textxt:1-4	none
+observation	Entry 27 (p.493-494, 'Program P') coincides in pages with Program 6.3T on the Appendix C sheet; the head's program letter and the sheet disagree.	err3.textxt:27; inventory/units/v3/6.3.toml prog-T	assumes the sheet's pages are right
+observation	34 of 55 rows cannot be placed in a section from the sheet's item spans alone; a free Volume 3 page-to-section table is the lever.	inventory/errata/err3.textxt/	none
