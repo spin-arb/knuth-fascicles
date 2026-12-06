@@ -51,4 +51,12 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|
 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/works/pf2b/7.2.1.2/) | section 5.2.1 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err3.textxt:7`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/errata/#err3-textxt-7) 3.93 in Table 5 for increments `4 2 1' (23.03.15) | bug | 2023-03-15 | v3:p93 | table | One timing entry of Table 5 (increments 4 2 1) is changed in its last digit (274.42u to 274.41u). | (observed) |
+| [`err3.textxt:8`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/errata/#err3-textxt-8) 3.93 replacement for lines $-5$ and $-4$ (25.05.26) | bug | 2025-05-26 | v3:p93:l-5 | math | Two lines are replaced by a statement that the increment sequence 1,5,19,41,109,209,505,... combines two Sedgewick-type sequences with a proven O(N^(4/3)) worst case. | (observed) |
+| [`err3.textxt:9`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/errata/#err3-textxt-9) 3.95 lines $-5$ and $-4$ (23.03.12) | bug | 2023-03-12 | v3:p95:l-5 | math | The description of the increment rule is replaced by an explicit floor formula for h_s (a 4/5 times 9/4-power form) instead of the 2.25h_s variant. | (observed) |
+
 ← [§5.2](@works/v3/5.2/) · [v3 contents](@works/v3/#contents) · [§5.2.2](@works/v3/5.2.2/) →

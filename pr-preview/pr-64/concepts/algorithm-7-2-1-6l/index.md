@@ -64,6 +64,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f4.textxt:47`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/errata/#err4f4-textxt-47) | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/works/v4f2/) | p. 80, line 1 of answer 25 | cross-ref | Answer 25 says Algorithms N and L, not N and R (draft page 49). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

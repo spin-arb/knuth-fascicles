@@ -48,4 +48,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/works/pf7a/7.2.2.3/) | section 6.3 |
 | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/works/pf8a/7.2.2.4/) | section 6.3 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err3.textxt:27`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/errata/#err3-textxt-27) 3.493 and page 494 in lines 05, 06, 08 of Program P (24.09.30) | improvement | 2024-09-30 | v3:6.3:prog-T | program | Register letters in three lines of a program change (Q to X) on pages 493-494. The head names Program P while the index sheet puts Program 6.3T on these pages, so the item is the page-matched candidate. | (provisional) |
+
 ← [§6.2.3](@works/v3/6.2.3/) · [v3 contents](@works/v3/#contents) · [§6.4](@works/v3/6.4/) →

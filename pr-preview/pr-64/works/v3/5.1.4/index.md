@@ -52,4 +52,11 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/works/pf5c/7.2.2.1/) | section 5.1.4 |
 | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/works/pf8a/7.2.2.4/) | section 5.1.4 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err3.textxt:6`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/errata/#err3-textxt-6) 3.64 append to the paragraph following {\eq(53)} (24.11.16) | amendment | 2024-11-16 | v3:p64 | new-text | A sentence is appended after equation (53) reporting that the asymptotic expansion has been computed to a much higher order by Ekhad, Kauers and Zeilberger (2024 arXiv paper). | (observed) |
+| [`err3.textxt:39`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/errata/#err3-textxt-39) 3.612 line $-5$ of answer 33 (22.11.10) | bug | 2022-11-10 | v3:p612:ans-33 | bibliography | A cited page range start changes (40-70 to 49-70); the page also holds 5.1.4's Algorithm H answer, so the unit is the page-matched section. | (provisional) |
+
 ← [§5.1.2](@works/v3/5.1.2/) · [v3 contents](@works/v3/#contents) · [§5.2](@works/v3/5.2/) →

@@ -47,4 +47,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/works/pf2b/7.2.1.2/) | theorem 6.1S |
 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/works/pf3a/7.2.1.3/) | exercise 6.1-18 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err3.textxt:22`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-64/errata/#err3-textxt-22) 3.400 line 9 (23.11.15) | bug | 2023-11-15 | v3:p400:l9 | bibliography | A publisher's place in a reference changes from Reading, Mass. to Cambridge, Mass. | (observed) |
+
 ← [§5.4.9](@works/v3/5.4.9/) · [v3 contents](@works/v3/#contents) · [§6.2.1](@works/v3/6.2.1/) →
