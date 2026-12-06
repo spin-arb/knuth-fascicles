@@ -60,6 +60,6 @@ Outgoing relations (â†’) are recorded in this concept's record; incoming ones (â
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`11A63`](https://zbmath.org/classification/?q=cc%3A11A63) | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) 'Radix representation; digital problems'; subject match is editorial |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`11A63`](https://zbmath.org/classification/?q=cc%3A11A63) Radix representation; digital problems | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) 'Radix representation; digital problems'; subject match is editorial |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

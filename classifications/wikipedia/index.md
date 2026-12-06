@@ -1215,4 +1215,4 @@ Authority entry: [https://en.wikipedia.org/wiki/Łukasiewicz_logic](https://en.w
 |---|---|---|---|---|
 | [Łukasiewicz three-valued logic (bitwise encoding)](https://spin-arb.github.io/knuth-fascicles/concepts/lukasiewicz-three-valued-logic/) | mathematical-object | broader external class | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
-No label is shown for a code unless the inventory records one from the authority's pinned file; none is pinned yet.
+No label is shown for a code unless the inventory records one from the authority's pinned file; none is pinned yet for this scheme.

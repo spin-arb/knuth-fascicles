@@ -36,6 +36,15 @@ Running through all permutations so that each differs from its predecessor by on
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f2.textxt:46`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-46) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 42, bottom line | history | The attribution under the Tintinnalogia quotation gains initials: R. Duckworth and F. Stedman. | (observed) |
+| [`err4f2.textxt:47`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-47) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 43, line $-21$ | wording | Algorithm P is viewed from a "musical" standpoint only (dropping "or mathematical"). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
@@ -43,6 +52,6 @@ Outgoing relations (→) are recorded in this concept's record; incoming ones (�
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Steinhaus–Johnson–Trotter_algorithm`](https://en.wikipedia.org/wiki/Steinhaus–Johnson–Trotter_algorithm) | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q4925248); title and scope judgement |
 | [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q4925248`](https://www.wikidata.org/wiki/Q4925248) | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Steinhaus–Johnson–Trotter_algorithm; title and scope judgement |
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Change_ringing`](https://en.wikipedia.org/wiki/Change_ringing) | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q461406); pf2b p.5 = v4f2 p.43 ([fasc2b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2b-ps-gz); page zone offset +38, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) Fig. 18 |
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05A05`](https://zbmath.org/classification/?q=cc%3A05A05) | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 05A05 'Permutations, words, matrices'; the match is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05A05`](https://zbmath.org/classification/?q=cc%3A05A05) Permutations, words, matrices | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 05A05 'Permutations, words, matrices'; the match is a classification judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

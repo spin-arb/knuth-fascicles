@@ -31,12 +31,21 @@ The orthogonal +-1 step functions w_k(x) on [0,1), expressed by Eq. (17) as prod
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f2.textxt:86`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-86) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 82, line 3 of answer 37 | math | Answer 37 (sign changes of Walsh functions): denominator 2^e corrected to 2^{e+1}. | (observed) |
+| [`err4f2.textxt:16`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-16) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 8, in {\eq(17)} | notation | In the Walsh-function formula (17) the binary expansion of k is written as an unbounded (...b2b1b0)_2 instead of n bits. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Walsh_function`](https://en.wikipedia.org/wiki/Walsh_function) | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q1934233); title and scope judgement |
 | [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q1934233`](https://www.wikidata.org/wiki/Q1934233) | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Walsh_function; title and scope judgement |
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`42C10`](https://zbmath.org/classification/?q=cc%3A42C10) | broader external class | (observed) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 42C10, whose label names Walsh functions |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`42C10`](https://zbmath.org/classification/?q=cc%3A42C10) Fourier series in special orthogonal functions (Legendre polynomials, Walsh functions, etc.) | broader external class | (observed) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 42C10, whose label names Walsh functions |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

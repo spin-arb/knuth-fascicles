@@ -82,6 +82,19 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Exercises
+
+Exercises that the inventory's exercise-semantics records link to this concept, with what each asks. Problems and results are summarised on the exercise pages, in the inventory's own words.
+
+| Exercise | Link | Task | Standing |
+|---|---|---|---|
+| pf3b [§7.2.1.4 exercise 54](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-54-about) | concerns | decide, prove, design | (observed) |
+| pf3b [§7.2.1.4 exercise 55](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-55-about) | concerns | prove, characterise | (observed) |
+| pf3b [§7.2.1.4 exercise 56](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-56-about) | concerns | design | (observed) |
+| pf3b [§7.2.1.4 exercise 57](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-57-about) | concerns | prove | (observed) |
+| pf3b [§7.2.1.4 exercise 58](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-58-about) | concerns | prove | (observed) |
+| pf3b [§7.2.1.4 exercise 63](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-63-about) | concerns | open problem | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
@@ -90,7 +103,7 @@ Outgoing relations (→) are recorded in this concept's record; incoming ones (�
 | [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q1994695`](https://www.wikidata.org/wiki/Q1994695) | broader external class | (observed) | Wikidata SPARQL ([`research/inventory/concept-majorization/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concept-majorization/data/authority-pins.tsv)): item 'majorization', a preorder on real vectors, of which the partition order is the integer case |
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Dominance_order`](https://en.wikipedia.org/wiki/Dominance_order) | exact match | (observed) | enwiki sitelink of Q5290288 ([`research/inventory/concept-majorization/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concept-majorization/data/authority-pins.tsv)) |
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Majorization`](https://en.wikipedia.org/wiki/Majorization) | broader external class | (observed) | enwiki sitelink of Q1994695 ([`research/inventory/concept-majorization/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concept-majorization/data/authority-pins.tsv)) |
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05A17`](https://zbmath.org/classification/?q=cc%3A05A17) | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) code exists with this label; classification judgement |
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`06A07`](https://zbmath.org/classification/?q=cc%3A06A07) | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) code exists with this label; classification judgement (a lattice on partitions) |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05A17`](https://zbmath.org/classification/?q=cc%3A05A17) Combinatorial aspects of partitions of integers | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) code exists with this label; classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`06A07`](https://zbmath.org/classification/?q=cc%3A06A07) Combinatorics of partially ordered sets | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) code exists with this label; classification judgement (a lattice on partitions) |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

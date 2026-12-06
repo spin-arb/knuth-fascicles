@@ -36,12 +36,23 @@ Sets S_1..S_{n-1} of permutations (after Charles C. Sims) such that every elemen
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f2.textxt:131`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-131) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 106, in answer 36 | math | Answer 36 (Sims table for 4x4 tic-tac-toe automorphisms): two cycle notations corrected. | (observed) |
+| [`err4f2.textxt:132`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-132) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 106, in answer 37 | math | Answer 37 (number of Sims tables usable with Algorithms G and H): count corrected to k!^k ways and A_n restated as a product with A_10 ~ 1.148 x 10^170. | (observed) |
+| [`err4f2.textxt:133`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-133) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 107, line 4 of answer 43 | math | Answer 43 (Sims table of short cycles): the missing definitions of alpha(k,1) and alpha(k,j) are supplied. | (observed) |
+| [`err4f2.textxt:51`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-51) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 52, line 6 after the illustration | math | In the tree view of the general permutation generator, the move to a right sibling goes from c_{n-1}..c_{k+1}(j-1) to c_{n-1}..c_{k+1}j (indices shifted by one). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Schreier–Sims_algorithm`](https://en.wikipedia.org/wiki/Schreier–Sims_algorithm) | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q7432874); builds the base and strong generating set a Sims table records |
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Strong_generating_set`](https://en.wikipedia.org/wiki/Strong_generating_set) | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q7624555) |
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`20B35`](https://zbmath.org/classification/?q=cc%3A20B35) | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 20B35 'Subgroups of symmetric groups'; the match is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`20B35`](https://zbmath.org/classification/?q=cc%3A20B35) Subgroups of symmetric groups | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 20B35 'Subgroups of symmetric groups'; the match is a classification judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

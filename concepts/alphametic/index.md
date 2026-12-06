@@ -27,12 +27,24 @@ A puzzle in which letters stand for distinct digits making a word sum true (SEND
 
 ## Neighbourhood
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f2.textxt:126`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-126) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 104, in answer 22 | math | Answer 22 (radix b versus b+1 alphametics): the counterexample becomes X + X = XY. | (observed) |
+| [`err4f2.textxt:127`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-127) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 105, new sentence for end of answer 27 | new-text | Answer 27 (five-letter pure additive alphametics) adds two further examples credited to Brown, Szabo and Trowbridge. | (observed) |
+| [`err4f2.textxt:128`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-128) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 105, new paragraph for answer 31 | new-text | Answer 31 gains part (b), solved by Algorithm X; Volume 4A only. | (observed) |
+| [`err4f2.textxt:130`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-130) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 106, line 1 of answer 34 | answer | Answer 34 (EVEN + ODD + PRIME): the doubly true sum is shown term by term. | (observed) |
+| [`err4f2.textxt:57`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-57) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 67, replacement for exercise 31 in Volume 4A | exercise | Exercise 31 (Yoshigahara's fraction puzzle) gains a part (b) on digit strings whose prefixes are divisible by their lengths; Volume 4A only. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Verbal_arithmetic`](https://en.wikipedia.org/wiki/Verbal_arithmetic) | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q1332573); title and scope judgement |
 | [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q1332573`](https://www.wikidata.org/wiki/Q1332573) | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Verbal_arithmetic; title and scope judgement |
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`00A08`](https://zbmath.org/classification/?q=cc%3A00A08) | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 00A08 'Recreational mathematics'; the match is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`00A08`](https://zbmath.org/classification/?q=cc%3A00A08) Recreational mathematics | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 00A08 'Recreational mathematics'; the match is a classification judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

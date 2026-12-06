@@ -67,10 +67,21 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f2.textxt:103`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-103) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 95, replacement for lines 1--3 of answer 96 | answer | Answer 96(a) rewritten: recurrences for the numbers of R, D and S coroutines, solved as S_n = 2^{floor(lg n)-1}, D_n = S_n - 1, R_n = n - 2S_n, totalling n - 1. | (observed) |
+| [`err4f2.textxt:105`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-105) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 95, replacement for last paragraph of answer 96 | math | Answer 96's last paragraph replaced: no exceptions arise at the end of a run x^n or just after it, so the worst case is 2 floor(lg n) + 2 nu(n) - 3 coroutine activations in all. | (observed) |
+| [`err4f2.textxt:28`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-28) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 24, line $-10$ | wording | The two cycles consumed by separate coroutines in the recursive de Bruijn construction "may be" identical rather than "are". | (observed) |
+| [`err4f2.textxt:42`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-42) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 37, replacement for lines 1--4 of exercise 96 | exercise | Exercise 96 restated: coroutines R, D and S build a de Bruijn cycle with S as base case n = 2 and D for even n > 2; part (a) asks how many coroutines of each type; re-rated M28. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) Combinatorics in computer science | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

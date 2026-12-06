@@ -36,6 +36,19 @@ A cyclic listing of all 2^n binary n-tuples in which cyclically consecutive elem
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f2.textxt:90`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-90) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 84, replacement for answers 44--48 | new-text | Answers 44-48 replaced to match the new exercises: matchings from Gray cycles, the Feder-Subi construction and its count, Information Processing Letters 109 (2009), and the bounds n/(4e) <~ d(n)^{1/2^n} <~ n/e. | (observed) |
+| [`err4f2.textxt:92`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-92) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 85, new answer | new-text | New answer 55: any perfect matching of K_{2^n} extends by a matching of the n-cube to a Hamiltonian cycle, in O(2^n) steps (Fink 2007). | (observed) |
+| [`err4f2.textxt:93`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-93) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 86, last line of answer 59 | math | Answer 59 (nonlocal Gray cycles): the four-element window is v_k..v_{k+3}, not v_{k-1}..v_{k+2}. | (observed) |
+| [`err4f2.textxt:21`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-21) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 13, line $-7$ | cross-ref | Reference to the exercise on the unknown exact number of Gray cycles changes from 45 to 47, following the renumbering by entry 38. | (observed) |
+| [`err4f2.textxt:38`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-38) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 33, replacement for exercises 44--48 | new-exercise | Exercises 44-48 replaced: d(n) bounded by matchings of the n-cube; the Feder-Subi (2009) construction of many Gray cycles in the (4r+2)-cube; its extension to (kr+2)-cubes; asymptotics of d(n)^{1/2^n}, the last as a research problem rated HM48. | (observed) |
+| [`err4f2.textxt:40`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-40) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 33, new rating for exercise 55 | exercise | Exercise 55 (Ruskey and Savage's question on extending matchings of the n-cube to Gray cycles) is re-rated from 47 to 35; new answer 55 (entry 92) cites Fink (2007). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
@@ -43,6 +56,6 @@ Outgoing relations (→) are recorded in this concept's record; incoming ones (�
 | [OEIS](https://spin-arb.github.io/knuth-fascicles/classifications/oeis/) | [`A003042`](https://oeis.org/A003042) | related | (observed) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row A003042; counts directed n-cube Hamiltonian cycles; the entry cites TAOCP 7.2.1.1 and its a(4) = 2688 equals d(4) in pf2a p.13 = v4f2 p.13 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) |
 | [OEIS](https://spin-arb.github.io/knuth-fascicles/classifications/oeis/) | [`A066037`](https://oeis.org/A066037) | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row A066037; undirected count, half of A003042 |
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Hypercube_graph`](https://en.wikipedia.org/wiki/Hypercube_graph) | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q958394); Gray cycles are its Hamiltonian cycles |
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05C45`](https://zbmath.org/classification/?q=cc%3A05C45) | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05C45`](https://zbmath.org/classification/?q=cc%3A05C45) Eulerian and Hamiltonian graphs | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

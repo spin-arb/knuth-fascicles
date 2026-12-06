@@ -29,11 +29,25 @@ Listings of all partitions of n in which each step adds 1 to one part and subtra
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Exercises
+
+Exercises that the inventory's exercise-semantics records link to this concept, with what each asks. Problems and results are summarised on the exercise pages, in the inventory's own words.
+
+| Exercise | Link | Task | Standing |
+|---|---|---|---|
+| pf3b [§7.2.1.4 exercise 59](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-59-about) | concerns | characterise, compute | (observed) |
+| pf3b [§7.2.1.4 exercise 60](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-60-about) | concerns | construct | (observed) |
+| pf3b [§7.2.1.4 exercise 61](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-61-about) | concerns | design | (observed) |
+| pf3b [§7.2.1.4 exercise 62](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-62-about) | concerns | open problem | (observed) |
+| pf3b [§7.2.1.4 exercise 63](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-63-about) | concerns | open problem | (observed) |
+| pf3b [§7.2.1.4 exercise 64](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-64-about) | concerns | design | (provisional) |
+| pf3b [§7.2.1.4 exercise 65](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-65-about) | uses | design | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [OEIS](https://spin-arb.github.io/knuth-fascicles/classifications/oeis/) | [`A095988`](https://oeis.org/A095988) | related | (observed) | oeis.org A095988 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); number of Gray codes for partitions of n; data 52, 652, 298896, 2291100484 for n = 7..10 agree with pf3b p.15 |
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05A17`](https://zbmath.org/classification/?q=cc%3A05A17) | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05A17`](https://zbmath.org/classification/?q=cc%3A05A17) Combinatorial aspects of partitions of integers | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

@@ -34,10 +34,20 @@ Visits in lexicographic order only the permutations all of whose prefixes pass g
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f2.textxt:128`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-128) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 105, new paragraph for answer 31 | new-text | Answer 31 gains part (b), solved by Algorithm X; Volume 4A only. | (observed) |
+| [`err4f2.textxt:134`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-134) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 107, line 2 of answer 45 | math | Answer 45(b): the permutation visited by Algorithm X for the revised indices is 273914568. | (observed) |
+| [`err4f2.textxt:58`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-58) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 68, line 2 of exercise 45 | exercise | Exercise 45(b)'s index sequence u_1..u_9 for Algorithm X is replaced by 161800000. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) Combinatorics in computer science | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

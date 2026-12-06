@@ -42,4 +42,4 @@ Wolfram MathWorld: an encyclopedia of mathematics.
 |---|---|---|---|---|
 | [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/concepts/weak-component/) | mathematical-object | related | (observed) | https://mathworld.wolfram.com/WeaklyConnectedComponent.html read 2026-12-04 (page description): MathWorld's weakly connected component uses undirected paths, which Knuth explicitly distinguishes as 'undirected components' (pf12a p.11); not the same notion |
 
-No label is shown for a code unless the inventory records one from the authority's pinned file; none is pinned yet.
+No label is shown for a code unless the inventory records one from the authority's pinned file; none is pinned yet for this scheme.

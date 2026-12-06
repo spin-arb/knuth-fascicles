@@ -48,8 +48,8 @@ Outgoing relations (â†’) are recorded in this concept's record; incoming ones (â
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05C45`](https://zbmath.org/classification/?q=cc%3A05C45) | broader external class | (provisional) | classification judgement; verify against a pinned MSC2020 file |
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05C85`](https://zbmath.org/classification/?q=cc%3A05C85) | related | (provisional) | classification judgement; verify against a pinned MSC2020 file |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05C45`](https://zbmath.org/classification/?q=cc%3A05C45) Eulerian and Hamiltonian graphs | broader external class | (provisional) | classification judgement; verify against a pinned MSC2020 file |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05C85`](https://zbmath.org/classification/?q=cc%3A05C85) Graph algorithms (graph-theoretic aspects) | related | (provisional) | classification judgement; verify against a pinned MSC2020 file |
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Hamiltonian_path_problem`](https://en.wikipedia.org/wiki/Hamiltonian_path_problem) | close match | (provisional) | title judgement; verify the article exists and matches |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

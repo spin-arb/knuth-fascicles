@@ -35,12 +35,33 @@ Orderings of all n-tuples with 0 <= a_j < m_j in which one component changes by 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Exercises
+
+Exercises that the inventory's exercise-semantics records link to this concept, with what each asks. Problems and results are summarised on the exercise pages, in the inventory's own words.
+
+| Exercise | Link | Task | Standing |
+|---|---|---|---|
+| pf3b [§7.2.1.4 exercise 65](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-65-about) | uses | design | (provisional) |
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f2.textxt:79`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-79) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 80, last line of answer 25 | bibliography | Answer 25 extended: the analogous bound ceil(m^t/(m^2-1)) for modular m-ary Gray codes, also for reflected ones when m is even, with van Zanten and Suparta (2003) references. | (observed) |
+| [`err4f2.textxt:99`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-99) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 90, line 3 of answer 78 | math | Answer 78 (reflected mixed-radix conversion formulas): condition b_j < m_j corrected to b_j < m_j - 1. | (observed) |
+| [`err4f2.textxt:100`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-100) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 93, line 6 of answer 87 | math | Answer 87 (infinite Gray code on integer n-tuples): the boustrophedon product term is reversed (superscript R). | (observed) |
+| [`err4f2.textxt:23`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-23) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 18, line $-6$ | wording | with coordinates becomes "with integer components" in the opening of the nonbinary Gray codes discussion. | (observed) |
+| [`err4f2.textxt:24`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-24) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 19, line 4 | wording | coordinate becomes "component" (decimal odometer analogy of the reflected Gray code). | (observed) |
+| [`err4f2.textxt:41`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-41) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 36, in exercise 85 | notation | Exercise 85 (Richards' product of string sequences): the product symbol becomes Knuth's boustrophedon-product sign; answers 85-87 change with it. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Gray_code`](https://en.wikipedia.org/wiki/Gray_code) | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q332772); its n-ary section |
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Mixed_radix`](https://en.wikipedia.org/wiki/Mixed_radix) | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q6884002) |
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) Combinatorics in computer science | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

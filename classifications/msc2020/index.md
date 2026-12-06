@@ -6,9 +6,9 @@ Source page: https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/
 
 Mathematics Subject Classification 2020, the subject classification of zbMATH Open and MathSciNet: a hierarchy of research subjects.
 
-## 00A08
+## 00A08 Recreational mathematics
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A00A08](https://zbmath.org/classification/?q=cc%3A00A08)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A00A08](https://zbmath.org/classification/?q=cc%3A00A08); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -45,9 +45,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A03B35](https://zbmat
 |---|---|---|---|---|
 | [Resolution (inference rule on clauses)](https://spin-arb.github.io/knuth-fascicles/concepts/resolution-rule/) | technique | related | (provisional) | code and label 'Mechanization of proofs and logical operations' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 03B50
+## 03B50 Many-valued logic
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A03B50](https://zbmath.org/classification/?q=cc%3A03B50)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A03B50](https://zbmath.org/classification/?q=cc%3A03B50); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -66,9 +66,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A03F20](https://zbmat
 | [Theorem 7.2.2.2G (learned clauses form a certificate of unsatisfiability)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2g/) | theorem | related | (provisional) | code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Theorem 7.2.2.2R (refutation trees for 'no maximal element' need 2^(m-1) - 1 steps)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2r/) | theorem | broader external class | (provisional) | code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 05A05
+## 05A05 Permutations, words, matrices
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05A05](https://zbmath.org/classification/?q=cc%3A05A05)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05A05](https://zbmath.org/classification/?q=cc%3A05A05); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -85,9 +85,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05A05](https://zbmat
 | [Theorem K (permutation-matrix function needs large BDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4k/) | theorem | related | (provisional) | code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Universal cycle of permutations](https://spin-arb.github.io/knuth-fascicles/concepts/universal-cycle-of-permutations/) | mathematical-object | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 05A05 'Permutations, words, matrices'; the match is a classification judgement |
 
-## 05A10
+## 05A10 Factorials, binomial coefficients, combinatorial functions
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05A10](https://zbmath.org/classification/?q=cc%3A05A10)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05A10](https://zbmath.org/classification/?q=cc%3A05A10); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -96,9 +96,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05A10](https://zbmat
 | [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/concepts/combinatorial-number-system/) | notation | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
 | [Theorem 7.2.1.3L (rank of a combination in lexicographic order)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3l/) | theorem | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
 
-## 05A15
+## 05A15 Exact enumeration problems, generating functions
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05A15](https://zbmath.org/classification/?q=cc%3A05A15)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05A15](https://zbmath.org/classification/?q=cc%3A05A15); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -118,9 +118,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05A15](https://zbmat
 | [Transfer-matrix method](https://spin-arb.github.io/knuth-fascicles/concepts/transfer-matrix-method/) | technique | broader external class | (provisional) | classification judgement; verify against a pinned MSC2020 file |
 | [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/) | data-structure | related | (provisional) | code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 05A16
+## 05A16 Asymptotic enumeration
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05A16](https://zbmath.org/classification/?q=cc%3A05A16)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05A16](https://zbmath.org/classification/?q=cc%3A05A16); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -128,9 +128,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05A16](https://zbmat
 | [Theorem 7.2.1.4E (Erdos-Lehner distribution of the number of parts)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4e/) | theorem | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
 | [Worm walk (depth sequence) of a forest](https://spin-arb.github.io/knuth-fascicles/concepts/worm-walk/) | mathematical-object | related | (provisional) | code and label 'Asymptotic enumeration' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 05A17
+## 05A17 Combinatorial aspects of partitions of integers
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05A17](https://zbmath.org/classification/?q=cc%3A05A17)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05A17](https://zbmath.org/classification/?q=cc%3A05A17); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -147,9 +147,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05A17](https://zbmat
 | [Theorem 7.2.1.4C (Cauchy's formula for doubly bounded partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4c/) | theorem | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
 | [Theorem 7.2.1.4S (Savage's Gray paths for partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4s/) | theorem | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
 
-## 05A18
+## 05A18 Partitions of sets
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05A18](https://zbmath.org/classification/?q=cc%3A05A18)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05A18](https://zbmath.org/classification/?q=cc%3A05A18); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -170,25 +170,25 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05A19](https://zbmat
 |---|---|---|---|---|
 | [Raney's cycle lemma](https://spin-arb.github.io/knuth-fascicles/concepts/raney-cycle-lemma/) | theorem | broader external class | (provisional) | code and label 'Combinatorial identities, bijective combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 05A30
+## 05A30 \(q\)-calculus and related topics
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05A30](https://zbmath.org/classification/?q=cc%3A05A30)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05A30](https://zbmath.org/classification/?q=cc%3A05A30); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Theorem 7.2.1.4C (Cauchy's formula for doubly bounded partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4c/) | theorem | related | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement (q-binomial coefficients) |
 
-## 05B15
+## 05B15 Orthogonal arrays, Latin squares, Room squares
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05B15](https://zbmath.org/classification/?q=cc%3A05B15)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05B15](https://zbmath.org/classification/?q=cc%3A05B15); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/) | puzzle | broader external class | (provisional) | code and label 'Orthogonal arrays, Latin squares, Room squares' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement |
 
-## 05B40
+## 05B40 Combinatorial aspects of packing and covering
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05B40](https://zbmath.org/classification/?q=cc%3A05B40)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05B40](https://zbmath.org/classification/?q=cc%3A05B40); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -201,9 +201,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05B40](https://zbmat
 | [Primary and secondary items](https://spin-arb.github.io/knuth-fascicles/concepts/primary-and-secondary-items/) | technique | broader external class | (provisional) | code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement |
 | [Theorem 7.2.2.1S (strong solutions exist)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-1s/) | theorem | broader external class | (provisional) | code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement |
 
-## 05B45
+## 05B45 Combinatorial aspects of tessellation and tiling problems
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05B45](https://zbmath.org/classification/?q=cc%3A05B45)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05B45](https://zbmath.org/classification/?q=cc%3A05B45); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -211,9 +211,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05B45](https://zbmat
 | [Pentagrid (right-angled pentagon tiling of the hyperbolic plane)](https://spin-arb.github.io/knuth-fascicles/concepts/pentagrid/) | mathematical-object | related | (provisional) | code and label 'Combinatorial aspects of tessellation and tiling problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Polyominoes (and their packing as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/) | mathematical-object | related | (provisional) | code and label 'Combinatorial aspects of tessellation and tiling problems' verified in the pinned MSC_2020.csv; placement is a classification judgement |
 
-## 05B50
+## 05B50 Polyominoes
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05B50](https://zbmath.org/classification/?q=cc%3A05B50)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05B50](https://zbmath.org/classification/?q=cc%3A05B50); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -221,9 +221,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05B50](https://zbmat
 | [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/) | mathematical-object | broader external class | (provisional) | code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement |
 | [Polyominoes (and their packing as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/) | mathematical-object | broader external class | (provisional) | code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); the class is named for this object but classifies research on it, so broadMatch; a classification judgement |
 
-## 05C05
+## 05C05 Trees
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05C05](https://zbmath.org/classification/?q=cc%3A05C05)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05C05](https://zbmath.org/classification/?q=cc%3A05C05); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -259,9 +259,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05C12](https://zbmat
 | [Theorem C (convex hulls in a median graph)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1c/) | theorem | related | (provisional) | code and label 'Distance in graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
 | [Theorem G (median algebras are connected median graphs)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1g/) | theorem | related | (provisional) | code and label 'Distance in graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
 
-## 05C20
+## 05C20 Directed graphs (digraphs), tournaments
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05C20](https://zbmath.org/classification/?q=cc%3A05C20)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05C20](https://zbmath.org/classification/?q=cc%3A05C20); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -270,9 +270,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05C20](https://zbmat
 | [Theorem K (2SAT via strong components)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1k/) | theorem | related | (provisional) | code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
 | [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/concepts/weak-component/) | mathematical-object | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C20 Directed graphs (digraphs), tournaments |
 
-## 05C25
+## 05C25 Graphs and abstract algebra (groups, rings, fields, etc.)
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05C25](https://zbmath.org/classification/?q=cc%3A05C25)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05C25](https://zbmath.org/classification/?q=cc%3A05C25); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -288,17 +288,17 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05C30](https://zbmat
 | [Oriented forests and trees (unordered rooted)](https://spin-arb.github.io/knuth-fascicles/concepts/oriented-forest/) | mathematical-object | related | (provisional) | code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/concepts/spanning-tree/) | mathematical-object | broader external class | (provisional) | code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 05C38
+## 05C38 Paths and cycles
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05C38](https://zbmath.org/classification/?q=cc%3A05C38)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05C38](https://zbmath.org/classification/?q=cc%3A05C38); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Reachability problem in a digraph](https://spin-arb.github.io/knuth-fascicles/concepts/reachability-problem/) | problem | related | (provisional) | code and label 'Paths and cycles' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 05C40
+## 05C40 Connectivity
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05C40](https://zbmath.org/classification/?q=cc%3A05C40)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05C40](https://zbmath.org/classification/?q=cc%3A05C40); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -314,9 +314,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05C40](https://zbmat
 | [Theorem 7.4.1.2T (LOW = PRE identifies a sink-component leader)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-4-1-2t/) | theorem | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity |
 | [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/concepts/weak-component/) | mathematical-object | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity |
 
-## 05C45
+## 05C45 Eulerian and Hamiltonian graphs
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05C45](https://zbmath.org/classification/?q=cc%3A05C45)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05C45](https://zbmath.org/classification/?q=cc%3A05C45); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -354,17 +354,17 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05C60](https://zbmat
 |---|---|---|---|---|
 | [Theorem F (median labels are retracts by comparator-inverter networks)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1f/) | theorem | related | (provisional) | code and label 'Isomorphism problems in graph theory (reconstruction conjecture, etc.) and homomorphisms (subgraph embedding, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
 
-## 05C69
+## 05C69 Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05C69](https://zbmath.org/classification/?q=cc%3A05C69)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05C69](https://zbmath.org/classification/?q=cc%3A05C69); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Moody-Hollis bitwise maximal-clique algorithm](https://spin-arb.github.io/knuth-fascicles/concepts/moody-hollis-maximal-cliques/) | algorithm | related | (provisional) | code and label 'Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 05C70
+## 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05C70](https://zbmath.org/classification/?q=cc%3A05C70)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05C70](https://zbmath.org/classification/?q=cc%3A05C70); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -402,9 +402,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05C80](https://zbmat
 | [Theorem 7.2.2.2C (the 2SAT threshold is 1)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2c/) | theorem | related | (provisional) | code and label 'Random graphs (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Uniformly random binary trees and forests: shape](https://spin-arb.github.io/knuth-fascicles/concepts/random-binary-tree/) | mathematical-object | related | (provisional) | code and label 'Random graphs (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 05C85
+## 05C85 Graph algorithms (graph-theoretic aspects)
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05C85](https://zbmath.org/classification/?q=cc%3A05C85)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05C85](https://zbmath.org/classification/?q=cc%3A05C85); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -427,9 +427,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05C85](https://zbmat
 | [Theorem 7.4.1.2D (classifying nontree arcs by PRE and POST)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-4-1-2d/) | theorem | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects) |
 | [Theorem 7.4.1.2T (LOW = PRE identifies a sink-component leader)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-4-1-2t/) | theorem | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects) |
 
-## 05D05
+## 05D05 Extremal set theory
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05D05](https://zbmath.org/classification/?q=cc%3A05D05)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05D05](https://zbmath.org/classification/?q=cc%3A05D05); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -440,9 +440,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05D05](https://zbmat
 | [Theorem 7.2.1.3M (Macaulay's theorem for multicombinations)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3m/) | theorem | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
 | [Theorem 7.2.1.3W (Wang-Wang theorem on the discrete torus)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3w/) | theorem | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
 
-## 05D15
+## 05D15 Transversal (matching) theory
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A05D15](https://zbmath.org/classification/?q=cc%3A05D15)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A05D15](https://zbmath.org/classification/?q=cc%3A05D15); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -457,9 +457,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A05E18](https://zbmat
 |---|---|---|---|---|
 | [Counting Boolean functions by class (Tables 3-5)](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-function-classification/) | mathematical-object | related | (provisional) | code and label 'Group actions on combinatorial structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
 
-## 06A07
+## 06A07 Combinatorics of partially ordered sets
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A06A07](https://zbmath.org/classification/?q=cc%3A06A07)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A06A07](https://zbmath.org/classification/?q=cc%3A06A07); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -488,9 +488,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A06D05](https://zbmat
 |---|---|---|---|---|
 | [Stanley lattice of forests](https://spin-arb.github.io/knuth-fascicles/concepts/stanley-lattice/) | mathematical-object | broader external class | (provisional) | code and label 'Structure and representation theory of distributive lattices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 06E30
+## 06E30 Boolean functions
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A06E30](https://zbmath.org/classification/?q=cc%3A06E30)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A06E30](https://zbmath.org/classification/?q=cc%3A06E30); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -564,9 +564,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A08A62](https://zbmat
 | [Median graphs](https://spin-arb.github.io/knuth-fascicles/concepts/median-graph/) | mathematical-object | related | (provisional) | code and label 'Finitary algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
 | [Theorem G (median algebras are connected median graphs)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1g/) | theorem | related | (provisional) | code and label 'Finitary algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
 
-## 11A63
+## 11A63 Radix representation; digital problems
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A11A63](https://zbmath.org/classification/?q=cc%3A11A63)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A11A63](https://zbmath.org/classification/?q=cc%3A11A63); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -579,25 +579,25 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A11A63](https://zbmat
 | [Theorem B (normalized trial-quotient error)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/) | theorem | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) 'Radix representation; digital problems'; subject match is editorial |
 | [Two-leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/) | technique | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:) 'Radix representation; digital problems'; subject match is editorial |
 
-## 11A67
+## 11A67 Other number representations
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A11A67](https://zbmath.org/classification/?q=cc%3A11A67)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A11A67](https://zbmath.org/classification/?q=cc%3A11A67); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [NegaFibonacci number system](https://spin-arb.github.io/knuth-fascicles/concepts/negafibonacci-number-system/) | notation | broader external class | (provisional) | code and label 'Other number representations' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 11B39
+## 11B39 Fibonacci and Lucas numbers and polynomials and generalizations
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A11B39](https://zbmath.org/classification/?q=cc%3A11B39)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A11B39](https://zbmath.org/classification/?q=cc%3A11B39); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [NegaFibonacci number system](https://spin-arb.github.io/knuth-fascicles/concepts/negafibonacci-number-system/) | notation | related | (provisional) | code and label 'Fibonacci and Lucas numbers and polynomials and generalizations' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 11B73
+## 11B73 Bell and Stirling numbers
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A11B73](https://zbmath.org/classification/?q=cc%3A11B73)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A11B73](https://zbmath.org/classification/?q=cc%3A11B73); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -612,41 +612,41 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A11B83](https://zbmat
 |---|---|---|---|---|
 | [Catalan numbers C_n](https://spin-arb.github.io/knuth-fascicles/concepts/catalan-number/) | sequence | broader external class | (provisional) | code and label 'Special sequences and polynomials' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 11D88
+## 11D88 \(p\)-adic and power series fields
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A11D88](https://zbmath.org/classification/?q=cc%3A11D88)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A11D88](https://zbmath.org/classification/?q=cc%3A11D88); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [2-adic integers (as the domain of bitwise arithmetic)](https://spin-arb.github.io/knuth-fascicles/concepts/two-adic-integers/) | mathematical-object | related | (provisional) | code and label '\(p\)-adic and power series fields' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 11E95
+## 11E95 \(p\)-adic theory
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A11E95](https://zbmath.org/classification/?q=cc%3A11E95)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A11E95](https://zbmath.org/classification/?q=cc%3A11E95); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [2-adic integers (as the domain of bitwise arithmetic)](https://spin-arb.github.io/knuth-fascicles/concepts/two-adic-integers/) | mathematical-object | related | (provisional) | code and label '\(p\)-adic theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 11F20
+## 11F20 Dedekind eta function, Dedekind sums
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A11F20](https://zbmath.org/classification/?q=cc%3A11F20)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A11F20](https://zbmath.org/classification/?q=cc%3A11F20); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Theorem 7.2.1.4D (Dedekind's functional equation for P(z))](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4d/) | theorem | related | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
 
-## 11P81
+## 11P81 Elementary theory of partitions
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A11P81](https://zbmath.org/classification/?q=cc%3A11P81)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A11P81](https://zbmath.org/classification/?q=cc%3A11P81); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/) | mathematical-object | broader external class | (observed) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; label names the elementary theory of partitions |
 
-## 11P82
+## 11P82 Analytic theory of partitions
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A11P82](https://zbmath.org/classification/?q=cc%3A11P82)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A11P82](https://zbmath.org/classification/?q=cc%3A11P82); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -654,17 +654,17 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A11P82](https://zbmat
 | [Theorem 7.2.1.4D (Dedekind's functional equation for P(z))](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4d/) | theorem | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
 | [Theorem 7.2.1.4E (Erdos-Lehner distribution of the number of parts)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4e/) | theorem | related | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
 
-## 11P84
+## 11P84 Partition identities; identities of Rogers-Ramanujan type
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A11P84](https://zbmath.org/classification/?q=cc%3A11P84)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A11P84](https://zbmath.org/classification/?q=cc%3A11P84); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Euler's pentagonal number theorem](https://spin-arb.github.io/knuth-fascicles/concepts/pentagonal-number-theorem/) | theorem | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement (partition identities) |
 
-## 12E20
+## 12E20 Finite fields (field-theoretic aspects)
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A12E20](https://zbmath.org/classification/?q=cc%3A12E20)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A12E20](https://zbmath.org/classification/?q=cc%3A12E20); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -679,33 +679,33 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A16Y60](https://zbmat
 |---|---|---|---|---|
 | [Bottom-up BDD evaluation over a distributive algebra (fully elaborated truth table)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-semiring-evaluation/) | technique | related | (provisional) | code and label 'Semirings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 20B35
+## 20B35 Subgroups of symmetric groups
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A20B35](https://zbmath.org/classification/?q=cc%3A20B35)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A20B35](https://zbmath.org/classification/?q=cc%3A20B35); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Sims table](https://spin-arb.github.io/knuth-fascicles/concepts/sims-table/) | data-structure | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 20B35 'Subgroups of symmetric groups'; the match is a classification judgement |
 
-## 37B15
+## 37B15 Dynamical aspects of cellular automata
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A37B15](https://zbmath.org/classification/?q=cc%3A37B15)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A37B15](https://zbmath.org/classification/?q=cc%3A37B15); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [3x3 cellular automaton on a bitmap](https://spin-arb.github.io/knuth-fascicles/concepts/cellular-automaton-3x3/) | mathematical-object | related | (provisional) | code and label 'Dynamical aspects of cellular automata' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 42C10
+## 42C10 Fourier series in special orthogonal functions (Legendre polynomials, Walsh functions, etc.)
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A42C10](https://zbmath.org/classification/?q=cc%3A42C10)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A42C10](https://zbmath.org/classification/?q=cc%3A42C10); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Walsh functions](https://spin-arb.github.io/knuth-fascicles/concepts/walsh-function/) | mathematical-object | broader external class | (observed) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 42C10, whose label names Walsh functions |
 
-## 51M10
+## 51M10 Hyperbolic and elliptic geometries (general) and generalizations
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A51M10](https://zbmath.org/classification/?q=cc%3A51M10)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A51M10](https://zbmath.org/classification/?q=cc%3A51M10); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -719,26 +719,26 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A52B05](https://zbmat
 |---|---|---|---|---|
 | [Tamari lattice of forests (and the associahedron)](https://spin-arb.github.io/knuth-fascicles/concepts/tamari-lattice/) | mathematical-object | related | (provisional) | code and label 'Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 52C20
+## 52C20 Tilings in \(2\) dimensions (aspects of discrete geometry)
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A52C20](https://zbmath.org/classification/?q=cc%3A52C20)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A52C20](https://zbmath.org/classification/?q=cc%3A52C20); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Discrete dissections](https://spin-arb.github.io/knuth-fascicles/concepts/discrete-dissection/) | problem | related | (provisional) | classification judgement; verify against a pinned MSC2020 file |
 | [Pentagrid (right-angled pentagon tiling of the hyperbolic plane)](https://spin-arb.github.io/knuth-fascicles/concepts/pentagrid/) | mathematical-object | related | (provisional) | code and label 'Tilings in \(2\) dimensions (aspects of discrete geometry)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 52C22
+## 52C22 Tilings in \(n\) dimensions (aspects of discrete geometry)
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A52C22](https://zbmath.org/classification/?q=cc%3A52C22)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A52C22](https://zbmath.org/classification/?q=cc%3A52C22); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/) | mathematical-object | related | (provisional) | code and label 'Tilings in n dimensions (aspects of discrete geometry)' verified in the pinned MSC_2020.csv; placement is a classification judgement |
 
-## 54H30
+## 54H30 Applications of general topology to computer science (e.g., digital topology, image processing)
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A54H30](https://zbmath.org/classification/?q=cc%3A54H30)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A54H30](https://zbmath.org/classification/?q=cc%3A54H30); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -746,9 +746,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A54H30](https://zbmat
 | [Levialdi shrinking transformation](https://spin-arb.github.io/knuth-fascicles/concepts/levialdi-shrinking/) | algorithm | related | (provisional) | code and label 'Applications of general topology to computer science (e.g., digital topology, image processing)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Surroundedness tree of a bitmap's components](https://spin-arb.github.io/knuth-fascicles/concepts/surroundedness-tree/) | mathematical-object | related | (provisional) | code and label 'Applications of general topology to computer science (e.g., digital topology, image processing)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 60C05
+## 60C05 Combinatorial probability
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A60C05](https://zbmath.org/classification/?q=cc%3A60C05)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A60C05](https://zbmath.org/classification/?q=cc%3A60C05); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -776,9 +776,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A62N05](https://zbmat
 |---|---|---|---|---|
 | [Reliability polynomial (multilinear representation)](https://spin-arb.github.io/knuth-fascicles/concepts/reliability-polynomial/) | mathematical-object | related | (provisional) | code and label 'Reliability and life testing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 65C05
+## 65C05 Monte Carlo methods
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A65C05](https://zbmath.org/classification/?q=cc%3A65C05)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A65C05](https://zbmath.org/classification/?q=cc%3A65C05); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -786,17 +786,17 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A65C05](https://zbmat
 | [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-cost-estimation/) | technique | broader external class | (observed) | MSC2020 'Monte Carlo methods'; code and label verified in [`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv) (msc2020); match strength is our judgement |
 | [Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2e/) | theorem | broader external class | (observed) | MSC2020 'Monte Carlo methods'; code and label verified in [`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv) (msc2020); match strength is our judgement |
 
-## 65D17
+## 65D17 Computer-aided design (modeling of curves and surfaces)
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A65D17](https://zbmath.org/classification/?q=cc%3A65D17)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A65D17](https://zbmath.org/classification/?q=cc%3A65D17); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Squine (quadratic Bezier spline)](https://spin-arb.github.io/knuth-fascicles/concepts/squine/) | mathematical-object | related | (provisional) | code and label 'Computer-aided design (modeling of curves and surfaces)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68M07
+## 68M07 Mathematical problems of computer architecture
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68M07](https://zbmath.org/classification/?q=cc%3A68M07)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68M07](https://zbmath.org/classification/?q=cc%3A68M07); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -805,9 +805,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68M07](https://zbmat
 | [MMIX MOR and MXOR (8x8 Boolean matrix multiplication)](https://spin-arb.github.io/knuth-fascicles/concepts/mor-mxor-instructions/) | machine | related | (provisional) | code and label 'Mathematical problems of computer architecture' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Permutation network P(2n) (Duguid-Le Corre / Benes)](https://spin-arb.github.io/knuth-fascicles/concepts/permutation-network/) | data-structure | related | (provisional) | code and label 'Mathematical problems of computer architecture' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68P05
+## 68P05 Data structures
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68P05](https://zbmath.org/classification/?q=cc%3A68P05)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68P05](https://zbmath.org/classification/?q=cc%3A68P05); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -844,9 +844,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68P05](https://zbmat
 | [Weighted binary search tree optimization](https://spin-arb.github.io/knuth-fascicles/concepts/optimum-binary-search-tree/) | problem | related | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv); label verified in the pinned authority extract; mapping is a judgement |
 | [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/) | data-structure | broader external class | (provisional) | code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68P10
+## 68P10 Searching and sorting
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68P10](https://zbmath.org/classification/?q=cc%3A68P10)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68P10](https://zbmath.org/classification/?q=cc%3A68P10); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -858,17 +858,17 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68P10](https://zbmat
 | [Weighted binary search tree optimization](https://spin-arb.github.io/knuth-fascicles/concepts/optimum-binary-search-tree/) | problem | related | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv); label verified in the pinned authority extract; mapping is a judgement |
 | [Zero-byte test (Mycroft)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-byte-test/) | technique | related | (provisional) | code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68P20
+## 68P20 Information storage and retrieval of data
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68P20](https://zbmath.org/classification/?q=cc%3A68P20)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68P20](https://zbmath.org/classification/?q=cc%3A68P20); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Packing and unpacking of fields ('fractional precision')](https://spin-arb.github.io/knuth-fascicles/concepts/packing-and-unpacking/) | technique | related | (provisional) | code and label 'Information storage and retrieval of data' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68Q06
+## 68Q06 Networks and circuits as models of computation; circuit complexity
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q06](https://zbmath.org/classification/?q=cc%3A68Q06)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q06](https://zbmath.org/classification/?q=cc%3A68Q06); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -890,9 +890,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q06](https://zbmat
 | [Theorem X (Woelfel: the middle bit of multiplication needs exponential BDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4x/) | theorem | related | (provisional) | code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Theorem Y (any product bit with one constant operand has small BDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4y/) | theorem | related | (provisional) | code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68Q17
+## 68Q17 Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q17](https://zbmath.org/classification/?q=cc%3A68Q17)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q17](https://zbmath.org/classification/?q=cc%3A68Q17); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -916,9 +916,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q17](https://zbmat
 | [Theorem U (worst-case BDD size)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4u/) | theorem | related | (provisional) | code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Theorem X (Woelfel: the middle bit of multiplication needs exponential BDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4x/) | theorem | related | (provisional) | code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68Q25
+## 68Q25 Analysis of algorithms and problem complexity
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q25](https://zbmath.org/classification/?q=cc%3A68Q25)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q25](https://zbmath.org/classification/?q=cc%3A68Q25); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -935,9 +935,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q25](https://zbmat
 | [Theorem W (optimal orderings of read-once functions keep subformulas contiguous)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4w/) | theorem | related | (provisional) | code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Theorem Y (any product bit with one constant operand has small BDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4y/) | theorem | related | (provisional) | code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68Q27
+## 68Q27 Parameterized complexity, tractability and kernelization
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q27](https://zbmath.org/classification/?q=cc%3A68Q27)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q27](https://zbmath.org/classification/?q=cc%3A68Q27); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -953,9 +953,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q32](https://zbmat
 | [Algorithm 7.2.1.6H (Learning a monotone Boolean function)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-6h/) | algorithm | broader external class | (provisional) | code and label 'Computational learning theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Monotone Boolean functions](https://spin-arb.github.io/knuth-fascicles/concepts/monotone-boolean-function/) | mathematical-object | related | (provisional) | code and label 'Computational learning theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68Q80
+## 68Q80 Cellular automata (computational aspects)
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q80](https://zbmath.org/classification/?q=cc%3A68Q80)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q80](https://zbmath.org/classification/?q=cc%3A68Q80); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -971,9 +971,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68Q87](https://zbmat
 | [Satisfiability threshold (phase transition of random k-SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/sat-threshold/) | mathematical-object | close match | (provisional) | code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Theorem 7.2.2.2C (the 2SAT threshold is 1)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2c/) | theorem | broader external class | (provisional) | code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68R05
+## 68R05 Combinatorics in computer science
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68R05](https://zbmath.org/classification/?q=cc%3A68R05)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68R05](https://zbmath.org/classification/?q=cc%3A68R05); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -1046,9 +1046,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68R05](https://zbmat
 | [Subcubes of the n-cube (wildcard strings)](https://spin-arb.github.io/knuth-fascicles/concepts/subcube/) | mathematical-object | related | (provisional) | code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
 | [Word rectangles](https://spin-arb.github.io/knuth-fascicles/concepts/word-rectangle/) | puzzle | broader external class | (observed) | MSC2020 'Combinatorics in computer science'; code and label verified in authorities.tsv (msc2020); match strength is our judgement |
 
-## 68R07
+## 68R07 Computational aspects of satisfiability
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68R07](https://zbmath.org/classification/?q=cc%3A68R07)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68R07](https://zbmath.org/classification/?q=cc%3A68R07); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -1082,9 +1082,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68R07](https://zbmat
 | [Unit propagation](https://spin-arb.github.io/knuth-fascicles/concepts/unit-propagation/) | technique | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Watched literals (lazy clause data structure)](https://spin-arb.github.io/knuth-fascicles/concepts/watched-literals/) | data-structure | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68R10
+## 68R10 Graph theory (including graph drawing) in computer science
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68R10](https://zbmath.org/classification/?q=cc%3A68R10)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68R10](https://zbmath.org/classification/?q=cc%3A68R10); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -1095,9 +1095,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68R10](https://zbmat
 | [Implication digraph of 2SAT clauses](https://spin-arb.github.io/knuth-fascicles/concepts/implication-digraph/) | mathematical-object | related | (provisional) | code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/) | problem | broader external class | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv) (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science |
 
-## 68R15
+## 68R15 Combinatorics on words
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68R15](https://zbmath.org/classification/?q=cc%3A68R15)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68R15](https://zbmath.org/classification/?q=cc%3A68R15); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -1108,9 +1108,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68R15](https://zbmat
 | [Restricted growth string](https://spin-arb.github.io/knuth-fascicles/concepts/restricted-growth-string/) | notation | related | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
 | [Zead](https://spin-arb.github.io/knuth-fascicles/concepts/zead/) | mathematical-object | related | (provisional) | code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68T20
+## 68T20 Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68T20](https://zbmath.org/classification/?q=cc%3A68T20)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68T20](https://zbmath.org/classification/?q=cc%3A68T20); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -1124,34 +1124,34 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68T20](https://zbmat
 | [Lookahead (for SAT branching)](https://spin-arb.github.io/knuth-fascicles/concepts/lookahead-sat-solving/) | technique | broader external class | (provisional) | code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [MRV heuristic (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/concepts/mrv-heuristic/) | technique | broader external class | (provisional) | code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement |
 
-## 68T45
+## 68T45 Machine vision and scene understanding
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68T45](https://zbmath.org/classification/?q=cc%3A68T45)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68T45](https://zbmath.org/classification/?q=cc%3A68T45); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Guo-Hall thinning automaton](https://spin-arb.github.io/knuth-fascicles/concepts/guo-hall-thinning/) | algorithm | related | (provisional) | code and label 'Machine vision and scene understanding' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68U03
+## 68U03 Computational aspects of digital topology
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68U03](https://zbmath.org/classification/?q=cc%3A68U03)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68U03](https://zbmath.org/classification/?q=cc%3A68U03); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Surroundedness tree of a bitmap's components](https://spin-arb.github.io/knuth-fascicles/concepts/surroundedness-tree/) | mathematical-object | related | (provisional) | code and label 'Computational aspects of digital topology' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68U05
+## 68U05 Computer graphics; computational geometry (digital and algorithmic aspects)
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68U05](https://zbmath.org/classification/?q=cc%3A68U05)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68U05](https://zbmath.org/classification/?q=cc%3A68U05); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Algorithm 7.1.3T (Three-register algorithm for conics)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3t/) | algorithm | broader external class | (provisional) | code and label 'Computer graphics; computational geometry (digital and algorithmic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Filling contours from horizontal edge vectors](https://spin-arb.github.io/knuth-fascicles/concepts/edge-parity-filling/) | technique | related | (provisional) | code and label 'Computer graphics; computational geometry (digital and algorithmic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68U10
+## 68U10 Computing methodologies for image processing
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68U10](https://zbmath.org/classification/?q=cc%3A68U10)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68U10](https://zbmath.org/classification/?q=cc%3A68U10); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -1171,9 +1171,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68V15](https://zbmat
 | [Resolution (inference rule on clauses)](https://spin-arb.github.io/knuth-fascicles/concepts/resolution-rule/) | technique | broader external class | (provisional) | code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Resolution refutation (proof of unsatisfiability by resolution)](https://spin-arb.github.io/knuth-fascicles/concepts/resolution-refutation/) | mathematical-object | related | (provisional) | code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68W01
+## 68W01 General topics in the theory of algorithms
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68W01](https://zbmath.org/classification/?q=cc%3A68W01)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68W01](https://zbmath.org/classification/?q=cc%3A68W01); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -1194,17 +1194,17 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68W01](https://zbmat
 | [Sideways addition nu x (population count)](https://spin-arb.github.io/knuth-fascicles/concepts/sideways-addition/) | mathematical-object | broader external class | (provisional) | code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Zero-byte test (Mycroft)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-byte-test/) | technique | broader external class | (provisional) | code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68W10
+## 68W10 Parallel algorithms in computer science
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68W10](https://zbmath.org/classification/?q=cc%3A68W10)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68W10](https://zbmath.org/classification/?q=cc%3A68W10); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [SWAR: SIMD within a register](https://spin-arb.github.io/knuth-fascicles/concepts/swar/) | technique | related | (provisional) | code and label 'Parallel algorithms in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 68W20
+## 68W20 Randomized algorithms
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68W20](https://zbmath.org/classification/?q=cc%3A68W20)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68W20](https://zbmath.org/classification/?q=cc%3A68W20); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -1214,9 +1214,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A68W20](https://zbmat
 | [Decorated binary trees (Remy's construction)](https://spin-arb.github.io/knuth-fascicles/concepts/decorated-binary-tree/) | mathematical-object | related | (provisional) | code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-cost-estimation/) | technique | broader external class | (observed) | MSC2020 'Randomized algorithms'; code and label verified in authorities.tsv (msc2020); match strength is our judgement |
 
-## 68W40
+## 68W40 Analysis of algorithms
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A68W40](https://zbmath.org/classification/?q=cc%3A68W40)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A68W40](https://zbmath.org/classification/?q=cc%3A68W40); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -1262,9 +1262,9 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A90C05](https://zbmat
 |---|---|---|---|---|
 | [Threshold functions](https://spin-arb.github.io/knuth-fascicles/concepts/threshold-function/) | mathematical-object | related | (provisional) | code and label 'Linear programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
 
-## 90C09
+## 90C09 Boolean programming
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A90C09](https://zbmath.org/classification/?q=cc%3A90C09)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A90C09](https://zbmath.org/classification/?q=cc%3A90C09); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -1273,18 +1273,18 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A90C09](https://zbmat
 | [Linear Boolean programming problem](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-programming-problem/) | problem | close match | (provisional) | code and label 'Boolean programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Minimum-cost exact cover (and min-cost XCC)](https://spin-arb.github.io/knuth-fascicles/concepts/min-cost-exact-cover/) | problem | related | (provisional) | code and label 'Boolean programming' verified in the pinned MSC_2020.csv; placement is a classification judgement |
 
-## 90C10
+## 90C10 Integer programming
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A90C10](https://zbmath.org/classification/?q=cc%3A90C10)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A90C10](https://zbmath.org/classification/?q=cc%3A90C10); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Linear Boolean programming problem](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-programming-problem/) | problem | broader external class | (provisional) | code and label 'Integer programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [Multiple covering with colors (MCC)](https://spin-arb.github.io/knuth-fascicles/concepts/mcc-problem/) | problem | related | (provisional) | code and label 'Integer programming' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; column sums in intervals |
 
-## 90C27
+## 90C27 Combinatorial optimization
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A90C27](https://zbmath.org/classification/?q=cc%3A90C27)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A90C27](https://zbmath.org/classification/?q=cc%3A90C27); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -1301,17 +1301,17 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A90C39](https://zbmat
 |---|---|---|---|---|
 | [Algorithm B (Solutions of maximum weight)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-4b/) | algorithm | related | (provisional) | code and label 'Dynamic programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 90C57
+## 90C57 Polyhedral combinatorics, branch-and-bound, branch-and-cut
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A90C57](https://zbmath.org/classification/?q=cc%3A90C57)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A90C57](https://zbmath.org/classification/?q=cc%3A90C57); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Algorithm 7.2.2.1C$ (min-cost covers)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c-dollar/) | algorithm | related | (provisional) | code and label 'Polyhedral combinatorics, branch-and-bound, branch-and-cut' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement |
 
-## 91A46
+## 91A46 Combinatorial games
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A91A46](https://zbmath.org/classification/?q=cc%3A91A46)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A91A46](https://zbmath.org/classification/?q=cc%3A91A46); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -1329,18 +1329,18 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A92B20](https://zbmat
 |---|---|---|---|---|
 | [Threshold functions](https://spin-arb.github.io/knuth-fascicles/concepts/threshold-function/) | mathematical-object | related | (provisional) | code and label 'Neural networks for/in biological studies, artificial life and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
 
-## 94A45
+## 94A45 Prefix, length-variable, comma-free codes
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A94A45](https://zbmath.org/classification/?q=cc%3A94A45)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A94A45](https://zbmath.org/classification/?q=cc%3A94A45); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Algorithm 7.2.2C (Four-letter commafree codes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2c/) | algorithm | related | (observed) | MSC2020 'Prefix, length-variable, comma-free codes'; code and label verified in [`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv) (msc2020); match strength is our judgement |
 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | mathematical-object | broader external class | (observed) | MSC2020 'Prefix, length-variable, comma-free codes'; code and label verified in [`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv) (msc2020); match strength is our judgement |
 
-## 94A55
+## 94A55 Shift register sequences and sequences over finite alphabets in information and communication theory
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A94A55](https://zbmath.org/classification/?q=cc%3A94A55)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A94A55](https://zbmath.org/classification/?q=cc%3A94A55); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -1348,26 +1348,26 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A94A55](https://zbmat
 | [Algorithm 7.2.1.1S (Generic shift register generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1s/) | algorithm | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 94A55 'Shift register sequences and sequences over finite alphabets in information and communication theory'; the match is a classification judgement |
 | [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/) | mathematical-object | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 94A55 'Shift register sequences and sequences over finite alphabets in information and communication theory'; the match is a classification judgement |
 
-## 94A60
+## 94A60 Cryptography
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A94A60](https://zbmath.org/classification/?q=cc%3A94A60)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A94A60](https://zbmath.org/classification/?q=cc%3A94A60); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [4 x 4-bit S-boxes whose coordinates all have cost 7](https://spin-arb.github.io/knuth-fascicles/concepts/cost-seven-s-box/) | mathematical-object | related | (provisional) | code and label 'Cryptography' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement |
 | [Enigma machine](https://spin-arb.github.io/knuth-fascicles/concepts/enigma-machine/) | machine | broader external class | (provisional) | classification judgement; verify against a pinned MSC2020 file |
 
-## 94B15
+## 94B15 Cyclic codes
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A94B15](https://zbmath.org/classification/?q=cc%3A94B15)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A94B15](https://zbmath.org/classification/?q=cc%3A94B15); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Cyclic redundancy check (CRC-16) by MXOR](https://spin-arb.github.io/knuth-fascicles/concepts/cyclic-redundancy-check/) | algorithm | related | (provisional) | code and label 'Cyclic codes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-## 94B25
+## 94B25 Combinatorial codes
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A94B25](https://zbmath.org/classification/?q=cc%3A94B25)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A94B25](https://zbmath.org/classification/?q=cc%3A94B25); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -1375,17 +1375,17 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A94B25](https://zbmat
 | [Near-perfect (and homogeneous, perfect) schemes for combinations](https://spin-arb.github.io/knuth-fascicles/concepts/near-perfect-combination-scheme/) | mathematical-object | related | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
 | [Revolving-door Gray code for combinations](https://spin-arb.github.io/knuth-fascicles/concepts/revolving-door-gray-code/) | mathematical-object | related | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement (Gray codes are combinatorial codes) |
 
-## 94B50
+## 94B50 Synchronization error-correcting codes
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A94B50](https://zbmath.org/classification/?q=cc%3A94B50)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A94B50](https://zbmath.org/classification/?q=cc%3A94B50); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | mathematical-object | related | (observed) | MSC2020 'Synchronization error-correcting codes'; code and label verified in authorities.tsv (msc2020); match strength is our judgement (Knuth's alias 'self-synchronizing block code') |
 
-## 94C11
+## 94C11 Switching theory, applications of Boolean algebras to circuits and networks
 
-Authority entry: [https://zbmath.org/classification/?q=cc%3A94C11](https://zbmath.org/classification/?q=cc%3A94C11)
+Authority entry: [https://zbmath.org/classification/?q=cc%3A94C11](https://zbmath.org/classification/?q=cc%3A94C11); label from the pinned vocabulary [`inventory/vocabularies/msc2020/codes.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
@@ -1416,4 +1416,4 @@ Authority entry: [https://zbmath.org/classification/?q=cc%3A94C15](https://zbmat
 |---|---|---|---|---|
 | [Series-parallel graphs and their decomposition trees](https://spin-arb.github.io/knuth-fascicles/concepts/series-parallel-graph/) | mathematical-object | related | (provisional) | code and label 'Applications of graph theory to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 
-No label is shown for a code unless the inventory records one from the authority's pinned file; none is pinned yet.
+No label is shown for a code unless the inventory records one from the authority's pinned file ([`inventory/vocabularies/msc2020/`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/README.md)); a code without a label there is not in that file's list of codes the inventory uses.

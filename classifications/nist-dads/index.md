@@ -30,4 +30,4 @@ NIST Dictionary of Algorithms and Data Structures.
 |---|---|---|---|---|
 | [Strong component](https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/) | mathematical-object | exact match | (observed) | https://xlinux.nist.gov/dads/HTML/stronglyConnectedCompo.html read 2026-12-04 (Definition): maximal subgraph in which every vertex is reachable from every other |
 
-No label is shown for a code unless the inventory records one from the authority's pinned file; none is pinned yet.
+No label is shown for a code unless the inventory records one from the authority's pinned file; none is pinned yet for this scheme.

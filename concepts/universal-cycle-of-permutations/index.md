@@ -32,11 +32,23 @@ A permutation analog of a de Bruijn cycle (exercise 111): a cycle of n! symbols 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f2.textxt:154`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-154) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 120, line 5 of answer 111 | cross-ref | Answer 111 (universal cycles of permutations): the theorem cited is 2.3.4.2G, not 2.3.4.2D. | (observed) |
+| [`err4f2.textxt:155`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-155) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 120, line $-2$ of answer 111 | typo | Answer 111: "Eulerian trials" corrected to "Eulerian trails". | (observed) |
+| [`err4f2.textxt:156`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-156) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 120, new answer 112 | new-text | New answer 112: Ruskey and Williams's (2010) recursive sigma/rho construction of explicit universal cycles of permutations, with the n = 4 example. | (observed) |
+| [`err4f2.textxt:157`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-157) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 120, and 121, changes to old answer 112 | answer | The old answer 112 becomes answer 113 (counting universal cycles), shortened by two edits. | (observed) |
+| [`err4f2.textxt:67`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-67) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 75, replacement for exercise 112 | new-exercise | Exercise 112 replaced by Williams's (2007) explicit universal cycles of permutations via Hamiltonian cycles in a two-generator Cayley graph; the old 112 becomes exercise 113 (HM43). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Superpermutation`](https://en.wikipedia.org/wiki/Superpermutation) | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q17048413); a different covering notion; en:Universal_cycle does not exist |
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05A05`](https://zbmath.org/classification/?q=cc%3A05A05) | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 05A05 'Permutations, words, matrices'; the match is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05A05`](https://zbmath.org/classification/?q=cc%3A05A05) Permutations, words, matrices | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 05A05 'Permutations, words, matrices'; the match is a classification judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

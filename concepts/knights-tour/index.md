@@ -35,11 +35,20 @@ A Hamiltonian path or cycle in the graph of knight moves on a board; 7.2.2.4 tre
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f2.textxt:144`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-144) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 113, last line of answer 76 | math | Answer 76 (toroidal knight's tours): summation range k = 1..d-1 corrected to k = 0..d. | (observed) |
+| [`err4f2.textxt:65`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-65) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 72, line 3 of exercise 76 | notation | Exercise 76 (northeasterly knight's tour on a torus): the step relation is a congruence, not an equality. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`00A08`](https://zbmath.org/classification/?q=cc%3A00A08) | broader external class | (provisional) | classification judgement; verify against a pinned MSC2020 file |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`00A08`](https://zbmath.org/classification/?q=cc%3A00A08) Recreational mathematics | broader external class | (provisional) | classification judgement; verify against a pinned MSC2020 file |
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Knight's_tour`](https://en.wikipedia.org/wiki/Knight's_tour) | exact match | (provisional) | title judgement; verify the article exists and matches |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

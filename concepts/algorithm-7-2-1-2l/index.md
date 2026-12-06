@@ -35,11 +35,25 @@ Visits all permutations of a multiset in lexicographic order by finding the righ
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f2.textxt:113`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-113) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 101, in step L2.2$@'$ of answer 1 | algorithm | Step L2.2' of the streamlined Algorithm L in answer 1 restated as a while loop. | (observed) |
+| [`err4f2.textxt:114`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-114) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 101, line 13 of answer 1 | math | Answer 1: the reversed segment is a_{j+2}..a_{n-1}, not a_{j+1}..a_{n-1}. | (observed) |
+| [`err4f2.textxt:115`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-115) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 101, in step L4.1$'$ of answer 1 | algorithm | Step L4.1' of answer 1 restated as a while loop. | (observed) |
+| [`err4f2.textxt:116`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-116) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 101, in answer 2 | notation | The reverse-colex variant of Algorithm L in answer 2 has steps renamed L1-L4 to M1-M4. | (observed) |
+| [`err4f2.textxt:118`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-118) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 102, line 2 of answer 6(b) | math | Answer 6(b) (comparisons in Algorithm L on multisets): the Iverson bracket is [n_l > n'_l], not <. | (observed) |
+| [`err4f2.textxt:119`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-119) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 102, replacement for line 2 of answer 7 | math | Answer 7: line 2's expansion of the mean comparison count is replaced by a corrected series. | (observed) |
+| [`err4f2.textxt:45`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-45) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 39, or 40, in step L4 | algorithm | Step L4's reversal loop is restated as a while loop. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Permutation#Generation_in_lexicographic_order`](https://en.wikipedia.org/wiki/Permutation#Generation_in_lexicographic_order) | close match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) article Permutation (Wikidata Q161519); section anchor not machine-checked |
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) Combinatorics in computer science | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

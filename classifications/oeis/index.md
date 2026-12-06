@@ -503,4 +503,4 @@ Authority entry: [https://oeis.org/A319284](https://oeis.org/A319284)
 | [Backtrack tree (search tree) and its profile](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-tree/) | mathematical-object | related | (observed) | profiles of the n-queens backtrack tree; pinned in authorities.tsv (oeis) |
 | [n queens problem](https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/) | problem | related | (observed) | profiles of the n-queens backtrack tree (triangle); cites pre-fascicle 5B; pinned in authorities.tsv (oeis) |
 
-No label is shown for a code unless the inventory records one from the authority's pinned file; none is pinned yet.
+No label is shown for a code unless the inventory records one from the authority's pinned file; none is pinned yet for this scheme.

@@ -35,12 +35,29 @@ Visits all permutations of n distinct elements by single adjacent interchanges, 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f2.textxt:121`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-121) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 103, line 1 of answer 11 | math | Answer 11 (step counts of Algorithm P): one count is n! - 1, not n!. | (observed) |
+| [`err4f2.textxt:122`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-122) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 103, in answer 15 | math | Answer 15 (Johnson: offset s <= 2 in Algorithm P): b_k becomes b_{n-k}, and the bound k <= m becomes k <= n. | (observed) |
+| [`err4f2.textxt:123`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-123) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 103, line 6 of answer 17 | math | Answer 17 (Algorithm P with inverses): the direction variable is o_j, not d_j. | (observed) |
+| [`err4f2.textxt:124`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-124) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 104, in step Q3 of answer 17 | algorithm | Step Q3 of answer 17 restated as a while loop. | (observed) |
+| [`err4f2.textxt:138`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-138) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 111, in leftmost column of the display | math | Answer 69: one permutation in the left column of the display is 15432, not 15342. | (observed) |
+| [`err4f2.textxt:139`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-139) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 111, replacement for bottom line of answer 69 | bibliography | Answer 69's closing reference is replaced by Discrete Mathematics 309 (2009). | (observed) |
+| [`err4f2.textxt:47`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-47) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 43, line $-21$ | wording | Algorithm P is viewed from a "musical" standpoint only (dropping "or mathematical"). | (observed) |
+| [`err4f2.textxt:59`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-59) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 70, lines $-3$ and $-2$ | math | Step Z1 of exercise 69's three-involution generator restricts the initial a_j assignments to j >= 1. | (observed) |
+| [`err4f2.textxt:60`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-60) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 71, replacement for line 8 | math | Step Z2 of exercise 69: the formulas recovering the two elements just swapped by Algorithm P's step P5 exchange their bracketed o_j conditions. | (observed) |
+| [`err4f2.textxt:61`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-61) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 71, last line of exercise 69 | algorithm | Exercise 69: step Z4 must terminate when A_1..A_n reaches n..1. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Steinhaus–Johnson–Trotter_algorithm`](https://en.wikipedia.org/wiki/Steinhaus–Johnson–Trotter_algorithm) | close match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q4925248); title and scope judgement |
 | [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q4925248`](https://www.wikidata.org/wiki/Q4925248) | close match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Steinhaus–Johnson–Trotter_algorithm; title and scope judgement |
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) Combinatorics in computer science | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
