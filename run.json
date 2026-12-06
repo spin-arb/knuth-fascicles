@@ -1,15 +1,15 @@
 {
-  "archived": 4,
+  "archived": 5,
   "attempts": 0,
   "blocked": 0,
   "custodian": "cd69594013a0c38e",
   "custody_deadline": "2026-12-06T17:15:04Z",
   "mode": "swarm",
-  "reason": "pref swarm 8: 8 created, 6 started, 2 start-refused (incident 2026-12-06T151600Z-0f023b) and archived unstarted. 15:35Z: peer 1 (#49 SWAR byte comparison, answer 94 correction) and peer 4 (#48 broadword operative readback, de Bruijn multiplier count) merged, holds released, unpushed_work false, natively archived. native archives=4; verified terminal retirements=0; outstanding custody=4",
+  "reason": "pref swarm 8: 8 created, 6 started, 2 start-refused (incident 2026-12-06T151600Z-0f023b) and archived unstarted. Merged: #48 broadword readback, #49 SWAR byte comparison, #50 nim field readback (peers 1,4,6 archived, holds released, unpushed_work false). Peers 2 (#51 pf0c), 3 (#54 pf0b) awaiting CI; 5 awaiting exact runs; holds live. native archives=5; verified terminal retirements=0; outstanding custody=3",
   "requested": 8,
   "started": 6,
   "started_at": "2026-12-06T15:15:04Z",
   "state": "active",
-  "unarchived": 4,
-  "updated_at": "2026-12-06T15:35:10Z"
+  "unarchived": 3,
+  "updated_at": "2026-12-06T16:06:33Z"
 }
