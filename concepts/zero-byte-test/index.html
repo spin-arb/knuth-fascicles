@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=f18c5b9cea16">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=ae22e9a8e878">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -18016,6 +18016,39 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#content-results" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Results
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Cost and measurements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-limitations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Limitations
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -18837,6 +18870,39 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#content-results" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Results
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Cost and measurements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-limitations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Limitations
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -18921,6 +18987,15 @@
 
 <h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Exact flags <span class="arithmatex" data-src="t_j">\(t_{j}\)</span> = 128[<span class="arithmatex" data-src="x_j">\(x_{j}\)</span> = 0] in four operations: <i class="kf-v">t</i> = <i class="kf-v">h</i> &amp; ~(<i class="kf-v">x</i> | ((<i class="kf-v">x</i> | <i class="kf-v">h</i>) − <i class="kf-v">l</i>)) (eq. (91)); then <i class="kf-v">λ</i> <i class="kf-v">t</i> = 8<i class="kf-v">j</i> + 7 gives the leftmost zero byte. Variants: search for byte value <i class="kf-v">c</i> by testing <i class="kf-v">x</i> ^ (cc…<i class="kf-v">c</i>)<span class="arithmatex" data-src="_256">\({}_{256}\)</span>; replace <i class="kf-v">l</i> by <i class="kf-v">c</i>*<i class="kf-v">l</i> (<i class="kf-v">c</i> ≤ 128) to flag bytes less than <i class="kf-v">c</i>; byte-difference mask '*' substitution example 'beaching'/'belching' (eq. (92)). MMIX 'BDIF t,l,x' does it in one instruction since 1 monus <span class="arithmatex" data-src="x_j">\(x_{j}\)</span> = [<span class="arithmatex" data-src="x_j">\(x_{j}\)</span> = 0].</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 20 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.20</span></p></div></div>
+
+<h3 id="content-results">Results<a class="headerlink" href="#content-results" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--formula" id="formula-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#formula-1" title="Link to this statement">formula</a> Derived about (94): a = (<span class="arithmatex" data-src="2^56">\(2^{56}\)</span> − 1)/(<span class="arithmatex" data-src="2^7">\(2^{7}\)</span> − 1) = (1 + <span class="arithmatex" data-src="2^7">\(2^{7}\)</span>)(1 + <span class="arithmatex" data-src="2^14">\(2^{14}\)</span>)(1 + <span class="arithmatex" data-src="2^28">\(2^{28}\)</span>) exactly, so the three shift-and-add steps the text offers are the same multiplication; and for <i class="kf-v">t</i> = sum of <span class="arithmatex" data-src="f_j">\(f_{j}\)</span> <span class="arithmatex" data-src="2^(8j+7)">\(2^{(8j+7)}\)</span> the top byte of a*<i class="kf-v">t</i> mod <span class="arithmatex" data-src="2^64">\(2^{64}\)</span> is exactly the flag pattern (<span class="arithmatex" data-src="f_7">\(f_{7}\)</span>…<span class="arithmatex" data-src="f_0">\(f_{0}\)</span>)<span class="arithmatex" data-src="_2">\({}_{2}\)</span>, so the 256-byte table is indexed by the flag pattern itself (checked for all 256 patterns).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 21 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> derived by fascicle-inventory--broadword-operative-readback; checked in <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt" rel="noopener"><code>research/inventory/broadword-operative-readback/data/readback-run.txt</code></a></span></p></div></div>
+
+<h3 id="content-cost">Cost and measurements<a class="headerlink" href="#content-cost" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--data" id="data-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-1" title="Link to this statement">data</a> Executed on words built from adversarial byte values: (90) is zero iff no byte is zero and then <i class="kf-v">ρ</i> <i class="kf-v">t</i> = 8<i class="kf-v">j</i> + 7 at the rightmost zero byte; (91) gives exactly 128[<span class="arithmatex" data-src="x_j">\(x_{j}\)</span> = 0] per byte; (91) with <i class="kf-v">c</i>*<i class="kf-v">l</i> (<i class="kf-v">c</i> ≤ 128) gives exactly 128[<span class="arithmatex" data-src="x_j">\(x_{j}\)</span> &lt; <i class="kf-v">c</i>] per byte (derived reason: (<span class="arithmatex" data-src="x_j">\(x_{j}\)</span> | 128) ≥ <i class="kf-v">c</i>, so no borrow crosses a byte); (93) gives 128[<span class="arithmatex" data-src="x_j">\(x_{j}\)</span> &lt; <span class="arithmatex" data-src="y_j">\(y_{j}\)</span>] for all byte values and reduces to (91) at <i class="kf-v">y</i> = <i class="kf-v">l</i>; (92) turns 'beaching', 'belching' into 'be*ching'; answer 94's first paragraph (<span class="arithmatex" data-src="t_j">\(t_{j}\)</span> nonzero iff (<span class="arithmatex" data-src="x_j">\(x_{j}\)</span>…<span class="arithmatex" data-src="x_0">\(x_{0}\)</span>)<span class="arithmatex" data-src="_256">\({}_{256}\)</span> &lt; (1…1)<span class="arithmatex" data-src="_256">\({}_{256}\)</span>) holds.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 20 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> derived by fascicle-inventory--broadword-operative-readback; checked in <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt" rel="noopener"><code>research/inventory/broadword-operative-readback/data/readback-run.txt</code></a></span></p></div></div>
+
+<h3 id="content-limitations">Limitations<a class="headerlink" href="#content-limitations" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--limitation" id="limitation-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#limitation-1" title="Link to this statement">limitation</a> Finding: answer 94's general statement (for an arbitrary constant <i class="kf-v">l</i> = (<span class="arithmatex" data-src="l_7">\(l_{7}\)</span>…<span class="arithmatex" data-src="l_0">\(l_{0}\)</span>)<span class="arithmatex" data-src="_256">\({}_{256}\)</span>, <span class="arithmatex" data-src="t_j">\(t_{j}\)</span> is nonzero iff (<span class="arithmatex" data-src="x_j">\(x_{j}\)</span>…<span class="arithmatex" data-src="x_0">\(x_{0}\)</span>)<span class="arithmatex" data-src="_256">\({}_{256}\)</span> &lt; (<span class="arithmatex" data-src="l_j">\(l_{j}\)</span>…<span class="arithmatex" data-src="l_0">\(l_{0}\)</span>)<span class="arithmatex" data-src="_256">\({}_{256}\)</span> and <span class="arithmatex" data-src="x_j">\(x_{j}\)</span> &lt; 128) is false as stated. With <span class="arithmatex" data-src="b_j">\(b_{j}\)</span> the borrow from the lower bytes, executing (90) over all 256 × 256 × 2 values of (<span class="arithmatex" data-src="x_j">\(x_{j}\)</span>, <span class="arithmatex" data-src="l_j">\(l_{j}\)</span>, <span class="arithmatex" data-src="b_j">\(b_{j}\)</span>) shows <span class="arithmatex" data-src="t_j">\(t_{j}\)</span> nonzero iff <span class="arithmatex" data-src="x_j">\(x_{j}\)</span> &lt; 128 and <span class="arithmatex" data-src="x_j">\(x_{j}\)</span> &lt; <span class="arithmatex" data-src="l_j">\(l_{j}\)</span> + <span class="arithmatex" data-src="b_j">\(b_{j}\)</span> ≤ <span class="arithmatex" data-src="x_j">\(x_{j}\)</span> + 128; the printed condition omits the upper bound and disagrees in 16384 of the 131072 cases, all with <span class="arithmatex" data-src="l_j">\(l_{j}\)</span> ≥ 128 (for <span class="arithmatex" data-src="l_j">\(l_{j}\)</span> = 128 only at <span class="arithmatex" data-src="x_j">\(x_{j}\)</span> = 0 with a borrow). Smallest-shaped counterexample: <i class="kf-v">x</i> = 0, <i class="kf-v">l</i> = #c80a, byte 1. The statement is right when every <span class="arithmatex" data-src="l_j">\(l_{j}\)</span> ≤ 127, and the main text's use (<i class="kf-v">c</i>*<i class="kf-v">l</i> with <i class="kf-v">c</i> ≤ 128, testing whether any byte is below <i class="kf-v">c</i>) remains exact. No entry of err4f1 or err4a addresses it (searched 2026-12-06); whether the printed fascicle keeps the statement is unknown.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/exercises/">§7.1.3, answers</a>, p. 86 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> derived by fascicle-inventory--broadword-operative-readback; checked in <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt" rel="noopener"><code>research/inventory/broadword-operative-readback/data/readback-run.txt</code></a>; statement read at <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.86 (answer 94)</span></p></div></div>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span> <a href="../../works/pf1a/7.1.3/">§7.1.3 Bitwise tricks and techniques</a></td></tr></tbody></table></div>
@@ -19064,13 +19139,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=f18c5b9cea16"></script>
+        <script src="../../assets/javascripts/find-core.js?v=ae22e9a8e878"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=f18c5b9cea16"></script>
+        <script src="../../assets/javascripts/kf.js?v=ae22e9a8e878"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=f18c5b9cea16"></script>
+        <script src="../../assets/javascripts/katex.js?v=ae22e9a8e878"></script>
       
     
   </body>

@@ -25,10 +25,12 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 ### How it works
 
-- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 18 (draft pagination); observed): Subcube generalisation: patterns such as 10\*1\*01\* given by asterisk code a and bit code b (7.1.1-30); the successor is x' = ((x - (a + b)) & a) + b (eq. (85)); subsets of a set are the case a = chi, b = 0.
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 18 (draft pagination); observed): Subcube generalisation: patterns such as \*10\*1\*01 (a = (10010100)_2, b = (01001001)_2) given by asterisk code a and bit code b (7.1.1-30); the successor is x' = ((x - (a + b)) & a) + b (eq. (85)); subsets of a set are the case a = chi, b = 0.
   Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.18
 - **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 18 (draft pagination); observed): Gosper's hack enumerates instead the subsets of fixed size.
   Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.18
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, answers](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 84 (draft pagination); observed): Going backwards (answer 79): the predecessor of x' among the submasks of chi is (x' - 1) & chi, and among the members of a subcube ((x' - b - 1) & a) + b; recorded there as part of Arndt's 'bit wizardry' routines (2001), origin unknown. Executed: (84) visits every submask of 63 twelve-bit masks in increasing order and wraps to 0 exactly after chi; both predecessor formulas invert their successors; (85) enumerates the worked subcube in increasing order.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.84 answer 79; (84)-(85) p.18; executed in [`research/inventory/broadword-operative-readback/data/readback-run.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt)
 
 ## Where it is treated
 

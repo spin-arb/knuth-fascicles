@@ -28,6 +28,21 @@ Statements in the inventory's own words and notation, each located on a page of 
 - **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 20 (draft pagination); observed): Exact flags t_j = 128\[x_j = 0\] in four operations: t = h & ~(x | ((x | h) - l)) (eq. (91)); then lambda t = 8j + 7 gives the leftmost zero byte. Variants: search for byte value c by testing x ^ (cc...c)_256; replace l by c\*l (c \<= 128) to flag bytes less than c; byte-difference mask '\*' substitution example 'beaching'/'belching' (eq. (92)). MMIX 'BDIF t,l,x' does it in one instruction since 1 monus x_j = \[x_j = 0\].
   Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.20
 
+### Results
+
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 21 (draft pagination); provisional): Derived about (94): a = (2^56 - 1)/(2^7 - 1) = (1 + 2^7)(1 + 2^14)(1 + 2^28) exactly, so the three shift-and-add steps the text offers are the same multiplication; and for t = sum of f_j 2^(8j+7) the top byte of a\*t mod 2^64 is exactly the flag pattern (f_7...f_0)_2, so the 256-byte table is indexed by the flag pattern itself (checked for all 256 patterns).
+  Evidence: derived by fascicle-inventory--broadword-operative-readback; checked in [`research/inventory/broadword-operative-readback/data/readback-run.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt)
+
+### Cost and measurements
+
+- **data** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 20 (draft pagination); provisional): Executed on words built from adversarial byte values: (90) is zero iff no byte is zero and then rho t = 8j + 7 at the rightmost zero byte; (91) gives exactly 128\[x_j = 0\] per byte; (91) with c\*l (c \<= 128) gives exactly 128\[x_j \< c\] per byte (derived reason: (x_j | 128) \>= c, so no borrow crosses a byte); (93) gives 128\[x_j \< y_j\] for all byte values and reduces to (91) at y = l; (92) turns 'beaching', 'belching' into 'be\*ching'; answer 94's first paragraph (t_j nonzero iff (x_j...x_0)_256 \< (1...1)_256) holds.
+  Evidence: derived by fascicle-inventory--broadword-operative-readback; checked in [`research/inventory/broadword-operative-readback/data/readback-run.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt)
+
+### Limitations
+
+- **limitation** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, answers](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 86 (draft pagination); provisional): Finding: answer 94's general statement (for an arbitrary constant l = (l_7...l_0)_256, t_j is nonzero iff (x_j...x_0)_256 \< (l_j...l_0)_256 and x_j \< 128) is false as stated. With b_j the borrow from the lower bytes, executing (90) over all 256 x 256 x 2 values of (x_j, l_j, b_j) shows t_j nonzero iff x_j \< 128 and x_j \< l_j + b_j \<= x_j + 128; the printed condition omits the upper bound and disagrees in 16384 of the 131072 cases, all with l_j \>= 128 (for l_j = 128 only at x_j = 0 with a borrow). Smallest-shaped counterexample: x = 0, l = #c80a, byte 1. The statement is right when every l_j \<= 127, and the main text's use (c\*l with c \<= 128, testing whether any byte is below c) remains exact. No entry of err4f1 or err4a addresses it (searched 2026-12-06); whether the printed fascicle keeps the statement is unknown.
+  Evidence: derived by fascicle-inventory--broadword-operative-readback; checked in [`research/inventory/broadword-operative-readback/data/readback-run.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt); statement read at [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.86 (answer 94)
+
 ## Where it is treated
 
 | How | Section |

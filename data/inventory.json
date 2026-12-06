@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "f18c5b9cea16857a4f5f761f6aa1849f3644c3a8",
+ "generated_from": "ae22e9a8e8789e8e2c3f74a1724af43f851825ba",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -68419,6 +68419,34 @@
      "at": "pf1a:p11",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc1a.ps.gz p.11"
+    },
+    {
+     "kind": "method",
+     "text": "Memory-free finish for (56) (answer 107): one more conditional 4-bit reduction leaves 1 <= y < 16, and lambda y is read from a 2-bit-per-entry table packed into the 32-bit constant #ffffaa50, shifted right by 2y; executed, equal to lambda on all test words.",
+     "at": "pf1a:p88",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.88 answer 107; executed in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "kind": "contract",
+     "text": "Brodal's Algorithm B (p.22) restated: input 0 < x < 2^n with n = d 2^d. B1 reduces x below 2^(2^d) by conditional halvings of the exponent range, accumulating their sizes in lambda; B2 replicates the residue into d fields of 2^d bits; B3 clears in field j the positions marked by mu_{d,j}; B4 applies Lynch's test (58) in all fields at once, so the high bit of field j is bit j of lambda of the residue, by (96); B5 gathers the d flags into the top d bits with ceil(lg d) shift-adds; B6 adds them. Executed exactly as printed: exhaustive for d = 2 (n = 8) and d = 3 (n = 24), edge and random words for d = 4 (n = 64) and d = 5 (n = 160); answer 109 (rho via Algorithm B on x & -x) also executed.",
+     "at": "pf1a:p22",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.22 Algorithm B; p.88 answers 108-109; executed in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "kind": "contract",
+     "text": "Algorithm K (answer 110): for n = 2^(2^e) and 0 <= x < n it forms 2^x in O(e) steps using only constant shifts, with s-bit fields, s = 2^d, d = 2^e - e: stretch the low d bits of x so bit j fills field j (K1), XOR with the minterm masks mu_{d,j} (K2), AND-compress so that one bit 2^(x mod s) survives (K3), then replicate and select by the high bits of x with masks mu_{2^e,j} (K4). Executed as printed for e = 2 (n = 16) and e = 3 (n = 256) on every x, and for e = 4 (n = 65536) on 4696 values of x.",
+     "at": "pf1a:p88",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.88-89 answer 110; executed in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "kind": "theorem",
+     "text": "Lynch's test (58) was executed exhaustively on all pairs of positive 10-bit integers and on random 64-bit pairs, including pairs forced to share lambda. Derived remark: at x = y = 0 the test returns true although lambda 0 is undefined, so a caller must exclude 0.",
+     "at": "pf1a:p11",
+     "standing": "provisional",
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
     }
    ],
    "relations": [
@@ -72727,6 +72755,20 @@
      "at": "pf1a:p22",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc1a.ps.gz p.22"
+    },
+    {
+     "kind": "method",
+     "text": "What the 29 steps of (95) hold (answer 106): t1 flags the nonzero g-bit fields of x; y holds the g field flags packed into one g-bit number, copied into every field; t2 compares that number with the field constants of b (2^(g-1), ..., 2, 1), so its flags give lambda of the flag word; m isolates the leading nonzero field; z holds g copies of that field; t3 tests z the same way; the last multiplication by l sums the shifted flag words g-bit-wise, i.e. a sideways addition giving g*lambda(field index) + lambda(field).",
+     "at": "pf1a:p88",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.88 answer 106; formula (95) p.22; executed in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "kind": "data",
+     "text": "Executed literally as printed: correct for every nonzero x when g = 4 (n = 16, all 65535 values) and on edge plus random words for g = 8 (n = 64) and g = 16 (n = 256). Answer 106's left-shift-free variant (t2 + t2 in place of t2 << 1, final line replaced by a multiplication of t3 XOR (t3 >> g), masked with m) returned 2^(lambda x) on the same inputs.",
+     "at": "pf1a:p22",
+     "standing": "provisional",
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
     }
    ],
    "relations": [
@@ -80989,6 +81031,41 @@
      "at": "pf1a:p8",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc1a.ps.gz p.8"
+    },
+    {
+     "kind": "contract",
+     "text": "De Bruijn multiplication (52): with y = x & -x = 2^(rho x), (a*y mod 2^64) >> 58 is the 6-bit window of the multiplier a that starts rho x places below its top bit (zeros entering from the right); a works exactly when the 64 windows for rho = 0..63 are distinct, and decode is then the inverse of the window map. The printed 64-entry table (53) for a = #03f79d71b4ca8b09 was re-derived entry for entry as that inverse, and (52)+(53) returned rho x on all 64 powers of 2 and random words.",
+     "at": "pf1a:p10",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.10 (52)-(53); executed in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "kind": "assumption",
+     "text": "x = 0: the mask method (49)/(50) returns 2^d - 1 (63 at 64 bits) and (52) returns decode[0] = 0 (the latter derived by execution). Answer 30 repairs (50) either by a final conditional set of 64 when x = 0, or by replacing its last two mask steps (mu_1, mu_0) with a 4-entry nibble table packed in the constant #300020104 indexed by four times the residual power of 2; for (51) it suffices that rhotab[0] = 8. All three were executed: rho 0 = 64 and rho unchanged elsewhere.",
+     "at": "pf1a:p77",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.77 answer 30; executed in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "kind": "theorem",
+     "text": "Derived (not in the source): the number of 2^d-bit multipliers a for which (52) is a valid ruler-function method is 2^(2^(d-1)-d+1); for 64-bit words (d = 6) this is 2^27 = 134,217,728. Proof idea: the 2^d windows are those of the string a followed by d-1 zeros, so a is valid iff that string is a linearised binary de Bruijn sequence of order d; each of the 2^(2^(d-1)-d) de Bruijn cycles (BEST theorem, exercise 2.3.4.2-23) contains the (d-1)-string 0...0 exactly twice, giving two cut points. The two cases are the multipliers whose top d bits are 0^d and those whose top d bits are 0^(d-1)1, in equal numbers. Checked by exhaustive search for d = 2, 3, 4 (2, 4, 32) and depth-first search for d = 5 (4096).",
+     "at": "pf1a:p10",
+     "standing": "provisional",
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "kind": "history",
+     "text": "Derived finding: the constant the draft attributes to M. H. Martin (#03f79d71b4ca8b09, with reference to exercise 3.2.2-17) is a valid de Bruijn multiplier but is not the greedy prefer-one sequence of order 6 started from 000000 (Martin's 1934 rule as usually stated): the two agree on their leading 47 bits and differ from bit 47 on (prefer-one gives #03f79d71b4cb0a89, also a valid multiplier). The printed cycle is also no rotation of the lexicographically least (FKM, Algorithm F of 7.2.1.1) cycle, its complement, its reversal or its complemented reversal. What exercise 3.2.2-17 says about the constant is unknown here (Volume 2 is not a freely available source).",
+     "at": "pf1a:p10",
+     "standing": "provisional",
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "kind": "history",
+     "text": "Errata: the printed fascicle amends the attribution after (53) (err4f1, amendment for 4f1 p.10 dated 2010-05-26): the technique is credited to Luther Woodrum of IBM in 1967 (unpublished), with many later independent rediscoveries, replacing the draft's credit to Lauter (1997), Leiserson-Prokop-Randall and Seal (1994).",
+     "at": "pf1a:p10",
+     "standing": "observed",
+     "evidence": "sources/knuth/errata/err4f1.textxt (\\amendpage 4f1.10, 10.05.26); draft wording at sources/registry.tsv:fasc1a.ps.gz p.10"
     }
    ],
    "relations": [
@@ -81504,6 +81581,13 @@
      "at": "pf1a:p18",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc1a.ps.gz p.18-19"
+    },
+    {
+     "kind": "data",
+     "text": "Executed: for 4000 random 16-bit masks chi with random alien bits in both operands, ((z & chi) + (z' | ~chi)) & chi equals y + y' mod 2^(nu chi) scattered back under chi. The text's derivation forms (t | ~chi) + t' with t = z & chi, t' = z' & chi, the same sum with the roles of the operands exchanged.",
+     "at": "pf1a:p19",
+     "standing": "provisional",
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
     }
    ],
    "relations": [
@@ -81978,6 +82062,20 @@
      "at": "pf1a:p27",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc1a.ps.gz p.27"
+    },
+    {
+     "kind": "data",
+     "text": "Executed: (62) Gillies-Miller with mu_{6,0..2} and the multiplier (11111111)_256, Wegner's loop (63), the dense-word loop y | (y+1) (counting zeros) and the identities (61) (rho x = 1 + nu(x-1) - nu x on test words; sum of rho k for k <= n equals n - nu n for every n <= 5000): all agree with the definition.",
+     "at": "pf1a:p11",
+     "standing": "provisional",
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "kind": "limitation",
+     "text": "Not supplied by this draft: broadword rank and select (counting the 1s below a position, or locating the k-th 1). The only 'rank' material is preorder rank in the sideways-heap application (p.33-34) and the rank of a binary matrix (exercise 195, p.68); a full-text search of the repaired text layer finds no select operation. Prefix rank is immediate as nu(x & (2^k - 1)), but the draft does not discuss it.",
+     "at": "pf1a:p33",
+     "standing": "provisional",
+     "evidence": "full-text search of the pdftotext layer of sources/registry.tsv:fasc1a.ps.gz by fascicle-inventory--broadword-operative-readback"
     }
    ],
    "relations": [
@@ -82778,7 +82876,7 @@
     },
     {
      "kind": "method",
-     "text": "Subcube generalisation: patterns such as 10*1*01* given by asterisk code a and bit code b (7.1.1-30); the successor is x' = ((x - (a + b)) & a) + b (eq. (85)); subsets of a set are the case a = chi, b = 0.",
+     "text": "Subcube generalisation: patterns such as *10*1*01 (a = (10010100)_2, b = (01001001)_2) given by asterisk code a and bit code b (7.1.1-30); the successor is x' = ((x - (a + b)) & a) + b (eq. (85)); subsets of a set are the case a = chi, b = 0.",
      "at": "pf1a:p18",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc1a.ps.gz p.18"
@@ -82789,6 +82887,13 @@
      "at": "pf1a:p18",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc1a.ps.gz p.18"
+    },
+    {
+     "kind": "method",
+     "text": "Going backwards (answer 79): the predecessor of x' among the submasks of chi is (x' - 1) & chi, and among the members of a subcube ((x' - b - 1) & a) + b; recorded there as part of Arndt's 'bit wizardry' routines (2001), origin unknown. Executed: (84) visits every submask of 63 twelve-bit masks in increasing order and wraps to 0 exactly after chi; both predecessor formulas invert their successors; (85) enumerates the worked subcube in increasing order.",
+     "at": "pf1a:p84",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.84 answer 79; (84)-(85) p.18; executed in research/inventory/broadword-operative-readback/data/readback-run.txt"
     }
    ],
    "relations": [
@@ -87156,6 +87261,27 @@
      "at": "pf1a:p20",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc1a.ps.gz p.20"
+    },
+    {
+     "kind": "data",
+     "text": "Executed on words built from adversarial byte values: (90) is zero iff no byte is zero and then rho t = 8j + 7 at the rightmost zero byte; (91) gives exactly 128[x_j = 0] per byte; (91) with c*l (c <= 128) gives exactly 128[x_j < c] per byte (derived reason: (x_j | 128) >= c, so no borrow crosses a byte); (93) gives 128[x_j < y_j] for all byte values and reduces to (91) at y = l; (92) turns 'beaching', 'belching' into 'be*ching'; answer 94's first paragraph (t_j nonzero iff (x_j...x_0)_256 < (1...1)_256) holds.",
+     "at": "pf1a:p20",
+     "standing": "provisional",
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "kind": "formula",
+     "text": "Derived about (94): a = (2^56 - 1)/(2^7 - 1) = (1 + 2^7)(1 + 2^14)(1 + 2^28) exactly, so the three shift-and-add steps the text offers are the same multiplication; and for t = sum of f_j 2^(8j+7) the top byte of a*t mod 2^64 is exactly the flag pattern (f_7...f_0)_2, so the 256-byte table is indexed by the flag pattern itself (checked for all 256 patterns).",
+     "at": "pf1a:p21",
+     "standing": "provisional",
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+    },
+    {
+     "kind": "limitation",
+     "text": "Finding: answer 94's general statement (for an arbitrary constant l = (l_7...l_0)_256, t_j is nonzero iff (x_j...x_0)_256 < (l_j...l_0)_256 and x_j < 128) is false as stated. With b_j the borrow from the lower bytes, executing (90) over all 256 x 256 x 2 values of (x_j, l_j, b_j) shows t_j nonzero iff x_j < 128 and x_j < l_j + b_j <= x_j + 128; the printed condition omits the upper bound and disagrees in 16384 of the 131072 cases, all with l_j >= 128 (for l_j = 128 only at x_j = 0 with a borrow). Smallest-shaped counterexample: x = 0, l = #c80a, byte 1. The statement is right when every l_j <= 127, and the main text's use (c*l with c <= 128, testing whether any byte is below c) remains exact. No entry of err4f1 or err4a addresses it (searched 2026-12-06); whether the printed fascicle keeps the statement is unknown.",
+     "at": "pf1a:p86",
+     "standing": "provisional",
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt; statement read at sources/registry.tsv:fasc1a.ps.gz p.86 (answer 94)"
     }
    ],
    "relations": [
