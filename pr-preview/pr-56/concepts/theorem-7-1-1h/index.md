@@ -1,0 +1,63 @@
+# Theorem H (Horn functions are the AND-closed functions)
+
+> A Boolean function is a conjunction of Horn clauses iff its set of true points is closed under bitwise AND.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/concepts/theorem-7-1-1h/
+
+Concept `theorem-7-1-1h`, type theorem.
+
+# Theorem H (Horn functions are the AND-closed functions)
+
+A Boolean function is a conjunction of Horn clauses iff its set of true points is closed under bitwise AND.
+
+- **Record**: `theorem-7-1-1h` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/theorem-7-1-1h.toml))
+- **Type**: theorem
+- **Aliases**: Horn's theorem
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/works/pf0b/7.1.1/), p. 11 (draft pagination); observed): f is expressible as a conjunction of Horn clauses iff f(x) = f(y) = 1 implies f(x AND y) = 1 for all bit vectors x, y (33).
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/sources/#src-fasc0b-ps-gz) p.11
+- **proof** ([pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/works/pf0b/7.1.1/), p. 11 (draft pagination); observed): Necessity: if a Horn clause (x0 OR NOT x1 OR ... OR NOT xk) holds at x and y it holds at x AND y, by distributing; sufficiency: under (33) every prime clause of f is a Horn clause (exercise 44). Source: Alfred Horn, J. Symbolic Logic 16 (1951), Lemma 7.
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/sources/#src-fasc0b-ps-gz) p.11
+
+### Cost and measurements
+
+- **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/works/pf0b/7.1.1/), p. 11 (draft pagination); provisional): Checked: for n \<= 3 the AND-closed sets equal the sets definable by conjunctions of Horn clauses (exhaustive), and AND-closure counts reproduce Table 3's Horn row for n \<= 5.
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/tables_small-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/tables_small-output.txt)
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/works/pf0b/7.1.1/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → proves | [Horn clauses and Horn functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/concepts/horn-function/) | (observed) | pf0b p.11 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/sources/#src-fasc0b-ps-gz)) |
+| ← required by | [Horn clauses and Horn functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/concepts/horn-function/) | (observed) | pf0b p.11 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/sources/#src-fasc0b-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/classifications/msc2020/) | [`03B05`](https://zbmath.org/classification/?q=cc%3A03B05) | related | (provisional) | code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/classifications/msc2020/) | [`06E30`](https://zbmath.org/classification/?q=cc%3A06E30) Boolean functions | broader external class | (provisional) | code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

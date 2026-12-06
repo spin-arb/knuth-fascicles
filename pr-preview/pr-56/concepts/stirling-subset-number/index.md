@@ -1,0 +1,56 @@
+# Stirling numbers of the second kind (set partitions into m blocks)
+
+> The number of partitions of an n-set into exactly m blocks; pf3b pp.34-36 estimates them uniformly in m by the saddle point method (an asymptotic expansion first obtained by Moser and Wyman, 1957), locates the block count of the largest one (eq. (47)) and compares it with the Bell number.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/concepts/stirling-subset-number/
+
+Concept `stirling-subset-number`, type sequence.
+
+# Stirling numbers of the second kind (set partitions into m blocks)
+
+The number of partitions of an n-set into exactly m blocks; pf3b pp.34-36 estimates them uniformly in m by the saddle point method (an asymptotic expansion first obtained by Moser and Wyman, 1957), locates the block count of the largest one (eq. (47)) and compares it with the Bell number.
+
+- **Record**: `stirling-subset-number` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/stirling-subset-number.toml))
+- **Type**: sequence
+- **Aliases**: {n over m} for set partitions, Stirling subset numbers
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/works/pf3b/7.2.1.5/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → specialises | [Bell numbers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/concepts/bell-number/) | (observed) | pf3b p.34: summing over m gives varpi_n |
+| ← required by | [Random k-SAT](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/concepts/random-k-sat/) | (observed) | pf6a p.50 eq. (77) ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/sources/#src-fasc6a-ps-gz)) |
+| ← counted by | [Partition of a set](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/concepts/set-partition/) | (observed) | pf3b p.34: partitions with exactly m blocks |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Exercises
+
+Exercises that the inventory's exercise-semantics records link to this concept, with what each asks. Problems and results are summarised on the exercise pages, in the inventory's own words.
+
+| Exercise | Link | Task | Standing |
+|---|---|---|---|
+| pf3b [§7.2.1.4 exercise 1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/works/pf3b/7.2.1.4/exercises/#ex-1-about) | concerns | derive | (observed) |
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [concepts-combinations-partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/research/inventory/concepts-combinations-partitions/) | `research/inventory/concepts-combinations-partitions/` | 3 observation, 1 oracle, 1 operation, 1 obstruction | 2 |
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [OEIS](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/classifications/oeis/) | [`A008277`](https://oeis.org/A008277) | exact match | (observed) | oeis.org A008277 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); triangle of Stirling numbers of the second kind, S2(n,k) |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/classifications/wikidata/) | [`Q2601117`](https://www.wikidata.org/wiki/Q2601117) | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); item 'Stirling number of the second kind' with OEIS ID (P829) A008277 |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/classifications/wikipedia/) | [`en:Stirling_numbers_of_the_second_kind`](https://en.wikipedia.org/wiki/Stirling_numbers_of_the_second_kind) | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); same numbers |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-56/classifications/msc2020/) | [`11B73`](https://zbmath.org/classification/?q=cc%3A11B73) Bell and Stirling numbers | broader external class | (observed) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; label names Bell and Stirling numbers |
