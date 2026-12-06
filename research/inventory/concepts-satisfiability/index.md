@@ -9,7 +9,7 @@ Investigation `research/inventory/concepts-satisfiability/`.
 # concepts-satisfiability
 
 - **Record**: [`research/inventory/concepts-satisfiability/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/concepts-satisfiability/)
-- **Programme**: unknown
+- **Programme**: `fascicle-inventory`
 - **Log**: [`research/inventory/concepts-satisfiability/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-satisfiability/LOG.md)
 - **Data files**: 0
 

@@ -9,7 +9,7 @@ Investigation `research/inventory/initial-research-surface/`.
 # initial-research-surface
 
 - **Record**: [`research/inventory/initial-research-surface/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/initial-research-surface/)
-- **Programme**: unknown
+- **Programme**: `fascicle-inventory`
 - **Log**: [`research/inventory/initial-research-surface/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/initial-research-surface/LOG.md)
 - **Data files**: 6
 

@@ -9,7 +9,7 @@ Investigation `research/inventory/debruijn-operative-readback/`.
 # debruijn-operative-readback
 
 - **Record**: [`research/inventory/debruijn-operative-readback/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/debruijn-operative-readback/)
-- **Programme**: unknown
+- **Programme**: `fascicle-inventory`
 - **Log**: [`research/inventory/debruijn-operative-readback/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/debruijn-operative-readback/LOG.md)
 - **Data files**: 0
 

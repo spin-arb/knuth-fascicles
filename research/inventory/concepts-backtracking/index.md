@@ -9,7 +9,7 @@ Investigation `research/inventory/concepts-backtracking/`.
 # concepts-backtracking
 
 - **Record**: [`research/inventory/concepts-backtracking/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/concepts-backtracking/)
-- **Programme**: unknown
+- **Programme**: `fascicle-inventory`
 - **Log**: [`research/inventory/concepts-backtracking/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/LOG.md)
 - **Data files**: 0
 

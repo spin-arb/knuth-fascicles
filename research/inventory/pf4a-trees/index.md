@@ -9,7 +9,7 @@ Investigation `research/inventory/pf4a-trees/`.
 # pf4a-trees
 
 - **Record**: [`research/inventory/pf4a-trees/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/pf4a-trees/)
-- **Programme**: unknown
+- **Programme**: `fascicle-inventory`
 - **Log**: [`research/inventory/pf4a-trees/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/LOG.md)
 - **Data files**: 2
 

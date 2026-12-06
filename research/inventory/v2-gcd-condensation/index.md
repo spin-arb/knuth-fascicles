@@ -9,7 +9,7 @@ Investigation `research/inventory/v2-gcd-condensation/`.
 # Investigation log
 
 - **Record**: [`research/inventory/v2-gcd-condensation/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/v2-gcd-condensation/)
-- **Programme**: unknown
+- **Programme**: `fascicle-inventory`
 - **Log**: [`research/inventory/v2-gcd-condensation/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-gcd-condensation/LOG.md)
 - **Data files**: 0
 

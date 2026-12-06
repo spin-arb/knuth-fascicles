@@ -9,7 +9,7 @@ Investigation `research/inventory/swar-byte-comparison/`.
 # swar-byte-comparison
 
 - **Record**: [`research/inventory/swar-byte-comparison/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/swar-byte-comparison/)
-- **Programme**: unknown
+- **Programme**: `fascicle-inventory`
 - **Log**: [`research/inventory/swar-byte-comparison/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/swar-byte-comparison/LOG.md)
 - **Data files**: 1
 

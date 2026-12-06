@@ -9,7 +9,7 @@ Investigation `research/inventory/nim-field-operative/`.
 # nim-field-operative
 
 - **Record**: [`research/inventory/nim-field-operative/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/nim-field-operative/)
-- **Programme**: unknown
+- **Programme**: `fascicle-inventory`
 - **Log**: [`research/inventory/nim-field-operative/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/nim-field-operative/LOG.md)
 - **Data files**: 1
 

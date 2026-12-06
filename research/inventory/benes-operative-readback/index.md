@@ -9,7 +9,7 @@ Investigation `research/inventory/benes-operative-readback/`.
 # benes-operative-readback
 
 - **Record**: [`research/inventory/benes-operative-readback/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/benes-operative-readback/)
-- **Programme**: unknown
+- **Programme**: `fascicle-inventory`
 - **Log**: [`research/inventory/benes-operative-readback/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/benes-operative-readback/LOG.md)
 - **Data files**: 1
 

@@ -9,7 +9,7 @@ Investigation `research/inventory/prefascicles-5-7/`.
 # prefascicles-5-7
 
 - **Record**: [`research/inventory/prefascicles-5-7/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/prefascicles-5-7/)
-- **Programme**: unknown
+- **Programme**: `fascicle-inventory`
 - **Log**: [`research/inventory/prefascicles-5-7/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-5-7/LOG.md)
 - **Data files**: 21
 

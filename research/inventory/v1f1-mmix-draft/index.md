@@ -9,7 +9,7 @@ Investigation `research/inventory/v1f1-mmix-draft/`.
 # v1f1-mmix-draft
 
 - **Record**: [`research/inventory/v1f1-mmix-draft/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/v1f1-mmix-draft/)
-- **Programme**: unknown
+- **Programme**: `fascicle-inventory`
 - **Log**: [`research/inventory/v1f1-mmix-draft/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v1f1-mmix-draft/LOG.md)
 - **Data files**: 3
 

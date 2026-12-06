@@ -9,7 +9,7 @@ Investigation `research/inventory/v2-lagged-generators/`.
 # Volume 2 lagged generators
 
 - **Record**: [`research/inventory/v2-lagged-generators/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/v2-lagged-generators/)
-- **Programme**: unknown
+- **Programme**: `fascicle-inventory`
 - **Log**: [`research/inventory/v2-lagged-generators/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-lagged-generators/README.md)
 - **Data files**: 0
 

@@ -9,7 +9,7 @@ Investigation `research/inventory/concepts-combinations-partitions/`.
 # concepts-combinations-partitions
 
 - **Record**: [`research/inventory/concepts-combinations-partitions/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/concepts-combinations-partitions/)
-- **Programme**: unknown
+- **Programme**: `fascicle-inventory`
 - **Log**: [`research/inventory/concepts-combinations-partitions/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/LOG.md)
 - **Data files**: 4
 

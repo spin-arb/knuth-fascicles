@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "19134adddb8caf731bd726690366deefbeb0e2b5",
+ "generated_from": "252b79fec6e09b77ffbecb50cc9e29979a943231",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -98634,7 +98634,7 @@
   },
   {
    "path": "research/inventory/benes-operative-readback/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Investigation log: fascicle-inventory--benes-operative-readback",
    "log": "research/inventory/benes-operative-readback/LOG.md",
    "findings": [
@@ -98670,7 +98670,7 @@
   },
   {
    "path": "research/inventory/broadword-operative-readback/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Investigation log: fascicle-inventory--broadword-operative-readback",
    "log": "research/inventory/broadword-operative-readback/LOG.md",
    "findings": [
@@ -98718,7 +98718,7 @@
   },
   {
    "path": "research/inventory/concept-majorization/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "concept-majorization",
    "log": "",
    "findings": [],
@@ -98727,7 +98727,7 @@
   },
   {
    "path": "research/inventory/concept-seed/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "concept-seed",
    "log": "",
    "findings": [],
@@ -98736,7 +98736,7 @@
   },
   {
    "path": "research/inventory/concepts-backtracking/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Log: concepts-backtracking",
    "log": "research/inventory/concepts-backtracking/LOG.md",
    "findings": [
@@ -98776,7 +98776,7 @@
   },
   {
    "path": "research/inventory/concepts-combinations-partitions/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "concepts-combinations-partitions: investigation log (append-only)",
    "log": "research/inventory/concepts-combinations-partitions/LOG.md",
    "findings": [
@@ -98825,7 +98825,7 @@
   },
   {
    "path": "research/inventory/concepts-dancing-links/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Investigation log: fascicle-inventory--concepts-dancing-links",
    "log": "research/inventory/concepts-dancing-links/LOG.md",
    "findings": [
@@ -98883,7 +98883,7 @@
   },
   {
    "path": "research/inventory/concepts-graph-traversal-matching/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "concepts-graph-traversal-matching: investigation log (append-only)",
    "log": "research/inventory/concepts-graph-traversal-matching/LOG.md",
    "findings": [
@@ -98932,7 +98932,7 @@
   },
   {
    "path": "research/inventory/concepts-satisfiability/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Investigation log: fascicle-inventory--concepts-satisfiability",
    "log": "research/inventory/concepts-satisfiability/LOG.md",
    "findings": [
@@ -98970,7 +98970,7 @@
   },
   {
    "path": "research/inventory/debruijn-operative-readback/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Investigation log: fascicle-inventory--debruijn-operative-readback",
    "log": "research/inventory/debruijn-operative-readback/LOG.md",
    "findings": [
@@ -99012,7 +99012,7 @@
   },
   {
    "path": "research/inventory/exercise-content-7-2-2/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "fascicle-inventory--exercise-content-7-2-2: what the 7.2.2 exercises establish",
    "log": "research/inventory/exercise-content-7-2-2/LOG.md",
    "findings": [
@@ -99040,7 +99040,7 @@
   },
   {
    "path": "research/inventory/initial-research-surface/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Investigation log: fascicle-inventory--initial-research-surface",
    "log": "research/inventory/initial-research-surface/LOG.md",
    "findings": [
@@ -99308,7 +99308,7 @@
   },
   {
    "path": "research/inventory/nim-field-operative/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Investigation log: fascicle-inventory--nim-field-operative",
    "log": "research/inventory/nim-field-operative/LOG.md",
    "findings": [
@@ -99344,7 +99344,7 @@
   },
   {
    "path": "research/inventory/pf0b-boolean-basics/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Investigation log: fascicle-inventory--pf0b-boolean-basics",
    "log": "research/inventory/pf0b-boolean-basics/LOG.md",
    "findings": [
@@ -99439,7 +99439,7 @@
   },
   {
    "path": "research/inventory/pf0c-boolean-evaluation/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Investigation log: fascicle-inventory--pf0c-boolean-evaluation",
    "log": "research/inventory/pf0c-boolean-evaluation/LOG.md",
    "findings": [
@@ -99524,7 +99524,7 @@
   },
   {
    "path": "research/inventory/pf1a-bitwise/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Investigation log: fascicle-inventory--pf1a-bitwise",
    "log": "research/inventory/pf1a-bitwise/LOG.md",
    "findings": [
@@ -99604,7 +99604,7 @@
   },
   {
    "path": "research/inventory/pf1b-bdd/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Investigation log: fascicle-inventory--pf1b-bdd",
    "log": "research/inventory/pf1b-bdd/LOG.md",
    "findings": [
@@ -99704,7 +99704,7 @@
   },
   {
    "path": "research/inventory/pf2-concept-links/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "fascicle-inventory--pf2-concept-links",
    "log": "research/inventory/pf2-concept-links/README.md",
    "findings": [],
@@ -99713,7 +99713,7 @@
   },
   {
    "path": "research/inventory/pf4a-trees/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Investigation log: fascicle-inventory--pf4a-trees",
    "log": "research/inventory/pf4a-trees/LOG.md",
    "findings": [
@@ -99820,7 +99820,7 @@
   },
   {
    "path": "research/inventory/prefascicles-2a-2b/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "prefascicles-2a-2b: investigation log (append-only)",
    "log": "research/inventory/prefascicles-2a-2b/LOG.md",
    "findings": [
@@ -99870,7 +99870,7 @@
   },
   {
    "path": "research/inventory/prefascicles-3a-3b/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "prefascicles-3a-3b: investigation log (append-only)",
    "log": "research/inventory/prefascicles-3a-3b/LOG.md",
    "findings": [
@@ -99914,7 +99914,7 @@
   },
   {
    "path": "research/inventory/prefascicles-5-7/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Investigation log: fascicle-inventory--prefascicles-5-7",
    "log": "research/inventory/prefascicles-5-7/LOG.md",
    "findings": [
@@ -100003,7 +100003,7 @@
   },
   {
    "path": "research/inventory/prefascicles-8b-9c-12a-14a/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "prefascicles-8b-9c-12a-14a: investigation log (append-only)",
    "log": "research/inventory/prefascicles-8b-9c-12a-14a/LOG.md",
    "findings": [
@@ -100071,7 +100071,7 @@
   },
   {
    "path": "research/inventory/swar-byte-comparison/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Investigation log: fascicle-inventory--swar-byte-comparison",
    "log": "research/inventory/swar-byte-comparison/LOG.md",
    "findings": [
@@ -100119,7 +100119,7 @@
   },
   {
    "path": "research/inventory/v1f1-mmix-draft/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "v1f1-mmix-draft: investigation log (append-only)",
    "log": "research/inventory/v1f1-mmix-draft/LOG.md",
    "findings": [
@@ -100218,7 +100218,7 @@
   },
   {
    "path": "research/inventory/v2-division-estimates/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Volume 2 quotient estimates",
    "log": "research/inventory/v2-division-estimates/LOG.md",
    "findings": [
@@ -100246,7 +100246,7 @@
   },
   {
    "path": "research/inventory/v2-gcd-condensation/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Investigation log",
    "log": "research/inventory/v2-gcd-condensation/LOG.md",
    "findings": [
@@ -100283,7 +100283,7 @@
   },
   {
    "path": "research/inventory/v2-lagged-generators/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Volume 2 lagged generators",
    "log": "research/inventory/v2-lagged-generators/README.md",
    "findings": [],
@@ -100294,7 +100294,7 @@
   },
   {
    "path": "research/inventory/v2-newton-division/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Multiple-precision Newton division",
    "log": "research/inventory/v2-newton-division/README.md",
    "findings": [],
@@ -100303,7 +100303,7 @@
   },
   {
    "path": "research/inventory/v2-stable-statistics/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Volume 2 stable statistics",
    "log": "research/inventory/v2-stable-statistics/README.md",
    "findings": [
@@ -100337,7 +100337,7 @@
   },
   {
    "path": "research/inventory/v3-optimum-bst/",
-   "programme": "",
+   "programme": "fascicle-inventory",
    "title": "Optimum binary search trees: bounded investigation",
    "log": "research/inventory/v3-optimum-bst/README.md",
    "findings": [
@@ -100414,7 +100414,7 @@
   },
   {
    "path": "research/verify/graceful-digraphs-err4f7/",
-   "programme": "",
+   "programme": "reproduce-and-verify",
    "title": "Verify err4f7 heads 24-25: graceful digraphs (v4f7 pp.25-26)",
    "log": "research/verify/graceful-digraphs-err4f7/README.md",
    "findings": [

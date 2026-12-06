@@ -9,7 +9,7 @@ Investigation `research/inventory/exercise-content-7-2-2/`.
 # exercise-content-7-2-2: what the 7.2.2 exercises establish
 
 - **Record**: [`research/inventory/exercise-content-7-2-2/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/exercise-content-7-2-2/)
-- **Programme**: unknown
+- **Programme**: `fascicle-inventory`
 - **Log**: [`research/inventory/exercise-content-7-2-2/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/exercise-content-7-2-2/LOG.md)
 - **Data files**: 0
 

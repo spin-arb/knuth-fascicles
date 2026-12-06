@@ -9,7 +9,7 @@ Investigation `research/inventory/concept-seed/`.
 # concept-seed
 
 - **Record**: [`research/inventory/concept-seed/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/concept-seed/)
-- **Programme**: unknown
+- **Programme**: `fascicle-inventory`
 - **Data files**: 0
 
 An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.
