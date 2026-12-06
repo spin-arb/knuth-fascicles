@@ -1,15 +1,15 @@
 {
-  "archived": null,
+  "archived": 0,
   "attempts": 0,
-  "blocked": null,
+  "blocked": 0,
   "custodian": "532cd34665ca5820",
   "custody_deadline": "2026-12-06T17:59:05Z",
   "mode": "swarm",
-  "reason": "started",
+  "reason": "pref swarm 1 (owner bound 1 < target 8); shared preference: audit and complete automatic mathematical content exposure through the Zensical reference site, recorded verbatim at docs/journal/2026-12-06-site-exposure-preference/README.md (#52); 1 native sibling created and running, 0 refusals; custody check armed ~5 min ahead; native archives=0; verified terminal retirements=0; outstanding custody=1; no refill or successor",
   "requested": 1,
-  "started": null,
+  "started": 1,
   "started_at": "2026-12-06T15:59:05Z",
-  "state": "launching",
-  "unarchived": null,
-  "updated_at": "2026-12-06T15:59:05Z"
+  "state": "active",
+  "unarchived": 1,
+  "updated_at": "2026-12-06T15:59:22Z"
 }
