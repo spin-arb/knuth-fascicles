@@ -107,3 +107,16 @@ Winning Ways Chapter 14. 12/12 agree with the record text.
   functions) are adjacent and unrecorded in concept records; a separate investigation.
 - No errata source is aligned with pf1a, so none of these items is checked against the printed
   v4f1 or 4A.
+
+## Integration (PR #50)
+
+First head 3976b22: every job green except `frontier / check`, which failed (class A, the change)
+because the PR body lacked the required first line `Claim: fascicle-inventory--nim-field-operative`.
+The body was corrected; a re-run of the failed job replays the original event payload and a body
+edit produced no new `pull_request` run, so the correction was verified locally:
+`frontier.py check --pr-event` with the corrected body passes (0 errors) and with the original
+body reproduces the failure exactly. The missing new run had a second cause: peers' #48/#49
+merged a pf1a surface-row change meanwhile, so the PR was in conflict and no `pull_request`
+workflow could start. Rebased onto b6400cd, re-applying this investigation's clause after the
+broadword-operative-readback clause in the pf1a row; `frontier.py check` and the inventory
+validator pass locally at the rebased head.
