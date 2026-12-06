@@ -1,0 +1,23 @@
+id = "top-down-bottom-up-chain-search"
+label = "Exact minimum cost via top-down, bottom-up and special chains"
+aliases = ["special chains", "top-down construction", "bottom-up construction"]
+type = "technique"
+summary = """Every optimum chain is top-down (last step joins two disjoint subchains), bottom-up (first step used only once, so f is g with x_j op x_k substituted) or special; enumerating the few special chains with all operator assignments settles C(f) exactly."""
+defined_in = ["pf0c:7.1.2"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Every optimum chain satisfies (i) x(n+r) = x_j op x_k with no shared intermediate results (top-down: f = g op h, C(g) + C(h) = r - 1), or (ii) its first step is used only once later (bottom-up: f = g(x1, ..., x_j op x_k, ..., xn), C(g) = r - 1), or (iii) neither, even after renumbering (\"special\"). Pure top-down recursion gives L(f), pure bottom-up gives Cm(f). No special chains exist when r < n + 2 (exercise 19).", at = "pf0c:p7", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.7; answer 19 p.40" },
+  { kind = "data", text = "n = 4, r = 6: 25 essentially different special chains that cannot obviously be shortened; trying all 5^6 operator assignments on each (25 x 5^6 = 390625 trials) finds only one class not reachable in 6 steps by top-down-plus-bottom-up chains, typified by (<x1x2x3> or x4) xor (x1 x2 x3), computed in 6 steps by chain (19). Since every other class has L <= 7, this settles C for n = 4.", at = "pf0c:p7", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.7-8; recomputed by research/inventory/pf0c-boolean-evaluation/tools/mixed_n4.py: the mixed recursion exceeds the exact C for exactly one class (representative 01e9, C = 6 versus 7), the class of (19); chain (19) executed by research/inventory/pf0c-boolean-evaluation/tools/checks_text.py" },
+  { kind = "data", text = "Canalizing chains (no XOR, exercise 20): 5 further special chains at r = 6 and 653, 12387, 225660 potential chains at r = 7, 8, 9; the resulting costs Cc = 0..10 hold for 2, 1, 2, 7, 9, 24, 30, 61, 45, 37, 4 classes. Depth-5 classes: S24 and x1 xor S2(x2,x3,x4); cost-10 classes include S14 and S24.", at = "pf0c:p40", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.40-41; answer 20; recomputed: research/inventory/pf0c-boolean-evaluation/tools/chains4.c (exhaustive canonical enumeration) + analyse_n4.py, output research/inventory/pf0c-boolean-evaluation/data/reproduction-run.txt: Cc counts for 0..6 equal (exact by enumeration without XOR) and the 44866 functions with Cc > 6 agree in total; Cc = 7..10 not recomputed separately" },
+  { kind = "method", text = "n = 5 (p.9): work with class representatives (generating each class by the method of exercise 7.2.1.2-20, a thousandfold speedup) and an enhanced bottom-up rule (f(x1 and x2, x1 or x2, x3, x4, x5) has cost <= r if C(f) = r - 2); after cost 10 only seven classes lacked chains of length <= 11; some 53 million special chains with r = 11, each tried with 5^11 = 48828125 operator settings, reached six of them, leaving 169ae443 as the unique class of cost 12.", at = "pf0c:p9", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.9" }
+]
+relations = [
+  { rel = "applied-to", to = "boolean-chain", standing = "observed", evidence = "pf0c p.7 (sources/registry.tsv:fasc0c.ps.gz)" },
+  { rel = "requires", to = "algorithm-7-1-2l", standing = "observed", evidence = "pf0c p.7 (sources/registry.tsv:fasc0c.ps.gz)" },
+  { rel = "requires", to = "minimum-memory-computation", standing = "observed", evidence = "pf0c p.7 (sources/registry.tsv:fasc0c.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q06", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" }
+]
+merged_into = ""

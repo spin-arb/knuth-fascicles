@@ -1,0 +1,23 @@
+id = "cost-seven-s-box"
+label = "4 x 4-bit S-boxes whose coordinates all have cost 7"
+aliases = ["maximally difficult S-box"]
+type = "mathematical-object"
+summary = """Permutations of {0,1}^4 whose four coordinate functions each have the maximum 4-variable cost 7 (exercise 58); every balanced cost-7 function lies in one of three classes. Our exact count of such S-boxes up to equivalence does not reproduce the printed 9656."""
+defined_in = ["pf0c:7.1.2"]
+occurs_in = []
+content = [
+  { kind = "data", text = "The balanced cost-7 functions (eight 1s) are equivalent to 0779, 169b or 179a; combining them yields 9656 solutions distinct under permutation and/or complementation of {x1, x2, x3, x4} and of {f1, f2, f3, f4} (answer 58).", at = "pf0c:p48", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.48; answer 58 p.48; the three classes recomputed by research/inventory/pf0c-boolean-evaluation/tools/sbox58.c (480 normalized functions, 960 in all, in exactly those three classes)" },
+  { kind = "data", text = "Not reproduced: an exact enumeration finds 890880 sets of four normalized balanced cost-7 coordinates forming a bijection (342097920 ordered S-boxes, about 1.6% of 16!), which fall into 2338 classes under permutation and complementation of inputs and of outputs (confirmed by Burnside's lemma). Restricting the input group gives 37130 (permutations only) or 55680 (complementations only); none equals 9656. The cause is unknown: the intended equivalence or counting may differ from our reading.", at = "pf0c:p48", standing = "provisional", evidence = "research/inventory/pf0c-boolean-evaluation/tools/sbox58.c run in research/inventory/pf0c-boolean-evaluation/data/reproduction-run.txt; no errata entry for answer 58 found in err4f0.textxt or err4a.textxt" },
+  { kind = "example", text = "S-box (0,6,5,b,3,9,f,e,c,4,7,8,d,2,a,1) has coordinates 179a, 63e8, 5b26, 3e29, all of cost 7 (exercise 59).", at = "pf0c:p33", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.33; recomputed by research/inventory/pf0c-boolean-evaluation/tools/checks_text.py" }
+]
+relations = [
+  { rel = "exemplifies", to = "boolean-chain", standing = "observed", evidence = "pf0c p.33 (sources/registry.tsv:fasc0c.ps.gz)" },
+  { rel = "exemplifies", to = "footprint-heuristic", standing = "observed", evidence = "pf0c p.49 (sources/registry.tsv:fasc0c.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "94A60", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Cryptography' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q748364", match = "narrowMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-06: the English Wikipedia article 'S-box' is about Q748364 ('substitution box') (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:S-box", match = "narrowMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement" }
+]
+merged_into = ""

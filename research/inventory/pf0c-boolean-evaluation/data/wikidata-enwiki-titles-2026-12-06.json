@@ -1,0 +1,158 @@
+{
+  "head" : {
+    "vars" : [ "title", "item", "itemLabel" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Seven-segment display"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1046569"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "seven-segment display"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Circuit complexity"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1055112"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "circuit complexity"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tic-tac-toe"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q210339"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tic-tac-toe"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Adder (electronics)"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q376953"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "binary adder"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Functional decomposition"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5215396"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "functional decomposition"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Priority encoder"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7245473"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "priority encoder"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Binary decoder"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q745243"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "decoder"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "S-box"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q748364"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "substitution box"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Boolean circuit"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q837479"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Boolean circuit"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Don't-care term"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q849185"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "don't-care term"
+      }
+    } ]
+  }
+}

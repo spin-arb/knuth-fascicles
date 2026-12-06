@@ -1,0 +1,24 @@
+id = "full-adder"
+label = "Full adder, half adder and sideways addition chains"
+aliases = ["binary addition circuit", "sideways adder", "carry bits"]
+type = "mathematical-object"
+summary = """The two-bit sum of three bits costs 5 jointly (versus 4 + 2 separately); chained full adders add n-bit numbers in 5n - 3 steps, which Red'kin proved optimal, and a tree of full adders computes the sideways sum of n bits in s(n) < 5n steps."""
+defined_in = ["pf0c:7.1.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Multiple outputs: C(f1...fm) is the least length of one chain containing every nontrivial f_j or its complement; C(f1...fm) <= C(f1) + ... + C(fm) (p.11).", at = "pf0c:p11", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.11" },
+  { kind = "example", text = "Full adder (z1 z0)_2 = x1 + x2 + x3: z1 = <x1x2x3>, z0 = x1 xor x2 xor x3, individual costs 4 and 2, joint cost 5 by chain (23) (exhaustive search shows > 4). Half adder (x3 = 0): z1 = x1 and x2, z0 = x1 xor x2, cost 2; a full adder costs more than two half adders. A full adder fits in three registers with five minimum-memory steps (exercise 27).", at = "pf0c:p11", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.11; chain (23) executed by research/inventory/pf0c-boolean-evaluation/tools/checks_text.py; answer 27 p.41" },
+  { kind = "theorem", text = "Adding two n-bit numbers with carries c(j+1) = <x_j y_j c_j>, z_j = x_j xor y_j xor c_j (eq. (26)) costs 5n - 3 (a half adder then n - 1 full adders), and Red'kin [Problemy Kibernetiki 38 (1981)] proved 5n - 3 necessary; the depth 2n - 1 is too large for parallel use, hence O(log n)-depth adders (exercises 41-44: conditional-sum, Ladner-Fischer prefix and finite-state transduction).", at = "pf0c:p11", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.11-12" },
+  { kind = "formula", text = "Sideways addition of n bits by full adders, recursively on the bits of weight 2: s(n) = 5 floor(n/2) - 3[n even] + s(floor(n/2)), s(0) = 0 (eq. (28)); s(1..20) = 0, 2, 5, 9, 12, 17, 20, 26, 29, 34, 37, 44, 47, 52, 55, 63, 66, 71, 74, 81 and s(n) < 5n. For n = 5 it computes S45, S23 and S135 together in 12 steps (29). Any symmetric function of 15 variables costs <= s(15) + 7 = 62; every symmetric f has C(f) <= 5n + O(n/log n) (exercise 31).", at = "pf0c:p12", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.12; recurrence and table recomputed by research/inventory/pf0c-boolean-evaluation/tools/checks_text.py" }
+]
+relations = [
+  { rel = "applied-to", to = "sideways-addition", standing = "observed", evidence = "pf0c p.12 (sources/registry.tsv:fasc0c.ps.gz)" },
+  { rel = "exemplifies", to = "boolean-chain", standing = "observed", evidence = "pf0c p.11 (sources/registry.tsv:fasc0c.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "94C11", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68Q06", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q376953", match = "closeMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-06: the English Wikipedia article 'Adder (electronics)' is about Q376953 ('binary adder') (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement" },
+  { scheme = "wikipedia", code = "en:Adder_(electronics)", match = "closeMatch", standing = "provisional", evidence = "article title confirmed to exist by the same query (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement" }
+]
+merged_into = ""

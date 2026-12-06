@@ -1,0 +1,23 @@
+id = "footprint-heuristic"
+label = "Footprint heuristic (upper bounds U(f) and footprints phi(f))"
+aliases = ["footprint", "greedy-footprint method", "Algorithm U (answer 11)"]
+type = "technique"
+summary = """Extends Algorithm L to chains: each function carries an upper bound U(f) on its cost and a footprint, the bit vector of first steps that begin some chain of cost U(f); shared first steps let two subchains overlap, lowering the bound. For n = 4 it finds C(f) for every function; greedily fixing popular first steps synthesizes multi-output chains."""
+defined_in = ["pf0c:7.1.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "phi(f) is a bit vector of length 5 C(n,2), one bit per possible first step x_j op x_k of a normal chain; each 1 bit marks a first step of some chain computing f in U(f) steps.", at = "pf0c:p5", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.5" },
+  { kind = "method", text = "Combine g and h with U(g) + U(h) = r - 1 as in Algorithm L: if phi(g) & phi(h) != 0 the shared first step makes C(f) <= r - 1 with footprint phi(g) & phi(h); otherwise cost r with phi(g) | phi(h); equal costs OR their footprints (steps U1-U6 of answer 11, which loops j downward so that all cost r-1 cases come before list r-1 is read).", at = "pf0c:p5", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.5; answer 11 pp.38-39" },
+  { kind = "theorem", text = "For n = 4 the footprint heuristic attains U(f) = C(f) for every function (stated, p.5); for canalizing chains (no XOR) it does not: Uc reaches 14 while the true cost Cc never exceeds 10 (answer 20).", at = "pf0c:p5", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.5; answer 20 pp.40-41; recomputed: research/inventory/pf0c-boolean-evaluation/tools/chains4.c (exhaustive canonical enumeration) + analyse_n4.py, output research/inventory/pf0c-boolean-evaluation/data/reproduction-run.txt: U = C for all 65536 functions, and the printed Uc column reproduced" },
+  { kind = "example", text = "Seven-segment hex display (42): separate costs a..g = 5, 6, 6, 6, 5, 5, 4 (total 37); greedy footprints give one 22-step chain (43). Function e has footprint {x1 xor x4, x2 and not x3, x2 or x3}; a has {x1 xor x3, x2 and x3}. With don't-cares for inputs above 9 (44) the costs drop to 3, 2, 2, 5, 2, 3, 4 and a 13-step chain results (45).", at = "pf0c:p16", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.16-18; all costs, both footprints and both chains executed by research/inventory/pf0c-boolean-evaluation/tools/checks_text.py (chain values match every specified output)" },
+  { kind = "example", text = "An S-box whose four coordinate functions (179a, 63e8, 5b26, 3e29) all have cost 7 gets a 17-step greedy chain (answer 59); C(f1f2f3f4) = 28 is not reached because the initial footprints are large. Knuth's later errata for Volume 4A (dated 25.03.24) replace this with a 15-step chain found by Runge's hungry search.", at = "pf0c:p33", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.33; answer 59 p.49; sources/knuth/errata/err4a.textxt (4a.572, answer 59); coordinate tables, costs and the 17-step chain executed by research/inventory/pf0c-boolean-evaluation/tools/checks_text.py" }
+]
+relations = [
+  { rel = "variant-of", to = "algorithm-7-1-2l", standing = "observed", evidence = "pf0c p.5 (sources/registry.tsv:fasc0c.ps.gz)" },
+  { rel = "applied-to", to = "boolean-chain", standing = "observed", evidence = "pf0c p.5 (sources/registry.tsv:fasc0c.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W01", match = "broadMatch", standing = "provisional", evidence = "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "94C11", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" }
+]
+merged_into = ""
