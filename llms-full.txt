@@ -1053,6 +1053,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [Branchless computation](https://spin-arb.github.io/knuth-fascicles/concepts/branchless-computation/)
 - [2-adic chains and n-bit broadword chains](https://spin-arb.github.io/knuth-fascicles/concepts/broadword-chain/)
 - [Broadword computing](https://spin-arb.github.io/knuth-fascicles/concepts/broadword-computing/)
+- [Bytewise comparison (SWAR less-than flags)](https://spin-arb.github.io/knuth-fascicles/concepts/bytewise-comparison/)
 - [3x3 cellular automaton on a bitmap](https://spin-arb.github.io/knuth-fascicles/concepts/cellular-automaton-3x3/)
 - [Corollary 7.1.3I (functions no 2-adic chain computes)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3i/)
 - [Corollary 7.1.3L (binary logarithm needs Omega(log log n) steps)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3l/)
@@ -6766,6 +6767,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 
 - **Defines**: [Algorithm 7.1.3B (Binary logarithm, Brodal)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3b/), [Algorithm 7.1.3R (Reachability via bit sets)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3r/), [Algorithm 7.1.3V (Nearest common ancestors, Schieber-Vishkin)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3v/), [Algorithm 7.1.3T (Three-register algorithm for conics)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3t/), [Lemma 7.1.3A (bit dependence through shifts)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-3a/), [Lemma 7.1.3B (few output patterns when input windows are zero)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-3b/), [Corollary 7.1.3I (functions no 2-adic chain computes)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3i/), [Corollary 7.1.3W (shift-free broadword chains)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3w/), [Theorem 7.1.3R (ruler function needs Omega(log log n) steps)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3r/), [Corollary 7.1.3L (binary logarithm needs Omega(log log n) steps)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3l/), [Theorem 7.1.3P (bit reversal needs Omega(log n) steps)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3p/), [Corollary 7.1.3M (multiplication by constants needs Omega(log n) steps)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3m/), [Theorem 7.1.3R′ (ruler function on a basic RAM)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3r-prime/), [Theorem 7.1.3P′ (bit reversal on a basic RAM)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3p-prime/), [Bitwise Boolean operations on integers](https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/), [2-adic integers (as the domain of bitwise arithmetic)](https://spin-arb.github.io/knuth-fascicles/concepts/two-adic-integers/), [Nim sum (bitwise exclusive or)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-sum/), [Packing and unpacking of fields ('fractional precision')](https://spin-arb.github.io/knuth-fascicles/concepts/packing-and-unpacking/), [Big-endian and little-endian conventions](https://spin-arb.github.io/knuth-fascicles/concepts/endianness/), [Rightmost-bit operations (x & (x-1), x & -x and relatives)](https://spin-arb.github.io/knuth-fascicles/concepts/rightmost-bit-operations/), [Ruler function rho x](https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/), [Magic masks mu_k](https://spin-arb.github.io/knuth-fascicles/concepts/magic-masks/), [Binary logarithm lambda x = floor(lg x)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/), [Sideways addition nu x (population count)](https://spin-arb.github.io/knuth-fascicles/concepts/sideways-addition/), [Bit reversal x^R](https://spin-arb.github.io/knuth-fascicles/concepts/bit-reversal/), [Delta-swap](https://spin-arb.github.io/knuth-fascicles/concepts/delta-swap/), [Arbitrary bit permutation by 2d-1 delta-swaps](https://spin-arb.github.io/knuth-fascicles/concepts/bit-permutation-by-delta-swaps/), [Permutation network P(2n) (Duguid-Le Corre / Benes)](https://spin-arb.github.io/knuth-fascicles/concepts/permutation-network/), [Perfect shuffle and the zipper function x zip y](https://spin-arb.github.io/knuth-fascicles/concepts/perfect-shuffle/), [Bit extraction (compress) by delta-shifts](https://spin-arb.github.io/knuth-fascicles/concepts/bit-extraction-by-delta-shifts/), [Sheep-and-goats operation](https://spin-arb.github.io/knuth-fascicles/concepts/sheep-and-goats-operation/), [Arbitrary bit mappings by cyclic delta-shifts (Chung-Wong)](https://spin-arb.github.io/knuth-fascicles/concepts/bit-mapping-by-cyclic-delta-shifts/), [Submask and subcube enumeration](https://spin-arb.github.io/knuth-fascicles/concepts/submask-enumeration/), [Scattered accumulator arithmetic](https://spin-arb.github.io/knuth-fascicles/concepts/scattered-accumulator/), [SWAR: SIMD within a register](https://spin-arb.github.io/knuth-fascicles/concepts/swar/), [Zero-byte test (Mycroft)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-byte-test/), [Broadword computing](https://spin-arb.github.io/knuth-fascicles/concepts/broadword-computing/), [Fredman-Willard constant-step binary logarithm](https://spin-arb.github.io/knuth-fascicles/concepts/fredman-willard-msb/), [Detecting all occurrences of 0 1^r (Paterson-Knuth)](https://spin-arb.github.io/knuth-fascicles/concepts/pattern-01r-detection/), [2-adic chains and n-bit broadword chains](https://spin-arb.github.io/knuth-fascicles/concepts/broadword-chain/), [Basic RAM (abstract reduced-instruction-set computer)](https://spin-arb.github.io/knuth-fascicles/concepts/basic-ram/), [Reachability problem in a digraph](https://spin-arb.github.io/knuth-fascicles/concepts/reachability-problem/), [Encoding three-valued data in two bits](https://spin-arb.github.io/knuth-fascicles/concepts/ternary-to-two-bit-encoding/), [Łukasiewicz three-valued logic (bitwise encoding)](https://spin-arb.github.io/knuth-fascicles/concepts/lukasiewicz-three-valued-logic/), [Sideways heap](https://spin-arb.github.io/knuth-fascicles/concepts/sideways-heap/), [Nearest common ancestor problem](https://spin-arb.github.io/knuth-fascicles/concepts/nearest-common-ancestor-problem/), [Navigation pile](https://spin-arb.github.io/knuth-fascicles/concepts/navigation-pile/), [NegaFibonacci number system](https://spin-arb.github.io/knuth-fascicles/concepts/negafibonacci-number-system/), [Pentagrid (right-angled pentagon tiling of the hyperbolic plane)](https://spin-arb.github.io/knuth-fascicles/concepts/pentagrid/), [Pixel algebra on bitmaps (one-pixel shifts and custering)](https://spin-arb.github.io/knuth-fascicles/concepts/pixel-algebra/), [3x3 cellular automaton on a bitmap](https://spin-arb.github.io/knuth-fascicles/concepts/cellular-automaton-3x3/), [Guo-Hall thinning automaton](https://spin-arb.github.io/knuth-fascicles/concepts/guo-hall-thinning/), [Levialdi shrinking transformation](https://spin-arb.github.io/knuth-fascicles/concepts/levialdi-shrinking/), [Surroundedness tree of a bitmap's components](https://spin-arb.github.io/knuth-fascicles/concepts/surroundedness-tree/), [Filling contours from horizontal edge vectors](https://spin-arb.github.io/knuth-fascicles/concepts/edge-parity-filling/), [Squine (quadratic Bezier spline)](https://spin-arb.github.io/knuth-fascicles/concepts/squine/), [Branchless computation](https://spin-arb.github.io/knuth-fascicles/concepts/branchless-computation/), [MMIX MOR and MXOR (8x8 Boolean matrix multiplication)](https://spin-arb.github.io/knuth-fascicles/concepts/mor-mxor-instructions/), [Cyclic redundancy check (CRC-16) by MXOR](https://spin-arb.github.io/knuth-fascicles/concepts/cyclic-redundancy-check/), [Nim (game)](https://spin-arb.github.io/knuth-fascicles/concepts/nim/), [Nim multiplication (Conway's field)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/), [Minimal excludant mex](https://spin-arb.github.io/knuth-fascicles/concepts/minimal-excludant/), [Gosper's hack](https://spin-arb.github.io/knuth-fascicles/concepts/gospers-hack/), [Moody-Hollis bitwise maximal-clique algorithm](https://spin-arb.github.io/knuth-fascicles/concepts/moody-hollis-maximal-cliques/), [Range minimum query problem](https://spin-arb.github.io/knuth-fascicles/concepts/range-minimum-query/)
 - **Uses**: [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/), [Rookwise connectivity](https://spin-arb.github.io/knuth-fascicles/concepts/rookwise-connectivity/)
+- **Concept records locating it here**: [Bytewise comparison (SWAR less-than flags)](https://spin-arb.github.io/knuth-fascicles/concepts/bytewise-comparison/)
 
 ## Knuth's cross-references
 
@@ -12875,7 +12877,7 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 
 # Concepts
 
-> The inventory's 366 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
+> The inventory's 367 concept records: algorithms, data structures, problems, techniques and mathematical objects that the volumes and fascicles define or use, with typed relations and external classifications.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/concepts/
 
@@ -13002,13 +13004,14 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Binomial tree T_n](https://spin-arb.github.io/knuth-fascicles/concepts/binomial-tree/) | data-structure | pf3a | 3 | MSC2020, Wikidata |
 | [Bit extraction (compress) by delta-shifts](https://spin-arb.github.io/knuth-fascicles/concepts/bit-extraction-by-delta-shifts/) | technique | pf1a | 4 | MSC2020 |
 | [Bit reversal x^R](https://spin-arb.github.io/knuth-fascicles/concepts/bit-reversal/) | technique | pf1a | 8 | MSC2020, OEIS, Wikidata, Wikipedia |
-| [Bitwise Boolean operations on integers](https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/) | mathematical-object | pf1a | 12 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
+| [Bitwise Boolean operations on integers](https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/) | mathematical-object | pf1a | 13 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Bombe](https://spin-arb.github.io/knuth-fascicles/concepts/bombe/) | machine | pf9b | 2 | Wikipedia |
 | [Boolean quantifiers and the Boolean difference on BDDs](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-quantification/) | technique | pf1b | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Bottom-up BDD evaluation over a distributive algebra (fully elaborated truth table)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-semiring-evaluation/) | technique | pf1b | 6 | MSC2020, Wikidata, Wikipedia |
 | [Branchless computation](https://spin-arb.github.io/knuth-fascicles/concepts/branchless-computation/) | technique | pf1a | 1 | MSC2020 |
 | [Broadword computing](https://spin-arb.github.io/knuth-fascicles/concepts/broadword-computing/) | technique | pf1a | 4 | MSC2020 |
 | [Buffered ran_array and ranf_array generators](https://spin-arb.github.io/knuth-fascicles/concepts/ran-array-generator/) | program | v2 | 2 | – |
+| [Bytewise comparison (SWAR less-than flags)](https://spin-arb.github.io/knuth-fascicles/concepts/bytewise-comparison/) | technique | pf1a | 4 | – |
 | [Catalan numbers C_n](https://spin-arb.github.io/knuth-fascicles/concepts/catalan-number/) | sequence | pf4a | 7 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
 | [Cayley graph](https://spin-arb.github.io/knuth-fascicles/concepts/cayley-graph/) | mathematical-object | v4f2 pf2b | 1 | MSC2020, Wikidata, Wikipedia |
 | [Certificate of unsatisfiability (reverse unit propagation)](https://spin-arb.github.io/knuth-fascicles/concepts/rup-certificate/) | mathematical-object | pf6a | 4 | ACM CCS 2012, MSC2020 |
@@ -13189,7 +13192,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/) | puzzle | pf5c | 4 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Surroundedness tree of a bitmap's components](https://spin-arb.github.io/knuth-fascicles/concepts/surroundedness-tree/) | mathematical-object | pf1a | 1 | MSC2020, Wikidata, Wikipedia |
 | [Swapping adjacent levels of a BDD base (Rudell's swap in place)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-level-swap/) | technique | pf1b | 5 | ACM CCS 2012, MSC2020 |
-| [SWAR: SIMD within a register](https://spin-arb.github.io/knuth-fascicles/concepts/swar/) | technique | pf1a | 5 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
+| [SWAR: SIMD within a register](https://spin-arb.github.io/knuth-fascicles/concepts/swar/) | technique | pf1a | 7 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Sweet Boolean function](https://spin-arb.github.io/knuth-fascicles/concepts/sweet-boolean-function/) | mathematical-object | pf1b | 4 | MSC2020 |
 | [Tamari lattice of forests (and the associahedron)](https://spin-arb.github.io/knuth-fascicles/concepts/tamari-lattice/) | mathematical-object | pf4a | 3 | MSC2020, Wikidata, Wikipedia |
 | [Ternary BDD operations (MUX, ANDAND)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-ternary-operations/) | technique | pf1b | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
@@ -13246,7 +13249,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Word rectangles](https://spin-arb.github.io/knuth-fascicles/concepts/word-rectangle/) | puzzle | pf5b | 3 | MSC2020, Wikipedia |
 | [Worm walk (depth sequence) of a forest](https://spin-arb.github.io/knuth-fascicles/concepts/worm-walk/) | mathematical-object | pf4a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Zead](https://spin-arb.github.io/knuth-fascicles/concepts/zead/) | mathematical-object | pf1b | 2 | MSC2020 |
-| [Zero-byte test (Mycroft)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-byte-test/) | technique | pf1a | 4 | MSC2020 |
+| [Zero-byte test (Mycroft)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-byte-test/) | technique | pf1a | 5 | MSC2020 |
 | [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/) | data-structure | v4a v4f1 pf1b | 8 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
 | [Łukasiewicz three-valued logic (bitwise encoding)](https://spin-arb.github.io/knuth-fascicles/concepts/lukasiewicz-three-valued-logic/) | mathematical-object | pf1a | 2 | MSC2020, Wikidata, Wikipedia |
 
@@ -20700,6 +20703,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← required by | [Bit extraction (compress) by delta-shifts](https://spin-arb.github.io/knuth-fascicles/concepts/bit-extraction-by-delta-shifts/) | (observed) | pf1a p.16 eq. (79) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | ← required by | [Branchless computation](https://spin-arb.github.io/knuth-fascicles/concepts/branchless-computation/) | (observed) | pf1a p.49 eq. (174) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | ← required by | [2-adic chains and n-bit broadword chains](https://spin-arb.github.io/knuth-fascicles/concepts/broadword-chain/) | (observed) | pf1a p.23 eq. (99) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
+| ← required by | [Bytewise comparison (SWAR less-than flags)](https://spin-arb.github.io/knuth-fascicles/concepts/bytewise-comparison/) | (observed) | pf1a p.21 eq. (93) uses the median <xyz> ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | ← required by | [Delta-swap](https://spin-arb.github.io/knuth-fascicles/concepts/delta-swap/) | (observed) | pf1a p.13 eq. (69) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | ← required by | [Moody-Hollis bitwise maximal-clique algorithm](https://spin-arb.github.io/knuth-fascicles/concepts/moody-hollis-maximal-cliques/) | (observed) | pf1a exercise 132 p.62 ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | ← specialised by | [Nim sum (bitwise exclusive or)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-sum/) | (observed) | pf1a p.2 (x ^ y is called the nim sum) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
@@ -21088,6 +21092,96 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|---|---|
 | → implements | [Subtractive lagged Fibonacci generator (lags 100 and 37)](https://spin-arb.github.io/knuth-fascicles/concepts/subtractive-lagged-fibonacci-generator/) | (provisional) | [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 421-440,605-630 |
 | → requires | [Initialization and separation of lagged-generator streams](https://spin-arb.github.io/knuth-fascicles/concepts/lagged-generator-stream-separation/) | (provisional) | [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 443-444,464-493 |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+No external classifications recorded yet.
+
+
+---
+
+# Bytewise comparison (SWAR less-than flags)
+
+> Flags t_j = 128[x_j < y_j] (or [x_j <= y_j]) for all eight bytes of two words at once, by a median formula (2008 draft) or Juffa's 6-step average formula (2016); also bytewise max/min, Lamport's mixed test, and the borrow test h & (x - L) & ~x against a constant L, whose flags we characterise exactl
+
+Source page: https://spin-arb.github.io/knuth-fascicles/concepts/bytewise-comparison/
+
+Concept `bytewise-comparison`, type technique.
+
+# Bytewise comparison (SWAR less-than flags)
+
+Flags t_j = 128[x_j < y_j] (or [x_j <= y_j]) for all eight bytes of two words at once, by a median formula (2008 draft) or Juffa's 6-step average formula (2016); also bytewise max/min, Lamport's mixed test, and the borrow test h & (x - L) & ~x against a constant L, whose flags we characterise exactly.
+
+- **Record**: `bytewise-comparison` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/bytewise-comparison.toml))
+- **Type**: technique
+- **Aliases**: byte comparison, SWAR comparison, multibyte max and min, bytes, testing relative order of
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 21 (draft pagination); observed): Given x = (x7...x0)_256 and y = (y7...y0)_256, compute a test word t with t_j = 128\[x_j \< y_j\] in each byte position, i.e. flags in the high bit of each byte (pf1a p.21; exercise 96 asks also for t_j = 128\[x_j \<= y_j\]). With h = #8080808080808080 and l = #0101010101010101 as in (87)-(88).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.21 and exercise 96 p.59
+
+### How it works
+
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 21 (draft pagination); observed): 2008 draft, 8 steps (eq. (93)): t = h & ~\<x ybar z\> with z = (x | h) - (y & hbar), where \<uvw\> is the bitwise median (majority); no borrow crosses a byte because (x_j | 128) - (y_j mod 128) \>= 1. With y = l only the high bits matter and the median collapses to x | z, giving (91).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.21 eq. (93), read from a 150 dpi render (the text layer loses the bars)
+- **method** ([v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) p. 153; observed): Replacement of (93) in Volume 4A p.153 (change dated 30 Jun 2016): a 6-step formula due to Norbert Juffa (2013), t = ((xbar & y) + (((xbar xor y) \>\> 1) & hbar)) & h; the shifted term ((xbar xor y) \>\> 1) & hbar equals ((xbar xor y) & lbar) \>\> 1, the quantity of the averaging formula (88).
+  Evidence: [all4a-pre.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-all4a-pre-ps-gz) p.10 (entry 'Page 153 replacement for lines 7-11', 30 Jun 2016), read from a 130 dpi render
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, answers](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 86 (draft pagination); observed): Bytewise max and min (exercise 98): flag the bytes with x_j \< y_j, widen each flag to a byte mask, AND it with x xor y to get v, then max = x xor v, min = y xor v. 2008 answer: 14 steps, evaluating the median of answer 96 in three steps by the footprint method of 7.1.2 because x xor y is known, mask by (t \<\< 1) - (t \>\> 7). 2016 answer: 13 steps using the new (93), mask by (t - (t \>\> 7)) + t. MMIX: BDIF t,x,y; ADDU z,y,t; SUBU w,x,t, since min(x,y) = x - (x monus y).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) answer 98 pp.86-87; [all4a-pre.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-all4a-pre-ps-gz) p.27 (new answer 98, 30 Jun 2016)
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, answers](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 86 (draft pagination); observed): Lamport's 1975 compiler-optimisation problem (exercise 97): t_j != 0 iff x_j != 0, x_j != '\*' and x_j != y_j, and z_j = y_j if x_j = 0, '\*' if x_j is neither '\*' nor y_j, else x_j. Answer: three nonzero-byte tests in the form of (91) on x, x xor y and x xor '\*\*\*\*\*\*\*\*', a widened mask, and a blend; 20 steps.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) exercise 97 pp.59-60, answer 97 p.86
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, answers](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 86 (draft pagination); provisional): Ours: for n fields of b bits, h & (x - L) & ~x flags field j iff x_j \< 2^(b-1) and 0 \< L_j - X_j \<= 2^(b-1) \* 2^(bj), where X_j = x mod 2^(b(j+1)) and L_j = L mod 2^(b(j+1)). Proof: byte j holds v = x_j - l_j - b_j with b_j = \[X_(j-1) \< L_(j-1)\], -v = ceil((L_j - X_j)/2^(bj)), and the high bit of v mod 2^b with x_j \< 2^(b-1) is set iff -2^(b-1) \<= v \<= -1. Hence Knuth's clause is exact for every x iff each l_j \< 2^(b-1) or l_j = 2^(b-1) with all lower fields of L zero (16513 of the 65536 two-byte constants); and the existence test t != 0 iff some x_j \< l_j is exact for every x iff every l_j \<= 2^(b-1), so the bound c \<= 128 on p.21 is sharp (L = #8101, x = #ffffffffffff0001 has x_1 = 0 \< 129 but t = 0).
+  Evidence: [`research/inventory/swar-byte-comparison/tools/swar.py:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/swar-byte-comparison/tools/swar.py:) exhaustive for (b,n) = (3,3), (4,3), (8,2) over all x and all L, and at 64 bits (data/swar-run.txt)
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, answers](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 86 (draft pagination); observed): Borrow test against a constant (answer 94): (x - l)_j = (x_j - 1 - b_j) mod 256 with b_j the borrow from the right, so in (90) t_j != 0 iff (x_j...x0)_256 \< (1...1)_256 = (256^(j+1) - 1)/255; hence t_j can be nonzero when x_j is nonzero, never zero when x_j is zero. The answer adds a general clause: for any constant l = (l7...l0)_256, (90) gives t_j != 0 iff (x_j...x0)_256 \< (l_j...l0)_256 and x_j \< 128. Main text p.21: with l replaced by c\*l, 1 \<= c \<= 128, (90) and (91) test for bytes less than c, and the c need not be equal across positions.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) answer 94 p.86 (read from a 150 dpi render), p.21
+- **proof** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, answers](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 86 (draft pagination); observed): Answer 96 (2008): for 0 \<= x, y \< 256 split x = 128 x_h + x_l, y = 128 y_h + y_l; then \[x \< y\] = \<xbar_h y_h \[x_l \< y_l\]\> (exercise 7.1.1-106) and \[x_l \< y_l\] = \[y_l + 127 - x_l \>= 128\]; hence \[x \< y\] = floor(\<xbar y z\>/128) with z = (xbar & 127) + (y & 127), so t = h & \<xbar y z\>, z = (xbar & hbar) + (y & hbar), equivalently h & ~\<x ybar zbar\> since zbar = (x | h) - (y & hbar) by (18). \[x \<= y\] = 1 - \[y \< x\]: swap x and y and complement, t = h & \<xbar y zbar\> with z = (x & hbar) + (ybar & hbar).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) answer 96 p.86, read from a 150 dpi render
+- **proof** ([v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) p. 598; observed): New answer 96 in Volume 4A p.598 (30 Jun 2016): for bytes, x \< y iff xbar + y \>= 256 iff floor((xbar + y)/2) \>= 128, so the bytewise average (88) applied to xbar and y, keeping only the high bits, gives the flags. For \[x \<= y\] the swap-and-complement step, with ybar xor x = xbar xor y, complement(u + v) = ubar - v and complement(ybar & x) = xbar | y, gives t = ((xbar | y) - (((xbar xor y) \>\> 1) & hbar)) & h; before the final & h each byte holds floor((xbar_j + y_j + 1)/2), a rounded-up average (Juffa).
+  Evidence: [all4a-pre.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-all4a-pre-ps-gz) pp.26-27 (entry 'Page 598 new answer 96', 30 Jun 2016), read from 130 dpi renders
+
+### Cost and measurements
+
+- **cost** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 21 (draft pagination); observed): Steps: 8 for (93) as drafted, 6 for Juffa's (93); 14 (2008) or 13 (2016) for bytewise max and min; 20 for Lamport's problem; one MMIX BDIF gives monus directly.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.21, answers 97-98; [all4a-pre.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-all4a-pre-ps-gz) pp.10, 27
+- **data** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 21 (draft pagination); provisional): Ours: every formula above (2008 (93) and answer 96 both forms, 2016 (93) and answer 96, Juffa's rounded-up-average remark, answers 97 and 98 in both versions) executes exactly: exhaustively over all 2^24 word pairs in a radix-16 three-field model, over all 65536 byte pairs at every byte position of 64-bit words with random context, and on 2\*10^5 random 64-bit pairs.
+  Evidence: [`research/inventory/swar-byte-comparison/tools/swar.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/swar-byte-comparison/tools/swar.py), 59 of 59 checks pass (data/swar-run.txt)
+
+### Limitations
+
+- **limitation** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, answers](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 86 (draft pagination); provisional): Ours, not Knuth's: the general-constant clause of answer 94 is false. Counterexamples at 64 bits: L = 128\*l (c = 128, which p.21 allows) and x = 0 give t = #0000000000000080, so bytes 1-7 are unflagged although each x_j = 0 \< 128 and (x_j...x0) \< (l_j...l0); and any field l_j \>= 129 fails already at j = 0 (L = 129, x = 0 gives t = 0). Exhaustive counts: 1069531136 field mismatches over all 2^16 x and all 2^16 L in two bytes; 6011904 in the radix-16 model with 3 fields. No admitted erratum corrects it (err4f1.textxt, all4a-pre.ps.gz, err4a.textxt checked 2026-12-06); the wording of the printed Volume 4A answer is unknown (not freely available).
+  Evidence: [`research/inventory/swar-byte-comparison/tools/swar.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/swar-byte-comparison/tools/swar.py), run in data/swar-run.txt; LOG.md attempt 2
+- **limitation** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 21 (draft pagination); provisional): Ours: (91) with l replaced by c\*l flags exactly the bytes x_j \< c for every c in 1..128 (no borrow occurs because (x_j | 128) \>= c); for c = 129 it fails (x = 0 gives t = 0). For constants above 128, or flags exact at every position for an arbitrary L, use (93) with y = L, which is exact for all byte pairs.
+  Evidence: [`research/inventory/swar-byte-comparison/tools/swar.py:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/swar-byte-comparison/tools/swar.py:) every byte value at every position with random context, c = 1..129 (data/swar-run.txt)
+
+### History
+
+- **history** ([v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) p. 153; observed): Juffa found the 6-step comparison in 2013 (Volume 4A change of 30 Jun 2016); Lamport posed the mixed byte test in 1975.
+  Evidence: [all4a-pre.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-all4a-pre-ps-gz) p.10; [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) exercise 97 p.59
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → specialises | [SWAR: SIMD within a register](https://spin-arb.github.io/knuth-fascicles/concepts/swar/) | (observed) | pf1a p.21 eq. (93) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
+| → generalises | [Zero-byte test (Mycroft)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-byte-test/) | (observed) | pf1a p.21: (93) reduces to (91) when y = l ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
+| → requires | [Bitwise Boolean operations on integers](https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/) | (observed) | pf1a p.21 eq. (93) uses the median <xyz> ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
+| ← approached by | [SWAR: SIMD within a register](https://spin-arb.github.io/knuth-fascicles/concepts/swar/) | (observed) | pf1a p.21 eq. (93) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
@@ -32484,8 +32578,20 @@ Statements in the inventory's own words and notation, each located on a page of 
   Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.19
 - **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 19 (draft pagination); observed): Bytewise average floor((x_j + y_j)/2) (eq. (88), Dietz): with l = #0101010101010101, z = ((x ^ y) & ~l) \>\> 1; z = (x & y) + z, based on x + y = (x ^ y) + ((x & y) \<\< 1) (eq. (89)); four MMIX instructions using MOR.
   Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.19
-- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 21 (draft pagination); observed): Bytewise comparison t_j = 128\[x_j \< y_j\] in 8 steps, via the median \<x ~y z\> of x, ~y and an auxiliary word z formed from x | h and y & ~h (eq. (93); exercise 96); with y = l it reduces to (91). Turning a flag word t into the byte index j: j = table\[((a\*t) mod 2^64) \>\> 56\] with a = (2^56 - 1)/(2^7 - 1), or three shift-adds (eq. (94)). Mixed-radix and modulo-m vector arithmetic in exercises 88-93, 100-104.
-  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.21, p.20
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 21 (draft pagination); observed): Bytewise comparison t_j = 128\[x_j \< y_j\] (eq. (93)): 8 steps in the 2008 draft, t = h & ~\<x ybar z\> with z = (x | h) - (y & hbar); replaced in Volume 4A (change of 30 Jun 2016) by Juffa's 6-step t = ((xbar & y) + (((xbar xor y) \>\> 1) & hbar)) & h; details, max/min and the borrow test against a constant in bytewise-comparison. Turning a flag word t into the byte index j: j = table\[((a\*t) mod 2^64) \>\> 56\] with a = (2^56 - 1)/(2^7 - 1) (eq. (94)). Mixed-radix and modulo-m vector arithmetic in exercises 88-93, 100-104.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.21 (read from a 150 dpi render), p.20; [all4a-pre.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-all4a-pre-ps-gz) p.10
+- **method** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, answers](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 85 (draft pagination); observed): Bytewise subtraction mod 256 (answer 88): z = (x xor ybar) & h, then z = ((x | h) - (y & hbar)) xor z; setting the high bits of x first means no borrow leaves a byte.
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) answer 88 p.85 (read from a 150 dpi render)
+
+### Results
+
+- **formula** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3, answers](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/), p. 86 (draft pagination); observed): Rounding variants of (88): changing its second line to z = (x | y) - z gives ceil((x_j + y_j)/2) (answer 92, Warren, from x + y = ((x | y) \<\< 1) - (x xor y)); inserting z = z | ((x xor y) & l) before or after the second line rounds to odd, which is unbiased (answer 90). Subtraction analogue of (89): x - y = (x xor y) - ((xbar & y) \<\< 1), borrows instead of carries (answer 93).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) answers 90, 92, 93 p.86
+
+### Cost and measurements
+
+- **data** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 19 (draft pagination); provisional): Ours: (87), (88), (89), answers 88, 90, 92 and 93 execute exactly over all 2^24 word pairs in a radix-16 three-field model, over all 65536 byte pairs at every byte position of 64-bit words with random context, and on 2\*10^5 random 64-bit pairs; the (94) multiplier a = #2040810204081 maps the 256 possible flag words to 256 distinct top bytes, so the 256-byte table is well defined.
+  Evidence: [`research/inventory/swar-byte-comparison/tools/swar.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/swar-byte-comparison/tools/swar.py), 59 of 59 checks pass ([`research/inventory/swar-byte-comparison/data/swar-run.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/swar-byte-comparison/data/swar-run.txt))
 
 ## Where it is treated
 
@@ -32498,9 +32604,11 @@ Statements in the inventory's own words and notation, each located on a page of 
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
 | → applied-to | [Zero-byte test (Mycroft)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-byte-test/) | (observed) | pf1a p.20 eqs. (90)-(92) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
+| → applied-to | [Bytewise comparison (SWAR less-than flags)](https://spin-arb.github.io/knuth-fascicles/concepts/bytewise-comparison/) | (observed) | pf1a p.21 eq. (93) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | → requires | [Bitwise Boolean operations on integers](https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/) | (observed) | pf1a p.19 eq. (89) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | ← implemented by | [Algorithm 7.1.3B (Binary logarithm, Brodal)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3b/) | (provisional) | judgement: step B4 is a field-parallel comparison (p.22) |
 | ← generalised by | [Broadword computing](https://spin-arb.github.io/knuth-fascicles/concepts/broadword-computing/) | (provisional) | judgement: SWAR is the byte-field case of broadword thinking (pp.19-21) |
+| ← specialised by | [Bytewise comparison (SWAR less-than flags)](https://spin-arb.github.io/knuth-fascicles/concepts/bytewise-comparison/) | (observed) | pf1a p.21 eq. (93) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | ← specialised by | [Zero-byte test (Mycroft)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-byte-test/) | (observed) | pf1a p.20 ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
@@ -35828,6 +35936,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → specialises | [SWAR: SIMD within a register](https://spin-arb.github.io/knuth-fascicles/concepts/swar/) | (observed) | pf1a p.20 ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | → requires | [Ruler function rho x](https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/) | (observed) | pf1a p.20 (rho t = 8j + 7) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | → requires | [Binary logarithm lambda x = floor(lg x)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/) | (observed) | pf1a p.20 (lambda t = 8j + 7) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
+| ← generalised by | [Bytewise comparison (SWAR less-than flags)](https://spin-arb.github.io/knuth-fascicles/concepts/bytewise-comparison/) | (observed) | pf1a p.21: (93) reduces to (91) when y = l ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 | ← approached by | [SWAR: SIMD within a register](https://spin-arb.github.io/knuth-fascicles/concepts/swar/) | (observed) | pf1a p.20 eqs. (90)-(92) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
@@ -41211,11 +41320,11 @@ Counts of records actually present, per work, beside each work's declared covera
 
 ## Concepts and classifications
 
-- **Concept records**: 366
-- **Typed relations**: 689 (628 observed, 61 provisional)
+- **Concept records**: 367
+- **Typed relations**: 693 (632 observed, 61 provisional)
 - **Relation targets without a record**: 45
 - **External mappings**: 1019 (877 provisional, 142 observed)
-- **Concepts with no external mapping**: 21
+- **Concepts with no external mapping**: 22
 - **Section records with concept links**: 20 of 116
 
 Declared coverage is quoted from [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv), which inventory investigations maintain.

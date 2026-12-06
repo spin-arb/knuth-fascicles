@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=ae22e9a8e878">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=b6400cda8583">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -265,6 +265,8 @@
       
         
           
+        
+      
         
       
         
@@ -8066,6 +8068,8 @@
       
         
       
+        
+      
     
     
     
@@ -11510,6 +11514,33 @@
     
   
   Buffered ran_array and ranf_array generators
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bytewise-comparison/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Bytewise comparison (SWAR less-than flags)
 
     
   </span>
@@ -16477,6 +16508,28 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#content-results" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Results
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Cost and measurements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -18837,6 +18890,28 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#content-results" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Results
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#content-cost" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Cost and measurements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -18920,15 +18995,21 @@
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--definition" id="definition-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#definition-1" title="Link to this statement">definition</a> Treat the bytes (or other subfields) of a word as independent synchronized processors (pf1a p.19-20; Lamport 1975, name by Fisher and Dietz 1999).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 19 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.19-20</span></p></div></div>
 
 <h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Bytewise addition mod 256 (eq. (87)): with <i class="kf-v">h</i> = #8080808080808080, <i class="kf-v">z</i> = (<i class="kf-v">x</i> ^ <i class="kf-v">y</i>) &amp; <i class="kf-v">h</i>; <i class="kf-v">z</i> = ((<i class="kf-v">x</i> &amp; ~<i class="kf-v">h</i>) + (<i class="kf-v">y</i> &amp; ~<i class="kf-v">h</i>)) ^ <i class="kf-v">z</i>: add the low 7 bits of each byte without inter-byte carries, then fix the top bits by XOR. MMIX cost 6 (plus loads/store), against about 24 + 32 for eight separate byte adds. Subtraction similar (exercise 88).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 19 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.19</span></p></div><div class="kf-stmt kf-stmt--method" id="method-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-2" title="Link to this statement">method</a> Bytewise average floor((<span class="arithmatex" data-src="x_j">\(x_{j}\)</span> + <span class="arithmatex" data-src="y_j">\(y_{j}\)</span>)/2) (eq. (88), Dietz): with <i class="kf-v">l</i> = #0101010101010101, <i class="kf-v">z</i> = ((<i class="kf-v">x</i> ^ <i class="kf-v">y</i>) &amp; ~<i class="kf-v">l</i>) &gt;&gt; 1; <i class="kf-v">z</i> = (<i class="kf-v">x</i> &amp; <i class="kf-v">y</i>) + <i class="kf-v">z</i>, based on <i class="kf-v">x</i> + <i class="kf-v">y</i> = (<i class="kf-v">x</i> ^ <i class="kf-v">y</i>) + ((<i class="kf-v">x</i> &amp; <i class="kf-v">y</i>) &lt;&lt; 1) (eq. (89)); four MMIX instructions using MOR.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 19 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.19</span></p></div><div class="kf-stmt kf-stmt--method" id="method-3"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-3" title="Link to this statement">method</a> Bytewise comparison <span class="arithmatex" data-src="t_j">\(t_{j}\)</span> = 128[<span class="arithmatex" data-src="x_j">\(x_{j}\)</span> &lt; <span class="arithmatex" data-src="y_j">\(y_{j}\)</span>] in 8 steps, via the median &lt;<i class="kf-v">x</i> ~<i class="kf-v">y</i> <i class="kf-v">z</i>&gt; of <i class="kf-v">x</i>, ~<i class="kf-v">y</i> and an auxiliary word <i class="kf-v">z</i> formed from <i class="kf-v">x</i> | <i class="kf-v">h</i> and <i class="kf-v">y</i> &amp; ~<i class="kf-v">h</i> (eq. (93); exercise 96); with <i class="kf-v">y</i> = <i class="kf-v">l</i> it reduces to (91). Turning a flag word <i class="kf-v">t</i> into the byte index <i class="kf-v">j</i>: <i class="kf-v">j</i> = table[((a*<i class="kf-v">t</i>) mod <span class="arithmatex" data-src="2^64">\(2^{64}\)</span>) &gt;&gt; 56] with a = (<span class="arithmatex" data-src="2^56">\(2^{56}\)</span> − 1)/(<span class="arithmatex" data-src="2^7">\(2^{7}\)</span> − 1), or three shift-adds (eq. (94)). Mixed-radix and modulo-m vector arithmetic in exercises 88-93, 100-104.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 21 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.21, p.20</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Bytewise addition mod 256 (eq. (87)): with <i class="kf-v">h</i> = #8080808080808080, <i class="kf-v">z</i> = (<i class="kf-v">x</i> ^ <i class="kf-v">y</i>) &amp; <i class="kf-v">h</i>; <i class="kf-v">z</i> = ((<i class="kf-v">x</i> &amp; ~<i class="kf-v">h</i>) + (<i class="kf-v">y</i> &amp; ~<i class="kf-v">h</i>)) ^ <i class="kf-v">z</i>: add the low 7 bits of each byte without inter-byte carries, then fix the top bits by XOR. MMIX cost 6 (plus loads/store), against about 24 + 32 for eight separate byte adds. Subtraction similar (exercise 88).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 19 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.19</span></p></div><div class="kf-stmt kf-stmt--method" id="method-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-2" title="Link to this statement">method</a> Bytewise average floor((<span class="arithmatex" data-src="x_j">\(x_{j}\)</span> + <span class="arithmatex" data-src="y_j">\(y_{j}\)</span>)/2) (eq. (88), Dietz): with <i class="kf-v">l</i> = #0101010101010101, <i class="kf-v">z</i> = ((<i class="kf-v">x</i> ^ <i class="kf-v">y</i>) &amp; ~<i class="kf-v">l</i>) &gt;&gt; 1; <i class="kf-v">z</i> = (<i class="kf-v">x</i> &amp; <i class="kf-v">y</i>) + <i class="kf-v">z</i>, based on <i class="kf-v">x</i> + <i class="kf-v">y</i> = (<i class="kf-v">x</i> ^ <i class="kf-v">y</i>) + ((<i class="kf-v">x</i> &amp; <i class="kf-v">y</i>) &lt;&lt; 1) (eq. (89)); four MMIX instructions using MOR.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 19 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.19</span></p></div><div class="kf-stmt kf-stmt--method" id="method-3"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-3" title="Link to this statement">method</a> Bytewise comparison <span class="arithmatex" data-src="t_j">\(t_{j}\)</span> = 128[<span class="arithmatex" data-src="x_j">\(x_{j}\)</span> &lt; <span class="arithmatex" data-src="y_j">\(y_{j}\)</span>] (eq. (93)): 8 steps in the 2008 draft, <i class="kf-v">t</i> = <i class="kf-v">h</i> &amp; ~&lt;<i class="kf-v">x</i> ybar <i class="kf-v">z</i>&gt; with <i class="kf-v">z</i> = (<i class="kf-v">x</i> | <i class="kf-v">h</i>) − (<i class="kf-v">y</i> &amp; hbar); replaced in Volume 4A (change of 30 Jun 2016) by Juffa's 6-step <i class="kf-v">t</i> = ((xbar &amp; <i class="kf-v">y</i>) + (((xbar xor <i class="kf-v">y</i>) &gt;&gt; 1) &amp; hbar)) &amp; <i class="kf-v">h</i>; details, max/min and the borrow test against a constant in bytewise-comparison. Turning a flag word <i class="kf-v">t</i> into the byte index <i class="kf-v">j</i>: <i class="kf-v">j</i> = table[((a*<i class="kf-v">t</i>) mod <span class="arithmatex" data-src="2^64">\(2^{64}\)</span>) &gt;&gt; 56] with a = (<span class="arithmatex" data-src="2^56">\(2^{56}\)</span> − 1)/(<span class="arithmatex" data-src="2^7">\(2^{7}\)</span> − 1) (eq. (94)). Mixed-radix and modulo-m vector arithmetic in exercises 88-93, 100-104.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 21 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.21 (read from a 150 dpi render), p.20; <a href="../../sources/#src-all4a-pre-ps-gz">all4a-pre.ps.gz</a> p.10</span></p></div><div class="kf-stmt kf-stmt--method" id="method-4"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-4" title="Link to this statement">method</a> Bytewise subtraction mod 256 (answer 88): <i class="kf-v">z</i> = (<i class="kf-v">x</i> xor ybar) &amp; <i class="kf-v">h</i>, then <i class="kf-v">z</i> = ((<i class="kf-v">x</i> | <i class="kf-v">h</i>) − (<i class="kf-v">y</i> &amp; hbar)) xor <i class="kf-v">z</i>; setting the high bits of <i class="kf-v">x</i> first means no borrow leaves a byte.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/exercises/">§7.1.3, answers</a>, p. 85 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> answer 88 p.85 (read from a 150 dpi render)</span></p></div></div>
+
+<h3 id="content-results">Results<a class="headerlink" href="#content-results" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--formula" id="formula-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#formula-1" title="Link to this statement">formula</a> Rounding variants of (88): changing its second line to <i class="kf-v">z</i> = (<i class="kf-v">x</i> | <i class="kf-v">y</i>) − <i class="kf-v">z</i> gives ceil((<span class="arithmatex" data-src="x_j">\(x_{j}\)</span> + <span class="arithmatex" data-src="y_j">\(y_{j}\)</span>)/2) (answer 92, Warren, from <i class="kf-v">x</i> + <i class="kf-v">y</i> = ((<i class="kf-v">x</i> | <i class="kf-v">y</i>) &lt;&lt; 1) − (<i class="kf-v">x</i> xor <i class="kf-v">y</i>)); inserting <i class="kf-v">z</i> = <i class="kf-v">z</i> | ((<i class="kf-v">x</i> xor <i class="kf-v">y</i>) &amp; <i class="kf-v">l</i>) before or after the second line rounds to odd, which is unbiased (answer 90). Subtraction analogue of (89): <i class="kf-v">x</i> − <i class="kf-v">y</i> = (<i class="kf-v">x</i> xor <i class="kf-v">y</i>) − ((xbar &amp; <i class="kf-v">y</i>) &lt;&lt; 1), borrows instead of carries (answer 93).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/exercises/">§7.1.3, answers</a>, p. 86 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> answers 90, 92, 93 p.86</span></p></div></div>
+
+<h3 id="content-cost">Cost and measurements<a class="headerlink" href="#content-cost" title="Permanent link">&para;</a></h3>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--data" id="data-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-1" title="Link to this statement">data</a> Ours: (87), (88), (89), answers 88, 90, 92 and 93 execute exactly over all <span class="arithmatex" data-src="2^24">\(2^{24}\)</span> word pairs in a radix-16 three-field model, over all 65536 byte pairs at every byte position of 64-bit words with random context, and on 2*<span class="arithmatex" data-src="10^5">\(10^{5}\)</span> random 64-bit pairs; the (94) multiplier a = #2040810204081 maps the 256 possible flag words to 256 distinct top bytes, so the 256-byte table is well defined.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 19 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/swar-byte-comparison/tools/swar.py" rel="noopener"><code>research/inventory/swar-byte-comparison/tools/swar.py</code></a>, 59 of 59 checks pass (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/swar-byte-comparison/data/swar-run.txt" rel="noopener"><code>research/inventory/swar-byte-comparison/data/swar-run.txt</code></a>)</span></p></div></div>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span> <a href="../../works/pf1a/7.1.3/">§7.1.3 Bitwise tricks and techniques</a></td></tr></tbody></table></div>
 
 <h2 id="neighbourhood">Neighbourhood<a class="headerlink" href="#neighbourhood" title="Permanent link">&para;</a></h2>
-<figure class="kf-atlas"><svg viewBox="0 0 760 360" role="img" aria-labelledby="atlas-t atlas-d" xmlns="http://www.w3.org/2000/svg"><title id="atlas-t">Local neighbourhood of SWAR: SIMD within a register</title><desc id="atlas-d">6 recorded relations and locations around SWAR: SIMD within a register; the same relations are listed in the table below.</desc><defs><marker id="kf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="kf-atlas__arrow"/></marker></defs><line x1="380" y1="162" x2="380" y2="42" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="98" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../zero-byte-test/"><title>Zero-byte test (Mycroft) (applied-to, observed)</title><rect x="316" y="15" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="32" text-anchor="middle" class="kf-atlas__label">Zero-byte test (Mycroft)</text></a><line x1="441" y1="171" x2="588" y2="111" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="514" y="137" class="kf-atlas__rel" text-anchor="middle">requires</text><a href="../bitwise-boolean-operations/"><title>Bitwise Boolean operations on integers (requires, observed)</title><rect x="576" y="91" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="640" y="108" text-anchor="middle" class="kf-atlas__label">Bitwise Boolean operat…</text></a><line x1="588" y1="249" x2="441" y2="189" class="kf-atlas__edge kf-atlas__edge--provisional" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="514" y="215" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../algorithm-7-1-3b/"><title>Algorithm 7.1.3B (Binary logarithm, Brodal) (implements, provisional)</title><rect x="576" y="243" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="640" y="260" text-anchor="middle" class="kf-atlas__label">Algorithm 7.1.3B</text></a><line x1="380" y1="318" x2="380" y2="198" class="kf-atlas__edge kf-atlas__edge--provisional" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="380" y="254" class="kf-atlas__rel" text-anchor="middle">generalises</text><a href="../broadword-computing/"><title>Broadword computing (generalises, provisional)</title><rect x="316" y="319" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="336" text-anchor="middle" class="kf-atlas__label">Broadword computing</text></a><line x1="172" y1="249" x2="319" y2="189" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="246" y="215" class="kf-atlas__rel" text-anchor="middle">specialises</text><a href="../zero-byte-test/"><title>Zero-byte test (Mycroft) (specialises, observed)</title><rect x="56" y="243" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="120" y="260" text-anchor="middle" class="kf-atlas__label">Zero-byte test (Mycroft)</text></a><line x1="319" y1="171" x2="172" y2="111" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="246" y="137" class="kf-atlas__rel" text-anchor="middle">defined in</text><a href="../../works/pf1a/7.1.3/"><title>pf1a §7.1.3 (defined in, observed)</title><rect x="56" y="91" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="120" y="108" text-anchor="middle" class="kf-atlas__label">pf1a §7.1.3</text></a><rect x="300" y="162" width="160" height="36" rx="18" class="kf-atlas__centre"/><text x="380" y="185" text-anchor="middle" class="kf-atlas__clabel">SWAR: SIMD within a register</text></svg><figcaption>Recorded relations only, labelled by type; arrows point from subject to object; dashed edges are provisional; square nodes are sections. Select a node to go to its record.</figcaption></figure>
+<figure class="kf-atlas"><svg viewBox="0 0 760 360" role="img" aria-labelledby="atlas-t atlas-d" xmlns="http://www.w3.org/2000/svg"><title id="atlas-t">Local neighbourhood of SWAR: SIMD within a register</title><desc id="atlas-d">8 recorded relations and locations around SWAR: SIMD within a register; the same relations are listed in the table below.</desc><defs><marker id="kf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="kf-atlas__arrow"/></marker></defs><line x1="380" y1="162" x2="380" y2="42" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="98" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../zero-byte-test/"><title>Zero-byte test (Mycroft) (applied-to, observed)</title><rect x="316" y="15" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="32" text-anchor="middle" class="kf-atlas__label">Zero-byte test (Mycroft)</text></a><line x1="429" y1="167" x2="550" y2="82" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="490" y="121" class="kf-atlas__rel" text-anchor="middle">applied-to</text><a href="../bytewise-comparison/"><title>Bytewise comparison (SWAR less-than flags) (applied-to, observed)</title><rect x="528" y="60" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="592" y="77" text-anchor="middle" class="kf-atlas__label">Bytewise comparison (S…</text></a><line x1="450" y1="180" x2="620" y2="180" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="535" y="176" class="kf-atlas__rel" text-anchor="middle">requires</text><a href="../bitwise-boolean-operations/"><title>Bitwise Boolean operations on integers (requires, observed)</title><rect x="616" y="167" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="680" y="184" text-anchor="middle" class="kf-atlas__label">Bitwise Boolean operat…</text></a><line x1="550" y1="278" x2="429" y2="193" class="kf-atlas__edge kf-atlas__edge--provisional" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="490" y="231" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../algorithm-7-1-3b/"><title>Algorithm 7.1.3B (Binary logarithm, Brodal) (implements, provisional)</title><rect x="528" y="274" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="592" y="291" text-anchor="middle" class="kf-atlas__label">Algorithm 7.1.3B</text></a><line x1="380" y1="318" x2="380" y2="198" class="kf-atlas__edge kf-atlas__edge--provisional" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="380" y="254" class="kf-atlas__rel" text-anchor="middle">generalises</text><a href="../broadword-computing/"><title>Broadword computing (generalises, provisional)</title><rect x="316" y="319" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="336" text-anchor="middle" class="kf-atlas__label">Broadword computing</text></a><line x1="210" y1="278" x2="331" y2="193" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="270" y="231" class="kf-atlas__rel" text-anchor="middle">specialises</text><a href="../bytewise-comparison/"><title>Bytewise comparison (SWAR less-than flags) (specialises, observed)</title><rect x="104" y="274" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="168" y="291" text-anchor="middle" class="kf-atlas__label">Bytewise comparison (S…</text></a><line x1="140" y1="180" x2="310" y2="180" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="225" y="176" class="kf-atlas__rel" text-anchor="middle">specialises</text><a href="../zero-byte-test/"><title>Zero-byte test (Mycroft) (specialises, observed)</title><rect x="16" y="167" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="80" y="184" text-anchor="middle" class="kf-atlas__label">Zero-byte test (Mycroft)</text></a><line x1="331" y1="167" x2="210" y2="82" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="270" y="121" class="kf-atlas__rel" text-anchor="middle">defined in</text><a href="../../works/pf1a/7.1.3/"><title>pf1a §7.1.3 (defined in, observed)</title><rect x="104" y="60" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="168" y="77" text-anchor="middle" class="kf-atlas__label">pf1a §7.1.3</text></a><rect x="300" y="162" width="160" height="36" rx="18" class="kf-atlas__centre"/><text x="380" y="185" text-anchor="middle" class="kf-atlas__clabel">SWAR: SIMD within a register</text></svg><figcaption>Recorded relations only, labelled by type; arrows point from subject to object; dashed edges are provisional; square nodes are sections. Select a node to go to its record.</figcaption></figure>
 
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>→ applied-to</td><td><a href="../zero-byte-test/">Zero-byte test (Mycroft)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a p.20 eqs. (90)-(92) (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr><tr><td>→ requires</td><td><a href="../bitwise-boolean-operations/">Bitwise Boolean operations on integers</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a p.19 eq. (89) (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr><tr><td>← implemented by</td><td><a href="../algorithm-7-1-3b/">Algorithm 7.1.3B (Binary logarithm, Brodal)</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> judgement: step B4 is a field-parallel comparison (p.22)</td></tr><tr><td>← generalised by</td><td><a href="../broadword-computing/">Broadword computing</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> judgement: SWAR is the byte-field case of broadword thinking (pp.19-21)</td></tr><tr><td>← specialised by</td><td><a href="../zero-byte-test/">Zero-byte test (Mycroft)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a p.20 (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>→ applied-to</td><td><a href="../zero-byte-test/">Zero-byte test (Mycroft)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a p.20 eqs. (90)-(92) (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr><tr><td>→ applied-to</td><td><a href="../bytewise-comparison/">Bytewise comparison (SWAR less-than flags)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a p.21 eq. (93) (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr><tr><td>→ requires</td><td><a href="../bitwise-boolean-operations/">Bitwise Boolean operations on integers</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a p.19 eq. (89) (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr><tr><td>← implemented by</td><td><a href="../algorithm-7-1-3b/">Algorithm 7.1.3B (Binary logarithm, Brodal)</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> judgement: step B4 is a field-parallel comparison (p.22)</td></tr><tr><td>← generalised by</td><td><a href="../broadword-computing/">Broadword computing</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> judgement: SWAR is the byte-field case of broadword thinking (pp.19-21)</td></tr><tr><td>← specialised by</td><td><a href="../bytewise-comparison/">Bytewise comparison (SWAR less-than flags)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a p.21 eq. (93) (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr><tr><td>← specialised by</td><td><a href="../zero-byte-test/">Zero-byte test (Mycroft)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a p.20 (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr></tbody></table></div>
 
 <p class="kf-aside">Outgoing relations (→) are recorded in this concept&#x27;s record; incoming ones (←) in the other concept&#x27;s. Dashed lines in the diagram are provisional.</p>
 
@@ -19064,13 +19145,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=ae22e9a8e878"></script>
+        <script src="../../assets/javascripts/find-core.js?v=b6400cda8583"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=ae22e9a8e878"></script>
+        <script src="../../assets/javascripts/kf.js?v=b6400cda8583"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=ae22e9a8e878"></script>
+        <script src="../../assets/javascripts/katex.js?v=b6400cda8583"></script>
       
     
   </body>
