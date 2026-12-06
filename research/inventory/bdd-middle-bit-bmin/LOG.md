@@ -131,3 +131,11 @@ pi_j); read as the root-first sequence of variables they give 6957 and 13865. Th
 convention as the tables' subscripts. (h_n(x) = x_(x1+...+xn), 0 when all are 0, x_1..x_n as in
 `pf1b-bdd`'s record.) The full 25-variable chart (exact Bmin/Bmax of h_25 over all orderings) is
 running.
+
+## Attempt 4 (15:35-17:36Z): the h25 exact chart is not finished
+
+The exact h25 run (`bmin hwb 25`, 2^25 subsets) shared the 4 cores with Z_12 and was stopped at
+17:36Z by the session's two-hour limit on background commands, with no output. It is not restarted:
+it can't finish before the lease ends. The printed h25 pair stays checked only as *attained* (2090 and
+35441 for the printed orderings, attempt 3). Whether these are the exact minimum and maximum over all
+25! orderings is not checked here. Z_12 now has all 4 cores.
