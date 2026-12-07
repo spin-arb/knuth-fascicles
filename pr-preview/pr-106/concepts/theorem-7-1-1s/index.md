@@ -1,0 +1,65 @@
+# Theorem S (Schaefer: 2CNF functions are median-closed)
+
+> A Boolean function is a conjunction of Krom clauses iff its true points are closed under componentwise median.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/concepts/theorem-7-1-1s/
+
+Concept `theorem-7-1-1s`, type theorem.
+
+# Theorem S (Schaefer: 2CNF functions are median-closed)
+
+A Boolean function is a conjunction of Krom clauses iff its true points are closed under componentwise median.
+
+- **Record**: `theorem-7-1-1s` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/theorem-7-1-1s.toml))
+- **Type**: theorem
+- **Aliases**: Schaefer's characterisation of 2SAT
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/works/pf0b/7.1.1/), p. 26 (draft pagination); observed): f is a conjunction of Krom clauses iff f(x) = f(y) = f(z) = 1 implies f(\<x1y1z1\>, ..., \<xnynzn\>) = 1 (68).
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/sources/#src-fasc0b-ps-gz) p.26
+- **proof** ([pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/works/pf0b/7.1.1/), p. 26 (draft pagination); observed): Necessity by checking a clause x1 OR x2 at sorted x1 \<= y1 \<= z1; sufficiency: a prime clause u1 OR ... OR uk with k \>= 3 has witnesses x(j) true for f with only uj true, and the median of three of them falsifies the clause. Schaefer, STOC 10 (1978), Lemma 3.1B.
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/sources/#src-fasc0b-ps-gz) p.26
+
+### Cost and measurements
+
+- **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/works/pf0b/7.1.1/), p. 26 (draft pagination); provisional): Checked: median-closed sets equal 2-clause-definable sets for n \<= 3 and the median-closure counts reproduce Table 3's Krom row for n \<= 5.
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/tables_small-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/tables_small-output.txt); data/boolcount-n5-output.txt
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/works/pf0b/7.1.1/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → proves | [Krom clauses and Krom functions (2CNF)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/concepts/krom-function/) | (observed) | pf0b p.26 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/sources/#src-fasc0b-ps-gz)) |
+| → requires | [Median algebras and the median operation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/concepts/median-algebra/) | (observed) | pf0b p.26 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/sources/#src-fasc0b-ps-gz)) |
+| ← required by | [Krom clauses and Krom functions (2CNF)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/concepts/krom-function/) | (observed) | pf0b p.26 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/sources/#src-fasc0b-ps-gz)) |
+| ← required by | [Theorem F (median labels are retracts by comparator-inverter networks)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/concepts/theorem-7-1-1f/) | (observed) | pf0b p.28 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/sources/#src-fasc0b-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/classifications/msc2020/) | [`68R07`](https://zbmath.org/classification/?q=cc%3A68R07) Computational aspects of satisfiability | related | (provisional) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-106/classifications/msc2020/) | [`06E30`](https://zbmath.org/classification/?q=cc%3A06E30) Boolean functions | broader external class | (provisional) | code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
