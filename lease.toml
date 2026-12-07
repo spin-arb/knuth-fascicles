@@ -11,4 +11,4 @@ question = "Do the OEIS facets and sequence/example-data verdicts merged on 7 De
 draws_on = ["research/crosswalk/oeis-named-sequences@77ad5ddd3a1270be73c32f490fca9ca4193f4c72", "research/crosswalk/facetless-first-placements@77ad5ddd3a1270be73c32f490fca9ca4193f4c72"]
 checkpoint = "claude/project-thread-wy39ya"
 base = "77ad5ddd3a1270be73c32f490fca9ca4193f4c72"
-released = false
+released = true
