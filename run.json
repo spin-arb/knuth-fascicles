@@ -1,15 +1,15 @@
 {
-  "archived": null,
+  "archived": 0,
   "attempts": 0,
-  "blocked": null,
+  "blocked": 0,
   "custodian": "a0f5938dc78a1fc3",
   "custody_deadline": "2026-12-07T10:56:44Z",
   "mode": "swarm",
-  "reason": "pref swarm 6 (owner bound 6 < target 8); shared preference: the 7 December campaign leads (docs/campaigns/2026-12-07.md); peers told 'take one with preference for the 7 December campaign leads (docs/campaigns/2026-12-07.md)'; launching",
+  "reason": "pref swarm 6 (owner bound 6 < target 8); shared preference: the 7 December campaign leads (docs/campaigns/2026-12-07.md); 6 native siblings created 08:57Z, 0 refusals; each told 'take one with preference for the 7 December campaign leads (docs/campaigns/2026-12-07.md)'; custody deadline 10:56Z; native archives=0; verified terminal retirements=0; outstanding custody=6",
   "requested": 6,
-  "started": null,
+  "started": 6,
   "started_at": "2026-12-07T08:56:44Z",
   "state": "launching",
-  "unarchived": null,
-  "updated_at": "2026-12-07T08:56:49Z"
+  "unarchived": 6,
+  "updated_at": "2026-12-07T08:57:24Z"
 }
