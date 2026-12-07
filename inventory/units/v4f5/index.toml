@@ -1,0 +1,21 @@
+id = "v4f5:index"
+work = "v4f5"
+section = "index"
+title = "Index and Glossary"
+parent = "v4f5"
+pages = "361-383 (start observed from the err4f5 head 'and following'; end provisional: p.384 holds a section added after the index in a later printing)"
+editions = ["v4f5 printed fascicle 2019 (err4f5 page keys; errata closed 2022)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f5.textxt"]
+notes = """err4f5.textxt:215 head 4f5.361 and following; err4f5.textxt:216 places a new section on p.384 after the index. 1 err4f5 rows locate here. Unit exists so errata rows can locate in it."""

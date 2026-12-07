@@ -1,0 +1,60 @@
+id = "v4f5:7.2.2"
+work = "v4f5"
+section = "7.2.2"
+title = "Backtrack programming"
+parent = "v4f5"
+pages = "28-61"  # text and exercises; draft pf5b folios 2-35 +26 (observed offset; research/inventory/v4f5-printed-units/data/page-zones.tsv)
+exercise_pages = "53-61"  # provisional
+answer_pages = "206-223"  # provisional
+editions = ["v4f5 printed fascicle 2019 (err4f5 page keys; errata closed 2022)"]
+incorporated_into = "v4b:7.2.2"  # provisional; Fascicle 5 was folded into Volume 4B (2022); replacement figures in err4f5 already carry v4b names
+draft_predecessor = "pf5b:7.2.2"  # alignment: research/inventory/v4f5-printed-units/data/item-alignment.tsv
+subsections = [
+  { title = "Data structures", page = "30", level = 1, standing = "provisional", evidence = "draft pf5b p.4; zone offset +26 (observed zone 7.2.2:text)" },
+  { title = "Walker’s method", page = "31", level = 1, standing = "provisional", evidence = "draft pf5b p.5; zone offset +26 (observed zone 7.2.2:text)" },
+  { title = "Permutations and Langford pairs", page = "32", level = 1, standing = "provisional", evidence = "draft pf5b p.6; zone offset +26 (observed zone 7.2.2:text)" },
+  { title = "Word rectangles", page = "34", level = 1, standing = "provisional", evidence = "draft pf5b p.8; zone offset +26 (observed zone 7.2.2:text)" },
+  { title = "Commafree codes", page = "35", level = 1, standing = "provisional", evidence = "draft pf5b p.9; zone offset +26 (observed zone 7.2.2:text)" },
+  { title = "Dynamic ordering of choices", page = "36", level = 1, standing = "provisional", evidence = "draft pf5b p.10; zone offset +26 (observed zone 7.2.2:text)" },
+  { title = "Sequential allocation redux", page = "37", level = 1, standing = "provisional", evidence = "draft pf5b p.11; zone offset +26 (observed zone 7.2.2:text)" },
+  { title = "Lists for the commafree problem", page = "39", level = 1, standing = "provisional", evidence = "draft pf5b p.13; zone offset +26 (observed zone 7.2.2:text)" },
+  { title = "A general mechanism for doing and undoing", page = "41", level = 1, standing = "provisional", evidence = "draft pf5b p.15; zone offset +26 (observed zone 7.2.2:text)" },
+  { title = "Backtracking through commafree codes", page = "42", level = 1, standing = "provisional", evidence = "draft pf5b p.16; zone offset +26 (observed zone 7.2.2:text)" },
+  { title = "Running time estimates", page = "44", level = 1, standing = "provisional", evidence = "draft pf5b p.18; zone offset +26 (observed zone 7.2.2:text)" },
+  { title = "*Estimating the number of solutions", page = "47", level = 1, standing = "provisional", evidence = "draft pf5b p.21; zone offset +26 (observed zone 7.2.2:text)" },
+  { title = "Factoring the problem", page = "50", level = 1, standing = "provisional", evidence = "draft pf5b p.24; zone offset +26 (observed zone 7.2.2:text)" },
+  { title = "Historical notes", page = "51", level = 1, standing = "provisional", evidence = "draft pf5b p.25; zone offset +26 (observed zone 7.2.2:text)" },
+  { title = "Exercises", page = "53", level = 1, standing = "provisional", evidence = "draft pf5b p.27; zone offset +26 (observed zone 7.2.2:text)" },
+]
+algorithms = [
+  { id = "v4f5:7.2.2:alg-B", label = "Algorithm B (Basic backtrack)", page = "28", steps = "B1, B2, B3, B4, B5", standing = "provisional", evidence = "draft pf5b:7.2.2:alg-B p.2; zone offset +26 (observed zone 7.2.2:text)" },
+  { id = "v4f5:7.2.2:alg-B*", label = "Algorithm B*", page = "30", steps = "B1*, B2*, B3*, B4*, B5*", standing = "provisional", evidence = "draft pf5b:7.2.2:alg-B* p.4; zone offset +26 (observed zone 7.2.2:text)" },
+  { id = "v4f5:7.2.2:alg-W", label = "Algorithm W (Walker’s backtrack)", page = "31", steps = "W1, W2, W3, W4", standing = "provisional", evidence = "draft pf5b:7.2.2:alg-W p.5; zone offset +26 (observed zone 7.2.2:text)" },
+  { id = "v4f5:7.2.2:alg-L", label = "Algorithm L (Langford pairs)", page = "33", steps = "L1, L2, L3, L4, L5", standing = "provisional", evidence = "draft pf5b:7.2.2:alg-L p.7; zone offset +26 (observed zone 7.2.2:text)" },
+  { id = "v4f5:7.2.2:alg-C", label = "Algorithm C (Four-letter commafree codes)", page = "43-44", steps = "C1, C2, C3, C4, C5, C6", standing = "observed", evidence = "draft pf5b:7.2.2:alg-C p.17-18; errata err4f5.textxt:27" },
+  { id = "v4f5:7.2.2:alg-E", label = "Algorithm E (Estimated cost of backtrack)", page = "47", steps = "E1, E2, E3, E4, E5", standing = "provisional", evidence = "draft pf5b:7.2.2:alg-E p.21; zone offset +26 (observed zone 7.2.2:text)" },
+  { id = "v4f5:7.2.2:alg-O", label = "Algorithm O", page = "211", region = "answers", steps = "O1, O2, O3, O4, O5", standing = "provisional", evidence = "draft pf5b:7.2.2:alg-O p.41; zone offset +170 (observed zone 7.2.2:answers)" },
+  { id = "v4f5:7.2.2:alg-R", label = "Algorithm R", page = "222", region = "answers", steps = "R1, R2, R3, R4, R5, R6", standing = "provisional", evidence = "draft pf5b:7.2.2:alg-R p.52; zone offset +170 (observed zone 7.2.2:answers)" },
+]
+theorems = [
+  { id = "v4f5:7.2.2:thm-E", label = "Theorem E", page = "46", standing = "provisional", evidence = "draft pf5b:7.2.2:thm-E p.20; zone offset +26 (observed zone 7.2.2:text)" },
+  { id = "v4f5:7.2.2:cor-E", label = "Corollary E", page = "46", standing = "provisional", evidence = "draft pf5b:7.2.2:cor-E p.20; zone offset +26 (observed zone 7.2.2:text)" },
+]
+programs = []
+figures = [
+  { id = "v4f5:7.2.2:fig-68", page = "30", standing = "provisional", evidence = "draft pf5b:7.2.2:fig-68 p.4; zone offset +26 (observed zone 7.2.2:text)" },
+  { id = "v4f5:7.2.2:fig-69", page = "45", standing = "provisional", evidence = "draft pf5b:7.2.2:fig-69 p.19; zone offset +26 (observed zone 7.2.2:text)" },
+  { id = "v4f5:7.2.2:fig-70", page = "49", standing = "provisional", evidence = "draft pf5b:7.2.2:fig-70 p.23; zone offset +26 (observed zone 7.2.2:text)" },
+]
+tables = [
+  { id = "v4f5:7.2.2:table-1", page = "40", standing = "provisional", evidence = "draft pf5b:7.2.2:table-1 p.14; zone offset +26 (observed zone 7.2.2:text)" },
+  { id = "v4f5:7.2.2:table-2", page = "41", standing = "provisional", evidence = "draft pf5b:7.2.2:table-2 p.15; zone offset +26 (observed zone 7.2.2:text)" },
+  { id = "v4f5:7.2.2:table-666", page = "59", standing = "observed", evidence = "draft pf5b:7.2.2:table-666 p.33; errata err4f5.textxt:38" },
+]
+exercises = { count = "unknown", ranges = ["1-79"], sidecar = "inventory/units/v4f5/7.2.2.exercises.tsv", note = "draft has 79; err4f5 names exercises up to 77 and answers up to 73, every one at the page the draft numbering predicts, so the printed numbering agrees with the draft over that range; the printed total is not read" }  # ranges: draft numbering, provisional
+defines = []  # concepts are recorded against the draft unit pf5b:7.2.2; not restated here
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f5.textxt", "sources/registry.tsv:fasc5b.ps.gz", "research/inventory/v4f5-printed-units/data/page-zones.tsv", "research/inventory/v4f5-printed-units/data/item-alignment.tsv"]
+notes = """Printed v4f5 Backtrack programming: located through the pf5b alpha-test draft (11 Sep 2019) with page offsets measured by err4f5 anchors (text +26, answers +170; 7+14 exact anchors, 0 divergence). 40 err4f5 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read. pf5b folio 1 is an MPR stub page; 7.2.2 opens on the left-hand page 28 as the draft says it will."""

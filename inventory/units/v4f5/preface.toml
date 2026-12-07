@@ -1,0 +1,21 @@
+id = "v4f5:preface"
+work = "v4f5"
+section = "preface"
+title = "Preface"
+parent = "v4f5"
+pages = "iv (only page established)"
+editions = ["v4f5 printed fascicle 2019 (err4f5 page keys; errata closed 2022)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f5.textxt"]
+notes = """roman page key iv in an err4f5 head (1 entry); the printed span is not otherwise established. 1 err4f5 rows locate here. Unit exists so errata rows can locate in it."""

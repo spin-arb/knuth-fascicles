@@ -1,0 +1,169 @@
+errata_row	printed_page	item	draft	zone	draft_span	offset	predicted_printed	verdict	errata_standing	basis
+err4f5.textxt:10	13	v4f5:mpr:ex-5	pf5a	mpr:text	13-13	0	13	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:11	14	v4f5:mpr:ex-24	pf5a	mpr:text	14-14	0	14	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:12	18	v4f5:mpr:ex-63	pf5a	mpr:text	18-18	0	18	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:13	19	v4f5:mpr:ex-72	pf5a	mpr:text	19-19	0	19	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:14	23	v4f5:mpr:ex-112	pf5a	mpr:text	23-23	0	23	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:15	24	v4f5:mpr:ex-121	pf5a	mpr:text	24-24	0	24	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:17	27	v4f5:mpr:ex-135	pf5a	mpr:text		0		no-draft-item	provisional	draft has no ex 135 (draft pf5a has 131 exercises)
+err4f5.textxt:18	27	v4f5:mpr:ex-136	pf5a	mpr:text		0		no-draft-item	provisional	draft has no ex 136 (draft pf5a has 131 exercises)
+err4f5.textxt:23	39	v4f5:7.2.2:eq-23	pf5b	7.2.2:text		26		no-draft-item	provisional	equation numbers do not survive pdftotext (rendered as '()'); not matched
+err4f5.textxt:27	44	v4f5:7.2.2:alg-C	pf5b	7.2.2:text	17-18	26	43-44	within-span	provisional	draft algorithms entry page
+err4f5.textxt:30	48	v4f5:7.2.2:eq-34	pf5b	7.2.2:text		26		no-draft-item	observed	equation numbers do not survive pdftotext (rendered as '()'); not matched
+err4f5.textxt:33	53	v4f5:7.2.2:ex-15	pf5b	7.2.2:text	27-27	26	53	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:34	54	v4f5:7.2.2:ex-19	pf5b	7.2.2:text	28-28	26	54	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:35	55	v4f5:7.2.2:ex-37	pf5b	7.2.2:text	29-30	26	55-56	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:36	56	v4f5:7.2.2:ex-46	pf5b	7.2.2:text	30-30	26	56	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:37	58	v4f5:7.2.2:ex-69	pf5b	7.2.2:text	32-32	26	58	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:38	59	v4f5:7.2.2:table-666	pf5b	7.2.2:text	33-33	26	59	exact	observed	draft tables entry page
+err4f5.textxt:39	60	v4f5:7.2.2:ex-77	pf5b	7.2.2:text	34-35	26	60-61	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:40	64	v4f5:7.2.2.1:eq-5	pf5c	7.2.2.1:text		62		no-draft-item	provisional	equation numbers do not survive pdftotext (rendered as '()'); not matched
+err4f5.textxt:41	65	v4f5:7.2.2.1:eq-9	pf5c	7.2.2.1:text		62		no-draft-item	provisional	equation numbers do not survive pdftotext (rendered as '()'); not matched
+err4f5.textxt:42	66	v4f5:7.2.2.1:table-1	pf5c	7.2.2.1:text	4-4	62	66	exact	observed	draft tables entry page
+err4f5.textxt:45	78	v4f5:7.2.2.1:eq-37	pf5c	7.2.2.1:text		62		no-draft-item	observed	equation numbers do not survive pdftotext (rendered as '()'); not matched
+err4f5.textxt:48	87	v4f5:7.2.2.1:eq-49	pf5c	7.2.2.1:text		62		no-draft-item	observed	equation numbers do not survive pdftotext (rendered as '()'); not matched
+err4f5.textxt:49	87	v4f5:7.2.2.1:table-2	pf5c	7.2.2.1:text	25-25	62	87	exact	provisional	draft tables entry page
+err4f5.textxt:50	87	v4f5:7.2.2.1:table-2	pf5c	7.2.2.1:text	25-25	62	87	exact	provisional	draft tables entry page
+err4f5.textxt:51	88	v4f5:7.2.2.1:eq-55	pf5c	7.2.2.1:text		62		no-draft-item	provisional	equation numbers do not survive pdftotext (rendered as '()'); not matched
+err4f5.textxt:52	88	v4f5:7.2.2.1:alg-C	pf5c	7.2.2.1:text	26-26	62	88	exact	observed	draft algorithms entry page
+err4f5.textxt:53	88	v4f5:7.2.2.1:alg-C	pf5c	7.2.2.1:text	26-26	62	88	exact	observed	draft algorithms entry page
+err4f5.textxt:55	96	v4f5:7.2.2.1:alg-M	pf5c	7.2.2.1:text	33-34	62	95-96	within-span	provisional	draft algorithms entry page
+err4f5.textxt:59	110	v4f5:7.2.2.1:eq-108	pf5c	7.2.2.1:text		62		no-draft-item	provisional	equation numbers do not survive pdftotext (rendered as '()'); not matched
+err4f5.textxt:61	122	v4f5:7.2.2.1:ex-2	pf5c	7.2.2.1:text	60-60	62	122	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:62	126	v4f5:7.2.2.1:ex-49	pf5c	7.2.2.1:text	64-64	62	126	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:63	127	v4f5:7.2.2.1:ex-53	pf5c	7.2.2.1:text	65-65	62	127	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:64	127	v4f5:7.2.2.1:ex-57	pf5c	7.2.2.1:text	65-65	62	127	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:65	130	v4f5:7.2.2.1:ex-76	pf5c	7.2.2.1:text	68-68	62	130	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:66	130	v4f5:7.2.2.1:ex-77	pf5c	7.2.2.1:text	68-68	62	130	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:67	133	v4f5:7.2.2.1:ex-103(b)	pf5c	7.2.2.1:text	71-71	62	133	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:68	135	v4f5:7.2.2.1:ex-116	pf5c	7.2.2.1:text	73-73	62	135	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:69	135	v4f5:7.2.2.1:ex-116	pf5c	7.2.2.1:text	73-73	62	135	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:70	136	v4f5:7.2.2.1:ex-123	pf5c	7.2.2.1:text	74-74	62	136	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:71	144	v4f5:7.2.2.1:ex-173	pf5c	7.2.2.1:text	82-82	62	144	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:72	144	v4f5:7.2.2.1:ex-177	pf5c	7.2.2.1:text	82-82	62	144	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:73	148	v4f5:7.2.2.1:ex-208	pf5c	7.2.2.1:text	86-86	62	148	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:74	150	v4f5:7.2.2.1:ex-225	pf5c	7.2.2.1:text	88-88	62	150	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:75	150	v4f5:7.2.2.1:ex-235	pf5c	7.2.2.1:text	88-88	62	150	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:76	152	v4f5:7.2.2.1:ex-252	pf5c	7.2.2.1:text	90-90	62	152	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:77	155	v4f5:7.2.2.1:ex-281	pf5c	7.2.2.1:text	93-93	62	155	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:78	155	v4f5:7.2.2.1:ex-284	pf5c	7.2.2.1:text	93-94	62	155-156	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:79	161	v4f5:7.2.2.1:ex-319	pf5c	7.2.2.1:text	99-99	62	161	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:80	161	v4f5:7.2.2.1:ex-322	pf5c	7.2.2.1:text	99-99	62	161	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:81	164	v4f5:7.2.2.1:ex-337	pf5c	7.2.2.1:text	102-102	62	164	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:82	165	v4f5:7.2.2.1:ex-341(a)	pf5c	7.2.2.1:text	103-103	62	165	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:83	169	v4f5:7.2.2.1:ex-372	pf5c	7.2.2.1:text	107-108	62	169-170	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:84	170	v4f5:7.2.2.1:ex-375	pf5c	7.2.2.1:text	108-109	62	170-171	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:85	172	v4f5:7.2.2.1:ex-387	pf5c	7.2.2.1:text	110-110	62	172	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:86	180	v4f5:7.2.2.1:ex-433	pf5c	7.2.2.1:text	118-118	62	180	exact	observed	exercise sidecar page..next exercise page
+err4f5.textxt:87	183	v4f5:mpr:ans-2	pf5a	mpr:answers	27-28	155	182-183	within-span	observed	sidecar answer_page..next answer page
+err4f5.textxt:88	185	v4f5:mpr:ans-21	pf5a	mpr:answers	30-30	155	185	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:89	185	v4f5:mpr:ans-24	pf5a	mpr:answers	30-31	155	185-186	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:90	186	v4f5:mpr:ans-24	pf5a	mpr:answers	30-31	155	185-186	within-span	observed	sidecar answer_page..next answer page
+err4f5.textxt:91	191	v4f5:mpr:ans-63	pf5a	mpr:answers	36-36	155	191	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:92	193	v4f5:mpr:ans-72	pf5a	mpr:answers	38-38	155	193	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:93	194	v4f5:mpr:ans-83	pf5a	mpr:answers	39-39	155	194	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:94	196	v4f5:mpr:ans-101	pf5a	mpr:answers	41-41	155	196	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:95	200	v4f5:mpr:ans-114	pf5a	mpr:answers	45-45	155	200	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:96	205	v4f5:mpr:ans-133	pf5a	mpr:answers		155		no-draft-item	provisional	draft has no ans 133 (draft pf5a has 131 exercises)
+err4f5.textxt:97	205	v4f5:mpr:ans-135	pf5a	mpr:answers		155		no-draft-item	provisional	draft has no ans 135 (draft pf5a has 131 exercises)
+err4f5.textxt:98	206	v4f5:7.2.2:ans-10	pf5b	7.2.2:answers	36-36	170	206	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:99	207	v4f5:7.2.2:ans-12	pf5b	7.2.2:answers	37-37	170	207	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:100	207	v4f5:7.2.2:ans-15	pf5b	7.2.2:answers	37-37	170	207	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:101	208	v4f5:7.2.2:ans-24	pf5b	7.2.2:answers	38-38	170	208	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:102	211	v4f5:7.2.2:ans-37	pf5b	7.2.2:answers	41-42	170	211-212	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:103	211	v4f5:7.2.2:ans-37	pf5b	7.2.2:answers	41-42	170	211-212	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:104	211	v4f5:7.2.2:ans-37	pf5b	7.2.2:answers	41-42	170	211-212	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:105	211	v4f5:7.2.2:ans-37	pf5b	7.2.2:answers	41-42	170	211-212	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:106	212	v4f5:7.2.2:ans-38	pf5b	7.2.2:answers	42-42	170	212	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:107	212	v4f5:7.2.2:ans-44	pf5b	7.2.2:answers	42-42	170	212	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:108	213	v4f5:7.2.2:ans-45	pf5b	7.2.2:answers	42-43	170	212-213	within-span	observed	sidecar answer_page..next answer page
+err4f5.textxt:109	213	v4f5:7.2.2:ans-46	pf5b	7.2.2:answers	43-43	170	213	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:110	213	v4f5:7.2.2:ans-47	pf5b	7.2.2:answers	43-44	170	213-214	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:111	214	v4f5:7.2.2:ans-48	pf5b	7.2.2:answers	44-44	170	214	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:112	217	v4f5:7.2.2:ans-61	pf5b	7.2.2:answers	46-47	170	216-217	within-span	observed	sidecar answer_page..next answer page
+err4f5.textxt:113	221	v4f5:7.2.2:ans-73	pf5b	7.2.2:answers	51-51	170	221	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:117	224	v4f5:7.2.2.1:ans-2	pf5c	7.2.2.1:answers	120-120	104	224	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:118	226	v4f5:7.2.2.1:ans-12	pf5c	7.2.2.1:answers	122-122	104	226	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:119	226	v4f5:7.2.2.1:ans-12	pf5c	7.2.2.1:answers	122-122	104	226	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:120	229	v4f5:7.2.2.1:ans-27	pf5c	7.2.2.1:answers	125-125	104	229	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:121	229	v4f5:7.2.2.1:ans-29	pf5c	7.2.2.1:answers	125-125	104	229	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:122	231	v4f5:7.2.2.1:ans-37	pf5c	7.2.2.1:answers	127-127	104	231	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:123	231	v4f5:7.2.2.1:ans-38	pf5c	7.2.2.1:answers	127-127	104	231	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:124	234	v4f5:7.2.2.1:ans-52	pf5c	7.2.2.1:answers	130-130	104	234	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:127	239	v4f5:7.2.2.1:ans-70	pf5c	7.2.2.1:answers	135-135	104	239	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:128	239	v4f5:7.2.2.1:ans-72	pf5c	7.2.2.1:answers	135-135	104	239	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:129	240	v4f5:7.2.2.1:ans-74	pf5c	7.2.2.1:answers	136-136	104	240	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:130	241	v4f5:7.2.2.1:ans-77	pf5c	7.2.2.1:answers	137-137	104	241	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:131	241	v4f5:7.2.2.1:ans-80	pf5c	7.2.2.1:answers	137-137	104	241	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:132	241	v4f5:7.2.2.1:ans-83	pf5c	7.2.2.1:answers	137-137	104	241	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:133	242	v4f5:7.2.2.1:ans-87	pf5c	7.2.2.1:answers	138-139	104	242-243	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:134	243	v4f5:7.2.2.1:ans-90	pf5c	7.2.2.1:answers	139-140	104	243-244	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:135	244	v4f5:7.2.2.1:ans-91	pf5c	7.2.2.1:answers	140-140	104	244	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:136	244	v4f5:7.2.2.1:ans-92	pf5c	7.2.2.1:answers	140-141	104	244-245	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:138	247	v4f5:7.2.2.1:ans-103(e)	pf5c	7.2.2.1:answers	143-144	104	247-248	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:139	248	v4f5:7.2.2.1:ans-103	pf5c	7.2.2.1:answers	143-144	104	247-248	within-span	observed	sidecar answer_page..next answer page
+err4f5.textxt:140	248	v4f5:7.2.2.1:ans-104	pf5c	7.2.2.1:answers	144-144	104	248	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:141	249	v4f5:7.2.2.1:ans-109	pf5c	7.2.2.1:answers	145-146	104	249-250	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:142	250	v4f5:7.2.2.1:ans-109	pf5c	7.2.2.1:answers	145-146	104	249-250	within-span	observed	sidecar answer_page..next answer page
+err4f5.textxt:145	259	v4f5:7.2.2.1:ans-136	pf5c	7.2.2.1:answers	155-156	104	259-260	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:146	260	v4f5:7.2.2.1:ans-138	pf5c	7.2.2.1:answers	156-157	104	260-261	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:147	263	v4f5:7.2.2.1:ans-143	pf5c	7.2.2.1:answers	158-159	104	262-263	within-span	observed	sidecar answer_page..next answer page
+err4f5.textxt:148	263	v4f5:7.2.2.1:ans-145	pf5c	7.2.2.1:answers	159-159	104	263	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:149	267	v4f5:7.2.2.1:ans-152	pf5c	7.2.2.1:answers	163-164	104	267-268	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:150	268	v4f5:7.2.2.1:ans-154	pf5c	7.2.2.1:answers	164-164	104	268	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:151	275	v4f5:7.2.2.1:ans-176	pf5c	7.2.2.1:answers	171-171	104	275	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:152	277	v4f5:7.2.2.1:ans-189(a)	pf5c	7.2.2.1:answers	173-173	104	277	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:153	278	v4f5:7.2.2.1:ans-198	pf5c	7.2.2.1:answers	174-174	104	278	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:154	280	v4f5:7.2.2.1:ans-207	pf5c	7.2.2.1:answers	175-176	104	279-280	within-span	observed	sidecar answer_page..next answer page
+err4f5.textxt:155	280	v4f5:7.2.2.1:ans-208	pf5c	7.2.2.1:answers	176-176	104	280	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:156	281	v4f5:7.2.2.1:ans-215	pf5c	7.2.2.1:answers	177-177	104	281	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:157	284	v4f5:7.2.2.1:ans-232	pf5c	7.2.2.1:answers	180-180	104	284	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:158	286	v4f5:7.2.2.1:ans-239	pf5c	7.2.2.1:answers	182-182	104	286	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:159	286	v4f5:7.2.2.1:ans-239	pf5c	7.2.2.1:answers	182-182	104	286	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:160	288	v4f5:7.2.2.1:ans-249	pf5c	7.2.2.1:answers	184-184	104	288	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:161	288	v4f5:7.2.2.1:ans-249	pf5c	7.2.2.1:answers	184-184	104	288	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:162	290	v4f5:7.2.2.1:ans-261(b)	pf5c	7.2.2.1:answers	186-186	104	290	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:164	294	v4f5:7.2.2.1:ans-270	pf5c	7.2.2.1:answers	190-190	104	294	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:165	294	v4f5:7.2.2.1:ans-271	pf5c	7.2.2.1:answers	190-190	104	294	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:166	298	v4f5:7.2.2.1:ans-283	pf5c	7.2.2.1:answers	194-194	104	298	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:168	302	v4f5:7.2.2.1:ans-298	pf5c	7.2.2.1:answers	198-198	104	302	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:169	303	v4f5:7.2.2.1:ans-300	pf5c	7.2.2.1:answers	198-199	104	302-303	within-span	observed	sidecar answer_page..next answer page
+err4f5.textxt:170	303	v4f5:7.2.2.1:ans-300	pf5c	7.2.2.1:answers	198-199	104	302-303	within-span	observed	sidecar answer_page..next answer page
+err4f5.textxt:171	304	v4f5:7.2.2.1:ans-303	pf5c	7.2.2.1:answers	200-201	104	304-305	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:172	304	v4f5:7.2.2.1:ans-303	pf5c	7.2.2.1:answers	200-201	104	304-305	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:174	307	v4f5:7.2.2.1:ans-308	pf5c	7.2.2.1:answers	203-203	104	307	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:176	313	v4f5:7.2.2.1:ans-322	pf5c	7.2.2.1:answers	208-209	104	312-313	within-span	observed	sidecar answer_page..next answer page
+err4f5.textxt:177	314	v4f5:7.2.2.1:ans-325	pf5c	7.2.2.1:answers	210-210	104	314	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:178	314	v4f5:7.2.2.1:ans-325	pf5c	7.2.2.1:answers	210-210	104	314	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:179	314	v4f5:7.2.2.1:ans-325	pf5c	7.2.2.1:answers	210-210	104	314	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:180	315	v4f5:7.2.2.1:ans-327	pf5c	7.2.2.1:answers	211-211	104	315	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:181	318	v4f5:7.2.2.1:ans-337	pf5c	7.2.2.1:answers	214-214	104	318	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:182	318	v4f5:7.2.2.1:ans-337	pf5c	7.2.2.1:answers	214-214	104	318	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:184	322	v4f5:7.2.2.1:ans-346	pf5c	7.2.2.1:answers	217-218	104	321-322	within-span	observed	sidecar answer_page..next answer page
+err4f5.textxt:185	322	v4f5:7.2.2.1:ans-349	pf5c	7.2.2.1:answers	218-218	104	322	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:186	322	v4f5:7.2.2.1:ans-350	pf5c	7.2.2.1:answers	218-219	104	322-323	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:189	326	v4f5:7.2.2.1:ans-357	pf5c	7.2.2.1:answers	222-222	104	326	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:190	330	v4f5:7.2.2.1:ans-372	pf5c	7.2.2.1:answers	226-227	104	330-331	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:191	332	v4f5:7.2.2.1:ans-375	pf5c	7.2.2.1:answers	228-229	104	332-333	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:192	333	v4f5:7.2.2.1:ans-375(b)	pf5c	7.2.2.1:answers	228-229	104	332-333	within-span	observed	sidecar answer_page..next answer page
+err4f5.textxt:193	333	v4f5:7.2.2.1:ans-376	pf5c	7.2.2.1:answers	229-229	104	333	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:194	333	v4f5:7.2.2.1:ans-378	pf5c	7.2.2.1:answers	229-230	104	333-334	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:195	334	v4f5:7.2.2.1:ans-379	pf5c	7.2.2.1:answers	230-230	104	334	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:196	335	v4f5:7.2.2.1:ans-383	pf5c	7.2.2.1:answers	231-231	104	335	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:198	340	v4f5:7.2.2.1:ans-398	pf5c	7.2.2.1:answers	236-236	104	340	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:199	341	v4f5:7.2.2.1:ans-401	pf5c	7.2.2.1:answers	237-237	104	341	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:200	344	v4f5:7.2.2.1:ans-413	pf5c	7.2.2.1:answers	240-240	104	344	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:201	346	v4f5:7.2.2.1:ans-416	pf5c	7.2.2.1:answers	241-242	104	345-346	within-span	observed	sidecar answer_page..next answer page
+err4f5.textxt:202	346	v4f5:7.2.2.1:ans-420	pf5c	7.2.2.1:answers	242-243	104	346-347	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:203	346	v4f5:7.2.2.1:ans-421	pf5c	7.2.2.1:answers	242-243	104	346-347	exact	observed	interpolated between neighbouring items
+err4f5.textxt:204	346	v4f5:7.2.2.1:ans-421	pf5c	7.2.2.1:answers	242-243	104	346-347	exact	provisional	interpolated between neighbouring items
+err4f5.textxt:205	348	v4f5:7.2.2.1:ans-424	pf5c	7.2.2.1:answers	243-244	104	347-348	within-span	observed	sidecar answer_page..next answer page
+err4f5.textxt:206	348	v4f5:7.2.2.1:ans-425	pf5c	7.2.2.1:answers	244-244	104	348	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:207	348	v4f5:7.2.2.1:ans-426	pf5c	7.2.2.1:answers	244-245	104	348-349	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:208	349	v4f5:7.2.2.1:fig-A-5	pf5c	7.2.2.1:text		62		no-draft-item	provisional	draft record lists no fig-A-5
+err4f5.textxt:209	349	v4f5:7.2.2.1:fig-A-5	pf5c	7.2.2.1:text		62		no-draft-item	provisional	draft record lists no fig-A-5
+err4f5.textxt:210	353	v4f5:7.2.2.1:ans-438	pf5c	7.2.2.1:answers	249-249	104	353	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:211	355	v4f5:7.2.2.1:ans-445	pf5c	7.2.2.1:answers	251-252	104	355-356	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:212	356	v4f5:7.2.2.1:ans-449	pf5c	7.2.2.1:answers	252-252	104	356	exact	observed	sidecar answer_page..next answer page
+err4f5.textxt:213	359	v4f5:7.2.2.1:ans-416	pf5c	7.2.2.1:answers	241-242	104	345-346	divergence	provisional	sidecar answer_page..next answer page
+err4f5.textxt:217	384	v4f5:mpr:ans-136	pf5a	mpr:answers		155		no-draft-item	provisional	draft has no ans 136 (draft pf5a has 131 exercises)

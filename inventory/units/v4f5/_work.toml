@@ -1,0 +1,13 @@
+id = "v4f5"
+work = "v4f5"
+title = "The Art of Computer Programming, Volume 4, Fascicle 5: Mathematical Preliminaries Redux; Introduction to Backtracking; Dancing Links"
+edition_recorded = "printed fascicle (2019) located through err4f5.textxt page keys and the pf5a/pf5b/pf5c alpha-test drafts with measured page offsets; the printed text itself is not freely available and was not read"
+sections = ["v4f5:front-matter", "v4f5:preface", "v4f5:mpr", "v4f5:7.2.2", "v4f5:7.2.2.1", "v4f5:index"]
+body_pages = "1-181 (MPR 1-27, 7.2.2 28-61, p.62 unknown, 7.2.2.1 63-181; provisional zones)"
+answers_pages = "182-359 (MPR 182-205, 7.2.2 206-223, 7.2.2.1 224-359; provisional zones; p.360 carries a later-added answer)"
+index_pages = "361-383 (start from the err4f5 head; end provisional)"
+errata_sources = ["sources/registry.tsv:err4f5.textxt", "sources/registry.tsv:err4f5.ps.gz"]
+incorporated_into = "v4b"  # provisional; Fascicles 5 and 6 became Volume 4B (2022)
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f5.textxt", "research/inventory/v4f5-printed-units/data/page-zones.tsv"]
+notes = """The six draft zones, shifted by their measured offsets, tile the printed body and answers with no overlap; 135 errata anchors fall exactly on the predicted page, 17 within the named item's span, 1 outside it (research/inventory/v4f5-printed-units/data/errata-anchors.tsv)."""

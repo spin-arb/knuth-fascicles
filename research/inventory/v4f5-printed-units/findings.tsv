@@ -1,0 +1,7 @@
+kind	statement	evidence	next
+observation	Printed v4f5 tiles as MPR 1-27, 7.2.2 28-61, 7.2.2.1 63-181, answers 182-359 (MPR 182-205, 7.2.2 206-223, 7.2.2.1 224-359), index 361-; all six draft-to-print offsets observed (6-70 exact errata anchors each)	data/page-zones.tsv; data/errata-anchors.tsv	a printed copy could confirm p.62 and the index end
+observation	152 of 153 comparable err4f5 item anchors land on the page the draft numbering predicts (135 exact, 17 within span); 1 divergence (err4f5.textxt:213, answer-416 pictures on p.359)	data/errata-anchors.tsv	none
+observation	The printed MPR had 133 or 134 exercises against pf5a 131 (answer 133 on p.205; 135-136 added as new on p.27); 132-134 have no draft counterpart	err4f5.textxt:17,18,96; inventory/units/v4f5/mpr.toml	a printed copy or a later draft names exercises 132-134
+counterexample	inventory/units/pf5b/7.2.2.toml gives 7.2.2 pages 1-27, but pf5b folio 1 is an MPR stub page; 7.2.2 opens on folio 2	sources/cache/fasc5b.txt PDF p.6-7 (fasc5b.ps.gz)	repair pf5b:7.2.2 pages to 2-27 under fascicle-inventory
+observation	Equation numbers in the pf5 drafts render as () under pdftotext -layout, so equation-keyed errata (8 in err4f5) cannot be matched by number	sources/cache/fasc5b.txt line ~1063	a different extraction (pdftotext -raw, or ps2ascii) might keep them
+observation	The same offset method should give v4b (Volume 4B) section-to-draft alignment once err4b rows exist, and the v4f6 printed units under the concurrent investigation	this README	compare v4f5 vs v4b via err4b page keys
