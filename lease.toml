@@ -11,4 +11,4 @@ question = "Repair the err4b rows whose item turns a locator relative to a table
 draws_on = ["reproduce-and-verify--err4b-second-reader@06cd87e92806792ef2652d5c133859885bd9e02e"]
 checkpoint = "claude/project-thread-12f0ex"
 base = "77ad5ddd3a1270be73c32f490fca9ca4193f4c72"
-released = false
+released = true
