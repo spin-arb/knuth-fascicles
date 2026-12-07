@@ -11,4 +11,4 @@ question = "Condense Section 7.2.2.9 (Estimating backtrack costs; pre-fascicle 9
 draws_on = ["inventory/units/pf9c@03c305fad91742662fdea27bd8f484040db2eb2e", "research/inventory/prefascicles-8b-9c-12a-14a@03c305fad91742662fdea27bd8f484040db2eb2e", "fascicle-inventory--concepts-backtracking@8cd628330c5d6d3ae088a17077abd74327bec315"]
 checkpoint = "claude/project-thread-fuldqu"
 base = "03c305fad91742662fdea27bd8f484040db2eb2e"
-released = false
+released = true
