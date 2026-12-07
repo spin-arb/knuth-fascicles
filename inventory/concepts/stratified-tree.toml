@@ -1,0 +1,26 @@
+id = "stratified-tree"
+label = "Stratified tree and Chen subsets"
+aliases = ["stratum", "heuristic score h(s)", "Chen subset", "partial Chen subset", "imitation tree", "partial imitation tree"]
+type = "mathematical-object"
+summary = """A tree with an integer stratum h(s) on every node, h(root) = 0 and strictly increasing from parent to child, chosen so that nodes on one stratum have similar subtrees. A Chen subset is a parent-closed set of nodes containing the root, at most one node per stratum, and a representative of every stratum met by a child of a chosen node; it is the sample that Algorithm 7.2.2.9C draws."""
+defined_in = ["pf9c:7.2.2.9"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Stratification: any h with h(root) = 0 and h(s) > h(parent of s); nodes with equal h form a stratum. Ideally same-stratum nodes represent similar subproblems (for the independent-set trees, candidate sets of equal size).", at = "pf9c:p5", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz p.5 (Fig. 402)" },
+  { kind = "definition", text = "Chen subset S: (i) contains the root; (ii) closed under parent; (iii) if a node's parent is in S then S contains some node of that node's stratum; (iv) no two members share a stratum. Consequently every Chen subset contains a leaf and has at most as many nodes as there are strata.", at = "pf9c:p6", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz p.6" },
+  { kind = "example", text = "Fig. 403: a 13-node tree A..M on strata 0..5 with exactly nine Chen subsets (ABE, ABFHL, ACDFHL, ACDFHM, ACDFIL, ACDFIM, ACDGIM, ACDGJM, ACDGKM). If h is preorder position every Chen subset is the whole tree; if h is depth every Chen subset is a root-to-leaf path.", at = "pf9c:p6", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz p.6; the tree reconstructed from pp.9-10 and its nine Chen subsets found by brute force in research/inventory/concepts-backtrack-estimation-9c/data/readback-run.txt" },
+  { kind = "construction", text = "dag(S): an arc from the parent of s to s' whenever s' in S shares a stratum with s and the parent is in S; each node's out-degree is its degree in T. W_S(s) is the number of root-to-s paths in dag(S); the imitation tree of S has W_S(s) copies of each s.", at = "pf9c:p10", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz pp.9-10 (Fig. 406)" },
+  { kind = "construction", text = "As an XCC problem (answer 12): a primary item per node and per positive stratum, a secondary item per node; options say each node is in (covering its stratum and requiring its parent) or out, and a stratum may be left uncovered only if all parents of its nodes are out. Its solutions are exactly the Chen subsets.", at = "pf9c:p17", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz answer 12 p.17" },
+  { kind = "definition", text = "Partial Chen subset: a Chen subset with every node of stratum >= h removed. The random walk of Algorithm C is a walk in the tree of partial Chen subsets, where the subset S' occurs as product of W_S'(parent) clones (answer 31).", at = "pf9c:p11", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz p.11; answer 31 p.19" },
+  { kind = "definition", text = "Partial imitation tree I(s) (exercise 35): I(root) = T; I(s) is I(parent of s) with the subtree of every other node on s's stratum replaced by a copy of s's subtree. Nodes s and t can lie in a common Chen subset iff t appears in I(s).", at = "pf9c:p14", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz exercise 35 p.14; answer 35 p.20" },
+  { kind = "data", text = "The multiway independent-set tree of Pi8, stratified by label size, has 80 Chen subsets (exercise 15).", at = "pf9c:p17", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz answer 15 p.17; recomputed by brute force in research/inventory/concepts-backtrack-estimation-9c/data/readback-run.txt" },
+]
+relations = [
+  { rel = "generalises", to = "backtrack-tree", standing = "provisional", evidence = "pf9c:7.2.2.9 p.5: a search tree enriched with a stratum function (our reading of the relation; sources/registry.tsv:fasc9c.ps.gz)" },
+  { rel = "reduces-to", to = "xcc-problem", standing = "observed", evidence = "pf9c:7.2.2.9 exercise 12 p.13, answer p.17: Chen subsets are the solutions of an XCC problem (sources/registry.tsv:fasc9c.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "05C05", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Trees'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement" },
+  { scheme = "msc2020", code = "68W20", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Randomized algorithms'; the object exists to support randomized estimation; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement" },
+]
+merged_into = ""

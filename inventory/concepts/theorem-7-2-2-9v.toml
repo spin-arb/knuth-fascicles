@@ -1,0 +1,26 @@
+id = "theorem-7-2-2-9v"
+label = "Theorem 7.2.2.9V (variance of Chen's estimator via critical pairs and hefts)"
+aliases = ["Theorem V (Section 7.2.2.9)", "heft", "critical pair"]
+type = "theorem"
+summary = """The variance of Algorithm 7.2.2.9C's estimate is a weighted sum of squared differences of subtree costs over critical pairs of same-stratum nodes, each weighted by the heft of the pair's lowest common ancestor; it generalises the exact variance formula for Algorithm P and can be evaluated in one pass over the tree."""
+defined_in = ["pf9c:7.2.2.9:thm-V"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Crux and critical pair: in the walk tree T' of partial Chen subsets, the crux of a label is the set of nodes awaiting a choice on the lowest unrepresented stratum; two same-stratum nodes form a critical pair if they occur together in some crux, and the pair is critical for its lowest common ancestor. Equivalently (answer 32) same-stratum nodes are critical iff no two nodes on the paths from them up to their lca (excluding the lca) share a stratum.", at = "pf9c:p11", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz pp.11-12; answer 32 p.19" },
+  { kind = "theorem", text = "var(X) = sum over nodes s of sum over pairs {s', s''} critical for s of w(s) (cost(s') - cost(s''))^2, where cost is subtree cost and the heft w is defined by w(root) = 1, w(s) = w(parent of s) + sum over critical pairs {s, s'} of w(lca(s, s')).", at = "pf9c:p12", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz p.12" },
+  { kind = "data", text = "Hefts of Fig. 403's nodes A..M: 1, 2, 2, 2, 3, 3, 3, 4, 7, 8, 8, 4, 3; its critical pairs are {B,C}, {E,F}, {F,G}, {H,I}, {I,J}, {I,K}, {J,K}, {L,M}.", at = "pf9c:p12", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz pp.11-12; hefts recomputed and the formula checked against the exact distribution of Algorithm C for random integer costs in research/inventory/concepts-backtrack-estimation-9c/data/readback-run.txt" },
+  { kind = "formula", text = "Special case: with depth as stratum only siblings are critical, the heft of s is d(parent) * w(parent), and the theorem becomes the path-sampling variance formula of exercise 8 (answer 33).", at = "pf9c:p19", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz answer 33 p.19" },
+  { kind = "proof", text = "View Algorithm C as Algorithm P on T' with costs c'(S') = p'(S') W_S'(s) c(s) (answer 34); sibling differences in T' are multiples of cost differences of critical pairs (answer 36a); the coefficient is the number of clones of s in the partial imitation tree I(s), which satisfies the heft recurrence (answers 35g, 36b), using E[W_S(s) W_S(t)] = number of clones of t in I(s).", at = "pf9c:p20", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz exercises 34-36 p.14-15; answers pp.20" },
+  { kind = "method", text = "Evaluating the variance (answer 37): compute subtree costs bottom-up, chain the nodes of each stratum, then for each stratum in increasing order initialise each node's heft to its parent's, and for every pair in the stratum climb both parent chains until they reach a common stratum; if they meet in one node (the lca) the pair is critical: add heft(lca) times the squared cost difference to V and heft(lca) to both nodes' hefts. Quadratic in the stratum sizes.", at = "pf9c:p21", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz answer 37 p.21 (steps V1-V11); implemented in research/inventory/concepts-backtrack-estimation-9c/tools/readback.py and agreeing with every printed variance checked in research/inventory/concepts-backtrack-estimation-9c/data/readback-run.txt" },
+  { kind = "formula", text = "Coefficients: in var(X) as a quadratic form in the node costs, c(s)^2 has coefficient w(s) - 1, and c(s)c(t) for s != t has coefficient twice the number of t's in I(s) minus 2.", at = "pf9c:p20", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz answer 36 p.20" },
+]
+relations = [
+  { rel = "analyses", to = "algorithm-7-2-2-9c", standing = "observed", evidence = "pf9c:7.2.2.9 p.12 (sources/registry.tsv:fasc9c.ps.gz)" },
+  { rel = "generalises", to = "algorithm-7-2-2-9p", standing = "provisional", evidence = "pf9c:7.2.2.9 p.12 ('a sweeping generalization' of the Algorithm P variance formula) and answer 33; recorded as theorem-to-algorithm since the P formula has no record of its own (sources/registry.tsv:fasc9c.ps.gz)" },
+  { rel = "requires", to = "stratified-tree", standing = "observed", evidence = "pf9c:7.2.2.9 pp.10-12 (sources/registry.tsv:fasc9c.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "68W40", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Analysis of algorithms'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement" },
+  { scheme = "msc2020", code = "68Q87", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement" },
+]
+merged_into = ""

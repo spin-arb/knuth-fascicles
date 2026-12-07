@@ -1,0 +1,20 @@
+id = "corollary-7-2-2-9v"
+label = "Corollary 7.2.2.9V (integrality of the variance)"
+aliases = ["Corollary V (Section 7.2.2.9)"]
+type = "theorem"
+summary = """If every node cost is an integer, the variance of Algorithm 7.2.2.9C's estimate is an integer, although the sampling probabilities are arbitrary rationals."""
+defined_in = ["pf9c:7.2.2.9:cor-V"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Integer node costs imply integer var(X) for Chen's estimator on any stratified tree.", at = "pf9c:p12", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz p.12" },
+  { kind = "proof", text = "Immediate from Theorem V, since hefts are integers (they count clones in partial imitation trees); Chen noted it in his 1989 thesis.", at = "pf9c:p20", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz answer 35(g) p.20" },
+  { kind = "data", text = "Every exact variance in the section is an integer, e.g. 2 and 137,328,404 for the stratified binary trees of Pi8 and Pi64.", at = "pf9c:p7", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz p.7; also integers for random integer costs on Fig. 403 in research/inventory/concepts-backtrack-estimation-9c/data/readback-run.txt" },
+]
+relations = [
+  { rel = "requires", to = "theorem-7-2-2-9v", standing = "observed", evidence = "pf9c:7.2.2.9 p.12; answer 35 p.20 (sources/registry.tsv:fasc9c.ps.gz)" },
+  { rel = "analyses", to = "algorithm-7-2-2-9c", standing = "observed", evidence = "pf9c:7.2.2.9 p.12 (sources/registry.tsv:fasc9c.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "68W40", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Analysis of algorithms'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement" },
+]
+merged_into = ""

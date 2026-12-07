@@ -1,0 +1,30 @@
+OK   Fig.403 number of Chen subsets: computed 9; printed 9
+OK   Fig.403 Chen subsets: computed ['ABE', 'ABFHL', 'ACDFHL', 'ACDFHM', 'ACDFIL', 'ACDFIM', 'ACDGIM', 'ACDGJM', 'ACDGKM']; printed ['ABE', 'ABFHL', 'ACDFHL', 'ACDFHM', 'ACDFIL', 'ACDFIM', 'ACDGIM', 'ACDGJM', 'ACDGKM']
+OK   Fig.403 trial 0: total probability, E X = cost(T), var = Theorem V: computed (Fraction(1, 1), Fraction(21, 1), Fraction(789, 1)); printed (1, 21, 789)
+OK   Fig.403 trial 1: total probability, E X = cost(T), var = Theorem V: computed (Fraction(1, 1), Fraction(29, 1), Fraction(1327, 1)); printed (1, 29, 1327)
+OK   Fig.403 trial 2: total probability, E X = cost(T), var = Theorem V: computed (Fraction(1, 1), Fraction(7, 1), Fraction(746, 1)); printed (1, 7, 746)
+OK   Fig.403 trial 3: total probability, E X = cost(T), var = Theorem V: computed (Fraction(1, 1), Fraction(47, 1), Fraction(931, 1)); printed (1, 47, 931)
+OK   Fig.403 trial 4: total probability, E X = cost(T), var = Theorem V: computed (Fraction(1, 1), Fraction(28, 1), Fraction(203, 1)); printed (1, 28, 203)
+OK   Fig.403 hefts w(A..M): computed (1, 2, 2, 2, 3, 3, 3, 4, 7, 8, 8, 4, 3); printed (1, 2, 2, 2, 3, 3, 3, 4, 7, 8, 8, 4, 3)
+OK   Fig.406 probabilities of the nine imitation trees: computed {'ACDGKM': Fraction(1, 8), 'ACDGJM': Fraction(1, 8), 'ACDGIM': Fraction(1, 12), 'ACDFHL': Fraction(3, 50), 'ACDFHM': Fraction(1, 25), 'ACDFIL': Fraction(1, 25), 'ACDFIM': Fraction(2, 75), 'ABE': Fraction(1, 3), 'ABFHL': Fraction(1, 6)}; printed {'ABE': Fraction(1, 3), 'ABFHL': Fraction(1, 6), 'ACDFHL': Fraction(3, 50), 'ACDFHM': Fraction(1, 25), 'ACDFIL': Fraction(1, 25), 'ACDFIM': Fraction(2, 75), 'ACDGIM': Fraction(1, 12), 'ACDGJM': Fraction(1, 8), 'ACDGKM': Fraction(1, 8)}
+OK   exercise 14: Algorithm C on Fig.403 with U = 2/5: computed ['A1', 'C2', 'D2', 'G3', 'J8', 'M2']; printed ['A1', 'C2', 'D2', 'G3', 'J8', 'M2']
+OK   answer 20 counts (k = 0..19) sum to the p.8 total for Pi4096: computed 35856268459815803; printed 35856268459815803
+OK   answer 19: expected independent sets of G(4096, 1/2), 13 significant digits: computed 3.690196266499e+16; printed 3.690196266499e+16
+OK   Pi8: vertex 7 adjacent to exactly 1,3,5: computed [1, 3, 5]; printed [1, 3, 5]
+OK   Pi8 independent sets (binary leaves): computed 26; printed 26
+OK   Pi8 independent sets (multiway nodes): computed 26; printed 26
+OK   Pi8 multiway leaves (paths of Algorithm P): computed 17; printed 17
+OK   Pi8 multiway Algorithm P smallest/largest estimate: computed (9, 105); printed (9, 105)
+OK   Pi8 path variance binary/multiway: computed (1440, 439); printed (1440, 439)
+OK   Pi8 stratified (Algorithm C) variance binary/multiway: computed (2, 0); printed (2, 0)
+OK   Pi8 exact Algorithm C distribution: total, mean, variance: computed (Fraction(1, 1), Fraction(26, 1), Fraction(2, 1)); printed (1, 26, 2)
+OK   Pi8 exact Algorithm C distribution: total, mean, variance: computed (Fraction(1, 1), Fraction(26, 1), Fraction(0, 1)); printed (1, 26, 0)
+OK   Pi8 multiway: number of Chen subsets (exercise 15): computed 80; printed 80
+OK   Pi64 independent sets (binary leaves): computed 33607; printed 33607
+OK   Pi64 independent sets (multiway nodes): computed 33607; printed 33607
+OK   Pi64 path variance binary/multiway: computed (262248355250929018767, 40836274204); printed (262248355250929018767, 40836274204)
+OK   Pi64 stratified variance binary/multiway: computed (137328404, 24847958); printed (137328404, 24847958)
+OK   K_3 binary: E X = n+1, var formula: computed (4, 6); printed (4, 6)
+OK   K_5 binary: E X = n+1, var formula: computed (6, 58); printed (6, 58)
+OK   K_10 binary: E X = n+1, var formula: computed (11, 2949); printed (11, 2949)
+29 of 29 checks agree
