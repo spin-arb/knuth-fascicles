@@ -11,4 +11,4 @@ question = "Recover and integrate the stranded err4f0-draft-align checkpoint (cl
 draws_on = ["research/errata/err4f0@f900b2a8542205895be0fe69daab59fb037db7c2"]
 checkpoint = "claude/project-thread-bw4znd"
 base = "f900b2a8542205895be0fe69daab59fb037db7c2"
-released = false
+released = true
