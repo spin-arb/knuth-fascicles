@@ -11,4 +11,4 @@ question = "Which sections, algorithms, theorems and exercise ranges of the prin
 draws_on = ["research/errata/err4f1@a38d24afc3247e9c193befc776885964048e03ac", "research/inventory/v4f0-published-unit-records@a38d24afc3247e9c193befc776885964048e03ac"]
 checkpoint = "claude/v4f1-printed-units"
 base = "a38d24afc3247e9c193befc776885964048e03ac"
-released = false
+released = true
