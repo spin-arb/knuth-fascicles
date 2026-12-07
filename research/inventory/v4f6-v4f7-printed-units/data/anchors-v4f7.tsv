@@ -1,0 +1,244 @@
+erratum	printed_key	printed_page	item	draft_item	draft_page	verdict	errata_standing	note
+err4f7.textxt:14	4f7.x in line 13 and step H12 (26.09.04)	x	v4f7:7.5.1:alg-H	pf7a:7.5.1:alg-H	x-xi	same-page	observed	
+err4f7.textxt:15	4f7.xi in steps H15, H16, H17 (26.09.04)	xi	v4f7:7.5.1:alg-H	pf7a:7.5.1:alg-H	x-xi	continuation	observed	
+err4f7.textxt:19	4f7.13 line 5 after {\eq(22)} (26.09.04)	13	v4f7:7.2.2.3:eq-22	pf7a:7.2.2.3:eq-22	13	same-page	observed	
+err4f7.textxt:20	4f7.15 lines 3 and 4 after {\eq(30)} (26.09.05)	15	v4f7:7.2.2.3:eq-30	pf7a:7.2.2.3:eq-30	15	same-page	observed	
+err4f7.textxt:22	4f7.21 replacement for {\eq(40)} (26.09.13)	21	v4f7:7.2.2.3:eq-40	pf7a:7.2.2.3:eq-40	21	same-page	observed	
+err4f7.textxt:26	4f7.29 line 4 above {\eq(50)} (26.09.13)	29	v4f7:7.2.2.3:eq-50	pf7a:7.2.2.3:eq-50	29	same-page	observed	
+err4f7.textxt:43	4f7.68 at the left of {\eq(123)} (26.09.13)	68	v4f7:7.2.2.3:eq-123	pf7a:7.2.2.3:eq-123	68	same-page	observed	
+err4f7.textxt:46	4f7.73 replacements for two `best FC' entries in {\eq(130)} (26.09.06)	73	v4f7:7.2.2.3:eq-130	pf7a:7.2.2.3:eq-130	73	same-page	observed	
+err4f7.textxt:51	4f7.82 the line before {\eq(140)} (26.09.13)	82	v4f7:7.2.2.3:eq-140	pf7a:7.2.2.3:eq-140	82	same-page	observed	
+err4f7.textxt:52	4f7.82 three lines after {\eq(140)} (26.09.05)	82	v4f7:7.2.2.3:eq-140	pf7a:7.2.2.3:eq-140	82	same-page	observed	
+err4f7.textxt:54	4f7.85 in Theorem R (26.09.18)	85	v4f7:7.2.2.3:thm-R	pf7a:7.2.2.3:thm-R	85	same-page	observed	
+err4f7.textxt:55	4f7.85 replacement for paragraph following the proof of Theorem R (26.09.18)	85	v4f7:7.2.2.3:thm-R	pf7a:7.2.2.3:thm-R	85	same-page	observed	
+err4f7.textxt:58	4f7.91 line 2 before {\eq(161)} (26.09.13)	91	v4f7:7.2.2.3:eq-161	pf7a:7.2.2.3:eq-161	91	same-page	observed	
+err4f7.textxt:61	4f7.104 just after the proof of Lemma M (26.09.05)	104	v4f7:7.2.2.3:lemma-M	pf7a:7.2.2.3:lemma-M	104	same-page	observed	
+err4f7.textxt:63	4f7.105 replacement for {\eq(202)} (26.09.04)	105	v4f7:7.2.2.3:eq-202	pf7a:7.2.2.3:eq-202	105	same-page	observed	
+err4f7.textxt:69	4f7.113 in exercise {12(d)} (26.05.09)	113	v4f7:7.2.2.3:ex-12	pf7a:7.2.2.3:ex-12	113	same-page	observed	
+err4f7.textxt:70	4f7.114 new rating for exercise 21 (26.09.09)	114	v4f7:7.2.2.3:ex-21	pf7a:7.2.2.3:ex-21	114	same-page	observed	
+err4f7.textxt:71	4f7.114 line 4 of exercise 22 (25.01.18)	114	v4f7:7.2.2.3:ex-22	pf7a:7.2.2.3:ex-22	114	same-page	observed	
+err4f7.textxt:72	4f7.115 new rating for exercise 28 (25.09.11)	115	v4f7:7.2.2.3:ex-28	pf7a:7.2.2.3:ex-28	115	same-page	observed	
+err4f7.textxt:73	4f7.115 new rating for exercise 29 (25.09.11)	115	v4f7:7.2.2.3:ex-29	pf7a:7.2.2.3:ex-29	115	same-page	observed	
+err4f7.textxt:74	4f7.116 near beginning of exercise 39 (26.09.22)	116	v4f7:7.2.2.3:ex-39	pf7a:7.2.2.3:ex-39	116	same-page	observed	
+err4f7.textxt:75	4f7.117 last line of exercise 47 (26.10.22)	117	v4f7:7.2.2.3:ex-47	pf7a:7.2.2.3:ex-47	117	same-page	observed	
+err4f7.textxt:76	4f7.119 in exercise 62 (26.09.09)	119	v4f7:7.2.2.3:ex-62	pf7a:7.2.2.3:ex-62	119	same-page	observed	
+err4f7.textxt:77	4f7.120 first line of exercise 74 (26.09.06)	120	v4f7:7.2.2.3:ex-74	pf7a:7.2.2.3:ex-74	120	same-page	observed	
+err4f7.textxt:78	4f7.120 in exercise 78 (26.09.06)	120	v4f7:7.2.2.3:ex-78	pf7a:7.2.2.3:ex-78	120	same-page	observed	
+err4f7.textxt:79	4f7.122 first line of exercise {104(f)} (26.09.04)	122	v4f7:7.2.2.3:ex-104	pf7a:7.2.2.3:ex-104	122	same-page	observed	
+err4f7.textxt:80	4f7.122 new rating for exercise 106 (26.10.10)	122	v4f7:7.2.2.3:ex-106	pf7a:7.2.2.3:ex-106	122	same-page	observed	
+err4f7.textxt:81	4f7.122 in exercise 109 (26.09.22)	122	v4f7:7.2.2.3:ex-109	pf7a:7.2.2.3:ex-109	122	same-page	observed	
+err4f7.textxt:83	4f7.126 second line of exercise {137(d)} (26.10.22)	126	v4f7:7.2.2.3:ex-137	pf7a:7.2.2.3:ex-137	126	same-page	observed	
+err4f7.textxt:84	4f7.128 new rating for exercise 154 (26.06.23)	128	v4f7:7.2.2.3:ex-154	pf7a:7.2.2.3:ex-154	128	same-page	observed	
+err4f7.textxt:85	4f7.130 line 2 of exercise 163 (26.09.13)	130	v4f7:7.2.2.3:ex-163	pf7a:7.2.2.3:ex-163	130	same-page	observed	
+err4f7.textxt:86	4f7.130 replacement for exercises 168 and 169 (26.09.13)	130	v4f7:7.2.2.3:ex-168	pf7a:7.2.2.3:ex-168	130	same-page	observed	
+err4f7.textxt:87	4f7.131 replacement for exercise 173 (26.09.05)	131	v4f7:7.2.2.3:ex-173	pf7a:7.2.2.3:ex-173	131	same-page	observed	
+err4f7.textxt:88	4f7.131 last two lines of exercise 175 (26.09.13)	131	v4f7:7.2.2.3:ex-175	pf7a:7.2.2.3:ex-175	131	same-page	observed	
+err4f7.textxt:89	4f7.131 last sentence of exercise 185 (26.09.13)	131	v4f7:7.2.2.3:ex-185	pf7a:7.2.2.3:ex-185	131	same-page	observed	
+err4f7.textxt:90	4f7.132 replacement for exercise 193 (26.09.06)	132	v4f7:7.2.2.3:ex-193	pf7a:7.2.2.3:ex-193	132	same-page	observed	
+err4f7.textxt:91	4f7.132 replacement for exercise 196 line 2 (26.09.13)	132	v4f7:7.2.2.3:ex-196	pf7a:7.2.2.3:ex-196	132	same-page	observed	
+err4f7.textxt:92	4f7.133 new rating for exercise 201 (26.09.24)	133	v4f7:7.2.2.3:ex-201	pf7a:7.2.2.3:ex-201	133	same-page	observed	
+err4f7.textxt:93	4f7.133 new rating for exercise 205 (26.10.24)	133	v4f7:7.2.2.3:ex-205	pf7a:7.2.2.3:ex-205	133	same-page	observed	
+err4f7.textxt:94	4f7.134 new rating for exercise 213 (26.09.24)	134	v4f7:7.2.2.3:ex-213	pf7a:7.2.2.3:ex-213	134	same-page	observed	
+err4f7.textxt:96	4f7.135 line 4 of exercise 223 (26.09.10)	135	v4f7:7.2.2.3:ex-223	pf7a:7.2.2.3:ex-223	135	same-page	observed	
+err4f7.textxt:97	4f7.136 new rating for exercise 227 (26.07.04)	136	v4f7:7.2.2.3:ex-227	pf7a:7.2.2.3:ex-227	136	same-page	observed	
+err4f7.textxt:98	4f7.136 new rating for exercise 231 (26.09.08)	136	v4f7:7.2.2.3:ex-231	pf7a:7.2.2.3:ex-231	136	same-page	observed	
+err4f7.textxt:99	4f7.136 new sentence at end of exercise 237 (26.09.13)	136	v4f7:7.2.2.3:ex-237	pf7a:7.2.2.3:ex-237	136	same-page	observed	
+err4f7.textxt:100	4f7.137 at end of exercise {238(b)} (26.09.13)	137	v4f7:7.2.2.3:ex-238	pf7a:7.2.2.3:ex-238	136	continuation	observed	
+err4f7.textxt:101	4f7.140 replacement for exercise 278 (26.10.02)	140	v4f7:7.2.2.3:ex-278	pf7a:7.2.2.3:ex-278	140	same-page	observed	
+err4f7.textxt:102	4f7.140 last line of exercise 279 (26.09.13)	140	v4f7:7.2.2.3:ex-279	pf7a:7.2.2.3:ex-279	140	same-page	observed	
+err4f7.textxt:103	4f7.140 append new paragraph to exercise 280 (26.09.14)	140	v4f7:7.2.2.3:ex-280	pf7a:7.2.2.3:ex-280	140	same-page	observed	
+err4f7.textxt:104	4f7.141 last line of exercise 290 (26.09.05)	141	v4f7:7.2.2.3:ex-290	pf7a:7.2.2.3:ex-290	141	same-page	observed	
+err4f7.textxt:105	4f7.141 new rating for exercise 293 (26.09.26)	141	v4f7:7.2.2.3:ex-293	pf7a:7.2.2.3:ex-293	141	same-page	observed	
+err4f7.textxt:107	4f7.145 line 14 of exercise 339 (26.04.15)	145	v4f7:7.2.2.3:ex-339	pf7a:7.2.2.3:ex-339	145	same-page	observed	
+err4f7.textxt:108	4f7.145 line 19 of exercise 339 (26.09.13)	145	v4f7:7.2.2.3:ex-339	pf7a:7.2.2.3:ex-339	145	same-page	observed	
+err4f7.textxt:109	4f7.145 line 3 of exercise 344 (26.09.06)	145	v4f7:7.2.2.3:ex-344	pf7a:7.2.2.3:ex-344	145	same-page	observed	
+err4f7.textxt:110	4f7.148 new rating for exercise 381 (26.09.27)	148	v4f7:7.2.2.3:ex-381	pf7a:7.2.2.3:ex-381	148	same-page	observed	
+err4f7.textxt:111	4f7.148 new rating for exercise 383 (26.09.27)	148	v4f7:7.2.2.3:ex-383	pf7a:7.2.2.3:ex-383	148	same-page	observed	
+err4f7.textxt:112	4f7.149 line 2 of exercise 396 (26.09.13)	149	v4f7:7.2.2.3:ex-396	pf7a:7.2.2.3:ex-396	149	same-page	observed	
+err4f7.textxt:113	4f7.150 in exercise 401 (26.09.06)	150	v4f7:7.2.2.3:ex-401	pf7a:7.2.2.3:ex-401	150	same-page	observed	
+err4f7.textxt:114	4f7.150 in exercise 404 (26.09.28)	150	v4f7:7.2.2.3:ex-404	pf7a:7.2.2.3:ex-404	150	same-page	observed	
+err4f7.textxt:115	4f7.150 in exercise 405 (26.09.28)	150	v4f7:7.2.2.3:ex-405	pf7a:7.2.2.3:ex-405	150	same-page	observed	
+err4f7.textxt:116	4f7.154 in exercise 461 (26.08.20)	154	v4f7:7.2.2.3:ex-461	pf7a:7.2.2.3:ex-461	154	same-page	observed	
+err4f7.textxt:117	4f7.157 new exercise (26.10.13)	157	v4f7:7.2.2.3:ex-487	pf7a:7.2.2.3:ex-487		not-in-draft	observed	
+err4f7.textxt:118	4f7.157 new exercise (26.10.17)	157	v4f7:7.2.2.3:ex-488	pf7a:7.2.2.3:ex-488		not-in-draft	observed	
+err4f7.textxt:119	4f7.158 last line of answer {2(b)} (26.09.10)	158	v4f7:7.2.2.3:ans-2	pf7a:7.2.2.3:ans-2	158	same-page	observed	
+err4f7.textxt:120	4f7.159 in answer 12 (26.10.22)	159	v4f7:7.2.2.3:ans-12	pf7a:7.2.2.3:ans-12	159	same-page	observed	
+err4f7.textxt:121	4f7.159 replacement for first paragraph of answer 13 (26.08.20)	159	v4f7:7.2.2.3:ans-13	pf7a:7.2.2.3:ans-13	159	same-page	observed	
+err4f7.textxt:122	4f7.161 line $-3$ of answer 20 (26.10.24)	161	v4f7:7.2.2.3:ans-20	pf7a:7.2.2.3:ans-20	160	continuation	observed	
+err4f7.textxt:123	4f7.161 last line of answer 20 (26.09.05)	161	v4f7:7.2.2.3:ans-20	pf7a:7.2.2.3:ans-20	160	continuation	observed	
+err4f7.textxt:124	4f7.161 next-to-last line of answer 21 (26.09.05)	161	v4f7:7.2.2.3:ans-21	pf7a:7.2.2.3:ans-21	161	same-page	observed	
+err4f7.textxt:125	4f7.162 replacement for last seven lines of answer 27 (25.09.11)	162	v4f7:7.2.2.3:ans-27	pf7a:7.2.2.3:ans-27	162	same-page	observed	
+err4f7.textxt:126	4f7.162 line 2 after step Q3 (25.09.11)	162	v4f7:7.2.2.3:alg-Q	pf7a:7.2.2.3:alg-Q	162	same-page	observed	
+err4f7.textxt:127	4f7.163 replacement for final three lines of answer 28 (25.09.12)	163	v4f7:7.2.2.3:ans-28	pf7a:7.2.2.3:ans-28	162	continuation	observed	
+err4f7.textxt:128	4f7.163 in anwer 29 (26.09.13)	163	v4f7:7.2.2.3:ans-29	pf7a:7.2.2.3:ans-29	163	same-page	observed	
+err4f7.textxt:129	4f7.163 replacement for main display and the rest of answer 29 (25.09.14)	163	v4f7:7.2.2.3:ans-29	pf7a:7.2.2.3:ans-29	163	same-page	observed	
+err4f7.textxt:132	4f7.164 last line of answer 30 (25.09.12)	164	v4f7:7.2.2.3:ans-30	pf7a:7.2.2.3:ans-30	163	continuation	observed	
+err4f7.textxt:133	4f7.164 line 5 of answer 31 (25.06.07)	164	v4f7:7.2.2.3:ans-31	pf7a:7.2.2.3:ans-31	164	same-page	observed	
+err4f7.textxt:134	4f7.164 replacement for most of answer 32, continuing to page 165 (26.09.21)	164	v4f7:7.2.2.3:ans-32	pf7a:7.2.2.3:ans-32	164	same-page	observed	
+err4f7.textxt:135	4f7.165 in answer {33(c)} (26.09.13)	165	v4f7:7.2.2.3:ans-33	pf7a:7.2.2.3:ans-33	165	same-page	observed	
+err4f7.textxt:136	4f7.166 in answer 37 (26.10.23)	166	v4f7:7.2.2.3:ans-37	pf7a:7.2.2.3:ans-37	166	same-page	observed	
+err4f7.textxt:137	4f7.166 line 5 of answer 38 (26.03.08)	166	v4f7:7.2.2.3:ans-38	pf7a:7.2.2.3:ans-38	166	same-page	observed	
+err4f7.textxt:138	4f7.166 line 8 of answer 38 (26.10.22)	166	v4f7:7.2.2.3:ans-38	pf7a:7.2.2.3:ans-38	166	same-page	observed	
+err4f7.textxt:139	4f7.167 replacement for answer {39(b)} (26.09.13)	167	v4f7:7.2.2.3:ans-39	pf7a:7.2.2.3:ans-39	167	same-page	observed	
+err4f7.textxt:140	4f7.167 in answer 40 (26.09.13)	167	v4f7:7.2.2.3:ans-40	pf7a:7.2.2.3:ans-40	167	same-page	observed	
+err4f7.textxt:141	4f7.168 last line of answer 43 (26.10.22)	168	v4f7:7.2.2.3:ans-43	pf7a:7.2.2.3:ans-43	168	same-page	observed	
+err4f7.textxt:142	4f7.168 in answer {47(b)} (26.09.13)	168	v4f7:7.2.2.3:ans-47	pf7a:7.2.2.3:ans-47	168	same-page	observed	
+err4f7.textxt:143	4f7.168 append to last line of answer 47 (26.10.23)	168	v4f7:7.2.2.3:ans-47	pf7a:7.2.2.3:ans-47	168	same-page	observed	
+err4f7.textxt:144	4f7.168 last line of answer 44 (26.09.06)	168	v4f7:7.2.2.3:ans-44	pf7a:7.2.2.3:ans-44	168	same-page	observed	
+err4f7.textxt:145	4f7.169 last paragraph of answer 50 (26.11.06)	169	v4f7:7.2.2.3:ans-50	pf7a:7.2.2.3:ans-50	169	same-page	observed	
+err4f7.textxt:146	4f7.170 in answer 55 (26.08.20)	170	v4f7:7.2.2.3:ans-55	pf7a:7.2.2.3:ans-55	170	same-page	observed	
+err4f7.textxt:147	4f7.170 line 8 of answer {55(c)} (26.11.06)	170	v4f7:7.2.2.3:ans-55	pf7a:7.2.2.3:ans-55	170	same-page	observed	
+err4f7.textxt:148	4f7.171 line 2 of answer 58 (26.09.06)	171	v4f7:7.2.2.3:ans-58	pf7a:7.2.2.3:ans-58	171	same-page	observed	
+err4f7.textxt:149	4f7.171 in answer 59 (25.09.15)	171	v4f7:7.2.2.3:ans-59	pf7a:7.2.2.3:ans-59	171	same-page	observed	
+err4f7.textxt:150	4f7.172 line $-4$ of answer 61 (26.09.13)	172	v4f7:7.2.2.3:ans-61	pf7a:7.2.2.3:ans-61	171	continuation	observed	
+err4f7.textxt:151	4f7.172 in answer 62 (26.09.13)	172	v4f7:7.2.2.3:ans-62	pf7a:7.2.2.3:ans-62	172	same-page	observed	
+err4f7.textxt:152	4f7.172 line 3 of answer 63 (26.09.13)	172	v4f7:7.2.2.3:ans-63	pf7a:7.2.2.3:ans-63	172	same-page	observed	
+err4f7.textxt:154	4f7.174 last line of answer 68 (25.06.07)	174	v4f7:7.2.2.3:ans-68	pf7a:7.2.2.3:ans-68	174	same-page	observed	
+err4f7.textxt:155	4f7.174 line 9 of answer 73 (26.09.13)	174	v4f7:7.2.2.3:ans-73	pf7a:7.2.2.3:ans-73	174	same-page	observed	
+err4f7.textxt:156	4f7.175 near the top (26.09.13)	175	v4f7:7.2.2.3:alg-P	pf7a:7.2.2.3:alg-P	174	adjacent-text	observed	Algorithm P's step list is on draft p.174; the top of draft p.175 is the paragraph modifying its steps P3 and P5, which is what the head locates
+err4f7.textxt:157	4f7.175 replacement for answer 74 (26.09.06)	175	v4f7:7.2.2.3:ans-74	pf7a:7.2.2.3:ans-74	175	same-page	observed	
+err4f7.textxt:159	4f7.176 lines 3--6 of answer 78 (26.09.06)	176	v4f7:7.2.2.3:ans-78	pf7a:7.2.2.3:ans-78	176	same-page	observed	
+err4f7.textxt:160	4f7.176 line $-2$ of answer 80 (26.10.13)	176	v4f7:7.2.2.3:ans-80	pf7a:7.2.2.3:ans-80	176	same-page	observed	
+err4f7.textxt:161	4f7.176 replacement for answer 81 (26.10.10)	176	v4f7:7.2.2.3:ans-81	pf7a:7.2.2.3:ans-81	176	same-page	observed	
+err4f7.textxt:162	4f7.177 append new sentence to answer 85 (26.08.20)	177	v4f7:7.2.2.3:ans-85	pf7a:7.2.2.3:ans-85	177	same-page	observed	
+err4f7.textxt:164	4f7.177 in answer 89 (26.09.06)	177	v4f7:7.2.2.3:ans-89	pf7a:7.2.2.3:ans-89	177	same-page	observed	
+err4f7.textxt:165	4f7.178 last lines of answer 92 (26.09.06)	178	v4f7:7.2.2.3:ans-92	pf7a:7.2.2.3:ans-92	178	same-page	observed	
+err4f7.textxt:166	4f7.178 in answer 93 (26.09.16)	178	v4f7:7.2.2.3:ans-93	pf7a:7.2.2.3:ans-93	178	same-page	observed	
+err4f7.textxt:167	4f7.178 in answer 94 (26.09.06)	178	v4f7:7.2.2.3:ans-94	pf7a:7.2.2.3:ans-94	178	same-page	observed	
+err4f7.textxt:168	4f7.178 last line of answer 94 (26.09.10)	178	v4f7:7.2.2.3:ans-94	pf7a:7.2.2.3:ans-94	178	same-page	observed	
+err4f7.textxt:169	4f7.179 in second-last paragraph of answer 95 (26.10.22)	179	v4f7:7.2.2.3:ans-95	pf7a:7.2.2.3:ans-95	179	same-page	observed	
+err4f7.textxt:170	4f7.179 last lines of answer 95 (26.09.05)	179	v4f7:7.2.2.3:ans-95	pf7a:7.2.2.3:ans-95	179	same-page	observed	
+err4f7.textxt:171	4f7.180 near the end of answer 97 (26.09.13)	180	v4f7:7.2.2.3:ans-97	pf7a:7.2.2.3:ans-97	180	same-page	observed	
+err4f7.textxt:172	4f7.181 in answer 100 (26.09.13)	181	v4f7:7.2.2.3:ans-100	pf7a:7.2.2.3:ans-100	181	same-page	observed	
+err4f7.textxt:173	4f7.181 replacement for the illustration in answer {101(a)} (26.09.14)	181	v4f7:7.2.2.3:ans-101	pf7a:7.2.2.3:ans-101	181	same-page	observed	
+err4f7.textxt:174	4f7.182 replacement for answer 106 (26.10.10)	182	v4f7:7.2.2.3:ans-106	pf7a:7.2.2.3:ans-106	182	same-page	observed	
+err4f7.textxt:175	4f7.183 replacement for answer {109(a)} (26.09.22)	183	v4f7:7.2.2.3:ans-109	pf7a:7.2.2.3:ans-109	183	same-page	observed	
+err4f7.textxt:176	4f7.183 line 7 of answer 111 (26.09.04)	183	v4f7:7.2.2.3:ans-111	pf7a:7.2.2.3:ans-111	183	same-page	observed	
+err4f7.textxt:177	4f7.184 in answer 114 (26.09.13)	184	v4f7:7.2.2.3:ans-114	pf7a:7.2.2.3:ans-114	184	same-page	observed	
+err4f7.textxt:178	4f7.184 line 3 of answer 115 (25.12.28)	184	v4f7:7.2.2.3:ans-115	pf7a:7.2.2.3:ans-115	184	same-page	observed	
+err4f7.textxt:179	4f7.185 line 1 of answer 116 (26.09.13)	185	v4f7:7.2.2.3:ans-116	pf7a:7.2.2.3:ans-116	185	same-page	observed	
+err4f7.textxt:180	4f7.186 line 3 of answer 120 (26.09.13)	186	v4f7:7.2.2.3:ans-120	pf7a:7.2.2.3:ans-120	186	same-page	observed	
+err4f7.textxt:181	4f7.188 in answer 127 (26.09.04)	188	v4f7:7.2.2.3:ans-127	pf7a:7.2.2.3:ans-127	188	same-page	observed	
+err4f7.textxt:182	4f7.188 reverse all arcs in the diagram for answer 128 (26.10.22)	188	v4f7:7.2.2.3:ans-128	pf7a:7.2.2.3:ans-128	188	same-page	observed	
+err4f7.textxt:183	4f7.189 line 8 of answer 137 (26.09.13)	189	v4f7:7.2.2.3:ans-137	pf7a:7.2.2.3:ans-137	189	same-page	observed	
+err4f7.textxt:184	4f7.189 last lines of answer 137 (26.11.06)	189	v4f7:7.2.2.3:ans-137	pf7a:7.2.2.3:ans-137	189	same-page	observed	
+err4f7.textxt:185	4f7.189 in answer 138 (26.10.26)	189	v4f7:7.2.2.3:ans-138	pf7a:7.2.2.3:ans-138	189	same-page	observed	
+err4f7.textxt:186	4f7.190 deleting an erroneous comment in answer 142 (26.09.13)	190	v4f7:7.2.2.3:ans-142	pf7a:7.2.2.3:ans-142	190	same-page	observed	
+err4f7.textxt:187	4f7.191 line 1 of answer 151 (26.06.23)	191	v4f7:7.2.2.3:ans-151	pf7a:7.2.2.3:ans-151	191	same-page	observed	
+err4f7.textxt:189	4f7.191 line 5 of answer 151 (26.04.15)	191	v4f7:7.2.2.3:ans-151	pf7a:7.2.2.3:ans-151	191	same-page	observed	
+err4f7.textxt:190	4f7.192 replacement for the last paragraph of answer 155 (26.06.24)	192	v4f7:7.2.2.3:ans-155	pf7a:7.2.2.3:ans-155	192	same-page	observed	
+err4f7.textxt:192	4f7.193 line $-3$ of answer 157 (26.08.20)	193	v4f7:7.2.2.3:ans-157	pf7a:7.2.2.3:ans-157	193	same-page	observed	
+err4f7.textxt:193	4f7.193 replacement for answer 159{(b)} (26.09.05)	193	v4f7:7.2.2.3:ans-159	pf7a:7.2.2.3:ans-159	193	same-page	observed	
+err4f7.textxt:194	4f7.194 in answer {159(f)} (26.11.06)	194	v4f7:7.2.2.3:ans-159	pf7a:7.2.2.3:ans-159	193	continuation	observed	
+err4f7.textxt:195	4f7.194 first line of answer 164 (26.08.20)	194	v4f7:7.2.2.3:ans-164	pf7a:7.2.2.3:ans-164	194	same-page	observed	
+err4f7.textxt:196	4f7.195 last line of answer 164 (26.08.20)	195	v4f7:7.2.2.3:ans-164	pf7a:7.2.2.3:ans-164	194	continuation	observed	
+err4f7.textxt:197	4f7.196 line 1 of answer 168 (26.09.13)	196	v4f7:7.2.2.3:ans-168	pf7a:7.2.2.3:ans-168	196	same-page	observed	
+err4f7.textxt:198	4f7.196 replacement for answer 169 (26.09.13)	196	v4f7:7.2.2.3:ans-169	pf7a:7.2.2.3:ans-169	196	same-page	observed	
+err4f7.textxt:199	4f7.196 in answer 172 (26.09.14)	196	v4f7:7.2.2.3:ans-172	pf7a:7.2.2.3:ans-172	196	same-page	observed	
+err4f7.textxt:200	4f7.196 last line of answer 173 (26.09.05)	196	v4f7:7.2.2.3:ans-173	pf7a:7.2.2.3:ans-173	196	same-page	observed	
+err4f7.textxt:201	4f7.197 line 2 of answer 181 (26.09.05)	197	v4f7:7.2.2.3:ans-181	pf7a:7.2.2.3:ans-181	197	same-page	observed	
+err4f7.textxt:202	4f7.197 in answer 182 (26.09.05)	197	v4f7:7.2.2.3:ans-182	pf7a:7.2.2.3:ans-182	197	same-page	observed	
+err4f7.textxt:203	4f7.197 in answer 184 (26.09.13)	197	v4f7:7.2.2.3:ans-184	pf7a:7.2.2.3:ans-184	197	same-page	observed	
+err4f7.textxt:204	4f7.197 line $-2$ of answer 185 (26.10.22)	197	v4f7:7.2.2.3:ans-185	pf7a:7.2.2.3:ans-185	197	same-page	observed	
+err4f7.textxt:205	4f7.198 line 1 of answer {186(e)} (26.09.13)	198	v4f7:7.2.2.3:ans-186	pf7a:7.2.2.3:ans-186	197	continuation	observed	
+err4f7.textxt:206	4f7.198 last line of answer {186(g)} (26.10.22)	198	v4f7:7.2.2.3:ans-186	pf7a:7.2.2.3:ans-186	197	continuation	observed	
+err4f7.textxt:207	4f7.198 line $-9$ of answer 186 (26.08.20)	198	v4f7:7.2.2.3:ans-186	pf7a:7.2.2.3:ans-186	197	continuation	observed	
+err4f7.textxt:208	4f7.199 first line of answer 190 (26.09.13)	199	v4f7:7.2.2.3:ans-190	pf7a:7.2.2.3:ans-190	199	same-page	observed	
+err4f7.textxt:209	4f7.199 at end of answer 193 (26.09.06)	199	v4f7:7.2.2.3:ans-193	pf7a:7.2.2.3:ans-193	199	same-page	observed	
+err4f7.textxt:210	4f7.199 in answer 194 (26.09.10)	199	v4f7:7.2.2.3:ans-194	pf7a:7.2.2.3:ans-194	199	same-page	observed	
+err4f7.textxt:211	4f7.200 in answer 200 (26.08.20)	200	v4f7:7.2.2.3:ans-200	pf7a:7.2.2.3:ans-200	200	same-page	observed	
+err4f7.textxt:212	4f7.200 in answer {201(b)} (26.09.13)	200	v4f7:7.2.2.3:ans-201	pf7a:7.2.2.3:ans-201	200	same-page	observed	
+err4f7.textxt:213	4f7.200 in answer 203 (26.09.13)	200	v4f7:7.2.2.3:ans-203	pf7a:7.2.2.3:ans-203	200	same-page	observed	
+err4f7.textxt:214	4f7.201 in answer 205{(a)} (26.09.06)	201	v4f7:7.2.2.3:ans-205	pf7a:7.2.2.3:ans-205	201	same-page	observed	
+err4f7.textxt:215	4f7.201 replacement for answer {205(a) and 205(b)} (26.10.22)	201	v4f7:7.2.2.3:ans-205	pf7a:7.2.2.3:ans-205	201	same-page	observed	
+err4f7.textxt:216	4f7.201 replacement for beginning of answer {205(f)} (26.09.13)	201	v4f7:7.2.2.3:ans-205	pf7a:7.2.2.3:ans-205	201	same-page	observed	
+err4f7.textxt:218	4f7.202 replacement for Fig.\ A--14{(xiv)} (26.10.22)	202	v4f7:7.2.2.3:fig-A-14	pf7a:7.2.2.3:fig-A-14	202	same-page	observed	
+err4f7.textxt:219	4f7.203 replacement for middle top grid of Fig.\ A--15 (26.09.14)	203	v4f7:7.2.2.3:fig-A-15	pf7a:7.2.2.3:fig-A-15	203	same-page	observed	
+err4f7.textxt:220	4f7.203 just before the four displayed solutions in answer 207 (26.09.14)	203	v4f7:7.2.2.3:ans-207	pf7a:7.2.2.3:ans-207	203	same-page	observed	
+err4f7.textxt:222	4f7.204 line $-3$ of answer 210 (26.08.20)	204	v4f7:7.2.2.3:ans-210	pf7a:7.2.2.3:ans-210	204	same-page	observed	
+err4f7.textxt:223	4f7.205 line $-2$ of answer 211 (26.09.07)	205	v4f7:7.2.2.3:ans-211	pf7a:7.2.2.3:ans-211	204	continuation	observed	
+err4f7.textxt:224	4f7.205 line 7 of answer 212 (26.09.13)	205	v4f7:7.2.2.3:ans-212	pf7a:7.2.2.3:ans-212	205	same-page	observed	
+err4f7.textxt:225	4f7.205 replacement for answer 213{(a)} (26.08.27)	205	v4f7:7.2.2.3:ans-213	pf7a:7.2.2.3:ans-213	205	same-page	observed	
+err4f7.textxt:227	4f7.206 line 3 of answer 214 (26.09.05)	206	v4f7:7.2.2.3:ans-214	pf7a:7.2.2.3:ans-214	206	same-page	observed	
+err4f7.textxt:228	4f7.207 replacement for last paragraph of answer 223 (26.09.05)	207	v4f7:7.2.2.3:ans-223	pf7a:7.2.2.3:ans-223	207	same-page	observed	
+err4f7.textxt:229	4f7.208 replacement for answer 227 (26.07.04)	208	v4f7:7.2.2.3:ans-227	pf7a:7.2.2.3:ans-227	208	same-page	observed	
+err4f7.textxt:230	4f7.209 replacement for answer 231 (26.09.08)	209	v4f7:7.2.2.3:ans-231	pf7a:7.2.2.3:ans-231	209	same-page	observed	
+err4f7.textxt:231	4f7.209 replacement for answer 233 (26.09.25)	209	v4f7:7.2.2.3:ans-233	pf7a:7.2.2.3:ans-233	209	same-page	observed	
+err4f7.textxt:232	4f7.209 line 9 of answer 240 (26.08.20)	209	v4f7:7.2.2.3:ans-240	pf7a:7.2.2.3:ans-240	209	same-page	observed	
+err4f7.textxt:234	4f7.210 in answer 241 (226.09.13)	210	v4f7:7.2.2.3:ans-241	pf7a:7.2.2.3:ans-241	210	same-page	observed	
+err4f7.textxt:235	4f7.211 line 12 of answer 247 (26.09.04)	211	v4f7:7.2.2.3:ans-247	pf7a:7.2.2.3:ans-247	211	same-page	observed	
+err4f7.textxt:236	4f7.212 last line of answer 254 (26.09.05)	212	v4f7:7.2.2.3:ans-254	pf7a:7.2.2.3:ans-254	212	same-page	observed	
+err4f7.textxt:237	4f7.212 line 5 of answer 255 (26.09.13)	212	v4f7:7.2.2.3:ans-255	pf7a:7.2.2.3:ans-255	212	same-page	observed	
+err4f7.textxt:238	4f7.214 line 5 of answer 267 (26.09.13)	214	v4f7:7.2.2.3:ans-267	pf7a:7.2.2.3:ans-267	214	same-page	observed	
+err4f7.textxt:239	4f7.214 in answer 268 (26.09.13)	214	v4f7:7.2.2.3:ans-268	pf7a:7.2.2.3:ans-268	214	same-page	observed	
+err4f7.textxt:240	4f7.215 in step H5 (26.09.13)	215	v4f7:7.2.2.3:alg-H	pf7a:7.2.2.3:alg-H	214-215	continuation	observed	
+err4f7.textxt:241	4f7.216 lines 7--9 of answer 272 (26.09.13)	216	v4f7:7.2.2.3:ans-272	pf7a:7.2.2.3:ans-272	216	same-page	observed	
+err4f7.textxt:243	4f7.217 replacement for answer {277(b)} (26.10.02)	217	v4f7:7.2.2.3:ans-277	pf7a:7.2.2.3:ans-277	217	same-page	observed	
+err4f7.textxt:244	4f7.217 last column of {`mean cost (a)' in answer 277(c)} (26.09.06)	217	v4f7:7.2.2.3:ans-277	pf7a:7.2.2.3:ans-277	217	same-page	observed	
+err4f7.textxt:245	4f7.217 replacement for answer 278 (26.10.02)	217	v4f7:7.2.2.3:ans-278	pf7a:7.2.2.3:ans-278	217	same-page	observed	
+err4f7.textxt:246	4f7.217 line 3 of answer {279(e)} (26.09.13)	217	v4f7:7.2.2.3:ans-279	pf7a:7.2.2.3:ans-279	217	same-page	observed	
+err4f7.textxt:247	4f7.218 append new paragraph to end of answer 280 (26.09.14)	218	v4f7:7.2.2.3:ans-280	pf7a:7.2.2.3:ans-280	218	same-page	observed	
+err4f7.textxt:248	4f7.218 replacement for answer 281 (26.09.14)	218	v4f7:7.2.2.3:ans-281	pf7a:7.2.2.3:ans-281	218	same-page	observed	
+err4f7.textxt:249	4f7.218 replacement for answer 282 (26.09.13)	218	v4f7:7.2.2.3:ans-282	pf7a:7.2.2.3:ans-282	218	same-page	observed	
+err4f7.textxt:250	4f7.218 line 2 of answer 283 (26.09.13)	218	v4f7:7.2.2.3:ans-283	pf7a:7.2.2.3:ans-283	218	same-page	observed	
+err4f7.textxt:252	4f7.220 replacement for opening paragraphs of answer 293 and its gallery (26.09.13)	220	v4f7:7.2.2.3:ans-293	pf7a:7.2.2.3:ans-293	220	same-page	observed	
+err4f7.textxt:253	4f7.221 append new sentence at end of answer 293 (26.09.13)	221	v4f7:7.2.2.3:ans-293	pf7a:7.2.2.3:ans-293	220	continuation	observed	
+err4f7.textxt:258	4f7.223 replacement for answer 297 (26.10.17)	223	v4f7:7.2.2.3:ans-297	pf7a:7.2.2.3:ans-297	223	same-page	observed	
+err4f7.textxt:259	4f7.223 last two lines of answer 296 (26.06.25)	223	v4f7:7.2.2.3:ans-296	pf7a:7.2.2.3:ans-296	222	continuation	observed	
+err4f7.textxt:260	4f7.223 line $-2$ of answer 299 (26.06.13)	223	v4f7:7.2.2.3:ans-299	pf7a:7.2.2.3:ans-299	223	same-page	observed	
+err4f7.textxt:261	4f7.224 line 11 of answer 305 (26.09.13)	224	v4f7:7.2.2.3:ans-305	pf7a:7.2.2.3:ans-305	224	same-page	observed	
+err4f7.textxt:262	4f7.225 line 3 of {answer 306(e)} (26.09.09)	225	v4f7:7.2.2.3:ans-306	pf7a:7.2.2.3:ans-306	224	continuation	observed	
+err4f7.textxt:263	4f7.225 in step G3 of Algorithm G (26.09.05)	225	v4f7:7.2.2.3:alg-G	pf7a:7.2.2.3:alg-G	225	same-page	observed	
+err4f7.textxt:264	4f7.225 last four lines of answer {306(f)} (26.07.06)	225	v4f7:7.2.2.3:ans-306	pf7a:7.2.2.3:ans-306	224	continuation	observed	
+err4f7.textxt:265	4f7.226 at the end of step I3 (26.09.13)	226	v4f7:7.2.2.3:alg-I	pf7a:7.2.2.3:alg-I	225-226	continuation	observed	
+err4f7.textxt:266	4f7.227 last line of answer 320 (26.09.13)	227	v4f7:7.2.2.3:ans-320	pf7a:7.2.2.3:ans-320	227	same-page	observed	
+err4f7.textxt:267	4f7.228 last line of step B1 (26.09.05)	228	v4f7:7.2.2.3:alg-B	pf7a:7.2.2.3:alg-B	227-228	continuation	observed	
+err4f7.textxt:268	4f7.229 line 13 of answer 326 (26.09.13)	229	v4f7:7.2.2.3:ans-326	pf7a:7.2.2.3:ans-326	229	same-page	observed	
+err4f7.textxt:269	4f7.229 last line of answer 326 (26.10.22)	229	v4f7:7.2.2.3:ans-326	pf7a:7.2.2.3:ans-326	229	same-page	observed	
+err4f7.textxt:270	4f7.230 line 11 of answer 331 (26.09.05)	230	v4f7:7.2.2.3:ans-331	pf7a:7.2.2.3:ans-331	230	same-page	observed	
+err4f7.textxt:271	4f7.230 lines $-3$ and $-2$ of answer 331 (26.09.13)	230	v4f7:7.2.2.3:ans-331	pf7a:7.2.2.3:ans-331	230	same-page	observed	
+err4f7.textxt:272	4f7.231 in answer 338 (26.09.13)	231	v4f7:7.2.2.3:ans-338	pf7a:7.2.2.3:ans-338	231	same-page	observed	
+err4f7.textxt:273	4f7.233 last line of answer 345 (26.09.05)	233	v4f7:7.2.2.3:ans-345	pf7a:7.2.2.3:ans-345	233	same-page	observed	
+err4f7.textxt:274	4f7.234 line 13 of answer 348 (26.09.13)	234	v4f7:7.2.2.3:ans-348	pf7a:7.2.2.3:ans-348	234	same-page	observed	
+err4f7.textxt:275	4f7.235 in step F3 (25.03.26)	235	v4f7:7.2.2.3:alg-F	pf7a:7.2.2.3:alg-F	235-236	same-page	observed	
+err4f7.textxt:276	4f7.236 in answer 353 (25.03.26)	236	v4f7:7.2.2.3:ans-353	pf7a:7.2.2.3:ans-353	236	same-page	observed	
+err4f7.textxt:277	4f7.237 line 10 of answer 357 (26.09.13)	237	v4f7:7.2.2.3:ans-357	pf7a:7.2.2.3:ans-357	237	same-page	observed	
+err4f7.textxt:278	4f7.238 line 9 of answer 363 (26.09.13)	238	v4f7:7.2.2.3:ans-363	pf7a:7.2.2.3:ans-363	238	same-page	observed	
+err4f7.textxt:279	4f7.239 line 8 of answer 365 (26.09.13)	239	v4f7:7.2.2.3:ans-365	pf7a:7.2.2.3:ans-365	239	same-page	observed	
+err4f7.textxt:280	4f7.239 line 11 of answer 365 (26.09.27)	239	v4f7:7.2.2.3:ans-365	pf7a:7.2.2.3:ans-365	239	same-page	observed	
+err4f7.textxt:281	4f7.239 line 1 of answer 366 (26.04.15)	239	v4f7:7.2.2.3:ans-366	pf7a:7.2.2.3:ans-366	239	same-page	observed	
+err4f7.textxt:282	4f7.241 replacement for answer 383 (26.09.13)	241	v4f7:7.2.2.3:ans-383	pf7a:7.2.2.3:ans-383	241	same-page	observed	
+err4f7.textxt:284	4f7.243 line $-3$ of answer 387 (26.10.22)	243	v4f7:7.2.2.3:ans-387	pf7a:7.2.2.3:ans-387	242	continuation	observed	
+err4f7.textxt:285	4f7.243 line 3 of answer 388 (26.09.13)	243	v4f7:7.2.2.3:ans-388	pf7a:7.2.2.3:ans-388	243	same-page	observed	
+err4f7.textxt:286	4f7.244 in answer 390 (26.09.04)	244	v4f7:7.2.2.3:ans-390	pf7a:7.2.2.3:ans-390	244	same-page	observed	
+err4f7.textxt:287	4f7.244 in answer 392 (26.09.13)	244	v4f7:7.2.2.3:ans-392	pf7a:7.2.2.3:ans-392	244	same-page	observed	
+err4f7.textxt:288	4f7.246 two paragraphs in answer 401 become one (26.09.19)	246	v4f7:7.2.2.3:ans-401	pf7a:7.2.2.3:ans-401	246	same-page	observed	
+err4f7.textxt:289	4f7.247 replacement for the final paragraph of answer 401 (26.09.19)	247	v4f7:7.2.2.3:ans-401	pf7a:7.2.2.3:ans-401	246	continuation	observed	
+err4f7.textxt:290	4f7.247 in answer 402 (26.09.27)	247	v4f7:7.2.2.3:ans-402	pf7a:7.2.2.3:ans-402	247	same-page	observed	
+err4f7.textxt:291	4f7.247 line $-2$ of answer 405 (26.09.05)	247	v4f7:7.2.2.3:ans-405	pf7a:7.2.2.3:ans-405	247	same-page	observed	
+err4f7.textxt:292	4f7.247 in answer 406 (26.09.13)	247	v4f7:7.2.2.3:ans-406	pf7a:7.2.2.3:ans-406	247	same-page	observed	
+err4f7.textxt:293	4f7.248 last line of answer 410 (26.09.10)	248	v4f7:7.2.2.3:ans-410	pf7a:7.2.2.3:ans-410	247	continuation	observed	
+err4f7.textxt:294	4f7.248 in answer 412 (26.09.05)	248	v4f7:7.2.2.3:ans-412	pf7a:7.2.2.3:ans-412	248	same-page	observed	
+err4f7.textxt:295	4f7.248 append a new sentence at the end of answer 413 (26.09.13)	248	v4f7:7.2.2.3:ans-413	pf7a:7.2.2.3:ans-413	248	same-page	observed	
+err4f7.textxt:296	4f7.249 in answer {417(c)} (26.09.13)	249	v4f7:7.2.2.3:ans-417	pf7a:7.2.2.3:ans-417	249	same-page	observed	
+err4f7.textxt:297	4f7.249 in answer {417(e)} (26.09.05)	249	v4f7:7.2.2.3:ans-417	pf7a:7.2.2.3:ans-417	249	same-page	observed	
+err4f7.textxt:298	4f7.249 replacement for final paragraph of answer 417 (26.09.05)	249	v4f7:7.2.2.3:ans-417	pf7a:7.2.2.3:ans-417	249	same-page	observed	
+err4f7.textxt:299	4f7.250 line $-2$ of answer 421 (26.09.13)	250	v4f7:7.2.2.3:ans-421	pf7a:7.2.2.3:ans-421	250	same-page	observed	
+err4f7.textxt:300	4f7.251 in answer {425(a)} (26.10.22)	251	v4f7:7.2.2.3:ans-425	pf7a:7.2.2.3:ans-425	251	same-page	observed	
+err4f7.textxt:301	4f7.252 in answer 428 (26.10.22)	252	v4f7:7.2.2.3:ans-428	pf7a:7.2.2.3:ans-428	252	same-page	observed	
+err4f7.textxt:302	4f7.252 line 6 of answer 429 (26.09.13)	252	v4f7:7.2.2.3:ans-429	pf7a:7.2.2.3:ans-429	252	same-page	observed	
+err4f7.textxt:303	4f7.252 replacement for answer 435 (26.09.06)	252	v4f7:7.2.2.3:ans-435	pf7a:7.2.2.3:ans-435	252	same-page	observed	
+err4f7.textxt:304	4f7.252 replacement for answer {432(a)} (26.09.13)	252	v4f7:7.2.2.3:ans-432	pf7a:7.2.2.3:ans-432	252	same-page	observed	
+err4f7.textxt:305	4f7.252 line 3 of answer 436 (26.09.13)	252	v4f7:7.2.2.3:ans-436	pf7a:7.2.2.3:ans-436	252	same-page	observed	
+err4f7.textxt:306	4f7.253 in the third paragraph of answer 439 (26.09.13)	253	v4f7:7.2.2.3:ans-439	pf7a:7.2.2.3:ans-439	253	same-page	observed	
+err4f7.textxt:307	4f7.254 line 9 of answer 444 (26.09.13)	254	v4f7:7.2.2.3:ans-444	pf7a:7.2.2.3:ans-444	254	same-page	observed	
+err4f7.textxt:308	4f7.256 last line of answer 451 (26.09.13)	256	v4f7:7.2.2.3:ans-451	pf7a:7.2.2.3:ans-451	255	continuation	observed	
+err4f7.textxt:309	4f7.256 line 4 of answer 454 (26.10.22)	256	v4f7:7.2.2.3:ans-454	pf7a:7.2.2.3:ans-454	256	same-page	observed	
+err4f7.textxt:310	4f7.257 last line of answer 463 (26.09.13)	257	v4f7:7.2.2.3:ans-463	pf7a:7.2.2.3:ans-463	257	same-page	observed	
+err4f7.textxt:311	4f7.257 in answer 467 (26.09.13)	257	v4f7:7.2.2.3:ans-467	pf7a:7.2.2.3:ans-467	257	same-page	observed	
+err4f7.textxt:314	4f7.258 in Algorithm M (26.09.29)	258	v4f7:7.2.2.3:alg-M	pf7a:7.2.2.3:alg-M	258	same-page	observed	
+err4f7.textxt:315	4f7.259 prepend a new sentence to answer 475 (26.09.13)	259	v4f7:7.2.2.3:ans-475	pf7a:7.2.2.3:ans-475	259	same-page	observed	
+err4f7.textxt:316	4f7.260 replacement for the big displayed rule in answer 482 (26.09.13)	260	v4f7:7.2.2.3:ans-482	pf7a:7.2.2.3:ans-482	260	same-page	observed	
+err4f7.textxt:317	4f7.261 in answer {483(e)} (26.09.13)	261	v4f7:7.2.2.3:ans-483	pf7a:7.2.2.3:ans-483	260	continuation	observed	
+err4f7.textxt:318	4f7.261 line $-3$ of answer {483(f)} (26.09.13)	261	v4f7:7.2.2.3:ans-483	pf7a:7.2.2.3:ans-483	260	continuation	observed	
+err4f7.textxt:319	4f7.261 new answer (26.10.13)	261	v4f7:7.2.2.3:ans-487	pf7a:7.2.2.3:ans-487		not-in-draft	observed	

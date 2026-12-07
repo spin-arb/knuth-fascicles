@@ -1,0 +1,21 @@
+id = "v4f7:answers-to-puzzles"
+work = "v4f7"
+section = "answers-to-puzzles"
+title = "Answers to Puzzles in the Answers"
+parent = "v4f7"
+pages = "263"  # errata keys and draft agree
+editions = ["v4f7 first printing, February 2025 (err4f7.textxt Breaking News heading, line 2624), xiv+281 pp. (taocp.html)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f7.textxt", "sources/registry.tsv:fasc7a.ps.gz"]
+notes = """err4f7.textxt:321-324 key changes at p.263, the draft's page for this section (draft contents p.xiii)."""

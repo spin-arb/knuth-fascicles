@@ -1,0 +1,21 @@
+id = "v4f6:front-matter"
+work = "v4f6"
+section = "front-matter"
+title = "Front matter (title, copyright and contents pages)"
+parent = "v4f6"
+pages = "i-xiii"  # i-xiii from taocp.html; layout beyond i, iii-vii and viii unknown
+editions = ["v4f6 printed fascicle, 2015, xiii+310 pp. (taocp.html); errata final 26 July 2022 (taocp.html)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:taocp.html", "sources/registry.tsv:err4f6.textxt"]
+notes = """taocp.html gives the fascicle xiii roman pages. err4f6 keys the title page at i (err4f6.textxt:6) and the contents at viii line 5 (err4f6.textxt:14, observed against the draft's contents p.viii). The draft has only i-viii, so what occupies ix-xiii in print is unknown. The preface (iii-vii) is its own unit, v4f6:preface."""

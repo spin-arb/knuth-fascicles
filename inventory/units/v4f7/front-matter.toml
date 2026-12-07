@@ -1,0 +1,21 @@
+id = "v4f7:front-matter"
+work = "v4f7"
+section = "front-matter"
+title = "Front matter (title, copyright, contents and the page after them)"
+parent = "v4f7"
+pages = "i-xiv"  # i-xiv from taocp.html, matching the draft
+editions = ["v4f7 first printing, February 2025 (err4f7.textxt Breaking News heading, line 2624), xiv+281 pp. (taocp.html)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:taocp.html", "sources/registry.tsv:err4f7.textxt", "sources/registry.tsv:fasc7a.ps.gz"]
+notes = """taocp.html gives xiv roman pages, exactly the draft's i-xiv (title i, copyright ii, contents xii-xiii, a picture page xiv). err4f7.textxt:16 keys a new contents item on xiii. The preface (iii-xi) is its own unit."""

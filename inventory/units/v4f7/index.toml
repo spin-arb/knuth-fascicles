@@ -1,0 +1,21 @@
+id = "v4f7:index"
+work = "v4f7"
+section = "index"
+title = "Index and Glossary"
+parent = "v4f7"
+pages = "264-281"  # start from the errata key, end from the page count
+editions = ["v4f7 first printing, February 2025 (err4f7.textxt Breaking News heading, line 2624), xiv+281 pp. (taocp.html)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f7.textxt", "sources/registry.tsv:taocp.html", "sources/registry.tsv:fasc7a.ps.gz"]
+notes = """err4f7.textxt:325 keys index changes at 264 'and following'; the draft index runs 264-281 and taocp.html gives the fascicle 281 arabic pages."""

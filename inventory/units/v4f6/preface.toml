@@ -1,0 +1,21 @@
+id = "v4f6:preface"
+work = "v4f6"
+section = "preface"
+title = "Preface"
+parent = "v4f6"
+pages = "iii-vii"  # the draft's preface span; errata keys iii, v, vi, vii
+editions = ["v4f6 printed fascicle, 2015, xiii+310 pp. (taocp.html); errata final 26 July 2022 (taocp.html)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f6.textxt", "sources/registry.tsv:fasc6a.ps.gz"]
+notes = """err4f6 keys preface changes on pages iii, v, vi and vii (err4f6.textxt:7-13), four of them observed in the draft preface at the same lines; three (9-11) do not match the draft's wording, so the printed preface was revised after the alpha draft. Span taken from the draft (pf6a pp.iii-vii)."""

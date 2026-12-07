@@ -1,0 +1,21 @@
+id = "v4f7:index-to-algorithms"
+work = "v4f7"
+section = "index-to-algorithms"
+title = "Index to Algorithms and Theorems"
+parent = "v4f7"
+pages = "262"  # errata key and draft agree
+editions = ["v4f7 first printing, February 2025 (err4f7.textxt Breaking News heading, line 2624), xiv+281 pp. (taocp.html)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f7.textxt", "sources/registry.tsv:fasc7a.ps.gz"]
+notes = """err4f7.textxt:320 keys this index at p.262, the draft's page for it (draft contents p.xiii)."""
