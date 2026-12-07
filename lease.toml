@@ -9,4 +9,4 @@ mechanisms = ["units:pf4b"]
 programmes = ["fascicle-inventory"]
 question = "Register and inventory pre-fascicle 4b (fasc4b.ps.gz, draft of 7.2.1.7 History of combinatorial generation): every section and named item located, with its surface row."
 base = "a38d24afc3247e9c193befc776885964048e03ac"
-released = false
+released = true
