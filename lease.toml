@@ -1,0 +1,14 @@
+id = "classification-crosswalk--facetless-first-placements"
+holder = "claude-code"
+instance = "08e3c6436bcac9a5"
+session = "3c7962271ad8"
+claimed_at = "2026-12-07T21:15:56+00:00"
+expires = "2026-12-08T02:15:56+00:00"
+owned_paths = ["research/crosswalk/facetless-first-placements/", "inventory/concepts/algorithm-7-2-2-2s.toml", "inventory/concepts/algorithm-7-2-2-4b.toml", "inventory/concepts/algorithm-7-2-2-4c.toml", "inventory/concepts/algorithm-7-2-2-4e-plus.toml", "inventory/concepts/algorithm-7-2-2-4f.toml", "inventory/concepts/algorithm-7-2-2-4h.toml", "inventory/concepts/algorithm-7-2-2-4w.toml", "inventory/concepts/algorithm-7-2-2-8p.toml", "inventory/concepts/bytewise-comparison.toml", "inventory/concepts/cycle-cover.toml", "inventory/concepts/dancing-cells.toml", "inventory/concepts/delta-tree.toml", "inventory/concepts/floating-point-rounding.toml", "inventory/concepts/fullswap.toml", "inventory/concepts/greatest-common-divisor.toml", "inventory/concepts/lagged-generator-stream-separation.toml", "inventory/concepts/online-mean-and-variance.toml", "inventory/concepts/ran-array-generator.toml", "inventory/concepts/rookwise-connectivity.toml", "inventory/concepts/shift-and-save-or-bump-digraph.toml", "inventory/concepts/simpath.toml", "inventory/concepts/subtractive-lagged-fibonacci-generator.toml"]
+mechanisms = ["facets:facetless-22"]
+programmes = ["classification-crosswalk"]
+question = "Can each of the 22 concept records with no facet receive first placements (MSC2020 from the pinned codes.tsv, Wikidata and Wikipedia where an item exists, OEIS where the text names an integer sequence), each with SKOS match strength, standing and evidence, verified against the authority?"
+draws_on = ["inventory/vocabularies/msc2020/codes.tsv@f900b2a8542205895be0fe69daab59fb037db7c2"]
+checkpoint = "claude/project-thread-x8feps"
+base = "f900b2a8542205895be0fe69daab59fb037db7c2"
+released = false
