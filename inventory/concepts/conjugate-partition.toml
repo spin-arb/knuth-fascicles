@@ -9,7 +9,9 @@ relations = [
   { rel = "requires", to = "ferrers-diagram", standing = "observed", evidence = "pf3b p.4" }
 ]
 facets = [
-  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" },
+  { scheme = "wikidata", code = "Q20202373", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'Ferrers diagram' (mathematical representation), enwiki sitelink en:Ferrers_diagram, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: transposing the rows and columns of a Ferrers diagram" },
+  { scheme = "wikipedia", code = "en:Ferrers_diagram", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q20202373 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: transposing the rows and columns of a Ferrers diagram" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

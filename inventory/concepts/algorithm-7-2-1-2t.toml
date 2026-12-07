@@ -10,7 +10,9 @@ relations = [
   { rel = "variant-of", to = "algorithm-7-2-1-2p", standing = "provisional", evidence = "pf2b p.5 = v4f2 p.43 (sources/registry.tsv:fasc2b.ps.gz; page zone offset +38, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" },
+  { scheme = "wikidata", code = "Q4925248", match = "broadMatch", standing = "provisional", evidence = "Wikidata item 'Steinhaus–Johnson–Trotter algorithm' (an algorithm that generates all permutations of a finite set), enwiki sitelink en:Steinhaus–Johnson–Trotter_algorithm, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: positions interchanged by plain changes; the plain-changes record is closeMatch to this item" },
+  { scheme = "wikipedia", code = "en:Steinhaus–Johnson–Trotter_algorithm", match = "broadMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q4925248 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: positions interchanged by plain changes; the plain-changes record is closeMatch to this item" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

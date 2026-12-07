@@ -17,7 +17,9 @@ relations = [
   { rel = "requires", to = "prime-string", standing = "observed", evidence = "pf2a p.27 = v4f2 p.27 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Theorem Q explains why the algorithm is correct" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" },
+  { scheme = "wikidata", code = "Q1878827", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'Lyndon word' (String that is strictly smaller in lexicographic order than all of its rotations), enwiki sitelink en:Lyndon_word, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary names prime strings (the prime-string record is exactMatch to this item)" },
+  { scheme = "wikipedia", code = "en:Lyndon_word", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q1878827 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary names prime strings (the prime-string record is exactMatch to this item)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: necklace
