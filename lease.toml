@@ -1,0 +1,14 @@
+id = "classification-crosswalk--msc-codes-extract-facetless"
+holder = "claude-code"
+instance = "08e3c6436bcac9a5"
+session = "c8c9fae92d5f"
+claimed_at = "2026-12-07T21:20:38+00:00"
+expires = "2026-12-08T02:20:38+00:00"
+owned_paths = ["research/crosswalk/msc-codes-extract-facetless/", "inventory/vocabularies/msc2020/codes.tsv"]
+mechanisms = ["vocab:msc2020-codes-extract"]
+programmes = ["classification-crosswalk"]
+question = "Regenerate the attributed MSC2020 codes.tsv extract from the concept records after the facetless first placements add new codes, every code checked in the pinned MSC_2020.csv."
+draws_on = ["classification-crosswalk--facetless-first-placements@f900b2a8542205895be0fe69daab59fb037db7c2"]
+checkpoint = "claude/project-thread-x8feps"
+base = "f900b2a8542205895be0fe69daab59fb037db7c2"
+released = false
