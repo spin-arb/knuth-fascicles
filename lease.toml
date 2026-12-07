@@ -1,0 +1,13 @@
+id = "fascicle-inventory--concepts-constraint-satisfaction"
+holder = "claude-code"
+instance = "e92549c10dfa38f0"
+session = "750eb0267291"
+claimed_at = "2026-12-07T23:16:04+00:00"
+expires = "2026-12-08T02:16:04+00:00"
+owned_paths = ["research/inventory/concepts-constraint-satisfaction/", "inventory/concepts/constraint-satisfaction-problem.toml", "inventory/concepts/algorithm-7-2-2-3d.toml", "inventory/concepts/algorithm-7-2-2-3c.toml", "inventory/concepts/algorithm-7-2-2-3s.toml", "inventory/concepts/definition-7-2-2-3v.toml", "inventory/concepts/arc-consistency.toml", "inventory/concepts/domain-filtering.toml", "inventory/concepts/csp-direct-encoding.toml", "inventory/concepts/csp-support-encoding.toml", "inventory/concepts/csp-log-encoding.toml", "inventory/concepts/csp-order-encoding.toml", "inventory/concepts/csp-sat-translation.toml", "inventory/concepts/dancing-cells.toml", "inventory/concepts/dynamic-variable-ordering.toml", "inventory/concepts/xcc-supports.toml", "inventory/concepts/sparse-set.toml", "inventory/concepts/mcc-sparse-set-method.toml", "inventory/concepts/generalized-arc-consistency.toml", "inventory/concepts/domain-wipeout.toml", "inventory/concepts/dom-wdeg-heuristic.toml", "inventory/concepts/csp-benchmark-suite.toml"]
+mechanisms = ["concepts:pf7a:7.2.2.3:pp38-79"]
+programmes = ["fascicle-inventory"]
+question = "Condense pre-fascicle 7a Section 7.2.2.3 pp.38-79 (solving a CSP, translating CSP to SAT and its encodings, consistency and Algorithm D, efficiency, domain representation, dancing cells and Algorithm C, dynamic variable ordering, XCC supports and Algorithm S, benchmarks, sparse-set MCC) into located structured-content concept records with relations and verified MSC2020/ACM CCS facets from local authority files, so Fascicle 7's constraint-satisfaction material has a concept layer."
+draws_on = ["03c305fad91742662fdea27bd8f484040db2eb2e:inventory/units/pf7a/7.2.2.3.toml"]
+base = "03c305fad91742662fdea27bd8f484040db2eb2e"
+released = false
