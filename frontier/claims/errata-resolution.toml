@@ -12,6 +12,7 @@ investigation_roots = ["research/errata/"]
 shared_paths = ["inventory/errata/", "inventory/units/", "inventory/concepts/"]
 needs_louis = ""
 question = """
+Current leads (owner direction, 7 December 2026): docs/campaigns/2026-12-07.md, covering the fascicles well (Volume 4B errata, printed sections aligned to the pre-fascicle units, outstanding errata alignments, pre-fascicle 4b, classification depth); leads, not assignments. 
 Programme: a non-exclusive entry point, never held itself. Each take formulates and atomically acquires one distinct bounded investigation: `frontier.py claim errata-resolution --investigation SLUG --mechanism NARROW-ID --question "..."` (add `--path` for each canonical record file or subdirectory you will write, and `--draws-on` for material you compose with). It owns research/errata/SLUG/ and its declared paths and mechanisms only; several investigations run at once. A held mechanism or path is refused: choose another range. Directions below are leads, not compulsory subtasks.
 
 Resolve the entries of Knuth's errata files into inventory/errata/<source>/<page-range>.tsv rows (schema and meaning of "resolved" in inventory/README.md). Start with the fourteen TeX-form files vendored in sources/knuth/errata/ (about 2,250 \\bugonpage, \\amendpage, \\improvepage and \\planforpage entries; the first entry of each file, page 0.666, is Knuth's worked example, not an erratum). The archival PostScript-only lists (the 2nd-edition and pre-2022 lists, sources/registry.tsv) come after, fetched into sources/cache/ and digest-checked. Take one errata source, or a page range of a large one, per investigation: mechanism errata:<file>:p<first>-<last>, path inventory/errata/<file>/. Record new units and concepts you locate along the way by declaring their paths too, or leave them as findings for fascicle-inventory. Never edit the vendored files: a newer version from Knuth is pinned as a new registry row and the rows it changes are re-checked.
@@ -28,4 +29,4 @@ done_when = """
 Integrated rows for the range, the surface row's errata-resolved percentage updated with its basis, a delta. A range left part-resolved is handed off with its exact next row.
 """
 premises = ["inventory/README.md", "sources/registry.tsv", "sources/knuth/errata/"]
-links = ["frontier/claims/fascicle-inventory.toml"]
+links = ["docs/campaigns/2026-12-07.md", "frontier/claims/fascicle-inventory.toml"]
