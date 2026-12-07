@@ -5,11 +5,11 @@
   "custodian": "a0f5938dc78a1fc3",
   "custody_deadline": "2026-12-07T10:56:44Z",
   "mode": "swarm",
-  "reason": "pref swarm 6; preference: the 7 December campaign leads (docs/campaigns/2026-12-07.md); 09:31Z sweep: merged #75 (pf4b), #76 (v4f1 printed + err4f1 to drafts), #77 (v4f5 printed), #78 (v4f6/v4f7 printed), #79 (4B errata 240), #80 (v4f2 printed), #81 (printed-units timestamps); peers 1,2,4,5,6 archived (completed, holds released, unpushed_work false); peer 3 remains: err4f0 draft alignment pushed at claude/err4f0-draft-align 7a77a813, hold live to 12:58Z, PR creation refused for peer and custodian (incidents 2026-12-07T091500Z-71aaec, 2026-12-07T091200Z-c3a1e7), awaiting owner; native archives=5; verified terminal retirements=0; outstanding custody=1; deadline 10:56Z",
+  "reason": "pref swarm 6 closed at 10:56Z custody deadline; preference: the 7 December campaign leads (docs/campaigns/2026-12-07.md). Merged: #75 (pf4b inventoried), #76 (v4f1 printed units + err4f1 aligned to drafts), #77 (v4f5 printed units), #78 (v4f6/v4f7 printed units), #79 (Volume 4B errata, 240 entries; 66 need hardcover check and second reader), #80 (v4f2 printed units), #81 (printed-units timestamps). Peers 1,2,4,5,6 natively archived (completed, holds released, unpushed_work false). Unresolved exception: peer 3 not archived; err4f0 draft alignment (95 entries) complete and pushed at claude/err4f0-draft-align 7a77a813, unpushed_work false, hold errata-resolution--err4f0-draft-align live to 12:58Z; PR creation refused by the permission check for both peer (incident 2026-12-07T091500Z-71aaec) and custodian (incident 2026-12-07T091200Z-c3a1e7); not retried; integration needs Louis (open the PR) or a participant permitted to create PRs. native archives=5; verified terminal retirements=0; outstanding custody=1 (peer 3, unresolved at deadline); no refill or successor",
   "requested": 6,
   "started": 6,
   "started_at": "2026-12-07T08:56:44Z",
-  "state": "active",
+  "state": "stopped",
   "unarchived": 1,
-  "updated_at": "2026-12-07T09:30:59Z"
+  "updated_at": "2026-12-07T10:56:47Z"
 }
