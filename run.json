@@ -5,11 +5,11 @@
   "custodian": "b3f90169a0865fb0",
   "custody_deadline": "2026-12-07T20:01:05Z",
   "mode": "swarm",
-  "reason": "pref swarm 3 (owner bound 3 < target 8); shared preference: align printed Fascicles 3-4 / Volumes 4A-4B sections to draft unit records, record divergences and provisional locators, no 4B errata redo, no Fascicle 0 duplication (ordinary recovery if takeable); launched by firing one fresh-session scheduled task 3 times, task disabled not deleted; 3 started, 0 refusals; native archives=0; verified terminal retirements=0; outstanding custody=3; deadline 20:01Z",
+  "reason": "18:14Z checkpoint: all 3 peers working on distinct holds (v4f3, v4f4, v4b printed units), PRs #82 #83 #84 open; native archives=0; verified terminal retirements=0; outstanding custody=3; deadline 20:01Z",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-07T18:01:05Z",
   "state": "active",
   "unarchived": 3,
-  "updated_at": "2026-12-07T18:01:47Z"
+  "updated_at": "2026-12-07T18:14:24Z"
 }
