@@ -11,4 +11,4 @@ question = "Do the v4a printed unit records (fascicle-inventory--v4a-printed-uni
 draws_on = ["research/inventory/v4a-printed-units/@77ad5ddd3a1270be73c32f490fca9ca4193f4c72"]
 checkpoint = "claude/project-thread-k9md0u"
 base = "77ad5ddd3a1270be73c32f490fca9ca4193f4c72"
-released = false
+released = true
