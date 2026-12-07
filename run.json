@@ -5,11 +5,11 @@
   "custodian": "b3f90169a0865fb0",
   "custody_deadline": "2026-12-07T20:01:05Z",
   "mode": "swarm",
-  "reason": "18:29Z: v4f3 peer verified terminally retired (#83 merged, hold released, depart 'work preserved', READY TO ARCHIVE); v4f4 retired earlier (#82); v4b peer merging #84; native archives=0 (archive refused for fired siblings); verified terminal retirements=2; outstanding custody=1; deadline 20:01Z",
+  "reason": "pref swarm 3 complete: #82 (v4f4 printed units), #83 (v4f3), #84 (v4b) merged at exact heads; all peer holds released, each peer's depart reported 'work preserved', all sessions completed/idle; native archive refused for fired siblings in this runtime, so native archives=0; verified terminal retirements=3; outstanding custody=0; launch task disabled, not deleted (deleting would delete its sessions); no refill; incidents none",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-07T18:01:05Z",
-  "state": "active",
+  "state": "stopped",
   "unarchived": 3,
-  "updated_at": "2026-12-07T18:28:28Z"
+  "updated_at": "2026-12-07T18:34:55Z"
 }
