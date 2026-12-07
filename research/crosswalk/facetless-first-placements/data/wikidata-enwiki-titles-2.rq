@@ -1,0 +1,4 @@
+SELECT ?title ?item ?itemLabel WHERE {
+  VALUES ?title { "De Bruijn sequence"@en "Survey propagation"@en "Welford's online algorithm"@en "Subtractive generator"@en }
+  ?a schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?title .
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }

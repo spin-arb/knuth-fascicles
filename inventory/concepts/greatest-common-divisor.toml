@@ -6,7 +6,13 @@ summary = "Nonnegative common-divisor measure underlying the gcd algorithm famil
 defined_in = []
 occurs_in = ["v2:4.5.2"]
 relations = []
-facets = []
+facets = [
+  { scheme = "msc2020", code = "11A05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Multiplicative structure; Euclidean algorithm; greatest common divisors' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: MSC2020 names greatest common divisors in this class's label" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003714.10003715.10003721", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Mathematical analysis → Numerical analysis → Number-theoretic computations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: number-theoretic computations" },
+  { scheme = "wikidata", code = "Q131752", match = "exactMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Greatest common divisor' is about Q131752 ('greatest common divisor') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the same mathematical object" },
+  { scheme = "wikidata", code = "Q230848", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Euclidean algorithm' is about Q230848 ('Euclidean algorithm') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: Euclidean algorithm, the computation the record's v2 4.5.2 occurrence belongs to" },
+  { scheme = "wikipedia", code = "en:Greatest common divisor", match = "exactMatch", standing = "provisional", evidence = "article title confirmed as the enwiki sitelink of Q131752 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q131752" }
+]
 content = [
   { kind = "definition", text = "For integers p,q not both zero, gcd(p,q) is the largest positive integer dividing both; signs do not matter. The programming extension is gcd(0,0)=0.", at = "unknown", standing = "provisional", evidence = "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 39-64; implementation statement, not a located reading of Knuth" },
   { kind = "formula", text = "gcd(p,0)=gcd(0,p)=gcd(p,p)=|p|. Coprime means gcd(p,q)=1.", at = "unknown", standing = "provisional", evidence = "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 51-59; implementation statement, not a located reading of Knuth" },

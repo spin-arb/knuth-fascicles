@@ -11,7 +11,12 @@ relations = [
   { rel = "implements", to = "backtracking", standing = "observed", evidence = "programs.html entry BACK-WARNSDORF (sources/registry.tsv:programs.html) and pf8a:7.2.2.4 p.iv (sources/registry.tsv:fasc8a.ps.gz) preface pairs W with BACK-WARNSDORF" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "05C45", match = "broadMatch", standing = "provisional", evidence = "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a heuristic for Hamiltonian paths and knight's tours (pf8a 7.2.2.4 pp.6-7)" },
+  { scheme = "msc2020", code = "68T20", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a greedy heuristic that may fail (pf8a p.7)" },
+  { scheme = "msc2020", code = "00A08", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: applied to knight's tours" },
+  { scheme = "acm-ccs-2012", code = "10010147.10010178.10010205.10010207", match = "relatedMatch", standing = "provisional", evidence = "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Discrete space search' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: heuristic discrete-space search" },
+  { scheme = "wikidata", code = "Q12524", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Knight's tour' is about Q12524 ('knight's tour') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the puzzle the rule was devised for; no separate Wikidata item for Warnsdorf's rule found (entity search, data/wikidata-entitysearch-2026-12-07.json)" },
+  { scheme = "wikipedia", code = "en:Knight's tour", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed as the enwiki sitelink of Q12524 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q12524; the rule is treated there in a section, not its own article" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

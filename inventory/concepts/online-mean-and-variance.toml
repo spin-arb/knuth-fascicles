@@ -25,5 +25,11 @@ content = [
 relations = [
   { rel = "requires", to = "floating-point-rounding", standing = "provisional", evidence = "Interpretive dependency: the rounded operations in sources/registry.tsv:err2.textxt; amendment 2.232 (2024-09-23), equations (15)-(16)" },
 ]
-facets = []
+facets = [
+  { scheme = "msc2020", code = "62-08", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational methods for problems pertaining to statistics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: computational method for a statistic" },
+  { scheme = "msc2020", code = "65G50", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Roundoff error' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: the record's Knuth 2024 correction concerns floating-point behaviour" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003714.10003715", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Mathematical analysis → Numerical analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: numerical analysis" },
+  { scheme = "wikidata", code = "Q4724375", match = "broadMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Algorithms for calculating variance' is about Q4724375 ('algorithms for calculating variance') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: algorithms for calculating variance, which includes the online (Welford) method" },
+  { scheme = "wikipedia", code = "en:Algorithms for calculating variance", match = "broadMatch", standing = "provisional", evidence = "article title confirmed as the enwiki sitelink of Q4724375 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q4724375" }
+]
 merged_into = ""

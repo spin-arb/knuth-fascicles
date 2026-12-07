@@ -12,7 +12,11 @@ relations = [
   { rel = "implements", to = "cycle-cover", standing = "provisional", evidence = "pf8a:7.2.2.4 p.38 (sources/registry.tsv:fasc8a.ps.gz) Fig. 127 shows cycle covers in the SAT-encodings subsection" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "05C45", match = "broadMatch", standing = "provisional", evidence = "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: finds a Hamiltonian cycle or proves none exists (pf8a 7.2.2.4 p.37)" },
+  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: works through a SAT solver with cycle-cover clauses and cuts (pf8a p.37)" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003790.10003794", match = "relatedMatch", standing = "provisional", evidence = "concept 'Theory of computation → Logic → Automated reasoning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: SAT-based method" },
+  { scheme = "wikidata", code = "Q127513779", match = "broadMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Counterexample-guided abstraction refinement' is about Q127513779 ('counterexample-guided abstraction refinement') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: pf8a p.37 names the method 'counterexample-guided abstraction refinement, or CEGAR'; Algorithm C is one instance" },
+  { scheme = "wikipedia", code = "en:Counterexample-guided abstraction refinement", match = "broadMatch", standing = "provisional", evidence = "article title confirmed as the enwiki sitelink of Q127513779 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q127513779" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

@@ -9,7 +9,11 @@ relations = [
   { rel = "applied-to", to = "enigma-machine", standing = "observed", evidence = "pf9b:7.2.2.8 p.5 (sources/registry.tsv:fasc9b.ps.gz)" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "94A60", match = "broadMatch", standing = "provisional", evidence = "code and label 'Cryptography' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: used to enumerate feasible Enigma settings (pf9b 7.2.2.8 p.5)" },
+  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a tree data structure" },
+  { scheme = "acm-ccs-2012", code = "10002978.10002979", match = "broadMatch", standing = "provisional", evidence = "concept 'Security and privacy → Cryptography' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: cryptanalysis of Enigma" },
+  { scheme = "wikidata", code = "Q150758", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Enigma machine' is about Q150758 ('Enigma') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: Enigma, the machine whose settings it enumerates" },
+  { scheme = "wikipedia", code = "en:Enigma machine", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed as the enwiki sitelink of Q150758 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q150758" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

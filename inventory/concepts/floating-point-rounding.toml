@@ -19,5 +19,12 @@ content = [
 ]
 relations = [
 ]
-facets = []
+facets = [
+  { scheme = "msc2020", code = "65G50", match = "broadMatch", standing = "provisional", evidence = "code and label 'Roundoff error' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: the Volume 2 4.2.2 correction bounds a rounding error" },
+  { scheme = "msc2020", code = "65Y04", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Numerical algorithms for computer arithmetic, etc.' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: floating-point arithmetic as a computer arithmetic" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003714.10003715", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Mathematical analysis → Numerical analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: numerical analysis" },
+  { scheme = "wikidata", code = "Q2145211", match = "broadMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Round-off error' is about Q2145211 ('round-off error') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: round-off error" },
+  { scheme = "wikidata", code = "Q117879", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Floating-point arithmetic' is about Q117879 ('floating point') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: floating point" },
+  { scheme = "wikipedia", code = "en:Round-off error", match = "broadMatch", standing = "provisional", evidence = "article title confirmed as the enwiki sitelink of Q2145211 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q2145211" }
+]
 merged_into = ""

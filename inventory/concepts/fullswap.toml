@@ -9,7 +9,12 @@ relations = [
   { rel = "specialises", to = "involution", standing = "provisional", evidence = "pf9b p.1 margin index hints: fullswap; 2-cycles; derangement; involution; perfect matchings" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "05A05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a kind of permutation (pf9b 7.2.2.8 p.1: fixed-point-free involution)" },
+  { scheme = "msc2020", code = "20B30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Symmetric groups' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: an element of order 2 of the symmetric group" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003627", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: permutations" },
+  { scheme = "wikidata", code = "Q846862", match = "broadMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Involution (mathematics)' is about Q846862 ('involution') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: involution; pf9b p.1 defines a fullswap as a derangement that is an involution" },
+  { scheme = "wikipedia", code = "en:Involution (mathematics)", match = "broadMatch", standing = "provisional", evidence = "article title confirmed as the enwiki sitelink of Q846862 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q846862" },
+  { scheme = "oeis", code = "A001147", match = "relatedMatch", standing = "provisional", evidence = "OEIS A001147 name read 2026-12-07: 'Double factorial of odd numbers: a(n) = (2*n-1)!! = 1*3*5*...*(2*n-1).' (research/crosswalk/facetless-first-placements/data/oeis/A001147.json); pf9b p.1 counts the fullswaps on 26 letters as 25*23*...*3*1 = 7,905,853,580,625; A001147 = (2n-1)!! lists 7905853580625 as a(13) (data/oeis/A001147.json), so A001147(n) counts fullswaps on 2n letters" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: involution

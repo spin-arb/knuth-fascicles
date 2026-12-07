@@ -17,5 +17,12 @@ content = [
 relations = [
   { rel = "requires", to = "subtractive-lagged-fibonacci-generator", standing = "provisional", evidence = "sources/registry.tsv:testu01-uknuth.c lines 464-493,657-681" },
 ]
-facets = []
+facets = [
+  { scheme = "msc2020", code = "65C10", match = "broadMatch", standing = "provisional", evidence = "code and label 'Random number generation in numerical analysis' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: initialisation of a random number generator" },
+  { scheme = "msc2020", code = "11K45", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Pseudo-random numbers; Monte Carlo methods' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: pseudo-random numbers" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003648.10003670.10003687", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Probability and statistics → Probabilistic reasoning algorithms → Random number generation' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: random number generation" },
+  { scheme = "wikidata", code = "Q1886131", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Random seed' is about Q1886131 ('random seed') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: random seed; the record says a seed selects a prepared state" },
+  { scheme = "wikidata", code = "Q2719731", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Lagged Fibonacci generator' is about Q2719731 ('Lagged Fibonacci generator') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the generator family being initialised" },
+  { scheme = "wikipedia", code = "en:Random seed", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed as the enwiki sitelink of Q1886131 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q1886131" }
+]
 merged_into = ""
