@@ -11,4 +11,4 @@ question = "Do the 240 err4b rows merged on 7 December (inventory/errata/err4b.t
 draws_on = ["research/errata/err4b-resolution@77ad5ddd3a1270be73c32f490fca9ca4193f4c72"]
 checkpoint = "claude/project-thread-12f0ex"
 base = "77ad5ddd3a1270be73c32f490fca9ca4193f4c72"
-released = false
+released = true
