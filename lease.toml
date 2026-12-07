@@ -11,4 +11,4 @@ question = "Align the printed sections of Fascicles 6 (7.2.2.2) and 7 (7.2.2.3) 
 draws_on = ["research/inventory/prefascicles-5-7@a38d24afc3247e9c193befc776885964048e03ac"]
 checkpoint = "work"
 base = "a38d24afc3247e9c193befc776885964048e03ac"
-released = false
+released = true
