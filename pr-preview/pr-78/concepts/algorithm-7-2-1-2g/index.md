@@ -19,7 +19,7 @@ Given a Sims table for a permutation group, visits every group element by a mixe
 |---|---|
 | defined | `v4f2:7.2.1.2:alg-G` (no unit record yet) |
 | defined | `pf2b:7.2.1.2:alg-G` (no unit record yet) |
-| defined | `v4a:7.2.1.2` (no unit record yet); same section number recorded in [pf2b §7.2.1.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/) |
+| defined | `v4a:7.2.1.2` (no unit record yet); same section number recorded in [pf2b §7.2.1.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/), [v4f2 §7.2.1.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/7.2.1.2/) |
 | occurs | `v4f2:p52:l6` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-37` (no unit record yet) |
 | defines (unit record) | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/) |

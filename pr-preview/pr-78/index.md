@@ -26,7 +26,7 @@ An independent reference to Donald Knuth's volumes, fascicles and preliminary dr
 
 - [Volume 4, Fascicle 0: Introduction to Combinatorial Algorithms and Boolean Functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f0/) (v4f0, 2008; inventoried)
 - [Volume 4, Fascicle 1: Bitwise Tricks & Techniques; Binary Decision Diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/) (v4f1, 2009; inventoried)
-- [Volume 4, Fascicle 2: Generating all tuples and permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/) (v4f2, 2005; not yet inventoried)
+- [Volume 4, Fascicle 2: Generating All Tuples and Permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/) (v4f2, 2005; inventoried)
 - [Volume 4, Fascicle 3: Generating all combinations and partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f3/) (v4f3, 2005; not yet inventoried)
 - [Volume 4, Fascicle 4: Generating all trees; history of combinatorial generation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f4/) (v4f4, 2006; not yet inventoried)
 - [Volume 4, Fascicle 5: Mathematical Preliminaries Redux; Introduction to Backtracking; Dancing Links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/) (v4f5, 2019; inventoried)

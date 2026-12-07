@@ -48,7 +48,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|
 | defined | `v4f2:7.2.1.1:alg-F` (no unit record yet) |
 | defined | `pf2a:7.2.1.1:alg-F` (no unit record yet) |
-| defined | `v4a:7.2.1.1` (no unit record yet); same section number recorded in [pf2a §7.2.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2a/7.2.1.1/) |
+| defined | `v4a:7.2.1.1` (no unit record yet); same section number recorded in [pf2a §7.2.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2a/7.2.1.1/), [v4f2 §7.2.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/7.2.1.1/) |
 | occurs | `v4f2:7.2.1.1:ex-107` (no unit record yet) |
 | occurs | `v4f2:7.2.1.1:ans-106` (no unit record yet) |
 | defines (unit record) | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2a/7.2.1.1/) |

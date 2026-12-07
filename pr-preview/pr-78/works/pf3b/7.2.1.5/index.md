@@ -11,7 +11,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 3b (dra
 - **Exercises**: pp. 41–50 (draft pagination)
 - **Answers**: pp. 65–84 (draft pagination)
 - **Edition**: pf3b zeroth printing (revision 15), 31 Mar 2005
-- **Parent**: `pf3b:7.2.1` (no unit record yet); same section number recorded in [pf2a §7.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2a/7.2.1/)
+- **Parent**: `pf3b:7.2.1` (no unit record yet); same section number recorded in [pf2a §7.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2a/7.2.1/), [v4f2 §7.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/7.2.1/)
 - **Incorporated into**: unknown — a pre-fascicle precedes its hardcover volume; not yet incorporated
 - **Standing**: (observed)
 - **Evidence**: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/sources/#src-fasc3b-ps-gz); [`research/inventory/prefascicles-3a-3b/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-3a-3b/LOG.md)
@@ -84,7 +84,7 @@ Basis of the list: concept records: fascicle-inventory--concepts-combinations-pa
 | section 2.3.3 | v1 [§2.3.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v1/2.3.3/) |
 | section 5.1.1 | v3 [§5.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v3/5.1.1/) |
 | section 5.1.3 | not inventoried |
-| section 7.2.1.2 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/) |
+| section 7.2.1.2 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/), v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/7.2.1.2/) |
 | section 7.2.1.4 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3b/7.2.1.4/) |
 | section 7.2.1.7 | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4b/7.2.1.7/) |
 

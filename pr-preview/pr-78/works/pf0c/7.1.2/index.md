@@ -101,7 +101,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | section 7.5.1 | pf14a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf14a/7.5.1/), pf7a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf7a/7.5.1/), v4f7 [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f7/7.5.1/) |
 | section 7.10 | not inventoried |
 | section 5.3.4 | v3 [§5.3.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v3/5.3.4/) |
-| exercise 7.2.1.2-20 | pf2b [Exercise 20](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/exercises/#ex-20) in §7.2.1.2 |
+| exercise 7.2.1.2-20 | pf2b [Exercise 20](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/exercises/#ex-20) in §7.2.1.2, v4f2 [Exercise 20](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/7.2.1.2/exercises/#ex-20) in §7.2.1.2 |
 | exercise 7.1.1-125 | pf0b [Exercise 125](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf0b/7.1.1/exercises/#ex-125) in §7.1.1 |
 | exercise 7.1.1-132 | pf0b [Exercise 132](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf0b/7.1.1/exercises/#ex-132) in §7.1.1 |
 | exercise 7.1.1-32 | pf0b [Exercise 32](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf0b/7.1.1/exercises/#ex-32) in §7.1.1 |

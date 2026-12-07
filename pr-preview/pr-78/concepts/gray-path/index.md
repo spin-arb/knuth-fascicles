@@ -18,7 +18,7 @@ A listing v_0..v_{2^n-1} of all binary n-tuples with v_k adjacent to v_{k+1} in 
 
 | How | Section |
 |---|---|
-| defined | `v4f2:7.2.1.1` (no unit record yet); same section number recorded in [pf2a §7.2.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2a/7.2.1.1/) |
+| defined | v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/7.2.1.1/) |
 | defined | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2a/7.2.1.1/) |
 | occurs | `v4f2:7.2.1.1:ex-75` (no unit record yet) |
 

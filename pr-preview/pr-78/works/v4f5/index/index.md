@@ -15,7 +15,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 5
 
 err4f5.textxt:215 head 4f5.361 and following; err4f5.textxt:216 places a new section on p.384 after the index. 1 err4f5 rows locate here. Unit exists so errata rows can locate in it.
 
-Same section number in other works: v1 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v1/index/), v4f0 [§index Index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f0/index/), v4f1 [§index Index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/index/), v4f6 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/index/), v4f7 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f7/index/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v1 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v1/index/), v4f0 [§index Index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f0/index/), v4f1 [§index Index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/index/), v4f2 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/index/), v4f6 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/index/), v4f7 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f7/index/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Errata
 

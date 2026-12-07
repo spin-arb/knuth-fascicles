@@ -15,7 +15,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 0
 
 err4f0 p.201 'and following' collects changes to the existing index; the span's end is unknown.
 
-Same section number in other works: v1 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v1/index/), v4f1 [§index Index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/index/), v4f5 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/index/), v4f6 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/index/), v4f7 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f7/index/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v1 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v1/index/), v4f1 [§index Index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/index/), v4f2 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/index/), v4f5 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/index/), v4f6 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/index/), v4f7 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f7/index/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Errata
 

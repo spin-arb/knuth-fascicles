@@ -11,7 +11,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 4b (dra
 - **Exercises**: pp. 25–27 (draft pagination)
 - **Answers**: pp. 28–33 (draft pagination)
 - **Edition**: pf4b pre-fascicle 4b, zeroth printing (revision 7), 28 October 2005 (title verso; copyright 2004; preface dated 12 October 2004)
-- **Parent**: `pf4b:7.2.1` (no unit record yet); same section number recorded in [pf2a §7.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2a/7.2.1/)
+- **Parent**: `pf4b:7.2.1` (no unit record yet); same section number recorded in [pf2a §7.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2a/7.2.1/), [v4f2 §7.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/7.2.1/)
 - **Incorporated into**: `v4a:7.2.1.7` (no unit record yet) — provisional; basis: title page 'A draft of Section 7.2.1.7', section-number match, and Volume 4 Fascicle 4 (2006) covering 7.2.1.6-7.2.1.7 (frontier/surface.tsv); Volume 4A pagination not established
 - **Standing**: (observed)
 - **Evidence**: [fasc4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/sources/#src-fasc4b-ps-gz); rendering and extraction method: [`research/inventory/pf4b-history/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history/LOG.md)
@@ -78,9 +78,9 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | Reference as printed | Inventoried candidates (by edition) |
 |---|---|
 | algorithm 4.6.3A | v2 [Algorithm A](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v2/4.6.3/#alg-A) in §4.6.3 |
-| algorithm 7.2.1.1M | pf2a [Algorithm M](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2a/7.2.1.1/#alg-M) in §7.2.1.1 |
-| algorithm 7.2.1.2L | pf2b [Algorithm L](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/#alg-L) in §7.2.1.2 |
-| algorithm 7.2.1.2P | pf2b [Algorithm P](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/#alg-P) in §7.2.1.2 |
+| algorithm 7.2.1.1M | pf2a [Algorithm M](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2a/7.2.1.1/#alg-M) in §7.2.1.1, v4f2 [Algorithm M](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/7.2.1.1/#alg-M) in §7.2.1.1 |
+| algorithm 7.2.1.2L | pf2b [Algorithm L](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/#alg-L) in §7.2.1.2, v4f2 [Algorithm L](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/7.2.1.2/#alg-L) in §7.2.1.2 |
+| algorithm 7.2.1.2P | pf2b [Algorithm P](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/#alg-P) in §7.2.1.2, v4f2 [Algorithm P](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/7.2.1.2/#alg-P) in §7.2.1.2 |
 | algorithm 7.2.1.3R | pf3a [Algorithm R](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3a/7.2.1.3/#alg-R) in §7.2.1.3 |
 | algorithm 7.2.1.4H | pf3b [Algorithm H](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3b/7.2.1.4/#alg-H) in §7.2.1.4 |
 | algorithm 7.2.1.4P | pf3b [Algorithm P](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3b/7.2.1.4/#alg-P) in §7.2.1.4 |
@@ -95,7 +95,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | exercise 3.3.2-8 | not inventoried |
 | exercise 4.5.3-32 | not inventoried |
 | exercise 5.4.2-7 | not inventoried |
-| exercise 7.2.1.2-100 | pf2b [Exercise 100](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/exercises/#ex-100) in §7.2.1.2 |
+| exercise 7.2.1.2-100 | pf2b [Exercise 100](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/exercises/#ex-100) in §7.2.1.2, v4f2 [Exercise 100](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/7.2.1.2/exercises/#ex-100) in §7.2.1.2 |
 | exercise 7.2.1.3-106 | pf3a [Exercise 106](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3a/7.2.1.3/exercises/#ex-106) in §7.2.1.3 |
 | exercise 7.2.1.4-31 | pf3b [Exercise 31](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3b/7.2.1.4/exercises/#ex-31) in §7.2.1.4 |
 | exercise 7.2.1.5-27 | pf3b [Exercise 27](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3b/7.2.1.5/exercises/#ex-27) in §7.2.1.5 |
@@ -106,8 +106,8 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | section 2.3.4.5 | v1 [§2.3.4.5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v1/2.3.4.5/) |
 | section 5.1.2 | v3 [§5.1.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v3/5.1.2/) |
 | section 5.5.4 | not inventoried |
-| section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2a/7.2.1.1/) |
-| section 7.2.1.2 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/) |
+| section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2a/7.2.1.1/), v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/7.2.1.1/) |
+| section 7.2.1.2 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/), v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/7.2.1.2/) |
 | section 7.2.1.3 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3a/7.2.1.3/) |
 | section 7.2.1.4 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3b/7.2.1.4/) |
 | section 7.2.1.6 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4a/7.2.1.6/) |
