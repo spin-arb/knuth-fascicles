@@ -1,0 +1,54 @@
+# Theorem 7.1.3P′ (bit reversal on a basic RAM)
+
+> A basic n-bit RAM with modest memory needs at least (1/3) lg g steps to reverse g bits.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/concepts/theorem-7-1-3p-prime/
+
+Concept `theorem-7-1-3p-prime`, type theorem.
+
+# Theorem 7.1.3P′ (bit reversal on a basic RAM)
+
+A basic n-bit RAM with modest memory needs at least (1/3) lg g steps to reverse g bits.
+
+- **Record**: `theorem-7-1-3p-prime` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/theorem-7-1-3p-prime.toml))
+- **Type**: theorem
+- **Aliases**: Theorem P' (7.1.3)
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/pf1a/7.1.3/), p. 27 (draft pagination); observed): Statement (pf1a p.27, eq. (106)): a basic n-bit RAM requires at least (1/3) lg g steps to compute the g-bit reversal x^R for 0 \<= x \< 2^g, provided g \<= n and max(m, 1 + lg n) \< (h+1)/(2 floor(lg(h+1))) - 2, where h = floor(g^(1/3)). Proof parallels Theorem R' (exercise 125).
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/sources/#src-fasc1a-ps-gz) p.27
+
+### History
+
+- **history** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/pf1a/7.1.3/), p. 27 (draft pagination); observed): Lemma B, Theorems R, P, R', P' and their corollaries are due to A. Brodnik, P. B. Miltersen and J. I. Munro (LNCS 1272, 1997), building on Miltersen (LNCS 1099, 1996). Open questions follow (exercises 126-130): Omega(log n) for sideways addition? faster parity or majority?
+  Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/sources/#src-fasc1a-ps-gz) p.27
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/pf1a/7.1.3/) |
+| defines (unit record) | v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v4f1/7.1.3/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Basic RAM (abstract reduced-instruction-set computer)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/concepts/basic-ram/) | (observed) | pf1a p.27 ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/sources/#src-fasc1a-ps-gz)) |
+| → generalises | [Theorem 7.1.3P (bit reversal needs Omega(log n) steps)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/concepts/theorem-7-1-3p/) | (observed) | pf1a p.27 (from chains to the RAM) ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/sources/#src-fasc1a-ps-gz)) |
+| → analyses | [Bit reversal x^R](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/concepts/bit-reversal/) | (observed) | pf1a p.27 ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/sources/#src-fasc1a-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/classifications/msc2020/) | [`68Q17`](https://zbmath.org/classification/?q=cc%3A68Q17) Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.) | related | (provisional) | code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
