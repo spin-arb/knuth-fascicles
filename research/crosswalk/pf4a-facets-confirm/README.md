@@ -39,3 +39,35 @@ different participant checks them against the authorities' own pinned files, so 
 - *Re-verification before integration:* the mechanical check script is re-run on the final concept
   files (all facets, not just 10) and must report no observed facet failing M1-M3.
 - *Budget:* one session, about 90 minutes; at most 20 HTTP requests to OEIS; no Wikidata requests.
+
+## Result (2026-12-07T23:45Z)
+
+**Pins.** Both authority files fetched afresh into `sources/cache/` match the frozen digests
+(MSC2020 f7c889354c20...8c, CCS 49f791172553...45). OEIS: 12 distinct entries fetched by id
+(`https://oeis.org/search?q=id:A......&fmt=json`); 3 were refused at first ("temporarily blocked",
+shared address) and succeeded on one spaced retry; 15 requests in all. Digests of the fetched JSON
+are in `data/oeis-pins.sha256` (the JSON itself is not committed).
+
+**Mechanical (`tools/mechanical.py`, `data/mechanical.tsv`): 122/122 pass.** 78 MSC2020 codes exist
+with the quoted label; 31 CCS concept ids exist and the quoted path is a prefLabel chain along
+`skos:broader`; 13 OEIS entries exist and their names equal the quoted name (2 quoted as a truncated
+prefix, which the evidence marks). The first reader's README counted 80 MSC and 32 CCS facets; the
+files at `03c305fad` carry 78 and 31 (the difference predates this reading and is not investigated
+here).
+
+**Judgement (`data/judgements.tsv`): 114 agree, 8 agree-with-note, 0 disagree.** The notes:
+Algorithm N's relatedMatch to 94B25 (an error-correcting-codes class for a Gray code: weak, but
+relatedMatch is the only defensible strength and is what is recorded); 05C05 broadMatch on
+Algorithm O against relatedMatch on B, L, R, S, T (an inconsistency, both readings defensible);
+three OEIS exactMatches that the oeis-named-sequences convention would call closeMatch
+(`ballot-number`/A009766, whose 64 data terms equal C_pq with the indices transposed, checked
+term by term; `oriented-forest`/A000081, offset shift of 1; `decorated-binary-tree`/A001813, a
+count for an object class); `schroder-tree`/A001003 (exact for the numbers, the record also covers
+the trees); `spanning-tree` broadMatch to 05C30 (an object under an enumeration class); and
+`christmas-tree-pattern` relatedMatch to the CCS combinatorial-algorithms class.
+
+**Disposition.** 121 facets raised from `provisional` to `observed` on 39 concept files (the 122nd,
+`tamari-lattice` A027686, was already observed); evidence keeps "match strength is a classification
+judgement" and appends this reading. No facet was corrected. The 29 Wikidata and 29 Wikipedia
+facets were not tested and stay provisional. Re-verification on the final files
+(`data/mechanical-final.tsv`): all 122 facets pass M1-M3 and all are `observed`.
