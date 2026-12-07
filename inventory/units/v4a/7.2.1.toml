@@ -1,0 +1,23 @@
+id = "v4a:7.2.1"
+work = "v4a"
+section = "7.2.1"
+title = "Generating basic combinatorial patterns"
+parent = "v4a:7.2"
+pages = "281"  # publisher's contents (research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf): 7.2, 7.2.1 and 7.2.1.1 all start on p.281
+editions = ["Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"]
+incorporated_into = "unknown"
+aligned_from = "pf2a:7.2.1"
+fascicle_predecessor = "v4f2:7.2.1"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4a.textxt", "sources/registry.tsv:all4a-pre.ps.gz", "research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf", "sources/registry.tsv:fasc2a.ps.gz", "research/inventory/v4a-printed-units/data/segments.tsv"]
+notes = """Opening text before 7.2.1.1, on p.281 with 7.2.1.1 (contents). Aligned from the pf2a draft unit, where it sits on folio 1 ahead of 7.2.1.1, which carries to 281 at offset +280 (data/segments.tsv 7.2.1.1:text:1). 0 errata rows locate here. The printed text was not read."""

@@ -1,0 +1,42 @@
+id = "v4a:7.2.1.5"
+work = "v4a"
+section = "7.2.1.5"
+title = "Generating all set partitions"
+parent = "v4a:7.2.1"
+pages = "415-440"  # start from the publisher's contents (research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf); end = last draft text folio carried (draft 25-46 +390), provisional; the next section starts on p.440
+exercise_pages = "431-440"  # start provisional (first draft exercise carried by the segment offset)
+answer_pages = "761-780"  # answers carried from draft folios 65-84 by 1 answer segments and named by 13 errata rows; provisional (the contents give only 'Answers 514')
+editions = ["Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"]
+incorporated_into = "unknown"
+aligned_from = "pf3b:7.2.1.5"  # the draft unit, page for page within each segment (research/inventory/v4a-printed-units/data/segments.tsv)
+fascicle_predecessor = "v4f3:7.2.1.5"  # the printed fascicle unit this hardcover section reprints with corrections (taocp.html; v4f3 _work record)
+subsections = [
+  { title = "Gray codes for set partitions", page = "417", level = 1, standing = "provisional", evidence = "draft pf3b subsection 'Gray codes for set partitions' folio 27; inside segment 7.2.1.5:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "The number of set partitions", page = "418", level = 1, standing = "provisional", evidence = "draft pf3b subsection 'The number of set partitions' folio 28; inside segment 7.2.1.5:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "*Asymptotic estimates (starred)", page = "419", level = 1, standing = "provisional", evidence = "draft pf3b subsection '*Asymptotic estimates (starred)' folio 29; inside segment 7.2.1.5:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "*Random set partitions (starred)", page = "426", level = 1, standing = "provisional", evidence = "draft pf3b subsection '*Random set partitions (starred)' folio 36; inside segment 7.2.1.5:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "*Partitions of a multiset (starred)", page = "428", level = 1, standing = "provisional", evidence = "draft pf3b subsection '*Partitions of a multiset (starred)' folio 38; inside segment 7.2.1.5:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "Exercises", page = "431", level = 1, standing = "provisional", evidence = "draft pf3b subsection 'Exercises' folio 41; inside segment 7.2.1.5:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+]
+algorithms = [
+  { id = "v4a:7.2.1.5:alg-H", label = "Algorithm H (Restricted growth strings in lexicographic order)", page = "416", steps = "H1, H2, H3, H4, H5, H6", draft_item = "pf3b:7.2.1.5:alg-H", standing = "provisional", evidence = "draft pf3b:7.2.1.5:alg-H folio 26; inside segment 7.2.1.5:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { id = "v4a:7.2.1.5:alg-M", label = "Algorithm M (Multipartitions in decreasing lexicographic order)", page = "429", steps = "M1, M2, M3, M4, M5, M6", draft_item = "pf3b:7.2.1.5:alg-M", standing = "provisional", evidence = "draft pf3b:7.2.1.5:alg-M folio 39; inside segment 7.2.1.5:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+]
+theorems = [
+]
+programs = []  # draft programs are recorded on pf3b:7.2.1.5
+figures = [
+  { label = "draft fig-33", page = "420", draft_item = "pf3b:7.2.1.5:fig-33", standing = "provisional", evidence = "draft pf3b:7.2.1.5:fig-33 folio 30; inside segment 7.2.1.5:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv; printed figure number not established (chapter-global numbering, renumbered)" },
+  { label = "draft fig-34", page = "424", draft_item = "pf3b:7.2.1.5:fig-34", standing = "provisional", evidence = "draft pf3b:7.2.1.5:fig-34 folio 34; inside segment 7.2.1.5:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv; printed figure number not established (chapter-global numbering, renumbered)" },
+  { label = "draft fig-35", page = "427", draft_item = "pf3b:7.2.1.5:fig-35", standing = "provisional", evidence = "draft pf3b:7.2.1.5:fig-35 folio 37; inside segment 7.2.1.5:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv; printed figure number not established (chapter-global numbering, renumbered)" },
+]
+tables = [
+  { id = "v4a:7.2.1.5:table-1", page = "431", draft_item = "pf3b:7.2.1.5:table-1", standing = "provisional", evidence = "draft pf3b:7.2.1.5:table-1 folio 41; inside segment 7.2.1.5:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+]
+exercises = { count = "unknown", ranges = ["1-82"], sidecar = "inventory/units/v4a/7.2.1.5.exercises.tsv", note = "draft pf3b has 82; the errata name exercises/answers up to 82; every named one with a draft counterpart lies in its section's page span and in draft order (data/anchors.tsv), so the printed numbering agrees with the draft's over the named range; the printed total is not read" }  # range: draft numbering extended by errata-named numbers; provisional
+defines = []  # concepts are recorded against the draft unit pf3b:7.2.1.5; not restated here
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4a.textxt", "sources/registry.tsv:all4a-pre.ps.gz", "sources/registry.tsv:fasc3b.ps.gz", "research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf", "research/inventory/v4a-printed-units/data/segments.tsv", "research/inventory/v4a-printed-units/data/items.tsv"]
+notes = """Printed 4A Generating all set partitions, located through the pf3b draft by segment offsets measured on err4a and all4a-pre anchors: 7.2.1.5:text:1 draft 25-46 -> 415-436 offset +390 (2 anchors, observed); 7.2.1.5:answers:1 draft 66-84 -> 762-780 offset +696 (13 anchors, observed). 19 errata rows locate in this unit. Item pages are the draft's carried by the segment offset unless an errata row names the item (observed); items outside every segment carry a bracketed range. The printed text was not read. Algorithm P (uniformly random set partitions) was inserted on p.428 in 2023 (err4a.textxt:39); it has no draft counterpart."""

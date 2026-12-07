@@ -1,0 +1,51 @@
+id = "v4a:7.2.1.7"
+work = "v4a"
+section = "7.2.1.7"
+title = "History and further references"
+parent = "v4a:7.2.1"
+pages = "486-513"  # start from the publisher's contents (research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf); end = last draft text folio carried (draft 0-14 +486), provisional; the next section starts on p.513
+exercise_pages = "511-513"  # start provisional (first draft exercise carried by the segment offset)
+answer_pages = "811-816"  # answers carried from draft folios 28-33 by 1 answer segments and named by 4 errata rows; provisional (the contents give only 'Answers 514')
+editions = ["Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"]
+incorporated_into = "unknown"
+aligned_from = "pf4b:7.2.1.7"  # the draft unit, page for page within each segment (research/inventory/v4a-printed-units/data/segments.tsv)
+fascicle_predecessor = "v4f4:7.2.1.7"  # the printed fascicle unit this hardcover section reprints with corrections (taocp.html; v4f4 _work record)
+subsections = [
+  { title = "7.2.1.7. History and further references", page = "486", level = 1, standing = "provisional", evidence = "draft pf4b subsection '7.2.1.7. History and further references' folio 0; inside segment 7.2.1.7:text:1 (offset +486, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "Indian prosody", page = "487", level = 1, standing = "provisional", evidence = "draft pf4b subsection 'Indian prosody' folio 1; inside segment 7.2.1.7:text:1 (offset +486, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "Early lists of permutations", page = "490", level = 1, standing = "provisional", evidence = "draft pf4b subsection 'Early lists of permutations' folio 4; inside segment 7.2.1.7:text:1 (offset +486, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "Seki's list", page = "492", level = 1, standing = "provisional", evidence = "draft pf4b subsection 'Seki's list' folio 6; inside segment 7.2.1.7:text:1 (offset +486, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "Lists of combinations", page = "492", level = 1, standing = "provisional", evidence = "draft pf4b subsection 'Lists of combinations' folio 6; inside segment 7.2.1.7:text:1 (offset +486, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "Rolling dice", page = "493", level = 1, standing = "provisional", evidence = "draft pf4b subsection 'Rolling dice' folio 7; inside segment 7.2.1.7:text:1 (offset +486, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "Ramon Llull", page = "494", level = 1, standing = "provisional", evidence = "draft pf4b subsection 'Ramon Llull' folio 8; inside segment 7.2.1.7:text:1 (offset +486, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "The null case", page = "499", level = 1, standing = "provisional", evidence = "draft pf4b subsection 'The null case' folio 13; inside segment 7.2.1.7:text:1 (offset +486, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "The work of Nārāyaṇa", page = "499", level = 1, standing = "provisional", evidence = "draft pf4b subsection 'The work of Nārāyaṇa' folio 13; inside segment 7.2.1.7:text:1 (offset +486, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "Permutable poetry", page = "500", level = 1, standing = "provisional", evidence = "draft pf4b subsection 'Permutable poetry' folio 14; inside segment 7.2.1.7:text:1 (offset +486, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "Set partitions", page = "503", level = 1, standing = "provisional", evidence = "draft pf4b subsection 'Set partitions' folio 17; between 7.2.1.7:text:1 and section end; exact page unknown; research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "Integer partitions", page = "505", level = 1, standing = "provisional", evidence = "draft pf4b subsection 'Integer partitions' folio 19; between 7.2.1.7:text:1 and section end; exact page unknown; research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "Hindenburg's hype", page = "507", level = 1, standing = "provisional", evidence = "draft pf4b subsection 'Hindenburg's hype' folio 21; between 7.2.1.7:text:1 and section end; exact page unknown; research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "After 1950", page = "510", level = 1, standing = "provisional", evidence = "draft pf4b subsection 'After 1950' folio 24; between 7.2.1.7:text:1 and section end; exact page unknown; research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "Exercises", page = "511", level = 1, standing = "provisional", evidence = "draft pf4b subsection 'Exercises' folio 25; between 7.2.1.7:text:1 and section end; exact page unknown; research/inventory/v4a-printed-units/data/items.tsv" },
+]
+algorithms = [
+  { id = "v4a:7.2.1.7:alg-N", label = "Algorithm N", page = "813", region = "answers", steps = "N1, N2, N3, N4, N5", note = "untitled, stated in the answer; compositions of n into parts at most q (exercise 16, credited in its statement to Narayana Pandita, 1356)", draft_item = "pf4b:7.2.1.7:alg-N", standing = "provisional", evidence = "draft pf4b:7.2.1.7:alg-N folio 30; inside segment 7.2.1.7:answers:1 (offset +783, observed, 4 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+]
+theorems = [
+]
+programs = []  # draft programs are recorded on pf4b:7.2.1.7
+figures = [
+  { label = "draft fig-44", page = "495", draft_item = "pf4b:7.2.1.7:fig-44", standing = "provisional", evidence = "draft pf4b:7.2.1.7:fig-44 folio 9; inside segment 7.2.1.7:text:1 (offset +486, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv; printed figure number not established (chapter-global numbering, renumbered)" },
+  { label = "draft fig-45", page = "496", draft_item = "pf4b:7.2.1.7:fig-45", standing = "provisional", evidence = "draft pf4b:7.2.1.7:fig-45 folio 10; inside segment 7.2.1.7:text:1 (offset +486, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv; printed figure number not established (chapter-global numbering, renumbered)" },
+  { label = "draft fig-46", page = "497", draft_item = "pf4b:7.2.1.7:fig-46", standing = "provisional", evidence = "draft pf4b:7.2.1.7:fig-46 folio 11; inside segment 7.2.1.7:text:1 (offset +486, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv; printed figure number not established (chapter-global numbering, renumbered)" },
+  { label = "draft fig-47", page = "503", draft_item = "pf4b:7.2.1.7:fig-47", standing = "provisional", evidence = "draft pf4b:7.2.1.7:fig-47 folio 17; between 7.2.1.7:text:1 and section end; exact page unknown; research/inventory/v4a-printed-units/data/items.tsv; printed figure number not established (chapter-global numbering, renumbered)" },
+]
+tables = [
+  { id = "v4a:7.2.1.7:table-1", page = "490", draft_item = "pf4b:7.2.1.7:table-1", standing = "provisional", evidence = "draft pf4b:7.2.1.7:table-1 folio 4; inside segment 7.2.1.7:text:1 (offset +486, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+]
+exercises = { count = "unknown", ranges = ["1-32"], sidecar = "inventory/units/v4a/7.2.1.7.exercises.tsv", note = "draft pf4b has 32; the errata name exercises/answers up to 32; every named one with a draft counterpart lies in its section's page span and in draft order (data/anchors.tsv), so the printed numbering agrees with the draft's over the named range; the printed total is not read" }  # range: draft numbering extended by errata-named numbers; provisional
+defines = []  # concepts are recorded against the draft unit pf4b:7.2.1.7; not restated here
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4a.textxt", "sources/registry.tsv:all4a-pre.ps.gz", "sources/registry.tsv:fasc4b.ps.gz", "research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf", "research/inventory/v4a-printed-units/data/segments.tsv", "research/inventory/v4a-printed-units/data/items.tsv"]
+notes = """Printed 4A History and further references, located through the pf4b draft by segment offsets measured on err4a and all4a-pre anchors: 7.2.1.7:text:1 draft 0-14 -> 486-500 offset +486 (2 anchors, observed); 7.2.1.7:answers:1 draft 29-33 -> 812-816 offset +783 (4 anchors, observed). 19 errata rows locate in this unit. Item pages are the draft's carried by the segment offset unless an errata row names the item (observed); items outside every segment carry a bracketed range. The printed text was not read."""

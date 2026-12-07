@@ -1,0 +1,13 @@
+id = "v4a"
+work = "v4a"
+title = "The Art of Computer Programming, Volume 4A: Combinatorial Algorithms, Part 1"
+edition_recorded = "first edition (2011) located through the err4a.textxt and all4a-pre.ps.gz page keys, the publisher's free sample (contents and pages i-16) and the pf0a-pf4b drafts with segment offsets; the rest of the volume is not freely available and was not read"
+sections = ["v4a:front-matter", "v4a:preface", "v4a:notes-on-exercises", "v4a:7", "v4a:7.1.1", "v4a:7.1.2", "v4a:7.1.3", "v4a:7.1.4", "v4a:7.2", "v4a:7.2.1", "v4a:7.2.1.1", "v4a:7.2.1.2", "v4a:7.2.1.3", "v4a:7.2.1.4", "v4a:7.2.1.5", "v4a:7.2.1.6", "v4a:7.2.1.7", "v4a:appendix-a", "v4a:appendix-b", "v4a:appendix-c", "v4a:appendix-d", "v4a:index"]
+body_pages = "1-513 (7 1-46; 7.1.1 47-96, 7.1.2 96-133, 7.1.3 133-202, 7.1.4 202-280, 7.2.1.1 281-319, 7.2.1.2 319-355, 7.2.1.3 355-389, 7.2.1.4 390-415, 7.2.1.5 415-440, 7.2.1.6 440-485, 7.2.1.7 486-513; contents)"
+answers_pages = "514-817 (7.1.1 534-561, 7.1.2 561-581, 7.1.3 582-621, 7.1.4 621-678, 7.2.1.1 678-702, 7.2.1.2 703-722, 7.2.1.3 724-746, 7.2.1.4 747-761, 7.2.1.5 761-780, 7.2.1.6 781-810, 7.2.1.7 811-816; provisional)"
+index_pages = "818-833 appendices, 834- index and glossary (contents)"
+errata_sources = ["sources/registry.tsv:err4a.textxt", "sources/registry.tsv:all4a-pre.ps.gz", "sources/registry.tsv:err4a.ps.gz"]
+incorporated_into = "unknown"
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4a.textxt", "sources/registry.tsv:all4a-pre.ps.gz", "research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf", "research/inventory/v4a-printed-units/data/segments.tsv"]
+notes = """Volume 4A keeps each draft section's text page breaks and resets only its start: one offset per section carries every text anchor with a draft counterpart (7.1.1 +46, 7.1.2 +96, 7.1.3 +132, 7.1.4 +202, 7.2.1.1 +280, 7.2.1.2 +318, 7.2.1.3 +354, 7.2.1.4 +390, 7.2.1.5 +390, 7.2.1.6 +440, 7.2.1.7 +486), except one anchor in 7.2.1.6 at +441 (draft folio 16). Answer regions drift by one page in alternation (for example 7.1.1 +483/+484), so unnamed answers between two such segments carry a two-page range. Chapter 7's introduction is pf0a page for page on printed pp.2-16. Fascicles 0-4 are incorporated into 4A (taocp.html; their _work records)."""
