@@ -8359,7 +8359,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf5b/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4b/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/"
    ],
    "kf:definedInRecord": [
     "pf5b:7.2.2:alg-B",
@@ -10175,7 +10175,7 @@
    "skos:scopeNote": "Systematic generation of all sequences x1...xn satisfying a property Pn, by extending a partial sequence one component at a time and abandoning (cutting off) a prefix as soon as an intermediate property Pl fails, then undoing the last choice and trying the next. The search traverses the backtrack tree depth-first using memory proportional to its depth; Section 7.2.2 frames 7.2.2.1-7.2.2.9.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
@@ -17024,7 +17024,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4b/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/"
    ],
    "kf:definedInRecord": [
     "pf5c:7.2.2.1",

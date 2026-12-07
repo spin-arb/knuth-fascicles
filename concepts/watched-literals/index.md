@@ -62,6 +62,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4b.textxt:73`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-73) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 214, lines 26 and 27 | algorithm | Replaces the description of what happens when a watched literal becomes false: one tries to find another nonfalse literal to swap into its place. | (observed) |
+| [`err4b.textxt:74`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-74) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 214, bottom line | new-text | Adds a sentence defining W_l, when nonzero, as pointing to the first clause that watches literal l. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

@@ -11,11 +11,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 5a (dra
 - **Exercises**: pp. 12–26 (draft pagination)
 - **Answers**: pp. 27–50 (opening page unnumbered; next folio 28) (draft pagination)
 - **Edition**: pf5a alpha-test pre-fascicle dated September 11, 2019 (title page)
-- **Incorporated into**: `v4f5:mpr` (no unit record yet) — provisional; basis: preface p.iii: material 'that I plan to include at the beginning of Volume 4B'; p.v: Volume 4B 'begins with a special section entitled Mathematical Preliminaries Redux', abbreviated MPR. The fascicle-5 identifier is by date and title match (provisional).
+- **Incorporated into**: v4f5 [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/) — provisional; basis: preface p.iii: material 'that I plan to include at the beginning of Volume 4B'; p.v: Volume 4B 'begins with a special section entitled Mathematical Preliminaries Redux', abbreviated MPR. The fascicle-5 identifier is by date and title match (provisional).
 - **Standing**: (observed)
 - **Evidence**: [fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5a-ps-gz); rendering and extraction method: [`research/inventory/prefascicles-5-7/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-5-7/LOG.md)
 
 Located from the freely available alpha-test pre-fascicle on Knuth's site; every page is this draft's own pagination, not the published fascicle's. An unnumbered section; Knuth's abbreviation for it is MPR (p.v). The section id 'mpr' is ours. Algorithms stated inside exercises or answers carry region and are located by their step lists; titles are recorded only where Knuth prints one.
+
+Same section number in other works: v4f5 [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 

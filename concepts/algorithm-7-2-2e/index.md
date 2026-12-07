@@ -75,6 +75,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4b.textxt:22`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-22) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 49, first line of step E5 | algorithm | Reorders step E5 so that D is multiplied by d before the test for termination when d = 0. | (observed) |
+| [`err4b.textxt:23`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-23) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 49, replacement for the final six lines | new-text | Rewrites the last six lines of the discussion of Algorithm E: the expected final D equals the number of solutions because each is reached with probability 1/D, and step E2 may terminate successfully before l exceeds n. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 54 investigations: their recorded findings (307), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 57 investigations: their recorded findings (328), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 54
-- **Recorded findings**: 307
-- **Tool files**: 143
+- **Investigations**: 57
+- **Recorded findings**: 328
+- **Tool files**: 152
 - **Cited by concept records**: 24
 
 ## errata-resolution
@@ -21,6 +21,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err2: every entry of Knuth's Volume 2 errata (after 2021), resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err2/) | 3 observation, 1 counterexample, 1 operation, 1 unknown | 2 | – |
 | [err3: every entry of Knuth's Volume 3 errata](https://spin-arb.github.io/knuth-fascicles/research/errata/err3/) | 4 observation | 2 | – |
 | [err4a: every entry of Knuth's Volume 4A errata (after 2021), resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4a/) | – | 2 | – |
+| [err4b-resolution: every entry of Knuth's Volume 4B errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4b-resolution/) | 5 observation, 1 obstruction | 2 | – |
 | [err4f0: every entry of Knuth's Volume 4 Fascicle 0 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f0/) | 2 observation, 1 operation, 1 counterexample | 2 | – |
 | [errata-err4f1: every entry of Knuth's Volume 4 Fascicle 1 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f1/) | 4 observation, 1 operation, 1 counterexample, 1 unknown | 3 | – |
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 | 35 |
@@ -56,6 +57,7 @@ The canonical records cite the investigations that established them. Each invest
 | [pf1b-bdd](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf1b-bdd/) | 9 observation, 4 next, 1 obstruction | 5 | 27 |
 | [pf2-concept-links](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf2-concept-links/) | – | – | – |
 | [pf4a-trees](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf4a-trees/) | 9 observation, 4 next, 2 gap | 6 | 21 |
+| [pf4b-history](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf4b-history/) | 7 observation, 1 method, 1 next | 4 | – |
 | [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-2a-2b/) | 4 observation, 1 operation, 1 conjecture | 3 | 22 |
 | [prefascicles-3a-3b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-3a-3b/) | 3 observation, 1 counterexample, 1 operation | 3 | – |
 | [prefascicles-5-7](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-5-7/) | 5 observation, 4 operation, 1 obstruction, 1 oracle, 1 unknown | 6 | – |
@@ -70,6 +72,7 @@ The canonical records cite the investigations that established them. Each invest
 | [Optimum binary search trees: bounded investigation](https://spin-arb.github.io/knuth-fascicles/research/inventory/v3-optimum-bst/) | 2 observation, 2 operation, 1 obstruction | – | 3 |
 | [Log](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f0-published-unit-records/) | – | – | – |
 | [v4f1-printed-units](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f1-printed-units/) | 3 observation | 3 | – |
+| [LOG: fascicle-inventory--v4f5-printed-units](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f5-printed-units/) | 5 observation, 1 counterexample | 3 | – |
 
 ## ontology-design
 

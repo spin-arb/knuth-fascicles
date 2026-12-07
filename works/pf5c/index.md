@@ -20,7 +20,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf5c/
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
-| incorporated into | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | unit records' `incorporated_into` (e.g. `v4f5:7.2.2.1` (no unit record yet); same section number recorded in [pf5c §7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/)) | (provisional) |
+| incorporated into | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | unit records' `incorporated_into` (e.g. v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/)) | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
 

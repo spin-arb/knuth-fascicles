@@ -15,6 +15,8 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 0
 
 Title, copyright and similar pages before the preface; err4f0 rows locate three entries here. Printed span unknown.
 
+Same section number in other works: v4f5 [§front-matter Front matter (title, copyright and contents pages)](https://spin-arb.github.io/knuth-fascicles/works/v4f5/front-matter/). A shared number is a navigation aid, not an established correspondence of pages or items.
+
 ## Errata
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |

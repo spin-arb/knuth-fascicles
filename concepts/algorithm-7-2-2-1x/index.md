@@ -60,7 +60,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
-| defined | `v4b:7.2.2.1` (no unit record yet); same section number recorded in [pf5c §7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
+| defined | `v4b:7.2.2.1` (no unit record yet); same section number recorded in [pf5c §7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), [v4f5 §7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) |
 
 ## Neighbourhood
 
@@ -85,6 +85,13 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err4b.textxt:29`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-29) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 69, line 2 of Algorithm X | algorithm | The opening of Algorithm X now also declares the global variables N, Z, i, j, l and p. | (observed) |
+| [`err4b.textxt:65`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-65) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 176, in exercise 399 | exercise | Raises the rating of exercise 399 from 22 to 23 and refers it to Algorithm X instead of Algorithm C. | (observed) |
+| [`err4b.textxt:139`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-139) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 459, line 13 of answer 151 | cross-ref | Answer 151 now cites exercise 413 alongside Algorithm X. | (observed) |
+| [`err4b.textxt:177`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-177) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 509, and 510, replacement for answer 336 | answer | Replaces answer 336 with P. Weigel's model of the dowelled pieces (cubie primary items, dowel secondary items, 192 options): Algorithm X finds 24 solutions, all equivalent by rotation, and the model shows a further drilling property noted by the puzzle's designer. | (observed) |
+| [`err4b.textxt:188`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-188) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 533, at the beginning of answer 400 | answer | Answer 400 now says Algorithm X solves the 2048 problems almost instantly. | (observed) |
+| [`err4b.textxt:190`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-190) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 533, replacement for answer 402 | answer | Replaces answer 402: how the puzzle was made, the size of its exact-cover formulation, how much preprocessing by Algorithm P shrinks it, and the costs and search-tree sizes of Algorithms P and X with and without preprocessing. | (observed) |
+| [`err4b.textxt:191`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-191) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 533, replacement for answer 403 | answer | Replaces answer 403 with F. Stappers's puzzle matching 42 digits of pi, and a workaround (treating a row as a clueless cage) that lets Algorithm X solve it cheaply. | (observed) |
 | [`err4f5.textxt:118`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-118) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 226, line 2 of answer 12 | wording | Answer 12, line 2: quotes the printed NAME(TOP(q)) output form. | (observed) |
 | [`err4f5.textxt:124`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-124) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 234, replacement for answer 52 | answer | Replaces answer 52 (Stappers): the hardest 'world's hardest sudoku' by Algorithm X tree size, with estimated search-tree size and running time. | (observed) |
 | [`err4f5.textxt:43`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-43) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 66, first line of cover$(i)$ | wording | First line of the cover(i) routine: rewords the note on local variables (undeclared variables like p, l, r are local). | (provisional) |

@@ -13,13 +13,13 @@ Counts of records actually present, per work, beside each work's declared covera
 | [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | Volume | 29 (0 titled) | 188 | 0 | 0 | 4 | 111 | unknown (26 sections have item lists from the Appendix C index sheet: 188 items with pages; section count, titles and spans not established); section 3.6 additionally has 3 provisional operative generator concepts (23 content assertions) from pinned historical author-code copies, without book-page completeness |
 | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | Volume | 26 (0 titled) | 159 | 0 | 0 | 0 | 55 | unknown (26 sections have item lists from the Appendix C index sheet: 159 items with pages; section count, titles and spans not established) |
 | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | Volume | 0 | 0 | 0 | 0 | 0 | 559 | 0% (no unit records yet) |
-| [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | Volume | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
+| [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | Volume | 0 | 0 | 0 | 0 | 0 | 240 | 0% (no unit records yet) |
 | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | Fascicle | 8 | 0 | 0 | 0 | 0 | 96 | provisional page map only: 3 of 3 sections located (7, 7.1.1, 7.1.2) with printed page zones from 13 draft-to-print anchors; item lists, counts and defines/uses unknown |
 | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | Fascicle | 4 | 48 | 22 | 483 | 2 | 116 | provisional, by provenance: 4 of 4 printed units located (preface, 7.1.3, 7.1.4, index) with page zones from 70 err4f1 locators (63 exact on draft page + zone offset, 5 one page later, 2 exercises the errata add); 7.1.3 and 7.1.4 restate every pf1a/pf1b subsection, algorithm, theorem, figure, table and exercise (217 + 264, sidecars) with its draft id and printed page = draft + offset; divergences: exercises 218 and 265 added by errata; the printed text was not read |
 | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 154 | 0% (no unit records yet) |
 | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 181 | 0% (no unit records yet) |
 | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 72 | 0% (no unit records yet) |
-| [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 213 | 0% (no unit records yet) |
+| [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | Fascicle | 6 | 25 | 13 | 661 | 0 | 213 | 100% of sections, provisional (6 of 6 units: front matter, preface, MPR, 7.2.2, 7.2.2.1, index; printed pages from six draft-to-print zones with observed offsets, 152 of 153 errata item anchors agreeing; 1,391 draft items aligned, 126 observed by a naming erratum, 1 divergence; exercise sidecars; counts unknown) |
 | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 207 | 0% (no unit records yet) |
 | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 337 | 0% (no unit records yet) |
 | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |
@@ -32,7 +32,7 @@ Counts of records actually present, per work, beside each work's declared covera
 | [pf3a](https://spin-arb.github.io/knuth-fascicles/works/pf3a/) | Pre-fascicle | 1 | 13 | 5 | 110 | 1 | 0 | 100% of sections (1 of 1: 7.2.1.3 unit record; 5 algorithms, 8 theorems/lemmas/corollaries, Tables 1-3, Figs. 26-27, 110 exercises in a sidecar; defines/uses filled: 19 concept records (fascicle-inventory--concepts-combinations-partitions)) |
 | [pf3b](https://spin-arb.github.io/knuth-fascicles/works/pf3b/) | Pre-fascicle | 2 | 9 | 12 | 154 | 2 | 0 | 100% of sections (2 of 2: 7.2.1.4, 7.2.1.5 unit records; 4 algorithms, 5 theorems, 4 tables, Figs. 28-35, 154 exercises in sidecars; defines/uses filled: 14 + 9 concept records (fascicle-inventory--concepts-combinations-partitions)) |
 | [pf4a](https://spin-arb.github.io/knuth-fascicles/works/pf4a/) | Pre-fascicle | 1 | 21 | 12 | 124 | 1 | 0 | 100% of sections (1 of 1: 7.2.1.6 with 10 run-in subsections, 11 algorithms in the text and 9 in answers, Theorem S, Figs. 36-42, Tables 1-5, equations (1)-(58), 124 exercises in a sidecar; 40 concept records with 183 located content statements, relations and provisional MSC2020/ACM CCS/OEIS/Wikidata facets) |
-| [pf4b](https://spin-arb.github.io/knuth-fascicles/works/pf4b/) | Pre-fascicle | 0 | 0 | 0 | 0 | 0 | 0 | – |
+| [pf4b](https://spin-arb.github.io/knuth-fascicles/works/pf4b/) | Pre-fascicle | 1 | 1 | 5 | 32 | 1 | 0 | 100% of sections (1 of 1: 7.2.1.7 with 13 run-in subsections, no algorithm in the text and Algorithm N in answer 16, Figs. 44-47, Table 1, equations (1)-(35), 32 exercises in a sidecar; 38 cross-references; defines none, uses 10 recorded concepts); 130 of 130 locators re-read in independent -layout text |
 | [pf5a](https://spin-arb.github.io/knuth-fascicles/works/pf5a/) | Pre-fascicle | 1 | 0 | 0 | 131 | 0 | 0 | 100% of sections (1 of 1: unnumbered MPR unit with 5 run-in subsections; 131 exercises in a sidecar; no named algorithms or theorems printed) |
 | [pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) | Pre-fascicle | 1 | 10 | 6 | 79 | 1 | 0 | 100% of sections (1 of 1: 7.2.2 with 14 run-in subsections, 8 algorithms incl. 2 in answers and variant B*, Theorem/Corollary E, 79 exercises in a sidecar) |
 | [pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) | Pre-fascicle | 1 | 15 | 7 | 450 | 1 | 0 | 100% of sections (1 of 1: 7.2.2.1 with 19 run-in subsections, 12 algorithms (X C M P Z, 3 in exercises/answers, variants X$ C$ M$ P+), 3 theorems/lemmas, 450 exercises in a sidecar); concept layer: 26 records with 178 page-located content items (fascicle-inventory--concepts-dancing-links) |
@@ -52,6 +52,6 @@ Counts of records actually present, per work, beside each work's declared covera
 - **Relation targets without a record**: 45
 - **External mappings**: 1125 (983 provisional, 142 observed)
 - **Concepts with no external mapping**: 22
-- **Section records with concept links**: 24 of 149
+- **Section records with concept links**: 25 of 156
 
 Declared coverage is quoted from [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv), which inventory investigations maintain.

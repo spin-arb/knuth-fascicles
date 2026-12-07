@@ -11,7 +11,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 9c (dra
 - **Exercises**: pp. 13–15 (draft pagination)
 - **Answers**: pp. 16–21 (draft pagination)
 - **Edition**: pf9c zeroth printing (revision -88), 31 Oct 2026
-- **Parent**: `pf9c:7.2.2` (no unit record yet); same section number recorded in [pf5b §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/)
+- **Parent**: `pf9c:7.2.2` (no unit record yet); same section number recorded in [pf5b §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), [v4f5 §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/)
 - **Incorporated into**: unknown — a pre-fascicle precedes its hardcover volume; not yet incorporated
 - **Standing**: (observed)
 - **Evidence**: [fasc9c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9c-ps-gz); [`research/inventory/prefascicles-8b-9c-12a-14a/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-8b-9c-12a-14a/LOG.md)
@@ -74,11 +74,11 @@ Basis of the list: concept records for this draft not yet written (see the inves
 
 | Reference as printed | Inventoried candidates (by edition) |
 |---|---|
-| algorithm 7.2.2E | pf5b [Algorithm E](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#alg-E) in §7.2.2 |
+| algorithm 7.2.2E | pf5b [Algorithm E](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#alg-E) in §7.2.2, v4f5 [Algorithm E](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/#alg-E) in §7.2.2 |
 | exercise 2.3.4.4-6 | not inventoried |
 | exercise MPR-138 | not inventoried |
 | exercise MPR-48 | not inventoried |
-| section 7.2.2 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |
+| section 7.2.2 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), v4f5 [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/) |
 | section 7.2.2.5 | pf8b [§7.2.2.5 Cliques](https://spin-arb.github.io/knuth-fascicles/works/pf8b/7.2.2.5/) |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.

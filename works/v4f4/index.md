@@ -18,6 +18,7 @@ No section records yet. This page lists what is known about the work from the so
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
 | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
+| draft material in | [pf4b](https://spin-arb.github.io/knuth-fascicles/works/pf4b/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f4/): 14 of 23 printed errata locators found exactly in the drafts | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
 

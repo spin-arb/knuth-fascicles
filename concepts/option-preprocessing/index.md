@@ -56,6 +56,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4b.textxt:38`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-38) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 110, in step P3 | algorithm | In step P3 of the preprocessing algorithm the test becomes i > N instead of i = N. | (observed) |
+| [`err4b.textxt:39`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-39) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 110, line 1 of step P5 | algorithm | Step P5 also takes the branch when the item's COLOR field is nonzero. | (observed) |
+| [`err4b.textxt:190`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-190) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 533, replacement for answer 402 | answer | Replaces answer 402: how the puzzle was made, the size of its exact-cover formulation, how much preprocessing by Algorithm P shrinks it, and the costs and search-tree sizes of Algorithms P and X with and without preprocessing. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

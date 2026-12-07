@@ -38,6 +38,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
 | [`all4a-pre.ps.gz:117`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-117) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 198, line 9 of exercise 176 | exercise | Exercise 176 explains that two pixels joined in G' lie in the same component. | (observed) |
+| [`err4b.textxt:175`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-175) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 506, replacement for four paragraphs in answer 325 | answer | Replaces four paragraphs of answer 325 with vertex-degree statistics of the strong and full Somaps, their isolated and pendant vertices, components, bicomponents and diameter. | (observed) |
 | [`err4f7.textxt:315`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-315) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 259, prepend a new sentence to answer 475 | answer | Prepends to answer 475 the advice to treat each connected component of variables and constraints separately. | (observed) |
 
 ## Research

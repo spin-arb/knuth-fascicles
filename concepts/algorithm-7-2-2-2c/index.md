@@ -93,6 +93,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err4b.textxt:212`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-212) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 598, replacement for second paragraph of answer 263 | algorithm | Replaces the second paragraph of answer 263 with a corrected procedure for entering step C7 from C4: stamping the clause's literals, scanning the trail back from the latest of their positions, and locating the literal l'. | (observed) |
 | [`err4f6.textxt:91`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-91) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 169, in exercise 386 | exercise | Four fixes to exercise 386: rating M25 becomes M31, the algorithm returns to C5 (not C2) and HLOC joins the maintained data structures, a 'helpful round' is qualified as helpful for C and l, and the final bound mu ln n ln ln n becomes mu n ln n. | (observed) |
 | [`err4f6.textxt:48`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-48) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 68, line $-2$ | algorithm | Corrects an assignment on the last lines of page 68 (Algorithm C): the trail gets the complemented literal, and the variable's VAL is set to 2d plus the literal's sign bit. | (observed) |
 

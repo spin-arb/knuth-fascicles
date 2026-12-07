@@ -29,6 +29,14 @@ Named in pre-fascicle 12a only as the subject of a planned major algorithm, Algo
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4b.textxt:175`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-175) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 506, replacement for four paragraphs in answer 325 | answer | Replaces four paragraphs of answer 325 with vertex-degree statistics of the strong and full Somaps, their isolated and pendant vertices, components, bicomponents and diameter. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

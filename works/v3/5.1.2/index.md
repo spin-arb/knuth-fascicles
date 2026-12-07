@@ -31,6 +31,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/) | exercise 5.1.2-16 |
 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/) | exercise 5.1.2-16 |
 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/) | exercise 5.1.2-16 |
+| pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) | section 5.1.2 |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | theorem 5.1.2B |
 
 ← [§5.1.1](@works/v3/5.1.1/) · [v3 contents](@works/v3/#contents) · [§5.1.4](@works/v3/5.1.4/) →

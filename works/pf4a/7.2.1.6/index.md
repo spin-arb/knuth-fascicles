@@ -137,7 +137,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | section 6.2.3 | v3 [§6.2.3](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.3/) |
 | section 7.1 | not inventoried |
 | section 7.2.1.3 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/) |
-| section 7.2.2.1 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
+| section 7.2.2.1 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) |
 | theorem 2.3.1A | v1 [Theorem A](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.1/#thm-A) in §2.3.1 |
 | theorem 2.3.4.1A | v1 [Theorem A](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.1/#thm-A) in §2.3.4.1 |
 | theorem 5.1.4A | v3 [Theorem A](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/#thm-A) in §5.1.4 |
@@ -150,6 +150,12 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 |---|---|
 | pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/) | exercise 7.2.1.6-36 |
 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/) | section 7.2.1.6 |
+| pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) | algorithm 7.2.1.6O |
+| pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) | algorithm 7.2.1.6P |
+| pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) | exercise 7.2.1.6-26 |
+| pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) | exercise 7.2.1.6-90 |
+| pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) | section 7.2.1.6 |
+| pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) | table 7.2.1.6-3 |
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) | algorithm 7.2.1.6P |
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) | exercise 7.2.1.6-104 |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | section 7.2.1.6 |
