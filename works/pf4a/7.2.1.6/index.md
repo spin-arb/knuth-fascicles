@@ -113,7 +113,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | algorithm 2.4C | v1 [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/v1/2.4/#alg-C) in §2.4 |
 | algorithm 6.2.2T | v3 [Algorithm T](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.2/#alg-T) in §6.2.2 |
 | algorithm 7.2.1.1H | pf2a [Algorithm H](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/#alg-H) in §7.2.1.1, v4f2 [Algorithm H](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/#alg-H) in §7.2.1.1 |
-| algorithm 7.2.1.3L | pf3a [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/#alg-L) in §7.2.1.3 |
+| algorithm 7.2.1.3L | pf3a [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/#alg-L) in §7.2.1.3, v4f3 [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/#alg-L) in §7.2.1.3 |
 | eq. 1.2.6-(16) | not inventoried |
 | eq. 2.3.4.4-(14) | not inventoried |
 | eq. 5.1.3-(12) | not inventoried |
@@ -128,9 +128,9 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | exercise 5.1.1-7 | not inventoried |
 | exercise 6.4-31 | not inventoried |
 | exercise 7.2.1.1-17 | pf2a [Exercise 17](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/exercises/#ex-17) in §7.2.1.1, v4f2 [Exercise 17](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/exercises/#ex-17) in §7.2.1.1 |
-| exercise 7.2.1.4-47 | pf3b [Exercise 47](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-47) in §7.2.1.4 |
-| exercise 7.2.1.4-55 | pf3b [Exercise 55](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-55) in §7.2.1.4 |
-| exercise 7.2.1.5-12 | pf3b [Exercise 12](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/exercises/#ex-12) in §7.2.1.5 |
+| exercise 7.2.1.4-47 | pf3b [Exercise 47](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-47) in §7.2.1.4, v4f3 [Exercise 47](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/exercises/#ex-47) in §7.2.1.4 |
+| exercise 7.2.1.4-55 | pf3b [Exercise 55](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-55) in §7.2.1.4, v4f3 [Exercise 55](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/exercises/#ex-55) in §7.2.1.4 |
+| exercise 7.2.1.5-12 | pf3b [Exercise 12](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/exercises/#ex-12) in §7.2.1.5, v4f3 [Exercise 12](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/exercises/#ex-12) in §7.2.1.5 |
 | section 2.3 | v1 [§2.3 Trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3/) |
 | section 2.3.2 | v1 [§2.3.2](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.2/) |
 | section 2.3.4.2 | v1 [§2.3.4.2](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.2/) |
@@ -138,7 +138,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | section 6.2.1 | v3 [§6.2.1](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.1/) |
 | section 6.2.3 | v3 [§6.2.3](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.3/) |
 | section 7.1 | not inventoried |
-| section 7.2.1.3 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/) |
+| section 7.2.1.3 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/), v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/) |
 | section 7.2.2.1 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) |
 | theorem 2.3.1A | v1 [Theorem A](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.1/#thm-A) in §2.3.1 |
 | theorem 2.3.4.1A | v1 [Theorem A](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.1/#thm-A) in §2.3.4.1 |

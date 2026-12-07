@@ -91,8 +91,8 @@ Basis of the list: concept records whose defined_in cites this unit or its items
 | exercise 1.2.8-19 | not inventoried |
 | exercise 7.1.4-226 | pf1b [Exercise 226](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/exercises/#ex-226) in §7.1.4, v4f1 [Exercise 226](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/exercises/#ex-226) in §7.1.4 |
 | exercise 7.2.1.1-17 | pf2a [Exercise 17](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/exercises/#ex-17) in §7.2.1.1, v4f2 [Exercise 17](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/exercises/#ex-17) in §7.2.1.1 |
-| exercise 7.2.1.3-106 | pf3a [Exercise 106](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/exercises/#ex-106) in §7.2.1.3 |
-| exercise 7.2.1.5-51 | pf3b [Exercise 51](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/exercises/#ex-51) in §7.2.1.5 |
+| exercise 7.2.1.3-106 | pf3a [Exercise 106](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/exercises/#ex-106) in §7.2.1.3, v4f3 [Exercise 106](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/exercises/#ex-106) in §7.2.1.3 |
+| exercise 7.2.1.5-51 | pf3b [Exercise 51](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/exercises/#ex-51) in §7.2.1.5, v4f3 [Exercise 51](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/exercises/#ex-51) in §7.2.1.5 |
 | exercise 7.2.1.6-106 | pf4a [Exercise 106](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-106) in §7.2.1.6, v4f4 [Exercise 106](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/exercises/#ex-106) in §7.2.1.6 |
 | exercise 7.2.1.6-29 | pf4a [Exercise 29](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-29) in §7.2.1.6, v4f4 [Exercise 29](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/exercises/#ex-29) in §7.2.1.6 |
 | exercise 7.2.2.1-136 | pf5c [Exercise 136](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/exercises/#ex-136) in §7.2.2.1, v4f5 [Exercise 136](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/exercises/#ex-136) in §7.2.2.1 |

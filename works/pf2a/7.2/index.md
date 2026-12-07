@@ -9,7 +9,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 2a (dra
 - **Record**: `pf2a:7.2` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/pf2a/7.2.toml))
 - **Pages**: p. 1 (draft pagination)
 - **Edition**: pf2a zeroth printing (revision 14), 10 Dec 2004
-- **Parent**: `pf2a:7` (no unit record yet); same section number recorded in [v4f0 §7](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/), [v4f2 §7](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7/), [v4f4 §7](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7/)
+- **Parent**: `pf2a:7` (no unit record yet); same section number recorded in [v4f0 §7](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/), [v4f2 §7](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7/), [v4f3 §7](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7/), [v4f4 §7](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7/)
 - **Incorporated into**: unknown — a pre-fascicle precedes its hardcover volume; not yet incorporated
 - **Standing**: (observed)
 - **Evidence**: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz); [`research/inventory/prefascicles-2a-2b/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/LOG.md)
