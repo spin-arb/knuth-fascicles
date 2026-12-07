@@ -1,0 +1,24 @@
+id = "csp-log-encoding"
+label = "Log encoding (CSP to SAT)"
+aliases = ["log encoding", "binary-number encoding"]
+type = "technique"
+summary = """Encode a d-valued variable by the ceil(lg d) bits of its value in binary, forbidding the unused bit patterns."""
+defined_in = ["pf7a:7.2.2.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "For ternary v, drop v0 from the direct encoding: the pairs v2v1 = 00, 01, 10 read as binary numbers are 0, 1, 2, and the single clause ~v1 OR ~v2 (eq. (68)) forbids the fourth pattern; in general ceil(lg d) Boolean variables, which is also the minimum needed to distinguish d values.", at = "pf7a:p39", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.39" },
+  { kind = "definition", text = "Ternary u != v in the log encoding takes three clauses forbidding u2u1v2v1 = 0000, 0101 and 1010 (Table 2).", at = "pf7a:p41", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.41" },
+  { kind = "construction", text = "u <= v for 4-bit log-encoded u and v (d = 16) is expressed by ten clauses using three auxiliary variables a1, a2, a3 private to this constraint (eq. (75), from Eq. 7.2.2.2-(169)); exercise 248 extends this to u <= v + t.", at = "pf7a:p46", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.46" },
+  { kind = "theorem", text = "The log-encoded clauses (75) for u <= v are forcing (exercise 7.2.2.2-433): e.g. u4 = u1 = 1 and v2 = v1 = 0 make unit propagation set v8 = 1 and u8 = 0.", at = "pf7a:p48", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.48" },
+  { kind = "data", text = "Fastest of the unhinted encodings on the pinched Sierpinski gasket of order 9 (8.1 gigamems) and on flower snark line graphs with q = 99 (240 megamems), but totally outclassed for d = 5 colours.", at = "pf7a:p42", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.42" },
+  { kind = "data", text = "For d = 4 the prefix encoding coincides with the log encoding; the order encoding becomes distinct from the others only for d > 3.", at = "pf7a:p45", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.45" }
+]
+relations = [
+  { rel = "specialises", to = "csp-sat-translation", standing = "observed", evidence = "pf7a p.39 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "applied-to", to = "constraint-satisfaction-problem", standing = "observed", evidence = "pf7a p.39 (sources/registry.tsv:fasc7a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "broadMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement" }
+]
+merged_into = ""

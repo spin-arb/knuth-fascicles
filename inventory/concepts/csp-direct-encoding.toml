@@ -1,0 +1,25 @@
+id = "csp-direct-encoding"
+label = "Direct encoding (CSP to SAT)"
+aliases = ["direct encoding"]
+type = "technique"
+summary = """Encode each CSP variable v by one Boolean v_a = [v = a] per domain value, with at-least-one and at-most-one clauses, and each constraint by one preclusion clause per forbidden tuple."""
+defined_in = ["pf7a:7.2.2.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "For a ternary variable v: Boolean v_j = [v = j]; one clause v0 OR v1 OR v2 (at least one value, eq. (66)) and three binary clauses forbidding two values (at most one, eq. (67)).", at = "pf7a:p39", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.39" },
+  { kind = "definition", text = "For a general (table) constraint: each nogood, a tuple of values that violates the constraint, gives a preclusion (or conflict) clause made of the complemented literals of that tuple; this works for k-ary constraints as directly as for binary ones. Nonequality of ternary u, v has three nogoods.", at = "pf7a:p46", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.46" },
+  { kind = "example", text = "The ternary relation R(u,v,w) with seven allowed triples (eq. (78)) has 27 - 7 = 20 nogoods and so 20 preclusion clauses (eq. (79)) besides the per-variable clauses.", at = "pf7a:p47", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.47" },
+  { kind = "method", text = "Encoded projections: projecting a k-ary relation onto pairs and adding preclusions for the forbidden pairs approximates it; for (78) the three binary projections need 3 + 3 + 1 preclusions and admit one extra triple (011), so one more ternary preclusion (eq. (86)) recovers the relation.", at = "pf7a:p48", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.48" },
+  { kind = "data", text = "Exercise 256: about 1.2% of ternary relations on ternary domains equal the join of their binary projections (a lossless join dependency); of the other 98.8%, nearly half need five or fewer extra preclusions (exercise 257).", at = "pf7a:p48", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.48" },
+  { kind = "limitation", text = "The direct encoding is smallest when nogoods are few and is usually not forcing: asserting ~u0 in (79) lets unit propagation deduce nothing.", at = "pf7a:p48", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.48" },
+  { kind = "data", text = "For n queens (exercise 7.2.2.2-400) the direct encoding is preferable for finding one solution, the support encoding for finding all; the two may also be used together.", at = "pf7a:p48", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.48" }
+]
+relations = [
+  { rel = "specialises", to = "csp-sat-translation", standing = "observed", evidence = "pf7a p.39, p.46 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "applied-to", to = "constraint-satisfaction-problem", standing = "observed", evidence = "pf7a p.46 (sources/registry.tsv:fasc7a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "broadMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement" }
+]
+merged_into = ""

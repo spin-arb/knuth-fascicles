@@ -1,0 +1,24 @@
+id = "dom-wdeg-heuristic"
+label = "WTD (weighted) variable ordering, dom/wdeg"
+aliases = ["WTD", "dom/wdeg", "conflict-directed heuristic", "weighted degree heuristic"]
+type = "technique"
+summary = """Conflict-directed branching: give each item (constraint) a weight that grows whenever it causes a backtrack, and prefer items whose domain size is small relative to that weight."""
+defined_in = ["pf7a:7.2.2.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "In XCC terms, each primary item i has WT(i), initially 1, incremented whenever the search must backtrack because i lost its last option; the heuristic (122) favours small SIZE(i) relative to WT(i). Knuth calls it WTD ('weighted').", at = "pf7a:p67", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.67" },
+  { kind = "history", text = "Introduced in 2004 by F. Boussemart, F. Hemery, C. Lecoutre and L. Sais (European Conf. on AI 16, 146-150) as a 'conflict-directed heuristic'; for general CSPs they weight each constraint and give a variable the sum of the weights of constraints containing it and another unassigned variable, under the name dom/wdeg.", at = "pf7a:p67", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.67" },
+  { kind = "example", text = "Queens and knights: place 8 nonattacking queens and 5 knights forming a cycle of knight moves; impossible since knight cycles have even length. MRV places the queens first (at most 8 options each, knights over 50) and re-proves the knight failure 92 times, once per queen solution.", at = "pf7a:p67", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.67" },
+  { kind = "data", text = "Algorithm B with WTD needs the knight failure only five times and proves unsatisfiability in about 759 megamems, against 7.9 gigamems for MRV-based Algorithm C+ (exercise 326).", at = "pf7a:p68", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.68" },
+  { kind = "data", text = "On real instances: Problem Y 6.6 G (MRV 23.6 G), Problem H 19.6 G (MRV 407.4 G), small gains on K and M, but slower on the other nine problems of (120), e.g. L 1080.5 G against 814.7 G.", at = "pf7a:p68", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.68" }
+]
+relations = [
+  { rel = "specialises", to = "dynamic-variable-ordering", standing = "observed", evidence = "pf7a p.67 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "applied-to", to = "xcc-problem", standing = "observed", evidence = "pf7a pp.67-68 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "applied-to", to = "constraint-satisfaction-problem", standing = "observed", evidence = "pf7a p.68 (sources/registry.tsv:fasc7a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68T20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010147.10010178.10010205.10010206", match = "broadMatch", standing = "provisional", evidence = "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement" }
+]
+merged_into = ""

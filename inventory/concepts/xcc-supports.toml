@@ -1,0 +1,26 @@
+id = "xcc-supports"
+label = "Support matrix and trigger stacks for XCC"
+aliases = ["XCC supports", "support matrix", "trigger stack", "fixit stack"]
+type = "technique"
+summary = """Maintain domain consistency in an exact-cover-with-colours search by recording, for each active option and active primary item, a compatible option containing that item; losing a support triggers repair or purging."""
+defined_in = ["pf7a:7.2.2.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Support matrix S[o, i] over active options o and active primary items i: '#' when i is in o, otherwise an option o' compatible with o (eq. (92)) that contains i, a witness that choosing o does not wipe out i's domain. A set of options is domain consistent iff a complete support matrix exists.", at = "pf7a:p70", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.70" },
+  { kind = "example", text = "Toy problem (113) with an extra option 'r y:A': the matrix (126) has an unavoidable hole at S[10, q], so option 10 is purged; S[19, p] is then repaired to 00 but S[16, p] cannot be, so 16 is purged, leaving a valid matrix (127).", at = "pf7a:p70", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.70" },
+  { kind = "construction", text = "Algorithm S stores the inverse: each option o' has a trigger stack of the pairs (o, i) it supports; each option has a fixit stack of holes triggered by lost supports, and a queue Q holds options with nonempty fixit stacks.", at = "pf7a:p71", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.71" },
+  { kind = "definition", text = "An option becomes inactive by being chosen, blocked (incompatible with a choice), removed (on backtracking to its stage) or purged (no support); forward consistency uses only the first three.", at = "pf7a:p71", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.71" },
+  { kind = "invariant", text = "Ages: c_r and the options it blocks get age 2r - 1; a removed c_{r+1} drops from 2r + 1 to 2r; purged options inherit the age of the latest deactivation; the stage option sets are then given by thresholds on AGE (eq. (129), exercise 336), and each is domain consistent.", at = "pf7a:p72", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.72" },
+  { kind = "cost", text = "The matrix has nearly MN non-# entries for M options and N items, so trigger stacks average nearly N entries; a naive opt_out is too slow, and the remedy is to keep trigger stacks sorted by age (Algorithm O+, exercise 344). Supports never need undoing on backtrack.", at = "pf7a:p72", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.72" }
+]
+relations = [
+  { rel = "applied-to", to = "xcc-problem", standing = "observed", evidence = "pf7a pp.69-72 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "implements", to = "generalized-arc-consistency", standing = "observed", evidence = "pf7a p.70 (sources/registry.tsv:fasc7a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68T20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05B40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003790.10003795", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Logic → Constraint and logic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003809.10010031", match = "relatedMatch", standing = "provisional", evidence = "concept 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement" }
+]
+merged_into = ""
