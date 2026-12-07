@@ -10,4 +10,4 @@ programmes = ["classification-crosswalk"]
 question = "Second reading of pre-fascicle 8a (7.2.2.4 Hamiltonian paths and cycles): check the 10 pf8a-defined concept records, their relations and 42 facets against the pinned fasc8a draft and the authorities' own pinned files, promoting what the primary source settles to observed and correcting what it contradicts."
 checkpoint = "claude/project-thread-tha8k2"
 base = "03c305fad91742662fdea27bd8f484040db2eb2e"
-released = false
+released = true
