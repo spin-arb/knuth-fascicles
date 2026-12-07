@@ -1,11 +1,11 @@
-id = "fascicle-inventory--v4f5-printed-units"
+id = "fascicle-inventory--v4f2-printed-units"
 holder = "claude-code"
 instance = "487e8eb92e990553"
-session = "66f2a7d7f7b5"
-claimed_at = "2026-12-07T09:22:45+00:00"
-expires = "2026-12-07T17:22:45+00:00"
-owned_paths = ["research/inventory/v4f5-printed-units/"]
-mechanisms = ["units:v4f5"]
+session = "af2be139eb71"
+claimed_at = "2026-12-07T09:22:49+00:00"
+expires = "2026-12-07T17:22:49+00:00"
+owned_paths = ["research/inventory/v4f2-printed-units/"]
+mechanisms = ["units:v4f2"]
 programmes = ["fascicle-inventory"]
 question = "Append a timestamp correction to this investigation record: LOG and README times were estimates; git and hold times are authoritative."
 base = "129b0df93655113b7eb994f5caf2b4ef216cc4db"
