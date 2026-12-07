@@ -1,0 +1,71 @@
+id = "v4f5:7.2.2.1"
+work = "v4f5"
+section = "7.2.2.1"
+title = "Dancing links"
+parent = "v4f5:7.2.2"
+pages = "63-181"  # text and exercises; draft pf5c folios 1-119 +62 (observed offset; research/inventory/v4f5-printed-units/data/page-zones.tsv)
+exercise_pages = "122-181"  # provisional
+answer_pages = "224-359"  # provisional; p.360 also carries answer material added after printing (err4f5.textxt:214)
+editions = ["v4f5 printed fascicle 2019 (err4f5 page keys; errata closed 2022)"]
+incorporated_into = "v4b:7.2.2.1"  # provisional; Fascicle 5 was folded into Volume 4B (2022); replacement figures in err4f5 already carry v4b names
+draft_predecessor = "pf5c:7.2.2.1"  # alignment: research/inventory/v4f5-printed-units/data/item-alignment.tsv
+subsections = [
+  { title = "Exact cover problems", page = "64", level = 1, standing = "provisional", evidence = "draft pf5c p.2; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "Secondary items", page = "68", level = 1, standing = "provisional", evidence = "draft pf5c p.6; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "Progress reports", page = "71", level = 1, standing = "provisional", evidence = "draft pf5c p.9; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "Sudoku", page = "72", level = 1, standing = "provisional", evidence = "draft pf5c p.10; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "Polyominoes", page = "77", level = 1, standing = "provisional", evidence = "draft pf5c p.15; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "Polycubes", page = "80", level = 1, standing = "provisional", evidence = "draft pf5c p.18; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "Factoring an exact cover problem", page = "81", level = 1, standing = "provisional", evidence = "draft pf5c p.19; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "Introducing multiplicity", page = "90", level = 1, standing = "provisional", evidence = "draft pf5c p.28; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "*A new dance step", page = "93", level = 1, standing = "provisional", evidence = "draft pf5c p.31; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "*Analysis of Algorithm X", page = "96", level = 1, standing = "provisional", evidence = "draft pf5c p.34; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "*Analysis of matching problems", page = "100", level = 1, standing = "provisional", evidence = "draft pf5c p.38; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "*Maintaining a decent focus", page = "102", level = 1, standing = "provisional", evidence = "draft pf5c p.40; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "Exploiting local equivalence", page = "104", level = 1, standing = "provisional", evidence = "draft pf5c p.42; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "*Preprocessing the options", page = "106", level = 1, standing = "provisional", evidence = "draft pf5c p.44; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "Minimum-cost solutions", page = "109", level = 1, standing = "provisional", evidence = "draft pf5c p.47; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "*Implementing the min-cost cutoffs", page = "114", level = 1, standing = "provisional", evidence = "draft pf5c p.52; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "*Dancing with ZDDs", page = "117", level = 1, standing = "provisional", evidence = "draft pf5c p.55; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "Summary", page = "120", level = 1, standing = "provisional", evidence = "draft pf5c p.58; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "Historical notes", page = "121", level = 1, standing = "provisional", evidence = "draft pf5c p.59; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { title = "Exercises", page = "122", level = 1, standing = "provisional", evidence = "draft pf5c p.60; zone offset +62 (observed zone 7.2.2.1:text)" },
+]
+algorithms = [
+  { id = "v4f5:7.2.2.1:alg-X", label = "Algorithm X (Exact cover via dancing links)", page = "67", steps = "X1, X2, X3, X4, X5, X6, X7, X8", standing = "provisional", evidence = "draft pf5c:7.2.2.1:alg-X p.5; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { id = "v4f5:7.2.2.1:alg-C", label = "Algorithm C (Exact covering with colors)", page = "88", steps = "C1, C2, C3, C4, C5, C6, C7, C8", standing = "observed", evidence = "draft pf5c:7.2.2.1:alg-C p.26; errata err4f5.textxt:52, err4f5.textxt:53" },
+  { id = "v4f5:7.2.2.1:alg-M", label = "Algorithm M (Covering with multiplicities and colors)", page = "95-96", steps = "M1, M2, M3, M4, M5, M6, M7, M8, M9", standing = "observed", evidence = "draft pf5c:7.2.2.1:alg-M p.33-34; errata err4f5.textxt:55" },
+  { id = "v4f5:7.2.2.1:alg-P", label = "Algorithm P (Preprocessing for exact covering)", page = "108", steps = "P1, P2, P3, P4, P5, P6, P7, P8, P9, P10", standing = "provisional", evidence = "draft pf5c:7.2.2.1:alg-P p.46; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { id = "v4f5:7.2.2.1:alg-Z", label = "Algorithm Z (Dancing with ZDDs)", page = "118", steps = "Z1, Z2, Z3, Z4, Z5, Z6, Z7, Z8", standing = "provisional", evidence = "draft pf5c:7.2.2.1:alg-Z p.56; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { id = "v4f5:7.2.2.1:alg-N", label = "Algorithm N", page = "126", steps = "N1, N2, N3, N4", standing = "provisional", evidence = "draft pf5c:7.2.2.1:alg-N p.64; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { id = "v4f5:7.2.2.1:alg-I", label = "Algorithm I", page = "225", region = "answers", steps = "I1, I2, I3, I4, I5", standing = "provisional", evidence = "draft pf5c:7.2.2.1:alg-I p.121; zone offset +104 (observed zone 7.2.2.1:answers)" },
+  { id = "v4f5:7.2.2.1:alg-G", label = "Algorithm G", page = "231", region = "answers", steps = "G1, G2, G3, G4, G5", standing = "provisional", evidence = "draft pf5c:7.2.2.1:alg-G p.127; zone offset +104 (observed zone 7.2.2.1:answers)" },
+  { id = "v4f5:7.2.2.1:alg-X$", label = "Algorithm X$", page = "110", steps = "unknown", standing = "provisional", evidence = "draft pf5c:7.2.2.1:alg-X$ p.48; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { id = "v4f5:7.2.2.1:alg-C$", label = "Algorithm C$", page = "111", steps = "unknown", standing = "provisional", evidence = "draft pf5c:7.2.2.1:alg-C$ p.49; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { id = "v4f5:7.2.2.1:alg-M$", label = "Algorithm M$", page = "122", steps = "unknown", standing = "provisional", evidence = "draft pf5c:7.2.2.1:alg-M$ p.60; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { id = "v4f5:7.2.2.1:alg-P+", label = "Algorithm P+", page = "339", region = "answers", steps = "unknown", standing = "provisional", evidence = "draft pf5c:7.2.2.1:alg-P+ p.235; zone offset +104 (observed zone 7.2.2.1:answers)" },
+]
+theorems = [
+  { id = "v4f5:7.2.2.1:thm-E", label = "Theorem E", page = "98", standing = "provisional", evidence = "draft pf5c:7.2.2.1:thm-E p.36; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { id = "v4f5:7.2.2.1:lemma-D", label = "Lemma D", page = "103", standing = "provisional", evidence = "draft pf5c:7.2.2.1:lemma-D p.41; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { id = "v4f5:7.2.2.1:thm-S", label = "Theorem S", page = "106", standing = "provisional", evidence = "draft pf5c:7.2.2.1:thm-S p.44; zone offset +62 (observed zone 7.2.2.1:text)" },
+]
+programs = []
+figures = [
+  { id = "v4f5:7.2.2.1:fig-71", page = "85", standing = "provisional", evidence = "draft pf5c:7.2.2.1:fig-71 p.23; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { id = "v4f5:7.2.2.1:fig-72", page = "86", standing = "provisional", evidence = "draft pf5c:7.2.2.1:fig-72 p.24; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { id = "v4f5:7.2.2.1:fig-73", page = "104", standing = "provisional", evidence = "draft pf5c:7.2.2.1:fig-73 p.42; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { id = "v4f5:7.2.2.1:fig-74", page = "110", standing = "provisional", evidence = "draft pf5c:7.2.2.1:fig-74 p.48; zone offset +62 (observed zone 7.2.2.1:text)" },
+  { id = "v4f5:7.2.2.1:fig-75", page = "163", standing = "provisional", evidence = "draft pf5c:7.2.2.1:fig-75 p.101; zone offset +62 (observed zone 7.2.2.1:text)" },
+]
+tables = [
+  { id = "v4f5:7.2.2.1:table-1", page = "66", standing = "observed", evidence = "draft pf5c:7.2.2.1:table-1 p.4; errata err4f5.textxt:42" },
+  { id = "v4f5:7.2.2.1:table-2", page = "87", standing = "observed", evidence = "draft pf5c:7.2.2.1:table-2 p.25; errata err4f5.textxt:49, err4f5.textxt:50" },
+]
+exercises = { count = "unknown", ranges = ["1-450"], sidecar = "inventory/units/v4f5/7.2.2.1.exercises.tsv", note = "draft has 450; err4f5 names exercises up to 433 and answers up to 449, every one at the page the draft numbering predicts, so the printed numbering agrees with the draft over that range; the printed total is not read" }  # ranges: draft numbering, provisional
+defines = []  # concepts are recorded against the draft unit pf5c:7.2.2.1; not restated here
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f5.textxt", "sources/registry.tsv:fasc5c.ps.gz", "research/inventory/v4f5-printed-units/data/page-zones.tsv", "research/inventory/v4f5-printed-units/data/item-alignment.tsv"]
+notes = """Printed v4f5 Dancing links: located through the pf5c alpha-test draft (11 Sep 2019) with page offsets measured by err4f5 anchors (text +62, answers +104; 31+70 exact anchors, 1 divergence). 145 err4f5 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read. Printed p.62 (between 7.2.2's last exercise page 61 and the 7.2.2.1 opening on p.63) is not established."""

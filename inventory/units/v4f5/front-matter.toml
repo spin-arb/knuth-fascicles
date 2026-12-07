@@ -1,0 +1,21 @@
+id = "v4f5:front-matter"
+work = "v4f5"
+section = "front-matter"
+title = "Front matter (title, copyright and contents pages)"
+parent = "v4f5"
+pages = "ii-viii (span provisional)"
+editions = ["v4f5 printed fascicle 2019 (err4f5 page keys; errata closed 2022)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f5.textxt"]
+notes = """roman page keys ii and viii in err4f5 heads (2 entries). 2 err4f5 rows locate here. Unit exists so errata rows can locate in it."""
