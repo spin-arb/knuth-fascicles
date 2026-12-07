@@ -1,0 +1,14 @@
+id = "reproduce-and-verify--v4b-units-second-reader"
+holder = "claude-code"
+instance = "c4cae45cd03261f9"
+session = "1e7c7d23d6bf"
+claimed_at = "2026-12-07T22:08:14+00:00"
+expires = "2026-12-08T06:08:14+00:00"
+owned_paths = ["research/verify/v4b-units-second-reader/"]
+mechanisms = ["verify:v4b-units:offsets"]
+programmes = ["reproduce-and-verify"]
+question = "Does an independent second reading of the printed Volume 4B unit records (section offsets, exercise/answer page carries from the pf5a-c/pf6a drafts, err4b anchors) agree with the merged fascicle-inventory--v4b-printed-units records?"
+draws_on = ["research/inventory/v4b-printed-units@77ad5ddd3a1270be73c32f490fca9ca4193f4c72"]
+checkpoint = "work"
+base = "77ad5ddd3a1270be73c32f490fca9ca4193f4c72"
+released = false
