@@ -103,4 +103,12 @@ line labelling, graph labelling and graceful digraphs, graph embedding and subgr
 Lemma O, Corollary E, Theorems S, H, M) and pp.79-112 (tractable families: Theorems I, R, F, P, D,
 Lemmas R, N, M, Algorithms N and V, polymorphisms, clones, the dichotomy theorem) remain to
 condense. The unit record `inventory/units/pf7a/7.2.2.3.toml` still has `defines = []`; filling
-it (and the stale baseline rows) needs a hold on those paths.
+it needs a hold on that path. The two stale validator baseline rows were removed in the same PR (attempt 3).
+
+### Attempt 3 (~23:30Z): CI repair
+
+PR #105's `inventory` job failed `test_accepts_integrated_records_with_baseline`: the validator
+test forbids stale baseline rows, and this work made two stale (the dangling
+`constraint-satisfaction-problem` references it resolves). Repair: delete exactly those two rows
+from `software/validate/baseline.tsv`; locally `validate.py` reports 0 problems and no stale rows.
+The `frontier` job wanted the PR body's first line to be `Claim: <id>`; body corrected.

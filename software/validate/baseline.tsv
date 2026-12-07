@@ -11,7 +11,5 @@ inventory/concepts/dancing-links.toml	concept-ref	relations[4] requires 'doubly-
 inventory/concepts/exact-cover-problem.toml	concept-ref	relations[0] generalises 'perfect-matching-problem' has no concept record
 inventory/concepts/fullswap.toml	concept-ref	relations[0] specialises 'involution' has no concept record
 inventory/concepts/mcc-problem.toml	concept-ref	relations[1] generalises 'set-cover-problem' has no concept record
-inventory/concepts/xcc-problem.toml	concept-ref	relations[2] generalises 'constraint-satisfaction-problem' has no concept record
 inventory/units/pf3a/7.2.1.3.toml	concept-ref	uses 'multiset-permutation' has no concept record
 inventory/units/pf3b/7.2.1.4.toml	concept-ref	uses 'multiset-permutation' has no concept record
-inventory/units/pf5c/7.2.2.1.toml	concept-ref	uses 'constraint-satisfaction-problem' has no concept record
