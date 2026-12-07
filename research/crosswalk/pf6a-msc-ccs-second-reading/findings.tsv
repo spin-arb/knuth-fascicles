@@ -1,0 +1,7 @@
+kind	subject	statement	standing	evidence
+observation	pf6a MSC2020/ACM CCS facets	85 of 85 codes exist with the quoted label or CCS path; every CCS id is a skos:narrower chain	observed	data/check-a.tsv; MSC_2020.csv sha256 f7c88935…d3c78c; CCS 2012 SKOS sha256 49f79117…dc045
+observation	pf6a concepts	all 30 concepts found on a located pf6a draft page	observed	data/verdicts.tsv page column; fasc6a.ps.gz sha256 a2004921…634cbf
+correction	satisfiability-problem	MSC 68R07 exactMatch -> broadMatch (MSC vocabulary rule; 68R07 is wider than the decision problem)	provisional	data/verdicts.tsv; inventory/vocabularies/msc2020/README.md
+correction	sat-threshold	MSC 68Q87 closeMatch -> broadMatch (the class is all of probability in computer science)	provisional	data/verdicts.tsv
+correction	conflict-driven-clause-learning	MSC 68R07 relatedMatch -> broadMatch (a family of SAT solvers, consistent with dpll-procedure and Algorithm C)	provisional	data/verdicts.tsv; pf6a p.62
+observation	pf6a MSC2020/ACM CCS facets	82 agreeing facets raised to observed; 23 of them carry a note in data/verdicts.tsv	observed	data/verdicts.tsv; data/check-a-after.tsv

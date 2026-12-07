@@ -1,0 +1,86 @@
+concept	scheme	code	match	check_a	page	verdict	new_match	note
+algorithm-7-2-2-2a	msc2020	68R07	broadMatch	ok	pf6a:p28	agree		
+algorithm-7-2-2-2a	msc2020	68W40	relatedMatch	ok	pf6a:p28	agree-note		secondary: the section compares A's running time with B's and D's (pp.34-35) but proves no general analysis of A
+algorithm-7-2-2-2a	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	ok	pf6a:p28	agree-note		CCS's only SAT-solving concept sits under Hardware validation; Knuth's treatment is general, but the concept's own label names SAT solving, so the placement stands
+algorithm-7-2-2-2a	acm-ccs-2012	10003752.10003809.10011254.10011255	broadMatch	ok	pf6a:p28	agree		
+algorithm-7-2-2-2b	msc2020	68R07	broadMatch	ok	pf6a:p31	agree		
+algorithm-7-2-2-2b	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	ok	pf6a:p31	agree-note		CCS's only SAT-solving concept sits under Hardware validation; Knuth's treatment is general, but the concept's own label names SAT solving, so the placement stands
+algorithm-7-2-2-2b	acm-ccs-2012	10003752.10003809.10011254.10011255	broadMatch	ok	pf6a:p31	agree		
+algorithm-7-2-2-2c	msc2020	68R07	broadMatch	ok	pf6a:p68	agree		
+algorithm-7-2-2-2c	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	ok	pf6a:p68	agree-note		CCS's only SAT-solving concept sits under Hardware validation; Knuth's treatment is general, but the concept's own label names SAT solving, so the placement stands
+algorithm-7-2-2-2d	msc2020	68R07	broadMatch	ok	pf6a:p33	agree		
+algorithm-7-2-2-2d	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	ok	pf6a:p33	agree-note		CCS's only SAT-solving concept sits under Hardware validation; Knuth's treatment is general, but the concept's own label names SAT solving, so the placement stands
+algorithm-7-2-2-2d	acm-ccs-2012	10003752.10003809.10011254.10011255	broadMatch	ok	pf6a:p33	agree		
+algorithm-7-2-2-2i	msc2020	68R07	broadMatch	ok	pf6a:p61	agree		
+algorithm-7-2-2-2i	msc2020	68V15	relatedMatch	ok	pf6a:p61	agree		
+algorithm-7-2-2-2i	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	ok	pf6a:p61	agree-note		CCS's only SAT-solving concept sits under Hardware validation; Knuth's treatment is general, but the concept's own label names SAT solving, so the placement stands
+algorithm-7-2-2-2l	msc2020	68R07	broadMatch	ok	pf6a:p38	agree		
+algorithm-7-2-2-2l	msc2020	68T20	relatedMatch	ok	pf6a:p38	agree		
+algorithm-7-2-2-2l	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	ok	pf6a:p38	agree-note		CCS's only SAT-solving concept sits under Hardware validation; Knuth's treatment is general, but the concept's own label names SAT solving, so the placement stands
+algorithm-7-2-2-2l	acm-ccs-2012	10003752.10003809.10011254.10011255	broadMatch	ok	pf6a:p38	agree		
+algorithm-7-2-2-2x	msc2020	68R07	relatedMatch	ok	pf6a:p40	agree		
+algorithm-7-2-2-2x	msc2020	68T20	relatedMatch	ok	pf6a:p40	agree		
+algorithm-7-2-2-2x	acm-ccs-2012	10010583.10010717.10010721.10010727	relatedMatch	ok	pf6a:p40	agree-note		CCS's only SAT-solving concept sits under Hardware validation; Knuth's treatment is general, but the concept's own label names SAT solving, so the placement stands
+algorithm-7-2-2-2x	acm-ccs-2012	10010147.10010178.10010205.10010206	relatedMatch	ok	pf6a:p40	agree		
+algorithm-7-2-2-2y	msc2020	68R07	relatedMatch	ok	pf6a:p46	agree		
+algorithm-7-2-2-2y	acm-ccs-2012	10010147.10010178.10010205.10010206	relatedMatch	ok	pf6a:p46	agree		
+autarky	msc2020	68R07	relatedMatch	ok	pf6a:p44	agree-note		under-strength rather than wrong: 68R07 is the subject class of SAT solving and contains this SAT-only notion, so broadMatch would also fit
+autarky	msc2020	03B05	relatedMatch	ok	pf6a:p44	agree		
+clause-learning	msc2020	68R07	relatedMatch	ok	pf6a:p63	agree-note		under-strength rather than wrong: 68R07 is the subject class of SAT solving and contains this SAT-only notion, so broadMatch would also fit
+clause-learning	msc2020	68V15	relatedMatch	ok	pf6a:p63	agree		
+clause-learning	acm-ccs-2012	10010583.10010717.10010721.10010727	relatedMatch	ok	pf6a:p63	agree-note		CCS's only SAT-solving concept sits under Hardware validation; Knuth's treatment is general, but the concept's own label names SAT solving, so the placement stands
+clause-purging	msc2020	68R07	relatedMatch	ok	pf6a:p71	agree		
+clause-purging	acm-ccs-2012	10010583.10010717.10010721.10010727	relatedMatch	ok	pf6a:p71	agree-note		CCS's only SAT-solving concept sits under Hardware validation; Knuth's treatment is general, but the concept's own label names SAT solving, so the placement stands
+conflict-driven-clause-learning	msc2020	68R07	relatedMatch	ok	pf6a:p62	disagree	broadMatch	CDCL is a family of SAT solvers (p.62), as DPLL is; dpll-procedure and Algorithm C carry broadMatch to 68R07 and this record's own CCS SAT facet is broadMatch, so relatedMatch understates it
+conflict-driven-clause-learning	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	ok	pf6a:p62	agree-note		CCS's only SAT-solving concept sits under Hardware validation; Knuth's treatment is general, but the concept's own label names SAT solving, so the placement stands
+dpll-procedure	msc2020	68R07	broadMatch	ok	pf6a:p32	agree		
+dpll-procedure	msc2020	68T20	relatedMatch	ok	pf6a:p32	agree		
+dpll-procedure	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	ok	pf6a:p32	agree-note		CCS's only SAT-solving concept sits under Hardware validation; Knuth's treatment is general, but the concept's own label names SAT solving, so the placement stands
+dpll-procedure	acm-ccs-2012	10003752.10003809.10011254.10011255	broadMatch	ok	pf6a:p32	agree		
+lemma-7-2-2-2b	msc2020	03F20	broadMatch	ok	pf6a:p58	agree		
+lemma-7-2-2-2b	acm-ccs-2012	10003752.10003777.10003785	broadMatch	ok	pf6a:p58	agree		
+literal-block-distance	msc2020	68R07	relatedMatch	ok	pf6a:p72	agree		
+lookahead-sat-solving	msc2020	68R07	relatedMatch	ok	pf6a:p40	agree		
+lookahead-sat-solving	msc2020	68T20	broadMatch	ok	pf6a:p40	agree		
+lookahead-sat-solving	acm-ccs-2012	10010147.10010178.10010205.10010206	relatedMatch	ok	pf6a:p40	agree		
+pure-literal	msc2020	68R07	relatedMatch	ok	pf6a:p29	agree-note		under-strength rather than wrong: 68R07 is the subject class of SAT solving and contains this SAT-only notion, so broadMatch would also fit
+random-k-sat	msc2020	68Q87	broadMatch	ok	pf6a:p47	agree		
+random-k-sat	msc2020	60C05	relatedMatch	ok	pf6a:p47	agree		
+random-k-sat	msc2020	68R07	relatedMatch	ok	pf6a:p47	agree		
+random-k-sat	acm-ccs-2012	10003752.10010061	broadMatch	ok	pf6a:p47	agree		
+resolution-refutation	msc2020	03F20	broadMatch	ok	pf6a:p54	agree		
+resolution-refutation	msc2020	68V15	relatedMatch	ok	pf6a:p54	agree		
+resolution-refutation	acm-ccs-2012	10003752.10003777.10003785	broadMatch	ok	pf6a:p54	agree		
+resolution-rule	msc2020	03B35	relatedMatch	ok	pf6a:p54	agree		
+resolution-rule	msc2020	68V15	broadMatch	ok	pf6a:p54	agree		
+resolution-rule	msc2020	03B05	relatedMatch	ok	pf6a:p54	agree		
+resolution-rule	acm-ccs-2012	10003752.10003790.10003794	broadMatch	ok	pf6a:p54	agree		
+resolution-rule	acm-ccs-2012	10010147.10010148.10010149.10010159	relatedMatch	ok	pf6a:p54	agree		
+rup-certificate	msc2020	03F20	relatedMatch	ok	pf6a:p71	agree		
+rup-certificate	msc2020	68R07	relatedMatch	ok	pf6a:p71	agree		
+rup-certificate	acm-ccs-2012	10003752.10003777.10003785	relatedMatch	ok	pf6a:p71	agree		
+sat-restarts	msc2020	68R07	relatedMatch	ok	pf6a:p75	agree		
+sat-restarts	acm-ccs-2012	10010583.10010717.10010721.10010727	relatedMatch	ok	pf6a:p75	agree-note		CCS's only SAT-solving concept sits under Hardware validation; Knuth's treatment is general, but the concept's own label names SAT solving, so the placement stands
+sat-threshold	msc2020	68Q87	closeMatch	ok	pf6a:p50	disagree	broadMatch	closeMatch claims near coextension, but 68Q87 is the whole of probability in computer science, of which phase transitions are one listed topic; the k-SAT threshold of pp.50-52 is a special case
+sat-threshold	msc2020	60C05	relatedMatch	ok	pf6a:p50	agree		
+sat-threshold	acm-ccs-2012	10003752.10010061	broadMatch	ok	pf6a:p50	agree		
+satisfiability-problem	msc2020	68R07	exactMatch	exactMatch to msc2020	pf6a:p28	disagree	broadMatch	exactMatch breaks the MSC vocabulary rule (a concept is narrower than its subject class); 68R07 covers all computational aspects of satisfiability, wider than the decision problem of p.28
+satisfiability-problem	msc2020	03B05	relatedMatch	ok	pf6a:p28	agree		
+satisfiability-problem	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	ok	pf6a:p28	agree-note		CCS's only SAT-solving concept sits under Hardware validation; Knuth's treatment is general, but the concept's own label names SAT solving, so the placement stands
+satisfiability-problem	acm-ccs-2012	10003752.10003790.10003794	broadMatch	ok	pf6a:p28	agree-note		SAT is one problem of automated reasoning; broadMatch fits
+theorem-7-2-2-2b	msc2020	03F20	broadMatch	ok	pf6a:p59	agree		
+theorem-7-2-2-2b	msc2020	05C70	relatedMatch	ok	pf6a:p59	agree-note		the restricted pigeonhole axioms of p.58 take one variable per edge of a bipartite expander and say each pigeon gets an edge and no hole two: a matching statement, so relatedMatch fits; expanders themselves are 05C48, which no facet uses
+theorem-7-2-2-2b	acm-ccs-2012	10003752.10003777.10003785	broadMatch	ok	pf6a:p59	agree		
+theorem-7-2-2-2c	msc2020	68Q87	broadMatch	ok	pf6a:p52	agree		
+theorem-7-2-2-2c	msc2020	60C05	relatedMatch	ok	pf6a:p52	agree		
+theorem-7-2-2-2c	msc2020	05C80	relatedMatch	ok	pf6a:p52	agree-note		the proof of p.52 runs through the implication digraph of a random 2SAT instance, a random digraph, so relatedMatch fits
+theorem-7-2-2-2g	msc2020	68R07	relatedMatch	ok	pf6a:p70	agree		
+theorem-7-2-2-2g	msc2020	03F20	relatedMatch	ok	pf6a:p70	agree		
+theorem-7-2-2-2g	acm-ccs-2012	10003752.10003777.10003785	relatedMatch	ok	pf6a:p70	agree		
+theorem-7-2-2-2r	msc2020	03F20	broadMatch	ok	pf6a:p56	agree		
+theorem-7-2-2-2r	acm-ccs-2012	10003752.10003777.10003785	broadMatch	ok	pf6a:p56	agree		
+unit-propagation	msc2020	68R07	relatedMatch	ok	pf6a:p31	agree-note		under-strength rather than wrong: 68R07 is the subject class of SAT solving and contains this SAT-only notion, so broadMatch would also fit
+unit-propagation	acm-ccs-2012	10010583.10010717.10010721.10010727	relatedMatch	ok	pf6a:p31	agree-note		CCS's only SAT-solving concept sits under Hardware validation; Knuth's treatment is general, but the concept's own label names SAT solving, so the placement stands
+watched-literals	msc2020	68P05	broadMatch	ok	pf6a:p31	agree		
+watched-literals	msc2020	68R07	relatedMatch	ok	pf6a:p31	agree		
+watched-literals	acm-ccs-2012	10010583.10010717.10010721.10010727	relatedMatch	ok	pf6a:p31	agree-note		CCS's only SAT-solving concept sits under Hardware validation; Knuth's treatment is general, but the concept's own label names SAT solving, so the placement stands

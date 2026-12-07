@@ -1,0 +1,86 @@
+concept	scheme	code	match	standing	check_a	authority_label	scope
+algorithm-7-2-2-2a	msc2020	68R07	broadMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+algorithm-7-2-2-2a	msc2020	68W40	relatedMatch	observed	ok	Analysis of algorithms	Analysis of algorithms [See also 68Q25]
+algorithm-7-2-2-2a	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	observed	ok	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving	narrower: 
+algorithm-7-2-2-2a	acm-ccs-2012	10003752.10003809.10011254.10011255	broadMatch	observed	ok	Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking	narrower: 
+algorithm-7-2-2-2b	msc2020	68R07	broadMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+algorithm-7-2-2-2b	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	observed	ok	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving	narrower: 
+algorithm-7-2-2-2b	acm-ccs-2012	10003752.10003809.10011254.10011255	broadMatch	observed	ok	Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking	narrower: 
+algorithm-7-2-2-2c	msc2020	68R07	broadMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+algorithm-7-2-2-2c	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	observed	ok	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving	narrower: 
+algorithm-7-2-2-2d	msc2020	68R07	broadMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+algorithm-7-2-2-2d	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	observed	ok	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving	narrower: 
+algorithm-7-2-2-2d	acm-ccs-2012	10003752.10003809.10011254.10011255	broadMatch	observed	ok	Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking	narrower: 
+algorithm-7-2-2-2i	msc2020	68R07	broadMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+algorithm-7-2-2-2i	msc2020	68V15	relatedMatch	observed	ok	Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)	Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.) [See also 03B35]
+algorithm-7-2-2-2i	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	observed	ok	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving	narrower: 
+algorithm-7-2-2-2l	msc2020	68R07	broadMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+algorithm-7-2-2-2l	msc2020	68T20	relatedMatch	observed	ok	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+algorithm-7-2-2-2l	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	observed	ok	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving	narrower: 
+algorithm-7-2-2-2l	acm-ccs-2012	10003752.10003809.10011254.10011255	broadMatch	observed	ok	Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking	narrower: 
+algorithm-7-2-2-2x	msc2020	68R07	relatedMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+algorithm-7-2-2-2x	msc2020	68T20	relatedMatch	observed	ok	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+algorithm-7-2-2-2x	acm-ccs-2012	10010583.10010717.10010721.10010727	relatedMatch	observed	ok	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving	narrower: 
+algorithm-7-2-2-2x	acm-ccs-2012	10010147.10010178.10010205.10010206	relatedMatch	observed	ok	Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction	narrower: 
+algorithm-7-2-2-2y	msc2020	68R07	relatedMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+algorithm-7-2-2-2y	acm-ccs-2012	10010147.10010178.10010205.10010206	relatedMatch	observed	ok	Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction	narrower: 
+autarky	msc2020	68R07	relatedMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+autarky	msc2020	03B05	relatedMatch	observed	ok	Classical propositional logic	Classical propositional logic
+clause-learning	msc2020	68R07	relatedMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+clause-learning	msc2020	68V15	relatedMatch	observed	ok	Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)	Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.) [See also 03B35]
+clause-learning	acm-ccs-2012	10010583.10010717.10010721.10010727	relatedMatch	observed	ok	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving	narrower: 
+clause-purging	msc2020	68R07	relatedMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+clause-purging	acm-ccs-2012	10010583.10010717.10010721.10010727	relatedMatch	observed	ok	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving	narrower: 
+conflict-driven-clause-learning	msc2020	68R07	broadMatch	provisional	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+conflict-driven-clause-learning	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	observed	ok	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving	narrower: 
+dpll-procedure	msc2020	68R07	broadMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+dpll-procedure	msc2020	68T20	relatedMatch	observed	ok	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+dpll-procedure	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	observed	ok	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving	narrower: 
+dpll-procedure	acm-ccs-2012	10003752.10003809.10011254.10011255	broadMatch	observed	ok	Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking	narrower: 
+lemma-7-2-2-2b	msc2020	03F20	broadMatch	observed	ok	Complexity of proofs	Complexity of proofs
+lemma-7-2-2-2b	acm-ccs-2012	10003752.10003777.10003785	broadMatch	observed	ok	Theory of computation → Computational complexity and cryptography → Proof complexity	narrower: 
+literal-block-distance	msc2020	68R07	relatedMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+lookahead-sat-solving	msc2020	68R07	relatedMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+lookahead-sat-solving	msc2020	68T20	broadMatch	observed	ok	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+lookahead-sat-solving	acm-ccs-2012	10010147.10010178.10010205.10010206	relatedMatch	observed	ok	Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction	narrower: 
+pure-literal	msc2020	68R07	relatedMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+random-k-sat	msc2020	68Q87	broadMatch	observed	ok	Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)	Probability in computer science (algorithm analysis, random structures, phase transitions, etc.) [See also 68W20, 68W40]
+random-k-sat	msc2020	60C05	relatedMatch	observed	ok	Combinatorial probability	Combinatorial probability
+random-k-sat	msc2020	68R07	relatedMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+random-k-sat	acm-ccs-2012	10003752.10010061	broadMatch	observed	ok	Theory of computation → Randomness, geometry and discrete structures	narrower: Computational geometry; Error-correcting codes; Expander graphs and randomness extractors; Generating random combinatorial structures; Pseudorandomness and derandomization; Random network models; Random projections and metric embeddings; Random search heuristics; Random walks and Markov chains
+resolution-refutation	msc2020	03F20	broadMatch	observed	ok	Complexity of proofs	Complexity of proofs
+resolution-refutation	msc2020	68V15	relatedMatch	observed	ok	Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)	Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.) [See also 03B35]
+resolution-refutation	acm-ccs-2012	10003752.10003777.10003785	broadMatch	observed	ok	Theory of computation → Computational complexity and cryptography → Proof complexity	narrower: 
+resolution-rule	msc2020	03B35	relatedMatch	observed	ok	Mechanization of proofs and logical operations	Mechanization of proofs and logical operations [See also 68V15]
+resolution-rule	msc2020	68V15	broadMatch	observed	ok	Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)	Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.) [See also 03B35]
+resolution-rule	msc2020	03B05	relatedMatch	observed	ok	Classical propositional logic	Classical propositional logic
+resolution-rule	acm-ccs-2012	10003752.10003790.10003794	broadMatch	observed	ok	Theory of computation → Logic → Automated reasoning	narrower: 
+resolution-rule	acm-ccs-2012	10010147.10010148.10010149.10010159	relatedMatch	observed	ok	Computing methodologies → Symbolic and algebraic manipulation → Symbolic and algebraic algorithms → Theorem proving algorithms	narrower: 
+rup-certificate	msc2020	03F20	relatedMatch	observed	ok	Complexity of proofs	Complexity of proofs
+rup-certificate	msc2020	68R07	relatedMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+rup-certificate	acm-ccs-2012	10003752.10003777.10003785	relatedMatch	observed	ok	Theory of computation → Computational complexity and cryptography → Proof complexity	narrower: 
+sat-restarts	msc2020	68R07	relatedMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+sat-restarts	acm-ccs-2012	10010583.10010717.10010721.10010727	relatedMatch	observed	ok	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving	narrower: 
+sat-threshold	msc2020	68Q87	broadMatch	provisional	ok	Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)	Probability in computer science (algorithm analysis, random structures, phase transitions, etc.) [See also 68W20, 68W40]
+sat-threshold	msc2020	60C05	relatedMatch	observed	ok	Combinatorial probability	Combinatorial probability
+sat-threshold	acm-ccs-2012	10003752.10010061	broadMatch	observed	ok	Theory of computation → Randomness, geometry and discrete structures	narrower: Computational geometry; Error-correcting codes; Expander graphs and randomness extractors; Generating random combinatorial structures; Pseudorandomness and derandomization; Random network models; Random projections and metric embeddings; Random search heuristics; Random walks and Markov chains
+satisfiability-problem	msc2020	68R07	broadMatch	provisional	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+satisfiability-problem	msc2020	03B05	relatedMatch	observed	ok	Classical propositional logic	Classical propositional logic
+satisfiability-problem	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	observed	ok	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving	narrower: 
+satisfiability-problem	acm-ccs-2012	10003752.10003790.10003794	broadMatch	observed	ok	Theory of computation → Logic → Automated reasoning	narrower: 
+theorem-7-2-2-2b	msc2020	03F20	broadMatch	observed	ok	Complexity of proofs	Complexity of proofs
+theorem-7-2-2-2b	msc2020	05C70	relatedMatch	observed	ok	Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)	Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)
+theorem-7-2-2-2b	acm-ccs-2012	10003752.10003777.10003785	broadMatch	observed	ok	Theory of computation → Computational complexity and cryptography → Proof complexity	narrower: 
+theorem-7-2-2-2c	msc2020	68Q87	broadMatch	observed	ok	Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)	Probability in computer science (algorithm analysis, random structures, phase transitions, etc.) [See also 68W20, 68W40]
+theorem-7-2-2-2c	msc2020	60C05	relatedMatch	observed	ok	Combinatorial probability	Combinatorial probability
+theorem-7-2-2-2c	msc2020	05C80	relatedMatch	observed	ok	Random graphs (graph-theoretic aspects)	Random graphs (graph-theoretic aspects) [See also 60B20]
+theorem-7-2-2-2g	msc2020	68R07	relatedMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+theorem-7-2-2-2g	msc2020	03F20	relatedMatch	observed	ok	Complexity of proofs	Complexity of proofs
+theorem-7-2-2-2g	acm-ccs-2012	10003752.10003777.10003785	relatedMatch	observed	ok	Theory of computation → Computational complexity and cryptography → Proof complexity	narrower: 
+theorem-7-2-2-2r	msc2020	03F20	broadMatch	observed	ok	Complexity of proofs	Complexity of proofs
+theorem-7-2-2-2r	acm-ccs-2012	10003752.10003777.10003785	broadMatch	observed	ok	Theory of computation → Computational complexity and cryptography → Proof complexity	narrower: 
+unit-propagation	msc2020	68R07	relatedMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+unit-propagation	acm-ccs-2012	10010583.10010717.10010721.10010727	relatedMatch	observed	ok	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving	narrower: 
+watched-literals	msc2020	68P05	broadMatch	observed	ok	Data structures	Data structures
+watched-literals	msc2020	68R07	relatedMatch	observed	ok	Computational aspects of satisfiability	Computational aspects of satisfiability [See also 68T20]
+watched-literals	acm-ccs-2012	10010583.10010717.10010721.10010727	relatedMatch	observed	ok	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving	narrower: 

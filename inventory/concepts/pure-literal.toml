@@ -15,6 +15,6 @@ relations = [
   { rel = "specialises", to = "autarky", standing = "observed", evidence = "pf6a p.44 (sources/registry.tsv:fasc6a.ps.gz)" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "observed", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p29, match agreed" }
 ]
 merged_into = ""
