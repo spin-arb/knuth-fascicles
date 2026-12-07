@@ -82,7 +82,7 @@ Basis of the list: concept records: research/inventory/concepts-graph-traversal-
 | algorithm 7.4.1.2B | not inventoried |
 | exercise 2.3.4.2-26 | not inventoried |
 | section 5.3.1 | not inventoried |
-| section 7.2.1.6 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/works/pf4a/7.2.1.6/) |
+| section 7.2.1.6 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/works/pf4a/7.2.1.6/), v4f4 [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/works/v4f4/7.2.1.6/) |
 | section 7.3 | not inventoried |
 | theorem 2.3.4.2G | v1 [Theorem G](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/works/v1/2.3.4.2/#thm-G) in §2.3.4.2 |
 

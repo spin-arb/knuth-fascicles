@@ -152,7 +152,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | section 3.3 | not inventoried |
 | section 4.3.1 | v2 [§4.3.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/works/v2/4.3.1/) |
 | section 5.2.3 | v3 [§5.2.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/works/v3/5.2.3/) |
-| section 7 | v4f0 [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/works/v4f0/7/), v4f2 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/works/v4f2/7/), v4f3 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/works/v4f3/7/) |
+| section 7 | v4f0 [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/works/v4f0/7/), v4f2 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/works/v4f2/7/), v4f3 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/works/v4f3/7/), v4f4 [§7 Chapter 7 note (page 1)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/works/v4f4/7/) |
 | section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/works/pf0b/7.1.1/), v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/works/v4f0/7.1.1/) |
 | section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/works/pf0c/7.1.2/), v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/works/v4f0/7.1.2/) |
 | table 1.3.1-1 | not inventoried |

@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 60 investigations: their recorded findings (337), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 61 investigations: their recorded findings (342), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 60
-- **Recorded findings**: 337
-- **Tool files**: 162
+- **Investigations**: 61
+- **Recorded findings**: 342
+- **Tool files**: 166
 - **Cited by concept records**: 24
 
 ## errata-resolution
@@ -74,6 +74,7 @@ The canonical records cite the investigations that established them. Each invest
 | [v4f1-printed-units](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/research/inventory/v4f1-printed-units/) | 3 observation | 3 | – |
 | [LOG: fascicle-inventory--v4f2-printed-units](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/research/inventory/v4f2-printed-units/) | 3 observation, 1 conjecture | 3 | – |
 | [LOG: fascicle-inventory--v4f3-printed-units](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/research/inventory/v4f3-printed-units/) | 4 observation, 1 conjecture | 3 | – |
+| [LOG: fascicle-inventory--v4f4-printed-units](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/research/inventory/v4f4-printed-units/) | 4 observation, 1 conjecture | 4 | – |
 | [LOG: fascicle-inventory--v4f5-printed-units](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/research/inventory/v4f5-printed-units/) | 5 observation, 1 counterexample | 3 | – |
 | [Log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-83/research/inventory/v4f6-v4f7-printed-units/) | – | 4 | – |
 
