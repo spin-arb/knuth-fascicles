@@ -11,4 +11,4 @@ question = "Printed Volume 4A (2011): align its printed sections (7 to 7.2.1.7) 
 draws_on = ["research/inventory/v4b-printed-units/@f900b2a8542205895be0fe69daab59fb037db7c2", "inventory/errata/err4a.textxt/@f900b2a8542205895be0fe69daab59fb037db7c2"]
 checkpoint = "claude/project-thread-mqae4p"
 base = "f900b2a8542205895be0fe69daab59fb037db7c2"
-released = false
+released = true
