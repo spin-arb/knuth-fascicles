@@ -3,16 +3,17 @@ label = "Partitions of n into m parts"
 aliases = ["{n over m} (Knuth's notation for partitions into exactly m parts)"]
 type = "sequence"
 summary = """The count of partitions of n with exactly m parts, Knuth's bracket notation introduced on pf3b p.9 with its recurrence and triangle (Table 2); by conjugation it equals the count with largest part m (p.4). Algorithm 7.2.1.4H generates these partitions; Theorem 7.2.1.4E describes the typical number of parts."""
-defined_in = ["pf3b:7.2.1.4"]
+defined_in = ["v4f3:7.2.1.4", "pf3b:7.2.1.4"]
 occurs_in = []
 relations = [
   { rel = "specialises", to = "partition-function", standing = "observed", evidence = "pf3b p.9: summing over m gives p(n)" }
 ]
 facets = [
   { scheme = "oeis", code = "A008284", match = "closeMatch", standing = "observed", evidence = "oeis.org A008284 JSON (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); triangle of partitions of n with greatest part k (equal by conjugation, pf3b p.4); the entry cites Section 7.2.1.4" },
-  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" },
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, broadMatch confirmed" },
   { scheme = "wikidata", code = "Q1082910", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'integer partition' (decomposition of an integer as a sum of positive integers), enwiki sitelink en:Integer_partition, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: the count of partitions of n with exactly m parts" },
-  { scheme = "wikipedia", code = "en:Integer_partition", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: the count of partitions of n with exactly m parts" }
+  { scheme = "wikipedia", code = "en:Integer_partition", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: the count of partitions of n with exactly m parts" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003632", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a counting function; match strength is a classification judgement" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

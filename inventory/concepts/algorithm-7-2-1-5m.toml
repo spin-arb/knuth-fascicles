@@ -3,13 +3,14 @@ label = "Algorithm 7.2.1.5M (Multipartitions in decreasing lexicographic order)"
 aliases = []
 type = "algorithm"
 summary = """Visits all partitions of a multiset {n_1*1,...,n_m*m} with a stack of (component, unpartitioned amount, current part) triples and frame pointers, repeatedly subtracting the largest permissible part and backtracking (pf3b pp.39-40, steps M1-M6)."""
-defined_in = ["pf3b:7.2.1.5"]
+defined_in = ["v4f3:7.2.1.5:alg-M", "v4f3:7.2.1.5", "pf3b:7.2.1.5"]
 occurs_in = []
 relations = [
   { rel = "requires", to = "multiset-partition", standing = "observed", evidence = "pf3b p.39" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics in computer science' covers it, broadMatch confirmed" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003628", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a generation algorithm for multiset partitions; match strength is a classification judgement" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

@@ -1,0 +1,33 @@
+concept	ccs_id	match	reason
+algorithm-7-2-1-3l	10002950.10003624.10003625.10003628	broadMatch	a generation algorithm for combinations
+algorithm-7-2-1-3t	10002950.10003624.10003625.10003628	broadMatch	a generation algorithm for combinations
+algorithm-7-2-1-3f	10002950.10003624.10003625.10003628	broadMatch	a subset-generation algorithm
+algorithm-7-2-1-3f	10002950.10003624.10003625.10003630	relatedMatch	the rucksack (knapsack) setting
+algorithm-7-2-1-3r	10002950.10003624.10003625.10003628	broadMatch	a generation algorithm for combinations
+algorithm-7-2-1-3c	10002950.10003624.10003625.10003628	broadMatch	a generation algorithm for combinations
+algorithm-7-2-1-4p	10002950.10003624.10003625.10003628	broadMatch	a generation algorithm for partitions
+algorithm-7-2-1-4h	10002950.10003624.10003625.10003628	broadMatch	a generation algorithm for partitions
+algorithm-7-2-1-5h	10002950.10003624.10003625.10003628	broadMatch	a generation algorithm for set partitions
+algorithm-7-2-1-5m	10002950.10003624.10003625.10003628	broadMatch	a generation algorithm for multiset partitions
+theorem-7-2-1-3l	10002950.10003624.10003625.10003627	broadMatch	the rank of a combination
+theorem-7-2-1-3n	10002950.10003624.10003625.10003632	broadMatch	an exact count of listings
+theorem-7-2-1-3p	10002950.10003624.10003625.10003627	broadMatch	existence of interchange orders for combinations
+theorem-7-2-1-3k	10002950.10003624.10003625.10003626	broadMatch	an extremal combinatorial problem
+theorem-7-2-1-3m	10002950.10003624.10003625.10003626	broadMatch	an extremal combinatorial problem
+theorem-7-2-1-4d	10002950.10003624.10003625.10003629	broadMatch	a functional equation for a generating function
+theorem-7-2-1-4e	10002950.10003624.10003625.10003632	broadMatch	asymptotic enumeration of partitions by number of parts
+theorem-7-2-1-4c	10002950.10003624.10003625.10003632	broadMatch	a count of bounded partitions
+theorem-7-2-1-4h	10003752.10003809	broadMatch	a running-time bound for an algorithm
+combination	10002950.10003624.10003625.10003627	broadMatch	combinations are the class's own subject; the class also covers permutations
+multiset-combination	10002950.10003624.10003625.10003627	broadMatch	combinations of a multiset
+combinatorial-number-system	10002950.10003624.10003625.10003627	relatedMatch	ranks combinations
+revolving-door-gray-code	10002950.10003624.10003625.10003627	broadMatch	an ordering of combinations
+near-perfect-combination-scheme	10002950.10003624.10003625.10003627	broadMatch	orderings of combinations
+chases-sequence	10002950.10003624.10003625.10003627	broadMatch	an ordering of combinations
+binomial-tree	10002950.10003624.10003633.10003634	broadMatch	a family of rooted trees
+partition-into-m-parts	10002950.10003624.10003625.10003632	broadMatch	a counting function
+partition-function	10002950.10003624.10003625.10003632	broadMatch	a counting function
+pentagonal-number-theorem	10002950.10003624.10003625.10003629	broadMatch	an identity for a generating function
+bell-number	10002950.10003624.10003625.10003632	broadMatch	a counting sequence
+stirling-subset-number	10002950.10003624.10003625.10003632	broadMatch	a counting array
+restricted-growth-string	10002950.10003624.10003625.10003631	relatedMatch	a family of words encoding set partitions

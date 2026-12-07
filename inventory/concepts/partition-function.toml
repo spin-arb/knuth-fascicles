@@ -3,7 +3,7 @@ label = "Partition numbers p(n)"
 aliases = ["p(n)", "partition function (number theory)"]
 type = "sequence"
 summary = """The number of partitions of n, with Euler's generating function P(z) = prod 1/(1-z^k) (pf3b p.5), the pentagonal recurrence (20) (p.6), growth of order A^sqrt(n)/n, Dedekind's functional equation (Theorem 7.2.1.4D) and the Hardy-Ramanujan-Rademacher convergent series (p.8); p(100) = 190,569,292 (p.9)."""
-defined_in = ["pf3b:7.2.1.4"]
+defined_in = ["v4f3:7.2.1.4", "pf3b:7.2.1.4"]
 occurs_in = ["pf3b:7.2.1.5"]
 relations = [
   { rel = "requires", to = "pentagonal-number-theorem", standing = "observed", evidence = "pf3b p.6: the recurrence (20) for p(n) follows from Euler's identity (18)" }
@@ -13,7 +13,8 @@ facets = [
   { scheme = "wikidata", code = "Q15846551", match = "exactMatch", standing = "observed", evidence = "Wikidata SPARQL (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); item 'partition function', number of partitions of an integer, with OEIS ID (P829) A000041" },
   { scheme = "wikipedia", code = "en:Partition_function_(number_theory)", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink of the Wikidata item (Wikidata SPARQL, research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); same function" },
   { scheme = "msc2020", code = "11P82", match = "broadMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; label names the analytic theory of partitions" },
-  { scheme = "msc2020", code = "05A17", match = "relatedMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+  { scheme = "msc2020", code = "05A17", match = "relatedMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, relatedMatch confirmed" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003632", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a counting function; match strength is a classification judgement" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

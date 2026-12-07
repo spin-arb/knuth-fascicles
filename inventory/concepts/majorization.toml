@@ -3,7 +3,7 @@ label = "Majorization of partitions"
 aliases = ["dominance order", "alpha majorizes beta", "alpha >= beta (majorization)"]
 type = "mathematical-object"
 summary = """The partial order on partitions of n in which alpha majorizes beta when every prefix sum of alpha is at least the corresponding prefix sum of beta; it forms a lattice (Fig. 32 draws it for n = 12) and underlies the Gale-Ryser and Muirhead theorems. In pf3b it is introduced and developed entirely in exercises 54-58 and their answers (pp.22-24, 59-62)."""
-defined_in = ["pf3b:7.2.1.4"]
+defined_in = ["v4f3:7.2.1.4", "pf3b:7.2.1.4"]
 occurs_in = ["pf3b:7.2.1.4:ex-54", "pf3b:7.2.1.4:ex-55", "pf3b:7.2.1.4:ex-56", "pf3b:7.2.1.4:ex-57", "pf3b:7.2.1.4:ex-58", "pf3b:7.2.1.4:ex-63", "pf3b:7.2.1.4:fig-32"]
 relations = [
   { rel = "requires", to = "integer-partition", standing = "observed", evidence = "pf3b p.22, exercise 54: defined on partitions alpha = a1 a2 ..." },
@@ -28,8 +28,8 @@ facets = [
   { scheme = "wikidata", code = "Q1994695", match = "broadMatch", standing = "observed", evidence = "Wikidata SPARQL (research/inventory/concept-majorization/data/authority-pins.tsv): item 'majorization', a preorder on real vectors, of which the partition order is the integer case" },
   { scheme = "wikipedia", code = "en:Dominance_order", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink of Q5290288 (research/inventory/concept-majorization/data/authority-pins.tsv)" },
   { scheme = "wikipedia", code = "en:Majorization", match = "broadMatch", standing = "observed", evidence = "enwiki sitelink of Q1994695 (research/inventory/concept-majorization/data/authority-pins.tsv)" },
-  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv: code exists with this label; classification judgement" },
-  { scheme = "msc2020", code = "06A07", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv: code exists with this label; classification judgement (a lattice on partitions)" }
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "observed", evidence = "inventory/vocabularies/msc2020/codes.tsv: code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, broadMatch confirmed" },
+  { scheme = "msc2020", code = "06A07", match = "broadMatch", standing = "observed", evidence = "inventory/vocabularies/msc2020/codes.tsv: code exists with this label; classification judgement (a lattice on partitions); second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics of partially ordered sets' covers it, broadMatch confirmed" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: term:gale-ryser-theorem, term:muirhead-inequality (see pf3b 7.2.1.4.exercise-semantics.tsv)

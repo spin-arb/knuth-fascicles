@@ -3,15 +3,17 @@ label = "Algorithm 7.2.1.3F (Filling a rucksack)"
 aliases = []
 type = "algorithm"
 summary = """Visits every subset of n weighted items whose total weight fits a capacity N, exploring the binomial tree in preorder and pruning infeasible subtrees, in time proportional to the number of feasible subsets (pf3a p.7, steps F1-F4 and following). Knuth contrasts it with the classical knapsack optimisation problem, for which it is not a good method."""
-defined_in = ["pf3a:7.2.1.3"]
+defined_in = ["v4f3:7.2.1.3:alg-F", "v4f3:7.2.1.3", "pf3a:7.2.1.3"]
 occurs_in = []
 relations = [
   { rel = "implements", to = "binomial-tree", standing = "observed", evidence = "pf3a p.7: the algorithm implicitly visits nodes of T_n in preorder" }
 ]
 facets = [
   { scheme = "wikidata", code = "Q864457", match = "relatedMatch", standing = "observed", evidence = "Wikidata SPARQL (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); knapsack problem; pf3a p.7 distinguishes it from Algorithm F's all-feasible-subsets task" },
-  { scheme = "msc2020", code = "90C27", match = "relatedMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" },
-  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+  { scheme = "msc2020", code = "90C27", match = "relatedMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial optimization' covers it, relatedMatch confirmed" },
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics in computer science' covers it, broadMatch confirmed" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003628", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a subset-generation algorithm; match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003630", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial optimization' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): the rucksack (knapsack) setting; match strength is a classification judgement" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

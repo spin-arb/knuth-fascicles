@@ -3,7 +3,7 @@ label = "Euler's pentagonal number theorem"
 aliases = ["Euler's identity (18) of Section 7.2.1.4"]
 type = "theorem"
 summary = """Euler's identity that prod (1 - z^k) has only coefficients 0 and +-1, at the generalised pentagonal exponents (pf3b p.5, eq. (18)), with a Ferrers-diagram proof in exercise 5.1.1-14; it yields the recurrence (20) for p(n) (p.6)."""
-defined_in = ["pf3b:7.2.1.4"]
+defined_in = ["v4f3:7.2.1.4", "pf3b:7.2.1.4"]
 occurs_in = []
 relations = [
 
@@ -13,7 +13,8 @@ facets = [
   { scheme = "wikipedia", code = "en:Pentagonal_number_theorem", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink of the Wikidata item (Wikidata SPARQL, research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); same theorem" },
   { scheme = "oeis", code = "A010815", match = "exactMatch", standing = "observed", evidence = "oeis.org A010815 JSON (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); coefficients of prod (1-q^m), named from Euler's pentagonal theorem" },
   { scheme = "oeis", code = "A001318", match = "relatedMatch", standing = "observed", evidence = "oeis.org A001318 JSON (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); generalized pentagonal numbers; cites Section 7.2.1.4 equation (18)" },
-  { scheme = "msc2020", code = "11P84", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (partition identities)" }
+  { scheme = "msc2020", code = "11P84", match = "broadMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (partition identities); second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Partition identities; identities of Rogers-Ramanujan type' covers it, broadMatch confirmed" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003629", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Generating functions' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): an identity for a generating function; match strength is a classification judgement" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
