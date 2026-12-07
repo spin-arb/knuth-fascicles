@@ -1,0 +1,16 @@
+id = "site-find-printed-works"
+title = "Locator-search test: printed fascicle records rank before their drafts"
+kind = "build"
+zone = "striated"
+needs = ["shell"]
+priority = 1
+status = "done"
+owned_paths = ["site/tests/find.test.mjs"]
+mechanisms = ["public-site:find-test-cross-work-ties"]
+needs_louis = ""
+question = "Repair the concrete PR 77 integration obstruction: printed v4f5 unit records now tie with the pf5a/pf5c drafts on unqualified locator queries (7.2.2.1, 7.2.2.1X, Theorem 7.2.2.1E, 7.2.2.1-12, MPR), and the site's shelf order (site/kfsite/load.py work_sort_key: a volume's fascicles before drafts) puts the printed work first, while site/tests/find.test.mjs still names the draft as first. Update the expectations to the designed order, and require that the draft record is still found."
+why = "The existing public-site contribution is terminal; this is its newly evidenced narrow test dependency, caused by the first printed records for items that previously existed only in drafts. Ranking code is unchanged."
+stop_test = "Before edits: unqualified queries must expect the printed v4f5 record first and the draft record among the results; work-qualified (pf5c 7.2.2.1X), record-id and page queries keep their draft expectations unchanged. Run site/build.py and node site/tests/find.test.mjs; inventory validator. One minimal repair inside the v4f5-printed-units budget; no ranking or gate change."
+done_when = "The minimal test repair and its checks are integrated with PR 77."
+premises = ["site/kfsite/load.py", "site/assets/javascripts/find-core.js", "site/tests/find.test.mjs", "frontier/claims/public-site.toml"]
+links = ["https://github.com/spin-arb/knuth-fascicles/pull/77"]
