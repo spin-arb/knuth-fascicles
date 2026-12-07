@@ -1,0 +1,14 @@
+id = "fascicle-inventory--v4b-text-tail-pages"
+holder = "claude-code"
+instance = "c72f89a69adcf1ce"
+session = "e60b10af14cc"
+claimed_at = "2026-12-07T22:18:24+00:00"
+expires = "2026-12-08T06:18:24+00:00"
+owned_paths = ["research/inventory/v4b-text-tail-pages/", "inventory/units/v4b/7.2.2.exercises.tsv", "inventory/units/v4b/7.2.2.1.exercises.tsv", "inventory/units/v4b/7.2.2.2.exercises.tsv", "inventory/units/v4b/7.2.2.toml", "inventory/units/v4b/7.2.2.1.toml", "inventory/units/v4b/7.2.2.2.toml"]
+mechanisms = ["align:v4b:text-tails"]
+programmes = ["fascicle-inventory"]
+question = "Widen the printed pages of the v4b items after the last err4b anchor of the 7.2.2, 7.2.2.1 and 7.2.2.2 text regions to p..p+1, since each region is one page longer in print than its draft after that anchor (second reading #93)"
+draws_on = ["research/verify/v4b-printed-units-second-reader@b7c3f163fd8c3c44af3fbd74954250d59eb018f6"]
+checkpoint = "claude/project-thread-r0pc7d"
+base = "b7c3f163fd8c3c44af3fbd74954250d59eb018f6"
+released = false
