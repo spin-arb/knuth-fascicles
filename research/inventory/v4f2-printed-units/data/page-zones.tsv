@@ -1,0 +1,5 @@
+zone	draft	region	draft_pages	offset	printed_pages	anchors_exact	anchors_within_span	divergences	no_draft_item	offset_standing
+7.2.1.1:text	pf2a	text	1-39	0	1-39	18	1	0	0	observed
+7.2.1.1:answers	pf2a	answers	40-64	36	76-100	41	3	0	0	observed
+7.2.1.2:text	pf2b	text	1-37	38	39-75	16	4	0	0	observed
+7.2.1.2:answers	pf2b	answers	38-57	63	101-120	39	5	0	1	observed

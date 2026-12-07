@@ -1,0 +1,60 @@
+id = "v4f2:7.2.1.2"
+work = "v4f2"
+section = "7.2.1.2"
+title = "Generating all permutations"
+parent = "v4f2:7.2.1"
+pages = "39-75"  # text and exercises; draft pf2b folios 1-37 +38 (observed offset; research/inventory/v4f2-printed-units/data/page-zones.tsv)
+exercise_pages = "64-75"  # provisional
+answer_pages = "101-121"  # provisional; draft answers end on folio 57 (+63 = 120); err4f2.textxt:157 places the renumbered answer 113 on pp.120 and 121
+editions = ["v4f2 printed fascicle 2005 (err4f2 page keys; errata to 2010)"]
+incorporated_into = "v4a:7.2.1.2"  # provisional; Fascicles 0-4 became Volume 4A (2011); err4f2 rows mark changes 'Volume 4A only'
+draft_predecessor = "pf2b:7.2.1.2"  # alignment: research/inventory/v4f2-printed-units/data/item-alignment.tsv
+subsections = [
+  { title = "Adjacent interchanges", page = "40", level = 1, standing = "provisional", evidence = "draft pf2b p.2; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { title = "Alphametics", page = "44", level = 1, standing = "provisional", evidence = "draft pf2b p.6; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { title = "A general framework", page = "46", level = 1, standing = "provisional", evidence = "draft pf2b p.8; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { title = "Using the general framework", page = "48", level = 1, standing = "provisional", evidence = "draft pf2b p.10; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { title = "Bypassing unwanted blocks", page = "51", level = 1, standing = "provisional", evidence = "draft pf2b p.13; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { title = "*Dual methods (starred)", page = "55", level = 1, standing = "provisional", evidence = "draft pf2b p.17; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { title = "*Ehrlich's swap method (starred)", page = "57", level = 1, standing = "provisional", evidence = "draft pf2b p.19; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { title = "*Using fewer generators (starred)", page = "58", level = 1, standing = "provisional", evidence = "draft pf2b p.20; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { title = "Faster, faster", page = "59", level = 1, standing = "provisional", evidence = "draft pf2b p.21; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { title = "Topological sorting", page = "62", level = 1, standing = "provisional", evidence = "draft pf2b p.24; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { title = "Think twice before you permute", page = "64", level = 1, standing = "provisional", evidence = "draft pf2b p.26; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { title = "Exercises", page = "64", level = 1, standing = "provisional", evidence = "draft pf2b p.26; zone offset +38 (observed zone 7.2.1.2:text)" },
+]
+algorithms = [
+  { id = "v4f2:7.2.1.2:alg-L", label = "Algorithm L (Lexicographic permutation generation)", page = "39", steps = "L1, L2, L3, L4", standing = "observed", evidence = "draft pf2b:7.2.1.2:alg-L p.1; errata err4f2.textxt:45" },
+  { id = "v4f2:7.2.1.2:alg-P", label = "Algorithm P (Plain changes)", page = "42", steps = "P1, P2, P3, P4, P5, P6, P7", standing = "provisional", evidence = "draft pf2b:7.2.1.2:alg-P p.4; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { id = "v4f2:7.2.1.2:alg-T", label = "Algorithm T (Plain change transitions)", page = "43", steps = "T1, T2, T3, T4, T5", standing = "observed", evidence = "draft pf2b:7.2.1.2:alg-T p.5; errata err4f2.textxt:48" },
+  { id = "v4f2:7.2.1.2:alg-G", label = "Algorithm G (General permutation generator)", page = "49", steps = "G1, G2, G3, G4", standing = "observed", evidence = "draft pf2b:7.2.1.2:alg-G p.11; errata err4f2.textxt:49, err4f2.textxt:50" },
+  { id = "v4f2:7.2.1.2:alg-X", label = "Algorithm X (Lexicographic permutations with restricted prefixes)", page = "54", steps = "X1, X2, X3, X4, X5, X6", standing = "provisional", evidence = "draft pf2b:7.2.1.2:alg-X p.16; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { id = "v4f2:7.2.1.2:alg-H", label = "Algorithm H (Dual permutation generator)", page = "55", steps = "H1, H2, H3, H4", standing = "provisional", evidence = "draft pf2b:7.2.1.2:alg-H p.17; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { id = "v4f2:7.2.1.2:alg-C", label = "Algorithm C (Permutation generation by cyclic shifts)", page = "56", steps = "C1, C2, C3, C4", standing = "provisional", evidence = "draft pf2b:7.2.1.2:alg-C p.18; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { id = "v4f2:7.2.1.2:alg-E", label = "Algorithm E (Ehrlich swaps)", page = "57", steps = "E1, E2, E3, E4, E5", standing = "observed", evidence = "draft pf2b:7.2.1.2:alg-E p.19; errata err4f2.textxt:52, err4f2.textxt:53" },
+  { id = "v4f2:7.2.1.2:alg-V", label = "Algorithm V (All topological sorts)", page = "63", steps = "V1, V2, V3, V4, V5", standing = "observed", evidence = "draft pf2b:7.2.1.2:alg-V p.25; errata err4f2.textxt:56" },
+]
+theorems = [
+  { id = "v4f2:7.2.1.2:lemma-S", label = "Lemma S", page = "47", standing = "provisional", evidence = "draft pf2b:7.2.1.2:lemma-S p.9; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { id = "v4f2:7.2.1.2:thm-R", label = "Theorem R", page = "58", standing = "provisional", evidence = "draft pf2b:7.2.1.2:thm-R p.20; zone offset +38 (observed zone 7.2.1.2:text)" },
+]
+programs = []
+figures = [
+  { id = "v4f2:7.2.1.2:fig-18", page = "43", standing = "provisional", evidence = "draft pf2b:7.2.1.2:fig-18 p.5; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { id = "v4f2:7.2.1.2:fig-19", page = "49", standing = "provisional", evidence = "draft pf2b:7.2.1.2:fig-19 p.11; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { id = "v4f2:7.2.1.2:fig-20", page = "52", standing = "provisional", evidence = "draft pf2b:7.2.1.2:fig-20 p.14; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { id = "v4f2:7.2.1.2:fig-21", page = "54", standing = "provisional", evidence = "draft pf2b:7.2.1.2:fig-21 p.16; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { id = "v4f2:7.2.1.2:fig-22", page = "59", standing = "provisional", evidence = "draft pf2b:7.2.1.2:fig-22 p.21; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { id = "v4f2:7.2.1.2:fig-23", page = "69", standing = "provisional", evidence = "draft pf2b:7.2.1.2:fig-23 p.31; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { id = "v4f2:7.2.1.2:fig-24", page = "70", standing = "provisional", evidence = "draft pf2b:7.2.1.2:fig-24 p.32; zone offset +38 (observed zone 7.2.1.2:text)" },
+  { id = "v4f2:7.2.1.2:fig-25", page = "72", standing = "provisional", evidence = "draft pf2b:7.2.1.2:fig-25 p.34; zone offset +38 (observed zone 7.2.1.2:text)" },
+]
+tables = [
+]
+exercises = { count = "unknown", ranges = ["1-112"], sidecar = "inventory/units/v4f2/7.2.1.2.exercises.tsv", note = "draft has 112; err4f2 names exercises up to 112 and answers up to 112, each matched at the page the draft numbering predicts, so the printed numbering agrees with the draft over that range; the printed total is not read" }  # ranges: draft numbering, provisional
+defines = []  # concepts are recorded against the draft unit pf2b:7.2.1.2; not restated here
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f2.textxt", "sources/registry.tsv:fasc2b.ps.gz", "research/inventory/v4f2-printed-units/data/page-zones.tsv", "research/inventory/v4f2-printed-units/data/item-alignment.tsv"]
+notes = """Printed v4f2 Generating all permutations: located through the pf2b draft (pf2b zeroth printing (revision 12), 10 Dec 2004) with page offsets measured by err4f2 anchors (text +38, answers +63; 16+39 exact anchors, 0 divergence). 69 err4f2 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read. The first printing had a 113th exercise and answer only through later errata: err4f2.textxt:67 replaces exercise 112 and makes the old 112 into 113; draft numbering holds for 1-112."""

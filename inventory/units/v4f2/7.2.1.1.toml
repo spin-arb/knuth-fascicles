@@ -1,0 +1,61 @@
+id = "v4f2:7.2.1.1"
+work = "v4f2"
+section = "7.2.1.1"
+title = "Generating all n-tuples"
+parent = "v4f2:7.2.1"
+pages = "1-39"  # text and exercises; draft pf2a folios 1-39 +0 (observed offset; research/inventory/v4f2-printed-units/data/page-zones.tsv)
+exercise_pages = "28-39"  # provisional
+answer_pages = "76-100"  # provisional
+editions = ["v4f2 printed fascicle 2005 (err4f2 page keys; errata to 2010)"]
+incorporated_into = "v4a:7.2.1.1"  # provisional; Fascicles 0-4 became Volume 4A (2011); err4f2 rows mark changes 'Volume 4A only'
+draft_predecessor = "pf2a:7.2.1.1"  # alignment: research/inventory/v4f2-printed-units/data/item-alignment.tsv
+subsections = [
+  { title = "Gray binary code", page = "2", level = 1, standing = "provisional", evidence = "draft pf2a p.2; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { title = "Going faster", page = "9", level = 1, standing = "provisional", evidence = "draft pf2a p.9; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { title = "Other binary Gray codes", page = "12", level = 1, standing = "provisional", evidence = "draft pf2a p.12; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { title = "*Binary Gray paths (starred)", page = "15", level = 1, standing = "provisional", evidence = "draft pf2a p.15; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { title = "Nonbinary Gray codes", page = "18", level = 1, standing = "provisional", evidence = "draft pf2a p.18; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { title = "*Subforests (starred)", page = "20", level = 1, standing = "provisional", evidence = "draft pf2a p.20; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { title = "*Shift register sequences (starred)", page = "22", level = 1, standing = "provisional", evidence = "draft pf2a p.22; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { title = "Exercises", page = "28", level = 1, standing = "provisional", evidence = "draft pf2a p.28; zone offset +0 (observed zone 7.2.1.1:text)" },
+]
+algorithms = [
+  { id = "v4f2:7.2.1.1:alg-M", label = "Algorithm M (Mixed-radix generation)", page = "2", steps = "M1, M2, M3, M4, M5", standing = "provisional", evidence = "draft pf2a:7.2.1.1:alg-M p.2; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:alg-G", label = "Algorithm G (Gray binary generation)", page = "6", steps = "G1, G2, G3, G4, G5", standing = "provisional", evidence = "draft pf2a:7.2.1.1:alg-G p.6; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:alg-L", label = "Algorithm L (Loopless Gray binary generation)", page = "10", steps = "L1, L2, L3, L4", standing = "provisional", evidence = "draft pf2a:7.2.1.1:alg-L p.10; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:alg-H", label = "Algorithm H (Loopless reflected mixed-radix Gray generation)", page = "20", steps = "H1, H2, H3, H4, H5", standing = "provisional", evidence = "draft pf2a:7.2.1.1:alg-H p.20; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:alg-K", label = "Algorithm K (Loopless reflected subforest generation)", page = "21", steps = "K1, K2, K3, K4, K5, K6, K7", standing = "provisional", evidence = "draft pf2a:7.2.1.1:alg-K p.21; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:alg-S", label = "Algorithm S (Generic shift register generation)", page = "22", steps = "S1, S2, S3", standing = "provisional", evidence = "draft pf2a:7.2.1.1:alg-S p.22; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:alg-A", label = "Algorithm A (Almost-linear bit-shift generation)", page = "23", steps = "A1, A2, A3, A4, A5, A6", standing = "provisional", evidence = "draft pf2a:7.2.1.1:alg-A p.23; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:alg-R", label = "Algorithm R (Recursive de Bruijn cycle generation)", page = "24", steps = "R1, R2, R3, R4, R5", standing = "provisional", evidence = "draft pf2a:7.2.1.1:alg-R p.24; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:alg-D", label = "Algorithm D (Doubly recursive de Bruijn cycle generation)", page = "24", steps = "D1, D2, D3, D4, D5, D6, D7", standing = "observed", evidence = "draft pf2a:7.2.1.1:alg-D p.24; errata err4f2.textxt:29" },
+  { id = "v4f2:7.2.1.1:alg-F", label = "Algorithm F (Prime and preprime string generation)", page = "27", steps = "F1, F2, F3, F4, F5", standing = "provisional", evidence = "draft pf2a:7.2.1.1:alg-F p.27; zone offset +0 (observed zone 7.2.1.1:text)" },
+]
+theorems = [
+  { id = "v4f2:7.2.1.1:thm-D", label = "Theorem D", page = "14", standing = "provisional", evidence = "draft pf2a:7.2.1.1:thm-D p.14; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:cor-B", label = "Corollary B", page = "14", standing = "provisional", evidence = "draft pf2a:7.2.1.1:cor-B p.14; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:def-P", label = "Definition P", page = "25", standing = "provisional", evidence = "draft pf2a:7.2.1.1:def-P p.25; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:thm-P", label = "Theorem P", page = "26", standing = "provisional", evidence = "draft pf2a:7.2.1.1:thm-P p.26; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:def-Q", label = "Definition Q", page = "26", standing = "provisional", evidence = "draft pf2a:7.2.1.1:def-Q p.26; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:thm-Q", label = "Theorem Q", page = "26", standing = "provisional", evidence = "draft pf2a:7.2.1.1:thm-Q p.26; zone offset +0 (observed zone 7.2.1.1:text)" },
+]
+programs = []
+figures = [
+  { id = "v4f2:7.2.1.1:fig-10", page = "3", standing = "observed", evidence = "draft pf2a:7.2.1.1:fig-10 p.3; errata err4f2.textxt:11" },
+  { id = "v4f2:7.2.1.1:fig-11", page = "5", standing = "provisional", evidence = "draft pf2a:7.2.1.1:fig-11 p.5; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:fig-12", page = "7", standing = "provisional", evidence = "draft pf2a:7.2.1.1:fig-12 p.7; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:fig-13", page = "13", standing = "provisional", evidence = "draft pf2a:7.2.1.1:fig-13 p.13; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:fig-14", page = "16", standing = "provisional", evidence = "draft pf2a:7.2.1.1:fig-14 p.16; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:fig-15", page = "22", standing = "provisional", evidence = "draft pf2a:7.2.1.1:fig-15 p.22; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:fig-16", page = "30", standing = "provisional", evidence = "draft pf2a:7.2.1.1:fig-16 p.30; zone offset +0 (observed zone 7.2.1.1:text)" },
+  { id = "v4f2:7.2.1.1:fig-17", page = "36", standing = "provisional", evidence = "draft pf2a:7.2.1.1:fig-17 p.36; zone offset +0 (observed zone 7.2.1.1:text)" },
+]
+tables = [
+]
+exercises = { count = "unknown", ranges = ["1-112"], sidecar = "inventory/units/v4f2/7.2.1.1.exercises.tsv", note = "draft has 112; err4f2 names exercises up to 107 and answers up to 111, each matched at the page the draft numbering predicts, so the printed numbering agrees with the draft over that range; the printed total is not read" }  # ranges: draft numbering, provisional
+defines = []  # concepts are recorded against the draft unit pf2a:7.2.1.1; not restated here
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f2.textxt", "sources/registry.tsv:fasc2a.ps.gz", "research/inventory/v4f2-printed-units/data/page-zones.tsv", "research/inventory/v4f2-printed-units/data/item-alignment.tsv"]
+notes = """Printed v4f2 Generating all n-tuples: located through the pf2a draft (pf2a zeroth printing (revision 14), 10 Dec 2004) with page offsets measured by err4f2 anchors (text +0, answers +36; 18+41 exact anchors, 0 divergence). 79 err4f2 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read. Draft folio 39 is a ten-line page (exercises 110-112) and printed p.39 also opens 7.2.1.2 (err4f2.textxt:44 moves its opening quotations from p.39 to p.40; :45 keys step L4 to 'p.39 or 40'), so the printed end of 7.2.1.1 is p.38 or the top of p.39: conjecture, not established."""

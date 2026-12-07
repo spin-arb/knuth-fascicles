@@ -1,0 +1,113 @@
+item	n	page	answer_page	draft_item	standing	evidence
+v4f2:7.2.1.1:ex-1	1	28	76	pf2a:7.2.1.1:ex-1	observed	draft pf2a:7.2.1.1:ex-1 p.28; errata err4f2.textxt:31; answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-2	2	28	76	pf2a:7.2.1.1:ex-2	provisional	draft pf2a:7.2.1.1:ex-2 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-3	3	28	76	pf2a:7.2.1.1:ex-3	provisional	draft pf2a:7.2.1.1:ex-3 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-4	4	28	76	pf2a:7.2.1.1:ex-4	provisional	draft pf2a:7.2.1.1:ex-4 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-5	5	28	76	pf2a:7.2.1.1:ex-5	observed	draft pf2a:7.2.1.1:ex-5 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:69, err4f2.textxt:70
+v4f2:7.2.1.1:ex-6	6	28	76	pf2a:7.2.1.1:ex-6	provisional	draft pf2a:7.2.1.1:ex-6 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-7	7	28	77	pf2a:7.2.1.1:ex-7	provisional	draft pf2a:7.2.1.1:ex-7 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-8	8	28	77	pf2a:7.2.1.1:ex-8	provisional	draft pf2a:7.2.1.1:ex-8 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-9	9	28	77	pf2a:7.2.1.1:ex-9	provisional	draft pf2a:7.2.1.1:ex-9 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-10	10	28	77	pf2a:7.2.1.1:ex-10	provisional	draft pf2a:7.2.1.1:ex-10 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-11	11	28	77	pf2a:7.2.1.1:ex-11	provisional	draft pf2a:7.2.1.1:ex-11 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-12	12	28	77	pf2a:7.2.1.1:ex-12	observed	draft pf2a:7.2.1.1:ex-12 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:71
+v4f2:7.2.1.1:ex-13	13	29	77	pf2a:7.2.1.1:ex-13	provisional	draft pf2a:7.2.1.1:ex-13 p.29; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-14	14	29	78	pf2a:7.2.1.1:ex-14	observed	draft pf2a:7.2.1.1:ex-14 p.29; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:72
+v4f2:7.2.1.1:ex-15	15	29	78	pf2a:7.2.1.1:ex-15	observed	draft pf2a:7.2.1.1:ex-15 p.29; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:73
+v4f2:7.2.1.1:ex-16	16	29	78	pf2a:7.2.1.1:ex-16	observed	draft pf2a:7.2.1.1:ex-16 p.29; errata err4f2.textxt:32; answer: errata err4f2.textxt:74
+v4f2:7.2.1.1:ex-17	17	29	78	pf2a:7.2.1.1:ex-17	observed	draft pf2a:7.2.1.1:ex-17 p.29; errata err4f2.textxt:33; answer: errata err4f2.textxt:75
+v4f2:7.2.1.1:ex-18	18	29	78	pf2a:7.2.1.1:ex-18	observed	draft pf2a:7.2.1.1:ex-18 p.29; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:76
+v4f2:7.2.1.1:ex-19	19	30	78	pf2a:7.2.1.1:ex-19	observed	draft pf2a:7.2.1.1:ex-19 p.30; errata err4f2.textxt:34, err4f2.textxt:35; answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-20	20	30	78	pf2a:7.2.1.1:ex-20	provisional	draft pf2a:7.2.1.1:ex-20 p.30; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-21	21	30	79	pf2a:7.2.1.1:ex-21	provisional	draft pf2a:7.2.1.1:ex-21 p.30; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-22	22	30	79	pf2a:7.2.1.1:ex-22	provisional	draft pf2a:7.2.1.1:ex-22 p.30; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-23	23	31	79	pf2a:7.2.1.1:ex-23	provisional	draft pf2a:7.2.1.1:ex-23 p.31; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-24	24	31	79	pf2a:7.2.1.1:ex-24	provisional	draft pf2a:7.2.1.1:ex-24 p.31; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-25	25	31	80	pf2a:7.2.1.1:ex-25	observed	draft pf2a:7.2.1.1:ex-25 p.31; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:77, err4f2.textxt:78, err4f2.textxt:79
+v4f2:7.2.1.1:ex-26	26	31	80	pf2a:7.2.1.1:ex-26	provisional	draft pf2a:7.2.1.1:ex-26 p.31; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-27	27	31	80	pf2a:7.2.1.1:ex-27	provisional	draft pf2a:7.2.1.1:ex-27 p.31; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-28	28	31	80	pf2a:7.2.1.1:ex-28	provisional	draft pf2a:7.2.1.1:ex-28 p.31; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-29	29	31	80	pf2a:7.2.1.1:ex-29	observed	draft pf2a:7.2.1.1:ex-29 p.31; errata err4f2.textxt:36; answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-30	30	31	81	pf2a:7.2.1.1:ex-30	observed	draft pf2a:7.2.1.1:ex-30 p.31; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:80, err4f2.textxt:81, err4f2.textxt:82
+v4f2:7.2.1.1:ex-31	31	31	81	pf2a:7.2.1.1:ex-31	provisional	draft pf2a:7.2.1.1:ex-31 p.31; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-32	32	32	81	pf2a:7.2.1.1:ex-32	provisional	draft pf2a:7.2.1.1:ex-32 p.32; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-33	33	32	81	pf2a:7.2.1.1:ex-33	provisional	draft pf2a:7.2.1.1:ex-33 p.32; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-34	34	32	81	pf2a:7.2.1.1:ex-34	observed	draft pf2a:7.2.1.1:ex-34 p.32; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:83
+v4f2:7.2.1.1:ex-35	35	32	82	pf2a:7.2.1.1:ex-35	observed	draft pf2a:7.2.1.1:ex-35 p.32; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:84
+v4f2:7.2.1.1:ex-36	36	32	82	pf2a:7.2.1.1:ex-36	observed	draft pf2a:7.2.1.1:ex-36 p.32; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:85
+v4f2:7.2.1.1:ex-37	37	32	82	pf2a:7.2.1.1:ex-37	observed	draft pf2a:7.2.1.1:ex-37 p.32; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:86
+v4f2:7.2.1.1:ex-38	38	32	82	pf2a:7.2.1.1:ex-38	provisional	draft pf2a:7.2.1.1:ex-38 p.32; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-39	39	32	82	pf2a:7.2.1.1:ex-39	observed	draft pf2a:7.2.1.1:ex-39 p.32; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:87, err4f2.textxt:88, err4f2.textxt:89
+v4f2:7.2.1.1:ex-40	40	32	83	pf2a:7.2.1.1:ex-40	observed	draft pf2a:7.2.1.1:ex-40 p.32; errata err4f2.textxt:37; answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-41	41	33	83	pf2a:7.2.1.1:ex-41	provisional	draft pf2a:7.2.1.1:ex-41 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-42	42	33	83	pf2a:7.2.1.1:ex-42	provisional	draft pf2a:7.2.1.1:ex-42 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-43	43	33	84	pf2a:7.2.1.1:ex-43	provisional	draft pf2a:7.2.1.1:ex-43 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-44	44	33	84	pf2a:7.2.1.1:ex-44	observed	draft pf2a:7.2.1.1:ex-44 p.33; errata err4f2.textxt:38; answer: errata err4f2.textxt:90
+v4f2:7.2.1.1:ex-45	45	33	84	pf2a:7.2.1.1:ex-45	provisional	draft pf2a:7.2.1.1:ex-45 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-46	46	33	84	pf2a:7.2.1.1:ex-46	provisional	draft pf2a:7.2.1.1:ex-46 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-47	47	33	unknown	pf2a:7.2.1.1:ex-47	provisional	draft pf2a:7.2.1.1:ex-47 p.33; zone offset +0 (observed zone 7.2.1.1:text)
+v4f2:7.2.1.1:ex-48	48	33	84	pf2a:7.2.1.1:ex-48	provisional	draft pf2a:7.2.1.1:ex-48 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-49	49	33	85	pf2a:7.2.1.1:ex-49	provisional	draft pf2a:7.2.1.1:ex-49 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-50	50	33	85	pf2a:7.2.1.1:ex-50	provisional	draft pf2a:7.2.1.1:ex-50 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-51	51	33	85	pf2a:7.2.1.1:ex-51	observed	draft pf2a:7.2.1.1:ex-51 p.33; errata err4f2.textxt:39; answer: errata err4f2.textxt:91
+v4f2:7.2.1.1:ex-52	52	33	85	pf2a:7.2.1.1:ex-52	provisional	draft pf2a:7.2.1.1:ex-52 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-53	53	33	85	pf2a:7.2.1.1:ex-53	provisional	draft pf2a:7.2.1.1:ex-53 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-54	54	33	85	pf2a:7.2.1.1:ex-54	provisional	draft pf2a:7.2.1.1:ex-54 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-55	55	33	unknown	pf2a:7.2.1.1:ex-55	observed	draft pf2a:7.2.1.1:ex-55 p.33; errata err4f2.textxt:40
+v4f2:7.2.1.1:ex-56	56	33	85	pf2a:7.2.1.1:ex-56	provisional	draft pf2a:7.2.1.1:ex-56 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-57	57	34	85	pf2a:7.2.1.1:ex-57	provisional	draft pf2a:7.2.1.1:ex-57 p.34; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-58	58	34	86	pf2a:7.2.1.1:ex-58	provisional	draft pf2a:7.2.1.1:ex-58 p.34; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-59	59	34	86	pf2a:7.2.1.1:ex-59	observed	draft pf2a:7.2.1.1:ex-59 p.34; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:93
+v4f2:7.2.1.1:ex-60	60	34	86	pf2a:7.2.1.1:ex-60	provisional	draft pf2a:7.2.1.1:ex-60 p.34; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-61	61	34	86	pf2a:7.2.1.1:ex-61	provisional	draft pf2a:7.2.1.1:ex-61 p.34; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-62	62	34	unknown	pf2a:7.2.1.1:ex-62	provisional	draft pf2a:7.2.1.1:ex-62 p.34; zone offset +0 (observed zone 7.2.1.1:text)
+v4f2:7.2.1.1:ex-63	63	34	86	pf2a:7.2.1.1:ex-63	provisional	draft pf2a:7.2.1.1:ex-63 p.34; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-64	64	34	87	pf2a:7.2.1.1:ex-64	observed	draft pf2a:7.2.1.1:ex-64 p.34; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:94
+v4f2:7.2.1.1:ex-65	65	34	87	pf2a:7.2.1.1:ex-65	provisional	draft pf2a:7.2.1.1:ex-65 p.34; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-66	66	35	87	pf2a:7.2.1.1:ex-66	provisional	draft pf2a:7.2.1.1:ex-66 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-67	67	35	88	pf2a:7.2.1.1:ex-67	observed	draft pf2a:7.2.1.1:ex-67 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:95
+v4f2:7.2.1.1:ex-68	68	35	88	pf2a:7.2.1.1:ex-68	provisional	draft pf2a:7.2.1.1:ex-68 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-69	69	35	88	pf2a:7.2.1.1:ex-69	provisional	draft pf2a:7.2.1.1:ex-69 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-70	70	35	88	pf2a:7.2.1.1:ex-70	provisional	draft pf2a:7.2.1.1:ex-70 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-71	71	35	88	pf2a:7.2.1.1:ex-71	provisional	draft pf2a:7.2.1.1:ex-71 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-72	72	35	88	pf2a:7.2.1.1:ex-72	provisional	draft pf2a:7.2.1.1:ex-72 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-73	73	35	88	pf2a:7.2.1.1:ex-73	observed	draft pf2a:7.2.1.1:ex-73 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:96
+v4f2:7.2.1.1:ex-74	74	35	89	pf2a:7.2.1.1:ex-74	observed	draft pf2a:7.2.1.1:ex-74 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:97
+v4f2:7.2.1.1:ex-75	75	35	90	pf2a:7.2.1.1:ex-75	observed	draft pf2a:7.2.1.1:ex-75 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:98
+v4f2:7.2.1.1:ex-76	76	35	90	pf2a:7.2.1.1:ex-76	provisional	draft pf2a:7.2.1.1:ex-76 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-77	77	35	90	pf2a:7.2.1.1:ex-77	provisional	draft pf2a:7.2.1.1:ex-77 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-78	78	35	90	pf2a:7.2.1.1:ex-78	observed	draft pf2a:7.2.1.1:ex-78 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:99
+v4f2:7.2.1.1:ex-79	79	35	91	pf2a:7.2.1.1:ex-79	provisional	draft pf2a:7.2.1.1:ex-79 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-80	80	35	91	pf2a:7.2.1.1:ex-80	provisional	draft pf2a:7.2.1.1:ex-80 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-81	81	35	91	pf2a:7.2.1.1:ex-81	provisional	draft pf2a:7.2.1.1:ex-81 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-82	82	35	91	pf2a:7.2.1.1:ex-82	provisional	draft pf2a:7.2.1.1:ex-82 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-83	83	35	91	pf2a:7.2.1.1:ex-83	provisional	draft pf2a:7.2.1.1:ex-83 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-84	84	36	91	pf2a:7.2.1.1:ex-84	provisional	draft pf2a:7.2.1.1:ex-84 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-85	85	36	92	pf2a:7.2.1.1:ex-85	observed	draft pf2a:7.2.1.1:ex-85 p.36; errata err4f2.textxt:41; answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-86	86	36	92	pf2a:7.2.1.1:ex-86	provisional	draft pf2a:7.2.1.1:ex-86 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-87	87	36	93	pf2a:7.2.1.1:ex-87	observed	draft pf2a:7.2.1.1:ex-87 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:100
+v4f2:7.2.1.1:ex-88	88	36	93	pf2a:7.2.1.1:ex-88	provisional	draft pf2a:7.2.1.1:ex-88 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-89	89	36	93	pf2a:7.2.1.1:ex-89	provisional	draft pf2a:7.2.1.1:ex-89 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-90	90	36	93	pf2a:7.2.1.1:ex-90	provisional	draft pf2a:7.2.1.1:ex-90 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-91	91	36	93	pf2a:7.2.1.1:ex-91	observed	draft pf2a:7.2.1.1:ex-91 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:101
+v4f2:7.2.1.1:ex-92	92	36	94	pf2a:7.2.1.1:ex-92	provisional	draft pf2a:7.2.1.1:ex-92 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-93	93	36	94	pf2a:7.2.1.1:ex-93	provisional	draft pf2a:7.2.1.1:ex-93 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-94	94	36	94	pf2a:7.2.1.1:ex-94	provisional	draft pf2a:7.2.1.1:ex-94 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-95	95	37	94	pf2a:7.2.1.1:ex-95	observed	draft pf2a:7.2.1.1:ex-95 p.37; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:102
+v4f2:7.2.1.1:ex-96	96	37	95	pf2a:7.2.1.1:ex-96	observed	draft pf2a:7.2.1.1:ex-96 p.37; errata err4f2.textxt:42; answer: errata err4f2.textxt:103, err4f2.textxt:104, err4f2.textxt:105
+v4f2:7.2.1.1:ex-97	97	37	95	pf2a:7.2.1.1:ex-97	observed	draft pf2a:7.2.1.1:ex-97 p.37; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:106
+v4f2:7.2.1.1:ex-98	98	37	96	pf2a:7.2.1.1:ex-98	observed	draft pf2a:7.2.1.1:ex-98 p.37; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:107, err4f2.textxt:108, err4f2.textxt:109
+v4f2:7.2.1.1:ex-99	99	37	96	pf2a:7.2.1.1:ex-99	provisional	draft pf2a:7.2.1.1:ex-99 p.37; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-100	100	37	97	pf2a:7.2.1.1:ex-100	provisional	draft pf2a:7.2.1.1:ex-100 p.37; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-101	101	37	97	pf2a:7.2.1.1:ex-101	provisional	draft pf2a:7.2.1.1:ex-101 p.37; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-102	102	38	97	pf2a:7.2.1.1:ex-102	provisional	draft pf2a:7.2.1.1:ex-102 p.38; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-103	103	38	97	pf2a:7.2.1.1:ex-103	provisional	draft pf2a:7.2.1.1:ex-103 p.38; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-104	104	38	97	pf2a:7.2.1.1:ex-104	provisional	draft pf2a:7.2.1.1:ex-104 p.38; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-105	105	38	97	pf2a:7.2.1.1:ex-105	provisional	draft pf2a:7.2.1.1:ex-105 p.38; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-106	106	38	98	pf2a:7.2.1.1:ex-106	observed	draft pf2a:7.2.1.1:ex-106 p.38; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:110
+v4f2:7.2.1.1:ex-107	107	38	98	pf2a:7.2.1.1:ex-107	observed	draft pf2a:7.2.1.1:ex-107 p.38; errata err4f2.textxt:43; answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-108	108	38	98	pf2a:7.2.1.1:ex-108	provisional	draft pf2a:7.2.1.1:ex-108 p.38; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-109	109	38	99	pf2a:7.2.1.1:ex-109	provisional	draft pf2a:7.2.1.1:ex-109 p.38; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
+v4f2:7.2.1.1:ex-110	110	39	99	pf2a:7.2.1.1:ex-110	observed	draft pf2a:7.2.1.1:ex-110 p.39; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:111
+v4f2:7.2.1.1:ex-111	111	39	100	pf2a:7.2.1.1:ex-111	observed	draft pf2a:7.2.1.1:ex-111 p.39; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:112
+v4f2:7.2.1.1:ex-112	112	39	100	pf2a:7.2.1.1:ex-112	provisional	draft pf2a:7.2.1.1:ex-112 p.39; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)
