@@ -11,4 +11,4 @@ question = "Align every err4f0 locator to the pf0b/pf0c draft records in the 4f2
 draws_on = ["research/errata/err4f0@f900b2a8542205895be0fe69daab59fb037db7c2", "research/inventory/v4f0-published-unit-records@f900b2a8542205895be0fe69daab59fb037db7c2"]
 checkpoint = "claude/project-thread-2mh321"
 base = "f900b2a8542205895be0fe69daab59fb037db7c2"
-released = false
+released = true
