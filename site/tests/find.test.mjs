@@ -19,18 +19,18 @@ const show = (q) => {
 
 // [query, predicate over the results, description]
 const cases = [
-  ["7.2.2.1", (r) => r[0]?.rec.id === "v4f5:7.2.2.1" && r.some((x) => x.rec.id === "pf5c:7.2.2.1"), "section by number (printed fascicle first in shelf order, draft also found)"],
-  ["7.2.2.1X", (r) => r[0]?.rec.id === "v4f5:7.2.2.1:alg-X" && r.some((x) => x.rec.id === "pf5c:7.2.2.1:alg-X"), "section+letter is the algorithm"],
-  ["Algorithm 7.2.2.1X", (r) => r[0]?.rec.id === "v4f5:7.2.2.1:alg-X" && r.some((x) => x.rec.id === "pf5c:7.2.2.1:alg-X"), "spelled out"],
-  ["alg 7.2.2.1 x", (r) => r[0]?.rec.id === "v4f5:7.2.2.1:alg-X" && r.some((x) => x.rec.id === "pf5c:7.2.2.1:alg-X"), "lower case, spaced"],
+  ["7.2.2.1", (r) => r[0]?.rec.id === "v4b:7.2.2.1" && r.some((x) => x.rec.id === "v4f5:7.2.2.1") && r.some((x) => x.rec.id === "pf5c:7.2.2.1"), "section by number (hardcover first in shelf order, printed fascicle and draft also found)"],
+  ["7.2.2.1X", (r) => r[0]?.rec.id === "v4b:7.2.2.1:alg-X" && r.some((x) => x.rec.id === "v4f5:7.2.2.1:alg-X") && r.some((x) => x.rec.id === "pf5c:7.2.2.1:alg-X"), "section+letter is the algorithm"],
+  ["Algorithm 7.2.2.1X", (r) => r[0]?.rec.id === "v4b:7.2.2.1:alg-X" && r.some((x) => x.rec.id === "v4f5:7.2.2.1:alg-X") && r.some((x) => x.rec.id === "pf5c:7.2.2.1:alg-X"), "spelled out"],
+  ["alg 7.2.2.1 x", (r) => r[0]?.rec.id === "v4b:7.2.2.1:alg-X" && r.some((x) => x.rec.id === "v4f5:7.2.2.1:alg-X") && r.some((x) => x.rec.id === "pf5c:7.2.2.1:alg-X"), "lower case, spaced"],
   ["algorithm X", (r) => r.length > 1 && r.every((x) => x.rec.t === "algorithm" && x.rec.n.toUpperCase() === "X"), "every Algorithm X"],
   ["pf5c 7.2.2.1X", (r) => r[0]?.rec.id === "pf5c:7.2.2.1:alg-X", "work-qualified"],
   ["pf5c:7.2.2.1:alg-X", (r) => r[0]?.rec.id === "pf5c:7.2.2.1:alg-X", "record id"],
-  ["Theorem 7.2.2.1E", (r) => r[0]?.rec.id === "v4f5:7.2.2.1:thm-E" && r.some((x) => x.rec.id === "pf5c:7.2.2.1:thm-E"), "theorem"],
+  ["Theorem 7.2.2.1E", (r) => r[0]?.rec.id === "v4b:7.2.2.1:thm-E" && r.some((x) => x.rec.id === "v4f5:7.2.2.1:thm-E") && r.some((x) => x.rec.id === "pf5c:7.2.2.1:thm-E"), "theorem"],
   ["Lemma 2.3.1P", (r) => r[0]?.rec.id === "v1:2.3.1:lemma-P", "lemma in Volume 1"],
-  ["exercise 7.2.2.1-12", (r) => r[0]?.rec.id === "v4f5:7.2.2.1:ex-12" && r.some((x) => x.rec.id === "pf5c:7.2.2.1:ex-12"), "exercise"],
-  ["7.2.2.1-12", (r) => r[0]?.rec.id === "v4f5:7.2.2.1:ex-12" && r.some((x) => x.rec.id === "pf5c:7.2.2.1:ex-12"), "exercise, Knuth's dash"],
-  ["ex 7.2.2.1.12", (r) => r[0]?.rec.id === "v4f5:7.2.2.1:ex-12" && r.some((x) => x.rec.id === "pf5c:7.2.2.1:ex-12"), "exercise, dotted"],
+  ["exercise 7.2.2.1-12", (r) => r[0]?.rec.id === "v4b:7.2.2.1:ex-12" && r.some((x) => x.rec.id === "v4f5:7.2.2.1:ex-12") && r.some((x) => x.rec.id === "pf5c:7.2.2.1:ex-12"), "exercise"],
+  ["7.2.2.1-12", (r) => r[0]?.rec.id === "v4b:7.2.2.1:ex-12" && r.some((x) => x.rec.id === "v4f5:7.2.2.1:ex-12") && r.some((x) => x.rec.id === "pf5c:7.2.2.1:ex-12"), "exercise, Knuth's dash"],
+  ["ex 7.2.2.1.12", (r) => r[0]?.rec.id === "v4b:7.2.2.1:ex-12" && r.some((x) => x.rec.id === "v4f5:7.2.2.1:ex-12") && r.some((x) => x.rec.id === "pf5c:7.2.2.1:ex-12"), "exercise, dotted"],
   ["pf5c p.36", (r) => r.some((x) => x.rec.id === "pf5c:7.2.2.1:thm-E"), "page in a work"],
   ["v1 p. 329", (r) => r.some((x) => x.rec.id === "v1:2.3.1:lemma-P"), "page in Volume 1"],
   ["1.3.1´", (r) => r[0]?.rec.id === "v1f1:1.3.1´", "primed section, acute"],
@@ -42,10 +42,10 @@ const cases = [
   ["fasc5c", (r) => r[0]?.rec.id === "pf5c", "Knuth's file name"],
   ["volume 4 fascicle 5", (r) => r[0]?.rec.id === "v4f5", "work in words"],
   ["2.3.1", (r) => r[0]?.rec.id === "v1:2.3.1", "Volume 1 section"],
-  // the draft (pf6a) and the printed fascicle (v4f6) both carry Algorithm 7.2.2.2D, at equal score
-  ["7.2.2.2D", (r) => ["pf6a:7.2.2.2:alg-D", "v4f6:7.2.2.2:alg-D"].includes(r[0]?.rec.id) && ["pf6a:7.2.2.2:alg-D", "v4f6:7.2.2.2:alg-D"].every((id) => r.some((x) => x.rec.id === id)), "SAT algorithm D"],
+  // the draft (pf6a), the printed fascicle (v4f6) and Volume 4B all carry Algorithm 7.2.2.2D, at equal score
+  ["7.2.2.2D", (r) => ["v4b:7.2.2.2:alg-D", "pf6a:7.2.2.2:alg-D", "v4f6:7.2.2.2:alg-D"].includes(r[0]?.rec.id) && ["v4b:7.2.2.2:alg-D", "pf6a:7.2.2.2:alg-D", "v4f6:7.2.2.2:alg-D"].every((id) => r.some((x) => x.rec.id === id)), "SAT algorithm D"],
   ["7.2.2.4B", (r) => r[0]?.rec.id === "pf8a:7.2.2.4:alg-B", "Hamiltonian algorithm B"],
-  ["MPR", (r) => r[0]?.rec.id === "v4f5:mpr" && r.some((x) => x.rec.id === "pf5a:mpr"), "unnumbered section"],
+  ["MPR", (r) => r[0]?.rec.id === "v4b:mpr" && r.some((x) => x.rec.id === "v4f5:mpr") && r.some((x) => x.rec.id === "pf5a:mpr"), "unnumbered section"],
   ["satisfiability", (r) => r.slice(0, 5).some((x) => x.rec.id === "satisfiability-problem" || x.rec.id === "pf6a:7.2.2.2"), "words"],
   ["7.2.2.1Q", (r) => r.length === 0, "no such algorithm: nothing invented"],
   // words that occur only in concepts' content statements find the concept and the statement

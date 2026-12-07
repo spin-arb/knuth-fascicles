@@ -107,6 +107,13 @@ re-fetched: same digest as the err4b resolution's retrieval; appendix titles fro
 answer pages directly from the rendered drafts and the err4b rows (no sidecar, no segment table):
 20/20 agree (`data/check20.txt`). Author's checks, not a second reader's.
 
+**Locator-search test.** The first hardcover records for 7.2.2.1, 7.2.2.2 and MPR now come first
+on unqualified queries under the site's designed shelf order (a volume before its fascicles before
+drafts; `site/kfsite/load.py`), so `site/tests/find.test.mjs` failed in CI. Repaired as
+site-find-printed-works did for v4f5 in #77: the ten unqualified cases expect the v4b record first
+and still require the v4f5 and draft records; work-qualified, record-id and page cases unchanged;
+ranking code unchanged. `node site/tests/find.test.mjs`: 30 of 30.
+
 ## Reproduce
 
 Fetch `fasc5a/5b/5c/6a.ps.gz` into `sources/cache/`, check digests, `zcat`, `gs -sDEVICE=pdfwrite`,

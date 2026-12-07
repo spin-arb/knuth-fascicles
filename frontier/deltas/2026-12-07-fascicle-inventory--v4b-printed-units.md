@@ -7,6 +7,8 @@ Campaign lead 2 for Volume 4B: printed unit records aligned to the pf5a-c and pf
 
 Found: 4B's MPR has at least 144 exercises against pf5a's 131 (exercise 135 on p.27, answers 133-144 on 394-397, no draft counterpart); MPR answers on draft folios 41-42 both reach p.385 (one +344 anchor among +343), left as conjecture; pp. 64, 184, 369 not established; pf5c sidecar answers 30, 69, 202, 238, 252 are on folios 125, 135, 175, 182, 184, not 'none found' (data/draft-sidecar-repairs.tsv, for whoever next touches pf5c).
 
+site/tests/find.test.mjs: unqualified locator queries now expect the v4b record first (the site's shelf order) and still require the v4f5 and draft records, as #77 did for v4f5; ranking unchanged, 30/30.
+
 Not done: printed wording and ratings (drafts'); MPR exercises 132-144's content; Volume 4A against the v4f0-v4f4 drafts (the same section-offset test is the natural next step once v4f3/v4f4 printed records land).
 
 Accuracy: 20 seeded exercise/answer pages recomputed from the rendered drafts and err4b rows without the sidecars or segment table, 20/20 agree; numbering identity checked by content at five err4b-named numbers. Author check only; standing provisional.

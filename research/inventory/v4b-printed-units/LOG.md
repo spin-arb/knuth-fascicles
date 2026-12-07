@@ -8,3 +8,4 @@
 - Appendix titles: publisher page re-fetched, digest equal to the pinned retrieval.
 - build_units.py; validate 0 problems; check20.py 20/20.
 - 18:11:34Z README result written. Clock times above without seconds are not authoritative; commit times are.
+- 18:14:50Z CI: find.test.mjs expected v4f5 first; repaired to the shelf order (v4b first, v4f5 and draft still required), 30/30; PR body given its Claim: first line.
