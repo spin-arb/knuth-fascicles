@@ -11,4 +11,4 @@ question = "Do the first facets given to the 22 facet-less concepts by classific
 draws_on = ["77ad5ddd3a1270be73c32f490fca9ca4193f4c72:research/crosswalk/facetless-first-placements"]
 checkpoint = "claude/project-thread-4iv6fs"
 base = "77ad5ddd3a1270be73c32f490fca9ca4193f4c72"
-released = false
+released = true
