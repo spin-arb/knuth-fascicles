@@ -10,4 +10,4 @@ programmes = ["fascicle-inventory"]
 question = "Can the printed Fascicle 3 (7.2.1.3-7.2.1.5) be aligned unit for unit and page for page to the pf3a/pf3b drafts, using err4f3 locators as anchors, recording divergences and provisional locators?"
 checkpoint = "claude/project-thread-qj0rlg"
 base = "d1324f5c927b0e5b37f701646d36af60c1bd6ad7"
-released = false
+released = true
