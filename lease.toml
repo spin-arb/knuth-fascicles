@@ -10,4 +10,4 @@ programmes = ["fascicle-inventory"]
 question = "Align every err4f0 entry falling in 7.1.1/7.1.2 to the pf0b/pf0c draft items and every err4a entry falling in 7.2.1.6 to the pf4a draft items, in the format of the 4f1/4f2 alignments (exact / page-drift / no-draft-item verdicts with standing and evidence), and bring the pf0b, pf0c, pf4a surface rows up to date (campaign lead 3, 7 December 2026)."
 checkpoint = "claude/project-thread-594m63"
 base = "f900b2a8542205895be0fe69daab59fb037db7c2"
-released = false
+released = true
