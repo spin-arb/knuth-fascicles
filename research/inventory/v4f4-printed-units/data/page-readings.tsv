@@ -1,0 +1,12 @@
+errata_row	printed_page	region	fragment	predicted_draft_folio	folios_with_fragment	verdict
+err4f4.textxt:10	6	text	a descendant	4	4	exact (page reading)
+err4f4.textxt:11	12	text	508	10	10	exact (page reading)
+err4f4.textxt:13	19	text	Section 7.1	17	17	exact (page reading)
+err4f4.textxt:14	21	text	Table 8	19	19	exact (page reading)
+err4f4.textxt:15	25	text	(1999)	23	14,23	exact (page reading)
+err4f4.textxt:21	32	text	137	30	30	exact (page reading)
+err4f4.textxt:44	78	answers	its siblings	48	48,51	exact (page reading)
+err4f4.textxt:45	79	answers	is called the dual	49	49	exact (page reading)
+err4f4.textxt:46	80	answers	488	50	50	exact (page reading)
+err4f4.textxt:49	86	answers	answer 26	56	52,54,56	exact (page reading)
+err4f4.textxt:52	90	answers	path length	60	58,59,60	exact (page reading)

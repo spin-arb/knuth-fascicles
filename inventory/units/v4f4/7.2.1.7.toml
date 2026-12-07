@@ -1,0 +1,50 @@
+id = "v4f4:7.2.1.7"
+work = "v4f4"
+section = "7.2.1.7"
+title = "History and further references"
+parent = "v4f4"
+pages = "48-75"  # text and exercises; draft pf4b folios 0-27 +48 (observed offset; research/inventory/v4f4-printed-units/data/page-zones.tsv)
+exercise_pages = "73-75"  # provisional
+answer_pages = "106-111"  # provisional; draft pf4b folios 28-33 +78 (observed offset)
+editions = ["v4f4 printed fascicle 2006 (err4f4 page keys; errata to 2010)"]
+incorporated_into = "v4a:7.2.1.7"  # provisional; Fascicles 0-4 became Volume 4A (2011); err4f4 rows mark changes 'v4a 1st printing (file note)'
+draft_predecessor = "pf4b:7.2.1.7"  # alignment: research/inventory/v4f4-printed-units/data/item-alignment.tsv
+subsections = [
+  { title = "7.2.1.7. History and further references", page = "48", level = 1, standing = "provisional", evidence = "draft pf4b p.0; zone offset +48 (observed zone 7.2.1.7:text)" },
+  { title = "Indian prosody", page = "49", level = 1, standing = "provisional", evidence = "draft pf4b p.1; zone offset +48 (observed zone 7.2.1.7:text)" },
+  { title = "Early lists of permutations", page = "52", level = 1, standing = "provisional", evidence = "draft pf4b p.4; zone offset +48 (observed zone 7.2.1.7:text)" },
+  { title = "Seki's list", page = "54", level = 1, standing = "provisional", evidence = "draft pf4b p.6; zone offset +48 (observed zone 7.2.1.7:text)" },
+  { title = "Lists of combinations", page = "54", level = 1, standing = "provisional", evidence = "draft pf4b p.6; zone offset +48 (observed zone 7.2.1.7:text)" },
+  { title = "Rolling dice", page = "55", level = 1, standing = "provisional", evidence = "draft pf4b p.7; zone offset +48 (observed zone 7.2.1.7:text)" },
+  { title = "Ramon Llull", page = "56", level = 1, standing = "provisional", evidence = "draft pf4b p.8; zone offset +48 (observed zone 7.2.1.7:text)" },
+  { title = "The null case", page = "61", level = 1, standing = "provisional", evidence = "draft pf4b p.13; zone offset +48 (observed zone 7.2.1.7:text)" },
+  { title = "The work of Nārāyaṇa", page = "61", level = 1, standing = "provisional", evidence = "draft pf4b p.13; zone offset +48 (observed zone 7.2.1.7:text)" },
+  { title = "Permutable poetry", page = "62", level = 1, standing = "provisional", evidence = "draft pf4b p.14; zone offset +48 (observed zone 7.2.1.7:text)" },
+  { title = "Set partitions", page = "65", level = 1, standing = "provisional", evidence = "draft pf4b p.17; zone offset +48 (observed zone 7.2.1.7:text)" },
+  { title = "Integer partitions", page = "67", level = 1, standing = "provisional", evidence = "draft pf4b p.19; zone offset +48 (observed zone 7.2.1.7:text)" },
+  { title = "Hindenburg's hype", page = "69", level = 1, standing = "provisional", evidence = "draft pf4b p.21; zone offset +48 (observed zone 7.2.1.7:text)" },
+  { title = "After 1950", page = "72", level = 1, standing = "provisional", evidence = "draft pf4b p.24; zone offset +48 (observed zone 7.2.1.7:text)" },
+  { title = "Exercises", page = "73", level = 1, standing = "provisional", evidence = "draft pf4b p.25; zone offset +48 (observed zone 7.2.1.7:text)" },
+]
+algorithms = [
+  { id = "v4f4:7.2.1.7:alg-N", label = "Algorithm N", page = "108", region = "answers", steps = "N1, N2, N3, N4, N5", standing = "provisional", evidence = "draft pf4b:7.2.1.7:alg-N p.30; zone offset +78 (observed zone 7.2.1.7:answers)" },
+]
+theorems = [
+]
+programs = []
+figures = [
+  { id = "v4f4:7.2.1.7:fig-44", page = "57", standing = "observed", evidence = "draft pf4b:7.2.1.7:fig-44 p.9; errata err4f4.textxt:32" },
+  { id = "v4f4:7.2.1.7:fig-45", page = "58", standing = "provisional", evidence = "draft pf4b:7.2.1.7:fig-45 p.10; zone offset +48 (observed zone 7.2.1.7:text)" },
+  { id = "v4f4:7.2.1.7:fig-46", page = "59", standing = "provisional", evidence = "draft pf4b:7.2.1.7:fig-46 p.11; zone offset +48 (observed zone 7.2.1.7:text)" },
+  { id = "v4f4:7.2.1.7:fig-47", page = "65", standing = "provisional", evidence = "draft pf4b:7.2.1.7:fig-47 p.17; zone offset +48 (observed zone 7.2.1.7:text)" },
+]
+tables = [
+  { id = "v4f4:7.2.1.7:table-1", page = "52", standing = "provisional", evidence = "draft pf4b:7.2.1.7:table-1 p.4; zone offset +48 (observed zone 7.2.1.7:text)" },
+]
+exercises = { count = "unknown", ranges = ["1-32"], sidecar = "inventory/units/v4f4/7.2.1.7.exercises.tsv", note = "draft has 32; err4f4 names exercises up to 28 and answers up to 26, each matched at the page the draft numbering predicts, so the printed numbering agrees with the draft over that range; the printed total is not read" }  # ranges: draft numbering, provisional
+defines = []  # concepts are recorded against the draft unit pf4b:7.2.1.7; not restated here
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f4.textxt", "sources/registry.tsv:fasc4b.ps.gz", "research/inventory/v4f4-printed-units/data/page-zones.tsv", "research/inventory/v4f4-printed-units/data/item-alignment.tsv"]
+notes = """Printed v4f4 History and further references: located through the pf4b draft (pf4b pre-fascicle 4b, zeroth printing (revision 7), 28 October 2005 (title verso; copyright 2004; preface dated 12 October 2004)) with page offsets measured by err4f4 anchors (text +48, answers +78; 6+8 exact anchors, 0 divergence). 23 err4f4 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read. Figure numbers: err4f4.textxt:32 renumbers Fig. 44 (p.57) and every figure of the section by +20 in later printings; the first printing's Fig. 44 matches the draft's on folio 9 (observed). The 23 err4f4 rows of this section were also aligned by page reading in research/inventory/pf4b-history/data/errata-align-4f4.tsv (22 exact, 1 page-only)."""
