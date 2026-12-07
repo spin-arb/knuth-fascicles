@@ -18,6 +18,8 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 3b (dra
 
 Integer partitions: generation in reverse lexicographic order (Algorithm P) and into a fixed number of parts (Algorithm H), other representations, counting partitions and parts, analysis of the algorithms, and a Gray code for partitions. Tables 1-3; Figs. 28-31, and Fig. 32 inside the exercises. No answer head for exercises 51, 61 and 63. Pages are this draft's; the printed Fascicle 3 carries the text and exercises 36 pages later and the answers 59 pages later (data/errata-align-4f3.tsv).
 
+Same section number in other works: v4f3 [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v4f3/7.2.1.4/). A shared number is a navigation aid, not an established correspondence of pages or items.
+
 ## Subsections
 
 | Page | Heading | Evidence |
@@ -98,8 +100,8 @@ Basis of the list: concept records: fascicle-inventory--concepts-combinations-pa
 | section 1.2.11.2 | v1 [§1.2.11.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v1/1.2.11.2/) |
 | section 1.2.8 | v1 [§1.2.8](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v1/1.2.8/) |
 | section 5.1.4 | v3 [§5.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v3/5.1.4/) |
-| section 7.2.1.3 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/pf3a/7.2.1.3/) |
-| section 7.2.1.5 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/pf3b/7.2.1.5/) |
+| section 7.2.1.3 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/pf3a/7.2.1.3/), v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v4f3/7.2.1.3/) |
+| section 7.2.1.5 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/pf3b/7.2.1.5/), v4f3 [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v4f3/7.2.1.5/) |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.
 

@@ -18,6 +18,8 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 3a (dra
 
 Lexicographic generation of combinations (Algorithms L and T, both titled lexicographic combinations), filling a rucksack (Algorithm F), binomial trees, revolving-door Gray codes (Algorithm R), near-perfect and perfect schemes with Chase's sequence (Algorithm C), multiset combinations and shadows. Tables 1-3; Figs. 26-27. Every exercise has an answer head. Pages are this 2005 draft's; they coincide with the printed Fascicle 3 (2005) for 7.2.1.3's text and exercises and are 51 pages earlier for its answers (research/inventory/prefascicles-3a-3b/data/errata-align-4f3.tsv).
 
+Same section number in other works: v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v4f3/7.2.1.3/). A shared number is a navigation aid, not an established correspondence of pages or items.
+
 ## Subsections
 
 | Page | Heading | Evidence |

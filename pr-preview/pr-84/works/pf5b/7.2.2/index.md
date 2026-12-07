@@ -105,7 +105,7 @@ Basis of the list: every concept record whose defined_in names this unit or one 
 | exercise 1.2.6-67 | not inventoried |
 | exercise 7.1.4-209 | pf1b [Exercise 209](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/pf1b/7.1.4/exercises/#ex-209) in §7.1.4, v4f1 [Exercise 209](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v4f1/7.1.4/exercises/#ex-209) in §7.1.4 |
 | exercise 7.1.4-225 | pf1b [Exercise 225](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/pf1b/7.1.4/exercises/#ex-225) in §7.1.4, v4f1 [Exercise 225](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v4f1/7.1.4/exercises/#ex-225) in §7.1.4 |
-| exercise 7.2.1.4-68 | pf3b [Exercise 68](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/pf3b/7.2.1.4/exercises/#ex-68) in §7.2.1.4 |
+| exercise 7.2.1.4-68 | pf3b [Exercise 68](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/pf3b/7.2.1.4/exercises/#ex-68) in §7.2.1.4, v4f3 [Exercise 68](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v4f3/7.2.1.4/exercises/#ex-68) in §7.2.1.4 |
 | section 1.2 | not inventoried |
 | section 2.2.2 | v1 [§2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v1/2.2.2/) |
 | section 2.2.6 | v1 [§2.2.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v1/2.2.6/) |
@@ -118,7 +118,7 @@ Basis of the list: every concept record whose defined_in names this unit or one 
 | section 7.2.2.1 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/pf5c/7.2.2.1/), v4b [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v4b/7.2.2.1/), v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v4f5/7.2.2.1/) |
 | section 7.2.2.9 | pf9c [§7.2.2.9 Estimating backtrack costs](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/pf9c/7.2.2.9/) |
 | section 7.2.3 | not inventoried |
-| theorem 7.2.1.3L | pf3a [Theorem L](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/pf3a/7.2.1.3/#thm-L) in §7.2.1.3 |
+| theorem 7.2.1.3L | pf3a [Theorem L](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/pf3a/7.2.1.3/#thm-L) in §7.2.1.3, v4f3 [Theorem L](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v4f3/7.2.1.3/#thm-L) in §7.2.1.3 |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.
 

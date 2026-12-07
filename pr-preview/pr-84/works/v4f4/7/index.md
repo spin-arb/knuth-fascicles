@@ -15,7 +15,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 4
 
 err4f4.textxt:8 keys line 4 of page 1 and changes italic years '2006 and 2007' to '2008 and 2009' on 08.10.11, the same day err4f2.textxt:9 replaced lines 3-4 of v4f2's page-0 chapter note (where the opening sections of Chapter 7 are published) with the years 2008 and 2009; err4f3 makes the same change at its page 0. That page 1 of v4f4 carries the same chapter note is conjecture by this parallel; the err4f4 inventory files the row under v4f4:7.2.1.6, which this alignment does not support (the 7.2.1.6 draft text begins at printed p.2 by the +2 offset). 0 err4f4 rows locate here. Unit exists so errata rows can locate in it.
 
-Same section number in other works: v4f0 [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v4f0/7/), v4f2 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v4f2/7/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v4f0 [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v4f0/7/), v4f2 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v4f2/7/), v4f3 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-84/works/v4f3/7/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Cited from
 
