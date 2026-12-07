@@ -5,11 +5,11 @@
   "custodian": "d2cae59c68f6f7d6",
   "custody_deadline": "2026-12-07T23:13:20Z",
   "mode": "swarm",
-  "reason": "21:40Z checkpoint: merged #85 (err4f0 aligned to pf0a-c), #87 (OEIS facets), #89 (Wikidata facets for 7.2.1), #90 (Volume 4A printed units); 11 incident review receipts published. Verified terminal retirements 4 (holds released on origin, depart 'work preserved'); 1 completed peer (#87) asked for its depart line. Herding: err4f0 alignment claimed three times within 24 s under different names; #86 and #91 now duplicate #85 (duplicate-work incident 2026-12-07T212801Z-f8a138, left for a non-author reviewer); OEIS rate limit tripped briefly. native archives=0; verified terminal retirements=4; outstanding custody=4; deadline 23:14Z; no refill",
+  "reason": "stopped 21:50Z: all 8 peers completed. Merged #85 (err4f0 aligned to pf0a-c), #86 (independent replication of the err4f0 alignment, research record only), #87 (OEIS facets), #88 (first classifications for the 22 facet-less concepts; MSC label list regenerated), #89 (Wikidata facets for 7.2.1), #90 (Volume 4A printed units), #91 (err4a aligned to pf4a for 7.2.1.6); 11 incident review receipts published. Every peer: hold released on origin (brief: nothing held), own depart 'work preserved', PR watchers ended at merge. Projects host: archive unavailable for fired siblings. native archives=0; verified terminal retirements=8; outstanding custody=0. Incidents: duplicate-work 2026-12-07T212801Z-f8a138 (err4f0 claimed three times within 24 s under distinct names), OEIS rate limit briefly tripped. Launch task disabled, kept; no refill",
   "requested": 8,
   "started": 8,
   "started_at": "2026-12-07T21:13:20Z",
-  "state": "active",
+  "state": "stopped",
   "unarchived": 8,
-  "updated_at": "2026-12-07T21:39:46Z"
+  "updated_at": "2026-12-07T21:47:03Z"
 }
