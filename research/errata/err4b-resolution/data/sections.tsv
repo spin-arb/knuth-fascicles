@@ -1,0 +1,17 @@
+first	last	unit	basis
+v	x	v4b:preface	contents: Preface v, Notes on the Exercises xi (publisher's contents, data/sources.tsv)
+xi	xviii	v4b:notes-on-exercises	contents: Notes on the Exercises xi, Mathematical Preliminaries Redux 1; front-matter pages after the Notes are not listed (rows there carry an override)
+1	29	v4b:mpr	contents: Mathematical Preliminaries Redux 1, 7.2.2 at 30
+30	64	v4b:7.2.2	contents: 7.2.2 Backtrack Programming 30, 7.2.2.1 at 65
+65	184	v4b:7.2.2.1	contents: 7.2.2.1 Dancing links 65, 7.2.2.2 at 185
+185	369	v4b:7.2.2.2	contents: 7.2.2.2 Satisfiability 185, Answers to Exercises 370
+370	397	v4b:mpr	answers (contents: Answers 370; the file's comment "ANSWERS BEGIN ON PAGE 370"): MPR answers 1-144 on pages 370-397 in the file's own answer numbering
+398	411	v4b:7.2.2	answers: numbering restarts (answer 10 on 398 after MPR answer 144 on 397) and runs to answer 69 on 411
+419	548	v4b:7.2.2.1	answers: numbering restarts (answer 20 on 419 after 7.2.2 answer 69 on 411) and runs to answer 449 on 548
+549	655	v4b:7.2.2.2	answers: numbering restarts (new answer 5 and answer 10 on 549 after 7.2.2.1 answer 449 on 548) and runs to answer 521 on 653; Appendix A at 656
+656	659	v4b:appendix-a	contents: Appendix A 656, Appendix B 660
+660	665	v4b:appendix-b	contents: Appendix B 660, Appendix C 666
+666	666	v4b:appendix-c	contents: Appendix C 666, Appendix D 667
+667	670	v4b:appendix-d	contents: Appendix D 667, Appendix E 671
+671	673	v4b:appendix-e	contents: Appendix E 671, Index and Glossary 674
+674	714	v4b:index	contents: Index and Glossary 674 (the volume has 736 pages including front matter)

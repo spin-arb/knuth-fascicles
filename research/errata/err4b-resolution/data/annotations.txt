@@ -1,0 +1,244 @@
+# Compact annotations, one per err4b entry: ord|item|nature|concepts|summary[|override]
+# item: eN exercise, aN answer, qN equation (N), xL Algorithm L, tN Table N, fN figure N,
+#   pP or pP:lL a page (and line) of Volume 4B; unit comes from the page (tools/build_rows.py).
+# concepts '-' = none. override: 'unit=...' and/or 'standing=provisional:<reason>' (';'-separated).
+5|pix:l10|typo|-|Corrects the hyphenation of the given name Marijn (Heule) in the preface.
+6|px:l-3|math|sideways-addition,binary-logarithm-function,ruler-function|Changes the worked example of the nu, lambda and rho functions from the argument 10 to 18 (whose binary logarithm is 4 rather than 3); the old values were also correct, so this is an amelioration.
+7|pxiv|typo|-|Layout: page xiv should carry no running head, with its folio centred at the bottom.|unit=v4b:front-matter;standing=provisional:the contents list only the Preface (v) and Notes on the Exercises (xi), so which front-matter piece page xiv carries is not shown
+8|pxiv|typo|-|Restores two period spellings in the quotation from Digges ('aduise' and the punctuation after 'thorow').|unit=v4b:front-matter;standing=provisional:the contents list only the Preface (v) and Notes on the Exercises (xi), so which front-matter piece page xiv carries is not shown
+9|pxv:l11|cross-ref|-|Replaces three lines of the table of contents with a Chapter 7 / 7.2 / 7.2.1 hierarchy that points back to the pages where they begin in Volume 4A (4A.1 and 4A.281).|unit=v4b:front-matter
+10|q9|math|-|Moves the expectation operator in equation (9) of Mathematical Preliminaries Redux so that it applies to the product XY.
+11|p4:l11|bibliography|-|Corrects the closing page number of a cited page range (716 becomes 714).
+12|e102|exercise|-|Adds a sentence to exercise 102 saying that the abbreviations a.s. and q.s. refer to an implicit parameter n.
+13|e103|notation|-|In exercise 103 the random bit drawn at each step is subscripted by n.
+14|e124|math|-|In exercise 124 the error bound becomes the expected absolute difference of E_n(f) and E(f), with the order of the terms swapped.
+15|e135|math|-|Rewrites the pair of four-part conditions in exercise 135 with corrected inequalities on p and q.
+16|q5|typo|-|Enlarges the closing brace in equation (5) of 7.2.2 to match its opening.
+17|xW|algorithm|algorithm-7-2-2w|Appends 'otherwise stop' to step W4 of Walker's backtrack, matching steps B5 and B5*.
+18|p34:l19|history|-|Adds that a 2016 result was found at T. U. Dresden.
+19|p37:l17|typo|-|Fixes 'run though' to 'run through'.
+20|t1|table|-|Shortens three hexadecimal addresses in the caption of Table 1 of 7.2.2 by one digit (for example MEM[40d] becomes MEM[4d]).
+21|p43:l2|math|-|Corrects the address range quoted after Table 2 (200-204 becomes 20-24).
+22|xE|algorithm|algorithm-7-2-2e,backtrack-cost-estimation|Reorders step E5 so that D is multiplied by d before the test for termination when d = 0.
+23|xE|new-text|algorithm-7-2-2e,backtrack-cost-estimation|Rewrites the last six lines of the discussion of Algorithm E: the expected final D equals the number of solutions because each is reached with probability 1/D, and step E2 may terminate successfully before l exceeds n.
+24|p50:l-2|typo|-|Fixes 'defend' to 'defined' before the footnote.
+25|e15|exercise|-|Raises the rating of exercise 15 of 7.2.2 from HM42 to HM44.
+26|e41|math|-|In exercises 41 and 42 three hexadecimal MEM addresses lose a superfluous digit.
+27|e58|exercise|-|Raises the rating of exercise 58 from 27 to 30 and adds the margin triangle to it.
+28|p68:l2|wording|dancing-links|After Table 1 of 7.2.2.1, the covering operation is described as covering the item whose number is i.
+29|xX|algorithm|algorithm-7-2-2-1x|The opening of Algorithm X now also declares the global variables N, Z, i, j, l and p.
+30|p88:l-10|wording|xcc-problem|Corrects the phrasing about colours: an item's colour in any other option, rather than the colour of any other option.
+31|p90|cross-ref|dancing-links|Adds the equation numbers (12) and (13) to the references to cover(i) and hide(p) near the top of the page.
+32|p91:l-6|math|-|Corrects a quoted running time from 5.2 to 4.5 gigamems.
+33|q66|new-text|-|After equation (66), adds that the search also shows seven distinct letters to be impossible.
+34|q86|math|-|Corrects the constant term and its sign in equation (86).
+35|q86|math|-|Four lines after equation (86), the average length becomes n/2 rather than n.
+36|q103|algorithm|dancing-links|In equation (103) the argument of hide'' is p, not i.
+37|q105|algorithm|dancing-links|In equation (105) the argument of unhide is p, not i.
+38|xP|algorithm|algorithm-7-2-2-1p,option-preprocessing|In step P3 of the preprocessing algorithm the test becomes i > N instead of i = N.
+39|xP|algorithm|algorithm-7-2-2-1p,option-preprocessing|Step P5 also takes the branch when the item's COLOR field is nonzero.
+40|p111:l11|math|-|Corrects a solution count (30,286,432 becomes 30,258,432).
+41|q108|wording|langford-pairs|Before equation (108), the 'remarkable pairing' is named a Langford pairing.
+42|e20|exercise|-|Adds to exercise 20 a parenthetical condition on when option alpha_j is compatible with option beta_k.
+43|e33|exercise|-|Exercise 33 now asks for an efficient construction.
+44|e103|typo|-|Italicises the defined term 'twelve-tone row' in exercise 103.
+45|e104|exercise|-|Two wording changes in exercise 104 (the condition on k is dropped and blank x_n is 'considered' blank).
+46|e111|cross-ref|-|Adds to exercise 111 a sentence pointing to exercise 1.3.2-23 for examples of crossword diagrams.
+47|e121|exercise|-|Corrects a 4-tuple in exercise 121 ((2,3,3,57) becomes (2,2,3,57)).
+48|p142:l7|wording|-|'The boundary' becomes 'the boundary path'.
+49|e162|wording|-|Exercise 162 says eight of the ten possible cases.
+50|e165|typo|-|Inserts the missing 'be' in exercise 165.
+51|e171|exercise|-|Gives exercise 171 the rating 35 with the margin triangle.
+52|e172|wording|-|Exercise 172 says 'snake' instead of 'snake-in-the-box' throughout (five places).
+53|e175|exercise|-|Raises the rating of exercise 175 from M21 to M22.
+54|e175|notation|-|In exercise 175, a_i becomes r_i in two lines.
+55|e180|exercise|-|Replaces two lines of exercise 180 with a corrected definition of the options o_p and o_{t'+q} and the membership condition for i_r.
+56|e300|exercise|-|Raises the rating of exercise 300 from 23 to 24.
+57|e303|exercise|-|Deletes a sentence from exercise 303(a) about the area of each piece.
+58|e305|exercise|-|Raises the rating of exercise 305 from 25 to 28.
+59|e306|exercise|-|Raises the rating of exercise 306 from 30 to 32.
+60|e306|wording|-|Exercise 306 says 'snake' instead of 'snake-in-the-box' (two places).
+61|e334|wording|-|'Non-isometric' becomes 'skew' in exercise 334.
+62|e372|exercise|-|Replaces the first paragraph of exercise 372(b) with a definition of a twintree: four link fields defining two binary trees with the same inorder and complementary null links.
+63|e372|wording|-|'Twin tree' becomes 'twintree' in exercise 372.
+64|e398|exercise|-|Exercise 398 allows clues in some or all cells and qualifies when a clue-free region is trivial.
+65|e399|exercise|algorithm-7-2-2-1c,algorithm-7-2-2-1x|Raises the rating of exercise 399 from 22 to 23 and refers it to Algorithm X instead of Algorithm C.
+66|e408|wording|-|'Only five clues' becomes 'at most five clues' in exercise 408.
+67|e417|wording|-|Exercise 417 speaks of triples of square puzzles.
+68|p181:l3|exercise|-|Changes an exercise hint from 'use bitmaps' to 'work bitwise'.
+69|p187:l-8|wording|satisfiability-problem|Names the clauses dealt with as k-clauses.
+70|p192:l1|wording|-|'Works well when' becomes 'works well even when'.
+71|q20|math|-|Corrects the upper limit in equation (20) of 7.2.2.2 from t_k+1 to r+1.
+72|p193:l-12|bibliography|-|Corrects the year of a cited volume 34 from 1964 to 1965.
+73|p214:l26|algorithm|watched-literals|Replaces the description of what happens when a watched literal becomes false: one tries to find another nonfalse literal to swap into its place.
+74|p214:l-1|new-text|watched-literals|Adds a sentence defining W_l, when nonzero, as pointing to the first clause that watches literal l.
+75|p215:l-7|wording|unit-propagation|Glosses unit clauses as the clauses of size 1.
+76|p247:l-19|notation|-|Three occurrences of c become c'.
+77|p252:l-1|algorithm|-|The reason assignment at the bottom of the page is made for the complement of l', not l'.
+78|p266|wording|-|Restates part of Theorem J in words: the probability vector (p,...,p) lies in R(G).
+79|p280:l19|math|-|Makes a condition explicit: the clause C must contain x-bar, and every other literal of C must appear (as stated).
+80|p281:l7|cross-ref|-|Adds a reference to equation (119) after 'is certifiable'.
+81|p283|notation|-|Labels the three distinct ways (a, b, c) and renames the four following cases (a)-(d) to (i)-(iv).
+82|q172|wording|-|Spells out '12-clause' as 'twelve-clause' after equation (172).
+83|t5|table|-|Corrects the entry for Z(13,22) in Table 5 from 80 to 70.
+84|p297:l16|bibliography|-|Corrects the year of a cited volume 5 from 1998 to 1996.
+85|p313:l-18|typo|-|Typography: the top dot of a three-dot symbol should be as heavy as the lower two.
+86|e5|exercise|-|Replaces exercise 5 of 7.2.2.2 by a research problem (rated HM47) on the asymptotic growth of the van der Waerden number W(3,k).
+87|e44|typo|-|Italicises the title of exercise 44 (Maximum ones).
+88|e68|exercise|-|Rewords exercise 68 (rated 39): find a longest mobile Life path on the chessboard with 6 to 10 cells always alive.
+89|e264|exercise|-|Raises the rating of exercise 264 from 21 to 24.
+90|e318|exercise|-|Raises the rating of exercise 318 from HM27 to HM33.
+91|e363|wording|horn-function|In exercise 363(g) 'strict Horn clauses' becomes 'definite Horn clauses'.
+92|e415|exercise|-|Raises the rating of exercise 415 from M22 to M27.
+93|e486|math|-|Corrects a count of captures from ten to eleven in exercise 486.
+94|a2|answer|-|Adds an answer to exercise 2 of the Notes on the Exercises (good exercises teach how to ask good questions).|unit=v4b:notes-on-exercises
+95|a1|bibliography|-|Adds a 2023 American Mathematical Monthly reference by M. Purcell to MPR answer 1.
+96|a18|bibliography|-|Corrects the closing page of a cited range (356 becomes 357).
+97|a51|notation|-|In answer 51 the sum of products is written with OR signs instead of plus signs.
+98|a100|typo|-|Adds a missing closing parenthesis in answer 100.
+99|a104|math|-|Corrects both probability vectors in answer 104, which now carry the normalising divisor 1-pq.
+100|a133|cross-ref|-|Corrects a page range cited at the end of answer 133 (143-145 becomes 145-147).
+101|a135|math|-|Three corrections in answer 135: the recurrence is stated for nonnegative indices, its subscript becomes B_0, and the solution holds for i+j <= n.
+102|a135|math|-|Near the end of answer 135 the initial condition becomes b_0 = 1.
+103|a140|typo|-|Removes a stray parenthesis before epsilon in answer 140(e).
+104|p397:l3|cross-ref|-|A cited theorem number becomes Theorem 11 instead of Theorem 10.|standing=provisional:page 397 is the last page with an MPR answer (144) and the 7.2.2 answers begin on 397 or 398, so a line-only locator there is not tied to an answer number
+105|a144|typo|-|Restores a missing plus sign in the sum X_1^+ + ... + X_n^+ in answer 144(d).
+106|a10|math|-|Corrects the difference in the last line of answer 10 of 7.2.2 to a_{l+1} - a_l.
+107|a15|bibliography|-|Replaces an arXiv citation in answer 15 by its 2023 journal publication (Advances in Mathematics).
+108|a15|bibliography|-|Replaces a second arXiv citation in answer 15 by its 2023 journal publication (Optimization Letters).
+109|a48|bibliography|-|Appends a 2023 Journal of Automated Reasoning reference to answer 48.
+110|a58|answer|-|Corrects answer 58: 'every path' becomes 'every shortest path', and the step that handles w is rewritten so that w becomes a resource, S is appended to R and d increases.
+111|p408:l10|answer|-|Replaces a line of an answer so that the new node w is linked onto S (noting that S does double duty).
+112|p410:l10|typo|-|'Pages 28' becomes 'page 28'.
+113|a69|answer|-|Replaces answer 69: a 2023 puzzle by German Gonzalez-Morris exhibits 35 digits of pi (the point being that the 33rd digit is zero), with a figure, a pointer to Appendix E and a new open question about symmetric placements.
+114|a20|math|-|Corrects the subscript in the last line of answer 20 of 7.2.2.1 (j minus k becomes j AND NOT k inside the logarithm).
+115|a23|math|-|Corrects a quoted ratio from about 3.68 to about 3.58.
+116|a30|answer|-|Replaces the special case in answer 30: if T is only a root marked as a solution, the matrix has no rows and no columns.
+117|a33|answer|exact-cover-problem|Replaces answer 33 with N. Posting's solution: append an all-ones row, so that one solution uses only that row and all others solve the original matrix.
+118|a34|math|-|Corrects a code prefix in answer 34 (011 becomes 001 when k > t/2).
+119|a73|answer|-|Replaces answer 73 with a 2023 record array (by Gonzalez-Morris, building on Keller) that has 807,752 solutions, every candidate placement occurring in at least 35,082 of them.
+120|a75|bibliography|-|Appends a reference to Cannon's 1978 'gropes' in the topology of manifolds, a different use of the word.
+121|a98|answer|xcc-problem|Spells out the 6m options of the construction in answer 98, including coloured secondary items for the literals.
+122|p440:l1|bibliography|-|Replaces a 'to appear' citation by the published 2025 AMM note of N. Hodges et al.
+123|p442:l2|math|-|Corrects a running time from 20 to 23 gigamems.
+124|a111|math|-|Corrects a running time from 591 to 550 gigamems at the end of answer 111.
+125|a112|math|-|Corrects a count from 140 to 416 ways in answer 112(c).
+126|a112|answer|-|Corrects a word in the rightmost figure of answer 112(c).
+127|p444:l4|math|-|Corrects a running time from 225 to 202 gigamems.
+128|p444:l5|answer|-|Corrects one letter of a six-letter set (T becomes I).
+129|a114|answer|sudoku,xcc-problem,algorithm-7-2-2-1c|Replaces answer 114 with P. Weigel's improved encoding of sudoku symmetry under a permutation alpha, with permutation items and secondary items; with transposition Algorithm C finds 30,258,432 solutions (first counted by E. Russell in 2005).
+130|a115|notation|-|Drops a second primed item from answer 115.
+131|a121|answer|-|Replaces part (c) of answer 121: two further corner arrangements for given middle pieces, and 54 more solutions for one case, described by the pieces used in rows 2^(k-2) and 3*2^(k-2).
+132|a123|cross-ref|-|Makes a cross-reference point to equation (4) of Section 7.2.1.5 rather than to its exercise 4.
+133|a133|answer|-|Rewrites how answer 133 reduces the search: remove options with a non-a cell on the border and restrict one piece to four border positions.
+134|a136|math|-|Simplifies answer 136 to one reflection matrix and two orthogonal matrices (D, a cyclic permutation P, and a golden-ratio rotation Q), given explicitly.
+135|p455:l11|math|-|Corrects a congruence modulo 2 (q is congruent to x/q rather than to x).
+136|a146|bibliography|-|Corrects the Scientific American volume number in answer 146 (235 becomes 239).
+137|p457:l22|bibliography|-|Corrects a cited year from 1893 to 1892.
+138|p457:l22|wording|-|Spells out '8-cube' as 'eight-cube'.
+139|a151|cross-ref|algorithm-7-2-2-1x|Answer 151 now cites exercise 413 alongside Algorithm X.
+140|p460:l-3|history|-|Reorders and completes the credit for a 1981 result (S. T. Ahearn and C. H. Jepsen).
+141|a162|math|-|Corrects the subscripts of two secondary items in an option of answer 162 (j+k+4 and j-k-2).
+142|a162|answer|-|Revises answer 162: it uses the sharp preference heuristic, and the quoted running times fall from teramems to megamems; the Q_5 in the largest displayed solution is shaded.
+143|a166|typo|-|Adds a missing closing bracket at the end of answer 166.
+144|a171|answer|xcc-problem,algorithm-7-2-2-1c|Replaces answer 171 with an XCC formulation for labelling the Petersen graph's ten vertices with words, notes the 120-fold symmetry and how to break it, and reports two solutions in WORDS(834).
+145|a172|answer|-|Adds to answer 172 that options forcing a triangle can be omitted, and how the starting vertex is handled in the path problem.
+146|a172|wording|-|'Snake-in-the-box' becomes 'snake' in answer 172(a).
+147|a172|math|algorithm-7-2-2-1m|Revises four quoted running times and sizes in answer 172(a), including that with the first step forced downward Algorithm M finds 7!^2 = 25,401,600 solutions in 365 gigamems.
+148|a172|answer|-|Replaces most of the last paragraph of answer 172(a) with results on paths from cell (0,1) not ending in a corner, for kings, knights, bishops and rooks, including a formula count for rooks by symmetry class.
+149|p465:l1|math|-|Replaces the total count 47,691,936 by the formula 2(n-1)!^2 - 9(n-2)!^2 + 2(n-2)! = 46,139,040.
+150|p465:l6|math|-|Replaces the kings' running time of 6.3 teramems by 170 gigamems (the maximum).
+151|a172|math|-|Corrects the bishop's count from 36 to 72 in answer 172(b).
+152|a172|answer|-|Answer 172(b): the symmetry is reflection about either diagonal, not horizontal and vertical reflection; 'rook snake-in-the-box' becomes 'rook snake'.
+153|p465:l-6|bibliography|-|Corrects the page range of the Kautz reference (177-180 becomes 179-189).
+154|a172|history|-|Replaces the final paragraphs of answer 172 with N. Beluhov's 2023 characterisation of maximum snake king paths (spirals for even n, stamp folding for odd n), counts of paths and cycles, and knight-snake lengths mn/2 - O(m+n), noting a 2008 olympiad problem.
+155|fA-3|figure|-|Replaces Figure A-3 and the three preceding lines with new knight and bishop puzzles credited to N. Beluhov and F. Stappers, whose solutions go to Appendix E.
+156|a175|notation|-|Renames a_i, a to r_i, r in three places of answer 175, matching exercise 175.
+157|a185|cross-ref|-|Appends a pointer to OEIS sequence A113547 for other interpretations of the numbers in answer 185.
+158|p482:l-5|bibliography|-|Updates an arXiv citation to its 2026 revision (version 2, 42 pages).
+159|p485:l12|typo|-|'Essentially unity' becomes 'essential unity'.
+160|a268|wording|-|'Upper left corner' becomes 'upper left quarter' in answer 268.
+161|a270|wording|-|'Upper left corner' becomes 'upper left quarter' in answer 270.
+162|a285|bibliography|-|Corrects the year of the New Scientist volume 12 citation from 1962 to 1961.
+163|p493:l2|math|-|Corrects a count of 'really' distinct configurations from 1803 to 1843.
+164|a298|wording|-|'Upper left corner' becomes 'upper left quarter' in answer 298.
+165|a300|wording|-|'Upper left corner' becomes 'upper left quarter' in answer 300.
+166|a303|notation|-|Writes three products in answer 303(d) as 4 times a count, with a centred dot.
+167|a305|answer|-|Replaces answer 305(a): two cases (a 5x5 and a 6x6 box), with 4*183 and 4*209 solutions and as many again by reflection, and figures of the symmetric classes.
+168|a306|wording|-|'Snake-in-the-box' becomes 'snake' in answer 306 (two places).
+169|a306|answer|algorithm-7-2-2-1m|Corrects answer 306: the coordinate ranges are extended to let small squares cross the boundary, and the counts Algorithm M finds are restated, with the spurious solutions that form disjoint cycles separated out.
+170|a308|math|-|Corrects three counts of distinct solutions at the end of answer 308 (to 23, 7 and 8).
+171|p500:l6|math|-|Corrects two running times by a factor of ten (168 and 135 gigamems become 16.8 and 13.5).
+172|a315|math|-|Simplifies a coordinate map in answer 315 to (x,y) -> (x+y, -x).
+173|a319|figure|-|Corrects the H-grid representation of the L tetrabolo in answer 319 and says one illustration should be flipped vertically.
+174|p506:l3|bibliography|-|Updates the web address of a cited page on polycubes and related shapes.
+175|a325|answer|connected-component,biconnected-component|Replaces four paragraphs of answer 325 with vertex-degree statistics of the strong and full Somaps, their isolated and pendant vertices, components, bicomponents and diameter.
+176|a335|bibliography|-|Inserts references to R. M. Kurchan in the Journal of Recreational Mathematics (1993, 1994) into answer 335(b).
+177|a336|answer|algorithm-7-2-2-1x|Replaces answer 336 with P. Weigel's model of the dowelled pieces (cubie primary items, dowel secondary items, 192 options): Algorithm X finds 24 solutions, all equivalent by rotation, and the model shows a further drilling property noted by the puzzle's designer.
+178|a340|notation|-|Writes a product in answer 340(b) as 8 times 3940, with a centred dot.
+179|a342|math|-|Corrects a running time (2.5 teramems becomes 240 gigamems) and a count of sets (2075 becomes 2074) in answer 342.
+180|a343|answer|-|Corrects the cells listed in one option of answer 343.
+181|a345|answer|-|Corrects a four-letter string in the solution shown in answer 345.
+182|a347|bibliography|-|Rewrites the opening of answer 347: many proofs are cited from S. Wagon (AMM 1987), and no simple criterion for packing a by b by c bricks into an l by m by n box is known.
+183|a372|wording|-|'Twin tree' becomes 'twintree' six times in answer 372(b).
+184|a390|answer|-|Answer 390 adds the exception when k is ruled out by a strong clue.
+185|a390|answer|-|Replaces the third paragraph of answer 390 with corrected example options for two cells of puzzle 388(b), noting which are excluded by strong clues.
+186|a398|answer|-|Corrects one digit in the solution grid of answer 398(b).
+187|a399|answer|exact-cover-problem|Replaces the first paragraph of answer 399 with P. Weigel's exact-cover formulation of cage puzzles: row, column and cage items, cells of clueless cages, and one option per feasible labelling of a cage, with examples from puzzle 398(a).
+188|a400|answer|algorithm-7-2-2-1x|Answer 400 now says Algorithm X solves the 2048 problems almost instantly.
+189|a401|answer|-|Corrects two clues in a puzzle of answer 401 and two wordings, including a cross-reference that becomes (12).
+190|a402|answer|algorithm-7-2-2-1p,algorithm-7-2-2-1x,option-preprocessing|Replaces answer 402: how the puzzle was made, the size of its exact-cover formulation, how much preprocessing by Algorithm P shrinks it, and the costs and search-tree sizes of Algorithms P and X with and without preprocessing.
+191|a403|answer|algorithm-7-2-2-1x|Replaces answer 403 with F. Stappers's puzzle matching 42 digits of pi, and a workaround (treating a row as a clueless cage) that lets Algorithm X solve it cheaply.
+192|a404|answer|-|Corrects the description of the vertex pairs that give options in answer 404, with the cases to omit.
+193|a404|math|-|Swaps the vertex labels 10 and 11 in two options of answer 404.
+194|a408|answer|-|Replaces answer 408 with two hidato grids (a 5-clue and a 19-clue puzzle by G. Gonzalez-Morris) and asks whether 5 and 19 are best possible for 6x6.
+195|a411|history|-|Replaces the end of answer 411 with N. Beluhov's 2023 results on fully clued slitherlink diagrams (uniqueness when m+1 and n+1 are coprime; examples with exactly three loops); five loops remain open.
+196|a413|wording|-|Rephrases a step of answer 413: the loop is unclosed by setting E to 0 when i = E, and otherwise both MATE fields are zeroed.
+197|a422|math|-|Corrects the pair ranges and the cell-to-edge offsets N, NN, W, WW in answer 422.
+198|a425|history|-|Ends answer 425 with solutions for 5 <= k <= 10 due to G. J. H. Goh, with a pointer to new figures and a web page.
+199|p547:l-1|figure|-|Replaces two illustrations in the bottom line of page 547.
+200|a449|answer|-|Replaces the text after the display in answer 449 with three literary hitori passages longer than 80 characters found by G. McDonald in 2023.
+201|a5|answer|-|Adds an answer to the new exercise 5 of 7.2.2.2: upper and lower bounds on W(3,k), citing Kelley-Meka and Green-Hunter.
+202|a10|wording|-|Deletes the name 'not-all-equal SAT' from answer 10 of 7.2.2.2.
+203|a17|answer|satisfiability-problem|Replaces the opening of answer 17 with an explicit clause encoding (colour variables, cardinality constraints via the text's equations), unit clauses for the clique, and a binary search on r.
+204|a19|wording|-|'Vertices v_x' becomes 'variables v_x' in answer 19.
+205|a19|math|-|Corrects one number in a six-tuple in answer 19 (8 becomes 7).
+206|a31|bibliography|-|Removes a stray series number from a 1936 citation in answer 31.
+207|a35|math|-|Reverses an inequality in answer 35: the fractional chromatic number is at most 7/2.
+208|a49|math|-|Two corrections in answer 49: one squared term is dropped, and 'at least three of these five' becomes 'at least two of those five'.
+209|a68|answer|-|Replaces answer 68 with B. Chaffin's exhaustive bitwise enumeration of mobile Life paths, the longest lengths for 6-10 live cells, and the proportions of how starts end.
+210|a84|history|-|Updates the end of answer 84 with T. Rokicki's February 2024 verification of the conjectured equality for all cells with i <= 6 or j <= 6.
+211|a205|bibliography|-|Drops the question 'Is there a shorter solution?' from answer 205 and adds a 2024 arXiv reference by T. Zhang, T. Peitl and S. Szeider.
+212|a263|algorithm|algorithm-7-2-2-2c,conflict-driven-clause-learning|Replaces the second paragraph of answer 263 with a corrected procedure for entering step C7 from C4: stamping the clause's literals, scanning the trail back from the latest of their positions, and locating the literal l'.
+213|a283|cross-ref|-|Appends a note to answer 283 pointing to exercise 7.2.2.3-232 for more information.
+214|a313|wording|-|'If l is flipped' becomes 'if l changes to 1' in answer 313.
+215|a313|answer|-|Replaces the last line of answer 313: from 0110 the algorithm moves uphill to 1110 or 0111.
+216|a318|math|-|Corrects the indices of the monotonicity argument in answer 318 (g_n compared with g_{n-1} rather than g_{n+1}).
+217|p621:l1|notation|-|Renames the clause counts in a list from a and b to p and q.
+218|a379|answer|-|Deletes the closing sentence about the erp rule from answer 379.
+219|a388|wording|-|Answer 388's final question now says that G has n vertices.
+220|a392|bibliography|-|Corrects the middle initial of Serhiy Grabarchuk (A. becomes O.).
+221|a410|answer|unit-propagation,pure-literal|Three corrections in answer 410: an index (x_2 for x_1), the subscripts s_i, and an added pair of unit clauses after which unit propagation and pure-literal removal shrink the encoding.
+222|a415|answer|-|Replaces the opening of answer 415 with the clauses, built via equation (166), that encode 'a_{k-1} implies x_k < y_k + a_k' in the order encoding.
+223|a436|answer|satisfiability-problem|Replaces the first paragraph of answer 436 with a six-part clause encoding of a finite automaton's runs, using state variables q_k and transition variables t_kaq.
+224|a436|math|-|Corrects a clause count in answer 436 from 8n+3 to 7n+3.
+225|a456|math|-|Corrects a percentage in answer 456 (0.06% becomes 0.62%).
+226|a480|math|-|Corrects an index in answer 480(c): c_{n+3} <= c_n + 9.
+227|a483|math|-|Corrects the size of a graph in answer 483 from 191 to 3071 vertices.
+228|a488|bibliography|-|Corrects a page range in answer 488 (2-16 becomes 12-16).
+229|a495|bibliography|-|Replaces the last two lines of answer 495, adding the column condition, a 1987 SICOMP reference to A. Lubiw, and that entries need not be 0s and 1s.
+230|a521|bibliography|-|Replaces an arXiv citation in answer 521 by its 2018 journal publication.
+231|p662:l8|math|-|In the index to notations, a ratio of Gamma functions gets the correct denominator Gamma(x).
+232|p662:l16|wording|stirling-subset-number|In the index to notations, 'Stirling subset number' becomes 'Stirling partition number'.
+233|p662:l-4|wording|-|'Saturated subtraction' becomes 'saturating subtraction' in the index to notations.
+234|p665:l-4|new-text|-|Adds a closing quotation at the end of the index to notations.
+235|p668|wording|-|In the index to combinatorial problems, the Independent Set entry names the no-three-in-line problem.
+236|p668|notation|-|In the Clique entry of the index to combinatorial problems, the complement of G is written with an overbar.
+237|p671:l3|wording|-|The opening of Appendix E adds 'unless stated otherwise' to the statement that the puzzles come from Section 7.2.2.1.
+238|p671:l4|answer|-|Inserts in Appendix E the solution figure for the pi-digit puzzle of answer 7.2.2-69.
+239|p671|figure|-|Replaces the Appendix E solutions for the puzzles of answer 173 with new figures.
+240|p672|answer|-|Adds in Appendix E the solution to the puzzle of the new answer 403.
+241|p672|answer|-|Adds in Appendix E the rightmost solution grid for answer 408.
+242|p673|answer|-|Adds in Appendix E a solution figure for answer 449.
+243|p674|index|-|Collects the changes to the index of Volume 4B: corrected, amended and new entries occasioned by the other changes (deleted entries are usually not shown).
+244|p714:l-6|typo|-|'An Dell Precision' becomes 'a Dell Precision'.
