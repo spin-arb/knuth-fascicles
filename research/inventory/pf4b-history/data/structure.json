@@ -1,0 +1,405 @@
+{
+ "answer_algorithms": {
+  "N": {
+   "answer": 16,
+   "first_page": 30,
+   "last_page": 30,
+   "steps": [
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N5"
+   ]
+  }
+ },
+ "answer_pages": [
+  28,
+  33
+ ],
+ "answers": {
+  "1": 28,
+  "2": 28,
+  "3": 28,
+  "4": 28,
+  "5": 28,
+  "6": 28,
+  "7": 29,
+  "8": 29,
+  "9": 29,
+  "10": 29,
+  "11": 29,
+  "12": 30,
+  "13": 30,
+  "14": 30,
+  "15": 30,
+  "16": 30,
+  "17": 30,
+  "18": 31,
+  "19": 31,
+  "20": 31,
+  "21": 31,
+  "22": 31,
+  "23": 31,
+  "24": 32,
+  "25": 32,
+  "26": 32,
+  "27": 32,
+  "28": 32,
+  "29": 33,
+  "30": 33,
+  "31": 33,
+  "32": 33
+ },
+ "cross_refs": [
+  "algorithm 4.6.3A",
+  "algorithm 7.2.1.1M",
+  "algorithm 7.2.1.2L",
+  "algorithm 7.2.1.2P",
+  "algorithm 7.2.1.3R",
+  "algorithm 7.2.1.4H",
+  "algorithm 7.2.1.4P",
+  "algorithm 7.2.1.5H",
+  "algorithm 7.2.1.5M",
+  "algorithm 7.2.1.6O",
+  "algorithm 7.2.1.6P",
+  "eq. 4.5.3-(4)",
+  "eq. 7.2.1.6-(24)",
+  "exercise 1.2.5-21",
+  "exercise 1.2.5-4",
+  "exercise 3.3.2-8",
+  "exercise 4.5.3-32",
+  "exercise 5.4.2-7",
+  "exercise 7.2.1.2-100",
+  "exercise 7.2.1.3-106",
+  "exercise 7.2.1.4-31",
+  "exercise 7.2.1.5-27",
+  "exercise 7.2.1.5-35",
+  "exercise 7.2.1.6-26",
+  "exercise 7.2.1.6-90",
+  "section 1.2.8",
+  "section 2.3.4.5",
+  "section 5.1.2",
+  "section 5.5.4",
+  "section 7.2.1.1",
+  "section 7.2.1.2",
+  "section 7.2.1.3",
+  "section 7.2.1.4",
+  "section 7.2.1.6",
+  "section 7.2.2",
+  "table 7.2.1.4-1",
+  "table 7.2.1.6-3",
+  "theorem 7.2.1.3L"
+ ],
+ "equations": {
+  "1": 0,
+  "2": 2,
+  "3": 2,
+  "4": 3,
+  "5": 3,
+  "6": 5,
+  "7": 5,
+  "8": 6,
+  "9": 6,
+  "10": 6,
+  "11": 7,
+  "12": 8,
+  "13": 12,
+  "14": 12,
+  "15": 12,
+  "16": 12,
+  "17": 12,
+  "18": 13,
+  "19": 14,
+  "20": 14,
+  "21": 15,
+  "22": 15,
+  "23": 15,
+  "24": 15,
+  "25": 17,
+  "26": 18,
+  "27": 18,
+  "28": 19,
+  "29": 20,
+  "30": 20,
+  "31": 20,
+  "32": 21,
+  "33": 23,
+  "34": 23,
+  "35": 23
+ },
+ "exercise_pages": [
+  25,
+  27
+ ],
+ "exercises": [
+  {
+   "n": 1,
+   "page": 25,
+   "rating": "15",
+   "recommended": false
+  },
+  {
+   "n": 2,
+   "page": 25,
+   "rating": "M30",
+   "recommended": true
+  },
+  {
+   "n": 3,
+   "page": 26,
+   "rating": "20",
+   "recommended": false
+  },
+  {
+   "n": 4,
+   "page": 26,
+   "rating": "19",
+   "recommended": false
+  },
+  {
+   "n": 5,
+   "page": 26,
+   "rating": "16",
+   "recommended": false
+  },
+  {
+   "n": 6,
+   "page": 26,
+   "rating": "25",
+   "recommended": false
+  },
+  {
+   "n": 7,
+   "page": 26,
+   "rating": "20",
+   "recommended": false
+  },
+  {
+   "n": 8,
+   "page": 26,
+   "rating": "M27",
+   "recommended": true
+  },
+  {
+   "n": 9,
+   "page": 26,
+   "rating": "15",
+   "recommended": false
+  },
+  {
+   "n": 10,
+   "page": 26,
+   "rating": "HM27",
+   "recommended": true
+  },
+  {
+   "n": 11,
+   "page": 26,
+   "rating": "21",
+   "recommended": false
+  },
+  {
+   "n": 12,
+   "page": 26,
+   "rating": "M20",
+   "recommended": false
+  },
+  {
+   "n": 13,
+   "page": 26,
+   "rating": "21",
+   "recommended": false
+  },
+  {
+   "n": 14,
+   "page": 26,
+   "rating": "20",
+   "recommended": true
+  },
+  {
+   "n": 15,
+   "page": 26,
+   "rating": "15",
+   "recommended": false
+  },
+  {
+   "n": 16,
+   "page": 26,
+   "rating": "20",
+   "recommended": false
+  },
+  {
+   "n": 17,
+   "page": 26,
+   "rating": "HM27",
+   "recommended": false
+  },
+  {
+   "n": 18,
+   "page": 26,
+   "rating": "10",
+   "recommended": false
+  },
+  {
+   "n": 19,
+   "page": 26,
+   "rating": "17",
+   "recommended": false
+  },
+  {
+   "n": 20,
+   "page": 26,
+   "rating": "M25",
+   "recommended": false
+  },
+  {
+   "n": 21,
+   "page": 27,
+   "rating": "HM30",
+   "recommended": false
+  },
+  {
+   "n": 22,
+   "page": 27,
+   "rating": "M40",
+   "recommended": true
+  },
+  {
+   "n": 23,
+   "page": 27,
+   "rating": "20",
+   "recommended": false
+  },
+  {
+   "n": 24,
+   "page": 27,
+   "rating": "23",
+   "recommended": true
+  },
+  {
+   "n": 25,
+   "page": 27,
+   "rating": "15",
+   "recommended": false
+  },
+  {
+   "n": 26,
+   "page": 27,
+   "rating": "HM25",
+   "recommended": true
+  },
+  {
+   "n": 27,
+   "page": 27,
+   "rating": "HM31",
+   "recommended": true
+  },
+  {
+   "n": 28,
+   "page": 27,
+   "rating": "25",
+   "recommended": true
+  },
+  {
+   "n": 29,
+   "page": 27,
+   "rating": "24",
+   "recommended": true
+  },
+  {
+   "n": 30,
+   "page": 27,
+   "rating": "M20",
+   "recommended": false
+  },
+  {
+   "n": 31,
+   "page": 27,
+   "rating": "20",
+   "recommended": false
+  },
+  {
+   "n": 32,
+   "page": 27,
+   "rating": "21",
+   "recommended": false
+  }
+ ],
+ "figures": {
+  "44": 9,
+  "45": 10,
+  "46": 11,
+  "47": 17
+ },
+ "index_pages": [
+  34,
+  37
+ ],
+ "pdf_offset": 5,
+ "run_in_heads": [
+  {
+   "head": "7.2.1.7. History and further references.",
+   "page": 0
+  },
+  {
+   "head": "Indian prosody.",
+   "page": 1
+  },
+  {
+   "head": "Early lists of permutations.",
+   "page": 4
+  },
+  {
+   "head": "Seki's list.",
+   "page": 6
+  },
+  {
+   "head": "Lists of combinations.",
+   "page": 6
+  },
+  {
+   "head": "Rolling dice.",
+   "page": 7
+  },
+  {
+   "head": "Ramon Llull.",
+   "page": 8
+  },
+  {
+   "head": "The null case.",
+   "page": 13
+  },
+  {
+   "head": "The work of N",
+   "page": 13
+  },
+  {
+   "head": "Permutable poetry.",
+   "page": 14
+  },
+  {
+   "head": "Set partitions.",
+   "page": 17
+  },
+  {
+   "head": "Integer partitions.",
+   "page": 19
+  },
+  {
+   "head": "Hindenburg's hype.",
+   "page": 21
+  },
+  {
+   "head": "After 1950.",
+   "page": 24
+  }
+ ],
+ "tables": {
+  "1": 4
+ },
+ "text_pages": [
+  0,
+  25
+ ]
+}
