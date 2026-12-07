@@ -1,0 +1,514 @@
+# OEIS
+
+> The inventory's concepts mapped to OEIS, grouped by code, with match strength, standing and evidence for each mapping.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/classifications/oeis/
+
+On-Line Encyclopedia of Integer Sequences: an index of integer sequences, not of subjects.
+
+## A000041
+
+Authority entry: [https://oeis.org/A000041](https://oeis.org/A000041)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/partition-function/) | sequence | exact match | (observed) | oeis.org A000041 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); data 1,1,2,3,5,7,11,... and citation of Section 7.2.1.4 |
+| [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/integer-partition/) | mathematical-object | related | (observed) | oeis.org A000041 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); the partition numbers count this object; the entry cites Section 7.2.1.4 |
+
+## A000055
+
+Authority entry: [https://oeis.org/A000055](https://oeis.org/A000055)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Oriented forests and trees (unordered rooted)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/oriented-forest/) | mathematical-object | related | (provisional) | entry name 'Number of trees with n unlabeled nodes.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+
+## A000081
+
+Authority entry: [https://oeis.org/A000081](https://oeis.org/A000081)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Oriented forests and trees (unordered rooted)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/oriented-forest/) | mathematical-object | exact match | (provisional) | entry name 'Number of unlabeled rooted trees with n nodes (or connected functions with a fixed point).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+
+## A000105
+
+Authority entry: [https://oeis.org/A000105](https://oeis.org/A000105)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Polyominoes (and their packing as exact cover)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/polyomino/) | mathematical-object | related | (observed) | oeis.org entry JSON fetched 2026-12-04: 'Number of free polyominoes (or square animals) with n cells', data 1, 1, 1, 2, 5, 12, 35, ... agrees with the counts 1, 2, 5, 12 for n = 2..5 on pp.15-16 |
+
+## A000108
+
+Authority entry: [https://oeis.org/A000108](https://oeis.org/A000108)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Catalan numbers C_n](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/catalan-number/) | sequence | exact match | (provisional) | entry name 'Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+| [Strings of nested parentheses and their encodings](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/nested-parentheses/) | mathematical-object | related | (provisional) | entry name 'Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+
+## A000110
+
+Authority entry: [https://oeis.org/A000110](https://oeis.org/A000110)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Bell numbers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/bell-number/) | sequence | exact match | (observed) | oeis.org A000110 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); data 1,1,2,5,15,52,203,877,4140,21147,115975,...; the 15 partitions of a 4-set and Kramp's 115975 agree with pf3b pp.26-29 |
+| [Partition of a set](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/set-partition/) | mathematical-object | related | (observed) | oeis.org A000110 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Bell numbers count set partitions; entry cites Section 7.2.1.5 |
+
+## A000120
+
+Authority entry: [https://oeis.org/A000120](https://oeis.org/A000120)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Sideways addition nu x (population count)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/sideways-addition/) | mathematical-object | exact match | (provisional) | OEIS A000120 name read 2026-12-04: 'Ones-counting sequence: number of 1's in binary expansion of n (or the binary weight of n).'; match strength is a judgement |
+
+## A000162
+
+Authority entry: [https://oeis.org/A000162](https://oeis.org/A000162)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/polycube/) | mathematical-object | related | (observed) | oeis.org entry JSON fetched 2026-12-04: 'Number of 3-dimensional polyominoes (or polycubes) with n cells', data 1, 1, 2, 8, 29, ...; chiral pairs counted separately, consistent with p.18 |
+
+## A000170
+
+Authority entry: [https://oeis.org/A000170](https://oeis.org/A000170)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [n queens problem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/n-queens-problem/) | problem | exact match | (observed) | terms 0-16 agree with pf5b p.5; entry pinned in [`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv) (oeis) |
+
+## A000272
+
+Authority entry: [https://oeis.org/A000272](https://oeis.org/A000272)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/spanning-tree/) | mathematical-object | related | (provisional) | entry name 'Number of trees on n labeled nodes: n^(n-2) with a(0)=1.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+
+## A000370
+
+Authority entry: [https://oeis.org/A000370](https://oeis.org/A000370)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Counting Boolean functions by class (Tables 3-5)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/boolean-function-classification/) | mathematical-object | related | (provisional) | entry name 'Number of NPN-equivalence classes of Boolean functions of n or fewer variables.' read in the OEIS JSON response of 2026-12-06 ([`research/inventory/pf0b-boolean-basics/data/oeis/A000370.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/oeis/A000370.json)); terms compared in data/oeis_match-output.txt; match strength is a judgement |
+
+## A000372
+
+Authority entry: [https://oeis.org/A000372](https://oeis.org/A000372)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Monotone Boolean functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/monotone-boolean-function/) | mathematical-object | related | (provisional) | entry name 'Dedekind numbers or Dedekind's problem: number of monotone Boolean functions of n variables, number of antichains of sub' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+| [Monotone-function function mu_n](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/monotone-function-function/) | mathematical-object | related | (provisional) | OEIS A000372 name read 2026-12-04: 'Dedekind numbers or Dedekind's problem: number of monotone Boolean functions of n variables, number of antichains of subsets of an n-set, number of elements in a free distributive lattice on n generators, number of Sperner families.'; draft values among its terms: 7828354; 2414682040998 (pf1b p.22) ([`research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv)); match strength is a judgement |
+
+## A000523
+
+Authority entry: [https://oeis.org/A000523](https://oeis.org/A000523)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Binary logarithm lambda x = floor(lg x)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/binary-logarithm-function/) | mathematical-object | exact match | (provisional) | OEIS A000523 name read 2026-12-04: 'a(n) = floor(log_2(n)).'; match strength is a judgement |
+
+## A000609
+
+Authority entry: [https://oeis.org/A000609](https://oeis.org/A000609)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Threshold functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/threshold-function/) | mathematical-object | related | (provisional) | entry name 'Number of threshold functions of n or fewer variables.' read in the OEIS JSON response of 2026-12-06 ([`research/inventory/pf0b-boolean-basics/data/oeis/A000609.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/oeis/A000609.json)); terms compared in data/oeis_match-output.txt; match strength is a judgement |
+
+## A000695
+
+Authority entry: [https://oeis.org/A000695](https://oeis.org/A000695)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Perfect shuffle and the zipper function x zip y](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/perfect-shuffle/) | technique | related | (provisional) | OEIS A000695 name read 2026-12-04: 'Moser-de Bruijn sequence: sums of distinct powers of 4.'; match strength is a judgement |
+
+## A001003
+
+Authority entry: [https://oeis.org/A001003](https://oeis.org/A001003)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Schroder trees and Schroder numbers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/schroder-tree/) | mathematical-object | exact match | (provisional) | entry name 'Schroeder's second problem (generalized parentheses); also called super-Catalan numbers or little Schroeder numbers.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+
+## A001037
+
+Authority entry: [https://oeis.org/A001037](https://oeis.org/A001037)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Prime string](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/prime-string/) | mathematical-object | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row A001037; counts binary Lyndon words (its comments); the binary case only |
+
+## A001318
+
+Authority entry: [https://oeis.org/A001318](https://oeis.org/A001318)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Euler's pentagonal number theorem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/pentagonal-number-theorem/) | theorem | related | (observed) | oeis.org A001318 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); generalized pentagonal numbers; cites Section 7.2.1.4 equation (18) |
+
+## A001405
+
+Authority entry: [https://oeis.org/A001405](https://oeis.org/A001405)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Christmas tree pattern](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/christmas-tree-pattern/) | mathematical-object | related | (provisional) | entry name 'a(n) = binomial(n, floor(n/2)).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+
+## A001511
+
+Authority entry: [https://oeis.org/A001511](https://oeis.org/A001511)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Ruler function rho x](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/ruler-function/) | mathematical-object | close match | (provisional) | OEIS A001511 name read 2026-12-04: 'The ruler function: exponent of the highest power of 2 dividing 2n. Equivalently, the 2-adic valuation of 2n.'; match strength is a judgement |
+
+## A001532
+
+Authority entry: [https://oeis.org/A001532](https://oeis.org/A001532)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Counting Boolean functions by class (Tables 3-5)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/boolean-function-classification/) | mathematical-object | related | (provisional) | entry name 'Number of NP-equivalence classes of self-dual threshold functions of n or fewer variables;' read in the OEIS JSON response of 2026-12-06 ([`research/inventory/pf0b-boolean-basics/data/oeis/A001532.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/oeis/A001532.json)); terms compared in data/oeis_match-output.txt; match strength is a judgement |
+
+## A001764
+
+Authority entry: [https://oeis.org/A001764](https://oeis.org/A001764)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.1.6T (Ternary tree preorder codes, answer 20)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/algorithm-7-2-1-6t/) | algorithm | related | (provisional) | entry name 'a(n) = binomial(3*n,n)/(2*n+1) (enumerates ternary trees and also noncrossing trees).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+
+## A001813
+
+Authority entry: [https://oeis.org/A001813](https://oeis.org/A001813)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Decorated binary trees (Remy's construction)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/decorated-binary-tree/) | mathematical-object | exact match | (provisional) | entry name 'Quadruple factorial numbers: a(n) = (2n)!/n!.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+
+## A003042
+
+Authority entry: [https://oeis.org/A003042](https://oeis.org/A003042)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Gray cycle (binary)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/gray-cycle/) | mathematical-object | related | (observed) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row A003042; counts directed n-cube Hamiltonian cycles; the entry cites TAOCP 7.2.1.1 and its a(4) = 2688 equals d(4) in pf2a p.13 = v4f2 p.13 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) |
+
+## A003188
+
+Authority entry: [https://oeis.org/A003188](https://oeis.org/A003188)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Gray binary code](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/gray-binary-code/) | mathematical-object | close match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row A003188; decimal values of the Gray images g(n); the sequence, not the listing |
+
+## A003987
+
+Authority entry: [https://oeis.org/A003987](https://oeis.org/A003987)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Nim sum (bitwise exclusive or)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/nim-sum/) | mathematical-object | exact match | (provisional) | OEIS A003987 name read 2026-12-04: 'Table of n XOR m (or Nim-sum of n and m) read by antidiagonals with m>=0, n>=0.'; match strength is a judgement |
+
+## A004003
+
+Authority entry: [https://oeis.org/A004003](https://oeis.org/A004003)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/zero-suppressed-decision-diagram/) | data-structure | related | (provisional) | OEIS A004003 name read 2026-12-04: 'Number of domino tilings (or dimer coverings) of a 2n X 2n square.'; draft values among its terms: 12988816 (pf1b p.49) ([`research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv)); match strength is a judgement |
+
+## A006068
+
+Authority entry: [https://oeis.org/A006068](https://oeis.org/A006068)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Gray binary code](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/gray-binary-code/) | mathematical-object | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row A006068; the inverse Gray function |
+
+## A006237
+
+Authority entry: [https://oeis.org/A006237](https://oeis.org/A006237)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/spanning-tree/) | mathematical-object | related | (provisional) | entry name 'Number of spanning trees of n-cube.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+
+## A006519
+
+Authority entry: [https://oeis.org/A006519](https://oeis.org/A006519)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Rightmost-bit operations (x & (x-1), x & -x and relatives)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/rightmost-bit-operations/) | technique | related | (provisional) | OEIS A006519 name read 2026-12-04: 'Highest power of 2 dividing n.'; match strength is a judgement |
+
+## A007318
+
+Authority entry: [https://oeis.org/A007318](https://oeis.org/A007318)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/combination/) | mathematical-object | related | (observed) | oeis.org A007318 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Pascal's triangle; pf3a p.1 counts the t-combinations of n by the binomial coefficient |
+
+## A007341
+
+Authority entry: [https://oeis.org/A007341](https://oeis.org/A007341)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Corollary S (graph connectedness functions are sweet)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/corollary-7-1-4s/) | theorem | related | (provisional) | OEIS A007341 name read 2026-12-04: 'Number of spanning trees in n X n grid.'; draft values among its terms: 192 (pf1b p.9, p.54); 126231322912498539682594816 (pf1b p.10, coefficient of z^63) ([`research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv)); match strength is a judgement |
+| [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/spanning-tree/) | mathematical-object | related | (provisional) | entry name 'Number of spanning trees in n X n grid.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+
+## A007764
+
+Authority entry: [https://oeis.org/A007764](https://oeis.org/A007764)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/zero-suppressed-decision-diagram/) | data-structure | related | (provisional) | OEIS A007764 name read 2026-12-04: 'Number of nonintersecting (or self-avoiding) rook paths joining opposite corners of an n X n grid.'; draft values among its terms: 12; 789360053252 (pf1b p.52) ([`research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv)); match strength is a judgement |
+
+## A007814
+
+Authority entry: [https://oeis.org/A007814](https://oeis.org/A007814)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Ruler function rho x](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/ruler-function/) | mathematical-object | exact match | (provisional) | OEIS A007814 name read 2026-12-04: 'Exponent of highest power of 2 dividing n, a.k.a. the binary carry sequence, the ruler sequence, or the 2-adic valuation of n.'; match strength is a judgement |
+
+## A008277
+
+Authority entry: [https://oeis.org/A008277](https://oeis.org/A008277)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Stirling numbers of the second kind (set partitions into m blocks)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/stirling-subset-number/) | sequence | exact match | (observed) | oeis.org A008277 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); triangle of Stirling numbers of the second kind, S2(n,k) |
+
+## A008284
+
+Authority entry: [https://oeis.org/A008284](https://oeis.org/A008284)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Partitions of n into m parts](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/partition-into-m-parts/) | sequence | close match | (observed) | oeis.org A008284 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); triangle of partitions of n with greatest part k (equal by conjugation, pf3b p.4); the entry cites Section 7.2.1.4 |
+
+## A008840
+
+Authority entry: [https://oeis.org/A008840](https://oeis.org/A008840)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Counting Boolean functions by class (Tables 3-5)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/boolean-function-classification/) | mathematical-object | related | (provisional) | entry name 'Number of monotone self-dual Boolean functions of n variables that are inequivalent under ' read in the OEIS JSON response of 2026-12-06 ([`research/inventory/pf0b-boolean-basics/data/oeis/A008840.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/oeis/A008840.json)); terms compared in data/oeis_match-output.txt; match strength is a judgement |
+| [Self-dual Boolean functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/self-dual-boolean-function/) | mathematical-object | related | (provisional) | entry name 'Number of monotone self-dual Boolean functions of n variables that are inequivalent under ' read in the OEIS JSON response of 2026-12-06 ([`research/inventory/pf0b-boolean-basics/data/oeis/A008840.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/oeis/A008840.json)); terms compared in data/oeis_match-output.txt; match strength is a judgement |
+
+## A009766
+
+Authority entry: [https://oeis.org/A009766](https://oeis.org/A009766)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Ballot numbers C_pq (Catalan triangle)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/ballot-number/) | sequence | exact match | (provisional) | entry name 'Catalan's triangle T(n,k) (read by rows): each term is the sum of the entries above and to the left, i.e., T(n,k) = Sum_' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+
+## A010815
+
+Authority entry: [https://oeis.org/A010815](https://oeis.org/A010815)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Euler's pentagonal number theorem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/pentagonal-number-theorem/) | theorem | exact match | (observed) | oeis.org A010815 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); coefficients of prod (1-q^m), named from Euler's pentagonal theorem |
+
+## A011971
+
+Authority entry: [https://oeis.org/A011971](https://oeis.org/A011971)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Bell numbers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/bell-number/) | sequence | related | (observed) | oeis.org A011971 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Aitken's array (Peirce's or the Bell triangle), citing Section 7.2.1.5; Knuth's triangle (12) on pf3b p.28 |
+
+## A014552
+
+Authority entry: [https://oeis.org/A014552](https://oeis.org/A014552)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Langford pairs](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/langford-pairs/) | problem | close match | (observed) | A014552 counts Langford pairings up to reversal, a(4) = 1; Section 7.2.2 counts both members of a dual pair (two for n = 4); pinned in [`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv) (oeis) |
+
+## A016031
+
+Authority entry: [https://oeis.org/A016031](https://oeis.org/A016031)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/de-bruijn-cycle/) | mathematical-object | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row A016031; counts binary de Bruijn cycles, 2^(2^(n-1)-n) |
+
+## A030101
+
+Authority entry: [https://oeis.org/A030101](https://oeis.org/A030101)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Bit reversal x^R](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/bit-reversal/) | technique | related | (provisional) | OEIS A030101 name read 2026-12-04: 'a(n) is the number produced when n is converted to binary digits, the binary digits are reversed and then converted back into a decimal number.'; match strength is a judgement |
+
+## A051775
+
+Authority entry: [https://oeis.org/A051775](https://oeis.org/A051775)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Nim multiplication (Conway's field)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/nim-multiplication/) | mathematical-object | exact match | (provisional) | OEIS A051775 name read 2026-12-04: 'Table T(n,m) = Nim-product of n and m, read by antidiagonals, for n >= 0, m >= 0.'; match strength is a judgement |
+
+## A053644
+
+Authority entry: [https://oeis.org/A053644](https://oeis.org/A053644)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Binary logarithm lambda x = floor(lg x)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/binary-logarithm-function/) | mathematical-object | related | (provisional) | OEIS A053644 name read 2026-12-04: 'Most significant bit of n, msb(n); largest power of 2 less than or equal to n; write n in binary and change all but the first digit to zero.'; match strength is a judgement |
+
+## A066037
+
+Authority entry: [https://oeis.org/A066037](https://oeis.org/A066037)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Gray cycle (binary)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/gray-cycle/) | mathematical-object | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row A066037; undirected count, half of A003042 |
+
+## A091299
+
+Authority entry: [https://oeis.org/A091299](https://oeis.org/A091299)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Gray path (binary)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/gray-path/) | mathematical-object | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row A091299; counts directed Hamiltonian paths of the n-cube; no TAOCP figure compared |
+
+## A095988
+
+Authority entry: [https://oeis.org/A095988](https://oeis.org/A095988)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Gray codes for integer partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/partition-gray-code/) | mathematical-object | related | (observed) | oeis.org A095988 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); number of Gray codes for partitions of n; data 52, 652, 298896, 2291100484 for n = 7..10 agree with pf3b p.15 |
+
+## A102896
+
+Authority entry: [https://oeis.org/A102896](https://oeis.org/A102896)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Horn clauses and Horn functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/horn-function/) | mathematical-object | related | (provisional) | entry name 'Number of ACI algebras (or semilattices) on n generators with no annihilator.' read in the OEIS JSON response of 2026-12-06 ([`research/inventory/pf0b-boolean-basics/data/oeis/A102896.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/oeis/A102896.json)); terms compared in data/oeis_match-output.txt; match strength is a judgement |
+
+## A107739
+
+Authority entry: [https://oeis.org/A107739](https://oeis.org/A107739)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/sudoku/) | puzzle | related | (observed) | oeis.org entry JSON fetched 2026-12-04: 'Number of (completed) sudokus (or Sudokus) of size n^2 X n^2' (total count; not printed in pf5c pp.1-60) |
+
+## A109741
+
+Authority entry: [https://oeis.org/A109741](https://oeis.org/A109741)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/sudoku/) | puzzle | related | (observed) | oeis.org entry JSON fetched 2026-12-04: 'Number of inequivalent (completed) n^2 X n^2 sudokus (or Sudokus)', data 1, 1, 2, 5472730538 agrees with p.12 |
+
+## A123572
+
+Authority entry: [https://oeis.org/A123572](https://oeis.org/A123572)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Shadow (and upper shadow) of a set of combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/shadow/) | mathematical-object | related | (observed) | oeis.org A123572 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Kruskal-Macaulay function K_3(n), citing Section 7.2.1.3 Table 3; its data 0,3,5,6,6,8,9,9,10,10,10,12,... equal Table 3's kappa_3 row (pf3a p.21) |
+| [Theorem 7.2.1.3K (Kruskal-Katona theorem)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/theorem-7-2-1-3k/) | theorem | related | (observed) | oeis.org A123572 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Kruskal-Macaulay function K_3, which the theorem shows is the minimum shadow size (data equal Table 3, pf3a p.21) |
+
+## A140517
+
+Authority entry: [https://oeis.org/A140517](https://oeis.org/A140517)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/zero-suppressed-decision-diagram/) | data-structure | related | (provisional) | OEIS A140517 name read 2026-12-04: 'Number of cycles in an n X n grid.'; draft values among its terms: 603841648931 (pf1b p.52) ([`research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv)); match strength is a judgement |
+
+## A140518
+
+Authority entry: [https://oeis.org/A140518](https://oeis.org/A140518)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.2E (Estimated cost of backtrack)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/algorithm-7-2-2e/) | algorithm | related | (observed) | a(8) = 50819542770311581606906543 equals the exact 8x8 king-path count of pf5b p.23; entry pinned in [`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv) (oeis) |
+
+## A155971
+
+Authority entry: [https://oeis.org/A155971](https://oeis.org/A155971)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Revolving-door Gray code for combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/revolving-door-gray-code/) | mathematical-object | related | (observed) | oeis.org A155971 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); counts genlex listings of (s,t)-combination strings with the revolving-door property and cites Fascicle 3 |
+
+## A194847
+
+Authority entry: [https://oeis.org/A194847](https://oeis.org/A194847)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/combinatorial-number-system/) | notation | related | (observed) | oeis.org A194847 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); gives the leading digit i of n = C(i,3)+C(j,2)+C(k,1) and cites Section 7.2.1.3 eq. (20); its data start 2,3,3,3, the degree-3 representation of 0,1,2,3 |
+
+## A215022
+
+Authority entry: [https://oeis.org/A215022](https://oeis.org/A215022)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [NegaFibonacci number system](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/negafibonacci-number-system/) | notation | exact match | (provisional) | OEIS A215022 name read 2026-12-04: 'NegaFibonacci representation code for n.'; match strength is a judgement |
+
+## A215023
+
+Authority entry: [https://oeis.org/A215023](https://oeis.org/A215023)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [NegaFibonacci number system](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/negafibonacci-number-system/) | notation | close match | (provisional) | OEIS A215023 name read 2026-12-04: 'NegaFibonacci representation for -n.'; match strength is a judgement |
+
+## A319235
+
+Authority entry: [https://oeis.org/A319235](https://oeis.org/A319235)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [n queens problem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/n-queens-problem/) | problem | related | (observed) | profile of the 8-queens backtrack tree, 1,8,42,140,344,568,550,312,92, agrees with pf5b p.3; pinned in authorities.tsv (oeis) |
+
+## A319283
+
+Authority entry: [https://oeis.org/A319283](https://oeis.org/A319283)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Backtrack tree (search tree) and its profile](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/backtrack-tree/) | mathematical-object | related | (observed) | number of nodes of the n-queens backtrack tree; pinned in [`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv) (oeis) |
+| [n queens problem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/n-queens-problem/) | problem | related | (observed) | number of nodes of the n-queens backtrack tree; a(4)=17, a(8)=2057, a(16)=1141190303 agree with pf5b pp.3-4; pinned in authorities.tsv (oeis) |
+
+## A319284
+
+Authority entry: [https://oeis.org/A319284](https://oeis.org/A319284)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Backtrack tree (search tree) and its profile](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/backtrack-tree/) | mathematical-object | related | (observed) | profiles of the n-queens backtrack tree; pinned in authorities.tsv (oeis) |
+| [n queens problem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/n-queens-problem/) | problem | related | (observed) | profiles of the n-queens backtrack tree (triangle); cites pre-fascicle 5B; pinned in authorities.tsv (oeis) |
+
+## A324585
+
+Authority entry: [https://oeis.org/A324585](https://oeis.org/A324585)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem X (Woelfel: the middle bit of multiplication needs exponential BDDs)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/concepts/theorem-7-1-4x/) | theorem | related | (provisional) | entry name 'Minimum BDD size of the middle bit Boolean function of multiplication of two n-bit numbers for optimum orderings of variables.' and terms 4..21931 (identical to pf1b p.47) read in an oeis.org search JSON response, 2026-12-06; a pinned copy was refused by OEIS rate limiting; match strength is a classification judgement |
+
+No label is shown for a code unless the inventory records one from the authority's pinned file; none is pinned yet for this scheme.
