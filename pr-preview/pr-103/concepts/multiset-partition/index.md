@@ -1,0 +1,57 @@
+# Partitions of a multiset (multipartitions)
+
+> Ways to split a multiset into submultisets, equivalently to write a vector of nonnegative integers as a sum of such vectors; integer and set partitions are its two extreme cases, P. A. MacMahon began the subject, and p(n_1,...,n_m) counts them (pf3b pp.38-39, values (55)). Algorithm 7.2.1.5M generat
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-103/concepts/multiset-partition/
+
+Concept `multiset-partition`, type mathematical-object.
+
+# Partitions of a multiset (multipartitions)
+
+Ways to split a multiset into submultisets, equivalently to write a vector of nonnegative integers as a sum of such vectors; integer and set partitions are its two extreme cases, P. A. MacMahon began the subject, and p(n_1,...,n_m) counts them (pf3b pp.38-39, values (55)). Algorithm 7.2.1.5M generates them, and they connect with radix sorting (p.40).
+
+- **Record**: `multiset-partition` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/multiset-partition.toml))
+- **Type**: mathematical-object
+- **Aliases**: multipartition, vector partition, bipartition, tripartition
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-103/works/pf3b/7.2.1.5/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → generalises | [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-103/concepts/integer-partition/) | (observed) | pf3b p.38: partitions of n are partitions of a multiset of n equal elements |
+| → generalises | [Partition of a set](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-103/concepts/set-partition/) | (observed) | pf3b p.38: the other extreme case |
+| ← required by | [Algorithm 7.2.1.5M (Multipartitions in decreasing lexicographic order)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-103/concepts/algorithm-7-2-1-5m/) | (observed) | pf3b p.39 |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4f3.textxt:93`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-103/errata/#err4f3-textxt-93) | [v4f3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-103/works/v4f3/) | p. 74, line $-8$ | wording | Phrase "different multisets" becomes "types of multisets". | (observed) |
+| [`err4f5.textxt:72`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-103/errata/#err4f5-textxt-72) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-103/works/v4f5/) | p. 144, rewording of exercise 177 | exercise | Exercise 177 [M21] reworded: generate partitions (and distinct-part multipartitions) of a multiset with s singletons and t doubletons via Algorithm 7.2.1.5M. | (observed) |
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [concepts-combinations-partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-103/research/inventory/concepts-combinations-partitions/) | `research/inventory/concepts-combinations-partitions/` | 3 observation, 1 oracle, 1 operation, 1 obstruction | 2 |
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-103/classifications/msc2020/) | [`05A17`](https://zbmath.org/classification/?q=cc%3A05A17) Combinatorial aspects of partitions of integers | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-103/classifications/msc2020/) | [`05A18`](https://zbmath.org/classification/?q=cc%3A05A18) Partitions of sets | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
