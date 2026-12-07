@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "5303cbe40e09dcc601d6a3860ed3568a9f890828",
+ "generated_from": "8357f1c069ee0ae0d6b91746913ba35fd55da287",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -218764,6 +218764,36 @@
     "research/verify/v4b-units-second-reader/tools/sample.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-units-second-reader/"
+  },
+  {
+   "path": "research/verify/wikidata-7-2-1-second-reader/",
+   "programme": "reproduce-and-verify",
+   "title": "reproduce-and-verify--wikidata-7-2-1-second-reader: second reading of the #89 Wikidata facets",
+   "log": "research/verify/wikidata-7-2-1-second-reader/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "All 44 Wikidata placements of #89 (40 Section 7.2.1 concepts) re-fetched by EntityData agree with their facet evidence on QID, English label, description and enwiki sitelink; none is a redirect",
+     "evidence": "research/verify/wikidata-7-2-1-second-reader/data/mechanical.tsv; data/entities/",
+     "assumptions": "items as of 2026-12-07T22:14Z"
+    },
+    {
+     "kind": "observation",
+     "statement": "A second reader's judgement of the 44 match strengths: 37 agree, 7 defensible with a note (2v topological sorting broadMatch reads as a topic not a class; multiset-combination's item Q2985052 is arguably narrower), 0 disagree",
+     "evidence": "research/verify/wikidata-7-2-1-second-reader/data/judgements.tsv; README.md",
+     "assumptions": "match strengths remain provisional classification judgements"
+    },
+    {
+     "kind": "observation",
+     "statement": "Wikidata rate-limits (HTTP 429) this environment's traffic heavily when several peers query at once; EntityData and wbsearchentities both refused bursts, and 13 of 34 single searches failed after three tries with 20 s backoff",
+     "evidence": "research/verify/wikidata-7-2-1-second-reader/README.md (Secondary)",
+     "assumptions": "shared egress with concurrent peers on 2026-12-07 22:09-22:34Z"
+    }
+   ],
+   "tools": [
+    "research/verify/wikidata-7-2-1-second-reader/tools/fetch.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/wikidata-7-2-1-second-reader/"
   }
  ]
 }
