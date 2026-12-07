@@ -11,4 +11,4 @@ question = "Does an independent second reading of the printed Volume 4B unit rec
 draws_on = ["research/inventory/v4b-printed-units@77ad5ddd3a1270be73c32f490fca9ca4193f4c72"]
 checkpoint = "work"
 base = "77ad5ddd3a1270be73c32f490fca9ca4193f4c72"
-released = false
+released = true
