@@ -1,0 +1,8 @@
+check	subject	code	first_reading	this_reading	agree	evidence
+facet	krom-function	A109457	closeMatch; first index 0; entry offset 0	terms contiguous at index [0]; entry offset 0; name 'Number of Krom functions on n variables (or 2SAT instances): conjunctions of clauses with '	yes	data/oeis/id-A109457.json
+facet	krom-function	A109458	relatedMatch; first index 0; entry offset 0	terms contiguous at index [0]; entry offset 0; name 'Number of inequivalent Krom functions on n variables (or 2SAT instances) under permutation'	yes	data/oeis/id-A109458.json
+facet	tamari-lattice	A027686	relatedMatch; first index -; entry offset 0	terms contiguous at index [1]; entry offset 0; name 'Number of ways to transform say (((((((ab)c)d)e)f)g)h) to (a(b(c(d(e(f(gh))))))) where the'	yes	data/oeis/id-A027686.json
+facet	backtracking	A272435	relatedMatch; first index 1; entry offset 1	terms contiguous at index [1]; entry offset 1; name 'Number of n-ominoes in n X n grid (i.e., rookwise connected sets of n cells in a square ar'	yes	data/oeis/id-A272435.json
+facet	backtrack-cost-estimation	A002449	relatedMatch; first index -; entry offset 0	terms contiguous at index [1]; entry offset 0; name 'Number of different types of binary trees of height n.'	yes	data/oeis/id-A002449.json
+facet	sat-restarts	A182105	relatedMatch; first index 1; entry offset 1	terms contiguous at index [1, 16, 32, 47, 64, 79, 95]; entry offset 1; name 'Number of elements merged by bottom-up merge sort.'	yes	data/oeis/id-A182105.json
+facet	binary-decision-diagram	A007341	relatedMatch; first index 8; entry offset 1	terms contiguous at index [8]; entry offset 1; name 'Number of spanning trees in n X n grid.'	yes	data/oeis/id-A007341.json
