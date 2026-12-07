@@ -1,0 +1,90 @@
+id = "v4f1:7.1.4"
+work = "v4f1"
+section = "7.1.4"
+title = "Binary decision diagrams"
+parent = "v4f1"
+pages = "70-126"  # provisional: draft 0-56 + 70; research/inventory/v4f1-printed-units/data/page-zones.tsv
+exercise_pages = "127-148"
+answer_pages = "187-243"
+editions = ["v4f1 printed fascicle 2009 (err4f1 page keys; errata to 2010-11)"]
+incorporated_into = "v4a:7.1.4"  # provisional; section-number match and err4f1's note on Volume 4A
+subsections = [
+  { title = "Section heading 7.1.4 and opening epigraph", page = "70", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.0 + zone offset 70" },
+  { title = "BDD virtues", page = "74", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.4 + zone offset 70" },
+  { title = "Boolean programming and beyond", page = "77", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.7 + zone offset 70" },
+  { title = "*A sweeping generalization", page = "80", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.10 + zone offset 70" },
+  { title = "Friendly functions", page = "81", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.11 + zone offset 70" },
+  { title = "Shared BDDs", page = "83", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.13 + zone offset 70" },
+  { title = "Operations on BDDs", page = "84", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.14 + zone offset 70" },
+  { title = "Synthesis of BDDs", page = "86", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.16 + zone offset 70" },
+  { title = "Synthesis in a BDD base", page = "92", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.22 + zone offset 70" },
+  { title = "*Ternary operations", page = "97", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.27 + zone offset 70" },
+  { title = "*Quantifiers", page = "98", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.28 + zone offset 70" },
+  { title = "*Functional composition", page = "100", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.30 + zone offset 70" },
+  { title = "Nasty functions", page = "101", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.31 + zone offset 70" },
+  { title = "*Optimizing the order", page = "107", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.37 + zone offset 70" },
+  { title = "*Local reordering", page = "108", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.38 + zone offset 70" },
+  { title = "*Dynamic reordering", page = "111", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.41 + zone offset 70" },
+  { title = "*Read-once functions", page = "114", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.44 + zone offset 70" },
+  { title = "*Multiplication", page = "115", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.45 + zone offset 70" },
+  { title = "Zero-suppressed BDDs: A combinatorial alternative", page = "117", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.47 + zone offset 70" },
+  { title = "ZDDs as dictionaries", page = "120", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.50 + zone offset 70" },
+  { title = "ZDDs to represent simple paths", page = "121", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.51 + zone offset 70" },
+  { title = "*ZDDs and prime implicants", page = "123", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.53 + zone offset 70" },
+  { title = "A brief history", page = "125", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.55 + zone offset 70" },
+  { title = "Caveat", page = "126", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.56 + zone offset 70" },
+  { title = "Exercises", page = "127", level = 1, draft = "pf1b:7.1.4", standing = "provisional", evidence = "sources/registry.tsv:fasc1b.ps.gz p.57 + zone offset 70" }
+]
+algorithms = [
+  { id = "v4f1:7.1.4:alg-C", label = "Algorithm C (Count solutions)", page = "75", steps = "C1, C2", draft = "pf1b:7.1.4:alg-C", standing = "provisional", evidence = "pf1b:7.1.4:alg-C sources/registry.tsv:fasc1b.ps.gz p.5 + zone offset 70" },
+  { id = "v4f1:7.1.4:alg-B", label = "Algorithm B (Solutions of maximum weight)", page = "77", steps = "B1, B2, B3, B4", draft = "pf1b:7.1.4:alg-B", standing = "provisional", evidence = "pf1b:7.1.4:alg-B sources/registry.tsv:fasc1b.ps.gz p.7 + zone offset 70" },
+  { id = "v4f1:7.1.4:alg-R", label = "Algorithm R (Reduction to a BDD)", page = "84-85", steps = "R1, R2, R3, R4, R5, R6, R7, R8, R9", draft = "pf1b:7.1.4:alg-R", standing = "provisional", evidence = "pf1b:7.1.4:alg-R sources/registry.tsv:fasc1b.ps.gz p.14-15 + zone offset 70" },
+  { id = "v4f1:7.1.4:alg-S", label = "Algorithm S (Breadth-first synthesis of BDDs)", page = "90-91", steps = "S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12", draft = "pf1b:7.1.4:alg-S", standing = "provisional", evidence = "pf1b:7.1.4:alg-S sources/registry.tsv:fasc1b.ps.gz p.20-21 + zone offset 70" },
+  { id = "v4f1:7.1.4:alg-U", label = "Algorithm U (Unique table lookup)", page = "95", steps = "U1, U2, U3", draft = "pf1b:7.1.4:alg-U", standing = "provisional", evidence = "pf1b:7.1.4:alg-U sources/registry.tsv:fasc1b.ps.gz p.25 + zone offset 70" },
+  { id = "v4f1:7.1.4:alg-J", label = "Algorithm J (Sifting a variable)", page = "111-112", steps = "J1, J2, J3, J4, J5, J6, J7", draft = "pf1b:7.1.4:alg-J", standing = "provisional", evidence = "pf1b:7.1.4:alg-J sources/registry.tsv:fasc1b.ps.gz p.41-42 + zone offset 70" },
+  { id = "v4f1:7.1.4:alg-I", label = "Algorithm I", page = "188", region = "answers", steps = "I1, I2, I3, I4", answer = 10, draft = "pf1b:7.1.4:alg-I", standing = "provisional", evidence = "pf1b:7.1.4:alg-I sources/registry.tsv:fasc1b.ps.gz p.80 + zone offset 108" },
+  { id = "v4f1:7.1.4:alg-A", label = "Algorithm A", page = "190", region = "answers", steps = "A1, A2, A3, A4", answer = 30, draft = "pf1b:7.1.4:alg-A", standing = "provisional", evidence = "pf1b:7.1.4:alg-A sources/registry.tsv:fasc1b.ps.gz p.82 + zone offset 108" },
+  { id = "v4f1:7.1.4:alg-K", label = "Algorithm K", page = "191", region = "answers", steps = "K1, K2, K3", answer = 38, draft = "pf1b:7.1.4:alg-K", standing = "provisional", evidence = "pf1b:7.1.4:alg-K sources/registry.tsv:fasc1b.ps.gz p.83 + zone offset 108" },
+  { id = "v4f1:7.1.4:alg-N", label = "Algorithm N", page = "202", region = "answers", steps = "N1, N2, N3, N4, N5", answer = 102, draft = "pf1b:7.1.4:alg-N", standing = "provisional", evidence = "pf1b:7.1.4:alg-N sources/registry.tsv:fasc1b.ps.gz p.94 + zone offset 108" },
+  { id = "v4f1:7.1.4:alg-H", label = "Algorithm H", page = "205", region = "answers", steps = "H1, H2, H3, H4, H5, H6, H7", answer = 124, draft = "pf1b:7.1.4:alg-H", standing = "provisional", evidence = "pf1b:7.1.4:alg-H sources/registry.tsv:fasc1b.ps.gz p.97 + zone offset 108; err4f1.textxt:96 p.205" },
+  { id = "v4f1:7.1.4:alg-E", label = "Algorithm E", page = "211", region = "answers", steps = "E1, E2, E3", answer = 138, draft = "pf1b:7.1.4:alg-E", standing = "provisional", evidence = "pf1b:7.1.4:alg-E sources/registry.tsv:fasc1b.ps.gz p.103 + zone offset 108" },
+  { id = "v4f1:7.1.4:alg-T", label = "Algorithm T", page = "213", region = "answers", steps = "T1, T2, T3, T4, T5", answer = 147, draft = "pf1b:7.1.4:alg-T", standing = "provisional", evidence = "pf1b:7.1.4:alg-T sources/registry.tsv:fasc1b.ps.gz p.105 + zone offset 108" }
+]
+programs = []
+theorems = [
+  { id = "v4f1:7.1.4:thm-M", label = "Theorem M", page = "82", draft = "pf1b:7.1.4:thm-M", standing = "provisional", evidence = "pf1b:7.1.4:thm-M sources/registry.tsv:fasc1b.ps.gz p.12 + zone offset 70" },
+  { id = "v4f1:7.1.4:thm-U", label = "Theorem U", page = "102", draft = "pf1b:7.1.4:thm-U", standing = "provisional", evidence = "pf1b:7.1.4:thm-U sources/registry.tsv:fasc1b.ps.gz p.32 + zone offset 70" },
+  { id = "v4f1:7.1.4:thm-B", label = "Theorem B", page = "105", draft = "pf1b:7.1.4:thm-B", standing = "provisional", evidence = "pf1b:7.1.4:thm-B sources/registry.tsv:fasc1b.ps.gz p.35 + zone offset 70" },
+  { id = "v4f1:7.1.4:thm-K", label = "Theorem K", page = "106", draft = "pf1b:7.1.4:thm-K", standing = "provisional", evidence = "pf1b:7.1.4:thm-K sources/registry.tsv:fasc1b.ps.gz p.36 + zone offset 70" },
+  { id = "v4f1:7.1.4:thm-J-plus", label = "Theorem J+", page = "110", draft = "pf1b:7.1.4:thm-J-plus", standing = "provisional", evidence = "pf1b:7.1.4:thm-J-plus sources/registry.tsv:fasc1b.ps.gz p.40 + zone offset 70" },
+  { id = "v4f1:7.1.4:thm-J-minus", label = "Theorem J-", page = "110", draft = "pf1b:7.1.4:thm-J-minus", standing = "provisional", evidence = "pf1b:7.1.4:thm-J-minus sources/registry.tsv:fasc1b.ps.gz p.40 + zone offset 70" },
+  { id = "v4f1:7.1.4:thm-W", label = "Theorem W", page = "114", draft = "pf1b:7.1.4:thm-W", standing = "provisional", evidence = "pf1b:7.1.4:thm-W sources/registry.tsv:fasc1b.ps.gz p.44 + zone offset 70" },
+  { id = "v4f1:7.1.4:thm-X", label = "Theorem X", page = "115", draft = "pf1b:7.1.4:thm-X", standing = "provisional", evidence = "pf1b:7.1.4:thm-X sources/registry.tsv:fasc1b.ps.gz p.45 + zone offset 70" },
+  { id = "v4f1:7.1.4:thm-A", label = "Theorem A", page = "116", draft = "pf1b:7.1.4:thm-A", standing = "provisional", evidence = "pf1b:7.1.4:thm-A sources/registry.tsv:fasc1b.ps.gz p.46 + zone offset 70" },
+  { id = "v4f1:7.1.4:thm-Y", label = "Theorem Y", page = "116", draft = "pf1b:7.1.4:thm-Y", standing = "provisional", evidence = "pf1b:7.1.4:thm-Y sources/registry.tsv:fasc1b.ps.gz p.46 + zone offset 70" },
+  { id = "v4f1:7.1.4:cor-Y", label = "Corollary Y", page = "117", draft = "pf1b:7.1.4:cor-Y", standing = "provisional", evidence = "pf1b:7.1.4:cor-Y sources/registry.tsv:fasc1b.ps.gz p.47 + zone offset 70" },
+  { id = "v4f1:7.1.4:thm-S", label = "Theorem S", page = "124", draft = "pf1b:7.1.4:thm-S", standing = "provisional", evidence = "pf1b:7.1.4:thm-S sources/registry.tsv:fasc1b.ps.gz p.54 + zone offset 70" },
+  { id = "v4f1:7.1.4:cor-S", label = "Corollary S", page = "124", draft = "pf1b:7.1.4:cor-S", standing = "provisional", evidence = "pf1b:7.1.4:cor-S sources/registry.tsv:fasc1b.ps.gz p.54 + zone offset 70" }
+]
+figures = [
+  { id = "v4f1:7.1.4:fig-21", page = "71", draft = "pf1b:7.1.4:fig-21", standing = "provisional", evidence = "pf1b:7.1.4:fig-21 sources/registry.tsv:fasc1b.ps.gz p.1 + zone offset 70" },
+  { id = "v4f1:7.1.4:fig-22", page = "79", draft = "pf1b:7.1.4:fig-22", standing = "provisional", evidence = "pf1b:7.1.4:fig-22 sources/registry.tsv:fasc1b.ps.gz p.9 + zone offset 70" },
+  { id = "v4f1:7.1.4:fig-23", page = "83", draft = "pf1b:7.1.4:fig-23", standing = "provisional", evidence = "pf1b:7.1.4:fig-23 sources/registry.tsv:fasc1b.ps.gz p.13 + zone offset 70" },
+  { id = "v4f1:7.1.4:fig-24", page = "86", draft = "pf1b:7.1.4:fig-24", standing = "provisional", evidence = "pf1b:7.1.4:fig-24 sources/registry.tsv:fasc1b.ps.gz p.16 + zone offset 70" },
+  { id = "v4f1:7.1.4:fig-25", page = "92", draft = "pf1b:7.1.4:fig-25", standing = "provisional", evidence = "pf1b:7.1.4:fig-25 sources/registry.tsv:fasc1b.ps.gz p.22 + zone offset 70" },
+  { id = "v4f1:7.1.4:fig-26", page = "109", draft = "pf1b:7.1.4:fig-26", standing = "provisional", evidence = "pf1b:7.1.4:fig-26 sources/registry.tsv:fasc1b.ps.gz p.39 + zone offset 70" },
+  { id = "v4f1:7.1.4:fig-27", page = "109", draft = "pf1b:7.1.4:fig-27", standing = "provisional", evidence = "pf1b:7.1.4:fig-27 sources/registry.tsv:fasc1b.ps.gz p.39 + zone offset 70" },
+  { id = "v4f1:7.1.4:fig-28", page = "121", draft = "pf1b:7.1.4:fig-28", standing = "provisional", evidence = "pf1b:7.1.4:fig-28 sources/registry.tsv:fasc1b.ps.gz p.51 + zone offset 70" },
+  { id = "v4f1:7.1.4:fig-29", page = "142", region = "exercises", draft = "pf1b:7.1.4:fig-29", standing = "provisional", evidence = "pf1b:7.1.4:fig-29 sources/registry.tsv:fasc1b.ps.gz p.72 + zone offset 70" }
+]
+tables = [
+  { id = "v4f1:7.1.4:table-1", page = "116", draft = "pf1b:7.1.4:table-1", standing = "provisional", evidence = "pf1b:7.1.4:table-1 sources/registry.tsv:fasc1b.ps.gz p.46 + zone offset 70" },
+  { id = "v4f1:7.1.4:table-2", page = "116", draft = "pf1b:7.1.4:table-2", standing = "provisional", evidence = "pf1b:7.1.4:table-2 sources/registry.tsv:fasc1b.ps.gz p.46 + zone offset 70" }
+]
+exercises = { count = 264, ranges = ["1-264"], added_by_errata = [265], sidecar = "inventory/units/v4f1/7.1.4.exercises.tsv" }
+defines = ["algorithm-7-1-4b", "algorithm-7-1-4c", "algorithm-7-1-4j", "algorithm-7-1-4r", "algorithm-7-1-4s", "algorithm-7-1-4u", "bdd-base", "bdd-functional-composition", "bdd-level-swap", "bdd-melding", "bdd-profile", "bdd-semiring-evaluation", "bdd-synthesis-recursion", "bdd-ternary-operations", "binary-decision-diagram", "boolean-programming-problem", "boolean-quantification", "corollary-7-1-4s", "corollary-7-1-4y", "family-algebra", "hidden-weighted-bit-function", "master-profile-chart", "memo-cache", "monotone-function-function", "multiplexer-function", "prime-implicant", "quasi-bdd", "read-once-function", "reliability-polynomial", "sweet-boolean-function", "theorem-7-1-4a", "theorem-7-1-4b", "theorem-7-1-4j-minus", "theorem-7-1-4j-plus", "theorem-7-1-4k", "theorem-7-1-4m", "theorem-7-1-4s", "theorem-7-1-4u", "theorem-7-1-4w", "theorem-7-1-4x", "theorem-7-1-4y", "truth-table-bead", "unique-table", "zead", "zero-suppressed-decision-diagram"]
+uses = ["exact-cover-problem", "bitwise-boolean-operations", "sheep-and-goats-operation", "sideways-addition"]
+cross_refs = ["pf1b:7.1.4"]
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f1.textxt", "sources/registry.tsv:fasc1b.ps.gz", "research/inventory/v4f1-printed-units/data/errata-align-4f1.tsv", "research/inventory/v4f1-printed-units/data/page-zones.tsv"]
+notes = """Printed counterpart of the draft pf1b:7.1.4. Every item is the draft item (field `draft`) at the draft page plus the zone offset; err4f1 heads name 30 of the draft items on exactly the predicted printed page (cited in their evidence). Divergences recorded by the errata: exercise 265 added on p.148 (err4f1.textxt:62); replacement text and exercises listed in inventory/errata/err4f1.textxt/. Exercise count is the draft's, matching every exercise and answer number the errata name; concepts are the draft's (defines/uses), not re-read in print. The printed text was not read."""
