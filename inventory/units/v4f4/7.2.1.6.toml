@@ -1,0 +1,73 @@
+id = "v4f4:7.2.1.6"
+work = "v4f4"
+section = "7.2.1.6"
+title = "Generating all trees"
+parent = "v4f4"
+pages = "2-47"  # text and exercises; draft pf4a folios 0-45 +2 (observed offset; research/inventory/v4f4-printed-units/data/page-zones.tsv)
+exercise_pages = "33-47"  # provisional
+answer_pages = "76-105"  # provisional; draft pf4a folios 46-75 +30 (observed offset)
+editions = ["v4f4 printed fascicle 2006 (err4f4 page keys; errata to 2010)"]
+incorporated_into = "v4a:7.2.1.6"  # provisional; Fascicles 0-4 became Volume 4A (2011); err4f4 rows mark changes 'v4a 1st printing (file note)'
+draft_predecessor = "pf4a:7.2.1.6"  # alignment: research/inventory/v4f4-printed-units/data/item-alignment.tsv
+subsections = [
+  { title = "7.2.1.6. Generating all trees", page = "2", level = 1, standing = "provisional", evidence = "draft pf4a p.0; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { title = "*Gray codes for trees", page = "8", level = 1, standing = "provisional", evidence = "draft pf4a p.6; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { title = "The number of trees", page = "12", level = 1, standing = "provisional", evidence = "draft pf4a p.10; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { title = "Random trees", page = "14", level = 1, standing = "provisional", evidence = "draft pf4a p.12; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { title = "*Chains of subsets", page = "19", level = 1, standing = "provisional", evidence = "draft pf4a p.17; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { title = "Oriented trees and forests", page = "23", level = 1, standing = "provisional", evidence = "draft pf4a p.21; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { title = "Spanning trees", page = "24", level = 1, standing = "provisional", evidence = "draft pf4a p.22; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { title = "*Series-parallel graphs", page = "27", level = 1, standing = "provisional", evidence = "draft pf4a p.25; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { title = "*Refinements of Algorithm S", page = "29", level = 1, standing = "provisional", evidence = "draft pf4a p.27; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { title = "A general quasi-Gray code", page = "31", level = 1, standing = "provisional", evidence = "draft pf4a p.29; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { title = "Exercises", page = "33", level = 1, standing = "provisional", evidence = "draft pf4a p.31; zone offset +2 (observed zone 7.2.1.6:text)" },
+]
+algorithms = [
+  { id = "v4f4:7.2.1.6:alg-P", label = "Algorithm P (Nested parentheses in lexicographic order)", page = "5", steps = "P1, P2, P3, P4, P5", standing = "observed", evidence = "draft pf4a:7.2.1.6:alg-P p.3; errata err4f4.textxt:9" },
+  { id = "v4f4:7.2.1.6:alg-B", label = "Algorithm B (Binary trees)", page = "6", steps = "B1, B2, B3, B4, B5", standing = "provisional", evidence = "draft pf4a:7.2.1.6:alg-B p.4; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:alg-N", label = "Algorithm N (Near-perfect nested parentheses)", page = "8", steps = "N1, N2, N3, N4, N5", standing = "provisional", evidence = "draft pf4a:7.2.1.6:alg-N p.6; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:alg-L", label = "Algorithm L (Linked binary trees by rotations)", page = "10", steps = "L1, L2, L3, L4, L5", standing = "provisional", evidence = "draft pf4a:7.2.1.6:alg-L p.8; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:alg-U", label = "Algorithm U (Unrank a string of nested parentheses)", page = "14", steps = "U1, U2, U3, U4", standing = "provisional", evidence = "draft pf4a:7.2.1.6:alg-U p.12; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:alg-W", label = "Algorithm W (Uniformly random strings of nested parentheses)", page = "15", steps = "W1, W2, W3, W4", standing = "provisional", evidence = "draft pf4a:7.2.1.6:alg-W p.13; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:alg-R", label = "Algorithm R (Growing a random binary tree)", page = "19", steps = "R1, R2, R3", standing = "provisional", evidence = "draft pf4a:7.2.1.6:alg-R p.17; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:alg-H", label = "Algorithm H (Learning a monotone Boolean function)", page = "22", steps = "H1, H2, H3, H4", standing = "provisional", evidence = "draft pf4a:7.2.1.6:alg-H p.20; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:alg-O", label = "Algorithm O (Oriented forests)", page = "24", steps = "O1, O2, O3, O4, O5", standing = "provisional", evidence = "draft pf4a:7.2.1.6:alg-O p.22; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:alg-S", label = "Algorithm S (All spanning trees)", page = "26-27", steps = "S1, S2, S3, S4, S5, S6, S7, S8, S9", standing = "provisional", evidence = "draft pf4a:7.2.1.6:alg-S p.24-25; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:alg-Q", label = "Algorithm Q (Prepostorder successor in a triply linked forest)", page = "32-33", steps = "Q1, Q2, Q3, Q4, Q5, Q6, Q7", standing = "provisional", evidence = "draft pf4a:7.2.1.6:alg-Q p.30-31; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:alg-Z", label = "Algorithm Z", page = "76", region = "answers", steps = "Z1, Z2, Z3, Z4, Z5", standing = "provisional", evidence = "draft pf4a:7.2.1.6:alg-Z p.46; zone offset +30 (observed zone 7.2.1.6:answers)" },
+  { id = "v4f4:7.2.1.6:alg-T", label = "Algorithm T", page = "79", region = "answers", steps = "T1, T2, T3, T4, T5", standing = "provisional", evidence = "draft pf4a:7.2.1.6:alg-T p.49; zone offset +30 (observed zone 7.2.1.6:answers)" },
+  { id = "v4f4:7.2.1.6:alg-G", label = "Algorithm G", page = "79", region = "answers", steps = "G1, G2, G3, G4, G5, G6", standing = "provisional", evidence = "draft pf4a:7.2.1.6:alg-G p.49; zone offset +30 (observed zone 7.2.1.6:answers)" },
+  { id = "v4f4:7.2.1.6:alg-K", label = "Algorithm K", page = "79-80", region = "answers", steps = "K1, K2, K3, K4, K5, K6", standing = "provisional", evidence = "draft pf4a:7.2.1.6:alg-K p.49-50; zone offset +30 (observed zone 7.2.1.6:answers)" },
+  { id = "v4f4:7.2.1.6:alg-M", label = "Algorithm M", page = "80", region = "answers", steps = "M1, M2, M3, M4, M5", standing = "provisional", evidence = "draft pf4a:7.2.1.6:alg-M p.50; zone offset +30 (observed zone 7.2.1.6:answers)" },
+  { id = "v4f4:7.2.1.6:alg-A", label = "Algorithm A", page = "91-92", region = "answers", steps = "A1, A2, A3, A4", standing = "provisional", evidence = "draft pf4a:7.2.1.6:alg-A p.61-62; zone offset +30 (observed zone 7.2.1.6:answers)" },
+  { id = "v4f4:7.2.1.6:alg-I", label = "Algorithm I", page = "92", region = "answers", steps = "I1, I2, I3, I4, I5, I6", standing = "observed", evidence = "draft pf4a:7.2.1.6:alg-I p.62; errata err4f4.textxt:53" },
+  { id = "v4f4:7.2.1.6:alg-X", label = "Algorithm X", page = "95", region = "answers", steps = "X1, X2, X3, X4, X5", standing = "provisional", evidence = "draft pf4a:7.2.1.6:alg-X p.65; zone offset +30 (observed zone 7.2.1.6:answers)" },
+  { id = "v4f4:7.2.1.6:alg-F", label = "Algorithm F", page = "98-99", region = "answers", steps = "F1, F2, F3, F4, F5, F6", standing = "observed", evidence = "draft pf4a:7.2.1.6:alg-F p.68-69; errata err4f4.textxt:54" },
+]
+theorems = [
+  { id = "v4f4:7.2.1.6:thm-S", label = "Theorem S (cube of a connected graph is Hamiltonian; Sekanina)", page = "32", standing = "observed", evidence = "draft pf4a:7.2.1.6:thm-S p.30; errata err4f4.textxt:22" },
+]
+programs = []
+figures = [
+  { id = "v4f4:7.2.1.6:fig-36", page = "15", standing = "observed", evidence = "draft pf4a:7.2.1.6:fig-36 p.13; errata err4f4.textxt:12" },
+  { id = "v4f4:7.2.1.6:fig-37", page = "16", standing = "provisional", evidence = "draft pf4a:7.2.1.6:fig-37 p.14; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:fig-38", page = "17", standing = "provisional", evidence = "draft pf4a:7.2.1.6:fig-38 p.15; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:fig-39", page = "35", standing = "provisional", evidence = "draft pf4a:7.2.1.6:fig-39 p.33; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:fig-40", page = "36", standing = "provisional", evidence = "draft pf4a:7.2.1.6:fig-40 p.34; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:fig-41", page = "37", standing = "provisional", evidence = "draft pf4a:7.2.1.6:fig-41 p.35; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:fig-42", page = "47", standing = "provisional", evidence = "draft pf4a:7.2.1.6:fig-42 p.45; zone offset +2 (observed zone 7.2.1.6:text)" },
+]
+tables = [
+  { id = "v4f4:7.2.1.6:table-1", page = "4", standing = "provisional", evidence = "draft pf4a:7.2.1.6:table-1 p.2; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:table-2", page = "7", standing = "provisional", evidence = "draft pf4a:7.2.1.6:table-2 p.5; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:table-3", page = "11", standing = "provisional", evidence = "draft pf4a:7.2.1.6:table-3 p.9; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:table-4", page = "20", standing = "provisional", evidence = "draft pf4a:7.2.1.6:table-4 p.18; zone offset +2 (observed zone 7.2.1.6:text)" },
+  { id = "v4f4:7.2.1.6:table-5", page = "31", standing = "observed", evidence = "draft pf4a:7.2.1.6:table-5 p.29; errata err4f4.textxt:18, err4f4.textxt:19, err4f4.textxt:20" },
+]
+exercises = { count = "unknown", ranges = ["1-124"], sidecar = "inventory/units/v4f4/7.2.1.6.exercises.tsv", note = "draft has 124; err4f4 names exercises up to 121 and answers up to 123, each matched at the page the draft numbering predicts, so the printed numbering agrees with the draft over that range; the printed total is not read" }  # ranges: draft numbering, provisional
+defines = []  # concepts are recorded against the draft unit pf4a:7.2.1.6; not restated here
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f4.textxt", "sources/registry.tsv:fasc4a.ps.gz", "research/inventory/v4f4-printed-units/data/page-zones.tsv", "research/inventory/v4f4-printed-units/data/item-alignment.tsv"]
+notes = """Printed v4f4 Generating all trees: located through the pf4a draft (pf4a pre-fascicle 4a, zeroth printing (revision 15), 28 October 2005 (title verso; copyright 2004)) with page offsets measured by err4f4 anchors (text +2, answers +30; 11+13 exact anchors, 0 divergence). 45 err4f4 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read. Opening page: draft folio 0 + 2 = p.2 is provisional; the first item anchor is Algorithm P on p.5 (err4f4.textxt:9) and the first page-reading anchor p.6 (:10). Printed p.1 holds matter the draft lacks (err4f4.textxt:8 changes years on its line 4; see v4f4:7), so pp.0-1 precede the draft's folio 0 by conjecture. Figure numbers: err4f4.textxt:12 renumbers Fig. 36 (p.15) and every figure of the section by +21 in later printings; the first printing's Fig. 36 on p.15 matches the draft's Fig. 36 on folio 13 (observed), the others are the draft's numbers (provisional). Exercise 121's first-printing rating [M32] (err4f4.textxt:27, raised to M34) equals the draft's. Answer 45 gains a continuation (Skarbek's Algorithm B*) at the foot of p.105 by err4f4.textxt:66, an amendment of 2007, not a first-printing locator."""

@@ -1,0 +1,21 @@
+id = "v4f4:7"
+work = "v4f4"
+section = "7"
+title = "Chapter 7 note (page 1)"
+parent = "v4f4"
+pages = "1 (page 0 unknown)"
+editions = ["v4f4 printed fascicle 2006 (err4f4 page keys; errata to 2010)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f4.textxt"]
+notes = """err4f4.textxt:8 keys line 4 of page 1 and changes italic years '2006 and 2007' to '2008 and 2009' on 08.10.11, the same day err4f2.textxt:9 replaced lines 3-4 of v4f2's page-0 chapter note (where the opening sections of Chapter 7 are published) with the years 2008 and 2009; err4f3 makes the same change at its page 0. That page 1 of v4f4 carries the same chapter note is conjecture by this parallel; the err4f4 inventory files the row under v4f4:7.2.1.6, which this alignment does not support (the 7.2.1.6 draft text begins at printed p.2 by the +2 offset). 0 err4f4 rows locate here. Unit exists so errata rows can locate in it."""
