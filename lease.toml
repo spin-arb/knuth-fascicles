@@ -11,4 +11,4 @@ question = "Can each of the 22 concept records with no facet receive first place
 draws_on = ["inventory/vocabularies/msc2020/codes.tsv@f900b2a8542205895be0fe69daab59fb037db7c2"]
 checkpoint = "claude/project-thread-x8feps"
 base = "f900b2a8542205895be0fe69daab59fb037db7c2"
-released = false
+released = true
