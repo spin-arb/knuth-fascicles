@@ -1,0 +1,14 @@
+id = "reproduce-and-verify--v4b-printed-units-second-reader"
+holder = "claude-code"
+instance = "c72f89a69adcf1ce"
+session = "1903c8c364b2"
+claimed_at = "2026-12-07T22:08:28+00:00"
+expires = "2026-12-08T06:08:28+00:00"
+owned_paths = ["research/verify/v4b-printed-units-second-reader/"]
+mechanisms = ["verify:v4b:printed-units"]
+programmes = ["reproduce-and-verify"]
+question = "Does an independent reading of the printed Volume 4B (all4b.ps.gz) against the pf5a-c/pf6a drafts confirm the section offsets, err4b anchors and a seeded sample of exercise-item alignments recorded by #84?"
+draws_on = ["research/inventory/v4b-printed-units@77ad5ddd3a1270be73c32f490fca9ca4193f4c72"]
+checkpoint = "claude/project-thread-r0pc7d"
+base = "77ad5ddd3a1270be73c32f490fca9ca4193f4c72"
+released = false
