@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "b7c3f163fd8c3c44af3fbd74954250d59eb018f6",
+ "generated_from": "5392910e18ef002acc596483994b24ebe05a2cd7",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -29118,12 +29118,12 @@
     "research/inventory/v4b-printed-units/data/segments.tsv",
     "research/inventory/v4b-printed-units/data/items.tsv"
    ],
-   "notes": "Printed 4B Mathematical Preliminaries Redux, located through the pf5a draft by segment offsets measured on err4b anchors: mpr:text:1 draft 1-25 -> 1-25 offset +0 (4 anchors, observed); mpr:answers:1 draft 27-35 -> 370-378 offset +343 (4 anchors, observed); mpr:answers:2 draft 41-41 -> 385-385 offset +344 (1 anchors, provisional); mpr:answers:3 draft 42-42 -> 385-385 offset +343 (1 anchors, provisional). 17 err4b rows locate in this unit. Item pages are the draft's carried by the segment offset unless an err4b row names the item (observed); items outside every segment carry a bracketed range. The printed text was not read. The MPR answer pages need two offsets: answers on draft folios 27-35 at +343 (answers 1, 18, 51), answer 100 (draft 41) at +344, answer 104 (draft 42) at +343, so draft folios 41 and 42 both reach p.385; whether that is a one-page reflow of answer 100 (it opens 70% down draft folio 41) or a local compression is not established.",
+   "notes": "Printed 4B Mathematical Preliminaries Redux, located through the pf5a draft by segment offsets measured on err4b anchors: mpr:text:1 draft 1-25 -> 1-25 offset +0 (4 anchors, observed); mpr:answers:1 draft 27-35 -> 370-378 offset +343 (4 anchors, observed; second reading: only answers 1 and 18, draft 27-29, are +343 anchors, see below); mpr:answers:2 draft 41-41 -> 385-385 offset +344 (1 anchors, provisional); mpr:answers:3 draft 42-42 -> 385-385 offset +343 (1 anchors, provisional). 17 err4b rows locate in this unit. Item pages are the draft's carried by the segment offset unless an err4b row names the item (observed); items outside every segment carry a bracketed range. The printed text was not read. The MPR answer pages need two offsets: answers on draft folios 27-29 at +343 (answers 1, 18), answer 51 (draft 34) at +344, answer 100 (draft 41) at +344, answer 104 (draft 42) at +343, so draft folios 41 and 42 both reach p.385; whether that is a one-page reflow of answer 100 (it opens 70% down draft folio 41) or a local compression is not established. Second reading (reproduce-and-verify--v4b-units-second-reader, 7 December 2026): answer 51 lies wholly on draft folio 34 (lines 47-52 of 55; answer 52 opens on line 53, answer 53 on folio 35), so its line 3, on p.378, is a +344 anchor and not a continuation page; the +343 offset is established only through draft folio 29, and the 34 answers opening on draft folios 30-35 that were carried to a single +343 page now carry folio+343..folio+344 (provisional); answers on folios 36-40 already carried bracketed ranges that contain these values.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/",
    "_comments": {
     "pages": "1-26 = pf5a folios 1-26 +0 (observed segment); 27-29 print-only (exercises beyond pf5a's 131; see notes); contents span from research/errata/err4b-resolution/data/sections.tsv",
     "exercise_pages": "start provisional (first draft exercise carried by the segment offset)",
-    "answer_pages": "contents 'Answers 370'; MPR answers 1-144 named on 370-397 (err4b rows); draft answer folios 27-50 carried +343 (observed for 27-35) with one anchor at +344 (answer 100, draft 41)",
+    "answer_pages": "contents 'Answers 370'; MPR answers 1-144 named on 370-397 (err4b rows); draft answer folios 27-50 carried +343 (observed for 27-29: answers 1, 18) with anchors at +344 on draft 34 (answer 51, line 3) and 41 (answer 100), so answers on draft 30-35 carry the range folio+343..folio+344 (research/verify/v4b-units-second-reader)",
     "aligned_from": "the draft unit, page for page within each segment (research/inventory/v4b-printed-units/data/segments.tsv)",
     "fascicle_predecessor": "the printed fascicle unit this hardcover section reprints with corrections (taocp.html; v4f5 _work record)",
     "programs": "draft programs are recorded on pf5a:mpr",
@@ -29344,45 +29344,45 @@
      "item": "v4b:mpr:ex-20",
      "n": "20",
      "page": "14",
-     "answer_page": "373",
+     "answer_page": "373-374",
      "draft_item": "pf5a:mpr:ex-20",
      "fascicle_item": "v4f5:mpr:ex-20",
      "fascicle_page": "14",
      "standing": "provisional",
-     "evidence": "ex folio 14 +0 (mpr:text:1); ans folio 30 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 14 +0 (mpr:text:1); ans folio 30 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-21",
      "n": "21",
      "page": "14",
-     "answer_page": "373",
+     "answer_page": "373-374",
      "draft_item": "pf5a:mpr:ex-21",
      "fascicle_item": "v4f5:mpr:ex-21",
      "fascicle_page": "14",
      "standing": "provisional",
-     "evidence": "ex folio 14 +0 (mpr:text:1); ans folio 30 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 14 +0 (mpr:text:1); ans folio 30 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-22",
      "n": "22",
      "page": "14",
-     "answer_page": "373",
+     "answer_page": "373-374",
      "draft_item": "pf5a:mpr:ex-22",
      "fascicle_item": "v4f5:mpr:ex-22",
      "fascicle_page": "14",
      "standing": "provisional",
-     "evidence": "ex folio 14 +0 (mpr:text:1); ans folio 30 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 14 +0 (mpr:text:1); ans folio 30 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-23",
      "n": "23",
      "page": "14",
-     "answer_page": "373",
+     "answer_page": "373-374",
      "draft_item": "pf5a:mpr:ex-23",
      "fascicle_item": "v4f5:mpr:ex-23",
      "fascicle_page": "14",
      "standing": "provisional",
-     "evidence": "ex folio 14 +0 (mpr:text:1); ans folio 30 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 14 +0 (mpr:text:1); ans folio 30 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-24",
@@ -29399,45 +29399,45 @@
      "item": "v4b:mpr:ex-25",
      "n": "25",
      "page": "14",
-     "answer_page": "374",
+     "answer_page": "374-375",
      "draft_item": "pf5a:mpr:ex-25",
      "fascicle_item": "v4f5:mpr:ex-25",
      "fascicle_page": "14",
      "standing": "provisional",
-     "evidence": "ex folio 14 +0 (mpr:text:1); ans folio 31 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 14 +0 (mpr:text:1); ans folio 31 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-26",
      "n": "26",
      "page": "14-15",
-     "answer_page": "374",
+     "answer_page": "374-375",
      "draft_item": "pf5a:mpr:ex-26",
      "fascicle_item": "v4f5:mpr:ex-26",
      "fascicle_page": "14",
      "standing": "provisional",
-     "evidence": "ex folio 14 +0 (mpr:text:1); ans folio 31 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 14 +0 (mpr:text:1); ans folio 31 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-27",
      "n": "27",
      "page": "15",
-     "answer_page": "374",
+     "answer_page": "374-375",
      "draft_item": "pf5a:mpr:ex-27",
      "fascicle_item": "v4f5:mpr:ex-27",
      "fascicle_page": "15",
      "standing": "provisional",
-     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 31 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 31 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-28",
      "n": "28",
      "page": "15",
-     "answer_page": "374",
+     "answer_page": "374-375",
      "draft_item": "pf5a:mpr:ex-28",
      "fascicle_item": "v4f5:mpr:ex-28",
      "fascicle_page": "15",
      "standing": "provisional",
-     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 31 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 31 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-29",
@@ -29454,23 +29454,23 @@
      "item": "v4b:mpr:ex-30",
      "n": "30",
      "page": "15",
-     "answer_page": "375",
+     "answer_page": "375-376",
      "draft_item": "pf5a:mpr:ex-30",
      "fascicle_item": "v4f5:mpr:ex-30",
      "fascicle_page": "15",
      "standing": "provisional",
-     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 32 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 32 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-31",
      "n": "31",
      "page": "15",
-     "answer_page": "375",
+     "answer_page": "375-376",
      "draft_item": "pf5a:mpr:ex-31",
      "fascicle_item": "v4f5:mpr:ex-31",
      "fascicle_page": "15",
      "standing": "provisional",
-     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 32 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 32 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-32",
@@ -29487,89 +29487,89 @@
      "item": "v4b:mpr:ex-33",
      "n": "33",
      "page": "15",
-     "answer_page": "376",
+     "answer_page": "376-377",
      "draft_item": "pf5a:mpr:ex-33",
      "fascicle_item": "v4f5:mpr:ex-33",
      "fascicle_page": "15",
      "standing": "provisional",
-     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 33 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 33 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-34",
      "n": "34",
      "page": "15",
-     "answer_page": "376",
+     "answer_page": "376-377",
      "draft_item": "pf5a:mpr:ex-34",
      "fascicle_item": "v4f5:mpr:ex-34",
      "fascicle_page": "15",
      "standing": "provisional",
-     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 33 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 33 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-35",
      "n": "35",
      "page": "15",
-     "answer_page": "376",
+     "answer_page": "376-377",
      "draft_item": "pf5a:mpr:ex-35",
      "fascicle_item": "v4f5:mpr:ex-35",
      "fascicle_page": "15",
      "standing": "provisional",
-     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 33 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 33 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-36",
      "n": "36",
      "page": "15",
-     "answer_page": "376",
+     "answer_page": "376-377",
      "draft_item": "pf5a:mpr:ex-36",
      "fascicle_item": "v4f5:mpr:ex-36",
      "fascicle_page": "15",
      "standing": "provisional",
-     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 33 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 33 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-37",
      "n": "37",
      "page": "15",
-     "answer_page": "376",
+     "answer_page": "376-377",
      "draft_item": "pf5a:mpr:ex-37",
      "fascicle_item": "v4f5:mpr:ex-37",
      "fascicle_page": "15",
      "standing": "provisional",
-     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 33 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 33 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-38",
      "n": "38",
      "page": "15",
-     "answer_page": "376",
+     "answer_page": "376-377",
      "draft_item": "pf5a:mpr:ex-38",
      "fascicle_item": "v4f5:mpr:ex-38",
      "fascicle_page": "15",
      "standing": "provisional",
-     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 33 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 33 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-39",
      "n": "39",
      "page": "15",
-     "answer_page": "376",
+     "answer_page": "376-377",
      "draft_item": "pf5a:mpr:ex-39",
      "fascicle_item": "v4f5:mpr:ex-39",
      "fascicle_page": "15",
      "standing": "provisional",
-     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 33 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 33 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-40",
      "n": "40",
      "page": "15-16",
-     "answer_page": "376",
+     "answer_page": "376-377",
      "draft_item": "pf5a:mpr:ex-40",
      "fascicle_item": "v4f5:mpr:ex-40",
      "fascicle_page": "15",
      "standing": "provisional",
-     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 33 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 15 +0 (mpr:text:1); ans folio 33 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-41",
@@ -29586,100 +29586,100 @@
      "item": "v4b:mpr:ex-42",
      "n": "42",
      "page": "16",
-     "answer_page": "377",
+     "answer_page": "377-378",
      "draft_item": "pf5a:mpr:ex-42",
      "fascicle_item": "v4f5:mpr:ex-42",
      "fascicle_page": "16",
      "standing": "provisional",
-     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-43",
      "n": "43",
      "page": "16",
-     "answer_page": "377",
+     "answer_page": "377-378",
      "draft_item": "pf5a:mpr:ex-43",
      "fascicle_item": "v4f5:mpr:ex-43",
      "fascicle_page": "16",
      "standing": "provisional",
-     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-44",
      "n": "44",
      "page": "16",
-     "answer_page": "377",
+     "answer_page": "377-378",
      "draft_item": "pf5a:mpr:ex-44",
      "fascicle_item": "v4f5:mpr:ex-44",
      "fascicle_page": "16",
      "standing": "provisional",
-     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-45",
      "n": "45",
      "page": "16",
-     "answer_page": "377",
+     "answer_page": "377-378",
      "draft_item": "pf5a:mpr:ex-45",
      "fascicle_item": "v4f5:mpr:ex-45",
      "fascicle_page": "16",
      "standing": "provisional",
-     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-46",
      "n": "46",
      "page": "16",
-     "answer_page": "377",
+     "answer_page": "377-378",
      "draft_item": "pf5a:mpr:ex-46",
      "fascicle_item": "v4f5:mpr:ex-46",
      "fascicle_page": "16",
      "standing": "provisional",
-     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-47",
      "n": "47",
      "page": "16",
-     "answer_page": "377",
+     "answer_page": "377-378",
      "draft_item": "pf5a:mpr:ex-47",
      "fascicle_item": "v4f5:mpr:ex-47",
      "fascicle_page": "16",
      "standing": "provisional",
-     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-48",
      "n": "48",
      "page": "16",
-     "answer_page": "377",
+     "answer_page": "377-378",
      "draft_item": "pf5a:mpr:ex-48",
      "fascicle_item": "v4f5:mpr:ex-48",
      "fascicle_page": "16",
      "standing": "provisional",
-     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-49",
      "n": "49",
      "page": "16",
-     "answer_page": "377",
+     "answer_page": "377-378",
      "draft_item": "pf5a:mpr:ex-49",
      "fascicle_item": "v4f5:mpr:ex-49",
      "fascicle_page": "16",
      "standing": "provisional",
-     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-50",
      "n": "50",
      "page": "16",
-     "answer_page": "377",
+     "answer_page": "377-378",
      "draft_item": "pf5a:mpr:ex-50",
      "fascicle_item": "v4f5:mpr:ex-50",
      "fascicle_page": "16",
      "standing": "provisional",
-     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 34 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-51",
@@ -29707,78 +29707,78 @@
      "item": "v4b:mpr:ex-53",
      "n": "53",
      "page": "16",
-     "answer_page": "378",
+     "answer_page": "378-379",
      "draft_item": "pf5a:mpr:ex-53",
      "fascicle_item": "v4f5:mpr:ex-53",
      "fascicle_page": "16",
      "standing": "provisional",
-     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 35 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 35 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-54",
      "n": "54",
      "page": "16",
-     "answer_page": "378",
+     "answer_page": "378-379",
      "draft_item": "pf5a:mpr:ex-54",
      "fascicle_item": "v4f5:mpr:ex-54",
      "fascicle_page": "16",
      "standing": "provisional",
-     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 35 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 35 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-55",
      "n": "55",
      "page": "16",
-     "answer_page": "378",
+     "answer_page": "378-379",
      "draft_item": "pf5a:mpr:ex-55",
      "fascicle_item": "v4f5:mpr:ex-55",
      "fascicle_page": "16",
      "standing": "provisional",
-     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 35 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 35 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-56",
      "n": "56",
      "page": "16",
-     "answer_page": "378",
+     "answer_page": "378-379",
      "draft_item": "pf5a:mpr:ex-56",
      "fascicle_item": "v4f5:mpr:ex-56",
      "fascicle_page": "16",
      "standing": "provisional",
-     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 35 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 35 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-57",
      "n": "57",
      "page": "16-17",
-     "answer_page": "378",
+     "answer_page": "378-379",
      "draft_item": "pf5a:mpr:ex-57",
      "fascicle_item": "v4f5:mpr:ex-57",
      "fascicle_page": "16",
      "standing": "provisional",
-     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 35 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 16 +0 (mpr:text:1); ans folio 35 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-58",
      "n": "58",
      "page": "17",
-     "answer_page": "378",
+     "answer_page": "378-379",
      "draft_item": "pf5a:mpr:ex-58",
      "fascicle_item": "v4f5:mpr:ex-58",
      "fascicle_page": "17",
      "standing": "provisional",
-     "evidence": "ex folio 17 +0 (mpr:text:1); ans folio 35 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 17 +0 (mpr:text:1); ans folio 35 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-59",
      "n": "59",
      "page": "17",
-     "answer_page": "378",
+     "answer_page": "378-379",
      "draft_item": "pf5a:mpr:ex-59",
      "fascicle_item": "v4f5:mpr:ex-59",
      "fascicle_page": "17",
      "standing": "provisional",
-     "evidence": "ex folio 17 +0 (mpr:text:1); ans folio 35 +343 (mpr:answers:1); data/items.tsv"
+     "evidence": "ex folio 17 +0 (mpr:text:1); ans folio 35 +343 (mpr:answers:1); data/items.tsv; ans page widened to folio+343..folio+344: answer 51 (draft folio 34) is a +344 anchor (research/verify/v4b-units-second-reader)"
     },
     {
      "item": "v4b:mpr:ex-60",
@@ -188390,7 +188390,7 @@
    "page": "43",
    "location": "line 2 after Table 2",
    "unit": "v4b:7.2.2",
-   "item": "v4b:p43:l2",
+   "item": "v4b:p43",
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown (the file says most corrections are already in recent printings, not which)",
@@ -188441,7 +188441,7 @@
    "page": "50",
    "location": "line $-2$ before the footnote",
    "unit": "v4b:7.2.2",
-   "item": "v4b:p50:l-2",
+   "item": "v4b:p50",
    "nature": "typo",
    "concepts": "none",
    "incorporated": "unknown (the file says most corrections are already in recent printings, not which)",
@@ -188509,7 +188509,7 @@
    "page": "68",
    "location": "line 2 after Table 1",
    "unit": "v4b:7.2.2.1",
-   "item": "v4b:p68:l2",
+   "item": "v4b:p68",
    "nature": "wording",
    "concepts": "dancing-links",
    "incorporated": "unknown (the file says most corrections are already in recent printings, not which)",
@@ -215665,6 +215665,15 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/err4a/"
   },
   {
+   "path": "research/errata/err4b-locator-repair/",
+   "programme": "errata-resolution",
+   "title": "errata-resolution--err4b-locator-repair",
+   "log": "research/errata/err4b-locator-repair/README.md",
+   "findings": [],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/err4b-locator-repair/"
+  },
+  {
    "path": "research/errata/err4b-resolution/",
    "programme": "errata-resolution",
    "title": "errata-resolution--err4b-resolution: every entry of Knuth's Volume 4B errata, resolved",
@@ -218160,6 +218169,26 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/v4a-printed-units/"
   },
   {
+   "path": "research/inventory/v4b-mpr-answer-notes/",
+   "programme": "fascicle-inventory",
+   "title": "fascicle-inventory--v4b-mpr-answer-notes: the mpr.toml answer note",
+   "log": "research/inventory/v4b-mpr-answer-notes/README.md",
+   "findings": [],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/v4b-mpr-answer-notes/"
+  },
+  {
+   "path": "research/inventory/v4b-mpr-answer-pages/",
+   "programme": "fascicle-inventory",
+   "title": "fascicle-inventory--v4b-mpr-answer-pages: MPR answer pages the err4b anchors do not fix",
+   "log": "research/inventory/v4b-mpr-answer-pages/README.md",
+   "findings": [],
+   "tools": [
+    "research/inventory/v4b-mpr-answer-pages/tools/correct.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/v4b-mpr-answer-pages/"
+  },
+  {
    "path": "research/inventory/v4b-printed-units/",
    "programme": "fascicle-inventory",
    "title": "LOG: fascicle-inventory--v4b-printed-units",
@@ -218486,6 +218515,37 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/err1-second-reader/"
   },
   {
+   "path": "research/verify/err4b-second-reader/",
+   "programme": "reproduce-and-verify",
+   "title": "reproduce-and-verify--err4b-second-reader: second reading of the err4b errata rows",
+   "log": "research/verify/err4b-second-reader/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "An independent re-parse of err4b.textxt agrees with all 240 inventory rows on printed key, kind, date, page and unit, and independently reproduces the answer-section spans (MPR 370-397, 7.2.2 398-411, 7.2.2.1 419-548, 7.2.2.2 549-653) from the answer numbers in the heads.",
+     "evidence": "research/verify/err4b-second-reader/tools/reparse.py; research/verify/err4b-second-reader/data/parta.tsv",
+     "assumptions": "the publisher contents page as retrieved 2026-12-07 (same digest as the first reader's)"
+    },
+    {
+     "kind": "observation",
+     "statement": "A seeded read of 40 err4b rows (seed 20261207) against the TeX bodies found 40/40 agreeing on kind, item, nature, summary and concept links.",
+     "evidence": "research/verify/err4b-second-reader/README.md",
+     "assumptions": "none"
+    },
+    {
+     "kind": "operation",
+     "statement": "Scan every errata row whose item carries a page line (:l<n>) against its location text: a locator counted from a table, footnote or equation is not a page line and must not become one.",
+     "evidence": "research/verify/err4b-second-reader/README.md (rows 21, 24, 28 repaired)",
+     "assumptions": "none"
+    }
+   ],
+   "tools": [
+    "research/verify/err4b-second-reader/tools/reparse.py",
+    "research/verify/err4b-second-reader/tools/show.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/err4b-second-reader/"
+  },
+  {
    "path": "research/verify/err4f2-second-reader/",
    "programme": "reproduce-and-verify",
    "title": "reproduce-and-verify--err4f2-second-reader: second reading of the err4f2 errata rows",
@@ -218576,6 +218636,39 @@
     "research/verify/v4b-printed-units-second-reader/tools/sample_items.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-printed-units-second-reader/"
+  },
+  {
+   "path": "research/verify/v4b-units-second-reader/",
+   "programme": "reproduce-and-verify",
+   "title": "reproduce-and-verify--v4b-units-second-reader: second reading of the printed Volume 4B unit records",
+   "log": "research/verify/v4b-units-second-reader/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "A second reading of the printed Volume 4B unit records (#84) re-derived 145 err4b exercise and answer anchors from its own rendering of pf5a-c/pf6a. 144 land where the merged region offsets put them (MPR +0/+343, 7.2.2 +28/+362, 7.2.2.1 +64/+296, 7.2.2.2 +184/+364; MPR answers on draft folio 41 at +344). A seeded sample of 60 sidecar rows reproduces exactly.",
+     "evidence": "research/verify/v4b-units-second-reader/README.md; data/anchors.tsv; data/sample60.tsv",
+     "assumptions": "err4b.textxt heads locate the named item; draft and print share exercise numbering where err4b names the item"
+    },
+    {
+     "kind": "observation",
+     "statement": "4B's MPR answers drift from pf5a by lines, not whole pages. err4b puts line 3 of answer 51 (wholly on pf5a folio 34, lines 47-52 of 55) on p.378, an offset of +344, while answers 1 and 18 (folios 27, 29) are +343. Answers opening on pf5a folios 30-35 therefore lie on folio+343 or folio+344; neither is established.",
+     "evidence": "research/verify/v4b-units-second-reader/README.md (test 2); err4b.textxt:683; pf5a rendered folio 34",
+     "assumptions": "pdftotext line order matches the page; answer numbering of pf5a equals 4B's through answer 104"
+    },
+    {
+     "kind": "observation",
+     "statement": "The running-head folio of every readable page of the rendered pf5a, pf5b, pf5c and pf6a drafts is PDF page minus 6, 5, 6 and 8 respectively (478 of 522 pages read).",
+     "evidence": "research/verify/v4b-units-second-reader/data/folios.tsv",
+     "assumptions": "Ghostscript 10.02.1 pdfwrite rendering of the registry-pinned ps.gz files"
+    }
+   ],
+   "tools": [
+    "research/verify/v4b-units-second-reader/tools/allrows.py",
+    "research/verify/v4b-units-second-reader/tools/anchors.py",
+    "research/verify/v4b-units-second-reader/tools/locate.py",
+    "research/verify/v4b-units-second-reader/tools/sample.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-units-second-reader/"
   }
  ]
 }

@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 71 investigations: their recorded findings (380), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 76 investigations: their recorded findings (386), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 71
-- **Recorded findings**: 380
-- **Tool files**: 194
+- **Investigations**: 76
+- **Recorded findings**: 386
+- **Tool files**: 201
 - **Cited by concept records**: 27
 
 ## classification-crosswalk
@@ -30,6 +30,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err2: every entry of Knuth's Volume 2 errata (after 2021), resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err2/) | 3 observation, 1 counterexample, 1 operation, 1 unknown | 2 | – |
 | [err3: every entry of Knuth's Volume 3 errata](https://spin-arb.github.io/knuth-fascicles/research/errata/err3/) | 4 observation | 2 | – |
 | [err4a: every entry of Knuth's Volume 4A errata (after 2021), resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4a/) | – | 2 | – |
+| [err4b-locator-repair](https://spin-arb.github.io/knuth-fascicles/research/errata/err4b-locator-repair/) | – | – | – |
 | [err4b-resolution: every entry of Knuth's Volume 4B errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4b-resolution/) | 5 observation, 1 obstruction | 2 | – |
 | [err4f0: every entry of Knuth's Volume 4 Fascicle 0 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f0/) | 2 observation, 1 operation, 1 counterexample | 2 | – |
 | [err4f0-draft-align: err4f0 aligned with the pre-fascicle 0a, 0b and 0c drafts](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f0-draft-align/) | 3 observation, 1 operation | 3 | – |
@@ -83,6 +84,8 @@ The canonical records cite the investigations that established them. Each invest
 | [Volume 2 stable statistics](https://spin-arb.github.io/knuth-fascicles/research/inventory/v2-stable-statistics/) | 2 observation, 1 counterexample, 1 unknown | – | 2 |
 | [Optimum binary search trees: bounded investigation](https://spin-arb.github.io/knuth-fascicles/research/inventory/v3-optimum-bst/) | 2 observation, 2 operation, 1 obstruction | – | 3 |
 | [LOG: fascicle-inventory--v4a-printed-units](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4a-printed-units/) | 7 observation | 4 | – |
+| [v4b-mpr-answer-notes: the mpr.toml answer note](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4b-mpr-answer-notes/) | – | – | – |
+| [v4b-mpr-answer-pages: MPR answer pages the err4b anchors do not fix](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4b-mpr-answer-pages/) | – | 1 | – |
 | [LOG: fascicle-inventory--v4b-printed-units](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4b-printed-units/) | 4 observation, 1 conjecture | 3 | – |
 | [Log](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f0-published-unit-records/) | – | – | – |
 | [v4f1-printed-units](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f1-printed-units/) | 3 observation | 3 | – |
@@ -103,6 +106,8 @@ The canonical records cite the investigations that established them. Each invest
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
 | [err1-second-reader: second reading of the err1 errata rows](https://spin-arb.github.io/knuth-fascicles/research/verify/err1-second-reader/) | – | 3 | – |
+| [err4b-second-reader: second reading of the err4b errata rows](https://spin-arb.github.io/knuth-fascicles/research/verify/err4b-second-reader/) | 2 observation, 1 operation | 2 | – |
 | [err4f2-second-reader: second reading of the err4f2 errata rows](https://spin-arb.github.io/knuth-fascicles/research/verify/err4f2-second-reader/) | – | – | – |
 | [Verify err4f7 heads 24-25: graceful digraphs (v4f7 pp.25-26)](https://spin-arb.github.io/knuth-fascicles/research/verify/graceful-digraphs-err4f7/) | 4 observation, 1 oracle, 1 operation | 4 | – |
 | [v4b-printed-units-second-reader: second reading of the printed Volume 4B alignment](https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-printed-units-second-reader/) | 3 observation | 3 | – |
+| [v4b-units-second-reader: second reading of the printed Volume 4B unit records](https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-units-second-reader/) | 3 observation | 4 | – |

@@ -132,7 +132,7 @@ Basis of the list: concepts are recorded against the draft unit pf5c:7.2.2.1; no
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err4b.textxt:28`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-28) 4b.68 line 2 after Table 1 (22.12.16) | improvement | 2022-12-16 | v4b:p68:l2 | wording | After Table 1 of 7.2.2.1, the covering operation is described as covering the item whose number is i. | (observed) |
+| [`err4b.textxt:28`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-28) 4b.68 line 2 after Table 1 (22.12.16) | improvement | 2022-12-16 | v4b:p68 | wording | After Table 1 of 7.2.2.1, the covering operation is described as covering the item whose number is i. | (observed) |
 | [`err4b.textxt:29`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-29) 4b.69 line 2 of Algorithm X (24.11.17) | amendment | 2024-11-17 | v4b:7.2.2.1:alg-X | algorithm | The opening of Algorithm X now also declares the global variables N, Z, i, j, l and p. | (observed) |
 | [`err4b.textxt:30`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-30) 4b.88 line $-10$ (24.12.06) | bug | 2024-12-06 | v4b:p88:l-10 | wording | Corrects the phrasing about colours: an item's colour in any other option, rather than the colour of any other option. | (observed) |
 | [`err4b.textxt:31`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-31) 4b.90 near the top (22.09.30) | improvement | 2022-09-30 | v4b:p90 | cross-ref | Adds the equation numbers (12) and (13) to the references to cover(i) and hide(p) near the top of the page. | (observed) |
