@@ -42,7 +42,8 @@ const cases = [
   ["fasc5c", (r) => r[0]?.rec.id === "pf5c", "Knuth's file name"],
   ["volume 4 fascicle 5", (r) => r[0]?.rec.id === "v4f5", "work in words"],
   ["2.3.1", (r) => r[0]?.rec.id === "v1:2.3.1", "Volume 1 section"],
-  ["7.2.2.2D", (r) => r[0]?.rec.id === "pf6a:7.2.2.2:alg-D", "SAT algorithm D"],
+  // the draft (pf6a) and the printed fascicle (v4f6) both carry Algorithm 7.2.2.2D, at equal score
+  ["7.2.2.2D", (r) => ["pf6a:7.2.2.2:alg-D", "v4f6:7.2.2.2:alg-D"].includes(r[0]?.rec.id) && ["pf6a:7.2.2.2:alg-D", "v4f6:7.2.2.2:alg-D"].every((id) => r.some((x) => x.rec.id === id)), "SAT algorithm D"],
   ["7.2.2.4B", (r) => r[0]?.rec.id === "pf8a:7.2.2.4:alg-B", "Hamiltonian algorithm B"],
   ["MPR", (r) => r[0]?.rec.id === "v4f5:mpr" && r.some((x) => x.rec.id === "pf5a:mpr"), "unnumbered section"],
   ["satisfiability", (r) => r.slice(0, 5).some((x) => x.rec.id === "satisfiability-problem" || x.rec.id === "pf6a:7.2.2.2"), "words"],
