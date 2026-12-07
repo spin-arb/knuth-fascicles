@@ -11,4 +11,4 @@ question = "Regenerate the attributed MSC2020 codes.tsv extract from the concept
 draws_on = ["classification-crosswalk--facetless-first-placements@f900b2a8542205895be0fe69daab59fb037db7c2"]
 checkpoint = "claude/project-thread-x8feps"
 base = "f900b2a8542205895be0fe69daab59fb037db7c2"
-released = false
+released = true
