@@ -10,4 +10,4 @@ programmes = ["reproduce-and-verify"]
 question = "Do the OEIS facets and the sequence/example-data verdicts written by classification-crosswalk--oeis-named-sequences (#87) for 35 concept records hold up when a different reader re-derives every verdict blind from the concept text and re-compares every facet against a freshly fetched OEIS entry?"
 checkpoint = "claude/project-thread-6q8hk2"
 base = "77ad5ddd3a1270be73c32f490fca9ca4193f4c72"
-released = false
+released = true
