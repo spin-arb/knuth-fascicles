@@ -1,0 +1,1274 @@
+{
+ "fetched": "2026-12-07T21:19:04Z",
+ "endpoint": "https://query.wikidata.org/sparql",
+ "by_title": {
+  "head": {
+   "vars": [
+    "title",
+    "item",
+    "itemLabel",
+    "desc",
+    "redirectNote"
+   ]
+  },
+  "results": {
+   "bindings": [
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q161519"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "change of ordering in a (mathematical) set"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Permutation"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "permutation"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q202805"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "way of selecting things out of a group where order does not matter"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Combination"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "combination"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q213743"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Wikimedia disambiguation page"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Hindenburg"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Hindenburg"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q16907296"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "combinatorial algorithm"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Heap's algorithm"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Heap's algorithm"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q17048413"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "string of n symbols that contains each permutation of n symbols as a substring"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Superpermutation"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "superpermutation"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20202373"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "mathematical representation"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ferrers diagram"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ferrers diagram"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q270513"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "recursive integer sequence"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Catalan number"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Catalan number"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q273037"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "path in a graph that visits each vertex exactly once"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Hamiltonian path"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Hamiltonian path"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q332772"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "ordering of binary strings such that subsequent strings differ only in one bit"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Gray code"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Gray code"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q381060"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "mathematical ways to group elements of a set"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Partition of a set"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "partition of a set"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q541347"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "operation that rebalances a binary tree without changing the inorder sequence of its nodes"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Tree rotation"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "tree rotation"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q544292"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "theorem"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Lagrange inversion theorem"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Lagrange inversion theorem"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q681101"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "type of shift register in computing"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Linear-feedback shift register"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "linear feedback shift register"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q753127"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "an ordering of the vertices of the directed graph for which each edge is directed from earlier to later in the ordering"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Topological sorting"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "topological sorting"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q816063"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "integer sequence counting the possible partitions of a set"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Bell number"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Bell number"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q831672"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "subgraph of an undirected graph G that is a tree which includes all of the vertices of G"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Spanning tree"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "spanning tree"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q864377"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "set (in mathematics) with repetitions allowed"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Multiset"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "multiset"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q958394"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "graphs formed by a hypercube's edges and vertices"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Hypercube graph"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "hypercube graph"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1082910"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "decomposition of an integer as a sum of positive integers"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Integer partition"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "integer partition"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1144915"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "generalization of the way the alphabetical order of words is based on the alphabetical order of their component letters"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Lexicographic order"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "lexicographical order"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1332573"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "a puzzle of reconstructing equations that have been enciphered into words"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Verbal arithmetic"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Verbal arithmetic"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1412905"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "group whose operation is composition of permutations"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Permutation group"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "permutation group"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1878827"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "String that is strictly smaller in lexicographic order than all of its rotations"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Lyndon word"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Lyndon word"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1953457"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "circular sequence of symbols that contains each possible length-k contiguous subsequence exactly once"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "De Bruijn sequence"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "De Bruijn sequence"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q2166280"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "a combinatorial object useful in representation theory"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Young tableau"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Young tableau"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q2226786"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "theorem on the largest antichain of sets"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Sperner's theorem"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Sperner's theorem"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q2601117"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "number of ways to partition a set of n objects into k non-empty subsets"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Stirling numbers of the second kind"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Stirling number of the second kind"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3302331"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "mathematical concept"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Composition (combinatorics)"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "composition"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3527102"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "a theorem about the numbers of faces of different dimensions in an abstract simplicial complex"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kruskal–Katona theorem"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kruskal–Katona theorem"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q4925248"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "an algorithm that generates all permutations of a finite set"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Steinhaus–Johnson–Trotter algorithm"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Steinhaus–Johnson–Trotter algorithm"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q5150829"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "concept in mathematics"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Combinatorial number system"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Combinatorial number system"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q5249753"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "combinatorial sequence of numbers"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Dedekind number"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Dedekind number"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q5527834"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "family of polynomials"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Gaussian binomial coefficient"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Gaussian binomial coefficient"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q6675889"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Loopless algorithm"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "loopless algorithm"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q6884002"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "positional numeral system in which positions have different numerical bases"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Mixed radix"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "mixed radix numerical system"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7432874"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Polynomial algorithm for order of permutation group computation"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Schreier–Sims algorithm"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Schreier–Sims algorithm"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7624555"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "concept in the group theory of mathematics"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Strong generating set"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Strong generating set"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7680890"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "mathematical object formed by an order on the way of parenthesing an expression"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Tamari lattice"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "tamari lattice"
+     }
+    }
+   ]
+  }
+ },
+ "by_label": {
+  "head": {
+   "vars": [
+    "s",
+    "item",
+    "itemLabel",
+    "desc",
+    "enwiki"
+   ]
+  },
+  "results": {
+   "bindings": [
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q160020"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Shadow"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "specific area where direct light from a light source cannot reach due to obstruction by a specific object or person"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "shadow"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "shadow"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q2981462"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Lehmer_code"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "scheme for numbering permutations"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Lehmer code"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Lehmer code"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q4925248"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Steinhaus%E2%80%93Johnson%E2%80%93Trotter_algorithm"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "an algorithm that generates all permutations of a finite set"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "plain changes"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Steinhaus–Johnson–Trotter algorithm"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q5527834"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Gaussian_binomial_coefficient"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "family of polynomials"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Gaussian binomial coefficient"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Gaussian binomial coefficient"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q6675889"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Loopless_algorithm"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "loopless algorithm"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "loopless algorithm"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7140637"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Partition_function_(quantum_field_theory)"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "partition function of a system of quantum fields"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "partition function"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "partition function"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7460436"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Shadow_(Dungeons_%26_Dragons)"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "fictional monster from Dungeons & Dragons"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "shadow"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "shadow"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q15846551"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Partition_function_(number_theory)"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "number of partitions of an integer, often used in number theory"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "partition function"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "partition function"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q16907296"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Heap%27s_algorithm"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "combinatorial algorithm"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Heap's algorithm"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Heap's algorithm"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q230963"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Partition_function_(statistical_mechanics)"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "function in thermodynamics and statistical physics"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "partition function"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "partition function"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q332772"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Gray_code"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "ordering of binary strings such that subsequent strings differ only in one bit"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Gray code"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Gray code"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q332772"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Gray_code"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "ordering of binary strings such that subsequent strings differ only in one bit"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "reflected binary code"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Gray code"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1181418"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Wikimedia disambiguation page"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "shadow"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "shadow"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1433952"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "plain-text database that stores password hashes for local users on Unix-like systems"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "shadow"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "shadow password file"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q2231604"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "in mythology"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "shadow"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "shadow"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q2985052"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "multicombination"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "repeated combination"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29717486"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "protein-coding gene in the species Drosophila melanogaster"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "shadow"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "sad"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29813319"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "protein found in Drosophila melanogaster"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "shadow"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Shadow Dmel_CG14728"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q116813710"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "in photography, area of low density in negatives or area of high density in positives"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "shadow"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "shadow"
+     }
+    }
+   ]
+  }
+ }
+}

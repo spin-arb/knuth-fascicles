@@ -76,7 +76,7 @@ item test alone. Figures: the 4A numbers (57, 61, 62) are absent from the draft,
 in 7.2.1.6 are 36-42; the tool now reports the single draft figure on the mapped page, and all
 three are the draft's Fig. 36, 40, 41: 4A numbers 7.2.1.6's figures 21 higher than pf4a.
 
-## Results (`data/errata-align-4f0.tsv`, `data/errata-align-4a.tsv`)
+## Results (`data/errata-align-4f0-readings.tsv`, `data/errata-align-4a.tsv`)
 
 | draft | rows | exact by item | exact by page reading | item continues (reading) | renumbered | off-by-1 | page-only | reading not found |
 |---|---|---|---|---|---|---|---|---|
@@ -122,3 +122,28 @@ words into text lines (hence `-raw`).
   page reading only.
 - The err4f0 rows themselves (inventory/errata/err4f0.textxt/) are not edited; their p.102 zone
   note (+ 97) is superseded by attempt 2 here.
+
+## Attempt 4 (22:05-22:15Z): reconciliation with a concurrent integration
+
+At merge time master had moved: `errata-resolution--err4f0-draft-align` (#85, merged 21:28Z,
+entered through the errata-resolution programme, so no mechanism of this claim conflicted)
+aligned all 95 err4f0 entries with the same three drafts by the item test
+(research/errata/err4f0-draft-align/). The two investigations ran independently; compared row by
+row (both tables at their heads):
+
+- **Offsets:** identical in every zone (pf0a + 0 / + 87, pf0b + 46 / + 103, pf0c + 96 / + 143),
+  including both corrections above (7.1.2 text + 96 from eq. (43); the pf0a draft of the
+  introduction). Two independent derivations of the same page map.
+- **Verdicts:** no contradiction. Every row exact in one table is exact or untested in the other;
+  #85's two off-by-1 rows (answers 132 and 36) are the two "item continues" rows here, with the
+  replaced reading on the mapped page.
+- **What this adds:** #85's 21 page-only rows are "computed, not checked"; the reading test here
+  confirms 12 of them on the mapped page (pf0b 7 of 11, pf0c 3 of 4, pf0a 2 of 6) and finds one
+  absent (row 14). #85 has item verdicts for 14 pf0a rows from extracted exercise and answer
+  heads, which this investigation (no pf0a records) left page-only; 6 of those carry readings
+  here, all on the mapped page.
+
+So this table is a companion to #85's, not a second alignment of v4f0: renamed
+`data/errata-align-4f0-readings.tsv` (the site loader reads one `errata-align-<work>.tsv` per
+work and skips companions), and the pf0b/pf0c surface rows keep #85's text with the reading
+result appended. The err4a/pf4a alignment (`data/errata-align-4a.tsv`) is not covered by #85.

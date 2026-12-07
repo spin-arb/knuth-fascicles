@@ -1,0 +1,136 @@
+{
+ "endpoint": "https://query.wikidata.org/sparql",
+ "fetched": "2026-12-07T21:21:15Z",
+ "items": {
+  "Q1082910": {
+   "description": "decomposition of an integer as a sum of positive integers",
+   "enwiki": "Integer_partition",
+   "label": "integer partition"
+  },
+  "Q1332573": {
+   "description": "a puzzle of reconstructing equations that have been enciphered into words",
+   "enwiki": "Verbal_arithmetic",
+   "label": "Verbal arithmetic"
+  },
+  "Q16907296": {
+   "description": "combinatorial algorithm",
+   "enwiki": "Heap's_algorithm",
+   "label": "Heap's algorithm"
+  },
+  "Q17048413": {
+   "description": "string of n symbols that contains each permutation of n symbols as a substring",
+   "enwiki": "Superpermutation",
+   "label": "superpermutation"
+  },
+  "Q1878827": {
+   "description": "String that is strictly smaller in lexicographic order than all of its rotations",
+   "enwiki": "Lyndon_word",
+   "label": "Lyndon word"
+  },
+  "Q1953457": {
+   "description": "circular sequence of symbols that contains each possible length-k contiguous subsequence exactly once",
+   "enwiki": "De_Bruijn_sequence",
+   "label": "De Bruijn sequence"
+  },
+  "Q20202373": {
+   "description": "mathematical representation",
+   "enwiki": "Ferrers_diagram",
+   "label": "Ferrers diagram"
+  },
+  "Q2226786": {
+   "description": "theorem on the largest antichain of sets",
+   "enwiki": "Sperner's_theorem",
+   "label": "Sperner's theorem"
+  },
+  "Q270513": {
+   "description": "recursive integer sequence",
+   "enwiki": "Catalan_number",
+   "label": "Catalan number"
+  },
+  "Q273037": {
+   "description": "path in a graph that visits each vertex exactly once",
+   "enwiki": "Hamiltonian_path",
+   "label": "Hamiltonian path"
+  },
+  "Q2985052": {
+   "description": "",
+   "enwiki": "",
+   "label": "repeated combination"
+  },
+  "Q332772": {
+   "description": "ordering of binary strings such that subsequent strings differ only in one bit",
+   "enwiki": "Gray_code",
+   "label": "Gray code"
+  },
+  "Q3527102": {
+   "description": "a theorem about the numbers of faces of different dimensions in an abstract simplicial complex",
+   "enwiki": "Kruskal–Katona_theorem",
+   "label": "Kruskal–Katona theorem"
+  },
+  "Q381060": {
+   "description": "mathematical ways to group elements of a set",
+   "enwiki": "Partition_of_a_set",
+   "label": "partition of a set"
+  },
+  "Q4925248": {
+   "description": "an algorithm that generates all permutations of a finite set",
+   "enwiki": "Steinhaus–Johnson–Trotter_algorithm",
+   "label": "Steinhaus–Johnson–Trotter algorithm"
+  },
+  "Q5150829": {
+   "description": "concept in mathematics",
+   "enwiki": "Combinatorial_number_system",
+   "label": "Combinatorial number system"
+  },
+  "Q541347": {
+   "description": "operation that rebalances a binary tree without changing the inorder sequence of its nodes",
+   "enwiki": "Tree_rotation",
+   "label": "tree rotation"
+  },
+  "Q5527834": {
+   "description": "family of polynomials",
+   "enwiki": "Gaussian_binomial_coefficient",
+   "label": "Gaussian binomial coefficient"
+  },
+  "Q6675889": {
+   "description": "imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time",
+   "enwiki": "Loopless_algorithm",
+   "label": "loopless algorithm"
+  },
+  "Q681101": {
+   "description": "type of shift register in computing",
+   "enwiki": "Linear-feedback_shift_register",
+   "label": "linear feedback shift register"
+  },
+  "Q6884002": {
+   "description": "positional numeral system in which positions have different numerical bases",
+   "enwiki": "Mixed_radix",
+   "label": "mixed radix numerical system"
+  },
+  "Q7432874": {
+   "description": "Polynomial algorithm for order of permutation group computation",
+   "enwiki": "Schreier–Sims_algorithm",
+   "label": "Schreier–Sims algorithm"
+  },
+  "Q753127": {
+   "description": "an ordering of the vertices of the directed graph for which each edge is directed from earlier to later in the ordering",
+   "enwiki": "Topological_sorting",
+   "label": "topological sorting"
+  },
+  "Q7624555": {
+   "description": "concept in the group theory of mathematics",
+   "enwiki": "Strong_generating_set",
+   "label": "Strong generating set"
+  },
+  "Q831672": {
+   "description": "subgraph of an undirected graph G that is a tree which includes all of the vertices of G",
+   "enwiki": "Spanning_tree",
+   "label": "spanning tree"
+  },
+  "Q958394": {
+   "description": "graphs formed by a hypercube's edges and vertices",
+   "enwiki": "Hypercube_graph",
+   "label": "hypercube graph"
+  }
+ }
+}
