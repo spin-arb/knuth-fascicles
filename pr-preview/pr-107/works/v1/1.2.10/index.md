@@ -1,0 +1,65 @@
+# §1.2.10 · v1
+
+> Section 1.2.10 in Volume 1 (v1) of The Art of Computer Programming: 1 algorithm, 1 theorem, with sources and standing.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/works/v1/1.2.10/
+
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §1.2.10. Inventory record v1:1.2.10: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/works/v1/1.2.10/
+
+- **Record**: `v1:1.2.10` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v1/1.2.10.toml))
+- **Pages**: unknown
+- **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
+- **Parent**: `unknown` (no unit record yet)
+- **Title note**: the index sheet names items, not sections
+- **Standing**: (observed)
+- **Evidence**: [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/sources/#src-1-appc-ps-gz)
+
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+
+## Algorithms
+
+| Item | Label | Page | Steps | Standing | Evidence |
+|---|---|---|---|---|---|
+| [Algorithm M](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/works/v1/1.2.10/#alg-M) | – | 96 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/sources/#src-1-appc-ps-gz) (Appendix C index) |
+
+## Theorems, lemmas and corollaries
+
+| Item | Label | Page | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem A](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/works/v1/1.2.10/#thm-A) | – | 101 | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/sources/#src-1-appc-ps-gz) (Appendix C index) |
+
+## Cited from
+
+| Section | Reference as printed |
+|---|---|
+| pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/works/pf5a/mpr/) | exercise 1.2.10-21 |
+| pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/works/pf5a/mpr/) | exercise 1.2.10-22 |
+| pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/works/pf5a/mpr/) | section 1.2.10 |
+| v1f1 [§1.3.2´ The MMIX Assembly Language](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/works/v1f1/1.3.2-prime/) | algorithm 1.2.10M |
+| v1f1 [§1.3.2´ The MMIX Assembly Language](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/works/v1f1/1.3.2-prime/) | section 1.2.10 |
+| v1f1 [§1.4.1´ Subroutines](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/works/v1f1/1.4.1-prime/) | algorithm 1.2.10M |
+| pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/works/pf5b/7.2.2/) | exercise 1.2.10-22 |
+
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err1.textxt:48`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err1-textxt-48) 1.96 line 1 of Algorithm M (24.08.24) | amendment | 2024-08-24 | v1:1.2.10:alg-M | algorithm | Algorithm M's input is stated as n greater than 0 elements. | (observed) |
+| [`err1.textxt:49`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err1-textxt-49) 1.100 line 10 (24.01.04) | improvement | 2024-01-04 | v1:p100 | wording | An event having a value is reworded as a random nonnegative integer having a value. | (provisional) |
+| [`err1.textxt:50`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err1-textxt-50) 1.101 insert qualification in {\eq(17)} (24.10.25) | amendment | 2024-10-25 | v1:1.2.10:eq-17 | math | Equation (17) gains the qualification that n and k are positive integers. | (observed) |
+| [`err1.textxt:51`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err1-textxt-51) 1.102 line 1 (24.01.04) | amendment | 2024-01-04 | v1:p102 | math | The generating function for the base case is corrected to G_0(z) = 1. | (provisional) |
+| [`err1.textxt:52`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err1-textxt-52) 1.103 line 1 (24.01.04) | amendment | 2024-01-04 | v1:p103 | notation | Replace z by 1+z, reordered from z+1. | (provisional) |
+| [`err1.textxt:53`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err1-textxt-53) 1.104 line 1 (24.01.04) | amendment | 2024-01-04 | v1:p104 | wording | Zero except becomes zero except possibly. | (provisional) |
+| [`err1.textxt:54`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err1-textxt-54) 1.104 line 11 (24.01.04) | amendment | 2024-01-04 | v1:p104 | wording | Random integer becomes random nonnegative integer. | (provisional) |
+| [`err1.textxt:55`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err1-textxt-55) 1.105 bottom line (23.03.29) | bug | 2023-03-29 | v1:p105 | bibliography | A publisher's city is corrected from Reading, Mass. to Cambridge, Mass. | (provisional) |
+| [`err1.textxt:56`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err1-textxt-56) 1.106 last line of exercise 21 (23.04.25) | amendment | 2023-04-25 | v1:1.2.10:ex-21 | exercise | Exercise 21's closing condition adds that q equals 1 minus p. | (provisional) |
+| [`err1.textxt:57`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err1-textxt-57) 1.107 line 2 of exercise 22 (23.05.21) | amendment | 2023-05-21 | v1:1.2.10:ex-22 | exercise | Exercise 22 adds that each p_k lies between 0 and 1. | (provisional) |
+| [`err1.textxt:58`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err1-textxt-58) 1.107 exercise 23 (24.09.19) | amendment | 2024-09-19 | v1:1.2.10:ex-23 | exercise | Exercise 23's difficulty rating rises from HM23 to HM24 and it adds p and n positive. | (provisional) |
+| [`err1.textxt:151`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err1-textxt-151) 1.500 replacement for line 3 of answer 10 {(because $B_1=\half$)} (23.03.29) | bug | 2023-03-29 | v1:1.2.10:ans-10 | math | Line 3 of answer 10 is replaced by a corrected displayed formula involving harmonic and Bernoulli numbers. | (provisional) |
+| [`err1.textxt:152`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err1-textxt-152) 1.500 first line of answer 11 (24.03.14) | bug | 2024-03-14 | v1:1.2.10:ans-11 | wording | Term becomes factor in answer 11. | (provisional) |
+| [`err1.textxt:153`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err1-textxt-153) 1.502 replacement for line 5 of answer 21 (23.04.25) | amendment | 2023-04-25 | v1:1.2.10:ans-21 | math | Answer 21 adds a sharper exponential upper bound valid for all p. | (provisional) |
+| [`err1.textxt:154`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err1-textxt-154) 1.502 append new sentence to answer 22{(b)} (23.05.22) | amendment | 2023-05-22 | v1:1.2.10:ans-22 | math | Answer 22(b) adds a slightly weaker but simpler bound valid for all delta at least 0. | (provisional) |
+| [`err1.textxt:155`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err1-textxt-155) 1.502 line 2 of answer 22{(c)} (23.03.29) | bug | 2023-03-29 | v1:1.2.10:ans-22 | math | In answer 22(c) the value 1/2 becomes less than 1/2. | (provisional) |
+| [`err1.textxt:156`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err1-textxt-156) 1.502 last line of answer 23 (24.09.17) | amendment | 2024-09-17 | v1:1.2.10:ans-23 | math | The last line of answer 23 is replaced by an explicit derivative bound and the resulting estimate. | (provisional) |
+
+← [§1.2.9 Generating Functions](@works/v1/1.2.9/) · [v1 contents](@works/v1/#contents) · [§1.2.11.1](@works/v1/1.2.11.1/) →
