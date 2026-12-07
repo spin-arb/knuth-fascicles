@@ -47,3 +47,33 @@ recorded with the recommended correction, not written into `inventory/` here.
 
 **Budget.** About 1.5 hours of wall time; at most 30 Wikidata and 6 OEIS requests.
 **Success.** Every facet carries a verdict, or the delta lists those that could not be read and why.
+
+## 2026-12-07 22:12-22:40 reading
+
+- Authorities: MSC_2020.csv and the CCS 2012 SKOS file re-downloaded 22:09Z; both digests equal
+  the pins. 23 distinct QIDs re-fetched through Special:EntityData at about 22:16Z
+  (`tools/fetch_wikidata.py`, `data/wikidata-entitydata-2026-12-07.json`; the first urllib attempt
+  drew HTTP 429, the curl-based retry with 1 s spacing got 23/23). OEIS answered HTTP 429, so the
+  author's saved JSON was read and the arithmetic recomputed, as frozen. The Wikipedia API
+  answered 429; one plain page fetch of `en:Vertex cycle cover` (revision 1336677582, wikibase item
+  Q17090992) was read for the cycle-cover judgement.
+- pf8a and pf9b fetched from their registry URLs (digests equal the registry pins), rendered with
+  Ghostscript and pdftotext as a reading aid, not committed. Printed page = PDF page − 6 (pf8a)
+  and − 4 (pf9b). Located: fullswap count on pf9b p.1; perfect digital invariants of order m with
+  153, 370, 371, 407, 8208 on p.11; "backtrack algorithm" on p.12; rookwise on p.21; delta tree on
+  p.5; Warnsdorf on pf8a pp.6-7; flipping on p.9 and Algorithm F on p.10; Algorithm B on p.34;
+  cycle cover, CEGAR on p.37; answer 223 with de Bruijn cycles on p.109.
+- Population: 115 facets on the 22 records, identical (concept, scheme, code, match) to the
+  author's `proposals.tsv`. Per scheme: MSC2020 45, ACM CCS 20, Wikidata 27, Wikipedia 21, OEIS 2.
+  The author's README, LOG and delta give 46, 21, 26 and 20 for the first four; the total is right.
+- Check A (`tools/check.py`, `data/check-a.tsv`): 115/115 pass. One first-run failure was this
+  reader's own regex splitting "Knight's tour" at the apostrophe; fixed in the tool, not a facet
+  problem.
+- Check B (`tools/verdicts.py`, `data/verdicts.tsv`): 106 agree, 7 agree with a note, 2 disagree.
+
+## Verdict (frozen)
+
+Two disagreements, both on cycle-cover: the Wikidata Q17090992 and Wikipedia 'Vertex cycle cover'
+facets claim exactMatch, but those define a cover whose cycles may share vertices, and pf8a p.37's
+cycle cover is the vertex-disjoint case. Recommended correction: broadMatch for both. Applied under
+the separate claim classification-crosswalk--cycle-cover-match-correction.
