@@ -1,0 +1,26 @@
+concept	rel	to	standing_before	verdict	standing_after	page	note
+algorithm-7-2-2-4b	solves	hamiltonian-cycle-problem	observed	agree	observed	p.34	algorithm statement
+algorithm-7-2-2-4b	implements	sparse-set	observed	agree	observed	p.45	p.45 names SSBIDIHAM for Algorithm B and says the SS programs use sparse-set structures
+algorithm-7-2-2-4b	variant-of	algorithm-7-2-2-4h	provisional	promote	observed	p.32; p.34	p.32 calls Algorithm B 'a variant of Algorithm H'; its steps B1-B16 parallel H1-H16
+algorithm-7-2-2-4b	applied-to	bidirected-graph	observed	agree	observed	p.30; p.34	
+algorithm-7-2-2-4c	implements	cegar	observed	agree	observed	p.37; p.40	
+algorithm-7-2-2-4c	implements	algorithm-7-2-2-2c	observed	agree	observed	p.47	
+algorithm-7-2-2-4c	solves	hamiltonian-cycle-problem	observed	agree	observed	p.40	
+algorithm-7-2-2-4c	implements	cycle-cover	provisional	promote	observed	p.37; p.40	p.37 asks the solver only for a cycle cover; step C2 (p.40) gives it the clauses that specify a cycle cover; Fig. 127 (p.38)
+algorithm-7-2-2-4e-plus	variant-of	algorithm-7-2-2-4e	observed	agree	observed	p.29	p.29 derives E+ from E by a few changes (locator added)
+algorithm-7-2-2-4e-plus	applied-to	knights-tour	(new)	add	observed	p.61	exercise 210 uses E+ for open knight's tours
+algorithm-7-2-2-4e	solves	hamiltonian-cycle-problem	observed	agree	observed	p.26	
+algorithm-7-2-2-4e	implements	transfer-matrix-method	observed	agree	observed	p.45	
+algorithm-7-2-2-4e	applied-to	knights-tour	observed	agree	observed	p.61	
+algorithm-7-2-2-4f	solves	hamiltonian-cycle-problem	provisional	keep	provisional	p.10; p.11	F extends a path until it cannot (p.10) and finds Hamiltonian paths in practice (p.11), but does not decide whether one exists; 'solves' in the README's sense is not stated
+algorithm-7-2-2-4f	attributed-to	person:leonhard-euler	observed	agree	observed	p.9; p.10	
+algorithm-7-2-2-4h	solves	hamiltonian-cycle-problem	observed	agree	observed	p.14	
+algorithm-7-2-2-4h	implements	sparse-set	observed	agree	observed	p.12; p.45	
+algorithm-7-2-2-4h	implements	backtracking	observed	agree	observed	p.11; pp.14-15	
+algorithm-7-2-2-4w	applied-to	knights-tour	observed	agree	observed	p.6	
+algorithm-7-2-2-4w	solves	hamiltonian-cycle-problem	provisional	keep	provisional	p.7; p.8	finds a path that is only 'hopefully' Hamiltonian (p.7) and can fail (p.8)
+algorithm-7-2-2-4w	implements	backtracking	observed	demote	provisional	p.7	the printed steps W1-W7 make one greedy pass in linear time with no backtracking; the backtracking is in the name of the paired program BACK-WARNSDORF (p.iv), not in Algorithm W as printed
+hamiltonian-cycle-problem	reduces-to	satisfiability-problem	observed	agree	observed	p.37	
+knights-tour	exemplifies	hamiltonian-cycle-problem	observed	locator	observed	p.3	the subsection starts on p.2 but the knight's tour enters on p.3 (locator corrected)
+knights-tour	exemplifies	hamiltonian-cycle-problem	observed	agree	observed	p.18	
+shift-and-save-or-bump-digraph	exemplifies	hamiltonian-cycle-problem	observed	locator	observed	p.63; p.109	exercises 223-225 are all on p.63, not pp.62-63 (locator corrected); answers on p.109

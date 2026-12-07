@@ -1,0 +1,43 @@
+concept	scheme	code	match	verdict	new_match	page	note
+algorithm-7-2-2-4b	msc2020	05C45	broadMatch	agree		p.34	Algorithm B visits every Hamiltonian cycle of a bidirected (hence also directed) graph
+algorithm-7-2-2-4b	msc2020	05C20	relatedMatch	agree		p.30	subsection 'Directed and bidirected graphs' introduces its input
+algorithm-7-2-2-4b	msc2020	05C85	relatedMatch	agree		p.34	a graph algorithm
+algorithm-7-2-2-4b	acm-ccs-2012	10002950.10003624.10003633.10003640	broadMatch	agree		p.34	a cycle-finding problem under paths and connectivity
+algorithm-7-2-2-4b	wikidata	Q9197353	relatedMatch	agree		p.34	the object enumerated
+algorithm-7-2-2-4b	wikipedia	en:Hamiltonian cycle	relatedMatch	agree		p.34	enwiki sitelink of Q9197353
+algorithm-7-2-2-4c	msc2020	05C45	broadMatch	agree		p.40	Algorithm C finds a Hamiltonian cycle or proves there is none (statement on p.40; the record's p.37 is the section's opening)
+algorithm-7-2-2-4c	msc2020	68R07	relatedMatch	agree		p.40	step C2 gives the solver cycle-cover clauses; cuts are added on later rounds
+algorithm-7-2-2-4c	acm-ccs-2012	10003752.10003790.10003794	relatedMatch	agree		p.37	SAT-based method
+algorithm-7-2-2-4c	wikidata	Q127513779	broadMatch	agree		p.37	p.37 names the method counterexample-guided abstraction refinement (CEGAR); Algorithm C is one instance
+algorithm-7-2-2-4c	wikipedia	en:Counterexample-guided abstraction refinement	broadMatch	agree		p.37	enwiki sitelink of Q127513779
+algorithm-7-2-2-4e	msc2020	05A15	relatedMatch	agree		p.26; p.61	computes the counts CYC[m]; exercise 210 derives rational generating functions from it
+algorithm-7-2-2-4e-plus	msc2020	05C45	broadMatch	agree		p.29	counts the Hamiltonian paths of each induced subgraph (p.29; exercise 207, p.61)
+algorithm-7-2-2-4e-plus	msc2020	05C30	relatedMatch	agree		p.29	a counting algorithm
+algorithm-7-2-2-4e-plus	acm-ccs-2012	10002950.10003624.10003633.10003641	relatedMatch	agree		p.29	counting paths in a graph
+algorithm-7-2-2-4e-plus	wikidata	Q273037	relatedMatch	agree		p.29	the object counted
+algorithm-7-2-2-4e-plus	wikipedia	en:Hamiltonian path	relatedMatch	agree		p.29	enwiki sitelink of Q273037
+algorithm-7-2-2-4f	msc2020	05C38	broadMatch	agree		p.10	grows simple paths by reversing subpaths
+algorithm-7-2-2-4f	msc2020	05C45	relatedMatch	agree		p.9; p.11	the section 'Path flipping' (p.9) is within Hamiltonian paths and cycles; p.11 reports it finding all 9862 closed 6x6 knight's tours from one; locator p.9, not p.10 (as the earlier reader noted)
+algorithm-7-2-2-4f	acm-ccs-2012	10002950.10003624.10003633.10003640	broadMatch	agree		p.10	a path problem
+algorithm-7-2-2-4f	wikidata	Q273037	relatedMatch	agree		p.10	the paths it tries to reach
+algorithm-7-2-2-4h	msc2020	05C45	broadMatch	agree		p.14	visits every n-cycle, i.e. every Hamiltonian cycle
+algorithm-7-2-2-4h	msc2020	05C85	relatedMatch	agree		p.14	a graph algorithm
+algorithm-7-2-2-4h	msc2020	68R05	relatedMatch	agree		p.12	exhaustive search over a shrinking sparse-set graph
+algorithm-7-2-2-4h	acm-ccs-2012	10003752.10003809.10011254.10011255	relatedMatch	correct	broadMatch	p.11; pp.14-15	Algorithm H is itself a backtrack search (levels, branching vertex, 'Back up' H14 and 'Undo changes' H15, pp.14-15) in the subsection that opens with backtracking (p.11); CCS Backtracking is broader, so broadMatch; the earlier second reader noted the same
+algorithm-7-2-2-4h	wikidata	Q9197353	relatedMatch	agree		p.14	the object enumerated
+algorithm-7-2-2-4h	wikipedia	en:Hamiltonian cycle	relatedMatch	agree		p.14	enwiki sitelink of Q9197353
+algorithm-7-2-2-4w	msc2020	05C45	broadMatch	agree		p.7	finds a path that is hopefully Hamiltonian
+algorithm-7-2-2-4w	msc2020	68T20	relatedMatch	agree		p.8	greedy rule; p.8 says it can fail
+algorithm-7-2-2-4w	msc2020	00A08	relatedMatch	agree		p.6	devised for knight's tours
+algorithm-7-2-2-4w	acm-ccs-2012	10010147.10010178.10010205.10010207	relatedMatch	agree		p.7	heuristic discrete search
+algorithm-7-2-2-4w	wikidata	Q12524	relatedMatch	agree		p.6	the puzzle the rule was devised for
+algorithm-7-2-2-4w	wikipedia	en:Knight's tour	relatedMatch	agree		p.6	enwiki sitelink of Q12524
+hamiltonian-cycle-problem	msc2020	05C45	broadMatch	agree		p.1	the section's subject; the MSC class is broader (graphs, not the search problem)
+hamiltonian-cycle-problem	msc2020	05C85	relatedMatch	agree		p.11	the section's algorithms
+hamiltonian-cycle-problem	wikipedia	en:Hamiltonian_path_problem	closeMatch	agree		p.8	the article (enwiki sitelink of Q987652) is the decision problem; the record also covers listing and counting; p.8 calls it 'the NP-complete Hamiltonian path problem'
+knights-tour	msc2020	00A08	broadMatch	agree		p.3	treated as a puzzle with its history in the subsection 'Hamiltonian paths in antiquity' (from p.2)
+knights-tour	wikipedia	en:Knight's_tour	exactMatch	agree		p.3	enwiki sitelink of Q12524
+shift-and-save-or-bump-digraph	msc2020	05C20	broadMatch	agree		p.63	exercise 223 defines a digraph
+shift-and-save-or-bump-digraph	msc2020	05C45	relatedMatch	agree		p.63	exercises 223-225 study its Hamiltonian cycles
+shift-and-save-or-bump-digraph	wikidata	Q1953457	relatedMatch	agree		p.109	answer 223(b): every Hamiltonian cycle corresponds to an m-ary de Bruijn cycle
+shift-and-save-or-bump-digraph	wikipedia	en:De Bruijn sequence	relatedMatch	agree		p.109	enwiki sitelink of Q1953457

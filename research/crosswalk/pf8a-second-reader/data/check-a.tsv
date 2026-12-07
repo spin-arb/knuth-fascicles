@@ -1,0 +1,43 @@
+concept	scheme	code	match	found	authority_reads
+algorithm-7-2-2-4b	msc2020	05C45	broadMatch	yes	Eulerian and Hamiltonian graphs
+algorithm-7-2-2-4b	msc2020	05C20	relatedMatch	yes	Directed graphs (digraphs), tournaments
+algorithm-7-2-2-4b	msc2020	05C85	relatedMatch	yes	Graph algorithms (graph-theoretic aspects)
+algorithm-7-2-2-4b	acm-ccs-2012	10002950.10003624.10003633.10003640	broadMatch	yes	Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems
+algorithm-7-2-2-4b	wikidata	Q9197353	relatedMatch	yes	Hamiltonian cycle (enwiki 'Hamiltonian cycle'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+algorithm-7-2-2-4b	wikipedia	en:Hamiltonian cycle	relatedMatch	yes	enwiki sitelink of Q9197353 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+algorithm-7-2-2-4c	msc2020	05C45	broadMatch	yes	Eulerian and Hamiltonian graphs
+algorithm-7-2-2-4c	msc2020	68R07	relatedMatch	yes	Computational aspects of satisfiability
+algorithm-7-2-2-4c	acm-ccs-2012	10003752.10003790.10003794	relatedMatch	yes	Theory of computation → Logic → Automated reasoning
+algorithm-7-2-2-4c	wikidata	Q127513779	broadMatch	yes	counterexample-guided abstraction refinement (enwiki 'Counterexample-guided abstraction refinement'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+algorithm-7-2-2-4c	wikipedia	en:Counterexample-guided abstraction refinement	broadMatch	yes	enwiki sitelink of Q127513779 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+algorithm-7-2-2-4e	msc2020	05A15	relatedMatch	yes	Exact enumeration problems, generating functions
+algorithm-7-2-2-4e-plus	msc2020	05C45	broadMatch	yes	Eulerian and Hamiltonian graphs
+algorithm-7-2-2-4e-plus	msc2020	05C30	relatedMatch	yes	Enumeration in graph theory
+algorithm-7-2-2-4e-plus	acm-ccs-2012	10002950.10003624.10003633.10003641	relatedMatch	yes	Mathematics of computing → Discrete mathematics → Graph theory → Graph enumeration
+algorithm-7-2-2-4e-plus	wikidata	Q273037	relatedMatch	yes	Hamiltonian path (enwiki 'Hamiltonian path'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+algorithm-7-2-2-4e-plus	wikipedia	en:Hamiltonian path	relatedMatch	yes	enwiki sitelink of Q273037 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+algorithm-7-2-2-4f	msc2020	05C38	broadMatch	yes	Paths and cycles
+algorithm-7-2-2-4f	msc2020	05C45	relatedMatch	yes	Eulerian and Hamiltonian graphs
+algorithm-7-2-2-4f	acm-ccs-2012	10002950.10003624.10003633.10003640	broadMatch	yes	Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems
+algorithm-7-2-2-4f	wikidata	Q273037	relatedMatch	yes	Hamiltonian path (enwiki 'Hamiltonian path'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+algorithm-7-2-2-4h	msc2020	05C45	broadMatch	yes	Eulerian and Hamiltonian graphs
+algorithm-7-2-2-4h	msc2020	05C85	relatedMatch	yes	Graph algorithms (graph-theoretic aspects)
+algorithm-7-2-2-4h	msc2020	68R05	relatedMatch	yes	Combinatorics in computer science
+algorithm-7-2-2-4h	acm-ccs-2012	10003752.10003809.10011254.10011255	relatedMatch	yes	Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking
+algorithm-7-2-2-4h	wikidata	Q9197353	relatedMatch	yes	Hamiltonian cycle (enwiki 'Hamiltonian cycle'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+algorithm-7-2-2-4h	wikipedia	en:Hamiltonian cycle	relatedMatch	yes	enwiki sitelink of Q9197353 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+algorithm-7-2-2-4w	msc2020	05C45	broadMatch	yes	Eulerian and Hamiltonian graphs
+algorithm-7-2-2-4w	msc2020	68T20	relatedMatch	yes	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+algorithm-7-2-2-4w	msc2020	00A08	relatedMatch	yes	Recreational mathematics
+algorithm-7-2-2-4w	acm-ccs-2012	10010147.10010178.10010205.10010207	relatedMatch	yes	Computing methodologies → Artificial intelligence → Search methodologies → Discrete space search
+algorithm-7-2-2-4w	wikidata	Q12524	relatedMatch	yes	knight's tour (enwiki 'Knight's tour'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+algorithm-7-2-2-4w	wikipedia	en:Knight's tour	relatedMatch	yes	enwiki sitelink of Q12524 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+hamiltonian-cycle-problem	msc2020	05C45	broadMatch	yes	Eulerian and Hamiltonian graphs
+hamiltonian-cycle-problem	msc2020	05C85	relatedMatch	yes	Graph algorithms (graph-theoretic aspects)
+hamiltonian-cycle-problem	wikipedia	en:Hamiltonian_path_problem	closeMatch	yes	enwiki sitelink of Q987652 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+knights-tour	msc2020	00A08	broadMatch	yes	Recreational mathematics
+knights-tour	wikipedia	en:Knight's_tour	exactMatch	yes	enwiki sitelink of Q12524 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+shift-and-save-or-bump-digraph	msc2020	05C20	broadMatch	yes	Directed graphs (digraphs), tournaments
+shift-and-save-or-bump-digraph	msc2020	05C45	relatedMatch	yes	Eulerian and Hamiltonian graphs
+shift-and-save-or-bump-digraph	wikidata	Q1953457	relatedMatch	yes	De Bruijn sequence (enwiki 'De Bruijn sequence'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2-2026-12-07.json)
+shift-and-save-or-bump-digraph	wikipedia	en:De Bruijn sequence	relatedMatch	yes	enwiki sitelink of Q1953457 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2-2026-12-07.json)
