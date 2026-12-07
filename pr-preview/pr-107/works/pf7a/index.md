@@ -28,6 +28,27 @@ Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/works/
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/lineage/) for the whole series.
 
+## Concepts recorded here
+
+- [Algorithm C (Exact covering with colors, dancing cells)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/algorithm-7-2-2-3c/)
+- [Algorithm D (Domain filtering)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/algorithm-7-2-2-3d/)
+- [Algorithm S (XCC with supports)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/algorithm-7-2-2-3s/)
+- [Constraint satisfaction problem (CSP)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/constraint-satisfaction-problem/)
+- [Direct encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/csp-direct-encoding/)
+- [Log encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/csp-log-encoding/)
+- [Order encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/csp-order-encoding/)
+- [Translating CSP to SAT (domain encodings)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/csp-sat-translation/)
+- [Support encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/csp-support-encoding/)
+- [Dancing cells](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/dancing-cells/)
+- [Definition V (viable and weakly viable bindings; forward and domain consistency)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/definition-7-2-2-3v/)
+- [WTD (weighted) variable ordering, dom/wdeg](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/dom-wdeg-heuristic/)
+- [Domain filtering (constraint propagation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/domain-filtering/)
+- [Dynamic ordering of choices (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/dynamic-variable-ordering/)
+- [Domain consistency (DC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/generalized-arc-consistency/)
+- [Sparse-set MCC solving (Algorithm F)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/mcc-sparse-set-method/)
+- [Sparse-set data structures](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/sparse-set/)
+- [Support matrix and trigger stacks for XCC](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/xcc-supports/)
+
 ## Sources
 
 | Source | Kind | Title |

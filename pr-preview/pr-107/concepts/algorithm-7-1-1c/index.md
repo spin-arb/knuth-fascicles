@@ -60,6 +60,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|---|---|
 | → solves | [Horn clauses and Horn functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/horn-function/) | (observed) | pf0b p.13 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/sources/#src-fasc0b-ps-gz)) |
 | → requires | [Horn clauses and Horn functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/horn-function/) | (observed) | pf0b p.12 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/sources/#src-fasc0b-ps-gz)) |
+| ← required by | [Domain filtering (constraint propagation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/domain-filtering/) | (observed) | pf7a p.49 (filtering is the Horn core computation) ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/sources/#src-fasc7a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

@@ -49,7 +49,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-1
 ## Declared coverage
 
 - **Inventoried**: 100% of sections, provisional (6 of 6 units: preface, p.1 Chapter 7 note (conjecture), 7.2.1.6, 7.2.1.7, index, _work; printed pages from four draft-to-print zones with observed offsets (pf4a +2/+30, pf4b +48/+78), all 43 comparable errata item anchors agreeing and 11 item-less rows page-read exactly; 376 draft items aligned, 32 observed by a naming erratum; exercise sidecars; counts unknown)
-- **Errata resolved**: 100% of err4f4.textxt (72 of 72 entries; the 4 page-0.666 worked examples excluded): each located in a v4f4 unit and item (43 observed against the pf4a draft or numbered items, 29 provisional page-zone locations, mainly 7.2.1.7), classified, 15 linked to concept records and summarised; author-checked only
-- **State**: errata column: provisional record set (errata-resolution--err4f4-resolution); units: provisional record set (fascicle-inventory--v4f4-printed-units)
+- **Errata resolved**: 100% of err4f4.textxt (72 of 72 entries; the 4 page-0.666 worked examples excluded): each located, classified and summarised; 70 observed (all 7.2.1.6 and 7.2.1.7 rows that name an item or a replaced reading, read on the pf4a/pf4b page the observed offsets predict; second reading of the 29 earlier provisional rows by errata-resolution--err4f4-pf4b-upgrade), 2 provisional (:8 p.1 Chapter 7 note, by parallel with err4f2; :75 added quotations on p.111); 19 linked to concept records
+- **State**: errata column: resolved, 70 of 72 observed (errata-resolution--err4f4-resolution; errata-resolution--err4f4-pf4b-upgrade); units: provisional record set (fascicle-inventory--v4f4-printed-units)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/coverage/).

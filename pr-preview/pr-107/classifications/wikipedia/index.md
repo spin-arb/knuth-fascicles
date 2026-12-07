@@ -355,7 +355,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Conway's_Game_of_Life](https://e
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Algorithm 7.2.2.4C (CEGAR cuts)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/algorithm-7-2-2-4c/) | algorithm | broader external class | (provisional) | article title confirmed as the enwiki sitelink of Q127513779 by the Wikidata Query Service, 2026-12-07 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: enwiki sitelink of Q127513779 |
+| [Algorithm 7.2.2.4C (CEGAR cuts)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/algorithm-7-2-2-4c/) | algorithm | broader external class | (observed) | article title is the enwiki sitelink of Q127513779 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); basis read on pf8a p.37: enwiki sitelink of Q127513779; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, [`research/crosswalk/pf8a-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf8a-second-reader)) |
 
 ## en:Counterexample-guided_abstraction_refinement
 
@@ -399,7 +399,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Dancing_links](https://en.wikipe
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [SB(m, n), shift and save or bump](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/shift-and-save-or-bump-digraph/) | mathematical-object | related | (provisional) | article title confirmed as the enwiki sitelink of Q1953457 by the Wikidata Query Service, 2026-12-07 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2-2026-12-07.json)); match strength is a judgement: enwiki sitelink of Q1953457 |
+| [SB(m, n), shift and save or bump](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/shift-and-save-or-bump-digraph/) | mathematical-object | related | (observed) | article title is the enwiki sitelink of Q1953457 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2-2026-12-07.json)); basis read on pf8a p.109: enwiki sitelink of Q1953457; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, [`research/crosswalk/pf8a-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf8a-second-reader)) |
 
 ## en:De_Bruijn_sequence
 
@@ -629,14 +629,15 @@ Authority entry: [https://en.wikipedia.org/wiki/Hall's_marriage_theorem](https:/
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Algorithm 7.2.2.4B (All directed or bidirected Hamiltonian cycles)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/algorithm-7-2-2-4b/) | algorithm | related | (provisional) | article title confirmed as the enwiki sitelink of Q9197353 by the Wikidata Query Service, 2026-12-07 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: enwiki sitelink of Q9197353 |
-| [Algorithm 7.2.2.4H (All Hamiltonian cycles)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/algorithm-7-2-2-4h/) | algorithm | related | (provisional) | article title confirmed as the enwiki sitelink of Q9197353 by the Wikidata Query Service, 2026-12-07 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: enwiki sitelink of Q9197353 |
+| [Algorithm 7.2.2.4B (All directed or bidirected Hamiltonian cycles)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/algorithm-7-2-2-4b/) | algorithm | related | (observed) | article title is the enwiki sitelink of Q9197353 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); basis read on pf8a p.34: enwiki sitelink of Q9197353; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, [`research/crosswalk/pf8a-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf8a-second-reader)) |
+| [Algorithm 7.2.2.4E (Enumerate Hamiltonian cycles)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/algorithm-7-2-2-4e/) | algorithm | related | (provisional) | article title is the enwiki sitelink of Q9197353 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); added by second reading 2026-12-07, [`research/crosswalk/pf8a-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf8a-second-reader); placement is a classification judgement (one reader): the object counted |
+| [Algorithm 7.2.2.4H (All Hamiltonian cycles)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/algorithm-7-2-2-4h/) | algorithm | related | (observed) | article title is the enwiki sitelink of Q9197353 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); basis read on pf8a p.14: enwiki sitelink of Q9197353; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, [`research/crosswalk/pf8a-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf8a-second-reader)) |
 
 ## en:Hamiltonian path
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Algorithm 7.2.2.4E+ (Hamiltonian paths)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/algorithm-7-2-2-4e-plus/) | algorithm | related | (provisional) | article title confirmed as the enwiki sitelink of Q273037 by the Wikidata Query Service, 2026-12-07 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: enwiki sitelink of Q273037 |
+| [Algorithm 7.2.2.4E+ (Hamiltonian paths)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/algorithm-7-2-2-4e-plus/) | algorithm | related | (observed) | article title is the enwiki sitelink of Q273037 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); basis read on pf8a p.29: enwiki sitelink of Q273037; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, [`research/crosswalk/pf8a-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf8a-second-reader)) |
 
 ## en:Hamiltonian_path
 
@@ -652,7 +653,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Hamiltonian_path_problem](https:
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Hamiltonian path and cycle problems](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/hamiltonian-cycle-problem/) | problem | close match | (provisional) | title judgement; verify the article exists and matches |
+| [Hamiltonian path and cycle problems](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/hamiltonian-cycle-problem/) | problem | close match | (observed) | article title is the enwiki sitelink of Q987652 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); basis read on pf8a p.8: the article (enwiki sitelink of Q987652) is the decision problem; the record also covers listing and counting; p.8 calls it 'the NP-complete Hamiltonian path problem'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, [`research/crosswalk/pf8a-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf8a-second-reader)) |
 
 ## en:Hamming_weight
 
@@ -745,7 +746,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Kernelization](https://en.wikipe
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Algorithm 7.2.2.4W (Warnsdorf's rule)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/algorithm-7-2-2-4w/) | algorithm | related | (provisional) | article title confirmed as the enwiki sitelink of Q12524 by the Wikidata Query Service, 2026-12-07 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: enwiki sitelink of Q12524; the rule is treated there in a section, not its own article |
+| [Algorithm 7.2.2.4W (Warnsdorf's rule)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/algorithm-7-2-2-4w/) | algorithm | related | (observed) | article title is the enwiki sitelink of Q12524 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); basis read on pf8a p.6: enwiki sitelink of Q12524; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, [`research/crosswalk/pf8a-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf8a-second-reader)) |
 
 ## en:Knight's_tour
 
@@ -753,7 +754,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Knight's_tour](https://en.wikipe
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Knight's tour](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/knights-tour/) | puzzle | exact match | (provisional) | title judgement; verify the article exists and matches |
+| [Knight's tour](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/concepts/knights-tour/) | puzzle | exact match | (observed) | article title is the enwiki sitelink of Q12524 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); basis read on pf8a p.3: enwiki sitelink of Q12524; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, [`research/crosswalk/pf8a-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf8a-second-reader)) |
 
 ## en:Knuth's_Algorithm_X
 

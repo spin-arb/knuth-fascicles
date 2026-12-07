@@ -71,6 +71,6 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-1
 
 - **Inventoried**: 100% of sections (1 of 1: 7.2.2.2 with 17 contents parts and 33 further run-in headings, 22 algorithms, 16 theorems/lemmas/corollaries, Program P', 526 exercises in a sidecar; checked against its own index of algorithms and theorems)
 - **Errata resolved**: unknown (no errata source pinned for this pre-fascicle)
-- **State**: provisional record set (fascicle-inventory--prefascicles-5-7); concept layer for pp.27-77 (backtracking, lookahead, random clauses, resolution, clause learning: 32 records with located content) condensed by fascicle-inventory--concepts-satisfiability; pp.1-26 and 77-132 not yet condensed
+- **State**: provisional record set (fascicle-inventory--prefascicles-5-7); concept layer for pp.27-77 (backtracking, lookahead, random clauses, resolution, clause learning: 32 records with located content) condensed by fascicle-inventory--concepts-satisfiability; pp.1-26 and 77-132 not yet condensed; MSC2020/ACM CCS facets of its 30 concepts second-read: 82 of 85 observed, 3 match strengths corrected (classification-crosswalk--pf6a-msc-ccs-second-reading)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/coverage/).

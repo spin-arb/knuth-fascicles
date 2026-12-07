@@ -21,6 +21,6 @@ Same section number in other works: v1 [§index Index and Glossary](https://spin
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err4f4.textxt:76`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err4f4-textxt-76) 4f4.112 and following (06.03.19) | amendment | 2006-03-19 | v4f4:p112 | index | Collects miscellaneous changes to the old index and new index entries (graph products, historical figures, poetic meters and so on) for pages 112 onward. | (provisional) |
+| [`err4f4.textxt:76`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/errata/#err4f4-textxt-76) 4f4.112 and following (06.03.19) | amendment | 2006-03-19 | v4f4:p112 | index | Collects miscellaneous changes to the old index and new index entries (graph products, historical figures, poetic meters and so on) for pages 112 onward. | (observed) |
 
 [v4f4 contents](@works/v4f4/#contents) · [§preface Preface](@works/v4f4/preface/) →

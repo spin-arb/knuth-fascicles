@@ -1,25 +1,28 @@
 # Research
 
-> The inventory's 84 investigations: their recorded findings (406), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 89 investigations: their recorded findings (430), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 84
-- **Recorded findings**: 406
-- **Tool files**: 218
-- **Cited by concept records**: 30
+- **Investigations**: 89
+- **Recorded findings**: 430
+- **Tool files**: 230
+- **Cited by concept records**: 31
 
 ## classification-crosswalk
 
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
 | [Correction: cycle-cover's Wikidata and Wikipedia match strength](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/crosswalk/cycle-cover-match-correction/) | – | – | – |
-| [facetless-first-placements: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/crosswalk/facetless-first-placements/) | – | 1 | 22 |
+| [facetless-first-placements: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/crosswalk/facetless-first-placements/) | – | 1 | 25 |
 | [Regenerated MSC2020 codes extract](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/crosswalk/msc-codes-extract-facetless/) | – | – | – |
 | [oeis-facets-second-reader](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/crosswalk/oeis-facets-second-reader/) | 3 observation, 1 operation | 3 | 5 |
 | [oeis-named-sequences](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/crosswalk/oeis-named-sequences/) | 5 gap, 1 observation, 1 lead | 4 | 6 |
+| [pf4a-facets-confirm: second reading of the pf4a (7.2.1.6) facets](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/crosswalk/pf4a-facets-confirm/) | 3 observation, 1 obstruction | 1 | 39 |
+| [LOG: pf6a MSC2020 / ACM CCS 2012 second reading](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/crosswalk/pf6a-msc-ccs-second-reading/) | 3 observation, 3 correction | 3 | – |
+| [pf8a-second-reader: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/crosswalk/pf8a-second-reader/) | 1 observation, 1 counterexample, 1 operation | 3 | – |
 | [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/crosswalk/wikidata-7-2-1-generation/) | 3 observation | 4 | 40 |
 
 ## errata-resolution
@@ -40,6 +43,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/errata/err4f2/) | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 | 35 |
 | [err4f2-targets](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/errata/err4f2-targets/) | – | – | – |
 | [err4f3: every entry of Knuth's Volume 4 Fascicle 3 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/errata/err4f3/) | 3 observation, 1 counterexample, 1 unknown | 2 | – |
+| [err4f4-pf4b-upgrade](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/errata/err4f4-pf4b-upgrade/) | 5 observation, 2 lead | 2 | – |
 | [err4f4-resolution: every entry of Knuth's Volume 4 Fascicle 4 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/errata/err4f4-resolution/) | 2 observation, 1 open-question | 3 | – |
 | [err4f4-work-column: repair the work column of the err4f4 rows](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/errata/err4f4-work-column/) | – | – | – |
 | [err4f5-resolution: every entry of Knuth's Volume 4 Fascicle 5 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/errata/err4f5-resolution/) | 4 observation | 5 | – |
@@ -55,8 +59,9 @@ The canonical records cite the investigations that established them. Each invest
 | [broadword-operative-readback](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/inventory/broadword-operative-readback/) | 3 observation, 2 operation, 1 obstruction | 1 | 7 |
 | [concept-majorization](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/inventory/concept-majorization/) | – | – | 1 |
 | [concept-seed](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/inventory/concept-seed/) | – | – | – |
-| [concepts-backtracking](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/inventory/concepts-backtracking/) | 2 observation, 1 operation, 1 obstruction, 1 conjecture | – | 15 |
+| [concepts-backtracking](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/inventory/concepts-backtracking/) | 2 observation, 1 operation, 1 obstruction, 1 conjecture | – | 14 |
 | [concepts-combinations-partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/inventory/concepts-combinations-partitions/) | 3 observation, 1 oracle, 1 operation, 1 obstruction | 2 | 42 |
+| [concepts-constraint-satisfaction](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/inventory/concepts-constraint-satisfaction/) | 4  | 3 | – |
 | [concepts-dancing-links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/inventory/concepts-dancing-links/) | 4 observation, 1 operation, 1 obstruction, 1 conjecture, 1 unknown | – | 10 |
 | [concepts-graph-traversal-matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/inventory/concepts-graph-traversal-matching/) | 2 observation, 1 oracle, 1 operation, 1 obstruction, 1 conjecture | 2 | 14 |
 | [concepts-satisfiability](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-107/research/inventory/concepts-satisfiability/) | 3 observation, 1 operation | 3 | – |
