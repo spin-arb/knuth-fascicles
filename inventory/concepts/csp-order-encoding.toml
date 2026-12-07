@@ -1,0 +1,22 @@
+id = "csp-order-encoding"
+label = "Order encoding (CSP to SAT)"
+aliases = ["order encoding", "unary encoding"]
+type = "technique"
+summary = """Encode a d-valued variable v by Booleans v_j = [v >= j], a monotone (unary) representation that makes order constraints short 2SAT clauses."""
+defined_in = ["pf7a:7.2.2.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Also called the unary encoding: v_j = [v >= j] (as in Eq. 7.2.2.2-(163)). For d = 3 it is not really new: v1v2 = 00, 10, 11 correspond to log-encoded v2v1 = 10, 00, 01 under a renaming of the two variables (with one complemented).", at = "pf7a:p41", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.41" },
+  { kind = "formula", text = "For any fixed t, u <= v + t on domain {0,...,d-1} is the conjunction of the binary clauses ~u_j OR v_{j-t} over the appropriate j (eq. (73), omitting ~u0 or v_d when they arise); u < v (t = -1) becomes v1, ~u1 OR v2, ..., ~u_{d-2} OR v_{d-1}, ~u_{d-1} (eq. (74)).", at = "pf7a:p46", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.46" },
+  { kind = "method", text = "Exercises 7.2.2.2-405 and 406 give 2SAT encodings of au + bv <= c, uv <= a and uv >= a for constants a, b, c; exercise 7.2.2.2-407 gives a 3SAT form of u + v <= w when all three are order-encoded.", at = "pf7a:p46", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.46" },
+  { kind = "data", text = "With d = 4 colours and clique hints the order encoding ties with direct and multivalued for best on the augmented Sierpinski tetrahedron benchmarks (exercise 244).", at = "pf7a:p45", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.45" }
+]
+relations = [
+  { rel = "specialises", to = "csp-sat-translation", standing = "observed", evidence = "pf7a p.41, p.46 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "applied-to", to = "constraint-satisfaction-problem", standing = "observed", evidence = "pf7a p.46 (sources/registry.tsv:fasc7a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "broadMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement" }
+]
+merged_into = ""

@@ -1,0 +1,25 @@
+id = "domain-filtering"
+label = "Domain filtering (constraint propagation)"
+aliases = ["constraint propagation", "propagation", "revise"]
+type = "technique"
+summary = """Repeatedly delete from a variable's domain the values that have no supporting tuple in some constraint, until nothing changes (domain consistency) or a domain empties (wipeout)."""
+defined_in = ["pf7a:7.2.2.3"]
+occurs_in = []
+content = [
+  { kind = "example", text = "In the four-variable example (87) filtering alone determines the unique solution 1212; Knuth names this process domain filtering.", at = "pf7a:p49", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.49" },
+  { kind = "construction", text = "Each binary relation R(u,v) gives |D_u| + |D_v| definite (in fact dual) Horn clauses: if v takes none of the values compatible with a then u != a, and symmetrically (eq. (89)), omitting those with impossible premises; filtering is then exactly the Horn-core computation of Algorithm 7.1.1C, which is efficient.", at = "pf7a:p49", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.49" },
+  { kind = "definition", text = "revise(c, v): delete from D_v every value a for which constraint c has no tuple with v = a and all other variables in their current domains (eq. (90)); applying it to all (c, v) until no change yields domain consistency.", at = "pf7a:p52", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.52" },
+  { kind = "example", text = "Line labelling of the histoscape (26 variables with four labels each, 6 binary and 13 ternary constraints): filtering fixes every interior line and leaves two labels on each boundary line (eq. (91)), essentially finding the four solutions without search; FC does badly here unless ternary constraints become binary through hidden variables (exercises 270, 273, 274).", at = "pf7a:p52", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.52" },
+  { kind = "method", text = "Stronger filters: making the hidden variables mutually domain consistent (exercise 271); singleton domain consistency removes a from D_v when assigning v = a gives a subproblem that cannot be made DC (exercise 275); path consistency deletes a pair ab from a binary constraint R_uv when no value c has ac in R_uw and bc in R_vw, adding binary rather than unary constraints (exercise 276).", at = "pf7a:p53", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.53" },
+  { kind = "history", text = "Consistency was championed by A. K. Mackworth (Artificial Intelligence 8, 1977) and extended by many others.", at = "pf7a:p48", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.48" }
+]
+relations = [
+  { rel = "applied-to", to = "constraint-satisfaction-problem", standing = "observed", evidence = "pf7a pp.49-53 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "requires", to = "algorithm-7-1-1c", standing = "observed", evidence = "pf7a p.49 (filtering is the Horn core computation) (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "requires", to = "horn-function", standing = "provisional", evidence = "judgement: filtering is stated as Horn-clause propagation, pf7a p.49" }
+]
+facets = [
+  { scheme = "msc2020", code = "68T20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003790.10003795", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Logic → Constraint and logic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement" }
+]
+merged_into = ""

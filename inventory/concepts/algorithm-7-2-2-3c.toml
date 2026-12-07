@@ -1,0 +1,28 @@
+id = "algorithm-7-2-2-3c"
+label = "Algorithm C (Exact covering with colors, dancing cells)"
+aliases = ["Algorithm 7.2.2.3C", "Exact covering with colors (dancing cells)", "Algorithm C+"]
+type = "algorithm"
+summary = """Knuth's Algorithm 7.2.2.3C: visits all solutions of an XCC problem with the conventions of Algorithm 7.2.2.1C but on sparse-set ('dancing cells') structures, trailing list sizes instead of relinking."""
+defined_in = ["pf7a:7.2.2.3"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Input: an XCC problem (primary and secondary items, options with colours) as in Algorithm 7.2.2.1C. Output: every solution, as the nodes x0...x_{l-1} of the chosen options. Uses backtrack lists x and y and a trail of (item, size) pairs.", at = "pf7a:p63", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.63" },
+  { kind = "method", text = "Eleven steps C1-C11: set up Table 3 (stop if a primary item has no options); choose an active primary item i of minimum SIZE (MRV; exercise 312 tie-break); deactivate i and hide it; trail the sizes of all active items; try each option in i's list in turn, deactivating its other items and hiding them with their colours, backtracking at once if hide raises FLAG; on backtrack restore sizes from the trail and ACTIVE from the saved count.", at = "pf7a:p63", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.63" },
+  { kind = "assumption", text = "Step C4 hides i once before trying any of its options, valid only for d-way branching (the same optimisation as step C4 of Algorithm 7.2.2.1C, impossible in Algorithm 7.2.2.1M).", at = "pf7a:p66", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.66" },
+  { kind = "data", text = "Benchmarks against Algorithm 7.2.2.1C (table (119)), e.g. C (MacMahon's 30 cubes) 42.2 G vs 51.9 G, O (chunky-octs, preprocessed) 7105.4 G vs 12732.0 G, R (radio-colouring Mycielski's M4) 4.8 G vs 0.8 G, L (Langford pairs, n = 16) 881.2 G vs 1123.3 G.", at = "pf7a:p64", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.64" },
+  { kind = "method", text = "Algorithm C+ (exercise 318) streamlines items with a single remaining option (forced moves) and improves the scorecard, e.g. H 407.4 G (was 623.4 G), S 125.9 G (was 211.4 G).", at = "pf7a:p65", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.65" },
+  { kind = "method", text = "Algorithm B (answer to exercise 322) reformulates C+ with binary branching (search tree with stages and levels, diagram (121)) and an arbitrary heuristic h(i) for choosing the branch item, minimised over active primary items with ties broken by internal code; h(i) = SIZE(i) gives MRV.", at = "pf7a:p67", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.67" }
+]
+relations = [
+  { rel = "solves", to = "xcc-problem", standing = "observed", evidence = "pf7a p.63 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "implements", to = "dancing-cells", standing = "observed", evidence = "pf7a p.63 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-2-1c", standing = "observed", evidence = "pf7a p.63 (same conventions, sparse sets instead of linked lists) (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "implements", to = "mrv-heuristic", standing = "observed", evidence = "pf7a p.63 step C2 (sources/registry.tsv:fasc7a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05B40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003809.10011254.10011255", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003628", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement" }
+]
+merged_into = ""

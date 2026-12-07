@@ -1,0 +1,23 @@
+id = "csp-support-encoding"
+label = "Support encoding (CSP to SAT)"
+aliases = ["support encoding", "support clauses"]
+type = "technique"
+summary = """Encode each binary constraint by support clauses: if u takes value a then v takes one of the values compatible with a, and symmetrically; k-ary constraints go through a hidden variable whose values are the allowed tuples."""
+defined_in = ["pf7a:7.2.2.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "For a binary relation R(u,v) with domains D_u, D_v, start with the per-variable at-least-one and at-most-one clauses and add, for each a in D_u, the clause ~u_a OR (OR of v_b over b with ab in R), and symmetrically for each b in D_v (eq. (76)). Example: ~u0 OR v1 OR v2 says u = 0 implies v = 1 or v = 2.", at = "pf7a:p47", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.47" },
+  { kind = "construction", text = "A k-ary relation R(v1,...,vk) is split into k binary relations R_j(v_j, R) with a new hidden variable R whose domain is the set of tuples satisfying R, R_j(a, a1...ak) holding iff a = a_j (eq. (77)); this mirrors representing a hypergraph by a bipartite graph (Eq. 7-(57)). For the seven-tuple relation (78) the encoding is (80)-(82); at-most-one clauses for R are unnecessary (exercise 252).", at = "pf7a:p47", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.47" },
+  { kind = "theorem", text = "The support encoding is always forcing (exercise 260, treating the hidden-variable Booleans as auxiliary): in the example, asserting ~u0 propagates to falsify five tuple variables and three literals of v and w and then forces w1.", at = "pf7a:p48", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.48" },
+  { kind = "theorem", text = "The support clauses coincide with the dual Horn clauses of domain filtering (eq. (89)), apart from those subsumed by at-least-one clauses; this is why SAT solvers handle them efficiently.", at = "pf7a:p49", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.49" },
+  { kind = "assumption", text = "The support encoding is smallest when few tuples are allowed, the direct encoding when few are forbidden; the trade-off is often tricky.", at = "pf7a:p48", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.48" }
+]
+relations = [
+  { rel = "specialises", to = "csp-sat-translation", standing = "observed", evidence = "pf7a p.41, p.47 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "applied-to", to = "constraint-satisfaction-problem", standing = "observed", evidence = "pf7a p.47 (sources/registry.tsv:fasc7a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "broadMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement" }
+]
+merged_into = ""

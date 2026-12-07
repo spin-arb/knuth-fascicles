@@ -1,0 +1,5 @@
+finding	standing	evidence
+Section 7.2.2.3 pp.38-79 of pf7a condensed into 18 located concept records (15 new, 3 merged), 113 content items, all MSC2020/ACM CCS codes checked against pinned files	observed	research/inventory/concepts-constraint-satisfaction/LOG.md; tools/cs_data.py; tools/write_cs.py
+Seeded accuracy check against the independent -layout rendering: 47/48 sampled items with every number found on the cited page or a neighbour, the one miss a rendering artifact; 9/9 number-free items re-read	observed	research/inventory/concepts-constraint-satisfaction/LOG.md attempt 2
+Knuth's own measurements on these pages favour maintaining forward consistency over domain consistency on 13 standard XCC benchmarks (FC always the method of choice) but DC wins 10 of 11 FC-hard problems; recorded as data items, not as a general claim	observed	inventory/concepts/generalized-arc-consistency.toml (pf7a pp.56, 73-74)
+constraint-satisfaction-problem now has a record, fixing two dangling references (xcc-problem relation, pf5c:7.2.2.1 uses); their validator baseline rows are stale	observed	software/validate/validate.py output at this branch

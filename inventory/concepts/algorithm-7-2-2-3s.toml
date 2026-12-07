@@ -1,0 +1,28 @@
+id = "algorithm-7-2-2-3s"
+label = "Algorithm S (XCC with supports)"
+aliases = ["Algorithm 7.2.2.3S", "XCC with supports"]
+type = "algorithm"
+summary = """Knuth's Algorithm 7.2.2.3S: solves XCC problems like Algorithm C while maintaining full domain consistency, purging options that have lost all support."""
+defined_in = ["pf7a:7.2.2.3"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Same problems as Algorithm 7.2.2.3C; looks ahead by purging unsupported options. Requires the first item of every option to be primary.", at = "pf7a:p72", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.72" },
+  { kind = "method", text = "Eleven steps S1-S11 with binary branching by stages: initialise as in C1 and establish DC (Algorithm A, exercise 341); in each stage pick an active primary item by any heuristic (forced moves first), trail sizes, choose its first option, block everything incompatible (exercise 347) and fill holes with empty_q (Algorithm E, exercise 340); on failure or after the subtree, untrail and remove that option with opt_out (Algorithm O+, exercise 344) and refill.", at = "pf7a:p72", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.72" },
+  { kind = "data", text = "(23,24)-modstep: 575 solutions in 29 megamems against 267 gigamems for Algorithm 7.2.2.1C; slow growth permutations, n = 24: 96 gigamems and 42 meganodes against 3 teramems and 3.5 giganodes.", at = "pf7a:p56", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.56" },
+  { kind = "data", text = "Table (130): with MRV, WTD or FRB in step S4, Algorithm S was never faster than the best FC method on the thirteen standard benchmarks (e.g. L: 7.0 T vs 814.7 G; O: 8.2 T and 7.1 meganodes vs 6.1 T and 461.5 meganodes).", at = "pf7a:p73", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.73" },
+  { kind = "data", text = "Table (131): on eleven FC-hard problems a DC variant wins all but G, e.g. A (alphabet blocks) 13.0 G with WTD vs 59.1 G, P (prime queen attacking) 531.7 G with WTD vs 1.4 T, Z 29.4 M vs 203.7 G.", at = "pf7a:p74", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.74" },
+  { kind = "history", text = "Knuth solved two 10 x 10 prime-queen-attacking variants with Algorithm S in 2022 (the closed-tour one after 6.4 T), the first problem he solved with DC that he could not solve with FC; Problem P uses Peter Weigel's refined options exploiting bipartiteness of knight moves (exercise 349).", at = "pf7a:p76", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.76" }
+]
+relations = [
+  { rel = "solves", to = "xcc-problem", standing = "observed", evidence = "pf7a p.72 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "implements", to = "xcc-supports", standing = "observed", evidence = "pf7a pp.71-72 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "implements", to = "dancing-cells", standing = "observed", evidence = "pf7a p.69 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-2-3c", standing = "observed", evidence = "pf7a p.72 (same problems, adds domain consistency) (sources/registry.tsv:fasc7a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05B40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68T20", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003809.10011254.10011255", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003790.10003795", match = "relatedMatch", standing = "provisional", evidence = "concept 'Theory of computation → Logic → Constraint and logic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement" }
+]
+merged_into = ""

@@ -1,16 +1,23 @@
 id = "sparse-set"
 label = "Sparse-set data structures"
-aliases = []
+aliases = ["sparse set", "reversible sparse bitset"]
 type = "data-structure"
 summary = """Paired permutation and inverse arrays that support constant-time deletion and exact undoing during backtracking."""
 defined_in = []
-occurs_in = ["pf8a:7.2.2.4"]
+occurs_in = ["pf8a:7.2.2.4", "pf7a:7.2.2.3"]
+content = [
+  { kind = "definition", text = "Domain of v as two mutually inverse permutations DOM_v and IDOM_v of {0,...,d-1} plus SIZE(v): D_v is the first SIZE(v) entries of DOM_v, in any order, and a is in D_v iff IDOM_v[a] < SIZE(v) (eqs. (106)-(109)).", at = "pf7a:p59", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.59" },
+  { kind = "method", text = "Deletion swaps a with the last element of the live prefix and decrements SIZE(v); undeletion is free (increment SIZE), so a whole round of deletions is undone by restoring the old SIZE(v), the only value that needs trailing.", at = "pf7a:p59", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.59" },
+  { kind = "invariant", text = "Reading DOM_v from position d-1 down to SIZE(v) lists the values not in D_v in exactly the order they were deleted, so the most recent changes sit together at positions SIZE(v), SIZE(v)+1, ...; the array is more cache-friendly than a linked list but does not preserve element order (exercise 302).", at = "pf7a:p60", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.60" },
+  { kind = "construction", text = "Reversible sparse bitset: a set of d elements stored as q = ceil(d/e) words of e bits (eq. (111)) plus a sparse-set list D[0..q-1] with a count S of the nonzero words (eq. (112)); intersections touch only the first S words (exercise 304), and the structure is made reversible by trailing word changes and the old S (Fig. 118).", at = "pf7a:p60", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.60" }
+]
 relations = [
+  { rel = "applied-to", to = "constraint-satisfaction-problem", standing = "observed", evidence = "pf7a pp.59-60 (domain representation) (sources/registry.tsv:fasc7a.ps.gz)" },
   { rel = "applied-to", to = "hamiltonian-cycle-problem", standing = "observed", evidence = "programs.html entry SSHAM (sources/registry.tsv:programs.html)" },
   { rel = "applied-to", to = "exact-cover-problem", standing = "observed", evidence = "programs.html entry SSXCC0 (sources/registry.tsv:programs.html)" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68P05", match = "broadMatch", standing = "provisional", evidence = "classification judgement; verify against a pinned MSC2020 file" }
+  { scheme = "msc2020", code = "68P05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003809.10010031", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: none
