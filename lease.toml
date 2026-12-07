@@ -11,4 +11,4 @@ question = "Correct the SKOS match strength of cycle-cover's Wikidata Q17090992 
 draws_on = ["reproduce-and-verify--facetless-placements-second-reader@73ba5bf517ac024ddcb9372a030bdacca2307477"]
 checkpoint = "claude/project-thread-4iv6fs"
 base = "77ad5ddd3a1270be73c32f490fca9ca4193f4c72"
-released = false
+released = true
