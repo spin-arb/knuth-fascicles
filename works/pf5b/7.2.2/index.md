@@ -101,8 +101,8 @@ Basis of the list: every concept record whose defined_in names this unit or one 
 | algorithm 7.2.1.2X | pf2b [Algorithm X](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-X) in §7.2.1.2 |
 | exercise 1.2.10-22 | not inventoried |
 | exercise 1.2.6-67 | not inventoried |
-| exercise 7.1.4-209 | pf1b [Exercise 209](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/exercises/#ex-209) in §7.1.4 |
-| exercise 7.1.4-225 | pf1b [Exercise 225](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/exercises/#ex-225) in §7.1.4 |
+| exercise 7.1.4-209 | pf1b [Exercise 209](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/exercises/#ex-209) in §7.1.4, v4f1 [Exercise 209](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/exercises/#ex-209) in §7.1.4 |
+| exercise 7.1.4-225 | pf1b [Exercise 225](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/exercises/#ex-225) in §7.1.4, v4f1 [Exercise 225](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/exercises/#ex-225) in §7.1.4 |
 | exercise 7.2.1.4-68 | pf3b [Exercise 68](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-68) in §7.2.1.4 |
 | section 1.2 | not inventoried |
 | section 2.2.2 | v1 [§2.2.2](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.2/) |
@@ -110,7 +110,7 @@ Basis of the list: every concept record whose defined_in names this unit or one 
 | section 2.3 | v1 [§2.3 Trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3/) |
 | section 3.4.1 | v2 [§3.4.1](https://spin-arb.github.io/knuth-fascicles/works/v2/3.4.1/) |
 | section 6.3 | v3 [§6.3](https://spin-arb.github.io/knuth-fascicles/works/v3/6.3/) |
-| section 7.1.4 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/) |
+| section 7.1.4 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/), v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/) |
 | section 7.2.1 | pf2a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/) |
 | section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/) |
 | section 7.2.2.1 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |

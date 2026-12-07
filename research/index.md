@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 53 investigations: their recorded findings (304), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 54 investigations: their recorded findings (307), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 53
-- **Recorded findings**: 304
-- **Tool files**: 140
+- **Investigations**: 54
+- **Recorded findings**: 307
+- **Tool files**: 143
 - **Cited by concept records**: 24
 
 ## errata-resolution
@@ -69,6 +69,7 @@ The canonical records cite the investigations that established them. Each invest
 | [Volume 2 stable statistics](https://spin-arb.github.io/knuth-fascicles/research/inventory/v2-stable-statistics/) | 2 observation, 1 counterexample, 1 unknown | – | 2 |
 | [Optimum binary search trees: bounded investigation](https://spin-arb.github.io/knuth-fascicles/research/inventory/v3-optimum-bst/) | 2 observation, 2 operation, 1 obstruction | – | 3 |
 | [Log](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f0-published-unit-records/) | – | – | – |
+| [v4f1-printed-units](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f1-printed-units/) | 3 observation | 3 | – |
 
 ## ontology-design
 

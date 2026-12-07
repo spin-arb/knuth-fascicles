@@ -15,6 +15,8 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 0
 
 Roman page keys iii, iv, ix, x appear in err4f0 heads (7 entries); the printed span is not otherwise established. Unit exists so errata rows can locate preface changes.
 
+Same section number in other works: v4f1 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/works/v4f1/preface/). A shared number is a navigation aid, not an established correspondence of pages or items.
+
 ## Errata
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |

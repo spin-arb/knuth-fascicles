@@ -20,7 +20,8 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf1a/
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
-| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7.1.3` (no unit record yet); same section number recorded in [pf1a §7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/)) | (provisional) |
+| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7.1.3` (no unit record yet); same section number recorded in [pf1a §7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), [v4f1 §7.1.3](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/)) | (provisional) |
+| draft of material printed in | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f1/): 63 of 70 printed errata locators found exactly in the drafts | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
 
@@ -104,7 +105,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 ## Declared coverage
 
 - **Inventoried**: 100% of sections (1 of 1: 7.1.3 with 22 run-in subsections, 4 algorithms in the text and 7 in answers, Program R, 10 lemmas/theorems/corollaries, Figs. 11-19, Tables 1-2, 217 exercises in a sidecar; 65 concept records with locators, relations and provisional MSC2020/ACM CCS/OEIS facets); operative readback of the Benes records (permutation-network, bit-permutation-by-delta-swaps, delta-swap): routing procedure, mask recursion and printed mask tables recovered from answers 51-62 and executed (fascicle-inventory--benes-operative-readback); broadword readback: rho, lambda, nu, byte tests, fragmented fields, Fredman-Willard, Algorithms B and K executed (66 checks), answer-94 general-l statement found false (candidate erratum) and de Bruijn multiplier count derived (fascicle-inventory--broadword-operative-readback); operative readback of Conway's field (nim-multiplication, nim, nim-sum): product, Q_n matrices, MXOR constants, Lenstra division and criterion, second-order nim from exercises 8-13 and answers, 50 executed checks (fascicle-inventory--nim-field-operative)
-- **Errata resolved**: unknown (errata are keyed to the printed v4f1; err4f1 not yet aligned with this draft)
+- **Errata resolved**: unknown (errata are keyed to the printed v4f1; research/inventory/v4f1-printed-units/data/errata-align-4f1.tsv maps 31 of 33 testable err4f1 locators in this draft's zones exactly onto it, the other 2 one page later (exercise 58 continues onto draft p.57; answer 58 ends on draft p.81 but its end is keyed to printed p.160, a +1 layout drift); exercise 218 has no draft counterpart)
 - **State**: provisional record set (fascicle-inventory--pf1a-bitwise)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).

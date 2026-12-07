@@ -12,11 +12,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 1a (dra
 - **Answers**: pp. 71–108 (draft pagination)
 - **Edition**: pf1a pre-fascicle 1a, zeroth printing (revision 6), 22 December 2008 (copyright page; copyright 2006)
 - **Parent**: `pf1a:7.1` (no unit record yet)
-- **Incorporated into**: `v4a:7.1.3` (no unit record yet) — provisional; basis: title page 'A draft of Section 7.1.3: Bitwise tricks and techniques' and section-number match; Volume 4A pagination not established
+- **Incorporated into**: `v4a:7.1.3` (no unit record yet); same section number recorded in [v4f1 §7.1.3](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/) — provisional; basis: title page 'A draft of Section 7.1.3: Bitwise tricks and techniques' and section-number match; Volume 4A pagination not established
 - **Standing**: (observed)
 - **Evidence**: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz); rendering and extraction method: [`research/inventory/pf1a-bitwise/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/LOG.md)
 
 Located from the freely available pre-fascicle 1a on Knuth's site; every page is this draft's own pagination (printed page = PDF page - 5 for pages 1-108), not Volume 4A's. Lemma B, Theorems R, P, R′, P′ and their corollaries are credited in the text (p.27) to Brodnik, Miltersen and Munro. Algorithms stated in answers carry region and the answer number that states them; their labels are Knuth's step letters, with no printed title. Exercises 61 and 129 are research problems without printed answers.
+
+Same section number in other works: v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 
@@ -170,5 +172,25 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | section 7.1.3 |
 | pf9b [§7.2.2.8 A potpourri of puzzles](https://spin-arb.github.io/knuth-fascicles/works/pf9b/7.2.2.8/) | exercise 7.1.3-100 |
 | pf9b [§7.2.2.8 A potpourri of puzzles](https://spin-arb.github.io/knuth-fascicles/works/pf9b/7.2.2.8/) | section 7.1.3 |
+
+## Errata
+
+Errata to the printed [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) whose locators fall in this section, as matched against this draft by an inventory investigation (11 of 13 exact). These are heads only (locator and date); the corrections themselves are in Knuth's errata file. Investigation evidence: [`research/inventory/v4f1-printed-units/data/errata-align-4f1.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f1-printed-units/data/errata-align-4f1.tsv).
+
+| Erratum | Printed head | Locator | In this draft | Page offset | Verdict |
+|---|---|---|---|---|---|
+| `err4f1.textxt:9` | 4f1.10 replacement for three lines following {\eq(53)} (10.05.26) | equation 53 | – | 0 | exact |
+| `err4f1.textxt:11` | 4f1.17 a few lines before {\eq(81)} (09.07.01) | equation 81 | – | 0 | exact |
+| `err4f1.textxt:12` | 4f1.17 replacement for the paragraph containing {\eq(81)} (09.05.06) | equation 81 | – | 0 | exact |
+| `err4f1.textxt:14` | 4f1.22 just above {\eq(97)} (09.04.04) | equation 97 | – | 0 | exact |
+| `err4f1.textxt:19` | 4f1.41 in Fig.~16 (10.04.29) | figure 16 | – | 0 | exact |
+| `err4f1.textxt:24` | 4f1.52 new copy for last line of exercise 9 (09.08.23) | exercise 9 | [Exercise 9](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/#ex-9) | 0 | exact |
+| `err4f1.textxt:25` | 4f1.55 line 2 of exercise 35 (09.12.15) | exercise 35 | [Exercise 35](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/#ex-35) | 0 | exact |
+| `err4f1.textxt:26` | 4f1.56 line 5 of exercise 58 (09.03.10) | exercise 58 | [Exercise 58](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/#ex-58) | 0 | exact |
+| `err4f1.textxt:27` | 4f1.57 new part for exercise 58 (09.05.07) | exercise 58 | [Exercise 58](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/#ex-58) | 0 | off-by-one |
+| `err4f1.textxt:28` | 4f1.57 replacement for exercise 72 (09.05.07) | exercise 72 | [Exercise 72](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/#ex-72) | 0 | exact |
+| `err4f1.textxt:29` | 4f1.58 replacement for exercise 73 (09.05.07) | exercise 73 | [Exercise 73](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/#ex-73) | 0 | exact |
+| `err4f1.textxt:30` | 4f1.67 line 2 of exercise 190 (10.06.27) | exercise 190 | [Exercise 190](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/exercises/#ex-190) | 0 | exact |
+| `err4f1.textxt:31` | 4f1.70 new exercise (10.03.09) | exercise new | – | 0 | no-draft-item |
 
 [pf1a contents](@works/pf1a/#contents)

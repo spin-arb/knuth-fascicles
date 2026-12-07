@@ -1,29 +1,155 @@
-# Volume 4, Fascicle 1: Bitwise tricks and techniques; binary decision diagrams
+# Volume 4, Fascicle 1: Bitwise Tricks & Techniques; Binary Decision Diagrams
 
-> Volume 4, Fascicle 1 of The Art of Computer Programming (v4f1): Bitwise tricks and techniques; binary decision diagrams. Bibliographic record and sources; its sections are not yet inventoried.
+> Volume 4, Fascicle 1 of The Art of Computer Programming (v4f1): Bitwise Tricks & Techniques; Binary Decision Diagrams. 4 section records with their named items, exercises and sources.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v4f1/
 
 - **Identifier**: `v4f1`
 - **Kind**: Fascicle
 - **Section span**: 7.1.3–7.1.4
-- **Title source**: [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)
+- **Title source**: [`inventory/units/v4f1/_work.toml`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v4f1/_work.toml)
+- **Edition read**: printed fascicle (2009) located only through err4f1.textxt page keys and the pf1a/pf1b drafts (22 December 2008); the printed text itself is not freely available and was not read
+- **Body pages**: 1-148 (provisional zones; research/inventory/v4f1-printed-units/data/page-zones.tsv)
+- **Answer pages**: 149-243 (provisional)
+- **Index pages**: 244- (errata list says 'and following'; end unknown)
+- **Incorporated into**: v4a — provisional; Fascicle 1 became Sections 7.1.3-7.1.4 of Volume 4A (2011); err4f1's own note and section-number match
+
+Page zones from 70 err4f1 heads naming an exercise, answer, step, figure or equation: 63 fall on exactly the draft page plus a constant zone offset, 5 one page later (4 items continuing over a draft page break, answer 58 a +1 layout drift), 2 are exercises the errata add. Item-level records restate the drafts with provenance; nothing of the printed text itself was read.
 
 ## Contents
 
-No section records yet. This page lists what is known about the work from the source register and the coverage surface; its contents will appear here when an inventory investigation records them.
+| § | Title | Pages | Alg. | Thm. | Exercises | Standing |
+|---|---|---|---|---|---|---|
+| [§index](https://spin-arb.github.io/knuth-fascicles/works/v4f1/index/) | [Index](https://spin-arb.github.io/knuth-fascicles/works/v4f1/index/) | 244- | – | – | 0 | (provisional) |
+| [§preface](https://spin-arb.github.io/knuth-fascicles/works/v4f1/preface/) | [Preface](https://spin-arb.github.io/knuth-fascicles/works/v4f1/preface/) | unknown | – | – | 0 | (provisional) |
+| [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/) | [Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/) | 1-51 | 11 | 10 | 217 | (provisional) |
+| [§7.1.4](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/) | [Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/) | 70-126 | 13 | 13 | 264 | (provisional) |
 
 ## Other editions and drafts
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
+| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7.1.3` (no unit record yet); same section number recorded in [pf1a §7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), [v4f1 §7.1.3](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/)) | (provisional) |
 | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
+| draft material in | [pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f1/): 63 of 70 printed errata locators found exactly in the drafts | (provisional) |
+| draft material in | [pf1b](https://spin-arb.github.io/knuth-fascicles/works/pf1b/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f1/): 63 of 70 printed errata locators found exactly in the drafts | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
 
 ## Concepts recorded here
 
+- [Algorithm 7.1.3B (Binary logarithm, Brodal)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3b/)
+- [Algorithm 7.1.3R (Reachability via bit sets)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3r/)
+- [Algorithm 7.1.3T (Three-register algorithm for conics)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3t/)
+- [Algorithm 7.1.3V (Nearest common ancestors, Schieber-Vishkin)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-3v/)
+- [Algorithm B (Solutions of maximum weight)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-4b/)
+- [Algorithm C (Count solutions)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-4c/)
+- [Algorithm J (Sifting a variable)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-4j/)
+- [Algorithm R (Reduction to a BDD)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-4r/)
+- [Algorithm S (Breadth-first synthesis of BDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-4s/)
+- [Algorithm U (Unique table lookup)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-4u/)
+- [Basic RAM (abstract reduced-instruction-set computer)](https://spin-arb.github.io/knuth-fascicles/concepts/basic-ram/)
+- [BDD base (shared BDD)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-base/)
+- [Functional composition of BDDs (COMPOSE)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-functional-composition/)
+- [Swapping adjacent levels of a BDD base (Rudell's swap in place)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-level-swap/)
+- [Melding of BDDs](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-melding/)
+- [Profile and quasi-profile of a BDD](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-profile/)
+- [Bottom-up BDD evaluation over a distributive algebra (fully elaborated truth table)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-semiring-evaluation/)
+- [Top-down BDD synthesis with memoization (AND(f, g) and its kin)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-synthesis-recursion/)
+- [Ternary BDD operations (MUX, ANDAND)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-ternary-operations/)
 - [Binary decision diagram (BDD)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-decision-diagram/)
+- [Binary logarithm lambda x = floor(lg x)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/)
+- [Bit extraction (compress) by delta-shifts](https://spin-arb.github.io/knuth-fascicles/concepts/bit-extraction-by-delta-shifts/)
+- [Arbitrary bit mappings by cyclic delta-shifts (Chung-Wong)](https://spin-arb.github.io/knuth-fascicles/concepts/bit-mapping-by-cyclic-delta-shifts/)
+- [Arbitrary bit permutation by 2d-1 delta-swaps](https://spin-arb.github.io/knuth-fascicles/concepts/bit-permutation-by-delta-swaps/)
+- [Bit reversal x^R](https://spin-arb.github.io/knuth-fascicles/concepts/bit-reversal/)
+- [Bitwise Boolean operations on integers](https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/)
+- [Linear Boolean programming problem](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-programming-problem/)
+- [Boolean quantifiers and the Boolean difference on BDDs](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-quantification/)
+- [Branchless computation](https://spin-arb.github.io/knuth-fascicles/concepts/branchless-computation/)
+- [2-adic chains and n-bit broadword chains](https://spin-arb.github.io/knuth-fascicles/concepts/broadword-chain/)
+- [Broadword computing](https://spin-arb.github.io/knuth-fascicles/concepts/broadword-computing/)
+- [3x3 cellular automaton on a bitmap](https://spin-arb.github.io/knuth-fascicles/concepts/cellular-automaton-3x3/)
+- [Corollary 7.1.3I (functions no 2-adic chain computes)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3i/)
+- [Corollary 7.1.3L (binary logarithm needs Omega(log log n) steps)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3l/)
+- [Corollary 7.1.3M (multiplication by constants needs Omega(log n) steps)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3m/)
+- [Corollary 7.1.3W (shift-free broadword chains)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3w/)
+- [Corollary S (graph connectedness functions are sweet)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-4s/)
+- [Corollary Y (BDD base of all product bits)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-4y/)
+- [Cyclic redundancy check (CRC-16) by MXOR](https://spin-arb.github.io/knuth-fascicles/concepts/cyclic-redundancy-check/)
+- [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/)
+- [Delta-swap](https://spin-arb.github.io/knuth-fascicles/concepts/delta-swap/)
+- [Filling contours from horizontal edge vectors](https://spin-arb.github.io/knuth-fascicles/concepts/edge-parity-filling/)
+- [Big-endian and little-endian conventions](https://spin-arb.github.io/knuth-fascicles/concepts/endianness/)
+- [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/)
+- [Family algebra (join, meet, delta of set families)](https://spin-arb.github.io/knuth-fascicles/concepts/family-algebra/)
+- [Fredman-Willard constant-step binary logarithm](https://spin-arb.github.io/knuth-fascicles/concepts/fredman-willard-msb/)
+- [Gosper's hack](https://spin-arb.github.io/knuth-fascicles/concepts/gospers-hack/)
+- [Guo-Hall thinning automaton](https://spin-arb.github.io/knuth-fascicles/concepts/guo-hall-thinning/)
+- [Hidden weighted bit function h_n](https://spin-arb.github.io/knuth-fascicles/concepts/hidden-weighted-bit-function/)
+- [Lemma 7.1.3A (bit dependence through shifts)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-3a/)
+- [Lemma 7.1.3B (few output patterns when input windows are zero)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-3b/)
+- [Levialdi shrinking transformation](https://spin-arb.github.io/knuth-fascicles/concepts/levialdi-shrinking/)
+- [Łukasiewicz three-valued logic (bitwise encoding)](https://spin-arb.github.io/knuth-fascicles/concepts/lukasiewicz-three-valued-logic/)
+- [Magic masks mu_k](https://spin-arb.github.io/knuth-fascicles/concepts/magic-masks/)
+- [Master profile chart](https://spin-arb.github.io/knuth-fascicles/concepts/master-profile-chart/)
+- [Memo cache (computed table) for BDD operations](https://spin-arb.github.io/knuth-fascicles/concepts/memo-cache/)
+- [Minimal excludant mex](https://spin-arb.github.io/knuth-fascicles/concepts/minimal-excludant/)
+- [Monotone-function function mu_n](https://spin-arb.github.io/knuth-fascicles/concepts/monotone-function-function/)
+- [Moody-Hollis bitwise maximal-clique algorithm](https://spin-arb.github.io/knuth-fascicles/concepts/moody-hollis-maximal-cliques/)
+- [MMIX MOR and MXOR (8x8 Boolean matrix multiplication)](https://spin-arb.github.io/knuth-fascicles/concepts/mor-mxor-instructions/)
+- [2^m-way multiplexer M_m](https://spin-arb.github.io/knuth-fascicles/concepts/multiplexer-function/)
+- [Navigation pile](https://spin-arb.github.io/knuth-fascicles/concepts/navigation-pile/)
+- [Nearest common ancestor problem](https://spin-arb.github.io/knuth-fascicles/concepts/nearest-common-ancestor-problem/)
+- [NegaFibonacci number system](https://spin-arb.github.io/knuth-fascicles/concepts/negafibonacci-number-system/)
+- [Nim (game)](https://spin-arb.github.io/knuth-fascicles/concepts/nim/)
+- [Nim multiplication (Conway's field)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-multiplication/)
+- [Nim sum (bitwise exclusive or)](https://spin-arb.github.io/knuth-fascicles/concepts/nim-sum/)
+- [Packing and unpacking of fields ('fractional precision')](https://spin-arb.github.io/knuth-fascicles/concepts/packing-and-unpacking/)
+- [Detecting all occurrences of 0 1^r (Paterson-Knuth)](https://spin-arb.github.io/knuth-fascicles/concepts/pattern-01r-detection/)
+- [Pentagrid (right-angled pentagon tiling of the hyperbolic plane)](https://spin-arb.github.io/knuth-fascicles/concepts/pentagrid/)
+- [Perfect shuffle and the zipper function x zip y](https://spin-arb.github.io/knuth-fascicles/concepts/perfect-shuffle/)
+- [Permutation network P(2n) (Duguid-Le Corre / Benes)](https://spin-arb.github.io/knuth-fascicles/concepts/permutation-network/)
+- [Pixel algebra on bitmaps (one-pixel shifts and custering)](https://spin-arb.github.io/knuth-fascicles/concepts/pixel-algebra/)
+- [Prime implicants as a ZDD family](https://spin-arb.github.io/knuth-fascicles/concepts/prime-implicant/)
+- [Quasi-BDD (QDD)](https://spin-arb.github.io/knuth-fascicles/concepts/quasi-bdd/)
+- [Range minimum query problem](https://spin-arb.github.io/knuth-fascicles/concepts/range-minimum-query/)
+- [Reachability problem in a digraph](https://spin-arb.github.io/knuth-fascicles/concepts/reachability-problem/)
+- [Read-once function](https://spin-arb.github.io/knuth-fascicles/concepts/read-once-function/)
+- [Reliability polynomial (multilinear representation)](https://spin-arb.github.io/knuth-fascicles/concepts/reliability-polynomial/)
+- [Rightmost-bit operations (x & (x-1), x & -x and relatives)](https://spin-arb.github.io/knuth-fascicles/concepts/rightmost-bit-operations/)
+- [Rookwise connectivity](https://spin-arb.github.io/knuth-fascicles/concepts/rookwise-connectivity/)
+- [Ruler function rho x](https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/)
+- [Scattered accumulator arithmetic](https://spin-arb.github.io/knuth-fascicles/concepts/scattered-accumulator/)
+- [Sheep-and-goats operation](https://spin-arb.github.io/knuth-fascicles/concepts/sheep-and-goats-operation/)
+- [Sideways addition nu x (population count)](https://spin-arb.github.io/knuth-fascicles/concepts/sideways-addition/)
+- [Sideways heap](https://spin-arb.github.io/knuth-fascicles/concepts/sideways-heap/)
+- [Squine (quadratic Bezier spline)](https://spin-arb.github.io/knuth-fascicles/concepts/squine/)
+- [Submask and subcube enumeration](https://spin-arb.github.io/knuth-fascicles/concepts/submask-enumeration/)
+- [Surroundedness tree of a bitmap's components](https://spin-arb.github.io/knuth-fascicles/concepts/surroundedness-tree/)
+- [SWAR: SIMD within a register](https://spin-arb.github.io/knuth-fascicles/concepts/swar/)
+- [Sweet Boolean function](https://spin-arb.github.io/knuth-fascicles/concepts/sweet-boolean-function/)
+- [Encoding three-valued data in two bits](https://spin-arb.github.io/knuth-fascicles/concepts/ternary-to-two-bit-encoding/)
+- [Theorem 7.1.3P (bit reversal needs Omega(log n) steps)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3p/)
+- [Theorem 7.1.3P′ (bit reversal on a basic RAM)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3p-prime/)
+- [Theorem 7.1.3R (ruler function needs Omega(log log n) steps)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3r/)
+- [Theorem 7.1.3R′ (ruler function on a basic RAM)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3r-prime/)
+- [Theorem A (Amano-Maruoka upper bound for the middle bit)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4a/)
+- [Theorem B (Bryant: hidden weighted bit needs exponential BDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4b/)
+- [Theorem J- (jump-down can square a BDD base)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4j-minus/)
+- [Theorem J+ (jump-up at most doubles a BDD base)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4j-plus/)
+- [Theorem K (permutation-matrix function needs large BDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4k/)
+- [Theorem M (BDD size of a linear network of modules)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4m/)
+- [Theorem S (characterisation of sweet functions)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4s/)
+- [Theorem U (worst-case BDD size)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4u/)
+- [Theorem W (optimal orderings of read-once functions keep subformulas contiguous)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4w/)
+- [Theorem X (Woelfel: the middle bit of multiplication needs exponential BDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4x/)
+- [Theorem Y (any product bit with one constant operand has small BDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4y/)
+- [Bead (of a truth table)](https://spin-arb.github.io/knuth-fascicles/concepts/truth-table-bead/)
+- [2-adic integers (as the domain of bitwise arithmetic)](https://spin-arb.github.io/knuth-fascicles/concepts/two-adic-integers/)
+- [Unique table](https://spin-arb.github.io/knuth-fascicles/concepts/unique-table/)
+- [Zead](https://spin-arb.github.io/knuth-fascicles/concepts/zead/)
+- [Zero-byte test (Mycroft)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-byte-test/)
 - [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/)
 
 ## Errata
@@ -38,8 +164,8 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 
 ## Declared coverage
 
-- **Inventoried**: 0% (no unit records yet)
+- **Inventoried**: provisional, by provenance: 4 of 4 printed units located (preface, 7.1.3, 7.1.4, index) with page zones from 70 err4f1 locators (63 exact on draft page + zone offset, 5 one page later, 2 exercises the errata add); 7.1.3 and 7.1.4 restate every pf1a/pf1b subsection, algorithm, theorem, figure, table and exercise (217 + 264, sidecars) with its draft id and printed page = draft + offset; divergences: exercises 218 and 265 added by errata; the printed text was not read
 - **Errata resolved**: 100% of err4f1.textxt (117 of 117 entries; the 4 page-0.666 worked examples excluded): each located in a v4f1 section and item through the pf1a/pf1b page alignment (115 observed, 2 provisional), classified, 50 linked to concept records and summarised; incorporation into v4a from the file's own note (provisional); research/errata/err4f1/README.md
-- **State**: not started (section span provisional)
+- **State**: provisional record set (fascicle-inventory--v4f1-printed-units); errata resolved by errata-resolution--err4f1
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).
