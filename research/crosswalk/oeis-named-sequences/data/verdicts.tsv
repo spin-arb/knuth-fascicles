@@ -1,0 +1,36 @@
+concept	runs	verdict	detail
+algorithm-7-1-4c	1	example data	c2..c8 of one worked BDD (8)
+algorithm-7-2-1-6n	1	example data	one listing order for n = 4
+algorithm-7-2-2-1c-dollar	3	example data	costs and cutoffs of one worked run
+algorithm-7-2-2-1z	1	example data	single number with thousands separators (K32 matchings)
+algorithm-7-2-2-2c	2	example data	conflict stamps of one example
+backtrack-cost-estimation	1	sequence: entry found	A002449
+backtracking	1	sequence: entry found	A272435 (n = 1..9)
+bdd-functional-composition	1	example data	single number with thousands separators
+bdd-profile	2	example data	profile of one function or base
+binary-decision-diagram	1	example data	single number with thousands separators; the record separately names A007341, facet added
+bit-mapping-by-cyclic-delta-shifts	1	example data	counts of one worked example
+boolean-chain	6	sequence: no OEIS entry found	Tables 1-2 cost distributions (C, L, D) for n = 4, 5: searches s-chain4-classes, s-chain4-funcs, s-chain4-funcs-b, s-chain5-classes, s-chain5-funcs, s-depth4-funcs returned no results
+boolean-programming-problem	1	example data	vertex set of one optimum kernel
+clause-purging	2	example data	parameter thresholds of one example
+commafree-code	1	example data	list of n for which a code is known to exist, not a parameter-indexed count
+factoring-an-exact-cover-problem	1	example data	piece labels
+footprint-heuristic	2	example data	cost vectors of one circuit
+full-adder	1	sequence: no OEIS entry found	s(n), n = 1..20 (eq. (28)): searches s-fulladder, s-fulladder-short returned no results
+hidden-weighted-bit-function	3	example data	profile of h11 and single numbers; the b_k formula is stated, not quoted as a run
+krom-function	2	sequence: entry found	A109457 (n = 0..6), A109458 (n = 0..6)
+master-profile-chart	2	sequence: no OEIS entry found	Bmin, Bmax for n = 1..9 (computed in the repository, not printed): searches s-bmin, s-bmax returned no results
+minimum-memory-computation	3	sequence: no OEIS entry found	Cm distributions for n = 4 (computed in the repository) and n = 5 (answer 18): searches s-cm4-funcs, s-cm5-classes returned no results; the n = 4 class run equals boolean-chain C up to cost 4 and was not searched separately
+pentomino	1	example data	option counts per piece for one packing
+permutation-network	4	example data	one permutation and one distance list
+read-once-function	2	example data	two variable orderings
+sat-restarts	1	sequence: entry found	A182105
+symmetric-boolean-function	2	example data	index set and threshold values of one construction
+tamari-lattice	1	sequence: entry found	A027686
+theorem-7-1-2s	1	sequence: no OEIS entry found	r(n), n = 1..16 (exercise 48): search s-rn returned no results
+theorem-7-2-2-1e	2	sequence: no OEIS entry found	D(0..21): searches s-Dn, s-Dn-short returned no results; (c_0..c_4) are constants, example data
+tic-tac-toe-boolean-player	1	example data	cell ranking
+top-down-bottom-up-chain-search	1	sequence: no OEIS entry found	Cc = 0..10 class distribution: search s-cc-classes returned no results
+truth-table-bead	1	example data	bit strings of one example
+word-rectangle	4	example data	search-tree profiles and word-list counts tied to one dictionary
+zead	2	example data	z-profiles of two functions

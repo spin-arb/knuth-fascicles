@@ -1,0 +1,436 @@
+[
+ {
+  "id": "algorithm-7-1-4c",
+  "field": "formula",
+  "at": "pf1b:p5",
+  "run": "1,1,2,2,4,4,8",
+  "context": "c0 = 0, c1 = 1; ck = 2^(v_lk - vk - 1) c_lk + 2^(v_hk - vk - 1) c_hk for 2 <= k < s; answer 2^(v(s-1) - 1) c(s-1). On (8) it gives c2..c8 = 1,1,2,2,4,4,8 and 8 solutions."
+ },
+ {
+  "id": "algorithm-7-2-1-6n",
+  "field": "example",
+  "at": "pf4a:p6",
+  "run": "1357, 1356, 1346, 1345, 1347, 1247, 1245, 1246, 1236, 1234, 1235, 1237, 1257, 1256",
+  "context": "n = 4 order: 1357, 1356, 1346, 1345, 1347, 1247, 1245, 1246, 1236, 1234, 1235, 1237, 1257, 1256."
+ },
+ {
+  "id": "algorithm-7-2-2-1c-dollar",
+  "field": "example",
+  "at": "pf5c:p52",
+  "run": "3,1,4,1,5,9,2,6,5,3",
+  "context": "Ten solutions found with costs 3,1,4,1,5,9,2,6,5,3: with K = 3 only those of cost 3,1,4,1,2 are accepted and t"
+ },
+ {
+  "id": "algorithm-7-2-2-1c-dollar",
+  "field": "example",
+  "at": "pf5c:p52",
+  "run": "3,1,4,1,2",
+  "context": "Ten solutions found with costs 3,1,4,1,5,9,2,6,5,3: with K = 3 only those of cost 3,1,4,1,2 are accepted and the successive cutoffs are inf, inf, 4, 3,"
+ },
+ {
+  "id": "algorithm-7-2-2-1c-dollar",
+  "field": "example",
+  "at": "pf5c:p52",
+  "run": "4, 3, 3, 3, 2, 2, 2, 2",
+  "context": "Ten solutions found with costs 3,1,4,1,5,9,2,6,5,3: with K = 3 only those of cost 3,1,4,1,2 are accepted and the successive cutoffs are inf, inf, 4, 3, 3, 3, 2, 2, 2, 2 (p.53)."
+ },
+ {
+  "id": "algorithm-7-2-2-1z",
+  "field": "data",
+  "at": "pf5c:p57",
+  "run": "191,898,783,962,510,625",
+  "context": "K16 (2,027,025 matchings): Algorithm X about 360 M-mems and 6 KB; Algorithm Z about 2 M-mems, 2.5 MB, 10,228-node ZDD. K32 (191,898,783,962,510,625 matchings): X about 34 thousand peta-mems and 25 KB; Z abou"
+ },
+ {
+  "id": "algorithm-7-2-2-2c",
+  "field": "example",
+  "at": "pf6a:p67",
+  "run": "3, 47, 95, 99, 100",
+  "context": "With rho = 0.95, a variable stamped in conflicts 3, 47, 95, 99, 100 and another in 41, 87, 94, 95, 96, 97 have scores rho^0 + r"
+ },
+ {
+  "id": "algorithm-7-2-2-2c",
+  "field": "example",
+  "at": "pf6a:p67",
+  "run": "41, 87, 94, 95, 96, 97",
+  "context": "With rho = 0.95, a variable stamped in conflicts 3, 47, 95, 99, 100 and another in 41, 87, 94, 95, 96, 97 have scores rho^0 + rho^1 + rho^5 + rho^53 + rho^97 and rho"
+ },
+ {
+  "id": "backtrack-cost-estimation",
+  "field": "example",
+  "at": "pf5b:p31",
+  "run": "1, 2, 6, 26, 166, 1626",
+  "context": "Using the estimator as a proof tool: Cayley's sequence Pn (x1 = 1, 1 <= x(k+1) <= 2xk; 1, 2, 6, 26, 166, 1626, ...; also profiles of binary trees of height n and binary "
+ },
+ {
+  "id": "backtracking",
+  "field": "example",
+  "at": "pf5b:p34",
+  "run": "1, 4, 22, 113, 571, 2816, 13616, 64678, 302574",
+  "context": " decision changes; run from each vertex in turn (excluding earlier vertices) it counts the connected n-cell subsets of the n x n grid, i.e. n-omino placements: 1, 4, 22, 113, 571, 2816, 13616, 64678, 302574 for n = 1..9."
+ },
+ {
+  "id": "bdd-functional-composition",
+  "field": "example",
+  "at": "pf1b:p31",
+  "run": "25,623,183,458,304",
+  "context": "applied by composition (854 nodes, about 70 kilomems each) (eq. (73), complements read on the page image); B(COLOR) = 25,579 on 98 variables; Algorithm C gives 25,623,183,458,304 colourings (about 1.1 trillion up to the 4! colour permutat"
+ },
+ {
+  "id": "bdd-profile",
+  "field": "example",
+  "at": "pf1b:p32",
+  "run": "1,2,4,8,16,32,64,128,240,12,2,2",
+  "context": "Worst-case profile for n = 11 is (1,2,4,8,16,32,64,128,240,12,2,2), reached by the truth table listing all 256 bytes in order"
+ },
+ {
+  "id": "bdd-profile",
+  "field": "definition",
+  "at": "pf1b:p38",
+  "run": "2,4,3,6,3,6,3,2,2",
+  "context": "For a BDD base of m functions the profile and quasi-profile count nodes per level of the shared base; the (4+4)-bit addition base (36) has profile (2,4,3,6,3,6,3,2,2)."
+ },
+ {
+  "id": "binary-decision-diagram",
+  "field": "data",
+  "at": "pf1b:p7",
+  "run": "1,630,580,875,002",
+  "context": "Cycle C100 has 1,630,580,875,002 kernels but the kernel BDD has 855 nodes, so one hundred st"
+ },
+ {
+  "id": "bit-mapping-by-cyclic-delta-shifts",
+  "field": "example",
+  "at": "pf1a:p17",
+  "run": "1,2,0,2,0,2,0,1",
+  "context": "Worked example d = 3 with counts (1,2,0,2,0,2,0,1) (p.17). On MMIX at most 96 cycles for 64 bits; impressive "
+ },
+ {
+  "id": "boolean-chain",
+  "field": "data",
+  "at": "pf0c:p5",
+  "run": "2, 2, 5, 20, 34, 75, 72, 12",
+  "context": "Table 1 (n = 4; classes under permutation and complementation of variables and complementation of the value, 222 in all; functions out of 65536): C = 0..7 in 2, 2, 5, 20, 34, 75, 72, 12 classes and 10, 60, 456, 2474, 10624, 24184, 25008, 2720 fu"
+ },
+ {
+  "id": "boolean-chain",
+  "field": "data",
+  "at": "pf0c:p5",
+  "run": "10, 60, 456, 2474, 10624, 24184, 25008, 2720",
+  "context": "ion and complementation of variables and complementation of the value, 222 in all; functions out of 65536): C = 0..7 in 2, 2, 5, 20, 34, 75, 72, 12 classes and 10, 60, 456, 2474, 10624, 24184, 25008, 2720 functions; L = 0..7 the same up to 5, then 68 and 16 classe"
+ },
+ {
+  "id": "boolean-chain",
+  "field": "data",
+  "at": "pf0c:p5",
+  "run": "2, 2, 17, 179, 22",
+  "context": "12 classes and 10, 60, 456, 2474, 10624, 24184, 25008, 2720 functions; L = 0..7 the same up to 5, then 68 and 16 classes, 24640 and 3088 functions; D = 0..4 in 2, 2, 17, 179, 22 classes and 10, 60, 1458, 56456, 7552 functions."
+ },
+ {
+  "id": "boolean-chain",
+  "field": "data",
+  "at": "pf0c:p5",
+  "run": "10, 60, 1458, 56456, 7552",
+  "context": "74, 10624, 24184, 25008, 2720 functions; L = 0..7 the same up to 5, then 68 and 16 classes, 24640 and 3088 functions; D = 0..4 in 2, 2, 17, 179, 22 classes and 10, 60, 1458, 56456, 7552 functions."
+ },
+ {
+  "id": "boolean-chain",
+  "field": "data",
+  "at": "pf0c:p9",
+  "run": "2, 2, 5, 20, 93, 389, 1988, 11382, 60713, 221541, 293455, 26535, 1",
+  "context": "Table 2 (n = 5, 616126 classes): C = 0..12 in 2, 2, 5, 20, 93, 389, 1988, 11382, 60713, 221541, 293455, 26535, 1 classes (12, 100, 1140, 11570, 109826, 995240, 8430800, 634"
+ },
+ {
+  "id": "boolean-chain",
+  "field": "data",
+  "at": "pf0c:p9",
+  "run": "12, 100, 1140, 11570, 109826, 995240, 8430800, 63401728, 383877392, 1519125536, 2123645248, 195366784, 1920",
+  "context": "Table 2 (n = 5, 616126 classes): C = 0..12 in 2, 2, 5, 20, 93, 389, 1988, 11382, 60713, 221541, 293455, 26535, 1 classes (12, 100, 1140, 11570, 109826, 995240, 8430800, 63401728, 383877392, 1519125536, 2123645248, 195366784, 1920 functions); L reaches 12 for 4423 classes; every 5-variable"
+ },
+ {
+  "id": "boolean-programming-problem",
+  "field": "example",
+  "at": "pf1b:p8",
+  "run": "1, 25, 41, 73, 97",
+  "context": "Thue-Morse weights wj = (-1)^(nu j) (defined on p.7) on kernels of C100: an optimum kernel of 38 vertices containing only five odd-parity vertices {1, 25, 41, 73, 97} attains 28 (eq. (16)). USA kernels weighted by the letter "
+ },
+ {
+  "id": "clause-purging",
+  "field": "example",
+  "at": "pf6a:p74",
+  "run": "1, 2, 3, 4, 5",
+  "context": "With alpha = 15/16 (which favours small p + q and, for equal p + q, small p) and the waerden data, clauses with p = 1, 2, 3, 4, 5 are kept when q <= 5, 4, 3, 2, 0: s_95 = 12 + 3069 clauses,"
+ },
+ {
+  "id": "clause-purging",
+  "field": "example",
+  "at": "pf6a:p74",
+  "run": "5, 4, 3, 2, 0",
+  "context": "With alpha = 15/16 (which favours small p + q and, for equal p + q, small p) and the waerden data, clauses with p = 1, 2, 3, 4, 5 are kept when q <= 5, 4, 3, 2, 0: s_95 = 12 + 3069 clauses, 45 short of T = 3126, so 45 tie-"
+ },
+ {
+  "id": "commafree-code",
+  "field": "data",
+  "at": "pf5b:p30",
+  "run": "2, 4, 6, 8, 10",
+  "context": "Binary commafree codes with one codeword per aperiodic cyclic class exist for all odd n (Eastman) and for n = 2, 4, 6, 8, 10 (Niho 1973 for 10), but not for n = 12: encoded in CNF (402"
+ },
+ {
+  "id": "factoring-an-exact-cover-problem",
+  "field": "example",
+  "at": "pf5c:p21",
+  "run": "1, 2, 4, 5, 6, 7",
+  "context": "along an edge; black-cubie (vertex + face) counts fix pieces 1 and 7; 200 of 688 options go, and 13 new primary items with six options encoding 'five of pieces 1, 2, 4, 5, 6, 7 take their maximum corners' cut 407 to 108 M-mems for 11,52"
+ },
+ {
+  "id": "footprint-heuristic",
+  "field": "example",
+  "at": "pf0c:p16",
+  "run": "5, 6, 6, 6, 5, 5, 4",
+  "context": "Seven-segment hex display (42): separate costs a..g = 5, 6, 6, 6, 5, 5, 4 (total 37); greedy footprints give one 22-step chain (43). "
+ },
+ {
+  "id": "footprint-heuristic",
+  "field": "example",
+  "at": "pf0c:p16",
+  "run": "3, 2, 2, 5, 2, 3, 4",
+  "context": "n (43). Function e has footprint {x1 xor x4, x2 and not x3, x2 or x3}; a has {x1 xor x3, x2 and x3}. With don't-cares for inputs above 9 (44) the costs drop to 3, 2, 2, 5, 2, 3, 4 and a 13-step chain results (45)."
+ },
+ {
+  "id": "full-adder",
+  "field": "formula",
+  "at": "pf0c:p12",
+  "run": "0, 2, 5, 9, 12, 17, 20, 26, 29, 34, 37, 44, 47, 52, 55, 63, 66, 71, 74, 81",
+  "context": "deways addition of n bits by full adders, recursively on the bits of weight 2: s(n) = 5 floor(n/2) - 3[n even] + s(floor(n/2)), s(0) = 0 (eq. (28)); s(1..20) = 0, 2, 5, 9, 12, 17, 20, 26, 29, 34, 37, 44, 47, 52, 55, 63, 66, 71, 74, 81 and s(n) < 5n. For n = 5 it computes S45, S23 and S135 toge"
+ },
+ {
+  "id": "hidden-weighted-bit-function",
+  "field": "data",
+  "at": "pf1b:p34",
+  "run": "1,2,4,8,15,27,46,40,18,7,2,2",
+  "context": "Standard order: profile of h11 is (1,2,4,8,15,27,46,40,18,7,2,2), B(h11) = 172 (eq. (89)); bk = F(k+4) - k - 2 for k < n/2,"
+ },
+ {
+  "id": "hidden-weighted-bit-function",
+  "field": "data",
+  "at": "pf1b:p34",
+  "run": "17,530,618,296,680",
+  "context": ",8,15,27,46,40,18,7,2,2), B(h11) = 172 (eq. (89)); bk = F(k+4) - k - 2 for k < n/2, growing like the Fibonacci rather than doubling; B(h32) = 86,636, B(h100) = 17,530,618,296,680 with b59 = 2,947,635,944,748."
+ },
+ {
+  "id": "hidden-weighted-bit-function",
+  "field": "data",
+  "at": "pf1b:p34",
+  "run": "2,947,635,944,748",
+  "context": "1) = 172 (eq. (89)); bk = F(k+4) - k - 2 for k < n/2, growing like the Fibonacci rather than doubling; B(h32) = 86,636, B(h100) = 17,530,618,296,680 with b59 = 2,947,635,944,748."
+ },
+ {
+  "id": "krom-function",
+  "field": "data",
+  "at": "pf0b:p33",
+  "run": "2, 4, 16, 166, 4170, 224716, 24445368",
+  "context": "Table 3 counts Krom functions: 2, 4, 16, 166, 4170, 224716, 24445368 for n = 0..6; Table 4 up to permutation: 2, 4, 12, 48, 308,"
+ },
+ {
+  "id": "krom-function",
+  "field": "data",
+  "at": "pf0b:p33",
+  "run": "2, 4, 12, 48, 308, 3028, 49490",
+  "context": "Table 3 counts Krom functions: 2, 4, 16, 166, 4170, 224716, 24445368 for n = 0..6; Table 4 up to permutation: 2, 4, 12, 48, 308, 3028, 49490."
+ },
+ {
+  "id": "master-profile-chart",
+  "field": "data",
+  "at": "pf1b:p47",
+  "run": "4, 15, 46, 143, 414, 1189, 3416, 9700, 27674",
+  "context": "Computed here, not printed: exact Bmin and Bmax of the n x n product base over all (2n)! orderings, n = 1..9: Bmin 4, 15, 46, 143, 414, 1189, 3416, 9700, 27674; Bmax 4, 17, 59, 212, 718, 2432, 8260, 28678, 98398 (8x8 ag"
+ },
+ {
+  "id": "master-profile-chart",
+  "field": "data",
+  "at": "pf1b:p47",
+  "run": "4, 17, 59, 212, 718, 2432, 8260, 28678, 98398",
+  "context": "ed here, not printed: exact Bmin and Bmax of the n x n product base over all (2n)! orderings, n = 1..9: Bmin 4, 15, 46, 143, 414, 1189, 3416, 9700, 27674; Bmax 4, 17, 59, 212, 718, 2432, 8260, 28678, 98398 (8x8 agreeing with Table 2). Bmax/Bmin = 1.00, 1.13, 1.28, "
+ },
+ {
+  "id": "minimum-memory-computation",
+  "field": "data",
+  "at": "pf0c:p6",
+  "run": "2, 2, 5, 20, 34, 70, 69, 20",
+  "context": "Independent tally (not printed): n = 4 minimum-memory costs Cm = 0..7 occur in 2, 2, 5, 20, 34, 70, 69, 20 classes and 10, 60, 456, 2474, 10624, 22840, 24080, 4992 fu"
+ },
+ {
+  "id": "minimum-memory-computation",
+  "field": "data",
+  "at": "pf0c:p6",
+  "run": "10, 60, 456, 2474, 10624, 22840, 24080, 4992",
+  "context": "Independent tally (not printed): n = 4 minimum-memory costs Cm = 0..7 occur in 2, 2, 5, 20, 34, 70, 69, 20 classes and 10, 60, 456, 2474, 10624, 22840, 24080, 4992 functions; every 4-variable function is computable in minim"
+ },
+ {
+  "id": "minimum-memory-computation",
+  "field": "data",
+  "at": "pf0c:p40",
+  "run": "2, 2, 5, 20, 93, 389, 1960, 10459, 47604, 135990, 198092, 123590, 21540, 472, 0",
+  "context": "n = 5 with steps x_j <- x_k op x_l allowed (answer 18): Cm = 0..14 for 2, 2, 5, 20, 93, 389, 1960, 10459, 47604, 135990, 198092, 123590, 21540, 472, 0 classes; 75908 classes (575963136 functions) cannot be eval"
+ },
+ {
+  "id": "pentomino",
+  "field": "construction",
+  "at": "pf5c:p16",
+  "run": "48, 220, 136, 144, 136, 72, 110, 72, 72, 18, 136, 72",
+  "context": "3 x 20 packing: 12 + 60 = 72 items and 1236 options, piece counts 48, 220, 136, 144, 136, 72, 110, 72, 72, 18, 136, 72 for O..Z (cells written in extended hexadecimal 00..2j)."
+ },
+ {
+  "id": "permutation-network",
+  "field": "assumption",
+  "at": "pf1a:p14",
+  "run": "3,2,4,1,6,0,5,7",
+  "context": "ine j receiving input element j pi; in register form x' = (x_{(N-1)pi} ... x_{1 pi} x_{0 pi})_2, so new bit j is old bit j pi. The example 'route (0,...,7) to (3,2,4,1,6,0,5,7)' means output line 0 gets 3, line 1 gets 2, ..., line 7 ge"
+ },
+ {
+  "id": "permutation-network",
+  "field": "method",
+  "at": "pf1a:p14",
+  "run": "3,2,4,1,6,0,5,7",
+  "context": "one crossbar setting on a cycle forces the rest; k cycles give 2^k settings of the outer columns; recurse into the inner P(n). Worked example: route (0..7) to (3,2,4,1,6,0,5,7), forced chains (73)-(74), cycles (75)."
+ },
+ {
+  "id": "permutation-network",
+  "field": "example",
+  "at": "pf1a:p14",
+  "run": "3,2,4,1,6,0,5,7",
+  "context": "Worked example (72)-(75): routing (0..7) to (3,2,4,1,6,0,5,7), choosing h = 7 (do not disturb line 7) forces H=7, G=5, e"
+ },
+ {
+  "id": "permutation-network",
+  "field": "example",
+  "at": "pf1a:p14",
+  "run": "1, 2, 4, 2, 1",
+  "context": "ering, which with the same rule (keep each cycle's largest element in place) give theta_1 = 0, theta_2 = #02, theta^_1 = #13; the five delta-swaps at distances 1, 2, 4, 2, 1 with masks #11, #00, #02, #13, #05 turn x = (x7 ... x0)_2 i"
+ },
+ {
+  "id": "read-once-function",
+  "field": "cost",
+  "at": "pf1b:p45",
+  "run": "1,2,3,4,5",
+  "context": "timum ordering of any read-once function in O(n) steps, and then B(f^pi) = O(n^beta) (exercise 168). Example: (x1 OR x2) XOR (x3 AND x4 AND x5) has candidates (1,2,3,4,5) with B = 10 and (4,5,1,2,3) with B = 9."
+ },
+ {
+  "id": "read-once-function",
+  "field": "cost",
+  "at": "pf1b:p45",
+  "run": "4,5,1,2,3",
+  "context": "nce function in O(n) steps, and then B(f^pi) = O(n^beta) (exercise 168). Example: (x1 OR x2) XOR (x3 AND x4 AND x5) has candidates (1,2,3,4,5) with B = 10 and (4,5,1,2,3) with B = 9."
+ },
+ {
+  "id": "sat-restarts",
+  "field": "formula",
+  "at": "pf6a:p76",
+  "run": "1, 1, 2, 1, 1, 2, 4, 1",
+  "context": "Flush schedule (Table 4): when M reaches M_f, set M_f = M + Delta_f with Delta_f from the reluctant doubling sequence 1, 1, 2, 1, 1, 2, 4, 1, ... (exercise 293), and flush only if a <= theta^j psi for"
+ },
+ {
+  "id": "symmetric-boolean-function",
+  "field": "formula",
+  "at": "pf0b:p31",
+  "run": "2,3,6,8,9",
+  "context": "Two levels of thresholds: S_{2,3,6,8,9}(x1..x12) = [nu x >= 2 + 4[nu x >= 4] + 2[nu x >= 7] + 5[nu"
+ },
+ {
+  "id": "symmetric-boolean-function",
+  "field": "formula",
+  "at": "pf0b:p31",
+  "run": "11, 12, 13, 14, 11, 12, 13, 12, 13, 14, 10, 11, 12",
+  "context": "holds: S_{2,3,6,8,9}(x1..x12) = [nu x >= 2 + 4[nu x >= 4] + 2[nu x >= 7] + 5[nu x >= 10]] = a majority of 25 inputs (91), whose count of 1s for nu x = 0..12 is 11, 12, 13, 14, 11, 12, 13, 12, 13, 14, 10, 11, 12; the scheme is general (Minnick 1961) and more levels need "
+ },
+ {
+  "id": "tamari-lattice",
+  "field": "data",
+  "at": "pf4a:p55",
+  "run": "1, 1, 2, 9, 98, 2981, 340549",
+  "context": "The number of maximal chains in Tamari lattices has no known formula; the answer to exercise 34 lists 1, 1, 2, 9, 98, 2981, 340549, ..."
+ },
+ {
+  "id": "theorem-7-1-2s",
+  "field": "data",
+  "at": "pf0c:p47",
+  "run": "1, 1, 2, 3, 5, 9, 16, 29, 54, 99, 184, 343, 639, 1196, 2246, 4229",
+  "context": "Exercise 48: the least r with (r-1)! 2^(2^n) <= 2^(2r+1) (n+r-1)^(2r) is r(n) = 1, 1, 2, 3, 5, 9, 16, 29, 54, 99, 184, 343, 639, 1196, 2246, 4229 for n = 1..16, a crude lower bound on C(n) for small n; by "
+ },
+ {
+  "id": "theorem-7-2-2-1e",
+  "field": "data",
+  "at": "pf5c:p36",
+  "run": "1, 1, 2, 4, 5, 6, 10, 13, 17, 22, 31, 41, 53, 69, 94, 125, 165, 213, 283, 377, 501, 661",
+  "context": "D(0..21) = 1, 1, 2, 4, 5, 6, 10, 13, 17, 22, 31, 41, 53, 69, 94, 125, 165, 213, 283, 377, 501, 661; for n >= 19 the maximum is attained only at t = 4, t' = 0,"
+ },
+ {
+  "id": "theorem-7-2-2-1e",
+  "field": "formula",
+  "at": "pf5c:p172",
+  "run": "188, 248, 320, 425, 566",
+  "context": "Answer 181: D(5n + r) = 4^n c_r - 1/3 for n >= 3, 0 <= r < 5, with (c_0, ..., c_4) = (188, 248, 320, 425, 566)/96."
+ },
+ {
+  "id": "tic-tac-toe-boolean-player",
+  "field": "construction",
+  "at": "pf0c:p19",
+  "run": "5, 1, 3, 9, 7, 2, 6, 8, 4",
+  "context": "s two Xs (resp. Os); f_j, d_j: m_j and S2 of the lines through j holding one X (O) and a blank (eqs. (47)-(52)); moves ranked w > b > f > d > m with cell order 5, 1, 3, 9, 7, 2, 6, 8, 4 (eqs. (53)-(55)); with (56) the design costs 396 gates. Onl"
+ },
+ {
+  "id": "top-down-bottom-up-chain-search",
+  "field": "data",
+  "at": "pf0c:p40",
+  "run": "2, 1, 2, 7, 9, 24, 30, 61, 45, 37, 4",
+  "context": "chains (no XOR, exercise 20): 5 further special chains at r = 6 and 653, 12387, 225660 potential chains at r = 7, 8, 9; the resulting costs Cc = 0..10 hold for 2, 1, 2, 7, 9, 24, 30, 61, 45, 37, 4 classes. Depth-5 classes: S24 and x1 xor S2(x2,x3,x4); cost"
+ },
+ {
+  "id": "truth-table-bead",
+  "field": "definition",
+  "at": "pf1b:p2",
+  "run": "00010111, 0001, 0111, 01, 0, 1",
+  "context": "tables and tau is its own; there are 2^k subtables of order n-k. The beads of f are its subtables that are beads; for <x1x2x3> (truth table 00010111) they are {00010111, 0001, 0111, 01, 0, 1} (eq. (4))."
+ },
+ {
+  "id": "word-rectangle",
+  "field": "data",
+  "at": "pf5b:p9",
+  "run": "1, 5757, 2458830, 360728099, 579940198, 29621728, 625415",
+  "context": "There are exactly 625,415 valid 5 x 6 word rectangles under these conventions; the search-tree profile is (1, 5757, 2458830, 360728099, 579940198, 29621728, 625415), so only 360,728,099 of the 5757^3 ~ 1.9e11 choices of x1x"
+ },
+ {
+  "id": "word-rectangle",
+  "field": "assumption",
+  "at": "pf5b:p8",
+  "run": "101, 1004, 4002, 8887, 15727, 23958, 29718, 29130, 22314, 16161, 11412",
+  "context": "ord GraphBase words; other lengths from the Official Scrabble Players Dictionary, 4th ed. (2005), ranked by British National Corpus (2007) frequency. OSPD4 has 101, 1004, 4002, 8887, 15727, 23958, 29718, 29130, 22314, 16161, 11412 words of lengths 2..12."
+ },
+ {
+  "id": "word-rectangle",
+  "field": "data",
+  "at": "pf5b:p28",
+  "run": "1, 15727, 8072679, 630967290, 90962081, 625415",
+  "context": "6 x 5 (transposed) search: profile (1, 15727, 8072679, 630967290, 90962081, 625415), average candidates per level (15727.0, 4321.6, 1749.7, 45"
+ },
+ {
+  "id": "word-rectangle",
+  "field": "data",
+  "at": "pf5b:p28",
+  "run": "717, 120386, 2784632, 6571160, 1117161, 13077, 6",
+  "context": "gamems, six of them within WORDS(500); 27 also have words on both diagonals; there are 622,544 unsymmetric 5 x 5 squares. Over OSPD4, sizes 2 x 2 .. 8 x 8 give 717, 120386, 2784632, 6571160, 1117161, 13077, 6 symmetric squares and none larger."
+ },
+ {
+  "id": "zead",
+  "field": "formula",
+  "at": "pf1b:p48",
+  "run": "1,1,2,2,2,1,1",
+  "context": "f's truth table (the ZDD nodes branching on x(k+1)), zn the number of sinks; Z(f) = z0 + ... + zn. The C6 independent-set and kernel functions have z-profiles (1,1,2,2,2,1,1) and (1,1,2,2,1,1,2), so Z = 10 for each."
+ },
+ {
+  "id": "zead",
+  "field": "formula",
+  "at": "pf1b:p48",
+  "run": "1,1,2,2,1,1,2",
+  "context": " ZDD nodes branching on x(k+1)), zn the number of sinks; Z(f) = z0 + ... + zn. The C6 independent-set and kernel functions have z-profiles (1,1,2,2,2,1,1) and (1,1,2,2,1,1,2), so Z = 10 for each."
+ }
+]

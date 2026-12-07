@@ -18,6 +18,7 @@ relations = [
 ]
 facets = [
   { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
-  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "relatedMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "relatedMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "oeis", code = "A182105", match = "relatedMatch", standing = "observed", evidence = "entry name 'Number of elements merged by bottom-up merge sort.'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/id-A182105.json (oeis.org JSON, sha256 864152db302f…, 2026-12-07): entry is the reluctant doubling (Luby) sequence: its references cite pre-fascicle 6A Section 7.2.2.2 eq. (97) and Fascicle 6 eq. (130), and its links Luby, Sinclair and Zuckerman 1993; match strength is a classification judgement" }
 ]
 merged_into = ""
