@@ -1,0 +1,78 @@
+# Combination ((s,t)-combination)
+
+> A choice of t of n things, written (s,t)-combination with s = n - t to stress the symmetry (pf3a p.1); the text treats it in at least eight equivalent guises: bit strings with s 0s and t 1s, index lists c_t...c_1, dual lists, multicombinations, two kinds of compositions and lattice paths, all tabula
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/concepts/combination/
+
+Concept `combination`, type mathematical-object.
+
+# Combination ((s,t)-combination)
+
+A choice of t of n things, written (s,t)-combination with s = n - t to stress the symmetry (pf3a p.1); the text treats it in at least eight equivalent guises: bit strings with s 0s and t 1s, index lists c_t...c_1, dual lists, multicombinations, two kinds of compositions and lattice paths, all tabulated for s = t = 3 in Table 1 (pp.2-3).
+
+- **Record**: `combination` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/combination.toml))
+- **Type**: mathematical-object
+- **Aliases**: t-combination of n things, (s,t)-combination, k-subset
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/works/pf3a/7.2.1.3/) |
+| occurs | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/works/pf3b/7.2.1.4/) |
+| uses (unit record) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/works/pf4a/7.2.1.6/) |
+| uses (unit record) | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/works/pf5b/7.2.2/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → specialises | `multiset-permutation` (no concept record yet) | (observed) | pf3a p.4: (s,t)-combinations as bit strings are the permutations of the multiset {s*0, t*1} |
+| → specialises | [Combination of a multiset (multicombination)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/concepts/multiset-combination/) | (observed) | pf3a p.16: combinations of a multiset generalise those of a set |
+| ← required by | [Algorithm 7.2.1.3L (Lexicographic combinations)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/concepts/algorithm-7-2-1-3l/) | (observed) | pf3a p.4 |
+| ← required by | [Binomial tree T_n](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/concepts/binomial-tree/) | (observed) | pf3a p.6: level-t paths of T_n are the t-combinations |
+| ← required by | [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/concepts/combinatorial-number-system/) | (observed) | pf3a p.6: the representation is read off a t-combination |
+| ← generalised by | [Combination of a multiset (multicombination)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/concepts/multiset-combination/) | (observed) | pf3a p.16 |
+| ← required by | [Near-perfect (and homogeneous, perfect) schemes for combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/concepts/near-perfect-combination-scheme/) | (observed) | pf3a pp.9-15 |
+| ← required by | [Strings of nested parentheses and their encodings](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/concepts/nested-parentheses/) | (observed) | pf4a p.3 eq. (8): z1...zn is a constrained n-combination of {1..2n} ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/sources/#src-fasc4a-ps-gz)) |
+| ← required by | [Revolving-door Gray code for combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/concepts/revolving-door-gray-code/) | (observed) | pf3a p.8 |
+| ← required by | [Shadow (and upper shadow) of a set of combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/concepts/shadow/) | (observed) | pf3a p.18 |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`all4a-pre.ps.gz:182`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/errata/#all4a-pre-ps-gz-182) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/works/v4a/) | p. 357, after Table 1 | wording | After Table 1, positions is glossed as subscripts, and leftmost position refers to (13). | (observed) |
+| [`all4a-pre.ps.gz:183`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/errata/#all4a-pre-ps-gz-183) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/works/v4a/) | p. 358, line -13 | wording | This algorithm generates becomes This algorithm visits. | (observed) |
+| [`all4a-pre.ps.gz:184`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/errata/#all4a-pre-ps-gz-184) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/works/v4a/) | p. 359, line 18 | math | A condition t < n is corrected to 0 < t < n. | (observed) |
+| [`all4a-pre.ps.gz:185`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/errata/#all4a-pre-ps-gz-185) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/works/v4a/) | p. 361, line 19 | wording | This algorithm generates becomes This algorithm visits. | (observed) |
+| [`all4a-pre.ps.gz:188`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/errata/#all4a-pre-ps-gz-188) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/works/v4a/) | p. 365, line 13 | typo | Typographic change to genlex methods. | (observed) |
+| [`err4f3.textxt:112`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/errata/#err4f3-textxt-112) | [v4f3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/works/v4f3/) | p. 87, last line of answer 6 | math | A binomial coefficient in answer 6 has its upper index corrected. | (observed) |
+| [`err4f3.textxt:134`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/errata/#err4f3-textxt-134) | [v4f3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/works/v4f3/) | p. 108, line 2 of answer 107 | math | 3-combinations becomes 2-combinations in answer 107. | (observed) |
+| [`err4f3.textxt:135`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/errata/#err4f3-textxt-135) | [v4f3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/works/v4f3/) | p. 109, new answer | new-text | New answer 111 to the added Erdos-Ko-Rado exercise. | (observed) |
+| [`err4f3.textxt:29`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/errata/#err4f3-textxt-29) | [v4f3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/works/v4f3/) | p. 35, new exercise | new-exercise | New exercise 111 (Erdos-Ko-Rado theorem for intersecting families of r-combinations, rated M26) added with a hint. | (observed) |
+| [`err4f4.textxt:39`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/errata/#err4f4-textxt-39) | [v4f4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/works/v4f4/) | p. 74, new wording for exercise 15 | exercise | Gives a new wording for exercise 15, which counts multicombinations (with repetition) in lexicographic order that begin with a given number j. | (provisional) |
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [concepts-combinations-partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/research/inventory/concepts-combinations-partitions/) | `research/inventory/concepts-combinations-partitions/` | 3 observation, 1 oracle, 1 operation, 1 obstruction | 2 |
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/classifications/wikidata/) | [`Q202805`](https://www.wikidata.org/wiki/Q202805) | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); label 'combination', described as a selection where order does not matter |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/classifications/wikipedia/) | [`en:Combination`](https://en.wikipedia.org/wiki/Combination) | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); article on the same notion |
+| [OEIS](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/classifications/oeis/) | [`A007318`](https://oeis.org/A007318) | related | (observed) | oeis.org A007318 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Pascal's triangle; pf3a p.1 counts the t-combinations of n by the binomial coefficient |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/classifications/msc2020/) | [`05A10`](https://zbmath.org/classification/?q=cc%3A05A10) Factorials, binomial coefficients, combinatorial functions | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement (binomial coefficients and combinatorial functions) |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-79/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) Combinatorics in computer science | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement (generation of combinations as combinatorics in computer science) |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
