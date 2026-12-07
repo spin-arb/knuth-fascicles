@@ -16,7 +16,9 @@ content = [
 relations = [
 ]
 facets = [
-  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" },
+  { scheme = "wikidata", code = "Q1953457", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'De Bruijn sequence' (circular sequence of symbols that contains each possible length-k contiguous subsequence exactly once), enwiki sitelink en:De_Bruijn_sequence, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary names m-ary de Bruijn cycles as its output" },
+  { scheme = "wikipedia", code = "en:De_Bruijn_sequence", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q1953457 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary names m-ary de Bruijn cycles as its output" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: algorithm-7-2-1-1s, coroutine

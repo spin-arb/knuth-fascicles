@@ -10,7 +10,9 @@ relations = [
   { rel = "requires", to = "conjugate-partition", standing = "observed", evidence = "pf3b p.4: its behaviour is explained by conjugation" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" },
+  { scheme = "wikidata", code = "Q1082910", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'integer partition' (decomposition of an integer as a sum of positive integers), enwiki sitelink en:Integer_partition, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: visits all partitions of n into exactly m parts" },
+  { scheme = "wikipedia", code = "en:Integer_partition", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: visits all partitions of n into exactly m parts" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

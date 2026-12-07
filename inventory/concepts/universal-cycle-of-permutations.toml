@@ -11,7 +11,8 @@ relations = [
 ]
 facets = [
   { scheme = "wikipedia", code = "en:Superpermutation", match = "relatedMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv (Wikidata Q17048413); a different covering notion; en:Universal_cycle does not exist" },
-  { scheme = "msc2020", code = "05A05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 05A05 'Permutations, words, matrices'; the match is a classification judgement" }
+  { scheme = "msc2020", code = "05A05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 05A05 'Permutations, words, matrices'; the match is a classification judgement" },
+  { scheme = "wikidata", code = "Q17048413", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'superpermutation' (string of n symbols that contains each permutation of n symbols as a substring), enwiki sitelink en:Superpermutation, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: item of the record's en:Superpermutation facet (relatedMatch)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
