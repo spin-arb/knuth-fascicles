@@ -1,0 +1,14 @@
+id = "fascicle-inventory--concepts-backtrack-estimation-9c"
+holder = "claude-code"
+instance = "4711f3283e4cb639"
+session = "c9092b5240e2"
+claimed_at = "2026-12-07T23:17:28+00:00"
+expires = "2026-12-08T02:17:28+00:00"
+owned_paths = ["research/inventory/concepts-backtrack-estimation-9c/", "research/crosswalk/concepts-backtrack-estimation-9c/", "inventory/units/pf9c/7.2.2.9.toml", "inventory/concepts/algorithm-7-2-2-9p.toml", "inventory/concepts/algorithm-7-2-2-9c.toml", "inventory/concepts/theorem-7-2-2-9v.toml", "inventory/concepts/corollary-7-2-2-9v.toml", "inventory/concepts/stratified-tree.toml", "inventory/concepts/stratified-sampling.toml", "inventory/concepts/path-sampling.toml", "inventory/concepts/backtrack-cost-estimation.toml", "inventory/concepts/importance-sampling.toml"]
+mechanisms = ["concepts:7.2.2.9"]
+programmes = ["fascicle-inventory", "classification-crosswalk"]
+question = "Condense Section 7.2.2.9 (Estimating backtrack costs; pre-fascicle 9c, zeroth printing 31 Oct 2026, pp.1-21 with exercises and answers) into an operative concept layer: one record per named algorithm (P path sampling, C Chen subset sampling), Theorem V and Corollary V, and per technique/object the text defines (stratified trees/stratified sampling etc.), own-words located content, evidenced relations to the 7.2.2 estimation records (backtrack-cost-estimation, theorem-7-2-2e), MSC2020/ACM CCS facets checked against the pinned extracts; Wikidata/OEIS only from local evidence, else unknown; fill defines/uses on the pf9c unit record. Frozen rule: every named algorithm/theorem in pp.1-21 gets a record; every content item page-located and re-read in an independent rendering; budget ~2 h."
+draws_on = ["inventory/units/pf9c@03c305fad91742662fdea27bd8f484040db2eb2e", "research/inventory/prefascicles-8b-9c-12a-14a@03c305fad91742662fdea27bd8f484040db2eb2e", "fascicle-inventory--concepts-backtracking@8cd628330c5d6d3ae088a17077abd74327bec315"]
+checkpoint = "claude/project-thread-fuldqu"
+base = "03c305fad91742662fdea27bd8f484040db2eb2e"
+released = false
