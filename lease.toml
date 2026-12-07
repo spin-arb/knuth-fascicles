@@ -1,0 +1,14 @@
+id = "fascicle-inventory--v4b-mpr-answer-pages"
+holder = "claude-code"
+instance = "c4cae45cd03261f9"
+session = "87972536a466"
+claimed_at = "2026-12-07T22:13:16+00:00"
+expires = "2026-12-08T06:13:16+00:00"
+owned_paths = ["research/inventory/v4b-mpr-answer-pages/", "inventory/units/v4b/mpr.exercises.tsv"]
+mechanisms = ["align:v4b:mpr-answers"]
+programmes = ["fascicle-inventory"]
+question = "Correct the 34 MPR answer pages (answers 20-59, draft folios 30-35) that the v4b second reading found carried at a single +343 page the err4b anchors do not establish"
+draws_on = ["reproduce-and-verify--v4b-units-second-reader"]
+checkpoint = "work"
+base = "77ad5ddd3a1270be73c32f490fca9ca4193f4c72"
+released = false
