@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 70 investigations: their recorded findings (377), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 71 investigations: their recorded findings (380), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 70
-- **Recorded findings**: 377
-- **Tool files**: 191
+- **Investigations**: 71
+- **Recorded findings**: 380
+- **Tool files**: 194
 - **Cited by concept records**: 27
 
 ## classification-crosswalk
@@ -105,3 +105,4 @@ The canonical records cite the investigations that established them. Each invest
 | [err1-second-reader: second reading of the err1 errata rows](https://spin-arb.github.io/knuth-fascicles/research/verify/err1-second-reader/) | – | 3 | – |
 | [err4f2-second-reader: second reading of the err4f2 errata rows](https://spin-arb.github.io/knuth-fascicles/research/verify/err4f2-second-reader/) | – | – | – |
 | [Verify err4f7 heads 24-25: graceful digraphs (v4f7 pp.25-26)](https://spin-arb.github.io/knuth-fascicles/research/verify/graceful-digraphs-err4f7/) | 4 observation, 1 oracle, 1 operation | 4 | – |
+| [v4b-printed-units-second-reader: second reading of the printed Volume 4B alignment](https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-printed-units-second-reader/) | 3 observation | 3 | – |

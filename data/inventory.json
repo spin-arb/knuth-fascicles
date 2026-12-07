@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "77ad5ddd3a1270be73c32f490fca9ca4193f4c72",
+ "generated_from": "b7c3f163fd8c3c44af3fbd74954250d59eb018f6",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -218544,6 +218544,38 @@
     "research/verify/graceful-digraphs-err4f7/code/run_b1.sh"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/graceful-digraphs-err4f7/"
+  },
+  {
+   "path": "research/verify/v4b-printed-units-second-reader/",
+   "programme": "reproduce-and-verify",
+   "title": "reproduce-and-verify--v4b-printed-units-second-reader: second reading of the printed Volume 4B alignment",
+   "log": "research/verify/v4b-printed-units-second-reader/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "A second reader's parser reproduces all 173 err4b anchor rows of the Volume 4B alignment (#84): same printed page, section and item; three further err4b heads (Table 2 p.43, Table 1 p.68, Theorem J p.266) are anchors the first reader left unanchored, and agree with its offsets",
+     "evidence": "data/anchors-recheck.tsv; tools/heads.py",
+     "next": "add the three anchors to the v4b segment counts"
+    },
+    {
+     "kind": "observation",
+     "statement": "In Volume 4B each answer region is page for page with its draft (7.2.2 18, 7.2.2.1 133, 7.2.2.2 107 pages), while each text region of 7.2.2, 7.2.2.1 and 7.2.2.2 is one page longer than its draft after the last err4b anchor",
+     "evidence": "README.md (part D, finding); draft folios read in the rendering",
+     "next": "the 71 text-tail items are on p or p+1: widen their printed pages"
+    },
+    {
+     "kind": "observation",
+     "statement": "93 v4b item rows state a single printed page under the basis 'exact page unknown' where the frozen rule asked for a range (71 text tails, 22 MPR rows); 22 others are forced by the page counts",
+     "evidence": "data/items-sample.tsv; research/inventory/v4b-printed-units/tools/align.py (place: one-sided bracket collapses)",
+     "next": "repair under fascicle-inventory"
+    }
+   ],
+   "tools": [
+    "research/verify/v4b-printed-units-second-reader/tools/compose.py",
+    "research/verify/v4b-printed-units-second-reader/tools/heads.py",
+    "research/verify/v4b-printed-units-second-reader/tools/sample_items.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-printed-units-second-reader/"
   }
  ]
 }
