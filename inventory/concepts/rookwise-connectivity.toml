@@ -9,7 +9,11 @@ relations = [
   { rel = "applied-to", to = "discrete-dissection", standing = "observed", evidence = "pf9b:7.2.2.8 p.21 (sources/registry.tsv:fasc9b.ps.gz)" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "05C40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a connectivity notion on a grid graph (pf9b 7.2.2.8 p.21)" },
+  { scheme = "msc2020", code = "05B50", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Polyominoes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: pieces of discrete dissections are polyomino-like cell sets (pf9b p.21)" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10003640", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: connectivity problems" },
+  { scheme = "wikidata", code = "Q7199712", match = "broadMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Pixel connectivity' is about Q7199712 ('Pixel connectivity') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: pixel connectivity covers 4-connectivity (edge-adjacent, rookwise) and 8-connectivity (kingwise), the contrast pf9b p.21 draws" },
+  { scheme = "wikipedia", code = "en:Pixel connectivity", match = "broadMatch", standing = "provisional", evidence = "article title confirmed as the enwiki sitelink of Q7199712 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q7199712" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

@@ -10,7 +10,11 @@ relations = [
   { rel = "applied-to", to = "hamiltonian-cycle-problem", standing = "observed", evidence = "programs.html entry SIMPATH (sources/registry.tsv:programs.html) change files for Hamiltonian paths" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "05C38", match = "broadMatch", standing = "provisional", evidence = "code and label 'Paths and cycles' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: builds a ZDD of all simple paths or cycles of a graph (programs.html SIMPATH)" },
+  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: its output is a ZDD" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10003641", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: path enumeration" },
+  { scheme = "wikidata", code = "Q8069463", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Zero-suppressed decision diagram' is about Q8069463 ('Zero-suppressed decision diagram') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: zero-suppressed decision diagram, the structure it builds" },
+  { scheme = "wikipedia", code = "en:Zero-suppressed decision diagram", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed as the enwiki sitelink of Q8069463 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q8069463" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

@@ -1,0 +1,5 @@
+SELECT ?title ?item ?itemLabel WHERE {
+  VALUES ?title { "Vertex cycle cover"@en "Survey propagation"@en "Greatest common divisor"@en "Lagged Fibonacci generator"@en "SWAR"@en "Pixel connectivity"@en "Algorithms for calculating variance"@en "Perfect digital invariant"@en "Counterexample-guided abstraction refinement"@en "Hamiltonian path problem"@en "Hamiltonian path"@en "Zero-suppressed decision diagram"@en "Involution (mathematics)"@en "Enigma machine"@en "Round-off error"@en "Dancing Links"@en "Knight's tour"@en "Exact cover"@en "Narcissistic number"@en "Euclidean algorithm"@en "De Bruijn graph"@en "Floating-point arithmetic"@en "Pseudorandom number generator"@en "Random seed"@en "Sparse set"@en "Boolean satisfiability problem"@en "Belief propagation"@en "Cycle cover"@en "Perfect matching"@en "Digital image processing"@en "Hamiltonian cycle"@en }
+  ?a schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?title .
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

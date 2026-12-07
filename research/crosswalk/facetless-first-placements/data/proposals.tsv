@@ -1,0 +1,116 @@
+concept	scheme	code	match	basis
+algorithm-7-2-2-2s	msc2020	68R07	broadMatch	a SAT-solving algorithm (programs.html SAT9, already the record's relation)
+algorithm-7-2-2-2s	msc2020	68T20	relatedMatch	a message-passing heuristic, not a complete search
+algorithm-7-2-2-2s	acm-ccs-2012	10003752.10003790.10003794	broadMatch	SAT solving under automated reasoning, as for satisfiability-problem
+algorithm-7-2-2-2s	wikidata	Q875276	relatedMatch	the problem the algorithm addresses; no Wikidata item for survey propagation as a method was found (entity search hits are untitled items, data/wikidata-entitysearch-2026-12-07.json)
+algorithm-7-2-2-2s	wikidata	Q4060686	relatedMatch	survey propagation is a message-passing method of the belief-propagation family; our judgement, not a located statement of Knuth's
+algorithm-7-2-2-2s	wikipedia	en:Boolean satisfiability problem	relatedMatch	enwiki sitelink of Q875276
+algorithm-7-2-2-4b	msc2020	05C45	broadMatch	searches all Hamiltonian cycles of digraphs and bidirected graphs (pf8a 7.2.2.4 p.34)
+algorithm-7-2-2-4b	msc2020	05C20	relatedMatch	its input is a directed or bidirected graph
+algorithm-7-2-2-4b	msc2020	05C85	relatedMatch	a graph algorithm
+algorithm-7-2-2-4b	acm-ccs-2012	10002950.10003624.10003633.10003640	broadMatch	Hamiltonian cycle search is a paths-and-cycles problem
+algorithm-7-2-2-4b	wikidata	Q9197353	relatedMatch	the object enumerated
+algorithm-7-2-2-4b	wikipedia	en:Hamiltonian cycle	relatedMatch	enwiki sitelink of Q9197353
+algorithm-7-2-2-4c	msc2020	05C45	broadMatch	finds a Hamiltonian cycle or proves none exists (pf8a 7.2.2.4 p.37)
+algorithm-7-2-2-4c	msc2020	68R07	relatedMatch	works through a SAT solver with cycle-cover clauses and cuts (pf8a p.37)
+algorithm-7-2-2-4c	acm-ccs-2012	10003752.10003790.10003794	relatedMatch	SAT-based method
+algorithm-7-2-2-4c	wikidata	Q127513779	broadMatch	pf8a p.37 names the method 'counterexample-guided abstraction refinement, or CEGAR'; Algorithm C is one instance
+algorithm-7-2-2-4c	wikipedia	en:Counterexample-guided abstraction refinement	broadMatch	enwiki sitelink of Q127513779
+algorithm-7-2-2-4e-plus	msc2020	05C45	broadMatch	counts Hamiltonian paths (pf8a 7.2.2.4, Algorithm E+)
+algorithm-7-2-2-4e-plus	msc2020	05C30	relatedMatch	an enumeration (counting) algorithm
+algorithm-7-2-2-4e-plus	acm-ccs-2012	10002950.10003624.10003633.10003641	relatedMatch	counting paths in a graph
+algorithm-7-2-2-4e-plus	wikidata	Q273037	relatedMatch	the object counted
+algorithm-7-2-2-4e-plus	wikipedia	en:Hamiltonian path	relatedMatch	enwiki sitelink of Q273037
+algorithm-7-2-2-4f	msc2020	05C38	broadMatch	grows long simple paths by flipping subpaths (pf8a 7.2.2.4 p.9)
+algorithm-7-2-2-4f	msc2020	05C45	relatedMatch	used toward Hamiltonian paths and cycles (pf8a p.10)
+algorithm-7-2-2-4f	acm-ccs-2012	10002950.10003624.10003633.10003640	broadMatch	a path problem
+algorithm-7-2-2-4f	wikidata	Q273037	relatedMatch	the paths it tries to reach
+algorithm-7-2-2-4h	msc2020	05C45	broadMatch	visits every Hamiltonian cycle (pf8a 7.2.2.4)
+algorithm-7-2-2-4h	msc2020	05C85	relatedMatch	a graph algorithm
+algorithm-7-2-2-4h	msc2020	68R05	relatedMatch	exhaustive combinatorial search with reversible sparse sets
+algorithm-7-2-2-4h	acm-ccs-2012	10003752.10003809.10011254.10011255	relatedMatch	a backtrack algorithm
+algorithm-7-2-2-4h	wikidata	Q9197353	relatedMatch	the object enumerated
+algorithm-7-2-2-4h	wikipedia	en:Hamiltonian cycle	relatedMatch	enwiki sitelink of Q9197353
+algorithm-7-2-2-4w	msc2020	05C45	broadMatch	a heuristic for Hamiltonian paths and knight's tours (pf8a 7.2.2.4 pp.6-7)
+algorithm-7-2-2-4w	msc2020	68T20	relatedMatch	a greedy heuristic that may fail (pf8a p.7)
+algorithm-7-2-2-4w	msc2020	00A08	relatedMatch	applied to knight's tours
+algorithm-7-2-2-4w	acm-ccs-2012	10010147.10010178.10010205.10010207	relatedMatch	heuristic discrete-space search
+algorithm-7-2-2-4w	wikidata	Q12524	relatedMatch	the puzzle the rule was devised for; no separate Wikidata item for Warnsdorf's rule found (entity search, data/wikidata-entitysearch-2026-12-07.json)
+algorithm-7-2-2-4w	wikipedia	en:Knight's tour	relatedMatch	enwiki sitelink of Q12524; the rule is treated there in a section, not its own article
+algorithm-7-2-2-8p	msc2020	11A63	broadMatch	finds perfect digital invariants, numbers x with pi_m x = x for the sum of mth powers of decimal digits (pf9b 7.2.2.8 p.11)
+algorithm-7-2-2-8p	msc2020	68R05	relatedMatch	backtrack over digit multisets (multicombinations), pf9b pp.11-12
+algorithm-7-2-2-8p	acm-ccs-2012	10003752.10003809.10011254.10011255	relatedMatch	pf9b p.12 calls it 'a nice backtrack algorithm'
+algorithm-7-2-2-8p	wikidata	Q85792806	relatedMatch	the numbers the algorithm finds
+algorithm-7-2-2-8p	wikipedia	en:Perfect digital invariant	relatedMatch	enwiki sitelink of Q85792806
+algorithm-7-2-2-8p	oeis	A023052	relatedMatch	pf9b p.11 prints 153, 370, 371, 407 (order 3) and 8208 (order 4) as perfect digital invariants; all are terms of A023052 (data/oeis/A023052.json); OEIS counts each number once across orders and lists Knuth's order-100 example only if within its terms (not checked)
+bytewise-comparison	msc2020	68W10	relatedMatch	a SWAR technique, placed as the swar concept is
+bytewise-comparison	acm-ccs-2012	10003752.10003809.10010170	relatedMatch	as for swar
+bytewise-comparison	wikidata	Q3460296	broadMatch	SWAR, which the record's relation 'specialises swar' names (pf1a p.21)
+bytewise-comparison	wikipedia	en:SWAR	broadMatch	enwiki sitelink of Q3460296
+cycle-cover	msc2020	05C70	broadMatch	a spanning set of disjoint cycles is a covering by cycles; pf8a 7.2.2.4 p.37 defines it in the CEGAR encoding
+cycle-cover	msc2020	05C38	relatedMatch	made of cycles
+cycle-cover	wikidata	Q17090992	exactMatch	Wikidata label 'vertex cycle cover', description 'problem of finding a set of cycles that contain all vertices'; the same object as pf8a p.37's 'cycle cover'; Q5198154 'Cycle cover' is a disambiguation page and is not used
+cycle-cover	wikipedia	en:Vertex cycle cover	exactMatch	enwiki sitelink of Q17090992
+dancing-cells	msc2020	68P05	broadMatch	a data-structure technique (sparse sets in place of dancing links)
+dancing-cells	msc2020	05B40	relatedMatch	used in exact-cover-with-colours solvers (programs.html SSXCC0)
+dancing-cells	acm-ccs-2012	10003752.10003809.10010031	broadMatch	data structures design
+dancing-cells	wikidata	Q2393251	relatedMatch	Dancing Links, the technique it replaces (programs.html SSXCC0)
+dancing-cells	wikidata	Q388260	relatedMatch	exact cover, the problem family its solvers address
+dancing-cells	wikipedia	en:Dancing links	relatedMatch	enwiki sitelink of Q2393251
+delta-tree	msc2020	94A60	broadMatch	used to enumerate feasible Enigma settings (pf9b 7.2.2.8 p.5)
+delta-tree	msc2020	68P05	relatedMatch	a tree data structure
+delta-tree	acm-ccs-2012	10002978.10002979	broadMatch	cryptanalysis of Enigma
+delta-tree	wikidata	Q150758	relatedMatch	Enigma, the machine whose settings it enumerates
+delta-tree	wikipedia	en:Enigma machine	relatedMatch	enwiki sitelink of Q150758
+floating-point-rounding	msc2020	65G50	broadMatch	the Volume 2 4.2.2 correction bounds a rounding error
+floating-point-rounding	msc2020	65Y04	relatedMatch	floating-point arithmetic as a computer arithmetic
+floating-point-rounding	acm-ccs-2012	10002950.10003714.10003715	broadMatch	numerical analysis
+floating-point-rounding	wikidata	Q2145211	broadMatch	round-off error
+floating-point-rounding	wikidata	Q117879	relatedMatch	floating point
+floating-point-rounding	wikipedia	en:Round-off error	broadMatch	enwiki sitelink of Q2145211
+fullswap	msc2020	05A05	broadMatch	a kind of permutation (pf9b 7.2.2.8 p.1: fixed-point-free involution)
+fullswap	msc2020	20B30	relatedMatch	an element of order 2 of the symmetric group
+fullswap	acm-ccs-2012	10002950.10003624.10003625.10003627	broadMatch	permutations
+fullswap	wikidata	Q846862	broadMatch	involution; pf9b p.1 defines a fullswap as a derangement that is an involution
+fullswap	wikipedia	en:Involution (mathematics)	broadMatch	enwiki sitelink of Q846862
+fullswap	oeis	A001147	relatedMatch	pf9b p.1 counts the fullswaps on 26 letters as 25*23*...*3*1 = 7,905,853,580,625; A001147 = (2n-1)!! lists 7905853580625 as a(13) (data/oeis/A001147.json), so A001147(n) counts fullswaps on 2n letters
+greatest-common-divisor	msc2020	11A05	broadMatch	MSC2020 names greatest common divisors in this class's label
+greatest-common-divisor	acm-ccs-2012	10002950.10003714.10003715.10003721	relatedMatch	number-theoretic computations
+greatest-common-divisor	wikidata	Q131752	exactMatch	the same mathematical object
+greatest-common-divisor	wikidata	Q230848	relatedMatch	Euclidean algorithm, the computation the record's v2 4.5.2 occurrence belongs to
+greatest-common-divisor	wikipedia	en:Greatest common divisor	exactMatch	enwiki sitelink of Q131752
+lagged-generator-stream-separation	msc2020	65C10	broadMatch	initialisation of a random number generator
+lagged-generator-stream-separation	msc2020	11K45	relatedMatch	pseudo-random numbers
+lagged-generator-stream-separation	acm-ccs-2012	10002950.10003648.10003670.10003687	broadMatch	random number generation
+lagged-generator-stream-separation	wikidata	Q1886131	relatedMatch	random seed; the record says a seed selects a prepared state
+lagged-generator-stream-separation	wikidata	Q2719731	relatedMatch	the generator family being initialised
+lagged-generator-stream-separation	wikipedia	en:Random seed	relatedMatch	enwiki sitelink of Q1886131
+online-mean-and-variance	msc2020	62-08	broadMatch	computational method for a statistic
+online-mean-and-variance	msc2020	65G50	relatedMatch	the record's Knuth 2024 correction concerns floating-point behaviour
+online-mean-and-variance	acm-ccs-2012	10002950.10003714.10003715	relatedMatch	numerical analysis
+online-mean-and-variance	wikidata	Q4724375	broadMatch	algorithms for calculating variance, which includes the online (Welford) method
+online-mean-and-variance	wikipedia	en:Algorithms for calculating variance	broadMatch	enwiki sitelink of Q4724375
+ran-array-generator	msc2020	65C10	broadMatch	a random number generator routine
+ran-array-generator	msc2020	11K45	relatedMatch	pseudo-random numbers
+ran-array-generator	acm-ccs-2012	10002950.10003648.10003670.10003687	broadMatch	random number generation
+ran-array-generator	wikidata	Q2719731	relatedMatch	the generator family it implements (record relation implements subtractive-lagged-fibonacci-generator)
+ran-array-generator	wikipedia	en:Lagged Fibonacci generator	relatedMatch	enwiki sitelink of Q2719731
+rookwise-connectivity	msc2020	05C40	broadMatch	a connectivity notion on a grid graph (pf9b 7.2.2.8 p.21)
+rookwise-connectivity	msc2020	05B50	relatedMatch	pieces of discrete dissections are polyomino-like cell sets (pf9b p.21)
+rookwise-connectivity	acm-ccs-2012	10002950.10003624.10003633.10003640	relatedMatch	connectivity problems
+rookwise-connectivity	wikidata	Q7199712	broadMatch	pixel connectivity covers 4-connectivity (edge-adjacent, rookwise) and 8-connectivity (kingwise), the contrast pf9b p.21 draws
+rookwise-connectivity	wikipedia	en:Pixel connectivity	broadMatch	enwiki sitelink of Q7199712
+shift-and-save-or-bump-digraph	msc2020	05C20	broadMatch	a digraph on m-ary n-strings (pf8a 7.2.2.4 exercise 223)
+shift-and-save-or-bump-digraph	msc2020	05C45	relatedMatch	its Hamiltonian cycles are studied in exercises 223-225
+shift-and-save-or-bump-digraph	wikidata	Q1953457	relatedMatch	answer 223 (pf8a p.109) relates its Hamiltonian cycles to de Bruijn cycles
+shift-and-save-or-bump-digraph	wikipedia	en:De Bruijn sequence	relatedMatch	enwiki sitelink of Q1953457
+simpath	msc2020	05C38	broadMatch	builds a ZDD of all simple paths or cycles of a graph (programs.html SIMPATH)
+simpath	msc2020	68P05	relatedMatch	its output is a ZDD
+simpath	acm-ccs-2012	10002950.10003624.10003633.10003641	relatedMatch	path enumeration
+simpath	wikidata	Q8069463	relatedMatch	zero-suppressed decision diagram, the structure it builds
+simpath	wikipedia	en:Zero-suppressed decision diagram	relatedMatch	enwiki sitelink of Q8069463
+subtractive-lagged-fibonacci-generator	msc2020	65C10	broadMatch	a random number generator
+subtractive-lagged-fibonacci-generator	msc2020	11K45	relatedMatch	pseudo-random numbers
+subtractive-lagged-fibonacci-generator	acm-ccs-2012	10002950.10003648.10003670.10003687	broadMatch	random number generation
+subtractive-lagged-fibonacci-generator	wikidata	Q2719731	broadMatch	the lagged Fibonacci family; this record is the lags-100-and-37 subtractive member
+subtractive-lagged-fibonacci-generator	wikipedia	en:Lagged Fibonacci generator	broadMatch	enwiki sitelink of Q2719731

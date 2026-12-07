@@ -1,0 +1,23 @@
+{
+  "head" : {
+    "vars" : [ "title", "item", "itemLabel" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "De Bruijn sequence"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1953457"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "De Bruijn sequence"
+      }
+    } ]
+  }
+}

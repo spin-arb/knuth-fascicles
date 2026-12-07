@@ -1,0 +1,428 @@
+{
+  "head" : {
+    "vars" : [ "title", "item", "itemLabel" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Digital image processing"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1070689"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "digital image processing"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Floating-point arithmetic"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q117879"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "floating point"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Knight's tour"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12524"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "knight's tour"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Counterexample-guided abstraction refinement"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q127513779"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "counterexample-guided abstraction refinement"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Greatest common divisor"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131752"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "greatest common divisor"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Enigma machine"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150758"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Enigma"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pseudorandom number generator"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1623338"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pseudorandom number generator"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Vertex cycle cover"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17090992"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "vertex cycle cover"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Random seed"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1886131"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "random seed"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Round-off error"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2145211"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "round-off error"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Euclidean algorithm"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q230848"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Euclidean algorithm"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lagged Fibonacci generator"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2719731"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lagged Fibonacci generator"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hamiltonian path"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q273037"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hamiltonian path"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "De Bruijn graph"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3066095"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "De Bruijn graph"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "SWAR"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3460296"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "SWAR"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Exact cover"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q388260"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "exact cover"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Belief propagation"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4060686"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "belief propagation"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Algorithms for calculating variance"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4724375"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "algorithms for calculating variance"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cycle cover"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5198154"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cycle cover"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pixel connectivity"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7199712"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pixel connectivity"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Narcissistic number"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q777616"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "narcissistic number"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Zero-suppressed decision diagram"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8069463"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Zero-suppressed decision diagram"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Involution (mathematics)"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q846862"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "involution"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Perfect digital invariant"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q85792806"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "perfect digital invariant"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Boolean satisfiability problem"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q875276"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "boolean satisfiability problem"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hamiltonian cycle"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9197353"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hamiltonian cycle"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hamiltonian path problem"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q987652"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hamiltonian path problem"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Perfect matching"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q99567093"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "perfect matching"
+      }
+    } ]
+  }
+}

@@ -1,0 +1,6 @@
+SELECT ?s ?item ?itemLabel ?itemDescription ?enwiki WHERE {
+  VALUES ?s { "Warnsdorff's rule" "survey propagation" "dancing links" "fixed-point-free involution" "Welford's online algorithm" "4-connectivity" "subtractive generator" "cycle cover" "vertex cycle cover" "Hamiltonian cycle" "Euler" "Pósa rotation" }
+  SERVICE wikibase:mwapi { bd:serviceParam wikibase:endpoint "www.wikidata.org"; wikibase:api "EntitySearch"; mwapi:search ?s; mwapi:language "en"; mwapi:limit "3". ?item wikibase:apiOutputItem mwapi:item. }
+  OPTIONAL { ?enwiki schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

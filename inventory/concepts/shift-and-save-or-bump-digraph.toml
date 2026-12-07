@@ -9,7 +9,10 @@ relations = [
   { rel = "exemplifies", to = "hamiltonian-cycle-problem", standing = "observed", evidence = "pf8a:7.2.2.4:ex-223 to ex-225 pp.62-63 (sources/registry.tsv:fasc8a.ps.gz)" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "05C20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a digraph on m-ary n-strings (pf8a 7.2.2.4 exercise 223)" },
+  { scheme = "msc2020", code = "05C45", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: its Hamiltonian cycles are studied in exercises 223-225" },
+  { scheme = "wikidata", code = "Q1953457", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-07: the English Wikipedia article 'De Bruijn sequence' is about Q1953457 ('De Bruijn sequence') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2-2026-12-07.json); match strength is a judgement: answer 223 (pf8a p.109) relates its Hamiltonian cycles to de Bruijn cycles" },
+  { scheme = "wikipedia", code = "en:De Bruijn sequence", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed as the enwiki sitelink of Q1953457 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q1953457" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

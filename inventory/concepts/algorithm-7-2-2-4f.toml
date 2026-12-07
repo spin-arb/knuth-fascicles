@@ -10,7 +10,10 @@ relations = [
   { rel = "attributed-to", to = "person:leonhard-euler", standing = "observed", evidence = "pf8a:7.2.2.4 p.9 (sources/registry.tsv:fasc8a.ps.gz) subsection 'Path flipping'; programs.html entry HAM-EULER (sources/registry.tsv:programs.html)" }
 ]
 facets = [
-
+  { scheme = "msc2020", code = "05C38", match = "broadMatch", standing = "provisional", evidence = "code and label 'Paths and cycles' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: grows long simple paths by flipping subpaths (pf8a 7.2.2.4 p.9)" },
+  { scheme = "msc2020", code = "05C45", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: used toward Hamiltonian paths and cycles (pf8a p.10)" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10003640", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: a path problem" },
+  { scheme = "wikidata", code = "Q273037", match = "relatedMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Hamiltonian path' is about Q273037 ('Hamiltonian path') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the paths it tries to reach" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: person:leonhard-euler

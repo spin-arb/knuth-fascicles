@@ -1,0 +1,4 @@
+SELECT ?item ?itemLabel ?itemDescription ?enwiki WHERE {
+  VALUES ?item { wd:Q17090992 wd:Q127513779 wd:Q85792806 wd:Q846862 wd:Q2719731 wd:Q7199712 wd:Q1953457 wd:Q4724375 wd:Q2393251 wd:Q131752 wd:Q875276 wd:Q4060686 }
+  OPTIONAL { ?enwiki schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }

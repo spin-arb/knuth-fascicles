@@ -1,0 +1,278 @@
+{
+  "head" : {
+    "vars" : [ "s", "item", "itemLabel", "itemDescription", "enwiki" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7604"
+      },
+      "enwiki" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Leonhard_Euler"
+      },
+      "s" : {
+        "type" : "literal",
+        "value" : "Euler"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Leonhard Euler"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Swiss mathematician, physicist, and engineer (1707–1783)"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9197353"
+      },
+      "enwiki" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Hamiltonian_cycle"
+      },
+      "s" : {
+        "type" : "literal",
+        "value" : "Hamiltonian cycle"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hamiltonian cycle"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hamiltonian path that is a cycle"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15844600"
+      },
+      "enwiki" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Euler_(surname)"
+      },
+      "s" : {
+        "type" : "literal",
+        "value" : "Euler"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Euler"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "family name"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17090992"
+      },
+      "enwiki" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Vertex_cycle_cover"
+      },
+      "s" : {
+        "type" : "literal",
+        "value" : "vertex cycle cover"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "vertex cycle cover"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "problem of finding a set of cycles that contain all vertices"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23002834"
+      },
+      "enwiki" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/French_submarine_Euler"
+      },
+      "s" : {
+        "type" : "literal",
+        "value" : "Euler"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Euler"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "1912 Brumaire-class submarine"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q85765577"
+      },
+      "enwiki" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Hamiltonian_cycle_polynomial"
+      },
+      "s" : {
+        "type" : "literal",
+        "value" : "Hamiltonian cycle"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hamiltonian cycle polynomial"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2393251"
+      },
+      "enwiki" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Dancing_links"
+      },
+      "s" : {
+        "type" : "literal",
+        "value" : "dancing links"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dancing Links"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "a technique for reverting a deleted node from a circular doubly linked list"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5198154"
+      },
+      "enwiki" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Cycle_cover"
+      },
+      "s" : {
+        "type" : "literal",
+        "value" : "cycle cover"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cycle cover"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Wikimedia disambiguation page"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55894233"
+      },
+      "s" : {
+        "type" : "literal",
+        "value" : "Hamiltonian cycle"
+      },
+      "itemLabel" : {
+        "type" : "literal",
+        "value" : "Q55894233"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56431749"
+      },
+      "s" : {
+        "type" : "literal",
+        "value" : "survey propagation"
+      },
+      "itemLabel" : {
+        "type" : "literal",
+        "value" : "Q56431749"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q60308606"
+      },
+      "s" : {
+        "type" : "literal",
+        "value" : "fixed-point-free involution"
+      },
+      "itemLabel" : {
+        "type" : "literal",
+        "value" : "Q60308606"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q61444450"
+      },
+      "s" : {
+        "type" : "literal",
+        "value" : "survey propagation"
+      },
+      "itemLabel" : {
+        "type" : "literal",
+        "value" : "Q61444450"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q61444449"
+      },
+      "s" : {
+        "type" : "literal",
+        "value" : "survey propagation"
+      },
+      "itemLabel" : {
+        "type" : "literal",
+        "value" : "Q61444449"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q127109817"
+      },
+      "s" : {
+        "type" : "literal",
+        "value" : "cycle cover"
+      },
+      "itemLabel" : {
+        "type" : "literal",
+        "value" : "Q127109817"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q128768047"
+      },
+      "s" : {
+        "type" : "literal",
+        "value" : "cycle cover"
+      },
+      "itemLabel" : {
+        "type" : "literal",
+        "value" : "Q128768047"
+      }
+    } ]
+  }
+}
