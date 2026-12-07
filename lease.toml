@@ -1,0 +1,14 @@
+id = "fascicle-inventory--v4f6-v4f7-printed-units"
+holder = "claude-code"
+instance = "155435045df8b7ec"
+session = "bae7af8102cf"
+claimed_at = "2026-12-07T08:58:18+00:00"
+expires = "2026-12-07T16:58:18+00:00"
+owned_paths = ["research/inventory/v4f6-v4f7-printed-units/", "inventory/units/v4f6/", "inventory/units/v4f7/"]
+mechanisms = ["units:v4f6", "units:v4f7"]
+programmes = ["fascicle-inventory"]
+question = "Align the printed sections of Fascicles 6 (7.2.2.2) and 7 (7.2.2.3) to the inventoried pf6a/pf7a unit records, whose pagination matches print, and write printed unit records with provenance, standing and evidence (campaign lead 2)."
+draws_on = ["research/inventory/prefascicles-5-7@a38d24afc3247e9c193befc776885964048e03ac"]
+checkpoint = "work"
+base = "a38d24afc3247e9c193befc776885964048e03ac"
+released = false
