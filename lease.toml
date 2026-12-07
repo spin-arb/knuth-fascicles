@@ -1,0 +1,14 @@
+id = "reproduce-and-verify--err4b-second-reader"
+holder = "claude-code"
+instance = "71678c009665dc06"
+session = "59471b94eb24"
+claimed_at = "2026-12-07T22:07:41+00:00"
+expires = "2026-12-08T01:07:41+00:00"
+owned_paths = ["research/verify/err4b-second-reader/"]
+mechanisms = ["verify:err4b:second-reader"]
+programmes = ["reproduce-and-verify"]
+question = "Do the 240 err4b rows merged on 7 December (inventory/errata/err4b.textxt/) agree, on an independent seeded sample re-derived from the vendored TeX and the pinned 4B contents page, on key, kind, page, line, section and date, and are the 3 provisional rows and the answer-numbering page spans correct?"
+draws_on = ["research/errata/err4b-resolution@77ad5ddd3a1270be73c32f490fca9ca4193f4c72"]
+checkpoint = "claude/project-thread-12f0ex"
+base = "77ad5ddd3a1270be73c32f490fca9ca4193f4c72"
+released = false
