@@ -1,0 +1,123 @@
+concept	facet_index	scheme	code	match	standing	M1_code	M2_label	pinned_label
+abelian-sandpile	0	msc2020	05C57	broadMatch	observed	pass	pass	Games on graphs (graph-theoretic aspects)
+abelian-sandpile	1	msc2020	82C27	relatedMatch	observed	pass	pass	Dynamic critical phenomena in statistical mechanics
+algorithm-7-2-1-6b	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science
+algorithm-7-2-1-6b	1	msc2020	05C05	relatedMatch	observed	pass	pass	Trees
+algorithm-7-2-1-6b	2	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-1-6f	0	msc2020	05C85	broadMatch	observed	pass	pass	Graph algorithms (graph-theoretic aspects)
+algorithm-7-2-1-6f	1	acm-ccs-2012	10002950.10003624.10003633.10010917	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms
+algorithm-7-2-1-6h	0	msc2020	68Q32	broadMatch	observed	pass	pass	Computational learning theory
+algorithm-7-2-1-6h	1	msc2020	06E30	relatedMatch	observed	pass	pass	Boolean functions
+algorithm-7-2-1-6h	2	acm-ccs-2012	10003752.10010070.10010071.10010073	broadMatch	observed	pass	pass	Theory of computation → Theory and algorithms for application domains → Machine learning theory → Boolean function learning
+algorithm-7-2-1-6k	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science
+algorithm-7-2-1-6k	1	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-1-6l	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science
+algorithm-7-2-1-6l	1	msc2020	05C05	relatedMatch	observed	pass	pass	Trees
+algorithm-7-2-1-6l	2	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-1-6m	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science
+algorithm-7-2-1-6m	1	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-1-6n	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science
+algorithm-7-2-1-6n	1	msc2020	94B25	relatedMatch	observed	pass	pass	Combinatorial codes
+algorithm-7-2-1-6n	2	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-1-6o	0	msc2020	05C05	broadMatch	observed	pass	pass	Trees
+algorithm-7-2-1-6o	1	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science
+algorithm-7-2-1-6o	2	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-1-6p	0	msc2020	05A15	relatedMatch	observed	pass	pass	Exact enumeration problems, generating functions
+algorithm-7-2-1-6p	1	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science
+algorithm-7-2-1-6p	2	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-1-6q	0	msc2020	68P05	broadMatch	observed	pass	pass	Data structures
+algorithm-7-2-1-6q	1	acm-ccs-2012	10002950.10003624.10003633.10003634	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Graph theory → Trees
+algorithm-7-2-1-6r	0	msc2020	68W20	broadMatch	observed	pass	pass	Randomized algorithms
+algorithm-7-2-1-6r	1	msc2020	05C05	relatedMatch	observed	pass	pass	Trees
+algorithm-7-2-1-6r	2	acm-ccs-2012	10003752.10010061.10010064	broadMatch	observed	pass	pass	Theory of computation → Randomness, geometry and discrete structures → Generating random combinatorial structures
+algorithm-7-2-1-6s	0	msc2020	05C85	broadMatch	observed	pass	pass	Graph algorithms (graph-theoretic aspects)
+algorithm-7-2-1-6s	1	msc2020	05C05	relatedMatch	observed	pass	pass	Trees
+algorithm-7-2-1-6s	2	acm-ccs-2012	10002950.10003624.10003633.10010917	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms
+algorithm-7-2-1-6t	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science
+algorithm-7-2-1-6t	1	msc2020	05C05	relatedMatch	observed	pass	pass	Trees
+algorithm-7-2-1-6t	2	oeis	A001764	relatedMatch	observed	pass	pass	a(n) = binomial(3*n,n)/(2*n+1) (enumerates ternary trees and also noncrossing trees).
+algorithm-7-2-1-6u	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science
+algorithm-7-2-1-6u	1	msc2020	05A15	relatedMatch	observed	pass	pass	Exact enumeration problems, generating functions
+algorithm-7-2-1-6u	2	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-1-6w	0	msc2020	68W20	broadMatch	observed	pass	pass	Randomized algorithms
+algorithm-7-2-1-6w	1	msc2020	60C05	relatedMatch	observed	pass	pass	Combinatorial probability
+algorithm-7-2-1-6w	2	acm-ccs-2012	10003752.10010061.10010064	broadMatch	observed	pass	pass	Theory of computation → Randomness, geometry and discrete structures → Generating random combinatorial structures
+algorithm-7-2-1-6x	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science
+algorithm-7-2-1-6x	1	msc2020	06A07	relatedMatch	observed	pass	pass	Combinatorics of partially ordered sets
+algorithm-7-2-1-6z	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science
+algorithm-7-2-1-6z	1	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+ballot-number	0	msc2020	05A15	broadMatch	observed	pass	pass	Exact enumeration problems, generating functions
+ballot-number	1	msc2020	05A10	relatedMatch	observed	pass	pass	Factorials, binomial coefficients, combinatorial functions
+ballot-number	2	acm-ccs-2012	10002950.10003624.10003625.10003632	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration
+ballot-number	3	oeis	A009766	exactMatch	observed	pass	pass-prefix	Catalan's triangle T(n,k) (read by rows): each term is the sum of the entries above and to the left, i.e., T(n,k) = Sum_{j=0..k} T(n-1,j).
+catalan-number	0	msc2020	05A15	broadMatch	observed	pass	pass	Exact enumeration problems, generating functions
+catalan-number	1	msc2020	11B83	broadMatch	observed	pass	pass	Special sequences and polynomials
+catalan-number	2	msc2020	05A16	relatedMatch	observed	pass	pass	Asymptotic enumeration
+catalan-number	3	acm-ccs-2012	10002950.10003624.10003625.10003632	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration
+catalan-number	4	oeis	A000108	exactMatch	observed	pass	pass	Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!).
+christmas-tree-pattern	0	msc2020	06A07	broadMatch	observed	pass	pass	Combinatorics of partially ordered sets
+christmas-tree-pattern	1	msc2020	05D05	relatedMatch	observed	pass	pass	Extremal set theory
+christmas-tree-pattern	2	acm-ccs-2012	10002950.10003624.10003625.10003628	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+christmas-tree-pattern	3	oeis	A001405	relatedMatch	observed	pass	pass	a(n) = binomial(n, floor(n/2)).
+decorated-binary-tree	0	msc2020	05C05	broadMatch	observed	pass	pass	Trees
+decorated-binary-tree	1	msc2020	68W20	relatedMatch	observed	pass	pass	Randomized algorithms
+decorated-binary-tree	2	acm-ccs-2012	10003752.10010061.10010064	relatedMatch	observed	pass	pass	Theory of computation → Randomness, geometry and discrete structures → Generating random combinatorial structures
+decorated-binary-tree	3	oeis	A001813	exactMatch	observed	pass	pass	Quadruple factorial numbers: a(n) = (2n)!/n!.
+forest-binary-tree-correspondence	0	msc2020	05C05	broadMatch	observed	pass	pass	Trees
+forest-binary-tree-correspondence	1	msc2020	68P05	relatedMatch	observed	pass	pass	Data structures
+forest-binary-tree-correspondence	2	acm-ccs-2012	10002950.10003624.10003633.10003634	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Graph theory → Trees
+kreweras-lattice	0	msc2020	06A07	broadMatch	observed	pass	pass	Combinatorics of partially ordered sets
+kreweras-lattice	1	msc2020	05A18	relatedMatch	observed	pass	pass	Partitions of sets
+matrix-tree-theorem	0	msc2020	05C50	broadMatch	observed	pass	pass	Graphs and linear algebra (matrices, eigenvalues, etc.)
+matrix-tree-theorem	1	msc2020	05C30	relatedMatch	observed	pass	pass	Enumeration in graph theory
+matrix-tree-theorem	2	acm-ccs-2012	10002950.10003624.10003633.10003645	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Graph theory → Spectra of graphs
+nested-parentheses	0	msc2020	05A15	relatedMatch	observed	pass	pass	Exact enumeration problems, generating functions
+nested-parentheses	1	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science
+nested-parentheses	2	acm-ccs-2012	10002950.10003624.10003625.10003632	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration
+nested-parentheses	3	oeis	A000108	relatedMatch	observed	pass	pass	Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!).
+oriented-forest	0	msc2020	05C05	broadMatch	observed	pass	pass	Trees
+oriented-forest	1	msc2020	05C30	relatedMatch	observed	pass	pass	Enumeration in graph theory
+oriented-forest	2	acm-ccs-2012	10002950.10003624.10003633.10003634	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Graph theory → Trees
+oriented-forest	3	oeis	A000081	exactMatch	observed	pass	pass	Number of unlabeled rooted trees with n nodes (or connected functions with a fixed point).
+oriented-forest	4	oeis	A000055	relatedMatch	observed	pass	pass	Number of trees with n unlabeled nodes.
+prepostorder	0	msc2020	05C05	relatedMatch	observed	pass	pass	Trees
+prepostorder	1	msc2020	68P05	relatedMatch	observed	pass	pass	Data structures
+prepostorder	2	acm-ccs-2012	10002950.10003624.10003633.10003634	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Graph theory → Trees
+random-binary-tree	0	msc2020	60C05	broadMatch	observed	pass	pass	Combinatorial probability
+random-binary-tree	1	msc2020	05C05	relatedMatch	observed	pass	pass	Trees
+random-binary-tree	2	msc2020	05C80	relatedMatch	observed	pass	pass	Random graphs (graph-theoretic aspects)
+random-binary-tree	3	acm-ccs-2012	10003752.10010061.10010064	relatedMatch	observed	pass	pass	Theory of computation → Randomness, geometry and discrete structures → Generating random combinatorial structures
+raney-cycle-lemma	0	msc2020	05A19	broadMatch	observed	pass	pass	Combinatorial identities, bijective combinatorics
+raney-cycle-lemma	1	msc2020	05C05	relatedMatch	observed	pass	pass	Trees
+schroder-tree	0	msc2020	05A15	broadMatch	observed	pass	pass	Exact enumeration problems, generating functions
+schroder-tree	1	msc2020	05C05	relatedMatch	observed	pass	pass	Trees
+schroder-tree	2	oeis	A001003	exactMatch	observed	pass	pass	Schroeder's second problem (generalized parentheses); also called super-Catalan numbers or little Schroeder numbers.
+series-parallel-graph	0	msc2020	05C75	broadMatch	observed	pass	pass	Structural characterization of families of graphs
+series-parallel-graph	1	msc2020	94C15	relatedMatch	observed	pass	pass	Applications of graph theory to circuits and networks
+series-parallel-graph	2	acm-ccs-2012	10002950.10003624.10003633.10010917	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms
+spanning-tree	0	msc2020	05C05	broadMatch	observed	pass	pass	Trees
+spanning-tree	1	msc2020	05C30	broadMatch	observed	pass	pass	Enumeration in graph theory
+spanning-tree	2	msc2020	05C85	relatedMatch	observed	pass	pass	Graph algorithms (graph-theoretic aspects)
+spanning-tree	3	acm-ccs-2012	10002950.10003624.10003633.10003634	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Graph theory → Trees
+spanning-tree	4	acm-ccs-2012	10002950.10003624.10003633.10003641	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Graph theory → Graph enumeration
+spanning-tree	5	oeis	A006237	relatedMatch	observed	pass	pass	Number of spanning trees of n-cube.
+spanning-tree	6	oeis	A007341	relatedMatch	observed	pass	pass	Number of spanning trees in n X n grid.
+spanning-tree	7	oeis	A000272	relatedMatch	observed	pass	pass	Number of trees on n labeled nodes: n^(n-2) with a(0)=1.
+sperners-theorem	0	msc2020	05D05	broadMatch	observed	pass	pass	Extremal set theory
+sperners-theorem	1	msc2020	06A07	relatedMatch	observed	pass	pass	Combinatorics of partially ordered sets
+stanley-lattice	0	msc2020	06D05	broadMatch	observed	pass	pass	Structure and representation theory of distributive lattices
+stanley-lattice	1	msc2020	06A07	relatedMatch	observed	pass	pass	Combinatorics of partially ordered sets
+tamari-lattice	0	msc2020	06B05	broadMatch	observed	pass	pass	Structure theory of lattices
+tamari-lattice	1	msc2020	05C05	relatedMatch	observed	pass	pass	Trees
+tamari-lattice	2	msc2020	52B05	relatedMatch	observed	pass	pass	Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)
+tamari-lattice	7	oeis	A027686	relatedMatch	observed	pass	pass-prefix	Number of ways to transform say (((((((ab)c)d)e)f)g)h) to (a(b(c(d(e(f(gh))))))) where there are n multiplications (hence n+1 variables) by repeatedly applying the one-way associative law ((xy)z) -> (x(yz)).
+theorem-7-2-1-6s	0	msc2020	05C45	broadMatch	observed	pass	pass	Eulerian and Hamiltonian graphs
+theorem-7-2-1-6s	1	msc2020	05C76	relatedMatch	observed	pass	pass	Graph operations (line graphs, products, etc.)
+theorem-7-2-1-6s	2	acm-ccs-2012	10002950.10003624.10003633.10003640	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems
+tree-rotation	0	msc2020	68P05	broadMatch	observed	pass	pass	Data structures
+tree-rotation	1	msc2020	05C05	relatedMatch	observed	pass	pass	Trees
+tree-rotation	2	acm-ccs-2012	10003752.10003809.10010031	relatedMatch	observed	pass	pass	Theory of computation → Design and analysis of algorithms → Data structures design and analysis
+worm-walk	0	msc2020	60C05	broadMatch	observed	pass	pass	Combinatorial probability
+worm-walk	1	msc2020	05A16	relatedMatch	observed	pass	pass	Asymptotic enumeration
+worm-walk	2	msc2020	60J65	relatedMatch	observed	pass	pass	Brownian motion
+worm-walk	3	acm-ccs-2012	10002950.10003624.10003625.10003626	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatoric problems
