@@ -1,0 +1,21 @@
+id = "v4b:front-matter"
+work = "v4b"
+section = "front-matter"
+title = "Front matter (title, copyright, contents and other roman pages)"
+parent = "v4b"
+pages = "unknown (roman pages; err4b keys name xiv and xv)"  # research/errata/err4b-resolution/data/sections.tsv (publisher's contents start pages)
+editions = ["Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4b.textxt", "research/errata/err4b-resolution/data/sections.tsv", "research/errata/err4b-resolution/data/sources.tsv:informit-v4b-9780201038064.html"]
+notes = """Span from the contents start pages recorded by errata-resolution--err4b-resolution; title as the publisher's contents print it (same retrieval digest, re-fetched 2026-12-07). 3 err4b rows locate here. No draft counterpart is aligned."""

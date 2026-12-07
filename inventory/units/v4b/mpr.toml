@@ -1,0 +1,36 @@
+id = "v4b:mpr"
+work = "v4b"
+section = "mpr"
+title = "Mathematical Preliminaries Redux"
+parent = "v4b"
+pages = "1-29"  # 1-26 = pf5a folios 1-26 +0 (observed segment); 27-29 print-only (exercises beyond pf5a's 131; see notes); contents span from research/errata/err4b-resolution/data/sections.tsv
+exercise_pages = "12-29"  # start provisional (first draft exercise carried by the segment offset)
+answer_pages = "370-397"  # contents 'Answers 370'; MPR answers 1-144 named on 370-397 (err4b rows); draft answer folios 27-50 carried +343 (observed for 27-35) with one anchor at +344 (answer 100, draft 41)
+editions = ["Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"]
+incorporated_into = "unknown"
+aligned_from = "pf5a:mpr"  # the draft unit, page for page within each segment (research/inventory/v4b-printed-units/data/segments.tsv)
+fascicle_predecessor = "v4f5:mpr"  # the printed fascicle unit this hardcover section reprints with corrections (taocp.html; v4f5 _work record)
+subsections = [
+  { title = "Inequalities", page = "3", level = 1, standing = "provisional", evidence = "draft pf5a subsection 'Inequalities' folio 3; inside segment mpr:text:1 (offset +0, observed, 4 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "Martingales", page = "6", level = 1, standing = "provisional", evidence = "draft pf5a subsection 'Martingales' folio 6; inside segment mpr:text:1 (offset +0, observed, 4 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "Tail inequalities from martingales", page = "8", level = 1, standing = "provisional", evidence = "draft pf5a subsection 'Tail inequalities from martingales' folio 8; inside segment mpr:text:1 (offset +0, observed, 4 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "Applications", page = "9", level = 1, standing = "provisional", evidence = "draft pf5a subsection 'Applications' folio 9; inside segment mpr:text:1 (offset +0, observed, 4 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "Statements that are almost sure, or even quite sure", page = "11", level = 1, standing = "provisional", evidence = "draft pf5a subsection 'Statements that are almost sure, or even quite sure' folio 11; inside segment mpr:text:1 (offset +0, observed, 4 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "Exercises", page = "12", level = 1, standing = "provisional", evidence = "draft pf5a subsection 'Exercises' folio 12; inside segment mpr:text:1 (offset +0, observed, 4 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+]
+algorithms = [
+]
+theorems = [
+]
+programs = []  # draft programs are recorded on pf5a:mpr
+figures = [
+]
+tables = [
+]
+exercises = { count = "unknown", ranges = ["1-144"], sidecar = "inventory/units/v4b/mpr.exercises.tsv", note = "draft pf5a has 131; err4b names exercises/answers up to 144; every one with a draft counterpart lies on the page the draft numbering predicts (data/anchors.tsv), so the printed numbering agrees with the draft's over the named range; the printed total is not read; answers 133-144 (on 394-397) and exercise 135 (new, p.27) have no pf5a counterpart, so the printed MPR has at least 144 exercises" }  # range: draft numbering extended by err4b-named numbers; provisional
+defines = []  # concepts are recorded against the draft unit pf5a:mpr; not restated here
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4b.textxt", "sources/registry.tsv:fasc5a.ps.gz", "research/errata/err4b-resolution/data/sections.tsv", "research/inventory/v4b-printed-units/data/segments.tsv", "research/inventory/v4b-printed-units/data/items.tsv"]
+notes = """Printed 4B Mathematical Preliminaries Redux, located through the pf5a draft by segment offsets measured on err4b anchors: mpr:text:1 draft 1-25 -> 1-25 offset +0 (4 anchors, observed); mpr:answers:1 draft 27-35 -> 370-378 offset +343 (4 anchors, observed); mpr:answers:2 draft 41-41 -> 385-385 offset +344 (1 anchors, provisional); mpr:answers:3 draft 42-42 -> 385-385 offset +343 (1 anchors, provisional). 17 err4b rows locate in this unit. Item pages are the draft's carried by the segment offset unless an err4b row names the item (observed); items outside every segment carry a bracketed range. The printed text was not read. The MPR answer pages need two offsets: answers on draft folios 27-35 at +343 (answers 1, 18, 51), answer 100 (draft 41) at +344, answer 104 (draft 42) at +343, so draft folios 41 and 42 both reach p.385; whether that is a one-page reflow of answer 100 (it opens 70% down draft folio 41) or a local compression is not established."""

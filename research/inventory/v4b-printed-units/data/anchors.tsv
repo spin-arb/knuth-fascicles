@@ -1,0 +1,179 @@
+errata_row	printed_page	item	kind	draft	region	draft_lo	draft_hi	off_lo	off_hi	verdict	segment	basis
+contents	1	v4b:mpr:start	contents	pf5a	text	1	1	0	0	in-span	mpr:text:1	publisher contents start page = draft first folio of section
+contents	30	v4b:7.2.2:start	contents	pf5b	text	2	2	28	28	in-span	7.2.2:text:1	publisher contents start page = draft first folio of section
+contents	65	v4b:7.2.2.1:start	contents	pf5c	text	1	1	64	64	in-span	7.2.2.1:text:1	publisher contents start page = draft first folio of section
+contents	185	v4b:7.2.2.2:start	contents	pf6a	text	1	1	184	184	in-span	7.2.2.2:text:1	publisher contents start page = draft first folio of section
+contents	370	v4b:answers:start	contents	pf5a	answers	27	27	343	343	in-span	mpr:answers:1	publisher contents 'Answers 370'; Notes-on-exercises answer precedes MPR answer 1 on the same page (err4b.textxt rows on p.370)
+err4b.textxt:10	2	v4b:mpr:eq-9	eq	pf5a	text					no-draft-item		equation number not matched in the rendered draft
+err4b.textxt:12	21	v4b:mpr:ex-102	ex	pf5a	text	21	21	0	0	in-span	mpr:text:1	draft sidecar page..next item's page
+err4b.textxt:13	21	v4b:mpr:ex-103	ex	pf5a	text	21	21	0	0	in-span	mpr:text:1	draft sidecar page..next item's page
+err4b.textxt:14	25	v4b:mpr:ex-124	ex	pf5a	text	25	25	0	0	in-span	mpr:text:1	draft sidecar page..next item's page
+err4b.textxt:15	27	v4b:mpr:ex-135	ex	pf5a	text					no-draft-item		draft pf5a has no ex 135 (131 exercises)
+err4b.textxt:16	33	v4b:7.2.2:eq-5	eq	pf5b	text					no-draft-item		equation number not matched in the rendered draft
+err4b.textxt:17	33	v4b:7.2.2:alg-W	alg	pf5b	text	5	5	28	28	in-span	7.2.2:text:1	step W4 found on rendered draft folio 5
+err4b.textxt:20	42	v4b:7.2.2:table-1	table	pf5b	text	14	14	28	28	in-span	7.2.2:text:1	draft tables entry page
+err4b.textxt:22	49	v4b:7.2.2:alg-E	alg	pf5b	text	21	21	28	28	in-span	7.2.2:text:1	step E5 found on rendered draft folio 21
+err4b.textxt:23	49	v4b:7.2.2:alg-E	alg	pf5b	text	21	21	28	28	in-span	7.2.2:text:1	draft algorithms entry page
+err4b.textxt:25	55	v4b:7.2.2:ex-15	ex	pf5b	text	27	27	28	28	in-span	7.2.2:text:1	draft sidecar page..next item's page
+err4b.textxt:26	58	v4b:7.2.2:ex-41	ex	pf5b	text	30	30	28	28	in-span	7.2.2:text:1	draft sidecar page..next item's page
+err4b.textxt:27	59	v4b:7.2.2:ex-58	ex	pf5b	text	31	31	28	28	in-span	7.2.2:text:1	draft sidecar page..next item's page
+err4b.textxt:29	69	v4b:7.2.2.1:alg-X	alg	pf5c	text	5	5	64	64	in-span	7.2.2.1:text:1	draft algorithms entry page
+err4b.textxt:33	95	v4b:7.2.2.1:eq-66	eq	pf5c	text					no-draft-item		equation number not matched in the rendered draft
+err4b.textxt:34	102	v4b:7.2.2.1:eq-86	eq	pf5c	text					no-draft-item		equation number not matched in the rendered draft
+err4b.textxt:35	102	v4b:7.2.2.1:eq-86	eq	pf5c	text					no-draft-item		equation number not matched in the rendered draft
+err4b.textxt:36	109	v4b:7.2.2.1:eq-103	eq	pf5c	text					no-draft-item		equation number not matched in the rendered draft
+err4b.textxt:37	109	v4b:7.2.2.1:eq-105	eq	pf5c	text					no-draft-item		equation number not matched in the rendered draft
+err4b.textxt:38	110	v4b:7.2.2.1:alg-P	alg	pf5c	text	46	46	64	64	in-span	7.2.2.1:text:1	step P3 found on rendered draft folio 46
+err4b.textxt:39	110	v4b:7.2.2.1:alg-P	alg	pf5c	text	46	46	64	64	in-span	7.2.2.1:text:1	step P5 found on rendered draft folio 46
+err4b.textxt:41	112	v4b:7.2.2.1:eq-108	eq	pf5c	text					no-draft-item		equation number not matched in the rendered draft
+err4b.textxt:42	126	v4b:7.2.2.1:ex-20	ex	pf5c	text	62	62	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:43	127	v4b:7.2.2.1:ex-33	ex	pf5c	text	63	63	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:44	135	v4b:7.2.2.1:ex-103	ex	pf5c	text	71	71	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:45	135	v4b:7.2.2.1:ex-104	ex	pf5c	text	71	72	63	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:46	136	v4b:7.2.2.1:ex-111	ex	pf5c	text	72	72	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:47	138	v4b:7.2.2.1:ex-121	ex	pf5c	text	74	74	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:49	145	v4b:7.2.2.1:ex-162	ex	pf5c	text	81	81	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:50	145	v4b:7.2.2.1:ex-165	ex	pf5c	text	81	81	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:51	145	v4b:7.2.2.1:ex-171	ex	pf5c	text	81	81	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:52	145	v4b:7.2.2.1:ex-172	ex	pf5c	text	81	82	63	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:53	146	v4b:7.2.2.1:ex-175	ex	pf5c	text	82	82	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:54	146	v4b:7.2.2.1:ex-175	ex	pf5c	text	82	82	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:55	147	v4b:7.2.2.1:ex-180	ex	pf5c	text	83	83	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:56	159	v4b:7.2.2.1:ex-300	ex	pf5c	text	95	96	63	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:57	160	v4b:7.2.2.1:ex-303	ex	pf5c	text	96	96	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:58	160	v4b:7.2.2.1:ex-305	ex	pf5c	text	96	97	63	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:59	161	v4b:7.2.2.1:ex-306	ex	pf5c	text	97	97	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:60	161	v4b:7.2.2.1:ex-306	ex	pf5c	text	97	97	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:61	166	v4b:7.2.2.1:ex-334	ex	pf5c	text	102	102	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:62	172	v4b:7.2.2.1:ex-372	ex	pf5c	text	107	108	64	65	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:63	172	v4b:7.2.2.1:ex-372	ex	pf5c	text	107	108	64	65	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:64	175	v4b:7.2.2.1:ex-398	ex	pf5c	text	111	112	63	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:65	176	v4b:7.2.2.1:ex-399	ex	pf5c	text	112	112	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:66	177	v4b:7.2.2.1:ex-408	ex	pf5c	text	113	113	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:67	178	v4b:7.2.2.1:ex-417	ex	pf5c	text	114	114	64	64	in-span	7.2.2.1:text:1	draft sidecar page..next item's page
+err4b.textxt:71	192	v4b:7.2.2.2:eq-20	eq	pf6a	text	8	8	184	184	in-span	7.2.2.2:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+err4b.textxt:82	286	v4b:7.2.2.2:eq-172	eq	pf6a	text	102	102	184	184	in-span	7.2.2.2:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+err4b.textxt:83	291	v4b:7.2.2.2:table-5	table	pf6a	text	107	107	184	184	in-span	7.2.2.2:text:1	draft tables entry page
+err4b.textxt:86	317	v4b:7.2.2.2:ex-5	ex	pf6a	text	133	133	184	184	in-span	7.2.2.2:text:1	draft sidecar page..next item's page
+err4b.textxt:87	320	v4b:7.2.2.2:ex-44	ex	pf6a	text	136	136	184	184	in-span	7.2.2.2:text:1	draft sidecar page..next item's page
+err4b.textxt:88	322	v4b:7.2.2.2:ex-68	ex	pf6a	text	138	138	184	184	in-span	7.2.2.2:text:1	draft sidecar page..next item's page
+err4b.textxt:89	339	v4b:7.2.2.2:ex-264	ex	pf6a	text	155	155	184	184	in-span	7.2.2.2:text:1	draft sidecar page..next item's page
+err4b.textxt:90	344	v4b:7.2.2.2:ex-318	ex	pf6a	text	160	160	184	184	in-span	7.2.2.2:text:1	draft sidecar page..next item's page
+err4b.textxt:91	350	v4b:7.2.2.2:ex-363	ex	pf6a	text	165	166	184	185	in-span	7.2.2.2:text:1	draft sidecar page..next item's page
+err4b.textxt:92	357	v4b:7.2.2.2:ex-415	ex	pf6a	text	173	173	184	184	in-span	7.2.2.2:text:1	draft sidecar page..next item's page
+err4b.textxt:93	364	v4b:7.2.2.2:ex-486	ex	pf6a	text	180	180	184	184	in-span	7.2.2.2:text:1	draft sidecar page..next item's page
+err4b.textxt:95	370	v4b:mpr:ans-1	ans	pf5a	answers	27	27	343	343	in-span	mpr:answers:1	draft sidecar page..next item's page
+err4b.textxt:96	372	v4b:mpr:ans-18	ans	pf5a	answers	29	29	343	343	in-span	mpr:answers:1	draft sidecar page..next item's page
+err4b.textxt:97	378	v4b:mpr:ans-51	ans	pf5a	answers	34	35	343	344	in-span	mpr:answers:1	draft sidecar page..next item's page; opens at 85% down its draft page and the key names a later line, so the next page is admitted
+err4b.textxt:98	385	v4b:mpr:ans-100	ans	pf5a	answers	41	41	344	344	in-span	mpr:answers:2	draft sidecar page..next item's page
+err4b.textxt:99	385	v4b:mpr:ans-104	ans	pf5a	answers	42	42	343	343	in-span	mpr:answers:3	draft sidecar page..next item's page
+err4b.textxt:100	394	v4b:mpr:ans-133	ans	pf5a	answers					no-draft-item		draft pf5a has no ans 133 (131 exercises)
+err4b.textxt:101	394	v4b:mpr:ans-135	ans	pf5a	answers					no-draft-item		draft pf5a has no ans 135 (131 exercises)
+err4b.textxt:102	395	v4b:mpr:ans-135	ans	pf5a	answers					no-draft-item		draft pf5a has no ans 135 (131 exercises)
+err4b.textxt:103	396	v4b:mpr:ans-140	ans	pf5a	answers					no-draft-item		draft pf5a has no ans 140 (131 exercises)
+err4b.textxt:105	397	v4b:mpr:ans-144	ans	pf5a	answers					no-draft-item		draft pf5a has no ans 144 (131 exercises)
+err4b.textxt:106	398	v4b:7.2.2:ans-10	ans	pf5b	answers	36	36	362	362	in-span	7.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:107	399	v4b:7.2.2:ans-15	ans	pf5b	answers	37	37	362	362	in-span	7.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:108	399	v4b:7.2.2:ans-15	ans	pf5b	answers	37	37	362	362	in-span	7.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:109	406	v4b:7.2.2:ans-48	ans	pf5b	answers	44	44	362	362	in-span	7.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:110	407	v4b:7.2.2:ans-58	ans	pf5b	answers	45	46	361	362	in-span	7.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:113	411	v4b:7.2.2:ans-69	ans	pf5b	answers	49	49	362	362	in-span	7.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:114	419	v4b:7.2.2.1:ans-20	ans	pf5c	answers	123	123	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:115	420	v4b:7.2.2.1:ans-23	ans	pf5c	answers	124	124	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:116	421	v4b:7.2.2.1:ans-30	ans	pf5c	answers	125	125	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:117	422	v4b:7.2.2.1:ans-33	ans	pf5c	answers	126	126	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:118	422	v4b:7.2.2.1:ans-34	ans	pf5c	answers	126	126	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:119	431	v4b:7.2.2.1:ans-73	ans	pf5c	answers	135	136	295	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:120	432	v4b:7.2.2.1:ans-75	ans	pf5c	answers	136	136	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:121	438	v4b:7.2.2.1:ans-98	ans	pf5c	answers	142	142	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:124	443	v4b:7.2.2.1:ans-111	ans	pf5c	answers	146	147	296	297	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:125	443	v4b:7.2.2.1:ans-112	ans	pf5c	answers	147	147	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:126	443	v4b:7.2.2.1:ans-112	ans	pf5c	answers	147	147	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:129	444	v4b:7.2.2.1:ans-114	ans	pf5c	answers	148	148	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:130	444	v4b:7.2.2.1:ans-115	ans	pf5c	answers	148	148	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:131	446	v4b:7.2.2.1:ans-121	ans	pf5c	answers	150	150	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:132	446	v4b:7.2.2.1:ans-123	ans	pf5c	answers	150	150	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:133	450	v4b:7.2.2.1:ans-133	ans	pf5c	answers	154	154	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:134	451	v4b:7.2.2.1:ans-136	ans	pf5c	answers	155	156	295	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:136	456	v4b:7.2.2.1:ans-146	ans	pf5c	answers	159	160	296	297	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:139	459	v4b:7.2.2.1:ans-151	ans	pf5c	answers	163	163	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:141	462	v4b:7.2.2.1:ans-162	ans	pf5c	answers	166	166	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:142	462	v4b:7.2.2.1:ans-162	ans	pf5c	answers	166	166	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:143	463	v4b:7.2.2.1:ans-166	ans	pf5c	answers	167	167	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:144	463	v4b:7.2.2.1:ans-171	ans	pf5c	answers	167	168	295	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:145	464	v4b:7.2.2.1:ans-172	ans	pf5c	answers	168	170	294	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:146	464	v4b:7.2.2.1:ans-172	ans	pf5c	answers	168	170	294	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:147	464	v4b:7.2.2.1:ans-172	ans	pf5c	answers	168	170	294	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:148	464	v4b:7.2.2.1:ans-172	ans	pf5c	answers	168	170	294	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:151	465	v4b:7.2.2.1:ans-172	ans	pf5c	answers	168	170	295	297	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:152	465	v4b:7.2.2.1:ans-172	ans	pf5c	answers	168	170	295	297	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:154	465	v4b:7.2.2.1:ans-172	ans	pf5c	answers	168	170	295	297	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:155	466	v4b:7.2.2.1:fig-A-3	fig	pf5c	text					no-draft-item		draft record lists no fig-A-3
+err4b.textxt:156	467	v4b:7.2.2.1:ans-175	ans	pf5c	answers	171	171	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:157	468	v4b:7.2.2.1:ans-185	ans	pf5c	answers	172	172	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:160	485	v4b:7.2.2.1:ans-268	ans	pf5c	answers	189	189	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:161	486	v4b:7.2.2.1:ans-270	ans	pf5c	answers	190	190	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:162	490	v4b:7.2.2.1:ans-285	ans	pf5c	answers	194	194	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:164	494	v4b:7.2.2.1:ans-298	ans	pf5c	answers	198	198	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:165	494	v4b:7.2.2.1:ans-300	ans	pf5c	answers	198	199	295	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:166	497	v4b:7.2.2.1:ans-303	ans	pf5c	answers	200	201	296	297	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:167	497	v4b:7.2.2.1:ans-305	ans	pf5c	answers	201	202	295	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:168	498	v4b:7.2.2.1:ans-306	ans	pf5c	answers	202	203	295	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:169	498	v4b:7.2.2.1:ans-306	ans	pf5c	answers	202	203	295	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:170	499	v4b:7.2.2.1:ans-308	ans	pf5c	answers	203	203	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:172	502	v4b:7.2.2.1:ans-315	ans	pf5c	answers	206	206	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:173	503	v4b:7.2.2.1:ans-319	ans	pf5c	answers	207	207	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:175	506	v4b:7.2.2.1:ans-325	ans	pf5c	answers	210	210	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:176	509	v4b:7.2.2.1:ans-335	ans	pf5c	answers	213	213	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:177	509	v4b:7.2.2.1:ans-336	ans	pf5c	answers	213	214	295	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:178	511	v4b:7.2.2.1:ans-340	ans	pf5c	answers	214	215	296	297	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:179	512	v4b:7.2.2.1:ans-342	ans	pf5c	answers	216	216	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:180	512	v4b:7.2.2.1:ans-343	ans	pf5c	answers	216	217	295	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:181	513	v4b:7.2.2.1:ans-345	ans	pf5c	answers	217	217	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:182	514	v4b:7.2.2.1:ans-347	ans	pf5c	answers	218	218	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:183	522	v4b:7.2.2.1:ans-372	ans	pf5c	answers	226	227	295	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:184	529	v4b:7.2.2.1:ans-390	ans	pf5c	answers	233	233	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:185	529	v4b:7.2.2.1:ans-390	ans	pf5c	answers	233	233	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:186	532	v4b:7.2.2.1:ans-398	ans	pf5c	answers	236	236	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:187	532	v4b:7.2.2.1:ans-399	ans	pf5c	answers	236	237	295	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:188	533	v4b:7.2.2.1:ans-400	ans	pf5c	answers	237	237	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:189	533	v4b:7.2.2.1:ans-401	ans	pf5c	answers	237	237	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:190	533	v4b:7.2.2.1:ans-402	ans	pf5c	answers	237	237	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:191	533	v4b:7.2.2.1:ans-403	ans	pf5c	answers	237	238	295	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:192	534	v4b:7.2.2.1:ans-404	ans	pf5c	answers	238	238	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:193	534	v4b:7.2.2.1:ans-404	ans	pf5c	answers	238	238	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:194	535	v4b:7.2.2.1:ans-408	ans	pf5c	answers	239	239	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:195	535	v4b:7.2.2.1:ans-411	ans	pf5c	answers	239	239	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:196	536	v4b:7.2.2.1:ans-413	ans	pf5c	answers	240	240	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:197	539	v4b:7.2.2.1:ans-422	ans	pf5c	answers	243	243	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:198	540	v4b:7.2.2.1:ans-425	ans	pf5c	answers	244	244	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:200	548	v4b:7.2.2.1:ans-449	ans	pf5c	answers	252	252	296	296	in-span	7.2.2.1:answers:1	draft sidecar page..next item's page
+err4b.textxt:201	549	v4b:7.2.2.2:ans-5	ans	pf6a	answers	185	185	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:202	549	v4b:7.2.2.2:ans-10	ans	pf6a	answers	185	186	363	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:203	551	v4b:7.2.2.2:ans-17	ans	pf6a	answers	187	187	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:204	552	v4b:7.2.2.2:ans-19	ans	pf6a	answers	188	188	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:205	552	v4b:7.2.2.2:ans-19	ans	pf6a	answers	188	188	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:206	554	v4b:7.2.2.2:ans-31	ans	pf6a	answers	190	190	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:207	555	v4b:7.2.2.2:ans-35	ans	pf6a	answers	191	191	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:208	557	v4b:7.2.2.2:ans-49	ans	pf6a	answers	193	193	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:209	561	v4b:7.2.2.2:ans-68	ans	pf6a	answers	197	197	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:210	565	v4b:7.2.2.2:ans-84	ans	pf6a	answers	201	201	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:211	588	v4b:7.2.2.2:ans-205	ans	pf6a	answers	223	224	364	365	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:212	598	v4b:7.2.2.2:ans-263	ans	pf6a	answers	234	234	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:213	602	v4b:7.2.2.2:ans-283	ans	pf6a	answers	238	238	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:214	610	v4b:7.2.2.2:ans-313	ans	pf6a	answers	246	246	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:215	610	v4b:7.2.2.2:ans-313	ans	pf6a	answers	246	246	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:216	611	v4b:7.2.2.2:ans-318	ans	pf6a	answers	247	247	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:218	624	v4b:7.2.2.2:ans-379	ans	pf6a	answers	260	260	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:219	626	v4b:7.2.2.2:ans-388	ans	pf6a	answers	262	262	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:220	627	v4b:7.2.2.2:ans-392	ans	pf6a	answers	263	264	363	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:221	632	v4b:7.2.2.2:ans-410	ans	pf6a	answers	268	268	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:222	633	v4b:7.2.2.2:ans-415	ans	pf6a	answers	269	269	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:223	635	v4b:7.2.2.2:ans-436	ans	pf6a	answers	271	272	363	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:224	635	v4b:7.2.2.2:ans-436	ans	pf6a	answers	271	272	363	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:225	639	v4b:7.2.2.2:ans-456	ans	pf6a	answers	275	275	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:226	644	v4b:7.2.2.2:ans-480	ans	pf6a	answers	280	280	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:227	645	v4b:7.2.2.2:ans-483	ans	pf6a	answers	281	281	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:228	647	v4b:7.2.2.2:ans-488	ans	pf6a	answers	282	283	364	365	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:229	648	v4b:7.2.2.2:ans-495	ans	pf6a	answers	284	284	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
+err4b.textxt:230	653	v4b:7.2.2.2:ans-521	ans	pf6a	answers	289	289	364	364	in-span	7.2.2.2:answers:1	draft sidecar page..next item's page
