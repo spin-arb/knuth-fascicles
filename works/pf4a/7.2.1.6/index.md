@@ -139,7 +139,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | section 6.2.3 | v3 [§6.2.3](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.3/) |
 | section 7.1 | not inventoried |
 | section 7.2.1.3 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/), v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/) |
-| section 7.2.2.1 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) |
+| section 7.2.2.1 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), v4b [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/), v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) |
 | theorem 2.3.1A | v1 [Theorem A](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.1/#thm-A) in §2.3.1 |
 | theorem 2.3.4.1A | v1 [Theorem A](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.1/#thm-A) in §2.3.4.1 |
 | theorem 5.1.4A | v3 [Theorem A](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/#thm-A) in §5.1.4 |

@@ -113,7 +113,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | section 7.2.1.3 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/), v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/) |
 | section 7.2.1.4 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/), v4f3 [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/) |
 | section 7.2.1.6 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/), v4f4 [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/) |
-| section 7.2.2 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), v4f5 [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/) |
+| section 7.2.2 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), v4b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/), v4f5 [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/) |
 | table 7.2.1.4-1 | not inventoried |
 | table 7.2.1.6-3 | not inventoried |
 | theorem 7.2.1.3L | pf3a [Theorem L](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/#thm-L) in §7.2.1.3, v4f3 [Theorem L](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/#thm-L) in §7.2.1.3 |

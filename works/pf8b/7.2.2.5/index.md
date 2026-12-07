@@ -11,7 +11,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 8b (dra
 - **Exercises**: p. 2 (draft pagination)
 - **Answers**: p. 3 (draft pagination)
 - **Edition**: pf8b zeroth printing (revision -98), 26 Mar 2020
-- **Parent**: `pf8b:7.2.2` (no unit record yet); same section number recorded in [pf5b §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), [v4f5 §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/)
+- **Parent**: `pf8b:7.2.2` (no unit record yet); same section number recorded in [pf5b §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), [v4b §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/), [v4f5 §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/)
 - **Incorporated into**: unknown — a pre-fascicle precedes its hardcover volume; not yet incorporated
 - **Standing**: (observed)
 - **Evidence**: [fasc8b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc8b-ps-gz); [`research/inventory/prefascicles-8b-9c-12a-14a/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-8b-9c-12a-14a/LOG.md)

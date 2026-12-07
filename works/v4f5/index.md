@@ -31,7 +31,7 @@ The six draft zones, shifted by their measured offsets, tile the printed body an
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
-| incorporated into | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | unit records' `incorporated_into` (e.g. `v4b:mpr` (no unit record yet); same section number recorded in [pf5a §mpr](https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/), [v4f5 §mpr](https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/)) | (provisional) |
+| incorporated into | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | unit records' `incorporated_into` (e.g. v4b [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/)) | (provisional) |
 | incorporates (from draft) | [pf5a](https://spin-arb.github.io/knuth-fascicles/works/pf5a/) | pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/) records `incorporated_into = v4f5:mpr` | (provisional) |
 | incorporates (from draft) | [pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) records `incorporated_into = v4f5:7.2.2` | (provisional) |
 | incorporates (from draft) | [pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) records `incorporated_into = v4f5:7.2.2.1` | (provisional) |

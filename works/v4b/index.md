@@ -1,17 +1,38 @@
-# Volume 4B: Combinatorial algorithms part 2
+# Volume 4B: Combinatorial Algorithms, Part 2
 
-> Volume 4B of The Art of Computer Programming (v4b): Combinatorial algorithms part 2. Bibliographic record and sources; its sections are not yet inventoried.
+> Volume 4B of The Art of Computer Programming (v4b): Combinatorial Algorithms, Part 2. 13 section records with their named items, exercises and sources.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v4b/
 
 - **Identifier**: `v4b`
 - **Kind**: Volume
 - **Section span**: 7.2.2–7.2.2.2
-- **Title source**: [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)
+- **Title source**: [`inventory/units/v4b/_work.toml`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v4b/_work.toml)
+- **Edition read**: first edition (2022) located through err4b.textxt page keys, the publisher's contents start pages and the pf5a/pf5b/pf5c/pf6a alpha drafts with segment offsets; the volume itself is not freely available and was not read
+- **Body pages**: 1-369 (MPR 1-29, 7.2.2 30-64, 7.2.2.1 65-184, 7.2.2.2 185-369; contents)
+- **Answer pages**: 370-655 (MPR 370-397, 7.2.2 398-415, 7.2.2.1 416-548, 7.2.2.2 549-655; 412-418 and 654-655 provisional)
+- **Index pages**: 656-673 appendices, 674-714 index and glossary (contents)
+- **Incorporated into**: unknown
+
+Volume 4B keeps each draft section's page breaks and resets only its start: one offset per section and region carries every err4b anchor with a draft counterpart (MPR text +0, 7.2.2 +28, 7.2.2.1 +64, 7.2.2.2 +184; answers MPR +343 with one anchor at +344, 7.2.2 +362, 7.2.2.1 +296, 7.2.2.2 +364). Against the printed fascicles the hardcover pages are v4f5 +2 in 7.2.2 and 7.2.2.1 text, v4f5 +0 in MPR text, v4f6 +184 in 7.2.2.2 text, and +188/+192/+192/+364 in the four answer regions. Fascicles 5 and 6 are incorporated into 4B (taocp.html; their _work records).
 
 ## Contents
 
-No section records yet. This page lists what is known about the work from the source register and the coverage surface; its contents will appear here when an inventory investigation records them.
+| § | Title | Pages | Alg. | Thm. | Exercises | Standing |
+|---|---|---|---|---|---|---|
+| [§appendix-a](https://spin-arb.github.io/knuth-fascicles/works/v4b/appendix-a/) | [Appendix A: Tables of Numerical Quantities](https://spin-arb.github.io/knuth-fascicles/works/v4b/appendix-a/) | 656-659 | – | – | 0 | (provisional) |
+| [§appendix-b](https://spin-arb.github.io/knuth-fascicles/works/v4b/appendix-b/) | [Appendix B: Index to Notations](https://spin-arb.github.io/knuth-fascicles/works/v4b/appendix-b/) | 660-665 | – | – | 0 | (provisional) |
+| [§appendix-c](https://spin-arb.github.io/knuth-fascicles/works/v4b/appendix-c/) | [Appendix C: Index to Algorithms and Theorems](https://spin-arb.github.io/knuth-fascicles/works/v4b/appendix-c/) | 666 | – | – | 0 | (provisional) |
+| [§appendix-d](https://spin-arb.github.io/knuth-fascicles/works/v4b/appendix-d/) | [Appendix D: Index to Combinatorial Problems](https://spin-arb.github.io/knuth-fascicles/works/v4b/appendix-d/) | 667-670 | – | – | 0 | (provisional) |
+| [§appendix-e](https://spin-arb.github.io/knuth-fascicles/works/v4b/appendix-e/) | [Appendix E: Answers to Puzzles in the Answers](https://spin-arb.github.io/knuth-fascicles/works/v4b/appendix-e/) | 671-673 | – | – | 0 | (provisional) |
+| [§front-matter](https://spin-arb.github.io/knuth-fascicles/works/v4b/front-matter/) | [Front matter (title, copyright, contents and other roman pages)](https://spin-arb.github.io/knuth-fascicles/works/v4b/front-matter/) | unknown (roman pages; err4b keys name xiv and xv) | – | – | 0 | (provisional) |
+| [§index](https://spin-arb.github.io/knuth-fascicles/works/v4b/index/) | [Index and Glossary](https://spin-arb.github.io/knuth-fascicles/works/v4b/index/) | 674-714 | – | – | 0 | (provisional) |
+| [§mpr](https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/) | [Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/) | 1-29 | – | – | unknown | (provisional) |
+| [§notes-on-exercises](https://spin-arb.github.io/knuth-fascicles/works/v4b/notes-on-exercises/) | [Notes on the Exercises](https://spin-arb.github.io/knuth-fascicles/works/v4b/notes-on-exercises/) | xi-xviii (end provisional: the contents list nothing between the Notes and p.1) | – | – | 0 | (provisional) |
+| [§preface](https://spin-arb.github.io/knuth-fascicles/works/v4b/preface/) | [Preface](https://spin-arb.github.io/knuth-fascicles/works/v4b/preface/) | v-x | – | – | 0 | (provisional) |
+| [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/) | [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/) | 30-64 | 8 | 2 | unknown | (provisional) |
+| [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/) | [Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/) | 65-184 | 12 | 3 | unknown | (provisional) |
+| [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/) | [Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/) | 185-369 | 22 | 16 | unknown | (provisional) |
 
 ## Other editions and drafts
 
@@ -56,8 +77,8 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 
 ## Declared coverage
 
-- **Inventoried**: 0% (no unit records yet)
+- **Inventoried**: 100% of sections, provisional (13 of 13 units: front matter, preface, notes on the exercises, MPR, 7.2.2, 7.2.2.1, 7.2.2.2, appendices A-E, index; printed pages from one draft-to-print offset per section and region (MPR +0, 7.2.2 +28, 7.2.2.1 +64, 7.2.2.2 +184; answers +343, +362, +296, +364) that carries all 158 err4b anchors with a pf5a-c/pf6a counterpart (145 first page, 13 continuation, 0 differ); 2,568 draft items aligned, 136 observed by a naming erratum, 8 conjecture; MPR has at least 144 exercises against pf5a's 131; pp. 64, 184, 369 not established; exercise sidecars; counts unknown; printed text not read)
 - **Errata resolved**: 100% of err4b.textxt (240 of 240 entries; the 4 page-0.666 worked examples excluded): each located by the publisher's 4B contents (text, appendices, index) or by the file's own answer-number restarts (answers), classified, 37 linked to concept records and summarised; 237 observed, 3 provisional; 66 page-line locators unchecked without a copy of 4B; author-checked only
-- **State**: errata column: provisional record set (errata-resolution--err4b-resolution); inventory still not started; section spans from the publisher's contents (7.2.2 p.30, 7.2.2.1 p.65, 7.2.2.2 p.185, answers p.370), agreeing with pf8a
+- **State**: provisional record set (fascicle-inventory--v4b-printed-units); errata column: provisional record set (errata-resolution--err4b-resolution); section spans from the publisher's contents (7.2.2 p.30, 7.2.2.1 p.65, 7.2.2.2 p.185, answers p.370), agreeing with pf8a
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).

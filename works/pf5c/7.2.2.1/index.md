@@ -11,14 +11,14 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 5c (dra
 - **Exercises**: pp. 60–119 (draft pagination)
 - **Answers**: pp. 120–255 (draft pagination)
 - **Edition**: pf5c alpha-test pre-fascicle dated September 11, 2019 (title page)
-- **Parent**: `pf5c:7.2.2` (no unit record yet); same section number recorded in [pf5b §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), [v4f5 §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/)
+- **Parent**: `pf5c:7.2.2` (no unit record yet); same section number recorded in [pf5b §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), [v4b §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/), [v4f5 §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/)
 - **Incorporated into**: v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) — provisional; basis: preface p.iii: 'this portion of fascicle 5 previews Section 7.2.2.1', entitled 'Dancing links'.
 - **Standing**: (observed)
 - **Evidence**: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz); rendering and extraction method: [`research/inventory/prefascicles-5-7/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-5-7/LOG.md)
 
 Located from the freely available alpha-test pre-fascicle on Knuth's site; every page is this draft's own pagination, not the published fascicle's. Algorithms stated inside exercises or answers carry region and are located by their step lists; titles are recorded only where Knuth prints one.
 
-Same section number in other works: v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v4b [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/), v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 
@@ -120,12 +120,12 @@ Basis of the list: concepts introduced or given their operative definition here 
 | algorithm 7.2.1.2X | pf2b [Algorithm X](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-X) in §7.2.1.2, v4f2 [Algorithm X](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/#alg-X) in §7.2.1.2 |
 | algorithm 7.2.1.5M | pf3b [Algorithm M](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/#alg-M) in §7.2.1.5, v4f3 [Algorithm M](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/#alg-M) in §7.2.1.5 |
 | algorithm 7.2.1.6P | pf4a [Algorithm P](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/#alg-P) in §7.2.1.6, v4f4 [Algorithm P](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/#alg-P) in §7.2.1.6 |
-| algorithm 7.2.2.2C | pf6a [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/#alg-C) in §7.2.2.2, v4f6 [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/#alg-C) in §7.2.2.2 |
-| algorithm 7.2.2.2D | pf6a [Algorithm D](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/#alg-D) in §7.2.2.2, v4f6 [Algorithm D](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/#alg-D) in §7.2.2.2 |
-| algorithm 7.2.2B | pf5b [Algorithm B](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#alg-B) in §7.2.2, v4f5 [Algorithm B](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/#alg-B) in §7.2.2 |
-| algorithm 7.2.2E | pf5b [Algorithm E](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#alg-E) in §7.2.2, v4f5 [Algorithm E](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/#alg-E) in §7.2.2 |
-| algorithm 7.2.2L | pf5b [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#alg-L) in §7.2.2, v4f5 [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/#alg-L) in §7.2.2 |
-| algorithm 7.2.2W | pf5b [Algorithm W](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#alg-W) in §7.2.2, v4f5 [Algorithm W](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/#alg-W) in §7.2.2 |
+| algorithm 7.2.2.2C | pf6a [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/#alg-C) in §7.2.2.2, v4b [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/#alg-C) in §7.2.2.2, v4f6 [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/#alg-C) in §7.2.2.2 |
+| algorithm 7.2.2.2D | pf6a [Algorithm D](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/#alg-D) in §7.2.2.2, v4b [Algorithm D](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/#alg-D) in §7.2.2.2, v4f6 [Algorithm D](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/#alg-D) in §7.2.2.2 |
+| algorithm 7.2.2B | pf5b [Algorithm B](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#alg-B) in §7.2.2, v4b [Algorithm B](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/#alg-B) in §7.2.2, v4f5 [Algorithm B](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/#alg-B) in §7.2.2 |
+| algorithm 7.2.2E | pf5b [Algorithm E](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#alg-E) in §7.2.2, v4b [Algorithm E](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/#alg-E) in §7.2.2, v4f5 [Algorithm E](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/#alg-E) in §7.2.2 |
+| algorithm 7.2.2L | pf5b [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#alg-L) in §7.2.2, v4b [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/#alg-L) in §7.2.2, v4f5 [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/#alg-L) in §7.2.2 |
+| algorithm 7.2.2W | pf5b [Algorithm W](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#alg-W) in §7.2.2, v4b [Algorithm W](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/#alg-W) in §7.2.2, v4f5 [Algorithm W](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/#alg-W) in §7.2.2 |
 | exercise 1.2.1-8 | not inventoried |
 | exercise 1.2.8-16 | not inventoried |
 | exercise 4.5.3-42 | not inventoried |
@@ -144,15 +144,15 @@ Basis of the list: concepts introduced or given their operative definition here 
 | exercise 7.2.1.5-29 | pf3b [Exercise 29](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/exercises/#ex-29) in §7.2.1.5, v4f3 [Exercise 29](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/exercises/#ex-29) in §7.2.1.5 |
 | exercise 7.2.1.6-104 | pf4a [Exercise 104](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-104) in §7.2.1.6, v4f4 [Exercise 104](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/exercises/#ex-104) in §7.2.1.6 |
 | exercise 7.2.1.7-28 | pf4b [Exercise 28](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/exercises/#ex-28) in §7.2.1.7, v4f4 [Exercise 28](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.7/exercises/#ex-28) in §7.2.1.7 |
-| exercise 7.2.2-11 | pf5b [Exercise 11](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-11) in §7.2.2, v4f5 [Exercise 11](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-11) in §7.2.2 |
-| exercise 7.2.2-16 | pf5b [Exercise 16](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-16) in §7.2.2, v4f5 [Exercise 16](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-16) in §7.2.2 |
-| exercise 7.2.2-21 | pf5b [Exercise 21](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-21) in §7.2.2, v4f5 [Exercise 21](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-21) in §7.2.2 |
-| exercise 7.2.2-28 | pf5b [Exercise 28](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-28) in §7.2.2, v4f5 [Exercise 28](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-28) in §7.2.2 |
-| exercise 7.2.2-6 | pf5b [Exercise 6](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-6) in §7.2.2, v4f5 [Exercise 6](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-6) in §7.2.2 |
-| exercise 7.2.2-68 | pf5b [Exercise 68](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-68) in §7.2.2, v4f5 [Exercise 68](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-68) in §7.2.2 |
-| exercise 7.2.2-75 | pf5b [Exercise 75](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-75) in §7.2.2, v4f5 [Exercise 75](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-75) in §7.2.2 |
-| exercise 7.2.2-76 | pf5b [Exercise 76](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-76) in §7.2.2, v4f5 [Exercise 76](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-76) in §7.2.2 |
-| exercise 7.2.2-78 | pf5b [Exercise 78](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-78) in §7.2.2, v4f5 [Exercise 78](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-78) in §7.2.2 |
+| exercise 7.2.2-11 | pf5b [Exercise 11](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-11) in §7.2.2, v4b [Exercise 11](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/exercises/#ex-11) in §7.2.2, v4f5 [Exercise 11](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-11) in §7.2.2 |
+| exercise 7.2.2-16 | pf5b [Exercise 16](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-16) in §7.2.2, v4b [Exercise 16](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/exercises/#ex-16) in §7.2.2, v4f5 [Exercise 16](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-16) in §7.2.2 |
+| exercise 7.2.2-21 | pf5b [Exercise 21](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-21) in §7.2.2, v4b [Exercise 21](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/exercises/#ex-21) in §7.2.2, v4f5 [Exercise 21](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-21) in §7.2.2 |
+| exercise 7.2.2-28 | pf5b [Exercise 28](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-28) in §7.2.2, v4b [Exercise 28](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/exercises/#ex-28) in §7.2.2, v4f5 [Exercise 28](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-28) in §7.2.2 |
+| exercise 7.2.2-6 | pf5b [Exercise 6](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-6) in §7.2.2, v4b [Exercise 6](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/exercises/#ex-6) in §7.2.2, v4f5 [Exercise 6](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-6) in §7.2.2 |
+| exercise 7.2.2-68 | pf5b [Exercise 68](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-68) in §7.2.2, v4b [Exercise 68](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/exercises/#ex-68) in §7.2.2, v4f5 [Exercise 68](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-68) in §7.2.2 |
+| exercise 7.2.2-75 | pf5b [Exercise 75](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-75) in §7.2.2, v4b [Exercise 75](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/exercises/#ex-75) in §7.2.2, v4f5 [Exercise 75](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-75) in §7.2.2 |
+| exercise 7.2.2-76 | pf5b [Exercise 76](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-76) in §7.2.2, v4b [Exercise 76](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/exercises/#ex-76) in §7.2.2, v4f5 [Exercise 76](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-76) in §7.2.2 |
+| exercise 7.2.2-78 | pf5b [Exercise 78](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-78) in §7.2.2, v4b [Exercise 78](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/exercises/#ex-78) in §7.2.2, v4f5 [Exercise 78](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-78) in §7.2.2 |
 | section 1.2 | not inventoried |
 | section 2.3.4.3 | v1 [§2.3.4.3](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.3/) |
 | section 5.1.4 | v3 [§5.1.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/) |
@@ -164,15 +164,15 @@ Basis of the list: concepts introduced or given their operative definition here 
 | section 7.2.1.4 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/), v4f3 [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/) |
 | section 7.2.1.5 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/), v4f3 [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/) |
 | section 7.2.1.7 | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/), v4f4 [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.7/) |
-| section 7.2.2 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), v4f5 [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/) |
-| section 7.2.2.2 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/), v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) |
+| section 7.2.2 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), v4b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/), v4f5 [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/) |
+| section 7.2.2.2 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/), v4b [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/), v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) |
 | section 7.2.2.6 | not inventoried |
 | section 7.2.3 | not inventoried |
 | section 7.4.1 | pf12a [§7.4.1 Components and traversal](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1/) |
 | section 7.5.3 | not inventoried |
 | section 7.5.5 | not inventoried |
 | theorem 7.1.1S | pf0b [Theorem S](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/#thm-S) in §7.1.1 |
-| theorem 7.2.2E | pf5b [Theorem E](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#thm-E) in §7.2.2, v4f5 [Theorem E](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/#thm-E) in §7.2.2 |
+| theorem 7.2.2E | pf5b [Theorem E](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#thm-E) in §7.2.2, v4b [Theorem E](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/#thm-E) in §7.2.2, v4f5 [Theorem E](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/#thm-E) in §7.2.2 |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.
 

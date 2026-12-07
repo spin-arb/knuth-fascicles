@@ -5256,7 +5256,7 @@
    "skos:scopeNote": "Algorithm C$: Algorithm C with option costs, finding the K least-cost solutions by keeping a heap of the K best costs as a moving cutoff and never walking list entries too expensive to help.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
     "pf5c:7.2.2.1",
@@ -5430,7 +5430,7 @@
    "skos:scopeNote": "Algorithm C: Algorithm X extended to colours, visiting every solution of an XCC problem by 'committing' coloured secondary items (purifying their lists) instead of covering them.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
     "pf5c:7.2.2.1",
@@ -5577,7 +5577,7 @@
    "skos:scopeNote": "Algorithm M: dancing links for MCC problems; each level picks only the first of the options an item will use, 'tweaking' skipped options out of the item's list instead of making a combinatorial branch.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
     "pf5c:7.2.2.1",
@@ -6075,7 +6075,7 @@
    "skos:scopeNote": "Algorithm X: visit every solution of an exact cover problem by backtracking on the dancing-links representation, branching on an uncovered primary item and trying each option that covers it.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
     "pf5c:7.2.2.1",
@@ -6296,7 +6296,7 @@
    "skos:scopeNote": "Algorithm Z: Algorithm C turned into a ZDD constructor, memoising residual subproblems by signature so that repeated subproblems are solved once; outputs a ZDD of all solutions.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
     "pf5c:7.2.2.1",
@@ -6451,7 +6451,7 @@
    "skos:scopeNote": "Backtracking over x1, x2, ... in fixed order with eager doubly linked occurrence lists, choosing the polarity that satisfies more clauses and exploiting pure literals.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
     "pf6a:7.2.2.2",
@@ -6640,7 +6640,7 @@
    "skos:scopeNote": "Algorithm A rebuilt on watched literals: one literal field per cell, one watch list per literal, no work at all when backtracking.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
     "pf6a:7.2.2.2",
@@ -6794,7 +6794,7 @@
    "skos:scopeNote": "A MiniSAT-style CDCL solver: two watched literals, activity-ordered decisions in a heap, phase saving, conflict analysis with backjumping, and periodic purging of learned clauses and flushing of the trail.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
     "pf6a:7.2.2.2",
@@ -7019,7 +7019,7 @@
    "skos:scopeNote": "Watched-literal backtracking that branches only after a cyclic scan of the unset variables finds no unit clause.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
     "pf6a:7.2.2.2",
@@ -7368,7 +7368,7 @@
    "skos:scopeNote": "A DPLL solver for clauses of size <= 3 built on eager binary-implication tables, ternary-pair tables and graded 'degrees of truth', with a lookahead procedure choosing each branch.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
     "pf6a:7.2.2.2",
@@ -7580,7 +7580,7 @@
    "kf:type": "algorithm",
    "skos:scopeNote": "Named on Knuth's programs page as 'survey propagation SAT solver'; his implementation is SAT9.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
     "v4b:7.2.2.2"
@@ -7609,7 +7609,7 @@
    "kf:type": "algorithm",
    "skos:scopeNote": "Named on Knuth's programs page as 'WalkSAT'; his implementation is SAT8.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
     "v4b:7.2.2.2"
@@ -8358,7 +8358,7 @@
    "skos:scopeNote": "The generic lexicographic backtrack of Section 7.2.2: for domains Dk and monotone cutoff properties Pl, it visits every x1...xn with Pn true, trying each value of Dl in increasing order at level l, advancing when Pl holds and retreating (with downdating of auxiliary data) when Dl is exhausted.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf5b/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/"
    ],
    "kf:definedInRecord": [
@@ -10176,7 +10176,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/"
    ],
    "kf:definedInRecord": [
     "pf5b:7.2.2",
@@ -17023,7 +17023,7 @@
    "skos:scopeNote": "Delete a node from a doubly linked list but leave its own links intact, so that the deletion can later be undone in O(1) exactly; Knuth's mechanism for undoing changes during backtracking, and the engine of Algorithms 7.2.2.1X, C, M, P and Z.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/"
    ],
    "kf:definedInRecord": [
@@ -18324,7 +18324,7 @@
    "skos:scopeNote": "Choose options (sets of items) so that every primary item is covered exactly once and every secondary item at most once; equivalently, choose rows of a 0-1 matrix summing to 1 in every primary column. The central problem of Section 7.2.2.1.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
     "pf5c:7.2.2.1",
@@ -31914,7 +31914,7 @@
    "skos:scopeNote": "Decide whether a set of clauses (a Boolean formula in conjunctive normal form) has a satisfying assignment; the subject of Section 7.2.2.2.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/"
    ],
    "kf:definedInRecord": [

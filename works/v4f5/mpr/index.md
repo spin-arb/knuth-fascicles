@@ -11,14 +11,14 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 5
 - **Exercises**: pp. 12–27
 - **Answers**: pp. 182–205
 - **Edition**: v4f5 printed fascicle 2019 (err4f5 page keys; errata closed 2022)
-- **Incorporated into**: `v4b:mpr` (no unit record yet); same section number recorded in [pf5a §mpr](https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/) — provisional; Fascicle 5 was folded into Volume 4B (2022); replacement figures in err4f5 already carry v4b names
+- **Incorporated into**: v4b [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/) — provisional; Fascicle 5 was folded into Volume 4B (2022); replacement figures in err4f5 already carry v4b names
 - **Drafted in**: pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/) (provisional)
 - **Standing**: (provisional)
 - **Evidence**: [err4f5.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f5-textxt); [fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5a-ps-gz); [`research/inventory/v4f5-printed-units/data/page-zones.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f5-printed-units/data/page-zones.tsv); [`research/inventory/v4f5-printed-units/data/item-alignment.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f5-printed-units/data/item-alignment.tsv)
 
 Printed v4f5 Mathematical Preliminaries Redux: located through the pf5a alpha-test draft (11 Sep 2019) with page offsets measured by err4f5 anchors (text +0, answers +155; 6+7 exact anchors, 0 divergence). 24 err4f5 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read.
 
-Same section number in other works: pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/), v4b [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 

@@ -22,7 +22,7 @@ An independent reference to Donald Knuth's volumes, fascicles and preliminary dr
 ## Volume 4: Combinatorial Algorithms
 
 - [Volume 4A: Combinatorial algorithms part 1](https://spin-arb.github.io/knuth-fascicles/works/v4a/) (v4a; not yet inventoried)
-- [Volume 4B: Combinatorial algorithms part 2](https://spin-arb.github.io/knuth-fascicles/works/v4b/) (v4b; not yet inventoried)
+- [Volume 4B: Combinatorial Algorithms, Part 2](https://spin-arb.github.io/knuth-fascicles/works/v4b/) (v4b, 2022; inventoried)
 
 - [Volume 4, Fascicle 0: Introduction to Combinatorial Algorithms and Boolean Functions](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) (v4f0, 2008; inventoried)
 - [Volume 4, Fascicle 1: Bitwise Tricks & Techniques; Binary Decision Diagrams](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) (v4f1, 2009; inventoried)

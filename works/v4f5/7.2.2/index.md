@@ -11,14 +11,14 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 5
 - **Exercises**: pp. 53–61
 - **Answers**: pp. 206–223
 - **Edition**: v4f5 printed fascicle 2019 (err4f5 page keys; errata closed 2022)
-- **Incorporated into**: `v4b:7.2.2` (no unit record yet); same section number recorded in [pf5b §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) — provisional; Fascicle 5 was folded into Volume 4B (2022); replacement figures in err4f5 already carry v4b names
+- **Incorporated into**: v4b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/) — provisional; Fascicle 5 was folded into Volume 4B (2022); replacement figures in err4f5 already carry v4b names
 - **Drafted in**: pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) (provisional)
 - **Standing**: (provisional)
 - **Evidence**: [err4f5.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f5-textxt); [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz); [`research/inventory/v4f5-printed-units/data/page-zones.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f5-printed-units/data/page-zones.tsv); [`research/inventory/v4f5-printed-units/data/item-alignment.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f5-printed-units/data/item-alignment.tsv)
 
 Printed v4f5 Backtrack programming: located through the pf5b alpha-test draft (11 Sep 2019) with page offsets measured by err4f5 anchors (text +26, answers +170; 7+14 exact anchors, 0 divergence). 40 err4f5 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read. pf5b folio 1 is an MPR stub page; 7.2.2 opens on the left-hand page 28 as the draft says it will.
 
-Same section number in other works: pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), v4b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 

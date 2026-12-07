@@ -11,14 +11,14 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 6
 - **Exercises**: pp. 133–184
 - **Answers**: pp. 185–291
 - **Edition**: v4f6 printed fascicle, 2015, xiii+310 pp. (taocp.html); errata final 26 July 2022 (taocp.html)
-- **Incorporated into**: `v4b:7.2.2.2` (no unit record yet); same section number recorded in [pf6a §7.2.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) — provisional: taocp.html says the corrections to the fascicles that preceded 4B make them essentially consistent with 4B's first printing; pf7a contents p.xii puts 7.2.2.2 at 4B.185
+- **Incorporated into**: v4b [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/) — provisional: taocp.html says the corrections to the fascicles that preceded 4B make them essentially consistent with 4B's first printing; pf7a contents p.xii puts 7.2.2.2 at 4B.185
 - **Drafted in**: pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) (provisional)
 - **Standing**: (provisional)
 - **Evidence**: [err4f6.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f6-textxt); [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz); [taocp.html](https://spin-arb.github.io/knuth-fascicles/sources/#src-taocp-html); [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv); [`research/errata/err4f6-resolution/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f6-resolution/README.md)
 
 The printed fascicle (2015) is not freely available and was not read. Its pages are the September 2015 alpha draft's: every err4f6 head that names an exercise, answer, equation, step, theorem, table or figure cites the page on which pf6a prints that item (or a later page of the same answer), and the printed page count xiii+310 matches the draft's last index page 310. Items are therefore listed with the draft's labels at the draft's pages: `observed` where an err4f6 key names the item on that page, otherwise `provisional`. Figures carry their first-printing numbers 33-56; err4f6.textxt:5 renumbers them 76-99 once Fascicle 5 existed. Wording changes between draft and print are not established (three preface lines differ: err4f6.textxt:9-11).
 
-Same section number in other works: pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/), v4b [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 
@@ -212,8 +212,8 @@ Basis of the list: concepts named by Knuth's identifier of an algorithm printed 
 | section 7.2.1.4 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/), v4f3 [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/) |
 | section 7.2.1.5 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/), v4f3 [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/) |
 | section 7.2.1.6 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/), v4f4 [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/) |
-| section 7.2.2 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), v4f5 [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/) |
-| section 7.2.2.1 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) |
+| section 7.2.2 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), v4b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/), v4f5 [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/) |
+| section 7.2.2.1 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), v4b [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/), v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) |
 | section 7.2.3 | not inventoried |
 | section 7.4.1 | pf12a [§7.4.1 Components and traversal](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1/) |
 | section 7.4.2 | not inventoried |

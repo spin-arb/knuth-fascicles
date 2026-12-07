@@ -17,7 +17,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 5a (dra
 
 Located from the freely available alpha-test pre-fascicle on Knuth's site; every page is this draft's own pagination, not the published fascicle's. An unnumbered section; Knuth's abbreviation for it is MPR (p.v). The section id 'mpr' is ours. Algorithms stated inside exercises or answers carry region and are located by their step lists; titles are recorded only where Knuth prints one.
 
-Same section number in other works: v4f5 [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v4b [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/), v4f5 [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 
