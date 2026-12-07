@@ -1,0 +1,11 @@
+id	draft	section	region	dlo	dhi	plo	phi	olo	ohi	n	n_errata	standing
+mpr:text:1	pf5a	mpr	text	1	25	1	25	0	0	4	3	observed
+mpr:answers:1	pf5a	mpr	answers	27	35	370	378	343	343	4	3	observed
+mpr:answers:2	pf5a	mpr	answers	41	41	385	385	344	344	1	1	provisional
+mpr:answers:3	pf5a	mpr	answers	42	42	385	385	343	343	1	1	provisional
+7.2.2:text:1	pf5b	7.2.2	text	2	31	30	59	28	28	8	7	observed
+7.2.2:answers:1	pf5b	7.2.2	answers	36	49	398	411	362	362	6	6	observed
+7.2.2.1:text:1	pf5c	7.2.2.1	text	1	114	65	178	64	64	29	28	observed
+7.2.2.1:answers:1	pf5c	7.2.2.1	answers	123	252	419	548	296	296	69	69	observed
+7.2.2.2:text:1	pf6a	7.2.2.2	text	1	180	185	364	184	184	12	11	observed
+7.2.2.2:answers:1	pf6a	7.2.2.2	answers	185	289	549	653	364	364	29	29	observed

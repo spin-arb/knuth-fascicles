@@ -1,0 +1,6 @@
+kind	statement	evidence	next
+observation	Volume 4B keeps each draft section's page breaks: one offset per section and region (MPR +0, 7.2.2 +28, 7.2.2.1 +64, 7.2.2.2 +184; answers +343, +362, +296, +364) carries all 158 err4b anchors with a draft counterpart (145 first page, 13 continuation)	data/segments.tsv; data/anchors.tsv	the same test for Volume 4A against the v4f0-v4f4 drafts
+observation	The carried regions tile 4B with its contents: 7.2.2 answers 398-415, 7.2.2.1 answers 416-548, 7.2.2.2 answers 549-655 before Appendix A at 656	data/segments.tsv; research/errata/err4b-resolution/data/sections.tsv	none
+observation	4B's MPR has at least 144 exercises (pf5a 131): exercise 135 on p.27, answers 133-144 on 394-397 have no draft counterpart	data/anchors.tsv (no-draft-item rows)	content of MPR exercises 132-144 needs a later free draft or the book
+conjecture	MPR answers on draft folios 41-42 both reach p.385 (answer 100 at +344, answer 104 at +343): a one-page reflow or local compression	data/anchors.tsv rows err4b.textxt:98, :99	a printed copy
+observation	pf5c sidecar answers 30, 69, 202, 238, 252 are on folios 125, 135, 175, 182, 184, not 'none found'	data/draft-sidecar-repairs.tsv	whoever next touches pf5c records

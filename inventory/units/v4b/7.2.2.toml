@@ -1,0 +1,61 @@
+id = "v4b:7.2.2"
+work = "v4b"
+section = "7.2.2"
+title = "Backtrack programming"
+parent = "v4b"
+pages = "30-64"  # 30-63 = pf5b folios 2-35 +28 (observed segment, 7 err4b anchors and the contents start); p.64 not established; contents span from research/errata/err4b-resolution/data/sections.tsv
+exercise_pages = "55-64"  # start provisional (first draft exercise carried by the segment offset)
+answer_pages = "398-415"  # 398-411 observed (err4b answers 10-69); 412-415 = pf5b answer folios 50-53 +362, provisional
+editions = ["Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"]
+incorporated_into = "unknown"
+aligned_from = "pf5b:7.2.2"  # the draft unit, page for page within each segment (research/inventory/v4b-printed-units/data/segments.tsv)
+fascicle_predecessor = "v4f5:7.2.2"  # the printed fascicle unit this hardcover section reprints with corrections (taocp.html; v4f5 _work record)
+subsections = [
+  { title = "Data structures", page = "32", level = 1, standing = "provisional", evidence = "draft pf5b subsection 'Data structures' folio 4; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "Walker’s method", page = "33", level = 1, standing = "provisional", evidence = "draft pf5b subsection 'Walker’s method' folio 5; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "Permutations and Langford pairs", page = "34", level = 1, standing = "provisional", evidence = "draft pf5b subsection 'Permutations and Langford pairs' folio 6; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "Word rectangles", page = "36", level = 1, standing = "provisional", evidence = "draft pf5b subsection 'Word rectangles' folio 8; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "Commafree codes", page = "37", level = 1, standing = "provisional", evidence = "draft pf5b subsection 'Commafree codes' folio 9; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "Dynamic ordering of choices", page = "38", level = 1, standing = "provisional", evidence = "draft pf5b subsection 'Dynamic ordering of choices' folio 10; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "Sequential allocation redux", page = "39", level = 1, standing = "provisional", evidence = "draft pf5b subsection 'Sequential allocation redux' folio 11; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "Lists for the commafree problem", page = "41", level = 1, standing = "provisional", evidence = "draft pf5b subsection 'Lists for the commafree problem' folio 13; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "A general mechanism for doing and undoing", page = "43", level = 1, standing = "provisional", evidence = "draft pf5b subsection 'A general mechanism for doing and undoing' folio 15; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "Backtracking through commafree codes", page = "44", level = 1, standing = "provisional", evidence = "draft pf5b subsection 'Backtracking through commafree codes' folio 16; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "Running time estimates", page = "46", level = 1, standing = "provisional", evidence = "draft pf5b subsection 'Running time estimates' folio 18; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "*Estimating the number of solutions", page = "49", level = 1, standing = "provisional", evidence = "draft pf5b subsection '*Estimating the number of solutions' folio 21; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "Factoring the problem", page = "52", level = 1, standing = "provisional", evidence = "draft pf5b subsection 'Factoring the problem' folio 24; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "Historical notes", page = "53", level = 1, standing = "provisional", evidence = "draft pf5b subsection 'Historical notes' folio 25; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { title = "Exercises", page = "55", level = 1, standing = "provisional", evidence = "draft pf5b subsection 'Exercises' folio 27; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+]
+algorithms = [
+  { id = "v4b:7.2.2:alg-B", label = "Algorithm B (Basic backtrack)", page = "30", steps = "B1, B2, B3, B4, B5", draft_item = "pf5b:7.2.2:alg-B", standing = "provisional", evidence = "draft pf5b:7.2.2:alg-B folio 2; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { id = "v4b:7.2.2:alg-B*", label = "Algorithm B*", page = "32", steps = "B1*, B2*, B3*, B4*, B5*", note = "untitled (stated within an exercise or answer)", draft_item = "pf5b:7.2.2:alg-B*", standing = "provisional", evidence = "draft pf5b:7.2.2:alg-B* folio 4; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { id = "v4b:7.2.2:alg-W", label = "Algorithm W (Walker’s backtrack)", page = "33", steps = "W1, W2, W3, W4", draft_item = "pf5b:7.2.2:alg-W", standing = "observed", evidence = "draft pf5b:7.2.2:alg-W folio 5; err4b names it on p.33 (err4b.textxt:17); research/inventory/v4b-printed-units/data/items.tsv" },
+  { id = "v4b:7.2.2:alg-L", label = "Algorithm L (Langford pairs)", page = "35", steps = "L1, L2, L3, L4, L5", draft_item = "pf5b:7.2.2:alg-L", standing = "provisional", evidence = "draft pf5b:7.2.2:alg-L folio 7; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { id = "v4b:7.2.2:alg-C", label = "Algorithm C (Four-letter commafree codes)", page = "45-46", steps = "C1, C2, C3, C4, C5, C6", draft_item = "pf5b:7.2.2:alg-C", standing = "provisional", evidence = "draft pf5b:7.2.2:alg-C folio 17-18; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { id = "v4b:7.2.2:alg-E", label = "Algorithm E (Estimated cost of backtrack)", page = "49", steps = "E1, E2, E3, E4, E5", draft_item = "pf5b:7.2.2:alg-E", standing = "observed", evidence = "draft pf5b:7.2.2:alg-E folio 21; err4b names it on p.49 (err4b.textxt:22, err4b.textxt:23); research/inventory/v4b-printed-units/data/items.tsv" },
+  { id = "v4b:7.2.2:alg-O", label = "Algorithm O", page = "403", region = "answers", steps = "O1, O2, O3, O4, O5", note = "untitled (stated within an exercise or answer)", draft_item = "pf5b:7.2.2:alg-O", standing = "provisional", evidence = "draft pf5b:7.2.2:alg-O folio 41; inside segment 7.2.2:answers:1 (offset +362, observed, 6 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { id = "v4b:7.2.2:alg-R", label = "Algorithm R", page = "414", region = "answers", steps = "R1, R2, R3, R4, R5, R6", note = "untitled (stated within an exercise or answer)", draft_item = "pf5b:7.2.2:alg-R", standing = "provisional", evidence = "draft pf5b:7.2.2:alg-R folio 52; between 7.2.2:answers:1 and section end; exact page unknown; research/inventory/v4b-printed-units/data/items.tsv" },
+]
+theorems = [
+  { id = "v4b:7.2.2:thm-E", label = "Theorem E", page = "48", draft_item = "pf5b:7.2.2:thm-E", standing = "provisional", evidence = "draft pf5b:7.2.2:thm-E folio 20; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { id = "v4b:7.2.2:cor-E", label = "Corollary E", page = "48", draft_item = "pf5b:7.2.2:cor-E", standing = "provisional", evidence = "draft pf5b:7.2.2:cor-E folio 20; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+]
+programs = []  # draft programs are recorded on pf5b:7.2.2
+figures = [
+  { id = "v4b:7.2.2:fig-68", page = "32", draft_item = "pf5b:7.2.2:fig-68", standing = "provisional", evidence = "draft pf5b:7.2.2:fig-68 folio 4; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { id = "v4b:7.2.2:fig-69", page = "47", draft_item = "pf5b:7.2.2:fig-69", standing = "provisional", evidence = "draft pf5b:7.2.2:fig-69 folio 19; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { id = "v4b:7.2.2:fig-70", page = "51", draft_item = "pf5b:7.2.2:fig-70", standing = "provisional", evidence = "draft pf5b:7.2.2:fig-70 folio 23; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+]
+tables = [
+  { id = "v4b:7.2.2:table-1", page = "42", draft_item = "pf5b:7.2.2:table-1", standing = "observed", evidence = "draft pf5b:7.2.2:table-1 folio 14; err4b names it on p.42 (err4b.textxt:20); research/inventory/v4b-printed-units/data/items.tsv" },
+  { id = "v4b:7.2.2:table-2", page = "43", draft_item = "pf5b:7.2.2:table-2", standing = "provisional", evidence = "draft pf5b:7.2.2:table-2 folio 15; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
+  { id = "v4b:7.2.2:table-666", page = "61", draft_item = "pf5b:7.2.2:table-666", standing = "provisional", evidence = "draft pf5b:7.2.2:table-666 folio 33; between 7.2.2:text:1 and section end; exact page unknown; research/inventory/v4b-printed-units/data/items.tsv" },
+]
+exercises = { count = "unknown", ranges = ["1-79"], sidecar = "inventory/units/v4b/7.2.2.exercises.tsv", note = "draft pf5b has 79; err4b names exercises/answers up to 69; every one with a draft counterpart lies on the page the draft numbering predicts (data/anchors.tsv), so the printed numbering agrees with the draft's over the named range; the printed total is not read" }  # range: draft numbering extended by err4b-named numbers; provisional
+defines = []  # concepts are recorded against the draft unit pf5b:7.2.2; not restated here
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4b.textxt", "sources/registry.tsv:fasc5b.ps.gz", "research/errata/err4b-resolution/data/sections.tsv", "research/inventory/v4b-printed-units/data/segments.tsv", "research/inventory/v4b-printed-units/data/items.tsv"]
+notes = """Printed 4B Backtrack programming, located through the pf5b draft by segment offsets measured on err4b anchors: 7.2.2:text:1 draft 2-31 -> 30-59 offset +28 (8 anchors, observed); 7.2.2:answers:1 draft 36-49 -> 398-411 offset +362 (6 anchors, observed). 20 err4b rows locate in this unit. Item pages are the draft's carried by the segment offset unless an err4b row names the item (observed); items outside every segment carry a bracketed range. The printed text was not read."""
