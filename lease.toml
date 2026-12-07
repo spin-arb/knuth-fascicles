@@ -11,4 +11,4 @@ question = "Which err4f0 locators (exercise, answer, step, equation, figure, tab
 draws_on = ["research/errata/err4f0@f900b2a8542205895be0fe69daab59fb037db7c2", "research/inventory/v4f0-published-unit-records@f900b2a8542205895be0fe69daab59fb037db7c2"]
 checkpoint = "claude/project-thread-pnb3fc"
 base = "f900b2a8542205895be0fe69daab59fb037db7c2"
-released = false
+released = true
