@@ -1,0 +1,13 @@
+id = "reproduce-and-verify--oeis-named-sequences-second-reader"
+holder = "claude-code"
+instance = "deaf2893ed19e57d"
+session = "9a958d6bc1c5"
+claimed_at = "2026-12-07T22:08:47+00:00"
+expires = "2026-12-08T06:08:47+00:00"
+owned_paths = ["research/verify/oeis-named-sequences-second-reader/"]
+mechanisms = ["verify:crosswalk:oeis-named-sequences"]
+programmes = ["reproduce-and-verify"]
+question = "Do the OEIS facets and the sequence/example-data verdicts written by classification-crosswalk--oeis-named-sequences (#87) for 35 concept records hold up when a different reader re-derives every verdict blind from the concept text and re-compares every facet against a freshly fetched OEIS entry?"
+checkpoint = "claude/project-thread-6q8hk2"
+base = "77ad5ddd3a1270be73c32f490fca9ca4193f4c72"
+released = false
