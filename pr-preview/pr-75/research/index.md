@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 54 investigations: their recorded findings (311), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 54 investigations: their recorded findings (313), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
 - **Investigations**: 54
-- **Recorded findings**: 311
-- **Tool files**: 143
+- **Recorded findings**: 313
+- **Tool files**: 144
 - **Cited by concept records**: 24
 
 ## errata-resolution
@@ -56,7 +56,7 @@ The canonical records cite the investigations that established them. Each invest
 | [pf1b-bdd](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/inventory/pf1b-bdd/) | 9 observation, 4 next, 1 obstruction | 5 | 27 |
 | [pf2-concept-links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/inventory/pf2-concept-links/) | – | – | – |
 | [pf4a-trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/inventory/pf4a-trees/) | 9 observation, 4 next, 2 gap | 6 | 21 |
-| [pf4b-history](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/inventory/pf4b-history/) | 5 observation, 1 method, 1 next | 3 | – |
+| [pf4b-history](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/inventory/pf4b-history/) | 7 observation, 1 method, 1 next | 4 | – |
 | [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/inventory/prefascicles-2a-2b/) | 4 observation, 1 operation, 1 conjecture | 3 | 22 |
 | [prefascicles-3a-3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/inventory/prefascicles-3a-3b/) | 3 observation, 1 counterexample, 1 operation | 3 | – |
 | [prefascicles-5-7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/inventory/prefascicles-5-7/) | 5 observation, 4 operation, 1 obstruction, 1 oracle, 1 unknown | 6 | – |

@@ -804,6 +804,7 @@ No section records yet. This page lists what is known about the work from the so
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
 | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/v4a/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
+| draft material in | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/lineage/v4f4/): 14 of 23 printed errata locators found exactly in the drafts | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/lineage/) for the whole series.
 
@@ -1746,6 +1747,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/p
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
 | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7.2.1.7` (no unit record yet); same section number recorded in [pf4b §7.2.1.7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/7.2.1.7/)) | (provisional) |
+| draft of material printed in | [v4f4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/v4f4/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/lineage/v4f4/): 14 of 23 printed errata locators found exactly in the drafts | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/lineage/) for the whole series.
 
@@ -1771,7 +1773,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-7
 ## Declared coverage
 
 - **Inventoried**: 100% of sections (1 of 1: 7.2.1.7 with 13 run-in subsections, no algorithm in the text and Algorithm N in answer 16, Figs. 44-47, Table 1, equations (1)-(35), 32 exercises in a sidecar; 38 cross-references; defines none, uses 10 recorded concepts); 130 of 130 locators re-read in independent -layout text
-- **Errata resolved**: unknown (errata are keyed to Volume 4 Fascicle 4 and Volume 4A; err4f4's 7.2.1.7 rows, mostly located by page zone, not yet aligned with this draft)
+- **Errata resolved**: aligned, not resolved against the draft: all 23 err4f4 rows located in v4f4:7.2.1.7 map onto this draft (research/inventory/pf4b-history/data/errata-align-4f4.tsv; printed Fascicle 4 pp.50-75 = pf4b + 48, pp.106-111 = pf4b + 78): 14 exact by named item, 8 exact by a reading on the mapped page, 1 page-only (added quotations); every checked pre-correction reading is in the draft (11 of 11) and every checked new reading absent (8 of 8); err4a not aligned
 - **State**: provisional record set (fascicle-inventory--pf4b-history)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/coverage/).
@@ -51091,7 +51093,7 @@ Knuth publishes dated corrections and amendments for every volume and fascicle. 
 
 - **Structured errata rows**: 2397
 - **Entries in the vendored TeX errata files**: 2167
-- **Located by investigations (draft alignment and page checks)**: 373 heads examined; provisional
+- **Located by investigations (draft alignment and page checks)**: 396 heads examined; provisional
 
 ## Volume 1: Volume 1: fundamental algorithms, 3rd ed.
 
@@ -51220,6 +51222,8 @@ Located by an investigation: [102 heads examined](https://spin-arb.github.io/knu
 | [err4f4.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/sources/#src-err4f4-textxt) | [Errata for Volume 4 Fascicle 4, TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4f4.textxt); vendored copy [`sources/knuth/errata/err4f4.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4f4.textxt) | 72 entries (35 bugs, 26 amendments, 11 improvements, 0 plans); dated 06.01.12–10.11.11 |
 
 72 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/errata/#v4f4).
+
+Located by an investigation: [23 heads examined](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/lineage/v4f4/) — 14 exact, 8 exact (page reading), 1 page-only.
 
 ## Volume 4, Fascicle 5: Volume 4 Fascicle 5: mathematical preliminaries redux; introduction to backtracking; dancing links
 
@@ -53762,15 +53766,15 @@ Each row locates one of Knuth's errata heads in a section and item, classifies i
 
 # Research
 
-> The inventory's 54 investigations: their recorded findings (311), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 54 investigations: their recorded findings (313), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
 - **Investigations**: 54
-- **Recorded findings**: 311
-- **Tool files**: 143
+- **Recorded findings**: 313
+- **Tool files**: 144
 - **Cited by concept records**: 24
 
 ## errata-resolution
@@ -53818,7 +53822,7 @@ The canonical records cite the investigations that established them. Each invest
 | [pf1b-bdd](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/inventory/pf1b-bdd/) | 9 observation, 4 next, 1 obstruction | 5 | 27 |
 | [pf2-concept-links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/inventory/pf2-concept-links/) | – | – | – |
 | [pf4a-trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/inventory/pf4a-trees/) | 9 observation, 4 next, 2 gap | 6 | 21 |
-| [pf4b-history](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/inventory/pf4b-history/) | 5 observation, 1 method, 1 next | 3 | – |
+| [pf4b-history](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/inventory/pf4b-history/) | 7 observation, 1 method, 1 next | 4 | – |
 | [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/inventory/prefascicles-2a-2b/) | 4 observation, 1 operation, 1 conjecture | 3 | 22 |
 | [prefascicles-3a-3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/inventory/prefascicles-3a-3b/) | 3 observation, 1 counterexample, 1 operation | 3 | – |
 | [prefascicles-5-7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/inventory/prefascicles-5-7/) | 5 observation, 4 operation, 1 obstruction, 1 oracle, 1 unknown | 6 | – |
@@ -55335,7 +55339,7 @@ Executable checks and constructions kept with the investigation; each runs from 
 
 # pf4b-history
 
-> Investigation research/inventory/pf4b-history/ of the knuth-fascicles inventory: 7 recorded findings, 3 tool files, and the records that cite it. Independent research, not a canonical record.
+> Investigation research/inventory/pf4b-history/ of the knuth-fascicles inventory: 9 recorded findings, 4 tool files, and the records that cite it. Independent research, not a canonical record.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/research/inventory/pf4b-history/
 
@@ -55346,7 +55350,7 @@ Investigation `research/inventory/pf4b-history/`.
 - **Record**: [`research/inventory/pf4b-history/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/inventory/pf4b-history/)
 - **Programme**: `fascicle-inventory`
 - **Log**: [`research/inventory/pf4b-history/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history/LOG.md)
-- **Data files**: 1
+- **Data files**: 2
 
 An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.
 
@@ -55366,13 +55370,16 @@ An investigation's own kinds: observation, operation (an executed check), counte
 | [4](#finding-4) | observation | Figures are numbered 44-47 with no Fig. 43 in this draft (pf4a ends at Fig. 42). | [`research/inventory/pf4b-history/data/structure.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history/data/structure.json) figures; [`inventory/units/pf4a/7.2.1.6.toml`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/pf4a/7.2.1.6.toml) — Assumes: the gap may be filled by a figure in another section's draft; not established |
 | [5](#finding-5) | method | When a dvips Type 3 PDF reports no font names, bold run-in heads can be detected by comparing each leading glyph's advance with the commonest advance of the same letter on the page (bold > 6% wider); 13 heads found, two plain-text look-alikes rejected and confirmed by page image. | [`research/inventory/pf4b-history/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history/LOG.md) Attempt 1 — Assumes: Computer Modern bold is wider than roman for every letter used |
 | [6](#finding-6) | observation | Preface p.iv asks who deserves credit for exercises 2, 8, 10, 17, 20, 26 and 27, and says answer 6 poses two historical problems Knuth could not resolve. | [`inventory/units/pf4b/7.2.1.7.exercises.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/pf4b/7.2.1.7.exercises.tsv) knuth_lists |
-| [7](#finding-7) | next | Align err4f4's 7.2.1.7 rows (located by page zone) with this draft's items and update the pf4b and v4f4 surface rows' errata columns. | [`research/errata/err4f4-resolution/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f4-resolution/README.md); [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv) rows v4f4, pf4b — Assumes: err4f4 entries keyed to Fascicle 4 pages can be matched to draft items by exercise, equation and figure numbers |
+| [7](#finding-7) | observation | All 23 err4f4 rows located in v4f4:7.2.1.7 map onto pf4b with two constant offsets, printed Fascicle 4 pp.50-75 = draft + 48 and pp.106-111 = draft + 78: 14 exact by named item, 8 exact by a replaced reading on the mapped page, 1 page-only. | [`research/inventory/pf4b-history/data/errata-align-4f4.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history/data/errata-align-4f4.tsv); tools/align_err4f4.py — Assumes: the err4f4 rows' item locators (provisional in inventory/errata) are as recorded |
+| [8](#finding-8) | observation | The draft carries the pre-correction reading of every checked erratum (11 of 11) and none of the new readings (8 of 8), including two errors later corrected in print: exercise 17 citing exercise 15's algorithm and answer 22 citing exercise 20(c). | [`research/inventory/pf4b-history/data/errata-align-4f4.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history/data/errata-align-4f4.tsv) columns before_in_draft, after_absent_from_draft — Assumes: keyword presence on a page stands for the reading, not a line-exact match |
+| [9](#finding-9) | next | With the offsets established, the v4f4:7.2.1.7 rows' page-zone locations in inventory/errata/err4f4.textxt/ can move from provisional towards observed by citing this alignment, and a printed v4f4:7.2.1.7 unit record can be given pages 48-75 and 106-111 by provenance (campaign lead 2). | [`research/inventory/pf4b-history/data/errata-align-4f4.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history/data/errata-align-4f4.tsv) — Assumes: the constant shift holds for lines not named by any erratum |
 
 ## Tools
 
 Executable checks and constructions kept with the investigation; each runs from the repository as its log describes.
 
 - [`tools/accuracy_check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history/tools/accuracy_check.py)
+- [`tools/align_err4f4.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history/tools/align_err4f4.py)
 - [`tools/build.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history/tools/build.py)
 - [`tools/structure.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history/tools/structure.py)
 
@@ -56051,6 +56058,7 @@ Knuth publishes Volume 4 in stages: drafts on his website (pre-fascicles), paper
 | [v4f4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/v4f4/) | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/v4a/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
 | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/v4f5/) | incorporated into | [v4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/v4b/) | coverage surface: “Volume 4B: combinatorial algorithms part 2 (incorporates fascicles 5-6)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
 | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/v4f6/) | incorporated into | [v4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/v4b/) | coverage surface: “Volume 4B: combinatorial algorithms part 2 (incorporates fascicles 5-6)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
+| [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | draft of material printed in | [v4f4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/v4f4/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/lineage/v4f4/): 14 of 23 printed errata locators in this draft's zone found exactly | (provisional) |
 | [pf2a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf2a/) | draft of material printed in | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/v4f2/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/lineage/v4f2/): 44 of 48 printed errata locators in this draft's zone found exactly | (provisional) |
 | [pf2b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf2b/) | draft of material printed in | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/v4f2/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/lineage/v4f2/): 49 of 54 printed errata locators in this draft's zone found exactly | (provisional) |
 | [pf3a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf3a/) | draft of material printed in | [v4f3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/v4f3/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/lineage/v4f3/): 23 of 29 printed errata locators in this draft's zone found exactly | (provisional) |
@@ -56176,6 +56184,46 @@ An inventory investigation's working table ([`research/errata/err4f1/data/errata
 | 116 240 ans 255 [('pf1b', 132, 108)] |  |  |  |  |
 | 117 241 ans 260 [('pf1b', 133, 108)] |  |  |  |  |
 | 118 241 ans 260 [('pf1b', 133, 108)] |  |  |  |  |
+
+
+---
+
+# Errata of Volume 4, Fascicle 4 located in its drafts
+
+> Each errata head of the printed Volume 4, Fascicle 4 (v4f4) matched against the freely available drafts: printed page, locator, draft, page offset and verdict, from an inventory investigation.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/lineage/v4f4/
+
+An inventory investigation's working table ([`research/inventory/pf4b-history/data/errata-align-4f4.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history/data/errata-align-4f4.tsv)), shown as evidence with provisional standing: it tests whether locators in Knuth's errata for the printed work fall at the same place in the draft. A verdict of `exact` is evidence that the draft's pagination agrees at that locator; it does not establish agreement elsewhere. Heads only: Knuth's corrections are in his errata file.
+
+- **Rows**: 23
+- **Verdicts**: 14 `exact`, 8 `exact (page reading)`, 1 `page-only`
+
+| id | printed_key | printed_page | locator | number | zone | draft | offset | draft_page | verdict | before_in_draft | after_absent_from_draft |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| `err4f4.textxt:28` | 4f4.50 line $-5$ (06.01.12) | 50 | page | line $-5$ | 7.2.1.7-text-and-exercises | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 48 | 2 | exact (page reading) | yes |  |
+| `err4f4.textxt:29` | 4f4.54 lines 21 and 23 (06.01.12) | 54 | eq | 10 | 7.2.1.7-text-and-exercises | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 48 | 6 | exact |  |  |
+| `err4f4.textxt:30` | 4f4.54 bottom line (06.01.12) | 54 | page | bottom line | 7.2.1.7-text-and-exercises | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 48 | 6 | exact (page reading) | yes |  |
+| `err4f4.textxt:31` | 4f4.55 last two lines of {\eq(11)} (10.10.16) | 55 | eq | 11 | 7.2.1.7-text-and-exercises | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 48 | 7 | exact |  |  |
+| `err4f4.textxt:32` | 4f4.57 {(and throughout this section!)} (08.11.12) | 57 | fig | 44 | 7.2.1.7-text-and-exercises | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 48 | 9 | exact |  |  |
+| `err4f4.textxt:33` | 4f4.61 line 7 (06.03.19) | 61 | page | line 7 | 7.2.1.7-text-and-exercises | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 48 | 13 | exact (page reading) | yes | yes |
+| `err4f4.textxt:34` | 4f4.67 line $-14$ or $-15$ (09.11.29) | 67 | page | line $-14$ or $-15$ | 7.2.1.7-text-and-exercises | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 48 | 19 | exact (page reading) | yes | yes |
+| `err4f4.textxt:35` | 4f4.67 line $-11$ (09.01.18) | 67 | page | line $-11$ | 7.2.1.7-text-and-exercises | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 48 | 19 | exact (page reading) | yes | yes |
+| `err4f4.textxt:36` | 4f4.70 line 13 (10.09.25) | 70 | page | line 13 | 7.2.1.7-text-and-exercises | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 48 | 22 | exact (page reading) | yes | yes |
+| `err4f4.textxt:37` | 4f4.70 lines 18--19 (10.07.18) | 70 | page | lines 18--19 | 7.2.1.7-text-and-exercises | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 48 | 22 | exact (page reading) | yes |  |
+| `err4f4.textxt:38` | 4f4.71 line $-6$ (08.03.24) | 71 | page | line $-6$ | 7.2.1.7-text-and-exercises | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 48 | 23 | exact (page reading) | yes | yes |
+| `err4f4.textxt:39` | 4f4.74 new wording for exercise 15 (06.03.19) | 74 | ex | 15 | 7.2.1.7-text-and-exercises | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 48 | 26 | exact |  |  |
+| `err4f4.textxt:40` | 4f4.74 in exercise 17 (06.01.12) | 74 | ex | 17 | 7.2.1.7-text-and-exercises | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 48 | 26 | exact | yes |  |
+| `err4f4.textxt:41` | 4f4.75 line 2 of exercise 28 (10.03.17) | 75 | ex | 28 | 7.2.1.7-text-and-exercises | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 48 | 27 | exact |  |  |
+| `err4f4.textxt:67` | 4f4.106 lines 1--4 of answer 4 (07.04.26) | 106 | ans | 4 | 7.2.1.7-answers | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 78 | 28 | exact |  |  |
+| `err4f4.textxt:68` | 4f4.106 line 4 of answer 6 (07.07.03) | 106 | ans | 6 | 7.2.1.7-answers | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 78 | 28 | exact | yes | yes |
+| `err4f4.textxt:69` | 4f4.107 line 2 of answer 8 (06.01.12) | 107 | ans | 8 | 7.2.1.7-answers | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 78 | 29 | exact |  |  |
+| `err4f4.textxt:70` | 4f4.107 replacement for the last line of answer 8 (06.01.12) | 107 | ans | 8 | 7.2.1.7-answers | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 78 | 29 | exact |  |  |
+| `err4f4.textxt:71` | 4f4.107 line 2 of answer 9 (10.10.16) | 107 | ans | 9 | 7.2.1.7-answers | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 78 | 29 | exact |  |  |
+| `err4f4.textxt:72` | 4f4.108 answer 12 (09.11.29) | 108 | ans | 12 | 7.2.1.7-answers | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 78 | 30 | exact |  | yes |
+| `err4f4.textxt:73` | 4f4.109 answer 22 (06.01.12) | 109 | ans | 22 | 7.2.1.7-answers | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 78 | 31 | exact | yes |  |
+| `err4f4.textxt:74` | 4f4.110 line $-3$ of answer 26 (06.12.27) | 110 | ans | 26 | 7.2.1.7-answers | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 78 | 32 | exact |  |  |
+| `err4f4.textxt:75` | 4f4.111 new quotations for bottom of page (10.11.11) | 111 | page | new quotations for bottom of page | 7.2.1.7-answers | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/works/pf4b/) | 78 | 33 | page-only |  | yes |
 
 
 ---

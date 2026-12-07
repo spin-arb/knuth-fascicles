@@ -8,7 +8,7 @@ Knuth publishes dated corrections and amendments for every volume and fascicle. 
 
 - **Structured errata rows**: 2397
 - **Entries in the vendored TeX errata files**: 2167
-- **Located by investigations (draft alignment and page checks)**: 373 heads examined; provisional
+- **Located by investigations (draft alignment and page checks)**: 396 heads examined; provisional
 
 ## Volume 1: Volume 1: fundamental algorithms, 3rd ed.
 
@@ -137,6 +137,8 @@ Located by an investigation: [102 heads examined](https://spin-arb.github.io/knu
 | [err4f4.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/sources/#src-err4f4-textxt) | [Errata for Volume 4 Fascicle 4, TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4f4.textxt); vendored copy [`sources/knuth/errata/err4f4.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4f4.textxt) | 72 entries (35 bugs, 26 amendments, 11 improvements, 0 plans); dated 06.01.12–10.11.11 |
 
 72 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/errata/#v4f4).
+
+Located by an investigation: [23 heads examined](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-75/lineage/v4f4/) — 14 exact, 8 exact (page reading), 1 page-only.
 
 ## Volume 4, Fascicle 5: Volume 4 Fascicle 5: mathematical preliminaries redux; introduction to backtracking; dancing links
 
