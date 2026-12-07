@@ -6776,6 +6776,14 @@
     "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R07",
+    "acm-ccs-2012:10010583.10010717.10010721.10010727",
+    "acm-ccs-2012:10003752.10003809.10011254.10011255"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:68W40"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -6783,8 +6791,8 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p28, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -6792,24 +6800,24 @@
      "kf:code": "68W40",
      "kf:label": "Analysis of algorithms",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p28, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010583.10010717.10010721.10010727",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p28, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10003809.10011254.10011255",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p28, match agreed"
     }
    ],
    "kf:statement": [
@@ -6965,6 +6973,11 @@
     "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R07",
+    "acm-ccs-2012:10010583.10010717.10010721.10010727",
+    "acm-ccs-2012:10003752.10003809.10011254.10011255"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -6972,24 +6985,24 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p31, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010583.10010717.10010721.10010727",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p31, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10003809.10011254.10011255",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p31, match agreed"
     }
    ],
    "kf:statement": [
@@ -7119,6 +7132,10 @@
     "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R07",
+    "acm-ccs-2012:10010583.10010717.10010721.10010727"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -7126,16 +7143,16 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p68, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010583.10010717.10010721.10010727",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p68, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -7344,6 +7361,11 @@
     "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R07",
+    "acm-ccs-2012:10010583.10010717.10010721.10010727",
+    "acm-ccs-2012:10003752.10003809.10011254.10011255"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -7351,24 +7373,24 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p33, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010583.10010717.10010721.10010727",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p33, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10003809.10011254.10011255",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p33, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -7540,6 +7562,13 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R07",
+    "acm-ccs-2012:10010583.10010717.10010721.10010727"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:68V15"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -7547,8 +7576,8 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p61, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -7556,16 +7585,16 @@
      "kf:code": "68V15",
      "kf:label": "Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p61, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010583.10010717.10010721.10010727",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p61, match agreed"
     }
    ],
    "kf:statement": [
@@ -7694,6 +7723,14 @@
     "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R07",
+    "acm-ccs-2012:10010583.10010717.10010721.10010727",
+    "acm-ccs-2012:10003752.10003809.10011254.10011255"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:68T20"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -7701,8 +7738,8 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p38, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -7710,24 +7747,24 @@
      "kf:code": "68T20",
      "kf:label": "Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p38, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010583.10010717.10010721.10010727",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p38, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10003809.10011254.10011255",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p38, match agreed"
     }
    ],
    "kf:statement": [
@@ -8025,6 +8062,12 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68R07",
+    "msc2020:68T20",
+    "acm-ccs-2012:10010583.10010717.10010721.10010727",
+    "acm-ccs-2012:10010147.10010178.10010205.10010206"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -8032,8 +8075,8 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p40, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -8041,24 +8084,24 @@
      "kf:code": "68T20",
      "kf:label": "Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p40, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010583.10010717.10010721.10010727",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p40, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010147.10010178.10010205.10010206",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p40, match agreed"
     }
    ],
    "kf:statement": [
@@ -8248,6 +8291,10 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68R07",
+    "acm-ccs-2012:10010147.10010178.10010205.10010206"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -8255,16 +8302,16 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p46, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010147.10010178.10010205.10010206",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p46, match agreed"
     }
    ],
    "kf:statement": [
@@ -10404,6 +10451,10 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68R07",
+    "msc2020:03B05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -10411,8 +10462,8 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p44, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -10420,8 +10471,8 @@
      "kf:code": "03B05",
      "kf:label": "Classical propositional logic",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p44, match agreed"
     }
    ],
    "kf:statement": [
@@ -15948,6 +15999,11 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68R07",
+    "msc2020:68V15",
+    "acm-ccs-2012:10010583.10010717.10010721.10010727"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -15955,8 +16011,8 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p63, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -15964,16 +16020,16 @@
      "kf:code": "68V15",
      "kf:label": "Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p63, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010583.10010717.10010721.10010727",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p63, match agreed"
     }
    ],
    "kf:statement": [
@@ -16084,6 +16140,10 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68R07",
+    "acm-ccs-2012:10010583.10010717.10010721.10010727"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -16091,16 +16151,16 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p71, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010583.10010717.10010721.10010727",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p71, match agreed"
     }
    ],
    "kf:statement": [
@@ -16613,23 +16673,26 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "acm-ccs-2012:10010583.10010717.10010721.10010727"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
-     "kf:match": "skos:relatedMatch",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading) corrected relatedMatch to broadMatch: CDCL is a family of SAT solvers (p.62), as DPLL is; dpll-procedure and Algorithm C carry broadMatch to 68R07 and this record's own CCS SAT facet is broadMatch, so relatedMatch understates it"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010583.10010717.10010721.10010727",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p62, match agreed"
     }
    ],
    "kf:statement": [
@@ -18777,6 +18840,14 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R07",
+    "acm-ccs-2012:10010583.10010717.10010721.10010727",
+    "acm-ccs-2012:10003752.10003809.10011254.10011255"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:68T20"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -18784,8 +18855,8 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p32, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -18793,24 +18864,24 @@
      "kf:code": "68T20",
      "kf:label": "Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p32, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010583.10010717.10010721.10010727",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p32, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10003809.10011254.10011255",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p32, match agreed"
     }
    ],
    "kf:statement": [
@@ -23044,6 +23115,10 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:03F20",
+    "acm-ccs-2012:10003752.10003777.10003785"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -23051,16 +23126,16 @@
      "kf:code": "03F20",
      "kf:label": "Complexity of proofs",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p58, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10003777.10003785",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p58, match agreed"
     }
    ],
    "kf:statement": [
@@ -23306,6 +23381,9 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68R07"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -23313,8 +23391,8 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p72, match agreed"
     }
    ],
    "kf:statement": [
@@ -23517,6 +23595,13 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68R07",
+    "acm-ccs-2012:10010147.10010178.10010205.10010206"
+   ],
+   "skos:broadMatch": [
+    "msc2020:68T20"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -23524,8 +23609,8 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p40, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -23533,16 +23618,16 @@
      "kf:code": "68T20",
      "kf:label": "Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p40, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010147.10010178.10010205.10010206",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p40, match agreed"
     }
    ],
    "kf:statement": [
@@ -30751,6 +30836,9 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68R07"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -30758,8 +30846,8 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p29, match agreed"
     }
    ],
    "kf:statement": [
@@ -31211,6 +31299,14 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68Q87",
+    "acm-ccs-2012:10003752.10010061"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:60C05",
+    "msc2020:68R07"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -31218,8 +31314,8 @@
      "kf:code": "68Q87",
      "kf:label": "Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p47, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -31227,8 +31323,8 @@
      "kf:code": "60C05",
      "kf:label": "Combinatorial probability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p47, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -31236,16 +31332,16 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p47, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10010061",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p47, match agreed"
     }
    ],
    "kf:statement": [
@@ -31996,6 +32092,13 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:03F20",
+    "acm-ccs-2012:10003752.10003777.10003785"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:68V15"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -32003,8 +32106,8 @@
      "kf:code": "03F20",
      "kf:label": "Complexity of proofs",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p54, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -32012,16 +32115,16 @@
      "kf:code": "68V15",
      "kf:label": "Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p54, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10003777.10003785",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p54, match agreed"
     }
    ],
    "kf:statement": [
@@ -32177,6 +32280,15 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:03B35",
+    "msc2020:03B05",
+    "acm-ccs-2012:10010147.10010148.10010149.10010159"
+   ],
+   "skos:broadMatch": [
+    "msc2020:68V15",
+    "acm-ccs-2012:10003752.10003790.10003794"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -32184,8 +32296,8 @@
      "kf:code": "03B35",
      "kf:label": "Mechanization of proofs and logical operations",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Mechanization of proofs and logical operations' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Mechanization of proofs and logical operations' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p54, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -32193,8 +32305,8 @@
      "kf:code": "68V15",
      "kf:label": "Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p54, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -32202,24 +32314,24 @@
      "kf:code": "03B05",
      "kf:label": "Classical propositional logic",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p54, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10003790.10003794",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Logic → Automated reasoning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Logic → Automated reasoning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p54, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010147.10010148.10010149.10010159",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Computing methodologies → Symbolic and algebraic manipulation → Symbolic and algebraic algorithms → Theorem proving algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Computing methodologies → Symbolic and algebraic manipulation → Symbolic and algebraic algorithms → Theorem proving algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p54, match agreed"
     }
    ],
    "kf:statement": [
@@ -32988,6 +33100,11 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:03F20",
+    "msc2020:68R07",
+    "acm-ccs-2012:10003752.10003777.10003785"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -32995,8 +33112,8 @@
      "kf:code": "03F20",
      "kf:label": "Complexity of proofs",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p71, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -33004,16 +33121,16 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p71, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10003777.10003785",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p71, match agreed"
     }
    ],
    "kf:statement": [
@@ -33144,6 +33261,8 @@
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
+    "msc2020:68R07",
+    "acm-ccs-2012:10010583.10010717.10010721.10010727",
     "oeis:A182105"
    ],
    "kf:mapping": [
@@ -33153,16 +33272,16 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p75, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010583.10010717.10010721.10010727",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p75, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -33263,15 +33382,21 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:60C05"
+   ],
+   "skos:broadMatch": [
+    "acm-ccs-2012:10003752.10010061"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68Q87",
      "kf:label": "Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)",
-     "kf:match": "skos:closeMatch",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:evidence": "code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading) corrected closeMatch to broadMatch: closeMatch claims near coextension, but 68Q87 is the whole of probability in computer science, of which phase transitions are one listed topic; the k-SAT threshold of pp.50-52 is a special case"
     },
     {
      "@type": "kf:Mapping",
@@ -33279,16 +33404,16 @@
      "kf:code": "60C05",
      "kf:label": "Combinatorial probability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p50, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10010061",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p50, match agreed"
     }
    ],
    "kf:statement": [
@@ -33414,15 +33539,22 @@
     "pf8a:7.2.2.4",
     "pf9b:7.2.2.8"
    ],
+   "skos:relatedMatch": [
+    "msc2020:03B05"
+   ],
+   "skos:broadMatch": [
+    "acm-ccs-2012:10010583.10010717.10010721.10010727",
+    "acm-ccs-2012:10003752.10003790.10003794"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
-     "kf:match": "skos:exactMatch",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading) corrected exactMatch to broadMatch: exactMatch breaks the MSC vocabulary rule (a concept is narrower than its subject class); 68R07 covers all computational aspects of satisfiability, wider than the decision problem of p.28"
     },
     {
      "@type": "kf:Mapping",
@@ -33430,24 +33562,24 @@
      "kf:code": "03B05",
      "kf:label": "Classical propositional logic",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p28, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010583.10010717.10010721.10010727",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p28, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10003790.10003794",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Logic → Automated reasoning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Logic → Automated reasoning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p28, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -40128,6 +40260,13 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:03F20",
+    "acm-ccs-2012:10003752.10003777.10003785"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C70"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -40135,8 +40274,8 @@
      "kf:code": "03F20",
      "kf:label": "Complexity of proofs",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p59, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -40144,16 +40283,16 @@
      "kf:code": "05C70",
      "kf:label": "Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p59, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10003777.10003785",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p59, match agreed"
     }
    ],
    "kf:statement": [
@@ -40254,6 +40393,13 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68Q87"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:60C05",
+    "msc2020:05C80"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -40261,8 +40407,8 @@
      "kf:code": "68Q87",
      "kf:label": "Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p52, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -40270,8 +40416,8 @@
      "kf:code": "60C05",
      "kf:label": "Combinatorial probability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p52, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -40279,8 +40425,8 @@
      "kf:code": "05C80",
      "kf:label": "Random graphs (graph-theoretic aspects)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Random graphs (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Random graphs (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p52, match agreed"
     }
    ],
    "kf:statement": [
@@ -40416,6 +40562,11 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68R07",
+    "msc2020:03F20",
+    "acm-ccs-2012:10003752.10003777.10003785"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -40423,8 +40574,8 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p70, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -40432,16 +40583,16 @@
      "kf:code": "03F20",
      "kf:label": "Complexity of proofs",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p70, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10003777.10003785",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p70, match agreed"
     }
    ],
    "kf:statement": [
@@ -40532,6 +40683,10 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:03F20",
+    "acm-ccs-2012:10003752.10003777.10003785"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -40539,16 +40694,16 @@
      "kf:code": "03F20",
      "kf:label": "Complexity of proofs",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p56, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10003777.10003785",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p56, match agreed"
     }
    ],
    "kf:statement": [
@@ -42095,6 +42250,10 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68R07",
+    "acm-ccs-2012:10010583.10010717.10010721.10010727"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42102,16 +42261,16 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p31, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010583.10010717.10010721.10010727",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p31, match agreed"
     }
    ],
    "kf:statement": [
@@ -42333,6 +42492,13 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68P05"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:68R07",
+    "acm-ccs-2012:10010583.10010717.10010721.10010727"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42340,8 +42506,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p31, match agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -42349,16 +42515,16 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p31, match agreed"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010583.10010717.10010721.10010727",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p31, match agreed"
     }
    ],
    "kf:statement": [
