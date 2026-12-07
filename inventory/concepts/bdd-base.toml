@@ -18,7 +18,7 @@ relations = [
   { rel = "requires", to = "memo-cache", standing = "observed", evidence = "pf1b p.24 (sources/registry.tsv:fasc1b.ps.gz)" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68P05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68P05", match = "broadMatch", standing = "observed", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed" },
   { scheme = "acm-ccs-2012", code = "10002950.10003648.10003649.10003653", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Probability and statistics → Probabilistic representations → Decision diagrams' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
 ]
 merged_into = ""

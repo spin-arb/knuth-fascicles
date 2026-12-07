@@ -17,8 +17,8 @@ relations = [
   { rel = "specialises", to = "bdd-semiring-evaluation", standing = "observed", evidence = "pf1b p.11 (sources/registry.tsv:fasc1b.ps.gz)" }
 ]
 facets = [
-  { scheme = "msc2020", code = "90C09", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
-  { scheme = "msc2020", code = "90C39", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Dynamic programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "90C09", match = "relatedMatch", standing = "observed", evidence = "code and label 'Boolean programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed" },
+  { scheme = "msc2020", code = "90C39", match = "relatedMatch", standing = "observed", evidence = "code and label 'Dynamic programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed" },
   { scheme = "acm-ccs-2012", code = "10003752.10003809.10011254.10011258", match = "relatedMatch", standing = "provisional", evidence = "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Dynamic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement" }
 ]
 merged_into = ""
