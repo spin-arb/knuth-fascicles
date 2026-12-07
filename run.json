@@ -5,11 +5,11 @@
   "custodian": "d2cae59c68f6f7d6",
   "custody_deadline": "2026-12-07T23:13:20Z",
   "mode": "swarm",
-  "reason": "pref swarm 8 (owner standing authorisation 21:08Z: launch within frontier/swarm.toml limits until 08:00Z 8 Dec, sized to the work); shared preference: the 7 December campaign leads still open. Projects host: one fresh-session scheduled task fired 8 times, then disabled (kept). requested 8, started 8, refused 0. native archives=0; verified terminal retirements=0; outstanding custody=8; custody deadline 23:14Z; no refill",
+  "reason": "21:40Z checkpoint: merged #85 (err4f0 aligned to pf0a-c), #87 (OEIS facets), #89 (Wikidata facets for 7.2.1), #90 (Volume 4A printed units); 11 incident review receipts published. Verified terminal retirements 4 (holds released on origin, depart 'work preserved'); 1 completed peer (#87) asked for its depart line. Herding: err4f0 alignment claimed three times within 24 s under different names; #86 and #91 now duplicate #85 (duplicate-work incident 2026-12-07T212801Z-f8a138, left for a non-author reviewer); OEIS rate limit tripped briefly. native archives=0; verified terminal retirements=4; outstanding custody=4; deadline 23:14Z; no refill",
   "requested": 8,
   "started": 8,
   "started_at": "2026-12-07T21:13:20Z",
   "state": "active",
   "unarchived": 8,
-  "updated_at": "2026-12-07T21:16:45Z"
+  "updated_at": "2026-12-07T21:39:46Z"
 }
