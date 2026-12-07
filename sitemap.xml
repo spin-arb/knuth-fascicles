@@ -268,6 +268,15 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2y/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3c/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3d/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3s/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4b/</loc>
       </url>
       <url>
@@ -493,6 +502,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/connected-component/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/constraint-satisfaction-problem/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-1c/</loc>
       </url>
       <url>
@@ -529,6 +541,21 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/cost-seven-s-box/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/csp-direct-encoding/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/csp-log-encoding/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/csp-order-encoding/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/csp-sat-translation/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/csp-support-encoding/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/cycle-cover/</loc>
       </url>
       <url>
@@ -547,6 +574,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/decorated-binary-tree/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/definition-7-2-2-3v/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/delta-swap/</loc>
       </url>
       <url>
@@ -557,6 +587,12 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/discrete-dissection/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/dom-wdeg-heuristic/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/domain-filtering/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/dpll-procedure/</loc>
@@ -608,6 +644,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/functional-decomposition/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/generalized-arc-consistency/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/gospers-hack/</loc>
@@ -719,6 +758,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/mcc-problem/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/mcc-sparse-set-method/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/median-algebra/</loc>
@@ -1249,6 +1291,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/xcc-problem/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/xcc-supports/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/zead/</loc>
       </url>
       <url>
@@ -1403,6 +1448,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-combinations-partitions/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-constraint-satisfaction/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-dancing-links/</loc>

@@ -37,7 +37,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/)
 - [Bell numbers](https://spin-arb.github.io/knuth-fascicles/concepts/bell-number/)
 - [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/)
-- `constraint-satisfaction-problem` (no concept record yet)
+- [Constraint satisfaction problem (CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/constraint-satisfaction-problem/)
 - [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/)
 - [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/)
 - [Dynamic ordering of choices (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/)

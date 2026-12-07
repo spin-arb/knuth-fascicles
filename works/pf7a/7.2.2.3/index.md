@@ -148,6 +148,12 @@ Same section number in other works: v4f7 [§7.2.2.3 Constraint satisfaction](htt
 
 Every exercise is listed with its page, rating and answer page on [the exercises page](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/exercises/).
 
+## Concepts
+
+- **Concept records locating it here**: [Algorithm C (Exact covering with colors, dancing cells)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3c/), [Algorithm D (Domain filtering)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3d/), [Algorithm S (XCC with supports)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3s/), [Constraint satisfaction problem (CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/constraint-satisfaction-problem/), [Direct encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-direct-encoding/), [Log encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-log-encoding/), [Order encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-order-encoding/), [Translating CSP to SAT (domain encodings)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-sat-translation/), [Support encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-support-encoding/), [Dancing cells](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-cells/), [Definition V (viable and weakly viable bindings; forward and domain consistency)](https://spin-arb.github.io/knuth-fascicles/concepts/definition-7-2-2-3v/), [WTD (weighted) variable ordering, dom/wdeg](https://spin-arb.github.io/knuth-fascicles/concepts/dom-wdeg-heuristic/), [Domain filtering (constraint propagation)](https://spin-arb.github.io/knuth-fascicles/concepts/domain-filtering/), [Dynamic ordering of choices (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/), [Domain consistency (DC)](https://spin-arb.github.io/knuth-fascicles/concepts/generalized-arc-consistency/), [Sparse-set MCC solving (Algorithm F)](https://spin-arb.github.io/knuth-fascicles/concepts/mcc-sparse-set-method/), [Sparse-set data structures](https://spin-arb.github.io/knuth-fascicles/concepts/sparse-set/), [Support matrix and trigger stacks for XCC](https://spin-arb.github.io/knuth-fascicles/concepts/xcc-supports/)
+
+Basis of the list: existing concept records named by Knuth's identifier of an algorithm printed here
+
 ## Knuth's cross-references
 
 | Reference as printed | Inventoried candidates (by edition) |

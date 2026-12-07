@@ -12,7 +12,7 @@ Letting each node of a backtrack search decide which variable to branch on next 
 
 - **Record**: `dynamic-variable-ordering` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/dynamic-variable-ordering.toml))
 - **Type**: technique
-- **Aliases**: dynamic ordering, search rearrangement, minimum remaining values, MRV, fewest remaining choices
+- **Aliases**: dynamic ordering, search rearrangement, minimum remaining values, MRV, fewest remaining choices, variable ordering heuristics, FRB, failure rate based heuristic
 
 ## Content
 
@@ -33,6 +33,19 @@ Statements in the inventory's own words and notation, each located on a page of 
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.11
 - **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/), p. 30 (draft pagination); observed): Refinement in Algorithm 7.2.2C: among classes tied at more than one remaining candidate, prefer the candidate that would eliminate the most others through the poison list ('max kill'); experiments show it slightly beats choosing by remaining count alone.
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 44 p.30; answer p.42
+- **method** ([pf7a](https://spin-arb.github.io/knuth-fascicles/works/pf7a/) [§7.2.2.3](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/), p. 66 (draft pagination); observed): Without MRV, binary branching suits better: after exploring item i covered by option o, the heuristic may next branch on a different item (exercise 320).
+  Evidence: [fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz) p.66
+- **method** ([pf7a](https://spin-arb.github.io/knuth-fascicles/works/pf7a/) [§7.2.2.3](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/), p. 68 (draft pagination); observed): FRB (failure rate based; H. Li, M. Yin and Z. Li, LIPIcs 210, 2021): each primary item keeps FR(i) (initially 0.5) and TRY(i) (initially 1); after trying to cover i, TRY increases and FR moves to FR/TRY on success or FR + (1 - FR)/TRY on failure, failure meaning another item lost its last option (eq. (123)); branch on minimum SIZE(i)/FR(i) (eq. (124)). It is dual to WTD, crediting the item tried rather than the item wiped out; after m tries FR is an odd multiple of 1/(2m+2), exact in floating point.
+  Evidence: [fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz) p.68
+
+### Cost and measurements
+
+- **data** ([pf7a](https://spin-arb.github.io/knuth-fascicles/works/pf7a/) [§7.2.2.3](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/), p. 66 (draft pagination); observed): MRV's own cost is small: at most 8% of the running time in table (120) except Problem R; in Problem L about 33 G of 814.7 G is spent in step C2, and in C, O, U and W it is negligible, which invites spending more effort on the choice.
+  Evidence: [fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz) p.66
+- **data** ([pf7a](https://spin-arb.github.io/knuth-fascicles/works/pf7a/) [§7.2.2.3](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/), p. 69 (draft pagination); observed): On fourteen benchmarks (table (125)) MRV (Algorithm C+) won 8, WTD 3 and FRB 3: e.g. Problem Y MRV 23.6 G, WTD 6.6 G, FRB 2.6 G; Problem J (24 independent copies of a small option set on which MRV has 'bad focus') MRV 50.3 G against 0.8 M for WTD and 1.9 M for FRB. FRB takes 11.0 G on queens-and-knights against 7.9 G for MRV.
+  Evidence: [fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz) p.69
+- **data** ([pf7a](https://spin-arb.github.io/knuth-fascicles/works/pf7a/) [§7.2.2.3](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/), p. 76 (draft pagination); observed): On Problem P (prime queen attacking, 10 x 10) FRB with FC unexpectedly came second only to DC methods.
+  Evidence: [fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz) p.76
 
 ### Limitations
 
@@ -49,15 +62,19 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |
+| occurs | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) |
 | uses (unit record) | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
 
 ## Neighbourhood
 
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
+| → applied-to | [Constraint satisfaction problem (CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/constraint-satisfaction-problem/) | (observed) | pf7a pp.65-69 ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |
+| → applied-to | [Exact covering with colors (XCC)](https://spin-arb.github.io/knuth-fascicles/concepts/xcc-problem/) | (observed) | pf7a pp.65-69 ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |
 | → requires | [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/) | (observed) | pf5b:7.2.2 pp.10-11 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 | → applied-to | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | (observed) | pf5b:7.2.2 pp.10-11 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 | ← implemented by | [Algorithm 7.2.2C (Four-letter commafree codes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2c/) | (observed) | pf5b:7.2.2 p.18 step C2 and exercise 44 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
+| ← specialised by | [WTD (weighted) variable ordering, dom/wdeg](https://spin-arb.github.io/knuth-fascicles/concepts/dom-wdeg-heuristic/) | (observed) | pf7a p.67 ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |
 | ← specialised by | [MRV heuristic (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/concepts/mrv-heuristic/) | (provisional) | pf5c:7.2.2.1 exercise 9 (p.61) ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)) names MRV; pf5b:7.2.2 subsection 'Dynamic ordering of choices' p.10 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)); the link is our reading, target owned by fascicle-inventory--concepts-backtracking |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
@@ -73,16 +90,11 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f7.textxt:43`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-43) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 68, at the left of {\eq(123)} | notation | Changes the equality sign at the left of (123) to an assignment arrow for the quantity FR(i). | (observed) |
 | [`err4f7.textxt:271`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-271) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 230, lines $-3$ and $-2$ of answer 331 | algorithm | Rewrites the end of answer 331 with explicit updates of TRY(i) and the failure rate FR(i) in steps C7+ and later, replacing a reference to step C8+. | (observed) |
 
-## Research
-
-Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
-
-| Investigation | Record | Findings | Tools |
-|---|---|---|---|
-| [concepts-backtracking](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-backtracking/) | `research/inventory/concepts-backtracking/` | 2 observation, 1 operation, 1 obstruction, 1 conjecture | – |
-
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68T20`](https://zbmath.org/classification/?q=cc%3A68T20) Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.) | broader external class | (observed) | MSC2020 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)'; code and label verified in [`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv) (msc2020); match strength is our judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68T20`](https://zbmath.org/classification/?q=cc%3A68T20) Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.) | broader external class | (provisional) | code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement |
+| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/) | `10010147.10010178.10010205.10010206` | broader external class | (provisional) | concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
