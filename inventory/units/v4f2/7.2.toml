@@ -1,0 +1,21 @@
+id = "v4f2:7.2"
+work = "v4f2"
+section = "7.2"
+title = "Generating all possibilities"
+parent = "v4f2:7"
+pages = "1"
+editions = ["v4f2 printed fascicle 2005 (err4f2 page keys; errata to 2010)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f2.textxt", "sources/registry.tsv:fasc2a.ps.gz"]
+notes = """pf2a:7.2 heads draft folio 1; offset 0 observed for the 7.2.1.1 zone; no erratum names this unit. 0 err4f2 rows locate here. Unit exists so errata rows can locate in it."""

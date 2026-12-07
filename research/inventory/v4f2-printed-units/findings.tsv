@@ -1,0 +1,5 @@
+kind	statement	evidence	next
+observation	Printed v4f2 tiles as page 0 (Chapter 7 note), 7.2.1.1 1-38/39, 7.2.1.2 39-75, answers 76-100 and 101-121, index 122-; all four offsets observed	data/page-zones.tsv; data/errata-anchors.tsv	a printed copy for the p.39 boundary
+observation	All 127 comparable err4f2 item anchors agree with the draft numbering (114 exact, 13 within span); the earlier off-by-one/two verdicts in prefascicles-2a-2b were algorithm step spans and G2.1, now resolved	data/errata-anchors.tsv; research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv	none
+observation	pf2a records no Table 1, but the rendered draft names Table 1 on folio 23, where err4f2.textxt:27 puts it in print	sources/cache/fasc2a.txt; fasc2a.ps.gz	add table-1 to pf2a:7.2.1.1 under fascicle-inventory
+conjecture	Printed p.39 holds both the end of 7.2.1.1 (draft folio 39 has only ten lines) and the opening of 7.2.1.2	err4f2.textxt:44, :45; sources/cache/fasc2a.txt folio 39	a printed copy

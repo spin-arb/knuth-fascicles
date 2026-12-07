@@ -1,0 +1,21 @@
+id = "v4f2:7"
+work = "v4f2"
+section = "7"
+title = "Chapter 7 opening page (page 0)"
+parent = "v4f2"
+pages = "0"
+editions = ["v4f2 printed fascicle 2005 (err4f2 page keys; errata to 2010)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f2.textxt"]
+notes = """err4f2.textxt:9 keys lines 3-4 of page 0 and replaces them with a note on where the chapter's opening sections are published. 1 err4f2 rows locate here. Unit exists so errata rows can locate in it."""
