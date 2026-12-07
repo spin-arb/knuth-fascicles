@@ -5,11 +5,11 @@
   "custodian": "a0f5938dc78a1fc3",
   "custody_deadline": "2026-12-07T10:56:44Z",
   "mode": "swarm",
-  "reason": "started",
+  "reason": "pref swarm 6 (owner bound 6 < target 8); shared preference: the 7 December campaign leads (docs/campaigns/2026-12-07.md); peers told 'take one with preference for the 7 December campaign leads (docs/campaigns/2026-12-07.md)'; launching",
   "requested": 6,
   "started": null,
   "started_at": "2026-12-07T08:56:44Z",
   "state": "launching",
   "unarchived": null,
-  "updated_at": "2026-12-07T08:56:44Z"
+  "updated_at": "2026-12-07T08:56:49Z"
 }
