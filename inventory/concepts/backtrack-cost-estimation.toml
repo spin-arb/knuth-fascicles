@@ -35,6 +35,7 @@ facets = [
   { scheme = "msc2020", code = "68W20", match = "broadMatch", standing = "observed", evidence = "MSC2020 'Randomized algorithms'; code and label verified in authorities.tsv (msc2020); match strength is our judgement" },
   { scheme = "msc2020", code = "68W40", match = "relatedMatch", standing = "observed", evidence = "MSC2020 'Analysis of algorithms'; code and label verified in authorities.tsv (msc2020); match strength is our judgement" },
   { scheme = "wikidata", code = "Q1539564", match = "broadMatch", standing = "provisional", evidence = "Wikidata search API 2026-12-04: 'importance sampling' (research/inventory/concepts-backtracking/authorities.tsv); entity not pinned" },
+  { scheme = "oeis", code = "A002449", match = "relatedMatch", standing = "observed", evidence = "entry name 'Number of different types of binary trees of height n.'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/s-cayley.json (oeis.org JSON, sha256 346b439a48b3…, 2026-12-07): entry names binary trees of height n and cites Cayley 1857 (reference added by Knuth); the record calls the run Cayley's sequence P_n and quotes no index, so offset not compared; match strength is a classification judgement" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: importance-sampling

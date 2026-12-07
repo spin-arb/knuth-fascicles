@@ -1,0 +1,8 @@
+concept	code	match	file	quoted	first_index	entry_offset	why
+krom-function	A109457	closeMatch	s-krom.json	2,4,16,166,4170,224716,24445368	0	0	entry counts Krom functions on n variables, n = 0..6 as in the record (pf0b p.33 Table 3); entry cites TAOCP 7.1.1; concept is the function class, entry its count
+krom-function	A109458	relatedMatch	s-krom-perm.json	2,4,12,48,308,3028,49490	0	0	entry counts Krom functions up to permutation of variables (pf0b p.33 Table 4)
+tamari-lattice	A027686	relatedMatch	s-tamari-chains.json	1,1,2,9,98,2981,340549	-	0	entry comment: number of maximal chains in the Tamari lattice T_n; entry cites 7.2.1.6 answer to exercise 34; the record quotes no index, so offset not compared
+backtracking	A272435	relatedMatch	s-polyomino-grid.json	1,4,22,113,571,2816,13616,64678,302574	1	1	entry counts n-ominoes in the n x n grid (rookwise connected n-cell sets), n = 1..9 as in the record (pf5b p.34)
+backtrack-cost-estimation	A002449	relatedMatch	s-cayley.json	1,2,6,26,166,1626	-	0	entry names binary trees of height n and cites Cayley 1857 (reference added by Knuth); the record calls the run Cayley's sequence P_n and quotes no index, so offset not compared
+sat-restarts	A182105	relatedMatch	id-A182105.json	1,1,2,1,1,2,4,1	1	1	entry is the reluctant doubling (Luby) sequence: its references cite pre-fascicle 6A Section 7.2.2.2 eq. (97) and Fascicle 6 eq. (130), and its links Luby, Sinclair and Zuckerman 1993
+binary-decision-diagram	A007341	relatedMatch	id-A007341.json	126231322912498539682594816	8	1	the record names OEIS A007341 for the number of spanning trees of the 8x8 grid (pf1b p.10); a(8) in the entry equals the quoted coefficient

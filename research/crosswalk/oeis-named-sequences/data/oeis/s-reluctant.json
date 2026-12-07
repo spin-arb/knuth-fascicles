@@ -1,0 +1,711 @@
+[
+	{
+		"number": 46951,
+		"data": "1,1,1,2,1,1,1,2,2,1,1,2,1,1,1,3,1,2,1,2,1,1,1,2,2,1,2,2,1,1,1,3,1,1,1,4,1,1,1,2,1,1,1,2,2,1,1,3,2,2,1,2,1,2,1,2,1,1,1,2,1,1,2,4,1,1,1,2,1,1,1,4,1,1,2,2,1,1,1,3,3,1,1,2,1,1,1,2,1,2,1,2,1,1,1,3,1,2,2,4,1,1,1,2,1,1,1,4,1,1,1,3,1,1,1,2,2,1,1,2,2,1,1,2,2",
+		"name": "a(n) is the number of squares dividing n.",
+		"comment": [
+			"Rediscovered by the HR automatic theory formation program.",
+			"a(n) depends only on prime signature of n (cf. A025487, A046523). So a(24) = a(375) since 24 = 2^3*3 and 375 = 3*5^3 both have prime signature (3, 1).",
+			"First differences of A013936. Average value tends towards Pi^2/6 = 1.644934... (A013661, A013679). - _Henry Bottomley_, Aug 16 2001",
+			"We have a(n) = A159631(n) for all n \u003c 125, but a(125) = 2 \u003c 3 = A159631(125). - _Steven Finch_, Apr 22 2009",
+			"Number of 2-generated Abelian groups of order n, if n \u003e 1. - _Álvar Ibeas_, Dec 22 2014 [In other words, number of order-n abelian groups with rank \u003c= 2. Proof: let b(n) be such number. A finite abelian group is the inner direct product of all Sylow-p subgroups, so {b(n)} is multiplicative. Obviously b(p^e) = floor(e/2)+1 (corresponding to the groups C_(p^r) X C_(p^(e-r)) for 0 \u003c= r \u003c= floor(e/2)), hence b(n) = a(n) for all n. - _Jianing Song_, Nov 05 2022]",
+			"Number of ways of writing n = r*s such that r|s. - _Eric M. Schmidt_, Jan 08 2015",
+			"The number of divisors of the square root of the largest square dividing n. - _Amiram Eldar_, Jul 07 2020",
+			"The number of unordered factorizations of n into cubefree powers of primes (1, primes and squares of primes, A166684). - _Amiram Eldar_, Jun 12 2025"
+		],
+		"link": [
+			"Reinhard Zumkeller, \u003ca href=\"/A046951/b046951.txt\"\u003eTable of n, a(n) for n = 1..10000\u003c/a\u003e",
+			"Antonio Amariti, Claudius Klare, Domenico Orlando and Susanne Reffert, \u003ca href=\"https://doi.org/10.1016/j.nuclphysb.2015.10.011\"\u003eThe M-theory origin of global properties of gauge theories\u003c/a\u003e, Nuclear Physics B, Vol. 901 (2015), pp. 318-337, \u003ca href=\"https://arxiv.org/abs/1507.04743\"\u003earXiv preprint\u003c/a\u003e, arXiv:1507.04743 [hep-th], 2015 (see (A.13)).",
+			"Simon Colton, \u003ca href=\"http://www.cs.uwaterloo.ca/journals/JIS/colton/joisol.html\"\u003eRefactorable Numbers - A Machine Invention\u003c/a\u003e, J. Integer Sequences, Vol. 2 (1999), Article 99.1.2.",
+			"Simon Colton, \u003ca href=\"https://web.archive.org/web/20070831060523/http://www.dai.ed.ac.uk/homes/simonco/research/hr\"\u003eHR - Automatic Theory Formation in Pure Mathematics\u003c/a\u003e. [Wayback Machine link]",
+			"Ian G. Connell, \u003ca href=\"https://doi.org/10.4153/CMB-1964-002-1\"\u003eA number theory problem concerning finite groups and rings\u003c/a\u003e, Canad. Math. Bull, 7 (1964), 23-34. See delta(n).",
+			"Andrew V. Lelechenko, \u003ca href=\"https://arxiv.org/abs/1407.1222\"\u003eAverage number of squares dividing mn\u003c/a\u003e, arXiv preprint arXiv:1407.1222 [math.NT], 2014.",
+			"Werner Georg Nowak and László Tóth, \u003ca href=\"https://doi.org/10.1142/S179304211350098X\"\u003eOn the average number of subgroups of the group Z_m X Z_n\u003c/a\u003e, International Journal of Number Theory, Vol. 10, No. 2 (2014), pp. 363-374, \u003ca href=\"https://arxiv.org/abs/1307.1414\"\u003earXiv preprint\u003c/a\u003e, arXiv:1307.1414 [math.NT], 2013.",
+			"N. J. A. Sloane, \u003ca href=\"/transforms.txt\"\u003eTransforms\u003c/a\u003e.",
+			"\u003ca href=\"/index/Eu#epf\"\u003eIndex entries for sequences computed from exponents in factorization of n\u003c/a\u003e."
+		],
+		"formula": [
+			"a(p^k) = A008619(k) = [k/2] + 1. a(A002110(n)) = 1 for all n. (This is true for any squarefree number, A005117). - Original notes clarified by _Antti Karttunen_, Nov 14 2016",
+			"a(n) = |{(i, j) : i*j = n AND i|j}| = |{(i, j) : i*j^2 = n}|. Also tau(A000188(n)), where tau = A000005.",
+			"Multiplicative with p^e --\u003e floor(e/2) + 1, p prime. - _Reinhard Zumkeller_, May 20 2007",
+			"a(A130279(n)) = n and a(m) \u003c\u003e n for m \u003c A130279(n); A008966(n)=0^(a(n) - 1). - _Reinhard Zumkeller_, May 20 2007",
+			"Inverse Moebius transform of characteristic function of squares (A010052). Dirichlet g.f.: zeta(s)*zeta(2s).",
+			"G.f.: Sum_{k \u003e 0} x^(k^2)/(1 - x^(k^2)). - _Vladeta Jovovic_, Dec 13 2002",
+			"a(n) = Sum_{k=1..A000005(n)} A010052(A027750(n,k)). - _Reinhard Zumkeller_, Dec 16 2013",
+			"a(n) = Sum_{k = 1..n} ( floor(n/k^2) - floor((n-1)/k^2) ). - _Peter Bala_, Feb 17 2014",
+			"From _Antti Karttunen_, Nov 14 2016: (Start)",
+			"a(1) = 1; for n \u003e 1, a(n) = A008619(A007814(n)) * a(A064989(n)).",
+			"a(n) = A278161(A156552(n)). (End)",
+			"G.f.: Sum_{k\u003e0}(theta(q^k)-1)/2, where theta(q)=1+2q+2q^4+2q^9+2q^16+... - _Mamuka Jibladze_, Dec 04 2016",
+			"From  _Antti Karttunen_, Nov 12 2017: (Start)",
+			"a(n) = A000005(n) - A056595(n).",
+			"a(n) = 1 + A071325(n).",
+			"a(n) = 1 + A001222(A293515(n)). (End)",
+			"L.g.f.: -log(Product_{k\u003e=1} (1 - x^(k^2))^(1/k^2)) = Sum_{n\u003e=1} a(n)*x^n/n. - _Ilya Gutkovskiy_, Jul 30 2018",
+			"a(n) = Sum_{d|n} A000005(d) * A008836(n/d). - _Torlach Rush_, Jan 21 2020",
+			"a(n) = A000005(sqrt(A008833(n))). - _Amiram Eldar_, Jul 07 2020",
+			"a(n) = Sum_{d divides n} mu(core(d)^2), where core(n) = A007913(n). - _Peter Bala_, Jan 24 2024",
+			"a(n) = Sum_{d|n} A124315(d) * mu(n/d) (Moebius transform of A124315). - _Amiram Eldar_, Dec 20 2025"
+		],
+		"example": [
+			"a(16) = 3 because the squares 1, 4, and 16 divide 16.",
+			"G.f. = x + x^2 + x^3 + 2*x^4 + x^5 + x^6 + x^7 + 2*x^8 + 2*x^9 + x^10 + ..."
+		],
+		"maple": [
+			"A046951 := proc(n)",
+			"    local a,s;",
+			"    a := 1 ;",
+			"    for p in ifactors(n)[2] do",
+			"        a := a*(1+floor(op(2,p)/2)) ;",
+			"    end do:",
+			"    a ;",
+			"end proc: # _R. J. Mathar_, Sep 17 2012",
+			"# Alternative:",
+			"isbidivisible := (n, d) -\u003e igcd(n, d) = d and igcd(n/d, d) = d:",
+			"a := n -\u003e nops(select(k -\u003e isbidivisible(n, k), [seq(1..n)])): # _Peter Luschny_, Jun 13 2025"
+		],
+		"mathematica": [
+			"a[n_] := Length[ Select[ Divisors[n], IntegerQ[Sqrt[#]]\u0026 ] ]; Table[a[n], {n, 1, 105}] (* _Jean-François Alcover_, Jun 26 2012 *)",
+			"Table[Length[Intersection[Divisors[n], Range[10]^2]], {n, 100}] (* _Alonso del Arte_, Dec 10 2012 *)",
+			"a[ n_] := If[ n \u003c 1, 0, Sum[ Mod[ DivisorSigma[ 0, d], 2], {d, Divisors @ n}]]; (* _Michael Somos_, Jun 13 2014 *)",
+			"a[ n_] := If[ n \u003c 2, Boole[ n == 1], Times @@ (Quotient[ #[[2]], 2] + 1 \u0026 /@ FactorInteger @ n)]; (* _Michael Somos_, Jun 13 2014 *)",
+			"a[ n_] := If[ n \u003c 0, 0, SeriesCoefficient[ Sum[ x^k^2 / (1 - x^k^2), {k, Sqrt @ n}], {x, 0, n}]]; (* _Michael Somos_, Jun 13 2014 *)",
+			"f[p_, e_] := 1 + Floor[e/2]; a[1] = 1; a[n_] := Times @@ (f @@@ FactorInteger[n]); Array[a, 100] (* _Amiram Eldar_, Sep 15 2020 *)"
+		],
+		"program": [
+			"(PARI) a(n)=my(f=factor(n));for(i=1,#f[,1],f[i,2]\\=2);numdiv(factorback(f)) \\\\ _Charles R Greathouse IV_, Dec 11 2012",
+			"(PARI) a(n) = direuler(p=2, n, 1/((1-X^2)*(1-X)))[n]; \\\\ _Michel Marcus_, Mar 08 2015",
+			"(PARI) a(n)=factorback(apply(e-\u003ee\\2+1, factor(n)[,2])) \\\\ _Charles R Greathouse IV_, Sep 17 2015",
+			"(Haskell)",
+			"a046951 = sum . map a010052 . a027750_row",
+			"-- _Reinhard Zumkeller_, Dec 16 2013",
+			"(Scheme)",
+			"(definec (A046951 n) (if (= 1 n) 1 (* (A008619 (A007814 n)) (A046951 (A064989 n)))))",
+			"(define (A008619 n) (+ 1 (/ (- n (modulo n 2)) 2)))",
+			";; _Antti Karttunen_, Nov 14 2016",
+			"(Magma) [#[d: d in Divisors(n)|IsSquare(d)]:n in [1..120]]; // _Marius A. Burtea_, Jan 21 2020",
+			"(Python)",
+			"from math import prod",
+			"from sympy import factorint",
+			"def A046951(n): return prod((e\u003e\u003e1)+1 for e in factorint(n).values()) # _Chai Wah Wu_, Aug 04 2024",
+			"(Python)",
+			"def is_bidivisible(n, d) -\u003e bool: return gcd(n, d) == d and gcd(n//d, d) == d",
+			"def aList(n) -\u003e list[int]: return [k for k in range(1, n+1) if is_bidivisible(n, k)]",
+			"print([len(aList(n)) for n in range(1, 126)])  # _Peter Luschny_, Jun 13 2025"
+		],
+		"xref": [
+			"Cf. A000005, A000188, A004101, A005117 (positions of 1's), A008619, A008833, A013936 (partial sums), A038538, A046952, A052304, A056595, A159631, A007814, A010052, A027750, A239930, A007862, A046523, A064989, A065704, A124315, A130279, A156552, A166684, A278161, A307445 (Dirichlet inverse).",
+			"One more than A071325.",
+			"Differs from A096309 for the first time at n=32, where a(32) = 3, while A096309(32) = 2 (and also A185102(32) = 2).",
+			"Sum of the k-th powers of the square divisors of n for k=0..10: this sequence (k=0), A035316 (k=1), A351307 (k=2), A351308 (k=3), A351309 (k=4), A351310 (k=5), A351311 (k=6), A351313 (k=7), A351314 (k=8), A351315 (k=9), A351315 (k=10).",
+			"Sequences of the form n^k * Sum_{d^2|n} 1/d^k for k = 0..10: this sequence (k=0), A340774 (k=1), A351600 (k=2), A351601 (k=3), A351602 (k=4), A351603 (k=5), A351604 (k=6), A351605 (k=7), A351606 (k=8), A351607 (k=9), A351608 (k=10).",
+			"Cf. A082293 (a(n)==2), A082294 (a(n)==3)."
+		],
+		"keyword": "nice,nonn,mult,easy",
+		"offset": "1,4",
+		"author": "Simon Colton (simonco(AT)cs.york.ac.uk)",
+		"ext": [
+			"Data section filled up to 125 terms and wrong claim deleted from Crossrefs section by _Antti Karttunen_, Nov 14 2016"
+		],
+		"references": 160,
+		"revision": 206,
+		"time": "2026-03-12T01:51:25-04:00",
+		"created": "1999-12-11T03:00:00-05:00"
+	},
+	{
+		"number": 49419,
+		"data": "1,1,1,2,1,1,1,2,2,1,1,2,1,1,1,3,1,2,1,2,1,1,1,2,2,1,2,2,1,1,1,2,1,1,1,4,1,1,1,2,1,1,1,2,2,1,1,3,2,2,1,2,1,2,1,2,1,1,1,2,1,1,2,4,1,1,1,2,1,1,1,4,1,1,2,2,1,1,1,3,3,1,1,2,1,1,1,2,1,2,1,2,1,1,1,2,1,2,2,4,1,1",
+		"name": "a(1) = 1; for n \u003e 1, a(n) = number of exponential divisors of n.",
+		"comment": [
+			"The exponential divisors of a number x = Product p(i)^r(i) are all numbers of the form Product p(i)^s(i) where s(i) divides r(i) for all i.",
+			"Wu gives a complicated Dirichlet g.f.",
+			"a(1) = 1 by convention. This is also required for a function to be multiplicative. - _N. J. A. Sloane_, Mar 03 2009",
+			"The inverse Moebius transform seems to be in A124315. The Dirichlet inverse appears to be related to A166234. - _R. J. Mathar_, Jul 14 2014",
+			"From _Amiram Eldar_, Dec 20 2025: (Start)",
+			"The inverse Moebius transform is not A124315, since the Moebius transform of A124315 is A046951, which differs from this sequence at n = 32, 96, 128, 160, 224, 243, 256, 288, ... .",
+			"The Dirichlet inverse is the multiplicative function f(n) with f(p^e) = -A159933(e). (End)"
+		],
+		"link": [
+			"Reinhard Zumkeller, \u003ca href=\"/A049419/b049419.txt\"\u003eTable of n, a(n) for n = 1..10000\u003c/a\u003e",
+			"Andrew V. Lelechenko, \u003ca href=\"https://arxiv.org/abs/1405.7597\"\u003eExponential and infinitary divisors\u003c/a\u003e, arXiv:1405.7597 [math.NT], 2014, sequence tau^(e).",
+			"David Moews, \u003ca href=\"http://djm.cc/aliquot-database/aliquot-database.uhtml\"\u003eA database of aliquot cycles\u003c/a\u003e.",
+			"J. O. M. Pedersen, \u003ca href=\"http://62.198.248.44/aliquot/tables.htm\"\u003eTables of Aliquot Cycles\u003c/a\u003e.",
+			"J. O. M. Pedersen, \u003ca href=\"http://web.archive.org/web/20140502102524/http://amicable.homepage.dk/tables.htm\"\u003eTables of Aliquot Cycles\u003c/a\u003e. [Via Internet Archive Wayback-Machine]",
+			"J. O. M. Pedersen, \u003ca href=\"/A063990/a063990.pdf\"\u003eTables of Aliquot Cycles\u003c/a\u003e. [Cached copy, pdf file only]",
+			"László Tóth and Nicuşor Minculete, \u003ca href=\"https://arxiv.org/abs/0910.2798\"\u003eExponential unitary divisors\u003c/a\u003e, arXiv:0910.2798 [math.NT], 2009.",
+			"Tim Trudgian, \u003ca href=\"https://arxiv.org/abs/1312.4615\"\u003eThe sum of the unitary divisor function\u003c/a\u003e, arXiv:1312.4615 [math.NT], 2013-2014, Section 3.",
+			"Eric Weisstein's World of Mathematics, \u003ca href=\"https://mathworld.wolfram.com/e-Divisor.html\"\u003ee-Divisor\u003c/a\u003e.",
+			"Jie Wu, \u003ca href=\"https://www.numdam.org/item/?id=JTNB_1995__7_1_133_0\"\u003eProblème de diviseurs exponentiels et entiers exponentiellement sans facteur carré\u003c/a\u003e, J. Theor. Nombr. Bordeaux 7 (1) (1995), 133-141."
+		],
+		"formula": [
+			"Multiplicative with a(p^e) = tau(e). - _Vladeta Jovovic_, Jul 23 2001",
+			"Sum_{k=1..n} a(k) ~ A327837 * n. - _Vaclav Kotesovec_, Feb 27 2023",
+			"Dirichlet g.f.: zeta(s) * zeta(2*s) * Product_{p prime} (1 + Sum_{k\u003e=5} (tau(k) - tau(k-1) - tau(k-2) + tau(k-3))/p^(k*s)), where tau = A000005 (Wu, 1995). - _Amiram Eldar_, Dec 20 2025"
+		],
+		"example": [
+			"a(8) = 2 because 2 and 2^3 are e-divisors of 8.",
+			"The sets of e-divisors start as:",
+			"  1:{1}",
+			"  2:{2}",
+			"  3:{3}",
+			"  4:{2, 4}",
+			"  5:{5}",
+			"  6:{6}",
+			"  7:{7}",
+			"  8:{2, 8}",
+			"  9:{3, 9}",
+			"  10:{10}",
+			"  11:{11}",
+			"  12:{6, 12}",
+			"  13:{13}",
+			"  14:{14}",
+			"  15:{15}",
+			"  16:{2, 4, 16}",
+			"  17:{17}",
+			"  18:{6, 18}",
+			"  19:{19}",
+			"  20:{10, 20}",
+			"  21:{21}",
+			"  22:{22}",
+			"  23:{23}",
+			"  24:{6, 24}"
+		],
+		"maple": [
+			"A049419 := proc(n)",
+			"    local a;",
+			"    a := 1 ;",
+			"    for pf in ifactors(n)[2] do",
+			"        a := a*numtheory[tau](op(2,pf)) ;",
+			"    end do:",
+			"    a ;",
+			"end proc:",
+			"seq(A049419(n),n=1..20) ; # _R. J. Mathar_, Jul 14 2014"
+		],
+		"mathematica": [
+			"a[1] = 1; a[p_?PrimeQ] = 1; a[p_?PrimeQ, e_] := DivisorSigma[0, e]; a[n_] := Times @@ (a[#[[1]], #[[2]]] \u0026 ) /@ FactorInteger[n]; Table[a[n], {n, 1, 102}] (* _Jean-François Alcover_, Jan 30 2012, after _Vladeta Jovovic_ *)"
+		],
+		"program": [
+			"(Haskell)",
+			"a049419 = product . map (a000005 . fromIntegral) . a124010_row",
+			"-- _Reinhard Zumkeller_, Mar 13 2012",
+			"(GAP) A049419:=n-\u003eProduct(List(Collected(Factors(n)), p -\u003e Tau(p[2]))); List([1..10^4], n -\u003e A049419(n)); # _Muniru A Asiru_, Oct 29 2017",
+			"(PARI) a(n) = vecprod(apply(numdiv, factor(n)[,2])); \\\\ _Amiram Eldar_, Mar 27 2023",
+			"(Python)",
+			"from math import prod",
+			"from sympy import divisor_count, factorint",
+			"def A049419(n): return prod(divisor_count(e) for e in factorint(n).values()) # _Chai Wah Wu_, Sep 26 2025"
+		],
+		"xref": [
+			"Row lengths of A322791.",
+			"Cf. A049599, A061389, A051377 (sum of e-divisors).",
+			"Partial sums are in A099593.",
+			"Cf. A000005, A046951, A049599, A072911, A124010, A124315, A159933, A166234, A327837, A361012."
+		],
+		"keyword": "nonn,mult,nice,easy",
+		"offset": "1,4",
+		"author": "_Yasutoshi Kohmoto_",
+		"ext": [
+			"More terms from _Jud McCranie_, May 29 2000"
+		],
+		"references": 84,
+		"revision": 86,
+		"time": "2025-12-20T03:39:24-05:00",
+		"created": "1999-12-11T03:00:00-05:00"
+	},
+	{
+		"number": 344606,
+		"data": "1,1,1,1,1,2,1,0,1,2,1,1,1,2,2,0,1,1,1,1,2,2,1,0,1,2,0,1,1,4,1,0,2,2,2,2,1,2,2,0,1,4,1,1,1,2,1,0,1,1,2,1,1,0,2,0,2,2,1,4,1,2,1,0,2,4,1,1,2,4,1,1,1,2,1,1,2,4,1,0,0,2,1,4,2,2,2",
+		"name": "Number of alternating permutations of the prime factors of n, counting multiplicity, including twins (x,x).",
+		"comment": [
+			"Differs from A335448 in having a(x^2) = 0 and a(270) = 0.",
+			"These are permutations of the prime factors of n, counting multiplicity, with no adjacent triples (..., x, y, z, ...) where x \u003c= y \u003c= z or x \u003e= y \u003e= z.",
+			"The version without twins (x,x) is A345164, which is identical to this sequence except when n is the square of a prime."
+		],
+		"link": [
+			"Amiram Eldar, \u003ca href=\"/A344606/b344606.txt\"\u003eTable of n, a(n) for n = 1..10000\u003c/a\u003e"
+		],
+		"example": [
+			"The permutations for n = 2, 6, 30, 180, 210, 300, 420, 720, 840:",
+			"  2   23   253   23253   2537   25253   23275   2323252   232527",
+			"      32   325   32325   2735   25352   25273   2325232   232725",
+			"           352   32523   3275   32525   25372   2523232   252327",
+			"           523   35232   3527   35252   27253             252723",
+			"                 52323   3725   52325   27352             272325",
+			"                         5273   52523   32527             272523",
+			"                         5372           32725             325272",
+			"                         5723           35272             327252",
+			"                         7253           37252             523272",
+			"                         7352           52327             527232",
+			"                                        52723             723252",
+			"                                        57232             725232",
+			"                                        72325",
+			"                                        72523",
+			"For example, there are no alternating permutations of the prime factors of 270 because the only anti-runs are {3,2,3,5,3} and {3,5,3,2,3}, neither of which is alternating, so a(270) = 0."
+		],
+		"mathematica": [
+			"Table[Length[Select[Permutations[Flatten[ConstantArray@@@FactorInteger[n]]],!MatchQ[#,{___,x_,y_,z_,___}/;x\u003c=y\u003c=z||x\u003e=y\u003e=z]\u0026]],{n,100}]"
+		],
+		"xref": [
+			"The version for permutations is A001250.",
+			"The extension to anti-run permutations is A335452.",
+			"The version for compositions is A344604.",
+			"The version for patterns is A344605.",
+			"Positions of zeros are A344653 (counted by A344654).",
+			"Not including twins (x,x) gives A345164.",
+			"A008480 counts permutations of prime indices (strict: A335489, rank: A333221).",
+			"A056239 adds up prime indices,  row sums of A112798.",
+			"A071321 and A071322 are signed sums of prime factors.",
+			"A316523 is a signed sum of prime multiplicities.",
+			"A316524 and A344616 are signed sums of prime indices.",
+			"A325534 counts separable partitions (ranked by A335433).",
+			"A325535 counts inseparable partitions (ranked by A335448).",
+			"A344740 counts partitions with an alternating permutation or twin (x,x).",
+			"Cf. A000041, A000607, A000961, A001222, A003242, A026424, A028260, A049774, A103919, A181796, A343938, A344652."
+		],
+		"keyword": "nonn",
+		"offset": "1,6",
+		"author": "_Gus Wiseman_, May 28 2021",
+		"references": 70,
+		"revision": 18,
+		"time": "2026-10-07T15:32:40-04:00",
+		"created": "2021-05-28T20:52:58-04:00"
+	},
+	{
+		"number": 326622,
+		"data": "0,1,1,2,1,1,1,3,2,1,1,2,1,1,2,4,1,1,1,3,2,1,1,4,2,1,3,2,1,1,1,5,2,1,2,3,1,1,2,3,1,2,1,3,3,1,1,6,2,2,2,2,1,2,2,4,2,1,1,6,1,1,3,7,2,1,1,3,2,1,1,6,1,1,3,2,2,2,1,7,5,1,1,4,2,1,2,3,1,1,2,3,2,1,2,8,1,1,3,3,1,1,1,4,5,1,1,6",
+		"name": "Number of factorizations of n into factors \u003e 1 with integer average.",
+		"link": [
+			"Antti Karttunen, \u003ca href=\"/A326622/b326622.txt\"\u003eTable of n, a(n) for n = 1..65537\u003c/a\u003e"
+		],
+		"example": [
+			"The a(80) = 7 factorizations:",
+			"  (2*2*2*10)",
+			"  (2*2*20)",
+			"  (2*5*8)",
+			"  (2*40)",
+			"  (4*20)",
+			"  (8*10)",
+			"  (80)"
+		],
+		"mathematica": [
+			"facs[n_]:=If[n\u003c=1,{{}},Join@@Table[Map[Prepend[#,d]\u0026,Select[facs[n/d],Min@@#\u003e=d\u0026]],{d,Rest[Divisors[n]]}]];",
+			"Table[Length[Select[facs[n],IntegerQ[Mean[#]]\u0026]],{n,2,100}]"
+		],
+		"program": [
+			"(PARI) A326622(n, m=n, facsum=0, facnum=0) = if(1==n,facnum \u003e 0 \u0026\u0026 1==denominator(facsum/facnum), my(s=0); fordiv(n, d, if((d\u003e1)\u0026\u0026(d\u003c=m), s += A326622(n/d, d, facsum+d, facnum+1))); (s)); \\\\ _Antti Karttunen_, Nov 10 2024"
+		],
+		"xref": [
+			"Partitions with integer average are A067538.",
+			"Strict partitions with integer average are A102627.",
+			"Heinz numbers of partitions with integer average are A316413.",
+			"Factorizations with integer geometric mean are A326028.",
+			"Cf. A001055, A051293, A078174, A078175, A326514, A326515, A326567/A326568, A326621, A326623, A326667 (= a(2^n)), A327906 (positions of 1's), A327907 (of terms \u003e 1)."
+		],
+		"keyword": "nonn",
+		"offset": "1,4",
+		"author": "_Gus Wiseman_, Jul 14 2019",
+		"ext": [
+			"Data section extended up to a(108), with missing term a(1)=0 also added (thus correcting the offset) - _Antti Karttunen_, Nov 10 2024"
+		],
+		"references": 59,
+		"revision": 15,
+		"time": "2024-11-10T21:48:01-05:00",
+		"created": "2019-07-15T01:44:48-04:00"
+	},
+	{
+		"number": 345164,
+		"data": "1,1,1,0,1,2,1,0,0,2,1,1,1,2,2,0,1,1,1,1,2,2,1,0,0,2,0,1,1,4,1,0,2,2,2,2,1,2,2,0,1,4,1,1,1,2,1,0,0,1,2,1,1,0,2,0,2,2,1,4,1,2,1,0,2,4,1,1,2,4,1,1,1,2,1,1,2,4,1,0,0,2,1,4,2,2,2",
+		"name": "Number of alternating permutations of the multiset of prime factors of n.",
+		"comment": [
+			"First differs from A335452 at a(30) = 4, A335452(30) = 6. The anti-runs (2,3,5) and (5,3,2) are not alternating.",
+			"A sequence is alternating if it is alternately strictly increasing and strictly decreasing, starting with either. For example, the partition (3,2,2,2,1) has no alternating permutation, even though it does have the anti-run permutations (2,3,2,1,2) and (2,1,2,3,2)."
+		],
+		"link": [
+			"Amiram Eldar, \u003ca href=\"/A345164/b345164.txt\"\u003eTable of n, a(n) for n = 1..10000\u003c/a\u003e"
+		],
+		"example": [
+			"The a(n) alternating permutations of prime indices for n = 180, 210, 300, 420, 900:",
+			"  (12132)  (1324)  (13132)  (12143)  (121323)",
+			"  (21213)  (1423)  (13231)  (13142)  (132312)",
+			"  (21312)  (2143)  (21313)  (13241)  (213132)",
+			"  (23121)  (2314)  (23131)  (14132)  (213231)",
+			"  (31212)  (2413)  (31213)  (14231)  (231213)",
+			"           (3142)  (31312)  (21314)  (231312)",
+			"           (3241)           (21413)  (312132)",
+			"           (3412)           (23141)  (323121)",
+			"           (4132)           (24131)",
+			"           (4231)           (31214)",
+			"                            (31412)",
+			"                            (34121)",
+			"                            (41213)",
+			"                            (41312)"
+		],
+		"mathematica": [
+			"wigQ[y_]:=Or[Length[y]==0,Length[Split[y]]==Length[y]\u0026\u0026Length[Split[Sign[Differences[y]]]]==Length[y]-1];",
+			"Table[Length[Select[Permutations[Flatten[ConstantArray@@@FactorInteger[n]]],wigQ]],{n,30}]"
+		],
+		"xref": [
+			"Counting all permutations gives A008480.",
+			"Dominated by A335452 (number of separations of prime factors).",
+			"Including twins (x,x) gives A344606.",
+			"Positions of zeros are A345171, counted by A345165.",
+			"Positions of nonzero terms are A345172.",
+			"A000041 counts integer partitions.",
+			"A001250 counts alternating permutations.",
+			"A003242 counts anti-run compositions.",
+			"A025047 counts alternating or wiggly compositions, also A025048, A025049.",
+			"A325534 counts separable partitions, ranked by A335433.",
+			"A325535 counts inseparable partitions, ranked by A335448.",
+			"A344604 counts alternating compositions with twins.",
+			"A344654 counts non-twin partitions w/o alternating permutation, rank: A344653.",
+			"A344740 counts twins and partitions w/ alternating permutation, rank: A344742.",
+			"A345166 counts separable partitions w/o alternating permutation, rank: A345173.",
+			"A345170 counts partitions with a alternating permutation.",
+			"Cf. A001222, A071321, A071322, A316523, A316524, A333489, A335126, A344605, A344614, A344616, A344652, A345163, A345168."
+		],
+		"keyword": "nonn",
+		"offset": "1,6",
+		"author": "_Gus Wiseman_, Jun 13 2021",
+		"references": 42,
+		"revision": 19,
+		"time": "2026-10-07T15:48:14-04:00",
+		"created": "2021-06-13T22:14:01-04:00"
+	},
+	{
+		"number": 278908,
+		"data": "1,1,1,2,1,1,1,2,2,1,1,2,1,1,1,2,1,2,1,2,1,1,1,2,2,1,2,2,1,1,1,2,1,1,1,4,1,1,1,2,1,1,1,2,2,1,1,2,2,2,1,2,1,2,1,2,1,1,1,2,1,1,2,4,1,1,1,2,1,1,1,4,1,1,2,2,1,1,1,2,2,1,1,2,1,1",
+		"name": "Multiplicative with a(p^e) = 2^omega(e), where omega = A001221.",
+		"comment": [
+			"The number of exponential unitary (or e-unitary) divisors of n and the number of exponential squarefree exponential divisors (or e-squarefree e-divisors) of n. These are divisors of n = Product p(i)^a(i) of the form Product p(i)^b(i) where each b(i) is a unitary divisor of a(i) in the first case, or each b(i) is a squarefree divisor of a(i) in the second case. - _Amiram Eldar_, Dec 29 2018",
+			"The number of exponential divisors (A322791) of n that are exponentially squarefree numbers (A209061). - _Amiram Eldar_, Jan 13 2026"
+		],
+		"link": [
+			"Antti Karttunen, \u003ca href=\"/A278908/b278908.txt\"\u003eTable of n, a(n) for n = 1..10000\u003c/a\u003e",
+			"Xiaodong Cao and Wenguang Zhai, \u003ca href=\"https://cs.uwaterloo.ca/journals/JIS/VOL13/Cao/cao4.html\"\u003eSome arithmetic functions involving exponential divisors\u003c/a\u003e, Journal of Integer Sequences, Vol. 13 (2010), Article 10.3.7, eq (20).",
+			"Nicuşor Minculete and László Tóth, \u003ca href=\"https://doi.org/10.71352/ac.35.205\"\u003eExponential unitary divisors\u003c/a\u003e, Annales Univ. Sci. Budapest., Sect. Comp., Vol. 35 (2011), pp. 205-216.",
+			"Y. F. S. Pétermann, \u003ca href=\"https://ac.inf.elte.hu/Vol_032_2010/doi/143_32.pdf\"\u003eArithmetical functions involving exponential divisors: Note on two papers by L. Tóth\u003c/a\u003e, Annales Univ. Sci. Budapest., Sect. Comp., Vol. 32 (2010), pp. 143-149. See Theorem A, p. 144.",
+			"László Tóth, \u003ca href=\"https://ac.inf.elte.hu/Vol_027_2007/doi/155_27.pdf\"\u003eOn certain arithmetic functions involving exponential divisors, II\u003c/a\u003e, Annales Univ. Sci. Budapest., Sect. Comp., Vol. 27 (2007), pp. 155-166; \u003ca href=\"https://arxiv.org/abs/0708.3557\"\u003earXiv preprint\u003c/a\u003e, arXiv:0708.3557 [math.NT], 2007-2009.",
+			"Xiangzhen Zhao, Min Liu, and Yu Huang, \u003ca href=\"https://fs.unm.edu/ScientiaMagna8no3.pdf#page=116\"\u003eMean value for the function t^(e)(n) over square-full numbers\u003c/a\u003e, Scientia Magna, Vol. 8, No. 3 (2012), pp. 110-114.",
+			"\u003ca href=\"/index/Eu#epf\"\u003eIndex entries for sequences computed from exponents in factorization of n\u003c/a\u003e."
+		],
+		"formula": [
+			"Asymptotic mean: lim_{n-\u003eoo} (1/n) * Sum_{k=1..n} a(k) = Product_{p prime} (1 + Sum_{k\u003e=2} (2^omega(k) - 2^omega(k-1))/p^k) = 1.5431653193... (A393489) (Tóth, 2007). - _Amiram Eldar_, Nov 08 2020",
+			"More precisely, Sum_{k=1..n} a(k) = C_1 * n + C_2 * sqrt(n) + O(n^(1/4+eps)), where C_1 = A393489 and C_2 = zeta(1/2) * Product_{p prime} (1 + Sum_{k\u003e=4} (2^omega(k) - 2^omega(k-1) - 2^omega(k-2) + 2^omega(k-3))/p^(k/2)) = -0.99308863474918955038... (Pétermann, 2010). - _Amiram Eldar_, Mar 17 2026"
+		],
+		"maple": [
+			"A278908 := proc(n)",
+			"    local a,p,e;",
+			"    a := 1;",
+			"    if n =1 then",
+			"        ;",
+			"    else",
+			"        for p in ifactors(n)[2] do",
+			"            e := op(2,p) ;",
+			"            a := a*2^A001221(e) ;",
+			"        end do:",
+			"    end if;",
+			"    a ;",
+			"end proc:"
+		],
+		"mathematica": [
+			"Table[Times @@ Apply[Times, FactorInteger[n] /. {p_, e_} /; p \u003e 1 :\u003e 2^PrimeNu[e]], {n, 105}] (* _Michael De Vlieger_, Jul 29 2017 *)"
+		],
+		"program": [
+			"(Scheme) (define (A278908 n) (if (= 1 n) n (* (A000079 (A001221 (A067029 n))) (A278908 (A028234 n))))) ;; _Antti Karttunen_, Jul 27 2017",
+			"(PARI) a(n) = my(f=factor(n)); for (k=1, #f~, f[k,1] = 2^omega(f[k,2]); f[k,2] = 1); factorback(f); \\\\ _Michel Marcus_, Jul 28 2017",
+			"(Python)",
+			"from sympy.functions.combinatorial.numbers import primenu, factorint",
+			"def A278908(n): return 1\u003c\u003csum(map(primenu,factorint(n).values())) # _Chai Wah Wu_, Oct 18 2025"
+		],
+		"xref": [
+			"Cf. A001221, A059750, A209061, A322791, A393489."
+		],
+		"keyword": "nonn,easy,mult",
+		"offset": "1,4",
+		"author": "_R. J. Mathar_, Nov 30 2016",
+		"references": 31,
+		"revision": 55,
+		"time": "2026-05-24T11:05:27-04:00",
+		"created": "2016-12-01T01:33:25-05:00"
+	},
+	{
+		"number": 140993,
+		"data": "1,1,1,1,2,1,1,2,4,1,1,2,5,7,1,1,2,5,11,12,1,1,2,5,12,23,20,1,1,2,5,12,28,46,33,1,1,2,5,12,29,63,89,54,1,1,2,5,12,29,69,137,168,88,1,1,2,5,12,29,70,161,289,311,143,1,1,2,5,12,29,70,168,367,594,567,232,1,1,2,5,12,29,70,169,399,817,1194,1021,376,1",
+		"name": "Triangle G(n, k) read by rows, for 1 \u003c= k \u003c= n, where G(n, n) = G(n+1, 1) = 1, G(n+2, 2) = 2, G(n+3, m) = G(n+1, m-1) + G(n+1, m-2) + G(n+2, m-1) for n \u003e= 1 and m = 3..(n+2).",
+		"comment": [
+			"From _Petros Hadjicostas_, Jun 10 2019: (Start)",
+			"Let b(m) = lim_{n -\u003e infinity} G(n, m) for each m \u003e= 1. Then b(1) = 1, b(2) = 2, and b(m) = 2*b(m-1) + b(m-2) for m \u003e= 3. (The existence of the limit can be proved by induction on m.) This means b(m) = A000129(m) for m \u003e= 1 (known as the Pell numbers).",
+			"If we want to get the second main diagonal, we let c(n) = G(n+1, n) for n \u003e= 1. Then c(n+2) = G(n+3, n+2) = G(n+1, n+1) + G(n+1, n) + G(n+2, n+1) = 1 + c(n) + c(n+1) with c(1) = G(2, 1) = 1 and c(2) = G(3, 2) = 2, which implies that c(n) = A000071(n+2) = Fibonacci(n+2) - 1 for n \u003e= 1.",
+			"This array is the mirror image of A140998 (except for a shifting of the indices by 1). Thus, G(n, k) = A140998(n - 1, n - k) for 1 \u003c= k \u003c= n. This array has index of obliqueness e = 1, while array A140998 has index of obliqueness e = 0. Both arrays have the same index of asymmetry (s = 1). (End)",
+			"From _Petros Hadjicostas_, Feb 09 2021: (Start)",
+			"One of the two rectangular versions, say (RA(n,k): n,k \u003e= 0), of this triangular array (G(n,k): 1 \u003c= k \u003c= n) is given by RA(n,k) = G(n+k-1,k) for n,k \u003e= 1. Conversely, G(n,k) = RA(n-k+1, k) for 1 \u003c= k \u003c= n. (This assumes that the triangle G(n,k) is read from the array RA(n,k) by ascending antidiagonals.)",
+			"Note that [o.g.f of RA](x,y) = x*[o.g.f. of G](x, y/x) and [o.g.f of G](x,y) = x^(-1)*[o.g.f of RA](x,x*y).",
+			"The other rectangular version, say (RD(n,k): n,k \u003e= 0), of this triangular array (G(n,k): 1 \u003c= k \u003c= n) is given by RD(n,k) = RA(k,n) = G(n+k-1,n) for n,k \u003e= 1. Conversely, G(n,k) = RD(k,n-k+1) for 1 \u003c= k \u003c= n. (This assumes that the triangle G(n,k) is read from the array RD(n,k) by descending antidiagonals.)",
+			"Note that [o.g.f of RD](x,y) = y*[o.g.f. of G](y,x/y) and [o.g.f of G](x,y) = x^(-1)*[o.g.f of RD](x*y, x). (End)"
+		],
+		"link": [
+			"Juri-Stepan Gerasimov, \u003ca href=\"/A140998/a140998.jpg\"\u003eStepan's triangles and Pascal's triangle are connected by the recurrence relation ...\u003c/a\u003e"
+		],
+		"formula": [
+			"From _Petros Hadjicostas_, Jun 10 2019: (Start)",
+			"G(n, k) = A140998(n - 1, n - k) for 1 \u003c= k \u003c= n.",
+			"Bivariate o.g.f.: Sum_{n \u003e= 1, k \u003e= 1} G(n, k)*x^n*y^k = x*y*(1 - x*y -x^2*y^2 + x^3*y^2)/((1 - x) * (1 - x*y) * (1 - x*y - x^2*y - x^2*y^2)). (Here, we let G(n, k) = 0 when 1 \u003c= n \u003c k.)",
+			"To get the row sums, we let y = 1 in the above bivariate g.f. and simplify. We get x/(1 - 2*x), which is the g.f. of sequence (A000079(n-1): n \u003e= 1) = (2^(n-1): n \u003e= 1). (End)",
+			"From _Petros Hadjicostas_, Feb 10 2021: (Start)",
+			"We give formulas about the rectangular array RA(n,k).",
+			"Initial conditions: RA(1,n) = RA(n+1,1) = 1 and RA(n+1,2) = 2 for n \u003e= 1.",
+			"Recurrence: RA(n,k) = RA(n-1,k-1) + RA(n,k-2) + RA(n,k-1) for n \u003e= 2 and k \u003e= 3.",
+			"The main diagonal of the array is RA(n,n) = A000129(n) (Pell numbers).",
+			"Bivariate o.g.f: Sum_{n,k \u003e= 1} RA(n,m)*x^n*y^k = x*y*(x*y^2 - y^2 - y + 1)/((1 - x)*(1 - y)*(-x*y - y^2 - y + 1)).",
+			"To obtain formulas about the other rectangular array, RD(n,k), we use the equations RD(n,k) = RA(k,n) for n,k \u003e= 1 and [o.g.f. of RD](x,y) = [o.g.f. of RA](y,x). (End)"
+		],
+		"example": [
+			"Triangle G(n,k) (with rows for n \u003e= 1 and columns for 1 \u003c= k \u003c= n) begins:",
+			"  1",
+			"  1 1",
+			"  1 2 1",
+			"  1 2 4  1",
+			"  1 2 5  7  1",
+			"  1 2 5 11 12  1",
+			"  1 2 5 12 23 20   1",
+			"  1 2 5 12 28 46  33   1",
+			"  1 2 5 12 29 63  89  54   1",
+			"  1 2 5 12 29 69 137 168  88    1",
+			"  1 2 5 12 29 70 161 289 311  143    1",
+			"  1 2 5 12 29 70 168 367 594  567  232    1",
+			"  1 2 5 12 29 70 169 399 817 1194 1021  376   1",
+			"  1 2 5 12 29 70 169 407 934 1778 2355 1820 609 1",
+			"  ...",
+			"From _Petros Hadjicostas_, Feb 09 2021: (Start)",
+			"Rectangular array RA(n,k) (with rows for n \u003e= 1 and columns for k \u003e= 1) begins:",
+			"  1, 1, 1,  1,  1,  1,   1,   1,   1,    1, ...",
+			"  1, 2, 4,  7, 12, 20,  33,  54,  88,  143, ...",
+			"  1, 2, 5, 11, 23, 46,  89, 168, 311,  567, ...",
+			"  1, 2, 5, 12, 28, 63, 137, 289, 594, 1194, ...",
+			"  1, 2, 5, 12, 29, 69, 161, 367, 817, 1778, ...",
+			"  1, 2, 5, 12, 29, 70, 168, 399, 934, 2150, ...",
+			"  1, 2, 5, 12, 29, 70, 169, 407, 975, 2316, ...",
+			"  1, 2, 5, 12, 29, 70, 169, 408, 984, 2367, ...",
+			"  1, 2, 5, 12, 29, 70, 169, 408, 985, 2377, ...",
+			"  1, 2, 5, 12, 29, 70, 169, 408, 985, 2378, ...",
+			"  ...",
+			"Reading the array RA(n,k) by ascending antidiagonals, we get triangle G(n,k) above. (End)"
+		],
+		"maple": [
+			"A140993 := proc(n,k) if k = n then 1; elif k = 1 then 1; elif k = 2 then 2; else procname(n-2,k-1)+procname(n-2,k-2)+procname(n-1,k-1) ; end if; end proc: seq(seq(A140993(n,k),k=1..n),n=1..15) ; # _R. J. Mathar_, Apr 28 2010"
+		],
+		"mathematica": [
+			"t[n_, k_] := If[k == n, 1, If[k == 1, 1, If[k == 2, 2, t[n - 2, k - 1] + t[n - 2, k - 2] + t[n - 1, k - 1]]]]; Flatten[Table[ t[n, k], {n, 13}, {k, n}]] (* _Robert G. Wilson v_, Dec 22 2011 *)"
+		],
+		"xref": [
+			"Cf. A000071, A000079, A000129, A007318, A140994, A140995, A140996, A140997, A140998, A141020, A141021."
+		],
+		"keyword": "nonn,tabl",
+		"offset": "1,5",
+		"author": "_Juri-Stepan Gerasimov_, Jul 08 2008",
+		"ext": [
+			"Entries checked by _R. J. Mathar_, Apr 28 2010",
+			"Name and offset edited by _Petros Hadjicostas_, Jun 10 2019"
+		],
+		"references": 24,
+		"revision": 86,
+		"time": "2021-02-12T04:52:17-05:00",
+		"created": "2009-01-09T03:00:00-05:00"
+	},
+	{
+		"number": 140994,
+		"data": "1,1,1,1,2,1,1,2,4,1,1,2,4,8,1,1,2,4,9,15,1,1,2,4,9,19,28,1,1,2,4,9,19,40,52,1,1,2,4,9,19,41,83,96,1,1,2,4,9,19,41,88,170,177,1,1,2,4,9,19,41,88,188,345,326,1,1,2,4,9,19,41,88,189,400,694,600,1,1,2,4,9,19,41,88,189,406,846,1386,1104,1",
+		"name": "Triangle G(n, k), for 0 \u003c= k \u003c= n, read by rows, where G(n, n) = G(n+1, 0) = 1, G(n+2, 1) = 2, G(n+3, 2) = 4, G(n+4, m) = G(n+1, m-2) + G(n+1, m-3) + G(n+2, m-2) + G(n+3, m-1) for n \u003e= 0 and m = 3..(n+3).",
+		"comment": [
+			"From _Petros Hadjicostas_, Jun 12 2019: (Start)",
+			"This is a mirror image of the triangular array A140997. The current array has index of asymmetry s = 2 and index of obliqueness (obliquity) e = 1. Array A140997 has the same index of asymmetry, but has index of obliqueness e = 0. (In other related sequences, the author uses the letter y for the index of asymmetry and the letter z for the index of obliqueness, but on the stone slab that appears over a tomb in a picture that he posted in those sequences, the letters s and e are used instead. See, for example, the documentation for sequences A140998, A141065, A141066, and A141067.)",
+			"In general, if the index of asymmetry (from the Pascal triangle A007318) is s, then the order of the recurrence is s + 2 (because the recurrence of the Pascal triangle has order 2). There are also s + 2 infinite sets of initial conditions (as opposed to the Pascal triangle, which has only 2 infinite sets of initial conditions, namely, G(n, 0) = G(n+1, n+1) = 1 for n \u003e= 0).",
+			"Pascal's triangle A007318 has s = 0 and is symmetric, arrays A140998 and A140993 have s = 1 (with e = 0 and e = 1, respectively), and arrays A140996 and A140995 have s = 3 (with e = 0 and e = 1, respectively).",
+			"If A(x,y) = Sum_{n,k \u003e= 0} G(n, k)*x^n*y^k is the bivariate g.f. for this array (with G(n, k) = 0 for 0 \u003c= n \u003c k) and B(x, y) = Sum_{n, k} A140997(n, k)*x^n*y^k, then A(x, y) = B(x*y, y^(-1)). This can be proved using formal manipulation of double series expansions and the fact G(n, k) = A140997(n, n-k) for 0 \u003c= k \u003c= n.",
+			"If we let b(k) = lim_{n -\u003e infinity} G(n, k) for k \u003e= 0, then b(0) = 1, b(1) = 2, b(2) = 4, and b(k) = b(k-1) + 2*b(k-2) + b(k-3) for k \u003e= 3. (The existence of the limit can be proved by induction on k.) It follows that b(k) = A141015(k) for k \u003e= 0.",
+			"(End)"
+		],
+		"link": [
+			"Robert Price, \u003ca href=\"/A140994/b140994.txt\"\u003eTable of n, a(n) for n = 0..1325\u003c/a\u003e",
+			"Juri-Stepan Gerasimov, \u003ca href=\"/A140998/a140998.jpg\"\u003eStepan's triangles and Pascal's triangle are connected by the recurrence relation ...\u003c/a\u003e"
+		],
+		"formula": [
+			"From _Petros Hadjicostas_, Jun 12 2019: (Start)",
+			"G(n, k) = A140997(n, n-k) for 0 \u003c= k \u003c= n.",
+			"Bivariate g.f.: Sum_{n,k \u003e= 0} G(n, k)*x^n*y^k = (x^4*y^3 - x^3*y^3 - x^2*y^2 + x^2*y - x*y + 1)/((1- x*y)*(1 - x)*(1- x*y - x^2*y^2 - x^3*y^3 - x^3*y^2)).",
+			"(End)"
+		],
+		"example": [
+			"Triangle begins:",
+			"  1",
+			"  1 1",
+			"  1 2 1",
+			"  1 2 4 1",
+			"  1 2 4 8 1",
+			"  1 2 4 9 15  1",
+			"  1 2 4 9 19 28  1",
+			"  1 2 4 9 19 40 52   1",
+			"  1 2 4 9 19 41 83  96   1",
+			"  1 2 4 9 19 41 88 170 177    1",
+			"  1 2 4 9 19 41 88 188 345  326    1",
+			"  1 2 4 9 19 41 88 189 400  694  600    1",
+			"  1 2 4 9 19 41 88 189 406  846 1386 1104 1",
+			"... [corrected by _Petros Hadjicostas_, Jun 12 2019]",
+			"E.g., G(12, 9) = G(9, 7) + G(9, 6) + G(10, 7) + G(11, 8) = 170 + 88 + 188 + 400 = 846."
+		],
+		"maple": [
+			"G := proc(n,k) if k=0 or n =k then 1; elif k= 1 then 2 ; elif k =2 then 4; elif k \u003e n or k \u003c 0 then 0 ; else procname(n-3,k-2)+procname(n-3,k-3)+procname(n-2,k-2)+procname(n-1,k-1) ; end if; end proc: seq(seq(G(n,k),k=0..n),n=0..15) ; # _R. J. Mathar_, Apr 14 2010"
+		],
+		"mathematica": [
+			"nlim = 50;",
+			"Do[G[n, 0] = 1, {n, 0, nlim}];",
+			"Do[G[n, n] = 1, {n, 1, nlim}];",
+			"Do[G[n + 2, 1] = 2, {n, 0, nlim}];",
+			"Do[G[n + 3, 2] = 4, {n, 0, nlim}];",
+			"Do[G[n + 4, m] =",
+			"   G[n + 1, m - 2] + G[n + 1, m - 3] + G[n + 2, m - 2] +",
+			"    G[n + 3, m - 1], {n, 0, nlim}, {m, 3, n + 3}];",
+			"A140994 = {}; For[n = 0, n \u003c= nlim, n++,",
+			" For[k = 0, k \u003c= n, k++, AppendTo[A140994, G[n, k]]]];",
+			"A140994 (* _Robert Price_, Aug 19 2019 *)"
+		],
+		"xref": [
+			"Cf. A007318, A008937, A140993, A140995, A140996, A140997, A140998, A141015, A141018, A141020, A141021, A141031, A141065, A141066, A141067."
+		],
+		"keyword": "nonn,tabl",
+		"offset": "0,5",
+		"author": "_Juri-Stepan Gerasimov_, Jul 08 2008",
+		"ext": [
+			"Entries checked by _R. J. Mathar_, Apr 14 2010"
+		],
+		"references": 24,
+		"revision": 53,
+		"time": "2024-01-28T14:30:58-05:00",
+		"created": "2009-01-09T03:00:00-05:00"
+	},
+	{
+		"number": 140995,
+		"data": "1,1,1,1,2,1,1,2,4,1,1,2,4,8,1,1,2,4,8,16,1,1,2,4,8,17,31,1,1,2,4,8,17,35,60,1,1,2,4,8,17,35,72,116,1,1,2,4,8,17,35,72,148,224,1,1,2,4,8,17,35,72,149,303,432,1,1,2,4,8,17,35,72,149,308,618,833,1,1,2,4,8,17,35,72,149,308,636,1257,1606,1",
+		"name": "Triangle G(n, k) read by rows, for 0 \u003c= k \u003c= n, where G(n, n) = G(n+1, 0) = 1, G(n+2, 1) = 2, G(n+3, 2) = 4, G(n+4, 3) = 8, and G(n+5, m) = G(n+1, m-3) + G(n+1, m-4) + G(n+2, m-3) + G(n+3, m-2) + G(n+4, m-1) for n \u003e= 0 and m = 4..(n+4).",
+		"comment": [
+			"From _Petros Hadjicostas_, Jun 13 2019: (Start)",
+			"This is a mirror image of the triangular array A140996. The current array has index of asymmetry s = 3 and index of obliqueness (obliquity) e = 1. Array A140996 has the same index of asymmetry, but has index of obliqueness e = 0. (In other related sequences, the author uses the letter y for the index of asymmetry and the letter z for the index of obliqueness, but in a picture that he posted in those sequences, the letters s and e are used instead. See, for example, the documentation for sequences A140998, A141065, A141066, and A141067.)",
+			"Pascal's triangle A007318 has s = 0 and is symmetric, arrays A140998 and A140993 have s = 1 (with e = 0 and e = 1, respectively), and arrays A140997 and A140994 have s = 2 (with e = 0 and e = 1, respectively).",
+			"If A(x,y) = Sum_{n,k \u003e= 0} G(n, k)*x^n*y^k is the bivariate g.f. for this array (with G(n, k) = 0 for 0 \u003c= n \u003c k) and B(x, y) = Sum_{n, k} A140996(n, k)*x^n*y^k, then A(x, y) = B(x*y, y^(-1)). This can be proved using formal manipulation of double series expansions and the fact G(n, k) = A140996(n, n-k) for 0 \u003c= k \u003c= n.",
+			"If we let b(k) = lim_{n -\u003e infinity} G(n, k) for k \u003e= 0, then b(0) = 1, b(1) = 2, b(2) = 4, b(3) = 8, and b(k) = b(k-1) + b(k-2) + 2*b(k-3) + b(k-4) for k \u003e= 4. (The existence of the limit can be proved by induction on k.) Thus, the limiting sequence is 1, 2, 4, 8, 17, 35, 72, 149, 308, 636, 1314, 2715, 5609, 11588, 23941, 49462, 102188, 211120, 436173, ... (sequence A309462). (End)"
+		],
+		"link": [
+			"Juri-Stepan Gerasimov, \u003ca href=\"/A140998/a140998.jpg\"\u003eStepan's triangles and Pascal's triangle are connected by the recurrence relation ...\u003c/a\u003e"
+		],
+		"formula": [
+			"From _Petros Hadjicostas_, Jun 13 2019: (Start)",
+			"G(n, k) = A140996(n, n-k) for 0 \u003c= k \u003c= n.",
+			"Bivariate g.f.: Sum_{n,k \u003e= 0} G(n, k)*x^n*y^k = (x^5*y^4 - x^4*y^4 - x^3*y^3 + x^3*y^2 - x^2*y^2 + x^2*y - x*y + 1)/((1- x*y) * (1- x) * (1 - x*y - x^2*y^2 -x^3*y^3 - x^4*y^4 - x^4*y^3)).",
+			"Substituting y = 1 in the above bivariate function and simplifying, we get the g.f. of row sums: 1/(1 - 2*x). Hence, the row sums are powers of 2; i.e., A000079.",
+			"(End)"
+		],
+		"example": [
+			"Triangle begins:",
+			"  1",
+			"  1 1",
+			"  1 2 1",
+			"  1 2 4 1",
+			"  1 2 4 8  1",
+			"  1 2 4 8 16  1",
+			"  1 2 4 8 17 31  1",
+			"  1 2 4 8 17 35 60   1",
+			"  1 2 4 8 17 35 72 116   1",
+			"  1 2 4 8 17 35 72 148 224   1",
+			"  1 2 4 8 17 35 72 149 303 432   1",
+			"  1 2 4 8 17 35 72 149 308 618 833 1",
+			"  ..."
+		],
+		"xref": [
+			"Cf. A000079, A007318, A140993, A140994, A140996, A140997, A140998, A141020, A141021, A141031, A141065, A141066, A141067, A141068, A141069, A141070, A141072, A141073, A309462."
+		],
+		"keyword": "nonn,tabl",
+		"offset": "0,5",
+		"author": "_Juri-Stepan Gerasimov_, Jul 08 2008",
+		"ext": [
+			"Entries checked by _R. J. Mathar_, Apr 14 2010",
+			"Name edited by and more terms from _Petros Hadjicostas_, Jun 13 2019"
+		],
+		"references": 22,
+		"revision": 54,
+		"time": "2024-01-28T18:10:14-05:00",
+		"created": "2009-01-09T03:00:00-05:00"
+	},
+	{
+		"number": 141021,
+		"data": "1,1,1,1,2,1,1,2,4,1,1,2,4,8,1,1,2,4,8,16,1,1,2,4,8,16,32,1,1,2,4,8,16,33,63,1,1,2,4,8,16,33,67,124,1,1,2,4,8,16,33,67,136,244,1,1,2,4,8,16,33,67,136,276,480,1",
+		"name": "Pascal-like triangle with index of asymmetry y = 4 and index of obliqueness z = 1.",
+		"comment": [
+			"The triangle here is A141020 with each row reversed.",
+			"From _Petros Hadjicostas_, Jun 16 2019: (Start)",
+			"In the attached photograph, we see that the index of asymmetry is denoted by s (rather than y) and the index of obliqueness by e (rather than z).",
+			"The general recurrence is G(n+s+2, k) = G(n+1, k-e*s+e-1) + Sum_{1 \u003c= m \u003c= s+1} G(n+m, k-e*s+m*e-2*e) for n \u003e= 0 with k = 1..(n+1) when e = 0 and k = (s+1)..(n+s+1) when e = 1. The initial conditions are G(n+x+1, n-e*n+e*x-e+1) = 2^x for x=0..s and n \u003e= 0. There is one more initial condition, namely, G(n, e*n) = 1 for n \u003e= 0.",
+			"For s = 0, we get Pascal's triangle A007318. For s = 1, we get A140998 (e = 0) and A140993 (e = 1). For s = 2, we get A140997 (e = 0) and A140994 (e = 1). For s = 3, we get A140996 (e = 0) and A140995 (e = 1). For s = 4, we have array A141020 (with e = 0) and the current array (with e = 1). In some of these arrays, the indices n and k are sometimes shifted.",
+			"Putting k = 1 in Stepan's triangles with index of asymmetry s and index of obliqueness e = 0, we get G(n + s + 2, 1) = 1 + Sum_{1 \u003c= m \u003c= s+1} G(n+m, 1) for n \u003e= 0 and k = 1..(n+1) with initial conditions G(x+1, 1) = 2^x for x = 0..s. Thus, we get a shifted version of column s+1 in array A172119. These sequences were first studied by Dunkel (1925).",
+			"Thus, the second main diagonal of Stepan's triangles with index of asymmetry s and index of obliqueness e = 1 is equal to a shifted version of column s + 1 in array A172119.",
+			"It follows from Eq. (20) on p. 360 in Dunkel (1925) that, for Stepan's triangles with index of asymmetry s and index of obliqueness e = 0, we have G(n, 1) = Sum_{t = 1..floor((n + s + 1)/(s + 2))} (-1)^(t + 1) * binomial(n + s - t*(s + 1), t - 1) * 2^(n + s  - t*(s + 2) + 1) for n \u003e= 0.",
+			"In a similar way, for Stepan's triangles with index of asymmetry s and index of obliqueness e = 1, we have G(n, n - 1) = Sum_{t = 1..floor((n + s + 1)/(s + 2))} (-1)^(t + 1) * binomial(n + s - t*(s + 1), t - 1) * 2^(n + s  - t*(s + 2) + 1) for n \u003e= 1.",
+			"Let A_s(x, y) be the bivariate g.f. of G(n, k) with index of asymmetry s and index of obliqueness e = 0 and let B_s(x, y) be the bivariate g.f. of the other G(n, k) with index of asymmetry s and index of obliqueness e = 1. Because the two triangular arrays are mirror images of each other, we have B_s(x, y) = A_s(x*y, y^(-1)).",
+			"(End)"
+		],
+		"link": [
+			"O. Dunkel, \u003ca href=\"https://www.jstor.org/stable/2298801\"\u003eSolutions of a probability difference equation\u003c/a\u003e, Amer. Math. Monthly, 32 (1925), 354-370; see p. 356 with r = s + 1 (where s is the index of asymmetry).",
+			"Juri-Stepan Gerasimov, \u003ca href=\"/A140998/a140998.jpg\"\u003eStepan's triangles and Pascal's triangle are connected by the recurrence relation ...\u003c/a\u003e"
+		],
+		"formula": [
+			"T(n, k) = A141020(n, n-k). - _R. J. Mathar_, Sep 19 2008",
+			"From _Petros Hadjicostas_, Jun 16 2019: (Start)",
+			"Recurrence: G(n+6, k) = G(n+1, k-4) + G(n+1, k-5) + G(n+2, k-4) + G(n+3, k-3) + G(n+4, k-2) + G(n+5, k-1) for n \u003e= 0 and k = 5..(n+5) with G(n+x+1, x) = 2^x for x = 0..4 and n \u003e= 0.",
+			"Bivariate g.f.: Sum_{n,k \u003e=0} T(n, k)*x^n*y^k = (x^6*y^5 - x^5*y^5 - x^4*y^4 + x^4*y^3 - x^3*y^3 + x^3*y^2 - x^2*y^2 + x^2*y - x*y + 1)/((1 - x*y) * (1 - x) * (1 - x*y - x^2*y^2 - x^3*y^3 - x^4*y^4 - x^5*y^4 - x^5*y^5)).",
+			"Second main diagonal: G(n, n - 1) = Sum_{t = 1..floor((n + 5)/6)} (-1)^(t + 1) * binomial(n + 4 - 5*t, t - 1) * 2^(n + 5  - 6*t) for n \u003e= 1.",
+			"Limiting row: Let b(k) = lim_{n -\u003e infinity} G(n, k) for k \u003e= 0. Then b(k) = b(k-5) + 2*b(k-4) + b(k-3) + b(k-2) + b(k-1) for k \u003e= 5 with b(x) = 2^x for x = 0..4. This is the sequence 1, 2, 4, 8, 16, 33, 67, 136, 276, 561, 1140, 2316, 4705, 9559, 19421, 39457, 80163, 162864, 330885, 672247, ..., which is A308808.",
+			"(End)"
+		],
+		"example": [
+			"Pascal-like triangle with y = 4 and z = 1 (with rows n \u003e= 0 and columns k \u003e= 0) begins as follows:",
+			"  1",
+			"  1 1",
+			"  1 2 1",
+			"  1 2 4 1",
+			"  1 2 4 8  1",
+			"  1 2 4 8 16  1",
+			"  1 2 4 8 16 32  1",
+			"  1 2 4 8 16 33 63   1",
+			"  1 2 4 8 16 33 67 124   1",
+			"  1 2 4 8 16 33 67 136 244   1",
+			"  1 2 4 8 16 33 67 136 276 480   1",
+			"  1 2 4 8 16 33 67 136 276 560 944 1",
+			"  ..."
+		],
+		"maple": [
+			"# This is a slight modification of _R. J. Mathar_'s Maple program from array A141020:",
+			"A141020 := proc(n, k) option remember ; if k\u003c0 or k\u003en then 0 ; elif k=0 or k=n then 1 ; elif k=n-1 then 2 ; elif k=n-2 then 4 ; elif k=n-3 then 8 ; elif k=n-4 then 16 ; else procname(n-1, k) +procname(n-2, k)+procname(n-3, k)+procname(n-4, k) +procname(n-5, k)+procname(n-5, k-1) ; fi; end:",
+			"A141021 := proc(n, k) A141020(n, n-k): end:",
+			"for n1 from 0 to 20 do for k1 from 0 to n1 do printf(\"%d, \", A141021(n1, k1)) ; od: od: # _Petros Hadjicostas_, Jun 16 2019"
+		],
+		"mathematica": [
+			"t[n_, k_] := t[n, k] = Which[k \u003c 0 || k \u003e n, 0, k == 0 || k == n, 1, k == n - 1, 2, k == n - 2, 4, k == n - 3, 8, k == n - 4, 16, True, t[n - 1, k] + t[n - 2, k] + t[n - 3, k] + t[n - 4, k] + t[n - 5, k] + t[n - 5, k - 1]];",
+			"T[n_, k_] := t[n, n - k];",
+			"Table[Table[T[n, k], {k, 0, n}], {n, 0, 10}] // Flatten (* _Jean-François Alcover_, Apr 24 2020 *)"
+		],
+		"xref": [
+			"Cf. A007318, A140993, A140994, A140995, A140996, A140997, A140998, A141020, A141031, A172119, A308808."
+		],
+		"keyword": "nonn,tabl",
+		"offset": "0,5",
+		"author": "_Juri-Stepan Gerasimov_, Jul 11 2008",
+		"ext": [
+			"Partially edited by _N. J. A. Sloane_, Jul 18 2008",
+			"Comment simplified by _R. J. Mathar_, Sep 19 2008",
+			"Data corrected by _Jean-François Alcover_, Apr 24 2020"
+		],
+		"references": 20,
+		"revision": 51,
+		"time": "2025-11-05T15:35:33-05:00",
+		"created": "2009-01-09T03:00:00-05:00"
+	}
+]
