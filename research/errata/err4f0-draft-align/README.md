@@ -85,3 +85,18 @@ Tools: `tools/draft_items.py`, `tools/extra_rows.py`, `tools/page_rows.py`; reus
 `research/inventory/prefascicles-2a-2b/tools/errata_align.py`,
 `research/inventory/prefascicles-3a-3b/tools/align_zones.py`. Rendered PDFs and page text stay in
 the session scratchpad, not the repository.
+
+## Recovery and re-run (7 December 2026, evening)
+
+The investigation's checkpoint (`claude/err4f0-draft-align` @ 7a77a813c) was pushed but never
+opened as a pull request, and its hold expired at 12:58 UTC unreleased. A later session took the
+investigation over through a fresh claim and re-ran the whole pipeline from scratch before
+integrating: the three drafts re-fetched (digests match `SHA256SUMS`), rendered with gs pdfwrite,
+`pagetext.py` → `draft_items.py` (pf0a with `--index-offset 9`) → `errata_align.py` →
+`extra_rows.py` → `align_zones.py` with the seven frozen zones
+(`1-35:pf0a:0`, `36-46:pf0a:0`, `47-96:pf0b:46`, `97-134:pf0c:96`, `135-155:pf0a:87`,
+`156-180:pf0b:103`, `181-200:pf0c:143`) → `page_rows.py`. Both committed TSVs were reproduced
+byte for byte (sorted diff empty), and the extractor again reproduced every exercise page of the
+pf0b (133/133) and pf0c (88/88) sidecars and every printed answer page (pf0b 132/132 with
+exercise 92's "none printed"; pf0c 88/88). This is a re-execution of the same tools, not an
+independent second reading of the heads.
