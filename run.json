@@ -1,15 +1,15 @@
 {
-  "archived": 3,
+  "archived": 5,
   "attempts": 0,
   "blocked": 1,
   "custodian": "a0f5938dc78a1fc3",
   "custody_deadline": "2026-12-07T10:56:44Z",
   "mode": "swarm",
-  "reason": "pref swarm 6; preference: the 7 December campaign leads (docs/campaigns/2026-12-07.md); 09:24Z sweep: merged #75 #76 #77 #79 #80 (v4f2 printed units); open #78 (v4f6/v4f7), #81 (printed-units timestamps); peers 2,4,6 archived; peers 1 and 5 working with live holds; peer 3 blocked (err4f0 alignment pushed 7a77a813, PR creation refused for peer and custodian; incidents 2026-12-07T091500Z-71aaec, 2026-12-07T091200Z-c3a1e7); native archives=3; verified terminal retirements=0; outstanding custody=3; deadline 10:56Z",
+  "reason": "pref swarm 6; preference: the 7 December campaign leads (docs/campaigns/2026-12-07.md); 09:31Z sweep: merged #75 (pf4b), #76 (v4f1 printed + err4f1 to drafts), #77 (v4f5 printed), #78 (v4f6/v4f7 printed), #79 (4B errata 240), #80 (v4f2 printed), #81 (printed-units timestamps); peers 1,2,4,5,6 archived (completed, holds released, unpushed_work false); peer 3 remains: err4f0 draft alignment pushed at claude/err4f0-draft-align 7a77a813, hold live to 12:58Z, PR creation refused for peer and custodian (incidents 2026-12-07T091500Z-71aaec, 2026-12-07T091200Z-c3a1e7), awaiting owner; native archives=5; verified terminal retirements=0; outstanding custody=1; deadline 10:56Z",
   "requested": 6,
   "started": 6,
   "started_at": "2026-12-07T08:56:44Z",
   "state": "active",
-  "unarchived": 3,
-  "updated_at": "2026-12-07T09:24:18Z"
+  "unarchived": 1,
+  "updated_at": "2026-12-07T09:30:59Z"
 }
