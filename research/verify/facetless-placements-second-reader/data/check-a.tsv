@@ -1,0 +1,116 @@
+concept	scheme	code	match	check_a	detail
+algorithm-7-2-2-2s	msc2020	68R07	broadMatch	pass	
+algorithm-7-2-2-2s	msc2020	68T20	relatedMatch	pass	
+algorithm-7-2-2-2s	acm-ccs-2012	10003752.10003790.10003794	broadMatch	pass	
+algorithm-7-2-2-2s	wikidata	Q875276	relatedMatch	pass	
+algorithm-7-2-2-2s	wikidata	Q4060686	relatedMatch	pass	
+algorithm-7-2-2-2s	wikipedia	en:Boolean satisfiability problem	relatedMatch	pass	
+algorithm-7-2-2-4b	msc2020	05C45	broadMatch	pass	
+algorithm-7-2-2-4b	msc2020	05C20	relatedMatch	pass	
+algorithm-7-2-2-4b	msc2020	05C85	relatedMatch	pass	
+algorithm-7-2-2-4b	acm-ccs-2012	10002950.10003624.10003633.10003640	broadMatch	pass	
+algorithm-7-2-2-4b	wikidata	Q9197353	relatedMatch	pass	
+algorithm-7-2-2-4b	wikipedia	en:Hamiltonian cycle	relatedMatch	pass	
+algorithm-7-2-2-4c	msc2020	05C45	broadMatch	pass	
+algorithm-7-2-2-4c	msc2020	68R07	relatedMatch	pass	
+algorithm-7-2-2-4c	acm-ccs-2012	10003752.10003790.10003794	relatedMatch	pass	
+algorithm-7-2-2-4c	wikidata	Q127513779	broadMatch	pass	
+algorithm-7-2-2-4c	wikipedia	en:Counterexample-guided abstraction refinement	broadMatch	pass	
+algorithm-7-2-2-4e-plus	msc2020	05C45	broadMatch	pass	
+algorithm-7-2-2-4e-plus	msc2020	05C30	relatedMatch	pass	
+algorithm-7-2-2-4e-plus	acm-ccs-2012	10002950.10003624.10003633.10003641	relatedMatch	pass	
+algorithm-7-2-2-4e-plus	wikidata	Q273037	relatedMatch	pass	
+algorithm-7-2-2-4e-plus	wikipedia	en:Hamiltonian path	relatedMatch	pass	
+algorithm-7-2-2-4f	msc2020	05C38	broadMatch	pass	
+algorithm-7-2-2-4f	msc2020	05C45	relatedMatch	pass	
+algorithm-7-2-2-4f	acm-ccs-2012	10002950.10003624.10003633.10003640	broadMatch	pass	
+algorithm-7-2-2-4f	wikidata	Q273037	relatedMatch	pass	
+algorithm-7-2-2-4h	msc2020	05C45	broadMatch	pass	
+algorithm-7-2-2-4h	msc2020	05C85	relatedMatch	pass	
+algorithm-7-2-2-4h	msc2020	68R05	relatedMatch	pass	
+algorithm-7-2-2-4h	acm-ccs-2012	10003752.10003809.10011254.10011255	relatedMatch	pass	
+algorithm-7-2-2-4h	wikidata	Q9197353	relatedMatch	pass	
+algorithm-7-2-2-4h	wikipedia	en:Hamiltonian cycle	relatedMatch	pass	
+algorithm-7-2-2-4w	msc2020	05C45	broadMatch	pass	
+algorithm-7-2-2-4w	msc2020	68T20	relatedMatch	pass	
+algorithm-7-2-2-4w	msc2020	00A08	relatedMatch	pass	
+algorithm-7-2-2-4w	acm-ccs-2012	10010147.10010178.10010205.10010207	relatedMatch	pass	
+algorithm-7-2-2-4w	wikidata	Q12524	relatedMatch	pass	
+algorithm-7-2-2-4w	wikipedia	en:Knight's tour	relatedMatch	pass	
+algorithm-7-2-2-8p	msc2020	11A63	broadMatch	pass	
+algorithm-7-2-2-8p	msc2020	68R05	relatedMatch	pass	
+algorithm-7-2-2-8p	acm-ccs-2012	10003752.10003809.10011254.10011255	relatedMatch	pass	
+algorithm-7-2-2-8p	wikidata	Q85792806	relatedMatch	pass	
+algorithm-7-2-2-8p	wikipedia	en:Perfect digital invariant	relatedMatch	pass	
+algorithm-7-2-2-8p	oeis	A023052	relatedMatch	pass	
+bytewise-comparison	msc2020	68W10	relatedMatch	pass	
+bytewise-comparison	acm-ccs-2012	10003752.10003809.10010170	relatedMatch	pass	
+bytewise-comparison	wikidata	Q3460296	broadMatch	pass	
+bytewise-comparison	wikipedia	en:SWAR	broadMatch	pass	
+cycle-cover	msc2020	05C70	broadMatch	pass	
+cycle-cover	msc2020	05C38	relatedMatch	pass	
+cycle-cover	wikidata	Q17090992	exactMatch	pass	
+cycle-cover	wikipedia	en:Vertex cycle cover	exactMatch	pass	
+dancing-cells	msc2020	68P05	broadMatch	pass	
+dancing-cells	msc2020	05B40	relatedMatch	pass	
+dancing-cells	acm-ccs-2012	10003752.10003809.10010031	broadMatch	pass	
+dancing-cells	wikidata	Q2393251	relatedMatch	pass	
+dancing-cells	wikidata	Q388260	relatedMatch	pass	
+dancing-cells	wikipedia	en:Dancing links	relatedMatch	pass	
+delta-tree	msc2020	94A60	broadMatch	pass	
+delta-tree	msc2020	68P05	relatedMatch	pass	
+delta-tree	acm-ccs-2012	10002978.10002979	broadMatch	pass	
+delta-tree	wikidata	Q150758	relatedMatch	pass	
+delta-tree	wikipedia	en:Enigma machine	relatedMatch	pass	
+floating-point-rounding	msc2020	65G50	broadMatch	pass	
+floating-point-rounding	msc2020	65Y04	relatedMatch	pass	
+floating-point-rounding	acm-ccs-2012	10002950.10003714.10003715	broadMatch	pass	
+floating-point-rounding	wikidata	Q2145211	broadMatch	pass	
+floating-point-rounding	wikidata	Q117879	relatedMatch	pass	
+floating-point-rounding	wikipedia	en:Round-off error	broadMatch	pass	
+fullswap	msc2020	05A05	broadMatch	pass	
+fullswap	msc2020	20B30	relatedMatch	pass	
+fullswap	acm-ccs-2012	10002950.10003624.10003625.10003627	broadMatch	pass	
+fullswap	wikidata	Q846862	broadMatch	pass	
+fullswap	wikipedia	en:Involution (mathematics)	broadMatch	pass	
+fullswap	oeis	A001147	relatedMatch	pass	
+greatest-common-divisor	msc2020	11A05	broadMatch	pass	
+greatest-common-divisor	acm-ccs-2012	10002950.10003714.10003715.10003721	relatedMatch	pass	
+greatest-common-divisor	wikidata	Q131752	exactMatch	pass	
+greatest-common-divisor	wikidata	Q230848	relatedMatch	pass	
+greatest-common-divisor	wikipedia	en:Greatest common divisor	exactMatch	pass	
+lagged-generator-stream-separation	msc2020	65C10	broadMatch	pass	
+lagged-generator-stream-separation	msc2020	11K45	relatedMatch	pass	
+lagged-generator-stream-separation	acm-ccs-2012	10002950.10003648.10003670.10003687	broadMatch	pass	
+lagged-generator-stream-separation	wikidata	Q1886131	relatedMatch	pass	
+lagged-generator-stream-separation	wikidata	Q2719731	relatedMatch	pass	
+lagged-generator-stream-separation	wikipedia	en:Random seed	relatedMatch	pass	
+online-mean-and-variance	msc2020	62-08	broadMatch	pass	
+online-mean-and-variance	msc2020	65G50	relatedMatch	pass	
+online-mean-and-variance	acm-ccs-2012	10002950.10003714.10003715	relatedMatch	pass	
+online-mean-and-variance	wikidata	Q4724375	broadMatch	pass	
+online-mean-and-variance	wikipedia	en:Algorithms for calculating variance	broadMatch	pass	
+ran-array-generator	msc2020	65C10	broadMatch	pass	
+ran-array-generator	msc2020	11K45	relatedMatch	pass	
+ran-array-generator	acm-ccs-2012	10002950.10003648.10003670.10003687	broadMatch	pass	
+ran-array-generator	wikidata	Q2719731	relatedMatch	pass	
+ran-array-generator	wikipedia	en:Lagged Fibonacci generator	relatedMatch	pass	
+rookwise-connectivity	msc2020	05C40	broadMatch	pass	
+rookwise-connectivity	msc2020	05B50	relatedMatch	pass	
+rookwise-connectivity	acm-ccs-2012	10002950.10003624.10003633.10003640	relatedMatch	pass	
+rookwise-connectivity	wikidata	Q7199712	broadMatch	pass	
+rookwise-connectivity	wikipedia	en:Pixel connectivity	broadMatch	pass	
+shift-and-save-or-bump-digraph	msc2020	05C20	broadMatch	pass	
+shift-and-save-or-bump-digraph	msc2020	05C45	relatedMatch	pass	
+shift-and-save-or-bump-digraph	wikidata	Q1953457	relatedMatch	pass	
+shift-and-save-or-bump-digraph	wikipedia	en:De Bruijn sequence	relatedMatch	pass	
+simpath	msc2020	05C38	broadMatch	pass	
+simpath	msc2020	68P05	relatedMatch	pass	
+simpath	acm-ccs-2012	10002950.10003624.10003633.10003641	relatedMatch	pass	
+simpath	wikidata	Q8069463	relatedMatch	pass	
+simpath	wikipedia	en:Zero-suppressed decision diagram	relatedMatch	pass	
+subtractive-lagged-fibonacci-generator	msc2020	65C10	broadMatch	pass	
+subtractive-lagged-fibonacci-generator	msc2020	11K45	relatedMatch	pass	
+subtractive-lagged-fibonacci-generator	acm-ccs-2012	10002950.10003648.10003670.10003687	broadMatch	pass	
+subtractive-lagged-fibonacci-generator	wikidata	Q2719731	broadMatch	pass	
+subtractive-lagged-fibonacci-generator	wikipedia	en:Lagged Fibonacci generator	broadMatch	pass	

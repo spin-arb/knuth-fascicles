@@ -1,0 +1,307 @@
+{
+ "fetched_at": "2026-12-07T22:11:41+00:00",
+ "items": {
+  "Q117879": {
+   "description_en": "computer format for representing rational numbers",
+   "enwiki": "Floating-point arithmetic",
+   "label_en": "floating point",
+   "lastrevid": 2568307990,
+   "p279": [
+    "Q3244670",
+    "Q113573759"
+   ],
+   "p31": [],
+   "returned_id": "Q117879",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q117879.json"
+  },
+  "Q12524": {
+   "description_en": "sequence of moves of a knight on a chessboard to visit each square exactly once",
+   "enwiki": "Knight's tour",
+   "label_en": "knight's tour",
+   "lastrevid": 2542394819,
+   "p279": [
+    "Q987652",
+    "Q2891654",
+    "Q492157"
+   ],
+   "p31": [
+    "Q492157"
+   ],
+   "returned_id": "Q12524",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q12524.json"
+  },
+  "Q127513779": {
+   "description_en": "technique for symbolic model checking and logic calculi",
+   "enwiki": "Counterexample-guided abstraction refinement",
+   "label_en": "counterexample-guided abstraction refinement",
+   "lastrevid": 2565323503,
+   "p279": [],
+   "p31": [
+    "Q2695280"
+   ],
+   "returned_id": "Q127513779",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q127513779.json"
+  },
+  "Q131752": {
+   "description_en": "largest divisor of two integers or polynomials",
+   "enwiki": "Greatest common divisor",
+   "label_en": "greatest common divisor",
+   "lastrevid": 2567710234,
+   "p279": [
+    "Q10892988"
+   ],
+   "p31": [
+    "Q11348",
+    "Q140744"
+   ],
+   "returned_id": "Q131752",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q131752.json"
+  },
+  "Q150758": {
+   "description_en": "German cipher machine",
+   "enwiki": "Enigma machine",
+   "label_en": "Enigma",
+   "lastrevid": 2546751082,
+   "p279": [],
+   "p31": [
+    "Q1751757",
+    "Q137552198"
+   ],
+   "returned_id": "Q150758",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q150758.json"
+  },
+  "Q17090992": {
+   "description_en": "problem of finding a set of cycles that contain all vertices",
+   "enwiki": "Vertex cycle cover",
+   "label_en": "vertex cycle cover",
+   "lastrevid": 2258846685,
+   "p279": [],
+   "p31": [
+    "Q3435924"
+   ],
+   "returned_id": "Q17090992",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q17090992.json"
+  },
+  "Q1886131": {
+   "description_en": "value used to initialize a pseudo-random number generator",
+   "enwiki": "Random seed",
+   "label_en": "random seed",
+   "lastrevid": 2561482802,
+   "p279": [
+    "Q1196827",
+    "Q18351510"
+   ],
+   "p31": [
+    "Q4897819"
+   ],
+   "returned_id": "Q1886131",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1886131.json"
+  },
+  "Q1953457": {
+   "description_en": "circular sequence of symbols that contains each possible length-k contiguous subsequence exactly once",
+   "enwiki": "De Bruijn sequence",
+   "label_en": "De Bruijn sequence",
+   "lastrevid": 2420471305,
+   "p279": [
+    "Q133250"
+   ],
+   "p31": [
+    "Q24034552"
+   ],
+   "returned_id": "Q1953457",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1953457.json"
+  },
+  "Q2145211": {
+   "description_en": "difference between the result produced by an algorithm when using exact arithmetic and when using finite-precision, rounded arithmetic",
+   "enwiki": "Round-off error",
+   "label_en": "round-off error",
+   "lastrevid": 2567548364,
+   "p279": [
+    "Q53710082",
+    "Q248522"
+   ],
+   "p31": [],
+   "returned_id": "Q2145211",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2145211.json"
+  },
+  "Q230848": {
+   "description_en": "algorithm for computing greatest common divisors",
+   "enwiki": "Euclidean algorithm",
+   "label_en": "Euclidean algorithm",
+   "lastrevid": 2568869615,
+   "p279": [],
+   "p31": [
+    "Q8366"
+   ],
+   "returned_id": "Q230848",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q230848.json"
+  },
+  "Q2393251": {
+   "description_en": "a technique for reverting a deleted node from a circular doubly linked list",
+   "enwiki": "Dancing links",
+   "label_en": "Dancing Links",
+   "lastrevid": 2572548392,
+   "p279": [],
+   "p31": [
+    "Q2695280"
+   ],
+   "returned_id": "Q2393251",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2393251.json"
+  },
+  "Q2719731": {
+   "description_en": "example of a pseudorandom number generator",
+   "enwiki": "Lagged Fibonacci generator",
+   "label_en": "Lagged Fibonacci generator",
+   "lastrevid": 2523217738,
+   "p279": [],
+   "p31": [
+    "Q1623338"
+   ],
+   "returned_id": "Q2719731",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2719731.json"
+  },
+  "Q273037": {
+   "description_en": "path in a graph that visits each vertex exactly once",
+   "enwiki": "Hamiltonian path",
+   "label_en": "Hamiltonian path",
+   "lastrevid": 2572849685,
+   "p279": [
+    "Q1415372"
+   ],
+   "p31": [],
+   "returned_id": "Q273037",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q273037.json"
+  },
+  "Q3460296": {
+   "description_en": "Parallel processing technique",
+   "enwiki": "SWAR",
+   "label_en": "SWAR",
+   "lastrevid": 2565302352,
+   "p279": [],
+   "p31": [
+    "Q2695280"
+   ],
+   "returned_id": "Q3460296",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3460296.json"
+  },
+  "Q388260": {
+   "description_en": "disjoint family of sets, drawn from a larger collection, with the same union as the whole collection",
+   "enwiki": "Exact cover",
+   "label_en": "exact cover",
+   "lastrevid": 1941414171,
+   "p279": [
+    "Q331481"
+   ],
+   "p31": [
+    "Q3435924",
+    "Q1128326"
+   ],
+   "returned_id": "Q388260",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q388260.json"
+  },
+  "Q4060686": {
+   "description_en": "algorithm",
+   "enwiki": "Belief propagation",
+   "label_en": "belief propagation",
+   "lastrevid": 2570458757,
+   "p279": [],
+   "p31": [
+    "Q8366"
+   ],
+   "returned_id": "Q4060686",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4060686.json"
+  },
+  "Q4724375": {
+   "description_en": "important algorithms in numerical statistics",
+   "enwiki": "Algorithms for calculating variance",
+   "label_en": "algorithms for calculating variance",
+   "lastrevid": 2550308141,
+   "p279": [
+    "Q8366"
+   ],
+   "p31": [],
+   "returned_id": "Q4724375",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4724375.json"
+  },
+  "Q7199712": {
+   "description_en": null,
+   "enwiki": "Pixel connectivity",
+   "label_en": "Pixel connectivity",
+   "lastrevid": 2385338729,
+   "p279": [
+    "Q253405"
+   ],
+   "p31": [
+    "Q24034552"
+   ],
+   "returned_id": "Q7199712",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7199712.json"
+  },
+  "Q8069463": {
+   "description_en": "kind of binary decision diagram",
+   "enwiki": "Zero-suppressed decision diagram",
+   "label_en": "Zero-suppressed decision diagram",
+   "lastrevid": 2568977732,
+   "p279": [
+    "Q864155"
+   ],
+   "p31": [],
+   "returned_id": "Q8069463",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q8069463.json"
+  },
+  "Q846862": {
+   "description_en": "function that is its own inverse",
+   "enwiki": "Involution (mathematics)",
+   "label_en": "involution",
+   "lastrevid": 2573018226,
+   "p279": [
+    "Q180907",
+    "Q1691962"
+   ],
+   "p31": [],
+   "returned_id": "Q846862",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q846862.json"
+  },
+  "Q85792806": {
+   "description_en": "number in a given number base that is the sum of its own digits each raised to a given power",
+   "enwiki": "Perfect digital invariant",
+   "label_en": "perfect digital invariant",
+   "lastrevid": 2381254910,
+   "p279": [
+    "Q28920052"
+   ],
+   "p31": [],
+   "returned_id": "Q85792806",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q85792806.json"
+  },
+  "Q875276": {
+   "description_en": "problem of determining if a Boolean formula could be made true",
+   "enwiki": "Boolean satisfiability problem",
+   "label_en": "boolean satisfiability problem",
+   "lastrevid": 2572851062,
+   "p279": [
+    "Q3262192"
+   ],
+   "p31": [
+    "Q1350299",
+    "Q3262192",
+    "Q1128326"
+   ],
+   "returned_id": "Q875276",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q875276.json"
+  },
+  "Q9197353": {
+   "description_en": "Hamiltonian path that is a cycle",
+   "enwiki": "Hamiltonian cycle",
+   "label_en": "Hamiltonian cycle",
+   "lastrevid": 2463625379,
+   "p279": [
+    "Q273037",
+    "Q245595"
+   ],
+   "p31": [],
+   "returned_id": "Q9197353",
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9197353.json"
+  }
+ }
+}
