@@ -1,22 +1,24 @@
 # Research
 
-> The inventory's 76 investigations: their recorded findings (386), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 80 investigations: their recorded findings (393), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 76
-- **Recorded findings**: 386
-- **Tool files**: 201
-- **Cited by concept records**: 27
+- **Investigations**: 80
+- **Recorded findings**: 393
+- **Tool files**: 209
+- **Cited by concept records**: 29
 
 ## classification-crosswalk
 
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
+| [Correction: cycle-cover's Wikidata and Wikipedia match strength](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/cycle-cover-match-correction/) | – | – | – |
 | [facetless-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/facetless-first-placements/) | – | 1 | 22 |
 | [Regenerated MSC2020 codes extract](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/msc-codes-extract-facetless/) | – | – | – |
+| [oeis-facets-second-reader](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-facets-second-reader/) | 3 observation, 1 operation | 3 | 5 |
 | [oeis-named-sequences](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-named-sequences/) | 5 gap, 1 observation, 1 lead | 4 | 6 |
 | [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-7-2-1-generation/) | 3 observation | 4 | 40 |
 
@@ -87,6 +89,7 @@ The canonical records cite the investigations that established them. Each invest
 | [v4b-mpr-answer-notes: the mpr.toml answer note](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4b-mpr-answer-notes/) | – | – | – |
 | [v4b-mpr-answer-pages: MPR answer pages the err4b anchors do not fix](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4b-mpr-answer-pages/) | – | 1 | – |
 | [LOG: fascicle-inventory--v4b-printed-units](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4b-printed-units/) | 4 observation, 1 conjecture | 3 | – |
+| [v4b-text-tail-pages: widen the v4b text-tail pages the anchors do not fix](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4b-text-tail-pages/) | – | 1 | – |
 | [Log](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f0-published-unit-records/) | – | – | – |
 | [v4f1-printed-units](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f1-printed-units/) | 3 observation | 3 | – |
 | [LOG: fascicle-inventory--v4f2-printed-units](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f2-printed-units/) | 3 observation, 1 conjecture | 3 | – |
@@ -108,6 +111,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err1-second-reader: second reading of the err1 errata rows](https://spin-arb.github.io/knuth-fascicles/research/verify/err1-second-reader/) | – | 3 | – |
 | [err4b-second-reader: second reading of the err4b errata rows](https://spin-arb.github.io/knuth-fascicles/research/verify/err4b-second-reader/) | 2 observation, 1 operation | 2 | – |
 | [err4f2-second-reader: second reading of the err4f2 errata rows](https://spin-arb.github.io/knuth-fascicles/research/verify/err4f2-second-reader/) | – | – | – |
+| [facetless-placements-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/verify/facetless-placements-second-reader/) | 3 observation | 4 | 1 |
 | [Verify err4f7 heads 24-25: graceful digraphs (v4f7 pp.25-26)](https://spin-arb.github.io/knuth-fascicles/research/verify/graceful-digraphs-err4f7/) | 4 observation, 1 oracle, 1 operation | 4 | – |
 | [v4b-printed-units-second-reader: second reading of the printed Volume 4B alignment](https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-printed-units-second-reader/) | 3 observation | 3 | – |
 | [v4b-units-second-reader: second reading of the printed Volume 4B unit records](https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-units-second-reader/) | 3 observation | 4 | – |

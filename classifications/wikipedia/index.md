@@ -1327,7 +1327,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Verbal_arithmetic](https://en.wi
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Cycle cover](https://spin-arb.github.io/knuth-fascicles/concepts/cycle-cover/) | mathematical-object | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q17090992 by the Wikidata Query Service, 2026-12-07 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: enwiki sitelink of Q17090992 |
+| [Cycle cover](https://spin-arb.github.io/knuth-fascicles/concepts/cycle-cover/) | mathematical-object | broader external class | (provisional) | article title confirmed as the enwiki sitelink of Q17090992 by the Wikidata Query Service, 2026-12-07 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: enwiki sitelink of Q17090992; match corrected exactMatch -> broadMatch 2026-12-07 by a second reading ([`research/verify/facetless-placements-second-reader/data/verdicts.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/facetless-placements-second-reader/data/verdicts.tsv)): the article's lead (revision 1336677582) defines a vertex cycle cover without disjointness and names the disjoint case separately; pf8a p.37's cycle cover is the disjoint case |
 
 ## en:WalkSAT
 

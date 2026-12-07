@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "5392910e18ef002acc596483994b24ebe05a2cd7",
+ "generated_from": "5303cbe40e09dcc601d6a3860ed3568a9f890828",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -30950,10 +30950,10 @@
     },
     {
      "id": "v4b:7.2.2:table-666",
-     "page": "61",
+     "page": "61-62",
      "draft_item": "pf5b:7.2.2:table-666",
      "standing": "provisional",
-     "evidence": "draft pf5b:7.2.2:table-666 folio 33; between 7.2.2:text:1 and section end; exact page unknown; research/inventory/v4b-printed-units/data/items.tsv"
+     "evidence": "draft pf5b:7.2.2:table-666 folio 33; between 7.2.2:text:1 and section end; exact page unknown; page widened to p..p+1 (research/verify/v4b-printed-units-second-reader); research/inventory/v4b-printed-units/data/items.tsv"
     }
    ],
    "exercises": {
@@ -31695,167 +31695,167 @@
     {
      "item": "v4b:7.2.2:ex-65",
      "n": "65",
-     "page": "60",
+     "page": "60-61",
      "answer_page": "409",
      "draft_item": "pf5b:7.2.2:ex-65",
      "fascicle_item": "v4f5:7.2.2:ex-65",
      "fascicle_page": "58",
      "standing": "provisional",
-     "evidence": "ex folio 32, between 7.2.2:text:1 and section end, bracketed; ans folio 47 +362 (7.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 32, between 7.2.2:text:1 and section end, bracketed; ans folio 47 +362 (7.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2:ex-66",
      "n": "66",
-     "page": "60",
+     "page": "60-61",
      "answer_page": "409-410",
      "draft_item": "pf5b:7.2.2:ex-66",
      "fascicle_item": "v4f5:7.2.2:ex-66",
      "fascicle_page": "58",
      "standing": "provisional",
-     "evidence": "ex folio 32, between 7.2.2:text:1 and section end, bracketed; ans folio 47 +362 (7.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 32, between 7.2.2:text:1 and section end, bracketed; ans folio 47 +362 (7.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2:ex-67",
      "n": "67",
-     "page": "60",
+     "page": "60-61",
      "answer_page": "410",
      "draft_item": "pf5b:7.2.2:ex-67",
      "fascicle_item": "v4f5:7.2.2:ex-67",
      "fascicle_page": "58",
      "standing": "provisional",
-     "evidence": "ex folio 32, between 7.2.2:text:1 and section end, bracketed; ans folio 48 +362 (7.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 32, between 7.2.2:text:1 and section end, bracketed; ans folio 48 +362 (7.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2:ex-68",
      "n": "68",
-     "page": "60",
+     "page": "60-61",
      "answer_page": "410-411",
      "draft_item": "pf5b:7.2.2:ex-68",
      "fascicle_item": "v4f5:7.2.2:ex-68",
      "fascicle_page": "58",
      "standing": "provisional",
-     "evidence": "ex folio 32, between 7.2.2:text:1 and section end, bracketed; ans folio 48 +362 (7.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 32, between 7.2.2:text:1 and section end, bracketed; ans folio 48 +362 (7.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2:ex-69",
      "n": "69",
-     "page": "60",
+     "page": "60-61",
      "answer_page": "411",
      "draft_item": "pf5b:7.2.2:ex-69",
      "fascicle_item": "v4f5:7.2.2:ex-69",
      "fascicle_page": "58",
      "standing": "provisional",
-     "evidence": "ex folio 32, between 7.2.2:text:1 and section end, bracketed; ans named: err4b.textxt:113 (draft folio 49); data/items.tsv"
+     "evidence": "ex folio 32, between 7.2.2:text:1 and section end, bracketed; ans named: err4b.textxt:113 (draft folio 49); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2:ex-70",
      "n": "70",
-     "page": "60-61",
+     "page": "60-62",
      "answer_page": "411",
      "draft_item": "pf5b:7.2.2:ex-70",
      "fascicle_item": "v4f5:7.2.2:ex-70",
      "fascicle_page": "58",
      "standing": "provisional",
-     "evidence": "ex folio 32, between 7.2.2:text:1 and section end, bracketed; ans folio 49 +362 (7.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 32, between 7.2.2:text:1 and section end, bracketed; ans folio 49 +362 (7.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2:ex-71",
      "n": "71",
-     "page": "61",
+     "page": "61-62",
      "answer_page": "411-412",
      "draft_item": "pf5b:7.2.2:ex-71",
      "fascicle_item": "v4f5:7.2.2:ex-71",
      "fascicle_page": "59",
      "standing": "provisional",
-     "evidence": "ex folio 33, between 7.2.2:text:1 and section end, bracketed; ans folio 49 +362 (7.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 33, between 7.2.2:text:1 and section end, bracketed; ans folio 49 +362 (7.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2:ex-72",
      "n": "72",
-     "page": "61-62",
+     "page": "61-63",
      "answer_page": "412-413",
      "draft_item": "pf5b:7.2.2:ex-72",
      "fascicle_item": "v4f5:7.2.2:ex-72",
      "fascicle_page": "59",
      "standing": "provisional",
-     "evidence": "ex folio 33, between 7.2.2:text:1 and section end, bracketed; ans folio 50, between 7.2.2:answers:1 and section end, bracketed; data/items.tsv"
+     "evidence": "ex folio 33, between 7.2.2:text:1 and section end, bracketed; ans folio 50, between 7.2.2:answers:1 and section end, bracketed; data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2:ex-73",
      "n": "73",
-     "page": "62",
+     "page": "62-63",
      "answer_page": "413",
      "draft_item": "pf5b:7.2.2:ex-73",
      "fascicle_item": "v4f5:7.2.2:ex-73",
      "fascicle_page": "60",
      "standing": "provisional",
-     "evidence": "ex folio 34, between 7.2.2:text:1 and section end, bracketed; ans folio 51, between 7.2.2:answers:1 and section end, bracketed; data/items.tsv"
+     "evidence": "ex folio 34, between 7.2.2:text:1 and section end, bracketed; ans folio 51, between 7.2.2:answers:1 and section end, bracketed; data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2:ex-74",
      "n": "74",
-     "page": "62",
+     "page": "62-63",
      "answer_page": "413",
      "draft_item": "pf5b:7.2.2:ex-74",
      "fascicle_item": "v4f5:7.2.2:ex-74",
      "fascicle_page": "60",
      "standing": "provisional",
-     "evidence": "ex folio 34, between 7.2.2:text:1 and section end, bracketed; ans folio 51, between 7.2.2:answers:1 and section end, bracketed; data/items.tsv"
+     "evidence": "ex folio 34, between 7.2.2:text:1 and section end, bracketed; ans folio 51, between 7.2.2:answers:1 and section end, bracketed; data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2:ex-75",
      "n": "75",
-     "page": "62",
+     "page": "62-63",
      "answer_page": "413-414",
      "draft_item": "pf5b:7.2.2:ex-75",
      "fascicle_item": "v4f5:7.2.2:ex-75",
      "fascicle_page": "60",
      "standing": "provisional",
-     "evidence": "ex folio 34, between 7.2.2:text:1 and section end, bracketed; ans folio 51, between 7.2.2:answers:1 and section end, bracketed; data/items.tsv"
+     "evidence": "ex folio 34, between 7.2.2:text:1 and section end, bracketed; ans folio 51, between 7.2.2:answers:1 and section end, bracketed; data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2:ex-76",
      "n": "76",
-     "page": "62",
+     "page": "62-63",
      "answer_page": "414",
      "draft_item": "pf5b:7.2.2:ex-76",
      "fascicle_item": "v4f5:7.2.2:ex-76",
      "fascicle_page": "60",
      "standing": "provisional",
-     "evidence": "ex folio 34, between 7.2.2:text:1 and section end, bracketed; ans folio 52, between 7.2.2:answers:1 and section end, bracketed; data/items.tsv"
+     "evidence": "ex folio 34, between 7.2.2:text:1 and section end, bracketed; ans folio 52, between 7.2.2:answers:1 and section end, bracketed; data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2:ex-77",
      "n": "77",
-     "page": "62-63",
+     "page": "62-64",
      "answer_page": "414",
      "draft_item": "pf5b:7.2.2:ex-77",
      "fascicle_item": "v4f5:7.2.2:ex-77",
      "fascicle_page": "60",
      "standing": "provisional",
-     "evidence": "ex folio 34, between 7.2.2:text:1 and section end, bracketed; ans folio 52, between 7.2.2:answers:1 and section end, bracketed; data/items.tsv"
+     "evidence": "ex folio 34, between 7.2.2:text:1 and section end, bracketed; ans folio 52, between 7.2.2:answers:1 and section end, bracketed; data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2:ex-78",
      "n": "78",
-     "page": "63",
+     "page": "63-64",
      "answer_page": "414",
      "draft_item": "pf5b:7.2.2:ex-78",
      "fascicle_item": "v4f5:7.2.2:ex-78",
      "fascicle_page": "61",
      "standing": "provisional",
-     "evidence": "ex folio 35, between 7.2.2:text:1 and section end, bracketed; ans folio 52, between 7.2.2:answers:1 and section end, bracketed; data/items.tsv"
+     "evidence": "ex folio 35, between 7.2.2:text:1 and section end, bracketed; ans folio 52, between 7.2.2:answers:1 and section end, bracketed; data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2:ex-79",
      "n": "79",
-     "page": "63",
+     "page": "63-64",
      "answer_page": "414",
      "draft_item": "pf5b:7.2.2:ex-79",
      "fascicle_item": "v4f5:7.2.2:ex-79",
      "fascicle_page": "61",
      "standing": "provisional",
-     "evidence": "ex folio 35, between 7.2.2:text:1 and section end, bracketed; ans folio 52, between 7.2.2:answers:1 and section end, bracketed; data/items.tsv"
+     "evidence": "ex folio 35, between 7.2.2:text:1 and section end, bracketed; ans folio 52, between 7.2.2:answers:1 and section end, bracketed; data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     }
    ]
   },
@@ -36861,343 +36861,343 @@
     {
      "item": "v4b:7.2.2.1:ex-420",
      "n": "420",
-     "page": "179",
+     "page": "179-180",
      "answer_page": "538-539",
      "draft_item": "pf5c:7.2.2.1:ex-420",
      "fascicle_item": "v4f5:7.2.2.1:ex-420",
      "fascicle_page": "177",
      "standing": "provisional",
-     "evidence": "ex folio 115, between 7.2.2.1:text:1 and section end, bracketed; ans folio 242 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 115, between 7.2.2.1:text:1 and section end, bracketed; ans folio 242 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-421",
      "n": "421",
-     "page": "179",
+     "page": "179-180",
      "answer_page": "unknown",
      "draft_item": "pf5c:7.2.2.1:ex-421",
      "fascicle_item": "v4f5:7.2.2.1:ex-421",
      "fascicle_page": "177",
      "standing": "provisional",
-     "evidence": "ex folio 115, between 7.2.2.1:text:1 and section end, bracketed; data/items.tsv"
+     "evidence": "ex folio 115, between 7.2.2.1:text:1 and section end, bracketed; data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-422",
      "n": "422",
-     "page": "179",
+     "page": "179-180",
      "answer_page": "539",
      "draft_item": "pf5c:7.2.2.1:ex-422",
      "fascicle_item": "v4f5:7.2.2.1:ex-422",
      "fascicle_page": "177",
      "standing": "provisional",
-     "evidence": "ex folio 115, between 7.2.2.1:text:1 and section end, bracketed; ans named: err4b.textxt:197 (draft folio 243); data/items.tsv"
+     "evidence": "ex folio 115, between 7.2.2.1:text:1 and section end, bracketed; ans named: err4b.textxt:197 (draft folio 243); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-423",
      "n": "423",
-     "page": "179",
+     "page": "179-180",
      "answer_page": "539",
      "draft_item": "pf5c:7.2.2.1:ex-423",
      "fascicle_item": "v4f5:7.2.2.1:ex-423",
      "fascicle_page": "177",
      "standing": "provisional",
-     "evidence": "ex folio 115, between 7.2.2.1:text:1 and section end, bracketed; ans folio 243 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 115, between 7.2.2.1:text:1 and section end, bracketed; ans folio 243 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-424",
      "n": "424",
-     "page": "179-180",
+     "page": "179-181",
      "answer_page": "539-540",
      "draft_item": "pf5c:7.2.2.1:ex-424",
      "fascicle_item": "v4f5:7.2.2.1:ex-424",
      "fascicle_page": "177",
      "standing": "provisional",
-     "evidence": "ex folio 115, between 7.2.2.1:text:1 and section end, bracketed; ans folio 243 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 115, between 7.2.2.1:text:1 and section end, bracketed; ans folio 243 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-425",
      "n": "425",
-     "page": "180",
+     "page": "180-181",
      "answer_page": "540",
      "draft_item": "pf5c:7.2.2.1:ex-425",
      "fascicle_item": "v4f5:7.2.2.1:ex-425",
      "fascicle_page": "178",
      "standing": "provisional",
-     "evidence": "ex folio 116, between 7.2.2.1:text:1 and section end, bracketed; ans named: err4b.textxt:198 (draft folio 244); data/items.tsv"
+     "evidence": "ex folio 116, between 7.2.2.1:text:1 and section end, bracketed; ans named: err4b.textxt:198 (draft folio 244); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-426",
      "n": "426",
-     "page": "180",
+     "page": "180-181",
      "answer_page": "540-541",
      "draft_item": "pf5c:7.2.2.1:ex-426",
      "fascicle_item": "v4f5:7.2.2.1:ex-426",
      "fascicle_page": "178",
      "standing": "provisional",
-     "evidence": "ex folio 116, between 7.2.2.1:text:1 and section end, bracketed; ans folio 244 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 116, between 7.2.2.1:text:1 and section end, bracketed; ans folio 244 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-427",
      "n": "427",
-     "page": "180",
+     "page": "180-181",
      "answer_page": "541-542",
      "draft_item": "pf5c:7.2.2.1:ex-427",
      "fascicle_item": "v4f5:7.2.2.1:ex-427",
      "fascicle_page": "178",
      "standing": "provisional",
-     "evidence": "ex folio 116, between 7.2.2.1:text:1 and section end, bracketed; ans folio 245 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 116, between 7.2.2.1:text:1 and section end, bracketed; ans folio 245 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-428",
      "n": "428",
-     "page": "180",
+     "page": "180-181",
      "answer_page": "542",
      "draft_item": "pf5c:7.2.2.1:ex-428",
      "fascicle_item": "v4f5:7.2.2.1:ex-428",
      "fascicle_page": "178",
      "standing": "provisional",
-     "evidence": "ex folio 116, between 7.2.2.1:text:1 and section end, bracketed; ans folio 246 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 116, between 7.2.2.1:text:1 and section end, bracketed; ans folio 246 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-429",
      "n": "429",
-     "page": "180",
+     "page": "180-181",
      "answer_page": "542",
      "draft_item": "pf5c:7.2.2.1:ex-429",
      "fascicle_item": "v4f5:7.2.2.1:ex-429",
      "fascicle_page": "178",
      "standing": "provisional",
-     "evidence": "ex folio 116, between 7.2.2.1:text:1 and section end, bracketed; ans folio 246 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 116, between 7.2.2.1:text:1 and section end, bracketed; ans folio 246 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-430",
      "n": "430",
-     "page": "180-181",
+     "page": "180-182",
      "answer_page": "542-543",
      "draft_item": "pf5c:7.2.2.1:ex-430",
      "fascicle_item": "v4f5:7.2.2.1:ex-430",
      "fascicle_page": "178",
      "standing": "provisional",
-     "evidence": "ex folio 116, between 7.2.2.1:text:1 and section end, bracketed; ans folio 246 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 116, between 7.2.2.1:text:1 and section end, bracketed; ans folio 246 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-431",
      "n": "431",
-     "page": "181",
+     "page": "181-182",
      "answer_page": "543",
      "draft_item": "pf5c:7.2.2.1:ex-431",
      "fascicle_item": "v4f5:7.2.2.1:ex-431",
      "fascicle_page": "179",
      "standing": "provisional",
-     "evidence": "ex folio 117, between 7.2.2.1:text:1 and section end, bracketed; ans folio 247 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 117, between 7.2.2.1:text:1 and section end, bracketed; ans folio 247 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-432",
      "n": "432",
-     "page": "181-182",
+     "page": "181-183",
      "answer_page": "543-544",
      "draft_item": "pf5c:7.2.2.1:ex-432",
      "fascicle_item": "v4f5:7.2.2.1:ex-432",
      "fascicle_page": "179",
      "standing": "provisional",
-     "evidence": "ex folio 117, between 7.2.2.1:text:1 and section end, bracketed; ans folio 247 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 117, between 7.2.2.1:text:1 and section end, bracketed; ans folio 247 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-433",
      "n": "433",
-     "page": "182",
+     "page": "182-183",
      "answer_page": "544",
      "draft_item": "pf5c:7.2.2.1:ex-433",
      "fascicle_item": "v4f5:7.2.2.1:ex-433",
      "fascicle_page": "180",
      "standing": "provisional",
-     "evidence": "ex folio 118, between 7.2.2.1:text:1 and section end, bracketed; ans folio 248 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 118, between 7.2.2.1:text:1 and section end, bracketed; ans folio 248 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-434",
      "n": "434",
-     "page": "182",
+     "page": "182-183",
      "answer_page": "544",
      "draft_item": "pf5c:7.2.2.1:ex-434",
      "fascicle_item": "v4f5:7.2.2.1:ex-434",
      "fascicle_page": "180",
      "standing": "provisional",
-     "evidence": "ex folio 118, between 7.2.2.1:text:1 and section end, bracketed; ans folio 248 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 118, between 7.2.2.1:text:1 and section end, bracketed; ans folio 248 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-435",
      "n": "435",
-     "page": "182",
+     "page": "182-183",
      "answer_page": "544-545",
      "draft_item": "pf5c:7.2.2.1:ex-435",
      "fascicle_item": "v4f5:7.2.2.1:ex-435",
      "fascicle_page": "180",
      "standing": "provisional",
-     "evidence": "ex folio 118, between 7.2.2.1:text:1 and section end, bracketed; ans folio 248 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 118, between 7.2.2.1:text:1 and section end, bracketed; ans folio 248 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-436",
      "n": "436",
-     "page": "182",
+     "page": "182-183",
      "answer_page": "545",
      "draft_item": "pf5c:7.2.2.1:ex-436",
      "fascicle_item": "v4f5:7.2.2.1:ex-436",
      "fascicle_page": "180",
      "standing": "provisional",
-     "evidence": "ex folio 118, between 7.2.2.1:text:1 and section end, bracketed; ans folio 249 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 118, between 7.2.2.1:text:1 and section end, bracketed; ans folio 249 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-437",
      "n": "437",
-     "page": "182-183",
+     "page": "182-184",
      "answer_page": "545",
      "draft_item": "pf5c:7.2.2.1:ex-437",
      "fascicle_item": "v4f5:7.2.2.1:ex-437",
      "fascicle_page": "180",
      "standing": "provisional",
-     "evidence": "ex folio 118, between 7.2.2.1:text:1 and section end, bracketed; ans folio 249 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 118, between 7.2.2.1:text:1 and section end, bracketed; ans folio 249 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-438",
      "n": "438",
-     "page": "183",
+     "page": "183-184",
      "answer_page": "545",
      "draft_item": "pf5c:7.2.2.1:ex-438",
      "fascicle_item": "v4f5:7.2.2.1:ex-438",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 249 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 249 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-439",
      "n": "439",
-     "page": "183",
+     "page": "183-184",
      "answer_page": "545",
      "draft_item": "pf5c:7.2.2.1:ex-439",
      "fascicle_item": "v4f5:7.2.2.1:ex-439",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 249 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 249 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-440",
      "n": "440",
-     "page": "183",
+     "page": "183-184",
      "answer_page": "545",
      "draft_item": "pf5c:7.2.2.1:ex-440",
      "fascicle_item": "v4f5:7.2.2.1:ex-440",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 249 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 249 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-441",
      "n": "441",
-     "page": "183",
+     "page": "183-184",
      "answer_page": "545",
      "draft_item": "pf5c:7.2.2.1:ex-441",
      "fascicle_item": "v4f5:7.2.2.1:ex-441",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 249 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 249 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-442",
      "n": "442",
-     "page": "183",
+     "page": "183-184",
      "answer_page": "545-547",
      "draft_item": "pf5c:7.2.2.1:ex-442",
      "fascicle_item": "v4f5:7.2.2.1:ex-442",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 249 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 249 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-443",
      "n": "443",
-     "page": "183",
+     "page": "183-184",
      "answer_page": "547",
      "draft_item": "pf5c:7.2.2.1:ex-443",
      "fascicle_item": "v4f5:7.2.2.1:ex-443",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 251 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 251 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-444",
      "n": "444",
-     "page": "183",
+     "page": "183-184",
      "answer_page": "547",
      "draft_item": "pf5c:7.2.2.1:ex-444",
      "fascicle_item": "v4f5:7.2.2.1:ex-444",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 251 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 251 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-445",
      "n": "445",
-     "page": "183",
+     "page": "183-184",
      "answer_page": "547-548",
      "draft_item": "pf5c:7.2.2.1:ex-445",
      "fascicle_item": "v4f5:7.2.2.1:ex-445",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 251 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 251 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-446",
      "n": "446",
-     "page": "183",
+     "page": "183-184",
      "answer_page": "548",
      "draft_item": "pf5c:7.2.2.1:ex-446",
      "fascicle_item": "v4f5:7.2.2.1:ex-446",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 252 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 252 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-447",
      "n": "447",
-     "page": "183",
+     "page": "183-184",
      "answer_page": "548",
      "draft_item": "pf5c:7.2.2.1:ex-447",
      "fascicle_item": "v4f5:7.2.2.1:ex-447",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 252 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 252 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-448",
      "n": "448",
-     "page": "183",
+     "page": "183-184",
      "answer_page": "548",
      "draft_item": "pf5c:7.2.2.1:ex-448",
      "fascicle_item": "v4f5:7.2.2.1:ex-448",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 252 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 252 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-449",
      "n": "449",
-     "page": "183",
+     "page": "183-184",
      "answer_page": "548",
      "draft_item": "pf5c:7.2.2.1:ex-449",
      "fascicle_item": "v4f5:7.2.2.1:ex-449",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans named: err4b.textxt:200 (draft folio 252); data/items.tsv"
+     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans named: err4b.textxt:200 (draft folio 252); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.1:ex-450",
      "n": "450",
-     "page": "183",
+     "page": "183-184",
      "answer_page": "548",
      "draft_item": "pf5c:7.2.2.1:ex-450",
      "fascicle_item": "v4f5:7.2.2.1:ex-450",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 252 +296 (7.2.2.1:answers:1); data/items.tsv"
+     "evidence": "ex folio 119, between 7.2.2.1:text:1 and section end, bracketed; ans folio 252 +296 (7.2.2.1:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     }
    ]
   },
@@ -43586,376 +43586,376 @@
     {
      "item": "v4b:7.2.2.2:ex-493",
      "n": "493",
-     "page": "365",
+     "page": "365-366",
      "answer_page": "648",
      "draft_item": "pf6a:7.2.2.2:ex-493",
      "fascicle_item": "v4f6:7.2.2.2:ex-493",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 284 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 284 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-494",
      "n": "494",
-     "page": "365",
+     "page": "365-366",
      "answer_page": "648",
      "draft_item": "pf6a:7.2.2.2:ex-494",
      "fascicle_item": "v4f6:7.2.2.2:ex-494",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 284 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 284 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-495",
      "n": "495",
-     "page": "365",
+     "page": "365-366",
      "answer_page": "648",
      "draft_item": "pf6a:7.2.2.2:ex-495",
      "fascicle_item": "v4f6:7.2.2.2:ex-495",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans named: err4b.textxt:229 (draft folio 284); data/items.tsv"
+     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans named: err4b.textxt:229 (draft folio 284); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-496",
      "n": "496",
-     "page": "365",
+     "page": "365-366",
      "answer_page": "648",
      "draft_item": "pf6a:7.2.2.2:ex-496",
      "fascicle_item": "v4f6:7.2.2.2:ex-496",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 284 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 284 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-497",
      "n": "497",
-     "page": "365",
+     "page": "365-366",
      "answer_page": "648",
      "draft_item": "pf6a:7.2.2.2:ex-497",
      "fascicle_item": "v4f6:7.2.2.2:ex-497",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 284 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 284 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-498",
      "n": "498",
-     "page": "365",
+     "page": "365-366",
      "answer_page": "648",
      "draft_item": "pf6a:7.2.2.2:ex-498",
      "fascicle_item": "v4f6:7.2.2.2:ex-498",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 284 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 284 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-499",
      "n": "499",
-     "page": "365",
+     "page": "365-366",
      "answer_page": "648",
      "draft_item": "pf6a:7.2.2.2:ex-499",
      "fascicle_item": "v4f6:7.2.2.2:ex-499",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 284 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 284 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-500",
      "n": "500",
-     "page": "365",
+     "page": "365-366",
      "answer_page": "648",
      "draft_item": "pf6a:7.2.2.2:ex-500",
      "fascicle_item": "v4f6:7.2.2.2:ex-500",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 284 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 284 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-501",
      "n": "501",
-     "page": "365",
+     "page": "365-366",
      "answer_page": "648-649",
      "draft_item": "pf6a:7.2.2.2:ex-501",
      "fascicle_item": "v4f6:7.2.2.2:ex-501",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 284 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 284 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-502",
      "n": "502",
-     "page": "365",
+     "page": "365-366",
      "answer_page": "649",
      "draft_item": "pf6a:7.2.2.2:ex-502",
      "fascicle_item": "v4f6:7.2.2.2:ex-502",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 285 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 285 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-503",
      "n": "503",
-     "page": "365",
+     "page": "365-366",
      "answer_page": "649",
      "draft_item": "pf6a:7.2.2.2:ex-503",
      "fascicle_item": "v4f6:7.2.2.2:ex-503",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 285 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 285 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-504",
      "n": "504",
-     "page": "365-366",
+     "page": "365-367",
      "answer_page": "649-650",
      "draft_item": "pf6a:7.2.2.2:ex-504",
      "fascicle_item": "v4f6:7.2.2.2:ex-504",
      "fascicle_page": "181",
      "standing": "provisional",
-     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 285 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 181, between 7.2.2.2:text:1 and section end, bracketed; ans folio 285 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-505",
      "n": "505",
-     "page": "366",
+     "page": "366-367",
      "answer_page": "650",
      "draft_item": "pf6a:7.2.2.2:ex-505",
      "fascicle_item": "v4f6:7.2.2.2:ex-505",
      "fascicle_page": "182",
      "standing": "provisional",
-     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-506",
      "n": "506",
-     "page": "366",
+     "page": "366-367",
      "answer_page": "650",
      "draft_item": "pf6a:7.2.2.2:ex-506",
      "fascicle_item": "v4f6:7.2.2.2:ex-506",
      "fascicle_page": "182",
      "standing": "provisional",
-     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-507",
      "n": "507",
-     "page": "366",
+     "page": "366-367",
      "answer_page": "650",
      "draft_item": "pf6a:7.2.2.2:ex-507",
      "fascicle_item": "v4f6:7.2.2.2:ex-507",
      "fascicle_page": "182",
      "standing": "provisional",
-     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-508",
      "n": "508",
-     "page": "366",
+     "page": "366-367",
      "answer_page": "650",
      "draft_item": "pf6a:7.2.2.2:ex-508",
      "fascicle_item": "v4f6:7.2.2.2:ex-508",
      "fascicle_page": "182",
      "standing": "provisional",
-     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-509",
      "n": "509",
-     "page": "366",
+     "page": "366-367",
      "answer_page": "650",
      "draft_item": "pf6a:7.2.2.2:ex-509",
      "fascicle_item": "v4f6:7.2.2.2:ex-509",
      "fascicle_page": "182",
      "standing": "provisional",
-     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-510",
      "n": "510",
-     "page": "366",
+     "page": "366-367",
      "answer_page": "650",
      "draft_item": "pf6a:7.2.2.2:ex-510",
      "fascicle_item": "v4f6:7.2.2.2:ex-510",
      "fascicle_page": "182",
      "standing": "provisional",
-     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-511",
      "n": "511",
-     "page": "366",
+     "page": "366-367",
      "answer_page": "650",
      "draft_item": "pf6a:7.2.2.2:ex-511",
      "fascicle_item": "v4f6:7.2.2.2:ex-511",
      "fascicle_page": "182",
      "standing": "provisional",
-     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-512",
      "n": "512",
-     "page": "366",
+     "page": "366-367",
      "answer_page": "650",
      "draft_item": "pf6a:7.2.2.2:ex-512",
      "fascicle_item": "v4f6:7.2.2.2:ex-512",
      "fascicle_page": "182",
      "standing": "provisional",
-     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-513",
      "n": "513",
-     "page": "366",
+     "page": "366-367",
      "answer_page": "650-651",
      "draft_item": "pf6a:7.2.2.2:ex-513",
      "fascicle_item": "v4f6:7.2.2.2:ex-513",
      "fascicle_page": "182",
      "standing": "provisional",
-     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 286 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-514",
      "n": "514",
-     "page": "366-367",
+     "page": "366-368",
      "answer_page": "651",
      "draft_item": "pf6a:7.2.2.2:ex-514",
      "fascicle_item": "v4f6:7.2.2.2:ex-514",
      "fascicle_page": "182",
      "standing": "provisional",
-     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 287 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 182, between 7.2.2.2:text:1 and section end, bracketed; ans folio 287 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-515",
      "n": "515",
-     "page": "367",
+     "page": "367-368",
      "answer_page": "651-652",
      "draft_item": "pf6a:7.2.2.2:ex-515",
      "fascicle_item": "v4f6:7.2.2.2:ex-515",
      "fascicle_page": "183",
      "standing": "provisional",
-     "evidence": "ex folio 183, between 7.2.2.2:text:1 and section end, bracketed; ans folio 287 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 183, between 7.2.2.2:text:1 and section end, bracketed; ans folio 287 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-516",
      "n": "516",
-     "page": "367",
+     "page": "367-368",
      "answer_page": "652",
      "draft_item": "pf6a:7.2.2.2:ex-516",
      "fascicle_item": "v4f6:7.2.2.2:ex-516",
      "fascicle_page": "183",
      "standing": "provisional",
-     "evidence": "ex folio 183, between 7.2.2.2:text:1 and section end, bracketed; ans folio 288 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 183, between 7.2.2.2:text:1 and section end, bracketed; ans folio 288 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-517",
      "n": "517",
-     "page": "367",
+     "page": "367-368",
      "answer_page": "652-653",
      "draft_item": "pf6a:7.2.2.2:ex-517",
      "fascicle_item": "v4f6:7.2.2.2:ex-517",
      "fascicle_page": "183",
      "standing": "provisional",
-     "evidence": "ex folio 183, between 7.2.2.2:text:1 and section end, bracketed; ans folio 288 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 183, between 7.2.2.2:text:1 and section end, bracketed; ans folio 288 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-518",
      "n": "518",
-     "page": "367-368",
+     "page": "367-369",
      "answer_page": "653",
      "draft_item": "pf6a:7.2.2.2:ex-518",
      "fascicle_item": "v4f6:7.2.2.2:ex-518",
      "fascicle_page": "183",
      "standing": "provisional",
-     "evidence": "ex folio 183, between 7.2.2.2:text:1 and section end, bracketed; ans folio 289 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 183, between 7.2.2.2:text:1 and section end, bracketed; ans folio 289 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-519",
      "n": "519",
-     "page": "368",
+     "page": "368-369",
      "answer_page": "653",
      "draft_item": "pf6a:7.2.2.2:ex-519",
      "fascicle_item": "v4f6:7.2.2.2:ex-519",
      "fascicle_page": "184",
      "standing": "provisional",
-     "evidence": "ex folio 184, between 7.2.2.2:text:1 and section end, bracketed; ans folio 289 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 184, between 7.2.2.2:text:1 and section end, bracketed; ans folio 289 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-520",
      "n": "520",
-     "page": "368",
+     "page": "368-369",
      "answer_page": "653",
      "draft_item": "pf6a:7.2.2.2:ex-520",
      "fascicle_item": "v4f6:7.2.2.2:ex-520",
      "fascicle_page": "184",
      "standing": "provisional",
-     "evidence": "ex folio 184, between 7.2.2.2:text:1 and section end, bracketed; ans folio 289 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 184, between 7.2.2.2:text:1 and section end, bracketed; ans folio 289 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-521",
      "n": "521",
-     "page": "368",
+     "page": "368-369",
      "answer_page": "653",
      "draft_item": "pf6a:7.2.2.2:ex-521",
      "fascicle_item": "v4f6:7.2.2.2:ex-521",
      "fascicle_page": "184",
      "standing": "provisional",
-     "evidence": "ex folio 184, between 7.2.2.2:text:1 and section end, bracketed; ans named: err4b.textxt:230 (draft folio 289); data/items.tsv"
+     "evidence": "ex folio 184, between 7.2.2.2:text:1 and section end, bracketed; ans named: err4b.textxt:230 (draft folio 289); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-522",
      "n": "522",
-     "page": "368",
+     "page": "368-369",
      "answer_page": "653-654",
      "draft_item": "pf6a:7.2.2.2:ex-522",
      "fascicle_item": "v4f6:7.2.2.2:ex-522",
      "fascicle_page": "184",
      "standing": "provisional",
-     "evidence": "ex folio 184, between 7.2.2.2:text:1 and section end, bracketed; ans folio 289 +364 (7.2.2.2:answers:1); data/items.tsv"
+     "evidence": "ex folio 184, between 7.2.2.2:text:1 and section end, bracketed; ans folio 289 +364 (7.2.2.2:answers:1); data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-523",
      "n": "523",
-     "page": "368",
+     "page": "368-369",
      "answer_page": "654",
      "draft_item": "pf6a:7.2.2.2:ex-523",
      "fascicle_item": "v4f6:7.2.2.2:ex-523",
      "fascicle_page": "184",
      "standing": "provisional",
-     "evidence": "ex folio 184, between 7.2.2.2:text:1 and section end, bracketed; ans folio 290, between 7.2.2.2:answers:1 and section end, bracketed; data/items.tsv"
+     "evidence": "ex folio 184, between 7.2.2.2:text:1 and section end, bracketed; ans folio 290, between 7.2.2.2:answers:1 and section end, bracketed; data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-524",
      "n": "524",
-     "page": "368",
+     "page": "368-369",
      "answer_page": "654",
      "draft_item": "pf6a:7.2.2.2:ex-524",
      "fascicle_item": "v4f6:7.2.2.2:ex-524",
      "fascicle_page": "184",
      "standing": "provisional",
-     "evidence": "ex folio 184, between 7.2.2.2:text:1 and section end, bracketed; ans folio 290, between 7.2.2.2:answers:1 and section end, bracketed; data/items.tsv"
+     "evidence": "ex folio 184, between 7.2.2.2:text:1 and section end, bracketed; ans folio 290, between 7.2.2.2:answers:1 and section end, bracketed; data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-525",
      "n": "525",
-     "page": "368",
+     "page": "368-369",
      "answer_page": "654-655",
      "draft_item": "pf6a:7.2.2.2:ex-525",
      "fascicle_item": "v4f6:7.2.2.2:ex-525",
      "fascicle_page": "184",
      "standing": "provisional",
-     "evidence": "ex folio 184, between 7.2.2.2:text:1 and section end, bracketed; ans folio 290, between 7.2.2.2:answers:1 and section end, bracketed; data/items.tsv"
+     "evidence": "ex folio 184, between 7.2.2.2:text:1 and section end, bracketed; ans folio 290, between 7.2.2.2:answers:1 and section end, bracketed; data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     },
     {
      "item": "v4b:7.2.2.2:ex-526",
      "n": "526",
-     "page": "368",
+     "page": "368-369",
      "answer_page": "655",
      "draft_item": "pf6a:7.2.2.2:ex-526",
      "fascicle_item": "v4f6:7.2.2.2:ex-526",
      "fascicle_page": "184",
      "standing": "provisional",
-     "evidence": "ex folio 184, between 7.2.2.2:text:1 and section end, bracketed; ans folio 291, between 7.2.2.2:answers:1 and section end, bracketed; data/items.tsv"
+     "evidence": "ex folio 184, between 7.2.2.2:text:1 and section end, bracketed; ans folio 291, between 7.2.2.2:answers:1 and section end, bracketed; data/items.tsv; ex page widened to p..p+1: the printed text region is one page longer than the draft after its last err4b anchor (research/verify/v4b-printed-units-second-reader)"
     }
    ]
   },
@@ -144085,8 +144085,8 @@
      "scheme": "oeis",
      "code": "A023052",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "OEIS A023052 name read 2026-12-07: 'Perfect Digital Invariants: numbers that are the sum of some fixed power of their digits.' (research/crosswalk/facetless-first-placements/data/oeis/A023052.json); pf9b p.11 prints 153, 370, 371, 407 (order 3) and 8208 (order 4) as perfect digital invariants; all are terms of A023052 (data/oeis/A023052.json); OEIS counts each number once across orders and lists Knuth's order-100 example only if within its terms (not checked)"
+     "standing": "observed",
+     "evidence": "OEIS A023052 name read 2026-12-07: 'Perfect Digital Invariants: numbers that are the sum of some fixed power of their digits.' (research/crosswalk/facetless-first-placements/data/oeis/A023052.json); pf9b p.11 prints 153, 370, 371, 407 (order 3) and 8208 (order 4) as perfect digital invariants; all are terms of A023052 (data/oeis/A023052.json); OEIS counts each number once across orders and lists Knuth's order-100 example only if within its terms (not checked); second reading 2026-12-07 (research/crosswalk/oeis-facets-second-reader/README.md): 153, 370, 371, 407 and 8208 read on pf9b p.11 (fasc9b.ps.gz digest matches the registry) and all five are terms of A023052 in the oeisdata record"
     }
    ],
    "merged_into": "",
@@ -145344,7 +145344,7 @@
      "code": "A002449",
      "match": "relatedMatch",
      "standing": "observed",
-     "evidence": "entry name 'Number of different types of binary trees of height n.'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/s-cayley.json (oeis.org JSON, sha256 346b439a48b3…, 2026-12-07): entry names binary trees of height n and cites Cayley 1857 (reference added by Knuth); the record calls the run Cayley's sequence P_n and quotes no index, so offset not compared; match strength is a classification judgement"
+     "evidence": "entry name 'Number of different types of binary trees of height n.'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/s-cayley.json (oeis.org JSON, sha256 346b439a48b3…, 2026-12-07): entry names binary trees of height n and cites Cayley 1857 (reference added by Knuth); the record calls the run Cayley's sequence P_n and quotes no index, so offset not compared; second reading 2026-12-07 (research/crosswalk/oeis-facets-second-reader/README.md): pf5b p.31 exercise 61 defines P_n with x_1 = 1, so P_1..P_6 = 1, 2, 6, 26, 166, 1626 = A002449(1..6) (entry offset 0) in the oeisdata record; match strength is a classification judgement"
     }
    ],
    "merged_into": "",
@@ -145646,7 +145646,7 @@
      "code": "A272435",
      "match": "relatedMatch",
      "standing": "observed",
-     "evidence": "entry name 'Number of n-ominoes in n X n grid (i.e., rookwise connected sets of n cells in a square...'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/s-polyomino-grid.json (oeis.org JSON, sha256 4adb5abab284…, 2026-12-07): entry counts n-ominoes in the n x n grid (rookwise connected n-cell sets), n = 1..9 as in the record (pf5b p.34); match strength is a classification judgement"
+     "evidence": "entry name 'Number of n-ominoes in n X n grid (i.e., rookwise connected sets of n cells in a square...'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/s-polyomino-grid.json (oeis.org JSON, sha256 4adb5abab284…, 2026-12-07): entry counts n-ominoes in the n x n grid (rookwise connected n-cell sets), n = 1..9; second reading 2026-12-07 (research/crosswalk/oeis-facets-second-reader/README.md): the nine counts are printed in the answer to exercise 76 on pf5b p.52, not on p.34 (exercise 75, connected subsets), and equal A272435(1..9) in the oeisdata record (sha256 in research/crosswalk/oeis-facets-second-reader/authorities.tsv); match strength is a classification judgement"
     }
    ],
    "merged_into": "",
@@ -146985,7 +146985,7 @@
      "code": "A007341",
      "match": "relatedMatch",
      "standing": "observed",
-     "evidence": "entry name 'Number of spanning trees in n X n grid.'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/id-A007341.json (oeis.org JSON, sha256 d675ec7c39ae…, 2026-12-07): the record names OEIS A007341 for the number of spanning trees of the 8x8 grid (pf1b p.10); a(8) in the entry equals the quoted coefficient; match strength is a classification judgement"
+     "evidence": "entry name 'Number of spanning trees in n X n grid.'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/id-A007341.json (oeis.org JSON, sha256 d675ec7c39ae…, 2026-12-07): the record names OEIS A007341 for the number of spanning trees of the 8x8 grid (pf1b p.10); a(8) in the entry equals the quoted coefficient; second reading 2026-12-07 (research/crosswalk/oeis-facets-second-reader/README.md): pf1b p.10 prints 126231322912498539682594816 as the z^63 coefficient of G(z) for the 8x8 grid but names neither spanning trees nor OEIS there; the identification is the record's inference (a connected spanning subgraph of the 64-vertex grid with 63 edges is a spanning tree), and the coefficient equals A007341(8) in the oeisdata record; match strength is a classification judgement"
     }
    ],
    "merged_into": "",
@@ -150724,16 +150724,16 @@
     {
      "scheme": "wikidata",
      "code": "Q17090992",
-     "match": "exactMatch",
+     "match": "broadMatch",
      "standing": "provisional",
-     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Vertex cycle cover' is about Q17090992 ('vertex cycle cover') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: Wikidata label 'vertex cycle cover', description 'problem of finding a set of cycles that contain all vertices'; the same object as pf8a p.37's 'cycle cover'; Q5198154 'Cycle cover' is a disambiguation page and is not used"
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Vertex cycle cover' is about Q17090992 ('vertex cycle cover') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: Wikidata label 'vertex cycle cover', description 'problem of finding a set of cycles that contain all vertices'; the same object as pf8a p.37's 'cycle cover'; Q5198154 'Cycle cover' is a disambiguation page and is not used; match corrected exactMatch -> broadMatch 2026-12-07 by a second reading (research/verify/facetless-placements-second-reader/data/verdicts.tsv): the item is typed as a computational problem (P31 Q3435924) and its enwiki article defines a cover by cycles that may share vertices, naming the vertex-disjoint cover as a special case, while pf8a p.37 defines a cycle cover as cycles in which every vertex appears exactly once, so the item is broader"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Vertex cycle cover",
-     "match": "exactMatch",
+     "match": "broadMatch",
      "standing": "provisional",
-     "evidence": "article title confirmed as the enwiki sitelink of Q17090992 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q17090992"
+     "evidence": "article title confirmed as the enwiki sitelink of Q17090992 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q17090992; match corrected exactMatch -> broadMatch 2026-12-07 by a second reading (research/verify/facetless-placements-second-reader/data/verdicts.tsv): the article's lead (revision 1336677582) defines a vertex cycle cover without disjointness and names the disjoint case separately; pf8a p.37's cycle cover is the disjoint case"
     }
    ],
    "merged_into": "",
@@ -152886,8 +152886,8 @@
      "scheme": "oeis",
      "code": "A001147",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "OEIS A001147 name read 2026-12-07: 'Double factorial of odd numbers: a(n) = (2*n-1)!! = 1*3*5*...*(2*n-1).' (research/crosswalk/facetless-first-placements/data/oeis/A001147.json); pf9b p.1 counts the fullswaps on 26 letters as 25*23*...*3*1 = 7,905,853,580,625; A001147 = (2n-1)!! lists 7905853580625 as a(13) (data/oeis/A001147.json), so A001147(n) counts fullswaps on 2n letters"
+     "standing": "observed",
+     "evidence": "OEIS A001147 name read 2026-12-07: 'Double factorial of odd numbers: a(n) = (2*n-1)!! = 1*3*5*...*(2*n-1).' (research/crosswalk/facetless-first-placements/data/oeis/A001147.json); pf9b p.1 counts the fullswaps on 26 letters as 25*23*...*3*1 = 7,905,853,580,625; A001147 = (2n-1)!! lists 7905853580625 as a(13) (data/oeis/A001147.json), so A001147(n) counts fullswaps on 2n letters; second reading 2026-12-07 (research/crosswalk/oeis-facets-second-reader/README.md): 7,905,853,580,625 read on pf9b p.1 (fasc9b.ps.gz digest matches the registry) and equal to A001147(13) in the oeisdata record"
     }
    ],
    "merged_into": "",
@@ -215346,6 +215346,15 @@
  ],
  "investigations": [
   {
+   "path": "research/crosswalk/cycle-cover-match-correction/",
+   "programme": "classification-crosswalk",
+   "title": "Correction: cycle-cover's Wikidata and Wikipedia match strength",
+   "log": "research/crosswalk/cycle-cover-match-correction/README.md",
+   "findings": [],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/cycle-cover-match-correction/"
+  },
+  {
    "path": "research/crosswalk/facetless-first-placements/",
    "programme": "classification-crosswalk",
    "title": "classification-crosswalk--facetless-first-placements: log",
@@ -215364,6 +215373,48 @@
    "findings": [],
    "tools": [],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/msc-codes-extract-facetless/"
+  },
+  {
+   "path": "research/crosswalk/oeis-facets-second-reader/",
+   "programme": "classification-crosswalk",
+   "title": "Log: oeis-facets-second-reader",
+   "log": "research/crosswalk/oeis-facets-second-reader/LOG.md",
+   "findings": [
+    {
+     "kind": "operation",
+     "subject": "oeis-access",
+     "statement": "When oeis.org blocks this client (\"temporarily blocked due to excessive usage\", plain text where fmt=json was asked), an entry by id is still readable from raw.githubusercontent.com/oeis/oeisdata/main/seq/Annn/Annnnnn.seq (terms in %S/%T/%U, offset in %O). Searches still need oeis.org: space them 5 s or more, and treat a non-JSON body as a refusal, never as 'no results' (an empty search is the body 'null').",
+     "standing": "observed",
+     "evidence": "authorities.tsv; data/oeis/*.seq; LOG.md"
+    },
+    {
+     "kind": "observation",
+     "subject": "sat-restarts",
+     "statement": "OEIS A182105 cites pre-fascicle 6A Section 7.2.2.2 eq. (97) for the reluctant doubling sequence; the pinned fasc6a.ps.gz prints it as eq. (130) on p.80, so the OEIS citation is to an earlier draft. The same entry gives Volume 4B p.264, eq. (130), a hardcover locator the repository holds no copy to check.",
+     "standing": "observed",
+     "evidence": "data/oeis/A182105.seq (%D lines); fasc6a.ps.gz p.80 via tools/pstext.py"
+    },
+    {
+     "kind": "observation",
+     "subject": "backtracking",
+     "statement": "The n-omino placement counts 1, 4, 22, 113, 571, 2816, 13616, 64678, 302574 are printed in the answer to exercise 76 on pf5b p.52; exercise 75 (connected subsets) is on p.34. The concept's content row cites pf5b:p34 for both.",
+     "standing": "observed",
+     "evidence": "fasc5b.ps.gz pp.34, 51, 52 via tools/pstext.py"
+    },
+    {
+     "kind": "observation",
+     "subject": "algorithm-7-2-2-1z",
+     "statement": "The K32 matching count quoted at pf5c p.57, 191,898,783,962,510,625, is 31!! = A001147(16); by the reasoning #88 used for fullswap it supports a relatedMatch facet to A001147. Not written: the file is outside this investigation's paths.",
+     "standing": "observed",
+     "evidence": "data/oeis/A001147.seq"
+    }
+   ],
+   "tools": [
+    "research/crosswalk/oeis-facets-second-reader/tools/compare.py",
+    "research/crosswalk/oeis-facets-second-reader/tools/pstext.py",
+    "research/crosswalk/oeis-facets-second-reader/tools/runs2.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-facets-second-reader/"
   },
   {
    "path": "research/crosswalk/oeis-named-sequences/",
@@ -218233,6 +218284,17 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/v4b-printed-units/"
   },
   {
+   "path": "research/inventory/v4b-text-tail-pages/",
+   "programme": "fascicle-inventory",
+   "title": "fascicle-inventory--v4b-text-tail-pages: widen the v4b text-tail pages the anchors do not fix",
+   "log": "research/inventory/v4b-text-tail-pages/README.md",
+   "findings": [],
+   "tools": [
+    "research/inventory/v4b-text-tail-pages/tools/widen.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/v4b-text-tail-pages/"
+  },
+  {
    "path": "research/inventory/v4f0-published-unit-records/",
    "programme": "fascicle-inventory",
    "title": "Log",
@@ -218553,6 +218615,39 @@
    "findings": [],
    "tools": [],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/err4f2-second-reader/"
+  },
+  {
+   "path": "research/verify/facetless-placements-second-reader/",
+   "programme": "reproduce-and-verify",
+   "title": "reproduce-and-verify--facetless-placements-second-reader: log",
+   "log": "research/verify/facetless-placements-second-reader/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "All 115 facets placed on the 22 formerly facet-less concepts (#88) name codes that exist in the pinned MSC2020 and ACM CCS 2012 files and in Wikidata (re-fetched through Special:EntityData), with the labels, CCS paths and enwiki sitelinks their evidence quotes",
+     "evidence": "research/verify/facetless-placements-second-reader/data/check-a.tsv; data/wikidata-entitydata-2026-12-07.json",
+     "assumptions": "authority files equal the pinned digests; Wikidata as of 2026-12-07T22:16Z"
+    },
+    {
+     "kind": "observation",
+     "statement": "Wikidata Q17090992 and enwiki 'Vertex cycle cover' define a cycle cover whose cycles may share vertices (vertex-disjoint is a named special case); pf8a 7.2.2.4 p.37 defines Knuth's cycle cover as cycles in which every vertex appears exactly once, so the item is broader than the concept (broadMatch, not exactMatch)",
+     "evidence": "research/verify/facetless-placements-second-reader/data/verdicts.tsv; LOG.md reading; sources/registry.tsv fasc8a.ps.gz",
+     "assumptions": "enwiki revision 1336677582"
+    },
+    {
+     "kind": "observation",
+     "statement": "The facetless-first-placements README, LOG and delta misstate the per-scheme facet counts (MSC2020 46, ACM CCS 21, Wikidata 26, Wikipedia 20); the written facets and proposals.tsv have 45, 20, 27, 21 (total 115 correct)",
+     "evidence": "research/verify/facetless-placements-second-reader/data/facets.tsv; research/crosswalk/facetless-first-placements/data/proposals.tsv",
+     "assumptions": "none"
+    }
+   ],
+   "tools": [
+    "research/verify/facetless-placements-second-reader/tools/check.py",
+    "research/verify/facetless-placements-second-reader/tools/extract.py",
+    "research/verify/facetless-placements-second-reader/tools/fetch_wikidata.py",
+    "research/verify/facetless-placements-second-reader/tools/verdicts.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/facetless-placements-second-reader/"
   },
   {
    "path": "research/verify/graceful-digraphs-err4f7/",

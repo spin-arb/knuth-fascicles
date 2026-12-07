@@ -76,7 +76,7 @@ Same section number in other works: pf5b [§7.2.2 Backtrack programming](https:/
 |---|---|---|---|---|
 | [Table 1](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/#table-1) | – | 42 | (observed) | draft pf5b:7.2.2:table-1 folio 14; err4b names it on p.42 (err4b.textxt:20); [`research/inventory/v4b-printed-units/data/items.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4b-printed-units/data/items.tsv) |
 | [Table 2](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/#table-2) | – | 43 | (provisional) | draft pf5b:7.2.2:table-2 folio 15; inside segment 7.2.2:text:1 (offset +28, observed, 8 anchors); [`research/inventory/v4b-printed-units/data/items.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4b-printed-units/data/items.tsv) |
-| [Table 666](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/#table-666) | – | 61 | (provisional) | draft pf5b:7.2.2:table-666 folio 33; between 7.2.2:text:1 and section end; exact page unknown; [`research/inventory/v4b-printed-units/data/items.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4b-printed-units/data/items.tsv) |
+| [Table 666](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/#table-666) | – | 61–62 | (provisional) | draft pf5b:7.2.2:table-666 folio 33; between 7.2.2:text:1 and section end; exact page unknown; page widened to p..p+1 ([`research/verify/v4b-printed-units-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/v4b-printed-units-second-reader)); [`research/inventory/v4b-printed-units/data/items.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4b-printed-units/data/items.tsv) |
 
 ## Exercises
 

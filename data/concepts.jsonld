@@ -8975,6 +8975,9 @@
     "pf9b:7.2.2.8:alg-P"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "oeis:A023052"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -9023,8 +9026,8 @@
      "kf:scheme": "oeis",
      "kf:code": "A023052",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "OEIS A023052 name read 2026-12-07: 'Perfect Digital Invariants: numbers that are the sum of some fixed power of their digits.' (research/crosswalk/facetless-first-placements/data/oeis/A023052.json); pf9b p.11 prints 153, 370, 371, 407 (order 3) and 8208 (order 4) as perfect digital invariants; all are terms of A023052 (data/oeis/A023052.json); OEIS counts each number once across orders and lists Knuth's order-100 example only if within its terms (not checked)"
+     "kf:standing": "observed",
+     "kf:evidence": "OEIS A023052 name read 2026-12-07: 'Perfect Digital Invariants: numbers that are the sum of some fixed power of their digits.' (research/crosswalk/facetless-first-placements/data/oeis/A023052.json); pf9b p.11 prints 153, 370, 371, 407 (order 3) and 8208 (order 4) as perfect digital invariants; all are terms of A023052 (data/oeis/A023052.json); OEIS counts each number once across orders and lists Knuth's order-100 example only if within its terms (not checked); second reading 2026-12-07 (research/crosswalk/oeis-facets-second-reader/README.md): 153, 370, 371, 407 and 8208 read on pf9b p.11 (fasc9b.ps.gz digest matches the registry) and all five are terms of A023052 in the oeisdata record"
     }
    ],
    "kf:relation": [
@@ -10554,7 +10557,7 @@
      "kf:code": "A002449",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
-     "kf:evidence": "entry name 'Number of different types of binary trees of height n.'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/s-cayley.json (oeis.org JSON, sha256 346b439a48b3…, 2026-12-07): entry names binary trees of height n and cites Cayley 1857 (reference added by Knuth); the record calls the run Cayley's sequence P_n and quotes no index, so offset not compared; match strength is a classification judgement"
+     "kf:evidence": "entry name 'Number of different types of binary trees of height n.'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/s-cayley.json (oeis.org JSON, sha256 346b439a48b3…, 2026-12-07): entry names binary trees of height n and cites Cayley 1857 (reference added by Knuth); the record calls the run Cayley's sequence P_n and quotes no index, so offset not compared; second reading 2026-12-07 (research/crosswalk/oeis-facets-second-reader/README.md): pf5b p.31 exercise 61 defines P_n with x_1 = 1, so P_1..P_6 = 1, 2, 6, 26, 166, 1626 = A002449(1..6) (entry offset 0) in the oeisdata record; match strength is a classification judgement"
     }
    ],
    "kf:statement": [
@@ -10951,7 +10954,7 @@
      "kf:code": "A272435",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
-     "kf:evidence": "entry name 'Number of n-ominoes in n X n grid (i.e., rookwise connected sets of n cells in a square...'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/s-polyomino-grid.json (oeis.org JSON, sha256 4adb5abab284…, 2026-12-07): entry counts n-ominoes in the n x n grid (rookwise connected n-cell sets), n = 1..9 as in the record (pf5b p.34); match strength is a classification judgement"
+     "kf:evidence": "entry name 'Number of n-ominoes in n X n grid (i.e., rookwise connected sets of n cells in a square...'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/s-polyomino-grid.json (oeis.org JSON, sha256 4adb5abab284…, 2026-12-07): entry counts n-ominoes in the n x n grid (rookwise connected n-cell sets), n = 1..9; second reading 2026-12-07 (research/crosswalk/oeis-facets-second-reader/README.md): the nine counts are printed in the answer to exercise 76 on pf5b p.52, not on p.34 (exercise 75, connected subsets), and equal A272435(1..9) in the oeisdata record (sha256 in research/crosswalk/oeis-facets-second-reader/authorities.tsv); match strength is a classification judgement"
     }
    ],
    "kf:statement": [
@@ -12748,7 +12751,7 @@
      "kf:code": "A007341",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
-     "kf:evidence": "entry name 'Number of spanning trees in n X n grid.'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/id-A007341.json (oeis.org JSON, sha256 d675ec7c39ae…, 2026-12-07): the record names OEIS A007341 for the number of spanning trees of the 8x8 grid (pf1b p.10); a(8) in the entry equals the quoted coefficient; match strength is a classification judgement"
+     "kf:evidence": "entry name 'Number of spanning trees in n X n grid.'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/id-A007341.json (oeis.org JSON, sha256 d675ec7c39ae…, 2026-12-07): the record names OEIS A007341 for the number of spanning trees of the 8x8 grid (pf1b p.10); a(8) in the entry equals the quoted coefficient; second reading 2026-12-07 (research/crosswalk/oeis-facets-second-reader/README.md): pf1b p.10 prints 126231322912498539682594816 as the z^63 coefficient of G(z) for the 8x8 grid but names neither spanning trees nor OEIS there; the identification is the record's inference (a connected spanning subgraph of the 64-vertex grid with 63 edges is a spanning tree), and the coefficient equals A007341(8) in the oeisdata record; match strength is a classification judgement"
     }
    ],
    "kf:statement": [
@@ -17704,17 +17707,17 @@
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q17090992",
-     "kf:match": "skos:exactMatch",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Vertex cycle cover' is about Q17090992 ('vertex cycle cover') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: Wikidata label 'vertex cycle cover', description 'problem of finding a set of cycles that contain all vertices'; the same object as pf8a p.37's 'cycle cover'; Q5198154 'Cycle cover' is a disambiguation page and is not used"
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Vertex cycle cover' is about Q17090992 ('vertex cycle cover') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: Wikidata label 'vertex cycle cover', description 'problem of finding a set of cycles that contain all vertices'; the same object as pf8a p.37's 'cycle cover'; Q5198154 'Cycle cover' is a disambiguation page and is not used; match corrected exactMatch -> broadMatch 2026-12-07 by a second reading (research/verify/facetless-placements-second-reader/data/verdicts.tsv): the item is typed as a computational problem (P31 Q3435924) and its enwiki article defines a cover by cycles that may share vertices, naming the vertex-disjoint cover as a special case, while pf8a p.37 defines a cycle cover as cycles in which every vertex appears exactly once, so the item is broader"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Vertex cycle cover",
-     "kf:match": "skos:exactMatch",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "article title confirmed as the enwiki sitelink of Q17090992 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q17090992"
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q17090992 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q17090992; match corrected exactMatch -> broadMatch 2026-12-07 by a second reading (research/verify/facetless-placements-second-reader/data/verdicts.tsv): the article's lead (revision 1336677582) defines a vertex cycle cover without disjointness and names the disjoint case separately; pf8a p.37's cycle cover is the disjoint case"
     }
    ],
    "kf:relation": [
@@ -20465,6 +20468,9 @@
     "pf9b:7.2.2.8"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "oeis:A001147"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -20513,8 +20519,8 @@
      "kf:scheme": "oeis",
      "kf:code": "A001147",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "OEIS A001147 name read 2026-12-07: 'Double factorial of odd numbers: a(n) = (2*n-1)!! = 1*3*5*...*(2*n-1).' (research/crosswalk/facetless-first-placements/data/oeis/A001147.json); pf9b p.1 counts the fullswaps on 26 letters as 25*23*...*3*1 = 7,905,853,580,625; A001147 = (2n-1)!! lists 7905853580625 as a(13) (data/oeis/A001147.json), so A001147(n) counts fullswaps on 2n letters"
+     "kf:standing": "observed",
+     "kf:evidence": "OEIS A001147 name read 2026-12-07: 'Double factorial of odd numbers: a(n) = (2*n-1)!! = 1*3*5*...*(2*n-1).' (research/crosswalk/facetless-first-placements/data/oeis/A001147.json); pf9b p.1 counts the fullswaps on 26 letters as 25*23*...*3*1 = 7,905,853,580,625; A001147 = (2n-1)!! lists 7905853580625 as a(13) (data/oeis/A001147.json), so A001147(n) counts fullswaps on 2n letters; second reading 2026-12-07 (research/crosswalk/oeis-facets-second-reader/README.md): 7,905,853,580,625 read on pf9b p.1 (fasc9b.ps.gz digest matches the registry) and equal to A001147(13) in the oeisdata record"
     }
    ],
    "kf:relation": [
