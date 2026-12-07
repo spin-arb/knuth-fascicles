@@ -20,7 +20,8 @@ Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/p
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
-| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7.1.4` (no unit record yet); same section number recorded in [pf1b §7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1b/7.1.4/)) | (provisional) |
+| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7.1.4` (no unit record yet); same section number recorded in [pf1b §7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1b/7.1.4/), [v4f1 §7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/7.1.4/)) | (provisional) |
+| draft of material printed in | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/lineage/v4f1/): 63 of 70 printed errata locators found exactly in the drafts | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/lineage/) for the whole series.
 
@@ -85,7 +86,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-7
 ## Declared coverage
 
 - **Inventoried**: 100% of sections (1 of 1: 7.1.4 with 23 run-in subsections, 6 algorithms in the text and 7 in answers, 13 theorems/corollaries, Figs. 21-29, Tables 1-2, 264 exercises in a sidecar; 45 concept records with 198 located content statements, relations and provisional MSC2020/ACM CCS/OEIS/Wikidata facets)
-- **Errata resolved**: unknown (errata are keyed to the printed v4f1; err4f1 not yet aligned with this draft)
+- **Errata resolved**: unknown (errata are keyed to the printed v4f1; research/inventory/v4f1-printed-units/data/errata-align-4f1.tsv maps 32 of 35 testable err4f1 locators in this draft's zones exactly onto it, the other 3 one page later where the item continues over a page break; exercise 265 has no draft counterpart)
 - **State**: provisional record set (fascicle-inventory--pf1b-bdd)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/coverage/).

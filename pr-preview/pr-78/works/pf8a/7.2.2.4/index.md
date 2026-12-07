@@ -89,7 +89,7 @@ Basis of the list: concept records whose defined_in cites this unit or its items
 | algorithm 7.2.2.2C | pf6a [Algorithm C](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf6a/7.2.2.2/#alg-C) in §7.2.2.2, v4f6 [Algorithm C](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/7.2.2.2/#alg-C) in §7.2.2.2 |
 | algorithm 7.2.2B | pf5b [Algorithm B](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5b/7.2.2/#alg-B) in §7.2.2 |
 | exercise 1.2.8-19 | not inventoried |
-| exercise 7.1.4-226 | pf1b [Exercise 226](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1b/7.1.4/exercises/#ex-226) in §7.1.4 |
+| exercise 7.1.4-226 | pf1b [Exercise 226](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1b/7.1.4/exercises/#ex-226) in §7.1.4, v4f1 [Exercise 226](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/7.1.4/exercises/#ex-226) in §7.1.4 |
 | exercise 7.2.1.1-17 | pf2a [Exercise 17](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2a/7.2.1.1/exercises/#ex-17) in §7.2.1.1 |
 | exercise 7.2.1.3-106 | pf3a [Exercise 106](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3a/7.2.1.3/exercises/#ex-106) in §7.2.1.3 |
 | exercise 7.2.1.5-51 | pf3b [Exercise 51](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3b/7.2.1.5/exercises/#ex-51) in §7.2.1.5 |
@@ -100,7 +100,7 @@ Basis of the list: concept records whose defined_in cites this unit or its items
 | exercise 7.2.2.2-517 | pf6a [Exercise 517](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf6a/7.2.2.2/exercises/#ex-517) in §7.2.2.2, v4f6 [Exercise 517](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/7.2.2.2/exercises/#ex-517) in §7.2.2.2 |
 | section 5.1.4 | v3 [§5.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v3/5.1.4/) |
 | section 6.3 | v3 [§6.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v3/6.3/) |
-| section 7.1.4 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1b/7.1.4/) |
+| section 7.1.4 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1b/7.1.4/), v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/7.1.4/) |
 | section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2a/7.2.1.1/) |
 | section 7.2.1.2 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/) |
 | section 7.2.2.2 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf6a/7.2.2.2/), v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/7.2.2.2/) |

@@ -20,6 +20,7 @@ Connectivity of a pixel set through edge-adjacent cells, as opposed to kingwise 
 |---|---|
 | occurs | pf9b [§7.2.2.8 A potpourri of puzzles](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf9b/7.2.2.8/) |
 | uses (unit record) | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1a/7.1.3/) |
+| uses (unit record) | v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/7.1.3/) |
 
 ## Neighbourhood
 

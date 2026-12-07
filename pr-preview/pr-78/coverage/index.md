@@ -15,7 +15,7 @@ Counts of records actually present, per work, beside each work's declared covera
 | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4a/) | Volume | 0 | 0 | 0 | 0 | 0 | 559 | 0% (no unit records yet) |
 | [v4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4b/) | Volume | 0 | 0 | 0 | 0 | 0 | 0 | 0% (no unit records yet) |
 | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f0/) | Fascicle | 8 | 0 | 0 | 0 | 0 | 96 | provisional page map only: 3 of 3 sections located (7, 7.1.1, 7.1.2) with printed page zones from 13 draft-to-print anchors; item lists, counts and defines/uses unknown |
-| [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 116 | 0% (no unit records yet) |
+| [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/) | Fascicle | 4 | 48 | 22 | 483 | 2 | 116 | provisional, by provenance: 4 of 4 printed units located (preface, 7.1.3, 7.1.4, index) with page zones from 70 err4f1 locators (63 exact on draft page + zone offset, 5 one page later, 2 exercises the errata add); 7.1.3 and 7.1.4 restate every pf1a/pf1b subsection, algorithm, theorem, figure, table and exercise (217 + 264, sidecars) with its draft id and printed page = draft + offset; divergences: exercises 218 and 265 added by errata; the printed text was not read |
 | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 154 | 0% (no unit records yet) |
 | [v4f3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f3/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 181 | 0% (no unit records yet) |
 | [v4f4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f4/) | Fascicle | 0 | 0 | 0 | 0 | 0 | 72 | 0% (no unit records yet) |
@@ -52,6 +52,6 @@ Counts of records actually present, per work, beside each work's declared covera
 - **Relation targets without a record**: 45
 - **External mappings**: 1125 (983 provisional, 142 observed)
 - **Concepts with no external mapping**: 22
-- **Section records with concept links**: 23 of 159
+- **Section records with concept links**: 25 of 163
 
 Declared coverage is quoted from [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv), which inventory investigations maintain.

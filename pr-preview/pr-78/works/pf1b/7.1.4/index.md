@@ -12,11 +12,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 1b (dra
 - **Answers**: pp. 79–135 (draft pagination)
 - **Edition**: pf1b pre-fascicle 1b, zeroth printing (revision 6), 22 December 2008 (copyright page; copyright 2008)
 - **Parent**: `pf1b:7.1` (no unit record yet)
-- **Incorporated into**: `v4a:7.1.4` (no unit record yet) — provisional; basis: title page 'A draft of Section 7.1.4: Binary decision diagrams' and section-number match; Volume 4A and Fascicle 1 pagination not established
+- **Incorporated into**: `v4a:7.1.4` (no unit record yet); same section number recorded in [v4f1 §7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/7.1.4/) — provisional; basis: title page 'A draft of Section 7.1.4: Binary decision diagrams' and section-number match; Volume 4A and Fascicle 1 pagination not established
 - **Standing**: (observed)
 - **Evidence**: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/sources/#src-fasc1b-ps-gz); [`research/inventory/pf1b-bdd/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/LOG.md)
 
 Pre-fascicle 1b (2008 draft) of Section 7.1.4: BDDs as canonical reduced ordered decision dags (beads), bottom-up counting, optimisation and the semiring view, reduction (Algorithm R), breadth-first synthesis (Algorithm S), BDD bases with unique tables and memo caches (Algorithm U), ternary operations, quantifiers and composition, worst and average sizes and quasi-BDDs, size theorems for hidden weighted bit, permutation matrices and multiplication, variable ordering (master profile charts, level swaps, jump theorems, sifting), read-once functions, ZDDs (exact cover, dictionaries, simple paths, prime implicants), history. Page 0 holds the section heading and the start of the text; the 2008 pages differ from Volume 4A (2011).
+
+Same section number in other works: v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/7.1.4/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 
@@ -134,7 +136,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | section 7 | v4f0 [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f0/7/) |
 | section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf0b/7.1.1/), v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f0/7.1.1/) |
 | section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf0c/7.1.2/), v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f0/7.1.2/) |
-| section 7.1.3 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1a/7.1.3/) |
+| section 7.1.3 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1a/7.1.3/), v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/7.1.3/) |
 | section 7.2.1.6 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4a/7.2.1.6/) |
 | section 7.5.1 | pf14a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf14a/7.5.1/), pf7a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf7a/7.5.1/), v4f7 [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f7/7.5.1/) |
 | chapter 8 | not inventoried |
@@ -160,5 +162,25 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/) | section 7.1.4 |
 | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf8a/7.2.2.4/) | exercise 7.1.4-226 |
 | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf8a/7.2.2.4/) | section 7.1.4 |
+
+## Errata
+
+Errata to the printed [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/) whose locators fall in this section, as matched against this draft by an inventory investigation (12 of 13 exact). These are heads only (locator and date); the corrections themselves are in Knuth's errata file. Investigation evidence: [`research/inventory/v4f1-printed-units/data/errata-align-4f1.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f1-printed-units/data/errata-align-4f1.tsv).
+
+| Erratum | Printed head | Locator | In this draft | Page offset | Verdict |
+|---|---|---|---|---|---|
+| `err4f1.textxt:33` | 4f1.76 line 10 after {\eq(12)} (09.05.05) | equation 12 | – | 70 | exact |
+| `err4f1.textxt:35` | 4f1.81 line 3 after {\eq(26)} (10.07.02) | equation 26 | – | 70 | exact |
+| `err4f1.textxt:39` | 4f1.106 replacement for {\eq(99)} (09.12.27) | equation 99 | – | 70 | exact |
+| `err4f1.textxt:45` | 4f1.113 line 11 after {\eq(107)} (09.08.05) | equation 107 | – | 70 | exact |
+| `err4f1.textxt:53` | 4f1.129 line 1 of exercise 37 (09.12.24) | exercise 37 | [Exercise 37](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1b/7.1.4/exercises/#ex-37) | 70 | exact |
+| `err4f1.textxt:54` | 4f1.129 line 1 of exercise 44 (10.09.13) | exercise 44 | [Exercise 44](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1b/7.1.4/exercises/#ex-44) | 70 | exact |
+| `err4f1.textxt:55` | 4f1.134 line 1 of exercise 110 (10.02.14) | exercise 110 | [Exercise 110](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1b/7.1.4/exercises/#ex-110) | 70 | exact |
+| `err4f1.textxt:56` | 4f1.134 line 1 of exercise 113 (09.10.28) | exercise 113 | [Exercise 113](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1b/7.1.4/exercises/#ex-113) | 70 | exact |
+| `err4f1.textxt:57` | 4f1.137 line 2 of exercise 155 (09.12.01) | exercise 155 | [Exercise 155](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1b/7.1.4/exercises/#ex-155) | 70 | exact |
+| `err4f1.textxt:58` | 4f1.137 line 5 of exercise 160 (10.01.30) | exercise 160 | [Exercise 160](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1b/7.1.4/exercises/#ex-160) | 70 | exact |
+| `err4f1.textxt:60` | 4f1.146 line 1 of exercise 256 (09.03.06) | exercise 256 | [Exercise 256](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1b/7.1.4/exercises/#ex-256) | 70 | exact |
+| `err4f1.textxt:61` | 4f1.146 line 1 of exercise 259 (09.05.17) | exercise 259 | [Exercise 259](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1b/7.1.4/exercises/#ex-259) | 70 | exact |
+| `err4f1.textxt:62` | 4f1.148 new exercise (09.10.01) | exercise new | – | 70 | no-draft-item |
 
 [pf1b contents](@works/pf1b/#contents)

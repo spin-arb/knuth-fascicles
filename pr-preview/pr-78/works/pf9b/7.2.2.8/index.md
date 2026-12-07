@@ -75,12 +75,12 @@ Basis of the list: concept records whose defined_in cites this unit or its items
 | exercise 1.3.3-21 | not inventoried |
 | exercise 1.3.3-38 | not inventoried |
 | exercise 3.1-6 | not inventoried |
-| exercise 7.1.3-100 | pf1a [Exercise 100](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1a/7.1.3/exercises/#ex-100) in §7.1.3 |
+| exercise 7.1.3-100 | pf1a [Exercise 100](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1a/7.1.3/exercises/#ex-100) in §7.1.3, v4f1 [Exercise 100](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/7.1.3/exercises/#ex-100) in §7.1.3 |
 | exercise 7.2.2.1-33 | pf5c [Exercise 33](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/exercises/#ex-33) in §7.2.2.1 |
 | exercise 7.2.2.1-34 | pf5c [Exercise 34](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/exercises/#ex-34) in §7.2.2.1 |
 | exercise 7.2.2.2-125 | pf6a [Exercise 125](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf6a/7.2.2.2/exercises/#ex-125) in §7.2.2.2, v4f6 [Exercise 125](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/7.2.2.2/exercises/#ex-125) in §7.2.2.2 |
 | section 1.3.3 | v1 [§1.3.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v1/1.3.3/) |
-| section 7.1.3 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1a/7.1.3/) |
+| section 7.1.3 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1a/7.1.3/), v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/7.1.3/) |
 | section 7.2.1.3 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3a/7.2.1.3/) |
 | theorem 7.2.1.3L | pf3a [Theorem L](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3a/7.2.1.3/#thm-L) in §7.2.1.3 |
 

@@ -36,6 +36,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|
 | defined | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1b/7.1.4/) |
 | uses (unit record) | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf0c/7.1.2/) |
+| defines (unit record) | v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/7.1.4/) |
 
 ## Neighbourhood
 
