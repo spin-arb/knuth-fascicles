@@ -610,6 +610,9 @@ Page zones are inferred from thirteen anchors tying errata page keys to draft pa
 |---|---|---|---|
 | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7` (no unit record yet); same section number recorded in [v4f0 §7](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/), [v4f2 §7](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7/), [v4f3 §7](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7/), [v4f4 §7](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7/)) | (provisional) |
 | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
+| draft material in | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f0/): 57 of 59 printed errata locators found exactly in the drafts | (provisional) |
+| draft material in | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f0/): 57 of 59 printed errata locators found exactly in the drafts | (provisional) |
+| draft material in | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f0/): 57 of 59 printed errata locators found exactly in the drafts | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
 
@@ -625,7 +628,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 
 ## Declared coverage
 
-- **Inventoried**: provisional page map only: 3 of 3 sections located (7, 7.1.1, 7.1.2) with printed page zones from 13 draft-to-print anchors; item lists, counts and defines/uses unknown
+- **Inventoried**: provisional page map only: 3 of 3 sections located (7, 7.1.1, 7.1.2) with printed page zones from 13 draft-to-print anchors, confirmed by err4f0 locators (63 of 65 exact, 2 answer continuations: research/errata/err4f0-draft-align); item lists, counts and defines/uses unknown
 - **Errata resolved**: 100% of err4f0.textxt (95 of 95 entries; the 4 page-0.666 worked examples excluded): each located in a v4f0 unit and item through the pf0b/pf0c page alignment (65 observed, 30 provisional), classified, linked (30 rows to concept records) and summarised; incorporation into v4a from the file's own note; author re-read 20/20, no second reader yet
 - **State**: provisional record set (fascicle-inventory--v4f0-published-unit-records); errata resolved by errata-resolution--err4f0
 
@@ -1242,6 +1245,14 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf0a/
 
 No section records yet. This page lists what is known about the work from the source register and the coverage surface; its contents will appear here when an inventory investigation records them.
 
+## Other editions and drafts
+
+| Relation | Work | Basis | Standing |
+|---|---|---|---|
+| draft of material printed in | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f0/): 57 of 59 printed errata locators found exactly in the drafts | (provisional) |
+
+See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
+
 ## Sources
 
 | Source | Kind | Title |
@@ -1274,6 +1285,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf0b/
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
 | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7.1.1` (no unit record yet); same section number recorded in [pf0b §7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), [v4f0 §7.1.1](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/)) | (provisional) |
+| draft of material printed in | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f0/): 57 of 59 printed errata locators found exactly in the drafts | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
 
@@ -1325,7 +1337,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 ## Declared coverage
 
 - **Inventoried**: 100% of sections (1 of 1: 7.1.1 with the 7.1 opening, 13 run-in subsections, 2 algorithms in the text, 2 in exercises and 3 in answers, 13 theorems/lemmas/corollaries, Figs. 6-8, Tables 1-5, 133 exercises in a sidecar; 27 new concept records and 4 enriched, with operative content; every printed count of Tables 3-5 for n <= 5 and most n = 6 entries recomputed exactly)
-- **Errata resolved**: unknown (errata are keyed to the printed v4f0; err4f0 not yet aligned with this draft)
+- **Errata resolved**: unknown (errata are keyed to the printed v4f0; research/errata/err4f0-draft-align/data/errata-align-4f0.tsv maps 14 of 15 testable err4f0 locators in 7.1.1 exactly onto this draft at +46 (text and exercises) and +103 (answers), the other the continuation of answer 132; 11 page-only rows computed)
 - **State**: provisional record set (fascicle-inventory--pf0b-boolean-basics)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).
@@ -1356,6 +1368,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf0c/
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
 | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7.1.2` (no unit record yet); same section number recorded in [pf0c §7.1.2](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/), [v4f0 §7.1.2](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/)) | (provisional) |
+| draft of material printed in | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f0/): 57 of 59 printed errata locators found exactly in the drafts | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
 
@@ -1388,7 +1401,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 ## Declared coverage
 
 - **Inventoried**: 100% of sections (1 of 1: 7.1.2 with 16 run-in subsections, Algorithm L in the text, Algorithm U in answer 11 and step algorithms in exercises 37 and 43, Theorems S and L, Figs. 9-10, Tables 1-3, 88 exercises in a sidecar; 14 concept records; Tables 1 and 3, answer 20 and parts of Table 2 recomputed exactly; answer 58 not reproduced)
-- **Errata resolved**: unknown (errata are keyed to the printed v4f0; err4f0 not yet aligned with this draft)
+- **Errata resolved**: unknown (errata are keyed to the printed v4f0; research/errata/err4f0-draft-align/data/errata-align-4f0.tsv maps 29 of 30 testable err4f0 locators in 7.1.2 exactly onto this draft at +96 (text and exercises) and +143 (answers), the other the continuation of answer 36; 4 page-only rows computed)
 - **State**: provisional record set (fascicle-inventory--pf0c-boolean-evaluation)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).
@@ -61165,7 +61178,7 @@ Knuth publishes dated corrections and amendments for every volume and fascicle. 
 
 - **Structured errata rows**: 2637
 - **Entries in the vendored TeX errata files**: 2167
-- **Located by investigations (draft alignment and page checks)**: 407 heads examined; provisional
+- **Located by investigations (draft alignment and page checks)**: 466 heads examined; provisional
 
 ## Volume 1: Volume 1: fundamental algorithms, 3rd ed.
 
@@ -61248,6 +61261,8 @@ Located by an investigation: [110 heads examined](https://spin-arb.github.io/knu
 | [err4f0.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f0-textxt) | [Errata for Volume 4 Fascicle 0, TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4f0.textxt); vendored copy [`sources/knuth/errata/err4f0.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4f0.textxt) | 95 entries (30 bugs, 44 amendments, 21 improvements, 0 plans); dated 08.02.05–10.11.25 |
 
 96 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/errata/#v4f0).
+
+Located by an investigation: [59 heads examined](https://spin-arb.github.io/knuth-fascicles/lineage/v4f0/) — 57 exact, 2 off-by-1.
 
 ## Volume 4, Fascicle 1: The Art of Computer Programming, Volume 4, Fascicle 1: Bitwise Tricks & Techniques; Binary Decision Diagrams
 
@@ -64088,15 +64103,15 @@ Each row locates one of Knuth's errata heads in a section and item, classifies i
 
 # Research
 
-> The inventory's 62 investigations: their recorded findings (347), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 63 investigations: their recorded findings (351), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 62
-- **Recorded findings**: 347
-- **Tool files**: 169
+- **Investigations**: 63
+- **Recorded findings**: 351
+- **Tool files**: 172
 - **Cited by concept records**: 24
 
 ## errata-resolution
@@ -64111,6 +64126,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err4a: every entry of Knuth's Volume 4A errata (after 2021), resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4a/) | – | 2 | – |
 | [err4b-resolution: every entry of Knuth's Volume 4B errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4b-resolution/) | 5 observation, 1 obstruction | 2 | – |
 | [err4f0: every entry of Knuth's Volume 4 Fascicle 0 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f0/) | 2 observation, 1 operation, 1 counterexample | 2 | – |
+| [err4f0-draft-align: err4f0 aligned with the pre-fascicle 0a, 0b and 0c drafts](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f0-draft-align/) | 3 observation, 1 operation | 3 | – |
 | [errata-err4f1: every entry of Knuth's Volume 4 Fascicle 1 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f1/) | 4 observation, 1 operation, 1 counterexample, 1 unknown | 3 | – |
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 | 35 |
 | [err4f2-targets](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2-targets/) | – | – | – |
@@ -64477,6 +64493,45 @@ Executable checks and constructions kept with the investigation; each runs from 
 
 - [`tools/build_rows.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f0/tools/build_rows.py)
 - [`tools/entries.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f0/tools/entries.py)
+
+
+---
+
+# err4f0-draft-align: err4f0 aligned with the pre-fascicle 0a, 0b and 0c drafts
+
+> Investigation research/errata/err4f0-draft-align/ of the knuth-fascicles inventory: 4 recorded findings, 3 tool files, and the records that cite it. Independent research, not a canonical record.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/research/errata/err4f0-draft-align/
+
+Investigation `research/errata/err4f0-draft-align/`.
+
+# err4f0-draft-align: err4f0 aligned with the pre-fascicle 0a, 0b and 0c drafts
+
+- **Record**: [`research/errata/err4f0-draft-align/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/errata/err4f0-draft-align/)
+- **Programme**: `errata-resolution`
+- **Log**: [`research/errata/err4f0-draft-align/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f0-draft-align/README.md)
+- **Data files**: 2
+
+An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.
+
+## Findings
+
+An investigation's own kinds: observation, operation (an executed check), counterexample, obstruction, conjecture, oracle, theorem, derivation, gap, next (a stated next step) and others as written. From [`research/errata/err4f0-draft-align/findings.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f0-draft-align/findings.tsv); each row has a permalink (`#finding-1`).
+
+| No. | Kind | Finding | Evidence |
+|---|---|---|---|
+| [1](#finding-1) | observation | The printed Volume 4 Fascicle 0 (2008) is its three drafts' pages shifted by one constant per zone: Section 7 text and exercises pf0a +0, 7.1.1 text and exercises pf0b +46, 7.1.2 exercises pf0c +96, answers pf0a +87, pf0b +103, pf0c +143. 63 of 65 checkable err4f0 locators (exercise, answer, step, algorithm, equation and table heads) are exact and the other 2 name the continuation of an answer begun on the previous page | [`research/errata/err4f0-draft-align/data/errata-align-4f0.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f0-draft-align/data/errata-align-4f0.tsv); [`research/errata/err4f0-draft-align/data/errata-align-4f0-pages.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f0-draft-align/data/errata-align-4f0-pages.tsv) — Assumes: the 21 page-only rows are computed, not checked |
+| [2](#finding-2) | observation | The 7.1.2 text offset is +96 at printed p.113 (eq. (43) on pf0c p.17), refining the +97 inferred from p.102 alone in research/errata/err4f0/README.md | [`research/errata/err4f0-draft-align/data/errata-align-4f0-pages.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f0-draft-align/data/errata-align-4f0-pages.tsv) (err4f0.textxt:49) — Assumes: text start of 7.1.2 between printed pp.96-97 still unestablished |
+| [3](#finding-3) | operation | draft_items.py: exercise, answer, step and algorithm head pages of a pre-fascicle from repaired page text, in errata_align.py's JSON shape; reproduces all 221 exercise and 220 answer pages of the pf0b and pf0c sidecars; --index-offset repairs drafts whose odd running heads put the section number where pagetext.py expects the folio (pf0a) | [`research/errata/err4f0-draft-align/tools/draft_items.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f0-draft-align/tools/draft_items.py) — Assumes: works where exercise numbering has no gaps |
+| [4](#finding-4) | observation | pf0a (fasc0a.ps.gz, Section 7 draft) has 145 exercises (pp.36-46) and answer heads for 137 of them (pp.47-66); it has no unit records or surface row yet | [`research/errata/err4f0-draft-align/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f0-draft-align/README.md) — Assumes: extractor counts, not a unit record |
+
+## Tools
+
+Executable checks and constructions kept with the investigation; each runs from the repository as its log describes.
+
+- [`tools/draft_items.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f0-draft-align/tools/draft_items.py)
+- [`tools/extra_rows.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f0-draft-align/tools/extra_rows.py)
+- [`tools/page_rows.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f0-draft-align/tools/page_rows.py)
 
 
 ---
@@ -66749,6 +66804,9 @@ Knuth publishes Volume 4 in stages: drafts on his website (pre-fascicles), paper
 | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
 | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | incorporated into | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | coverage surface: “Volume 4B: combinatorial algorithms part 2 (incorporates fascicles 5-6)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
 | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | incorporated into | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | coverage surface: “Volume 4B: combinatorial algorithms part 2 (incorporates fascicles 5-6)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
+| [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | draft of material printed in | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f0/): 18 of 18 printed errata locators in this draft's zone found exactly | (provisional) |
+| [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | draft of material printed in | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f0/): 11 of 12 printed errata locators in this draft's zone found exactly | (provisional) |
+| [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | draft of material printed in | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f0/): 28 of 29 printed errata locators in this draft's zone found exactly | (provisional) |
 | [pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) | draft of material printed in | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f1/): 31 of 34 printed errata locators in this draft's zone found exactly | (provisional) |
 | [pf1b](https://spin-arb.github.io/knuth-fascicles/works/pf1b/) | draft of material printed in | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f1/): 32 of 36 printed errata locators in this draft's zone found exactly | (provisional) |
 | [pf4b](https://spin-arb.github.io/knuth-fascicles/works/pf4b/) | draft of material printed in | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f4/): 14 of 23 printed errata locators in this draft's zone found exactly | (provisional) |
@@ -66801,6 +66859,82 @@ Knuth publishes Volume 4 in stages: drafts on his website (pre-fascicles), paper
 | [pf9c](https://spin-arb.github.io/knuth-fascicles/works/pf9c/) | Pre-fascicle | Pre-Fascicle 9c: estimating backtrack costs | 7.2.2.9 | 2026 | inventoried |
 | [pf12a](https://spin-arb.github.io/knuth-fascicles/works/pf12a/) | Pre-fascicle | Pre-Fascicle 12a: components and traversal | 7.4–7.4.1.2 | 2026 | inventoried |
 | [pf14a](https://spin-arb.github.io/knuth-fascicles/works/pf14a/) | Pre-fascicle | Pre-Fascicle 14a: bipartite matching | 7.5–7.5.1 | 2026 | inventoried |
+
+
+---
+
+# Errata of Volume 4, Fascicle 0 located in its drafts
+
+> Each errata head of the printed Volume 4, Fascicle 0 (v4f0) matched against the freely available drafts: printed page, locator, draft, page offset and verdict, from an inventory investigation.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/lineage/v4f0/
+
+An inventory investigation's working table ([`research/errata/err4f0-draft-align/data/errata-align-4f0.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f0-draft-align/data/errata-align-4f0.tsv)), shown as evidence with provisional standing: it tests whether locators in Knuth's errata for the printed work fall at the same place in the draft. A verdict of `exact` is evidence that the draft's pagination agrees at that locator; it does not establish agreement elsewhere. Heads only: Knuth's corrections are in his errata file.
+
+- **Rows**: 59
+- **Verdicts**: 57 `exact`, 2 `off-by-1`
+
+| id | printed_key | printed_page | locator | number | zone | draft | offset | verdict |
+|---|---|---|---|---|---|---|---|---|
+| `err4f0.textxt:22` | 4f0.36 the rating of exercise 2 (09.03.30) | 36 | exercise | 2 | 7-exercises | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 0 | exact |
+| `err4f0.textxt:23` | 4f0.37 the rating of exercise 18 (09.07.09) | 37 | exercise | 18 | 7-exercises | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 0 | exact |
+| `err4f0.textxt:24` | 4f0.37 the rating of exercise 23 (09.07.09) | 37 | exercise | 23 | 7-exercises | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 0 | exact |
+| `err4f0.textxt:25` | 4f0.39 in exercise 43 (08.07.31) | 39 | exercise | 43 | 7-exercises | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 0 | exact |
+| `err4f0.textxt:26` | 4f0.41 line 2 of exercise 72 (10.09.29) | 41 | exercise | 72 | 7-exercises | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 0 | exact |
+| `err4f0.textxt:27` | 4f0.41 line 5 of exercise 75 (08.06.09) | 41 | exercise | 75 | 7-exercises | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 0 | exact |
+| `err4f0.textxt:28` | 4f0.42 new rating for exercise 78 (09.04.28) | 42 | exercise | 78 | 7-exercises | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 0 | exact |
+| `err4f0.textxt:29` | 4f0.43 new rating for exercise 105 (09.12.07) | 43 | exercise | 105 | 7-exercises | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 0 | exact |
+| `err4f0.textxt:30` | 4f0.44 in exercise 119 because of the new {\eq(60)} (09.12.09) | 44 | exercise | 119 | 7-exercises | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 0 | exact |
+| `err4f0.textxt:43` | 4f0.90 line 1 of exercise 79 (09.12.13) | 90 | exercise | 79 | 7.1-7.1.1-text-and-exercises | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | 46 | exact |
+| `err4f0.textxt:44` | 4f0.90 line 6 of exercise 80 (09.12.13) | 90 | exercise | 80 | 7.1-7.1.1-text-and-exercises | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | 46 | exact |
+| `err4f0.textxt:45` | 4f0.91 the rating of exercise 83 (10.01.18) | 91 | exercise | 83 | 7.1-7.1.1-text-and-exercises | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | 46 | exact |
+| `err4f0.textxt:50` | 4f0.127 in exercise 37 (09.05.15) | 127 | exercise | 37 | 7.1.2-text-and-exercises | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 96 | exact |
+| `err4f0.textxt:51` | 4f0.128 line 3 of exercise 42 (10.04.06) | 128 | exercise | 42 | 7.1.2-text-and-exercises | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 96 | exact |
+| `err4f0.textxt:52` | 4f0.128 in exercise 43 (10.03.08) | 128 | exercise | 43 | 7.1.2-text-and-exercises | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 96 | exact |
+| `err4f0.textxt:53` | 4f0.130 line 4 of exercise 67 (10.03.07) | 130 | exercise | 67 | 7.1.2-text-and-exercises | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 96 | exact |
+| `err4f0.textxt:54` | 4f0.131 line 1 of exercise 76{(c)} (10.05.08) | 131 | exercise | 76 | 7.1.2-text-and-exercises | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 96 | exact |
+| `err4f0.textxt:55` | 4f0.135 line 3 of answer 7 (09.07.19) | 135 | answer | 7 | 7-answers | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 87 | exact |
+| `err4f0.textxt:56` | 4f0.141 end of answer 43 (09.12.30) | 141 | answer | 43 | 7-answers | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 87 | exact |
+| `err4f0.textxt:57` | 4f0.142 first line of answer 60 (09.04.26) | 142 | answer | 60 | 7-answers | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 87 | exact |
+| `err4f0.textxt:58` | 4f0.144 line 7 of answer 78 (09.04.26) | 144 | answer | 78 | 7-answers | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 87 | exact |
+| `err4f0.textxt:59` | 4f0.147 line 2 of answer 104 (09.12.03) | 147 | answer | 104 | 7-answers | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 87 | exact |
+| `err4f0.textxt:60` | 4f0.147 replacement for all but the first paragraph of answer 105 (10.01.04) | 147 | answer | 105 | 7-answers | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 87 | exact |
+| `err4f0.textxt:61` | 4f0.148 replacement for first paragraph of answer 108 (10.01.04) | 148 | answer | 108 | 7-answers | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 87 | exact |
+| `err4f0.textxt:62` | 4f0.150 line 2 of answer 133 (09.04.28) | 150 | answer | 133 | 7-answers | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 87 | exact |
+| `err4f0.textxt:63` | 4f0.166 replacement for answer 68 (08.08.25) | 166 | answer | 68 | 7.1.1-answers | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | 103 | exact |
+| `err4f0.textxt:64` | 4f0.168 line 1 of answer 81 (09.12.13) | 168 | answer | 81 | 7.1.1-answers | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | 103 | exact |
+| `err4f0.textxt:65` | 4f0.169 replacement for answer 83 (10.01.18) | 169 | answer | 83 | 7.1.1-answers | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | 103 | exact |
+| `err4f0.textxt:66` | 4f0.173 replacement for answer 109(d) (08.05.02) | 173 | answer | 109 | 7.1.1-answers | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | 103 | exact |
+| `err4f0.textxt:68` | 4f0.174 line 7 of answer 111{(c)} (09.02.14) | 174 | answer | 111 | 7.1.1-answers | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | 103 | exact |
+| `err4f0.textxt:69` | 4f0.174 line 11 of answer 111{(c)} (08.09.23) | 174 | answer | 111 | 7.1.1-answers | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | 103 | exact |
+| `err4f0.textxt:70` | 4f0.177 lines 11--12 of answer 121 (09.02.14) | 177 | answer | 121 | 7.1.1-answers | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | 103 | exact |
+| `err4f0.textxt:71` | 4f0.179 replacement for answer 132{(c)} (10.03.12) | 179 | answer | 132 | 7.1.1-answers | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | 103 | exact |
+| `err4f0.textxt:72` | 4f0.180 in the final paragraph of answer 132 (10.03.12) | 180 | answer | 132 | 7.1.1-answers | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | 103 | off-by-1 |
+| `err4f0.textxt:73` | 4f0.181 final line of answer 4 (10.11.25) | 181 | answer | 4 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:75` | 4f0.182 replacement for step U6 (09.03.04) | 182 | step | U6 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:76` | 4f0.182 answer 12 (10.05.02) | 182 | answer | 12 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:77` | 4f0.184 addendum to answer 21 (10.08.09) | 184 | answer | 21 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:78` | 4f0.185 answer 36 (09.05.15) | 185 | answer | 36 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:79` | 4f0.186 lines $-6$ and $-5$ of answer 36 (09.05.15) | 186 | answer | 36 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | off-by-1 |
+| `err4f0.textxt:80` | 4f0.186 in answer 37{(c)} (09.05.15) | 186 | answer | 37 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:81` | 4f0.186 last line of answer 37{(c)} (09.05.15) | 186 | answer | 37 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:82` | 4f0.189 line 3 of answer 43 (10.04.28) | 189 | answer | 43 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:83` | 4f0.189 line 13 of answer 43 (10.03.08) | 189 | answer | 43 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:84` | 4f0.189 last line of answer 43 (10.04.04) | 189 | answer | 43 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:85` | 4f0.189 in answer 44 (10.04.04) | 189 | answer | 44 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:86` | 4f0.190 replacement for last line of answer 52 (10.07.05) | 190 | answer | 52 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:87` | 4f0.191 replacement for last line of answer 57 (09.08.17) | 191 | answer | 57 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:88` | 4f0.191 replacement for first six lines of answer 54 (10.10.02) | 191 | answer | 54 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:89` | 4f0.191 in answer 55 (10.07.05) | 191 | answer | 55 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:90` | 4f0.191 additional material for answer 57 (10.07.05) | 191 | answer | 57 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:91` | 4f0.192 replacement for lines 2--6 of answer 59 (10.10.02) | 192 | answer | 59 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:92` | 4f0.192 new solution to exercise 61 (10.06.07) | 192 | answer | 61 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:93` | 4f0.193 line 5 of answer 66 (10.03.06) | 193 | answer | 66 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:94` | 4f0.194 replacement for the first paragraph of answer 67 (10.03.07) | 194 | answer | 67 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:95` | 4f0.194 line 2 of answer 68 (10.07.05) | 194 | answer | 68 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:96` | 4f0.195 line 5 of answer 76 (10.05.08) | 195 | answer | 76 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:97` | 4f0.197 answer 80 (09.03.20) | 197 | answer | 80 | 7.1.2-answers | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | 143 | exact |
+| `err4f0.textxt:19` | 4f0.30 use a more robust version of Algorithm H (10.01.04) | 30 | algorithm | H | 7-text | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | 0 | exact |
 
 
 ---
@@ -67313,7 +67447,7 @@ Counts of records actually present, per work, beside each work's declared covera
 | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | Volume | 26 (0 titled) | 159 | 0 | 0 | 0 | 55 | unknown (26 sections have item lists from the Appendix C index sheet: 159 items with pages; section count, titles and spans not established) |
 | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | Volume | 0 | 0 | 0 | 0 | 0 | 559 | 0% (no unit records yet) |
 | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | Volume | 13 | 63 | 43 | 1190 | 0 | 240 | 100% of sections, provisional (13 of 13 units: front matter, preface, notes on the exercises, MPR, 7.2.2, 7.2.2.1, 7.2.2.2, appendices A-E, index; printed pages from one draft-to-print offset per section and region (MPR +0, 7.2.2 +28, 7.2.2.1 +64, 7.2.2.2 +184; answers +343, +362, +296, +364) that carries all 158 err4b anchors with a pf5a-c/pf6a counterpart (145 first page, 13 continuation, 0 differ); 2,568 draft items aligned, 136 observed by a naming erratum, 8 conjecture; MPR has at least 144 exercises against pf5a's 131; pp. 64, 184, 369 not established; exercise sidecars; counts unknown; printed text not read) |
-| [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | Fascicle | 8 | 0 | 0 | 0 | 0 | 96 | provisional page map only: 3 of 3 sections located (7, 7.1.1, 7.1.2) with printed page zones from 13 draft-to-print anchors; item lists, counts and defines/uses unknown |
+| [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | Fascicle | 8 | 0 | 0 | 0 | 0 | 96 | provisional page map only: 3 of 3 sections located (7, 7.1.1, 7.1.2) with printed page zones from 13 draft-to-print anchors, confirmed by err4f0 locators (63 of 65 exact, 2 answer continuations: research/errata/err4f0-draft-align); item lists, counts and defines/uses unknown |
 | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | Fascicle | 4 | 48 | 22 | 483 | 2 | 116 | provisional, by provenance: 4 of 4 printed units located (preface, 7.1.3, 7.1.4, index) with page zones from 70 err4f1 locators (63 exact on draft page + zone offset, 5 one page later, 2 exercises the errata add); 7.1.3 and 7.1.4 restate every pf1a/pf1b subsection, algorithm, theorem, figure, table and exercise (217 + 264, sidecars) with its draft id and printed page = draft + offset; divergences: exercises 218 and 265 added by errata; the printed text was not read |
 | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | Fascicle | 7 | 27 | 16 | 224 | 0 | 154 | 100% of sections, provisional (7 of 7 units: preface, page-0 Chapter 7 note, 7.2, 7.2.1, 7.2.1.1, 7.2.1.2, index; printed pages from four draft-to-print zones with observed offsets, all 127 comparable errata item anchors agreeing; 508 draft items aligned, 95 observed by a naming erratum; exercise sidecars; counts unknown) |
 | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | Fascicle | 6 | 22 | 18 | 264 | 0 | 181 | 100% of sections, provisional (6 of 6 units: preface, page-0 Chapter 7 note, 7.2.1.3, 7.2.1.4, 7.2.1.5, index; printed pages from draft-to-print zones with observed offsets except a +52 stretch in the 7.2.1.3 answers; of 126 errata item anchors 113 exact, 8 within span, 3 divergences (head numbers differing from the draft), 2 later additions; 586 draft items aligned, 90 observed by a naming erratum; exercise sidecars; counts unknown) |

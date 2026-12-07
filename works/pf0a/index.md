@@ -14,6 +14,14 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf0a/
 
 No section records yet. This page lists what is known about the work from the source register and the coverage surface; its contents will appear here when an inventory investigation records them.
 
+## Other editions and drafts
+
+| Relation | Work | Basis | Standing |
+|---|---|---|---|
+| draft of material printed in | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f0/): 57 of 59 printed errata locators found exactly in the drafts | (provisional) |
+
+See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
+
 ## Sources
 
 | Source | Kind | Title |

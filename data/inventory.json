@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "f900b2a8542205895be0fe69daab59fb037db7c2",
+ "generated_from": "41c1cb74abce8448a830b92c7eda7adc17cc718b",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -195296,6 +195296,44 @@
     "research/errata/err4f0/tools/entries.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/err4f0/"
+  },
+  {
+   "path": "research/errata/err4f0-draft-align/",
+   "programme": "errata-resolution",
+   "title": "errata-resolution--err4f0-draft-align: err4f0 aligned with the pre-fascicle 0a, 0b and 0c drafts",
+   "log": "research/errata/err4f0-draft-align/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "The printed Volume 4 Fascicle 0 (2008) is its three drafts' pages shifted by one constant per zone: Section 7 text and exercises pf0a +0, 7.1.1 text and exercises pf0b +46, 7.1.2 exercises pf0c +96, answers pf0a +87, pf0b +103, pf0c +143. 63 of 65 checkable err4f0 locators (exercise, answer, step, algorithm, equation and table heads) are exact and the other 2 name the continuation of an answer begun on the previous page",
+     "evidence": "research/errata/err4f0-draft-align/data/errata-align-4f0.tsv; research/errata/err4f0-draft-align/data/errata-align-4f0-pages.tsv",
+     "assumptions": "the 21 page-only rows are computed, not checked"
+    },
+    {
+     "kind": "observation",
+     "statement": "The 7.1.2 text offset is +96 at printed p.113 (eq. (43) on pf0c p.17), refining the +97 inferred from p.102 alone in research/errata/err4f0/README.md",
+     "evidence": "research/errata/err4f0-draft-align/data/errata-align-4f0-pages.tsv (err4f0.textxt:49)",
+     "assumptions": "text start of 7.1.2 between printed pp.96-97 still unestablished"
+    },
+    {
+     "kind": "operation",
+     "statement": "draft_items.py: exercise, answer, step and algorithm head pages of a pre-fascicle from repaired page text, in errata_align.py's JSON shape; reproduces all 221 exercise and 220 answer pages of the pf0b and pf0c sidecars; --index-offset repairs drafts whose odd running heads put the section number where pagetext.py expects the folio (pf0a)",
+     "evidence": "research/errata/err4f0-draft-align/tools/draft_items.py",
+     "assumptions": "works where exercise numbering has no gaps"
+    },
+    {
+     "kind": "observation",
+     "statement": "pf0a (fasc0a.ps.gz, Section 7 draft) has 145 exercises (pp.36-46) and answer heads for 137 of them (pp.47-66); it has no unit records or surface row yet",
+     "evidence": "research/errata/err4f0-draft-align/README.md",
+     "assumptions": "extractor counts, not a unit record"
+    }
+   ],
+   "tools": [
+    "research/errata/err4f0-draft-align/tools/draft_items.py",
+    "research/errata/err4f0-draft-align/tools/extra_rows.py",
+    "research/errata/err4f0-draft-align/tools/page_rows.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/err4f0-draft-align/"
   },
   {
    "path": "research/errata/err4f1/",
