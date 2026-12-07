@@ -11,4 +11,4 @@ question = "Align the printed sections of Volume 4B (2022: MPR, 7.2.2, 7.2.2.1, 
 draws_on = ["inventory/units/pf5a/@d1324f5c927b0e5b37f701646d36af60c1bd6ad7", "inventory/units/pf5b/@d1324f5c927b0e5b37f701646d36af60c1bd6ad7", "inventory/units/pf5c/@d1324f5c927b0e5b37f701646d36af60c1bd6ad7", "inventory/units/pf6a/@d1324f5c927b0e5b37f701646d36af60c1bd6ad7", "inventory/errata/err4b.textxt/@d1324f5c927b0e5b37f701646d36af60c1bd6ad7", "research/inventory/v4f6-v4f7-printed-units/@d1324f5c927b0e5b37f701646d36af60c1bd6ad7"]
 checkpoint = "claude/project-thread-vbplqx"
 base = "d1324f5c927b0e5b37f701646d36af60c1bd6ad7"
-released = false
+released = true
