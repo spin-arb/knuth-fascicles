@@ -11,7 +11,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 5b (dra
 - **Exercises**: pp. 27–35 (draft pagination)
 - **Answers**: pp. 36–53 (draft pagination)
 - **Edition**: pf5b alpha-test pre-fascicle dated September 11, 2019 (title page)
-- **Parent**: `pf5b:7.2` (no unit record yet); same section number recorded in [pf2a §7.2](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2/)
+- **Parent**: `pf5b:7.2` (no unit record yet); same section number recorded in [pf2a §7.2](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2/), [v4f2 §7.2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2/)
 - **Incorporated into**: v4f5 [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/) — provisional; basis: preface p.iii: 'this portion of fascicle 5 previews the opening pages of Section 7.2.2', entitled 'Backtrack programming'.
 - **Standing**: (observed)
 - **Evidence**: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz); rendering and extraction method: [`research/inventory/prefascicles-5-7/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-5-7/LOG.md)
@@ -99,8 +99,8 @@ Basis of the list: every concept record whose defined_in names this unit or one 
 
 | Reference as printed | Inventoried candidates (by edition) |
 |---|---|
-| algorithm 7.2.1.1F | pf2a [Algorithm F](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/#alg-F) in §7.2.1.1 |
-| algorithm 7.2.1.2X | pf2b [Algorithm X](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-X) in §7.2.1.2 |
+| algorithm 7.2.1.1F | pf2a [Algorithm F](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/#alg-F) in §7.2.1.1, v4f2 [Algorithm F](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/#alg-F) in §7.2.1.1 |
+| algorithm 7.2.1.2X | pf2b [Algorithm X](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-X) in §7.2.1.2, v4f2 [Algorithm X](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/#alg-X) in §7.2.1.2 |
 | exercise 1.2.10-22 | not inventoried |
 | exercise 1.2.6-67 | not inventoried |
 | exercise 7.1.4-209 | pf1b [Exercise 209](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/exercises/#ex-209) in §7.1.4, v4f1 [Exercise 209](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/exercises/#ex-209) in §7.1.4 |
@@ -113,8 +113,8 @@ Basis of the list: every concept record whose defined_in names this unit or one 
 | section 3.4.1 | v2 [§3.4.1](https://spin-arb.github.io/knuth-fascicles/works/v2/3.4.1/) |
 | section 6.3 | v3 [§6.3](https://spin-arb.github.io/knuth-fascicles/works/v3/6.3/) |
 | section 7.1.4 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/), v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/) |
-| section 7.2.1 | pf2a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/) |
-| section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/) |
+| section 7.2.1 | pf2a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/), v4f2 [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/) |
+| section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |
 | section 7.2.2.1 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) |
 | section 7.2.2.9 | pf9c [§7.2.2.9 Estimating backtrack costs](https://spin-arb.github.io/knuth-fascicles/works/pf9c/7.2.2.9/) |
 | section 7.2.3 | not inventoried |

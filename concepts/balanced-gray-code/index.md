@@ -18,7 +18,7 @@ A Gray cycle whose transition counts (how often each coordinate changes) are as 
 
 | How | Section |
 |---|---|
-| defined | `v4f2:7.2.1.1` (no unit record yet); same section number recorded in [pf2a §7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/) |
+| defined | v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |
 | defined | `pf2a:7.2.1.1:thm-D` (no unit record yet) |
 | defined | `pf2a:7.2.1.1:cor-B` (no unit record yet) |
 | occurs | `v4f2:7.2.1.1:ex-51` (no unit record yet) |

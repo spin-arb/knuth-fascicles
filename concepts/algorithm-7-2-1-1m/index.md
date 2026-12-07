@@ -19,7 +19,7 @@ Visits all n-tuples with 0 <= a_j < m_j in lexicographic order by counting in th
 |---|---|
 | defined | `v4f2:7.2.1.1:alg-M` (no unit record yet) |
 | defined | `pf2a:7.2.1.1:alg-M` (no unit record yet) |
-| defined | `v4a:7.2.1.1` (no unit record yet); same section number recorded in [pf2a §7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/) |
+| defined | `v4a:7.2.1.1` (no unit record yet); same section number recorded in [pf2a §7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), [v4f2 §7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |
 | defines (unit record) | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/) |
 
 ## Neighbourhood

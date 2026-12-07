@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 57 investigations: their recorded findings (328), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 58 investigations: their recorded findings (332), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 57
-- **Recorded findings**: 328
-- **Tool files**: 152
+- **Investigations**: 58
+- **Recorded findings**: 332
+- **Tool files**: 155
 - **Cited by concept records**: 24
 
 ## errata-resolution
@@ -72,6 +72,7 @@ The canonical records cite the investigations that established them. Each invest
 | [Optimum binary search trees: bounded investigation](https://spin-arb.github.io/knuth-fascicles/research/inventory/v3-optimum-bst/) | 2 observation, 2 operation, 1 obstruction | – | 3 |
 | [Log](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f0-published-unit-records/) | – | – | – |
 | [v4f1-printed-units](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f1-printed-units/) | 3 observation | 3 | – |
+| [LOG: fascicle-inventory--v4f2-printed-units](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f2-printed-units/) | 3 observation, 1 conjecture | 3 | – |
 | [LOG: fascicle-inventory--v4f5-printed-units](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f5-printed-units/) | 5 observation, 1 counterexample | 3 | – |
 
 ## ontology-design

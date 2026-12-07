@@ -18,6 +18,8 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 2a (dra
 
 Mixed-radix generation, Gray binary code and loopless Gray generation, other binary and nonbinary Gray codes, Gray paths, subforest generation, shift register sequences and de Bruijn cycles, and prime/preprime strings: ten algorithms (M, G, L, H, K, S, A, R, D, F). Table 1 on p.23; Figs. 10-17. Exercises 47, 55 and 62 (all rated 46 or higher) have no answer head. Pages are this 2004 draft's; they coincide with the printed Fascicle 2 (2005) for 7.2.1.1's text and exercises (research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv), whose page 11 has an Algorithm W with steps W1-W2 that this draft lacks.
 
+Same section number in other works: v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/). A shared number is a navigation aid, not an established correspondence of pages or items.
+
 ## Subsections
 
 | Page | Heading | Evidence |

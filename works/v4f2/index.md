@@ -1,22 +1,38 @@
-# Volume 4, Fascicle 2: Generating all tuples and permutations
+# Volume 4, Fascicle 2: Generating All Tuples and Permutations
 
-> Volume 4, Fascicle 2 of The Art of Computer Programming (v4f2): Generating all tuples and permutations. Bibliographic record and sources; its sections are not yet inventoried.
+> Volume 4, Fascicle 2 of The Art of Computer Programming (v4f2): Generating All Tuples and Permutations. 7 section records with their named items, exercises and sources.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v4f2/
 
 - **Identifier**: `v4f2`
 - **Kind**: Fascicle
 - **Section span**: 7.2.1.1–7.2.1.2
-- **Title source**: [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)
+- **Title source**: [`inventory/units/v4f2/_work.toml`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v4f2/_work.toml)
+- **Edition read**: printed fascicle (2005) located through err4f2.textxt page keys and the pf2a/pf2b drafts with measured page offsets; the printed text itself is not freely available and was not read
+- **Body pages**: 0-75 (page 0 chapter note; 7.2.1.1 1-38/39, 7.2.1.2 39-75; provisional zones)
+- **Answer pages**: 76-121 (7.2.1.1 76-100, 7.2.1.2 101-121; provisional zones)
+- **Index pages**: 122- (from the err4f2 head; end unknown)
+- **Incorporated into**: v4a — provisional; Fascicles 0-4 became Volume 4A (2011)
+
+Four draft zones (pf2a +0/+36, pf2b +38/+63), shifted by their offsets, tile the printed body and answers; 114 errata anchors fall exactly on the predicted page and 13 within the named item's span, none outside (research/inventory/v4f2-printed-units/data/errata-anchors.tsv). Offsets were first measured by fascicle-inventory--prefascicles-2a-2b.
 
 ## Contents
 
-No section records yet. This page lists what is known about the work from the source register and the coverage surface; its contents will appear here when an inventory investigation records them.
+| § | Title | Pages | Alg. | Thm. | Exercises | Standing |
+|---|---|---|---|---|---|---|
+| [§index](https://spin-arb.github.io/knuth-fascicles/works/v4f2/index/) | [Index and Glossary](https://spin-arb.github.io/knuth-fascicles/works/v4f2/index/) | 122- (start from the err4f2 head 'and following'; end unknown) | – | – | 0 | (provisional) |
+| [§preface](https://spin-arb.github.io/knuth-fascicles/works/v4f2/preface/) | [Preface](https://spin-arb.github.io/knuth-fascicles/works/v4f2/preface/) | iii-iv (only pages established) | – | – | 0 | (provisional) |
+| [§7](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7/) | [Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7/) | 0 | – | – | 0 | (provisional) |
+| [§7.2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2/) | [Generating all possibilities](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2/) | 1 | – | – | 0 | (provisional) |
+| [§7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/) | [Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/) | 1 | – | – | 0 | (provisional) |
+| [§7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) | [Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) | 1-39 | 10 | 6 | unknown | (provisional) |
+| [§7.2.1.2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) | [Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) | 39-75 | 9 | 2 | unknown | (provisional) |
 
 ## Other editions and drafts
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
+| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7.2.1.1` (no unit record yet); same section number recorded in [pf2a §7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), [v4f2 §7.2.1.1](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/)) | (provisional) |
 | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
 | draft material in | [pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f2/): 93 of 102 printed errata locators found exactly in the drafts | (provisional) |
 | draft material in | [pf2b](https://spin-arb.github.io/knuth-fascicles/works/pf2b/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f2/): 93 of 102 printed errata locators found exactly in the drafts | (provisional) |
@@ -71,8 +87,8 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 
 ## Declared coverage
 
-- **Inventoried**: 0% (no unit records yet)
+- **Inventoried**: 100% of sections, provisional (7 of 7 units: preface, page-0 Chapter 7 note, 7.2, 7.2.1, 7.2.1.1, 7.2.1.2, index; printed pages from four draft-to-print zones with observed offsets, all 127 comparable errata item anchors agreeing; 508 draft items aligned, 95 observed by a naming erratum; exercise sidecars; counts unknown)
 - **Errata resolved**: 100% of err4f2.textxt (154 of 154 entries; the 4 page-0.666 worked examples excluded): each located in a v4f2 unit and item through the pf2a/pf2b page alignment (151 observed, 3 provisional), classified, linked (104 rows to concept records) and summarised; incorporation into v4a from the file's own note; author re-read 20/20, no second reader yet
-- **State**: not started (section span provisional)
+- **State**: not started (section span provisional); units: provisional record set (fascicle-inventory--v4f2-printed-units)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).

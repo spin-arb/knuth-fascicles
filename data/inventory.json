@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "b52492c54ca3846a772630236b8b812977a60bc8",
+ "generated_from": "129b0df93655113b7eb994f5caf2b4ef216cc4db",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -303,12 +303,47 @@
   {
    "id": "v4f2",
    "kind": "fascicle",
-   "title": "Volume 4 Fascicle 2: generating all tuples and permutations (2005)",
-   "title_source": "frontier/surface.tsv",
+   "title": "The Art of Computer Programming, Volume 4, Fascicle 2: Generating All Tuples and Permutations",
+   "title_source": "inventory/units/v4f2/_work.toml",
    "part": "7.2.1.1-7.2.1.2",
-   "record": null,
+   "record": {
+    "id": "v4f2",
+    "work": "v4f2",
+    "title": "The Art of Computer Programming, Volume 4, Fascicle 2: Generating All Tuples and Permutations",
+    "edition_recorded": "printed fascicle (2005) located through err4f2.textxt page keys and the pf2a/pf2b drafts with measured page offsets; the printed text itself is not freely available and was not read",
+    "sections": [
+     "v4f2:preface",
+     "v4f2:7",
+     "v4f2:7.2",
+     "v4f2:7.2.1",
+     "v4f2:7.2.1.1",
+     "v4f2:7.2.1.2",
+     "v4f2:index"
+    ],
+    "body_pages": "0-75 (page 0 chapter note; 7.2.1.1 1-38/39, 7.2.1.2 39-75; provisional zones)",
+    "answers_pages": "76-121 (7.2.1.1 76-100, 7.2.1.2 101-121; provisional zones)",
+    "index_pages": "122- (from the err4f2 head; end unknown)",
+    "errata_sources": [
+     "sources/registry.tsv:err4f2.textxt"
+    ],
+    "incorporated_into": "v4a",
+    "standing": "provisional",
+    "evidence": [
+     "sources/registry.tsv:err4f2.textxt",
+     "research/inventory/v4f2-printed-units/data/page-zones.tsv"
+    ],
+    "notes": "Four draft zones (pf2a +0/+36, pf2b +38/+63), shifted by their offsets, tile the printed body and answers; 114 errata anchors fall exactly on the predicted page and 13 within the named item's span, none outside (research/inventory/v4f2-printed-units/data/errata-anchors.tsv). Offsets were first measured by fascicle-inventory--prefascicles-2a-2b."
+   },
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
-   "sections": []
+   "sections": [
+    "v4f2:index",
+    "v4f2:preface",
+    "v4f2:7",
+    "v4f2:7.2",
+    "v4f2:7.2.1",
+    "v4f2:7.2.1.1",
+    "v4f2:7.2.1.2"
+   ]
   },
   {
    "id": "v4f3",
@@ -17938,6 +17973,2740 @@
      "open_markers": "",
      "standing": "observed",
      "evidence": "sources/registry.tsv:err4f1.textxt (err4f1.textxt:62: new exercise keyed to p.148; added after the first printing, no draft counterpart)"
+    }
+   ]
+  },
+  {
+   "id": "v4f2:index",
+   "work": "v4f2",
+   "section": "index",
+   "title": "Index and Glossary",
+   "parent": "v4f2",
+   "pages": "122- (start from the err4f2 head 'and following'; end unknown)",
+   "editions": [
+    "v4f2 printed fascicle 2005 (err4f2 page keys; errata to 2010)"
+   ],
+   "incorporated_into": "unknown",
+   "subsections": [],
+   "algorithms": [],
+   "programs": [],
+   "theorems": [],
+   "figures": [],
+   "tables": [],
+   "exercises": {
+    "count": 0,
+    "ranges": []
+   },
+   "defines": [],
+   "uses": [],
+   "cross_refs": [],
+   "standing": "provisional",
+   "evidence": [
+    "sources/registry.tsv:err4f2.textxt"
+   ],
+   "notes": "err4f2.textxt head 4f2.122 and following. 1 err4f2 rows locate here. Unit exists so errata rows can locate in it.",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/works/v4f2/index/",
+   "_comments": {}
+  },
+  {
+   "id": "v4f2:preface",
+   "work": "v4f2",
+   "section": "preface",
+   "title": "Preface",
+   "parent": "v4f2",
+   "pages": "iii-iv (only pages established)",
+   "editions": [
+    "v4f2 printed fascicle 2005 (err4f2 page keys; errata to 2010)"
+   ],
+   "incorporated_into": "unknown",
+   "subsections": [],
+   "algorithms": [],
+   "programs": [],
+   "theorems": [],
+   "figures": [],
+   "tables": [],
+   "exercises": {
+    "count": 0,
+    "ranges": []
+   },
+   "defines": [],
+   "uses": [],
+   "cross_refs": [],
+   "standing": "provisional",
+   "evidence": [
+    "sources/registry.tsv:err4f2.textxt"
+   ],
+   "notes": "roman page keys iii and iv in err4f2 heads (4 entries). 4 err4f2 rows locate here. Unit exists so errata rows can locate in it.",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/works/v4f2/preface/",
+   "_comments": {}
+  },
+  {
+   "id": "v4f2:7",
+   "work": "v4f2",
+   "section": "7",
+   "title": "Chapter 7 opening page (page 0)",
+   "parent": "v4f2",
+   "pages": "0",
+   "editions": [
+    "v4f2 printed fascicle 2005 (err4f2 page keys; errata to 2010)"
+   ],
+   "incorporated_into": "unknown",
+   "subsections": [],
+   "algorithms": [],
+   "programs": [],
+   "theorems": [],
+   "figures": [],
+   "tables": [],
+   "exercises": {
+    "count": 0,
+    "ranges": []
+   },
+   "defines": [],
+   "uses": [],
+   "cross_refs": [],
+   "standing": "provisional",
+   "evidence": [
+    "sources/registry.tsv:err4f2.textxt"
+   ],
+   "notes": "err4f2.textxt:9 keys lines 3-4 of page 0 and replaces them with a note on where the chapter's opening sections are published. 1 err4f2 rows locate here. Unit exists so errata rows can locate in it.",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7/",
+   "_comments": {}
+  },
+  {
+   "id": "v4f2:7.2",
+   "work": "v4f2",
+   "section": "7.2",
+   "title": "Generating all possibilities",
+   "parent": "v4f2:7",
+   "pages": "1",
+   "editions": [
+    "v4f2 printed fascicle 2005 (err4f2 page keys; errata to 2010)"
+   ],
+   "incorporated_into": "unknown",
+   "subsections": [],
+   "algorithms": [],
+   "programs": [],
+   "theorems": [],
+   "figures": [],
+   "tables": [],
+   "exercises": {
+    "count": 0,
+    "ranges": []
+   },
+   "defines": [],
+   "uses": [],
+   "cross_refs": [],
+   "standing": "provisional",
+   "evidence": [
+    "sources/registry.tsv:err4f2.textxt",
+    "sources/registry.tsv:fasc2a.ps.gz"
+   ],
+   "notes": "pf2a:7.2 heads draft folio 1; offset 0 observed for the 7.2.1.1 zone; no erratum names this unit. 0 err4f2 rows locate here. Unit exists so errata rows can locate in it.",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2/",
+   "_comments": {}
+  },
+  {
+   "id": "v4f2:7.2.1",
+   "work": "v4f2",
+   "section": "7.2.1",
+   "title": "Generating basic combinatorial patterns",
+   "parent": "v4f2:7.2",
+   "pages": "1",
+   "editions": [
+    "v4f2 printed fascicle 2005 (err4f2 page keys; errata to 2010)"
+   ],
+   "incorporated_into": "unknown",
+   "subsections": [],
+   "algorithms": [],
+   "programs": [],
+   "theorems": [],
+   "figures": [],
+   "tables": [],
+   "exercises": {
+    "count": 0,
+    "ranges": []
+   },
+   "defines": [],
+   "uses": [],
+   "cross_refs": [],
+   "standing": "provisional",
+   "evidence": [
+    "sources/registry.tsv:err4f2.textxt",
+    "sources/registry.tsv:fasc2a.ps.gz"
+   ],
+   "notes": "pf2a:7.2.1 heads draft folio 1; offset 0 observed for the 7.2.1.1 zone; no erratum names this unit. 0 err4f2 rows locate here. Unit exists so errata rows can locate in it.",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/",
+   "_comments": {}
+  },
+  {
+   "id": "v4f2:7.2.1.1",
+   "work": "v4f2",
+   "section": "7.2.1.1",
+   "title": "Generating all n-tuples",
+   "parent": "v4f2:7.2.1",
+   "pages": "1-39",
+   "exercise_pages": "28-39",
+   "answer_pages": "76-100",
+   "editions": [
+    "v4f2 printed fascicle 2005 (err4f2 page keys; errata to 2010)"
+   ],
+   "incorporated_into": "v4a:7.2.1.1",
+   "draft_predecessor": "pf2a:7.2.1.1",
+   "subsections": [
+    {
+     "title": "Gray binary code",
+     "page": "2",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2a p.2; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "title": "Going faster",
+     "page": "9",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2a p.9; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "title": "Other binary Gray codes",
+     "page": "12",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2a p.12; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "title": "*Binary Gray paths (starred)",
+     "page": "15",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2a p.15; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "title": "Nonbinary Gray codes",
+     "page": "18",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2a p.18; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "title": "*Subforests (starred)",
+     "page": "20",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2a p.20; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "title": "*Shift register sequences (starred)",
+     "page": "22",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2a p.22; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "title": "Exercises",
+     "page": "28",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2a p.28; zone offset +0 (observed zone 7.2.1.1:text)"
+    }
+   ],
+   "algorithms": [
+    {
+     "id": "v4f2:7.2.1.1:alg-M",
+     "label": "Algorithm M (Mixed-radix generation)",
+     "page": "2",
+     "steps": "M1, M2, M3, M4, M5",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:alg-M p.2; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:alg-G",
+     "label": "Algorithm G (Gray binary generation)",
+     "page": "6",
+     "steps": "G1, G2, G3, G4, G5",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:alg-G p.6; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:alg-L",
+     "label": "Algorithm L (Loopless Gray binary generation)",
+     "page": "10",
+     "steps": "L1, L2, L3, L4",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:alg-L p.10; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:alg-H",
+     "label": "Algorithm H (Loopless reflected mixed-radix Gray generation)",
+     "page": "20",
+     "steps": "H1, H2, H3, H4, H5",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:alg-H p.20; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:alg-K",
+     "label": "Algorithm K (Loopless reflected subforest generation)",
+     "page": "21",
+     "steps": "K1, K2, K3, K4, K5, K6, K7",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:alg-K p.21; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:alg-S",
+     "label": "Algorithm S (Generic shift register generation)",
+     "page": "22",
+     "steps": "S1, S2, S3",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:alg-S p.22; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:alg-A",
+     "label": "Algorithm A (Almost-linear bit-shift generation)",
+     "page": "23",
+     "steps": "A1, A2, A3, A4, A5, A6",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:alg-A p.23; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:alg-R",
+     "label": "Algorithm R (Recursive de Bruijn cycle generation)",
+     "page": "24",
+     "steps": "R1, R2, R3, R4, R5",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:alg-R p.24; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:alg-D",
+     "label": "Algorithm D (Doubly recursive de Bruijn cycle generation)",
+     "page": "24",
+     "steps": "D1, D2, D3, D4, D5, D6, D7",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:alg-D p.24; errata err4f2.textxt:29"
+    },
+    {
+     "id": "v4f2:7.2.1.1:alg-F",
+     "label": "Algorithm F (Prime and preprime string generation)",
+     "page": "27",
+     "steps": "F1, F2, F3, F4, F5",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:alg-F p.27; zone offset +0 (observed zone 7.2.1.1:text)"
+    }
+   ],
+   "theorems": [
+    {
+     "id": "v4f2:7.2.1.1:thm-D",
+     "label": "Theorem D",
+     "page": "14",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:thm-D p.14; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:cor-B",
+     "label": "Corollary B",
+     "page": "14",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:cor-B p.14; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:def-P",
+     "label": "Definition P",
+     "page": "25",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:def-P p.25; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:thm-P",
+     "label": "Theorem P",
+     "page": "26",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:thm-P p.26; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:def-Q",
+     "label": "Definition Q",
+     "page": "26",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:def-Q p.26; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:thm-Q",
+     "label": "Theorem Q",
+     "page": "26",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:thm-Q p.26; zone offset +0 (observed zone 7.2.1.1:text)"
+    }
+   ],
+   "programs": [],
+   "figures": [
+    {
+     "id": "v4f2:7.2.1.1:fig-10",
+     "page": "3",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:fig-10 p.3; errata err4f2.textxt:11"
+    },
+    {
+     "id": "v4f2:7.2.1.1:fig-11",
+     "page": "5",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:fig-11 p.5; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:fig-12",
+     "page": "7",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:fig-12 p.7; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:fig-13",
+     "page": "13",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:fig-13 p.13; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:fig-14",
+     "page": "16",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:fig-14 p.16; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:fig-15",
+     "page": "22",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:fig-15 p.22; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:fig-16",
+     "page": "30",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:fig-16 p.30; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.1:fig-17",
+     "page": "36",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:fig-17 p.36; zone offset +0 (observed zone 7.2.1.1:text)"
+    }
+   ],
+   "tables": [],
+   "exercises": {
+    "count": "unknown",
+    "ranges": [
+     "1-112"
+    ],
+    "sidecar": "inventory/units/v4f2/7.2.1.1.exercises.tsv",
+    "note": "draft has 112; err4f2 names exercises up to 107 and answers up to 111, each matched at the page the draft numbering predicts, so the printed numbering agrees with the draft over that range; the printed total is not read"
+   },
+   "defines": [],
+   "uses": [],
+   "cross_refs": [],
+   "standing": "provisional",
+   "evidence": [
+    "sources/registry.tsv:err4f2.textxt",
+    "sources/registry.tsv:fasc2a.ps.gz",
+    "research/inventory/v4f2-printed-units/data/page-zones.tsv",
+    "research/inventory/v4f2-printed-units/data/item-alignment.tsv"
+   ],
+   "notes": "Printed v4f2 Generating all n-tuples: located through the pf2a draft (pf2a zeroth printing (revision 14), 10 Dec 2004) with page offsets measured by err4f2 anchors (text +0, answers +36; 18+41 exact anchors, 0 divergence). 79 err4f2 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read. Draft folio 39 is a ten-line page (exercises 110-112) and printed p.39 also opens 7.2.1.2 (err4f2.textxt:44 moves its opening quotations from p.39 to p.40; :45 keys step L4 to 'p.39 or 40'), so the printed end of 7.2.1.1 is p.38 or the top of p.39: conjecture, not established.",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/",
+   "_comments": {
+    "pages": "text and exercises; draft pf2a folios 1-39 +0 (observed offset; research/inventory/v4f2-printed-units/data/page-zones.tsv)",
+    "exercise_pages": "provisional",
+    "answer_pages": "provisional",
+    "incorporated_into": "provisional; Fascicles 0-4 became Volume 4A (2011); err4f2 rows mark changes 'Volume 4A only'",
+    "draft_predecessor": "alignment: research/inventory/v4f2-printed-units/data/item-alignment.tsv",
+    "exercises": "ranges: draft numbering, provisional",
+    "defines": "concepts are recorded against the draft unit pf2a:7.2.1.1; not restated here"
+   },
+   "exercise_rows": [
+    {
+     "item": "v4f2:7.2.1.1:ex-1",
+     "n": "1",
+     "page": "28",
+     "answer_page": "76",
+     "draft_item": "pf2a:7.2.1.1:ex-1",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-1 p.28; errata err4f2.textxt:31; answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-2",
+     "n": "2",
+     "page": "28",
+     "answer_page": "76",
+     "draft_item": "pf2a:7.2.1.1:ex-2",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-2 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-3",
+     "n": "3",
+     "page": "28",
+     "answer_page": "76",
+     "draft_item": "pf2a:7.2.1.1:ex-3",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-3 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-4",
+     "n": "4",
+     "page": "28",
+     "answer_page": "76",
+     "draft_item": "pf2a:7.2.1.1:ex-4",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-4 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-5",
+     "n": "5",
+     "page": "28",
+     "answer_page": "76",
+     "draft_item": "pf2a:7.2.1.1:ex-5",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-5 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:69, err4f2.textxt:70"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-6",
+     "n": "6",
+     "page": "28",
+     "answer_page": "76",
+     "draft_item": "pf2a:7.2.1.1:ex-6",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-6 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-7",
+     "n": "7",
+     "page": "28",
+     "answer_page": "77",
+     "draft_item": "pf2a:7.2.1.1:ex-7",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-7 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-8",
+     "n": "8",
+     "page": "28",
+     "answer_page": "77",
+     "draft_item": "pf2a:7.2.1.1:ex-8",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-8 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-9",
+     "n": "9",
+     "page": "28",
+     "answer_page": "77",
+     "draft_item": "pf2a:7.2.1.1:ex-9",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-9 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-10",
+     "n": "10",
+     "page": "28",
+     "answer_page": "77",
+     "draft_item": "pf2a:7.2.1.1:ex-10",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-10 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-11",
+     "n": "11",
+     "page": "28",
+     "answer_page": "77",
+     "draft_item": "pf2a:7.2.1.1:ex-11",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-11 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-12",
+     "n": "12",
+     "page": "28",
+     "answer_page": "77",
+     "draft_item": "pf2a:7.2.1.1:ex-12",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-12 p.28; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:71"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-13",
+     "n": "13",
+     "page": "29",
+     "answer_page": "77",
+     "draft_item": "pf2a:7.2.1.1:ex-13",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-13 p.29; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-14",
+     "n": "14",
+     "page": "29",
+     "answer_page": "78",
+     "draft_item": "pf2a:7.2.1.1:ex-14",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-14 p.29; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:72"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-15",
+     "n": "15",
+     "page": "29",
+     "answer_page": "78",
+     "draft_item": "pf2a:7.2.1.1:ex-15",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-15 p.29; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:73"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-16",
+     "n": "16",
+     "page": "29",
+     "answer_page": "78",
+     "draft_item": "pf2a:7.2.1.1:ex-16",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-16 p.29; errata err4f2.textxt:32; answer: errata err4f2.textxt:74"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-17",
+     "n": "17",
+     "page": "29",
+     "answer_page": "78",
+     "draft_item": "pf2a:7.2.1.1:ex-17",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-17 p.29; errata err4f2.textxt:33; answer: errata err4f2.textxt:75"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-18",
+     "n": "18",
+     "page": "29",
+     "answer_page": "78",
+     "draft_item": "pf2a:7.2.1.1:ex-18",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-18 p.29; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:76"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-19",
+     "n": "19",
+     "page": "30",
+     "answer_page": "78",
+     "draft_item": "pf2a:7.2.1.1:ex-19",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-19 p.30; errata err4f2.textxt:34, err4f2.textxt:35; answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-20",
+     "n": "20",
+     "page": "30",
+     "answer_page": "78",
+     "draft_item": "pf2a:7.2.1.1:ex-20",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-20 p.30; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-21",
+     "n": "21",
+     "page": "30",
+     "answer_page": "79",
+     "draft_item": "pf2a:7.2.1.1:ex-21",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-21 p.30; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-22",
+     "n": "22",
+     "page": "30",
+     "answer_page": "79",
+     "draft_item": "pf2a:7.2.1.1:ex-22",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-22 p.30; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-23",
+     "n": "23",
+     "page": "31",
+     "answer_page": "79",
+     "draft_item": "pf2a:7.2.1.1:ex-23",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-23 p.31; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-24",
+     "n": "24",
+     "page": "31",
+     "answer_page": "79",
+     "draft_item": "pf2a:7.2.1.1:ex-24",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-24 p.31; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-25",
+     "n": "25",
+     "page": "31",
+     "answer_page": "80",
+     "draft_item": "pf2a:7.2.1.1:ex-25",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-25 p.31; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:77, err4f2.textxt:78, err4f2.textxt:79"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-26",
+     "n": "26",
+     "page": "31",
+     "answer_page": "80",
+     "draft_item": "pf2a:7.2.1.1:ex-26",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-26 p.31; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-27",
+     "n": "27",
+     "page": "31",
+     "answer_page": "80",
+     "draft_item": "pf2a:7.2.1.1:ex-27",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-27 p.31; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-28",
+     "n": "28",
+     "page": "31",
+     "answer_page": "80",
+     "draft_item": "pf2a:7.2.1.1:ex-28",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-28 p.31; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-29",
+     "n": "29",
+     "page": "31",
+     "answer_page": "80",
+     "draft_item": "pf2a:7.2.1.1:ex-29",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-29 p.31; errata err4f2.textxt:36; answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-30",
+     "n": "30",
+     "page": "31",
+     "answer_page": "81",
+     "draft_item": "pf2a:7.2.1.1:ex-30",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-30 p.31; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:80, err4f2.textxt:81, err4f2.textxt:82"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-31",
+     "n": "31",
+     "page": "31",
+     "answer_page": "81",
+     "draft_item": "pf2a:7.2.1.1:ex-31",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-31 p.31; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-32",
+     "n": "32",
+     "page": "32",
+     "answer_page": "81",
+     "draft_item": "pf2a:7.2.1.1:ex-32",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-32 p.32; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-33",
+     "n": "33",
+     "page": "32",
+     "answer_page": "81",
+     "draft_item": "pf2a:7.2.1.1:ex-33",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-33 p.32; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-34",
+     "n": "34",
+     "page": "32",
+     "answer_page": "81",
+     "draft_item": "pf2a:7.2.1.1:ex-34",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-34 p.32; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:83"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-35",
+     "n": "35",
+     "page": "32",
+     "answer_page": "82",
+     "draft_item": "pf2a:7.2.1.1:ex-35",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-35 p.32; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:84"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-36",
+     "n": "36",
+     "page": "32",
+     "answer_page": "82",
+     "draft_item": "pf2a:7.2.1.1:ex-36",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-36 p.32; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:85"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-37",
+     "n": "37",
+     "page": "32",
+     "answer_page": "82",
+     "draft_item": "pf2a:7.2.1.1:ex-37",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-37 p.32; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:86"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-38",
+     "n": "38",
+     "page": "32",
+     "answer_page": "82",
+     "draft_item": "pf2a:7.2.1.1:ex-38",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-38 p.32; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-39",
+     "n": "39",
+     "page": "32",
+     "answer_page": "82",
+     "draft_item": "pf2a:7.2.1.1:ex-39",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-39 p.32; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:87, err4f2.textxt:88, err4f2.textxt:89"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-40",
+     "n": "40",
+     "page": "32",
+     "answer_page": "83",
+     "draft_item": "pf2a:7.2.1.1:ex-40",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-40 p.32; errata err4f2.textxt:37; answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-41",
+     "n": "41",
+     "page": "33",
+     "answer_page": "83",
+     "draft_item": "pf2a:7.2.1.1:ex-41",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-41 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-42",
+     "n": "42",
+     "page": "33",
+     "answer_page": "83",
+     "draft_item": "pf2a:7.2.1.1:ex-42",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-42 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-43",
+     "n": "43",
+     "page": "33",
+     "answer_page": "84",
+     "draft_item": "pf2a:7.2.1.1:ex-43",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-43 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-44",
+     "n": "44",
+     "page": "33",
+     "answer_page": "84",
+     "draft_item": "pf2a:7.2.1.1:ex-44",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-44 p.33; errata err4f2.textxt:38; answer: errata err4f2.textxt:90"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-45",
+     "n": "45",
+     "page": "33",
+     "answer_page": "84",
+     "draft_item": "pf2a:7.2.1.1:ex-45",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-45 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-46",
+     "n": "46",
+     "page": "33",
+     "answer_page": "84",
+     "draft_item": "pf2a:7.2.1.1:ex-46",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-46 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-47",
+     "n": "47",
+     "page": "33",
+     "answer_page": "unknown",
+     "draft_item": "pf2a:7.2.1.1:ex-47",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-47 p.33; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-48",
+     "n": "48",
+     "page": "33",
+     "answer_page": "84",
+     "draft_item": "pf2a:7.2.1.1:ex-48",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-48 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-49",
+     "n": "49",
+     "page": "33",
+     "answer_page": "85",
+     "draft_item": "pf2a:7.2.1.1:ex-49",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-49 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-50",
+     "n": "50",
+     "page": "33",
+     "answer_page": "85",
+     "draft_item": "pf2a:7.2.1.1:ex-50",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-50 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-51",
+     "n": "51",
+     "page": "33",
+     "answer_page": "85",
+     "draft_item": "pf2a:7.2.1.1:ex-51",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-51 p.33; errata err4f2.textxt:39; answer: errata err4f2.textxt:91"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-52",
+     "n": "52",
+     "page": "33",
+     "answer_page": "85",
+     "draft_item": "pf2a:7.2.1.1:ex-52",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-52 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-53",
+     "n": "53",
+     "page": "33",
+     "answer_page": "85",
+     "draft_item": "pf2a:7.2.1.1:ex-53",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-53 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-54",
+     "n": "54",
+     "page": "33",
+     "answer_page": "85",
+     "draft_item": "pf2a:7.2.1.1:ex-54",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-54 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-55",
+     "n": "55",
+     "page": "33",
+     "answer_page": "unknown",
+     "draft_item": "pf2a:7.2.1.1:ex-55",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-55 p.33; errata err4f2.textxt:40"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-56",
+     "n": "56",
+     "page": "33",
+     "answer_page": "85",
+     "draft_item": "pf2a:7.2.1.1:ex-56",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-56 p.33; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-57",
+     "n": "57",
+     "page": "34",
+     "answer_page": "85",
+     "draft_item": "pf2a:7.2.1.1:ex-57",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-57 p.34; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-58",
+     "n": "58",
+     "page": "34",
+     "answer_page": "86",
+     "draft_item": "pf2a:7.2.1.1:ex-58",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-58 p.34; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-59",
+     "n": "59",
+     "page": "34",
+     "answer_page": "86",
+     "draft_item": "pf2a:7.2.1.1:ex-59",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-59 p.34; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:93"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-60",
+     "n": "60",
+     "page": "34",
+     "answer_page": "86",
+     "draft_item": "pf2a:7.2.1.1:ex-60",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-60 p.34; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-61",
+     "n": "61",
+     "page": "34",
+     "answer_page": "86",
+     "draft_item": "pf2a:7.2.1.1:ex-61",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-61 p.34; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-62",
+     "n": "62",
+     "page": "34",
+     "answer_page": "unknown",
+     "draft_item": "pf2a:7.2.1.1:ex-62",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-62 p.34; zone offset +0 (observed zone 7.2.1.1:text)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-63",
+     "n": "63",
+     "page": "34",
+     "answer_page": "86",
+     "draft_item": "pf2a:7.2.1.1:ex-63",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-63 p.34; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-64",
+     "n": "64",
+     "page": "34",
+     "answer_page": "87",
+     "draft_item": "pf2a:7.2.1.1:ex-64",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-64 p.34; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:94"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-65",
+     "n": "65",
+     "page": "34",
+     "answer_page": "87",
+     "draft_item": "pf2a:7.2.1.1:ex-65",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-65 p.34; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-66",
+     "n": "66",
+     "page": "35",
+     "answer_page": "87",
+     "draft_item": "pf2a:7.2.1.1:ex-66",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-66 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-67",
+     "n": "67",
+     "page": "35",
+     "answer_page": "88",
+     "draft_item": "pf2a:7.2.1.1:ex-67",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-67 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:95"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-68",
+     "n": "68",
+     "page": "35",
+     "answer_page": "88",
+     "draft_item": "pf2a:7.2.1.1:ex-68",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-68 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-69",
+     "n": "69",
+     "page": "35",
+     "answer_page": "88",
+     "draft_item": "pf2a:7.2.1.1:ex-69",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-69 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-70",
+     "n": "70",
+     "page": "35",
+     "answer_page": "88",
+     "draft_item": "pf2a:7.2.1.1:ex-70",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-70 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-71",
+     "n": "71",
+     "page": "35",
+     "answer_page": "88",
+     "draft_item": "pf2a:7.2.1.1:ex-71",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-71 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-72",
+     "n": "72",
+     "page": "35",
+     "answer_page": "88",
+     "draft_item": "pf2a:7.2.1.1:ex-72",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-72 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-73",
+     "n": "73",
+     "page": "35",
+     "answer_page": "88",
+     "draft_item": "pf2a:7.2.1.1:ex-73",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-73 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:96"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-74",
+     "n": "74",
+     "page": "35",
+     "answer_page": "89",
+     "draft_item": "pf2a:7.2.1.1:ex-74",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-74 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:97"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-75",
+     "n": "75",
+     "page": "35",
+     "answer_page": "90",
+     "draft_item": "pf2a:7.2.1.1:ex-75",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-75 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:98"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-76",
+     "n": "76",
+     "page": "35",
+     "answer_page": "90",
+     "draft_item": "pf2a:7.2.1.1:ex-76",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-76 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-77",
+     "n": "77",
+     "page": "35",
+     "answer_page": "90",
+     "draft_item": "pf2a:7.2.1.1:ex-77",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-77 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-78",
+     "n": "78",
+     "page": "35",
+     "answer_page": "90",
+     "draft_item": "pf2a:7.2.1.1:ex-78",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-78 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:99"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-79",
+     "n": "79",
+     "page": "35",
+     "answer_page": "91",
+     "draft_item": "pf2a:7.2.1.1:ex-79",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-79 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-80",
+     "n": "80",
+     "page": "35",
+     "answer_page": "91",
+     "draft_item": "pf2a:7.2.1.1:ex-80",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-80 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-81",
+     "n": "81",
+     "page": "35",
+     "answer_page": "91",
+     "draft_item": "pf2a:7.2.1.1:ex-81",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-81 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-82",
+     "n": "82",
+     "page": "35",
+     "answer_page": "91",
+     "draft_item": "pf2a:7.2.1.1:ex-82",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-82 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-83",
+     "n": "83",
+     "page": "35",
+     "answer_page": "91",
+     "draft_item": "pf2a:7.2.1.1:ex-83",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-83 p.35; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-84",
+     "n": "84",
+     "page": "36",
+     "answer_page": "91",
+     "draft_item": "pf2a:7.2.1.1:ex-84",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-84 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-85",
+     "n": "85",
+     "page": "36",
+     "answer_page": "92",
+     "draft_item": "pf2a:7.2.1.1:ex-85",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-85 p.36; errata err4f2.textxt:41; answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-86",
+     "n": "86",
+     "page": "36",
+     "answer_page": "92",
+     "draft_item": "pf2a:7.2.1.1:ex-86",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-86 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-87",
+     "n": "87",
+     "page": "36",
+     "answer_page": "93",
+     "draft_item": "pf2a:7.2.1.1:ex-87",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-87 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:100"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-88",
+     "n": "88",
+     "page": "36",
+     "answer_page": "93",
+     "draft_item": "pf2a:7.2.1.1:ex-88",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-88 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-89",
+     "n": "89",
+     "page": "36",
+     "answer_page": "93",
+     "draft_item": "pf2a:7.2.1.1:ex-89",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-89 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-90",
+     "n": "90",
+     "page": "36",
+     "answer_page": "93",
+     "draft_item": "pf2a:7.2.1.1:ex-90",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-90 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-91",
+     "n": "91",
+     "page": "36",
+     "answer_page": "93",
+     "draft_item": "pf2a:7.2.1.1:ex-91",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-91 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:101"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-92",
+     "n": "92",
+     "page": "36",
+     "answer_page": "94",
+     "draft_item": "pf2a:7.2.1.1:ex-92",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-92 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-93",
+     "n": "93",
+     "page": "36",
+     "answer_page": "94",
+     "draft_item": "pf2a:7.2.1.1:ex-93",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-93 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-94",
+     "n": "94",
+     "page": "36",
+     "answer_page": "94",
+     "draft_item": "pf2a:7.2.1.1:ex-94",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-94 p.36; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-95",
+     "n": "95",
+     "page": "37",
+     "answer_page": "94",
+     "draft_item": "pf2a:7.2.1.1:ex-95",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-95 p.37; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:102"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-96",
+     "n": "96",
+     "page": "37",
+     "answer_page": "95",
+     "draft_item": "pf2a:7.2.1.1:ex-96",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-96 p.37; errata err4f2.textxt:42; answer: errata err4f2.textxt:103, err4f2.textxt:104, err4f2.textxt:105"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-97",
+     "n": "97",
+     "page": "37",
+     "answer_page": "95",
+     "draft_item": "pf2a:7.2.1.1:ex-97",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-97 p.37; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:106"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-98",
+     "n": "98",
+     "page": "37",
+     "answer_page": "96",
+     "draft_item": "pf2a:7.2.1.1:ex-98",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-98 p.37; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:107, err4f2.textxt:108, err4f2.textxt:109"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-99",
+     "n": "99",
+     "page": "37",
+     "answer_page": "96",
+     "draft_item": "pf2a:7.2.1.1:ex-99",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-99 p.37; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-100",
+     "n": "100",
+     "page": "37",
+     "answer_page": "97",
+     "draft_item": "pf2a:7.2.1.1:ex-100",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-100 p.37; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-101",
+     "n": "101",
+     "page": "37",
+     "answer_page": "97",
+     "draft_item": "pf2a:7.2.1.1:ex-101",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-101 p.37; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-102",
+     "n": "102",
+     "page": "38",
+     "answer_page": "97",
+     "draft_item": "pf2a:7.2.1.1:ex-102",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-102 p.38; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-103",
+     "n": "103",
+     "page": "38",
+     "answer_page": "97",
+     "draft_item": "pf2a:7.2.1.1:ex-103",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-103 p.38; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-104",
+     "n": "104",
+     "page": "38",
+     "answer_page": "97",
+     "draft_item": "pf2a:7.2.1.1:ex-104",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-104 p.38; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-105",
+     "n": "105",
+     "page": "38",
+     "answer_page": "97",
+     "draft_item": "pf2a:7.2.1.1:ex-105",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-105 p.38; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-106",
+     "n": "106",
+     "page": "38",
+     "answer_page": "98",
+     "draft_item": "pf2a:7.2.1.1:ex-106",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-106 p.38; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:110"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-107",
+     "n": "107",
+     "page": "38",
+     "answer_page": "98",
+     "draft_item": "pf2a:7.2.1.1:ex-107",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-107 p.38; errata err4f2.textxt:43; answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-108",
+     "n": "108",
+     "page": "38",
+     "answer_page": "98",
+     "draft_item": "pf2a:7.2.1.1:ex-108",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-108 p.38; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-109",
+     "n": "109",
+     "page": "38",
+     "answer_page": "99",
+     "draft_item": "pf2a:7.2.1.1:ex-109",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-109 p.38; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-110",
+     "n": "110",
+     "page": "39",
+     "answer_page": "99",
+     "draft_item": "pf2a:7.2.1.1:ex-110",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-110 p.39; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:111"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-111",
+     "n": "111",
+     "page": "39",
+     "answer_page": "100",
+     "draft_item": "pf2a:7.2.1.1:ex-111",
+     "standing": "observed",
+     "evidence": "draft pf2a:7.2.1.1:ex-111 p.39; zone offset +0 (observed zone 7.2.1.1:text); answer: errata err4f2.textxt:112"
+    },
+    {
+     "item": "v4f2:7.2.1.1:ex-112",
+     "n": "112",
+     "page": "39",
+     "answer_page": "100",
+     "draft_item": "pf2a:7.2.1.1:ex-112",
+     "standing": "provisional",
+     "evidence": "draft pf2a:7.2.1.1:ex-112 p.39; zone offset +0 (observed zone 7.2.1.1:text); answer: zone offset +36 (observed zone 7.2.1.1:answers)"
+    }
+   ]
+  },
+  {
+   "id": "v4f2:7.2.1.2",
+   "work": "v4f2",
+   "section": "7.2.1.2",
+   "title": "Generating all permutations",
+   "parent": "v4f2:7.2.1",
+   "pages": "39-75",
+   "exercise_pages": "64-75",
+   "answer_pages": "101-121",
+   "editions": [
+    "v4f2 printed fascicle 2005 (err4f2 page keys; errata to 2010)"
+   ],
+   "incorporated_into": "v4a:7.2.1.2",
+   "draft_predecessor": "pf2b:7.2.1.2",
+   "subsections": [
+    {
+     "title": "Adjacent interchanges",
+     "page": "40",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2b p.2; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "title": "Alphametics",
+     "page": "44",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2b p.6; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "title": "A general framework",
+     "page": "46",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2b p.8; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "title": "Using the general framework",
+     "page": "48",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2b p.10; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "title": "Bypassing unwanted blocks",
+     "page": "51",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2b p.13; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "title": "*Dual methods (starred)",
+     "page": "55",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2b p.17; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "title": "*Ehrlich's swap method (starred)",
+     "page": "57",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2b p.19; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "title": "*Using fewer generators (starred)",
+     "page": "58",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2b p.20; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "title": "Faster, faster",
+     "page": "59",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2b p.21; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "title": "Topological sorting",
+     "page": "62",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2b p.24; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "title": "Think twice before you permute",
+     "page": "64",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2b p.26; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "title": "Exercises",
+     "page": "64",
+     "level": 1,
+     "standing": "provisional",
+     "evidence": "draft pf2b p.26; zone offset +38 (observed zone 7.2.1.2:text)"
+    }
+   ],
+   "algorithms": [
+    {
+     "id": "v4f2:7.2.1.2:alg-L",
+     "label": "Algorithm L (Lexicographic permutation generation)",
+     "page": "39",
+     "steps": "L1, L2, L3, L4",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:alg-L p.1; errata err4f2.textxt:45"
+    },
+    {
+     "id": "v4f2:7.2.1.2:alg-P",
+     "label": "Algorithm P (Plain changes)",
+     "page": "42",
+     "steps": "P1, P2, P3, P4, P5, P6, P7",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:alg-P p.4; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.2:alg-T",
+     "label": "Algorithm T (Plain change transitions)",
+     "page": "43",
+     "steps": "T1, T2, T3, T4, T5",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:alg-T p.5; errata err4f2.textxt:48"
+    },
+    {
+     "id": "v4f2:7.2.1.2:alg-G",
+     "label": "Algorithm G (General permutation generator)",
+     "page": "49",
+     "steps": "G1, G2, G3, G4",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:alg-G p.11; errata err4f2.textxt:49, err4f2.textxt:50"
+    },
+    {
+     "id": "v4f2:7.2.1.2:alg-X",
+     "label": "Algorithm X (Lexicographic permutations with restricted prefixes)",
+     "page": "54",
+     "steps": "X1, X2, X3, X4, X5, X6",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:alg-X p.16; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.2:alg-H",
+     "label": "Algorithm H (Dual permutation generator)",
+     "page": "55",
+     "steps": "H1, H2, H3, H4",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:alg-H p.17; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.2:alg-C",
+     "label": "Algorithm C (Permutation generation by cyclic shifts)",
+     "page": "56",
+     "steps": "C1, C2, C3, C4",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:alg-C p.18; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.2:alg-E",
+     "label": "Algorithm E (Ehrlich swaps)",
+     "page": "57",
+     "steps": "E1, E2, E3, E4, E5",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:alg-E p.19; errata err4f2.textxt:52, err4f2.textxt:53"
+    },
+    {
+     "id": "v4f2:7.2.1.2:alg-V",
+     "label": "Algorithm V (All topological sorts)",
+     "page": "63",
+     "steps": "V1, V2, V3, V4, V5",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:alg-V p.25; errata err4f2.textxt:56"
+    }
+   ],
+   "theorems": [
+    {
+     "id": "v4f2:7.2.1.2:lemma-S",
+     "label": "Lemma S",
+     "page": "47",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:lemma-S p.9; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.2:thm-R",
+     "label": "Theorem R",
+     "page": "58",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:thm-R p.20; zone offset +38 (observed zone 7.2.1.2:text)"
+    }
+   ],
+   "programs": [],
+   "figures": [
+    {
+     "id": "v4f2:7.2.1.2:fig-18",
+     "page": "43",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:fig-18 p.5; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.2:fig-19",
+     "page": "49",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:fig-19 p.11; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.2:fig-20",
+     "page": "52",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:fig-20 p.14; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.2:fig-21",
+     "page": "54",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:fig-21 p.16; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.2:fig-22",
+     "page": "59",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:fig-22 p.21; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.2:fig-23",
+     "page": "69",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:fig-23 p.31; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.2:fig-24",
+     "page": "70",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:fig-24 p.32; zone offset +38 (observed zone 7.2.1.2:text)"
+    },
+    {
+     "id": "v4f2:7.2.1.2:fig-25",
+     "page": "72",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:fig-25 p.34; zone offset +38 (observed zone 7.2.1.2:text)"
+    }
+   ],
+   "tables": [],
+   "exercises": {
+    "count": "unknown",
+    "ranges": [
+     "1-112"
+    ],
+    "sidecar": "inventory/units/v4f2/7.2.1.2.exercises.tsv",
+    "note": "draft has 112; err4f2 names exercises up to 112 and answers up to 112, each matched at the page the draft numbering predicts, so the printed numbering agrees with the draft over that range; the printed total is not read"
+   },
+   "defines": [],
+   "uses": [],
+   "cross_refs": [],
+   "standing": "provisional",
+   "evidence": [
+    "sources/registry.tsv:err4f2.textxt",
+    "sources/registry.tsv:fasc2b.ps.gz",
+    "research/inventory/v4f2-printed-units/data/page-zones.tsv",
+    "research/inventory/v4f2-printed-units/data/item-alignment.tsv"
+   ],
+   "notes": "Printed v4f2 Generating all permutations: located through the pf2b draft (pf2b zeroth printing (revision 12), 10 Dec 2004) with page offsets measured by err4f2 anchors (text +38, answers +63; 16+39 exact anchors, 0 divergence). 69 err4f2 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read. The first printing had a 113th exercise and answer only through later errata: err4f2.textxt:67 replaces exercise 112 and makes the old 112 into 113; draft numbering holds for 1-112.",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/",
+   "_comments": {
+    "pages": "text and exercises; draft pf2b folios 1-37 +38 (observed offset; research/inventory/v4f2-printed-units/data/page-zones.tsv)",
+    "exercise_pages": "provisional",
+    "answer_pages": "provisional; draft answers end on folio 57 (+63 = 120); err4f2.textxt:157 places the renumbered answer 113 on pp.120 and 121",
+    "incorporated_into": "provisional; Fascicles 0-4 became Volume 4A (2011); err4f2 rows mark changes 'Volume 4A only'",
+    "draft_predecessor": "alignment: research/inventory/v4f2-printed-units/data/item-alignment.tsv",
+    "exercises": "ranges: draft numbering, provisional",
+    "defines": "concepts are recorded against the draft unit pf2b:7.2.1.2; not restated here"
+   },
+   "exercise_rows": [
+    {
+     "item": "v4f2:7.2.1.2:ex-1",
+     "n": "1",
+     "page": "64",
+     "answer_page": "101",
+     "draft_item": "pf2b:7.2.1.2:ex-1",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-1 p.26; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:113, err4f2.textxt:114, err4f2.textxt:115"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-2",
+     "n": "2",
+     "page": "64",
+     "answer_page": "101",
+     "draft_item": "pf2b:7.2.1.2:ex-2",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-2 p.26; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:116"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-3",
+     "n": "3",
+     "page": "65",
+     "answer_page": "101",
+     "draft_item": "pf2b:7.2.1.2:ex-3",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-3 p.27; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:117"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-4",
+     "n": "4",
+     "page": "65",
+     "answer_page": "101",
+     "draft_item": "pf2b:7.2.1.2:ex-4",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-4 p.27; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-5",
+     "n": "5",
+     "page": "65",
+     "answer_page": "101",
+     "draft_item": "pf2b:7.2.1.2:ex-5",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-5 p.27; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-6",
+     "n": "6",
+     "page": "65",
+     "answer_page": "102",
+     "draft_item": "pf2b:7.2.1.2:ex-6",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-6 p.27; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:118"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-7",
+     "n": "7",
+     "page": "65",
+     "answer_page": "102",
+     "draft_item": "pf2b:7.2.1.2:ex-7",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-7 p.27; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:119"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-8",
+     "n": "8",
+     "page": "65",
+     "answer_page": "102",
+     "draft_item": "pf2b:7.2.1.2:ex-8",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-8 p.27; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-9",
+     "n": "9",
+     "page": "65",
+     "answer_page": "102",
+     "draft_item": "pf2b:7.2.1.2:ex-9",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-9 p.27; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:120"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-10",
+     "n": "10",
+     "page": "65",
+     "answer_page": "103",
+     "draft_item": "pf2b:7.2.1.2:ex-10",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-10 p.27; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-11",
+     "n": "11",
+     "page": "65",
+     "answer_page": "103",
+     "draft_item": "pf2b:7.2.1.2:ex-11",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-11 p.27; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:121"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-12",
+     "n": "12",
+     "page": "65",
+     "answer_page": "103",
+     "draft_item": "pf2b:7.2.1.2:ex-12",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-12 p.27; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-13",
+     "n": "13",
+     "page": "65",
+     "answer_page": "103",
+     "draft_item": "pf2b:7.2.1.2:ex-13",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-13 p.27; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-14",
+     "n": "14",
+     "page": "65",
+     "answer_page": "103",
+     "draft_item": "pf2b:7.2.1.2:ex-14",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-14 p.27; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-15",
+     "n": "15",
+     "page": "66",
+     "answer_page": "103",
+     "draft_item": "pf2b:7.2.1.2:ex-15",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-15 p.28; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:122"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-16",
+     "n": "16",
+     "page": "66",
+     "answer_page": "103",
+     "draft_item": "pf2b:7.2.1.2:ex-16",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-16 p.28; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-17",
+     "n": "17",
+     "page": "66",
+     "answer_page": "103",
+     "draft_item": "pf2b:7.2.1.2:ex-17",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-17 p.28; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:123, err4f2.textxt:124"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-18",
+     "n": "18",
+     "page": "66",
+     "answer_page": "104",
+     "draft_item": "pf2b:7.2.1.2:ex-18",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-18 p.28; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-19",
+     "n": "19",
+     "page": "66",
+     "answer_page": "104",
+     "draft_item": "pf2b:7.2.1.2:ex-19",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-19 p.28; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-20",
+     "n": "20",
+     "page": "66",
+     "answer_page": "104",
+     "draft_item": "pf2b:7.2.1.2:ex-20",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-20 p.28; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:125"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-21",
+     "n": "21",
+     "page": "66",
+     "answer_page": "104",
+     "draft_item": "pf2b:7.2.1.2:ex-21",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-21 p.28; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-22",
+     "n": "22",
+     "page": "66",
+     "answer_page": "104",
+     "draft_item": "pf2b:7.2.1.2:ex-22",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-22 p.28; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:126"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-23",
+     "n": "23",
+     "page": "66",
+     "answer_page": "104",
+     "draft_item": "pf2b:7.2.1.2:ex-23",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-23 p.28; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-24",
+     "n": "24",
+     "page": "66",
+     "answer_page": "104",
+     "draft_item": "pf2b:7.2.1.2:ex-24",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-24 p.28; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-25",
+     "n": "25",
+     "page": "66",
+     "answer_page": "104",
+     "draft_item": "pf2b:7.2.1.2:ex-25",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-25 p.28; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-26",
+     "n": "26",
+     "page": "66",
+     "answer_page": "105",
+     "draft_item": "pf2b:7.2.1.2:ex-26",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-26 p.28; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-27",
+     "n": "27",
+     "page": "66",
+     "answer_page": "105",
+     "draft_item": "pf2b:7.2.1.2:ex-27",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-27 p.28; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:127"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-28",
+     "n": "28",
+     "page": "67",
+     "answer_page": "105",
+     "draft_item": "pf2b:7.2.1.2:ex-28",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-28 p.29; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-29",
+     "n": "29",
+     "page": "67",
+     "answer_page": "105",
+     "draft_item": "pf2b:7.2.1.2:ex-29",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-29 p.29; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-30",
+     "n": "30",
+     "page": "67",
+     "answer_page": "105",
+     "draft_item": "pf2b:7.2.1.2:ex-30",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-30 p.29; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-31",
+     "n": "31",
+     "page": "67",
+     "answer_page": "105",
+     "draft_item": "pf2b:7.2.1.2:ex-31",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-31 p.29; errata err4f2.textxt:57; answer: errata err4f2.textxt:128"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-32",
+     "n": "32",
+     "page": "67",
+     "answer_page": "105",
+     "draft_item": "pf2b:7.2.1.2:ex-32",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-32 p.29; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-33",
+     "n": "33",
+     "page": "67",
+     "answer_page": "106",
+     "draft_item": "pf2b:7.2.1.2:ex-33",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-33 p.29; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:129"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-34",
+     "n": "34",
+     "page": "67",
+     "answer_page": "106",
+     "draft_item": "pf2b:7.2.1.2:ex-34",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-34 p.29; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:130"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-35",
+     "n": "35",
+     "page": "67",
+     "answer_page": "106",
+     "draft_item": "pf2b:7.2.1.2:ex-35",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-35 p.29; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-36",
+     "n": "36",
+     "page": "67",
+     "answer_page": "106",
+     "draft_item": "pf2b:7.2.1.2:ex-36",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-36 p.29; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:131"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-37",
+     "n": "37",
+     "page": "67",
+     "answer_page": "106",
+     "draft_item": "pf2b:7.2.1.2:ex-37",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-37 p.29; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:132"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-38",
+     "n": "38",
+     "page": "67",
+     "answer_page": "106",
+     "draft_item": "pf2b:7.2.1.2:ex-38",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-38 p.29; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-39",
+     "n": "39",
+     "page": "68",
+     "answer_page": "106",
+     "draft_item": "pf2b:7.2.1.2:ex-39",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-39 p.30; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-40",
+     "n": "40",
+     "page": "68",
+     "answer_page": "106",
+     "draft_item": "pf2b:7.2.1.2:ex-40",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-40 p.30; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-41",
+     "n": "41",
+     "page": "68",
+     "answer_page": "107",
+     "draft_item": "pf2b:7.2.1.2:ex-41",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-41 p.30; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-42",
+     "n": "42",
+     "page": "68",
+     "answer_page": "107",
+     "draft_item": "pf2b:7.2.1.2:ex-42",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-42 p.30; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-43",
+     "n": "43",
+     "page": "68",
+     "answer_page": "107",
+     "draft_item": "pf2b:7.2.1.2:ex-43",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-43 p.30; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:133"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-44",
+     "n": "44",
+     "page": "68",
+     "answer_page": "107",
+     "draft_item": "pf2b:7.2.1.2:ex-44",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-44 p.30; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-45",
+     "n": "45",
+     "page": "68",
+     "answer_page": "107",
+     "draft_item": "pf2b:7.2.1.2:ex-45",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-45 p.30; errata err4f2.textxt:58; answer: errata err4f2.textxt:134"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-46",
+     "n": "46",
+     "page": "68",
+     "answer_page": "107",
+     "draft_item": "pf2b:7.2.1.2:ex-46",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-46 p.30; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-47",
+     "n": "47",
+     "page": "68",
+     "answer_page": "107",
+     "draft_item": "pf2b:7.2.1.2:ex-47",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-47 p.30; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-48",
+     "n": "48",
+     "page": "68",
+     "answer_page": "107",
+     "draft_item": "pf2b:7.2.1.2:ex-48",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-48 p.30; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-49",
+     "n": "49",
+     "page": "68",
+     "answer_page": "108",
+     "draft_item": "pf2b:7.2.1.2:ex-49",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-49 p.30; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-50",
+     "n": "50",
+     "page": "68",
+     "answer_page": "108",
+     "draft_item": "pf2b:7.2.1.2:ex-50",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-50 p.30; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-51",
+     "n": "51",
+     "page": "68",
+     "answer_page": "108",
+     "draft_item": "pf2b:7.2.1.2:ex-51",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-51 p.30; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-52",
+     "n": "52",
+     "page": "68",
+     "answer_page": "108",
+     "draft_item": "pf2b:7.2.1.2:ex-52",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-52 p.30; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-53",
+     "n": "53",
+     "page": "68",
+     "answer_page": "108",
+     "draft_item": "pf2b:7.2.1.2:ex-53",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-53 p.30; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-54",
+     "n": "54",
+     "page": "68",
+     "answer_page": "109",
+     "draft_item": "pf2b:7.2.1.2:ex-54",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-54 p.30; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-55",
+     "n": "55",
+     "page": "68",
+     "answer_page": "109",
+     "draft_item": "pf2b:7.2.1.2:ex-55",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-55 p.30; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:135"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-56",
+     "n": "56",
+     "page": "69",
+     "answer_page": "109",
+     "draft_item": "pf2b:7.2.1.2:ex-56",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-56 p.31; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-57",
+     "n": "57",
+     "page": "69",
+     "answer_page": "109",
+     "draft_item": "pf2b:7.2.1.2:ex-57",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-57 p.31; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-58",
+     "n": "58",
+     "page": "69",
+     "answer_page": "109",
+     "draft_item": "pf2b:7.2.1.2:ex-58",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-58 p.31; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-59",
+     "n": "59",
+     "page": "69",
+     "answer_page": "109",
+     "draft_item": "pf2b:7.2.1.2:ex-59",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-59 p.31; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-60",
+     "n": "60",
+     "page": "69",
+     "answer_page": "109",
+     "draft_item": "pf2b:7.2.1.2:ex-60",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-60 p.31; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:136"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-61",
+     "n": "61",
+     "page": "70",
+     "answer_page": "110",
+     "draft_item": "pf2b:7.2.1.2:ex-61",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-61 p.32; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-62",
+     "n": "62",
+     "page": "70",
+     "answer_page": "110",
+     "draft_item": "pf2b:7.2.1.2:ex-62",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-62 p.32; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-63",
+     "n": "63",
+     "page": "70",
+     "answer_page": "110",
+     "draft_item": "pf2b:7.2.1.2:ex-63",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-63 p.32; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-64",
+     "n": "64",
+     "page": "70",
+     "answer_page": "110",
+     "draft_item": "pf2b:7.2.1.2:ex-64",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-64 p.32; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-65",
+     "n": "65",
+     "page": "70",
+     "answer_page": "110",
+     "draft_item": "pf2b:7.2.1.2:ex-65",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-65 p.32; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-66",
+     "n": "66",
+     "page": "70",
+     "answer_page": "110",
+     "draft_item": "pf2b:7.2.1.2:ex-66",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-66 p.32; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-67",
+     "n": "67",
+     "page": "70",
+     "answer_page": "111",
+     "draft_item": "pf2b:7.2.1.2:ex-67",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-67 p.32; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-68",
+     "n": "68",
+     "page": "70",
+     "answer_page": "111",
+     "draft_item": "pf2b:7.2.1.2:ex-68",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-68 p.32; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:137"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-69",
+     "n": "69",
+     "page": "70",
+     "answer_page": "111",
+     "draft_item": "pf2b:7.2.1.2:ex-69",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-69 p.32; errata err4f2.textxt:59, err4f2.textxt:60, err4f2.textxt:61; answer: errata err4f2.textxt:138, err4f2.textxt:139"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-70",
+     "n": "70",
+     "page": "71",
+     "answer_page": "111",
+     "draft_item": "pf2b:7.2.1.2:ex-70",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-70 p.33; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-71",
+     "n": "71",
+     "page": "71",
+     "answer_page": "112",
+     "draft_item": "pf2b:7.2.1.2:ex-71",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-71 p.33; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-72",
+     "n": "72",
+     "page": "71",
+     "answer_page": "112",
+     "draft_item": "pf2b:7.2.1.2:ex-72",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-72 p.33; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-73",
+     "n": "73",
+     "page": "71",
+     "answer_page": "112",
+     "draft_item": "pf2b:7.2.1.2:ex-73",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-73 p.33; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:140"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-74",
+     "n": "74",
+     "page": "71",
+     "answer_page": "112",
+     "draft_item": "pf2b:7.2.1.2:ex-74",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-74 p.33; errata err4f2.textxt:62; answer: errata err4f2.textxt:141"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-75",
+     "n": "75",
+     "page": "72",
+     "answer_page": "112",
+     "draft_item": "pf2b:7.2.1.2:ex-75",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-75 p.34; errata err4f2.textxt:63, err4f2.textxt:64; answer: errata err4f2.textxt:142, err4f2.textxt:143"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-76",
+     "n": "76",
+     "page": "72",
+     "answer_page": "113",
+     "draft_item": "pf2b:7.2.1.2:ex-76",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-76 p.34; errata err4f2.textxt:65; answer: errata err4f2.textxt:144"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-77",
+     "n": "77",
+     "page": "72",
+     "answer_page": "113",
+     "draft_item": "pf2b:7.2.1.2:ex-77",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-77 p.34; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-78",
+     "n": "78",
+     "page": "72",
+     "answer_page": "114",
+     "draft_item": "pf2b:7.2.1.2:ex-78",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-78 p.34; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-79",
+     "n": "79",
+     "page": "72",
+     "answer_page": "114",
+     "draft_item": "pf2b:7.2.1.2:ex-79",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-79 p.34; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:145"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-80",
+     "n": "80",
+     "page": "72",
+     "answer_page": "114",
+     "draft_item": "pf2b:7.2.1.2:ex-80",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-80 p.34; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-81",
+     "n": "81",
+     "page": "72",
+     "answer_page": "114",
+     "draft_item": "pf2b:7.2.1.2:ex-81",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-81 p.34; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:146"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-82",
+     "n": "82",
+     "page": "72",
+     "answer_page": "114",
+     "draft_item": "pf2b:7.2.1.2:ex-82",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-82 p.34; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-83",
+     "n": "83",
+     "page": "72",
+     "answer_page": "114",
+     "draft_item": "pf2b:7.2.1.2:ex-83",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-83 p.34; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-84",
+     "n": "84",
+     "page": "72",
+     "answer_page": "115",
+     "draft_item": "pf2b:7.2.1.2:ex-84",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-84 p.34; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-85",
+     "n": "85",
+     "page": "72",
+     "answer_page": "115",
+     "draft_item": "pf2b:7.2.1.2:ex-85",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-85 p.34; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-86",
+     "n": "86",
+     "page": "72",
+     "answer_page": "115",
+     "draft_item": "pf2b:7.2.1.2:ex-86",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-86 p.34; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-87",
+     "n": "87",
+     "page": "72",
+     "answer_page": "115",
+     "draft_item": "pf2b:7.2.1.2:ex-87",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-87 p.34; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-88",
+     "n": "88",
+     "page": "73",
+     "answer_page": "115",
+     "draft_item": "pf2b:7.2.1.2:ex-88",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-88 p.35; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-89",
+     "n": "89",
+     "page": "73",
+     "answer_page": "115",
+     "draft_item": "pf2b:7.2.1.2:ex-89",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-89 p.35; errata err4f2.textxt:66; answer: errata err4f2.textxt:147, err4f2.textxt:148, err4f2.textxt:149"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-90",
+     "n": "90",
+     "page": "73",
+     "answer_page": "116",
+     "draft_item": "pf2b:7.2.1.2:ex-90",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-90 p.35; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-91",
+     "n": "91",
+     "page": "73",
+     "answer_page": "116",
+     "draft_item": "pf2b:7.2.1.2:ex-91",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-91 p.35; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-92",
+     "n": "92",
+     "page": "73",
+     "answer_page": "116",
+     "draft_item": "pf2b:7.2.1.2:ex-92",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-92 p.35; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-93",
+     "n": "93",
+     "page": "73",
+     "answer_page": "116",
+     "draft_item": "pf2b:7.2.1.2:ex-93",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-93 p.35; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-94",
+     "n": "94",
+     "page": "73",
+     "answer_page": "116",
+     "draft_item": "pf2b:7.2.1.2:ex-94",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-94 p.35; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-95",
+     "n": "95",
+     "page": "73",
+     "answer_page": "117",
+     "draft_item": "pf2b:7.2.1.2:ex-95",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-95 p.35; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-96",
+     "n": "96",
+     "page": "73",
+     "answer_page": "117",
+     "draft_item": "pf2b:7.2.1.2:ex-96",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-96 p.35; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-97",
+     "n": "97",
+     "page": "73",
+     "answer_page": "117",
+     "draft_item": "pf2b:7.2.1.2:ex-97",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-97 p.35; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-98",
+     "n": "98",
+     "page": "73",
+     "answer_page": "117",
+     "draft_item": "pf2b:7.2.1.2:ex-98",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-98 p.35; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-99",
+     "n": "99",
+     "page": "73",
+     "answer_page": "117",
+     "draft_item": "pf2b:7.2.1.2:ex-99",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-99 p.35; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-100",
+     "n": "100",
+     "page": "73",
+     "answer_page": "117",
+     "draft_item": "pf2b:7.2.1.2:ex-100",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-100 p.35; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:150"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-101",
+     "n": "101",
+     "page": "73",
+     "answer_page": "117",
+     "draft_item": "pf2b:7.2.1.2:ex-101",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-101 p.35; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-102",
+     "n": "102",
+     "page": "74",
+     "answer_page": "118",
+     "draft_item": "pf2b:7.2.1.2:ex-102",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-102 p.36; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-103",
+     "n": "103",
+     "page": "74",
+     "answer_page": "118",
+     "draft_item": "pf2b:7.2.1.2:ex-103",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-103 p.36; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-104",
+     "n": "104",
+     "page": "74",
+     "answer_page": "118",
+     "draft_item": "pf2b:7.2.1.2:ex-104",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-104 p.36; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-105",
+     "n": "105",
+     "page": "74",
+     "answer_page": "118",
+     "draft_item": "pf2b:7.2.1.2:ex-105",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-105 p.36; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:151"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-106",
+     "n": "106",
+     "page": "74",
+     "answer_page": "119",
+     "draft_item": "pf2b:7.2.1.2:ex-106",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-106 p.36; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-107",
+     "n": "107",
+     "page": "74",
+     "answer_page": "119",
+     "draft_item": "pf2b:7.2.1.2:ex-107",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-107 p.36; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-108",
+     "n": "108",
+     "page": "74",
+     "answer_page": "119",
+     "draft_item": "pf2b:7.2.1.2:ex-108",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-108 p.36; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:152"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-109",
+     "n": "109",
+     "page": "74",
+     "answer_page": "120",
+     "draft_item": "pf2b:7.2.1.2:ex-109",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-109 p.36; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:153"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-110",
+     "n": "110",
+     "page": "74",
+     "answer_page": "120",
+     "draft_item": "pf2b:7.2.1.2:ex-110",
+     "standing": "provisional",
+     "evidence": "draft pf2b:7.2.1.2:ex-110 p.36; zone offset +38 (observed zone 7.2.1.2:text); answer: zone offset +63 (observed zone 7.2.1.2:answers)"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-111",
+     "n": "111",
+     "page": "75",
+     "answer_page": "120",
+     "draft_item": "pf2b:7.2.1.2:ex-111",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-111 p.37; zone offset +38 (observed zone 7.2.1.2:text); answer: errata err4f2.textxt:154, err4f2.textxt:155"
+    },
+    {
+     "item": "v4f2:7.2.1.2:ex-112",
+     "n": "112",
+     "page": "75",
+     "answer_page": "120",
+     "draft_item": "pf2b:7.2.1.2:ex-112",
+     "standing": "observed",
+     "evidence": "draft pf2b:7.2.1.2:ex-112 p.37; errata err4f2.textxt:67; answer: errata err4f2.textxt:156"
     }
    ]
   },
@@ -159832,6 +162601,44 @@
     "research/inventory/v4f1-printed-units/tools/eq_pages.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f1-printed-units/"
+  },
+  {
+   "path": "research/inventory/v4f2-printed-units/",
+   "programme": "fascicle-inventory",
+   "title": "LOG: fascicle-inventory--v4f2-printed-units",
+   "log": "research/inventory/v4f2-printed-units/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Printed v4f2 tiles as page 0 (Chapter 7 note), 7.2.1.1 1-38/39, 7.2.1.2 39-75, answers 76-100 and 101-121, index 122-; all four offsets observed",
+     "evidence": "data/page-zones.tsv; data/errata-anchors.tsv",
+     "next": "a printed copy for the p.39 boundary"
+    },
+    {
+     "kind": "observation",
+     "statement": "All 127 comparable err4f2 item anchors agree with the draft numbering (114 exact, 13 within span); the earlier off-by-one/two verdicts in prefascicles-2a-2b were algorithm step spans and G2.1, now resolved",
+     "evidence": "data/errata-anchors.tsv; research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv",
+     "next": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "pf2a records no Table 1, but the rendered draft names Table 1 on folio 23, where err4f2.textxt:27 puts it in print",
+     "evidence": "sources/cache/fasc2a.txt; fasc2a.ps.gz",
+     "next": "add table-1 to pf2a:7.2.1.1 under fascicle-inventory"
+    },
+    {
+     "kind": "conjecture",
+     "statement": "Printed p.39 holds both the end of 7.2.1.1 (draft folio 39 has only ten lines) and the opening of 7.2.1.2",
+     "evidence": "err4f2.textxt:44, :45; sources/cache/fasc2a.txt folio 39",
+     "next": "a printed copy"
+    }
+   ],
+   "tools": [
+    "research/inventory/v4f2-printed-units/tools/align.py",
+    "research/inventory/v4f2-printed-units/tools/build_units.py",
+    "research/inventory/v4f2-printed-units/tools/check20.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f2-printed-units/"
   },
   {
    "path": "research/inventory/v4f5-printed-units/",

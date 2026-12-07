@@ -16,6 +16,8 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 2a (dra
 
 Introductory paragraphs for Section 7.2.1 (what generating all possibilities means, as distinct from enumerating them) before 7.2.1.1 on p.1.
 
+Same section number in other works: v4f2 [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/). A shared number is a navigation aid, not an established correspondence of pages or items.
+
 ## Cited from
 
 | Section | Reference as printed |

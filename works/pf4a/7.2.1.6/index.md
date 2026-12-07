@@ -11,7 +11,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 4a (dra
 - **Exercises**: pp. 31–45 (draft pagination)
 - **Answers**: pp. 46–75 (draft pagination)
 - **Edition**: pf4a pre-fascicle 4a, zeroth printing (revision 15), 28 October 2005 (title verso; copyright 2004)
-- **Parent**: `pf4a:7.2.1` (no unit record yet); same section number recorded in [pf2a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/)
+- **Parent**: `pf4a:7.2.1` (no unit record yet); same section number recorded in [pf2a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/), [v4f2 §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/)
 - **Incorporated into**: `v4a:7.2.1.6` (no unit record yet) — provisional; basis: title page 'A draft of Section 7.2.1.6: Generating all trees' and section-number match; Volume 4A pagination not established
 - **Standing**: (observed)
 - **Evidence**: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4a-ps-gz); rendering and extraction method: [`research/inventory/pf4a-trees/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/LOG.md)
@@ -110,7 +110,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 |---|---|
 | algorithm 2.4C | v1 [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/v1/2.4/#alg-C) in §2.4 |
 | algorithm 6.2.2T | v3 [Algorithm T](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.2/#alg-T) in §6.2.2 |
-| algorithm 7.2.1.1H | pf2a [Algorithm H](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/#alg-H) in §7.2.1.1 |
+| algorithm 7.2.1.1H | pf2a [Algorithm H](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/#alg-H) in §7.2.1.1, v4f2 [Algorithm H](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/#alg-H) in §7.2.1.1 |
 | algorithm 7.2.1.3L | pf3a [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/#alg-L) in §7.2.1.3 |
 | eq. 1.2.6-(16) | not inventoried |
 | eq. 2.3.4.4-(14) | not inventoried |
@@ -125,7 +125,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | exercise 2.3.4.5-6 | not inventoried |
 | exercise 5.1.1-7 | not inventoried |
 | exercise 6.4-31 | not inventoried |
-| exercise 7.2.1.1-17 | pf2a [Exercise 17](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/exercises/#ex-17) in §7.2.1.1 |
+| exercise 7.2.1.1-17 | pf2a [Exercise 17](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/exercises/#ex-17) in §7.2.1.1, v4f2 [Exercise 17](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/exercises/#ex-17) in §7.2.1.1 |
 | exercise 7.2.1.4-47 | pf3b [Exercise 47](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-47) in §7.2.1.4 |
 | exercise 7.2.1.4-55 | pf3b [Exercise 55](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-55) in §7.2.1.4 |
 | exercise 7.2.1.5-12 | pf3b [Exercise 12](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/exercises/#ex-12) in §7.2.1.5 |

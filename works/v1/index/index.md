@@ -15,7 +15,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §index. I
 
 Stub created so that errata rows of err1.textxt have a unit to point at. Title from the publisher section list (informit.com), which gives no pages. Span and contents unknown; no text is free.
 
-Same section number in other works: v4f0 [§index Index](https://spin-arb.github.io/knuth-fascicles/works/v4f0/index/), v4f1 [§index Index](https://spin-arb.github.io/knuth-fascicles/works/v4f1/index/), v4f5 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/works/v4f5/index/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v4f0 [§index Index](https://spin-arb.github.io/knuth-fascicles/works/v4f0/index/), v4f1 [§index Index](https://spin-arb.github.io/knuth-fascicles/works/v4f1/index/), v4f2 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/works/v4f2/index/), v4f5 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/works/v4f5/index/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Errata
 

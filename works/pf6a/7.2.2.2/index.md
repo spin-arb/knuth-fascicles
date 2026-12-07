@@ -193,7 +193,7 @@ Basis of the list: existing concept records named by Knuth's identifier of an al
 |---|---|
 | algorithm 2.5R | v1 [Algorithm R](https://spin-arb.github.io/knuth-fascicles/works/v1/2.5/#alg-R) in §2.5 |
 | algorithm 7.1.1C | pf0b [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/#alg-C) in §7.1.1 |
-| algorithm 7.2.1.2V | pf2b [Algorithm V](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-V) in §7.2.1.2 |
+| algorithm 7.2.1.2V | pf2b [Algorithm V](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-V) in §7.2.1.2, v4f2 [Algorithm V](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/#alg-V) in §7.2.1.2 |
 | algorithm 7.2.1.3R | pf3a [Algorithm R](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/#alg-R) in §7.2.1.3 |
 | algorithm 7.2.2.1D | not inventoried |
 | section 1.2.1 | v1 [§1.2.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.1/) |
@@ -207,9 +207,9 @@ Basis of the list: existing concept records named by Knuth's identifier of an al
 | section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/) |
 | section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/), v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/) |
 | section 7.1.3 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/) |
-| section 7.2 | pf2a [§7.2 Generating all possibilities](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2/) |
-| section 7.2.1 | pf2a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/) |
-| section 7.2.1.2 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
+| section 7.2 | pf2a [§7.2 Generating all possibilities](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2/), v4f2 [§7.2 Generating all possibilities](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2/) |
+| section 7.2.1 | pf2a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/), v4f2 [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/) |
+| section 7.2.1.2 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/), v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |
 | section 7.2.1.4 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/) |
 | section 7.2.1.5 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/) |
 | section 7.2.1.6 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) |

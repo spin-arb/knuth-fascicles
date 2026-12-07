@@ -18,7 +18,7 @@ Sets S_1..S_{n-1} of permutations (after Charles C. Sims) such that every elemen
 
 | How | Section |
 |---|---|
-| defined | `v4f2:7.2.1.2` (no unit record yet); same section number recorded in [pf2b §7.2.1.2](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
+| defined | v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |
 | defined | `pf2b:7.2.1.2:lemma-S` (no unit record yet) |
 | occurs | `pf2b:7.2.1.2:alg-G` (no unit record yet) |
 | occurs | `pf2b:7.2.1.2:alg-H` (no unit record yet) |

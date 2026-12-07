@@ -18,7 +18,7 @@ A puzzle in which letters stand for distinct digits making a word sum true (SEND
 
 | How | Section |
 |---|---|
-| defined | `v4f2:7.2.1.2` (no unit record yet); same section number recorded in [pf2b §7.2.1.2](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
+| defined | v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |
 | defined | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
 | occurs | `pf2b:7.2.1.2:alg-T` (no unit record yet) |
 | occurs | `pf2b:7.2.1.2:alg-X` (no unit record yet) |

@@ -17,7 +17,7 @@ For a permutation group G with generators alpha_1..alpha_k, the directed graph o
 
 | How | Section |
 |---|---|
-| defined | `v4f2:7.2.1.2` (no unit record yet); same section number recorded in [pf2b §7.2.1.2](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
+| defined | v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |
 | defined | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
 | occurs | `pf2b:7.2.1.2:thm-R` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ex-112` (no unit record yet) |
