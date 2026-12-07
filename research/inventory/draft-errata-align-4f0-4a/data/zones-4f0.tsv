@@ -1,0 +1,10 @@
+lo	hi	label	draft	region	draft_region	offset	unit	section	basis
+1	35	Chapter 7 introduction text	pf0a	main	1-35	0			conjecture tested here: pf0a prints Chapter 7's text on pp.1-35 and its exercises from p.36, as the printed fascicle does (err4f0 README: text 1-35, exercises 36-46)
+36	46	Chapter 7 introduction exercises	pf0a	exercises	36-46	0			same conjecture, exercise zone
+47	96	7.1.1 text and exercises	pf0b	main	1-50	46			research/errata/err4f0/README.md page map (pf0b draft page + 46)
+97	97	7.1.2 opening page	pf0c	main	0-28	97			research/errata/err4f0/README.md (section opens on printed p.97 = draft p.0); no row falls here
+98	124	7.1.2 text	pf0c	main	0-28	96			refit in attempt 2: the README's +97 (from the section opening alone) puts eq. (43) one page early; the draft prints eq. (43) on p.17 = printed 113 - 96 (an item test), and the p.102 reading then lands on its mapped page
+125	134	7.1.2 exercises	pf0c	exercises	28-37	96			research/errata/err4f0/README.md page map (exercises one page earlier: draft + 96)
+135	153	answers for the introduction	pf0a	answers	47-66	87			fitted: the conjectured +88 (draft answers from p.47, printed from p.135) put all 6 distinctive readings one draft page early (LOG attempt 1); +87 refit on those rows, so a fit, not a test
+154	180	answers for 7.1.1	pf0b	answers	51-77	103			research/errata/err4f0/README.md page map (sidecar answer_page + 103)
+181	200	answers for 7.1.2	pf0c	answers	38-57	143			research/errata/err4f0/README.md page map (sidecar answer_page + 143)
