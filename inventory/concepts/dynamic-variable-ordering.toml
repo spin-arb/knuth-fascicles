@@ -1,10 +1,10 @@
 id = "dynamic-variable-ordering"
 label = "Dynamic ordering of choices (minimum remaining values)"
-aliases = ["dynamic ordering", "search rearrangement", "minimum remaining values", "MRV", "fewest remaining choices"]
+aliases = ["dynamic ordering", "search rearrangement", "minimum remaining values", "MRV", "fewest remaining choices", "variable ordering heuristics", "FRB", "failure rate based heuristic"]
 type = "technique"
 summary = """Letting each node of a backtrack search decide which variable to branch on next (and in what order to try its values) from the current state, rather than fixing the order x1, x2, ..., xn; the classic rule branches on a variable with the fewest remaining legal values, making forced moves (one value left) first."""
 defined_in = ["pf5b:7.2.2"]
-occurs_in = []
+occurs_in = ["pf7a:7.2.2.3"]
 content = [
   { kind = "definition", text = "Each node keeps a frame recording the variable it branches on and the value chosen, together a 'move'. Variables are named by what they represent (for commafree codes, one variable per cyclic class, x0001 ... x1222 when m = 3) rather than by position.", at = "pf5b:p11", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.10-11" },
   { kind = "method", text = "Branch on forced variables first, then on the variable with fewest remaining choices: in the m = 3 commafree example, after x0001 = 0001 and x0011 = 0011 five moves are forced, and branching on x0012 (two choices left) beats x0122 (three).", at = "pf5b:p11", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.11" },
@@ -13,13 +13,20 @@ content = [
   { kind = "limitation", text = "Does not avoid the product blow-up of independent subproblems: with dynamic ordering the tree for G AND H is still essentially the product of the two trees (factor the problem instead).", at = "pf5b:p24", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.24" },
   { kind = "history", text = "Golomb and Baumert (JACM 12, 1965) introduced dynamic ordering by branching on variables with the fewest remaining choices.", at = "pf5b:p26", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.26" },
   { kind = "method", text = "Refinement in Algorithm 7.2.2C: among classes tied at more than one remaining candidate, prefer the candidate that would eliminate the most others through the poison list ('max kill'); experiments show it slightly beats choosing by remaining count alone.", at = "pf5b:p30", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz exercise 44 p.30; answer p.42" },
+  { kind = "data", text = "MRV's own cost is small: at most 8% of the running time in table (120) except Problem R; in Problem L about 33 G of 814.7 G is spent in step C2, and in C, O, U and W it is negligible, which invites spending more effort on the choice.", at = "pf7a:p66", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.66" },
+  { kind = "method", text = "Without MRV, binary branching suits better: after exploring item i covered by option o, the heuristic may next branch on a different item (exercise 320).", at = "pf7a:p66", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.66" },
+  { kind = "method", text = "FRB (failure rate based; H. Li, M. Yin and Z. Li, LIPIcs 210, 2021): each primary item keeps FR(i) (initially 0.5) and TRY(i) (initially 1); after trying to cover i, TRY increases and FR moves to FR/TRY on success or FR + (1 - FR)/TRY on failure, failure meaning another item lost its last option (eq. (123)); branch on minimum SIZE(i)/FR(i) (eq. (124)). It is dual to WTD, crediting the item tried rather than the item wiped out; after m tries FR is an odd multiple of 1/(2m+2), exact in floating point.", at = "pf7a:p68", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.68" },
+  { kind = "data", text = "On fourteen benchmarks (table (125)) MRV (Algorithm C+) won 8, WTD 3 and FRB 3: e.g. Problem Y MRV 23.6 G, WTD 6.6 G, FRB 2.6 G; Problem J (24 independent copies of a small option set on which MRV has 'bad focus') MRV 50.3 G against 0.8 M for WTD and 1.9 M for FRB. FRB takes 11.0 G on queens-and-knights against 7.9 G for MRV.", at = "pf7a:p69", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.69" },
+  { kind = "data", text = "On Problem P (prime queen attacking, 10 x 10) FRB with FC unexpectedly came second only to DC methods.", at = "pf7a:p76", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.76" }
 ]
 relations = [
+  { rel = "applied-to", to = "constraint-satisfaction-problem", standing = "observed", evidence = "pf7a pp.65-69 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "applied-to", to = "xcc-problem", standing = "observed", evidence = "pf7a pp.65-69 (sources/registry.tsv:fasc7a.ps.gz)" },
   { rel = "requires", to = "backtracking", standing = "observed", evidence = "pf5b:7.2.2 pp.10-11 (sources/registry.tsv:fasc5b.ps.gz)" },
-  { rel = "applied-to", to = "commafree-code", standing = "observed", evidence = "pf5b:7.2.2 pp.10-11 (sources/registry.tsv:fasc5b.ps.gz)" },
+  { rel = "applied-to", to = "commafree-code", standing = "observed", evidence = "pf5b:7.2.2 pp.10-11 (sources/registry.tsv:fasc5b.ps.gz)" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68T20", match = "broadMatch", standing = "observed", evidence = "MSC2020 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement" },
+  { scheme = "msc2020", code = "68T20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010147.10010178.10010205.10010206", match = "broadMatch", standing = "provisional", evidence = "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: none

@@ -1,0 +1,23 @@
+id = "algorithm-7-2-2-3d"
+label = "Algorithm D (Domain filtering)"
+aliases = ["Algorithm 7.2.2.3D", "Domain filtering"]
+type = "algorithm"
+summary = """Knuth's Algorithm 7.2.2.3D: a queue-driven domain-filtering loop with time stamps that reduces the domains of a CSP to domain consistency, or reports a wipeout."""
+defined_in = ["pf7a:7.2.2.3"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Input: a CSP, possibly with some variables already assigned (all constraints without active variables assumed satisfied). Output: wipeout if some domain becomes empty; otherwise domains reduced to domain consistency with the set of solutions unchanged.", at = "pf7a:p52", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.52" },
+  { kind = "method", text = "Six steps D1-D6: queue all active variables; repeatedly take a variable v from the queue; for each constraint c on v certified before v last changed, revise every active variable w of c (including v, exercise 267), then certify c with a new time stamp; a changed domain stamps w and re-queues it, an emptied domain ends with wipeout.", at = "pf7a:p53", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.53" },
+  { kind = "invariant", text = "A queued v has changed since constraint c was certified exactly when STAMP(v) > STAMP(c); the stamps avoid needless revise calls, and INQ(v) records queue membership.", at = "pf7a:p53", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.53" },
+  { kind = "limitation", text = "Can still make many redundant tests; exercises 268-269 reach DC with near-minimum work using the Horn core algorithm.", at = "pf7a:p53", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.53" }
+]
+relations = [
+  { rel = "implements", to = "domain-filtering", standing = "observed", evidence = "pf7a pp.52-53 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "solves", to = "constraint-satisfaction-problem", standing = "provisional", evidence = "judgement: it establishes domain consistency or detects inconsistency, a partial solution of the CSP" }
+]
+facets = [
+  { scheme = "msc2020", code = "68T20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68W40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003790.10003795", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Logic → Constraint and logic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement" }
+]
+merged_into = ""

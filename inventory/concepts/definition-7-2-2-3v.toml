@@ -1,0 +1,23 @@
+id = "definition-7-2-2-3v"
+label = "Definition V (viable and weakly viable bindings; forward and domain consistency)"
+aliases = ["Definition 7.2.2.3V", "viable binding", "forward consistency", "FC"]
+type = "mathematical-object"
+summary = """Knuth's Definition V: a binding (v, a) is viable at a search node when every constraint on v has a tuple with v = a whose other values all lie in current domains, and weakly viable when this holds for the constraints in which v is the only active variable; forward consistency and domain consistency require every active binding to be weakly viable, respectively viable."""
+defined_in = ["pf7a:7.2.2.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Definition V: (v, a) is viable in subproblem alpha when every constraint involving v contains a tuple with v = a and every other variable's value in its current domain; weakly viable when this holds for the constraints in which v is the only active variable. A non-viable value can be deleted from D_v without losing solutions.", at = "pf7a:p50", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.50" },
+  { kind = "definition", text = "Forward consistency (FC) holds at a node iff every active binding is weakly viable: a constraint with a single active variable restricts that variable to values consistent with the values already assigned.", at = "pf7a:p51", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.51" },
+  { kind = "definition", text = "Domain consistency (DC) holds at a node iff every active binding is viable; equivalently no value of an active variable would wipe out (empty) another active variable's domain; equivalently every binding has a supporting tuple in every constraint on its variable; equivalently domain filtering changes nothing (exercise 263).", at = "pf7a:p51", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.51" },
+  { kind = "example", text = "Eight queens as a 16-variable CSP (r_i = j and c_j = i for a queen at row i, column j): from a three-queen position FC must branch through subproblems (b)-(e) before finding the extension impossible (Fig. 115), while DC detects impossibility without branching (Fig. 116), e.g. binding (r6, 5) would wipe out r3.", at = "pf7a:p51", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.51" },
+  { kind = "cost", text = "FC is cheap to maintain: after v = a only constraints with exactly one remaining active variable w need examining, and w's domain is restricted to the values completing an allowed tuple. DC is harder because constraints not involving the newly assigned variable can also lose supports (p.52).", at = "pf7a:p51", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.51" },
+  { kind = "theorem", text = "Algorithm 7.2.2.1X essentially maintains forward consistency, and so does Algorithm 7.2.2.1C for any XCC problem viewed as a CSP: covering, hiding and purifying remove exactly the options incompatible with the chosen one, leaving every active binding weakly viable; LEN(i) is the number of active bindings of item i.", at = "pf7a:p54", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.54" }
+]
+relations = [
+  { rel = "requires", to = "constraint-satisfaction-problem", standing = "observed", evidence = "pf7a p.50 (sources/registry.tsv:fasc7a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68T20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003790.10003795", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Logic → Constraint and logic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement" }
+]
+merged_into = ""
