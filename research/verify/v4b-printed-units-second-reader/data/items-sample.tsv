@@ -1,0 +1,41 @@
+draft_item	kind	region	their_draft_page	my_hits_in_region	on_their_page	folio_printed_on_page	their_printed_page	my_predicted_page	page_formula	their_standing	verdict
+pf5a:mpr:ans-40	answer	answers	33	33	yes	yes	376	376	yes	provisional	agrees
+pf5a:mpr:ans-27	answer	answers	31	31	yes	yes	374	374	yes	provisional	agrees
+pf5a:mpr:ans-38	answer	answers	33	33	yes	yes	376	376	yes	provisional	agrees
+pf5a:mpr:ans-37	answer	answers	33	33	yes	yes	376	376	yes	provisional	agrees
+pf5a:mpr:ans-85	answer	answers	39	39	yes	yes	382-383		bracketed	provisional	agrees
+pf5a:mpr:ex-80	exercise	text	19	19	yes	yes	19	19	yes	provisional	agrees
+pf5a:mpr:ex-77	exercise	text	19	19	yes	yes	19	19	yes	provisional	agrees
+pf5a:mpr:ex-22	exercise	text	14	14,30	yes	yes	14	14	yes	provisional	agrees
+pf5a:mpr:ex-7	exercise	text	13	13,28	yes	yes	13	13	yes	provisional	agrees
+pf5a:mpr:ex-21	exercise	text	14	14,30	yes	yes	14	14	yes	provisional	agrees
+pf5b:7.2.2:ans-76	answer	answers	52	34,52	yes	yes	414		no-segment	provisional	check
+pf5b:7.2.2:ans-74	answer	answers	51	34,51	yes	yes	413		no-segment	provisional	check
+pf5b:7.2.2:ans-39	answer	answers	42	42	yes	yes	404	404	yes	provisional	agrees
+pf5b:7.2.2:ans-17	answer	answers	37	33,37	yes	yes	399	399	yes	provisional	agrees
+pf5b:7.2.2:ans-67	answer	answers	48	48	yes	yes	410	410	yes	provisional	agrees
+pf5b:7.2.2:ex-55	exercise	text	31	31	yes	yes	59	59	yes	provisional	agrees
+pf5b:7.2.2:ex-68	exercise	text	32	32	yes	yes	60		no-segment	provisional	check
+pf5b:7.2.2:ex-16	exercise	text	27	27,33,37	yes	yes	55	55	yes	provisional	agrees
+pf5b:7.2.2:alg-B*	algorithm	text	4	2	no	yes	32	32	yes	provisional	check
+pf5b:7.2.2:ex-72	exercise	text	33	33	yes	yes	61-62		bracketed	provisional	agrees
+pf5c:7.2.2.1:ans-100	answer	answers	142	142	yes	yes	438	438	yes	provisional	agrees
+pf5c:7.2.2.1:ans-205	answer	answers	175	none	no	yes	471	471	yes	provisional	check
+pf5c:7.2.2.1:ans-221	answer	answers	179	179	yes	yes	475	475	yes	provisional	agrees
+pf5c:7.2.2.1:ans-62	answer	answers	132	132	yes	yes	428-429	428	no	provisional	check
+pf5c:7.2.2.1:ans-105	answer	answers	144	144	yes	yes	440	440	yes	provisional	agrees
+pf5c:7.2.2.1:ex-86	exercise	text	69	69	yes	yes	133	133	yes	provisional	agrees
+pf5c:7.2.2.1:ex-104	exercise	text	71	71	yes	yes	135-136	135	no	observed	check
+pf5c:7.2.2.1:ex-175	exercise	text	82	82	yes	yes	146	146	yes	observed	agrees
+pf5c:7.2.2.1:ex-424	exercise	text	115	115	yes	yes	179-180		bracketed	provisional	agrees
+pf5c:7.2.2.1:ex-286	exercise	text	94	94	yes	yes	158	158	yes	provisional	agrees
+pf6a:7.2.2.2:ans-482	answer	answers	280	280	yes	yes	644-645	644	no	provisional	check
+pf6a:7.2.2.2:ans-495	answer	answers	284	284	yes	yes	648	648	yes	observed	agrees
+pf6a:7.2.2.2:ans-267	answer	answers	235	235	yes	yes	599	599	yes	provisional	agrees
+pf6a:7.2.2.2:ans-406	answer	answers	266	266	yes	yes	630	630	yes	provisional	agrees
+pf6a:7.2.2.2:ans-125	answer	answers	209	209	yes	yes	573	573	yes	provisional	agrees
+pf6a:7.2.2.2:ex-225	exercise	text	152	152	yes	yes	336	336	yes	provisional	agrees
+pf6a:7.2.2.2:ex-237	exercise	text	153	153	yes	yes	337	337	yes	provisional	agrees
+pf6a:7.2.2.2:ex-196	exercise	text	149	149	yes	yes	333	333	yes	provisional	agrees
+pf6a:7.2.2.2:table-1	table	text	11	11	yes	yes	195	195	yes	provisional	agrees
+pf6a:7.2.2.2:ex-35	exercise	text	136	136	yes	yes	320	320	yes	provisional	agrees
