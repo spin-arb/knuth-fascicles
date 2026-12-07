@@ -11,4 +11,4 @@ question = "Can the free pf4b and pf4a drafts settle the 29 provisional err4f4 r
 draws_on = ["research/inventory/pf4b-history@03c305fad91742662fdea27bd8f484040db2eb2e", "research/inventory/v4f4-printed-units@03c305fad91742662fdea27bd8f484040db2eb2e"]
 checkpoint = "claude/project-thread-ahi5x2"
 base = "03c305fad91742662fdea27bd8f484040db2eb2e"
-released = false
+released = true
