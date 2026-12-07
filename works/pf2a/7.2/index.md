@@ -23,5 +23,6 @@ Same section number in other works: v4f2 [§7.2 Generating all possibilities](ht
 | Section | Reference as printed |
 |---|---|
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | section 7.2 |
+| v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) | section 7.2 |
 
 [pf2a contents](@works/pf2a/#contents) · [§7.2.1 Generating basic combinatorial patterns](@works/pf2a/7.2.1/) →

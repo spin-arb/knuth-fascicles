@@ -37,6 +37,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) | exercise 2.3.2-5 |
 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) | section 2.3.2 |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | section 2.3.2 |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | section 2.3.2 |
 
 ## Errata
 

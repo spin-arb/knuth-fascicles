@@ -122,6 +122,7 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) | theorem 7.2.1.3L |
 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) | theorem 7.2.1.3L |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | algorithm 7.2.1.3R |
+| v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) | algorithm 7.2.1.3R |
 | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/) | exercise 7.2.1.3-106 |
 | pf9b [§7.2.2.8 A potpourri of puzzles](https://spin-arb.github.io/knuth-fascicles/works/pf9b/7.2.2.8/) | algorithm 7.2.1.3L |
 | pf9b [§7.2.2.8 A potpourri of puzzles](https://spin-arb.github.io/knuth-fascicles/works/pf9b/7.2.2.8/) | algorithm 7.2.1.3T |

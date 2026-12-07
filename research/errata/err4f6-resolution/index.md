@@ -15,6 +15,10 @@ Investigation `research/errata/err4f6-resolution/`.
 
 An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.
 
+## Records that cite it
+
+Sections: v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/).
+
 ## Findings
 
 An investigation's own kinds: observation, operation (an executed check), counterexample, obstruction, conjecture, oracle, theorem, derivation, gap, next (a stated next step) and others as written. From [`research/errata/err4f6-resolution/findings.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f6-resolution/findings.tsv); each row has a permalink (`#finding-1`).

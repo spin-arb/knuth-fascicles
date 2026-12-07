@@ -29,6 +29,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) | exercise 1.2.1-8 |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | section 1.2.1 |
+| v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) | section 1.2.1 |
 
 ## Errata
 

@@ -12,11 +12,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 6a (dra
 - **Answers**: pp. 185–291 (draft pagination)
 - **Edition**: pf6a alpha-test pre-fascicle dated September 23, 2015 (title page)
 - **Parent**: `pf6a:7.2.2` (no unit record yet); same section number recorded in [pf5b §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), [v4f5 §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/)
-- **Incorporated into**: `v4f6:7.2.2.2` (no unit record yet) — provisional; basis: preface p.iii: 'this long pre-fascicle contains Section 7.2.2.2'; contents p.viii. The fascicle-6 identifier is by section number and date (provisional).
+- **Incorporated into**: v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) — provisional; basis: preface p.iii: 'this long pre-fascicle contains Section 7.2.2.2'; contents p.viii. The fascicle-6 identifier is by section number and date (provisional).
 - **Standing**: (observed)
 - **Evidence**: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz); rendering and extraction method: [`research/inventory/prefascicles-5-7/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-5-7/LOG.md)
 
 Located from the freely available alpha-test pre-fascicle on Knuth's site; every page is this draft's own pagination, not the published fascicle's. Preface lists (pp.iii-vi) end with '. . .' and are partial by Knuth's own statement. Algorithms stated inside exercises or answers carry region and are located by their step lists; titles are recorded only where Knuth prints one.
+
+Same section number in other works: v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 
@@ -219,7 +221,7 @@ Basis of the list: existing concept records named by Knuth's identifier of an al
 | section 7.4.1 | pf12a [§7.4.1 Components and traversal](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1/) |
 | section 7.4.2 | not inventoried |
 | section 7.4.3 | not inventoried |
-| section 7.5.1 | pf14a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5.1/), pf7a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.5.1/) |
+| section 7.5.1 | pf14a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5.1/), pf7a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.5.1/), v4f7 [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.5.1/) |
 | section 7.9 | not inventoried |
 | theorem 5.1.2B | v3 [Theorem B](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.2/#thm-B) in §5.1.2 |
 | theorem 5.3.4Z | v3 [Theorem Z](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.4/#thm-Z) in §5.3.4 |
@@ -245,6 +247,15 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | theorem 7.2.2.2B |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | theorem 7.2.2.2F |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | theorem 7.2.2.2R |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | algorithm 7.2.2.2C |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | algorithm 7.2.2.2C' |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | algorithm 7.2.2.2L |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | algorithm 7.2.2.2S |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | algorithm 7.2.2.2W |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | section 7.2.2.2 |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | theorem 7.2.2.2B |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | theorem 7.2.2.2F |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | theorem 7.2.2.2R |
 | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/) | algorithm 7.2.2.2C |
 | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/) | exercise 7.2.2.2-176 |
 | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/) | exercise 7.2.2.2-517 |

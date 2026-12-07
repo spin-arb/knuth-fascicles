@@ -22,7 +22,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf7a/
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
-| incorporated into | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | unit records' `incorporated_into` (e.g. `v4f7:7.2.2.3` (no unit record yet); same section number recorded in [pf7a §7.2.2.3](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/)) | (provisional) |
+| incorporated into | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | unit records' `incorporated_into` (e.g. v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/)) | (provisional) |
 | contents page cites pages of | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) `toc_locates` (e.g. §7 at 4A.1) | (observed) |
 | contents page cites pages of | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) `toc_locates` (e.g. §7.2.2 at 4B.30) | (observed) |
 

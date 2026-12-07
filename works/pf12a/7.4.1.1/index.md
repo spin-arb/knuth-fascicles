@@ -48,5 +48,6 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | Section | Reference as printed |
 |---|---|
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | section 7.4.1.1 |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | section 7.4.1.1 |
 
 ← [§7.4.1 Components and traversal](@works/pf12a/7.4.1/) · [pf12a contents](@works/pf12a/#contents) · [§7.4.1.2 Depth-first search](@works/pf12a/7.4.1.2/) →

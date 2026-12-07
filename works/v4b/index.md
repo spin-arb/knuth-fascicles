@@ -18,6 +18,7 @@ No section records yet. This page lists what is known about the work from the so
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
 | incorporates (from draft) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) records `incorporated_into = v4b:7.2.2.1` | (provisional) |
+| incorporates (from draft) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) records `incorporated_into = v4b:7.2.2.2` | (provisional) |
 | incorporates | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | coverage surface: “Volume 4B: combinatorial algorithms part 2 (incorporates fascicles 5-6)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
 | incorporates | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | coverage surface: “Volume 4B: combinatorial algorithms part 2 (incorporates fascicles 5-6)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
 

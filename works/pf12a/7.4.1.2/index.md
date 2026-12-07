@@ -18,7 +18,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 12a (dr
 
 Searching digraphs: a quick digraph search (Algorithm Q), depth-first search (Algorithm D), strong components (Algorithm T), weak components (Algorithm W), then biconnected components and historical notes. Knuth's text also cites an Algorithm 7.4.1.2B (for bicomponents), which has no head in this draft. The preface names two CWEB programs as experimental implementations of Algorithms 7.4.1.2T and 7.4.1.2W (which program implements which is not stated separately). Exercise numbers 1-104 have 26 numbers absent (not yet written). Dummy exercise 999 not counted.
 
-Same section number in other works: pf7a [§7.4.1.2 Depth-first search](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.4.1.2/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: pf7a [§7.4.1.2 Depth-first search](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.4.1.2/), v4f7 [§7.4.1.2 Depth-first search](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.4.1.2/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 
@@ -96,5 +96,9 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | section 7.4.1.2 |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | theorem 7.4.1.2S |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | theorem 7.4.1.2T |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | algorithm 7.4.1.2T |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | section 7.4.1.2 |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | theorem 7.4.1.2S |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | theorem 7.4.1.2T |
 
 ← [§7.4.1.1 Union-find algorithms](@works/pf12a/7.4.1.1/) · [pf12a contents](@works/pf12a/#contents)

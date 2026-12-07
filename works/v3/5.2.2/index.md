@@ -49,5 +49,6 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) | algorithm 5.2.2B |
 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/) | exercise 5.2.2-44 |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | algorithm 5.2.2Q |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | algorithm 5.2.2Q |
 
 ← [§5.2.1](@works/v3/5.2.1/) · [v3 contents](@works/v3/#contents) · [§5.2.3](@works/v3/5.2.3/) →

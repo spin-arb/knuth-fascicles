@@ -30,8 +30,8 @@ An independent reference to Donald Knuth's volumes, fascicles and preliminary dr
 - [Volume 4, Fascicle 3: Generating all combinations and partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) (v4f3, 2005; not yet inventoried)
 - [Volume 4, Fascicle 4: Generating all trees; history of combinatorial generation](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) (v4f4, 2006; not yet inventoried)
 - [Volume 4, Fascicle 5: Mathematical Preliminaries Redux; Introduction to Backtracking; Dancing Links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) (v4f5, 2019; inventoried)
-- [Volume 4, Fascicle 6: Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) (v4f6, 2015; not yet inventoried)
-- [Volume 4, Fascicle 7: Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) (v4f7, 2025; not yet inventoried)
+- [Volume 4, Fascicle 6: Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) (v4f6, 2015; inventoried)
+- [Volume 4, Fascicle 7: Constraint Satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) (v4f7, 2025; inventoried)
 
 - [Pre-fascicle 0a: Introduction to combinatorial searching (older pre-fascicle draft)](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) (pf0a; not yet inventoried)
 - [Pre-fascicle 0b: Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) (pf0b, 2008; inventoried)

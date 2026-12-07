@@ -41,5 +41,6 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|
 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/) | algorithm 5.2.5R |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | algorithm 5.2.5R |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | algorithm 5.2.5R |
 
 ← [§5.2.4](@works/v3/5.2.4/) · [v3 contents](@works/v3/#contents) · [§5.3.2](@works/v3/5.3.2/) →

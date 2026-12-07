@@ -120,8 +120,8 @@ Basis of the list: concepts introduced or given their operative definition here 
 | algorithm 7.2.1.2X | pf2b [Algorithm X](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-X) in §7.2.1.2, v4f2 [Algorithm X](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/#alg-X) in §7.2.1.2 |
 | algorithm 7.2.1.5M | pf3b [Algorithm M](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/#alg-M) in §7.2.1.5 |
 | algorithm 7.2.1.6P | pf4a [Algorithm P](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/#alg-P) in §7.2.1.6 |
-| algorithm 7.2.2.2C | pf6a [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/#alg-C) in §7.2.2.2 |
-| algorithm 7.2.2.2D | pf6a [Algorithm D](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/#alg-D) in §7.2.2.2 |
+| algorithm 7.2.2.2C | pf6a [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/#alg-C) in §7.2.2.2, v4f6 [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/#alg-C) in §7.2.2.2 |
+| algorithm 7.2.2.2D | pf6a [Algorithm D](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/#alg-D) in §7.2.2.2, v4f6 [Algorithm D](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/#alg-D) in §7.2.2.2 |
 | algorithm 7.2.2B | pf5b [Algorithm B](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#alg-B) in §7.2.2, v4f5 [Algorithm B](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/#alg-B) in §7.2.2 |
 | algorithm 7.2.2E | pf5b [Algorithm E](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#alg-E) in §7.2.2, v4f5 [Algorithm E](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/#alg-E) in §7.2.2 |
 | algorithm 7.2.2L | pf5b [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#alg-L) in §7.2.2, v4f5 [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/#alg-L) in §7.2.2 |
@@ -165,7 +165,7 @@ Basis of the list: concepts introduced or given their operative definition here 
 | section 7.2.1.5 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/) |
 | section 7.2.1.7 | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) |
 | section 7.2.2 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), v4f5 [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/) |
-| section 7.2.2.2 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
+| section 7.2.2.2 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/), v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) |
 | section 7.2.2.6 | not inventoried |
 | section 7.2.3 | not inventoried |
 | section 7.4.1 | pf12a [§7.4.1 Components and traversal](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1/) |
@@ -184,11 +184,18 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) | section 7.2.2.1 |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | algorithm 7.2.2.1D |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | section 7.2.2.1 |
+| v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) | algorithm 7.2.2.1D |
+| v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) | section 7.2.2.1 |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | algorithm 7.2.2.1C |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | algorithm 7.2.2.1M |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | algorithm 7.2.2.1P |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | algorithm 7.2.2.1X |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | section 7.2.2.1 |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | algorithm 7.2.2.1C |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | algorithm 7.2.2.1M |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | algorithm 7.2.2.1P |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | algorithm 7.2.2.1X |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | section 7.2.2.1 |
 | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/) | algorithm 7.2.2.1X |
 | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/) | exercise 7.2.2.1-136 |
 | pf9b [§7.2.2.8 A potpourri of puzzles](https://spin-arb.github.io/knuth-fascicles/works/pf9b/7.2.2.8/) | exercise 7.2.2.1-33 |

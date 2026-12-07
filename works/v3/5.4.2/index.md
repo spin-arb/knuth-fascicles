@@ -30,5 +30,6 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|
 | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) | exercise 5.4.2-7 |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | section 5.4.2 |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | section 5.4.2 |
 
 ← [§5.4.1](@works/v3/5.4.1/) · [v3 contents](@works/v3/#contents) · [§5.4.3](@works/v3/5.4.3/) →

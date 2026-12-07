@@ -98,7 +98,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/) |
 | section 7.1.4 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/), v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/) |
 | section 7.4.1 | pf12a [§7.4.1 Components and traversal](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1/) |
-| section 7.5.1 | pf14a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5.1/), pf7a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.5.1/) |
+| section 7.5.1 | pf14a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5.1/), pf7a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.5.1/), v4f7 [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.5.1/) |
 | section 7.10 | not inventoried |
 | section 5.3.4 | v3 [§5.3.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.4/) |
 | exercise 7.2.1.2-20 | pf2b [Exercise 20](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/exercises/#ex-20) in §7.2.1.2, v4f2 [Exercise 20](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/exercises/#ex-20) in §7.2.1.2 |
@@ -120,5 +120,6 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) | section 7.1.2 |
 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/) | section 7.1.2 |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | section 7.1.2 |
+| v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) | section 7.1.2 |
 
 [pf0c contents](@works/pf0c/#contents)

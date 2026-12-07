@@ -18,7 +18,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 14a (dr
 
 Maximum bipartite matching, built around Algorithm H (17 steps: steps H2-H10 build a layered dag, H11-H17 find paths in it and augment), Theorem H and Corollary K on its result and running time, and historical remarks. The historical remarks also name Theorems 7.5.1H, 7.5.1E and 7.5.1L as labels for classical results (no separate heads); how that 7.5.1H relates to the Theorem H head on p.5 is not settled here. Exercise 6 (p.8) refers to it as Hopcroft and Karp's Algorithm H. Knuth's programs page lists a CWEB program HOPCROFT-KARP for maximum-cardinality bipartite matching; this draft does not cite it, so no implements relation is recorded. Dummy exercises 99 and 999 not counted.
 
-Same section number in other works: pf7a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.5.1/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: pf7a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.5.1/), v4f7 [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.5.1/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 
@@ -64,7 +64,7 @@ Basis of the list: concept records: research/inventory/concepts-graph-traversal-
 |---|---|
 | section 7.3 | not inventoried |
 | theorem 7.5.1E | not inventoried |
-| theorem 7.5.1H | pf14a [Theorem H](https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5.1/#thm-H) in §7.5.1, pf7a [Theorem H](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.5.1/#thm-H) in §7.5.1 |
+| theorem 7.5.1H | pf14a [Theorem H](https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5.1/#thm-H) in §7.5.1, pf7a [Theorem H](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.5.1/#thm-H) in §7.5.1, v4f7 [Theorem H](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.5.1/#thm-H) in §7.5.1 |
 | theorem 7.5.1L | not inventoried |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.
@@ -78,9 +78,16 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | section 7.5.1 |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | theorem 7.5.1L |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | theorem 7.5.1M |
+| v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) | section 7.5.1 |
+| v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) | theorem 7.5.1L |
+| v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) | theorem 7.5.1M |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | algorithm 7.5.1H |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | section 7.5.1 |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | theorem 7.5.1H |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | theorem 7.5.1K |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | algorithm 7.5.1H |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | section 7.5.1 |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | theorem 7.5.1H |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | theorem 7.5.1K |
 
 ← [§7.5 Graphs and optimization](@works/pf14a/7.5/) · [pf14a contents](@works/pf14a/#contents)

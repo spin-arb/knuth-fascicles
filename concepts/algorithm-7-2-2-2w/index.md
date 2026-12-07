@@ -17,8 +17,9 @@ Named on Knuth's programs page as 'WalkSAT'; his implementation is SAT8.
 
 | How | Section |
 |---|---|
-| defined | `v4b:7.2.2.2` (no unit record yet); same section number recorded in [pf6a §7.2.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
+| defined | `v4b:7.2.2.2` (no unit record yet); same section number recorded in [pf6a §7.2.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/), [v4f6 §7.2.2.2](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) |
 | defines (unit record) | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
+| defines (unit record) | v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) |
 
 ## Neighbourhood
 

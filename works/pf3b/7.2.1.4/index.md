@@ -119,5 +119,6 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) | exercise 7.2.1.4-68 |
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) | section 7.2.1.4 |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | section 7.2.1.4 |
+| v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) | section 7.2.1.4 |
 
 [pf3b contents](@works/pf3b/#contents) · [§7.2.1.5 Generating all set partitions](@works/pf3b/7.2.1.5/) →

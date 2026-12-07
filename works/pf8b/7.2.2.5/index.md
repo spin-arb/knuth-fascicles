@@ -33,6 +33,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | Section | Reference as printed |
 |---|---|
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | section 7.2.2.5 |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | section 7.2.2.5 |
 | pf9c [§7.2.2.9 Estimating backtrack costs](https://spin-arb.github.io/knuth-fascicles/works/pf9c/7.2.2.9/) | section 7.2.2.5 |
 
 [pf8b contents](@works/pf8b/#contents)

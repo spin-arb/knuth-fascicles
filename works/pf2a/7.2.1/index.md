@@ -25,5 +25,6 @@ Same section number in other works: v4f2 [§7.2.1 Generating basic combinatorial
 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) | section 7.2.1 |
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) | section 7.2.1 |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | section 7.2.1 |
+| v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) | section 7.2.1 |
 
 ← [§7.2 Generating all possibilities](@works/pf2a/7.2/) · [pf2a contents](@works/pf2a/#contents) · [§7.2.1.1 Generating all n-tuples](@works/pf2a/7.2.1.1/) →

@@ -31,5 +31,6 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | Section | Reference as printed |
 |---|---|
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | algorithm 4.6.2N |
+| v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | algorithm 4.6.2N |
 
 ← [§4.6.1](@works/v2/4.6.1/) · [v2 contents](@works/v2/#contents) · [§4.6.3](@works/v2/4.6.3/) →
