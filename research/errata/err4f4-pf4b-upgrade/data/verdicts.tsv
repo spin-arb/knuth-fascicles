@@ -1,0 +1,30 @@
+id	rule	draft	draft_page	reading	unit	item	concepts	standing	summary
+err4f4.textxt:8	re-file (parallel)	pf4a	none	pf4a has no counterpart of printed p.1 (its p.0 maps to p.2 under the observed +2 offset); err4f2.textxt:9, same date 08.10.11, rewrites lines 3-4 of v4f2 p.0 into the italic chapter note that Fascicles 0 and 1 were published in 2008 and 2009, the same year pair this row substitutes	v4f4:7			provisional	Changes a pair of italicised years on line 4 of page 1 from 2006 and 2007 to 2008 and 2009; by the same-day err4f2.textxt:9 these are the publication years of Fascicles 0 and 1 in the Chapter 7 note (a parallel, not read in a v4f4 copy).
+err4f4.textxt:23	b (index)	pf4a	30	draft index p.79 'Pun resisted, 30.'; p.30 is the prepostorder/postpreorder discussion; 30+2 = 32			prepostorder	observed	Knuth's note, flagged 'not an error', that the index entry for a resisted pun on this page (the prepostorder discussion; the draft index already has it) means 'preposterous'; no text change.
+err4f4.textxt:28	b	pf4b	2	'code-names' on draft p.2 (raw line 56/63, Pingala's code names for the three-syllable meters); 'code names' absent from the draft				observed	
+err4f4.textxt:29	a+b	pf4b	6	eq. (10) on p.6 ends '3124 4321'; the next lines carry the term a4b3c2d1				observed	
+err4f4.textxt:30	b	pf4b	6	the epigraph attribution 'Bhaskara (c.1150)' is the last text line of p.6				observed	
+err4f4.textxt:31	a	pf4b	7	eq. (11) tag on p.7 (Arabic letters not in the text layer)				observed	
+err4f4.textxt:32	a+b	pf4b	9	caption 'Fig. 44' (Llull manuscript) on p.9				observed	
+err4f4.textxt:33	b	pf4b	13	'radix-2 arithmetic' on p.13 line 9; 'radix-2 numbers' absent				observed	
+err4f4.textxt:34	b	pf4b	19	'Bishop Wibold (c. 965)' on p.19 in the Integer partitions paragraph (partitions into three parts); also named earlier (pp.7-9), which the new 'We saw above' refers to			integer-partition	observed	
+err4f4.textxt:35	b	pf4b	19	'lexicographic order.]' closes the Galileo dice bracket on p.19; Harriot absent from the draft			integer-partition	observed	
+err4f4.textxt:36	b	pf4b	22	'J. C. Burkhardt' on p.22 line 14; draft index p.34 'Burkhardt, Johann Carl, 22'				observed	
+err4f4.textxt:37	b	pf4b	22	on p.22 the citation reads 'Archiv fur reine und angewandte Mathematik 1 (1794), 154-194'				observed	Corrects the citation of Hindenburg's Archiv on lines 18-19: the journal title's 'fur' becomes 'der' and the closing page 194 becomes 195.
+err4f4.textxt:38	b	pf4b	23	'Paul Erd' with the Hungarian accent on p.23 line 37/45				observed	
+err4f4.textxt:39	a	pf4b	26	exercise 15 [15] on p.26 (n-combinations with repetition in lexicographic order)			combination,multiset-combination	observed	
+err4f4.textxt:40	a+b	pf4b	26	exercise 17 on p.26 'Analyze the algorithm of exercise 15'; the algorithm is exercise 16's (Narayana)				observed	
+err4f4.textxt:41	a+b	pf4b	27	exercise 28 on p.27 (Wallis's factorizations of a^3b^2c); its second line has 'bcaaa b'				observed	
+err4f4.textxt:67	a+b	pf4b	28	answer 4 on p.28 has 'this glitch ... flaw'				observed	
+err4f4.textxt:68	a+b	pf4b	28	answer 6 on p.28; '1975' (date of a facsimile) on its fifth raw line				observed	
+err4f4.textxt:69	a+b	pf4b	29	answer 8 on p.29; its second line has the term a1 a_{n-1} ... a_n a3 a2				observed	
+err4f4.textxt:70	a	pf4b	29	answer 8 on p.29				observed	
+err4f4.textxt:71	a	pf4b	29	answer 9 on p.29 (Arabic letters not in the text layer)				observed	
+err4f4.textxt:72	a+b	pf4b	30	answer 12 on p.30 'Multiply Poinsot's cycle by 5 (mod 7).'				observed	
+err4f4.textxt:73	a+b	pf4b	31	answer 22 begins p.31 line 33; 'exercise 20(c)' on its 11th line and 'see exercise 18' on its 14th				observed	
+err4f4.textxt:74	a+b	pf4b	32	answer 26 on p.32 (indecomposable set partitions) spans raw lines 12-32; 'no especially nice closed form' on line 30, its third line from the end; the functional relation is absent			set-partition	observed	
+err4f4.textxt:75	page only	pf4b	33	p.33 is the last answers page of 7.2.1.7 (index begins p.34); new quotations absent from the draft; no item or replaced reading to test					
+err4f4.textxt:76	b (index)	pf4b	34	draft index starts p.34 (+78 = 112); the replaced entry 'Burkhardt, Johann Carl, 22' becomes 'Burckhardt, Johann Karl ..., 70' (22+48 = 70)				observed	
+err4f4.textxt:52	b	pf4a	60	top of p.60 continues answer 53 (answer 54 starts raw line 31): 'average path length', 'expected time to hit a leaf', 'mean distance to a leaf'		v4f4:7.2.1.6:ans-53		observed	Answer 53 (continued at the top of p.90): three phrases about the random walk to a leaf are sharpened, path length becoming the level of a leaf and 'a leaf' becoming the leftmost leaf.
+err4f4.textxt:53	a+b	pf4a	62	Algorithm I on p.62; step I2 tests a_k against ')' and '(' and then k = 0, the order this row rewrites				observed	
+err4f4.textxt:60	b	pf4a	73	answer 108 (begins p.72 line 40) continues on p.73; 'directed toruses such as Om x On' on raw line 6		v4f4:7.2.1.6:ans-108		observed	Answer 108 (continued on p.103, line 4): the directed torus O_m x O_n is rewritten as the Cartesian product of oriented cycles, as in err4f4.textxt:59.
