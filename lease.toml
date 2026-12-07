@@ -10,4 +10,4 @@ programmes = ["fascicle-inventory"]
 question = "Align the printed sections of Fascicle 2 (7.2.1.1-7.2.1.2, generating all tuples and permutations) to the inventoried pf2a/pf2b unit records by draft-to-print zone offsets tested against every err4f2 item anchor (as for v4f5), and write printed v4f2 unit records with provenance, standing and evidence; divergences recorded (campaign lead 2)."
 draws_on = ["research/inventory/v4f5-printed-units@af1bc7826e7b55750f3f06e31ba45d6e557bf37e", "research/inventory/prefascicles-2a-2b@af1bc7826e7b55750f3f06e31ba45d6e557bf37e"]
 base = "af1bc7826e7b55750f3f06e31ba45d6e557bf37e"
-released = false
+released = true
