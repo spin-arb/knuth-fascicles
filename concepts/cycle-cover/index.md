@@ -24,7 +24,7 @@ A set of disjoint cycles covering every vertex; a Hamiltonian cycle is a cycle c
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
 | → generalises | [Hamiltonian path and cycle problems](https://spin-arb.github.io/knuth-fascicles/concepts/hamiltonian-cycle-problem/) | (provisional) | pf8a:7.2.2.4 p.38 ([fasc8a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc8a-ps-gz)) Fig. 127 |
-| ← implemented by | [Algorithm 7.2.2.4C (CEGAR cuts)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4c/) | (provisional) | pf8a:7.2.2.4 p.38 ([fasc8a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc8a-ps-gz)) Fig. 127 shows cycle covers in the SAT-encodings subsection |
+| ← implemented by | [Algorithm 7.2.2.4C (CEGAR cuts)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4c/) | (observed) | pf8a ([fasc8a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc8a-ps-gz), sha256 edf5e819…) p.37 (the solver is asked only for a cycle cover), p.40 step C2 (clauses specifying a cycle cover), Fig. 127 p.38; second reading 2026-12-07, [`research/crosswalk/pf8a-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf8a-second-reader) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

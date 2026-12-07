@@ -30,6 +30,12 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C57"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:82C27"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -37,8 +43,8 @@
      "kf:code": "05C57",
      "kf:label": "Games on graphs (graph-theoretic aspects)",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Games on graphs (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Games on graphs (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -46,8 +52,8 @@
      "kf:code": "82C27",
      "kf:label": "Dynamic critical phenomena in statistical mechanics",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Dynamic critical phenomena in statistical mechanics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Dynamic critical phenomena in statistical mechanics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -3608,6 +3614,13 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05",
+    "acm-ccs-2012:10002950.10003624.10003625.10003628"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -3615,8 +3628,8 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -3624,16 +3637,16 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003625.10003628",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     }
    ],
    "kf:statement": [
@@ -3733,6 +3746,10 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C85",
+    "acm-ccs-2012:10002950.10003624.10003633.10010917"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -3740,16 +3757,16 @@
      "kf:code": "05C85",
      "kf:label": "Graph algorithms (graph-theoretic aspects)",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003633.10010917",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -3848,6 +3865,13 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68Q32",
+    "acm-ccs-2012:10003752.10010070.10010071.10010073"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:06E30"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -3855,8 +3879,8 @@
      "kf:code": "68Q32",
      "kf:label": "Computational learning theory",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational learning theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational learning theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -3864,16 +3888,16 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10010070.10010071.10010073",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Theory and algorithms for application domains → Machine learning theory → Boolean function learning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Theory and algorithms for application domains → Machine learning theory → Boolean function learning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     }
    ],
    "kf:statement": [
@@ -3973,6 +3997,10 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05",
+    "acm-ccs-2012:10002950.10003624.10003625.10003628"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -3980,16 +4008,16 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003625.10003628",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     }
    ],
    "kf:statement": [
@@ -4054,6 +4082,13 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05",
+    "acm-ccs-2012:10002950.10003624.10003625.10003628"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -4061,8 +4096,8 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -4070,16 +4105,16 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003625.10003628",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -4214,6 +4249,10 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05",
+    "acm-ccs-2012:10002950.10003624.10003625.10003628"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -4221,16 +4260,16 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003625.10003628",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     }
    ],
    "kf:statement": [
@@ -4303,6 +4342,13 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05",
+    "acm-ccs-2012:10002950.10003624.10003625.10003628"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:94B25"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -4310,8 +4356,8 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -4319,16 +4365,16 @@
      "kf:code": "94B25",
      "kf:label": "Combinatorial codes",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial codes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial codes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree-with-note (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003625.10003628",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -4445,6 +4491,11 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C05",
+    "msc2020:68R05",
+    "acm-ccs-2012:10002950.10003624.10003625.10003628"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -4452,8 +4503,8 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree-with-note (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -4461,16 +4512,16 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003625.10003628",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     }
    ],
    "kf:statement": [
@@ -4552,6 +4603,13 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:05A15"
+   ],
+   "skos:broadMatch": [
+    "msc2020:68R05",
+    "acm-ccs-2012:10002950.10003624.10003625.10003628"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -4559,8 +4617,8 @@
      "kf:code": "05A15",
      "kf:label": "Exact enumeration problems, generating functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -4568,16 +4626,16 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003625.10003628",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     }
    ],
    "kf:statement": [
@@ -4677,6 +4735,12 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68P05"
+   ],
+   "skos:relatedMatch": [
+    "acm-ccs-2012:10002950.10003624.10003633.10003634"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -4684,16 +4748,16 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003633.10003634",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     }
    ],
    "kf:statement": [
@@ -4767,6 +4831,13 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68W20",
+    "acm-ccs-2012:10003752.10010061.10010064"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -4774,8 +4845,8 @@
      "kf:code": "68W20",
      "kf:label": "Randomized algorithms",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -4783,16 +4854,16 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10010061.10010064",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures → Generating random combinatorial structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures → Generating random combinatorial structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     }
    ],
    "kf:statement": [
@@ -4875,6 +4946,13 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C85",
+    "acm-ccs-2012:10002950.10003624.10003633.10010917"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -4882,8 +4960,8 @@
      "kf:code": "05C85",
      "kf:label": "Graph algorithms (graph-theoretic aspects)",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -4891,16 +4969,16 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003633.10010917",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -5079,6 +5157,13 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C05",
+    "oeis:A001764"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -5086,8 +5171,8 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -5095,16 +5180,16 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "oeis",
      "kf:code": "A001764",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "entry name 'a(n) = binomial(3*n,n)/(2*n+1) (enumerates ternary trees and also noncrossing trees).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'a(n) = binomial(3*n,n)/(2*n+1) (enumerates ternary trees and also noncrossing trees).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -5193,6 +5278,13 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05",
+    "acm-ccs-2012:10002950.10003624.10003625.10003628"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A15"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -5200,8 +5292,8 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -5209,16 +5301,16 @@
      "kf:code": "05A15",
      "kf:label": "Exact enumeration problems, generating functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003625.10003628",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     }
    ],
    "kf:statement": [
@@ -5301,6 +5393,13 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68W20",
+    "acm-ccs-2012:10003752.10010061.10010064"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:60C05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -5308,8 +5407,8 @@
      "kf:code": "68W20",
      "kf:label": "Randomized algorithms",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -5317,16 +5416,16 @@
      "kf:code": "60C05",
      "kf:label": "Combinatorial probability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10010061.10010064",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures → Generating random combinatorial structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures → Generating random combinatorial structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     }
    ],
    "kf:statement": [
@@ -5417,6 +5516,12 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:06A07"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -5424,8 +5529,8 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -5433,8 +5538,8 @@
      "kf:code": "06A07",
      "kf:label": "Combinatorics of partially ordered sets",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     }
    ],
    "kf:statement": [
@@ -5498,6 +5603,10 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05",
+    "acm-ccs-2012:10002950.10003624.10003625.10003628"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -5505,16 +5614,16 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003625.10003628",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     }
    ],
    "kf:statement": [
@@ -8408,6 +8517,16 @@
     "pf8a:7.2.2.4:alg-B"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C45",
+    "acm-ccs-2012:10002950.10003624.10003633.10003640"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C20",
+    "msc2020:05C85",
+    "wikidata:Q9197353",
+    "wikipedia:en:Hamiltonian cycle"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -8415,8 +8534,8 @@
      "kf:code": "05C45",
      "kf:label": "Eulerian and Hamiltonian graphs",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: searches all Hamiltonian cycles of digraphs and bidirected graphs (pf8a 7.2.2.4 p.34)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.34: Algorithm B visits every Hamiltonian cycle of a bidirected (hence also directed) graph; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -8424,8 +8543,8 @@
      "kf:code": "05C20",
      "kf:label": "Directed graphs (digraphs), tournaments",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: its input is a directed or bidirected graph"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.30: subsection 'Directed and bidirected graphs' introduces its input; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -8433,32 +8552,32 @@
      "kf:code": "05C85",
      "kf:label": "Graph algorithms (graph-theoretic aspects)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a graph algorithm"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.34: a graph algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003633.10003640",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: Hamiltonian cycle search is a paths-and-cycles problem"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf8a p.34: a cycle-finding problem under paths and connectivity; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q9197353",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Hamiltonian cycle' is about Q9197353 ('Hamiltonian cycle') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the object enumerated"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q9197353 labelled Hamiltonian cycle (enwiki 'Hamiltonian cycle'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json) in the saved Wikidata Query Service answer; basis read on pf8a p.34: the object enumerated; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Hamiltonian cycle",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "article title confirmed as the enwiki sitelink of Q9197353 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q9197353"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q9197353 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); basis read on pf8a p.34: enwiki sitelink of Q9197353; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     }
    ],
    "kf:relation": [
@@ -8486,8 +8605,8 @@
      "kf:target": {
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4h/"
      },
-     "kf:standing": "provisional",
-     "kf:evidence": "pf8a:7.2.2.4 p.34 (sources/registry.tsv:fasc8a.ps.gz) step names B1-B16 parallel H1-H16 (our reading of the structure)"
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a (sources/registry.tsv:fasc8a.ps.gz, sha256 edf5e819…) p.32 calls Algorithm B 'a variant of Algorithm H'; steps B1-B16 (p.34) parallel H1-H16; second reading 2026-12-07, research/crosswalk/pf8a-second-reader"
     },
     {
      "@type": "kf:Relation",
@@ -8517,6 +8636,15 @@
     "pf8a:7.2.2.4:alg-C"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C45",
+    "wikidata:Q127513779",
+    "wikipedia:en:Counterexample-guided abstraction refinement"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:68R07",
+    "acm-ccs-2012:10003752.10003790.10003794"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -8524,8 +8652,8 @@
      "kf:code": "05C45",
      "kf:label": "Eulerian and Hamiltonian graphs",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: finds a Hamiltonian cycle or proves none exists (pf8a 7.2.2.4 p.37)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.40: Algorithm C finds a Hamiltonian cycle or proves there is none (statement on p.40; the record's p.37 is the section's opening); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -8533,32 +8661,32 @@
      "kf:code": "68R07",
      "kf:label": "Computational aspects of satisfiability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: works through a SAT solver with cycle-cover clauses and cuts (pf8a p.37)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.40: step C2 gives the solver cycle-cover clauses; cuts are added on later rounds; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10003790.10003794",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Logic → Automated reasoning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: SAT-based method"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Logic → Automated reasoning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf8a p.37: SAT-based method; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q127513779",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Counterexample-guided abstraction refinement' is about Q127513779 ('counterexample-guided abstraction refinement') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: pf8a p.37 names the method 'counterexample-guided abstraction refinement, or CEGAR'; Algorithm C is one instance"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q127513779 labelled counterexample-guided abstraction refinement (enwiki 'Counterexample-guided abstraction refinement'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json) in the saved Wikidata Query Service answer; basis read on pf8a p.37: p.37 names the method counterexample-guided abstraction refinement (CEGAR); Algorithm C is one instance; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Counterexample-guided abstraction refinement",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "article title confirmed as the enwiki sitelink of Q127513779 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q127513779"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q127513779 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); basis read on pf8a p.37: enwiki sitelink of Q127513779; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     }
    ],
    "kf:relation": [
@@ -8595,8 +8723,8 @@
      "kf:target": {
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/cycle-cover/"
      },
-     "kf:standing": "provisional",
-     "kf:evidence": "pf8a:7.2.2.4 p.38 (sources/registry.tsv:fasc8a.ps.gz) Fig. 127 shows cycle covers in the SAT-encodings subsection"
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a (sources/registry.tsv:fasc8a.ps.gz, sha256 edf5e819…) p.37 (the solver is asked only for a cycle cover), p.40 step C2 (clauses specifying a cycle cover), Fig. 127 p.38; second reading 2026-12-07, research/crosswalk/pf8a-second-reader"
     }
    ]
   },
@@ -8617,6 +8745,15 @@
     "pf8a:7.2.2.4:alg-E+"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C45"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C30",
+    "acm-ccs-2012:10002950.10003624.10003633.10003641",
+    "wikidata:Q273037",
+    "wikipedia:en:Hamiltonian path"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -8624,8 +8761,8 @@
      "kf:code": "05C45",
      "kf:label": "Eulerian and Hamiltonian graphs",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: counts Hamiltonian paths (pf8a 7.2.2.4, Algorithm E+)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.29: counts the Hamiltonian paths of each induced subgraph (p.29; exercise 207, p.61); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -8633,32 +8770,32 @@
      "kf:code": "05C30",
      "kf:label": "Enumeration in graph theory",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: an enumeration (counting) algorithm"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.29: a counting algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003633.10003641",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: counting paths in a graph"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf8a p.29: counting paths in a graph; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q273037",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Hamiltonian path' is about Q273037 ('Hamiltonian path') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the object counted"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q273037 labelled Hamiltonian path (enwiki 'Hamiltonian path'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json) in the saved Wikidata Query Service answer; basis read on pf8a p.29: the object counted; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Hamiltonian path",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "article title confirmed as the enwiki sitelink of Q273037 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q273037"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q273037 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); basis read on pf8a p.29: enwiki sitelink of Q273037; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     }
    ],
    "kf:relation": [
@@ -8669,7 +8806,16 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4e/"
      },
      "kf:standing": "observed",
-     "kf:evidence": "programs.html entry DYNAHAMP (sources/registry.tsv:programs.html); pf8a:7.2.2.4 p.iv (sources/registry.tsv:fasc8a.ps.gz)"
+     "kf:evidence": "programs.html entry DYNAHAMP (sources/registry.tsv:programs.html); pf8a:7.2.2.4 p.iv and p.29 (E+ obtained from E by a few changes) (sources/registry.tsv:fasc8a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/knights-tour/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf8a:7.2.2.4:ex-210 p.61 (open m x n knight's tours counted through Algorithm E+) (sources/registry.tsv:fasc8a.ps.gz); second reading 2026-12-07, research/crosswalk/pf8a-second-reader"
     }
    ]
   },
@@ -8690,6 +8836,9 @@
     "pf8a:7.2.2.4:alg-E"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:05A15"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -8697,8 +8846,50 @@
      "kf:code": "05A15",
      "kf:label": "Exact enumeration problems, generating functions",
      "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.26; p.61: computes the counts CYC[m]; exercise 210 derives rational generating functions from it; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C45",
+     "kf:label": "Eulerian and Hamiltonian graphs",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): counts the Hamiltonian cycles of each induced subgraph (pf8a p.26)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C30",
+     "kf:label": "Enumeration in graph theory",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): a counting algorithm (pf8a p.26)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003633.10003641",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): counting cycles in a graph (pf8a p.26)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q9197353",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "item Q9197353 labelled Hamiltonian cycle (enwiki 'Hamiltonian cycle'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json) in the saved Wikidata Query Service answer; added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): the object counted (pf8a p.26)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Hamiltonian cycle",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title is the enwiki sitelink of Q9197353 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): the object counted"
     }
    ],
    "kf:relation": [
@@ -8748,6 +8939,14 @@
     "pf8a:7.2.2.4:alg-F"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C38",
+    "acm-ccs-2012:10002950.10003624.10003633.10003640"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C45",
+    "wikidata:Q273037"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -8755,8 +8954,8 @@
      "kf:code": "05C38",
      "kf:label": "Paths and cycles",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Paths and cycles' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: grows long simple paths by flipping subpaths (pf8a 7.2.2.4 p.9)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Paths and cycles' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.10: grows simple paths by reversing subpaths; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -8764,24 +8963,24 @@
      "kf:code": "05C45",
      "kf:label": "Eulerian and Hamiltonian graphs",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: used toward Hamiltonian paths and cycles (pf8a p.10)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.9; p.11: the section 'Path flipping' (p.9) is within Hamiltonian paths and cycles; p.11 reports it finding all 9862 closed 6x6 knight's tours from one; locator p.9, not p.10 (as the earlier reader noted); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003633.10003640",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: a path problem"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf8a p.10: a path problem; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q273037",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Hamiltonian path' is about Q273037 ('Hamiltonian path') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the paths it tries to reach"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q273037 labelled Hamiltonian path (enwiki 'Hamiltonian path'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json) in the saved Wikidata Query Service answer; basis read on pf8a p.10: the paths it tries to reach; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     }
    ],
    "kf:relation": [
@@ -8792,7 +8991,7 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/hamiltonian-cycle-problem/"
      },
      "kf:standing": "provisional",
-     "kf:evidence": "pf8a:7.2.2.4 p.10 (sources/registry.tsv:fasc8a.ps.gz)"
+     "kf:evidence": "pf8a:7.2.2.4 pp.9-11 (sources/registry.tsv:fasc8a.ps.gz): F extends a path until no flip helps and finds Hamiltonian paths in practice (p.11), but does not decide whether one exists; 'solves' is our reading"
     },
     {
      "@type": "kf:Relation",
@@ -8822,6 +9021,15 @@
     "pf8a:7.2.2.4:alg-H"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C45"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C85",
+    "msc2020:68R05",
+    "wikidata:Q9197353",
+    "wikipedia:en:Hamiltonian cycle"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -8829,8 +9037,8 @@
      "kf:code": "05C45",
      "kf:label": "Eulerian and Hamiltonian graphs",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: visits every Hamiltonian cycle (pf8a 7.2.2.4)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.14: visits every n-cycle, i.e. every Hamiltonian cycle; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -8838,8 +9046,8 @@
      "kf:code": "05C85",
      "kf:label": "Graph algorithms (graph-theoretic aspects)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a graph algorithm"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.14: a graph algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -8847,32 +9055,32 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: exhaustive combinatorial search with reversible sparse sets"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.12: exhaustive search over a shrinking sparse-set graph; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10003809.10011254.10011255",
-     "kf:match": "skos:relatedMatch",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: a backtrack algorithm"
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); second reading 2026-12-07, research/crosswalk/pf8a-second-reader: match corrected from relatedMatch to broadMatch: Algorithm H is itself a backtrack search (levels, branching vertex, 'Back up' H14 and 'Undo changes' H15, pp.14-15) in the subsection that opens with backtracking (p.11); CCS Backtracking is broader, so broadMatch; the earlier second reader noted the same; classification judgement"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q9197353",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Hamiltonian cycle' is about Q9197353 ('Hamiltonian cycle') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the object enumerated"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q9197353 labelled Hamiltonian cycle (enwiki 'Hamiltonian cycle'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json) in the saved Wikidata Query Service answer; basis read on pf8a p.14: the object enumerated; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Hamiltonian cycle",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "article title confirmed as the enwiki sitelink of Q9197353 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q9197353"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q9197353 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); basis read on pf8a p.14: enwiki sitelink of Q9197353; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     }
    ],
    "kf:relation": [
@@ -8922,6 +9130,16 @@
     "pf8a:7.2.2.4:alg-W"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C45"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:68T20",
+    "msc2020:00A08",
+    "acm-ccs-2012:10010147.10010178.10010205.10010207",
+    "wikidata:Q12524",
+    "wikipedia:en:Knight's tour"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -8929,8 +9147,8 @@
      "kf:code": "05C45",
      "kf:label": "Eulerian and Hamiltonian graphs",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a heuristic for Hamiltonian paths and knight's tours (pf8a 7.2.2.4 pp.6-7)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.7: finds a path that is hopefully Hamiltonian; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -8938,8 +9156,8 @@
      "kf:code": "68T20",
      "kf:label": "Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a greedy heuristic that may fail (pf8a p.7)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.8: greedy rule; p.8 says it can fail; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -8947,32 +9165,32 @@
      "kf:code": "00A08",
      "kf:label": "Recreational mathematics",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: applied to knight's tours"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.6: devised for knight's tours; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10010147.10010178.10010205.10010207",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Discrete space search' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: heuristic discrete-space search"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Discrete space search' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf8a p.7: heuristic discrete search; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q12524",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Knight's tour' is about Q12524 ('knight's tour') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the puzzle the rule was devised for; no separate Wikidata item for Warnsdorf's rule found (entity search, data/wikidata-entitysearch-2026-12-07.json)"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q12524 labelled knight's tour (enwiki 'Knight's tour'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json) in the saved Wikidata Query Service answer; basis read on pf8a p.6: the puzzle the rule was devised for; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Knight's tour",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "article title confirmed as the enwiki sitelink of Q12524 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q12524; the rule is treated there in a section, not its own article"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q12524 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); basis read on pf8a p.6: enwiki sitelink of Q12524; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     }
    ],
    "kf:relation": [
@@ -8992,7 +9210,7 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/hamiltonian-cycle-problem/"
      },
      "kf:standing": "provisional",
-     "kf:evidence": "pf8a:7.2.2.4 p.7 (sources/registry.tsv:fasc8a.ps.gz) heuristic: may fail to find a path"
+     "kf:evidence": "pf8a:7.2.2.4 pp.7-8 (sources/registry.tsv:fasc8a.ps.gz): a heuristic whose path is only 'hopefully' Hamiltonian (p.7) and which can fail (p.8); 'solves' is our reading"
     },
     {
      "@type": "kf:Relation",
@@ -9000,8 +9218,8 @@
      "kf:target": {
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/"
      },
-     "kf:standing": "observed",
-     "kf:evidence": "programs.html entry BACK-WARNSDORF (sources/registry.tsv:programs.html) and pf8a:7.2.2.4 p.iv (sources/registry.tsv:fasc8a.ps.gz) preface pairs W with BACK-WARNSDORF"
+     "kf:standing": "provisional",
+     "kf:evidence": "programs.html entry BACK-WARNSDORF (sources/registry.tsv:programs.html) and pf8a:7.2.2.4 p.iv pair W with that program; but the printed steps W1-W7 (p.7) make one greedy pass in linear time with no backtracking, so the relation holds of the program's name, not of Algorithm W as printed (second reading 2026-12-07)"
     }
    ]
   },
@@ -11307,6 +11525,16 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A15",
+    "acm-ccs-2012:10002950.10003624.10003625.10003632"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A10"
+   ],
+   "skos:exactMatch": [
+    "oeis:A009766"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -11314,8 +11542,8 @@
      "kf:code": "05A15",
      "kf:label": "Exact enumeration problems, generating functions",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -11323,24 +11551,24 @@
      "kf:code": "05A10",
      "kf:label": "Factorials, binomial coefficients, combinatorial functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Factorials, binomial coefficients, combinatorial functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Factorials, binomial coefficients, combinatorial functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003625.10003632",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "oeis",
      "kf:code": "A009766",
      "kf:match": "skos:exactMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "entry name 'Catalan's triangle T(n,k) (read by rows): each term is the sum of the entries above and to the left, i.e., T(n,k) = Sum_' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'Catalan's triangle T(n,k) (read by rows): each term is the sum of the entries above and to the left, i.e., T(n,k) = Sum_' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree-with-note (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -15433,6 +15661,17 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A15",
+    "msc2020:11B83",
+    "acm-ccs-2012:10002950.10003624.10003625.10003632"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A16"
+   ],
+   "skos:exactMatch": [
+    "oeis:A000108"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -15440,8 +15679,8 @@
      "kf:code": "05A15",
      "kf:label": "Exact enumeration problems, generating functions",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -15449,8 +15688,8 @@
      "kf:code": "11B83",
      "kf:label": "Special sequences and polynomials",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Special sequences and polynomials' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Special sequences and polynomials' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -15458,24 +15697,24 @@
      "kf:code": "05A16",
      "kf:label": "Asymptotic enumeration",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Asymptotic enumeration' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Asymptotic enumeration' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003625.10003632",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "oeis",
      "kf:code": "A000108",
      "kf:match": "skos:exactMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "entry name 'Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -15838,6 +16077,14 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:06A07"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05D05",
+    "acm-ccs-2012:10002950.10003624.10003625.10003628",
+    "oeis:A001405"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -15845,8 +16092,8 @@
      "kf:code": "06A07",
      "kf:label": "Combinatorics of partially ordered sets",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -15854,24 +16101,24 @@
      "kf:code": "05D05",
      "kf:label": "Extremal set theory",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Extremal set theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Extremal set theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003625.10003628",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree-with-note (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "oeis",
      "kf:code": "A001405",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "entry name 'a(n) = binomial(n, floor(n/2)).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'a(n) = binomial(n, floor(n/2)).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -18365,6 +18612,16 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C05"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:68W20",
+    "acm-ccs-2012:10003752.10010061.10010064"
+   ],
+   "skos:exactMatch": [
+    "oeis:A001813"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -18372,8 +18629,8 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -18381,24 +18638,24 @@
      "kf:code": "68W20",
      "kf:label": "Randomized algorithms",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10010061.10010064",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures → Generating random combinatorial structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures → Generating random combinatorial structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "oeis",
      "kf:code": "A001813",
      "kf:match": "skos:exactMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "entry name 'Quadruple factorial numbers: a(n) = (2n)!/n!.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'Quadruple factorial numbers: a(n) = (2n)!/n!.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree-with-note (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     }
    ],
    "kf:statement": [
@@ -20186,6 +20443,13 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C05",
+    "acm-ccs-2012:10002950.10003624.10003633.10003634"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:68P05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -20193,8 +20457,8 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -20202,16 +20466,16 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003633.10003634",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -21426,6 +21690,15 @@
     "pf8a:7.2.2.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C45"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C85"
+   ],
+   "skos:closeMatch": [
+    "wikipedia:en:Hamiltonian_path_problem"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -21433,8 +21706,8 @@
      "kf:code": "05C45",
      "kf:label": "Eulerian and Hamiltonian graphs",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.1: the section's subject; the MSC class is broader (graphs, not the search problem); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -21442,16 +21715,24 @@
      "kf:code": "05C85",
      "kf:label": "Graph algorithms (graph-theoretic aspects)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.11: the section's algorithms; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Hamiltonian_path_problem",
      "kf:match": "skos:closeMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q987652 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); basis read on pf8a p.8: the article (enwiki sitelink of Q987652) is the decision problem; the record also covers listing and counting; p.8 calls it 'the NP-complete Hamiltonian path problem'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q987652",
+     "kf:match": "skos:closeMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "title judgement; verify the article exists and matches"
+     "kf:evidence": "item Q987652 labelled Hamiltonian path problem (enwiki 'Hamiltonian path problem'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json) in the saved Wikidata Query Service answer; added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): the item is the decision problem; the record also covers listing and counting (pf8a pp.1, 8)"
     }
    ],
    "kf:relation": [
@@ -22005,6 +22286,12 @@
     "pf8a:7.2.2.4:ex-161",
     "pf8a:7.2.2.4:ex-210"
    ],
+   "skos:broadMatch": [
+    "msc2020:00A08"
+   ],
+   "skos:exactMatch": [
+    "wikipedia:en:Knight's_tour"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -22012,16 +22299,33 @@
      "kf:code": "00A08",
      "kf:label": "Recreational mathematics",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "classification judgement; verify against a pinned MSC2020 file"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.3: treated as a puzzle with its history in the subsection 'Hamiltonian paths in antiquity' (from p.2); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Knight's_tour",
      "kf:match": "skos:exactMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q12524 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); basis read on pf8a p.3: enwiki sitelink of Q12524; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q12524",
+     "kf:match": "skos:exactMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "title judgement; verify the article exists and matches"
+     "kf:evidence": "item Q12524 labelled knight's tour (enwiki 'Knight's tour'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json) in the saved Wikidata Query Service answer; added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): the same puzzle (pf8a p.3)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C45",
+     "kf:label": "Eulerian and Hamiltonian graphs",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): a knight's tour is a Hamiltonian path or cycle of the knight graph (pf8a p.3)"
     }
    ],
    "kf:relation": [
@@ -22032,7 +22336,7 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/hamiltonian-cycle-problem/"
      },
      "kf:standing": "observed",
-     "kf:evidence": "pf8a:7.2.2.4 p.2 (sources/registry.tsv:fasc8a.ps.gz) subsection 'Hamiltonian paths in antiquity'"
+     "kf:evidence": "pf8a:7.2.2.4 p.3 (sources/registry.tsv:fasc8a.ps.gz) subsection 'Hamiltonian paths in antiquity' (from p.2): the knight's tour as a Hamiltonian cycle of the chessboard"
     },
     {
      "@type": "kf:Relation",
@@ -22065,6 +22369,12 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:06A07"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A18"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -22072,8 +22382,8 @@
      "kf:code": "06A07",
      "kf:label": "Combinatorics of partially ordered sets",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -22081,8 +22391,8 @@
      "kf:code": "05A18",
      "kf:label": "Partitions of sets",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Partitions of sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Partitions of sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -24383,6 +24693,13 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C50"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C30",
+    "acm-ccs-2012:10002950.10003624.10003633.10003645"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -24390,8 +24707,8 @@
      "kf:code": "05C50",
      "kf:label": "Graphs and linear algebra (matrices, eigenvalues, etc.)",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Graphs and linear algebra (matrices, eigenvalues, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Graphs and linear algebra (matrices, eigenvalues, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -24399,16 +24716,16 @@
      "kf:code": "05C30",
      "kf:label": "Enumeration in graph theory",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003633.10003645",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Spectra of graphs' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Spectra of graphs' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -27009,6 +27326,14 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:05A15",
+    "acm-ccs-2012:10002950.10003624.10003625.10003632",
+    "oeis:A000108"
+   ],
+   "skos:broadMatch": [
+    "msc2020:68R05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -27016,8 +27341,8 @@
      "kf:code": "05A15",
      "kf:label": "Exact enumeration problems, generating functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -27025,24 +27350,24 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003625.10003632",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "oeis",
      "kf:code": "A000108",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "entry name 'Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -28387,6 +28712,17 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C05",
+    "acm-ccs-2012:10002950.10003624.10003633.10003634"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C30",
+    "oeis:A000055"
+   ],
+   "skos:exactMatch": [
+    "oeis:A000081"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -28394,8 +28730,8 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -28403,32 +28739,32 @@
      "kf:code": "05C30",
      "kf:label": "Enumeration in graph theory",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003633.10003634",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "oeis",
      "kf:code": "A000081",
      "kf:match": "skos:exactMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "entry name 'Number of unlabeled rooted trees with n nodes (or connected functions with a fixed point).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'Number of unlabeled rooted trees with n nodes (or connected functions with a fixed point).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree-with-note (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "oeis",
      "kf:code": "A000055",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "entry name 'Number of trees with n unlabeled nodes.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'Number of trees with n unlabeled nodes.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -30232,6 +30568,11 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:05C05",
+    "msc2020:68P05",
+    "acm-ccs-2012:10002950.10003624.10003633.10003634"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -30239,8 +30580,8 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -30248,16 +30589,16 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003633.10003634",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -31175,6 +31516,14 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:60C05"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C05",
+    "msc2020:05C80",
+    "acm-ccs-2012:10003752.10010061.10010064"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -31182,8 +31531,8 @@
      "kf:code": "60C05",
      "kf:label": "Combinatorial probability",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -31191,8 +31540,8 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -31200,16 +31549,16 @@
      "kf:code": "05C80",
      "kf:label": "Random graphs (graph-theoretic aspects)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Random graphs (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Random graphs (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10010061.10010064",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures → Generating random combinatorial structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures → Generating random combinatorial structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -31554,6 +31903,12 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A19"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -31561,8 +31916,8 @@
      "kf:code": "05A19",
      "kf:label": "Combinatorial identities, bijective combinatorics",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial identities, bijective combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial identities, bijective combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -31570,8 +31925,8 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -33752,6 +34107,15 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A15"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C05"
+   ],
+   "skos:exactMatch": [
+    "oeis:A001003"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -33759,8 +34123,8 @@
      "kf:code": "05A15",
      "kf:label": "Exact enumeration problems, generating functions",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -33768,16 +34132,16 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "oeis",
      "kf:code": "A001003",
      "kf:match": "skos:exactMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "entry name 'Schroeder's second problem (generalized parentheses); also called super-Catalan numbers or little Schroeder numbers.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'Schroeder's second problem (generalized parentheses); also called super-Catalan numbers or little Schroeder numbers.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree-with-note (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -33965,6 +34329,13 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C75"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:94C15",
+    "acm-ccs-2012:10002950.10003624.10003633.10010917"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -33972,8 +34343,8 @@
      "kf:code": "05C75",
      "kf:label": "Structural characterization of families of graphs",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Structural characterization of families of graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Structural characterization of families of graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -33981,16 +34352,16 @@
      "kf:code": "94C15",
      "kf:label": "Applications of graph theory to circuits and networks",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Applications of graph theory to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Applications of graph theory to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003633.10010917",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -34389,6 +34760,14 @@
     "pf8a:7.2.2.4:ex-224",
     "pf8a:7.2.2.4:ex-225"
    ],
+   "skos:broadMatch": [
+    "msc2020:05C20"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C45",
+    "wikidata:Q1953457",
+    "wikipedia:en:De Bruijn sequence"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -34396,8 +34775,8 @@
      "kf:code": "05C20",
      "kf:label": "Directed graphs (digraphs), tournaments",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a digraph on m-ary n-strings (pf8a 7.2.2.4 exercise 223)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.63: exercise 223 defines a digraph; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -34405,24 +34784,24 @@
      "kf:code": "05C45",
      "kf:label": "Eulerian and Hamiltonian graphs",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: its Hamiltonian cycles are studied in exercises 223-225"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf8a p.63: exercises 223-225 study its Hamiltonian cycles; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q1953457",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'De Bruijn sequence' is about Q1953457 ('De Bruijn sequence') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2-2026-12-07.json); match strength is a judgement: answer 223 (pf8a p.109) relates its Hamiltonian cycles to de Bruijn cycles"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q1953457 labelled De Bruijn sequence (enwiki 'De Bruijn sequence'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2-2026-12-07.json) in the saved Wikidata Query Service answer; basis read on pf8a p.109: answer 223(b): every Hamiltonian cycle corresponds to an m-ary de Bruijn cycle; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:De Bruijn sequence",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "article title confirmed as the enwiki sitelink of Q1953457 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q1953457"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q1953457 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2-2026-12-07.json); basis read on pf8a p.109: enwiki sitelink of Q1953457; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, research/crosswalk/pf8a-second-reader)"
     }
    ],
    "kf:relation": [
@@ -34433,7 +34812,7 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/hamiltonian-cycle-problem/"
      },
      "kf:standing": "observed",
-     "kf:evidence": "pf8a:7.2.2.4:ex-223 to ex-225 pp.62-63 (sources/registry.tsv:fasc8a.ps.gz)"
+     "kf:evidence": "pf8a:7.2.2.4:ex-223 to ex-225 p.63, answers p.109 (sources/registry.tsv:fasc8a.ps.gz)"
     }
    ]
   },
@@ -34895,6 +35274,18 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C05",
+    "msc2020:05C30",
+    "acm-ccs-2012:10002950.10003624.10003633.10003634"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C85",
+    "acm-ccs-2012:10002950.10003624.10003633.10003641",
+    "oeis:A006237",
+    "oeis:A007341",
+    "oeis:A000272"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -34902,8 +35293,8 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -34911,8 +35302,8 @@
      "kf:code": "05C30",
      "kf:label": "Enumeration in graph theory",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree-with-note (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -34920,48 +35311,48 @@
      "kf:code": "05C85",
      "kf:label": "Graph algorithms (graph-theoretic aspects)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003633.10003634",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003633.10003641",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "oeis",
      "kf:code": "A006237",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "entry name 'Number of spanning trees of n-cube.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'Number of spanning trees of n-cube.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "oeis",
      "kf:code": "A007341",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "entry name 'Number of spanning trees in n X n grid.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'Number of spanning trees in n X n grid.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "oeis",
      "kf:code": "A000272",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "entry name 'Number of trees on n labeled nodes: n^(n-2) with a(0)=1.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'Number of trees on n labeled nodes: n^(n-2) with a(0)=1.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -35131,6 +35522,12 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05D05"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:06A07"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -35138,8 +35535,8 @@
      "kf:code": "05D05",
      "kf:label": "Extremal set theory",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Extremal set theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Extremal set theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -35147,8 +35544,8 @@
      "kf:code": "06A07",
      "kf:label": "Combinatorics of partially ordered sets",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -35332,6 +35729,12 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:06D05"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:06A07"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -35339,8 +35742,8 @@
      "kf:code": "06D05",
      "kf:label": "Structure and representation theory of distributive lattices",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Structure and representation theory of distributive lattices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Structure and representation theory of distributive lattices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -35348,8 +35751,8 @@
      "kf:code": "06A07",
      "kf:label": "Combinatorics of partially ordered sets",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     }
    ],
    "kf:statement": [
@@ -36539,7 +36942,12 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:06B05"
+   ],
    "skos:relatedMatch": [
+    "msc2020:05C05",
+    "msc2020:52B05",
     "oeis:A027686"
    ],
    "kf:mapping": [
@@ -36549,8 +36957,8 @@
      "kf:code": "06B05",
      "kf:label": "Structure theory of lattices",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Structure theory of lattices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Structure theory of lattices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -36558,8 +36966,8 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -36567,8 +36975,8 @@
      "kf:code": "52B05",
      "kf:label": "Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -39857,6 +40265,13 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05C45"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C76",
+    "acm-ccs-2012:10002950.10003624.10003633.10003640"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -39864,8 +40279,8 @@
      "kf:code": "05C45",
      "kf:label": "Eulerian and Hamiltonian graphs",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -39873,16 +40288,16 @@
      "kf:code": "05C76",
      "kf:label": "Graph operations (line graphs, products, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Graph operations (line graphs, products, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Graph operations (line graphs, products, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003633.10003640",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -41574,6 +41989,13 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68P05"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05C05",
+    "acm-ccs-2012:10003752.10003809.10010031"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -41581,8 +42003,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -41590,16 +42012,16 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10003752.10003809.10010031",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -42874,6 +43296,14 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:60C05"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A16",
+    "msc2020:60J65",
+    "acm-ccs-2012:10002950.10003624.10003625.10003626"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42881,8 +43311,8 @@
      "kf:code": "60C05",
      "kf:label": "Combinatorial probability",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -42890,8 +43320,8 @@
      "kf:code": "05A16",
      "kf:label": "Asymptotic enumeration",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Asymptotic enumeration' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Asymptotic enumeration' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
@@ -42899,16 +43329,16 @@
      "kf:code": "60J65",
      "kf:label": "Brownian motion",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Brownian motion' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Brownian motion' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "acm-ccs-2012",
      "kf:code": "10002950.10003624.10003625.10003626",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatoric problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatoric problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)"
     },
     {
      "@type": "kf:Mapping",

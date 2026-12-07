@@ -84,8 +84,8 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Algorithm 7.2.2.2Y (Double lookahead for Algorithm X)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2y/) | algorithm | pf6a | 3 | ACM CCS 2012, MSC2020 |
 | [Algorithm 7.2.2.4B (All directed or bidirected Hamiltonian cycles)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4b/) | algorithm | pf8a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Algorithm 7.2.2.4C (CEGAR cuts)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4c/) | algorithm | pf8a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
-| [Algorithm 7.2.2.4E (Enumerate Hamiltonian cycles)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4e/) | algorithm | pf8a | 4 | MSC2020 |
-| [Algorithm 7.2.2.4E+ (Hamiltonian paths)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4e-plus/) | algorithm | pf8a | 1 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
+| [Algorithm 7.2.2.4E (Enumerate Hamiltonian cycles)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4e/) | algorithm | pf8a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
+| [Algorithm 7.2.2.4E+ (Hamiltonian paths)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4e-plus/) | algorithm | pf8a | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Algorithm 7.2.2.4F (Long paths by flipping)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4f/) | algorithm | pf8a | 2 | ACM CCS 2012, MSC2020, Wikidata |
 | [Algorithm 7.2.2.4H (All Hamiltonian cycles)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4h/) | algorithm | pf8a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Algorithm 7.2.2.4W (Warnsdorf's rule)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4w/) | algorithm | pf8a | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
@@ -210,13 +210,13 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Gray path (binary)](https://spin-arb.github.io/knuth-fascicles/concepts/gray-path/) | mathematical-object | v4f2 pf2a | 2 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Greatest common divisor](https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/) | mathematical-object | v2 | 1 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Guo-Hall thinning automaton](https://spin-arb.github.io/knuth-fascicles/concepts/guo-hall-thinning/) | algorithm | pf1a | 1 | MSC2020, Wikidata, Wikipedia |
-| [Hamiltonian path and cycle problems](https://spin-arb.github.io/knuth-fascicles/concepts/hamiltonian-cycle-problem/) | problem | pf8a | 16 | MSC2020, Wikipedia |
+| [Hamiltonian path and cycle problems](https://spin-arb.github.io/knuth-fascicles/concepts/hamiltonian-cycle-problem/) | problem | pf8a | 16 | MSC2020, Wikidata, Wikipedia |
 | [Hidden weighted bit function h_n](https://spin-arb.github.io/knuth-fascicles/concepts/hidden-weighted-bit-function/) | mathematical-object | pf1b | 2 | MSC2020, Wikidata, Wikipedia |
 | [Horn clauses and Horn functions](https://spin-arb.github.io/knuth-fascicles/concepts/horn-function/) | mathematical-object | pf0b | 6 | MSC2020, OEIS |
 | [Implication digraph of 2SAT clauses](https://spin-arb.github.io/knuth-fascicles/concepts/implication-digraph/) | mathematical-object | pf0b pf6a | 5 | MSC2020 |
 | [Initialization and separation of lagged-generator streams](https://spin-arb.github.io/knuth-fascicles/concepts/lagged-generator-stream-separation/) | technique | v2 | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Interval dynamic programming for optimum binary search trees](https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-dynamic-programming/) | algorithm | – | 3 | MSC2020 |
-| [Knight's tour](https://spin-arb.github.io/knuth-fascicles/concepts/knights-tour/) | puzzle | pf8a | 5 | MSC2020, Wikipedia |
+| [Knight's tour](https://spin-arb.github.io/knuth-fascicles/concepts/knights-tour/) | puzzle | pf8a | 6 | MSC2020, Wikidata, Wikipedia |
 | [Kreweras lattice of forests (noncrossing partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/kreweras-lattice/) | mathematical-object | pf4a | 2 | MSC2020, Wikidata, Wikipedia |
 | [Krom clauses and Krom functions (2CNF)](https://spin-arb.github.io/knuth-fascicles/concepts/krom-function/) | mathematical-object | pf0b | 5 | MSC2020, OEIS |
 | [Langford pairs](https://spin-arb.github.io/knuth-fascicles/concepts/langford-pairs/) | problem | pf5b | 4 | MSC2020, OEIS, Wikidata |

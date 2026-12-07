@@ -39,6 +39,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f3.textxt:38`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-38) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 39, line $-16$ | wording | Clarifies "n-multicombinations of N" as "of N things". | (observed) |
 | [`err4f3.textxt:12`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-12) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 2, line 7 | notation | The term "multicombination" is italicised as the defined term and the sentence adds that it is a choice from s+1 kinds of things. | (observed) |
 | [`err4f3.textxt:18`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-18) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 8, near the bottom | wording | Replaces "increasing/decreasing" by "nondecreasing/nonincreasing" where equal elements are allowed. | (observed) |
+| [`err4f4.textxt:39`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-39) | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | p. 74, new wording for exercise 15 | exercise | Gives a new wording for exercise 15, which counts multicombinations (with repetition) in lexicographic order that begin with a given number j. | (observed) |
 
 ## Research
 

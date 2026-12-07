@@ -25,4 +25,10 @@ Same section number in other works: v4a [§7 Combinatorial searching](https://sp
 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) | section 7 |
 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/) | section 7 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err4f4.textxt:8`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-8) 4f4.1 replacement for line 4 (08.10.11) | amendment | 2008-10-11 | v4f4:p1:l4 | wording | Changes a pair of italicised years on line 4 of page 1 from 2006 and 2007 to 2008 and 2009; by the same-day err4f2.textxt:9 these are the publication years of Fascicles 0 and 1 in the Chapter 7 note (a parallel, not read in a v4f4 copy). | (provisional) |
+
 ← [§preface Preface](@works/v4f4/preface/) · [v4f4 contents](@works/v4f4/#contents) · [§7.2.1.6 Generating all trees](@works/v4f4/7.2.1.6/) →

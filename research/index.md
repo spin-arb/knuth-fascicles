@@ -1,26 +1,28 @@
 # Research
 
-> The inventory's 84 investigations: their recorded findings (409), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 87 investigations: their recorded findings (423), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 84
-- **Recorded findings**: 409
-- **Tool files**: 219
-- **Cited by concept records**: 29
+- **Investigations**: 87
+- **Recorded findings**: 423
+- **Tool files**: 225
+- **Cited by concept records**: 30
 
 ## classification-crosswalk
 
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
 | [Correction: cycle-cover's Wikidata and Wikipedia match strength](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/cycle-cover-match-correction/) | – | – | – |
-| [facetless-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/facetless-first-placements/) | – | 1 | 22 |
+| [facetless-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/facetless-first-placements/) | – | 1 | 25 |
 | [Regenerated MSC2020 codes extract](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/msc-codes-extract-facetless/) | – | – | – |
 | [oeis-facets-second-reader](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-facets-second-reader/) | 3 observation, 1 operation | 3 | 5 |
 | [oeis-named-sequences](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-named-sequences/) | 5 gap, 1 observation, 1 lead | 4 | 6 |
+| [pf4a-facets-confirm: second reading of the pf4a (7.2.1.6) facets](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf4a-facets-confirm/) | 3 observation, 1 obstruction | 1 | 39 |
 | [LOG: pf6a MSC2020 / ACM CCS 2012 second reading](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf6a-msc-ccs-second-reading/) | 3 observation, 3 correction | 3 | – |
+| [pf8a-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf8a-second-reader/) | 1 observation, 1 counterexample, 1 operation | 3 | – |
 | [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-7-2-1-generation/) | 3 observation | 4 | 40 |
 
 ## errata-resolution
@@ -41,6 +43,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 | 35 |
 | [err4f2-targets](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2-targets/) | – | – | – |
 | [err4f3: every entry of Knuth's Volume 4 Fascicle 3 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f3/) | 3 observation, 1 counterexample, 1 unknown | 2 | – |
+| [err4f4-pf4b-upgrade](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f4-pf4b-upgrade/) | 5 observation, 2 lead | 2 | – |
 | [err4f4-resolution: every entry of Knuth's Volume 4 Fascicle 4 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f4-resolution/) | 2 observation, 1 open-question | 3 | – |
 | [err4f4-work-column: repair the work column of the err4f4 rows](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f4-work-column/) | – | – | – |
 | [err4f5-resolution: every entry of Knuth's Volume 4 Fascicle 5 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f5-resolution/) | 4 observation | 5 | – |

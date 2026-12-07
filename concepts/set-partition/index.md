@@ -46,6 +46,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f3.textxt:31`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-31) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 37, line 12 | wording | Set partitions are said to be into nonempty, disjoint subsets. | (observed) |
 | [`err4f3.textxt:82`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-82) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 62, line 18 | wording | Adds "of nonnegative integers" to a description of the sequences. | (observed) |
 | [`err4f3.textxt:92`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-92) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 74, line 18 | wording | Phrase "k-block partition" replaced by "set partition that has k blocks". | (observed) |
+| [`err4f4.textxt:74`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-74) | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | p. 110, line $-3$ of answer 26 | new-text | Answer 26: remarks that the generating function has no closed form but satisfies a functional relation, 1+zB(z)=B(z/(1+z)). | (observed) |
 
 ## Research
 

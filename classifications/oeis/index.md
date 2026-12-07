@@ -21,7 +21,7 @@ Authority entry: [https://oeis.org/A000055](https://oeis.org/A000055)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Oriented forests and trees (unordered rooted)](https://spin-arb.github.io/knuth-fascicles/concepts/oriented-forest/) | mathematical-object | related | (provisional) | entry name 'Number of trees with n unlabeled nodes.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+| [Oriented forests and trees (unordered rooted)](https://spin-arb.github.io/knuth-fascicles/concepts/oriented-forest/) | mathematical-object | related | (observed) | entry name 'Number of trees with n unlabeled nodes.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree ([`research/crosswalk/pf4a-facets-confirm/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)) |
 
 ## A000081
 
@@ -29,7 +29,7 @@ Authority entry: [https://oeis.org/A000081](https://oeis.org/A000081)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Oriented forests and trees (unordered rooted)](https://spin-arb.github.io/knuth-fascicles/concepts/oriented-forest/) | mathematical-object | exact match | (provisional) | entry name 'Number of unlabeled rooted trees with n nodes (or connected functions with a fixed point).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+| [Oriented forests and trees (unordered rooted)](https://spin-arb.github.io/knuth-fascicles/concepts/oriented-forest/) | mathematical-object | exact match | (observed) | entry name 'Number of unlabeled rooted trees with n nodes (or connected functions with a fixed point).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree-with-note ([`research/crosswalk/pf4a-facets-confirm/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)) |
 
 ## A000105
 
@@ -45,8 +45,8 @@ Authority entry: [https://oeis.org/A000108](https://oeis.org/A000108)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Catalan numbers C_n](https://spin-arb.github.io/knuth-fascicles/concepts/catalan-number/) | sequence | exact match | (provisional) | entry name 'Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
-| [Strings of nested parentheses and their encodings](https://spin-arb.github.io/knuth-fascicles/concepts/nested-parentheses/) | mathematical-object | related | (provisional) | entry name 'Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+| [Catalan numbers C_n](https://spin-arb.github.io/knuth-fascicles/concepts/catalan-number/) | sequence | exact match | (observed) | entry name 'Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree ([`research/crosswalk/pf4a-facets-confirm/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)) |
+| [Strings of nested parentheses and their encodings](https://spin-arb.github.io/knuth-fascicles/concepts/nested-parentheses/) | mathematical-object | related | (observed) | entry name 'Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree ([`research/crosswalk/pf4a-facets-confirm/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)) |
 
 ## A000110
 
@@ -87,7 +87,7 @@ Authority entry: [https://oeis.org/A000272](https://oeis.org/A000272)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/concepts/spanning-tree/) | mathematical-object | related | (provisional) | entry name 'Number of trees on n labeled nodes: n^(n-2) with a(0)=1.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+| [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/concepts/spanning-tree/) | mathematical-object | related | (observed) | entry name 'Number of trees on n labeled nodes: n^(n-2) with a(0)=1.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree ([`research/crosswalk/pf4a-facets-confirm/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)) |
 
 ## A000370
 
@@ -136,7 +136,7 @@ Authority entry: [https://oeis.org/A001003](https://oeis.org/A001003)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Schroder trees and Schroder numbers](https://spin-arb.github.io/knuth-fascicles/concepts/schroder-tree/) | mathematical-object | exact match | (provisional) | entry name 'Schroeder's second problem (generalized parentheses); also called super-Catalan numbers or little Schroeder numbers.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+| [Schroder trees and Schroder numbers](https://spin-arb.github.io/knuth-fascicles/concepts/schroder-tree/) | mathematical-object | exact match | (observed) | entry name 'Schroeder's second problem (generalized parentheses); also called super-Catalan numbers or little Schroeder numbers.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree-with-note ([`research/crosswalk/pf4a-facets-confirm/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)) |
 
 ## A001037
 
@@ -168,7 +168,7 @@ Authority entry: [https://oeis.org/A001405](https://oeis.org/A001405)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Christmas tree pattern](https://spin-arb.github.io/knuth-fascicles/concepts/christmas-tree-pattern/) | mathematical-object | related | (provisional) | entry name 'a(n) = binomial(n, floor(n/2)).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+| [Christmas tree pattern](https://spin-arb.github.io/knuth-fascicles/concepts/christmas-tree-pattern/) | mathematical-object | related | (observed) | entry name 'a(n) = binomial(n, floor(n/2)).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree ([`research/crosswalk/pf4a-facets-confirm/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)) |
 
 ## A001511
 
@@ -192,7 +192,7 @@ Authority entry: [https://oeis.org/A001764](https://oeis.org/A001764)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Algorithm 7.2.1.6T (Ternary tree preorder codes, answer 20)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-6t/) | algorithm | related | (provisional) | entry name 'a(n) = binomial(3*n,n)/(2*n+1) (enumerates ternary trees and also noncrossing trees).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+| [Algorithm 7.2.1.6T (Ternary tree preorder codes, answer 20)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-6t/) | algorithm | related | (observed) | entry name 'a(n) = binomial(3*n,n)/(2*n+1) (enumerates ternary trees and also noncrossing trees).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree ([`research/crosswalk/pf4a-facets-confirm/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)) |
 
 ## A001813
 
@@ -200,7 +200,7 @@ Authority entry: [https://oeis.org/A001813](https://oeis.org/A001813)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Decorated binary trees (Remy's construction)](https://spin-arb.github.io/knuth-fascicles/concepts/decorated-binary-tree/) | mathematical-object | exact match | (provisional) | entry name 'Quadruple factorial numbers: a(n) = (2n)!/n!.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+| [Decorated binary trees (Remy's construction)](https://spin-arb.github.io/knuth-fascicles/concepts/decorated-binary-tree/) | mathematical-object | exact match | (observed) | entry name 'Quadruple factorial numbers: a(n) = (2n)!/n!.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree-with-note ([`research/crosswalk/pf4a-facets-confirm/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)) |
 
 ## A002449
 
@@ -256,7 +256,7 @@ Authority entry: [https://oeis.org/A006237](https://oeis.org/A006237)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/concepts/spanning-tree/) | mathematical-object | related | (provisional) | entry name 'Number of spanning trees of n-cube.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+| [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/concepts/spanning-tree/) | mathematical-object | related | (observed) | entry name 'Number of spanning trees of n-cube.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree ([`research/crosswalk/pf4a-facets-confirm/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)) |
 
 ## A006519
 
@@ -282,7 +282,7 @@ Authority entry: [https://oeis.org/A007341](https://oeis.org/A007341)
 |---|---|---|---|---|
 | [Binary decision diagram (BDD)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-decision-diagram/) | data-structure | related | (observed) | entry name 'Number of spanning trees in n X n grid.'; quoted terms compared with the entry data in [`research/crosswalk/oeis-named-sequences/data/oeis/id-A007341.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/oeis-named-sequences/data/oeis/id-A007341.json) (oeis.org JSON, sha256 d675ec7c39ae…, 2026-12-07): the record names OEIS A007341 for the number of spanning trees of the 8x8 grid (pf1b p.10); a(8) in the entry equals the quoted coefficient; second reading 2026-12-07 ([`research/crosswalk/oeis-facets-second-reader/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/oeis-facets-second-reader/README.md)): pf1b p.10 prints 126231322912498539682594816 as the z^63 coefficient of G(z) for the 8x8 grid but names neither spanning trees nor OEIS there; the identification is the record's inference (a connected spanning subgraph of the 64-vertex grid with 63 edges is a spanning tree), and the coefficient equals A007341(8) in the oeisdata record; match strength is a classification judgement |
 | [Corollary S (graph connectedness functions are sweet)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-4s/) | theorem | related | (provisional) | OEIS A007341 name read 2026-12-04: 'Number of spanning trees in n X n grid.'; draft values among its terms: 192 (pf1b p.9, p.54); 126231322912498539682594816 (pf1b p.10, coefficient of z^63) ([`research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv)); match strength is a judgement |
-| [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/concepts/spanning-tree/) | mathematical-object | related | (provisional) | entry name 'Number of spanning trees in n X n grid.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+| [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/concepts/spanning-tree/) | mathematical-object | related | (observed) | entry name 'Number of spanning trees in n X n grid.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree ([`research/crosswalk/pf4a-facets-confirm/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)) |
 
 ## A007764
 
@@ -331,7 +331,7 @@ Authority entry: [https://oeis.org/A009766](https://oeis.org/A009766)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Ballot numbers C_pq (Catalan triangle)](https://spin-arb.github.io/knuth-fascicles/concepts/ballot-number/) | sequence | exact match | (provisional) | entry name 'Catalan's triangle T(n,k) (read by rows): each term is the sum of the entries above and to the left, i.e., T(n,k) = Sum_' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+| [Ballot numbers C_pq (Catalan triangle)](https://spin-arb.github.io/knuth-fascicles/concepts/ballot-number/) | sequence | exact match | (observed) | entry name 'Catalan's triangle T(n,k) (read by rows): each term is the sum of the entries above and to the left, i.e., T(n,k) = Sum_' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree-with-note ([`research/crosswalk/pf4a-facets-confirm/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)) |
 
 ## A010815
 

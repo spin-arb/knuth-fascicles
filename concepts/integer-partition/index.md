@@ -78,6 +78,8 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f3.textxt:59`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-59) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 51, line 4 after Table~3 | notation | Subscript range of the partition notation is replaced by an open-ended form. | (observed) |
 | [`err4f3.textxt:62`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-62) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 54, new wording for exercise 13 | exercise | Rewords exercise 13 (Franklin, 1882) as a bijection between partitions with k repeated parts and with k even parts, with an example. | (observed) |
 | [`err4f3.textxt:81`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-81) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 61, new exercise | new-exercise | New exercise 72 (Bulgarian solitaire: partitions with no predecessor); the old 72 becomes 73. | (observed) |
+| [`err4f4.textxt:34`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-34) | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | p. 67, line $-14$ or $-15$ | history | Prefixes 'We saw above that' to a statement about Bishop Wibold. | (observed) |
+| [`err4f4.textxt:35`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-35) | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | p. 67, line $-11$ | history | Adds a sentence that Thomas Harriot, in unpublished work a few years earlier, had considered up to six dice, citing Stedall in Historia Math. 34 (2007). | (observed) |
 
 ## Research
 
