@@ -1,0 +1,116 @@
+concept	scheme	code	match	check_a	check_b	note
+algorithm-7-2-2-2s	msc2020	68R07	broadMatch	pass	agree	
+algorithm-7-2-2-2s	msc2020	68T20	relatedMatch	pass	agree	
+algorithm-7-2-2-2s	acm-ccs-2012	10003752.10003790.10003794	broadMatch	pass	agree	
+algorithm-7-2-2-2s	wikidata	Q875276	relatedMatch	pass	agree	
+algorithm-7-2-2-2s	wikidata	Q4060686	relatedMatch	pass	agree (note)	belief propagation as relatedMatch rests on the author's own stated judgement, not a located statement; survey propagation is a message-passing method generalising belief propagation, so related, not broad, is the cautious reading.
+algorithm-7-2-2-2s	wikipedia	en:Boolean satisfiability problem	relatedMatch	pass	agree	
+algorithm-7-2-2-4b	msc2020	05C45	broadMatch	pass	agree	
+algorithm-7-2-2-4b	msc2020	05C20	relatedMatch	pass	agree	
+algorithm-7-2-2-4b	msc2020	05C85	relatedMatch	pass	agree	
+algorithm-7-2-2-4b	acm-ccs-2012	10002950.10003624.10003633.10003640	broadMatch	pass	agree	
+algorithm-7-2-2-4b	wikidata	Q9197353	relatedMatch	pass	agree	
+algorithm-7-2-2-4b	wikipedia	en:Hamiltonian cycle	relatedMatch	pass	agree	
+algorithm-7-2-2-4c	msc2020	05C45	broadMatch	pass	agree	
+algorithm-7-2-2-4c	msc2020	68R07	relatedMatch	pass	agree	
+algorithm-7-2-2-4c	acm-ccs-2012	10003752.10003790.10003794	relatedMatch	pass	agree	
+algorithm-7-2-2-4c	wikidata	Q127513779	broadMatch	pass	agree	
+algorithm-7-2-2-4c	wikipedia	en:Counterexample-guided abstraction refinement	broadMatch	pass	agree	
+algorithm-7-2-2-4e-plus	msc2020	05C45	broadMatch	pass	agree	
+algorithm-7-2-2-4e-plus	msc2020	05C30	relatedMatch	pass	agree	
+algorithm-7-2-2-4e-plus	acm-ccs-2012	10002950.10003624.10003633.10003641	relatedMatch	pass	agree	
+algorithm-7-2-2-4e-plus	wikidata	Q273037	relatedMatch	pass	agree	
+algorithm-7-2-2-4e-plus	wikipedia	en:Hamiltonian path	relatedMatch	pass	agree	
+algorithm-7-2-2-4f	msc2020	05C38	broadMatch	pass	agree	
+algorithm-7-2-2-4f	msc2020	05C45	relatedMatch	pass	agree (note)	locator: pf8a p.10 carries Algorithm F but not the word Hamiltonian; the link to Hamiltonian paths is the section title 'Hamiltonian paths and cycles: path flipping' on p.9 and the record's relation.
+algorithm-7-2-2-4f	acm-ccs-2012	10002950.10003624.10003633.10003640	broadMatch	pass	agree	
+algorithm-7-2-2-4f	wikidata	Q273037	relatedMatch	pass	agree	
+algorithm-7-2-2-4h	msc2020	05C45	broadMatch	pass	agree	
+algorithm-7-2-2-4h	msc2020	05C85	relatedMatch	pass	agree	
+algorithm-7-2-2-4h	msc2020	68R05	relatedMatch	pass	agree	
+algorithm-7-2-2-4h	acm-ccs-2012	10003752.10003809.10011254.10011255	relatedMatch	pass	agree (note)	relatedMatch where the record's relation 'implements backtracking' would support broadMatch; not contradictory.
+algorithm-7-2-2-4h	wikidata	Q9197353	relatedMatch	pass	agree	
+algorithm-7-2-2-4h	wikipedia	en:Hamiltonian cycle	relatedMatch	pass	agree	
+algorithm-7-2-2-4w	msc2020	05C45	broadMatch	pass	agree	
+algorithm-7-2-2-4w	msc2020	68T20	relatedMatch	pass	agree	
+algorithm-7-2-2-4w	msc2020	00A08	relatedMatch	pass	agree	
+algorithm-7-2-2-4w	acm-ccs-2012	10010147.10010178.10010205.10010207	relatedMatch	pass	agree	
+algorithm-7-2-2-4w	wikidata	Q12524	relatedMatch	pass	agree	
+algorithm-7-2-2-4w	wikipedia	en:Knight's tour	relatedMatch	pass	agree	
+algorithm-7-2-2-8p	msc2020	11A63	broadMatch	pass	agree	
+algorithm-7-2-2-8p	msc2020	68R05	relatedMatch	pass	agree	
+algorithm-7-2-2-8p	acm-ccs-2012	10003752.10003809.10011254.10011255	relatedMatch	pass	agree (note)	relatedMatch is weaker than the author's own basis supports: pf9b p.12 calls Algorithm P a backtrack algorithm (phrase located on p.12), so CCS 'Backtracking' contains it and broadMatch would fit; not contradictory.
+algorithm-7-2-2-8p	wikidata	Q85792806	relatedMatch	pass	agree	
+algorithm-7-2-2-8p	wikipedia	en:Perfect digital invariant	relatedMatch	pass	agree	
+algorithm-7-2-2-8p	oeis	A023052	relatedMatch	pass	agree (note)	pf9b p.11 (pdf page 15) prints 153, 370, 371 (order 3; 407 on the same page) and 8208 (order 4) and names them perfect digital invariants of order m, all present in the saved A023052 data; its margin index also names narcissistic numbers, so A005188 is a candidate further relatedMatch (a lead, not a verdict).
+bytewise-comparison	msc2020	68W10	relatedMatch	pass	agree	
+bytewise-comparison	acm-ccs-2012	10003752.10003809.10010170	relatedMatch	pass	agree	
+bytewise-comparison	wikidata	Q3460296	broadMatch	pass	agree	
+bytewise-comparison	wikipedia	en:SWAR	broadMatch	pass	agree	
+cycle-cover	msc2020	05C70	broadMatch	pass	agree	
+cycle-cover	msc2020	05C38	relatedMatch	pass	agree	
+cycle-cover	wikidata	Q17090992	exactMatch	pass	disagree	exactMatch overstated: the item (P31 Q3435924 'computational problem') and its enwiki article 'Vertex cycle cover' (rev 1336677582) define a cover by cycles that may share vertices, with the vertex-disjoint cover as a named special case; pf8a p.37 defines Knuth's cycle cover as cycles in which every vertex appears exactly once (and its asymmetry clauses exclude 2-cycles). The target properly contains the record's concept: broadMatch.
+cycle-cover	wikipedia	en:Vertex cycle cover	exactMatch	pass	disagree	as for Q17090992: the article's lead defines a vertex cycle cover without disjointness and names the disjoint case separately; the record's concept (pf8a p.37) is the disjoint case, so broadMatch, not exactMatch.
+dancing-cells	msc2020	68P05	broadMatch	pass	agree	
+dancing-cells	msc2020	05B40	relatedMatch	pass	agree	
+dancing-cells	acm-ccs-2012	10003752.10003809.10010031	broadMatch	pass	agree	
+dancing-cells	wikidata	Q2393251	relatedMatch	pass	agree	
+dancing-cells	wikidata	Q388260	relatedMatch	pass	agree	
+dancing-cells	wikipedia	en:Dancing links	relatedMatch	pass	agree	
+delta-tree	msc2020	94A60	broadMatch	pass	agree	
+delta-tree	msc2020	68P05	relatedMatch	pass	agree (note)	the record's type is data-structure, so 68P05 'Data structures' could be broadMatch rather than relatedMatch; not contradictory.
+delta-tree	acm-ccs-2012	10002978.10002979	broadMatch	pass	agree	
+delta-tree	wikidata	Q150758	relatedMatch	pass	agree	
+delta-tree	wikipedia	en:Enigma machine	relatedMatch	pass	agree	
+floating-point-rounding	msc2020	65G50	broadMatch	pass	agree	
+floating-point-rounding	msc2020	65Y04	relatedMatch	pass	agree	
+floating-point-rounding	acm-ccs-2012	10002950.10003714.10003715	broadMatch	pass	agree	
+floating-point-rounding	wikidata	Q2145211	broadMatch	pass	agree	
+floating-point-rounding	wikidata	Q117879	relatedMatch	pass	agree	
+floating-point-rounding	wikipedia	en:Round-off error	broadMatch	pass	agree	
+fullswap	msc2020	05A05	broadMatch	pass	agree	
+fullswap	msc2020	20B30	relatedMatch	pass	agree	
+fullswap	acm-ccs-2012	10002950.10003624.10003625.10003627	broadMatch	pass	agree	
+fullswap	wikidata	Q846862	broadMatch	pass	agree	
+fullswap	wikipedia	en:Involution (mathematics)	broadMatch	pass	agree	
+fullswap	oeis	A001147	relatedMatch	pass	agree	pf9b p.1 (pdf page 5) gives the count of fullswaps on 26 letters as 25·23·…·3·1 = 7,905,853,580,625; recomputed here as the product of the odd numbers to 25; saved A001147 (offset 0) has a(13) = 7905853580625.
+greatest-common-divisor	msc2020	11A05	broadMatch	pass	agree	
+greatest-common-divisor	acm-ccs-2012	10002950.10003714.10003715.10003721	relatedMatch	pass	agree	
+greatest-common-divisor	wikidata	Q131752	exactMatch	pass	agree	
+greatest-common-divisor	wikidata	Q230848	relatedMatch	pass	agree	
+greatest-common-divisor	wikipedia	en:Greatest common divisor	exactMatch	pass	agree	
+lagged-generator-stream-separation	msc2020	65C10	broadMatch	pass	agree	
+lagged-generator-stream-separation	msc2020	11K45	relatedMatch	pass	agree	
+lagged-generator-stream-separation	acm-ccs-2012	10002950.10003648.10003670.10003687	broadMatch	pass	agree	
+lagged-generator-stream-separation	wikidata	Q1886131	relatedMatch	pass	agree	
+lagged-generator-stream-separation	wikidata	Q2719731	relatedMatch	pass	agree	
+lagged-generator-stream-separation	wikipedia	en:Random seed	relatedMatch	pass	agree	
+online-mean-and-variance	msc2020	62-08	broadMatch	pass	agree	
+online-mean-and-variance	msc2020	65G50	relatedMatch	pass	agree	
+online-mean-and-variance	acm-ccs-2012	10002950.10003714.10003715	relatedMatch	pass	agree	
+online-mean-and-variance	wikidata	Q4724375	broadMatch	pass	agree	
+online-mean-and-variance	wikipedia	en:Algorithms for calculating variance	broadMatch	pass	agree	
+ran-array-generator	msc2020	65C10	broadMatch	pass	agree	
+ran-array-generator	msc2020	11K45	relatedMatch	pass	agree	
+ran-array-generator	acm-ccs-2012	10002950.10003648.10003670.10003687	broadMatch	pass	agree	
+ran-array-generator	wikidata	Q2719731	relatedMatch	pass	agree (note)	relatedMatch, while the algorithm record subtractive-lagged-fibonacci-generator takes broadMatch to the same item; a program record relating to the family is defensible.
+ran-array-generator	wikipedia	en:Lagged Fibonacci generator	relatedMatch	pass	agree	
+rookwise-connectivity	msc2020	05C40	broadMatch	pass	agree	
+rookwise-connectivity	msc2020	05B50	relatedMatch	pass	agree	
+rookwise-connectivity	acm-ccs-2012	10002950.10003624.10003633.10003640	relatedMatch	pass	agree	
+rookwise-connectivity	wikidata	Q7199712	broadMatch	pass	agree	
+rookwise-connectivity	wikipedia	en:Pixel connectivity	broadMatch	pass	agree	
+shift-and-save-or-bump-digraph	msc2020	05C20	broadMatch	pass	agree	
+shift-and-save-or-bump-digraph	msc2020	05C45	relatedMatch	pass	agree	
+shift-and-save-or-bump-digraph	wikidata	Q1953457	relatedMatch	pass	agree	
+shift-and-save-or-bump-digraph	wikipedia	en:De Bruijn sequence	relatedMatch	pass	agree	
+simpath	msc2020	05C38	broadMatch	pass	agree	
+simpath	msc2020	68P05	relatedMatch	pass	agree	
+simpath	acm-ccs-2012	10002950.10003624.10003633.10003641	relatedMatch	pass	agree	
+simpath	wikidata	Q8069463	relatedMatch	pass	agree	
+simpath	wikipedia	en:Zero-suppressed decision diagram	relatedMatch	pass	agree	
+subtractive-lagged-fibonacci-generator	msc2020	65C10	broadMatch	pass	agree	
+subtractive-lagged-fibonacci-generator	msc2020	11K45	relatedMatch	pass	agree	
+subtractive-lagged-fibonacci-generator	acm-ccs-2012	10002950.10003648.10003670.10003687	broadMatch	pass	agree	
+subtractive-lagged-fibonacci-generator	wikidata	Q2719731	broadMatch	pass	agree	
+subtractive-lagged-fibonacci-generator	wikipedia	en:Lagged Fibonacci generator	broadMatch	pass	agree	

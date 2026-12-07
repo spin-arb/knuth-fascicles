@@ -1,0 +1,152 @@
+errata_line	printed_page	section	kind	n	draft	draft_first	draft_last	merged_offset	my_offset	verdict	note	head_location
+err4b.textxt:257	21	mpr	exercise	102	pf5a	21	21	0	0	first-page		append a new sentence to exercise 102
+err4b.textxt:261	21	mpr	exercise	103	pf5a	21	21	0	0	first-page		line 17 of exercise 103
+err4b.textxt:265	25	mpr	exercise	124	pf5a	25	25	0	0	first-page		line 9 of exercise 124
+err4b.textxt:270	27	mpr	exercise	135	pf5a			0		not-located-in-draft		lines 3 and 4 of exercise 135
+err4b.textxt:326	55	7.2.2	exercise	15	pf5b	27	27	28	28	first-page		new rating for exercise 15
+err4b.textxt:330	58	7.2.2	exercise	41	pf5b	30	30	28	28	first-page		exercises 41 and 42
+err4b.textxt:337	59	7.2.2	exercise	58	pf5b	31	31	28	28	first-page		new rating for exercise 58
+err4b.textxt:404	126	7.2.2.1	exercise	20	pf5c	62	62	64	64	first-page		in exercise 20
+err4b.textxt:410	127	7.2.2.1	exercise	33	pf5c	63	63	64	64	first-page		line 1 of exercise 33
+err4b.textxt:414	135	7.2.2.1	exercise	103	pf5c	71	71	64	64	first-page		lines 8 and 9 of exercise 103
+err4b.textxt:418	135	7.2.2.1	exercise	104	pf5c	71	72	64	64	first-page		in exercise 104
+err4b.textxt:424	136	7.2.2.1	exercise	111	pf5c	72	72	64	64	first-page		append a sentence to exercise 111
+err4b.textxt:429	138	7.2.2.1	exercise	121	pf5c	74	74	64	64	first-page		line 8 of exercise 121
+err4b.textxt:437	145	7.2.2.1	exercise	162	pf5c	81	81	64	64	first-page		line 3 of exercise 162
+err4b.textxt:441	145	7.2.2.1	exercise	165	pf5c	81	81	64	64	first-page		line 4 of exercise 165
+err4b.textxt:445	145	7.2.2.1	exercise	171	pf5c	81	81	64	64	first-page		new rating for exercise 171
+err4b.textxt:449	145	7.2.2.1	exercise	172	pf5c	81	82	64	64	first-page		and 146 in exercise 172
+err4b.textxt:453	146	7.2.2.1	exercise	175	pf5c	82	82	64	64	first-page		new rating for exercise 175
+err4b.textxt:457	146	7.2.2.1	exercise	175	pf5c	82	82	64	64	first-page		lines 2 and 4 of exercise 175
+err4b.textxt:461	147	7.2.2.1	exercise	180	pf5c	83	83	64	64	first-page		replacement for lines 3 and 4 of exercise 180
+err4b.textxt:469	159	7.2.2.1	exercise	300	pf5c	95	96	64	64	first-page		new rating for exercise 300
+err4b.textxt:473	160	7.2.2.1	exercise	303	pf5c	96	96	64	64	first-page		lines 2 and 3 of exercise {303(a)}
+err4b.textxt:477	160	7.2.2.1	exercise	305	pf5c	96	97	64	64	first-page		new rating for exercise 305
+err4b.textxt:481	161	7.2.2.1	exercise	306	pf5c	97	97	64	64	first-page		new rating for exercise 306
+err4b.textxt:485	161	7.2.2.1	exercise	306	pf5c	97	97	64	64	first-page		in exercise 306
+err4b.textxt:489	166	7.2.2.1	exercise	334	pf5c	102	102	64	64	first-page		line $-2$ of exercise 334
+err4b.textxt:493	172	7.2.2.1	exercise	372	pf5c	107	108	64	65	continuation		new first paragraph for exercise 372{(b)}
+err4b.textxt:510	172	7.2.2.1	exercise	372	pf5c	107	108	64	65	continuation		last line of exercise 372
+err4b.textxt:514	175	7.2.2.1	exercise	398	pf5c	111	112	64	64	first-page		in exercise 398
+err4b.textxt:521	176	7.2.2.1	exercise	399	pf5c	112	112	64	64	first-page		in exercise 399
+err4b.textxt:526	177	7.2.2.1	exercise	408	pf5c	113	113	64	64	first-page		in exercise 408
+err4b.textxt:530	178	7.2.2.1	exercise	417	pf5c	114	114	64	64	first-page		in exercise 417
+err4b.textxt:630	317	7.2.2.2	exercise	5	pf6a	133	133	184	184	first-page		replacement for exercise 5
+err4b.textxt:635	320	7.2.2.2	exercise	44	pf6a	136	136	184	184	first-page		the title of exercise 44
+err4b.textxt:639	322	7.2.2.2	exercise	68	pf6a	138	138	184	184	first-page		rewording of exercise 68
+err4b.textxt:645	339	7.2.2.2	exercise	264	pf6a	155	155	184	184	first-page		new rating for exercise 264
+err4b.textxt:649	344	7.2.2.2	exercise	318	pf6a	160	160	184	184	first-page		new rating for exercise 318
+err4b.textxt:653	350	7.2.2.2	exercise	363	pf6a	165	166	184	185	continuation		line 3 of exercise {363(g)}
+err4b.textxt:657	357	7.2.2.2	exercise	415	pf6a	173	173	184	184	first-page		new rating for exercise 415
+err4b.textxt:661	364	7.2.2.2	exercise	486	pf6a	180	180	184	184	first-page		line 8 of exercise 486
+err4b.textxt:672	370	mpr	answer	1	pf5a	27	27	343	343	first-page		last line of MPR answer 1
+err4b.textxt:678	372	mpr	answer	18	pf5a	29	29	343	343	first-page		last line of answer 18
+err4b.textxt:683	378	mpr	answer	51	pf5a	34	34	343	344	DISAGREES		line 3 of answer 51
+err4b.textxt:690	385	mpr	answer	100	pf5a	41	42	343	344	continuation		line 2 of answer 100
+err4b.textxt:694	385	mpr	answer	104	pf5a	42	42	343	343	first-page		in answer 104
+err4b.textxt:699	394	mpr	answer	133	pf5a			343		not-located-in-draft		last line of answer 133
+err4b.textxt:703	394	mpr	answer	135	pf5a			343		not-located-in-draft		in answer 135
+err4b.textxt:710	395	mpr	answer	135	pf5a			343		not-located-in-draft		line $-2$ of answer 135
+err4b.textxt:714	396	mpr	answer	140	pf5a			343		not-located-in-draft		line 2 of answer 140{(e)}
+err4b.textxt:722	397	mpr	answer	144	pf5a			343		not-located-in-draft		line 2 of answer 144{(d)}
+err4b.textxt:726	398	7.2.2	answer	10	pf5b	36	36	362	362	first-page		last line of answer 10
+err4b.textxt:730	399	7.2.2	answer	15	pf5b	37	37	362	362	first-page		third line of answer 15
+err4b.textxt:735	399	7.2.2	answer	15	pf5b	37	37	362	362	first-page		last line of answer 15
+err4b.textxt:740	406	7.2.2	answer	48	pf5b	44	44	362	362	first-page		append new line to answer 48
+err4b.textxt:744	407	7.2.2	answer	58	pf5b	45	46	362	362	first-page		in answer 58
+err4b.textxt:761	411	7.2.2	answer	69	pf5b	49	49	362	362	first-page		replacement for answer 69
+err4b.textxt:777	419	7.2.2.1	answer	20	pf5c	123	123	296	296	first-page		last line of answer 20
+err4b.textxt:782	420	7.2.2.1	answer	23	pf5c	124	124	296	296	first-page		line 14 of answer 23
+err4b.textxt:787	421	7.2.2.1	answer	30	pf5c	125	125	296	296	first-page		in answer 30
+err4b.textxt:794	422	7.2.2.1	answer	33	pf5c	126	126	296	296	first-page		replacement for answer 33
+err4b.textxt:803	422	7.2.2.1	answer	34	pf5c	126	126	296	296	first-page		line 4 of answer 34
+err4b.textxt:807	431	7.2.2.1	answer	73	pf5c	135	136	296	296	first-page		and 432, replacement for answer 73
+err4b.textxt:816	432	7.2.2.1	answer	75	pf5c	136	136	296	296	first-page		append to answer 75
+err4b.textxt:822	438	7.2.2.1	answer	98	pf5c	142	142	296	296	first-page		in answer 98
+err4b.textxt:843	443	7.2.2.1	answer	111	pf5c	146	147	296	297	continuation		last line of answer 111
+err4b.textxt:847	443	7.2.2.1	answer	112	pf5c	147	147	296	296	first-page		first line of answer {112(c)}
+err4b.textxt:851	443	7.2.2.1	answer	112	pf5c	147	147	296	296	first-page		in the rightmost Torto of answer {112(c)}
+err4b.textxt:864	444	7.2.2.1	answer	114	pf5c	148	148	296	296	first-page		replacement for answer 114
+err4b.textxt:888	444	7.2.2.1	answer	115	pf5c	148	148	296	296	first-page		line 1 of answer 115
+err4b.textxt:892	446	7.2.2.1	answer	121	pf5c	150	150	296	296	first-page		new solution for answer {121(c)}
+err4b.textxt:904	446	7.2.2.1	answer	123	pf5c	150	150	296	296	first-page		line 4 of answer 123
+err4b.textxt:908	450	7.2.2.1	answer	133	pf5c	154	154	296	296	first-page		lines 4 and 5 of answer 133
+err4b.textxt:914	451	7.2.2.1	answer	136	pf5c	155	156	296	296	first-page		simplifying the matrices in answer 136
+err4b.textxt:927	456	7.2.2.1	answer	146	pf5c	159	160	296	297	continuation		line $-3$ of answer 146
+err4b.textxt:940	459	7.2.2.1	answer	151	pf5c	163	163	296	296	first-page		line 13 of answer 151
+err4b.textxt:949	462	7.2.2.1	answer	162	pf5c	166	166	296	296	first-page		line 3 of answer 162
+err4b.textxt:954	462	7.2.2.1	answer	162	pf5c	166	166	296	296	first-page		in answer 162
+err4b.textxt:963	463	7.2.2.1	answer	166	pf5c	167	167	296	296	first-page		last line of answer 166
+err4b.textxt:968	463	7.2.2.1	answer	171	pf5c	167	168	296	296	first-page		replacement for answer 171
+err4b.textxt:1013	464	7.2.2.1	answer	172	pf5c	168	170	296	296	first-page		lines 5 and 6 of answer 172
+err4b.textxt:1021	464	7.2.2.1	answer	172	pf5c	168	170	296	296	first-page		line 4 of answer 172{(a)}
+err4b.textxt:1025	464	7.2.2.1	answer	172	pf5c	168	170	296	296	first-page		in answer 172{(a)}
+err4b.textxt:1068	465	7.2.2.1	answer	172	pf5c	168	170	296	297	continuation		lines 7 and 8 of answer 172{(b)}
+err4b.textxt:1078	465	7.2.2.1	answer	172	pf5c	168	170	296	297	continuation		and 466, replacement for final paragraphs of answer 172
+err4b.textxt:1116	467	7.2.2.1	answer	175	pf5c	171	171	296	296	first-page		in answer 175
+err4b.textxt:1123	468	7.2.2.1	answer	185	pf5c	172	172	296	296	first-page		append to answer 185
+err4b.textxt:1136	485	7.2.2.1	answer	268	pf5c	189	189	296	296	first-page		line 5 of answer 268
+err4b.textxt:1140	486	7.2.2.1	answer	270	pf5c	190	190	296	296	first-page		line 2 of answer 270
+err4b.textxt:1144	490	7.2.2.1	answer	285	pf5c	194	194	296	296	first-page		line $-3$ of answer 285
+err4b.textxt:1154	494	7.2.2.1	answer	298	pf5c	198	198	296	296	first-page		line 6 of answer 298
+err4b.textxt:1158	494	7.2.2.1	answer	300	pf5c	198	199	296	296	first-page		line 3 of answer 300
+err4b.textxt:1162	497	7.2.2.1	answer	303	pf5c	200	201	296	297	continuation		lines 2 and 3 of answer 303{(d)}
+err4b.textxt:1168	497	7.2.2.1	answer	305	pf5c	201	202	296	296	first-page		replacement for answer 305{(a)}
+err4b.textxt:1193	498	7.2.2.1	answer	306	pf5c	202	203	296	296	first-page		and 499 in answer 306
+err4b.textxt:1197	498	7.2.2.1	answer	306	pf5c	202	203	296	296	first-page		and 499 in answer 306
+err4b.textxt:1208	499	7.2.2.1	answer	308	pf5c	203	203	296	296	first-page		last line of answer 308
+err4b.textxt:1216	502	7.2.2.1	answer	315	pf5c	206	206	296	296	first-page		line 1 of answer 315
+err4b.textxt:1221	503	7.2.2.1	answer	319	pf5c	207	207	296	296	first-page		in answer 319
+err4b.textxt:1236	506	7.2.2.1	answer	325	pf5c	210	210	296	296	first-page		replacement for four paragraphs in answer 325
+err4b.textxt:1291	509	7.2.2.1	answer	335	pf5c	213	213	296	296	first-page		in answer {335(b)}
+err4b.textxt:1299	509	7.2.2.1	answer	336	pf5c	213	214	296	296	first-page		and 510, replacement for answer 336
+err4b.textxt:1327	511	7.2.2.1	answer	340	pf5c	214	215	296	297	continuation		line 6 of answer 340{(b)}
+err4b.textxt:1331	512	7.2.2.1	answer	342	pf5c	216	216	296	296	first-page		in answer 342
+err4b.textxt:1336	512	7.2.2.1	answer	343	pf5c	216	217	296	296	first-page		line 8 of answer 343
+err4b.textxt:1341	513	7.2.2.1	answer	345	pf5c	217	217	296	296	first-page		in answer 345's solution
+err4b.textxt:1345	514	7.2.2.1	answer	347	pf5c	218	218	296	296	first-page		beginning of answer 347
+err4b.textxt:1352	522	7.2.2.1	answer	372	pf5c	226	227	296	296	first-page		and 523 in answer 372{(b)}
+err4b.textxt:1356	529	7.2.2.1	answer	390	pf5c	233	233	296	296	first-page		line 3 of answer 390
+err4b.textxt:1361	529	7.2.2.1	answer	390	pf5c	233	233	296	296	first-page		replacement for third paragraph of answer 390
+err4b.textxt:1376	532	7.2.2.1	answer	398	pf5c	236	236	296	296	first-page		in answer 398{(b)}
+err4b.textxt:1380	532	7.2.2.1	answer	399	pf5c	236	237	296	296	first-page		replacement for the first paragraph of answer 399
+err4b.textxt:1402	533	7.2.2.1	answer	400	pf5c	237	237	296	296	first-page		at the beginning of answer 400
+err4b.textxt:1407	533	7.2.2.1	answer	401	pf5c	237	237	296	296	first-page		in answer 401
+err4b.textxt:1414	533	7.2.2.1	answer	402	pf5c	237	237	296	296	first-page		replacement for answer 402
+err4b.textxt:1436	533	7.2.2.1	answer	403	pf5c	237	238	296	296	first-page		replacement for answer 403
+err4b.textxt:1453	534	7.2.2.1	answer	404	pf5c	238	238	296	296	first-page		in answer 404
+err4b.textxt:1463	534	7.2.2.1	answer	404	pf5c	238	238	296	296	first-page		in answer 404
+err4b.textxt:1470	535	7.2.2.1	answer	408	pf5c	239	239	296	296	first-page		replacement for answer 408
+err4b.textxt:1498	535	7.2.2.1	answer	411	pf5c	239	239	296	296	first-page		in answer 411
+err4b.textxt:1510	536	7.2.2.1	answer	413	pf5c	240	240	296	296	first-page		line $-5$ of answer 413
+err4b.textxt:1517	539	7.2.2.1	answer	422	pf5c	243	243	296	296	first-page		in answer 422
+err4b.textxt:1528	540	7.2.2.1	answer	425	pf5c	244	244	296	296	first-page		last lines of answer 425
+err4b.textxt:1542	548	7.2.2.1	answer	449	pf5c	252	252	296	296	first-page		replacement for copy after the display in answer 449
+err4b.textxt:1568	549	7.2.2.2	answer	10	pf6a	185	186	364	364	first-page		line 7 of answer 10
+err4b.textxt:1573	551	7.2.2.2	answer	17	pf6a	187	187	364	364	first-page		replacement for the opening lines of answer 17
+err4b.textxt:1593	552	7.2.2.2	answer	19	pf6a	188	188	364	364	first-page		line 3 of answer 19
+err4b.textxt:1597	552	7.2.2.2	answer	19	pf6a	188	188	364	364	first-page		line 8 of answer 19
+err4b.textxt:1602	554	7.2.2.2	answer	31	pf6a	190	190	364	364	first-page		line $-2$ of answer 31
+err4b.textxt:1606	555	7.2.2.2	answer	35	pf6a	191	191	364	364	first-page		line 1 of answer 35
+err4b.textxt:1610	557	7.2.2.2	answer	49	pf6a	193	193	364	364	first-page		in answer 49
+err4b.textxt:1616	561	7.2.2.2	answer	68	pf6a	197	197	364	364	first-page		replacement for answer 68
+err4b.textxt:1630	565	7.2.2.2	answer	84	pf6a	201	201	364	364	first-page		at end of answer 84
+err4b.textxt:1638	588	7.2.2.2	answer	205	pf6a	223	224	364	365	continuation		in final paragraph of answer 205
+err4b.textxt:1644	598	7.2.2.2	answer	263	pf6a	234	234	364	364	first-page		replacement for second paragraph of answer 263
+err4b.textxt:1658	602	7.2.2.2	answer	283	pf6a	238	238	364	364	first-page		append new sentence to answer 283
+err4b.textxt:1662	610	7.2.2.2	answer	313	pf6a	246	246	364	364	first-page		line 1 of answer 313
+err4b.textxt:1666	610	7.2.2.2	answer	313	pf6a	246	246	364	364	first-page		replacement for the last line of answer 313
+err4b.textxt:1671	611	7.2.2.2	answer	318	pf6a	247	247	364	364	first-page		line 6 of answer 318
+err4b.textxt:1681	624	7.2.2.2	answer	379	pf6a	260	260	364	364	first-page		last line of answer 379
+err4b.textxt:1686	626	7.2.2.2	answer	388	pf6a	262	262	364	364	first-page		last line of answer 388
+err4b.textxt:1691	627	7.2.2.2	answer	392	pf6a	263	264	364	364	first-page		line 5 of answer 392
+err4b.textxt:1696	632	7.2.2.2	answer	410	pf6a	268	268	364	364	first-page		in answer 410
+err4b.textxt:1708	633	7.2.2.2	answer	415	pf6a	269	269	364	364	first-page		replacement for first two lines of answer 415
+err4b.textxt:1719	635	7.2.2.2	answer	436	pf6a	271	272	364	364	first-page		replacement for the first paragraph of answer 436
+err4b.textxt:1740	635	7.2.2.2	answer	436	pf6a	271	272	364	364	first-page		line $-7$ of answer 436
+err4b.textxt:1744	639	7.2.2.2	answer	456	pf6a	275	275	364	364	first-page		in answer 456
+err4b.textxt:1748	644	7.2.2.2	answer	480	pf6a	280	280	364	364	first-page		line 2 of answer 480{(c)}
+err4b.textxt:1752	645	7.2.2.2	answer	483	pf6a	281	281	364	364	first-page		line 8 of answer 483
+err4b.textxt:1757	647	7.2.2.2	answer	488	pf6a	282	283	364	365	continuation		line $-3$ of answer 488
+err4b.textxt:1762	648	7.2.2.2	answer	495	pf6a	284	284	364	364	first-page		replacement for last two lines of answer 495
+err4b.textxt:1769	653	7.2.2.2	answer	521	pf6a	289	289	364	364	first-page		line 2 of answer 521
