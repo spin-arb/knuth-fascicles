@@ -1,0 +1,42 @@
+id = "v4f3:7.2.1.5"
+work = "v4f3"
+section = "7.2.1.5"
+title = "Generating all set partitions"
+parent = "v4f3"
+pages = "61-86"  # text and exercises; draft pf3b folios 25-50 +36 (observed offset; research/inventory/v4f3-printed-units/data/page-zones.tsv)
+exercise_pages = "77-86"  # provisional
+answer_pages = "124-143"  # provisional; draft answer folios by zone: 65-84 +59 (observed)
+editions = ["v4f3 printed fascicle 2005 (err4f3 page keys; errata to 2010)"]
+incorporated_into = "v4a:7.2.1.5"  # provisional; Fascicles 0-4 became Volume 4A (2011); err4f3 rows mark changes 'v4a 1st printing'
+draft_predecessor = "pf3b:7.2.1.5"  # alignment: research/inventory/v4f3-printed-units/data/item-alignment.tsv
+subsections = [
+  { title = "Gray codes for set partitions", page = "63", level = 1, standing = "provisional", evidence = "draft pf3b p.27; zone offset +36 (observed zone 7.2.1.5:text)" },
+  { title = "The number of set partitions", page = "64", level = 1, standing = "provisional", evidence = "draft pf3b p.28; zone offset +36 (observed zone 7.2.1.5:text)" },
+  { title = "*Asymptotic estimates (starred)", page = "65", level = 1, standing = "provisional", evidence = "draft pf3b p.29; zone offset +36 (observed zone 7.2.1.5:text)" },
+  { title = "*Random set partitions (starred)", page = "72", level = 1, standing = "provisional", evidence = "draft pf3b p.36; zone offset +36 (observed zone 7.2.1.5:text)" },
+  { title = "*Partitions of a multiset (starred)", page = "74", level = 1, standing = "provisional", evidence = "draft pf3b p.38; zone offset +36 (observed zone 7.2.1.5:text)" },
+  { title = "Exercises", page = "77", level = 1, standing = "provisional", evidence = "draft pf3b p.41; zone offset +36 (observed zone 7.2.1.5:text)" },
+]
+algorithms = [
+  { id = "v4f3:7.2.1.5:alg-H", label = "Algorithm H (Restricted growth strings in lexicographic order)", page = "62", steps = "H1, H2, H3, H4, H5, H6", standing = "provisional", evidence = "draft pf3b:7.2.1.5:alg-H p.26; zone offset +36 (observed zone 7.2.1.5:text)" },
+  { id = "v4f3:7.2.1.5:alg-M", label = "Algorithm M (Multipartitions in decreasing lexicographic order)", page = "75", steps = "M1, M2, M3, M4, M5, M6", standing = "observed", evidence = "draft pf3b:7.2.1.5:alg-M p.39; errata err4f3.textxt:97" },
+]
+theorems = [
+]
+programs = []
+figures = [
+  { id = "v4f3:7.2.1.5:fig-53", label = "Fig. 33 in the first printing (provisional); Fig. 53 after err4f3.textxt:21", page = "66", standing = "provisional", evidence = "draft pf3b:7.2.1.5:fig-33 p.30; zone offset +36 (observed zone 7.2.1.5:text)" },
+  { id = "v4f3:7.2.1.5:fig-54", label = "Fig. 34 in the first printing (provisional); Fig. 54 after err4f3.textxt:21", page = "70", standing = "provisional", evidence = "draft pf3b:7.2.1.5:fig-34 p.34; zone offset +36 (observed zone 7.2.1.5:text)" },
+  { id = "v4f3:7.2.1.5:fig-55", label = "Fig. 35 in the first printing (provisional); Fig. 55 after err4f3.textxt:21", page = "73", standing = "provisional", evidence = "draft pf3b:7.2.1.5:fig-35 p.37; zone offset +36 (observed zone 7.2.1.5:text)" },
+  { id = "v4f3:7.2.1.5:fig-56", label = "Fig. 36 in the first printing (provisional); Fig. 56 after err4f3.textxt:21", page = "81", standing = "observed", evidence = "draft pf3b:7.2.1.5 folios 44-45 (not in the draft record) p.45; errata err4f3.textxt:99, err4f3.textxt:100, err4f3.textxt:101" },
+]
+tables = [
+  { id = "v4f3:7.2.1.5:table-1", page = "77", standing = "provisional", evidence = "draft pf3b:7.2.1.5:table-1 p.41; zone offset +36 (observed zone 7.2.1.5:text)" },
+]
+exercises = { count = "unknown", ranges = ["1-82"], sidecar = "inventory/units/v4f3/7.2.1.5.exercises.tsv", note = "draft has 82; err4f3 names exercises up to 82 and answers up to 82 at the page the draft numbering predicts (except the divergences in the notes), so the printed numbering agrees with the draft over that range; the printed total is not read" }  # ranges: draft numbering, provisional
+defines = []  # concepts are recorded against the draft unit pf3b:7.2.1.5; not restated here
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f3.textxt", "sources/registry.tsv:fasc3b.ps.gz", "research/inventory/v4f3-printed-units/data/page-zones.tsv", "research/inventory/v4f3-printed-units/data/errata-anchors.tsv", "research/inventory/v4f3-printed-units/data/item-alignment.tsv"]
+notes = """Printed v4f3 Generating all set partitions: located through the pf3b draft (pf3b zeroth printing (revision 15), 31 Mar 2005) with page offsets measured by err4f3 anchors (text +36; answers 65-84 +59 (observed); 17 exact anchors, 0 divergence(s)). 37 err4f3 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read. The illustration in exercise 28 (draft folios 44-45, captioned 'Fig. 35' a second time in the draft and missing from the pf3b record) is the figure err4f3.textxt:99-101 and :178 renumber to 56 (36 in first-printing numbering); it is located at pp.80-81 here as v4f3:7.2.1.5:fig-56."""

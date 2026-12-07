@@ -1,0 +1,13 @@
+id = "v4f3"
+work = "v4f3"
+title = "The Art of Computer Programming, Volume 4, Fascicle 3: Generating All Combinations and Partitions"
+edition_recorded = "printed fascicle (2005) located through err4f3.textxt page keys and the pf3a/pf3b drafts with measured page offsets; the printed text itself is not freely available and was not read"
+sections = ["v4f3:preface", "v4f3:7", "v4f3:7.2.1.3", "v4f3:7.2.1.4", "v4f3:7.2.1.5", "v4f3:index"]
+body_pages = "0-86 (page 0 chapter note; 7.2.1.3 1-35, 7.2.1.4 36-61, 7.2.1.5 61-86; provisional zones)"
+answers_pages = "87-143 (7.2.1.3 87-109, 7.2.1.4 110-124, 7.2.1.5 124-143; provisional zones)"
+index_pages = "144- (from the err4f3 head; end unknown)"
+errata_sources = ["sources/registry.tsv:err4f3.textxt"]
+incorporated_into = "v4a"  # provisional; Fascicles 0-4 became Volume 4A (2011)
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f3.textxt", "research/inventory/v4f3-printed-units/data/page-zones.tsv", "research/inventory/v4f3-printed-units/data/errata-anchors.tsv"]
+notes = """Draft zones (pf3a +0 / +51, with a +52 stretch for answers on folios 49-50; pf3b +36 / +59 for both 7.2.1.4 and 7.2.1.5), shifted by their offsets, tile the printed body and answers. Of 126 err4f3 rows naming an item, 113 fall exactly on the predicted page, 8 within the named item's span, 3 diverge (item number in the head differs from the draft: exercise 34 / 104, answer 9 / 12, exercise 19 on p.54 unexplained) and 2 name later-printing additions (exercise and answer 111). Offsets were first measured by fascicle-inventory--prefascicles-3a-3b; see research/inventory/v4f3-printed-units/README.md."""

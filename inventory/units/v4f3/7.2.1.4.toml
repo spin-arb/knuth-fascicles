@@ -1,0 +1,51 @@
+id = "v4f3:7.2.1.4"
+work = "v4f3"
+section = "7.2.1.4"
+title = "Generating all partitions"
+parent = "v4f3"
+pages = "36-61"  # text and exercises; draft pf3b folios 0-25 +36 (observed offset; research/inventory/v4f3-printed-units/data/page-zones.tsv)
+exercise_pages = "53-61"  # provisional
+answer_pages = "110-124"  # provisional; draft answer folios by zone: 51-65 +59 (observed)
+editions = ["v4f3 printed fascicle 2005 (err4f3 page keys; errata to 2010)"]
+incorporated_into = "v4a:7.2.1.4"  # provisional; Fascicles 0-4 became Volume 4A (2011); err4f3 rows mark changes 'v4a 1st printing'
+draft_predecessor = "pf3b:7.2.1.4"  # alignment: research/inventory/v4f3-printed-units/data/item-alignment.tsv
+subsections = [
+  { title = "Generating all partitions of an integer", page = "37", level = 1, standing = "provisional", evidence = "draft pf3b p.1; zone offset +36 (observed zone 7.2.1.4:text)" },
+  { title = "Other representations of partitions", page = "39", level = 1, standing = "provisional", evidence = "draft pf3b p.3; zone offset +36 (observed zone 7.2.1.4:text)" },
+  { title = "The number of partitions", page = "41", level = 1, standing = "provisional", evidence = "draft pf3b p.5; zone offset +36 (observed zone 7.2.1.4:text)" },
+  { title = "The number of parts", page = "45", level = 1, standing = "provisional", evidence = "draft pf3b p.9; zone offset +36 (observed zone 7.2.1.4:text)" },
+  { title = "Analysis of the algorithms", page = "49", level = 1, standing = "provisional", evidence = "draft pf3b p.13; zone offset +36 (observed zone 7.2.1.4:text)" },
+  { title = "*A Gray code for partitions (starred)", page = "51", level = 1, standing = "provisional", evidence = "draft pf3b p.15; zone offset +36 (observed zone 7.2.1.4:text)" },
+  { title = "Exercises", page = "53", level = 1, standing = "provisional", evidence = "draft pf3b p.17; zone offset +36 (observed zone 7.2.1.4:text)" },
+]
+algorithms = [
+  { id = "v4f3:7.2.1.4:alg-P", label = "Algorithm P (Partitions in reverse lexicographic order)", page = "38", steps = "P1, P2, P3, P4, P5, P6", standing = "observed", evidence = "draft pf3b:7.2.1.4:alg-P p.2; errata err4f3.textxt:34, err4f3.textxt:35" },
+  { id = "v4f3:7.2.1.4:alg-H", label = "Algorithm H (Partitions into m parts)", page = "38", steps = "H1, H2, H3, H4, H5, H6", standing = "observed", evidence = "draft pf3b:7.2.1.4:alg-H p.2; errata err4f3.textxt:36, err4f3.textxt:37" },
+]
+theorems = [
+  { id = "v4f3:7.2.1.4:thm-D", label = "Theorem D", page = "44", standing = "provisional", evidence = "draft pf3b:7.2.1.4:thm-D p.8; zone offset +36 (observed zone 7.2.1.4:text)" },
+  { id = "v4f3:7.2.1.4:thm-E", label = "Theorem E", page = "46", standing = "provisional", evidence = "draft pf3b:7.2.1.4:thm-E p.10; zone offset +36 (observed zone 7.2.1.4:text)" },
+  { id = "v4f3:7.2.1.4:thm-C", label = "Theorem C", page = "49", standing = "provisional", evidence = "draft pf3b:7.2.1.4:thm-C p.13; zone offset +36 (observed zone 7.2.1.4:text)" },
+  { id = "v4f3:7.2.1.4:thm-H", label = "Theorem H", page = "50", standing = "provisional", evidence = "draft pf3b:7.2.1.4:thm-H p.14; zone offset +36 (observed zone 7.2.1.4:text)" },
+  { id = "v4f3:7.2.1.4:thm-S", label = "Theorem S", page = "53", standing = "provisional", evidence = "draft pf3b:7.2.1.4:thm-S p.17; zone offset +36 (observed zone 7.2.1.4:text)" },
+]
+programs = []
+figures = [
+  { id = "v4f3:7.2.1.4:fig-48", label = "Fig. 28 in the first printing (provisional); Fig. 48 after err4f3.textxt:21", page = "40", standing = "provisional", evidence = "draft pf3b:7.2.1.4:fig-28 p.4; zone offset +36 (observed zone 7.2.1.4:text)" },
+  { id = "v4f3:7.2.1.4:fig-49", label = "Fig. 29 in the first printing (provisional); Fig. 49 after err4f3.textxt:21", page = "47", standing = "provisional", evidence = "draft pf3b:7.2.1.4:fig-29 p.11; zone offset +36 (observed zone 7.2.1.4:text)" },
+  { id = "v4f3:7.2.1.4:fig-50", label = "Fig. 30 in the first printing (provisional); Fig. 50 after err4f3.textxt:21", page = "48", standing = "provisional", evidence = "draft pf3b:7.2.1.4:fig-30 p.12; zone offset +36 (observed zone 7.2.1.4:text)" },
+  { id = "v4f3:7.2.1.4:fig-51", label = "Fig. 31 in the first printing (provisional); Fig. 51 after err4f3.textxt:21", page = "48", standing = "provisional", evidence = "draft pf3b:7.2.1.4:fig-31 p.12; zone offset +36 (observed zone 7.2.1.4:text)" },
+  { id = "v4f3:7.2.1.4:fig-52", label = "Fig. 32 in the first printing (provisional); Fig. 52 after err4f3.textxt:21", page = "59", standing = "provisional", evidence = "draft pf3b:7.2.1.4:fig-32 p.23; zone offset +36 (observed zone 7.2.1.4:text)" },
+]
+tables = [
+  { id = "v4f3:7.2.1.4:table-1", page = "36", standing = "provisional", evidence = "draft pf3b:7.2.1.4:table-1 p.0; zone offset +36 (observed zone 7.2.1.4:text)" },
+  { id = "v4f3:7.2.1.4:table-2", page = "46", standing = "observed", evidence = "draft pf3b:7.2.1.4:table-2 p.10; errata err4f3.textxt:52" },
+  { id = "v4f3:7.2.1.4:table-3", page = "51", standing = "observed", evidence = "draft pf3b:7.2.1.4:table-3 p.15; errata err4f3.textxt:59" },
+]
+exercises = { count = "unknown", ranges = ["1-72"], sidecar = "inventory/units/v4f3/7.2.1.4.exercises.tsv", note = "draft has 72; err4f3 names exercises up to 72 and answers up to 73 at the page the draft numbering predicts (except the divergences in the notes), so the printed numbering agrees with the draft over that range; the printed total is not read" }  # ranges: draft numbering, provisional
+defines = []  # concepts are recorded against the draft unit pf3b:7.2.1.4; not restated here
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f3.textxt", "sources/registry.tsv:fasc3b.ps.gz", "research/inventory/v4f3-printed-units/data/page-zones.tsv", "research/inventory/v4f3-printed-units/data/errata-anchors.tsv", "research/inventory/v4f3-printed-units/data/item-alignment.tsv"]
+notes = """Printed v4f3 Generating all partitions: located through the pf3b draft (pf3b zeroth printing (revision 15), 31 Mar 2005) with page offsets measured by err4f3 anchors (text +36; answers 51-65 +59 (observed); 67 exact anchors, 1 divergence(s)). 91 err4f3 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read. Divergence kept: err4f3.textxt:67 keys 'new rating for exercise 19' to p.54, while the draft has exercise 19 on folio 19 (p.55 by +36) and :66 and :68 put exercises 18 and 21 on p.55; not explained. Answer 72 (Bulgarian solitaire, :173) is a later-printing insertion that renumbers the old 72 to 73 (:174 'formerly 72', matched against draft answer 72 on p.124); the first printing follows the draft's 72."""

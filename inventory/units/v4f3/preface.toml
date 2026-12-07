@@ -1,0 +1,21 @@
+id = "v4f3:preface"
+work = "v4f3"
+section = "preface"
+title = "Preface and front matter"
+parent = "v4f3"
+pages = "ii-iv (only pages established)"
+editions = ["v4f3 printed fascicle 2005 (err4f3 page keys; errata to 2010)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f3.textxt"]
+notes = """roman page keys ii (ISBN on the copyright page) and iv in err4f3 heads; the pf3a/pf3b drafts carry their own prefaces on PDF pp.3-4, not compared. 4 err4f3 rows locate here. Unit exists so errata rows can locate in it."""
