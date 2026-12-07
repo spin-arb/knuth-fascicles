@@ -5,11 +5,11 @@
   "custodian": "b3f90169a0865fb0",
   "custody_deadline": "2026-12-07T20:01:05Z",
   "mode": "swarm",
-  "reason": "18:29Z: v4f4 peer verified terminally retired (#82 merged); v4f3 peer completed (#83 merged, hold released, PR watcher removed) but its statement quoted no depart result, departure check requested; v4b peer merging #84; native archives=0 (archive refused for fired siblings); verified terminal retirements=1; outstanding custody=2; deadline 20:01Z",
+  "reason": "18:29Z: v4f3 peer verified terminally retired (#83 merged, hold released, depart 'work preserved', READY TO ARCHIVE); v4f4 retired earlier (#82); v4b peer merging #84; native archives=0 (archive refused for fired siblings); verified terminal retirements=2; outstanding custody=1; deadline 20:01Z",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-07T18:01:05Z",
   "state": "active",
   "unarchived": 3,
-  "updated_at": "2026-12-07T18:28:10Z"
+  "updated_at": "2026-12-07T18:28:28Z"
 }
