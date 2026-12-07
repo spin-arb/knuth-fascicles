@@ -10,5 +10,5 @@ programmes = ["fascicle-inventory"]
 question = "Condense pre-fascicle 7a Section 7.2.2.3 pp.38-79 (solving a CSP, translating CSP to SAT and its encodings, consistency and Algorithm D, efficiency, domain representation, dancing cells and Algorithm C, dynamic variable ordering, XCC supports and Algorithm S, benchmarks, sparse-set MCC) into located structured-content concept records with relations and verified MSC2020/ACM CCS facets from local authority files, so Fascicle 7's constraint-satisfaction material has a concept layer."
 draws_on = ["03c305fad91742662fdea27bd8f484040db2eb2e:inventory/units/pf7a/7.2.2.3.toml"]
 base = "03c305fad91742662fdea27bd8f484040db2eb2e"
-released = false
+released = true
 checkpoint = "inventory/concepts-constraint-satisfaction"
