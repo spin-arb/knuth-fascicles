@@ -1,0 +1,13 @@
+id = "classification-crosswalk--pf6a-msc-ccs-second-reading"
+holder = "claude-code"
+instance = "0fbd1bbf1117917b"
+session = "c87720edf4a8"
+claimed_at = "2026-12-07T23:15:44+00:00"
+expires = "2026-12-08T07:15:44+00:00"
+owned_paths = ["research/crosswalk/pf6a-msc-ccs-second-reading/", "inventory/concepts/algorithm-7-2-2-2a.toml", "inventory/concepts/algorithm-7-2-2-2b.toml", "inventory/concepts/algorithm-7-2-2-2c.toml", "inventory/concepts/algorithm-7-2-2-2d.toml", "inventory/concepts/algorithm-7-2-2-2i.toml", "inventory/concepts/algorithm-7-2-2-2l.toml", "inventory/concepts/algorithm-7-2-2-2x.toml", "inventory/concepts/algorithm-7-2-2-2y.toml", "inventory/concepts/autarky.toml", "inventory/concepts/clause-learning.toml", "inventory/concepts/clause-purging.toml", "inventory/concepts/conflict-driven-clause-learning.toml", "inventory/concepts/dpll-procedure.toml", "inventory/concepts/lemma-7-2-2-2b.toml", "inventory/concepts/literal-block-distance.toml", "inventory/concepts/lookahead-sat-solving.toml", "inventory/concepts/pure-literal.toml", "inventory/concepts/random-k-sat.toml", "inventory/concepts/resolution-refutation.toml", "inventory/concepts/resolution-rule.toml", "inventory/concepts/rup-certificate.toml", "inventory/concepts/sat-restarts.toml", "inventory/concepts/sat-threshold.toml", "inventory/concepts/satisfiability-problem.toml", "inventory/concepts/theorem-7-2-2-2b.toml", "inventory/concepts/theorem-7-2-2-2c.toml", "inventory/concepts/theorem-7-2-2-2g.toml", "inventory/concepts/theorem-7-2-2-2r.toml", "inventory/concepts/unit-propagation.toml", "inventory/concepts/watched-literals.toml"]
+mechanisms = ["facets:msc2020-ccs:pf6a"]
+programmes = ["classification-crosswalk"]
+question = "Do the 85 provisional MSC2020 and ACM CCS 2012 facets on the 30 concepts defined in pre-fascicle 6a (7.2.2.2 satisfiability) hold on a second reading against the pinned authority files and the pinned pf6a draft, so that confirmed ones can be raised to observed and wrong ones corrected?"
+checkpoint = "work"
+base = "03c305fad91742662fdea27bd8f484040db2eb2e"
+released = false
