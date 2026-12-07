@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "73f94107a964f64c421142b1c7e5fd39e7bc490a",
+ "generated_from": "03c305fad91742662fdea27bd8f484040db2eb2e",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -25368,13 +25368,13 @@
     {
      "item": "v4a:7.2.1.4:ex-73",
      "n": "73",
-     "page": "unknown",
+     "page": "415",
      "answer_page": "761",
      "draft_item": "none",
      "fascicle_item": "",
      "fascicle_page": "",
      "standing": "provisional",
-     "evidence": "all4a-pre.ps.gz:422 names answer 73 on p.761; no draft counterpart"
+     "evidence": "all4a-pre.ps.gz:422 names answer 73 on p.761; no draft counterpart; exercise page 415 by order (exercise 72 is on 415 and 7.2.1.5 begins on 415) and cited as p.415 with answer p.761 by OEIS A066633 (labelled 7.2.1.5 there; 7.2.1.5 exercise 73 is on 439/779); second reading, research/verify/v4a-printed-units-second-reader/README.md"
     }
    ]
   },
@@ -218734,6 +218734,44 @@
     "research/verify/oeis-named-sequences-second-reader/tools/fetch.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/oeis-named-sequences-second-reader/"
+  },
+  {
+   "path": "research/verify/v4a-printed-units-second-reader/",
+   "programme": "reproduce-and-verify",
+   "title": "reproduce-and-verify--v4a-printed-units-second-reader: second reading of the Volume 4A printed unit records",
+   "log": "research/verify/v4a-printed-units-second-reader/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "128 OEIS citations of Volume 4A pages (123 entries), independent of the errata anchors, agree with the v4a records' section spans in 142 of 145 page tests and with 16 of the 19 item placements they name (of the others: one citation error, one record gap now filled, one unresolved); the 3 span misses are citation errors (A014552 p.2; A035614/A139764 p.82)",
+     "evidence": "data/results.tsv; README.md (Result)",
+     "next": "none"
+    },
+    {
+     "kind": "correction",
+     "statement": "v4a 7.2.1.4 exercise 73 (print-only) is on p.415: exercise 72 is on 415 and 7.2.1.5 starts on 415; OEIS A066633/A322762/A322763 cite pp.415, 761 for \"7.2.1.5 Problem 73(b)\", which fits 7.2.1.4 exercise 73 and not 7.2.1.5's (439/779)",
+     "evidence": "inventory/units/v4a/7.2.1.4.exercises.tsv; data/results.tsv",
+     "next": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "OEIS A367951 cites 7.2.1.6 exercise 76's answer on p.800; the record has 799 (draft folio 64, +735, with answers 71-75 named on 799); unresolved, one secondary witness",
+     "evidence": "data/results.tsv; inventory/units/v4a/7.2.1.6.exercises.tsv",
+     "next": "a copy of 4A p.799-800"
+    },
+    {
+     "kind": "observation",
+     "statement": "15 OEIS entries cite \"Vol. 4A, Table A-1, page 778\"; the records put Appendix A on 818-821 (publisher contents) and p.778 in 7.2.1.5's answers 64-72, with no table recorded there",
+     "evidence": "data/citations.tsv; inventory/units/v4a/appendix-a.toml; inventory/units/v4a/7.2.1.5.exercises.tsv",
+     "next": "a copy of 4A p.778 or of Appendix A"
+    }
+   ],
+   "tools": [
+    "research/verify/v4a-printed-units-second-reader/tools/compare.py",
+    "research/verify/v4a-printed-units-second-reader/tools/extract.py",
+    "research/verify/v4a-printed-units-second-reader/tools/fetch.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/v4a-printed-units-second-reader/"
   },
   {
    "path": "research/verify/v4b-printed-units-second-reader/",
