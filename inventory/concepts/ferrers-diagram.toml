@@ -3,7 +3,7 @@ label = "Ferrers diagram"
 aliases = ["Durfee square (largest square subarray)"]
 type = "notation"
 summary = """The array of n dots with a_j dots in row j that pictures a partition, named after N. M. Ferrers (1853); its largest square subarray is the Durfee square, after W. P. Durfee (1882) (pf3b p.3, Fig. 28). Replacing dots by boxes gives the tableau shape behind the rim representation (p.4)."""
-defined_in = ["pf3b:7.2.1.4"]
+defined_in = ["v4f3:7.2.1.4", "pf3b:7.2.1.4"]
 occurs_in = []
 relations = [
   { rel = "requires", to = "integer-partition", standing = "observed", evidence = "pf3b p.3" }
@@ -12,7 +12,7 @@ facets = [
   { scheme = "wikidata", code = "Q20202373", match = "exactMatch", standing = "observed", evidence = "Wikidata SPARQL (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); item 'Ferrers diagram'" },
   { scheme = "wikipedia", code = "en:Ferrers_diagram", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink of the Wikidata item (Wikidata SPARQL, research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); enwiki sitelink of that item" },
   { scheme = "wikidata", code = "Q5316364", match = "relatedMatch", standing = "observed", evidence = "Wikidata SPARQL (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); Durfee square, defined on the same page" },
-  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, broadMatch confirmed" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

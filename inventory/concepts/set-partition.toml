@@ -3,7 +3,7 @@ label = "Partition of a set"
 aliases = ["set partition", "equivalence relation (as classes)"]
 type = "mathematical-object"
 summary = """A way to write a set as a union of nonempty disjoint blocks; equivalent to an equivalence relation (Section 2.3.3) and encoded canonically by a restricted growth string (pf3b pp.25-26). Appears as coalitions, cache-hit patterns and rhyme schemes (p.26)."""
-defined_in = ["pf3b:7.2.1.5"]
+defined_in = ["v4f3:7.2.1.5", "pf3b:7.2.1.5"]
 occurs_in = []
 relations = [
   { rel = "counts", to = "bell-number", standing = "observed", evidence = "pf3b p.28" },

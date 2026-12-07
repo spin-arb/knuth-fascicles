@@ -3,13 +3,14 @@ label = "Theorem 7.2.1.3N (near-perfect genlex listings)"
 aliases = ["Jenkyns-McCarthy theorem"]
 type = "theorem"
 summary = """For st > 0 there are exactly 2s near-perfect genlex listings of the (s,t)-combinations, one per starting choice, as observed by T. A. Jenkyns and D. McCarthy (1995); the proof's recursions give Chase's listings (pf3a p.11)."""
-defined_in = ["pf3a:7.2.1.3"]
+defined_in = ["v4f3:7.2.1.3:thm-N", "v4f3:7.2.1.3", "pf3a:7.2.1.3"]
 occurs_in = []
 relations = [
   { rel = "proves", to = "near-perfect-combination-scheme", standing = "observed", evidence = "pf3a p.11" }
 ]
 facets = [
-  { scheme = "msc2020", code = "05A15", match = "relatedMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+  { scheme = "msc2020", code = "05A15", match = "relatedMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Exact enumeration problems, generating functions' covers it, relatedMatch confirmed" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003632", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): an exact count of listings; match strength is a classification judgement" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

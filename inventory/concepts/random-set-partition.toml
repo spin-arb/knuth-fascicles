@@ -3,15 +3,15 @@ label = "Random set partitions"
 aliases = ["Stam's method"]
 type = "mathematical-object"
 summary = """The typical shape of a uniformly random partition of an n-set (pf3b pp.36-38, Fig. 35): the numbers of k-blocks behave roughly like independent counts with small variance, and the largest block and the block containing element 1 have simple limiting laws (Haigh, Sachkov, Yakubovich, Pittel); A. J. Stam's 1983 method samples one by drawing a number M of urns and n uniform digits below M (p.38)."""
-defined_in = ["pf3b:7.2.1.5"]
+defined_in = ["v4f3:7.2.1.5", "pf3b:7.2.1.5"]
 occurs_in = []
 relations = [
   { rel = "requires", to = "set-partition", standing = "observed", evidence = "pf3b p.36" },
   { rel = "requires", to = "bell-number", standing = "observed", evidence = "pf3b p.38: Stam's urn probabilities sum to 1 by Dobinski's formula" }
 ]
 facets = [
-  { scheme = "msc2020", code = "60C05", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" },
-  { scheme = "msc2020", code = "05A18", match = "relatedMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" },
+  { scheme = "msc2020", code = "60C05", match = "broadMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial probability' covers it, broadMatch confirmed" },
+  { scheme = "msc2020", code = "05A18", match = "relatedMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Partitions of sets' covers it, relatedMatch confirmed" },
   { scheme = "wikidata", code = "Q381060", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'partition of a set' (mathematical ways to group elements of a set), enwiki sitelink en:Partition_of_a_set, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: partitions of an n-set" },
   { scheme = "wikipedia", code = "en:Partition_of_a_set", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q381060 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: partitions of an n-set" }
 ]

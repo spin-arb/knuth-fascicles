@@ -1,0 +1,57 @@
+concept	scheme	code	match	verdict	reason
+algorithm-7-2-1-3l	msc2020	68R05	broadMatch	observed	a generator of combinations is combinatorics in computer science; the class is broader
+algorithm-7-2-1-3t	msc2020	68R05	broadMatch	observed	as for Algorithm L
+algorithm-7-2-1-3f	msc2020	90C27	relatedMatch	observed	filling a rucksack is the feasibility side of knapsack, a combinatorial optimization problem; secondary placement
+algorithm-7-2-1-3f	msc2020	68R05	broadMatch	observed	subset generation with pruning is combinatorics in computer science
+algorithm-7-2-1-3r	msc2020	68R05	broadMatch	observed	a generator of combinations in Gray order
+algorithm-7-2-1-3c	msc2020	68R05	broadMatch	observed	a generator of combinations in Chase's order
+algorithm-7-2-1-4p	msc2020	68R05	broadMatch	observed	a generator of integer partitions
+algorithm-7-2-1-4p	msc2020	05A17	relatedMatch	observed	the objects generated are partitions of integers; secondary placement
+algorithm-7-2-1-4h	msc2020	68R05	broadMatch	observed	a generator of partitions into m parts
+algorithm-7-2-1-5h	msc2020	68R05	broadMatch	observed	a generator of set partitions
+algorithm-7-2-1-5h	msc2020	05A18	relatedMatch	observed	the objects generated are partitions of sets; secondary placement
+algorithm-7-2-1-5m	msc2020	68R05	broadMatch	observed	a generator of multiset partitions
+theorem-7-2-1-3l	msc2020	05A10	broadMatch	observed	the rank is a sum of binomial coefficients; the class names binomial coefficients
+theorem-7-2-1-3n	msc2020	05A15	relatedMatch	observed	an exact count (2s listings) of a combinatorial family; secondary placement beside the listing's own subject
+theorem-7-2-1-3p	msc2020	05C45	relatedMatch	observed	perfect schemes are Hamiltonian paths in the interchange graph of combinations; pf3a p.16 says so in so many words (several authors constructed Hamiltonian paths)
+theorem-7-2-1-3k	msc2020	05D05	broadMatch	observed	Kruskal-Katona is a central theorem of extremal set theory; the class is broader
+theorem-7-2-1-3m	msc2020	05D05	broadMatch	observed	Macaulay's theorem is its multiset analogue, an extremal problem on families of submultisets
+theorem-7-2-1-3w	msc2020	05D05	broadMatch	provisional	left provisional: the theorem minimises the spread of point sets in a discrete torus, a vertex-isoperimetric problem on a product graph; the file's label 'Extremal set theory' does not settle whether 05D05 or a graph class (05C35 extremal graph theory) is the primary home
+theorem-7-2-1-4d	msc2020	11F20	relatedMatch	observed	ln P(z) is the logarithm of a Dedekind eta quotient, and the class names the Dedekind eta function; secondary placement
+theorem-7-2-1-4d	msc2020	11P82	broadMatch	observed	a functional equation of the partition generating function is analytic theory of partitions
+theorem-7-2-1-4e	msc2020	05A16	broadMatch	observed	a limiting distribution for the number of parts is asymptotic enumeration
+theorem-7-2-1-4e	msc2020	11P82	relatedMatch	observed	the result belongs equally to analytic partition theory; secondary placement
+theorem-7-2-1-4c	msc2020	05A17	broadMatch	observed	a count of doubly bounded partitions of integers
+theorem-7-2-1-4c	msc2020	05A30	relatedMatch	observed	the count is a q-binomial coefficient; the class names q-calculus; secondary placement
+theorem-7-2-1-4h	msc2020	68W40	broadMatch	observed	a bound on an algorithm's running-time measure is analysis of algorithms
+theorem-7-2-1-4s	msc2020	05A17	broadMatch	observed	Gray paths through partitions of integers
+combination	msc2020	05A10	broadMatch	observed	combinations are what binomial coefficients count; the class names them
+combination	msc2020	68R05	broadMatch	observed	the fascicle treats combinations as objects to generate, combinatorics in computer science
+binomial-tree	msc2020	05C05	broadMatch	observed	T_n is a family of rooted trees
+binomial-tree	msc2020	68P05	relatedMatch	provisional	left provisional: pf3a p.6 uses T_n to organise combination generation, and the page does not present it as a data structure (no binomial-queue use is read there); the placement rests on use outside this fascicle
+combinatorial-number-system	msc2020	05A10	broadMatch	observed	a representation of integers by sums of binomial coefficients
+combinatorial-number-system	msc2020	11A63	relatedMatch	observed	it is a numeration system, the subject of radix representation; secondary placement
+revolving-door-gray-code	msc2020	68R05	broadMatch	observed	a Gray-code listing of combinations is combinatorics in computer science
+revolving-door-gray-code	msc2020	94B25	relatedMatch	provisional	left provisional: 94B25 sits under 94B (theory of error-correcting codes); the file's label 'Combinatorial codes' does not name Gray codes, so whether Gray listings belong there is not settled by the authority file
+near-perfect-combination-scheme	msc2020	68R05	broadMatch	observed	Gray-code conditions on listings of combinations
+near-perfect-combination-scheme	msc2020	94B25	relatedMatch	provisional	left provisional for the same reason as the revolving-door code
+chases-sequence	msc2020	68R05	broadMatch	observed	a Gray listing of combinations
+multiset-combination	msc2020	05A15	broadMatch	observed	pf3a p.16 counts them by a generating function; exact enumeration
+multiset-combination	msc2020	05A17	relatedMatch	observed	they are equivalent to bounded compositions, which the integer-partition class conventionally covers; secondary placement
+shadow	msc2020	05D05	broadMatch	observed	shadows are the basic operator of extremal set theory (Kruskal-Katona, Sperner)
+ferrers-diagram	msc2020	05A17	broadMatch	observed	a picture of a partition of an integer
+conjugate-partition	msc2020	05A17	broadMatch	observed	an involution on partitions of integers
+partition-into-m-parts	msc2020	05A17	broadMatch	observed	a count of partitions of integers
+partition-function	msc2020	05A17	relatedMatch	observed	the combinatorial side of p(n); the record's observed 11P82 is primary
+pentagonal-number-theorem	msc2020	11P84	broadMatch	observed	the class names partition identities, and Euler's identity is the classic one
+partition-gray-code	msc2020	05A17	broadMatch	observed	Gray listings of partitions of integers
+majorization	msc2020	05A17	broadMatch	observed	an order on partitions of integers
+majorization	msc2020	06A07	broadMatch	observed	the order is a lattice (Fig. 32), a combinatorial partially ordered set
+restricted-growth-string	msc2020	05A18	broadMatch	observed	the canonical encoding of partitions of sets
+restricted-growth-string	msc2020	68R15	relatedMatch	observed	the encoding is a family of words with a prefix condition; secondary placement
+set-partition-gray-code	msc2020	05A18	broadMatch	observed	Gray listings of partitions of sets
+set-partition-gray-code	msc2020	68R05	relatedMatch	observed	generation orders, combinatorics in computer science; secondary placement
+random-set-partition	msc2020	60C05	broadMatch	observed	the typical shape of a uniformly random combinatorial object is combinatorial probability
+random-set-partition	msc2020	05A18	relatedMatch	observed	the objects are partitions of sets; secondary placement
+multiset-partition	msc2020	05A17	broadMatch	observed	integer partitions are one extreme case (all elements equal), and multipartitions are traditionally treated with them
+multiset-partition	msc2020	05A18	broadMatch	observed	set partitions are the other extreme case (all elements distinct)

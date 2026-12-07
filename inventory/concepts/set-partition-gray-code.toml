@@ -3,14 +3,14 @@ label = "Gray codes for set partitions"
 aliases = ["Ehrlich's set-partition Gray code", "Ruskey's Gray code for m-block partitions"]
 type = "mathematical-object"
 summary = """Listings of restricted growth strings that change one digit per step: Gideon Ehrlich's (1973) scheme appends digits alternately upward and downward, and Frank Ruskey's (1993) recursions do the same for partitions with exactly m blocks; in both, a changed digit moves by 1 or jumps between its extreme values (pf3b pp.27-28)."""
-defined_in = ["pf3b:7.2.1.5"]
+defined_in = ["v4f3:7.2.1.5", "pf3b:7.2.1.5"]
 occurs_in = []
 relations = [
   { rel = "requires", to = "restricted-growth-string", standing = "observed", evidence = "pf3b p.27" }
 ]
 facets = [
-  { scheme = "msc2020", code = "05A18", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" },
-  { scheme = "msc2020", code = "68R05", match = "relatedMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" },
+  { scheme = "msc2020", code = "05A18", match = "broadMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Partitions of sets' covers it, broadMatch confirmed" },
+  { scheme = "msc2020", code = "68R05", match = "relatedMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics in computer science' covers it, relatedMatch confirmed" },
   { scheme = "wikidata", code = "Q381060", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'partition of a set' (mathematical ways to group elements of a set), enwiki sitelink en:Partition_of_a_set, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: listings of restricted growth strings (set partitions)" },
   { scheme = "wikipedia", code = "en:Partition_of_a_set", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q381060 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: listings of restricted growth strings (set partitions)" }
 ]

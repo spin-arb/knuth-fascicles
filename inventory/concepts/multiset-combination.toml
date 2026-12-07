@@ -3,15 +3,16 @@ label = "Combination of a multiset (multicombination)"
 aliases = ["multicombination", "combination with repetitions", "bounded composition"]
 type = "mathematical-object"
 summary = """A t-element submultiset of a multiset (pf3a p.16, the 37 five-ball draws of (51)); counted by Bernoulli's generating-function argument (Ars Conjectandi, 1713) and equivalent to bounded compositions, which are special contingency tables (pp.16-18). Combinations with repetition of s+1 kinds (p.2, eqs. (6)-(7)) are the unbounded case."""
-defined_in = ["pf3a:7.2.1.3"]
+defined_in = ["v4f3:7.2.1.3", "pf3a:7.2.1.3"]
 occurs_in = []
 relations = [
   { rel = "generalises", to = "combination", standing = "observed", evidence = "pf3a p.16" }
 ]
 facets = [
-  { scheme = "msc2020", code = "05A15", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (enumeration by generating functions)" },
-  { scheme = "msc2020", code = "05A17", match = "relatedMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" },
-  { scheme = "wikidata", code = "Q2985052", match = "closeMatch", standing = "provisional", evidence = "Wikidata item 'repeated combination' (no English description), enwiki sitelink none, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: item 'repeated combination' (alias multicombination; frwiki 'Combinaison avec répétition'), no enwiki sitelink; close, not exact, because the record's multicombinations are of a given multiset (bounded multiplicities)" }
+  { scheme = "msc2020", code = "05A15", match = "broadMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (enumeration by generating functions); second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Exact enumeration problems, generating functions' covers it, broadMatch confirmed" },
+  { scheme = "msc2020", code = "05A17", match = "relatedMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, relatedMatch confirmed" },
+  { scheme = "wikidata", code = "Q2985052", match = "closeMatch", standing = "provisional", evidence = "Wikidata item 'repeated combination' (no English description), enwiki sitelink none, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: item 'repeated combination' (alias multicombination; frwiki 'Combinaison avec répétition'), no enwiki sitelink; close, not exact, because the record's multicombinations are of a given multiset (bounded multiplicities)" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003627", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): combinations of a multiset; match strength is a classification judgement" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

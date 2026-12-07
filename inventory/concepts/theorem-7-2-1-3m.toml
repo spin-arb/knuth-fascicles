@@ -3,7 +3,7 @@ label = "Theorem 7.2.1.3M (Macaulay's theorem for multicombinations)"
 aliases = ["Macaulay's theorem"]
 type = "theorem"
 summary = """The multiset analogue of Theorem 7.2.1.3K: the N lexicographically smallest t-multicombinations have the smallest shadow (pf3a p.19), going back to F. S. Macaulay; Whipple's proof method (1928) is the one extended to Theorem 7.2.1.3W (p.22)."""
-defined_in = ["pf3a:7.2.1.3"]
+defined_in = ["v4f3:7.2.1.3:thm-M", "v4f3:7.2.1.3", "pf3a:7.2.1.3"]
 occurs_in = []
 relations = [
   { rel = "proves", to = "shadow", standing = "observed", evidence = "pf3a p.19" },
@@ -11,9 +11,10 @@ relations = [
   { rel = "generalises", to = "theorem-7-2-1-3k", standing = "provisional", evidence = "pf3a p.19 presents M as K's counterpart for multicombinations; strict generalisation not stated in these words" }
 ]
 facets = [
-  { scheme = "msc2020", code = "05D05", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" },
+  { scheme = "msc2020", code = "05D05", match = "broadMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Extremal set theory' covers it, broadMatch confirmed" },
   { scheme = "wikidata", code = "Q3527102", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'Kruskal–Katona theorem' (a theorem about the numbers of faces of different dimensions in an abstract simplicial complex), enwiki sitelink en:Kruskal–Katona_theorem, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: the multiset analogue of Theorem 7.2.1.3K" },
-  { scheme = "wikipedia", code = "en:Kruskal–Katona_theorem", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q3527102 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: the multiset analogue of Theorem 7.2.1.3K" }
+  { scheme = "wikipedia", code = "en:Kruskal–Katona_theorem", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q3527102 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: the multiset analogue of Theorem 7.2.1.3K" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003626", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatoric problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): an extremal combinatorial problem; match strength is a classification judgement" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
