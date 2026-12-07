@@ -1,0 +1,14 @@
+id = "classification-crosswalk--oeis-named-sequences"
+holder = "claude-code"
+instance = "c363b00455996380"
+session = "6a76988fc3ae"
+claimed_at = "2026-12-07T21:16:53+00:00"
+expires = "2026-12-08T01:16:53+00:00"
+owned_paths = ["research/crosswalk/oeis-named-sequences/", "inventory/concepts/algorithm-7-1-4c.toml", "inventory/concepts/algorithm-7-2-1-6n.toml", "inventory/concepts/algorithm-7-2-2-1c-dollar.toml", "inventory/concepts/algorithm-7-2-2-1z.toml", "inventory/concepts/algorithm-7-2-2-2c.toml", "inventory/concepts/backtrack-cost-estimation.toml", "inventory/concepts/backtracking.toml", "inventory/concepts/bdd-functional-composition.toml", "inventory/concepts/bdd-profile.toml", "inventory/concepts/binary-decision-diagram.toml", "inventory/concepts/bit-mapping-by-cyclic-delta-shifts.toml", "inventory/concepts/boolean-chain.toml", "inventory/concepts/boolean-programming-problem.toml", "inventory/concepts/clause-purging.toml", "inventory/concepts/commafree-code.toml", "inventory/concepts/factoring-an-exact-cover-problem.toml", "inventory/concepts/footprint-heuristic.toml", "inventory/concepts/full-adder.toml", "inventory/concepts/hidden-weighted-bit-function.toml", "inventory/concepts/krom-function.toml", "inventory/concepts/master-profile-chart.toml", "inventory/concepts/minimum-memory-computation.toml", "inventory/concepts/pentomino.toml", "inventory/concepts/permutation-network.toml", "inventory/concepts/read-once-function.toml", "inventory/concepts/sat-restarts.toml", "inventory/concepts/symmetric-boolean-function.toml", "inventory/concepts/tamari-lattice.toml", "inventory/concepts/theorem-7-1-2s.toml", "inventory/concepts/theorem-7-2-2-1e.toml", "inventory/concepts/tic-tac-toe-boolean-player.toml", "inventory/concepts/top-down-bottom-up-chain-search.toml", "inventory/concepts/truth-table-bead.toml", "inventory/concepts/word-rectangle.toml", "inventory/concepts/zead.toml"]
+mechanisms = ["facets:oeis:named-sequences"]
+programmes = ["classification-crosswalk"]
+question = "For each of the 35 concept records without an OEIS facet whose text quotes a run of five or more integers, decide whether the run is an integer sequence indexed by a parameter (not example data) and, if so, find the OEIS entry by term search, verify the quoted terms against the entry's data, and add an OEIS facet with SKOS match strength, standing and evidence; record 'no OEIS entry found' or 'example data, not a sequence' per concept in the investigation log."
+draws_on = ["docs/campaigns/2026-12-07.md@f900b2a8542205895be0fe69daab59fb037db7c2"]
+checkpoint = "claude/project-thread-jriv8a"
+base = "f900b2a8542205895be0fe69daab59fb037db7c2"
+released = false
