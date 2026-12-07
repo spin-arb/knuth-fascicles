@@ -1,0 +1,45 @@
+errata_row	printed_page	item	draft	zone	draft_span	offset	predicted_printed	verdict	errata_standing	basis
+err4f4.textxt:9	5	v4f4:7.2.1.6:alg-P	pf4a	7.2.1.6:text	3-3	2	5	exact	observed	heading page..last folio with a step label of this letter (rendered draft)
+err4f4.textxt:12	15	v4f4:7.2.1.6:fig-36	pf4a	7.2.1.6:text	13-13	2	15	exact	observed	draft figures entry page
+err4f4.textxt:17	28	v4f4:7.2.1.6:eq-54	pf4a	7.2.1.6:text	26-26	2	28	exact	observed	rendered draft: '(n)' at line end
+err4f4.textxt:18	31	v4f4:7.2.1.6:table-5	pf4a	7.2.1.6:text	29-29	2	31	exact	observed	draft tables entry page
+err4f4.textxt:19	31	v4f4:7.2.1.6:table-5	pf4a	7.2.1.6:text	29-29	2	31	exact	observed	draft tables entry page
+err4f4.textxt:20	31	v4f4:7.2.1.6:table-5	pf4a	7.2.1.6:text	29-29	2	31	exact	observed	draft tables entry page
+err4f4.textxt:22	32	v4f4:7.2.1.6:thm-S	pf4a	7.2.1.6:text	30-30	2	32	exact	observed	draft theorems entry page
+err4f4.textxt:24	35	v4f4:7.2.1.6:ex-26	pf4a	7.2.1.6:text	33-34	2	35-36	exact	observed	exercise sidecar page..next exercise page
+err4f4.textxt:25	45	v4f4:7.2.1.6:ex-105	pf4a	7.2.1.6:text	43-43	2	45	exact	observed	exercise sidecar page..next exercise page
+err4f4.textxt:26	45	v4f4:7.2.1.6:ex-105	pf4a	7.2.1.6:text	43-43	2	45	exact	observed	exercise sidecar page..next exercise page
+err4f4.textxt:27	46	v4f4:7.2.1.6:ex-121	pf4a	7.2.1.6:text	44-44	2	46	exact	observed	exercise sidecar page..next exercise page
+err4f4.textxt:29	54	v4f4:7.2.1.7:eq-10	pf4b	7.2.1.7:text	6-6	48	54	exact	provisional	rendered draft: '(n)' at line end
+err4f4.textxt:31	55	v4f4:7.2.1.7:eq-11	pf4b	7.2.1.7:text	7-7	48	55	exact	provisional	rendered draft: '(n)' at line end
+err4f4.textxt:32	57	v4f4:7.2.1.7:fig-44	pf4b	7.2.1.7:text	9-9	48	57	exact	provisional	draft figures entry page
+err4f4.textxt:39	74	v4f4:7.2.1.7:ex-15	pf4b	7.2.1.7:text	26-26	48	74	exact	provisional	exercise sidecar page..next exercise page
+err4f4.textxt:40	74	v4f4:7.2.1.7:ex-17	pf4b	7.2.1.7:text	26-26	48	74	exact	provisional	exercise sidecar page..next exercise page
+err4f4.textxt:41	75	v4f4:7.2.1.7:ex-28	pf4b	7.2.1.7:text	27-27	48	75	exact	provisional	exercise sidecar page..next exercise page
+err4f4.textxt:42	76	v4f4:7.2.1.6:ans-9	pf4a	7.2.1.6:answers	46-46	30	76	exact	observed	sidecar answer_page..next answer page
+err4f4.textxt:43	78	v4f4:7.2.1.6:ans-19	pf4a	7.2.1.6:answers	48-49	30	78-79	exact	observed	sidecar answer_page..next answer page
+err4f4.textxt:47	80	v4f4:7.2.1.6:ans-25	pf4a	7.2.1.6:answers	50-51	30	80-81	exact	observed	sidecar answer_page..next answer page
+err4f4.textxt:48	84	v4f4:7.2.1.6:ans-33	pf4a	7.2.1.6:answers	54-55	30	84-85	exact	observed	sidecar answer_page..next answer page
+err4f4.textxt:50	87	v4f4:7.2.1.6:ans-40	pf4a	7.2.1.6:answers	57-57	30	87	exact	observed	sidecar answer_page..next answer page
+err4f4.textxt:51	88	v4f4:7.2.1.6:ans-45	pf4a	7.2.1.6:answers	58-58	30	88	exact	observed	sidecar answer_page..next answer page
+err4f4.textxt:53	92	v4f4:7.2.1.6:alg-I	pf4a	7.2.1.6:answers	62-62	30	92	exact	provisional	draft algorithms entry page
+err4f4.textxt:54	98	v4f4:7.2.1.6:alg-F	pf4a	7.2.1.6:answers	68-69	30	98-99	exact	observed	draft algorithms entry page
+err4f4.textxt:55	100	v4f4:7.2.1.6:ans-103	pf4a	7.2.1.6:answers	69-70	30	99-100	within-span	observed	sidecar answer_page..next answer page
+err4f4.textxt:56	100	v4f4:7.2.1.6:ans-103	pf4a	7.2.1.6:answers	69-70	30	99-100	within-span	observed	sidecar answer_page..next answer page
+err4f4.textxt:57	101	v4f4:7.2.1.6:ans-105	pf4a	7.2.1.6:answers	70-71	30	100-101	within-span	observed	sidecar answer_page..next answer page
+err4f4.textxt:58	101	v4f4:7.2.1.6:ans-105	pf4a	7.2.1.6:answers	70-71	30	100-101	within-span	observed	sidecar answer_page..next answer page
+err4f4.textxt:59	102	v4f4:7.2.1.6:ans-108	pf4a	7.2.1.6:answers	72-73	30	102-103	exact	observed	sidecar answer_page..next answer page
+err4f4.textxt:61	104	v4f4:7.2.1.6:ans-119	pf4a	7.2.1.6:answers	74-74	30	104	exact	observed	sidecar answer_page..next answer page
+err4f4.textxt:62	104	v4f4:7.2.1.6:ans-122	pf4a	7.2.1.6:answers	74-75	30	104-105	exact	observed	sidecar answer_page..next answer page
+err4f4.textxt:63	105	v4f4:7.2.1.6:ans-122	pf4a	7.2.1.6:answers	74-75	30	104-105	within-span	observed	sidecar answer_page..next answer page
+err4f4.textxt:64	105	v4f4:7.2.1.6:ans-123	pf4a	7.2.1.6:answers	75-75	30	105	exact	observed	sidecar answer_page..next answer page
+err4f4.textxt:65	105	v4f4:7.2.1.6:ans-123	pf4a	7.2.1.6:answers	75-75	30	105	exact	observed	sidecar answer_page..next answer page
+err4f4.textxt:66	105	v4f4:7.2.1.6:ans-45	pf4a	7.2.1.6:answers	58-58	30	88	continuation	observed	erratum text opens '45, continued' with a page reference: new copy for the bottom of p.105 continues answer 45 (Algorithm B*), whose start stays at its own page
+err4f4.textxt:67	106	v4f4:7.2.1.7:ans-4	pf4b	7.2.1.7:answers	28-28	78	106	exact	provisional	sidecar answer_page..next answer page
+err4f4.textxt:68	106	v4f4:7.2.1.7:ans-6	pf4b	7.2.1.7:answers	28-29	78	106-107	exact	provisional	sidecar answer_page..next answer page
+err4f4.textxt:69	107	v4f4:7.2.1.7:ans-8	pf4b	7.2.1.7:answers	29-29	78	107	exact	provisional	sidecar answer_page..next answer page
+err4f4.textxt:70	107	v4f4:7.2.1.7:ans-8	pf4b	7.2.1.7:answers	29-29	78	107	exact	provisional	sidecar answer_page..next answer page
+err4f4.textxt:71	107	v4f4:7.2.1.7:ans-9	pf4b	7.2.1.7:answers	29-29	78	107	exact	provisional	sidecar answer_page..next answer page
+err4f4.textxt:72	108	v4f4:7.2.1.7:ans-12	pf4b	7.2.1.7:answers	30-30	78	108	exact	provisional	sidecar answer_page..next answer page
+err4f4.textxt:73	109	v4f4:7.2.1.7:ans-22	pf4b	7.2.1.7:answers	31-31	78	109	exact	provisional	sidecar answer_page..next answer page
+err4f4.textxt:74	110	v4f4:7.2.1.7:ans-26	pf4b	7.2.1.7:answers	32-32	78	110	exact	provisional	sidecar answer_page..next answer page
