@@ -67,7 +67,7 @@ Knuth publishes Volume 4 in stages: drafts on his website (pre-fascicles), paper
 | [v1f1](https://spin-arb.github.io/knuth-fascicles/works/v1f1/) | Fascicle | The Art of Computer Programming, Volume 1, Fascicle 1: MMIX | 1.3´–1.4.3´ | 2005 | inventoried |
 | [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | Volume | Volume 2: seminumerical algorithms, 3rd ed. | 3–4 | 2002 | inventoried |
 | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | Volume | Volume 3: sorting and searching, 2nd ed. | 5–6 | unknown | inventoried |
-| [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | Volume | Volume 4A: combinatorial algorithms part 1 | 7–7.2.1 | unknown | not yet |
+| [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | Volume | The Art of Computer Programming, Volume 4A: Combinatorial Algorithms, Part 1 | 7–7.2.1 | 2011 | inventoried |
 | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | Volume | The Art of Computer Programming, Volume 4B: Combinatorial Algorithms, Part 2 | 7.2.2–7.2.2.2 | 2022 | inventoried |
 | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | Fascicle | The Art of Computer Programming, Volume 4, Fascicle 0: Introduction to Combinatorial Algorithms and Boolean Functions | 7–7.1.2 | 2008 | inventoried |
 | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | Fascicle | The Art of Computer Programming, Volume 4, Fascicle 1: Bitwise Tricks & Techniques; Binary Decision Diagrams | 7.1.3–7.1.4 | 2009 | inventoried |

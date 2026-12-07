@@ -11,13 +11,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 4
 - **Exercises**: pp. 73–75
 - **Answers**: pp. 106–111
 - **Edition**: v4f4 printed fascicle 2006 (err4f4 page keys; errata to 2010)
-- **Incorporated into**: `v4a:7.2.1.7` (no unit record yet); same section number recorded in [pf4b §7.2.1.7](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) — provisional; Fascicles 0-4 became Volume 4A (2011); err4f4 rows mark changes 'v4a 1st printing (file note)'
+- **Incorporated into**: v4a [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.7/) — provisional; Fascicles 0-4 became Volume 4A (2011); err4f4 rows mark changes 'v4a 1st printing (file note)'
 - **Standing**: (provisional)
 - **Evidence**: [err4f4.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f4-textxt); [fasc4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4b-ps-gz); [`research/inventory/v4f4-printed-units/data/page-zones.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f4-printed-units/data/page-zones.tsv); [`research/inventory/v4f4-printed-units/data/item-alignment.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f4-printed-units/data/item-alignment.tsv)
 
 Printed v4f4 History and further references: located through the pf4b draft (pf4b pre-fascicle 4b, zeroth printing (revision 7), 28 October 2005 (title verso; copyright 2004; preface dated 12 October 2004)) with page offsets measured by err4f4 anchors (text +48, answers +78; 6+8 exact anchors, 0 divergence). 23 err4f4 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read. Figure numbers: err4f4.textxt:32 renumbers Fig. 44 (p.57) and every figure of the section by +20 in later printings; the first printing's Fig. 44 matches the draft's on folio 9 (observed). The 23 err4f4 rows of this section were also aligned by page reading in research/inventory/pf4b-history/data/errata-align-4f4.tsv (22 exact, 1 page-only).
 
-Same section number in other works: pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/), v4a [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.7/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 

@@ -11,13 +11,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 3
 - **Exercises**: pp. 53–61
 - **Answers**: pp. 110–124
 - **Edition**: v4f3 printed fascicle 2005 (err4f3 page keys; errata to 2010)
-- **Incorporated into**: `v4a:7.2.1.4` (no unit record yet); same section number recorded in [pf3b §7.2.1.4](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/) — provisional; Fascicles 0-4 became Volume 4A (2011); err4f3 rows mark changes 'v4a 1st printing'
+- **Incorporated into**: v4a [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/) — provisional; Fascicles 0-4 became Volume 4A (2011); err4f3 rows mark changes 'v4a 1st printing'
 - **Standing**: (provisional)
 - **Evidence**: [err4f3.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f3-textxt); [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz); [`research/inventory/v4f3-printed-units/data/page-zones.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f3-printed-units/data/page-zones.tsv); [`research/inventory/v4f3-printed-units/data/errata-anchors.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f3-printed-units/data/errata-anchors.tsv); [`research/inventory/v4f3-printed-units/data/item-alignment.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f3-printed-units/data/item-alignment.tsv)
 
 Printed v4f3 Generating all partitions: located through the pf3b draft (pf3b zeroth printing (revision 15), 31 Mar 2005) with page offsets measured by err4f3 anchors (text +36; answers 51-65 +59 (observed); 67 exact anchors, 1 divergence(s)). 91 err4f3 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read. Divergence kept: err4f3.textxt:67 keys 'new rating for exercise 19' to p.54, while the draft has exercise 19 on folio 19 (p.55 by +36) and :66 and :68 put exercises 18 and 21 on p.55; not explained. Answer 72 (Bulgarian solitaire, :173) is a later-printing insertion that renumbers the old 72 to 73 (:174 'formerly 72', matched against draft answer 72 on p.124); the first printing follows the draft's 72.
 
-Same section number in other works: pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/), v4a [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 

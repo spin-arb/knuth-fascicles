@@ -1693,7 +1693,7 @@
    "skos:scopeNote": "Loopless binary shift-register generation of all n-bit vectors from a primitive trinomial or a product-form pentanomial whose offsets are tabulated in Table 1; the binary case of the almost-linear recurrence (55). Heading at pf2a p.23.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "pf2a:7.2.1.1:alg-A",
@@ -1718,6 +1718,38 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 94A55 'Shift register sequences and sequences over finite alphabets in information and communication theory'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q6675889",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'loopless algorithm' (imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time), enwiki sitelink en:Loopless_algorithm, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary calls the generation loopless"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Loopless_algorithm",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q6675889 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary calls the generation loopless"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q681101",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'linear feedback shift register' (type of shift register in computing), enwiki sitelink en:Linear-feedback_shift_register, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary names shift-register generation from a primitive trinomial (a linear recurrence mod 2)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Linear-feedback_shift_register",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q681101 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary names shift-register generation from a primitive trinomial (a linear recurrence mod 2)"
     }
    ],
    "kf:statement": [
@@ -1801,7 +1833,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.1:alg-D",
@@ -1821,6 +1853,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1953457",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'De Bruijn sequence' (circular sequence of symbols that contains each possible length-k contiguous subsequence exactly once), enwiki sitelink en:De_Bruijn_sequence, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary names m-ary de Bruijn cycles as its output"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:De_Bruijn_sequence",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1953457 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary names m-ary de Bruijn cycles as its output"
     }
    ],
    "kf:statement": [
@@ -1907,7 +1955,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.1:alg-F",
@@ -1927,6 +1975,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1878827",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Lyndon word' (String that is strictly smaller in lexicographic order than all of its rotations), enwiki sitelink en:Lyndon_word, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary names prime strings (the prime-string record is exactMatch to this item)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Lyndon_word",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1878827 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary names prime strings (the prime-string record is exactMatch to this item)"
     }
    ],
    "kf:statement": [
@@ -2010,7 +2074,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.1:alg-G",
@@ -2029,6 +2093,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q332772",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Gray code' (ordering of binary strings such that subsequent strings differ only in one bit), enwiki sitelink en:Gray_code, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: visits all binary n-tuples in the order of the Gray binary code"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Gray_code",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q332772 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: visits all binary n-tuples in the order of the Gray binary code"
     }
    ],
    "kf:relation": [
@@ -2056,7 +2136,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.1:alg-H",
@@ -2075,6 +2155,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q6675889",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'loopless algorithm' (imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time), enwiki sitelink en:Loopless_algorithm, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's label and summary call the generator loopless"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Loopless_algorithm",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q6675889 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's label and summary call the generator loopless"
     }
    ],
    "kf:relation": [
@@ -2123,7 +2219,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.1:alg-K",
@@ -2142,6 +2238,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q6675889",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'loopless algorithm' (imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time), enwiki sitelink en:Loopless_algorithm, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's label calls the generator loopless"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Loopless_algorithm",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q6675889 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's label calls the generator loopless"
     }
    ],
    "kf:relation": [
@@ -2187,7 +2299,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.1:alg-L",
@@ -2204,6 +2316,38 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q6675889",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'loopless algorithm' (imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time), enwiki sitelink en:Loopless_algorithm, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's label calls the generator loopless"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Loopless_algorithm",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q6675889 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's label calls the generator loopless"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q332772",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Gray code' (ordering of binary strings such that subsequent strings differ only in one bit), enwiki sitelink en:Gray_code, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: visits the Gray binary code"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Gray_code",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q332772 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: visits the Gray binary code"
     }
    ],
    "kf:relation": [
@@ -2249,7 +2393,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.1:alg-M",
@@ -2274,6 +2418,14 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q6884002",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'mixed radix numerical system' (positional numeral system in which positions have different numerical bases), enwiki sitelink en:Mixed_radix, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: item of the record's en:Mixed_radix facet (relatedMatch)"
     }
    ]
   },
@@ -2290,7 +2442,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.1:alg-R",
@@ -2311,6 +2463,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1953457",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'De Bruijn sequence' (circular sequence of symbols that contains each possible length-k contiguous subsequence exactly once), enwiki sitelink en:De_Bruijn_sequence, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary names m-ary de Bruijn cycles as its output"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:De_Bruijn_sequence",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1953457 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary names m-ary de Bruijn cycles as its output"
     }
    ],
    "kf:statement": [
@@ -2382,7 +2550,7 @@
    "skos:scopeNote": "Visits all m-ary n-tuples by repeatedly shifting in a new digit computed from the last n digits by a successor function f; valid exactly when f defines an m-ary de Bruijn cycle. Heading at pf2a p.22.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "pf2a:7.2.1.1:alg-S",
@@ -2454,7 +2622,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.2:alg-C",
@@ -2493,7 +2661,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.2:alg-E",
@@ -2528,7 +2696,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.2:alg-G",
@@ -2556,6 +2724,14 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q16907296",
+     "kf:match": "skos:narrowMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Heap's algorithm' (combinatorial algorithm), enwiki sitelink en:Heap's_algorithm, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: item of the record's en:Heap's_algorithm facet (narrowMatch)"
     }
    ],
    "kf:relation": [
@@ -2583,7 +2759,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.2:alg-H",
@@ -2638,7 +2814,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.2:alg-L",
@@ -2684,7 +2860,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.2:alg-P",
@@ -2749,7 +2925,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.2:alg-T",
@@ -2766,6 +2942,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q4925248",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Steinhaus–Johnson–Trotter algorithm' (an algorithm that generates all permutations of a finite set), enwiki sitelink en:Steinhaus–Johnson–Trotter_algorithm, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: positions interchanged by plain changes; the plain-changes record is closeMatch to this item"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Steinhaus–Johnson–Trotter_algorithm",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q4925248 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: positions interchanged by plain changes; the plain-changes record is closeMatch to this item"
     }
    ],
    "kf:relation": [
@@ -2802,7 +2994,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.2:alg-V",
@@ -2839,6 +3031,14 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q753127",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'topological sorting' (an ordering of the vertices of the directed graph for which each edge is directed from earlier to later in the ordering), enwiki sitelink en:Topological_sorting, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: item of the record's en:Topological_sorting facet (broadMatch)"
     }
    ]
   },
@@ -2855,7 +3055,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.2:alg-X",
@@ -2876,6 +3076,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1332573",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Verbal arithmetic' (a puzzle of reconstructing equations that have been enciphered into words), enwiki sitelink en:Verbal_arithmetic, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary names alphametics as an application"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Verbal_arithmetic",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1332573 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary names alphametics as an application"
     }
    ],
    "kf:relation": [
@@ -3151,6 +3367,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1082910",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'integer partition' (decomposition of an integer as a sum of positive integers), enwiki sitelink en:Integer_partition, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: visits all partitions of n into exactly m parts"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Integer_partition",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: visits all partitions of n into exactly m parts"
     }
    ],
    "kf:relation": [
@@ -3212,6 +3444,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1082910",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'integer partition' (decomposition of an integer as a sum of positive integers), enwiki sitelink en:Integer_partition, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: visits all partitions of n"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Integer_partition",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: visits all partitions of n"
     }
    ],
    "kf:relation": [
@@ -3264,6 +3512,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q381060",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'partition of a set' (mathematical ways to group elements of a set), enwiki sitelink en:Partition_of_a_set, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: visits all partitions of {1,...,n}"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Partition_of_a_set",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q381060 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: visits all partitions of {1,...,n}"
     }
    ],
    "kf:relation": [
@@ -3481,6 +3745,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q831672",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'spanning tree' (subgraph of an undirected graph G that is a tree which includes all of the vertices of G), enwiki sitelink en:Spanning_tree, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: a Gray code for all spanning trees of a series-parallel graph"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Spanning_tree",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q831672 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: a Gray code for all spanning trees of a series-parallel graph"
     }
    ],
    "kf:statement": [
@@ -3794,6 +4074,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q541347",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'tree rotation' (operation that rebalances a binary tree without changing the inorder sequence of its nodes), enwiki sitelink en:Tree_rotation, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: each tree obtained from its predecessor by one rotation"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Tree_rotation",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q541347 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: each tree obtained from its predecessor by one rotation"
     }
    ],
    "kf:statement": [
@@ -4599,6 +4895,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q831672",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'spanning tree' (subgraph of an undirected graph G that is a tree which includes all of the vertices of G), enwiki sitelink en:Spanning_tree, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: visits all spanning trees of a connected multigraph"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Spanning_tree",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q831672 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: visits all spanning trees of a connected multigraph"
     }
    ],
    "kf:statement": [
@@ -9802,7 +10114,8 @@
     "msc2020:68W20"
    ],
    "skos:relatedMatch": [
-    "msc2020:68W40"
+    "msc2020:68W40",
+    "oeis:A002449"
    ],
    "kf:mapping": [
     {
@@ -9839,6 +10152,14 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "Wikidata search API 2026-12-04: 'importance sampling' (research/inventory/concepts-backtracking/authorities.tsv); entity not pinned"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A002449",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'Number of different types of binary trees of height n.'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/s-cayley.json (oeis.org JSON, sha256 346b439a48b3…, 2026-12-07): entry names binary trees of height n and cites Cayley 1857 (reference added by Knuth); the record calls the run Cayley's sequence P_n and quotes no index, so offset not compared; match strength is a classification judgement"
     }
    ],
    "kf:statement": [
@@ -10188,7 +10509,8 @@
     "pf9b:7.2.2.8"
    ],
    "skos:relatedMatch": [
-    "msc2020:68T20"
+    "msc2020:68T20",
+    "oeis:A272435"
    ],
    "skos:broadMatch": [
     "msc2020:68R05"
@@ -10227,6 +10549,14 @@
      "kf:match": "skos:exactMatch",
      "kf:standing": "provisional",
      "kf:evidence": "title judgement; verify the article exists and matches"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A272435",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'Number of n-ominoes in n X n grid (i.e., rookwise connected sets of n cells in a square...'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/s-polyomino-grid.json (oeis.org JSON, sha256 4adb5abab284…, 2026-12-07): entry counts n-ominoes in the n x n grid (rookwise connected n-cell sets), n = 1..9 as in the record (pf5b p.34); match strength is a classification judgement"
     }
    ],
    "kf:statement": [
@@ -10476,6 +10806,14 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q332772",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Gray code' (ordering of binary strings such that subsequent strings differ only in one bit), enwiki sitelink en:Gray_code, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's Wikipedia facet is a section of en:Gray_code; the item is the whole Gray code concept, of which a balanced Gray cycle is one kind"
     }
    ],
    "kf:relation": [
@@ -11936,7 +12274,7 @@
    "skos:scopeNote": "A reduced, ordered binary decision dag for a Boolean function f(x1..xn): branch nodes (V, LO, HI) test variables in increasing index order down to the sinks FALSE and TRUE, no node has LO = HI and no two nodes share (V, LO, HI); every function has exactly one, whose nodes are the beads of its truth table, and its size B(f) governs the cost of everything done with it.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
    ],
    "kf:definedInRecord": [
@@ -11945,6 +12283,9 @@
     "v4f1:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "oeis:A007341"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -12004,6 +12345,14 @@
      "kf:match": "skos:exactMatch",
      "kf:standing": "provisional",
      "kf:evidence": "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A007341",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'Number of spanning trees in n X n grid.'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/id-A007341.json (oeis.org JSON, sha256 d675ec7c39ae…, 2026-12-07): the record names OEIS A007341 for the number of spanning trees of the 8x8 grid (pf1b p.10); a(8) in the entry equals the quoted coefficient; match strength is a classification judgement"
     }
    ],
    "kf:statement": [
@@ -15034,6 +15383,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "entry name 'a(n) = binomial(n, floor(n/2)).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2226786",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Sperner's theorem' (theorem on the largest antichain of sets), enwiki sitelink en:Sperner's_theorem, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: the pattern proves Sperner's theorem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Sperner's_theorem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q2226786 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: the pattern proves Sperner's theorem"
     }
    ],
    "kf:statement": [
@@ -15953,6 +16318,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q20202373",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Ferrers diagram' (mathematical representation), enwiki sitelink en:Ferrers_diagram, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: transposing the rows and columns of a Ferrers diagram"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Ferrers_diagram",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q20202373 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: transposing the rows and columns of a Ferrers diagram"
     }
    ],
    "kf:relation": [
@@ -17237,7 +17618,7 @@
    ],
    "skos:scopeNote": "A cyclic sequence containing every m-ary n-tuple exactly once; generated by the recursive coroutines Algorithms 7.2.1.1R and 7.2.1.1D (programs page, CO-DEBRUIJN; ranking in exercises 7.2.1.1-97 to 99) and, through prime strings, by Algorithm 7.2.1.1F; treated in the starred subsection 'Shift register sequences' with Algorithms S and A.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/"
    ],
@@ -18949,6 +19330,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q6675889",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'loopless algorithm' (imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time), enwiki sitelink en:Loopless_algorithm, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: the array by which a loopless Gray generator finds the next coordinate"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Loopless_algorithm",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q6675889 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: the array by which a loopless Gray generator finds the next coordinate"
     }
    ],
    "kf:relation": [
@@ -19718,7 +20115,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.1",
@@ -19820,7 +20217,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.1",
@@ -19868,6 +20265,14 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q958394",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'hypercube graph' (graphs formed by a hypercube's edges and vertices), enwiki sitelink en:Hypercube_graph, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: item of the record's en:Hypercube_graph facet (relatedMatch)"
     }
    ]
   },
@@ -19921,6 +20326,14 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q273037",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Hamiltonian path' (path in a graph that visits each vertex exactly once), enwiki sitelink en:Hamiltonian_path, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: item of the record's en:Hamiltonian_path facet (broadMatch)"
     }
    ],
    "kf:relation": [
@@ -20967,6 +21380,12 @@
     "pf0b:7.1.1"
    ],
    "kf:occursInRecord": [],
+   "skos:closeMatch": [
+    "oeis:A109457"
+   ],
+   "skos:relatedMatch": [
+    "oeis:A109458"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -20993,6 +21412,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A109457",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'Number of Krom functions on n variables (or 2SAT instances): conjunctions of clauses wi...'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/s-krom.json (oeis.org JSON, sha256 63fe27403db8…, 2026-12-07): entry counts Krom functions on n variables, n = 0..6 as in the record (pf0b p.33 Table 3); entry cites TAOCP 7.1.1; concept is the function class, entry its count; match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A109458",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'Number of inequivalent Krom functions on n variables (or 2SAT instances) under permutat...'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/s-krom-perm.json (oeis.org JSON, sha256 4cba7234bdf8…, 2026-12-07): entry counts Krom functions up to permutation of variables (pf0b p.33 Table 4); match strength is a classification judgement"
     }
    ],
    "kf:statement": [
@@ -23999,7 +24434,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.1",
@@ -24037,6 +24472,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q332772",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Gray code' (ordering of binary strings such that subsequent strings differ only in one bit), enwiki sitelink en:Gray_code, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: item of the record's en:Gray_code facet (broadMatch)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q6884002",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'mixed radix numerical system' (positional numeral system in which positions have different numerical bases), enwiki sitelink en:Mixed_radix, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: item of the record's en:Mixed_radix facet (relatedMatch)"
     }
    ],
    "kf:relation": [
@@ -24348,6 +24799,14 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05C45 'Eulerian and Hamiltonian graphs'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q332772",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Gray code' (ordering of binary strings such that subsequent strings differ only in one bit), enwiki sitelink en:Gray_code, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's Wikipedia facet is a section of en:Gray_code; the item is the whole Gray code concept"
     }
    ],
    "kf:relation": [
@@ -24999,6 +25458,14 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2985052",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'repeated combination' (no English description), enwiki sitelink none, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: item 'repeated combination' (alias multicombination; frwiki 'Combinaison avec répétition'), no enwiki sitelink; close, not exact, because the record's multicombinations are of a given multiset (bounded multiplicities)"
     }
    ],
    "kf:relation": [
@@ -27528,6 +27995,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1082910",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'integer partition' (decomposition of an integer as a sum of positive integers), enwiki sitelink en:Integer_partition, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: the count of partitions of n with exactly m parts"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Integer_partition",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: the count of partitions of n with exactly m parts"
     }
    ],
    "kf:relation": [
@@ -28438,7 +28921,7 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.2",
@@ -29211,7 +29694,7 @@
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.1",
@@ -30040,6 +30523,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q381060",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'partition of a set' (mathematical ways to group elements of a set), enwiki sitelink en:Partition_of_a_set, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: partitions of an n-set"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Partition_of_a_set",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q381060 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: partitions of an n-set"
     }
    ],
    "kf:relation": [
@@ -30100,6 +30599,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q270513",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Catalan number' (recursive integer sequence), enwiki sitelink en:Catalan_number, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: gives combinatorial proofs of Catalan formulas"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Catalan_number",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q270513 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: gives combinatorial proofs of Catalan formulas"
     }
    ],
    "kf:statement": [
@@ -30956,6 +31471,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q381060",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'partition of a set' (mathematical ways to group elements of a set), enwiki sitelink en:Partition_of_a_set, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: encodes a set partition"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Partition_of_a_set",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q381060 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: encodes a set partition"
     }
    ],
    "kf:relation": [
@@ -31152,6 +31683,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (Gray codes are combinatorial codes)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q332772",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Gray code' (ordering of binary strings such that subsequent strings differ only in one bit), enwiki sitelink en:Gray_code, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: the subsequence of Gray binary code with exactly t 1s is one"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Gray_code",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q332772 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: the subsequence of Gray binary code with exactly t 1s is one"
     }
    ],
    "kf:relation": [
@@ -31667,6 +32214,9 @@
     "pf6a:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "oeis:A182105"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -31684,6 +32234,14 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A182105",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'Number of elements merged by bottom-up merge sort.'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/id-A182105.json (oeis.org JSON, sha256 864152db302f…, 2026-12-07): entry is the reluctant doubling (Luby) sequence: its references cite pre-fascicle 6A Section 7.2.2.2 eq. (97) and Fascicle 6 eq. (130), and its links Luby, Sinclair and Zuckerman 1993; match strength is a classification judgement"
     }
    ],
    "kf:statement": [
@@ -32484,6 +33042,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q381060",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'partition of a set' (mathematical ways to group elements of a set), enwiki sitelink en:Partition_of_a_set, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: listings of restricted growth strings (set partitions)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Partition_of_a_set",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q381060 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: listings of restricted growth strings (set partitions)"
     }
    ],
    "kf:relation": [
@@ -32627,6 +33201,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "oeis.org A123572 JSON (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); Kruskal-Macaulay function K_3(n), citing Section 7.2.1.3 Table 3; its data 0,3,5,6,6,8,9,9,10,10,10,12,... equal Table 3's kappa_3 row (pf3a p.21)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3527102",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Kruskal–Katona theorem' (a theorem about the numbers of faces of different dimensions in an abstract simplicial complex), enwiki sitelink en:Kruskal–Katona_theorem, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's text: minimal shadow sizes are given by Kruskal's function (the Kruskal-Katona theorem)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Kruskal–Katona_theorem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q3527102 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's text: minimal shadow sizes are given by Kruskal's function (the Kruskal-Katona theorem)"
     }
    ],
    "kf:relation": [
@@ -33077,6 +33667,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 20B35 'Subgroups of symmetric groups'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q7432874",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Schreier–Sims algorithm' (Polynomial algorithm for order of permutation group computation), enwiki sitelink en:Schreier–Sims_algorithm, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: item of the record's en:Schreier–Sims_algorithm facet (relatedMatch)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q7624555",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Strong generating set' (concept in the group theory of mathematics), enwiki sitelink en:Strong_generating_set, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: item of the record's en:Strong_generating_set facet (relatedMatch)"
     }
    ]
   },
@@ -34742,6 +35348,9 @@
     "pf4a:7.2.1.6"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "oeis:A027686"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -34799,6 +35408,14 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "article title confirmed as a sitelink of Q4809117 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A027686",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "entry name 'Number of ways to transform say (((((((ab)c)d)e)f)g)h) to (a(b(c(d(e(f(gh))))))) where ...'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/s-tamari-chains.json (oeis.org JSON, sha256 43098505f38d…, 2026-12-07): entry comment: number of maximal chains in the Tamari lattice T_n; entry cites 7.2.1.6 answer to exercise 34; the record quotes no index, so offset not compared; match strength is a classification judgement"
     }
    ],
    "kf:statement": [
@@ -37506,6 +38123,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q5150829",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Combinatorial number system' (concept in mathematics), enwiki sitelink en:Combinatorial_number_system, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: the rank C(c_t,t)+...+C(c_1,1), the combinatorial number system's representation"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Combinatorial_number_system",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q5150829 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: the rank C(c_t,t)+...+C(c_1,1), the combinatorial number system's representation"
     }
    ],
    "kf:relation": [
@@ -37558,6 +38191,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3527102",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Kruskal–Katona theorem' (a theorem about the numbers of faces of different dimensions in an abstract simplicial complex), enwiki sitelink en:Kruskal–Katona_theorem, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: the multiset analogue of Theorem 7.2.1.3K"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Kruskal–Katona_theorem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q3527102 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: the multiset analogue of Theorem 7.2.1.3K"
     }
    ],
    "kf:relation": [
@@ -37763,6 +38412,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (q-binomial coefficients)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q5527834",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Gaussian binomial coefficient' (family of polynomials), enwiki sitelink en:Gaussian_binomial_coefficient, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: counted by a q-binomial (Gaussian) coefficient"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Gaussian_binomial_coefficient",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q5527834 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: counted by a q-binomial (Gaussian) coefficient"
     }
    ],
    "kf:relation": [
@@ -40473,6 +41138,14 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05A05 'Permutations, words, matrices'; the match is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q17048413",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'superpermutation' (string of n symbols that contains each permutation of n symbols as a substring), enwiki sitelink en:Superpermutation, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: item of the record's en:Superpermutation facet (relatedMatch)"
     }
    ],
    "kf:relation": [
@@ -41447,7 +42120,7 @@
    "skos:scopeNote": "Minato's variant of the BDD for families of sets: same nodes, but a branch from xi to xj with j > i+1 means the skipped variables must be 0, and nodes whose HI is FALSE are removed; it is the natural representation of sparse families (exact covers, simple paths, prime implicants) and its size Z(f) never differs from B(f) by more than a factor of about (n+1)/2.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
    ],
    "kf:definedInRecord": [

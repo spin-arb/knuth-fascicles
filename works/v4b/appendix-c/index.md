@@ -15,4 +15,6 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4B, §appendi
 
 Span from the contents start pages recorded by errata-resolution--err4b-resolution; title as the publisher's contents print it (same retrieval digest, re-fetched 2026-12-07). 0 err4b rows locate here. No draft counterpart is aligned.
 
+Same section number in other works: v4a [§appendix-c Appendix C: Index to Algorithms and Theorems](https://spin-arb.github.io/knuth-fascicles/works/v4a/appendix-c/). A shared number is a navigation aid, not an established correspondence of pages or items.
+
 ← [§appendix-b Appendix B: Index to Notations](@works/v4b/appendix-b/) · [v4b contents](@works/v4b/#contents) · [§appendix-d Appendix D: Index to Combinatorial Problems](@works/v4b/appendix-d/) →

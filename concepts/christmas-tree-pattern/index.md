@@ -71,6 +71,14 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 |---|---|---|---|---|---|
 | [`all4a-pre.ps.gz:205`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-205) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 461, new paragraph before `Oriented trees and forests' | new-text | A new paragraph cites P. Gregor, O. Micka and T. Mutze (arXiv 2019) for a reordering of the Christmas tree pattern that reads as a Gray code for binary n-tuples. | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-7-2-1-generation/) | `research/crosswalk/wikidata-7-2-1-generation/` | 3 observation | 4 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
@@ -79,5 +87,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05D05`](https://zbmath.org/classification/?q=cc%3A05D05) Extremal set theory | related | (provisional) | code and label 'Extremal set theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/) | `10002950.10003624.10003625.10003628` | related | (provisional) | concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
 | [OEIS](https://spin-arb.github.io/knuth-fascicles/classifications/oeis/) | [`A001405`](https://oeis.org/A001405) | related | (provisional) | entry name 'a(n) = binomial(n, floor(n/2)).' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q2226786`](https://www.wikidata.org/wiki/Q2226786) | related | (provisional) | Wikidata item 'Sperner's theorem' (theorem on the largest antichain of sets), enwiki sitelink en:Sperner's_theorem, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); match strength is a classification judgement: the record's summary: the pattern proves Sperner's theorem |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Sperner's_theorem`](https://en.wikipedia.org/wiki/Sperner's_theorem) | related | (provisional) | enwiki sitelink of Wikidata Q2226786 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: the pattern proves Sperner's theorem |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

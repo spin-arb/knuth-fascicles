@@ -1,15 +1,22 @@
 # Research
 
-> The inventory's 63 investigations: their recorded findings (351), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 66 investigations: their recorded findings (368), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 63
-- **Recorded findings**: 351
-- **Tool files**: 172
-- **Cited by concept records**: 24
+- **Investigations**: 66
+- **Recorded findings**: 368
+- **Tool files**: 184
+- **Cited by concept records**: 26
+
+## classification-crosswalk
+
+| Investigation | Findings | Tools | Concepts citing |
+|---|---|---|---|
+| [oeis-named-sequences](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-named-sequences/) | 5 gap, 1 observation, 1 lead | 4 | 6 |
+| [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-7-2-1-generation/) | 3 observation | 4 | 40 |
 
 ## errata-resolution
 
@@ -71,6 +78,7 @@ The canonical records cite the investigations that established them. Each invest
 | [Multiple-precision Newton division](https://spin-arb.github.io/knuth-fascicles/research/inventory/v2-newton-division/) | – | – | – |
 | [Volume 2 stable statistics](https://spin-arb.github.io/knuth-fascicles/research/inventory/v2-stable-statistics/) | 2 observation, 1 counterexample, 1 unknown | – | 2 |
 | [Optimum binary search trees: bounded investigation](https://spin-arb.github.io/knuth-fascicles/research/inventory/v3-optimum-bst/) | 2 observation, 2 operation, 1 obstruction | – | 3 |
+| [LOG: fascicle-inventory--v4a-printed-units](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4a-printed-units/) | 7 observation | 4 | – |
 | [LOG: fascicle-inventory--v4b-printed-units](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4b-printed-units/) | 4 observation, 1 conjecture | 3 | – |
 | [Log](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f0-published-unit-records/) | – | – | – |
 | [v4f1-printed-units](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f1-printed-units/) | 3 observation | 3 | – |

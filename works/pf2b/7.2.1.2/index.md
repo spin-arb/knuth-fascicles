@@ -11,14 +11,14 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 2b (dra
 - **Exercises**: pp. 26–37 (draft pagination)
 - **Answers**: pp. 38–57 (draft pagination)
 - **Edition**: pf2b zeroth printing (revision 12), 10 Dec 2004
-- **Parent**: `pf2b:7.2.1` (no unit record yet); same section number recorded in [pf2a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/), [v4f2 §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/)
+- **Parent**: `pf2b:7.2.1` (no unit record yet); same section number recorded in [pf2a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/), [v4a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1/), [v4f2 §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/)
 - **Incorporated into**: unknown — a pre-fascicle precedes its hardcover volume; not yet incorporated
 - **Standing**: (observed)
 - **Evidence**: [fasc2b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2b-ps-gz); [`research/inventory/prefascicles-2a-2b/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/LOG.md)
 
 Lexicographic generation, plain changes and their transitions, alphametics, a general framework of permutation generators, restricted-prefix lexicographic generation, dual methods, cyclic shifts, Ehrlich swaps, faster methods and topological sorts: nine algorithms (L, P, T, G, X, H, C, E, V); bold sub-steps G2.0-G2.2 (p.13) extend Algorithm G for bypassing unwanted blocks. Figs. 18-25. Pages are this 2004 draft's; the printed Fascicle 2 (2005) carries the same text and exercises 38 pages later and the answers 63 pages later (research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv).
 
-Same section number in other works: v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v4a [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/), v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 
@@ -97,18 +97,18 @@ Basis of the list: concept records from errata-resolution--err4f2; Langdon's met
 |---|---|
 | algorithm 2.2.3T | v1 [Algorithm T](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.3/#alg-T) in §2.2.3 |
 | algorithm 5.2.2B | v3 [Algorithm B](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.2/#alg-B) in §5.2.2 |
-| algorithm 7.2.1.1L | pf2a [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/#alg-L) in §7.2.1.1, v4f2 [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/#alg-L) in §7.2.1.1 |
-| algorithm 7.2.1.1M | pf2a [Algorithm M](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/#alg-M) in §7.2.1.1, v4f2 [Algorithm M](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/#alg-M) in §7.2.1.1 |
+| algorithm 7.2.1.1L | pf2a [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/#alg-L) in §7.2.1.1, v4a [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/#alg-L) in §7.2.1.1, v4f2 [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/#alg-L) in §7.2.1.1 |
+| algorithm 7.2.1.1M | pf2a [Algorithm M](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/#alg-M) in §7.2.1.1, v4a [Algorithm M](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/#alg-M) in §7.2.1.1, v4f2 [Algorithm M](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/#alg-M) in §7.2.1.1 |
 | exercise 2.2.3-14 | not inventoried |
 | exercise 5.1.1-7 | not inventoried |
-| exercise 7.2.1.1-17 | pf2a [Exercise 17](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/exercises/#ex-17) in §7.2.1.1, v4f2 [Exercise 17](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/exercises/#ex-17) in §7.2.1.1 |
+| exercise 7.2.1.1-17 | pf2a [Exercise 17](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/exercises/#ex-17) in §7.2.1.1, v4a [Exercise 17](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/exercises/#ex-17) in §7.2.1.1, v4f2 [Exercise 17](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/exercises/#ex-17) in §7.2.1.1 |
 | section 1.3.3 | v1 [§1.3.3](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3.3/) |
 | section 2.2.3 | v1 [§2.2.3](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.3/) |
 | section 5.1.1 | v3 [§5.1.1](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.1/) |
 | section 5.1.4 | v3 [§5.1.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/) |
 | section 5.2.1 | v3 [§5.2.1](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.1/) |
-| section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |
-| section 7.2.1.7 | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/), v4f4 [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.7/) |
+| section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), v4a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/), v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |
+| section 7.2.1.7 | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/), v4a [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.7/), v4f4 [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.7/) |
 | section 7.5.2 | not inventoried |
 | theorem 5.1.4H | v3 [Theorem H](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/#thm-H) in §5.1.4 |
 | theorem 6.1S | v3 [Theorem S](https://spin-arb.github.io/knuth-fascicles/works/v3/6.1/#thm-S) in §6.1 |

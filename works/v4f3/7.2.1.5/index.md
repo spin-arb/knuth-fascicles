@@ -11,13 +11,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 3
 - **Exercises**: pp. 77–86
 - **Answers**: pp. 124–143
 - **Edition**: v4f3 printed fascicle 2005 (err4f3 page keys; errata to 2010)
-- **Incorporated into**: `v4a:7.2.1.5` (no unit record yet); same section number recorded in [pf3b §7.2.1.5](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/) — provisional; Fascicles 0-4 became Volume 4A (2011); err4f3 rows mark changes 'v4a 1st printing'
+- **Incorporated into**: v4a [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.5/) — provisional; Fascicles 0-4 became Volume 4A (2011); err4f3 rows mark changes 'v4a 1st printing'
 - **Standing**: (provisional)
 - **Evidence**: [err4f3.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f3-textxt); [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz); [`research/inventory/v4f3-printed-units/data/page-zones.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f3-printed-units/data/page-zones.tsv); [`research/inventory/v4f3-printed-units/data/errata-anchors.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f3-printed-units/data/errata-anchors.tsv); [`research/inventory/v4f3-printed-units/data/item-alignment.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f3-printed-units/data/item-alignment.tsv)
 
 Printed v4f3 Generating all set partitions: located through the pf3b draft (pf3b zeroth printing (revision 15), 31 Mar 2005) with page offsets measured by err4f3 anchors (text +36; answers 65-84 +59 (observed); 17 exact anchors, 0 divergence(s)). 37 err4f3 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read. The illustration in exercise 28 (draft folios 44-45, captioned 'Fig. 35' a second time in the draft and missing from the pf3b record) is the figure err4f3.textxt:99-101 and :178 renumber to 56 (36 in first-printing numbering); it is located at pp.80-81 here as v4f3:7.2.1.5:fig-56.
 
-Same section number in other works: pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/), v4a [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.5/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 

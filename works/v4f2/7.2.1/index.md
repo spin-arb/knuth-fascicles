@@ -16,7 +16,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 2
 
 pf2a:7.2.1 heads draft folio 1; offset 0 observed for the 7.2.1.1 zone; no erratum names this unit. 0 err4f2 rows locate here. Unit exists so errata rows can locate in it.
 
-Same section number in other works: pf2a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: pf2a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/), v4a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Cited from
 

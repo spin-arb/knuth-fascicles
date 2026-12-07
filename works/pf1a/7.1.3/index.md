@@ -12,13 +12,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 1a (dra
 - **Answers**: pp. 71–108 (draft pagination)
 - **Edition**: pf1a pre-fascicle 1a, zeroth printing (revision 6), 22 December 2008 (copyright page; copyright 2006)
 - **Parent**: `pf1a:7.1` (no unit record yet)
-- **Incorporated into**: `v4a:7.1.3` (no unit record yet); same section number recorded in [v4f1 §7.1.3](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/) — provisional; basis: title page 'A draft of Section 7.1.3: Bitwise tricks and techniques' and section-number match; Volume 4A pagination not established
+- **Incorporated into**: v4a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/) — provisional; basis: title page 'A draft of Section 7.1.3: Bitwise tricks and techniques' and section-number match; Volume 4A pagination not established
 - **Standing**: (observed)
 - **Evidence**: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz); rendering and extraction method: [`research/inventory/pf1a-bitwise/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/LOG.md)
 
 Located from the freely available pre-fascicle 1a on Knuth's site; every page is this draft's own pagination (printed page = PDF page - 5 for pages 1-108), not Volume 4A's. Lemma B, Theorems R, P, R′, P′ and their corollaries are credited in the text (p.27) to Brodnik, Miltersen and Munro. Algorithms stated in answers carry region and the answer number that states them; their labels are Knuth's step letters, with no printed title. Exercises 61 and 129 are research problems without printed answers.
 
-Same section number in other works: v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v4a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/), v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 
@@ -147,14 +147,14 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | exercise 4.4-9 | not inventoried |
 | exercise 4.5.4-8 | not inventoried |
 | exercise 4.6.4-14 | not inventoried |
-| exercise 7.1.1-30 | pf0b [Exercise 30](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/exercises/#ex-30) in §7.1.1 |
+| exercise 7.1.1-30 | pf0b [Exercise 30](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/exercises/#ex-30) in §7.1.1, v4a [Exercise 30](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/exercises/#ex-30) in §7.1.1 |
 | section 2.3.5 | v1 [§2.3.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.5/) |
 | section 3.3 | not inventoried |
 | section 4.3.1 | v2 [§4.3.1](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/) |
 | section 5.2.3 | v3 [§5.2.3](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.3/) |
-| section 7 | v4f0 [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/), v4f2 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7/), v4f3 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7/), v4f4 [§7 Chapter 7 note (page 1)](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7/) |
-| section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/) |
-| section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/), v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/) |
+| section 7 | v4a [§7 Combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4a/7/), v4f0 [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/), v4f2 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7/), v4f3 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7/), v4f4 [§7 Chapter 7 note (page 1)](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7/) |
+| section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), v4a [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/), v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/) |
+| section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/), v4a [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/), v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/) |
 | table 1.3.1-1 | not inventoried |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.

@@ -19,7 +19,7 @@ Visits all permutations of a multiset in lexicographic order by finding the righ
 |---|---|
 | defined | `v4f2:7.2.1.2:alg-L` (no unit record yet) |
 | defined | `pf2b:7.2.1.2:alg-L` (no unit record yet) |
-| defined | `v4a:7.2.1.2` (no unit record yet); same section number recorded in [pf2b §7.2.1.2](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/), [v4f2 §7.2.1.2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |
+| defined | v4a [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/) |
 | occurs | `v4f2:7.2.1.2:ans-1` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-2` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-6` (no unit record yet) |

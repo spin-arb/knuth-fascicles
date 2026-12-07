@@ -11,13 +11,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 4
 - **Exercises**: pp. 33–47
 - **Answers**: pp. 76–105
 - **Edition**: v4f4 printed fascicle 2006 (err4f4 page keys; errata to 2010)
-- **Incorporated into**: `v4a:7.2.1.6` (no unit record yet); same section number recorded in [pf4a §7.2.1.6](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) — provisional; Fascicles 0-4 became Volume 4A (2011); err4f4 rows mark changes 'v4a 1st printing (file note)'
+- **Incorporated into**: v4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.6/) — provisional; Fascicles 0-4 became Volume 4A (2011); err4f4 rows mark changes 'v4a 1st printing (file note)'
 - **Standing**: (provisional)
 - **Evidence**: [err4f4.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f4-textxt); [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4a-ps-gz); [`research/inventory/v4f4-printed-units/data/page-zones.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f4-printed-units/data/page-zones.tsv); [`research/inventory/v4f4-printed-units/data/item-alignment.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f4-printed-units/data/item-alignment.tsv)
 
 Printed v4f4 Generating all trees: located through the pf4a draft (pf4a pre-fascicle 4a, zeroth printing (revision 15), 28 October 2005 (title verso; copyright 2004)) with page offsets measured by err4f4 anchors (text +2, answers +30; 11+13 exact anchors, 0 divergence). 45 err4f4 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read. Opening page: draft folio 0 + 2 = p.2 is provisional; the first item anchor is Algorithm P on p.5 (err4f4.textxt:9) and the first page-reading anchor p.6 (:10). Printed p.1 holds matter the draft lacks (err4f4.textxt:8 changes years on its line 4; see v4f4:7), so pp.0-1 precede the draft's folio 0 by conjecture. Figure numbers: err4f4.textxt:12 renumbers Fig. 36 (p.15) and every figure of the section by +21 in later printings; the first printing's Fig. 36 on p.15 matches the draft's Fig. 36 on folio 13 (observed), the others are the draft's numbers (provisional). Exercise 121's first-printing rating [M32] (err4f4.textxt:27, raised to M34) equals the draft's. Answer 45 gains a continuation (Skarbek's Algorithm B*) at the foot of p.105 by err4f4.textxt:66, an amendment of 2007, not a first-printing locator.
 
-Same section number in other works: pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/), v4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.6/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 

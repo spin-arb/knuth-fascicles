@@ -11,14 +11,14 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 3b (dra
 - **Exercises**: pp. 41–50 (draft pagination)
 - **Answers**: pp. 65–84 (draft pagination)
 - **Edition**: pf3b zeroth printing (revision 15), 31 Mar 2005
-- **Parent**: `pf3b:7.2.1` (no unit record yet); same section number recorded in [pf2a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/), [v4f2 §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/)
+- **Parent**: `pf3b:7.2.1` (no unit record yet); same section number recorded in [pf2a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/), [v4a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1/), [v4f2 §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/)
 - **Incorporated into**: unknown — a pre-fascicle precedes its hardcover volume; not yet incorporated
 - **Standing**: (observed)
 - **Evidence**: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz); [`research/inventory/prefascicles-3a-3b/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-3a-3b/LOG.md)
 
 Set partitions as restricted growth strings (Algorithm H, lexicographic order), Gray codes for them, the number of set partitions with starred asymptotic estimates, random set partitions, and partitions of a multiset (Algorithm M, multipartitions in decreasing lexicographic order). Table 1 (radix sorting and multipartitions, numbered within this section); Figs. 33-35. No answer head for exercises 74 and 77. Same page offsets to the printed Fascicle 3 as 7.2.1.4 (+36 text, +59 answers).
 
-Same section number in other works: v4f3 [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v4a [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.5/), v4f3 [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 
@@ -82,13 +82,13 @@ Basis of the list: concept records: fascicle-inventory--concepts-combinations-pa
 | exercise 1.2.5-21 | not inventoried |
 | exercise 5.1.2-16 | not inventoried |
 | exercise 5.1.3-25 | not inventoried |
-| exercise 7.2.1.4-55 | pf3b [Exercise 55](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-55) in §7.2.1.4, v4f3 [Exercise 55](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/exercises/#ex-55) in §7.2.1.4 |
+| exercise 7.2.1.4-55 | pf3b [Exercise 55](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-55) in §7.2.1.4, v4a [Exercise 55](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/exercises/#ex-55) in §7.2.1.4, v4f3 [Exercise 55](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/exercises/#ex-55) in §7.2.1.4 |
 | section 2.3.3 | v1 [§2.3.3](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.3/) |
 | section 5.1.1 | v3 [§5.1.1](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.1/) |
 | section 5.1.3 | not inventoried |
-| section 7.2.1.2 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/), v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |
-| section 7.2.1.4 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/), v4f3 [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/) |
-| section 7.2.1.7 | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/), v4f4 [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.7/) |
+| section 7.2.1.2 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/), v4a [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/), v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |
+| section 7.2.1.4 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/), v4a [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/), v4f3 [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/) |
+| section 7.2.1.7 | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/), v4a [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.7/), v4f4 [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.7/) |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.
 

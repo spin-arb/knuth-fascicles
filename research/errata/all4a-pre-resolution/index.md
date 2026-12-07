@@ -15,6 +15,10 @@ Investigation `research/errata/all4a-pre-resolution/`.
 
 An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.
 
+## Records that cite it
+
+Sections: v4a [§7 Combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4a/7/).
+
 ## Tools
 
 Executable checks and constructions kept with the investigation; each runs from the repository as its log describes.

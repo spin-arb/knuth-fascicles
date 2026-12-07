@@ -20,7 +20,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf4a/
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
-| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7.2.1.6` (no unit record yet); same section number recorded in [pf4a §7.2.1.6](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/), [v4f4 §7.2.1.6](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/)) | (provisional) |
+| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | unit records' `incorporated_into` (e.g. v4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.6/)) | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
 

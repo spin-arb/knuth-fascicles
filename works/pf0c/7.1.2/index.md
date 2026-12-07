@@ -12,13 +12,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 0c (dra
 - **Answers**: pp. 38–57 (draft pagination)
 - **Edition**: pf0c pre-fascicle 0c, zeroth printing (revision 8), 30 January 2008 (copyright page; copyright 2006)
 - **Parent**: `pf0c:7.1` (no unit record yet)
-- **Incorporated into**: `v4a:7.1.2` (no unit record yet); same section number recorded in [v4f0 §7.1.2](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/) — provisional; basis: title page 'A draft of Section 7.1.2: Boolean evaluation' and section-number match; Fascicle 0 (2008) and Volume 4A (2011) pagination not established
+- **Incorporated into**: v4a [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/) — provisional; basis: title page 'A draft of Section 7.1.2: Boolean evaluation' and section-number match; Fascicle 0 (2008) and Volume 4A (2011) pagination not established
 - **Standing**: (observed)
 - **Evidence**: [fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz); [`research/inventory/pf0c-boolean-evaluation/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/LOG.md)
 
 Pre-fascicle 0c (2008 draft) of Section 7.1.2: Boolean chains and their cost, length and depth; normal chains and Algorithm L; footprints; minimum-memory evaluation and the backward principle; exact costs of all 4- and 5-variable functions (Tables 1-2, Figs. 9-10) via top-down, bottom-up and special chains; multiple outputs (adders, sideways sums, decoders, multiplexers); Theorems S and L (Shannon-Lupanov); greedy-footprint synthesis (seven-segment display), partial functions (Table 3), tic-tac-toe, functional decomposition, local improvement, lower bounds (Red'kin, Blum, Stockmeyer-Meyer, Razborov). Page 0 holds the section heading; the 2008 pages differ from the printed Fascicle 0 and from Volume 4A, so err4f0 entries are aligned only where a concept record says so.
 
-Same section number in other works: v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v4a [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/), v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 
@@ -95,16 +95,16 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | Reference as printed | Inventoried candidates (by edition) |
 |---|---|
 | section 4.6.4 | v2 [§4.6.4](https://spin-arb.github.io/knuth-fascicles/works/v2/4.6.4/) |
-| section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/) |
-| section 7.1.4 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/), v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/) |
+| section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), v4a [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/), v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/) |
+| section 7.1.4 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/), v4a [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/), v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/) |
 | section 7.4.1 | pf12a [§7.4.1 Components and traversal](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1/) |
 | section 7.5.1 | pf14a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5.1/), pf7a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.5.1/), v4f7 [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.5.1/) |
 | section 7.10 | not inventoried |
 | section 5.3.4 | v3 [§5.3.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.4/) |
-| exercise 7.2.1.2-20 | pf2b [Exercise 20](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/exercises/#ex-20) in §7.2.1.2, v4f2 [Exercise 20](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/exercises/#ex-20) in §7.2.1.2 |
-| exercise 7.1.1-125 | pf0b [Exercise 125](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/exercises/#ex-125) in §7.1.1 |
-| exercise 7.1.1-132 | pf0b [Exercise 132](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/exercises/#ex-132) in §7.1.1 |
-| exercise 7.1.1-32 | pf0b [Exercise 32](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/exercises/#ex-32) in §7.1.1 |
+| exercise 7.2.1.2-20 | pf2b [Exercise 20](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/exercises/#ex-20) in §7.2.1.2, v4a [Exercise 20](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/exercises/#ex-20) in §7.2.1.2, v4f2 [Exercise 20](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/exercises/#ex-20) in §7.2.1.2 |
+| exercise 7.1.1-125 | pf0b [Exercise 125](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/exercises/#ex-125) in §7.1.1, v4a [Exercise 125](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/exercises/#ex-125) in §7.1.1 |
+| exercise 7.1.1-132 | pf0b [Exercise 132](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/exercises/#ex-132) in §7.1.1, v4a [Exercise 132](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/exercises/#ex-132) in §7.1.1 |
+| exercise 7.1.1-32 | pf0b [Exercise 32](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/exercises/#ex-32) in §7.1.1, v4a [Exercise 32](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/exercises/#ex-32) in §7.1.1 |
 | exercise 4.3.1-39 | not inventoried |
 | exercise 2.3.4.4-7 | not inventoried |
 | table 7.1.1-1 | not inventoried |

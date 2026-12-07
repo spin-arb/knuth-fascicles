@@ -15,7 +15,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 3
 
 err4f3.textxt:9 keys lines 3-4 of page 0 and replaces them with a sentence naming where the chapter's opening sections are published; the pf3a draft has no page 0. 1 err4f3 rows locate here. Unit exists so errata rows can locate in it.
 
-Same section number in other works: v4f0 [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/), v4f2 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7/), v4f4 [§7 Chapter 7 note (page 1)](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v4a [§7 Combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4a/7/), v4f0 [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/), v4f2 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7/), v4f4 [§7 Chapter 7 note (page 1)](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Cited from
 

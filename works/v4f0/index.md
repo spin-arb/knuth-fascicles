@@ -33,7 +33,7 @@ Page zones are inferred from thirteen anchors tying errata page keys to draft pa
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
-| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7` (no unit record yet); same section number recorded in [v4f0 §7](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/), [v4f2 §7](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7/), [v4f3 §7](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7/), [v4f4 §7](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7/)) | (provisional) |
+| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | unit records' `incorporated_into` (e.g. v4a [§7 Combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4a/7/)) | (provisional) |
 | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
 | draft material in | [pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f0/): 57 of 59 printed errata locators found exactly in the drafts | (provisional) |
 | draft material in | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f0/): 57 of 59 printed errata locators found exactly in the drafts | (provisional) |

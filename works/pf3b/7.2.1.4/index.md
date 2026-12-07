@@ -11,14 +11,14 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 3b (dra
 - **Exercises**: pp. 17–25 (draft pagination)
 - **Answers**: pp. 51–65 (draft pagination)
 - **Edition**: pf3b zeroth printing (revision 15), 31 Mar 2005
-- **Parent**: `pf3b:7.2.1` (no unit record yet); same section number recorded in [pf2a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/), [v4f2 §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/)
+- **Parent**: `pf3b:7.2.1` (no unit record yet); same section number recorded in [pf2a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/), [v4a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1/), [v4f2 §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/)
 - **Incorporated into**: unknown — a pre-fascicle precedes its hardcover volume; not yet incorporated
 - **Standing**: (observed)
 - **Evidence**: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz); [`research/inventory/prefascicles-3a-3b/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-3a-3b/LOG.md)
 
 Integer partitions: generation in reverse lexicographic order (Algorithm P) and into a fixed number of parts (Algorithm H), other representations, counting partitions and parts, analysis of the algorithms, and a Gray code for partitions. Tables 1-3; Figs. 28-31, and Fig. 32 inside the exercises. No answer head for exercises 51, 61 and 63. Pages are this draft's; the printed Fascicle 3 carries the text and exercises 36 pages later and the answers 59 pages later (data/errata-align-4f3.tsv).
 
-Same section number in other works: v4f3 [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v4a [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/), v4f3 [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 
@@ -100,8 +100,8 @@ Basis of the list: concept records: fascicle-inventory--concepts-combinations-pa
 | section 1.2.11.2 | v1 [§1.2.11.2](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.11.2/) |
 | section 1.2.8 | v1 [§1.2.8](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) |
 | section 5.1.4 | v3 [§5.1.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/) |
-| section 7.2.1.3 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/), v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/) |
-| section 7.2.1.5 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/), v4f3 [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/) |
+| section 7.2.1.3 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/), v4a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/), v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/) |
+| section 7.2.1.5 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/), v4a [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.5/), v4f3 [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/) |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.
 

@@ -11,14 +11,14 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 3a (dra
 - **Exercises**: pp. 25–35 (draft pagination)
 - **Answers**: pp. 36–58 (draft pagination)
 - **Edition**: pf3a zeroth printing (revision 11), 31 Mar 2005
-- **Parent**: `pf3a:7.2.1` (no unit record yet); same section number recorded in [pf2a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/), [v4f2 §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/)
+- **Parent**: `pf3a:7.2.1` (no unit record yet); same section number recorded in [pf2a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/), [v4a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1/), [v4f2 §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/)
 - **Incorporated into**: unknown — a pre-fascicle precedes its hardcover volume; not yet incorporated
 - **Standing**: (observed)
 - **Evidence**: [fasc3a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3a-ps-gz); [`research/inventory/prefascicles-3a-3b/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-3a-3b/LOG.md)
 
 Lexicographic generation of combinations (Algorithms L and T, both titled lexicographic combinations), filling a rucksack (Algorithm F), binomial trees, revolving-door Gray codes (Algorithm R), near-perfect and perfect schemes with Chase's sequence (Algorithm C), multiset combinations and shadows. Tables 1-3; Figs. 26-27. Every exercise has an answer head. Pages are this 2005 draft's; they coincide with the printed Fascicle 3 (2005) for 7.2.1.3's text and exercises and are 51 pages earlier for its answers (research/inventory/prefascicles-3a-3b/data/errata-align-4f3.tsv).
 
-Same section number in other works: v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v4a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/), v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 
@@ -97,9 +97,9 @@ Basis of the list: concept records: fascicle-inventory--concepts-combinations-pa
 
 | Reference as printed | Inventoried candidates (by edition) |
 |---|---|
-| algorithm 7.2.1.2C | pf2b [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-C) in §7.2.1.2, v4f2 [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/#alg-C) in §7.2.1.2 |
-| algorithm 7.2.1.2L | pf2b [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-L) in §7.2.1.2, v4f2 [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/#alg-L) in §7.2.1.2 |
-| algorithm 7.2.1.2P | pf2b [Algorithm P](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-P) in §7.2.1.2, v4f2 [Algorithm P](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/#alg-P) in §7.2.1.2 |
+| algorithm 7.2.1.2C | pf2b [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-C) in §7.2.1.2, v4a [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/#alg-C) in §7.2.1.2, v4f2 [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/#alg-C) in §7.2.1.2 |
+| algorithm 7.2.1.2L | pf2b [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-L) in §7.2.1.2, v4a [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/#alg-L) in §7.2.1.2, v4f2 [Algorithm L](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/#alg-L) in §7.2.1.2 |
+| algorithm 7.2.1.2P | pf2b [Algorithm P](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-P) in §7.2.1.2, v4a [Algorithm P](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/#alg-P) in §7.2.1.2, v4f2 [Algorithm P](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/#alg-P) in §7.2.1.2 |
 | exercise 1.2.6-60 | not inventoried |
 | exercise 2.3.2-5 | not inventoried |
 | exercise 5.1.2-16 | not inventoried |
@@ -107,7 +107,7 @@ Basis of the list: concept records: fascicle-inventory--concepts-combinations-pa
 | exercise 7.1-00 | not inventoried |
 | section 3.4.2 | v2 [§3.4.2](https://spin-arb.github.io/knuth-fascicles/works/v2/3.4.2/) |
 | section 6.3 | v3 [§6.3](https://spin-arb.github.io/knuth-fascicles/works/v3/6.3/) |
-| section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |
+| section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), v4a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/), v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.
 

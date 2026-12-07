@@ -15,6 +15,8 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4B, §notes-o
 
 Span from the contents start pages recorded by errata-resolution--err4b-resolution; title as the publisher's contents print it (same retrieval digest, re-fetched 2026-12-07). 1 err4b rows locate here. No draft counterpart is aligned.
 
+Same section number in other works: v4a [§notes-on-exercises Notes on the Exercises](https://spin-arb.github.io/knuth-fascicles/works/v4a/notes-on-exercises/). A shared number is a navigation aid, not an established correspondence of pages or items.
+
 ## Errata
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
