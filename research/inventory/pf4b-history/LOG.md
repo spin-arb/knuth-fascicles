@@ -92,3 +92,26 @@ an answer number followed directly by a capital, and case-insensitive heads: **1
 - Printed Fascicle 4 / Volume 4A unit for 7.2.1.7 with an alignment to this draft (campaign lead 2).
 - Concept records for the history itself (e.g. the I Ching's King Wen ordering, Llull's
   combinatorial wheels, genji-ko) were out of the frozen range.
+
+## Attempt 2 (~09:45-10:05Z): err4f4's 7.2.1.7 rows aligned with the draft
+
+A next step named above, inside this investigation's own paths (a data file here and the pf4b
+surface row; the err4f4 records in inventory/errata/ are not edited). Frozen rule: every err4f4
+row whose unit is v4f4:7.2.1.7 (plus the p.111 row at the end of those answers) gets a draft page
+under a zone offset; a row naming an item is `exact` only if the draft prints that item on that
+page; a page-and-line row is `exact (page reading)` only if a reading the erratum replaces is on
+the mapped draft page; where the erratum introduces new words, they must be absent from the
+whole draft. Keywords are taken from the row's summary, not transcribed.
+
+Offsets inferred from the item rows and then tested on all 23: printed Fascicle 4 pp.50-75 =
+pf4b + 48 (eq. (10) p.54/6, eq. (11) p.55/7, Fig. 44 p.57/9, exercises 15 and 17 p.74/26, 28
+p.75/27) and pp.106-111 = pf4b + 78 (answers 4, 6, 8, 9, 12, 22, 26). Result
+(`tools/align_err4f4.py`, `data/errata-align-4f4.tsv`): 14 exact by item, 8 exact by page
+reading, 1 page-only (4f4.111 adds quotations at the bottom of a page; the draft's p.33 ends the
+answers, consistent but not a reading). Readings: 11 of 11 replaced readings present on the mapped
+draft page, 8 of 8 introduced readings absent from the draft. Notable: the draft already carries
+two errors that err4f4 later corrects in print, exercise 17 pointing to exercise 15's algorithm
+(4f4.74) and answer 22 citing exercise 20(c) (4f4.109); and its Fig. 44 is the number that 4f4.57
+renumbers to 64. A first run missed "Bhaskara" because the macron is a control byte in the text
+layer; the pattern now allows one non-word byte. So within 7.2.1.7 the printed Fascicle 4
+(2006) kept this draft's pagination exactly, up to a constant shift per zone.
