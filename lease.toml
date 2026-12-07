@@ -11,4 +11,4 @@ question = "For the 74 combinatorial-generation concepts (Section 7.2.1, drafts 
 draws_on = ["inventory/concepts@f900b2a8542205895be0fe69daab59fb037db7c2", "research/inventory/pf4a-trees/data@f900b2a8542205895be0fe69daab59fb037db7c2"]
 checkpoint = "claude/project-thread-2mh321"
 base = "f900b2a8542205895be0fe69daab59fb037db7c2"
-released = false
+released = true
