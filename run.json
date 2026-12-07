@@ -1,15 +1,15 @@
 {
-  "archived": 0,
+  "archived": 3,
   "attempts": 0,
   "blocked": 1,
   "custodian": "a0f5938dc78a1fc3",
   "custody_deadline": "2026-12-07T10:56:44Z",
   "mode": "swarm",
-  "reason": "pref swarm 6; preference: the 7 December campaign leads (docs/campaigns/2026-12-07.md); 09:12Z sweep: PRs open #75 (pf4b), #77 (v4f5 printed units), #78 (v4f6/v4f7 printed units), #79 (4B errata, 240 entries), peers waiting on CI; peer 3 finished err4f0 draft alignment (pushed claude/err4f0-draft-align 7a77a813) but its PR creation was refused (incident 2026-12-07T091500Z-71aaec.md); custodian's own REST PR creation refused too (incident 2026-12-07T091200Z-c3a1e7.md), stopped, integration independently takeable; native archives=0; verified terminal retirements=0; outstanding custody=6; deadline 10:56Z",
+  "reason": "pref swarm 6; preference: the 7 December campaign leads (docs/campaigns/2026-12-07.md); 09:17Z sweep: merged #76 (v4f1 printed units + errata to drafts), #77 (v4f5 printed units), #79 (4B errata 240 entries), #75 (pf4b); open #78 (v4f6/v4f7); peers 2,4,6 archived (completed, holds released, unpushed_work false); peer 1 (#78), peer 5 (v4f2 printed units hold) working; peer 3 blocked: err4f0 draft alignment pushed at 7a77a813, PR creation refused for peer and custodian (incidents 2026-12-07T091500Z-71aaec, 2026-12-07T091200Z-c3a1e7); native archives=3; verified terminal retirements=0; outstanding custody=3; deadline 10:56Z",
   "requested": 6,
   "started": 6,
   "started_at": "2026-12-07T08:56:44Z",
   "state": "active",
-  "unarchived": 6,
-  "updated_at": "2026-12-07T09:10:55Z"
+  "unarchived": 3,
+  "updated_at": "2026-12-07T09:17:05Z"
 }
