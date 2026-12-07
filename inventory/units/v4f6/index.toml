@@ -1,0 +1,21 @@
+id = "v4f6:index"
+work = "v4f6"
+section = "index"
+title = "Index and Glossary"
+parent = "v4f6"
+pages = "293-310"  # start from the errata key, end from the page count
+editions = ["v4f6 printed fascicle, 2015, xiii+310 pp. (taocp.html); errata final 26 July 2022 (taocp.html)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f6.textxt", "sources/registry.tsv:taocp.html", "sources/registry.tsv:fasc6a.ps.gz"]
+notes = """err4f6.textxt:211 keys the index changes at 293 'and following'; the draft index runs 293-310 and taocp.html gives the fascicle 310 arabic pages, so the printed index ends on p.310 (provisional)."""

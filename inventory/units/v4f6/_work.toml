@@ -1,0 +1,13 @@
+id = "v4f6"
+work = "v4f6"
+title = "The Art of Computer Programming, Volume 4, Fascicle 6: Satisfiability"
+edition_recorded = "printed fascicle (2015) located through err4f6.textxt page keys and the pf6a alpha draft, whose pagination it shares; the printed text itself was not read"
+sections = ["v4f6:front-matter", "v4f6:preface", "v4f6:7.2.2.2", "v4f6:index-to-algorithms", "v4f6:index"]
+body_pages = "1-132 (7.2.2.2 text), exercises 133-184"
+answers_pages = "185-291"
+index_pages = "292 (algorithms and theorems), 293-310"
+errata_sources = ["sources/registry.tsv:err4f6.textxt", "sources/registry.tsv:err4f6.ps.gz"]
+incorporated_into = "v4b"
+standing = "provisional"
+evidence = ["sources/registry.tsv:taocp.html", "sources/registry.tsv:err4f6.textxt", "research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"]
+notes = """xiii+310 pp. (taocp.html). Volume 4B (2022) incorporates it (taocp.html: the fascicle errata make the fascicles preceding 4B essentially consistent with its first printing)."""

@@ -1,0 +1,21 @@
+id = "v4f7:preface"
+work = "v4f7"
+section = "preface"
+title = "Preface"
+parent = "v4f7"
+pages = "iii-xi"  # draft pages iii-xi, including the two foretastes
+editions = ["v4f7 first printing, February 2025 (err4f7.textxt Breaking News heading, line 2624), xiv+281 pp. (taocp.html)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f7.textxt", "sources/registry.tsv:fasc7a.ps.gz"]
+notes = """The preface proper is iii-v in the draft (err4f7.textxt:5 keys a new acknowledgment at v); it continues with the two foretastes, units v4f7:7.4.1.2 (vi-ix) and v4f7:7.5.1 (ix-xi)."""

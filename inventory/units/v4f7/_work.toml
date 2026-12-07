@@ -1,0 +1,13 @@
+id = "v4f7"
+work = "v4f7"
+title = "The Art of Computer Programming, Volume 4, Fascicle 7: Constraint Satisfaction"
+edition_recorded = "first printing (February 2025) located through err4f7.textxt page keys and the pf7a alpha draft, whose pagination it shares; the printed text itself was not read"
+sections = ["v4f7:front-matter", "v4f7:preface", "v4f7:7.4.1.2", "v4f7:7.5.1", "v4f7:7.2.2.3", "v4f7:index-to-algorithms", "v4f7:answers-to-puzzles", "v4f7:index", "v4f7:breaking-news"]
+body_pages = "1-112 (7.2.2.3 text), exercises 113-157"
+answers_pages = "158-261"
+index_pages = "262 (algorithms and theorems), 264-281"
+errata_sources = ["sources/registry.tsv:err4f7.textxt", "sources/registry.tsv:err4f7.ps.gz"]
+incorporated_into = "unknown"
+standing = "provisional"
+evidence = ["sources/registry.tsv:taocp.html", "sources/registry.tsv:err4f7.textxt", "research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv"]
+notes = """xiv+281 pp. (taocp.html); the start of the future Volume 4C. Breaking News (283-289) exists only in Knuth's master copy as recorded by the errata."""

@@ -1,0 +1,21 @@
+id = "v4f6:index-to-algorithms"
+work = "v4f6"
+section = "index-to-algorithms"
+title = "Index to Algorithms and Theorems"
+parent = "v4f6"
+pages = "292"  # draft page under the page identity
+editions = ["v4f6 printed fascicle, 2015, xiii+310 pp. (taocp.html); errata final 26 July 2022 (taocp.html)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:fasc6a.ps.gz", "research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"]
+notes = """The draft prints its Index to Algorithms and Theorems on p.292, between the last answer (p.291) and the index (p.293); the printed pages around it are identical (answers to 291, index from 293), so p.292 is provisional. No err4f6 entry keys this page."""

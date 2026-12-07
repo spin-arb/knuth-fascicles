@@ -1,0 +1,541 @@
+{
+ "algorithms": [
+  {
+   "id": "v4f6:7.2.2.2:alg-A",
+   "label": "Algorithm A (Satisﬁability by backtracking)",
+   "page": "28-29",
+   "steps": "A1, A2, A3, A4, A5, A6, A7, A8",
+   "draft_item": "pf6a:7.2.2.2:alg-A",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-A under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-B",
+   "label": "Algorithm B (Satisﬁability by watching)",
+   "page": "31",
+   "steps": "B1, B2, B3, B4, B5, B6",
+   "draft_item": "pf6a:7.2.2.2:alg-B",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-B under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-D",
+   "label": "Algorithm D (Satisﬁability by cyclic DPLL)",
+   "page": "33-34",
+   "steps": "D1, D2, D3, D4, D5, D6, D7, D8",
+   "draft_item": "pf6a:7.2.2.2:alg-D",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-D under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-L",
+   "label": "Algorithm L (Satisﬁability by DPLL with lookahead)",
+   "page": "38-39",
+   "steps": "L1, L2, L3, L4, L5, L6, L7, L8, L9, L10, L11, L12, L13, L14, L15",
+   "draft_item": "pf6a:7.2.2.2:alg-L",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-L under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-X",
+   "label": "Algorithm X (Lookahead for Algorithm L)",
+   "page": "44-45",
+   "steps": "X1, X2, X3, X4, X5, X6, X7, X8, X9, X10, X11, X12, X13",
+   "draft_item": "pf6a:7.2.2.2:alg-X",
+   "standing": "observed",
+   "evidence": "sources/registry.tsv:err4f6.textxt keys err4f6.textxt:33, err4f6.textxt:34, err4f6.textxt:35 name it on this printed page; research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-Y",
+   "label": "Algorithm Y (Double lookahead for Algorithm X)",
+   "page": "46",
+   "steps": "Y1, Y2, Y3, Y4, Y5, Y6, Y7, Y8",
+   "draft_item": "pf6a:7.2.2.2:alg-Y",
+   "standing": "observed",
+   "evidence": "sources/registry.tsv:err4f6.textxt keys err4f6.textxt:36, err4f6.textxt:37, err4f6.textxt:38 name it on this printed page; research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-I",
+   "label": "Algorithm I (Satisﬁability by clause learning)",
+   "page": "61",
+   "steps": "I1, I2, I3, I4, I5",
+   "draft_item": "pf6a:7.2.2.2:alg-I",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-I under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-C",
+   "label": "Algorithm C (Satisﬁability by CDCL)",
+   "page": "68",
+   "steps": "C1, C2, C3, C4, C5, C6, C7, C8, C9",
+   "draft_item": "pf6a:7.2.2.2:alg-C",
+   "standing": "observed",
+   "evidence": "sources/registry.tsv:err4f6.textxt keys err4f6.textxt:48 name it on this printed page; research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-P",
+   "label": "Algorithm P (Satisﬁability by random walk)",
+   "page": "77",
+   "steps": "P1, P2, P3, P4",
+   "draft_item": "pf6a:7.2.2.2:alg-P",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-P under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-W",
+   "label": "Algorithm W (WalkSAT)",
+   "page": "79-80",
+   "steps": "W1, W2, W3, W4, W5",
+   "draft_item": "pf6a:7.2.2.2:alg-W",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-W under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-M",
+   "label": "Algorithm M (Local resampling)",
+   "page": "82-83",
+   "steps": "M1, M2, M3",
+   "draft_item": "pf6a:7.2.2.2:alg-M",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-M under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-S",
+   "label": "Algorithm S (Survey propagation)",
+   "page": "93",
+   "steps": "S1, S2, S3, S4, S5, S6, S7, S8",
+   "draft_item": "pf6a:7.2.2.2:alg-S",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-S under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-R",
+   "label": "Algorithm R",
+   "page": "146",
+   "steps": "R1, R2, R3",
+   "region": "exercises",
+   "note": "untitled (stated within an exercise or answer)",
+   "draft_item": "pf6a:7.2.2.2:alg-R",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-R under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-E",
+   "label": "Algorithm E",
+   "page": "176",
+   "steps": "E1, E2, E3",
+   "region": "exercises",
+   "note": "untitled (stated within an exercise or answer)",
+   "draft_item": "pf6a:7.2.2.2:alg-E",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-E under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-K",
+   "label": "Algorithm K",
+   "page": "216-217",
+   "steps": "K1, K2, K3, K4",
+   "region": "answers",
+   "note": "untitled (stated within an exercise or answer)",
+   "draft_item": "pf6a:7.2.2.2:alg-K",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-K under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-T",
+   "label": "Algorithm T",
+   "page": "249-250",
+   "steps": "T1, T2, T3, T4, T5, T6",
+   "region": "answers",
+   "note": "untitled (stated within an exercise or answer)",
+   "draft_item": "pf6a:7.2.2.2:alg-T",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-T under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-A′",
+   "label": "Algorithm A′",
+   "page": "208-209",
+   "steps": "unknown",
+   "region": "answers",
+   "note": "untitled (listed in the draft's Index to Algorithms and Theorems)",
+   "draft_item": "pf6a:7.2.2.2:alg-A′",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-A′ under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-F",
+   "label": "Algorithm F",
+   "page": "205",
+   "steps": "unknown",
+   "region": "answers",
+   "note": "untitled (listed in the draft's Index to Algorithms and Theorems)",
+   "draft_item": "pf6a:7.2.2.2:alg-F",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-F under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-L′",
+   "label": "Algorithm L′",
+   "page": "212",
+   "steps": "unknown",
+   "region": "answers",
+   "note": "untitled (listed in the draft's Index to Algorithms and Theorems)",
+   "draft_item": "pf6a:7.2.2.2:alg-L′",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-L′ under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-P′",
+   "label": "Algorithm P′",
+   "page": "241",
+   "steps": "unknown",
+   "region": "answers",
+   "note": "untitled (listed in the draft's Index to Algorithms and Theorems)",
+   "draft_item": "pf6a:7.2.2.2:alg-P′",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-P′ under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-L+",
+   "label": "Algorithm L+",
+   "page": "39",
+   "steps": "unknown",
+   "note": "variant named in the text; no step list of its own located",
+   "draft_item": "pf6a:7.2.2.2:alg-L+",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-L+ under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:alg-C′",
+   "label": "Algorithm C′",
+   "page": "169",
+   "steps": "unknown",
+   "region": "exercises",
+   "note": "variant named in the text; no step list of its own located",
+   "draft_item": "pf6a:7.2.2.2:alg-C′",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:alg-C′ under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  }
+ ],
+ "programs": [
+  {
+   "id": "v4f6:7.2.2.2:prog-P′",
+   "label": "Program P′",
+   "page": "242",
+   "draft_item": "pf6a:7.2.2.2:prog-P′",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:prog-P′ under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  }
+ ],
+ "theorems": [
+  {
+   "id": "v4f6:7.2.2.2:thm-C",
+   "label": "Theorem C",
+   "page": "52",
+   "draft_item": "pf6a:7.2.2.2:thm-C",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:thm-C under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:thm-R",
+   "label": "Theorem R",
+   "page": "56",
+   "draft_item": "pf6a:7.2.2.2:thm-R",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:thm-R under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:lemma-B",
+   "label": "Lemma B",
+   "page": "58",
+   "draft_item": "pf6a:7.2.2.2:lemma-B",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:lemma-B under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:thm-B",
+   "label": "Theorem B",
+   "page": "59",
+   "draft_item": "pf6a:7.2.2.2:thm-B",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:thm-B under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:thm-G",
+   "label": "Theorem G",
+   "page": "70",
+   "draft_item": "pf6a:7.2.2.2:thm-G",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:thm-G under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:thm-U",
+   "label": "Theorem U",
+   "page": "78",
+   "draft_item": "pf6a:7.2.2.2:thm-U",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:thm-U under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:cor-W",
+   "label": "Corollary W",
+   "page": "79",
+   "draft_item": "pf6a:7.2.2.2:cor-W",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:cor-W under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:lemma-L",
+   "label": "Lemma L",
+   "page": "82",
+   "draft_item": "pf6a:7.2.2.2:lemma-L",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:lemma-L under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:thm-L",
+   "label": "Theorem L",
+   "page": "82",
+   "draft_item": "pf6a:7.2.2.2:thm-L",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:thm-L under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:thm-J",
+   "label": "Theorem J",
+   "page": "82",
+   "draft_item": "pf6a:7.2.2.2:thm-J",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:thm-J under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:thm-M",
+   "label": "Theorem M",
+   "page": "83",
+   "draft_item": "pf6a:7.2.2.2:thm-M",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:thm-M under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:thm-F",
+   "label": "Theorem F",
+   "page": "86",
+   "draft_item": "pf6a:7.2.2.2:thm-F",
+   "standing": "observed",
+   "evidence": "sources/registry.tsv:err4f6.textxt keys err4f6.textxt:52 name it on this printed page; research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:thm-S",
+   "label": "Theorem S",
+   "page": "87",
+   "draft_item": "pf6a:7.2.2.2:thm-S",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:thm-S under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:thm-K",
+   "label": "Theorem K",
+   "page": "90",
+   "draft_item": "pf6a:7.2.2.2:thm-K",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:thm-K under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:thm-E",
+   "label": "Theorem E",
+   "page": "111",
+   "draft_item": "pf6a:7.2.2.2:thm-E",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:thm-E under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  },
+  {
+   "id": "v4f6:7.2.2.2:cor-E",
+   "label": "Corollary E",
+   "page": "113",
+   "draft_item": "pf6a:7.2.2.2:cor-E",
+   "standing": "provisional",
+   "evidence": "draft page of pf6a:7.2.2.2:cor-E under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv"
+  }
+ ],
+ "figures": [
+  {
+   "id": "v4f6:7.2.2.2:fig-33",
+   "page": "7",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-34",
+   "page": "10",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-35",
+   "page": "17",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-36",
+   "page": "25",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-37",
+   "page": "25",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-38",
+   "page": "29",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-39",
+   "page": "33",
+   "region": "front",
+   "standing": "observed",
+   "evidence": "sources/registry.tsv:err4f6.textxt keys err4f6.textxt:26"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-40",
+   "page": "47",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-41",
+   "page": "48",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-42",
+   "page": "48",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-43",
+   "page": "49",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-44",
+   "page": "49",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-45",
+   "page": "50",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-46",
+   "page": "51",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-47",
+   "page": "52",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-48",
+   "page": "55",
+   "region": "front",
+   "standing": "observed",
+   "evidence": "sources/registry.tsv:err4f6.textxt keys err4f6.textxt:42"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-49",
+   "page": "69",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-51",
+   "page": "91",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-52",
+   "page": "117",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-53",
+   "page": "119",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-54",
+   "page": "121",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-55",
+   "page": "127",
+   "region": "front",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:fig-56",
+   "page": "128",
+   "region": "front",
+   "standing": "provisional"
+  }
+ ],
+ "tables": [
+  {
+   "id": "v4f6:7.2.2.2:table-1",
+   "page": "11",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:table-2",
+   "page": "15",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:table-3",
+   "page": "65",
+   "standing": "observed",
+   "evidence": "sources/registry.tsv:err4f6.textxt keys err4f6.textxt:44"
+  },
+  {
+   "id": "v4f6:7.2.2.2:table-4",
+   "page": "76",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:table-5",
+   "page": "107",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:table-6",
+   "page": "114",
+   "standing": "provisional"
+  },
+  {
+   "id": "v4f6:7.2.2.2:table-7",
+   "page": "122",
+   "standing": "provisional"
+  }
+ ]
+}

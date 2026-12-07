@@ -1,0 +1,21 @@
+id = "v4f7:breaking-news"
+work = "v4f7"
+section = "breaking-news"
+title = "Breaking News"
+parent = "v4f7"
+pages = "283-289"  # errata keys 283-289; the section is new
+editions = ["Knuth's master copy of v4f7 after the February 2025 first printing (err4f7.textxt:326-341, dated 2026)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f7.textxt"]
+notes = """Not in the first printing, whose arabic pages end at 281 (taocp.html): a back-matter section Knuth adds after the index for news since the first printing, keyed to exercise numbers (supplementary answers to exercises 81-417 and answers to new exercises 487-488) and including a reformulated Algorithm L (err4f7.textxt:334, p.285). Pages from the errata keys only."""

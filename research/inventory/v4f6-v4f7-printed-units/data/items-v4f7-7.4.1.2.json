@@ -1,0 +1,42 @@
+{
+ "algorithms": [
+  {
+   "id": "v4f7:7.4.1.2:alg-T",
+   "label": "Algorithm T (Strong components)",
+   "page": "viii-ix",
+   "steps": "see step list",
+   "draft_item": "pf7a:7.4.1.2:alg-T",
+   "standing": "provisional",
+   "evidence": "draft page of pf7a:7.4.1.2:alg-T under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv"
+  }
+ ],
+ "programs": [],
+ "theorems": [
+  {
+   "id": "v4f7:7.4.1.2:lemma-S",
+   "label": "Lemma S",
+   "page": "vii",
+   "draft_item": "pf7a:7.4.1.2:lemma-S",
+   "standing": "provisional",
+   "evidence": "draft page of pf7a:7.4.1.2:lemma-S under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv"
+  },
+  {
+   "id": "v4f7:7.4.1.2:cor-S",
+   "label": "Corollary S",
+   "page": "vii",
+   "draft_item": "pf7a:7.4.1.2:cor-S",
+   "standing": "provisional",
+   "evidence": "draft page of pf7a:7.4.1.2:cor-S under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv"
+  },
+  {
+   "id": "v4f7:7.4.1.2:thm-T",
+   "label": "Theorem T",
+   "page": "viii",
+   "draft_item": "pf7a:7.4.1.2:thm-T",
+   "standing": "provisional",
+   "evidence": "draft page of pf7a:7.4.1.2:thm-T under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv"
+  }
+ ],
+ "figures": [],
+ "tables": []
+}
