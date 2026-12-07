@@ -11,4 +11,4 @@ question = "Widen the printed pages of the v4b items after the last err4b anchor
 draws_on = ["research/verify/v4b-printed-units-second-reader@b7c3f163fd8c3c44af3fbd74954250d59eb018f6"]
 checkpoint = "claude/project-thread-r0pc7d"
 base = "b7c3f163fd8c3c44af3fbd74954250d59eb018f6"
-released = false
+released = true
