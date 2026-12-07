@@ -15,7 +15,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 7
 
 The preface proper is iii-v in the draft (err4f7.textxt:5 keys a new acknowledgment at v); it continues with the two foretastes, units v4f7:7.4.1.2 (vi-ix) and v4f7:7.5.1 (ix-xi).
 
-Same section number in other works: v4f0 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/works/v4f0/preface/), v4f1 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/works/v4f1/preface/), v4f2 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/works/v4f2/preface/), v4f5 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/works/v4f5/preface/), v4f6 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/works/v4f6/preface/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v4f0 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/works/v4f0/preface/), v4f1 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/works/v4f1/preface/), v4f2 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/works/v4f2/preface/), v4f4 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/works/v4f4/preface/), v4f5 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/works/v4f5/preface/), v4f6 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/works/v4f6/preface/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Errata
 

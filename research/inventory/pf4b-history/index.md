@@ -17,7 +17,7 @@ An investigation's working record: independent research, distinct from Knuth's t
 
 ## Records that cite it
 
-Sections: pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/).
+Sections: pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/), v4f4 [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.7/).
 
 ## Findings
 

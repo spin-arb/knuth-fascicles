@@ -15,7 +15,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 7
 
 err4f7.textxt:325 keys index changes at 264 'and following'; the draft index runs 264-281 and taocp.html gives the fascicle 281 arabic pages.
 
-Same section number in other works: v1 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/works/v1/index/), v4f0 [§index Index](https://spin-arb.github.io/knuth-fascicles/works/v4f0/index/), v4f1 [§index Index](https://spin-arb.github.io/knuth-fascicles/works/v4f1/index/), v4f2 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/works/v4f2/index/), v4f5 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/works/v4f5/index/), v4f6 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/works/v4f6/index/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v1 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/works/v1/index/), v4f0 [§index Index](https://spin-arb.github.io/knuth-fascicles/works/v4f0/index/), v4f1 [§index Index](https://spin-arb.github.io/knuth-fascicles/works/v4f1/index/), v4f2 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/works/v4f2/index/), v4f4 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/works/v4f4/index/), v4f5 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/works/v4f5/index/), v4f6 [§index Index and Glossary](https://spin-arb.github.io/knuth-fascicles/works/v4f6/index/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Errata
 

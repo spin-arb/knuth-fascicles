@@ -12,11 +12,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 4b (dra
 - **Answers**: pp. 28–33 (draft pagination)
 - **Edition**: pf4b pre-fascicle 4b, zeroth printing (revision 7), 28 October 2005 (title verso; copyright 2004; preface dated 12 October 2004)
 - **Parent**: `pf4b:7.2.1` (no unit record yet); same section number recorded in [pf2a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/), [v4f2 §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/)
-- **Incorporated into**: `v4a:7.2.1.7` (no unit record yet) — provisional; basis: title page 'A draft of Section 7.2.1.7', section-number match, and Volume 4 Fascicle 4 (2006) covering 7.2.1.6-7.2.1.7 (frontier/surface.tsv); Volume 4A pagination not established
+- **Incorporated into**: `v4a:7.2.1.7` (no unit record yet); same section number recorded in [v4f4 §7.2.1.7](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.7/) — provisional; basis: title page 'A draft of Section 7.2.1.7', section-number match, and Volume 4 Fascicle 4 (2006) covering 7.2.1.6-7.2.1.7 (frontier/surface.tsv); Volume 4A pagination not established
 - **Standing**: (observed)
 - **Evidence**: [fasc4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4b-ps-gz); rendering and extraction method: [`research/inventory/pf4b-history/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history/LOG.md)
 
 Located from the freely available pre-fascicle 4b on Knuth's site; every page is this draft's own pagination (printed page = PDF page - 5 for pages 0-37), not Volume 4A's or Fascicle 4's. The title page calls the draft 'History of combinatorial generation'; the section heading and running heads read 'History and further references'. A historical survey: it names no algorithm of its own in the text (the one lettered algorithm, N, is in answer 16), and its run-in paragraphs trace n-tuples, permutations, combinations, set and integer partitions and trees from early sources to after 1950. Figures are numbered 44-47 (no Fig. 43 appears in this draft); the unnumbered displays of hexagram and meter lists are counted only where equation-numbered. defines is empty: the section introduces no concept not already recorded; uses lists recorded concepts whose history the text discusses (pages in LOG.md).
+
+Same section number in other works: v4f4 [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.7/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 
@@ -86,8 +88,8 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | algorithm 7.2.1.4P | pf3b [Algorithm P](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/#alg-P) in §7.2.1.4 |
 | algorithm 7.2.1.5H | pf3b [Algorithm H](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/#alg-H) in §7.2.1.5 |
 | algorithm 7.2.1.5M | pf3b [Algorithm M](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/#alg-M) in §7.2.1.5 |
-| algorithm 7.2.1.6O | pf4a [Algorithm O](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/#alg-O) in §7.2.1.6 |
-| algorithm 7.2.1.6P | pf4a [Algorithm P](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/#alg-P) in §7.2.1.6 |
+| algorithm 7.2.1.6O | pf4a [Algorithm O](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/#alg-O) in §7.2.1.6, v4f4 [Algorithm O](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/#alg-O) in §7.2.1.6 |
+| algorithm 7.2.1.6P | pf4a [Algorithm P](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/#alg-P) in §7.2.1.6, v4f4 [Algorithm P](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/#alg-P) in §7.2.1.6 |
 | eq. 4.5.3-(4) | not inventoried |
 | eq. 7.2.1.6-(24) | not inventoried |
 | exercise 1.2.5-21 | not inventoried |
@@ -100,8 +102,8 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | exercise 7.2.1.4-31 | pf3b [Exercise 31](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-31) in §7.2.1.4 |
 | exercise 7.2.1.5-27 | pf3b [Exercise 27](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/exercises/#ex-27) in §7.2.1.5 |
 | exercise 7.2.1.5-35 | pf3b [Exercise 35](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/exercises/#ex-35) in §7.2.1.5 |
-| exercise 7.2.1.6-26 | pf4a [Exercise 26](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-26) in §7.2.1.6 |
-| exercise 7.2.1.6-90 | pf4a [Exercise 90](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-90) in §7.2.1.6 |
+| exercise 7.2.1.6-26 | pf4a [Exercise 26](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-26) in §7.2.1.6, v4f4 [Exercise 26](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/exercises/#ex-26) in §7.2.1.6 |
+| exercise 7.2.1.6-90 | pf4a [Exercise 90](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-90) in §7.2.1.6, v4f4 [Exercise 90](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/exercises/#ex-90) in §7.2.1.6 |
 | section 1.2.8 | v1 [§1.2.8](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) |
 | section 2.3.4.5 | v1 [§2.3.4.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.5/) |
 | section 5.1.2 | v3 [§5.1.2](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.2/) |
@@ -110,7 +112,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | section 7.2.1.2 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/), v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |
 | section 7.2.1.3 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/) |
 | section 7.2.1.4 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/) |
-| section 7.2.1.6 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) |
+| section 7.2.1.6 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/), v4f4 [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/) |
 | section 7.2.2 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), v4f5 [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/) |
 | table 7.2.1.4-1 | not inventoried |
 | table 7.2.1.6-3 | not inventoried |

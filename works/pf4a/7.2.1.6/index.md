@@ -12,11 +12,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 4a (dra
 - **Answers**: pp. 46–75 (draft pagination)
 - **Edition**: pf4a pre-fascicle 4a, zeroth printing (revision 15), 28 October 2005 (title verso; copyright 2004)
 - **Parent**: `pf4a:7.2.1` (no unit record yet); same section number recorded in [pf2a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/), [v4f2 §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/)
-- **Incorporated into**: `v4a:7.2.1.6` (no unit record yet) — provisional; basis: title page 'A draft of Section 7.2.1.6: Generating all trees' and section-number match; Volume 4A pagination not established
+- **Incorporated into**: `v4a:7.2.1.6` (no unit record yet); same section number recorded in [v4f4 §7.2.1.6](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/) — provisional; basis: title page 'A draft of Section 7.2.1.6: Generating all trees' and section-number match; Volume 4A pagination not established
 - **Standing**: (observed)
 - **Evidence**: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4a-ps-gz); rendering and extraction method: [`research/inventory/pf4a-trees/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/LOG.md)
 
 Located from the freely available pre-fascicle 4a on Knuth's site; every page is this draft's own pagination (printed page = PDF page - 6 for pages 0-81), not Volume 4A's. The section opens on p.0 after the chapter's running head. Answer 101 (rated 46) has no printed answer. Algorithms G, A and I in the answers are located but not condensed into concept records.
+
+Same section number in other works: v4f4 [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 

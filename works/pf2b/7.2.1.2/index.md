@@ -108,7 +108,7 @@ Basis of the list: concept records from errata-resolution--err4f2; Langdon's met
 | section 5.1.4 | v3 [§5.1.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/) |
 | section 5.2.1 | v3 [§5.2.1](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.1/) |
 | section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |
-| section 7.2.1.7 | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) |
+| section 7.2.1.7 | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/), v4f4 [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.7/) |
 | section 7.5.2 | not inventoried |
 | theorem 5.1.4H | v3 [Theorem H](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/#thm-H) in §5.1.4 |
 | theorem 6.1S | v3 [Theorem S](https://spin-arb.github.io/knuth-fascicles/works/v3/6.1/#thm-S) in §6.1 |
