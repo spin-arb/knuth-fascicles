@@ -11,4 +11,4 @@ question = "Align printed Volume 4 Fascicle 4 (2006; 7.2.1.6-7.2.1.7) sections t
 draws_on = ["research/inventory/v4f2-printed-units@d1324f5c927b0e5b37f701646d36af60c1bd6ad7"]
 checkpoint = "claude/project-thread-dnobid"
 base = "d1324f5c927b0e5b37f701646d36af60c1bd6ad7"
-released = false
+released = true
