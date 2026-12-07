@@ -1,0 +1,45 @@
+concept	qid	match	J1_basis_in_record	J2_direction	J3_strength	verdict	reason
+algorithm-7-2-1-1m	Q6884002	relatedMatch	yes (mixed-radix counting in summary)	n/a	ok	agree	item is the numeral system the algorithm counts in
+algorithm-7-2-1-2g	Q16907296	narrowMatch	yes ('Heap's method is one choice of table')	ok (item narrower: one instance of the general generator)	ok	agree	
+algorithm-7-2-1-2v	Q753127	broadMatch	yes ('all topological sorts')	debatable (the item, 'an ordering of the vertices ...', is the object Algorithm V outputs, not a class it belongs to; broader only as a topic, which is how the earlier Wikipedia facet's evidence reads it: 'the article treats finding one sort')	relatedMatch preferred	agree-with-note	inherited from the record's en:Topological_sorting facet; under a concept reading relatedMatch fits better, under a topic reading broadMatch stands; a classification judgement two earlier readers made deliberately, left unedited
+balanced-gray-code	Q332772	broadMatch	yes	ok (a balanced Gray cycle is a Gray code)	ok	agree	
+gray-cycle	Q958394	relatedMatch	yes ('Hamiltonian cycle of the n-cube')	n/a	ok	agree	
+gray-path	Q273037	broadMatch	yes ('a Hamiltonian path')	ok	ok	agree	
+mixed-radix-gray-code	Q332772	broadMatch	yes	ok (item description is binary only, but the enwiki article covers n-ary Gray codes)	ok	agree-with-note	the live item's description restricts Gray code to binary strings; broadMatch rests on the article's scope, not the item's description
+mixed-radix-gray-code	Q6884002	relatedMatch	yes	n/a	ok	agree	
+monotonic-gray-code	Q332772	broadMatch	yes	ok	ok	agree	
+sims-table	Q7432874	relatedMatch	partly (record names Sims, not the Schreier-Sims algorithm; facet evidence supplies the link)	n/a	ok	agree	
+sims-table	Q7624555	relatedMatch	partly (as above)	n/a	ok	agree	a Sims table is the transversal data a base and strong generating set determine; relatedMatch is safe
+universal-cycle-of-permutations	Q17048413	relatedMatch	partly (record does not name superpermutations)	n/a	ok	agree-with-note	inherited from the record's en:Superpermutation facet; the objects differ (a universal cycle of n! symbols vs a string containing each permutation as a substring), so relatedMatch, not stronger, is right
+multiset-combination	Q2985052	closeMatch	yes	debatable	narrowMatch arguable	agree-with-note	item 'repeated combination' is combination with repetition, which the record itself calls 'the unbounded case' of a multicombination, so the item is narrower; closeMatch with the stated difference is defensible because the item's alias 'multicombination' conflates the two
+algorithm-7-2-1-1a	Q6675889	broadMatch	yes ('Loopless binary shift-register generation')	ok (member of the class)	ok	agree	
+algorithm-7-2-1-1a	Q681101	relatedMatch	yes ('shift-register generation from a primitive trinomial')	n/a	ok	agree	
+algorithm-7-2-1-1h	Q6675889	broadMatch	yes	ok	ok	agree	
+algorithm-7-2-1-1k	Q6675889	broadMatch	yes (label 'Loopless ...')	ok	ok	agree	
+algorithm-7-2-1-1l	Q6675889	broadMatch	yes	ok	ok	agree	
+algorithm-7-2-1-1g	Q332772	relatedMatch	yes	n/a	ok	agree	
+algorithm-7-2-1-1l	Q332772	relatedMatch	yes ('Visits the Gray binary code')	n/a	ok	agree	
+algorithm-7-2-1-1d	Q1953457	relatedMatch	yes	n/a	ok	agree	
+algorithm-7-2-1-1r	Q1953457	relatedMatch	yes	n/a	ok	agree	
+algorithm-7-2-1-1f	Q1878827	relatedMatch	yes ('prime and preprime strings')	n/a	ok	agree	
+algorithm-7-2-1-2t	Q4925248	broadMatch	yes ('positions interchanged by plain changes')	debatable	ok	agree-with-note	Algorithm T tabulates the transitions of plain changes rather than being a permutation generator itself; treating the Steinhaus-Johnson-Trotter algorithm as its broader concept is defensible, relatedMatch would be the cautious choice
+algorithm-7-2-1-2x	Q1332573	relatedMatch	yes ('alphametics')	n/a	ok	agree	
+algorithm-7-2-1-4h	Q1082910	relatedMatch	yes	n/a	ok	agree	
+algorithm-7-2-1-4p	Q1082910	relatedMatch	yes	n/a	ok	agree	
+algorithm-7-2-1-5h	Q381060	relatedMatch	yes	n/a	ok	agree	
+algorithm-7-2-1-6f	Q831672	relatedMatch	yes	n/a	ok	agree	
+algorithm-7-2-1-6l	Q541347	relatedMatch	yes ('by one rotation')	n/a	ok	agree	
+algorithm-7-2-1-6s	Q831672	relatedMatch	yes	n/a	ok	agree	
+christmas-tree-pattern	Q2226786	relatedMatch	yes ('proves Sperner's theorem')	n/a	ok	agree	
+conjugate-partition	Q20202373	relatedMatch	yes ('Ferrers diagram')	n/a	ok	agree	
+focus-pointers	Q6675889	relatedMatch	yes ('loopless Gray generator')	n/a	ok	agree	
+partition-into-m-parts	Q1082910	relatedMatch	yes	n/a	ok	agree	
+random-set-partition	Q381060	relatedMatch	yes ('partition of an n-set')	n/a	ok	agree	
+raney-cycle-lemma	Q270513	relatedMatch	yes ('Catalan formulas')	n/a	ok	agree	
+restricted-growth-string	Q381060	relatedMatch	yes ('encodes a set partition')	n/a	ok	agree	
+revolving-door-gray-code	Q332772	relatedMatch	yes ('subsequence of Gray binary code')	n/a	ok	agree	
+set-partition-gray-code	Q381060	relatedMatch	yes	n/a	ok	agree	
+shadow	Q3527102	relatedMatch	yes ('Kruskal's function'; the theorem name is the first reader's gloss)	n/a	ok	agree	
+theorem-7-2-1-3l	Q5150829	relatedMatch	yes ('underlies the combinatorial number system')	n/a	closeMatch arguable	agree-with-note	the theorem's rank formula is exactly the combinatorial number system's representation; relatedMatch is safe, closeMatch would also be defensible
+theorem-7-2-1-3m	Q3527102	relatedMatch	indirect (record names Theorem 7.2.1.3K, not Kruskal-Katona)	n/a	ok	agree-with-note	the basis goes through Theorem 7.2.1.3K's identity with the Kruskal-Katona theorem, one step beyond the first reader's rule that the record's own text name the item's subject; the link is mathematically right (Macaulay's theorem is the multiset analogue)
+theorem-7-2-1-4c	Q5527834	relatedMatch	yes	n/a	ok	agree	

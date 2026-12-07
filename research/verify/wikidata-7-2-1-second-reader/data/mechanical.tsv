@@ -1,0 +1,45 @@
+concept	qid	match	basis	M1	M2	M3	live_label	live_description	live_enwiki
+algorithm-7-2-1-1m	Q6884002	relatedMatch	mirror	ok	ok	ok	mixed radix numerical system	positional numeral system in which positions have different numerical bases	Mixed radix
+algorithm-7-2-1-2g	Q16907296	narrowMatch	mirror	ok	ok	ok	Heap's algorithm	combinatorial algorithm	Heap's algorithm
+algorithm-7-2-1-2v	Q753127	broadMatch	mirror	ok	ok	ok	topological sorting	an ordering of the vertices of the directed graph for which each edge is directed from earlier to later in the ordering	Topological sorting
+balanced-gray-code	Q332772	broadMatch	new	ok	ok	n/a	Gray code	ordering of binary strings such that subsequent strings differ only in one bit	Gray code
+gray-cycle	Q958394	relatedMatch	mirror	ok	ok	ok	hypercube graph	graphs formed by a hypercube's edges and vertices	Hypercube graph
+gray-path	Q273037	broadMatch	mirror	ok	ok	ok	Hamiltonian path	path in a graph that visits each vertex exactly once	Hamiltonian path
+mixed-radix-gray-code	Q332772	broadMatch	mirror	ok	ok	ok	Gray code	ordering of binary strings such that subsequent strings differ only in one bit	Gray code
+mixed-radix-gray-code	Q6884002	relatedMatch	mirror	ok	ok	ok	mixed radix numerical system	positional numeral system in which positions have different numerical bases	Mixed radix
+monotonic-gray-code	Q332772	broadMatch	new	ok	ok	n/a	Gray code	ordering of binary strings such that subsequent strings differ only in one bit	Gray code
+sims-table	Q7432874	relatedMatch	mirror	ok	ok	ok	Schreier–Sims algorithm	Polynomial algorithm for order of permutation group computation	Schreier–Sims algorithm
+sims-table	Q7624555	relatedMatch	mirror	ok	ok	ok	Strong generating set	concept in the group theory of mathematics	Strong generating set
+universal-cycle-of-permutations	Q17048413	relatedMatch	mirror	ok	ok	ok	superpermutation	string of n symbols that contains each permutation of n symbols as a substring	Superpermutation
+multiset-combination	Q2985052	closeMatch	new	ok	ok	n/a	repeated combination		
+algorithm-7-2-1-1a	Q6675889	broadMatch	new	ok	ok	n/a	loopless algorithm	imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time	Loopless algorithm
+algorithm-7-2-1-1a	Q681101	relatedMatch	new	ok	ok	n/a	linear feedback shift register	type of shift register in computing	Linear-feedback shift register
+algorithm-7-2-1-1h	Q6675889	broadMatch	new	ok	ok	n/a	loopless algorithm	imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time	Loopless algorithm
+algorithm-7-2-1-1k	Q6675889	broadMatch	new	ok	ok	n/a	loopless algorithm	imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time	Loopless algorithm
+algorithm-7-2-1-1l	Q6675889	broadMatch	new	ok	ok	n/a	loopless algorithm	imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time	Loopless algorithm
+algorithm-7-2-1-1g	Q332772	relatedMatch	new	ok	ok	n/a	Gray code	ordering of binary strings such that subsequent strings differ only in one bit	Gray code
+algorithm-7-2-1-1l	Q332772	relatedMatch	new	ok	ok	n/a	Gray code	ordering of binary strings such that subsequent strings differ only in one bit	Gray code
+algorithm-7-2-1-1d	Q1953457	relatedMatch	new	ok	ok	n/a	De Bruijn sequence	circular sequence of symbols that contains each possible length-k contiguous subsequence exactly once	De Bruijn sequence
+algorithm-7-2-1-1r	Q1953457	relatedMatch	new	ok	ok	n/a	De Bruijn sequence	circular sequence of symbols that contains each possible length-k contiguous subsequence exactly once	De Bruijn sequence
+algorithm-7-2-1-1f	Q1878827	relatedMatch	new	ok	ok	n/a	Lyndon word	String that is strictly smaller in lexicographic order than all of its rotations	Lyndon word
+algorithm-7-2-1-2t	Q4925248	broadMatch	new	ok	ok	n/a	Steinhaus–Johnson–Trotter algorithm	an algorithm that generates all permutations of a finite set	Steinhaus–Johnson–Trotter algorithm
+algorithm-7-2-1-2x	Q1332573	relatedMatch	new	ok	ok	n/a	Verbal arithmetic	a puzzle of reconstructing equations that have been enciphered into words	Verbal arithmetic
+algorithm-7-2-1-4h	Q1082910	relatedMatch	new	ok	ok	n/a	integer partition	decomposition of an integer as a sum of positive integers	Integer partition
+algorithm-7-2-1-4p	Q1082910	relatedMatch	new	ok	ok	n/a	integer partition	decomposition of an integer as a sum of positive integers	Integer partition
+algorithm-7-2-1-5h	Q381060	relatedMatch	new	ok	ok	n/a	partition of a set	mathematical ways to group elements of a set	Partition of a set
+algorithm-7-2-1-6f	Q831672	relatedMatch	new	ok	ok	n/a	spanning tree	subgraph of an undirected graph G that is a tree which includes all of the vertices of G	Spanning tree
+algorithm-7-2-1-6l	Q541347	relatedMatch	new	ok	ok	n/a	tree rotation	operation that rebalances a binary tree without changing the inorder sequence of its nodes	Tree rotation
+algorithm-7-2-1-6s	Q831672	relatedMatch	new	ok	ok	n/a	spanning tree	subgraph of an undirected graph G that is a tree which includes all of the vertices of G	Spanning tree
+christmas-tree-pattern	Q2226786	relatedMatch	new	ok	ok	n/a	Sperner's theorem	theorem on the largest antichain of sets	Sperner's theorem
+conjugate-partition	Q20202373	relatedMatch	new	ok	ok	n/a	Ferrers diagram	mathematical representation	Ferrers diagram
+focus-pointers	Q6675889	relatedMatch	new	ok	ok	n/a	loopless algorithm	imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time	Loopless algorithm
+partition-into-m-parts	Q1082910	relatedMatch	new	ok	ok	n/a	integer partition	decomposition of an integer as a sum of positive integers	Integer partition
+random-set-partition	Q381060	relatedMatch	new	ok	ok	n/a	partition of a set	mathematical ways to group elements of a set	Partition of a set
+raney-cycle-lemma	Q270513	relatedMatch	new	ok	ok	n/a	Catalan number	recursive integer sequence	Catalan number
+restricted-growth-string	Q381060	relatedMatch	new	ok	ok	n/a	partition of a set	mathematical ways to group elements of a set	Partition of a set
+revolving-door-gray-code	Q332772	relatedMatch	new	ok	ok	n/a	Gray code	ordering of binary strings such that subsequent strings differ only in one bit	Gray code
+set-partition-gray-code	Q381060	relatedMatch	new	ok	ok	n/a	partition of a set	mathematical ways to group elements of a set	Partition of a set
+shadow	Q3527102	relatedMatch	new	ok	ok	n/a	Kruskal–Katona theorem	a theorem about the numbers of faces of different dimensions in an abstract simplicial complex	Kruskal–Katona theorem
+theorem-7-2-1-3l	Q5150829	relatedMatch	new	ok	ok	n/a	Combinatorial number system	concept in mathematics	Combinatorial number system
+theorem-7-2-1-3m	Q3527102	relatedMatch	new	ok	ok	n/a	Kruskal–Katona theorem	a theorem about the numbers of faces of different dimensions in an abstract simplicial complex	Kruskal–Katona theorem
+theorem-7-2-1-4c	Q5527834	relatedMatch	new	ok	ok	n/a	Gaussian binomial coefficient	family of polynomials	Gaussian binomial coefficient
