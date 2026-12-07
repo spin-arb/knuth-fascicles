@@ -202,6 +202,14 @@ Authority entry: [https://oeis.org/A001813](https://oeis.org/A001813)
 |---|---|---|---|---|
 | [Decorated binary trees (Remy's construction)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/concepts/decorated-binary-tree/) | mathematical-object | exact match | (provisional) | entry name 'Quadruple factorial numbers: a(n) = (2n)!/n!.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
 
+## A002449
+
+Authority entry: [https://oeis.org/A002449](https://oeis.org/A002449)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/concepts/backtrack-cost-estimation/) | technique | related | (observed) | entry name 'Number of different types of binary trees of height n.'; quoted terms compared with the entry data in [`research/crosswalk/oeis-named-sequences/data/oeis/s-cayley.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/oeis-named-sequences/data/oeis/s-cayley.json) (oeis.org JSON, sha256 346b439a48b3…, 2026-12-07): entry names binary trees of height n and cites Cayley 1857 (reference added by Knuth); the record calls the run Cayley's sequence P_n and quotes no index, so offset not compared; match strength is a classification judgement |
+
 ## A003042
 
 Authority entry: [https://oeis.org/A003042](https://oeis.org/A003042)
@@ -272,6 +280,7 @@ Authority entry: [https://oeis.org/A007341](https://oeis.org/A007341)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Binary decision diagram (BDD)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/concepts/binary-decision-diagram/) | data-structure | related | (observed) | entry name 'Number of spanning trees in n X n grid.'; quoted terms compared with the entry data in [`research/crosswalk/oeis-named-sequences/data/oeis/id-A007341.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/oeis-named-sequences/data/oeis/id-A007341.json) (oeis.org JSON, sha256 d675ec7c39ae…, 2026-12-07): the record names OEIS A007341 for the number of spanning trees of the 8x8 grid (pf1b p.10); a(8) in the entry equals the quoted coefficient; match strength is a classification judgement |
 | [Corollary S (graph connectedness functions are sweet)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/concepts/corollary-7-1-4s/) | theorem | related | (provisional) | OEIS A007341 name read 2026-12-04: 'Number of spanning trees in n X n grid.'; draft values among its terms: 192 (pf1b p.9, p.54); 126231322912498539682594816 (pf1b p.10, coefficient of z^63) ([`research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv)); match strength is a judgement |
 | [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/concepts/spanning-tree/) | mathematical-object | related | (provisional) | entry name 'Number of spanning trees in n X n grid.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement |
 
@@ -364,6 +373,14 @@ Authority entry: [https://oeis.org/A023052](https://oeis.org/A023052)
 |---|---|---|---|---|
 | [Algorithm 7.2.2.8P (Perfect digital invariants)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/concepts/algorithm-7-2-2-8p/) | algorithm | related | (provisional) | OEIS A023052 name read 2026-12-07: 'Perfect Digital Invariants: numbers that are the sum of some fixed power of their digits.' ([`research/crosswalk/facetless-first-placements/data/oeis/A023052.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/oeis/A023052.json)); pf9b p.11 prints 153, 370, 371, 407 (order 3) and 8208 (order 4) as perfect digital invariants; all are terms of A023052 (data/oeis/A023052.json); OEIS counts each number once across orders and lists Knuth's order-100 example only if within its terms (not checked) |
 
+## A027686
+
+Authority entry: [https://oeis.org/A027686](https://oeis.org/A027686)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Tamari lattice of forests (and the associahedron)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/concepts/tamari-lattice/) | mathematical-object | related | (observed) | entry name 'Number of ways to transform say (((((((ab)c)d)e)f)g)h) to (a(b(c(d(e(f(gh))))))) where ...'; quoted terms compared with the entry data in [`research/crosswalk/oeis-named-sequences/data/oeis/s-tamari-chains.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/oeis-named-sequences/data/oeis/s-tamari-chains.json) (oeis.org JSON, sha256 43098505f38d…, 2026-12-07): entry comment: number of maximal chains in the Tamari lattice T_n; entry cites 7.2.1.6 answer to exercise 34; the record quotes no index, so offset not compared; match strength is a classification judgement |
+
 ## A030101
 
 Authority entry: [https://oeis.org/A030101](https://oeis.org/A030101)
@@ -428,6 +445,22 @@ Authority entry: [https://oeis.org/A107739](https://oeis.org/A107739)
 |---|---|---|---|---|
 | [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/concepts/sudoku/) | puzzle | related | (observed) | oeis.org entry JSON fetched 2026-12-04: 'Number of (completed) sudokus (or Sudokus) of size n^2 X n^2' (total count; not printed in pf5c pp.1-60) |
 
+## A109457
+
+Authority entry: [https://oeis.org/A109457](https://oeis.org/A109457)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Krom clauses and Krom functions (2CNF)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/concepts/krom-function/) | mathematical-object | close match | (observed) | entry name 'Number of Krom functions on n variables (or 2SAT instances): conjunctions of clauses wi...'; quoted terms compared with the entry data in [`research/crosswalk/oeis-named-sequences/data/oeis/s-krom.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/oeis-named-sequences/data/oeis/s-krom.json) (oeis.org JSON, sha256 63fe27403db8…, 2026-12-07): entry counts Krom functions on n variables, n = 0..6 as in the record (pf0b p.33 Table 3); entry cites TAOCP 7.1.1; concept is the function class, entry its count; match strength is a classification judgement |
+
+## A109458
+
+Authority entry: [https://oeis.org/A109458](https://oeis.org/A109458)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Krom clauses and Krom functions (2CNF)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/concepts/krom-function/) | mathematical-object | related | (observed) | entry name 'Number of inequivalent Krom functions on n variables (or 2SAT instances) under permutat...'; quoted terms compared with the entry data in [`research/crosswalk/oeis-named-sequences/data/oeis/s-krom-perm.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/oeis-named-sequences/data/oeis/s-krom-perm.json) (oeis.org JSON, sha256 4cba7234bdf8…, 2026-12-07): entry counts Krom functions up to permutation of variables (pf0b p.33 Table 4); match strength is a classification judgement |
+
 ## A109741
 
 Authority entry: [https://oeis.org/A109741](https://oeis.org/A109741)
@@ -469,6 +502,14 @@ Authority entry: [https://oeis.org/A155971](https://oeis.org/A155971)
 |---|---|---|---|---|
 | [Revolving-door Gray code for combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/concepts/revolving-door-gray-code/) | mathematical-object | related | (observed) | oeis.org A155971 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); counts genlex listings of (s,t)-combination strings with the revolving-door property and cites Fascicle 3 |
 
+## A182105
+
+Authority entry: [https://oeis.org/A182105](https://oeis.org/A182105)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Literal flushing and restarts in CDCL](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/concepts/sat-restarts/) | technique | related | (observed) | entry name 'Number of elements merged by bottom-up merge sort.'; quoted terms compared with the entry data in [`research/crosswalk/oeis-named-sequences/data/oeis/id-A182105.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/oeis-named-sequences/data/oeis/id-A182105.json) (oeis.org JSON, sha256 864152db302f…, 2026-12-07): entry is the reluctant doubling (Luby) sequence: its references cite pre-fascicle 6A Section 7.2.2.2 eq. (97) and Fascicle 6 eq. (130), and its links Luby, Sinclair and Zuckerman 1993; match strength is a classification judgement |
+
 ## A194847
 
 Authority entry: [https://oeis.org/A194847](https://oeis.org/A194847)
@@ -492,6 +533,14 @@ Authority entry: [https://oeis.org/A215023](https://oeis.org/A215023)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [NegaFibonacci number system](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/concepts/negafibonacci-number-system/) | notation | close match | (provisional) | OEIS A215023 name read 2026-12-04: 'NegaFibonacci representation for -n.'; match strength is a judgement |
+
+## A272435
+
+Authority entry: [https://oeis.org/A272435](https://oeis.org/A272435)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/concepts/backtracking/) | technique | related | (observed) | entry name 'Number of n-ominoes in n X n grid (i.e., rookwise connected sets of n cells in a square...'; quoted terms compared with the entry data in [`research/crosswalk/oeis-named-sequences/data/oeis/s-polyomino-grid.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/oeis-named-sequences/data/oeis/s-polyomino-grid.json) (oeis.org JSON, sha256 4adb5abab284…, 2026-12-07): entry counts n-ominoes in the n x n grid (rookwise connected n-cell sets), n = 1..9 as in the record (pf5b p.34); match strength is a classification judgement |
 
 ## A319235
 

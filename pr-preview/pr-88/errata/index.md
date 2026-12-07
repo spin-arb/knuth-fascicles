@@ -8,7 +8,7 @@ Knuth publishes dated corrections and amendments for every volume and fascicle. 
 
 - **Structured errata rows**: 2637
 - **Entries in the vendored TeX errata files**: 2167
-- **Located by investigations (draft alignment and page checks)**: 407 heads examined; provisional
+- **Located by investigations (draft alignment and page checks)**: 466 heads examined; provisional
 
 ## Volume 1: Volume 1: fundamental algorithms, 3rd ed.
 
@@ -91,6 +91,8 @@ Located by an investigation: [110 heads examined](https://spin-arb.github.io/knu
 | [err4f0.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/sources/#src-err4f0-textxt) | [Errata for Volume 4 Fascicle 0, TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4f0.textxt); vendored copy [`sources/knuth/errata/err4f0.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4f0.textxt) | 95 entries (30 bugs, 44 amendments, 21 improvements, 0 plans); dated 08.02.05–10.11.25 |
 
 96 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/errata/#v4f0).
+
+Located by an investigation: [59 heads examined](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/lineage/v4f0/) — 57 exact, 2 off-by-1.
 
 ## Volume 4, Fascicle 1: The Art of Computer Programming, Volume 4, Fascicle 1: Bitwise Tricks & Techniques; Binary Decision Diagrams
 

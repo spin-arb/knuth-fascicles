@@ -104,6 +104,7 @@ Investigations whose working records this concept's record cites as evidence: th
 
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
+| [oeis-named-sequences](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/research/crosswalk/oeis-named-sequences/) | `research/crosswalk/oeis-named-sequences/` | 5 gap, 1 observation, 1 lead | 4 |
 | [concepts-backtracking](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/research/inventory/concepts-backtracking/) | `research/inventory/concepts-backtracking/` | 2 observation, 1 operation, 1 obstruction, 1 conjecture | – |
 
 ## Classifications
@@ -114,5 +115,6 @@ Investigations whose working records this concept's record cites as evidence: th
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/classifications/msc2020/) | [`68W20`](https://zbmath.org/classification/?q=cc%3A68W20) Randomized algorithms | broader external class | (observed) | MSC2020 'Randomized algorithms'; code and label verified in authorities.tsv (msc2020); match strength is our judgement |
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/classifications/msc2020/) | [`68W40`](https://zbmath.org/classification/?q=cc%3A68W40) Analysis of algorithms | related | (observed) | MSC2020 'Analysis of algorithms'; code and label verified in authorities.tsv (msc2020); match strength is our judgement |
 | [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/classifications/wikidata/) | [`Q1539564`](https://www.wikidata.org/wiki/Q1539564) | broader external class | (provisional) | Wikidata search API 2026-12-04: 'importance sampling' ([`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv)); entity not pinned |
+| [OEIS](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/classifications/oeis/) | [`A002449`](https://oeis.org/A002449) | related | (observed) | entry name 'Number of different types of binary trees of height n.'; quoted terms compared with the entry data in [`research/crosswalk/oeis-named-sequences/data/oeis/s-cayley.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/oeis-named-sequences/data/oeis/s-cayley.json) (oeis.org JSON, sha256 346b439a48b3…, 2026-12-07): entry names binary trees of height n and cites Cayley 1857 (reference added by Knuth); the record calls the run Cayley's sequence P_n and quotes no index, so offset not compared; match strength is a classification judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

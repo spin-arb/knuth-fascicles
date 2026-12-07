@@ -21,6 +21,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/works/p
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
 | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7.1.2` (no unit record yet); same section number recorded in [pf0c §7.1.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/works/pf0c/7.1.2/), [v4f0 §7.1.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/works/v4f0/7.1.2/)) | (provisional) |
+| draft of material printed in | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/works/v4f0/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/lineage/v4f0/): 57 of 59 printed errata locators found exactly in the drafts | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/lineage/) for the whole series.
 
@@ -53,7 +54,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-8
 ## Declared coverage
 
 - **Inventoried**: 100% of sections (1 of 1: 7.1.2 with 16 run-in subsections, Algorithm L in the text, Algorithm U in answer 11 and step algorithms in exercises 37 and 43, Theorems S and L, Figs. 9-10, Tables 1-3, 88 exercises in a sidecar; 14 concept records; Tables 1 and 3, answer 20 and parts of Table 2 recomputed exactly; answer 58 not reproduced)
-- **Errata resolved**: unknown (errata are keyed to the printed v4f0; err4f0 not yet aligned with this draft)
+- **Errata resolved**: unknown (errata are keyed to the printed v4f0; research/errata/err4f0-draft-align/data/errata-align-4f0.tsv maps 29 of 30 testable err4f0 locators in 7.1.2 exactly onto this draft at +96 (text and exercises) and +143 (answers), the other the continuation of answer 36; 4 page-only rows computed)
 - **State**: provisional record set (fascicle-inventory--pf0c-boolean-evaluation)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-88/coverage/).
