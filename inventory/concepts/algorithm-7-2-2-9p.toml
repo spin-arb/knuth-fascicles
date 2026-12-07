@@ -1,0 +1,29 @@
+id = "algorithm-7-2-2-9p"
+label = "Algorithm 7.2.2.9P (Path sampling)"
+aliases = ["Algorithm P (Section 7.2.2.9)", "path sampling", "Knuth's path estimator"]
+type = "algorithm"
+summary = """One random root-to-leaf walk through a tree T that returns X with E X = cost(T), the sum of a node cost c(s) over all nodes: at each node add W times its cost, then move to a uniformly random child and multiply W by the number of children. A reformulation of Algorithm 7.2.2E for any tree given top-down."""
+defined_in = ["pf9c:7.2.2.9:alg-P"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Input: a tree T (or a top-down generator for it) and a cost function c on its nodes, scalar or vector-valued. Output: a random X with E X = cost(T) = sum over s in T of c(s).", at = "pf9c:p2", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz p.2" },
+  { kind = "method", text = "Start at the root with weight W = 1 and X = 0. Repeatedly add W*c(s) to X; stop at a leaf; otherwise let d be the number of children, pick one uniformly and independently, multiply W by d and continue from it.", at = "pf9c:p2", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz p.2 (steps P1-P4)" },
+  { kind = "invariant", text = "When node s is visited, W equals w(s), where w(root) = 1 and w(s) = d(parent) * w(parent); s is visited with probability 1/w(s), which gives E X = sum Pr(s) w(s) c(s) = cost(T).", at = "pf9c:p2", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz p.2" },
+  { kind = "formula", text = "Exact variance (exercise 8, by the law of total variance): var(X) = sum over nodes s of w(s) * sum over pairs j < k of children of s of (cost(sj) - cost(sk))^2, where cost(s) is the total cost of the subtree at s. So the variance is small iff siblings have nearly equal subtree costs.", at = "pf9c:p5", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz p.5; answer 8 p.16; recomputed for Pi8 and Pi64 in research/inventory/concepts-backtrack-estimation-9c/data/readback-run.txt" },
+  { kind = "construction", text = "Independent sets of a graph: binary search tree (each node is a candidate vertex set; branch on its largest vertex v, excluding v or including it and deleting its neighbours; leaves are the independent sets, c = [leaf]) or multiway tree (a child for each choice of the largest vertex to include next; every node is an independent set, c = 1). Vector costs e_k give the counts by size in one run.", at = "pf9c:p4", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz pp.1, 4" },
+  { kind = "data", text = "Pi8 (26 independent sets): binary tree path variance 1440, multiway 439; the multiway tree has 17 leaves and estimates from 9 to 105. Pi64 (33607 sets): binary 262,248,355,250,929,018,767, multiway 40,836,274,204.", at = "pf9c:p5", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz pp.4-5; every number recomputed exactly in research/inventory/concepts-backtrack-estimation-9c/data/readback-run.txt" },
+  { kind = "limitation", text = "Variance can be astronomically large: for the complete graph K_n the binary tree is maximally unbalanced and X = 2^l with probability 2^-l, so mu = n+1 while var = 2^(n+1) + 2^n - 2 - (n+1)^2. On Pi4096 a billion binary probes gave (2.0 +- 0.8)e11, nowhere near the truth (about 3.59e16).", at = "pf9c:p3", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz p.3, p.8; K_n formula recomputed for n = 3, 5, 10 in research/inventory/concepts-backtrack-estimation-9c/data/readback-run.txt" },
+  { kind = "cost", text = "Very fast: with the bitwise representation of answer 6 a multiway probe of Pi4096 costs about 550 mems and a binary probe about 2700 mems; one gigamem gives 372,646 binary or 2,019,383 multiway probes, the latter estimating (3.85 +- 0.41)e16.", at = "pf9c:p7", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz pp.4, 7-8; answer 6 p.16" },
+  { kind = "data", text = "Exercise 9-10 (answers): for K_n the multiway tree has variance 0; for the empty graph the binary tree is exact but the multiway trees are binomial trees with superexponential variance (v_k > (k+1)! for k >= 4); for the path graph P_n the binary tree is the Fibonacci tree of order n+1 with variance growing slightly faster than the squared mean.", at = "pf9c:p16", standing = "observed", evidence = "sources/registry.tsv:fasc9c.ps.gz answers 9-10 pp.16-17" },
+]
+relations = [
+  { rel = "solves", to = "backtrack-cost-estimation", standing = "observed", evidence = "pf9c:7.2.2.9 p.2 (sources/registry.tsv:fasc9c.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-2e", standing = "observed", evidence = "pf9c:7.2.2.9 p.2: Algorithm 7.2.2E 'slightly reformulated' (sources/registry.tsv:fasc9c.ps.gz)" },
+  { rel = "requires", to = "theorem-7-2-2e", standing = "observed", evidence = "pf9c:7.2.2.9 p.2: unbiasedness via Pr(s) = 1/w(s), the argument of Theorem 7.2.2E (sources/registry.tsv:fasc9c.ps.gz)" },
+  { rel = "requires", to = "backtrack-tree", standing = "observed", evidence = "pf9c:7.2.2.9 pp.1-2 (sources/registry.tsv:fasc9c.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "65C05", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Monte Carlo methods'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement" },
+  { scheme = "msc2020", code = "68W20", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Randomized algorithms'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement" },
+]
+merged_into = ""
