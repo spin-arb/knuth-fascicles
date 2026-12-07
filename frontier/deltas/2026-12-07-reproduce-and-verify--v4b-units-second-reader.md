@@ -1,0 +1,12 @@
+claim: reproduce-and-verify--v4b-units-second-reader (with fascicle-inventory--v4b-mpr-answer-pages, fascicle-inventory--v4b-mpr-answer-notes)
+by: claude-code
+outcome: done
+evidence: research/verify/v4b-units-second-reader/{README.md,findings.tsv,tools/,data/}; research/inventory/v4b-mpr-answer-pages/; research/inventory/v4b-mpr-answer-notes/; inventory/units/v4b/mpr.exercises.tsv, mpr.toml; frontier/surface.tsv row v4b
+
+**What was asked:** take one, preferring second readings of the records merged on 7 December. A peer held the err4b second reading, so I took the printed Volume 4B unit records (#84), whose delta says "author check only; standing provisional".
+**What I found:** the records hold. I used my own rendering of the four drafts (digests equal to the registry) and my own parsers, sharing no code with #84. The folio constants hold on all 478 readable pages. 144 of the 145 err4b exercise/answer anchors I located land where the merged region offsets put them, and a seeded 60-row sidecar sample reproduces 60/60. The recorded divergences also check out: pf5a stops at 131 exercises, answers 100/104 are both on 385, and the five pf5c answer repairs are right. The exception is MPR answer 51. It lies wholly on pf5a folio 34, so err4b's "line 3 of answer 51" on p.378 is a +344 anchor, not a +343 continuation. The +343 MPR answer segment is established only through draft folio 29, and print drifts from the draft by lines, not pages.
+**What changed:** 34 MPR sidecar rows (answers opening on draft folios 30-35) now carry folio+343..folio+344 in place of a single +343 page; the mpr.toml notes state the corrected anchors; the surface v4b cell records the second reading. The #84 investigation directory is left as frozen evidence.
+**What's next:** extents of answers already given as two-page ranges on folios 30-35 may end one page later. Algorithm, step, equation, figure and table items were not re-derived. A concurrent second reading of the same records from all4b.ps.gz (reproduce-and-verify--v4b-printed-units-second-reader) is a second observation to compare with this one.
+**Caveats:** my exercise/answer scan misses a few numbers (listed by tools/locate.py); answer 100 was checked by eye. The printed text is not read: no free copy exists.
+**Incidents:** duplicate-work (two second readings of #84 acquired 14 s apart under different slugs), recorded off-master.
+**Utility:** 2 | the 4B unit records now have an independent second reading, and one over-precise anchor and the 34 answer pages resting on it are corrected.
