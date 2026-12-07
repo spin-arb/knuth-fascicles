@@ -15,6 +15,7 @@ A001003	reference	24	1be36da59a500785	7.2.1.6	problem	66	479		Vol. 4A, Section 7
 A001146	reference	2	0b78a2f323606a61	7.1.1			79		Vol. 4A, Section 7.1.1, p. 79.
 A001206	reference	2	0b78a2f323606a61	7.1.1			79		Vol. 4A, Section 7.1.1, p. 79.
 A001511	reference	5	3e53ce7e4f58f039	7.1.3	problem	41	589		vol. 4A, Combinatorial Algorithms, Section 7.1.3, Problem 41, p. 589.
+A001529	reference	0	0b78a2f323606a61	7.1.1			79		Vol. 4A, Section 7.1.1, p. 79.
 A001531	reference	0	0b78a2f323606a61	7.1.1			79		Vol. 4A, Section 7.1.1, p. 79.
 A001532	reference	1	0b78a2f323606a61	7.1.1			79		Vol. 4A, Section 7.1.1, p. 79.
 A002774	reference	1	ccc94d93704db30e		table	A-1	778		Vol. 4A, Table A-1, see p(n,n), page 778. - _N. J. A. Sloane_, Dec 30 2018
@@ -29,6 +30,7 @@ A008284	reference	3	b097ea3c64743c35	7.2.1.4			400		vol. 4A, Combinatorial Algor
 A008840	reference	0	0b78a2f323606a61	7.1.1			79		Vol. 4A, Section 7.1.1, p. 79.
 A010816	reference	3	0cefcbdeb91406cf	7.2.1.4	problem	23	410		vol. 4A, Combinatorial Algorithms, Section 7.2.1.4, p. 410, Problem 23.
 A011828	reference	0	e6dea0c64dfc9e01	7.2.1.3			743		vol. 4A, Combinatorial Algorithms, Section 7.2.1.3 (p. 743).
+A011829	reference	0	e6dea0c64dfc9e01	7.2.1.3			743		vol. 4A, Combinatorial Algorithms, Section 7.2.1.3 (p. 743).
 A011971	reference	2	eb7d93afe2ef1d77	7.2.1.5			418		vol. 4A, Combinatorial Algorithms, Section 7.2.1.5 (p. 418).
 A014417	reference	1	a4043e99d4249a70	7.1.3			169		Vol. 4A, Section 7.1.3, p. 169.
 A014486	reference	0	c3259c6cc7a456b8	7.2.1.6	algorithm	P	443		Vol. 4A: Combinatorial Algorithms, Part 1, Addison-Wesley, 2011, Section 7.2.1.6, pp. 443 (Algorithm P).
@@ -52,7 +54,9 @@ A102449	reference	0	0b78a2f323606a61	7.1.1			79		Vol. 4A, Section 7.1.1, p. 79.
 A102897	reference	6	0b78a2f323606a61	7.1.1			79		Vol. 4A, Section 7.1.1, p. 79.
 A109385	reference	1	6d0eb69a96fffe11		exercise	116	94		Volume 4A, Combinatorial Algorithms, Part 1,  Pearson Education, 2011. Chapter 7.1.1 Boolean Basics, Exercise 116, page 94 with answer on page 557.
 A109452	reference	1	0292e0b0b29f2c99	7.1.1	exercise	116	94		Volume 4A, Combinatorial Algorithms, Part 1, Pearson Education, 2011. Section 7.1.1, Boolean Basics, Exercise 116, page 94 with answer on page 557.
+A109455	reference	0	ed6cabee73653563	7.1.1			79		Vol. 4A, Section 7.1.1, p. 79. [Gives incorrect a(6)=590440.]
 A109457	reference	1	0b78a2f323606a61	7.1.1			79		Vol. 4A, Section 7.1.1, p. 79.
+A109458	reference	0	0b78a2f323606a61	7.1.1			79		Vol. 4A, Section 7.1.1, p. 79.
 A109460	reference	0	0b78a2f323606a61	7.1.1			79		Vol. 4A, Section 7.1.1, p. 79.
 A123346	reference	0	d0c9205eb357974b	7.2.1.5			418		vol. 4A, Combinatorial Algorithms, Section 7.2.1.5 (p. 418).
 A123346	comment	4	b0e058c2124dd585				418		Volume 4A, page 418, I pointed out that a(n,k) is the number of set partitions in which k is the smallest of its block.
@@ -61,10 +65,17 @@ A123896	reference	0	074fb416454001b0	7.2.1.5	problem	4	432		vol. 4A, Combinatori
 A123902	reference	0	074fb416454001b0	7.2.1.5	problem	4	432		vol. 4A, Combinatorial Algorithms, Section 7.2.1.5, p. 432, Problems 4 and 5.
 A125638	reference	0	02d139e896a157f9	7.2.1.7			486		vol. 4A, Combinatorial Algorithms, Section 7.2.1.7 (p. 486).
 A127324	reference	0	c950f0443f42d8f2	7.2.1.3	eq	20	360		vol. 4A, Combinatorial Algorithms, Section 7.2.1.3, Eq. (20), p. 360.
+A138036	reference	0	c950f0443f42d8f2	7.2.1.3	eq	20	360		vol. 4A, Combinatorial Algorithms, Section 7.2.1.3, Eq. (20), p. 360.
 A139764	reference	0	a243740c4ee9c608	7.1.3	answer-problem	179	82		Vol. 4A, Section 7.1.3, p. 82, solution to Problem 179. - From _N. J. A. Sloane_, Aug 03 2012
+A173565	reference	0	227fbf13cb141b40	7.2.1.6			802		Vol. 4A, Section 7.2.1.6, p. 802.
 A184615	reference	1	aba72897c81ca6aa		exercise	35	187		Volume 4A, Combinatorial Algorithms, Part 1, Pearson Education, 2011. Chapter 7.1.3., Exercise 35, page 187 with answer on page 589.
 A186739	reference	0	b7938ab0b2f2f3bb				719-720		Volume 4A, Addison-Wesley, 2011, pages 719-720.
+A193564	reference	0	6e08b1a3bb510ef0	7			36		Vol. 4A, Section 7, p. 36.
 A193675	reference	0	0b78a2f323606a61	7.1.1			79		Vol. 4A, Section 7.1.1, p. 79.
+A194672	reference	0	0b1bbc44454ca5ab	7.2.1.3			737		vol. 4A, Combinatorial Algorithms, Section 7.2.1.3 (p. 737).
+A194672	comment	0	f47bffc6c69e1d7e				737		Vol. 4A page 737 for precise definition.
+A194673	reference	0	0b1bbc44454ca5ab	7.2.1.3			737		vol. 4A, Combinatorial Algorithms, Section 7.2.1.3 (p. 737).
+A194673	comment	0	f47bffc6c69e1d7e				737		Vol. 4A page 737 for precise definition.
 A194689	reference	0	df46a565b6895e12	7.2.1.5	problem	37	771		vol. 4A, Combinatorial Algorithms, Section 7.2.1.5 (p. 771, Problem 37).
 A194847	reference	0	c950f0443f42d8f2	7.2.1.3	eq	20	360		vol. 4A, Combinatorial Algorithms, Section 7.2.1.3, Eq. (20), p. 360.
 A194848	reference	0	c950f0443f42d8f2	7.2.1.3	eq	20	360		vol. 4A, Combinatorial Algorithms, Section 7.2.1.3, Eq. (20), p. 360.
@@ -80,15 +91,19 @@ A238589	reference	0	bdfadbe112a82ec3		exercise	44	411		Volume 4A, Combinatorial 
 A238762	reference	0	8d9f22e7829d02e5	7.2.1.6	eq	22	451		Vol. 4a, Section 7.2.1.6, Eq. 22, p. 451.
 A284287	reference	3	d7147cb1f9d8e8e0				389,745		Volume 4A, Addison-Wesley, 2011, pp. 389 and 745.
 A309076	reference	0	0d6dd468cbb59112	7.1.3			169		Vol. 4A, Section 7.1.3, p. 169.
+A322762	reference	0	1fd6a9f0e2c6b004	7.2.1.5	problem	73	415,761		Vol. 4A, Section 7.2.1.5, Problem 73, pp. 415, 761.
+A322763	reference	0	1fd6a9f0e2c6b004	7.2.1.5	problem	73	415,761		Vol. 4A, Section 7.2.1.5, Problem 73, pp. 415, 761.
 A322764	reference	0	4d93726c35838825		table	A-1	778		Vol. 4A, Table A-1, page 778.
 A322765	reference	0	4d93726c35838825		table	A-1	778		Vol. 4A, Table A-1, page 778.
 A322766	reference	0	4d93726c35838825		table	A-1	778		Vol. 4A, Table A-1, page 778.
 A322767	reference	0	4d93726c35838825		table	A-1	778		Vol. 4A, Table A-1, page 778.
 A322768	reference	0	4d93726c35838825		table	A-1	778		Vol. 4A, Table A-1, page 778.
 A322770	reference	0	e06b606b998d750c		table	A-1	778		Vol. 4A, Table A-1, page 778. (Background information.)
+A324585	reference	0	68715f658538186b	7.1.4			248		Vol. 4A, section 7.1.4 (Binary Decision Diagrams), p. 248, Addison-Wesley, 2011.
 A327461	reference	0	4f9b968d03f44b35	7.1.4	theorem	U	234		Volume 4A, Combinatorial Algorithms. Addison-Wesley Professional, 2011. See Section 7.1.4, Theorem U, page 234.
 A367508	reference	0	73882e41ada6bda2	7.2.1.6			457-460		Vol. 4A: Combinatorial Algorithms, Part 1, Addison-Wesley, 2011, Section 7.2.1.6, pp. 457-460.
 A367951	reference	0	a5768e7037dae9dd	7.2.1.6	exercise	76	479,800		Vol. 4A: Combinatorial Algorithms, Part 1, Addison-Wesley, 2011, Section 7.2.1.6, exercise 76, pp. 479 and 800.
+A368175	reference	0	75da38775b4987bd	7.2.1.6	exercise	71	479,799		Vol. 4A: Combinatorial Algorithms, Part 1, Addison-Wesley, 2011, Section 7.2.1.6, exercises 71 and 72, pp. 479 and 799.
 A368750	reference	0	aeb1fb64834248ec	7.2.1.6	exercise	60	478		Vol. 4A: Combinatorial Algorithms, Part 1, Addison-Wesley, 2011, Section 7.2.1.6, exercise 60, p. 478.
 A368751	reference	0	aeb1fb64834248ec	7.2.1.6	exercise	60	478		Vol. 4A: Combinatorial Algorithms, Part 1, Addison-Wesley, 2011, Section 7.2.1.6, exercise 60, p. 478.
 A368752	reference	0	aeb1fb64834248ec	7.2.1.6	exercise	60	478		Vol. 4A: Combinatorial Algorithms, Part 1, Addison-Wesley, 2011, Section 7.2.1.6, exercise 60, p. 478.
@@ -101,5 +116,14 @@ A370222	reference	0	2a269ebbdf458d1b	7.2.1.6			440-444		Vol. 4A: Combinatorial A
 A370883	reference	0	d1ca27eb5bbdb0a8	7.2.1.6			459		Vol. 4A: Combinatorial Algorithms, Part 1, Addison-Wesley, 2011, Section 7.2.1.6, p. 459.
 A370884	reference	0	d1ca27eb5bbdb0a8	7.2.1.6			459		Vol. 4A: Combinatorial Algorithms, Part 1, Addison-Wesley, 2011, Section 7.2.1.6, p. 459.
 A370885	reference	0	d1ca27eb5bbdb0a8	7.2.1.6			459		Vol. 4A: Combinatorial Algorithms, Part 1, Addison-Wesley, 2011, Section 7.2.1.6, p. 459.
+A370942	reference	0	d1ca27eb5bbdb0a8	7.2.1.6			459		Vol. 4A: Combinatorial Algorithms, Part 1, Addison-Wesley, 2011, Section 7.2.1.6, p. 459.
+A371409	reference	0	2a269ebbdf458d1b	7.2.1.6			440-444		Vol. 4A: Combinatorial Algorithms, Part 1, Addison-Wesley, 2011, Section 7.2.1.6, pp. 440-444.
+A371410	reference	0	2a269ebbdf458d1b	7.2.1.6			440-444		Vol. 4A: Combinatorial Algorithms, Part 1, Addison-Wesley, 2011, Section 7.2.1.6, pp. 440-444.
+A389683	reference	0	c950f0443f42d8f2	7.2.1.3	eq	20	360		vol. 4A, Combinatorial Algorithms, Section 7.2.1.3, Eq. (20), p. 360.
+A389684	reference	0	c950f0443f42d8f2	7.2.1.3	eq	20	360		vol. 4A, Combinatorial Algorithms, Section 7.2.1.3, Eq. (20), p. 360.
+A391660	reference	0	18ac49cf86ccb2f2	7.2.1.3	table	3	375		Vol. 4A (Combinatorial Algorithms, Part 1), Addison-Wesley, 2011. See Table 3 on page 375 in Section 7.2.1.3.
+A391661	reference	0	18ac49cf86ccb2f2	7.2.1.3	table	3	375		Vol. 4A (Combinatorial Algorithms, Part 1), Addison-Wesley, 2011. See Table 3 on page 375 in Section 7.2.1.3.
+A391662	reference	0	18ac49cf86ccb2f2	7.2.1.3	table	3	375		Vol. 4A (Combinatorial Algorithms, Part 1), Addison-Wesley, 2011. See Table 3 on page 375 in Section 7.2.1.3.
 A396674	reference	1	22deb23eb094e635		exercise	158	196		Volume 4A, Combinatorial Algorithms Part 1. Pearson Education, 2011. Chapter 7.1.3, exercise 158, page 196, asks for a method to increment Fibonacci codewords with answer on page 607.
 A398687	reference	0	5627cfc2d673fde4		exercise	2	344		Volume 4A, Combinatorial Algorithms, Part 1,  Pearson Education, 2011. Chapter 7.2.1.2 Generating all permutations, Exercise 2, page 344 with answer on page 703.
+A399865	reference	1	654af417e713ea2a	7.1.1			79		Vol. 4A, Section 7.1.1, p. 79.
