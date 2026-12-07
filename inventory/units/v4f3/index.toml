@@ -1,0 +1,21 @@
+id = "v4f3:index"
+work = "v4f3"
+section = "index"
+title = "Index and Glossary"
+parent = "v4f3"
+pages = "144- (start from the err4f3 head; end unknown)"
+editions = ["v4f3 printed fascicle 2005 (err4f3 page keys; errata to 2010)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f3.textxt"]
+notes = """err4f3 head 4f3.144; the 7.2.1.5 answers end on draft folio 84 = p.143 by +59. 1 err4f3 rows locate here. Unit exists so errata rows can locate in it."""

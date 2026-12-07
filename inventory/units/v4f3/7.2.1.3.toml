@@ -1,0 +1,57 @@
+id = "v4f3:7.2.1.3"
+work = "v4f3"
+section = "7.2.1.3"
+title = "Generating all combinations"
+parent = "v4f3"
+pages = "1-35"  # text and exercises; draft pf3a folios 1-35 +0 (observed offset; research/inventory/v4f3-printed-units/data/page-zones.tsv)
+exercise_pages = "25-35"  # provisional
+answer_pages = "87-109"  # provisional; draft answer folios by zone: 36-48 +51 (observed); 49-50 +52 (provisional); 51-56 +51 (provisional); 57-58 +51 (provisional)
+editions = ["v4f3 printed fascicle 2005 (err4f3 page keys; errata to 2010)"]
+incorporated_into = "v4a:7.2.1.3"  # provisional; Fascicles 0-4 became Volume 4A (2011); err4f3 rows mark changes 'v4a 1st printing'
+draft_predecessor = "pf3a:7.2.1.3"  # alignment: research/inventory/v4f3-printed-units/data/item-alignment.tsv
+subsections = [
+  { title = "Lexicographic generation", page = "4", level = 1, standing = "provisional", evidence = "draft pf3a p.4; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { title = "Binomial trees", page = "6", level = 1, standing = "provisional", evidence = "draft pf3a p.6; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { title = "Gray codes for combinations", page = "8", level = 1, standing = "provisional", evidence = "draft pf3a p.8; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { title = "Near-perfect schemes", page = "11", level = 1, standing = "provisional", evidence = "draft pf3a p.11; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { title = "*Analysis of Chase's sequence (starred)", page = "13", level = 1, standing = "provisional", evidence = "draft pf3a p.13; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { title = "*Near-perfect multiset permutations (starred)", page = "14", level = 1, standing = "provisional", evidence = "draft pf3a p.14; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { title = "*Perfect schemes (starred)", page = "15", level = 1, standing = "provisional", evidence = "draft pf3a p.15; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { title = "*Combinations of a multiset (starred)", page = "16", level = 1, standing = "provisional", evidence = "draft pf3a p.16; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { title = "*Shadows (starred)", page = "18", level = 1, standing = "provisional", evidence = "draft pf3a p.18; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { title = "Exercises", page = "25", level = 1, standing = "provisional", evidence = "draft pf3a p.25; zone offset +0 (observed zone 7.2.1.3:text)" },
+]
+algorithms = [
+  { id = "v4f3:7.2.1.3:alg-L", label = "Algorithm L (Lexicographic combinations)", page = "4", steps = "L1, L2, L3, L4, L5", standing = "provisional", evidence = "draft pf3a:7.2.1.3:alg-L p.4; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { id = "v4f3:7.2.1.3:alg-T", label = "Algorithm T (Lexicographic combinations)", page = "5", steps = "T1, T2, T3, T4, T5, T6", standing = "observed", evidence = "draft pf3a:7.2.1.3:alg-T p.5; errata err4f3.textxt:15" },
+  { id = "v4f3:7.2.1.3:alg-F", label = "Algorithm F (Filling a rucksack)", page = "7", steps = "F1, F2, F3, F4, F5", standing = "provisional", evidence = "draft pf3a:7.2.1.3:alg-F p.7; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { id = "v4f3:7.2.1.3:alg-R", label = "Algorithm R (Revolving-door combinations)", page = "9", steps = "R1, R2, R3, R4, R5", standing = "provisional", evidence = "draft pf3a:7.2.1.3:alg-R p.9; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { id = "v4f3:7.2.1.3:alg-C", label = "Algorithm C (Chase's sequence)", page = "13", steps = "C1, C2, C3, C4, C5, C6, C7", standing = "observed", evidence = "draft pf3a:7.2.1.3:alg-C p.13; errata err4f3.textxt:19, err4f3.textxt:20" },
+]
+theorems = [
+  { id = "v4f3:7.2.1.3:thm-L", label = "Theorem L", page = "6", standing = "provisional", evidence = "draft pf3a:7.2.1.3:thm-L p.6; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { id = "v4f3:7.2.1.3:thm-N", label = "Theorem N", page = "11", standing = "provisional", evidence = "draft pf3a:7.2.1.3:thm-N p.11; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { id = "v4f3:7.2.1.3:thm-P", label = "Theorem P", page = "15", standing = "provisional", evidence = "draft pf3a:7.2.1.3:thm-P p.15; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { id = "v4f3:7.2.1.3:thm-K", label = "Theorem K", page = "18", standing = "provisional", evidence = "draft pf3a:7.2.1.3:thm-K p.18; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { id = "v4f3:7.2.1.3:thm-M", label = "Theorem M", page = "19", standing = "provisional", evidence = "draft pf3a:7.2.1.3:thm-M p.19; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { id = "v4f3:7.2.1.3:thm-W", label = "Theorem W", page = "22", standing = "provisional", evidence = "draft pf3a:7.2.1.3:thm-W p.22; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { id = "v4f3:7.2.1.3:lemma-S", label = "Lemma S", page = "23", standing = "provisional", evidence = "draft pf3a:7.2.1.3:lemma-S p.23; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { id = "v4f3:7.2.1.3:cor-C", label = "Corollary C", page = "25", standing = "provisional", evidence = "draft pf3a:7.2.1.3:cor-C p.25; zone offset +0 (observed zone 7.2.1.3:text)" },
+]
+programs = []
+figures = [
+  { id = "v4f3:7.2.1.3:fig-46", label = "Fig. 26 in the first printing (provisional); Fig. 46 after err4f3.textxt:21", page = "17", standing = "observed", evidence = "draft pf3a:7.2.1.3:fig-26 p.17; errata err4f3.textxt:21" },
+  { id = "v4f3:7.2.1.3:fig-47", label = "Fig. 27 in the first printing (provisional); Fig. 47 after err4f3.textxt:21", page = "21", standing = "provisional", evidence = "draft pf3a:7.2.1.3:fig-27 p.21; zone offset +0 (observed zone 7.2.1.3:text)" },
+]
+tables = [
+  { id = "v4f3:7.2.1.3:table-1", page = "3", standing = "provisional", evidence = "draft pf3a:7.2.1.3:table-1 p.3; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { id = "v4f3:7.2.1.3:table-2", page = "12", standing = "provisional", evidence = "draft pf3a:7.2.1.3:table-2 p.12; zone offset +0 (observed zone 7.2.1.3:text)" },
+  { id = "v4f3:7.2.1.3:table-3", page = "21", standing = "provisional", evidence = "draft pf3a:7.2.1.3:table-3 p.21; zone offset +0 (observed zone 7.2.1.3:text)" },
+]
+exercises = { count = "unknown", ranges = ["1-110"], sidecar = "inventory/units/v4f3/7.2.1.3.exercises.tsv", note = "draft has 110; err4f3 names exercises up to 21 and answers up to 107 at the page the draft numbering predicts (except the divergences in the notes), so the printed numbering agrees with the draft over that range; the printed total is not read" }  # ranges: draft numbering, provisional
+defines = []  # concepts are recorded against the draft unit pf3a:7.2.1.3; not restated here
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f3.textxt", "sources/registry.tsv:fasc3a.ps.gz", "research/inventory/v4f3-printed-units/data/page-zones.tsv", "research/inventory/v4f3-printed-units/data/errata-anchors.tsv", "research/inventory/v4f3-printed-units/data/item-alignment.tsv"]
+notes = """Printed v4f3 Generating all combinations: located through the pf3a draft (pf3a zeroth printing (revision 11), 31 Mar 2005) with page offsets measured by err4f3 anchors (text +0; answers 36-48 +51 (observed); 49-50 +52 (provisional); 51-56 +51 (provisional); 57-58 +51 (provisional); 29 exact anchors, 2 divergence(s)). 47 err4f3 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read. The answers do not hold one offset: answers on draft folios 36-48 sit at +51 (18 exact anchors), answers 70 and 77 (folios 49-50) one page later at +52 (err4f3.textxt:130-132), answer 97 is consistent with either, and answer 107 (folio 57) is back at +51; pages for answers on folios 49-58 are therefore conjecture to within one page. Divergences kept in the anchors file: the head 'line 3 of exercise 34' on p.35 (err4f3.textxt:28) changes text that the draft has in exercise 104 on folio 35, and 'step V4 in answer 9' on p.89 (:115) is in the draft's answer 12 on folio 38; page agrees with the draft in both, the item number does not. Exercise and answer 111 (Erdos-Ko-Rado; :29, :135) are later-printing additions; the first printing follows the draft's 110."""

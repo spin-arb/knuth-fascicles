@@ -1,0 +1,10 @@
+zone	draft	region	draft_pages	offset	printed_pages	anchors_exact	anchors_within_span	divergences	no_draft_item	offset_standing
+7.2.1.3:text	pf3a	text	1-35	0	1-35	7	0	1	1	observed
+7.2.1.3:answers:36-48	pf3a	answers	36-48	51	87-99	18	1	1	1	observed
+7.2.1.3:answers:49-50	pf3a	answers	49-50	52	101-102	3	0	0	0	provisional
+7.2.1.3:answers:51-56	pf3a	answers	51-56	51	102-107	0	1	0	0	provisional
+7.2.1.3:answers:57-58	pf3a	answers	57-58	51	108-109	1	0	0	0	provisional
+7.2.1.4:text	pf3b	text	0-25	36	36-61	31	0	1	0	observed
+7.2.1.4:answers	pf3b	answers	51-65	59	110-124	36	1	0	0	observed
+7.2.1.5:text	pf3b	text	25-50	36	61-86	9	4	0	0	observed
+7.2.1.5:answers	pf3b	answers	65-84	59	124-143	8	1	0	0	observed

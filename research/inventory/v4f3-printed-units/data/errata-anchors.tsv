@@ -1,0 +1,127 @@
+errata_row	printed_page	item	draft	zone	draft_span	offset	predicted_printed	verdict	errata_standing	basis	hand_reading
+err4f3.textxt:15	5	v4f3:7.2.1.3:alg-T	pf3a	7.2.1.3:text	5-5	0	5	exact	observed	heading page..last folio with a step label of this letter (rendered draft)	
+err4f3.textxt:16	7	v4f3:7.2.1.3:eq-23	pf3a	7.2.1.3:text	7-7	0	7	exact	observed	rendered draft: '(n)' at line end within the section	
+err4f3.textxt:19	13	v4f3:7.2.1.3:alg-C	pf3a	7.2.1.3:text	13-13	0	13	exact	observed	heading page..last folio with a step label of this letter (rendered draft)	
+err4f3.textxt:20	13	v4f3:7.2.1.3:alg-C	pf3a	7.2.1.3:text	13-13	0	13	exact	observed	heading page..last folio with a step label of this letter (rendered draft)	
+err4f3.textxt:21	17	v4f3:7.2.1.3:fig-46	pf3a	7.2.1.3:text	17-17	0	17	exact	observed	draft figures entry page (fig-46 read as draft fig-26: err4f3.textxt:21 renumbering)	
+err4f3.textxt:25	27	v4f3:7.2.1.3:ex-20	pf3a	7.2.1.3:text	27-27	0	27	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:26	27	v4f3:7.2.1.3:ex-21	pf3a	7.2.1.3:text	27-27	0	27	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:28	35	v4f3:7.2.1.3:ex-34	pf3a	7.2.1.3:text	29-29	0	29	divergence	provisional	exercise sidecar page..next exercise page	the changed list (shadow example of a binary string) is in draft exercise 104 on folio 35, which +0 puts on p.35; the head's 'exercise 34' does not match the draft numbering (draft exercise 34 is on folio 29); page consistent with exercise 104
+err4f3.textxt:29	35	v4f3:7.2.1.3:ex-111	pf3a	7.2.1.3:text		0		no-draft-item	observed	draft has no ex 111 (draft pf3a:7.2.1.3 has 110 exercises)	
+err4f3.textxt:34	38	v4f3:7.2.1.4:alg-P	pf3b	7.2.1.4:text	2-2	36	38	exact	observed	heading page..last folio with a step label of this letter (rendered draft)	
+err4f3.textxt:35	38	v4f3:7.2.1.4:alg-P	pf3b	7.2.1.4:text	2-2	36	38	exact	observed	heading page..last folio with a step label of this letter (rendered draft)	
+err4f3.textxt:36	38	v4f3:7.2.1.4:alg-H	pf3b	7.2.1.4:text	2-2	36	38	exact	observed	heading page..last folio with a step label of this letter (rendered draft)	
+err4f3.textxt:37	38	v4f3:7.2.1.4:alg-H	pf3b	7.2.1.4:text	2-2	36	38	exact	observed	heading page..last folio with a step label of this letter (rendered draft)	
+err4f3.textxt:46	42	v4f3:7.2.1.4:eq-21	pf3b	7.2.1.4:text	6-6	36	42	exact	observed	rendered draft: '(n)' at line end within the section	
+err4f3.textxt:47	42	v4f3:7.2.1.4:eq-23	pf3b	7.2.1.4:text	6-6	36	42	exact	observed	rendered draft: '(n)' at line end within the section	
+err4f3.textxt:52	46	v4f3:7.2.1.4:table-2	pf3b	7.2.1.4:text	10-10	36	46	exact	observed	draft tables entry page	
+err4f3.textxt:53	47	v4f3:7.2.1.4:eq-47	pf3b	7.2.1.4:text	11-11	36	47	exact	observed	rendered draft: '(n)' at line end within the section	
+err4f3.textxt:55	48	v4f3:7.2.1.4:eq-50	pf3b	7.2.1.4:text	12-12	36	48	exact	observed	rendered draft: '(n)' at line end within the section	
+err4f3.textxt:56	49	v4f3:7.2.1.4:eq-52	pf3b	7.2.1.4:text	13-13	36	49	exact	observed	rendered draft: '(n)' at line end within the section	
+err4f3.textxt:59	51	v4f3:7.2.1.4:table-3	pf3b	7.2.1.4:text	15-15	36	51	exact	observed	draft tables entry page	
+err4f3.textxt:61	54	v4f3:7.2.1.4:ex-8	pf3b	7.2.1.4:text	18-18	36	54	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:62	54	v4f3:7.2.1.4:ex-13	pf3b	7.2.1.4:text	18-18	36	54	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:63	54	v4f3:7.2.1.4:ex-14	pf3b	7.2.1.4:text	18-18	36	54	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:64	54	v4f3:7.2.1.4:ex-16	pf3b	7.2.1.4:text	18-19	36	54-55	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:65	55	v4f3:7.2.1.4:ex-17	pf3b	7.2.1.4:text	19-19	36	55	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:66	55	v4f3:7.2.1.4:ex-18	pf3b	7.2.1.4:text	19-19	36	55	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:67	54	v4f3:7.2.1.4:ex-19	pf3b	7.2.1.4:text	19-19	36	55	divergence	observed	exercise sidecar page..next exercise page	draft exercise 19 is on folio 19 (p.55 by +36), and err4f3 rows :66 (exercise 18, last line) and :68 (exercise 21) put its neighbours on p.55; the head's p.54 is not explained here
+err4f3.textxt:68	55	v4f3:7.2.1.4:ex-21	pf3b	7.2.1.4:text	19-19	36	55	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:69	56	v4f3:7.2.1.4:ex-27	pf3b	7.2.1.4:text	20-20	36	56	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:70	57	v4f3:7.2.1.4:ex-38	pf3b	7.2.1.4:text	21-21	36	57	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:71	57	v4f3:7.2.1.4:ex-40	pf3b	7.2.1.4:text	21-21	36	57	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:72	57	v4f3:7.2.1.4:ex-40	pf3b	7.2.1.4:text	21-21	36	57	exact	provisional	exercise sidecar page..next exercise page	
+err4f3.textxt:73	57	v4f3:7.2.1.4:ex-43	pf3b	7.2.1.4:text	21-21	36	57	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:74	57	v4f3:7.2.1.4:ex-47	pf3b	7.2.1.4:text	21-22	36	57-58	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:75	58	v4f3:7.2.1.4:ex-50	pf3b	7.2.1.4:text	22-22	36	58	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:76	58	v4f3:7.2.1.4:ex-54	pf3b	7.2.1.4:text	22-22	36	58	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:77	58	v4f3:7.2.1.4:ex-55	pf3b	7.2.1.4:text	22-23	36	58-59	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:78	59	v4f3:7.2.1.4:ex-56	pf3b	7.2.1.4:text	23-24	36	59-60	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:79	60	v4f3:7.2.1.4:ex-57	pf3b	7.2.1.4:text	24-24	36	60	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:80	60	v4f3:7.2.1.4:ex-59	pf3b	7.2.1.4:text	24-24	36	60	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:81	61	v4f3:7.2.1.4:ex-72	pf3b	7.2.1.4:text	25-25	36	61	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:83	63	v4f3:7.2.1.5:eq-9	pf3b	7.2.1.5:text	27-27	36	63	exact	observed	rendered draft: '(n)' at line end within the section	
+err4f3.textxt:89	68	v4f3:7.2.1.5:eq-23	pf3b	7.2.1.5:text	32-32	36	68	exact	observed	rendered draft: '(n)' at line end within the section	
+err4f3.textxt:95	75	v4f3:7.2.1.5:eq-57	pf3b	7.2.1.5:text	39-39	36	75	exact	observed	rendered draft: '(n)' at line end within the section	
+err4f3.textxt:97	76	v4f3:7.2.1.5:alg-M	pf3b	7.2.1.5:text	39-40	36	75-76	within-span	observed	heading page..last folio with a step label of this letter (rendered draft)	
+err4f3.textxt:99	80	v4f3:7.2.1.5:fig-56	pf3b	7.2.1.5:text	44-45	36	80-81	exact	provisional	draft read by hand: rendered pf3b folios 44-45: the illustration for exercise 28, captioned 'Fig. 35' in the draft (a second Fig. 35; the pf3b record lists only the one on folio 37); err4f3 renames it Fig. 56, i.e. 36 in first-printing numbering; text reference on folio 44, caption on 45 entry page (fig-56 read as draft fig-36: err4f3.textxt:21 renumbering)	
+err4f3.textxt:100	81	v4f3:7.2.1.5:fig-56	pf3b	7.2.1.5:text	44-45	36	80-81	within-span	provisional	draft read by hand: rendered pf3b folios 44-45: the illustration for exercise 28, captioned 'Fig. 35' in the draft (a second Fig. 35; the pf3b record lists only the one on folio 37); err4f3 renames it Fig. 56, i.e. 36 in first-printing numbering; text reference on folio 44, caption on 45 entry page (fig-56 read as draft fig-36: err4f3.textxt:21 renumbering)	
+err4f3.textxt:101	81	v4f3:7.2.1.5:fig-56	pf3b	7.2.1.5:text	44-45	36	80-81	within-span	provisional	draft read by hand: rendered pf3b folios 44-45: the illustration for exercise 28, captioned 'Fig. 35' in the draft (a second Fig. 35; the pf3b record lists only the one on folio 37); err4f3 renames it Fig. 56, i.e. 36 in first-printing numbering; text reference on folio 44, caption on 45 entry page (fig-56 read as draft fig-36: err4f3.textxt:21 renumbering)	
+err4f3.textxt:103	81	v4f3:7.2.1.5:ex-29	pf3b	7.2.1.5:text	45-46	36	81-82	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:104	82	v4f3:7.2.1.5:ex-29	pf3b	7.2.1.5:text	45-46	36	81-82	within-span	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:105	85	v4f3:7.2.1.5:ex-63	pf3b	7.2.1.5:text	49-49	36	85	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:106	85	v4f3:7.2.1.5:ex-68	pf3b	7.2.1.5:text	49-49	36	85	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:107	85	v4f3:7.2.1.5:ex-69	pf3b	7.2.1.5:text	49-49	36	85	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:108	86	v4f3:7.2.1.5:ex-82	pf3b	7.2.1.5:text	50-50	36	86	exact	observed	exercise sidecar page..next exercise page	
+err4f3.textxt:109	87	v4f3:7.2.1.3:ans-2	pf3a	7.2.1.3:answers:36-48	36-36	51	87	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:110	87	v4f3:7.2.1.3:ans-3	pf3a	7.2.1.3:answers:36-48	36-36	51	87	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:111	87	v4f3:7.2.1.3:ans-5	pf3a	7.2.1.3:answers:36-48	36-36	51	87	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:112	87	v4f3:7.2.1.3:ans-6	pf3a	7.2.1.3:answers:36-48	36-36	51	87	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:113	87	v4f3:7.2.1.3:ans-7	pf3a	7.2.1.3:answers:36-48	36-37	51	87-88	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:114	89	v4f3:7.2.1.3:ans-12	pf3a	7.2.1.3:answers:36-48	37-38	51	88-89	within-span	observed	sidecar answer_page..next answer page	
+err4f3.textxt:115	89	v4f3:7.2.1.3:ans-9	pf3a	7.2.1.3:answers:36-48	37-37	51	88	divergence	observed	sidecar answer_page..next answer page	step V4 (Algorithm V) is in draft answer 12 on folio 38 (p.89 by +51), not in answer 9 (folio 37); the head's page matches answer 12, its answer number does not match the draft
+err4f3.textxt:116	90	v4f3:7.2.1.3:ans-19	pf3a	7.2.1.3:answers:36-48	39-39	51	90	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:117	90	v4f3:7.2.1.3:ans-19	pf3a	7.2.1.3:answers:36-48	39-39	51	90	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:118	90	v4f3:7.2.1.3:ans-21	pf3a	7.2.1.3:answers:36-48	39-39	51	90	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:119	91	v4f3:7.2.1.3:ans-25	pf3a	7.2.1.3:answers:36-48	40-40	51	91	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:120	92	v4f3:7.2.1.3:ans-29	pf3a	7.2.1.3:answers:36-48	41-41	51	92	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:121	92	v4f3:7.2.1.3:ans-30	pf3a	7.2.1.3:answers:36-48	41-41	51	92	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:122	95	v4f3:7.2.1.3:ans-43	pf3a	7.2.1.3:answers:36-48	44-44	51	95	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:123	97	v4f3:7.2.1.3:ans-55	pf3a	7.2.1.3:answers:36-48	46-47	51	97-98	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:124	97	v4f3:7.2.1.3:ans-55	pf3a	7.2.1.3:answers:36-48	46-47	51	97-98	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:126	98	v4f3:7.2.1.3:ans-60	pf3a	7.2.1.3:answers:36-48	47-47	51	98	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:127	98	v4f3:7.2.1.3:ans-60	pf3a	7.2.1.3:answers:36-48	47-47	51	98	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:128	99	v4f3:7.2.1.3:ans-62	pf3a	7.2.1.3:answers:36-48	48-48	51	99	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:129	99	v4f3:7.2.1.3:ans-62	pf3a	7.2.1.3:answers:36-48	48-48	51	99	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:130	101	v4f3:7.2.1.3:ans-70	pf3a	7.2.1.3:answers:49-50	49-49	52	101	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:131	101	v4f3:7.2.1.3:ans-70	pf3a	7.2.1.3:answers:49-50	49-49	52	101	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:132	102	v4f3:7.2.1.3:ans-77	pf3a	7.2.1.3:answers:49-50	50-50	52	102	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:133	106	v4f3:7.2.1.3:ans-97	pf3a	7.2.1.3:answers:51-56	54-55	51	105-106	within-span	observed	sidecar answer_page..next answer page	
+err4f3.textxt:134	108	v4f3:7.2.1.3:ans-107	pf3a	7.2.1.3:answers:57-58	57-57	51	108	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:135	109	v4f3:7.2.1.3:ans-111	pf3a	7.2.1.3:answers:36-48		51		no-draft-item	observed	draft has no ans 111 (draft pf3a:7.2.1.3 has 110 exercises)	
+err4f3.textxt:137	110	v4f3:7.2.1.4:ans-4	pf3b	7.2.1.4:answers	51-51	59	110	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:138	110	v4f3:7.2.1.4:ans-5	pf3b	7.2.1.4:answers	51-51	59	110	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:139	110	v4f3:7.2.1.4:ans-6	pf3b	7.2.1.4:answers	51-51	59	110	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:140	110	v4f3:7.2.1.4:ans-8	pf3b	7.2.1.4:answers	51-52	59	110-111	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:141	111	v4f3:7.2.1.4:ans-11	pf3b	7.2.1.4:answers	52-52	59	111	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:142	111	v4f3:7.2.1.4:ans-13	pf3b	7.2.1.4:answers	52-52	59	111	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:143	111	v4f3:7.2.1.4:ans-14	pf3b	7.2.1.4:answers	52-53	59	111-112	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:144	111	v4f3:7.2.1.4:ans-14	pf3b	7.2.1.4:answers	52-53	59	111-112	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:145	112	v4f3:7.2.1.4:ans-17	pf3b	7.2.1.4:answers	53-53	59	112	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:146	112	v4f3:7.2.1.4:ans-17	pf3b	7.2.1.4:answers	53-53	59	112	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:147	112	v4f3:7.2.1.4:ans-17	pf3b	7.2.1.4:answers	53-53	59	112	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:148	113	v4f3:7.2.1.4:ans-23	pf3b	7.2.1.4:answers	54-55	59	113-114	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:149	114	v4f3:7.2.1.4:ans-24	pf3b	7.2.1.4:answers	55-55	59	114	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:150	114	v4f3:7.2.1.4:ans-24	pf3b	7.2.1.4:answers	55-55	59	114	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:151	114	v4f3:7.2.1.4:ans-26	pf3b	7.2.1.4:answers	55-55	59	114	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:152	114	v4f3:7.2.1.4:ans-27	pf3b	7.2.1.4:answers	55-56	59	114-115	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:153	115	v4f3:7.2.1.4:ans-28	pf3b	7.2.1.4:answers	56-56	59	115	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:154	115	v4f3:7.2.1.4:ans-31	pf3b	7.2.1.4:answers	56-56	59	115	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:155	115	v4f3:7.2.1.4:ans-31	pf3b	7.2.1.4:answers	56-56	59	115	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:156	115	v4f3:7.2.1.4:ans-33	pf3b	7.2.1.4:answers	56-56	59	115	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:157	116	v4f3:7.2.1.4:ans-37	pf3b	7.2.1.4:answers	57-57	59	116	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:158	116	v4f3:7.2.1.4:ans-40	pf3b	7.2.1.4:answers	57-57	59	116	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:159	117	v4f3:7.2.1.4:ans-43	pf3b	7.2.1.4:answers	58-58	59	117	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:160	118	v4f3:7.2.1.4:ans-50	pf3b	7.2.1.4:answers	59-59	59	118	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:161	118	v4f3:7.2.1.4:ans-53	pf3b	7.2.1.4:answers	59-59	59	118	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:162	118	v4f3:7.2.1.4:ans-54	pf3b	7.2.1.4:answers	59-59	59	118	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:163	118	v4f3:7.2.1.4:ans-54	pf3b	7.2.1.4:answers	59-59	59	118	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:164	118	v4f3:7.2.1.4:ans-54	pf3b	7.2.1.4:answers	59-59	59	118	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:165	118	v4f3:7.2.1.4:ans-54	pf3b	7.2.1.4:answers	59-59	59	118	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:166	118	v4f3:7.2.1.4:ans-55	pf3b	7.2.1.4:answers	59-60	59	118-119	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:167	120	v4f3:7.2.1.4:ans-57	pf3b	7.2.1.4:answers	61-61	59	120	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:168	121	v4f3:7.2.1.4:ans-59	pf3b	7.2.1.4:answers	62-62	59	121	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:169	122	v4f3:7.2.1.4:ans-64	pf3b	7.2.1.4:answers	62-63	59	121-122	within-span	observed	sidecar answer_page..next answer page	
+err4f3.textxt:170	122	v4f3:7.2.1.4:ans-66	pf3b	7.2.1.4:answers	63-64	59	122-123	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:171	123	v4f3:7.2.1.4:ans-68	pf3b	7.2.1.4:answers	64-64	59	123	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:173	124	v4f3:7.2.1.4:ans-72	pf3b	7.2.1.4:answers	65-65	59	124	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:174	124	v4f3:7.2.1.4:ans-73	pf3b	7.2.1.4:answers	65-65	59	124	exact	observed	head says 'formerly 72': compared with draft ans 72; sidecar answer_page..next answer page	
+err4f3.textxt:175	125	v4f3:7.2.1.5:ans-7	pf3b	7.2.1.5:answers	66-66	59	125	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:177	131	v4f3:7.2.1.5:ans-27	pf3b	7.2.1.5:answers	71-72	59	130-131	within-span	observed	sidecar answer_page..next answer page	
+err4f3.textxt:178	132	v4f3:7.2.1.5:ans-29	pf3b	7.2.1.5:answers	73-73	59	132	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:179	132	v4f3:7.2.1.5:ans-29	pf3b	7.2.1.5:answers	73-73	59	132	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:180	134	v4f3:7.2.1.5:ans-35	pf3b	7.2.1.5:answers	75-75	59	134	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:181	138	v4f3:7.2.1.5:ans-53	pf3b	7.2.1.5:answers	79-79	59	138	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:182	141	v4f3:7.2.1.5:ans-68	pf3b	7.2.1.5:answers	82-82	59	141	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:183	142	v4f3:7.2.1.5:ans-76	pf3b	7.2.1.5:answers	83-83	59	142	exact	observed	sidecar answer_page..next answer page	
+err4f3.textxt:184	143	v4f3:7.2.1.5:ans-82	pf3b	7.2.1.5:answers	84-84	59	143	exact	observed	sidecar answer_page..next answer page	
