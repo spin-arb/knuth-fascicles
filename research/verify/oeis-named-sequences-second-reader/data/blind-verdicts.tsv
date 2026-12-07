@@ -1,0 +1,63 @@
+concept	content_index	at	run	verdict	why
+algorithm-7-1-4c	1	pf1b:p5	1,1,2,2,4,4,8	example data	values of one instance, profile, permutation, cost vector or list of parameters
+algorithm-7-2-1-6n	2	pf4a:p6	1357,1356,1346,1345,1347,1247,1245,1246,1236,1234,1235,1237,1257,1256	example data	values of one instance, profile, permutation, cost vector or list of parameters
+algorithm-7-2-2-1c-dollar	2	pf5c:p52	3,1,4,1,5,9,2,6,5,3	example data	values of one instance, profile, permutation, cost vector or list of parameters
+algorithm-7-2-2-1c-dollar	2	pf5c:p52	3,1,4,1,2	example data	values of one instance, profile, permutation, cost vector or list of parameters
+algorithm-7-2-2-1c-dollar	2	pf5c:p52	4,3,3,3,2,2,2,2	example data	values of one instance, profile, permutation, cost vector or list of parameters
+algorithm-7-2-2-1z	4	pf5c:p57	191,898,783,962,510,625	not a run	one number with thousands separators
+algorithm-7-2-2-2c	5	pf6a:p67	3,47,95,99,100	example data	values of one instance, profile, permutation, cost vector or list of parameters
+algorithm-7-2-2-2c	5	pf6a:p67	41,87,94,95,96,97	example data	values of one instance, profile, permutation, cost vector or list of parameters
+backtrack-cost-estimation	15	pf5b:p31	1,2,6,26,166,1626	sequence	named 'Cayley's sequence Pn'
+backtracking	14	pf5b:p34	1,4,22,113,571,2816,13616,64678,302574	sequence	indexed n = 1..9
+bdd-functional-composition	3	pf1b:p31	25,623,183,458,304	not a run	one number with thousands separators
+bdd-profile	3	pf1b:p32	1,2,4,8,16,32,64,128,240,12,2,2	example data	values of one instance, profile, permutation, cost vector or list of parameters
+bdd-profile	5	pf1b:p38	2,4,3,6,3,6,3,2,2	example data	values of one instance, profile, permutation, cost vector or list of parameters
+binary-decision-diagram	7	pf1b:p7	1,630,580,875,002	not a run	one number with thousands separators
+bit-mapping-by-cyclic-delta-shifts	2	pf1a:p17	1,2,0,2,0,2,0,1	example data	values of one instance, profile, permutation, cost vector or list of parameters
+boolean-chain	4	pf0c:p5	2,2,5,20,34,75,72,12	sequence	indexed C = 0..7 / D = 0..4 / C = 0..12
+boolean-chain	4	pf0c:p5	10,60,456,2474,10624,24184,25008,2720	sequence	indexed C = 0..7 / D = 0..4 / C = 0..12
+boolean-chain	4	pf0c:p5	2,2,17,179,22	sequence	indexed C = 0..7 / D = 0..4 / C = 0..12
+boolean-chain	4	pf0c:p5	10,60,1458,56456,7552	sequence	indexed C = 0..7 / D = 0..4 / C = 0..12
+boolean-chain	5	pf0c:p9	2,2,5,20,93,389,1988,11382,60713,221541,293455,26535,1	sequence	indexed C = 0..7 / D = 0..4 / C = 0..12
+boolean-chain	5	pf0c:p9	12,100,1140,11570,109826,995240,8430800,63401728,383877392,1519125536,2123645248,195366784,1920	sequence	indexed C = 0..7 / D = 0..4 / C = 0..12
+boolean-programming-problem	1	pf1b:p8	1,25,41,73,97	example data	values of one instance, profile, permutation, cost vector or list of parameters
+clause-purging	4	pf6a:p74	1,2,3,4,5	example data	values of one instance, profile, permutation, cost vector or list of parameters
+clause-purging	4	pf6a:p74	5,4,3,2,0	example data	values of one instance, profile, permutation, cost vector or list of parameters
+commafree-code	7	pf5b:p30	2,4,6,8,10	example data	values of one instance, profile, permutation, cost vector or list of parameters
+factoring-an-exact-cover-problem	5	pf5c:p21	1,2,4,5,6,7	example data	values of one instance, profile, permutation, cost vector or list of parameters
+footprint-heuristic	3	pf0c:p16	5,6,6,6,5,5,4	example data	values of one instance, profile, permutation, cost vector or list of parameters
+footprint-heuristic	3	pf0c:p16	3,2,2,5,2,3,4	example data	values of one instance, profile, permutation, cost vector or list of parameters
+full-adder	3	pf0c:p12	0,2,5,9,12,17,20,26,29,34,37,44,47,52,55,63,66,71,74,81	sequence	indexed s(1..20)
+hidden-weighted-bit-function	1	pf1b:p34	1,2,4,8,15,27,46,40,18,7,2,2	example data	values of one instance, profile, permutation, cost vector or list of parameters
+hidden-weighted-bit-function	1	pf1b:p34	17,530,618,296,680	not a run	one number with thousands separators
+hidden-weighted-bit-function	1	pf1b:p34	2,947,635,944,748	not a run	one number with thousands separators
+krom-function	3	pf0b:p33	2,4,16,166,4170,224716,24445368	sequence	indexed n = 0..6
+krom-function	3	pf0b:p33	2,4,12,48,308,3028,49490	sequence	indexed n = 0..6
+master-profile-chart	9	pf1b:p47	4,15,46,143,414,1189,3416,9700,27674	sequence	indexed n = 1..9
+master-profile-chart	9	pf1b:p47	4,17,59,212,718,2432,8260,28678,98398	sequence	indexed n = 1..9
+minimum-memory-computation	3	pf0c:p6	2,2,5,20,34,70,69,20	sequence	indexed Cm = 0..7 / Cm = 0..14
+minimum-memory-computation	3	pf0c:p6	10,60,456,2474,10624,22840,24080,4992	sequence	indexed Cm = 0..7 / Cm = 0..14
+minimum-memory-computation	5	pf0c:p40	2,2,5,20,93,389,1960,10459,47604,135990,198092,123590,21540,472,0	sequence	indexed Cm = 0..7 / Cm = 0..14
+pentomino	1	pf5c:p16	48,220,136,144,136,72,110,72,72,18,136,72	example data	values of one instance, profile, permutation, cost vector or list of parameters
+permutation-network	1	pf1a:p14	3,2,4,1,6,0,5,7	example data	values of one instance, profile, permutation, cost vector or list of parameters
+permutation-network	3	pf1a:p14	3,2,4,1,6,0,5,7	example data	values of one instance, profile, permutation, cost vector or list of parameters
+permutation-network	6	pf1a:p14	3,2,4,1,6,0,5,7	example data	values of one instance, profile, permutation, cost vector or list of parameters
+permutation-network	7	pf1a:p14	1,2,4,2,1	example data	values of one instance, profile, permutation, cost vector or list of parameters
+read-once-function	3	pf1b:p45	1,2,3,4,5	example data	values of one instance, profile, permutation, cost vector or list of parameters
+read-once-function	3	pf1b:p45	4,5,1,2,3	example data	values of one instance, profile, permutation, cost vector or list of parameters
+sat-restarts	2	pf6a:p76	1,1,2,1,1,2,4,1	sequence	named 'the reluctant doubling sequence'
+symmetric-boolean-function	1	pf0b:p31	2,3,6,8,9	example data	values of one instance, profile, permutation, cost vector or list of parameters
+symmetric-boolean-function	1	pf0b:p31	11,12,13,14,11,12,13,12,13,14,10,11,12	example data	values of one instance, profile, permutation, cost vector or list of parameters
+tamari-lattice	3	pf4a:p55	1,1,2,9,98,2981,340549	sequence	listed as the numbers of maximal chains in Tamari lattices (index implicit)
+theorem-7-1-2s	2	pf0c:p47	1,1,2,3,5,9,16,29,54,99,184,343,639,1196,2246,4229	sequence	indexed r(n), n = 1..16
+theorem-7-2-2-1e	4	pf5c:p36	1,1,2,4,5,6,10,13,17,22,31,41,53,69,94,125,165,213,283,377,501,661	sequence	indexed D(0..21)
+theorem-7-2-2-1e	5	pf5c:p172	188,248,320,425,566	example data (borderline)	(c_0..c_4) are the five constants of a closed form, indexed by residue r; not a counting sequence
+tic-tac-toe-boolean-player	0	pf0c:p19	5,1,3,9,7,2,6,8,4	example data	values of one instance, profile, permutation, cost vector or list of parameters
+top-down-bottom-up-chain-search	2	pf0c:p40	2,1,2,7,9,24,30,61,45,37,4	sequence	indexed Cc = 0..10
+truth-table-bead	3	pf1b:p2	00010111,0001,0111,01,0,1	example data	values of one instance, profile, permutation, cost vector or list of parameters
+word-rectangle	2	pf5b:p9	1,5757,2458830,360728099,579940198,29621728,625415	example data	dictionary-dependent counts or search-tree profile of one search
+word-rectangle	4	pf5b:p8	101,1004,4002,8887,15727,23958,29718,29130,22314,16161,11412	example data	dictionary-dependent counts or search-tree profile of one search
+word-rectangle	6	pf5b:p28	1,15727,8072679,630967290,90962081,625415	example data	dictionary-dependent counts or search-tree profile of one search
+word-rectangle	8	pf5b:p28	717,120386,2784632,6571160,1117161,13077,6	example data	dictionary-dependent counts or search-tree profile of one search
+zead	1	pf1b:p48	1,1,2,2,2,1,1	example data	values of one instance, profile, permutation, cost vector or list of parameters
+zead	1	pf1b:p48	1,1,2,2,1,1,2	example data	values of one instance, profile, permutation, cost vector or list of parameters
