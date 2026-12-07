@@ -18,6 +18,7 @@ The shadow of a t-combination is the set of its (t-1)-element subsets, and the s
 
 | How | Section |
 |---|---|
+| defined | v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/) |
 | defined | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/) |
 
 ## Neighbourhood
@@ -49,12 +50,13 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-7-2-1-generation/) | `research/crosswalk/wikidata-7-2-1-generation/` | 3 observation | 4 |
 | [concepts-combinations-partitions](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-combinations-partitions/) | `research/inventory/concepts-combinations-partitions/` | 3 observation, 1 oracle, 1 operation, 1 obstruction | 2 |
+| [v4f3-concepts-printed: Fascicle 3 concepts located in print, facets second-read](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f3-concepts-printed/) | `research/inventory/v4f3-concepts-printed/` | 3 observation | 2 |
 
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05D05`](https://zbmath.org/classification/?q=cc%3A05D05) Extremal set theory | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement (extremal set theory) |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05D05`](https://zbmath.org/classification/?q=cc%3A05D05) Extremal set theory | broader external class | (observed) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement (extremal set theory); second reading 2026-12-07 ([`research/inventory/v4f3-concepts-printed/data/facet-review.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f3-concepts-printed/data/facet-review.tsv)): scope 'Extremal set theory' covers it, broadMatch confirmed |
 | [OEIS](https://spin-arb.github.io/knuth-fascicles/classifications/oeis/) | [`A123572`](https://oeis.org/A123572) | related | (observed) | oeis.org A123572 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Kruskal-Macaulay function K_3(n), citing Section 7.2.1.3 Table 3; its data 0,3,5,6,6,8,9,9,10,10,10,12,... equal Table 3's kappa_3 row (pf3a p.21) |
 | [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q3527102`](https://www.wikidata.org/wiki/Q3527102) | related | (provisional) | Wikidata item 'Kruskal–Katona theorem' (a theorem about the numbers of faces of different dimensions in an abstract simplicial complex), enwiki sitelink en:Kruskal–Katona_theorem, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); match strength is a classification judgement: the record's text: minimal shadow sizes are given by Kruskal's function (the Kruskal-Katona theorem) |
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Kruskal–Katona_theorem`](https://en.wikipedia.org/wiki/Kruskal–Katona_theorem) | related | (provisional) | enwiki sitelink of Wikidata Q3527102 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's text: minimal shadow sizes are given by Kruskal's function (the Kruskal-Katona theorem) |

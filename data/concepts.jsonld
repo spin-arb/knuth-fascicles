@@ -3128,12 +3128,19 @@
    "kf:type": "algorithm",
    "skos:scopeNote": "Visits all (s,t)-combinations as bit strings in the near-perfect order of Chase's sequence C_st, using an auxiliary table w of 'active' bits and a pointer r, with a four-way branch on the parity of j and bit a_j (pf3a p.13, steps C1-C7); the generic loop it rests on does less than one increment per step on average (p.12, exercise 36).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3:alg-C",
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -3141,8 +3148,16 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics in computer science' covers it, broadMatch confirmed"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003628",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a generation algorithm for combinations; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -3168,14 +3183,22 @@
    "kf:type": "algorithm",
    "skos:scopeNote": "Visits every subset of n weighted items whose total weight fits a capacity N, exploring the binomial tree in preorder and pruning infeasible subtrees, in time proportional to the number of feasible subsets (pf3a p.7, steps F1-F4 and following). Knuth contrasts it with the classical knapsack optimisation problem, for which it is not a good method.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3:alg-F",
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
-    "wikidata:Q864457"
+    "wikidata:Q864457",
+    "msc2020:90C27"
+   ],
+   "skos:broadMatch": [
+    "msc2020:68R05"
    ],
    "kf:mapping": [
     {
@@ -3192,8 +3215,8 @@
      "kf:code": "90C27",
      "kf:label": "Combinatorial optimization",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial optimization' covers it, relatedMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -3201,8 +3224,24 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics in computer science' covers it, broadMatch confirmed"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003628",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a subset-generation algorithm; match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003630",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial optimization' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): the rucksack (knapsack) setting; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -3228,12 +3267,19 @@
    "kf:type": "algorithm",
    "skos:scopeNote": "Visits all t-combinations c_t...c_1 of {0,...,n-1} in lexicographic order, using sentinels c_{t+1}, c_{t+2}; finds the rightmost index that can increase and resets the indices below it (pf3a p.4, steps L1-L5). Its inner loop runs fewer than once per visit when t <= s but can be slow when s is small (p.5).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3:alg-L",
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -3241,8 +3287,16 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics in computer science' covers it, broadMatch confirmed"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003628",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a generation algorithm for combinations; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -3280,12 +3334,19 @@
    ],
    "skos:scopeNote": "Generates all t-combinations in the alternating lexicographic order of the revolving-door Gray code, with separate step variants for odd and even t; due to W. H. Payne (1979) (pf3a p.9, steps R1-R5).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3:alg-R",
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -3293,8 +3354,16 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics in computer science' covers it, broadMatch confirmed"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003628",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a generation algorithm for combinations; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -3320,12 +3389,19 @@
    "kf:type": "algorithm",
    "skos:scopeNote": "A faster form of Algorithm 7.2.1.3L that predicts the index to change from the previous step, so its resets are never redundant; assumes t < n (pf3a p.5, steps T1-T6; exercise 6 analyses it).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3:alg-T",
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -3333,8 +3409,16 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics in computer science' covers it, broadMatch confirmed"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003628",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a generation algorithm for combinations; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -3363,12 +3447,19 @@
    ],
    "skos:scopeNote": "Visits all partitions of n into exactly m parts in colex order, as in C. F. Hindenburg's 1779 dissertation; usually only a_1 and a_2 change (pf3b p.2, steps H1-H6). It lists partitions in lexicographic order of their conjugates (p.4); Theorem 7.2.1.4H bounds its cost.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.4:alg-H",
+    "v4f3:7.2.1.4",
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -3376,8 +3467,8 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics in computer science' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -3394,6 +3485,14 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: visits all partitions of n into exactly m parts"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003628",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a generation algorithm for partitions; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -3431,12 +3530,22 @@
    ],
    "skos:scopeNote": "Visits all partitions of n from 'n' down to '11...1', tracking the last part q that exceeds 1; the common case just splits a trailing 2 into 1+1 (pf3b p.2, steps P1-P6, following J. K. S. McKay, 1970). Its step counts are expressed exactly through p(n) on pp.13-14.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.4:alg-P",
+    "v4f3:7.2.1.4",
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -3444,8 +3553,8 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics in computer science' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -3453,8 +3562,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, relatedMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -3471,6 +3580,14 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: visits all partitions of n"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003628",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a generation algorithm for partitions; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -3499,12 +3616,22 @@
    ],
    "skos:scopeNote": "Visits all partitions of {1,...,n} as restricted growth strings in lexicographic order, keeping b_j = 1 + max(a_1..a_{j-1}); the scheme is credited to George Hutchinson (1963) (pf3b p.26, steps H1-H6); exercise 47 shows its expensive steps are rare.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.5:alg-H",
+    "v4f3:7.2.1.5",
     "pf3b:7.2.1.5"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A18"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -3512,8 +3639,8 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics in computer science' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -3521,8 +3648,8 @@
      "kf:code": "05A18",
      "kf:label": "Partitions of sets",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Partitions of sets' covers it, relatedMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -3539,6 +3666,14 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "enwiki sitelink of Wikidata Q381060 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: visits all partitions of {1,...,n}"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003628",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a generation algorithm for set partitions; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -3564,12 +3699,19 @@
    "kf:type": "algorithm",
    "skos:scopeNote": "Visits all partitions of a multiset {n_1*1,...,n_m*m} with a stack of (component, unpartitioned amount, current part) triples and frame pointers, repeatedly subtracting the largest permissible part and backtracking (pf3b pp.39-40, steps M1-M6).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.5:alg-M",
+    "v4f3:7.2.1.5",
     "pf3b:7.2.1.5"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -3577,8 +3719,16 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics in computer science' covers it, broadMatch confirmed"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003628",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a generation algorithm for multiset partitions; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -13152,9 +13302,11 @@
    ],
    "skos:scopeNote": "The number of partitions of an n-element set, written varpi_n (pf3b p.28); computed by C. S. Peirce's triangle (12) and its recurrence (13), satisfying Matsunaga's recurrence (14) and W. A. Whitworth's exponential generating function exp(e^z - 1) (15) (pp.28-29), Dobinski's series (16) (p.29), and estimated by the saddle point method (pp.29-33). Kramp's 1796 table erred at the coefficient 115975 (p.29).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.5",
     "pf3b:7.2.1.5"
    ],
    "kf:occursInRecord": [],
@@ -13219,6 +13371,14 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "Wikidata SPARQL (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); Bell triangle, the same array as Peirce's triangle (12)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003632",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a counting sequence; match strength is a classification judgement"
     }
    ]
   },
@@ -13987,14 +14147,19 @@
    ],
    "skos:scopeNote": "The trees T_n in which T_n is T_{n-1} with an extra copy of T_{n-1} attached (pf3a p.6, eq. (21)), so level t has C(n,t) nodes and root-to-node label paths list the t-combinations in lexicographic order; Algorithms 7.2.1.3L and T traverse one level, and Algorithm F explores the tree in preorder (pp.6-7).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:closeMatch": [
     "wikidata:Q3607994"
+   ],
+   "skos:broadMatch": [
+    "msc2020:05C05"
    ],
    "kf:mapping": [
     {
@@ -14011,8 +14176,8 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Trees' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -14022,6 +14187,14 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003633.10003634",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a family of rooted trees; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -16441,12 +16614,17 @@
    ],
    "skos:scopeNote": "The near-perfect genlex listings A_st, B_st found by Phillip J. Chase in 1976 (pf3a p.11), combined into the sequence C_st that Algorithm 7.2.1.3C generates (pp.12-13); its index form expands into 'endo-order' (even numbers decreasing, then odd, Stanley's name, p.14), and it yields near-perfect permutations of any multiset (pp.14-15).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -16454,8 +16632,16 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics in computer science' covers it, broadMatch confirmed"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003627",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): an ordering of combinations; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -16971,9 +17157,11 @@
    ],
    "skos:scopeNote": "A choice of t of n things, written (s,t)-combination with s = n - t to stress the symmetry (pf3a p.1); the text treats it in at least eight equivalent guises: bit strings with s 0s and t 1s, index lists c_t...c_1, dual lists, multicombinations, two kinds of compositions and lattice paths, all tabulated for s = t = 3 in Table 1 (pp.2-3).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [
@@ -16985,6 +17173,10 @@
    ],
    "skos:relatedMatch": [
     "oeis:A007318"
+   ],
+   "skos:broadMatch": [
+    "msc2020:05A10",
+    "msc2020:68R05"
    ],
    "kf:mapping": [
     {
@@ -17017,8 +17209,8 @@
      "kf:code": "05A10",
      "kf:label": "Factorials, binomial coefficients, combinatorial functions",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (binomial coefficients and combinatorial functions)"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (binomial coefficients and combinatorial functions); second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Factorials, binomial coefficients, combinatorial functions' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -17026,8 +17218,16 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (generation of combinations as combinatorics in computer science); second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics in computer science' covers it, broadMatch confirmed"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003627",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (generation of combinations as combinatorics in computer science)"
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): combinations are the class's own subject; the class also covers permutations; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -17066,9 +17266,11 @@
    ],
    "skos:scopeNote": "Every nonnegative N is written uniquely as a sum of binomial coefficients C(c_t,t)+...+C(c_1,1) with c_t > ... > c_1 >= 0; Theorem 7.2.1.3L shows this sum is the rank of c_t...c_1 in lexicographic order (pf3a p.6, eq. (20)), with a citation to Ernesto Pascal (1887). An 'alternating' variant ranks combinations in revolving-door order (p.9).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
@@ -17077,7 +17279,11 @@
     "wikipedia:en:Combinatorial_number_system"
    ],
    "skos:relatedMatch": [
-    "oeis:A194847"
+    "oeis:A194847",
+    "msc2020:11A63"
+   ],
+   "skos:broadMatch": [
+    "msc2020:05A10"
    ],
    "kf:mapping": [
     {
@@ -17110,8 +17316,8 @@
      "kf:code": "05A10",
      "kf:label": "Factorials, binomial coefficients, combinatorial functions",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Factorials, binomial coefficients, combinatorial functions' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -17119,8 +17325,16 @@
      "kf:code": "11A63",
      "kf:label": "Radix representation; digital problems",
      "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (a radix-like representation of integers); second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Radix representation; digital problems' covers it, relatedMatch confirmed"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003627",
+     "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (a radix-like representation of integers)"
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): ranks combinations; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -17465,12 +17679,17 @@
    ],
    "skos:scopeNote": "The partition obtained by transposing the rows and columns of a Ferrers diagram, so conjugation swaps 'number of parts' with 'largest part' (pf3b p.4, Fig. 28(b)); it explains Algorithm 7.2.1.4H's behaviour and makes H a dual of Algorithm 7.2.1.4P.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.4",
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -17478,8 +17697,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -21824,9 +22043,11 @@
    ],
    "skos:scopeNote": "The array of n dots with a_j dots in row j that pictures a partition, named after N. M. Ferrers (1853); its largest square subarray is the Durfee square, after W. P. Durfee (1882) (pf3b p.3, Fig. 28). Replacing dots by boxes gives the tableau shape behind the rim representation (p.4).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.4",
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [],
@@ -21836,6 +22057,9 @@
    ],
    "skos:relatedMatch": [
     "wikidata:Q5316364"
+   ],
+   "skos:broadMatch": [
+    "msc2020:05A17"
    ],
    "kf:mapping": [
     {
@@ -21868,8 +22092,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, broadMatch confirmed"
     }
    ],
    "kf:relation": [
@@ -24125,9 +24349,11 @@
    ],
    "skos:scopeNote": "A way to write n as a sum of positive integers without regard to order, formally a nonincreasing sequence a_1 >= a_2 >= ... summing to n; the number of nonzero terms is its number of parts (pf3b p.1). Other representations: part counts c_1...c_n (p.3), Ferrers diagrams, conjugates, and the rim as an (n,n)-combination with n inversions (pp.3-5). Five of Stanley's Twelvefold Way entries involve partitions (pp.0-1).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.4",
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [
@@ -26247,9 +26473,11 @@
    ],
    "skos:scopeNote": "The partial order on partitions of n in which alpha majorizes beta when every prefix sum of alpha is at least the corresponding prefix sum of beta; it forms a lattice (Fig. 32 draws it for n = 12) and underlies the Gale-Ryser and Muirhead theorems. In pf3b it is introduced and developed entirely in exercises 54-58 and their answers (pp.22-24, 59-62).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.4",
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [
@@ -26267,7 +26495,9 @@
    ],
    "skos:broadMatch": [
     "wikidata:Q1994695",
-    "wikipedia:en:Majorization"
+    "wikipedia:en:Majorization",
+    "msc2020:05A17",
+    "msc2020:06A07"
    ],
    "kf:mapping": [
     {
@@ -26308,8 +26538,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv: code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv: code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -26317,8 +26547,8 @@
      "kf:code": "06A07",
      "kf:label": "Combinatorics of partially ordered sets",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv: code exists with this label; classification judgement (a lattice on partitions)"
+     "kf:standing": "observed",
+     "kf:evidence": "inventory/vocabularies/msc2020/codes.tsv: code exists with this label; classification judgement (a lattice on partitions); second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics of partially ordered sets' covers it, broadMatch confirmed"
     }
    ],
    "kf:statement": [
@@ -28699,12 +28929,20 @@
    ],
    "skos:scopeNote": "A t-element submultiset of a multiset (pf3a p.16, the 37 five-ball draws of (51)); counted by Bernoulli's generating-function argument (Ars Conjectandi, 1713) and equivalent to bounded compositions, which are special contingency tables (pp.16-18). Combinations with repetition of s+1 kinds (p.2, eqs. (6)-(7)) are the unbounded case.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A15"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -28712,8 +28950,8 @@
      "kf:code": "05A15",
      "kf:label": "Exact enumeration problems, generating functions",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (enumeration by generating functions)"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (enumeration by generating functions); second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Exact enumeration problems, generating functions' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -28721,8 +28959,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, relatedMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -28731,6 +28969,14 @@
      "kf:match": "skos:closeMatch",
      "kf:standing": "provisional",
      "kf:evidence": "Wikidata item 'repeated combination' (no English description), enwiki sitelink none, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: item 'repeated combination' (alias multicombination; frwiki 'Combinaison avec répétition'), no enwiki sitelink; close, not exact, because the record's multicombinations are of a given multiset (bounded multiplicities)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003627",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): combinations of a multiset; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -28762,12 +29008,18 @@
    ],
    "skos:scopeNote": "Ways to split a multiset into submultisets, equivalently to write a vector of nonnegative integers as a sum of such vectors; integer and set partitions are its two extreme cases, P. A. MacMahon began the subject, and p(n_1,...,n_m) counts them (pf3b pp.38-39, values (55)). Algorithm 7.2.1.5M generates them, and they connect with radix sorting (p.40).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.5",
     "pf3b:7.2.1.5"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A17",
+    "msc2020:05A18"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -28775,8 +29027,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -28784,8 +29036,8 @@
      "kf:code": "05A18",
      "kf:label": "Partitions of sets",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Partitions of sets' covers it, broadMatch confirmed"
     }
    ],
    "kf:relation": [
@@ -29131,12 +29383,17 @@
    ],
    "skos:scopeNote": "A hierarchy of Gray-code conditions on listings of (s,t)-combinations: genlex (common prefixes consecutive; name from Timothy Walsh, pf3a p.9), homogeneous (one index c_j changes per step, p.10), near-perfect (every step is 01<->10 or 001<->100, i.e. one c_j moves by at most 2, p.11) and perfect (every step 01<->10, p.15). Theorem 7.2.1.3N counts the near-perfect genlex listings; Theorem 7.2.1.3P says when perfect ones exist.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -29144,8 +29401,8 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics in computer science' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -29155,6 +29412,14 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003627",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): orderings of combinations; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -31157,9 +31422,11 @@
    ],
    "skos:scopeNote": "The number of partitions of n, with Euler's generating function P(z) = prod 1/(1-z^k) (pf3b p.5), the pentagonal recurrence (20) (p.6), growth of order A^sqrt(n)/n, Dedekind's functional equation (Theorem 7.2.1.4D) and the Hardy-Ramanujan-Rademacher convergent series (p.8); p(100) = 190,569,292 (p.9).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.4",
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [
@@ -31172,6 +31439,9 @@
    ],
    "skos:broadMatch": [
     "msc2020:11P82"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A17"
    ],
    "kf:mapping": [
     {
@@ -31213,8 +31483,16 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, relatedMatch confirmed"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003632",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a counting function; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -31244,14 +31522,19 @@
    ],
    "skos:scopeNote": "Listings of all partitions of n in which each step adds 1 to one part and subtracts 1 from another, i.e. moves one Ferrers dot (pf3b p.15); there are 52 for n = 7 and 2,291,100,484 for n = 10, and Carla D. Savage (1989) gave recursive paths L(m,n), M(m,n), patched around the anomaly L(4,6) (pp.15-17, Theorem 7.2.1.4S).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.4",
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
     "oeis:A095988"
+   ],
+   "skos:broadMatch": [
+    "msc2020:05A17"
    ],
    "kf:mapping": [
     {
@@ -31268,8 +31551,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, broadMatch confirmed"
     }
    ],
    "kf:relation": [
@@ -31298,14 +31581,19 @@
    ],
    "skos:scopeNote": "The count of partitions of n with exactly m parts, Knuth's bracket notation introduced on pf3b p.9 with its recurrence and triangle (Table 2); by conjugation it equals the count with largest part m (p.4). Algorithm 7.2.1.4H generates these partitions; Theorem 7.2.1.4E describes the typical number of parts.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.4",
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:closeMatch": [
     "oeis:A008284"
+   ],
+   "skos:broadMatch": [
+    "msc2020:05A17"
    ],
    "kf:mapping": [
     {
@@ -31322,8 +31610,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -31340,6 +31628,14 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: the count of partitions of n with exactly m parts"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003632",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a counting function; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -31450,9 +31746,11 @@
    ],
    "skos:scopeNote": "Euler's identity that prod (1 - z^k) has only coefficients 0 and +-1, at the generalised pentagonal exponents (pf3b p.5, eq. (18)), with a Ferrers-diagram proof in exercise 5.1.1-14; it yields the recurrence (20) for p(n) (p.6).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.4",
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [],
@@ -31463,6 +31761,9 @@
    ],
    "skos:relatedMatch": [
     "oeis:A001318"
+   ],
+   "skos:broadMatch": [
+    "msc2020:11P84"
    ],
    "kf:mapping": [
     {
@@ -31503,8 +31804,16 @@
      "kf:code": "11P84",
      "kf:label": "Partition identities; identities of Rogers-Ramanujan type",
      "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (partition identities); second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Partition identities; identities of Rogers-Ramanujan type' covers it, broadMatch confirmed"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003629",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (partition identities)"
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Generating functions' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): an identity for a generating function; match strength is a classification judgement"
     }
    ]
   },
@@ -33898,12 +34207,20 @@
    ],
    "skos:scopeNote": "The typical shape of a uniformly random partition of an n-set (pf3b pp.36-38, Fig. 35): the numbers of k-blocks behave roughly like independent counts with small variance, and the largest block and the block containing element 1 have simple limiting laws (Haigh, Sachkov, Yakubovich, Pittel); A. J. Stam's 1983 method samples one by drawing a number M of urns and n uniform digits below M (p.38).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.5",
     "pf3b:7.2.1.5"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:60C05"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A18"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -33911,8 +34228,8 @@
      "kf:code": "60C05",
      "kf:label": "Combinatorial probability",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial probability' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -33920,8 +34237,8 @@
      "kf:code": "05A18",
      "kf:label": "Partitions of sets",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Partitions of sets' covers it, relatedMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -34876,12 +35193,20 @@
    ],
    "skos:scopeNote": "A string a_1...a_n with a_1 = 0 and a_{j+1} <= 1 + max(a_1..a_j), which encodes a set partition by giving each element the number of its block in order of first appearance (pf3b p.26, condition (4)); Algorithm 7.2.1.5H generates them and the set-partition Gray codes change one digit at a time (p.27).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.5",
     "pf3b:7.2.1.5"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A18"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:68R15"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -34889,8 +35214,8 @@
      "kf:code": "05A18",
      "kf:label": "Partitions of sets",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Partitions of sets' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -34898,8 +35223,8 @@
      "kf:code": "68R15",
      "kf:label": "Combinatorics on words",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics on words' covers it, relatedMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -34916,6 +35241,14 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "enwiki sitelink of Wikidata Q381060 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: encodes a set partition"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003631",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorics on words' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a family of words encoding set partitions; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -35077,14 +35410,19 @@
    ],
    "skos:scopeNote": "A listing of all (s,t)-combinations in which each step moves one element out and another in; the subsequence of Gray binary code with exactly t 1s is one (pf3a p.8, recurrence (25)), credited to Tang and Liu (1973), with a loopless implementation by Bitner, Ehrlich and Reingold; in index form it is the alternating lexicographic order generated by Algorithm 7.2.1.3R (p.9). It is genlex but not homogeneous (p.10).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
     "oeis:A155971"
+   ],
+   "skos:broadMatch": [
+    "msc2020:68R05"
    ],
    "kf:mapping": [
     {
@@ -35101,8 +35439,8 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics in computer science' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -35128,6 +35466,14 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "enwiki sitelink of Wikidata Q332772 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: the subsequence of Gray binary code with exactly t 1s is one"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003627",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): an ordering of combinations; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -36532,12 +36878,20 @@
    ],
    "skos:scopeNote": "Listings of restricted growth strings that change one digit per step: Gideon Ehrlich's (1973) scheme appends digits alternately upward and downward, and Frank Ruskey's (1993) recursions do the same for partitions with exactly m blocks; in both, a changed digit moves by 1 or jumps between its extreme values (pf3b pp.27-28).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.5",
     "pf3b:7.2.1.5"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A18"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:68R05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -36545,8 +36899,8 @@
      "kf:code": "05A18",
      "kf:label": "Partitions of sets",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Partitions of sets' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -36554,8 +36908,8 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics in computer science' covers it, relatedMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -36601,9 +36955,11 @@
    ],
    "skos:scopeNote": "A way to write a set as a union of nonempty disjoint blocks; equivalent to an equivalence relation (Section 2.3.3) and encoded canonically by a restricted growth string (pf3b pp.25-26). Appears as coalitions, cache-hit patterns and rhyme schemes (p.26).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.5",
     "pf3b:7.2.1.5"
    ],
    "kf:occursInRecord": [],
@@ -36689,12 +37045,17 @@
    ],
    "skos:scopeNote": "The shadow of a t-combination is the set of its (t-1)-element subsets, and the shadow of a family A the union of its members' shadows; the upper shadow adds one element from a universe U; both apply to multicombinations too (pf3a p.18). Minimal shadow sizes are given by Kruskal's function kappa_t N (p.19) and approximated with Takagi's function (p.20, Fig. 27).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05D05"
+   ],
    "skos:relatedMatch": [
     "oeis:A123572"
    ],
@@ -36705,8 +37066,8 @@
      "kf:code": "05D05",
      "kf:label": "Extremal set theory",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (extremal set theory)"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (extremal set theory); second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Extremal set theory' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -37949,9 +38310,11 @@
    ],
    "skos:scopeNote": "The number of partitions of an n-set into exactly m blocks; pf3b pp.34-36 estimates them uniformly in m by the saddle point method (an asymptotic expansion first obtained by Moser and Wyman, 1957), locates the block count of the largest one (eq. (47)) and compares it with the Bell number.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.5",
     "pf3b:7.2.1.5"
    ],
    "kf:occursInRecord": [],
@@ -37996,6 +38359,14 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; label names Bell and Stirling numbers"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003632",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a counting array; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -41770,15 +42141,22 @@
    ],
    "skos:scopeNote": "Among families of N t-combinations, the first N in lexicographic order have the smallest shadow, of size kappa_t N, and the largest upper shadow (pf3a p.18); Knuth credits J. B. Kruskal (1963) and G. Katona (1968), with an earlier incomplete statement by M. P. Schutzenberger (1959) (p.19), and derives it from Theorem 7.2.1.3W.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3:thm-K",
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:exactMatch": [
     "wikidata:Q3527102",
     "wikipedia:en:Kruskal–Katona_theorem"
+   ],
+   "skos:broadMatch": [
+    "msc2020:05D05"
    ],
    "skos:relatedMatch": [
     "oeis:A123572"
@@ -41806,8 +42184,8 @@
      "kf:code": "05D05",
      "kf:label": "Extremal set theory",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Extremal set theory' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -41816,6 +42194,14 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "oeis.org A123572 JSON (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv); Kruskal-Macaulay function K_3, which the theorem shows is the minimum shadow size (data equal Table 3, pf3a p.21)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003626",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatoric problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): an extremal combinatorial problem; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -41853,12 +42239,19 @@
    ],
    "skos:scopeNote": "The combination c_t...c_2c_1 is visited after exactly C(c_t,t)+...+C(c_2,2)+C(c_1,1) others by Algorithms 7.2.1.3L and T, a property noticed by Derrick Lehmer (1964) (pf3a pp.5-6); it underlies the combinatorial number system.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3:thm-L",
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A10"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -41866,8 +42259,8 @@
      "kf:code": "05A10",
      "kf:label": "Factorials, binomial coefficients, combinatorial functions",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Factorials, binomial coefficients, combinatorial functions' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -41884,6 +42277,14 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "enwiki sitelink of Wikidata Q5150829 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: the rank C(c_t,t)+...+C(c_1,1), the combinatorial number system's representation"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003627",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): the rank of a combination; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -41921,12 +42322,19 @@
    ],
    "skos:scopeNote": "The multiset analogue of Theorem 7.2.1.3K: the N lexicographically smallest t-multicombinations have the smallest shadow (pf3a p.19), going back to F. S. Macaulay; Whipple's proof method (1928) is the one extended to Theorem 7.2.1.3W (p.22).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3:thm-M",
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05D05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -41934,8 +42342,8 @@
      "kf:code": "05D05",
      "kf:label": "Extremal set theory",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Extremal set theory' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -41952,6 +42360,14 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "enwiki sitelink of Wikidata Q3527102 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: the multiset analogue of Theorem 7.2.1.3K"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003626",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatoric problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): an extremal combinatorial problem; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -41998,12 +42414,19 @@
    ],
    "skos:scopeNote": "For st > 0 there are exactly 2s near-perfect genlex listings of the (s,t)-combinations, one per starting choice, as observed by T. A. Jenkyns and D. McCarthy (1995); the proof's recursions give Chase's listings (pf3a p.11).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3:thm-N",
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:05A15"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42011,8 +42434,16 @@
      "kf:code": "05A15",
      "kf:label": "Exact enumeration problems, generating functions",
      "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Exact enumeration problems, generating functions' covers it, relatedMatch confirmed"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003632",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): an exact count of listings; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -42038,12 +42469,19 @@
    "kf:type": "theorem",
    "skos:scopeNote": "All (s,t)-combinations can be generated by adjacent interchanges 01<->10 alone if and only if s <= 1 or t <= 1 or st is odd; necessity comes from counting inversions of multiset permutations (exercise 5.1.2-16), and constructions for odd s, t include that of Eades, Hickey and Read (1984) (pf3a pp.15-16).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3:thm-P",
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:05C45"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42051,8 +42489,16 @@
      "kf:code": "05C45",
      "kf:label": "Eulerian and Hamiltonian graphs",
      "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (Hamiltonian paths in the transposition graph, p.16); second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Eulerian and Hamiltonian graphs' covers it, relatedMatch confirmed"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003627",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (Hamiltonian paths in the transposition graph, p.16)"
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): existence of interchange orders for combinations; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -42081,9 +42527,13 @@
    ],
    "skos:scopeNote": "In the discrete torus T(m_1,...,m_n) ordered by cross order, the standard sets (first N points) have the smallest spread and the largest core among all N-point sets; due to Da-Lun Wang and Ping Wang (1977), proved by compression following Whipple (pf3a pp.20-24, with Lemma S on p.23). Theorems 7.2.1.3K and M and Corollary C (the Clements-Lindstrom theorem, p.25) follow from it.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.3:thm-W",
+    "v4f3:7.2.1.3",
     "pf3a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
@@ -42133,12 +42583,22 @@
    ],
    "skos:scopeNote": "The partitions of n with at most m parts, each at most l, are counted by a q-binomial (Gaussian) coefficient; credited to A. Cauchy (1843), and proved through the rim representation and inversions of multiset permutations (pf3b p.13).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.4:thm-C",
+    "v4f3:7.2.1.4",
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A17"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A30"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42146,8 +42606,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -42155,8 +42615,8 @@
      "kf:code": "05A30",
      "kf:label": "\\(q\\)-calculus and related topics",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (q-binomial coefficients)"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement (q-binomial coefficients); second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'q-calculus and related topics' covers it, relatedMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -42173,6 +42633,14 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "enwiki sitelink of Wikidata Q5527834 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: counted by a q-binomial (Gaussian) coefficient"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003632",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a count of bounded partitions; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -42201,14 +42669,22 @@
    ],
    "skos:scopeNote": "The partition generating function satisfies a functional relation (31) expressing ln P(e^-t) through ln P(e^(-4 pi^2/t)) for Re t > 0, so its behaviour near z = 1 follows from its behaviour near 0; derived in the text by Poisson summation (pf3b p.7) and credited to Richard Dedekind (1877), who stated it for his eta function, z^(1/24)/P(z) (p.8). It is the starting point of the Hardy-Ramanujan asymptotics.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.4:thm-D",
+    "v4f3:7.2.1.4",
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
-    "wikidata:Q1182161"
+    "wikidata:Q1182161",
+    "msc2020:11F20"
+   ],
+   "skos:broadMatch": [
+    "msc2020:11P82"
    ],
    "kf:mapping": [
     {
@@ -42225,8 +42701,8 @@
      "kf:code": "11F20",
      "kf:label": "Dedekind eta function, Dedekind sums",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Dedekind eta function, Dedekind sums' covers it, relatedMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -42234,8 +42710,16 @@
      "kf:code": "11P82",
      "kf:label": "Analytic theory of partitions",
      "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Analytic theory of partitions' covers it, broadMatch confirmed"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003629",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Generating functions' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a functional equation for a generating function; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -42264,12 +42748,22 @@
    ],
    "skos:scopeNote": "With C = pi/sqrt(6), the fraction of partitions of n with at most m = sqrt(n) ln n/(2C) + x sqrt(n) parts tends to the double-exponential distribution F(x) = exp(-e^(-Cx)/C); so almost all partitions have about sqrt(n) ln n/(2C) parts (equivalently, largest part). Discovered by P. Erdos and J. Lehner (1941); proved by inclusion-exclusion with bracketing partial sums (pf3b pp.10-11, Fig. 29).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.4:thm-E",
+    "v4f3:7.2.1.4",
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A16"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:11P82"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42277,8 +42771,8 @@
      "kf:code": "05A16",
      "kf:label": "Asymptotic enumeration",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Asymptotic enumeration' covers it, broadMatch confirmed"
     },
     {
      "@type": "kf:Mapping",
@@ -42286,8 +42780,16 @@
      "kf:code": "11P82",
      "kf:label": "Analytic theory of partitions",
      "kf:match": "skos:relatedMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Analytic theory of partitions' covers it, relatedMatch confirmed"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003632",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): asymptotic enumeration of partitions by number of parts; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -42313,12 +42815,19 @@
    "kf:type": "theorem",
    "skos:scopeNote": "The accumulated cost measure c_m(n) of Algorithm 7.2.1.4H, the sum of j - 1 over its outputs, is at most 3 times the number of partitions it generates plus m, so H's time per partition is bounded although the ratio of cost to output can be m in degenerate cases (pf3b p.14).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.4:thm-H",
+    "v4f3:7.2.1.4",
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68W40"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42326,8 +42835,16 @@
      "kf:code": "68W40",
      "kf:label": "Analysis of algorithms",
      "kf:match": "skos:broadMatch",
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Analysis of algorithms' covers it, broadMatch confirmed"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003809",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a running-time bound for an algorithm; match strength is a classification judgement"
     }
    ],
    "kf:relation": [
@@ -42353,12 +42870,19 @@
    "kf:type": "theorem",
    "skos:scopeNote": "The recursively defined Gray paths L(m,n) and M(m,n) exist for all partitions with the stated bounds, except for the anomalous L(4,6), which is patched (pf3b p.17), following Carla D. Savage (1989).",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
    ],
    "kf:definedInRecord": [
+    "v4f3:7.2.1.4:thm-S",
+    "v4f3:7.2.1.4",
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42366,8 +42890,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, broadMatch confirmed"
     }
    ],
    "kf:relation": [

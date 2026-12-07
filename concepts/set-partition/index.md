@@ -18,6 +18,7 @@ A way to write a set as a union of nonempty disjoint blocks; equivalent to an eq
 
 | How | Section |
 |---|---|
+| defined | v4f3 [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/) |
 | defined | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/) |
 | uses (unit record) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) |
 | uses (unit record) | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) |

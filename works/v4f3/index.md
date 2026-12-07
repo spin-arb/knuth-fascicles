@@ -38,6 +38,52 @@ Draft zones (pf3a +0 / +51, with a +52 stretch for answers on folios 49-50; pf3b
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
 
+## Concepts recorded here
+
+- [Algorithm 7.2.1.3C (Chase's sequence)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-3c/)
+- [Algorithm 7.2.1.3F (Filling a rucksack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-3f/)
+- [Algorithm 7.2.1.3L (Lexicographic combinations)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-3l/)
+- [Algorithm 7.2.1.3R (Revolving-door combinations)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-3r/)
+- [Algorithm 7.2.1.3T (Lexicographic combinations, tuned)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-3t/)
+- [Algorithm 7.2.1.4H (Partitions into m parts)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-4h/)
+- [Algorithm 7.2.1.4P (Partitions in reverse lexicographic order)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-4p/)
+- [Algorithm 7.2.1.5H (Restricted growth strings in lexicographic order)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-5h/)
+- [Algorithm 7.2.1.5M (Multipartitions in decreasing lexicographic order)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-5m/)
+- [Bell numbers](https://spin-arb.github.io/knuth-fascicles/concepts/bell-number/)
+- [Binomial tree T_n](https://spin-arb.github.io/knuth-fascicles/concepts/binomial-tree/)
+- [Chase's sequence C_st](https://spin-arb.github.io/knuth-fascicles/concepts/chases-sequence/)
+- [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/)
+- [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/concepts/combinatorial-number-system/)
+- [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/)
+- [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/)
+- [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/)
+- [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/concepts/majorization/)
+- [Combination of a multiset (multicombination)](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-combination/)
+- [Partitions of a multiset (multipartitions)](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-partition/)
+- [Near-perfect (and homogeneous, perfect) schemes for combinations](https://spin-arb.github.io/knuth-fascicles/concepts/near-perfect-combination-scheme/)
+- [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/)
+- [Gray codes for integer partitions](https://spin-arb.github.io/knuth-fascicles/concepts/partition-gray-code/)
+- [Partitions of n into m parts](https://spin-arb.github.io/knuth-fascicles/concepts/partition-into-m-parts/)
+- [Euler's pentagonal number theorem](https://spin-arb.github.io/knuth-fascicles/concepts/pentagonal-number-theorem/)
+- [Random set partitions](https://spin-arb.github.io/knuth-fascicles/concepts/random-set-partition/)
+- [Restricted growth string](https://spin-arb.github.io/knuth-fascicles/concepts/restricted-growth-string/)
+- [Revolving-door Gray code for combinations](https://spin-arb.github.io/knuth-fascicles/concepts/revolving-door-gray-code/)
+- [Partition of a set](https://spin-arb.github.io/knuth-fascicles/concepts/set-partition/)
+- [Gray codes for set partitions](https://spin-arb.github.io/knuth-fascicles/concepts/set-partition-gray-code/)
+- [Shadow (and upper shadow) of a set of combinations](https://spin-arb.github.io/knuth-fascicles/concepts/shadow/)
+- [Stirling numbers of the second kind (set partitions into m blocks)](https://spin-arb.github.io/knuth-fascicles/concepts/stirling-subset-number/)
+- [Theorem 7.2.1.3K (Kruskal-Katona theorem)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3k/)
+- [Theorem 7.2.1.3L (rank of a combination in lexicographic order)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3l/)
+- [Theorem 7.2.1.3M (Macaulay's theorem for multicombinations)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3m/)
+- [Theorem 7.2.1.3N (near-perfect genlex listings)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3n/)
+- [Theorem 7.2.1.3P (perfect schemes)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3p/)
+- [Theorem 7.2.1.3W (Wang-Wang theorem on the discrete torus)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3w/)
+- [Theorem 7.2.1.4C (Cauchy's formula for doubly bounded partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4c/)
+- [Theorem 7.2.1.4D (Dedekind's functional equation for P(z))](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4d/)
+- [Theorem 7.2.1.4E (Erdos-Lehner distribution of the number of parts)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4e/)
+- [Theorem 7.2.1.4H (cost bound for Algorithm H)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4h/)
+- [Theorem 7.2.1.4S (Savage's Gray paths for partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4s/)
+
 ## Errata
 
 | Source | Title | Entries (heads counted) |
@@ -52,6 +98,6 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 
 - **Inventoried**: 100% of sections, provisional (6 of 6 units: preface, page-0 Chapter 7 note, 7.2.1.3, 7.2.1.4, 7.2.1.5, index; printed pages from draft-to-print zones with observed offsets except a +52 stretch in the 7.2.1.3 answers; of 126 errata item anchors 113 exact, 8 within span, 3 divergences (head numbers differing from the draft), 2 later additions; 586 draft items aligned, 90 observed by a naming erratum; exercise sidecars; counts unknown)
 - **Errata resolved**: 100% of err4f3.textxt (181 of 181 entries; the 4 page-0.666 worked examples excluded): each located in a v4f3 unit and item through the pf3a/pf3b zone alignment (173 observed, 8 provisional), classified, linked (80 rows to concept records) and summarised; incorporation into v4a from the file's own note; author re-read 20/20, no second reader yet
-- **State**: not started (section span provisional); errata resolved (errata-resolution--err4f3); units: provisional record set (fascicle-inventory--v4f3-printed-units)
+- **State**: not started (section span provisional); errata resolved (errata-resolution--err4f3); units: provisional record set (fascicle-inventory--v4f3-printed-units); concepts: all 43 pf3a/pf3b concept records located in the printed sections (20 at item level), 52 of 56 provisional MSC2020 facets confirmed by a second reader, 32 ACM CCS first placements (fascicle-inventory--v4f3-concepts-printed)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).
