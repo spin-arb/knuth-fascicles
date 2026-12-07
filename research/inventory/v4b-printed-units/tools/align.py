@@ -305,15 +305,18 @@ def main():
         offs = [x for s in (b, a) if s for x in (s["olo"], s["ohi"])]
         lo = p0 + min(offs) if offs else lo_p
         hi = p1 + max(offs) if offs else hi_p
+        # the answer spans in sections.tsv (other than the contents' 'Answers 370') come from the
+        # errata's own answer numbers, not the contents, so they do not bound an unnamed answer
+        floor = lo_p if (region == "text" or sec == "mpr") else 0
         if b:
             lo = max(lo, b["phi"] if b["dhi"] <= p0 else b["plo"])
         else:
-            lo = max(lo, lo_p)
+            lo = max(lo, floor)
         if a:
             hi = min(hi, a["plo"] if a["dlo"] >= p1 else a["phi"])
         else:
             hi = min(hi, hi_p) if region == "text" else hi
-        lo, hi = max(lo, lo_p), max(lo, hi)
+        lo, hi = max(lo, floor), max(lo, hi)
         why = "between " + (b["id"] if b else "section start") + " and " + \
               (a["id"] if a else "section end") + "; exact page unknown"
         return (f"{lo}-{hi}" if hi != lo else str(lo)), "provisional", why

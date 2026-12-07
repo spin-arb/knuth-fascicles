@@ -9,3 +9,4 @@
 - build_units.py; validate 0 problems; check20.py 20/20.
 - 18:11:34Z README result written. Clock times above without seconds are not authoritative; commit times are.
 - 18:14:50Z CI: find.test.mjs expected v4f5 first; repaired to the shelf order (v4b first, v4f5 and draft still required), 30/30; PR body given its Claim: first line.
+- 18:19:54Z CI: the site's search index capped the v4b 7.2.2.1 exercises page (131,533 > 131,072 bytes); sidecar evidence shortened to how each page was set (named row, folio + offset + segment, or bracketed), full basis stays in data/items.tsv; unnamed answers before a section's first answer anchor no longer floored at the errata-derived answer span (416-418, 412-415 carried). Site build, zensical --strict, --post, check_site, exposure, find test all pass locally; validate 0; check20 20/20.

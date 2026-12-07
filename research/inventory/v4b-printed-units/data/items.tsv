@@ -482,7 +482,7 @@ pf5c	algorithm	pf5c:7.2.2.1:alg-M	v4b:7.2.2.1:alg-M	33-34	text	97-98	provisional
 pf5c	algorithm	pf5c:7.2.2.1:alg-P	v4b:7.2.2.1:alg-P	46	text	110	observed	err4b names it on p.110 (err4b.textxt:38, err4b.textxt:39)		
 pf5c	algorithm	pf5c:7.2.2.1:alg-Z	v4b:7.2.2.1:alg-Z	56	text	120	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)		
 pf5c	algorithm	pf5c:7.2.2.1:alg-N	v4b:7.2.2.1:alg-N	64	text	128	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)		
-pf5c	algorithm	pf5c:7.2.2.1:alg-I	v4b:7.2.2.1:alg-I	121	answers	419	provisional	between section start and 7.2.2.1:answers:1; exact page unknown		
+pf5c	algorithm	pf5c:7.2.2.1:alg-I	v4b:7.2.2.1:alg-I	121	answers	417	provisional	between section start and 7.2.2.1:answers:1; exact page unknown		
 pf5c	algorithm	pf5c:7.2.2.1:alg-G	v4b:7.2.2.1:alg-G	127	answers	423	provisional	inside segment 7.2.2.1:answers:1 (offset +296, observed, 69 anchors)		
 pf5c	algorithm	pf5c:7.2.2.1:alg-X$	v4b:7.2.2.1:alg-X$	48	text	112	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)		
 pf5c	algorithm	pf5c:7.2.2.1:alg-C$	v4b:7.2.2.1:alg-C$	49	text	113	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)		
@@ -499,33 +499,33 @@ pf5c	figure	pf5c:7.2.2.1:fig-75	v4b:7.2.2.1:fig-75	101	text	165	provisional	insi
 pf5c	table	pf5c:7.2.2.1:table-1	v4b:7.2.2.1:table-1	4	text	68	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)		
 pf5c	table	pf5c:7.2.2.1:table-2	v4b:7.2.2.1:table-2	25	text	89	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)		
 pf5c	exercise	pf5c:7.2.2.1:ex-1	v4b:7.2.2.1:ex-1	60	text	124	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)	v4f5:7.2.2.1:ex-1	122
-pf5c	answer	pf5c:7.2.2.1:ans-1	v4b:7.2.2.1:ans-1	120	answers	419	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-1	224
+pf5c	answer	pf5c:7.2.2.1:ans-1	v4b:7.2.2.1:ans-1	120	answers	416	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-1	224
 pf5c	exercise	pf5c:7.2.2.1:ex-2	v4b:7.2.2.1:ex-2	60	text	124	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)	v4f5:7.2.2.1:ex-2	122
-pf5c	answer	pf5c:7.2.2.1:ans-2	v4b:7.2.2.1:ans-2	120	answers	419	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-2	224
+pf5c	answer	pf5c:7.2.2.1:ans-2	v4b:7.2.2.1:ans-2	120	answers	416	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-2	224
 pf5c	exercise	pf5c:7.2.2.1:ex-3	v4b:7.2.2.1:ex-3	60	text	124	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)	v4f5:7.2.2.1:ex-3	122
-pf5c	answer	pf5c:7.2.2.1:ans-3	v4b:7.2.2.1:ans-3	120	answers	419	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-3	224
+pf5c	answer	pf5c:7.2.2.1:ans-3	v4b:7.2.2.1:ans-3	120	answers	416	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-3	224
 pf5c	exercise	pf5c:7.2.2.1:ex-4	v4b:7.2.2.1:ex-4	60	text	124	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)	v4f5:7.2.2.1:ex-4	122
-pf5c	answer	pf5c:7.2.2.1:ans-4	v4b:7.2.2.1:ans-4	120	answers	419	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-4	224
+pf5c	answer	pf5c:7.2.2.1:ans-4	v4b:7.2.2.1:ans-4	120	answers	416	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-4	224
 pf5c	exercise	pf5c:7.2.2.1:ex-5	v4b:7.2.2.1:ex-5	60	text	124-125	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)	v4f5:7.2.2.1:ex-5	122
-pf5c	answer	pf5c:7.2.2.1:ans-5	v4b:7.2.2.1:ans-5	120	answers	419	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-5	224
+pf5c	answer	pf5c:7.2.2.1:ans-5	v4b:7.2.2.1:ans-5	120	answers	416	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-5	224
 pf5c	exercise	pf5c:7.2.2.1:ex-6	v4b:7.2.2.1:ex-6	61	text	125	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)	v4f5:7.2.2.1:ex-6	123
-pf5c	answer	pf5c:7.2.2.1:ans-6	v4b:7.2.2.1:ans-6	120	answers	419	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-6	224
+pf5c	answer	pf5c:7.2.2.1:ans-6	v4b:7.2.2.1:ans-6	120	answers	416	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-6	224
 pf5c	exercise	pf5c:7.2.2.1:ex-7	v4b:7.2.2.1:ex-7	61	text	125	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)	v4f5:7.2.2.1:ex-7	123
-pf5c	answer	pf5c:7.2.2.1:ans-7	v4b:7.2.2.1:ans-7	120	answers	419	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-7	224
+pf5c	answer	pf5c:7.2.2.1:ans-7	v4b:7.2.2.1:ans-7	120	answers	416	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-7	224
 pf5c	exercise	pf5c:7.2.2.1:ex-8	v4b:7.2.2.1:ex-8	61	text	125	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)	v4f5:7.2.2.1:ex-8	123
-pf5c	answer	pf5c:7.2.2.1:ans-8	v4b:7.2.2.1:ans-8	120	answers	419	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-8	224
+pf5c	answer	pf5c:7.2.2.1:ans-8	v4b:7.2.2.1:ans-8	120	answers	416-417	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-8	224
 pf5c	exercise	pf5c:7.2.2.1:ex-9	v4b:7.2.2.1:ex-9	61	text	125	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)	v4f5:7.2.2.1:ex-9	123
-pf5c	answer	pf5c:7.2.2.1:ans-9	v4b:7.2.2.1:ans-9	121	answers	419	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-9	225
+pf5c	answer	pf5c:7.2.2.1:ans-9	v4b:7.2.2.1:ans-9	121	answers	417	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-9	225
 pf5c	exercise	pf5c:7.2.2.1:ex-10	v4b:7.2.2.1:ex-10	61	text	125	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)	v4f5:7.2.2.1:ex-10	123
-pf5c	answer	pf5c:7.2.2.1:ans-10	v4b:7.2.2.1:ans-10	121	answers	419	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-10	225
+pf5c	answer	pf5c:7.2.2.1:ans-10	v4b:7.2.2.1:ans-10	121	answers	417	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-10	225
 pf5c	exercise	pf5c:7.2.2.1:ex-11	v4b:7.2.2.1:ex-11	61	text	125	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)	v4f5:7.2.2.1:ex-11	123
-pf5c	answer	pf5c:7.2.2.1:ans-11	v4b:7.2.2.1:ans-11	121	answers	419	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-11	225
+pf5c	answer	pf5c:7.2.2.1:ans-11	v4b:7.2.2.1:ans-11	121	answers	417-418	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-11	225
 pf5c	exercise	pf5c:7.2.2.1:ex-12	v4b:7.2.2.1:ex-12	61	text	125	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)	v4f5:7.2.2.1:ex-12	123
-pf5c	answer	pf5c:7.2.2.1:ans-12	v4b:7.2.2.1:ans-12	122	answers	419	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-12	226
+pf5c	answer	pf5c:7.2.2.1:ans-12	v4b:7.2.2.1:ans-12	122	answers	418	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-12	226
 pf5c	exercise	pf5c:7.2.2.1:ex-13	v4b:7.2.2.1:ex-13	61	text	125	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)	v4f5:7.2.2.1:ex-13	123
-pf5c	answer	pf5c:7.2.2.1:ans-13	v4b:7.2.2.1:ans-13	122	answers	419	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-13	226
+pf5c	answer	pf5c:7.2.2.1:ans-13	v4b:7.2.2.1:ans-13	122	answers	418	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-13	226
 pf5c	exercise	pf5c:7.2.2.1:ex-14	v4b:7.2.2.1:ex-14	61	text	125	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)	v4f5:7.2.2.1:ex-14	123
-pf5c	answer	pf5c:7.2.2.1:ans-14	v4b:7.2.2.1:ans-14	122	answers	419	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-14	226
+pf5c	answer	pf5c:7.2.2.1:ans-14	v4b:7.2.2.1:ans-14	122	answers	418-419	provisional	between section start and 7.2.2.1:answers:1; exact page unknown	v4f5:7.2.2.1:ans-14	226
 pf5c	exercise	pf5c:7.2.2.1:ex-15	v4b:7.2.2.1:ex-15	61	text	125	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)	v4f5:7.2.2.1:ex-15	123
 pf5c	answer	pf5c:7.2.2.1:ans-15	v4b:7.2.2.1:ans-15	123	answers	419	provisional	inside segment 7.2.2.1:answers:1 (offset +296, observed, 69 anchors)	v4f5:7.2.2.1:ans-15	227
 pf5c	exercise	pf5c:7.2.2.1:ex-16	v4b:7.2.2.1:ex-16	61	text	125	provisional	inside segment 7.2.2.1:text:1 (offset +64, observed, 29 anchors)	v4f5:7.2.2.1:ex-16	123

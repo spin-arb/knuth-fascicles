@@ -52,6 +52,19 @@ def ev(i):
     return f"draft {what} folio {i['draft_page']}; {i['basis']}; {IREF}"
 
 
+def short(i):
+    """terse sidecar evidence (the site's search index caps a page's text): how the page was set."""
+    b = i["basis"]
+    if i["standing"] == "observed":
+        return "named: " + b[b.rfind("(") + 1:-1] + f" (draft folio {i['draft_page']})"
+    if b.startswith("inside segment") and "whose offset" not in b:
+        seg, off = b.split()[2], b.split("(offset ")[1].split(",")[0]
+        return f"folio {i['draft_page']} {off} ({seg})"
+    if b.startswith("between"):
+        return f"folio {i['draft_page']}, {b.split(';')[0]}, bracketed"
+    return f"folio {i['draft_page']}; {b}"
+
+
 def main():
     items = tsv(DATA / "items.tsv")
     segs = tsv(DATA / "segments.tsv")
@@ -139,15 +152,14 @@ def main():
         rows = []
         for e in exs:
             a = ans.get(e["v4b_item"])
-            st = e["standing"]
-            if a and a["standing"] == "observed" and st != "observed":
-                st = "provisional"  # the answer is observed; the exercise page is still carried
-            evs = [f"exercise: {ev(e)}"]
+            st = e["standing"]  # the exercise page's standing; the answer's is in the evidence
+            evs = [f"ex {short(e)}"]
             if a:
-                evs.append(f"answer: draft folio {a['draft_page']}; {a['basis']}")
+                evs.append(f"ans {short(a)}")
+            evs.append("data/items.tsv")
             rows.append([e["v4b_item"], e["v4b_item"].split("-")[-1], e["printed_page"],
                          a["printed_page"] if a else "unknown", e["draft_item"], e["fascicle_item"],
-                         e["fascicle_page"], st if not (a and a["standing"] == "observed" and e["standing"] != "observed") else e["standing"],
+                         e["fascicle_page"], st,
                          "; ".join(evs)])
         have = {r[0] for r in rows}
         for r in err:
