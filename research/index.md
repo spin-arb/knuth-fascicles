@@ -1,15 +1,15 @@
 # Research
 
-> The inventory's 89 investigations: their recorded findings (430), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 90 investigations: their recorded findings (430), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 89
+- **Investigations**: 90
 - **Recorded findings**: 430
-- **Tool files**: 230
-- **Cited by concept records**: 31
+- **Tool files**: 231
+- **Cited by concept records**: 32
 
 ## classification-crosswalk
 
@@ -59,6 +59,7 @@ The canonical records cite the investigations that established them. Each invest
 | [broadword-operative-readback](https://spin-arb.github.io/knuth-fascicles/research/inventory/broadword-operative-readback/) | 3 observation, 2 operation, 1 obstruction | 1 | 7 |
 | [concept-majorization](https://spin-arb.github.io/knuth-fascicles/research/inventory/concept-majorization/) | – | – | 1 |
 | [concept-seed](https://spin-arb.github.io/knuth-fascicles/research/inventory/concept-seed/) | – | – | – |
+| [concepts-backtrack-estimation-9c: concept layer for Section 7.2.2.9 (pre-fascicle 9c)](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-backtrack-estimation-9c/) | – | 1 | 5 |
 | [concepts-backtracking](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-backtracking/) | 2 observation, 1 operation, 1 obstruction, 1 conjecture | – | 14 |
 | [concepts-combinations-partitions](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-combinations-partitions/) | 3 observation, 1 oracle, 1 operation, 1 obstruction | 2 | 42 |
 | [concepts-constraint-satisfaction](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-constraint-satisfaction/) | 4  | 3 | – |

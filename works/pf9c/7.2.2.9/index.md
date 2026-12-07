@@ -1,6 +1,6 @@
 # §7.2.2.9 Estimating backtrack costs · pf9c
 
-> Section 7.2.2.9, Estimating backtrack costs, in Pre-fascicle 9c (pf9c) of The Art of Computer Programming: 2 algorithms, 2 theorems, 7 figures, 29 exercises, with sources and standing.
+> Section 7.2.2.9, Estimating backtrack costs, in Pre-fascicle 9c (pf9c) of The Art of Computer Programming: 3 algorithms, 2 theorems, 7 figures, 29 exercises, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/pf9c/7.2.2.9/
 
@@ -14,7 +14,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 9c (dra
 - **Parent**: `pf9c:7.2.2` (no unit record yet); same section number recorded in [pf5b §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), [v4b §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/), [v4f5 §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/)
 - **Incorporated into**: unknown — a pre-fascicle precedes its hardcover volume; not yet incorporated
 - **Standing**: (observed)
-- **Evidence**: [fasc9c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9c-ps-gz); [`research/inventory/prefascicles-8b-9c-12a-14a/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-8b-9c-12a-14a/LOG.md)
+- **Evidence**: [fasc9c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9c-ps-gz); [`research/inventory/prefascicles-8b-9c-12a-14a/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-8b-9c-12a-14a/LOG.md); [`research/inventory/concepts-backtrack-estimation-9c/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtrack-estimation-9c/LOG.md)
 
 Estimating the size and cost of a backtrack tree by random sampling: path sampling (Algorithm P) and Chen's stratified subset sampling (Algorithm C), stratified trees, then a starred theoretical part with Theorem V and its corollary. Figures 400-406 (403 is also cited in the exercises). The preface's lists of research problems, unsolved questions and wanted credits are empty placeholders in this printing. Dummy exercises 99 and 999 are not counted.
 
@@ -34,6 +34,7 @@ Estimating the size and cost of a backtrack tree by random sampling: path sampli
 |---|---|---|---|---|---|
 | [Algorithm P](https://spin-arb.github.io/knuth-fascicles/works/pf9c/7.2.2.9/#alg-P) | Path sampling | 2 | P1–P4 (4 steps) | (observed) | [fasc9c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9c-ps-gz) p.2 |
 | [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/pf9c/7.2.2.9/#alg-C) | Chen subset sampling | 7 | C1–C5 (5 steps) | (observed) | [fasc9c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9c-ps-gz) p.7 |
+| [Algorithm ans37](https://spin-arb.github.io/knuth-fascicles/works/pf9c/7.2.2.9/#alg-ans37) | Steps V1-V11 (exact variance of Algorithm C, Theorem V) (in the answers; untitled (stated within answer 37)) | 21 | V1–V11 (11 steps) | (observed) | [fasc9c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9c-ps-gz) p.21 |
 
 ## Theorems, lemmas and corollaries
 
@@ -66,9 +67,10 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 
 ## Concepts
 
-- **Concept records locating it here**: [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-cost-estimation/)
+- **Defines**: [Algorithm 7.2.2.9P (Path sampling)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-9p/), [Algorithm 7.2.2.9C (Chen subset sampling)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-9c/), [Stratified tree and Chen subsets](https://spin-arb.github.io/knuth-fascicles/concepts/stratified-tree/), [Theorem 7.2.2.9V (variance of Chen's estimator via critical pairs and hefts)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-9v/), [Corollary 7.2.2.9V (integrality of the variance)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-2-2-9v/)
+- **Uses**: [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-cost-estimation/), [Algorithm 7.2.2E (Estimated cost of backtrack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2e/), [Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2e/), [Backtrack tree (search tree) and its profile](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-tree/), [Exact covering with colors (XCC)](https://spin-arb.github.io/knuth-fascicles/concepts/xcc-problem/), [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/), [n queens problem](https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/)
 
-Basis of the list: concept records for this draft not yet written (see the investigation findings)
+Basis of the list: research/inventory/concepts-backtrack-estimation-9c
 
 ## Knuth's cross-references
 

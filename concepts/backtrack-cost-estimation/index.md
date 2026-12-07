@@ -34,6 +34,10 @@ Statements in the inventory's own words and notation, each located on a page of 
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 56 p.31; answer p.45
 - **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/), p. 31 (draft pagination); observed): Counting simple s-t paths by random walks that never dead-end: maintain for every unused vertex its shortest distance to t through unused vertices and step only to finite-distance vertices; when a vertex joins the path, a two-phase update first marks the vertices whose every route to t used it, then repairs their distances from a distance-ordered queue of unaffected neighbours. Weighting moves by 1 + DIST(v)^2 improved the king-path estimates (exercise 60).
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 58 p.31; answer p.45
+- **method** ([pf9c](https://spin-arb.github.io/knuth-fascicles/works/pf9c/) [§7.2.2.9](https://spin-arb.github.io/knuth-fascicles/works/pf9c/7.2.2.9/), p. 3 (draft pagination); observed): Report error bars a +- delta with delta about sqrt(sample variance / n), together with the Chatterjee-Diaconis score max(Xk)/(X1 + ... + Xn), which should be small; low variance estimates can still be badly off when the variance is underestimated by the sample.
+  Evidence: [fasc9c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9c-ps-gz) p.3
+- **method** ([pf9c](https://spin-arb.github.io/knuth-fascicles/works/pf9c/) [§7.2.2.9](https://spin-arb.github.io/knuth-fascicles/works/pf9c/7.2.2.9/), p. 5 (draft pagination); observed): Two refinements developed in Section 7.2.2.9: choose the tree shape (binary versus multiway branching) to balance sibling subtree costs, and stratify the tree so that Chen's sampling (algorithm-7-2-2-9c) merges similar subtrees.
+  Evidence: [fasc9c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9c-ps-gz) pp.4-7
 
 ### Results
 
@@ -45,6 +49,10 @@ Statements in the inventory's own words and notation, each located on a page of 
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 50 p.30; answer p.44
 - **formula** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/), p. 30 (draft pagination); observed): Martingale view of Theorem 7.2.2E: Z0 = C(), Z(l+1) = c() + D1 c(X1) + ... + D1...Dl c(X1...Xl) + D1...D(l+1) C(X1...X(l+1)); each Zl has expectation C().
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 51 p.30; answer p.44
+- **formula** ([pf9c](https://spin-arb.github.io/knuth-fascicles/works/pf9c/) [§7.2.2.9](https://spin-arb.github.io/knuth-fascicles/works/pf9c/7.2.2.9/), p. 3 (draft pagination); observed): Reliability of a sample mean of n independent estimates (second moment principle, Cantelli form): Pr(mean \>= mu + a sigma/sqrt(n)) \<= 1/(a^2+1), and likewise below, for a \>= 0 and sigma \> 0.
+  Evidence: [fasc9c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9c-ps-gz) p.3 (exercise MPR-48)
+- **formula** ([pf9c](https://spin-arb.github.io/knuth-fascicles/works/pf9c/) [§7.2.2.9](https://spin-arb.github.io/knuth-fascicles/works/pf9c/7.2.2.9/), p. 3 (draft pagination); observed): Unbiased sample variance: for n \> 1 estimates, n/(n-1) times (mean of squares minus square of mean) has expectation var(X) (exercise 2); an unbiased estimator of the third cumulant is (n^2 S3 - 3n S2 S1 + 2 S1^3)/(n(n-1)(n-2)) with Sm the power sums (Fisher 1929).
+  Evidence: [fasc9c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9c-ps-gz) p.3; answers 2-3 p.16
 
 ### Cost and measurements
 
@@ -81,6 +89,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → specialises | `importance-sampling` (no concept record yet) | (observed) | pf5b:7.2.2 p.26: 'special cases of so-called importance sampling' ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 | → applied-to | [n queens problem](https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/) | (observed) | pf5b:7.2.2 pp.18-20 and exercise 6 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 | → requires | [Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2e/) | (observed) | pf5b:7.2.2 p.20 and exercises 51, 54-55, 61 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
+| ← solved by | [Algorithm 7.2.2.9C (Chen subset sampling)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-9c/) | (observed) | pf9c:7.2.2.9 pp.6-7 ([fasc9c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9c-ps-gz)) |
+| ← solved by | [Algorithm 7.2.2.9P (Path sampling)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-9p/) | (observed) | pf9c:7.2.2.9 p.2 ([fasc9c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9c-ps-gz)) |
 | ← solved by | [Algorithm 7.2.2E (Estimated cost of backtrack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2e/) | (observed) | pf5b:7.2.2 p.21 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 | ← proved by | [Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2e/) | (observed) | pf5b:7.2.2 p.20 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 

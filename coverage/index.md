@@ -41,17 +41,17 @@ Counts of records actually present, per work, beside each work's declared covera
 | [pf8a](https://spin-arb.github.io/knuth-fascicles/works/pf8a/) | Pre-fascicle | 1 | 7 | 8 | 216 | 1 | 0 | 100% of sections (1 of 1: 7.2.2.4 unit record with subsections, 7 algorithms, 8 programs, 8 figures, 215 exercises in a sidecar; defines/uses pending; second reading pending) |
 | [pf8b](https://spin-arb.github.io/knuth-fascicles/works/pf8b/) | Pre-fascicle | 1 | 0 | 0 | 1 | 0 | 0 | 100% of sections (1 of 1: 7.2.2.5 unit record; a stub with one exercise and the pi graph definition) |
 | [pf9b](https://spin-arb.github.io/knuth-fascicles/works/pf9b/) | Pre-fascicle | 1 | 1 | 5 | 71 | 1 | 0 | 100% of sections (1 of 1: 7.2.2.8 unit record with subsections, Algorithm P, 5 figures, 70 exercises in a sidecar; defines/uses pending; second reading pending) |
-| [pf9c](https://spin-arb.github.io/knuth-fascicles/works/pf9c/) | Pre-fascicle | 1 | 4 | 7 | 29 | 0 | 0 | 100% of sections (1 of 1: 7.2.2.9 unit record with subsections, Algorithms P and C, Theorem V and Corollary V, Figs. 400-406, 29 exercises in a sidecar; defines/uses pending) |
+| [pf9c](https://spin-arb.github.io/knuth-fascicles/works/pf9c/) | Pre-fascicle | 1 | 5 | 7 | 29 | 1 | 0 | 100% of sections (1 of 1: 7.2.2.9 unit record with subsections, Algorithms P and C, Theorem V and Corollary V, Figs. 400-406, 29 exercises in a sidecar; defines/uses filled: 5 new concept records (Algorithms P and C, stratified trees and Chen subsets, Theorem V, Corollary V) plus 1 enriched, with 29 printed numbers recomputed exactly (fascicle-inventory--concepts-backtrack-estimation-9c)) |
 | [pf12a](https://spin-arb.github.io/knuth-fascicles/works/pf12a/) | Pre-fascicle | 4 | 9 | 1 | 79 | 2 | 0 | 100% of sections (4 of 4: 7.4, 7.4.1, 7.4.1.1, 7.4.1.2 unit records; Algorithms Q, D, T, W, 5 theorems/lemmas/corollaries, 2 programs, 79 exercises in sidecars; defines/uses filled from 16 concept records with relations and MSC2020/Wikidata facets, research/inventory/concepts-graph-traversal-matching) |
 | [pf14a](https://spin-arb.github.io/knuth-fascicles/works/pf14a/) | Pre-fascicle | 2 | 3 | 0 | 18 | 1 | 0 | 100% of sections (2 of 2: 7.5, 7.5.1 unit records; Algorithm H, Theorem H, Corollary K, 18 exercises in a sidecar; defines/uses filled from 6 concept records with relations and MSC2020/Wikidata facets, research/inventory/concepts-graph-traversal-matching) |
 
 ## Concepts and classifications
 
-- **Concept records**: 423
-- **Typed relations**: 811 (748 observed, 63 provisional)
-- **Relation targets without a record**: 44
-- **External mappings**: 1408 (962 provisional, 446 observed)
+- **Concept records**: 428
+- **Typed relations**: 826 (761 observed, 65 provisional)
+- **Relation targets without a record**: 45
+- **External mappings**: 1418 (972 provisional, 446 observed)
 - **Concepts with no external mapping**: 0
-- **Section records with concept links**: 26 of 223
+- **Section records with concept links**: 27 of 223
 
 Declared coverage is quoted from [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv), which inventory investigations maintain.
