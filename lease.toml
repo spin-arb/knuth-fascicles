@@ -11,4 +11,4 @@ question = "For each of the 35 concept records without an OEIS facet whose text 
 draws_on = ["docs/campaigns/2026-12-07.md@f900b2a8542205895be0fe69daab59fb037db7c2"]
 checkpoint = "claude/project-thread-jriv8a"
 base = "f900b2a8542205895be0fe69daab59fb037db7c2"
-released = false
+released = true
