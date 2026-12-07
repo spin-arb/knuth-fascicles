@@ -11,13 +11,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 0
 - **Exercises**: pp. 79–96
 - **Answers**: pp. 156–180
 - **Edition**: v4f0 printed fascicle 2008 (err4f0 page keys, final errata 2010-11)
-- **Incorporated into**: `v4a:7.1.1` (no unit record yet); same section number recorded in [pf0b §7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0b/7.1.1/) — provisional; section-number match
+- **Incorporated into**: v4a [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.1.1/) — provisional; section-number match
 - **Standing**: (provisional)
 - **Evidence**: [err4f0.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/sources/#src-err4f0-textxt); [`research/inventory/v4f0-published-unit-records/data/page-zones.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f0-published-unit-records/data/page-zones.tsv)
 
 Printed zone from pf0b offset 46 (text) and 103-104 (answers); 16 errata entries on pages 49-92 and 10 on answers pages 166-180.
 
-Same section number in other works: pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0b/7.1.1/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0b/7.1.1/), v4a [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.1.1/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Knuth's cross-references
 

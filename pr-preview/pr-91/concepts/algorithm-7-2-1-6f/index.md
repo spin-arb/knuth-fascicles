@@ -51,11 +51,21 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 |---|---|---|---|---|---|
 | [`err4f4.textxt:54`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/errata/#err4f4-textxt-54) | [v4f4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f4/) | p. 98, line 3 {(not line 2)} of step F4 in answer 99 | algorithm | Answer 99, step F4: the assignment to v_q uses k, dropping the xor with 1; the line is 3, not 2. | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/crosswalk/wikidata-7-2-1-generation/) | `research/crosswalk/wikidata-7-2-1-generation/` | 3 observation | 4 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/classifications/msc2020/) | [`05C85`](https://zbmath.org/classification/?q=cc%3A05C85) Graph algorithms (graph-theoretic aspects) | broader external class | (provisional) | code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/classifications/acm-ccs-2012/) | `10002950.10003624.10003633.10010917` | broader external class | (provisional) | concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/classifications/wikidata/) | [`Q831672`](https://www.wikidata.org/wiki/Q831672) | related | (provisional) | Wikidata item 'spanning tree' (subgraph of an undirected graph G that is a tree which includes all of the vertices of G), enwiki sitelink en:Spanning_tree, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); match strength is a classification judgement: the record's summary: a Gray code for all spanning trees of a series-parallel graph |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/classifications/wikipedia/) | [`en:Spanning_tree`](https://en.wikipedia.org/wiki/Spanning_tree) | related | (provisional) | enwiki sitelink of Wikidata Q831672 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: a Gray code for all spanning trees of a series-parallel graph |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

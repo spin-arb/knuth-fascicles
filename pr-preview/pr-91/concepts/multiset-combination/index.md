@@ -46,6 +46,7 @@ Investigations whose working records this concept's record cites as evidence: th
 
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
+| [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/crosswalk/wikidata-7-2-1-generation/) | `research/crosswalk/wikidata-7-2-1-generation/` | 3 observation | 4 |
 | [concepts-combinations-partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/inventory/concepts-combinations-partitions/) | `research/inventory/concepts-combinations-partitions/` | 3 observation, 1 oracle, 1 operation, 1 obstruction | 2 |
 
 ## Classifications
@@ -54,5 +55,6 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|---|
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/classifications/msc2020/) | [`05A15`](https://zbmath.org/classification/?q=cc%3A05A15) Exact enumeration problems, generating functions | broader external class | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement (enumeration by generating functions) |
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/classifications/msc2020/) | [`05A17`](https://zbmath.org/classification/?q=cc%3A05A17) Combinatorial aspects of partitions of integers | related | (provisional) | MSC_2020.csv ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)): code exists with this label; classification judgement |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/classifications/wikidata/) | [`Q2985052`](https://www.wikidata.org/wiki/Q2985052) | close match | (provisional) | Wikidata item 'repeated combination' (no English description), enwiki sitelink none, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); match strength is a classification judgement: item 'repeated combination' (alias multicombination; frwiki 'Combinaison avec répétition'), no enwiki sitelink; close, not exact, because the record's multicombinations are of a given multiset (bounded multiplicities) |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

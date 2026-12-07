@@ -226,6 +226,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Cartesian_tree](https://en.wikip
 |---|---|---|---|---|
 | [Ballot numbers C_pq (Catalan triangle)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/ballot-number/) | sequence | exact match | (provisional) | article title confirmed as a sitelink of Q5051208 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
 
+## en:Catalan_number
+
+Authority entry: [https://en.wikipedia.org/wiki/Catalan_number](https://en.wikipedia.org/wiki/Catalan_number)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Raney's cycle lemma](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/raney-cycle-lemma/) | theorem | related | (provisional) | enwiki sitelink of Wikidata Q270513 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: gives combinatorial proofs of Catalan formulas |
+
 ## en:Cayley_graph
 
 Authority entry: [https://en.wikipedia.org/wiki/Cayley_graph](https://en.wikipedia.org/wiki/Cayley_graph)
@@ -289,6 +297,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Combinatorial_number_system](htt
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/combinatorial-number-system/) | notation | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); article on the same representation |
+| [Theorem 7.2.1.3L (rank of a combination in lexicographic order)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/theorem-7-2-1-3l/) | theorem | related | (provisional) | enwiki sitelink of Wikidata Q5150829 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: the rank C(c_t,t)+...+C(c_1,1), the combinatorial number system's representation |
 
 ## en:Comma-free_code
 
@@ -368,6 +377,8 @@ Authority entry: [https://en.wikipedia.org/wiki/De_Bruijn_sequence](https://en.w
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Algorithm 7.2.1.1D (Doubly recursive de Bruijn cycle generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-1d/) | algorithm | related | (provisional) | enwiki sitelink of Wikidata Q1953457 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary names m-ary de Bruijn cycles as its output |
+| [Algorithm 7.2.1.1R (Recursive de Bruijn cycle generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-1r/) | algorithm | related | (provisional) | enwiki sitelink of Wikidata Q1953457 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary names m-ary de Bruijn cycles as its output |
 | [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/de-bruijn-cycle/) | mathematical-object | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q1953457); title and scope judgement |
 
 ## en:Dedekind number
@@ -474,6 +485,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Ferrers_diagram](https://en.wiki
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/conjugate-partition/) | mathematical-object | related | (provisional) | enwiki sitelink of Wikidata Q20202373 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: transposing the rows and columns of a Ferrers diagram |
 | [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/ferrers-diagram/) | notation | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); enwiki sitelink of that item |
 
 ## en:Find_first_set
@@ -507,6 +519,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Functional_decomposition](https:
 |---|---|---|---|---|
 | [Functional (Ashenhurst-Curtis) decomposition](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/functional-decomposition/) | technique | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
 
+## en:Gaussian_binomial_coefficient
+
+Authority entry: [https://en.wikipedia.org/wiki/Gaussian_binomial_coefficient](https://en.wikipedia.org/wiki/Gaussian_binomial_coefficient)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem 7.2.1.4C (Cauchy's formula for doubly bounded partitions)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/theorem-7-2-1-4c/) | theorem | related | (provisional) | enwiki sitelink of Wikidata Q5527834 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: counted by a q-binomial (Gaussian) coefficient |
+
 ## en:Graph power
 
 | Concept | Type | Match | Standing | Evidence |
@@ -533,8 +553,11 @@ Authority entry: [https://en.wikipedia.org/wiki/Gray_code](https://en.wikipedia.
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Algorithm 7.2.1.1G (Gray binary generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-1g/) | algorithm | related | (provisional) | enwiki sitelink of Wikidata Q332772 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: visits all binary n-tuples in the order of the Gray binary code |
+| [Algorithm 7.2.1.1L (Loopless Gray binary generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-1l/) | algorithm | related | (provisional) | enwiki sitelink of Wikidata Q332772 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: visits the Gray binary code |
 | [Gray binary code](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/gray-binary-code/) | mathematical-object | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q332772); title and scope judgement |
 | [Reflected mixed-radix Gray code](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/mixed-radix-gray-code/) | mathematical-object | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q332772); its n-ary section |
+| [Revolving-door Gray code for combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/revolving-door-gray-code/) | mathematical-object | related | (provisional) | enwiki sitelink of Wikidata Q332772 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: the subsequence of Gray binary code with exactly t 1s is one |
 
 ## en:Gray_code#Balanced_Gray_code
 
@@ -630,7 +653,10 @@ Authority entry: [https://en.wikipedia.org/wiki/Integer_partition](https://en.wi
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Algorithm 7.2.1.4H (Partitions into m parts)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-4h/) | algorithm | related | (provisional) | enwiki sitelink of Wikidata Q1082910 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: visits all partitions of n into exactly m parts |
+| [Algorithm 7.2.1.4P (Partitions in reverse lexicographic order)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-4p/) | algorithm | related | (provisional) | enwiki sitelink of Wikidata Q1082910 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: visits all partitions of n |
 | [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/integer-partition/) | mathematical-object | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); same notion |
+| [Partitions of n into m parts](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/partition-into-m-parts/) | sequence | related | (provisional) | enwiki sitelink of Wikidata Q1082910 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: the count of partitions of n with exactly m parts |
 
 ## en:Jordan_curve_theorem
 
@@ -676,7 +702,9 @@ Authority entry: [https://en.wikipedia.org/wiki/Kruskal–Katona_theorem](https:
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Shadow (and upper shadow) of a set of combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/shadow/) | mathematical-object | related | (provisional) | enwiki sitelink of Wikidata Q3527102 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's text: minimal shadow sizes are given by Kruskal's function (the Kruskal-Katona theorem) |
 | [Theorem 7.2.1.3K (Kruskal-Katona theorem)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/theorem-7-2-1-3k/) | theorem | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); same theorem |
+| [Theorem 7.2.1.3M (Macaulay's theorem for multicombinations)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/theorem-7-2-1-3m/) | theorem | related | (provisional) | enwiki sitelink of Wikidata Q3527102 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: the multiset analogue of Theorem 7.2.1.3K |
 
 ## en:Laplacian matrix
 
@@ -696,12 +724,25 @@ Authority entry: [https://en.wikipedia.org/wiki/Kruskal–Katona_theorem](https:
 |---|---|---|---|---|
 | [Natural correspondence between forests and binary trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/forest-binary-tree-correspondence/) | technique | close match | (provisional) | article title confirmed as a sitelink of Q10854318 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
 
+## en:Linear-feedback_shift_register
+
+Authority entry: [https://en.wikipedia.org/wiki/Linear-feedback_shift_register](https://en.wikipedia.org/wiki/Linear-feedback_shift_register)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.1.1A (Almost-linear bit-shift generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-1a/) | algorithm | related | (provisional) | enwiki sitelink of Wikidata Q681101 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary names shift-register generation from a primitive trinomial (a linear recurrence mod 2) |
+
 ## en:Loopless_algorithm
 
 Authority entry: [https://en.wikipedia.org/wiki/Loopless_algorithm](https://en.wikipedia.org/wiki/Loopless_algorithm)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Algorithm 7.2.1.1A (Almost-linear bit-shift generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-1a/) | algorithm | broader external class | (provisional) | enwiki sitelink of Wikidata Q6675889 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary calls the generation loopless |
+| [Algorithm 7.2.1.1H (Loopless reflected mixed-radix Gray generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-1h/) | algorithm | broader external class | (provisional) | enwiki sitelink of Wikidata Q6675889 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's label and summary call the generator loopless |
+| [Algorithm 7.2.1.1K (Loopless reflected subforest generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-1k/) | algorithm | broader external class | (provisional) | enwiki sitelink of Wikidata Q6675889 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's label calls the generator loopless |
+| [Algorithm 7.2.1.1L (Loopless Gray binary generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-1l/) | algorithm | broader external class | (provisional) | enwiki sitelink of Wikidata Q6675889 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's label calls the generator loopless |
+| [Focus pointers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/focus-pointers/) | technique | related | (provisional) | enwiki sitelink of Wikidata Q6675889 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: the array by which a loopless Gray generator finds the next coordinate |
 | [Loopless generation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/loopless-generation/) | technique | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q6675889); title and scope judgement |
 
 ## en:Lowest_common_ancestor
@@ -719,6 +760,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Lyndon_word](https://en.wikipedi
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Algorithm 7.2.1.1F (Prime and preprime string generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-1f/) | algorithm | related | (provisional) | enwiki sitelink of Wikidata Q1878827 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary names prime strings (the prime-string record is exactMatch to this item) |
 | [Prime string](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/prime-string/) | mathematical-object | exact match | (observed) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q1878827); pf2a p.26 = v4f2 p.26 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) equates prime strings with Lyndon words |
 
 ## en:Majorization
@@ -839,7 +881,11 @@ Authority entry: [https://en.wikipedia.org/wiki/Partition_of_a_set](https://en.w
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Algorithm 7.2.1.5H (Restricted growth strings in lexicographic order)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-5h/) | algorithm | related | (provisional) | enwiki sitelink of Wikidata Q381060 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: visits all partitions of {1,...,n} |
+| [Gray codes for set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/set-partition-gray-code/) | mathematical-object | related | (provisional) | enwiki sitelink of Wikidata Q381060 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: listings of restricted growth strings (set partitions) |
 | [Partition of a set](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/set-partition/) | mathematical-object | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); same notion |
+| [Random set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/random-set-partition/) | mathematical-object | related | (provisional) | enwiki sitelink of Wikidata Q381060 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: partitions of an n-set |
+| [Restricted growth string](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/restricted-growth-string/) | notation | related | (provisional) | enwiki sitelink of Wikidata Q381060 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: encodes a set partition |
 
 ## en:Pentagonal_number_theorem
 
@@ -993,11 +1039,28 @@ Authority entry: [https://en.wikipedia.org/wiki/Soma_cube](https://en.wikipedia.
 |---|---|---|---|---|
 | [Spanning trees of a graph](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/spanning-tree/) | mathematical-object | exact match | (provisional) | article title confirmed as a sitelink of Q831672 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
 
+## en:Spanning_tree
+
+Authority entry: [https://en.wikipedia.org/wiki/Spanning_tree](https://en.wikipedia.org/wiki/Spanning_tree)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.1.6F (Spanning and near trees of series-parallel graphs, answer 99)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-6f/) | algorithm | related | (provisional) | enwiki sitelink of Wikidata Q831672 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: a Gray code for all spanning trees of a series-parallel graph |
+| [Algorithm 7.2.1.6S (All spanning trees)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-6s/) | algorithm | related | (provisional) | enwiki sitelink of Wikidata Q831672 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: visits all spanning trees of a connected multigraph |
+
 ## en:Sperner's theorem
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Sperner's theorem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/sperners-theorem/) | theorem | exact match | (provisional) | article title confirmed as a sitelink of Q2226786 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
+
+## en:Sperner's_theorem
+
+Authority entry: [https://en.wikipedia.org/wiki/Sperner's_theorem](https://en.wikipedia.org/wiki/Sperner's_theorem)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Christmas tree pattern](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/christmas-tree-pattern/) | mathematical-object | related | (provisional) | enwiki sitelink of Wikidata Q2226786 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: the pattern proves Sperner's theorem |
 
 ## en:Sprague–Grundy_theorem
 
@@ -1015,6 +1078,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Steinhaus–Johnson–Trotter_al
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Algorithm 7.2.1.2P (Plain changes)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-2p/) | algorithm | close match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q4925248); title and scope judgement |
+| [Algorithm 7.2.1.2T (Plain change transitions)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-2t/) | algorithm | broader external class | (provisional) | enwiki sitelink of Wikidata Q4925248 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: positions interchanged by plain changes; the plain-changes record is closeMatch to this item |
 | [Plain changes](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/plain-changes/) | technique | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q4925248); title and scope judgement |
 
 ## en:Stirling_numbers_of_the_second_kind
@@ -1143,12 +1207,21 @@ Authority entry: [https://en.wikipedia.org/wiki/Transitive_closure](https://en.w
 |---|---|---|---|---|
 | [Prepostorder and postpreorder traversal](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/prepostorder/) | technique | broader external class | (provisional) | article title confirmed as a sitelink of Q1210082 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement |
 
+## en:Tree_rotation
+
+Authority entry: [https://en.wikipedia.org/wiki/Tree_rotation](https://en.wikipedia.org/wiki/Tree_rotation)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.1.6L (Linked binary trees by rotations)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-6l/) | algorithm | related | (provisional) | enwiki sitelink of Wikidata Q541347 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: each tree obtained from its predecessor by one rotation |
+
 ## en:Verbal_arithmetic
 
 Authority entry: [https://en.wikipedia.org/wiki/Verbal_arithmetic](https://en.wikipedia.org/wiki/Verbal_arithmetic)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Algorithm 7.2.1.2X (Lexicographic permutations with restricted prefixes)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/algorithm-7-2-1-2x/) | algorithm | related | (provisional) | enwiki sitelink of Wikidata Q1332573 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary names alphametics as an application |
 | [Alphametic](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/concepts/alphametic/) | puzzle | exact match | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (article exists, Wikidata Q1332573); title and scope judgement |
 
 ## en:WalkSAT

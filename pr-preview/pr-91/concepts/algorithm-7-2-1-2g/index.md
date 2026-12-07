@@ -19,7 +19,7 @@ Given a Sims table for a permutation group, visits every group element by a mixe
 |---|---|
 | defined | `v4f2:7.2.1.2:alg-G` (no unit record yet) |
 | defined | `pf2b:7.2.1.2:alg-G` (no unit record yet) |
-| defined | `v4a:7.2.1.2` (no unit record yet); same section number recorded in [pf2b §7.2.1.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf2b/7.2.1.2/), [v4f2 §7.2.1.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f2/7.2.1.2/) |
+| defined | v4a [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.2.1.2/) |
 | occurs | `v4f2:p52:l6` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-37` (no unit record yet) |
 | defines (unit record) | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf2b/7.2.1.2/) |
@@ -50,6 +50,7 @@ Investigations whose working records this concept's record cites as evidence: th
 
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
+| [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/crosswalk/wikidata-7-2-1-generation/) | `research/crosswalk/wikidata-7-2-1-generation/` | 3 observation | 4 |
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
 | [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/inventory/prefascicles-2a-2b/) | `research/inventory/prefascicles-2a-2b/` | 4 observation, 1 operation, 1 conjecture | 3 |
 
@@ -59,5 +60,6 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|---|
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/classifications/wikipedia/) | [`en:Heap's_algorithm`](https://en.wikipedia.org/wiki/Heap's_algorithm) | narrower external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q16907296); pf2b p.13 = v4f2 p.51 ([fasc2b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/sources/#src-fasc2b-ps-gz); page zone offset +38, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)): Heap's method as a Sims-table choice |
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) Combinatorics in computer science | broader external class | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/classifications/wikidata/) | [`Q16907296`](https://www.wikidata.org/wiki/Q16907296) | narrower external class | (provisional) | Wikidata item 'Heap's algorithm' (combinatorial algorithm), enwiki sitelink en:Heap's_algorithm, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); match strength is a classification judgement: item of the record's en:Heap's_algorithm facet (narrowMatch) |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

@@ -1,15 +1,22 @@
 # Research
 
-> The inventory's 63 investigations: their recorded findings (352), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 67 investigations: their recorded findings (372), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 63
-- **Recorded findings**: 352
-- **Tool files**: 172
-- **Cited by concept records**: 24
+- **Investigations**: 67
+- **Recorded findings**: 372
+- **Tool files**: 187
+- **Cited by concept records**: 26
+
+## classification-crosswalk
+
+| Investigation | Findings | Tools | Concepts citing |
+|---|---|---|---|
+| [oeis-named-sequences](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/crosswalk/oeis-named-sequences/) | 5 gap, 1 observation, 1 lead | 4 | 6 |
+| [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/crosswalk/wikidata-7-2-1-generation/) | 3 observation | 4 | 40 |
 
 ## errata-resolution
 
@@ -23,6 +30,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err4a: every entry of Knuth's Volume 4A errata (after 2021), resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/errata/err4a/) | – | 2 | – |
 | [err4b-resolution: every entry of Knuth's Volume 4B errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/errata/err4b-resolution/) | 5 observation, 1 obstruction | 2 | – |
 | [err4f0: every entry of Knuth's Volume 4 Fascicle 0 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/errata/err4f0/) | 2 observation, 1 operation, 1 counterexample | 2 | – |
+| [err4f0-draft-align: err4f0 aligned with the pre-fascicle 0a, 0b and 0c drafts](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/errata/err4f0-draft-align/) | 3 observation, 1 operation | 3 | – |
 | [errata-err4f1: every entry of Knuth's Volume 4 Fascicle 1 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/errata/err4f1/) | 4 observation, 1 operation, 1 counterexample, 1 unknown | 3 | – |
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/errata/err4f2/) | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 | 35 |
 | [err4f2-targets](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/errata/err4f2-targets/) | – | – | – |
@@ -48,7 +56,7 @@ The canonical records cite the investigations that established them. Each invest
 | [concepts-graph-traversal-matching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/inventory/concepts-graph-traversal-matching/) | 2 observation, 1 oracle, 1 operation, 1 obstruction, 1 conjecture | 2 | 14 |
 | [concepts-satisfiability](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/inventory/concepts-satisfiability/) | 3 observation, 1 operation | 3 | – |
 | [debruijn-operative-readback](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/inventory/debruijn-operative-readback/) | 4 observation, 1 counterexample | 1 | 6 |
-| [draft-errata-align-4f0-4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/inventory/draft-errata-align-4f0-4a/) | 4 observation, 1 counterexample | 3 | – |
+| [draft-errata-align-4f0-4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/inventory/draft-errata-align-4f0-4a/) | 4 observation | 3 | – |
 | [exercise-content-7-2-2: what the 7.2.2 exercises establish](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/inventory/exercise-content-7-2-2/) | 2 observation, 1 operation | – | – |
 | [initial-research-surface](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/inventory/initial-research-surface/) | 23 observation, 5 operation, 4 oracle, 4 counterexample, 3 conjecture, 2 obstruction, 1 unknown | 5 | 6 |
 | [nim-field-operative](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/inventory/nim-field-operative/) | 1 observation, 1 obstruction, 1 operation, 1 conjecture | 1 | 2 |
@@ -71,6 +79,7 @@ The canonical records cite the investigations that established them. Each invest
 | [Multiple-precision Newton division](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/inventory/v2-newton-division/) | – | – | – |
 | [Volume 2 stable statistics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/inventory/v2-stable-statistics/) | 2 observation, 1 counterexample, 1 unknown | – | 2 |
 | [Optimum binary search trees: bounded investigation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/inventory/v3-optimum-bst/) | 2 observation, 2 operation, 1 obstruction | – | 3 |
+| [LOG: fascicle-inventory--v4a-printed-units](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/inventory/v4a-printed-units/) | 7 observation | 4 | – |
 | [LOG: fascicle-inventory--v4b-printed-units](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/inventory/v4b-printed-units/) | 4 observation, 1 conjecture | 3 | – |
 | [Log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/inventory/v4f0-published-unit-records/) | – | – | – |
 | [v4f1-printed-units](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/inventory/v4f1-printed-units/) | 3 observation | 3 | – |

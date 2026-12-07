@@ -20,7 +20,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/p
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
-| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7.1.4` (no unit record yet); same section number recorded in [pf1b §7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf1b/7.1.4/), [v4f1 §7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f1/7.1.4/)) | (provisional) |
+| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/) | unit records' `incorporated_into` (e.g. v4a [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.1.4/)) | (provisional) |
 | draft of material printed in | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f1/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/lineage/v4f1/): 63 of 70 printed errata locators found exactly in the drafts | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/lineage/) for the whole series.

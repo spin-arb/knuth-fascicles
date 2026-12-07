@@ -33,11 +33,11 @@ Page zones are inferred from thirteen anchors tying errata page keys to draft pa
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
-| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7` (no unit record yet); same section number recorded in [v4f0 §7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f0/7/), [v4f2 §7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f2/7/), [v4f3 §7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f3/7/), [v4f4 §7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f4/7/)) | (provisional) |
+| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/) | unit records' `incorporated_into` (e.g. v4a [§7 Combinatorial searching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7/)) | (provisional) |
 | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
-| draft material in | [pf0a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0a/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/lineage/v4f0/): 43 of 86 printed errata locators found exactly in the drafts | (provisional) |
-| draft material in | [pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0b/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/lineage/v4f0/): 43 of 86 printed errata locators found exactly in the drafts | (provisional) |
-| draft material in | [pf0c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0c/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/lineage/v4f0/): 43 of 86 printed errata locators found exactly in the drafts | (provisional) |
+| draft material in | [pf0a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0a/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/lineage/v4f0/): 57 of 59 printed errata locators found exactly in the drafts | (provisional) |
+| draft material in | [pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0b/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/lineage/v4f0/): 57 of 59 printed errata locators found exactly in the drafts | (provisional) |
+| draft material in | [pf0c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0c/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/lineage/v4f0/): 57 of 59 printed errata locators found exactly in the drafts | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/lineage/) for the whole series.
 
@@ -53,7 +53,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-9
 
 ## Declared coverage
 
-- **Inventoried**: provisional page map only: 3 of 3 sections located (7, 7.1.1, 7.1.2) with printed page zones from 13 draft-to-print anchors; item lists, counts and defines/uses unknown
+- **Inventoried**: provisional page map only: 3 of 3 sections located (7, 7.1.1, 7.1.2) with printed page zones from 13 draft-to-print anchors, confirmed by err4f0 locators (63 of 65 exact, 2 answer continuations: research/errata/err4f0-draft-align); item lists, counts and defines/uses unknown
 - **Errata resolved**: 100% of err4f0.textxt (95 of 95 entries; the 4 page-0.666 worked examples excluded): each located in a v4f0 unit and item through the pf0b/pf0c page alignment (65 observed, 30 provisional), classified, linked (30 rows to concept records) and summarised; incorporation into v4a from the file's own note; author re-read 20/20, no second reader yet
 - **State**: provisional record set (fascicle-inventory--v4f0-published-unit-records); errata resolved by errata-resolution--err4f0
 

@@ -11,13 +11,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 0
 - **Exercises**: pp. 127–134
 - **Answers**: pp. 181–200
 - **Edition**: v4f0 printed fascicle 2008 (err4f0 page keys, final errata 2010-11)
-- **Incorporated into**: `v4a:7.1.2` (no unit record yet); same section number recorded in [pf0c §7.1.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0c/7.1.2/) — provisional; section-number match
+- **Incorporated into**: v4a [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.1.2/) — provisional; section-number match
 - **Standing**: (provisional)
 - **Evidence**: [err4f0.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/sources/#src-err4f0-textxt); [`research/inventory/v4f0-published-unit-records/data/page-zones.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f0-published-unit-records/data/page-zones.tsv)
 
 Printed zone from pf0c offset 96 (text) and 143 (answers); the text/exercise boundary is the draft's, shifted, and unestablished in print; 8 errata entries on pages 102-131 and 26 on answers pages 181-199.
 
-Same section number in other works: pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0c/7.1.2/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0c/7.1.2/), v4a [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.1.2/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Knuth's cross-references
 

@@ -11,7 +11,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 5b (dra
 - **Exercises**: pp. 27–35 (draft pagination)
 - **Answers**: pp. 36–53 (draft pagination)
 - **Edition**: pf5b alpha-test pre-fascicle dated September 11, 2019 (title page)
-- **Parent**: `pf5b:7.2` (no unit record yet); same section number recorded in [pf2a §7.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf2a/7.2/), [v4f2 §7.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f2/7.2/)
+- **Parent**: `pf5b:7.2` (no unit record yet); same section number recorded in [pf2a §7.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf2a/7.2/), [v4a §7.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.2/), [v4f2 §7.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f2/7.2/)
 - **Incorporated into**: v4f5 [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f5/7.2.2/) — provisional; basis: preface p.iii: 'this portion of fascicle 5 previews the opening pages of Section 7.2.2', entitled 'Backtrack programming'.
 - **Standing**: (observed)
 - **Evidence**: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/sources/#src-fasc5b-ps-gz); rendering and extraction method: [`research/inventory/prefascicles-5-7/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-5-7/LOG.md)
@@ -99,26 +99,26 @@ Basis of the list: every concept record whose defined_in names this unit or one 
 
 | Reference as printed | Inventoried candidates (by edition) |
 |---|---|
-| algorithm 7.2.1.1F | pf2a [Algorithm F](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf2a/7.2.1.1/#alg-F) in §7.2.1.1, v4f2 [Algorithm F](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f2/7.2.1.1/#alg-F) in §7.2.1.1 |
-| algorithm 7.2.1.2X | pf2b [Algorithm X](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf2b/7.2.1.2/#alg-X) in §7.2.1.2, v4f2 [Algorithm X](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f2/7.2.1.2/#alg-X) in §7.2.1.2 |
+| algorithm 7.2.1.1F | pf2a [Algorithm F](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf2a/7.2.1.1/#alg-F) in §7.2.1.1, v4a [Algorithm F](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.2.1.1/#alg-F) in §7.2.1.1, v4f2 [Algorithm F](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f2/7.2.1.1/#alg-F) in §7.2.1.1 |
+| algorithm 7.2.1.2X | pf2b [Algorithm X](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf2b/7.2.1.2/#alg-X) in §7.2.1.2, v4a [Algorithm X](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.2.1.2/#alg-X) in §7.2.1.2, v4f2 [Algorithm X](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f2/7.2.1.2/#alg-X) in §7.2.1.2 |
 | exercise 1.2.10-22 | not inventoried |
 | exercise 1.2.6-67 | not inventoried |
-| exercise 7.1.4-209 | pf1b [Exercise 209](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf1b/7.1.4/exercises/#ex-209) in §7.1.4, v4f1 [Exercise 209](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f1/7.1.4/exercises/#ex-209) in §7.1.4 |
-| exercise 7.1.4-225 | pf1b [Exercise 225](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf1b/7.1.4/exercises/#ex-225) in §7.1.4, v4f1 [Exercise 225](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f1/7.1.4/exercises/#ex-225) in §7.1.4 |
-| exercise 7.2.1.4-68 | pf3b [Exercise 68](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf3b/7.2.1.4/exercises/#ex-68) in §7.2.1.4, v4f3 [Exercise 68](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f3/7.2.1.4/exercises/#ex-68) in §7.2.1.4 |
+| exercise 7.1.4-209 | pf1b [Exercise 209](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf1b/7.1.4/exercises/#ex-209) in §7.1.4, v4a [Exercise 209](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.1.4/exercises/#ex-209) in §7.1.4, v4f1 [Exercise 209](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f1/7.1.4/exercises/#ex-209) in §7.1.4 |
+| exercise 7.1.4-225 | pf1b [Exercise 225](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf1b/7.1.4/exercises/#ex-225) in §7.1.4, v4a [Exercise 225](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.1.4/exercises/#ex-225) in §7.1.4, v4f1 [Exercise 225](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f1/7.1.4/exercises/#ex-225) in §7.1.4 |
+| exercise 7.2.1.4-68 | pf3b [Exercise 68](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf3b/7.2.1.4/exercises/#ex-68) in §7.2.1.4, v4a [Exercise 68](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.2.1.4/exercises/#ex-68) in §7.2.1.4, v4f3 [Exercise 68](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f3/7.2.1.4/exercises/#ex-68) in §7.2.1.4 |
 | section 1.2 | not inventoried |
 | section 2.2.2 | v1 [§2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v1/2.2.2/) |
 | section 2.2.6 | v1 [§2.2.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v1/2.2.6/) |
 | section 2.3 | v1 [§2.3 Trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v1/2.3/) |
 | section 3.4.1 | v2 [§3.4.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v2/3.4.1/) |
 | section 6.3 | v3 [§6.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v3/6.3/) |
-| section 7.1.4 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf1b/7.1.4/), v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f1/7.1.4/) |
-| section 7.2.1 | pf2a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf2a/7.2.1/), v4f2 [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f2/7.2.1/) |
-| section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf2a/7.2.1.1/), v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f2/7.2.1.1/) |
+| section 7.1.4 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf1b/7.1.4/), v4a [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.1.4/), v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f1/7.1.4/) |
+| section 7.2.1 | pf2a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf2a/7.2.1/), v4a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.2.1/), v4f2 [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f2/7.2.1/) |
+| section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf2a/7.2.1.1/), v4a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.2.1.1/), v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f2/7.2.1.1/) |
 | section 7.2.2.1 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf5c/7.2.2.1/), v4b [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4b/7.2.2.1/), v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f5/7.2.2.1/) |
 | section 7.2.2.9 | pf9c [§7.2.2.9 Estimating backtrack costs](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf9c/7.2.2.9/) |
 | section 7.2.3 | not inventoried |
-| theorem 7.2.1.3L | pf3a [Theorem L](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf3a/7.2.1.3/#thm-L) in §7.2.1.3, v4f3 [Theorem L](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f3/7.2.1.3/#thm-L) in §7.2.1.3 |
+| theorem 7.2.1.3L | pf3a [Theorem L](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf3a/7.2.1.3/#thm-L) in §7.2.1.3, v4a [Theorem L](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.2.1.3/#thm-L) in §7.2.1.3, v4f3 [Theorem L](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f3/7.2.1.3/#thm-L) in §7.2.1.3 |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.
 

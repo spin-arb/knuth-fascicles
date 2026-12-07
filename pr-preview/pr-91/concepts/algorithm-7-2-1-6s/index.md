@@ -83,6 +83,14 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f4.textxt:19`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/errata/#err4f4-textxt-19) | [v4f4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f4/) | p. 31, in the column for Algorithm S in Table 5 | table | Corrects one cell of Table 5's Algorithm S column (draft page 28 shows the old value on the 4-cube row). | (observed) |
 | [`err4f4.textxt:20`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/errata/#err4f4-textxt-20) | [v4f4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f4/) | p. 31, in the column for Algorithm S$'$ in Table 5 | table | Corrects the unit prefix on one time in the S' column of Table 5 (draft page 28 prints 49.09 K). | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/research/crosswalk/wikidata-7-2-1-generation/) | `research/crosswalk/wikidata-7-2-1-generation/` | 3 observation | 4 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
@@ -90,5 +98,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/classifications/msc2020/) | [`05C85`](https://zbmath.org/classification/?q=cc%3A05C85) Graph algorithms (graph-theoretic aspects) | broader external class | (provisional) | code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/classifications/msc2020/) | [`05C05`](https://zbmath.org/classification/?q=cc%3A05C05) Trees | related | (provisional) | code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/classifications/acm-ccs-2012/) | `10002950.10003624.10003633.10010917` | broader external class | (provisional) | concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/classifications/wikidata/) | [`Q831672`](https://www.wikidata.org/wiki/Q831672) | related | (provisional) | Wikidata item 'spanning tree' (subgraph of an undirected graph G that is a tree which includes all of the vertices of G), enwiki sitelink en:Spanning_tree, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); match strength is a classification judgement: the record's summary: visits all spanning trees of a connected multigraph |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/classifications/wikipedia/) | [`en:Spanning_tree`](https://en.wikipedia.org/wiki/Spanning_tree) | related | (provisional) | enwiki sitelink of Wikidata Q831672 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: visits all spanning trees of a connected multigraph |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

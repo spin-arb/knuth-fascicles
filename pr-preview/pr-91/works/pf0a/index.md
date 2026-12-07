@@ -18,7 +18,7 @@ No section records yet. This page lists what is known about the work from the so
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
-| draft of material printed in | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f0/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/lineage/v4f0/): 43 of 86 printed errata locators found exactly in the drafts | (provisional) |
+| draft of material printed in | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f0/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/lineage/v4f0/): 57 of 59 printed errata locators found exactly in the drafts | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/lineage/) for the whole series.
 

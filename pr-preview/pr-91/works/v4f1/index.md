@@ -29,7 +29,7 @@ Page zones from 70 err4f1 heads naming an exercise, answer, step, figure or equa
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
-| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/) | unit records' `incorporated_into` (e.g. `v4a:7.1.3` (no unit record yet); same section number recorded in [pf1a §7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf1a/7.1.3/), [v4f1 §7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f1/7.1.3/)) | (provisional) |
+| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/) | unit records' `incorporated_into` (e.g. v4a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.1.3/)) | (provisional) |
 | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
 | draft material in | [pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf1a/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/lineage/v4f1/): 63 of 70 printed errata locators found exactly in the drafts | (provisional) |
 | draft material in | [pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf1b/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/lineage/v4f1/): 63 of 70 printed errata locators found exactly in the drafts | (provisional) |

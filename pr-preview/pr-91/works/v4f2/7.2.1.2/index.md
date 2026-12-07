@@ -12,13 +12,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 2
 - **Answers**: pp. 101–121
 - **Edition**: v4f2 printed fascicle 2005 (err4f2 page keys; errata to 2010)
 - **Parent**: v4f2 [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f2/7.2.1/)
-- **Incorporated into**: `v4a:7.2.1.2` (no unit record yet); same section number recorded in [pf2b §7.2.1.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf2b/7.2.1.2/) — provisional; Fascicles 0-4 became Volume 4A (2011); err4f2 rows mark changes 'Volume 4A only'
+- **Incorporated into**: v4a [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.2.1.2/) — provisional; Fascicles 0-4 became Volume 4A (2011); err4f2 rows mark changes 'Volume 4A only'
 - **Standing**: (provisional)
 - **Evidence**: [err4f2.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/sources/#src-err4f2-textxt); [fasc2b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/sources/#src-fasc2b-ps-gz); [`research/inventory/v4f2-printed-units/data/page-zones.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f2-printed-units/data/page-zones.tsv); [`research/inventory/v4f2-printed-units/data/item-alignment.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f2-printed-units/data/item-alignment.tsv)
 
 Printed v4f2 Generating all permutations: located through the pf2b draft (pf2b zeroth printing (revision 12), 10 Dec 2004) with page offsets measured by err4f2 anchors (text +38, answers +63; 16+39 exact anchors, 0 divergence). 69 err4f2 rows locate in this unit. Item lettering and pages are the draft's carried over by offset unless an erratum names the item; the printed text was not read. The first printing had a 113th exercise and answer only through later errata: err4f2.textxt:67 replaces exercise 112 and makes the old 112 into 113; draft numbering holds for 1-112.
 
-Same section number in other works: pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf2b/7.2.1.2/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf2b/7.2.1.2/), v4a [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.2.1.2/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 

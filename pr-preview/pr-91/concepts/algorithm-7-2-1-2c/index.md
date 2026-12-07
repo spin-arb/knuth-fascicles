@@ -19,7 +19,7 @@ Visits all permutations using only cyclic left shifts of prefixes a_1..a_k; Lang
 |---|---|
 | defined | `v4f2:7.2.1.2:alg-C` (no unit record yet) |
 | defined | `pf2b:7.2.1.2:alg-C` (no unit record yet) |
-| defined | `v4a:7.2.1.2` (no unit record yet); same section number recorded in [pf2b §7.2.1.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf2b/7.2.1.2/), [v4f2 §7.2.1.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f2/7.2.1.2/) |
+| defined | v4a [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.2.1.2/) |
 | occurs | `v4f2:7.2.1.2:eq-45` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:eq-46` (no unit record yet) |
 | defines (unit record) | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf2b/7.2.1.2/) |

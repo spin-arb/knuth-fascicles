@@ -59,10 +59,10 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | exercise 4.6.1-16 | not inventoried |
 | exercise 6.2.2-36 | not inventoried |
 | exercise 6.2.2-6 | not inventoried |
-| exercise 7.1.1-12 | pf0b [Exercise 12](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0b/7.1.1/exercises/#ex-12) in §7.1.1 |
-| exercise 7.1.4-25 | pf1b [Exercise 25](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf1b/7.1.4/exercises/#ex-25) in §7.1.4, v4f1 [Exercise 25](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f1/7.1.4/exercises/#ex-25) in §7.1.4 |
-| exercise 7.2.1.5-63 | pf3b [Exercise 63](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf3b/7.2.1.5/exercises/#ex-63) in §7.2.1.5, v4f3 [Exercise 63](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f3/7.2.1.5/exercises/#ex-63) in §7.2.1.5 |
-| exercise 7.2.1.6-36 | pf4a [Exercise 36](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf4a/7.2.1.6/exercises/#ex-36) in §7.2.1.6, v4f4 [Exercise 36](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f4/7.2.1.6/exercises/#ex-36) in §7.2.1.6 |
+| exercise 7.1.1-12 | pf0b [Exercise 12](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0b/7.1.1/exercises/#ex-12) in §7.1.1, v4a [Exercise 12](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.1.1/exercises/#ex-12) in §7.1.1 |
+| exercise 7.1.4-25 | pf1b [Exercise 25](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf1b/7.1.4/exercises/#ex-25) in §7.1.4, v4a [Exercise 25](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.1.4/exercises/#ex-25) in §7.1.4, v4f1 [Exercise 25](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f1/7.1.4/exercises/#ex-25) in §7.1.4 |
+| exercise 7.2.1.5-63 | pf3b [Exercise 63](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf3b/7.2.1.5/exercises/#ex-63) in §7.2.1.5, v4a [Exercise 63](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.2.1.5/exercises/#ex-63) in §7.2.1.5, v4f3 [Exercise 63](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f3/7.2.1.5/exercises/#ex-63) in §7.2.1.5 |
+| exercise 7.2.1.6-36 | pf4a [Exercise 36](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf4a/7.2.1.6/exercises/#ex-36) in §7.2.1.6, v4a [Exercise 36](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.2.1.6/exercises/#ex-36) in §7.2.1.6, v4f4 [Exercise 36](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f4/7.2.1.6/exercises/#ex-36) in §7.2.1.6 |
 | section 1.2 | not inventoried |
 | section 1.2.10 | v1 [§1.2.10](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v1/1.2.10/) |
 | section 1.2.5 | v1 [§1.2.5 Permutations and Factorials](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v1/1.2.5/) |
@@ -70,8 +70,8 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | section 3.4.1 | v2 [§3.4.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v2/3.4.1/) |
 | section 5.1.3 | not inventoried |
 | section 6.4 | v3 [§6.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v3/6.4/) |
-| section 7.1.4 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf1b/7.1.4/), v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f1/7.1.4/) |
-| section 7.2.1.5 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf3b/7.2.1.5/), v4f3 [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f3/7.2.1.5/) |
+| section 7.1.4 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf1b/7.1.4/), v4a [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.1.4/), v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f1/7.1.4/) |
+| section 7.2.1.5 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf3b/7.2.1.5/), v4a [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.2.1.5/), v4f3 [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f3/7.2.1.5/) |
 | section 7.5.3 | not inventoried |
 | section 7.6 | not inventoried |
 

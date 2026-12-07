@@ -12,13 +12,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 0b (dra
 - **Answers**: pp. 51–77 (draft pagination)
 - **Edition**: pf0b pre-fascicle 0b, zeroth printing (revision 14), 30 January 2008 (copyright page); preface dated 05 September 2005
 - **Parent**: `pf0b:7.1` (no unit record yet)
-- **Incorporated into**: `v4a:7.1.1` (no unit record yet); same section number recorded in [v4f0 §7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f0/7.1.1/) — provisional; basis: title page 'A draft of Section 7.1.1: Boolean basics' and section-number match; p.30 cites Table 2 as 'on page 71' while this draft prints it on p.25; Volume 4A pagination not established
+- **Incorporated into**: v4a [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.1.1/) — provisional; basis: title page 'A draft of Section 7.1.1: Boolean basics' and section-number match; p.30 cites Table 2 as 'on page 71' while this draft prints it on p.25; Volume 4A pagination not established
 - **Standing**: (observed)
 - **Evidence**: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/sources/#src-fasc0b-ps-gz); [`research/inventory/pf0b-boolean-basics/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/LOG.md)
 
 Pre-fascicle 0b (2008 draft) of Section 7.1.1, with the opening of Section 7.1 on p.1: the sixteen binary operations and their history, basic identities, the multilinear (Zhegalkin) representation and Boole's law of development, full and general DNF/CNF, implicants and prime implicants as maximal subcubes, satisfiability and 3SAT, Horn clauses (Theorem H, Algorithm C) and Krom clauses (2SAT, Theorem K), the median operation, monotone self-dual functions (Theorem P), median algebras and median graphs (Lemma M, Theorems G and C, Algorithm H), median sets and 2CNF (Theorem S), comparator-inverter networks and retracts (Theorem F), threshold functions and Chow parameters (Theorem T), symmetric functions, canalizing functions, and counts of functions of each kind (Tables 3-5). Seven algorithms in all: C and H in the text, X and E in exercise statements, B, P and K in answers. Equation (95) is the list of the 14 classes of three-variable functions.
 
-Same section number in other works: v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f0/7.1.1/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v4a [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.1.1/), v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f0/7.1.1/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Subsections
 
@@ -121,8 +121,8 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | chapter 5 | not inventoried |
 | section 5.3.4 | v3 [§5.3.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v3/5.3.4/) |
 | section 6.5 | not inventoried |
-| section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0c/7.1.2/), v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f0/7.1.2/) |
-| section 7.1.3 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf1a/7.1.3/), v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f1/7.1.3/) |
+| section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0c/7.1.2/), v4a [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.1.2/), v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f0/7.1.2/) |
+| section 7.1.3 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf1a/7.1.3/), v4a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4a/7.1.3/), v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f1/7.1.3/) |
 | section 7.2.3 | not inventoried |
 | section 7.4.1 | pf12a [§7.4.1 Components and traversal](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf12a/7.4.1/) |
 | section 7.9 | not inventoried |
@@ -160,28 +160,5 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f7/7.2.2.3/) | theorem 7.1.1H |
 | v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f7/7.2.2.3/) | theorem 7.1.1P |
 | v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f7/7.2.2.3/) | theorem 7.1.1Q |
-
-## Errata
-
-Errata to the printed [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/v4f0/) whose locators fall in this section, as matched against this draft by an inventory investigation (6 of 16 exact). These are heads only (locator and date); the corrections themselves are in Knuth's errata file. Investigation evidence: [`research/inventory/draft-errata-align-4f0-4a/data/errata-align-4f0.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/draft-errata-align-4f0-4a/data/errata-align-4f0.tsv).
-
-| Erratum | Printed head | Locator | In this draft | Page offset | Verdict |
-|---|---|---|---|---|---|
-| `err4f0.textxt:31` | 4f0.49 in the heading line of Table 1 (08.06.12) | table 1 | – | 46 | exact |
-| `err4f0.textxt:32` | 4f0.49 in Table 1 (09.01.08) | table 1 | – | 46 | exact |
-| `err4f0.textxt:33` | 4f0.52 lines 16--17 (08.12.17) | page | – | 46 | exact (page reading) |
-| `err4f0.textxt:34` | 4f0.55 line 7 (08.10.07) | page | – | 46 | exact (page reading) |
-| `err4f0.textxt:35` | 4f0.55 line 8 (09.08.03) | page | – | 46 | exact (page reading) |
-| `err4f0.textxt:36` | 4f0.56 line 11 (08.04.21) | page | – | 46 | exact (page reading) |
-| `err4f0.textxt:37` | 4f0.60 line 22 and 23 (08.07.19) | page | – | 46 | exact (page reading) |
-| `err4f0.textxt:38` | 4f0.61 in {\eq(42)} (08.10.07) | equation 42 | – | 46 | exact |
-| `err4f0.textxt:39` | 4f0.62 line $-10$ (10.02.01) | page | – | 46 | page-only |
-| `err4f0.textxt:40` | 4f0.62 {(not an error)} (08.06.03) | page | – | 46 | page-only |
-| `err4f0.textxt:41` | 4f0.63 lines 16 and 17 (08.06.18) | page | – | 46 | exact (page reading) |
-| `err4f0.textxt:42` | 4f0.75 line 21 (09.03.02) | page | – | 46 | exact (page reading) |
-| `err4f0.textxt:43` | 4f0.90 line 1 of exercise 79 (09.12.13) | exercise 79 | [Exercise 79](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0b/7.1.1/exercises/#ex-79) | 46 | exact |
-| `err4f0.textxt:44` | 4f0.90 line 6 of exercise 80 (09.12.13) | exercise 80 | [Exercise 80](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-91/works/pf0b/7.1.1/exercises/#ex-80) | 46 | exact |
-| `err4f0.textxt:45` | 4f0.91 the rating of exercise 83 (10.01.18) | rating 83 | – | 46 | exact |
-| `err4f0.textxt:46` | 4f0.92 line $-2$ (08.05.02) | page | – | 46 | page-only |
 
 [pf0b contents](@works/pf0b/#contents)
