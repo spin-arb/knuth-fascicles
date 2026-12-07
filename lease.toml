@@ -11,4 +11,4 @@ question = "Correct the 34 MPR answer pages (answers 20-59, draft folios 30-35) 
 draws_on = ["reproduce-and-verify--v4b-units-second-reader"]
 checkpoint = "work"
 base = "77ad5ddd3a1270be73c32f490fca9ca4193f4c72"
-released = false
+released = true
