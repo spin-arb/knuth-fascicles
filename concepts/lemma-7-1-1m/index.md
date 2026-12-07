@@ -46,6 +46,6 @@ Outgoing relations (→) are recorded in this concept's record; incoming ones (�
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`08A62`](https://zbmath.org/classification/?q=cc%3A08A62) | related | (provisional) | code and label 'Finitary algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`08A62`](https://zbmath.org/classification/?q=cc%3A08A62) Finitary algebras | related | (provisional) | code and label 'Finitary algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

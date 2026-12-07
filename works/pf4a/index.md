@@ -21,6 +21,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf4a/
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
 | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | unit records' `incorporated_into` (e.g. v4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.6/)) | (provisional) |
+| draft of material printed in | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4a/): 26 of 38 printed errata locators found exactly in the drafts | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
 
@@ -88,7 +89,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 ## Declared coverage
 
 - **Inventoried**: 100% of sections (1 of 1: 7.2.1.6 with 10 run-in subsections, 11 algorithms in the text and 9 in answers, Theorem S, Figs. 36-42, Tables 1-5, equations (1)-(58), 124 exercises in a sidecar; 40 concept records with 183 located content statements, relations and provisional MSC2020/ACM CCS/OEIS/Wikidata facets)
-- **Errata resolved**: unknown (errata are keyed to Volume 4A; err4a not yet aligned with this draft)
+- **Errata resolved**: unknown (errata are keyed to Volume 4A; research/inventory/draft-errata-align-4f0-4a/data/errata-align-4a.tsv maps all 9 err4a and 29 all4a-pre rows in 7.2.1.6 onto this draft, 4A = draft + 440 text and exercises, + 735 answers (fitted): 28 exact, 3 figures renumbered (4A number = draft + 21), 3 off-by-1 at page feet or continuing answers, 4 page-only)
 - **State**: provisional record set (fascicle-inventory--pf4a-trees)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).

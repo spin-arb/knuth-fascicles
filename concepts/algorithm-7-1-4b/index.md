@@ -70,7 +70,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`90C09`](https://zbmath.org/classification/?q=cc%3A90C09) Boolean programming | related | (provisional) | code and label 'Boolean programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`90C39`](https://zbmath.org/classification/?q=cc%3A90C39) | related | (provisional) | code and label 'Dynamic programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`90C39`](https://zbmath.org/classification/?q=cc%3A90C39) Dynamic programming | related | (provisional) | code and label 'Dynamic programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement |
 | [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/) | `10003752.10003809.10011254.10011258` | related | (provisional) | concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Dynamic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

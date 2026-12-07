@@ -8,7 +8,7 @@ Knuth publishes dated corrections and amendments for every volume and fascicle. 
 
 - **Structured errata rows**: 2637
 - **Entries in the vendored TeX errata files**: 2167
-- **Located by investigations (draft alignment and page checks)**: 466 heads examined; provisional
+- **Located by investigations (draft alignment and page checks)**: 504 heads examined; provisional
 
 ## Volume 1: Volume 1: fundamental algorithms, 3rd ed.
 
@@ -71,6 +71,8 @@ Located by an investigation: [110 heads examined](https://spin-arb.github.io/knu
 | [err4a.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4a-textxt) | [Errata for Volume 4A (after 2021), TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4a.textxt); vendored copy [`sources/knuth/errata/err4a.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4a.textxt) | 98 entries (23 bugs, 58 amendments, 17 improvements, 0 plans); dated 11.01.01–25.09.19 |
 
 559 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/errata/#v4a).
+
+Located by an investigation: [38 heads examined](https://spin-arb.github.io/knuth-fascicles/lineage/v4a/) — 26 exact, 4 page-only, 3 off-by-1, 1 renumbered (draft fig-36 on the mapped page), 1 exact (page reading), 1 exact (item continues; page reading), 1 renumbered (draft fig-40 on the mapped page), 1 renumbered (draft fig-41 on the mapped page).
 
 ## Volume 4B: The Art of Computer Programming, Volume 4B: Combinatorial Algorithms, Part 2
 

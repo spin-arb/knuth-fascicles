@@ -93,8 +93,17 @@ Investigations whose working records this concept's record cites as evidence: th
 
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
+| [facetless-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/facetless-first-placements/) | `research/crosswalk/facetless-first-placements/` | – | 1 |
 | [Volume 2 stable statistics](https://spin-arb.github.io/knuth-fascicles/research/inventory/v2-stable-statistics/) | `research/inventory/v2-stable-statistics/` | 2 observation, 1 counterexample, 1 unknown | – |
 
 ## Classifications
 
-No external classifications recorded yet.
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`62-08`](https://zbmath.org/classification/?q=cc%3A62-08) Computational methods for problems pertaining to statistics | broader external class | (provisional) | code and label 'Computational methods for problems pertaining to statistics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: computational method for a statistic |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`65G50`](https://zbmath.org/classification/?q=cc%3A65G50) Roundoff error | related | (provisional) | code and label 'Roundoff error' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: the record's Knuth 2024 correction concerns floating-point behaviour |
+| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/) | `10002950.10003714.10003715` | related | (provisional) | concept 'Mathematics of computing → Mathematical analysis → Numerical analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: numerical analysis |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q4724375`](https://www.wikidata.org/wiki/Q4724375) | broader external class | (provisional) | Wikidata Query Service 2026-12-07: the English Wikipedia article 'Algorithms for calculating variance' is about Q4724375 ('algorithms for calculating variance') ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: algorithms for calculating variance, which includes the online (Welford) method |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | `en:Algorithms for calculating variance` | broader external class | (provisional) | article title confirmed as the enwiki sitelink of Q4724375 by the Wikidata Query Service, 2026-12-07 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: enwiki sitelink of Q4724375 |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

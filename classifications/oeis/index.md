@@ -146,6 +146,14 @@ Authority entry: [https://oeis.org/A001037](https://oeis.org/A001037)
 |---|---|---|---|---|
 | [Prime string](https://spin-arb.github.io/knuth-fascicles/concepts/prime-string/) | mathematical-object | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row A001037; counts binary Lyndon words (its comments); the binary case only |
 
+## A001147
+
+Authority entry: [https://oeis.org/A001147](https://oeis.org/A001147)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Fullswap](https://spin-arb.github.io/knuth-fascicles/concepts/fullswap/) | mathematical-object | related | (provisional) | OEIS A001147 name read 2026-12-07: 'Double factorial of odd numbers: a(n) = (2*n-1)!! = 1*3*5*...*(2*n-1).' ([`research/crosswalk/facetless-first-placements/data/oeis/A001147.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/oeis/A001147.json)); pf9b p.1 counts the fullswaps on 26 letters as 25*23*...*3*1 = 7,905,853,580,625; A001147 = (2n-1)!! lists 7905853580625 as a(13) (data/oeis/A001147.json), so A001147(n) counts fullswaps on 2n letters |
+
 ## A001318
 
 Authority entry: [https://oeis.org/A001318](https://oeis.org/A001318)
@@ -356,6 +364,14 @@ Authority entry: [https://oeis.org/A016031](https://oeis.org/A016031)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/) | mathematical-object | related | (provisional) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row A016031; counts binary de Bruijn cycles, 2^(2^(n-1)-n) |
+
+## A023052
+
+Authority entry: [https://oeis.org/A023052](https://oeis.org/A023052)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.2.8P (Perfect digital invariants)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-8p/) | algorithm | related | (provisional) | OEIS A023052 name read 2026-12-07: 'Perfect Digital Invariants: numbers that are the sum of some fixed power of their digits.' ([`research/crosswalk/facetless-first-placements/data/oeis/A023052.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/oeis/A023052.json)); pf9b p.11 prints 153, 370, 371, 407 (order 3) and 8208 (order 4) as perfect digital invariants; all are terms of A023052 (data/oeis/A023052.json); OEIS counts each number once across orders and lists Knuth's order-100 example only if within its terms (not checked) |
 
 ## A027686
 

@@ -28,6 +28,23 @@ Knuth's term for a fixed-point-free involution (a permutation made only of 2-cyc
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [facetless-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/facetless-first-placements/) | `research/crosswalk/facetless-first-placements/` | – | 1 |
+
 ## Classifications
 
-No external classifications recorded yet.
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05A05`](https://zbmath.org/classification/?q=cc%3A05A05) Permutations, words, matrices | broader external class | (provisional) | code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a kind of permutation (pf9b 7.2.2.8 p.1: fixed-point-free involution) |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`20B30`](https://zbmath.org/classification/?q=cc%3A20B30) Symmetric groups | related | (provisional) | code and label 'Symmetric groups' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: an element of order 2 of the symmetric group |
+| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/) | `10002950.10003624.10003625.10003627` | broader external class | (provisional) | concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: permutations |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q846862`](https://www.wikidata.org/wiki/Q846862) | broader external class | (provisional) | Wikidata Query Service 2026-12-07: the English Wikipedia article 'Involution (mathematics)' is about Q846862 ('involution') ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: involution; pf9b p.1 defines a fullswap as a derangement that is an involution |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | `en:Involution (mathematics)` | broader external class | (provisional) | article title confirmed as the enwiki sitelink of Q846862 by the Wikidata Query Service, 2026-12-07 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: enwiki sitelink of Q846862 |
+| [OEIS](https://spin-arb.github.io/knuth-fascicles/classifications/oeis/) | [`A001147`](https://oeis.org/A001147) | related | (provisional) | OEIS A001147 name read 2026-12-07: 'Double factorial of odd numbers: a(n) = (2*n-1)!! = 1*3*5*...*(2*n-1).' ([`research/crosswalk/facetless-first-placements/data/oeis/A001147.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/oeis/A001147.json)); pf9b p.1 counts the fullswaps on 26 letters as 25*23*...*3*1 = 7,905,853,580,625; A001147 = (2n-1)!! lists 7905853580625 as a(13) (data/oeis/A001147.json), so A001147(n) counts fullswaps on 2n letters |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

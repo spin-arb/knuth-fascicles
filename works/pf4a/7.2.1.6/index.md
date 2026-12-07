@@ -169,4 +169,33 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/) | exercise 7.2.1.6-29 |
 | pf12a [§7.4.1.2 Depth-first search](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1.2/) | section 7.2.1.6 |
 
+## Errata
+
+Errata to the printed [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) whose locators fall in this section, as matched against this draft by an inventory investigation (13 of 22 exact). These are heads only (locator and date); the corrections themselves are in Knuth's errata file. Investigation evidence: [`research/inventory/draft-errata-align-4f0-4a/data/errata-align-4a.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/draft-errata-align-4f0-4a/data/errata-align-4a.tsv).
+
+| Erratum | Printed head | Locator | In this draft | Page offset | Verdict |
+|---|---|---|---|---|---|
+| `err4a.textxt:40` | 4a.453 line 6 above Figure 57 (25.08.05) | figure 57 | – | 440 | renumbered (draft fig-36 on the mapped page) |
+| `err4a.textxt:41` | 4a.462 new paragraph before the Spanning trees subsection (22.11.01) | page | – | 440 | page-only |
+| `err4a.textxt:42` | 4a.464 line 2 of Algorithm S becomes two lines (22.12.15) | algorithm S | – | 440 | exact |
+| `err4a.textxt:43` | 4a.466 line 7 (25.08.05) | page | – | 440 | exact (page reading) |
+| `err4a.textxt:44` | 4a.484 replacement for last two lines of exercise 122 (24.01.08) | exercise 122 | [Exercise 122](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-122) | 440 | exact |
+| `all4a-pre.ps.gz:200` | Page 443 lines 3 and 4 after (5) (20 Apr 2019) | equation 5 | – | 440 | exact |
+| `all4a-pre.ps.gz:201` | Page 448 in the introduction to Algorithm L (09 Dec 2015) | algorithm L | – | 440 | exact |
+| `all4a-pre.ps.gz:202` | Page 449 the rightmost column of Table 3 (23 Apr 2019) | table 3 | – | 440 | exact |
+| `all4a-pre.ps.gz:203` | Page 456 lines -3 and -2 (29 Nov 2013) | page | – | 440 | page-only |
+| `all4a-pre.ps.gz:204` | Page 457 line 9 (29 Nov 2013) | equation 33 | – | 440 | off-by-1 |
+| `all4a-pre.ps.gz:205` | Page 461 new paragraph before `Oriented trees and forests' (20 Dec 2019) | page | – | 440 | page-only |
+| `all4a-pre.ps.gz:206` | Page 462 line 16 (02 Feb 2012) | page | – | 440 | page-only |
+| `all4a-pre.ps.gz:207` | Page 464 line 2 (29 Dec 2017) | algorithm S | – | 440 | exact |
+| `all4a-pre.ps.gz:208` | Page 472 line 8 of exercise 20 (12 Aug 2020) | exercise 20 | [Exercise 20](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-20) | 440 | exact |
+| `all4a-pre.ps.gz:209` | Page 472 line 4 of exercise 21 (23 Apr 2019) | exercise 21 | [Exercise 21](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-21) | 440 | exact |
+| `all4a-pre.ps.gz:210` | Page 474 caption to Fig. 61 (23 Apr 2019) | figure 61 | – | 440 | renumbered (draft fig-40 on the mapped page) |
+| `all4a-pre.ps.gz:211` | Page 475 caption to Fig. 62 (23 Apr 2019) | figure 62 | – | 440 | renumbered (draft fig-41 on the mapped page) |
+| `all4a-pre.ps.gz:212` | Page 475 replacement for exercise 30 (13 Aug 2020) | exercise 30 | [Exercise 30](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-30) | 440 | exact |
+| `all4a-pre.ps.gz:213` | Page 475 line 1 of exercise 31 (29 Jun 2011) | exercise 31 | [Exercise 31](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-31) | 440 | exact |
+| `all4a-pre.ps.gz:214` | Page 479 in exercise 71 (09 Dec 2015) | exercise 71 | [Exercise 71](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-71) | 440 | exact |
+| `all4a-pre.ps.gz:215` | Page 480 new rating for exercise 85 (09 Dec 2015) | rating 85 | – | 440 | exact |
+| `all4a-pre.ps.gz:216` | Page 482 new copy after line 5 of exercise 104 (15 Jan 2019) | exercise 104 | [Exercise 104](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-104) | 440 | exact |
+
 [pf4a contents](@works/pf4a/#contents)

@@ -63,6 +63,7 @@ Volume 4A keeps each draft section's text page breaks and resets only its start:
 | incorporates | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
 | incorporates | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
 | incorporates | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
+| draft material in | [pf4a](https://spin-arb.github.io/knuth-fascicles/works/pf4a/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4a/): 26 of 38 printed errata locators found exactly in the drafts | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
 

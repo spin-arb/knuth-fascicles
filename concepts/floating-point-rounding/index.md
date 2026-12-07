@@ -76,8 +76,18 @@ Investigations whose working records this concept's record cites as evidence: th
 
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
+| [facetless-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/facetless-first-placements/) | `research/crosswalk/facetless-first-placements/` | – | 1 |
 | [Volume 2 stable statistics](https://spin-arb.github.io/knuth-fascicles/research/inventory/v2-stable-statistics/) | `research/inventory/v2-stable-statistics/` | 2 observation, 1 counterexample, 1 unknown | – |
 
 ## Classifications
 
-No external classifications recorded yet.
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`65G50`](https://zbmath.org/classification/?q=cc%3A65G50) Roundoff error | broader external class | (provisional) | code and label 'Roundoff error' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: the Volume 2 4.2.2 correction bounds a rounding error |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`65Y04`](https://zbmath.org/classification/?q=cc%3A65Y04) Numerical algorithms for computer arithmetic, etc. | related | (provisional) | code and label 'Numerical algorithms for computer arithmetic, etc.' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: floating-point arithmetic as a computer arithmetic |
+| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/) | `10002950.10003714.10003715` | broader external class | (provisional) | concept 'Mathematics of computing → Mathematical analysis → Numerical analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: numerical analysis |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q2145211`](https://www.wikidata.org/wiki/Q2145211) | broader external class | (provisional) | Wikidata Query Service 2026-12-07: the English Wikipedia article 'Round-off error' is about Q2145211 ('round-off error') ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: round-off error |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q117879`](https://www.wikidata.org/wiki/Q117879) | related | (provisional) | Wikidata Query Service 2026-12-07: the English Wikipedia article 'Floating-point arithmetic' is about Q117879 ('floating point') ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: floating point |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | `en:Round-off error` | broader external class | (provisional) | article title confirmed as the enwiki sitelink of Q2145211 by the Wikidata Query Service, 2026-12-07 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: enwiki sitelink of Q2145211 |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

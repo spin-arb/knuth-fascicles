@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "89ea3491fd1eaaa05676119762fe550b63b63754",
+ "generated_from": "e7394b4a85abc0f6c2ed4378beb53c5de30c9991",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -143217,7 +143217,50 @@
      "evidence": "programs.html entry SAT9 (sources/registry.tsv:programs.html)"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R07",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a SAT-solving algorithm (programs.html SAT9, already the record's relation)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68T20",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a message-passing heuristic, not a complete search"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10003752.10003790.10003794",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Theory of computation → Logic → Automated reasoning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: SAT solving under automated reasoning, as for satisfiability-problem"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q875276",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Boolean satisfiability problem' is about Q875276 ('boolean satisfiability problem') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the problem the algorithm addresses; no Wikidata item for survey propagation as a method was found (entity search hits are untitled items, data/wikidata-entitysearch-2026-12-07.json)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4060686",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Belief propagation' is about Q4060686 ('belief propagation') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: survey propagation is a message-passing method of the belief-propagation family; our judgement, not a located statement of Knuth's"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Boolean satisfiability problem",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q875276 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q875276"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2s/"
   },
@@ -143544,7 +143587,50 @@
      "evidence": "pf8a:7.2.2.4 p.30 (sources/registry.tsv:fasc8a.ps.gz) subsection 'Directed and bidirected graphs'"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C45",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: searches all Hamiltonian cycles of digraphs and bidirected graphs (pf8a 7.2.2.4 p.34)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C20",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: its input is a directed or bidirected graph"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C85",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a graph algorithm"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10002950.10003624.10003633.10003640",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: Hamiltonian cycle search is a paths-and-cycles problem"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q9197353",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Hamiltonian cycle' is about Q9197353 ('Hamiltonian cycle') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the object enumerated"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Hamiltonian cycle",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q9197353 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q9197353"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4b/"
   },
@@ -143584,7 +143670,43 @@
      "evidence": "pf8a:7.2.2.4 p.38 (sources/registry.tsv:fasc8a.ps.gz) Fig. 127 shows cycle covers in the SAT-encodings subsection"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C45",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: finds a Hamiltonian cycle or proves none exists (pf8a 7.2.2.4 p.37)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R07",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: works through a SAT solver with cycle-cover clauses and cuts (pf8a p.37)"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10003752.10003790.10003794",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Theory of computation → Logic → Automated reasoning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: SAT-based method"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q127513779",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Counterexample-guided abstraction refinement' is about Q127513779 ('counterexample-guided abstraction refinement') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: pf8a p.37 names the method 'counterexample-guided abstraction refinement, or CEGAR'; Algorithm C is one instance"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Counterexample-guided abstraction refinement",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q127513779 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q127513779"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4c/"
   },
@@ -143606,7 +143728,43 @@
      "evidence": "programs.html entry DYNAHAMP (sources/registry.tsv:programs.html); pf8a:7.2.2.4 p.iv (sources/registry.tsv:fasc8a.ps.gz)"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C45",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: counts Hamiltonian paths (pf8a 7.2.2.4, Algorithm E+)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C30",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: an enumeration (counting) algorithm"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10002950.10003624.10003633.10003641",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: counting paths in a graph"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q273037",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Hamiltonian path' is about Q273037 ('Hamiltonian path') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the object counted"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Hamiltonian path",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q273037 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q273037"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4e-plus/"
   },
@@ -143676,7 +143834,36 @@
      "evidence": "pf8a:7.2.2.4 p.9 (sources/registry.tsv:fasc8a.ps.gz) subsection 'Path flipping'; programs.html entry HAM-EULER (sources/registry.tsv:programs.html)"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C38",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Paths and cycles' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: grows long simple paths by flipping subpaths (pf8a 7.2.2.4 p.9)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C45",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: used toward Hamiltonian paths and cycles (pf8a p.10)"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10002950.10003624.10003633.10003640",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: a path problem"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q273037",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Hamiltonian path' is about Q273037 ('Hamiltonian path') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the paths it tries to reach"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4f/"
   },
@@ -143710,7 +143897,50 @@
      "evidence": "pf8a:7.2.2.4 p.11 (sources/registry.tsv:fasc8a.ps.gz) subsection 'Searching exhaustively'"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C45",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: visits every Hamiltonian cycle (pf8a 7.2.2.4)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C85",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a graph algorithm"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: exhaustive combinatorial search with reversible sparse sets"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10003752.10003809.10011254.10011255",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: a backtrack algorithm"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q9197353",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Hamiltonian cycle' is about Q9197353 ('Hamiltonian cycle') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the object enumerated"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Hamiltonian cycle",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q9197353 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q9197353"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4h/"
   },
@@ -143744,7 +143974,50 @@
      "evidence": "programs.html entry BACK-WARNSDORF (sources/registry.tsv:programs.html) and pf8a:7.2.2.4 p.iv (sources/registry.tsv:fasc8a.ps.gz) preface pairs W with BACK-WARNSDORF"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C45",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a heuristic for Hamiltonian paths and knight's tours (pf8a 7.2.2.4 pp.6-7)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68T20",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a greedy heuristic that may fail (pf8a p.7)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "00A08",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: applied to knight's tours"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10010147.10010178.10010205.10010207",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Discrete space search' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: heuristic discrete-space search"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q12524",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Knight's tour' is about Q12524 ('knight's tour') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the puzzle the rule was devised for; no separate Wikidata item for Warnsdorf's rule found (entity search, data/wikidata-entitysearch-2026-12-07.json)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Knight's tour",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q12524 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q12524; the rule is treated there in a section, not its own article"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4w/"
   },
@@ -143772,7 +144045,50 @@
      "evidence": "pf9b p.12 margin index hints: backtrack algorithm"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "11A63",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Radix representation; digital problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: finds perfect digital invariants, numbers x with pi_m x = x for the sum of mth powers of decimal digits (pf9b 7.2.2.8 p.11)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: backtrack over digit multisets (multicombinations), pf9b pp.11-12"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10003752.10003809.10011254.10011255",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: pf9b p.12 calls it 'a nice backtrack algorithm'"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q85792806",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Perfect digital invariant' is about Q85792806 ('perfect digital invariant') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the numbers the algorithm finds"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Perfect digital invariant",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q85792806 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q85792806"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A023052",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "OEIS A023052 name read 2026-12-07: 'Perfect Digital Invariants: numbers that are the sum of some fixed power of their digits.' (research/crosswalk/facetless-first-placements/data/oeis/A023052.json); pf9b p.11 prints 153, 370, 371, 407 (order 3) and 8208 (order 4) as perfect digital invariants; all are terms of A023052 (data/oeis/A023052.json); OEIS counts each number once across orders and lists Knuth's order-100 example only if within its terms (not checked)"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-8p/"
   },
@@ -148569,7 +148885,36 @@
      "evidence": "pf1a p.21 eq. (93) uses the median <xyz> (sources/registry.tsv:fasc1a.ps.gz)"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68W10",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Parallel algorithms in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a SWAR technique, placed as the swar concept is"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10003752.10003809.10010170",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Theory of computation → Design and analysis of algorithms → Parallel algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: as for swar"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q3460296",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'SWAR' is about Q3460296 ('SWAR') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: SWAR, which the record's relation 'specialises swar' names (pf1a p.21)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:SWAR",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q3460296 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q3460296"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/bytewise-comparison/"
   },
@@ -150361,7 +150706,36 @@
      "evidence": "pf8a:7.2.2.4 p.38 (sources/registry.tsv:fasc8a.ps.gz) Fig. 127"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C70",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a spanning set of disjoint cycles is a covering by cycles; pf8a 7.2.2.4 p.37 defines it in the CEGAR encoding"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C38",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Paths and cycles' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: made of cycles"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q17090992",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Vertex cycle cover' is about Q17090992 ('vertex cycle cover') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: Wikidata label 'vertex cycle cover', description 'problem of finding a set of cycles that contain all vertices'; the same object as pf8a p.37's 'cycle cover'; Q5198154 'Cycle cover' is a disambiguation page and is not used"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Vertex cycle cover",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q17090992 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q17090992"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/cycle-cover/"
   },
@@ -150464,7 +150838,50 @@
      "evidence": "programs.html entry SSXCC0 (sources/registry.tsv:programs.html) ('instead of dancing links'); relation type is our judgement"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68P05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a data-structure technique (sparse sets in place of dancing links)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05B40",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: used in exact-cover-with-colours solvers (programs.html SSXCC0)"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10003752.10003809.10010031",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: data structures design"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q2393251",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Dancing links' is about Q2393251 ('Dancing Links') (research/crosswalk/facetless-first-placements/data/wikidata-entitysearch-2026-12-07.json); match strength is a judgement: Dancing Links, the technique it replaces (programs.html SSXCC0)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q388260",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Exact cover' is about Q388260 ('exact cover') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: exact cover, the problem family its solvers address"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Dancing links",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q2393251 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-entitysearch-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q2393251"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/dancing-cells/"
   },
@@ -150928,7 +151345,43 @@
      "evidence": "pf9b:7.2.2.8 p.5 (sources/registry.tsv:fasc9b.ps.gz)"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "94A60",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Cryptography' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: used to enumerate feasible Enigma settings (pf9b 7.2.2.8 p.5)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68P05",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a tree data structure"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10002978.10002979",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Security and privacy → Cryptography' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: cryptanalysis of Enigma"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q150758",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Enigma machine' is about Q150758 ('Enigma') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: Enigma, the machine whose settings it enumerates"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Enigma machine",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q150758 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q150758"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/delta-tree/"
   },
@@ -151916,7 +152369,50 @@
     }
    ],
    "relations": [],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "65G50",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Roundoff error' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: the Volume 2 4.2.2 correction bounds a rounding error"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "65Y04",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Numerical algorithms for computer arithmetic, etc.' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: floating-point arithmetic as a computer arithmetic"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10002950.10003714.10003715",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Mathematics of computing → Mathematical analysis → Numerical analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: numerical analysis"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q2145211",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Round-off error' is about Q2145211 ('round-off error') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: round-off error"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q117879",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Floating-point arithmetic' is about Q117879 ('floating point') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: floating point"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Round-off error",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q2145211 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q2145211"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/"
   },
@@ -152350,7 +152846,50 @@
      "evidence": "pf9b p.1 margin index hints: fullswap; 2-cycles; derangement; involution; perfect matchings"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05A05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a kind of permutation (pf9b 7.2.2.8 p.1: fixed-point-free involution)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "20B30",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Symmetric groups' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: an element of order 2 of the symmetric group"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10002950.10003624.10003625.10003627",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: permutations"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q846862",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Involution (mathematics)' is about Q846862 ('involution') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: involution; pf9b p.1 defines a fullswap as a derangement that is an involution"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Involution (mathematics)",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q846862 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q846862"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A001147",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "OEIS A001147 name read 2026-12-07: 'Double factorial of odd numbers: a(n) = (2*n-1)!! = 1*3*5*...*(2*n-1).' (research/crosswalk/facetless-first-placements/data/oeis/A001147.json); pf9b p.1 counts the fullswaps on 26 letters as 25*23*...*3*1 = 7,905,853,580,625; A001147 = (2n-1)!! lists 7905853580625 as a(13) (data/oeis/A001147.json), so A001147(n) counts fullswaps on 2n letters"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/fullswap/"
   },
@@ -152749,7 +153288,43 @@
     "v2:4.5.2"
    ],
    "relations": [],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "11A05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Multiplicative structure; Euclidean algorithm; greatest common divisors' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: MSC2020 names greatest common divisors in this class's label"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10002950.10003714.10003715.10003721",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Mathematics of computing → Mathematical analysis → Numerical analysis → Number-theoretic computations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: number-theoretic computations"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q131752",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Greatest common divisor' is about Q131752 ('greatest common divisor') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the same mathematical object"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q230848",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Euclidean algorithm' is about Q230848 ('Euclidean algorithm') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: Euclidean algorithm, the computation the record's v2 4.5.2 occurrence belongs to"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Greatest common divisor",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q131752 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q131752"
+    }
+   ],
    "content": [
     {
      "kind": "definition",
@@ -153693,7 +154268,50 @@
      "evidence": "sources/registry.tsv:testu01-uknuth.c lines 464-493,657-681"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "65C10",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Random number generation in numerical analysis' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: initialisation of a random number generator"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "11K45",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Pseudo-random numbers; Monte Carlo methods' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: pseudo-random numbers"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10002950.10003648.10003670.10003687",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Mathematics of computing → Probability and statistics → Probabilistic reasoning algorithms → Random number generation' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: random number generation"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1886131",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Random seed' is about Q1886131 ('random seed') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: random seed; the record says a seed selects a prepared state"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q2719731",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Lagged Fibonacci generator' is about Q2719731 ('Lagged Fibonacci generator') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the generator family being initialised"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Random seed",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q1886131 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q1886131"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/lagged-generator-stream-separation/"
   },
@@ -157831,7 +158449,43 @@
      "evidence": "Interpretive dependency: the rounded operations in sources/registry.tsv:err2.textxt; amendment 2.232 (2024-09-23), equations (15)-(16)"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "62-08",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Computational methods for problems pertaining to statistics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: computational method for a statistic"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "65G50",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Roundoff error' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: the record's Knuth 2024 correction concerns floating-point behaviour"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10002950.10003714.10003715",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Mathematics of computing → Mathematical analysis → Numerical analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: numerical analysis"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4724375",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Algorithms for calculating variance' is about Q4724375 ('algorithms for calculating variance') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: algorithms for calculating variance, which includes the online (Welford) method"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Algorithms for calculating variance",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q4724375 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q4724375"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/"
   },
@@ -160338,7 +160992,43 @@
      "evidence": "sources/registry.tsv:testu01-uknuth.c lines 443-444,464-493"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "65C10",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Random number generation in numerical analysis' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a random number generator routine"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "11K45",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Pseudo-random numbers; Monte Carlo methods' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: pseudo-random numbers"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10002950.10003648.10003670.10003687",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Mathematics of computing → Probability and statistics → Probabilistic reasoning algorithms → Random number generation' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: random number generation"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q2719731",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Lagged Fibonacci generator' is about Q2719731 ('Lagged Fibonacci generator') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the generator family it implements (record relation implements subtractive-lagged-fibonacci-generator)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Lagged Fibonacci generator",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q2719731 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q2719731"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/ran-array-generator/"
   },
@@ -161651,7 +162341,43 @@
      "evidence": "pf9b:7.2.2.8 p.21 (sources/registry.tsv:fasc9b.ps.gz)"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C40",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a connectivity notion on a grid graph (pf9b 7.2.2.8 p.21)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05B50",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Polyominoes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: pieces of discrete dissections are polyomino-like cell sets (pf9b p.21)"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10002950.10003624.10003633.10003640",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: connectivity problems"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q7199712",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Pixel connectivity' is about Q7199712 ('Pixel connectivity') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: pixel connectivity covers 4-connectivity (edge-adjacent, rookwise) and 8-connectivity (kingwise), the contrast pf9b p.21 draws"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Pixel connectivity",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q7199712 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q7199712"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/rookwise-connectivity/"
   },
@@ -162787,7 +163513,36 @@
      "evidence": "pf8a:7.2.2.4:ex-223 to ex-225 pp.62-63 (sources/registry.tsv:fasc8a.ps.gz)"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C20",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a digraph on m-ary n-strings (pf8a 7.2.2.4 exercise 223)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C45",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: its Hamiltonian cycles are studied in exercises 223-225"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1953457",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'De Bruijn sequence' is about Q1953457 ('De Bruijn sequence') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2-2026-12-07.json); match strength is a judgement: answer 223 (pf8a p.109) relates its Hamiltonian cycles to de Bruijn cycles"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:De Bruijn sequence",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q1953457 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q1953457"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/shift-and-save-or-bump-digraph/"
   },
@@ -163002,7 +163757,43 @@
      "evidence": "programs.html entry SIMPATH (sources/registry.tsv:programs.html) change files for Hamiltonian paths"
     }
    ],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C38",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Paths and cycles' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: builds a ZDD of all simple paths or cycles of a graph (programs.html SIMPATH)"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68P05",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: its output is a ZDD"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10002950.10003624.10003633.10003641",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: path enumeration"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q8069463",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Zero-suppressed decision diagram' is about Q8069463 ('Zero-suppressed decision diagram') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: zero-suppressed decision diagram, the structure it builds"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Zero-suppressed decision diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q8069463 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q8069463"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/simpath/"
   },
@@ -163857,7 +164648,43 @@
     }
    ],
    "relations": [],
-   "facets": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "65C10",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Random number generation in numerical analysis' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a random number generator"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "11K45",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Pseudo-random numbers; Monte Carlo methods' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: pseudo-random numbers"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10002950.10003648.10003670.10003687",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Mathematics of computing → Probability and statistics → Probabilistic reasoning algorithms → Random number generation' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: random number generation"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q2719731",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Lagged Fibonacci generator' is about Q2719731 ('Lagged Fibonacci generator') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the lagged Fibonacci family; this record is the lags-100-and-37 subtractive member"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Lagged Fibonacci generator",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "article title confirmed as the enwiki sitelink of Q2719731 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q2719731"
+    }
+   ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/subtractive-lagged-fibonacci-generator/"
   },
@@ -214519,6 +215346,26 @@
  ],
  "investigations": [
   {
+   "path": "research/crosswalk/facetless-first-placements/",
+   "programme": "classification-crosswalk",
+   "title": "classification-crosswalk--facetless-first-placements: log",
+   "log": "research/crosswalk/facetless-first-placements/LOG.md",
+   "findings": [],
+   "tools": [
+    "research/crosswalk/facetless-first-placements/tools/apply.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/facetless-first-placements/"
+  },
+  {
+   "path": "research/crosswalk/msc-codes-extract-facetless/",
+   "programme": "classification-crosswalk",
+   "title": "Regenerated MSC2020 codes extract",
+   "log": "research/crosswalk/msc-codes-extract-facetless/README.md",
+   "findings": [],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/msc-codes-extract-facetless/"
+  },
+  {
    "path": "research/crosswalk/oeis-named-sequences/",
    "programme": "classification-crosswalk",
    "title": "Log: oeis-named-sequences",
@@ -215738,6 +216585,44 @@
     "research/inventory/debruijn-operative-readback/tools/readback.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/debruijn-operative-readback/"
+  },
+  {
+   "path": "research/inventory/draft-errata-align-4f0-4a/",
+   "programme": "fascicle-inventory",
+   "title": "draft-errata-align-4f0-4a: investigation log (append-only)",
+   "log": "research/inventory/draft-errata-align-4f0-4a/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Replaced readings confirm the err4f0 page map: every distinctive OLD reading of the err4f0 rows in 7.1.1 and 7.1.2, 28 of 28, is on the draft page the zone offsets predict (pf0b + 46 / + 103, pf0c + 96 / + 143), confirming 10 of the 15 rows that research/errata/err4f0-draft-align leaves page-only and both of its off-by-1 rows as answers continuing onto the mapped page.",
+     "evidence": "research/inventory/draft-errata-align-4f0-4a/data/errata-align-4f0-readings.tsv (tools/align.py); LOG.md attempt 4",
+     "assumptions": "pagetext extraction of the pinned drafts; readings compared in memory"
+    },
+    {
+     "kind": "observation",
+     "statement": "Two independent derivations give the same v4f0 page map, including 7.1.2 text at + 96 from eq. (43) and the Chapter 7 introduction at pf0a + 0 / + 87; 8 of 9 distinctive readings of the introduction's rows are on the mapped pf0a page, the exception (p.8 line 20, a journal citation) being absent from the draft.",
+     "evidence": "research/inventory/draft-errata-align-4f0-4a/LOG.md attempts 1-4; research/errata/err4f0-draft-align/findings.tsv",
+     "assumptions": "the + 87 answer offset is fitted, here and in #85"
+    },
+    {
+     "kind": "observation",
+     "statement": "Volume 4A (2011) keeps pf4a's (2005) pagination for 7.2.1.6: of 38 err4a and all4a-pre rows, 28 are exact at + 440 (text, a priori from the 4A contents) and + 735 (answers, fitted), 3 off-by-1 at page feet or continuing answers, 4 page-only.",
+     "evidence": "research/inventory/draft-errata-align-4f0-4a/data/errata-align-4a.tsv",
+     "assumptions": "all4a-pre has no vendored TeX, so its rows get the item test alone"
+    },
+    {
+     "kind": "observation",
+     "statement": "Volume 4A numbers 7.2.1.6's figures 21 higher than pf4a: the errata's Figs. 57, 61 and 62 are the draft's Figs. 36, 40 and 41, each the only figure on the mapped draft page.",
+     "evidence": "research/inventory/draft-errata-align-4f0-4a/data/errata-align-4a.tsv rows err4a.textxt:40, all4a-pre.ps.gz:210-211; inventory/units/pf4a/7.2.1.6.toml figures",
+     "assumptions": "the + 440 text offset"
+    }
+   ],
+   "tools": [
+    "research/inventory/draft-errata-align-4f0-4a/tools/accuracy_check.py",
+    "research/inventory/draft-errata-align-4f0-4a/tools/align.py",
+    "research/inventory/draft-errata-align-4f0-4a/tools/texnorm.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/draft-errata-align-4f0-4a/"
   },
   {
    "path": "research/inventory/exercise-content-7-2-2/",

@@ -73,7 +73,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 ## Declared coverage
 
 - **Inventoried**: 100% of sections (1 of 1: 7.1.1 with the 7.1 opening, 13 run-in subsections, 2 algorithms in the text, 2 in exercises and 3 in answers, 13 theorems/lemmas/corollaries, Figs. 6-8, Tables 1-5, 133 exercises in a sidecar; 27 new concept records and 4 enriched, with operative content; every printed count of Tables 3-5 for n <= 5 and most n = 6 entries recomputed exactly)
-- **Errata resolved**: unknown (errata are keyed to the printed v4f0; research/errata/err4f0-draft-align/data/errata-align-4f0.tsv maps 14 of 15 testable err4f0 locators in 7.1.1 exactly onto this draft at +46 (text and exercises) and +103 (answers), the other the continuation of answer 132; 11 page-only rows computed)
+- **Errata resolved**: unknown (errata are keyed to the printed v4f0; research/errata/err4f0-draft-align/data/errata-align-4f0.tsv maps 14 of 15 testable err4f0 locators in 7.1.1 exactly onto this draft at +46 (text and exercises) and +103 (answers), the other the continuation of answer 132; 11 page-only rows computed; page readings (research/inventory/draft-errata-align-4f0-4a/data/errata-align-4f0-readings.tsv): every distinctive replaced reading of the 7.1.1 rows, 15 of 15, is on the mapped draft page, confirming 7 of those page-only rows and the continuation of answer 132)
 - **State**: provisional record set (fascicle-inventory--pf0b-boolean-basics)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).

@@ -35,6 +35,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C57",
+     "kf:label": "Games on graphs (graph-theoretic aspects)",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Games on graphs (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -43,6 +44,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "82C27",
+     "kf:label": "Dynamic critical phenomena in statistical mechanics",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Dynamic critical phenomena in statistical mechanics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -150,6 +152,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "03B05",
+     "kf:label": "Classical propositional logic",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -357,6 +360,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C75",
+     "kf:label": "Structural characterization of families of graphs",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Structural characterization of families of graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -995,6 +999,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "90C39",
+     "kf:label": "Dynamic programming",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Dynamic programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -3848,6 +3853,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68Q32",
+     "kf:label": "Computational learning theory",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Computational learning theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -7548,6 +7554,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68V15",
+     "kf:label": "Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -7898,6 +7905,58 @@
     "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R07",
+     "kf:label": "Computational aspects of satisfiability",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a SAT-solving algorithm (programs.html SAT9, already the record's relation)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68T20",
+     "kf:label": "Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a message-passing heuristic, not a complete search"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003790.10003794",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Logic → Automated reasoning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: SAT solving under automated reasoning, as for satisfiability-problem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q875276",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Boolean satisfiability problem' is about Q875276 ('boolean satisfiability problem') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the problem the algorithm addresses; no Wikidata item for survey propagation as a method was found (entity search hits are untitled items, data/wikidata-entitysearch-2026-12-07.json)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q4060686",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Belief propagation' is about Q4060686 ('belief propagation') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: survey propagation is a message-passing method of the belief-propagation family; our judgement, not a located statement of Knuth's"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Boolean satisfiability problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q875276 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q875276"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
@@ -8302,6 +8361,59 @@
     "pf8a:7.2.2.4:alg-B"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C45",
+     "kf:label": "Eulerian and Hamiltonian graphs",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: searches all Hamiltonian cycles of digraphs and bidirected graphs (pf8a 7.2.2.4 p.34)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C20",
+     "kf:label": "Directed graphs (digraphs), tournaments",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: its input is a directed or bidirected graph"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C85",
+     "kf:label": "Graph algorithms (graph-theoretic aspects)",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a graph algorithm"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003633.10003640",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: Hamiltonian cycle search is a paths-and-cycles problem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q9197353",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Hamiltonian cycle' is about Q9197353 ('Hamiltonian cycle') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the object enumerated"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Hamiltonian cycle",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q9197353 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q9197353"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
@@ -8358,6 +8470,50 @@
     "pf8a:7.2.2.4:alg-C"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C45",
+     "kf:label": "Eulerian and Hamiltonian graphs",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: finds a Hamiltonian cycle or proves none exists (pf8a 7.2.2.4 p.37)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R07",
+     "kf:label": "Computational aspects of satisfiability",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: works through a SAT solver with cycle-cover clauses and cuts (pf8a p.37)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003790.10003794",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Logic → Automated reasoning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: SAT-based method"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q127513779",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Counterexample-guided abstraction refinement' is about Q127513779 ('counterexample-guided abstraction refinement') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: pf8a p.37 names the method 'counterexample-guided abstraction refinement, or CEGAR'; Algorithm C is one instance"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Counterexample-guided abstraction refinement",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q127513779 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q127513779"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
@@ -8414,6 +8570,50 @@
     "pf8a:7.2.2.4:alg-E+"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C45",
+     "kf:label": "Eulerian and Hamiltonian graphs",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: counts Hamiltonian paths (pf8a 7.2.2.4, Algorithm E+)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C30",
+     "kf:label": "Enumeration in graph theory",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: an enumeration (counting) algorithm"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003633.10003641",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: counting paths in a graph"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q273037",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Hamiltonian path' is about Q273037 ('Hamiltonian path') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the object counted"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Hamiltonian path",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q273037 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q273037"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
@@ -8501,6 +8701,42 @@
     "pf8a:7.2.2.4:alg-F"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C38",
+     "kf:label": "Paths and cycles",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Paths and cycles' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: grows long simple paths by flipping subpaths (pf8a 7.2.2.4 p.9)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C45",
+     "kf:label": "Eulerian and Hamiltonian graphs",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: used toward Hamiltonian paths and cycles (pf8a p.10)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003633.10003640",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: a path problem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q273037",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Hamiltonian path' is about Q273037 ('Hamiltonian path') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the paths it tries to reach"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
@@ -8539,6 +8775,59 @@
     "pf8a:7.2.2.4:alg-H"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C45",
+     "kf:label": "Eulerian and Hamiltonian graphs",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: visits every Hamiltonian cycle (pf8a 7.2.2.4)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C85",
+     "kf:label": "Graph algorithms (graph-theoretic aspects)",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a graph algorithm"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:label": "Combinatorics in computer science",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: exhaustive combinatorial search with reversible sparse sets"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003809.10011254.10011255",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: a backtrack algorithm"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q9197353",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Hamiltonian cycle' is about Q9197353 ('Hamiltonian cycle') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the object enumerated"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Hamiltonian cycle",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q9197353 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q9197353"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
@@ -8586,6 +8875,59 @@
     "pf8a:7.2.2.4:alg-W"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C45",
+     "kf:label": "Eulerian and Hamiltonian graphs",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a heuristic for Hamiltonian paths and knight's tours (pf8a 7.2.2.4 pp.6-7)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68T20",
+     "kf:label": "Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a greedy heuristic that may fail (pf8a p.7)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "00A08",
+     "kf:label": "Recreational mathematics",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: applied to knight's tours"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10010147.10010178.10010205.10010207",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Discrete space search' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: heuristic discrete-space search"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q12524",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Knight's tour' is about Q12524 ('knight's tour') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the puzzle the rule was devised for; no separate Wikidata item for Warnsdorf's rule found (entity search, data/wikidata-entitysearch-2026-12-07.json)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Knight's tour",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q12524 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q12524; the rule is treated there in a section, not its own article"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
@@ -8633,6 +8975,58 @@
     "pf9b:7.2.2.8:alg-P"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11A63",
+     "kf:label": "Radix representation; digital problems",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Radix representation; digital problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: finds perfect digital invariants, numbers x with pi_m x = x for the sum of mth powers of decimal digits (pf9b 7.2.2.8 p.11)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:label": "Combinatorics in computer science",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: backtrack over digit multisets (multicombinations), pf9b pp.11-12"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003809.10011254.10011255",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: pf9b p.12 calls it 'a nice backtrack algorithm'"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q85792806",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Perfect digital invariant' is about Q85792806 ('perfect digital invariant') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the numbers the algorithm finds"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Perfect digital invariant",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q85792806 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q85792806"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A023052",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "OEIS A023052 name read 2026-12-07: 'Perfect Digital Invariants: numbers that are the sum of some fixed power of their digits.' (research/crosswalk/facetless-first-placements/data/oeis/A023052.json); pf9b p.11 prints 153, 370, 371, 407 (order 3) and 8208 (order 4) as perfect digital invariants; all are terms of A023052 (data/oeis/A023052.json); OEIS counts each number once across orders and lists Knuth's order-100 example only if within its terms (not checked)"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
@@ -10021,6 +10415,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "03B05",
+     "kf:label": "Classical propositional logic",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -11709,6 +12104,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "16Y60",
+     "kf:label": "Semirings",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Semirings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -13960,6 +14356,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05E18",
+     "kf:label": "Group actions on combinatorial structures",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Group actions on combinatorial structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -14143,6 +14540,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "03B05",
+     "kf:label": "Classical propositional logic",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -14381,6 +14779,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "03B05",
+     "kf:label": "Classical propositional logic",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -14766,6 +15165,41 @@
     "pf1a:7.1.3"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W10",
+     "kf:label": "Parallel algorithms in computer science",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Parallel algorithms in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a SWAR technique, placed as the swar concept is"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003809.10010170",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Parallel algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: as for swar"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3460296",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'SWAR' is about Q3460296 ('SWAR') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: SWAR, which the record's relation 'specialises swar' names (pf1a p.21)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:SWAR",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q3460296 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q3460296"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bytewise-comparison/#definition-1",
@@ -14959,6 +15393,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "11B83",
+     "kf:label": "Special sequences and polynomials",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Special sequences and polynomials' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -15524,6 +15959,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68V15",
+     "kf:label": "Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -16425,6 +16861,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C12",
+     "kf:label": "Distance in graphs",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Distance in graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -17244,6 +17681,42 @@
    "kf:occursInRecord": [
     "pf8a:7.2.2.4"
    ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C70",
+     "kf:label": "Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a spanning set of disjoint cycles is a covering by cycles; pf8a 7.2.2.4 p.37 defines it in the CEGAR encoding"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C38",
+     "kf:label": "Paths and cycles",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Paths and cycles' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: made of cycles"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q17090992",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Vertex cycle cover' is about Q17090992 ('vertex cycle cover') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: Wikidata label 'vertex cycle cover', description 'problem of finding a set of cycles that contain all vertices'; the same object as pf8a p.37's 'cycle cover'; Q5198154 'Cycle cover' is a disambiguation page and is not used"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Vertex cycle cover",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q17090992 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q17090992"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
@@ -17366,6 +17839,58 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P05",
+     "kf:label": "Data structures",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a data-structure technique (sparse sets in place of dancing links)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B40",
+     "kf:label": "Combinatorial aspects of packing and covering",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: used in exact-cover-with-colours solvers (programs.html SSXCC0)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003809.10010031",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: data structures design"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2393251",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Dancing links' is about Q2393251 ('Dancing Links') (research/crosswalk/facetless-first-placements/data/wikidata-entitysearch-2026-12-07.json); match strength is a judgement: Dancing Links, the technique it replaces (programs.html SSXCC0)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q388260",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Exact cover' is about Q388260 ('exact cover') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: exact cover, the problem family its solvers address"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Dancing links",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q2393251 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-entitysearch-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q2393251"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
@@ -17979,6 +18504,50 @@
    "kf:occursInRecord": [
     "pf9b:7.2.2.8:ex-14",
     "pf9b:7.2.2.8:ex-15"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "94A60",
+     "kf:label": "Cryptography",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Cryptography' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: used to enumerate feasible Enigma settings (pf9b 7.2.2.8 p.5)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P05",
+     "kf:label": "Data structures",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a tree data structure"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002978.10002979",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Security and privacy → Cryptography' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: cryptanalysis of Enigma"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q150758",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Enigma machine' is about Q150758 ('Enigma') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: Enigma, the machine whose settings it enumerates"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Enigma machine",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q150758 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q150758"
+    }
    ],
    "kf:relation": [
     {
@@ -19223,6 +19792,58 @@
     "v2:4.2.2"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "65G50",
+     "kf:label": "Roundoff error",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Roundoff error' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: the Volume 2 4.2.2 correction bounds a rounding error"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "65Y04",
+     "kf:label": "Numerical algorithms for computer arithmetic, etc.",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Numerical algorithms for computer arithmetic, etc.' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: floating-point arithmetic as a computer arithmetic"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003714.10003715",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Mathematical analysis → Numerical analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: numerical analysis"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2145211",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Round-off error' is about Q2145211 ('round-off error') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: round-off error"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q117879",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Floating-point arithmetic' is about Q117879 ('floating point') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: floating point"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Round-off error",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q2145211 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q2145211"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/#definition-1",
@@ -19844,6 +20465,58 @@
     "pf9b:7.2.2.8"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A05",
+     "kf:label": "Permutations, words, matrices",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a kind of permutation (pf9b 7.2.2.8 p.1: fixed-point-free involution)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "20B30",
+     "kf:label": "Symmetric groups",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Symmetric groups' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: an element of order 2 of the symmetric group"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003627",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: permutations"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q846862",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Involution (mathematics)' is about Q846862 ('involution') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: involution; pf9b p.1 defines a fullswap as a derangement that is an involution"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Involution (mathematics)",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q846862 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q846862"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A001147",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "OEIS A001147 name read 2026-12-07: 'Double factorial of odd numbers: a(n) = (2*n-1)!! = 1*3*5*...*(2*n-1).' (research/crosswalk/facetless-first-placements/data/oeis/A001147.json); pf9b p.1 counts the fullswaps on 26 letters as 25*23*...*3*1 = 7,905,853,580,625; A001147 = (2n-1)!! lists 7905853580625 as a(13) (data/oeis/A001147.json), so A001147(n) counts fullswaps on 2n letters"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
@@ -20363,6 +21036,49 @@
    "kf:occursInRecord": [
     "v2:4.5.2"
    ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11A05",
+     "kf:label": "Multiplicative structure; Euclidean algorithm; greatest common divisors",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Multiplicative structure; Euclidean algorithm; greatest common divisors' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: MSC2020 names greatest common divisors in this class's label"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003714.10003715.10003721",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Mathematical analysis → Numerical analysis → Number-theoretic computations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: number-theoretic computations"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q131752",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Greatest common divisor' is about Q131752 ('greatest common divisor') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the same mathematical object"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q230848",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Euclidean algorithm' is about Q230848 ('Euclidean algorithm') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: Euclidean algorithm, the computation the record's v2 4.5.2 occurrence belongs to"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Greatest common divisor",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q131752 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q131752"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/#definition-1",
@@ -20836,6 +21552,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "03B05",
+     "kf:label": "Classical propositional logic",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -21400,6 +22117,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "03B05",
+     "kf:label": "Classical propositional logic",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -21524,6 +22242,58 @@
     "v2:3.6"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "65C10",
+     "kf:label": "Random number generation in numerical analysis",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Random number generation in numerical analysis' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: initialisation of a random number generator"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11K45",
+     "kf:label": "Pseudo-random numbers; Monte Carlo methods",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Pseudo-random numbers; Monte Carlo methods' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: pseudo-random numbers"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003670.10003687",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Probabilistic reasoning algorithms → Random number generation' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: random number generation"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1886131",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Random seed' is about Q1886131 ('random seed') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: random seed; the record says a seed selects a prepared state"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2719731",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Lagged Fibonacci generator' is about Q2719731 ('Lagged Fibonacci generator') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the generator family being initialised"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Random seed",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q1886131 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q1886131"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lagged-generator-stream-separation/#contract-1",
@@ -21894,6 +22664,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "08A62",
+     "kf:label": "Finitary algebras",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Finitary algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -22272,6 +23043,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "03F20",
+     "kf:label": "Complexity of proofs",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -23525,6 +24297,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C50",
+     "kf:label": "Graphs and linear algebra (matrices, eigenvalues, etc.)",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Graphs and linear algebra (matrices, eigenvalues, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -23533,6 +24306,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C30",
+     "kf:label": "Enumeration in graph theory",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -23786,6 +24560,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "08A62",
+     "kf:label": "Finitary algebras",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Finitary algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -23896,6 +24671,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C75",
+     "kf:label": "Structural characterization of families of graphs",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Structural characterization of families of graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -23904,6 +24680,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C12",
+     "kf:label": "Distance in graphs",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Distance in graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -23912,6 +24689,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "08A62",
+     "kf:label": "Finitary algebras",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Finitary algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -24538,6 +25316,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68Q32",
+     "kf:label": "Computational learning theory",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Computational learning theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -26811,6 +27590,50 @@
     "v2:4.2.2"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "62-08",
+     "kf:label": "Computational methods for problems pertaining to statistics",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational methods for problems pertaining to statistics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: computational method for a statistic"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "65G50",
+     "kf:label": "Roundoff error",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Roundoff error' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: the record's Knuth 2024 correction concerns floating-point behaviour"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003714.10003715",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Mathematical analysis → Numerical analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: numerical analysis"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q4724375",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Algorithms for calculating variance' is about Q4724375 ('algorithms for calculating variance') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: algorithms for calculating variance, which includes the online (Welford) method"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Algorithms for calculating variance",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q4724375 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q4724375"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/#definition-1",
@@ -27487,6 +28310,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C30",
+     "kf:label": "Enumeration in graph theory",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -30088,6 +30912,50 @@
     "v2:3.6"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "65C10",
+     "kf:label": "Random number generation in numerical analysis",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Random number generation in numerical analysis' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a random number generator routine"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11K45",
+     "kf:label": "Pseudo-random numbers; Monte Carlo methods",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Pseudo-random numbers; Monte Carlo methods' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: pseudo-random numbers"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003670.10003687",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Probabilistic reasoning algorithms → Random number generation' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: random number generation"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2719731",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Lagged Fibonacci generator' is about Q2719731 ('Lagged Fibonacci generator') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the generator family it implements (record relation implements subtractive-lagged-fibonacci-generator)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Lagged Fibonacci generator",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q2719731 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q2719731"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ran-array-generator/#contract-1",
@@ -30236,6 +31104,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C80",
+     "kf:label": "Random graphs (graph-theoretic aspects)",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Random graphs (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -30341,6 +31210,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68Q87",
+     "kf:label": "Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -30587,6 +31457,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05A19",
+     "kf:label": "Combinatorial identities, bijective combinatorics",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Combinatorial identities, bijective combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -30989,6 +31860,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "90B25",
+     "kf:label": "Reliability, availability, maintenance, inspection in operations research",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Reliability, availability, maintenance, inspection in operations research' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -30997,6 +31869,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "62N05",
+     "kf:label": "Reliability and life testing",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Reliability and life testing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -31122,6 +31995,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "03F20",
+     "kf:label": "Complexity of proofs",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -31130,6 +32004,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68V15",
+     "kf:label": "Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -31301,6 +32176,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "03B35",
+     "kf:label": "Mechanization of proofs and logical operations",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Mechanization of proofs and logical operations' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -31309,6 +32185,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68V15",
+     "kf:label": "Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -31317,6 +32194,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "03B05",
+     "kf:label": "Classical propositional logic",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -31855,6 +32733,50 @@
    "kf:occursInRecord": [
     "pf9b:7.2.2.8"
    ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C40",
+     "kf:label": "Connectivity",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a connectivity notion on a grid graph (pf9b 7.2.2.8 p.21)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B50",
+     "kf:label": "Polyominoes",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Polyominoes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: pieces of discrete dissections are polyomino-like cell sets (pf9b p.21)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003633.10003640",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: connectivity problems"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q7199712",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Pixel connectivity' is about Q7199712 ('Pixel connectivity') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: pixel connectivity covers 4-connectivity (edge-adjacent, rookwise) and 8-connectivity (kingwise), the contrast pf9b p.21 draws"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Pixel connectivity",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q7199712 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q7199712"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
@@ -32065,6 +32987,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "03F20",
+     "kf:label": "Complexity of proofs",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -32339,6 +33262,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68Q87",
+     "kf:label": "Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)",
      "kf:match": "skos:closeMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -32498,6 +33422,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "03B05",
+     "kf:label": "Classical propositional logic",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -32907,6 +33832,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C75",
+     "kf:label": "Structural characterization of families of graphs",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Structural characterization of families of graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -32915,6 +33841,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "94C15",
+     "kf:label": "Applications of graph theory to circuits and networks",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Applications of graph theory to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -33324,6 +34251,42 @@
     "pf8a:7.2.2.4:ex-224",
     "pf8a:7.2.2.4:ex-225"
    ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C20",
+     "kf:label": "Directed graphs (digraphs), tournaments",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a digraph on m-ary n-strings (pf8a 7.2.2.4 exercise 223)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C45",
+     "kf:label": "Eulerian and Hamiltonian graphs",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: its Hamiltonian cycles are studied in exercises 223-225"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1953457",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'De Bruijn sequence' is about Q1953457 ('De Bruijn sequence') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2-2026-12-07.json); match strength is a judgement: answer 223 (pf8a p.109) relates its Hamiltonian cycles to de Bruijn cycles"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:De Bruijn sequence",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q1953457 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q1953457"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
@@ -33593,6 +34556,50 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C38",
+     "kf:label": "Paths and cycles",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Paths and cycles' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: builds a ZDD of all simple paths or cycles of a graph (programs.html SIMPATH)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P05",
+     "kf:label": "Data structures",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: its output is a ZDD"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003633.10003641",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: path enumeration"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q8069463",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Zero-suppressed decision diagram' is about Q8069463 ('Zero-suppressed decision diagram') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: zero-suppressed decision diagram, the structure it builds"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Zero-suppressed decision diagram",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q8069463 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q8069463"
+    }
+   ],
    "kf:relation": [
     {
      "@type": "kf:Relation",
@@ -33764,6 +34771,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C30",
+     "kf:label": "Enumeration in graph theory",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -34191,6 +35199,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "06D05",
+     "kf:label": "Structure and representation theory of distributive lattices",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Structure and representation theory of distributive lattices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -34632,6 +35641,50 @@
     "v2:3.6"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "65C10",
+     "kf:label": "Random number generation in numerical analysis",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Random number generation in numerical analysis' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a random number generator"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11K45",
+     "kf:label": "Pseudo-random numbers; Monte Carlo methods",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Pseudo-random numbers; Monte Carlo methods' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: pseudo-random numbers"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003670.10003687",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Probabilistic reasoning algorithms → Random number generation' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: random number generation"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2719731",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-07: the English Wikipedia article 'Lagged Fibonacci generator' is about Q2719731 ('Lagged Fibonacci generator') (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: the lagged Fibonacci family; this record is the lags-100-and-37 subtractive member"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Lagged Fibonacci generator",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q2719731 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q2719731"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/subtractive-lagged-fibonacci-generator/#definition-1",
@@ -35356,6 +36409,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "06B05",
+     "kf:label": "Structure theory of lattices",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Structure theory of lattices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -35373,6 +36427,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "52B05",
+     "kf:label": "Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -35686,6 +36741,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C12",
+     "kf:label": "Distance in graphs",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Distance in graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -35777,6 +36833,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C60",
+     "kf:label": "Isomorphism problems in graph theory (reconstruction conjecture, etc.) and homomorphisms (subgraph embedding, etc.)",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Isomorphism problems in graph theory (reconstruction conjecture, etc.) and homomorphisms (subgraph embedding, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -35890,6 +36947,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C12",
+     "kf:label": "Distance in graphs",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Distance in graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -35898,6 +36956,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "08A62",
+     "kf:label": "Finitary algebras",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Finitary algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -35978,6 +37037,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "03B05",
+     "kf:label": "Classical propositional logic",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -36184,6 +37244,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "08A40",
+     "kf:label": "Operations and polynomials in algebraic structures, primal algebras",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Operations and polynomials in algebraic structures, primal algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -38672,6 +39733,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C76",
+     "kf:label": "Graph operations (line graphs, products, etc.)",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Graph operations (line graphs, products, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -39065,6 +40127,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "03F20",
+     "kf:label": "Complexity of proofs",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -39190,6 +40253,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68Q87",
+     "kf:label": "Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -39207,6 +40271,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C80",
+     "kf:label": "Random graphs (graph-theoretic aspects)",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Random graphs (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -39359,6 +40424,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "03F20",
+     "kf:label": "Complexity of proofs",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -39465,6 +40531,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "03F20",
+     "kf:label": "Complexity of proofs",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Complexity of proofs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
@@ -39918,6 +40985,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "92B20",
+     "kf:label": "Neural networks for/in biological studies, artificial life and related topics",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Neural networks for/in biological studies, artificial life and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -39926,6 +40994,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "90C05",
+     "kf:label": "Linear programming",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Linear programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement"
@@ -41656,6 +42725,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "60J65",
+     "kf:label": "Brownian motion",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Brownian motion' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"

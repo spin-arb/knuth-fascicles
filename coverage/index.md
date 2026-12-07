@@ -50,8 +50,8 @@ Counts of records actually present, per work, beside each work's declared covera
 - **Concept records**: 408
 - **Typed relations**: 767 (705 observed, 62 provisional)
 - **Relation targets without a record**: 45
-- **External mappings**: 1207 (1058 provisional, 149 observed)
-- **Concepts with no external mapping**: 22
+- **External mappings**: 1322 (1173 provisional, 149 observed)
+- **Concepts with no external mapping**: 0
 - **Section records with concept links**: 26 of 223
 
 Declared coverage is quoted from [`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv), which inventory investigations maintain.
