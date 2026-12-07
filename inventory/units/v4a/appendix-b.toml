@@ -1,0 +1,21 @@
+id = "v4a:appendix-b"
+work = "v4a"
+section = "appendix-b"
+title = "Appendix B: Index to Notations"
+parent = "v4a"
+pages = "822-827"  # publisher's contents start pages (research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf); ends = next start minus 1
+editions = ["Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4a.textxt", "sources/registry.tsv:all4a-pre.ps.gz", "research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf"]
+notes = """Span from the contents start pages in the publisher's free sample of Volume 4A (re-fetched 2026-12-07, digest equal to the err4a pin). 14 errata rows locate here. No draft counterpart is aligned."""

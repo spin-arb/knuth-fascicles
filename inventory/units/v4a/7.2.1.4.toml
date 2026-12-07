@@ -1,0 +1,52 @@
+id = "v4a:7.2.1.4"
+work = "v4a"
+section = "7.2.1.4"
+title = "Generating all partitions"
+parent = "v4a:7.2.1"
+pages = "390-415"  # start from the publisher's contents (research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf); end = last draft text folio carried (draft 0-24 +390), provisional; the next section starts on p.415
+exercise_pages = "407-415"  # start provisional (first draft exercise carried by the segment offset)
+answer_pages = "747-761"  # answers carried from draft folios 51-65 by 1 answer segments and named by 6 errata rows; provisional (the contents give only 'Answers 514')
+editions = ["Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"]
+incorporated_into = "unknown"
+aligned_from = "pf3b:7.2.1.4"  # the draft unit, page for page within each segment (research/inventory/v4a-printed-units/data/segments.tsv)
+fascicle_predecessor = "v4f3:7.2.1.4"  # the printed fascicle unit this hardcover section reprints with corrections (taocp.html; v4f3 _work record)
+subsections = [
+  { title = "Generating all partitions of an integer", page = "391", level = 1, standing = "provisional", evidence = "draft pf3b subsection 'Generating all partitions of an integer' folio 1; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "Other representations of partitions", page = "393", level = 1, standing = "provisional", evidence = "draft pf3b subsection 'Other representations of partitions' folio 3; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "The number of partitions", page = "395", level = 1, standing = "provisional", evidence = "draft pf3b subsection 'The number of partitions' folio 5; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "The number of parts", page = "399", level = 1, standing = "provisional", evidence = "draft pf3b subsection 'The number of parts' folio 9; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "Analysis of the algorithms", page = "403", level = 1, standing = "provisional", evidence = "draft pf3b subsection 'Analysis of the algorithms' folio 13; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "*A Gray code for partitions (starred)", page = "405", level = 1, standing = "provisional", evidence = "draft pf3b subsection '*A Gray code for partitions (starred)' folio 15; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { title = "Exercises", page = "407", level = 1, standing = "provisional", evidence = "draft pf3b subsection 'Exercises' folio 17; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+]
+algorithms = [
+  { id = "v4a:7.2.1.4:alg-P", label = "Algorithm P (Partitions in reverse lexicographic order)", page = "392", steps = "P1, P2, P3, P4, P5, P6", draft_item = "pf3b:7.2.1.4:alg-P", standing = "provisional", evidence = "draft pf3b:7.2.1.4:alg-P folio 2; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { id = "v4a:7.2.1.4:alg-H", label = "Algorithm H (Partitions into m parts)", page = "392", steps = "H1, H2, H3, H4, H5, H6", draft_item = "pf3b:7.2.1.4:alg-H", standing = "provisional", evidence = "draft pf3b:7.2.1.4:alg-H folio 2; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+]
+theorems = [
+  { id = "v4a:7.2.1.4:thm-D", label = "Theorem D", page = "398", draft_item = "pf3b:7.2.1.4:thm-D", standing = "provisional", evidence = "draft pf3b:7.2.1.4:thm-D folio 8; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { id = "v4a:7.2.1.4:thm-E", label = "Theorem E", page = "400", draft_item = "pf3b:7.2.1.4:thm-E", standing = "provisional", evidence = "draft pf3b:7.2.1.4:thm-E folio 10; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { id = "v4a:7.2.1.4:thm-C", label = "Theorem C", page = "403", draft_item = "pf3b:7.2.1.4:thm-C", standing = "provisional", evidence = "draft pf3b:7.2.1.4:thm-C folio 13; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { id = "v4a:7.2.1.4:thm-H", label = "Theorem H", page = "404", draft_item = "pf3b:7.2.1.4:thm-H", standing = "provisional", evidence = "draft pf3b:7.2.1.4:thm-H folio 14; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { id = "v4a:7.2.1.4:thm-S", label = "Theorem S", page = "407", draft_item = "pf3b:7.2.1.4:thm-S", standing = "provisional", evidence = "draft pf3b:7.2.1.4:thm-S folio 17; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+]
+programs = []  # draft programs are recorded on pf3b:7.2.1.4
+figures = [
+  { label = "draft fig-28", page = "394", draft_item = "pf3b:7.2.1.4:fig-28", standing = "provisional", evidence = "draft pf3b:7.2.1.4:fig-28 folio 4; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv; printed figure number not established (chapter-global numbering, renumbered)" },
+  { label = "draft fig-29", page = "401", draft_item = "pf3b:7.2.1.4:fig-29", standing = "provisional", evidence = "draft pf3b:7.2.1.4:fig-29 folio 11; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv; printed figure number not established (chapter-global numbering, renumbered)" },
+  { label = "draft fig-30", page = "402", draft_item = "pf3b:7.2.1.4:fig-30", standing = "provisional", evidence = "draft pf3b:7.2.1.4:fig-30 folio 12; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv; printed figure number not established (chapter-global numbering, renumbered)" },
+  { label = "draft fig-31", page = "402", draft_item = "pf3b:7.2.1.4:fig-31", standing = "provisional", evidence = "draft pf3b:7.2.1.4:fig-31 folio 12; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv; printed figure number not established (chapter-global numbering, renumbered)" },
+  { label = "draft fig-32", page = "413", draft_item = "pf3b:7.2.1.4:fig-32", standing = "provisional", evidence = "draft pf3b:7.2.1.4:fig-32 folio 23; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv; printed figure number not established (chapter-global numbering, renumbered)" },
+]
+tables = [
+  { id = "v4a:7.2.1.4:table-1", page = "390", draft_item = "pf3b:7.2.1.4:table-1", standing = "provisional", evidence = "draft pf3b:7.2.1.4:table-1 folio 0; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { id = "v4a:7.2.1.4:table-2", page = "400", draft_item = "pf3b:7.2.1.4:table-2", standing = "provisional", evidence = "draft pf3b:7.2.1.4:table-2 folio 10; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+  { id = "v4a:7.2.1.4:table-3", page = "405", draft_item = "pf3b:7.2.1.4:table-3", standing = "provisional", evidence = "draft pf3b:7.2.1.4:table-3 folio 15; inside segment 7.2.1.4:text:1 (offset +390, observed, 2 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
+]
+exercises = { count = "unknown", ranges = ["1-73"], sidecar = "inventory/units/v4a/7.2.1.4.exercises.tsv", note = "draft pf3b has 72; the errata name exercises/answers up to 73; every named one with a draft counterpart lies in its section's page span and in draft order (data/anchors.tsv), so the printed numbering agrees with the draft's over the named range; the printed total is not read; numbers 73 have no draft counterpart, so the printed section has at least 73" }  # range: draft numbering extended by errata-named numbers; provisional
+defines = []  # concepts are recorded against the draft unit pf3b:7.2.1.4; not restated here
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4a.textxt", "sources/registry.tsv:all4a-pre.ps.gz", "sources/registry.tsv:fasc3b.ps.gz", "research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf", "research/inventory/v4a-printed-units/data/segments.tsv", "research/inventory/v4a-printed-units/data/items.tsv"]
+notes = """Printed 4A Generating all partitions, located through the pf3b draft by segment offsets measured on err4a and all4a-pre anchors: 7.2.1.4:text:1 draft 0-24 -> 390-414 offset +390 (2 anchors, observed); 7.2.1.4:answers:1 draft 55-63 -> 751-759 offset +696 (5 anchors, observed). 9 errata rows locate in this unit. Item pages are the draft's carried by the segment offset unless an errata row names the item (observed); items outside every segment carry a bracketed range. The printed text was not read. Answer 73 (p.761, all4a-pre.ps.gz:422) has no pf3b counterpart (pf3b has 72)."""

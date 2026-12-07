@@ -1,0 +1,333 @@
+errata_row	row_standing	printed_page	item	kind	draft	section	region	draft_lo	draft_hi	off_lo	off_hi	verdict	segment	basis
+contents	observed	47	v4a:7.1.1:start	contents	pf0b	7.1.1	text	1	1	46	46	in-span	7.1.1:text:1	publisher contents start page = draft first folio of section
+contents	observed	96	v4a:7.1.2:start	contents	pf0c	7.1.2	text	0	0	96	96	in-span	7.1.2:text:1	publisher contents start page = draft first folio of section
+contents	observed	133	v4a:7.1.3:start	contents	pf1a	7.1.3	text	1	1	132	132	in-span	7.1.3:text:1	publisher contents start page = draft first folio of section
+contents	observed	202	v4a:7.1.4:start	contents	pf1b	7.1.4	text	0	0	202	202	in-span	7.1.4:text:1	publisher contents start page = draft first folio of section
+contents	observed	281	v4a:7.2.1.1:start	contents	pf2a	7.2.1.1	text	1	1	280	280	in-span	7.2.1.1:text:1	publisher contents start page = draft first folio of section
+contents	observed	319	v4a:7.2.1.2:start	contents	pf2b	7.2.1.2	text	1	1	318	318	in-span	7.2.1.2:text:1	publisher contents start page = draft first folio of section
+contents	observed	355	v4a:7.2.1.3:start	contents	pf3a	7.2.1.3	text	1	1	354	354	in-span	7.2.1.3:text:1	publisher contents start page = draft first folio of section
+contents	observed	390	v4a:7.2.1.4:start	contents	pf3b	7.2.1.4	text	0	0	390	390	in-span	7.2.1.4:text:1	publisher contents start page = draft first folio of section
+contents	observed	415	v4a:7.2.1.5:start	contents	pf3b	7.2.1.5	text	25	25	390	390	in-span	7.2.1.5:text:1	publisher contents start page = draft first folio of section
+contents	observed	440	v4a:7.2.1.6:start	contents	pf4a	7.2.1.6	text	0	0	440	440	in-span	7.2.1.6:text:1	publisher contents start page = draft first folio of section
+contents	observed	486	v4a:7.2.1.7:start	contents	pf4b	7.2.1.7	text	0	0	486	486	in-span	7.2.1.7:text:1	publisher contents start page = draft first folio of section
+err4a.textxt:14	observed	60	v4a:7.1.1:alg-C	alg	pf0b	7.1.1	text	13	14	46	47	in-span	7.1.1:text:1	draft algorithms entry page
+err4a.textxt:15	observed	60	v4a:7.1.1:alg-C	alg	pf0b	7.1.1	text	13	14	46	47	in-span	7.1.1:text:1	draft algorithms entry page
+err4a.textxt:18	observed	113	v4a:7.1.2:eq-43	eq	pf0c	7.1.2	text	17	17	96	96	in-span	7.1.2:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+err4a.textxt:20	observed	125	v4a:7.1.2:ex-11	ex	pf0c	7.1.2	text	29	29	96	96	in-span	7.1.2:text:1	draft sidecar page..next item's page
+err4a.textxt:21	observed	127	v4a:7.1.2:ex-38	ex	pf0c	7.1.2	text	31	31	96	96	in-span	7.1.2:text:1	draft sidecar page..next item's page
+err4a.textxt:24	observed	186	v4a:7.1.3:ex-23	ex	pf1a	7.1.3	text	54	54	132	132	in-span	7.1.3:text:1	draft sidecar page..next item's page
+err4a.textxt:25	observed	197	v4a:7.1.3:ex-167	ex	pf1a	7.1.3	text	65	65	132	132	in-span	7.1.3:text:1	draft sidecar page..next item's page
+err4a.textxt:27	observed	215	v4a:7.1.4:eq-34	eq	pf1b	7.1.4	text	13	13	202	202	in-span	7.1.4:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+err4a.textxt:28	observed	262	v4a:7.1.4:ex-45	ex	pf1b	7.1.4	text	60	60	202	202	in-span	7.1.4:text:1	draft sidecar page..next item's page
+err4a.textxt:29	observed	262	v4a:7.1.4:ex-47	ex	pf1b	7.1.4	text	60	60	202	202	in-span	7.1.4:text:1	draft sidecar page..next item's page
+err4a.textxt:30	observed	274	v4a:7.1.4:ex-206	ex	pf1b	7.1.4	text	72	72	202	202	in-span	7.1.4:text:1	draft sidecar page..next item's page
+err4a.textxt:33	observed	363	v4a:7.2.1.3:alg-R	alg	pf3a	7.2.1.3	text	9	9	354	354	in-span	7.2.1.3:text:1	step R4 found on rendered draft folio 9
+err4a.textxt:34	observed	374	v4a:7.2.1.3:eq-67	eq	pf3a	7.2.1.3	text	20	20	354	354	in-span	7.2.1.3:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+err4a.textxt:35	observed	376	v4a:7.2.1.3:thm-W	thm	pf3a	7.2.1.3	text	22	22	354	354	in-span	7.2.1.3:text:1	draft theorems entry page
+err4a.textxt:36	observed	379	v4a:7.2.1.3:ex-1	ex	pf3a	7.2.1.3	text	25	25	354	354	in-span	7.2.1.3:text:1	draft sidecar page..next item's page
+err4a.textxt:37	observed	389	v4a:7.2.1.3:ex-110	ex	pf3a	7.2.1.3	text	35	35	354	354	in-span	7.2.1.3:text:1	draft sidecar page..next item's page
+err4a.textxt:39	observed	428	v4a:7.2.1.5:alg-P	alg	pf3b	7.2.1.5	text					no-draft-item		draft record lists no alg-P
+err4a.textxt:42	observed	464	v4a:7.2.1.6:alg-S	alg	pf4a	7.2.1.6	text	24	25	439	440	in-span	7.2.1.6:text:3	draft algorithms entry page
+err4a.textxt:44	observed	484	v4a:7.2.1.6:ex-122	ex	pf4a	7.2.1.6	text	44	45	439	440	in-span	7.2.1.6:text:3	draft sidecar page..next item's page
+err4a.textxt:57	observed	562	v4a:7.1.2:ans-11	ans	pf0c	7.1.2	answers	38	39	523	524	in-span	7.1.2:answers:1	draft sidecar page..next item's page
+err4a.textxt:58	provisional	571	v4a:7.1.2:ans-51	ans	pf0c	7.1.2	answers	47	47	524	524	in-span	7.1.2:answers:4	draft sidecar page..next item's page
+err4a.textxt:59	provisional	571	v4a:7.1.2:ans-54	ans	pf0c	7.1.2	answers	48	48	523	523	in-span	7.1.2:answers:5	draft sidecar page..next item's page
+err4a.textxt:60	provisional	571	v4a:7.1.2:ans-55	ans	pf0c	7.1.2	answers	48	48	523	523	in-span	7.1.2:answers:5	draft sidecar page..next item's page
+err4a.textxt:61	provisional	572	v4a:7.1.2:ans-59	ans	pf0c	7.1.2	answers	49	49	523	523	in-span	7.1.2:answers:7	draft sidecar page..next item's page
+err4a.textxt:62	provisional	586	v4a:7.1.3:ans-22	ans	pf1a	7.1.3	answers	76	76	510	510	in-span	7.1.3:answers:2	draft sidecar page..next item's page
+err4a.textxt:63	provisional	586	v4a:7.1.3:ans-23	ans	pf1a	7.1.3	answers	76	76	510	510	in-span	7.1.3:answers:2	draft sidecar page..next item's page
+err4a.textxt:64	provisional	610	v4a:7.1.3:ans-172	ans	pf1a	7.1.3	answers	99	99	511	511	in-span	7.1.3:answers:9	draft sidecar page..next item's page
+err4a.textxt:65	provisional	610	v4a:7.1.3:ans-172	ans	pf1a	7.1.3	answers	99	99	511	511	in-span	7.1.3:answers:9	draft sidecar page..next item's page
+err4a.textxt:66	provisional	616	v4a:7.1.3:ans-191	ans	pf1a	7.1.3	answers	105	105	511	511	in-span	7.1.3:answers:11	draft sidecar page..next item's page
+err4a.textxt:67	observed	627	v4a:7.1.4:ans-45	ans	pf1b	7.1.4	answers	84	85	542	543	in-span	7.1.4:answers:1	draft sidecar page..next item's page
+err4a.textxt:68	provisional	628	v4a:7.1.4:ans-55	ans	pf1b	7.1.4	answers	86	86	542	542	in-span	7.1.4:answers:1	draft sidecar page..next item's page
+err4a.textxt:69	provisional	650	v4a:7.1.4:ans-160	ans	pf1b	7.1.4	answers	108	108	542	542	in-span	7.1.4:answers:3	draft sidecar page..next item's page
+err4a.textxt:70	provisional	651	v4a:7.1.4:ans-160	ans	pf1b	7.1.4	answers	108	108	543	543	in-span	7.1.4:answers:4	draft sidecar page..next item's page
+err4a.textxt:71	provisional	658	v4a:7.1.4:ans-185	ans	pf1b	7.1.4	answers	115	115	543	543	in-span	7.1.4:answers:6	draft sidecar page..next item's page
+err4a.textxt:72	provisional	659	v4a:7.1.4:ans-198	ans	pf1b	7.1.4	answers	116	117	542	543	in-span	7.1.4:answers:6	draft sidecar page..next item's page
+err4a.textxt:73	observed	662	v4a:7.1.4:ans-206	ans	pf1b	7.1.4	answers	119	120	542	543	in-span	7.1.4:answers:6	draft sidecar page..next item's page
+err4a.textxt:74	provisional	670	v4a:7.1.4:ans-237	ans	pf1b	7.1.4	answers	127	127	543	543	in-span	7.1.4:answers:6	draft sidecar page..next item's page
+err4a.textxt:75	provisional	672	v4a:7.1.4:ans-241	ans	pf1b	7.1.4	answers	129	130	542	543	in-span	7.1.4:answers:6	draft sidecar page..next item's page
+err4a.textxt:76	provisional	679	v4a:7.2.1.1:ans-10	ans	pf2a	7.2.1.1	answers	41	41	638	638	in-span	7.2.1.1:answers:1	draft sidecar page..next item's page
+err4a.textxt:77	observed	707	v4a:7.2.1.2:ans-27	ans	pf2b	7.2.1.2	answers	42	42	665	665	in-span	7.2.1.2:answers:1	draft sidecar page..next item's page
+err4a.textxt:78	provisional	717	v4a:7.2.1.2:ans-89	ans	pf2b	7.2.1.2	answers	52	53	664	665	in-span	7.2.1.2:answers:1	draft sidecar page..next item's page
+err4a.textxt:79	provisional	724	v4a:7.2.1.3:ans-1	ans	pf3a	7.2.1.3	answers	36	36	688	688	in-span	7.2.1.3:answers:1	draft sidecar page..next item's page
+err4a.textxt:80	provisional	735	v4a:7.2.1.3:ans-55	ans	pf3a	7.2.1.3	answers	46	47	688	689	in-span	7.2.1.3:answers:1	draft sidecar page..next item's page
+err4a.textxt:81	provisional	735	v4a:7.2.1.3:ans-56	ans	pf3a	7.2.1.3	answers	47	47	688	688	in-span	7.2.1.3:answers:1	draft sidecar page..next item's page
+err4a.textxt:82	observed	738	v4a:7.2.1.3:ans-71	ans	pf3a	7.2.1.3	answers	49	50	688	689	in-span	7.2.1.3:answers:1	draft sidecar page..next item's page; opens at 81% down its draft page and the key names a later line, so the next page is admitted
+err4a.textxt:83	provisional	738	v4a:7.2.1.3:ans-74	ans	pf3a	7.2.1.3	answers	50	50	688	688	in-span	7.2.1.3:answers:1	draft sidecar page..next item's page
+err4a.textxt:84	provisional	738	v4a:7.2.1.3:ans-77	ans	pf3a	7.2.1.3	answers	50	50	688	688	in-span	7.2.1.3:answers:1	draft sidecar page..next item's page
+err4a.textxt:85	observed	746	v4a:7.2.1.3:ans-110	ans	pf3a	7.2.1.3	answers	58	58	688	688	in-span	7.2.1.3:answers:1	draft sidecar page..next item's page
+err4a.textxt:86	observed	746	v4a:7.2.1.3:ans-110	ans	pf3a	7.2.1.3	answers	58	58	688	688	in-span	7.2.1.3:answers:1	draft sidecar page..next item's page
+err4a.textxt:87	provisional	751	v4a:7.2.1.4:ans-24	ans	pf3b	7.2.1.4	answers	55	55	696	696	in-span	7.2.1.4:answers:1	draft sidecar page..next item's page
+err4a.textxt:88	provisional	762	v4a:7.2.1.5:ans-8	ans	pf3b	7.2.1.5	answers	66	66	696	696	in-span	7.2.1.5:answers:1	draft sidecar page..next item's page
+err4a.textxt:89	provisional	770	v4a:7.2.1.5:ans-30	ans	pf3b	7.2.1.5	answers	73	74	696	697	in-span	7.2.1.5:answers:1	draft sidecar page..next item's page
+err4a.textxt:90	provisional	788	v4a:7.2.1.6:ans-30	ans	pf4a	7.2.1.6	answers	53	53	735	735	in-span	7.2.1.6:answers:1	draft sidecar page..next item's page
+err4a.textxt:91	observed	810	v4a:7.2.1.6:ans-122	ans	pf4a	7.2.1.6	answers	74	75	735	736	in-span	7.2.1.6:answers:1	draft sidecar page..next item's page
+err4a.textxt:92	observed	810	v4a:7.2.1.6:ans-122	ans	pf4a	7.2.1.6	answers	74	75	735	736	in-span	7.2.1.6:answers:1	draft sidecar page..next item's page
+err4a.textxt:93	observed	810	v4a:7.2.1.6:ans-123	ans	pf4a	7.2.1.6	answers	75	75	735	735	in-span	7.2.1.6:answers:1	draft sidecar page..next item's page
+err4a.textxt:94	provisional	816	v4a:7.2.1.7:ans-32	ans	pf4b	7.2.1.7	answers	33	33	783	783	in-span	7.2.1.7:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:60	observed	49	v4a:7.1.1:table-1	table	pf0b	7.1.1	text	3	3	46	46	in-span	7.1.1:text:1	draft tables entry page
+all4a-pre.ps.gz:61	observed	49	v4a:7.1.1:table-1	table	pf0b	7.1.1	text	3	3	46	46	in-span	7.1.1:text:1	draft tables entry page
+all4a-pre.ps.gz:63	observed	54	v4a:7.1.1:eq-30	eq	pf0b	7.1.1	text	8	8	46	46	in-span	7.1.1:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:65	observed	56	v4a:7.1.1:eq-32	eq	pf0b	7.1.1	text	10	10	46	46	in-span	7.1.1:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:66	observed	59	v4a:7.1.1:alg-C	alg	pf0b	7.1.1	text	13	14	45	46	in-span	7.1.1:text:1	draft algorithms entry page
+all4a-pre.ps.gz:71	observed	70	v4a:7.1.1:alg-I	alg	pf0b	7.1.1	text	24	24	46	46	in-span	7.1.1:text:1	draft record lists no alg-I; step I4 found on rendered draft folio 24 (identity inferred from the step label)
+all4a-pre.ps.gz:72	observed	73	v4a:7.1.1:thm-F	thm	pf0b	7.1.1	text	27	27	46	46	in-span	7.1.1:text:1	draft theorems entry page
+all4a-pre.ps.gz:74	observed	74	v4a:7.1.1:eq-74	eq	pf0b	7.1.1	text					no-draft-item		equation number not matched in the rendered draft
+all4a-pre.ps.gz:75	observed	81	v4a:7.1.1:ex-26	ex	pf0b	7.1.1	text	35	35	46	46	in-span	7.1.1:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:76	observed	84	v4a:7.1.1:ex-35	ex	pf0b	7.1.1	text	38	39	45	46	in-span	7.1.1:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:77	observed	85	v4a:7.1.1:ex-39	ex	pf0b	7.1.1	text	39	39	46	46	in-span	7.1.1:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:78	observed	89	v4a:7.1.1:ex-67	ex	pf0b	7.1.1	text	42	43	46	47	in-span	7.1.1:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:79	observed	93	v4a:7.1.1:ex-110	ex	pf0b	7.1.1	text	47	47	46	46	in-span	7.1.1:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:84	observed	108	v4a:7.1.2:eq-28	eq	pf0c	7.1.2	text	12	12	96	96	in-span	7.1.2:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:88	observed	114	v4a:7.1.2:eq-45	eq	pf0c	7.1.2	text	18	18	96	96	in-span	7.1.2:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:89	observed	117	v4a:7.1.2:eq-56	eq	pf0c	7.1.2	text	21	21	96	96	in-span	7.1.2:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:90	observed	117	v4a:7.1.2:eq-56	eq	pf0c	7.1.2	text	21	21	96	96	in-span	7.1.2:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:93	observed	125	v4a:7.1.2:ex-4	ex	pf0c	7.1.2	text	29	29	96	96	in-span	7.1.2:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:94	observed	126	v4a:7.1.2:ex-15	ex	pf0c	7.1.2	text	30	30	96	96	in-span	7.1.2:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:95	observed	128	v4a:7.1.2:ex-42	ex	pf0c	7.1.2	text	32	32	96	96	in-span	7.1.2:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:96	observed	129	v4a:7.1.2:ex-58	ex	pf0c	7.1.2	text	33	33	96	96	in-span	7.1.2:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:97	observed	131	v4a:7.1.2:ex-76	ex	pf0c	7.1.2	text	35	35	96	96	in-span	7.1.2:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:98	observed	131	v4a:7.1.2:ex-76	ex	pf0c	7.1.2	text	35	35	96	96	in-span	7.1.2:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:99	observed	131	v4a:7.1.2:ex-76	ex	pf0c	7.1.2	text	35	35	96	96	in-span	7.1.2:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:100	observed	131	v4a:7.1.2:ex-78	ex	pf0c	7.1.2	text	35	35	96	96	in-span	7.1.2:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:101	observed	132	v4a:7.1.2:ex-80	ex	pf0c	7.1.2	text	36	36	96	96	in-span	7.1.2:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:102	observed	133	v4a:7.1.2:ex-86	ex	pf0c	7.1.2	text	37	37	96	96	in-span	7.1.2:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:103	observed	133	v4a:7.1.2:ex-87	ex	pf0c	7.1.2	text	37	37	96	96	in-span	7.1.2:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:105	observed	140	v4a:7.1.3:eq-36	eq	pf1a	7.1.3	text	8	8	132	132	in-span	7.1.3:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:106	observed	140	v4a:7.1.3:eq-44	eq	pf1a	7.1.3	text	8	8	132	132	in-span	7.1.3:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:107	observed	153	v4a:7.1.3:eq-93	eq	pf1a	7.1.3	text	21	21	132	132	in-span	7.1.3:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:108	observed	157	v4a:7.1.3:thm-R	thm	pf1a	7.1.3	text	25	25	132	132	in-span	7.1.3:text:1	draft theorems entry page
+all4a-pre.ps.gz:109	observed	169	v4a:7.1.3:fig-14	fig	pf1a	7.1.3	text					fig-not-identity		figure numbers are chapter-global and were renumbered (LOG.md)
+all4a-pre.ps.gz:110	observed	171	v4a:7.1.3:fig-15	fig	pf1a	7.1.3	text					fig-not-identity		figure numbers are chapter-global and were renumbered (LOG.md)
+all4a-pre.ps.gz:111	observed	172	v4a:7.1.3:eq-158	eq	pf1a	7.1.3	text	40	40	132	132	in-span	7.1.3:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:112	observed	173	v4a:7.1.3:fig-16	fig	pf1a	7.1.3	text					fig-not-identity		figure numbers are chapter-global and were renumbered (LOG.md)
+all4a-pre.ps.gz:113	observed	186	v4a:7.1.3:ex-25	ex	pf1a	7.1.3	text	54	54	132	132	in-span	7.1.3:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:114	observed	189	v4a:7.1.3:ex-71	ex	pf1a	7.1.3	text	57	57	132	132	in-span	7.1.3:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:115	observed	194	v4a:7.1.3:ex-127	ex	pf1a	7.1.3	text	62	62	132	132	in-span	7.1.3:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:116	observed	197	v4a:7.1.3:ex-173	ex	pf1a	7.1.3	text	65	66	131	132	in-span	7.1.3:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:117	observed	198	v4a:7.1.3:ex-176	ex	pf1a	7.1.3	text	66	66	132	132	in-span	7.1.3:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:118	observed	198	v4a:7.1.3:ex-184	ex	pf1a	7.1.3	text	66	66	132	132	in-span	7.1.3:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:119	observed	198	v4a:7.1.3:ex-185	ex	pf1a	7.1.3	text	66	66	132	132	in-span	7.1.3:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:120	observed	199	v4a:7.1.3:ex-189	ex	pf1a	7.1.3	text	67	67	132	132	in-span	7.1.3:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:121	observed	200	v4a:7.1.3:ex-196	ex	pf1a	7.1.3	text	68	69	131	132	in-span	7.1.3:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:122	observed	201	v4a:7.1.3:ex-203	ex	pf1a	7.1.3	text	69	69	132	132	in-span	7.1.3:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:123	observed	202	v4a:7.1.3:ex-219	ex	pf1a	7.1.3	text					no-draft-item		draft pf1a 7.1.3 has no ex 219 (217 exercises)
+all4a-pre.ps.gz:125	observed	208	v4a:7.1.4:eq-12	eq	pf1b	7.1.4	text	6	6	202	202	in-span	7.1.4:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:127	observed	209	v4a:7.1.4:alg-B	alg	pf1b	7.1.4	text	7	7	202	202	in-span	7.1.4:text:1	step B3 found on rendered draft folio 7
+all4a-pre.ps.gz:128	observed	214	v4a:7.1.4:thm-M	thm	pf1b	7.1.4	text	12	12	202	202	in-span	7.1.4:text:1	draft theorems entry page
+all4a-pre.ps.gz:130	observed	235	v4a:7.1.4:eq-86	eq	pf1b	7.1.4	text	33	33	202	202	in-span	7.1.4:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:131	observed	236	v4a:7.1.4:eq-90	eq	pf1b	7.1.4	text	34	34	202	202	in-span	7.1.4:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:135	observed	249	v4a:7.1.4:eq-122	eq	pf1b	7.1.4	text	47	47	202	202	in-span	7.1.4:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:137	observed	253	v4a:7.1.4:fig-28	fig	pf1b	7.1.4	text					fig-not-identity		figure numbers are chapter-global and were renumbered (LOG.md)
+all4a-pre.ps.gz:138	observed	256	v4a:7.1.4:thm-S	thm	pf1b	7.1.4	text	54	54	202	202	in-span	7.1.4:text:1	draft theorems entry page
+all4a-pre.ps.gz:143	observed	263	v4a:7.1.4:ex-76	ex	pf1b	7.1.4	text	61	62	201	202	in-span	7.1.4:text:1	draft sidecar page..next item's page; opens at 82% down its draft page and the key names a later line, so the next page is admitted
+all4a-pre.ps.gz:144	observed	263	v4a:7.1.4:ex-77	ex	pf1b	7.1.4	text	61	62	201	202	in-span	7.1.4:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:145	observed	266	v4a:7.1.4:ex-111	ex	pf1b	7.1.4	text	64	64	202	202	in-span	7.1.4:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:146	observed	267	v4a:7.1.4:ex-130	ex	pf1b	7.1.4	text	65	65	202	202	in-span	7.1.4:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:147	observed	267	v4a:7.1.4:ex-131	ex	pf1b	7.1.4	text	65	65	202	202	in-span	7.1.4:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:148	observed	271	v4a:7.1.4:ex-172	ex	pf1b	7.1.4	text	69	69	202	202	in-span	7.1.4:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:149	observed	272	v4a:7.1.4:ex-187	ex	pf1b	7.1.4	text	70	70	202	202	in-span	7.1.4:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:150	observed	275	v4a:7.1.4:ex-225	ex	pf1b	7.1.4	text	73	73	202	202	in-span	7.1.4:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:151	observed	278	v4a:7.1.4:ex-253	ex	pf1b	7.1.4	text	76	76	202	202	in-span	7.1.4:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:155	observed	286	v4a:7.2.1.1:alg-G	alg	pf2a	7.2.1.1	text	6	6	280	280	in-span	7.2.1.1:text:1	draft algorithms entry page
+all4a-pre.ps.gz:156	observed	286	v4a:7.2.1.1:alg-G	alg	pf2a	7.2.1.1	text	6	6	280	280	in-span	7.2.1.1:text:1	draft algorithms entry page
+all4a-pre.ps.gz:158	observed	291	v4a:7.2.1.1:alg-W	alg	pf2a	7.2.1.1	text	11	11	280	280	in-span	7.2.1.1:text:1	draft record lists no alg-W; step W1 found on rendered draft folio 11 (identity inferred from the step label)
+all4a-pre.ps.gz:159	observed	291	v4a:7.2.1.1:alg-W	alg	pf2a	7.2.1.1	text	11	11	280	280	in-span	7.2.1.1:text:1	draft record lists no alg-W; step W1 found on rendered draft folio 11 (identity inferred from the step label)
+all4a-pre.ps.gz:161	observed	304	v4a:7.2.1.1:alg-D	alg	pf2a	7.2.1.1	text	24	24	280	280	in-span	7.2.1.1:text:1	draft algorithms entry page
+all4a-pre.ps.gz:162	observed	304	v4a:7.2.1.1:eq-58	eq	pf2a	7.2.1.1	text	24	24	280	280	in-span	7.2.1.1:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:163	observed	306	v4a:7.2.1.1:eq-59	eq	pf2a	7.2.1.1	text	26	26	280	280	in-span	7.2.1.1:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:164	observed	308	v4a:7.2.1.1:ex-5	ex	pf2a	7.2.1.1	text	28	28	280	280	in-span	7.2.1.1:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:165	observed	308	v4a:7.2.1.1:ex-12	ex	pf2a	7.2.1.1	text	28	29	279	280	in-span	7.2.1.1:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:166	observed	309	v4a:7.2.1.1:ex-13	ex	pf2a	7.2.1.1	text	29	29	280	280	in-span	7.2.1.1:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:167	observed	311	v4a:7.2.1.1:ex-28	ex	pf2a	7.2.1.1	text	31	31	280	280	in-span	7.2.1.1:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:168	observed	312	v4a:7.2.1.1:ex-40	ex	pf2a	7.2.1.1	text	32	33	279	280	in-span	7.2.1.1:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:169	observed	313	v4a:7.2.1.1:ex-43	ex	pf2a	7.2.1.1	text	33	33	280	280	in-span	7.2.1.1:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:170	observed	315	v4a:7.2.1.1:ex-74	ex	pf2a	7.2.1.1	text	35	35	280	280	in-span	7.2.1.1:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:171	observed	317	v4a:7.2.1.1:ex-95	ex	pf2a	7.2.1.1	text	37	37	280	280	in-span	7.2.1.1:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:178	observed	336	v4a:7.2.1.2:alg-C	alg	pf2b	7.2.1.2	text	18	18	318	318	in-span	7.2.1.2:text:1	step C4 found on rendered draft folio 18
+all4a-pre.ps.gz:180	observed	351	v4a:7.2.1.2:ex-71	ex	pf2b	7.2.1.2	text	33	33	318	318	in-span	7.2.1.2:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:181	observed	353	v4a:7.2.1.2:ex-101	ex	pf2b	7.2.1.2	text	35	36	317	318	in-span	7.2.1.2:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:182	observed	357	v4a:7.2.1.3:table-1	table	pf3a	7.2.1.3	text	3	3	354	354	in-span	7.2.1.3:text:1	draft tables entry page
+all4a-pre.ps.gz:186	observed	363	v4a:7.2.1.3:alg-R	alg	pf3a	7.2.1.3	text	9	9	354	354	in-span	7.2.1.3:text:1	draft algorithms entry page
+all4a-pre.ps.gz:187	observed	363	v4a:7.2.1.3:alg-R	alg	pf3a	7.2.1.3	text	9	9	354	354	in-span	7.2.1.3:text:1	draft algorithms entry page
+all4a-pre.ps.gz:189	observed	381	v4a:7.2.1.3:ex-23	ex	pf3a	7.2.1.3	text	27	28	353	354	in-span	7.2.1.3:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:190	observed	384	v4a:7.2.1.3:ex-56	ex	pf3a	7.2.1.3	text	30	30	354	354	in-span	7.2.1.3:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:192	observed	389	v4a:7.2.1.3:ex-111	ex	pf3a	7.2.1.3	text					no-draft-item		draft pf3a 7.2.1.3 has no ex 111 (110 exercises)
+all4a-pre.ps.gz:195	observed	414	v4a:7.2.1.4:ex-58	ex	pf3b	7.2.1.4	text	24	24	390	390	in-span	7.2.1.4:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:199	observed	436	v4a:7.2.1.5:ex-34	ex	pf3b	7.2.1.5	text	46	46	390	390	in-span	7.2.1.5:text:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:200	observed	443	v4a:7.2.1.6:eq-5	eq	pf4a	7.2.1.6	text	3	3	440	440	in-span	7.2.1.6:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:201	observed	448	v4a:7.2.1.6:alg-L	alg	pf4a	7.2.1.6	text	8	8	440	440	in-span	7.2.1.6:text:1	draft algorithms entry page
+all4a-pre.ps.gz:202	observed	449	v4a:7.2.1.6:table-3	table	pf4a	7.2.1.6	text	9	9	440	440	in-span	7.2.1.6:text:1	draft tables entry page
+all4a-pre.ps.gz:204	observed	457	v4a:7.2.1.6:eq-33	eq	pf4a	7.2.1.6	text	16	16	441	441	in-span	7.2.1.6:text:2	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:207	observed	464	v4a:7.2.1.6:alg-S	alg	pf4a	7.2.1.6	text	24	25	439	440	in-span	7.2.1.6:text:3	draft algorithms entry page
+all4a-pre.ps.gz:208	observed	472	v4a:7.2.1.6:ex-20	ex	pf4a	7.2.1.6	text	32	32	440	440	in-span	7.2.1.6:text:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:209	observed	472	v4a:7.2.1.6:ex-21	ex	pf4a	7.2.1.6	text	32	33	439	440	in-span	7.2.1.6:text:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:210	observed	474	v4a:7.2.1.6:fig-61	fig	pf4a	7.2.1.6	text					fig-not-identity		figure numbers are chapter-global and were renumbered (LOG.md)
+all4a-pre.ps.gz:211	observed	475	v4a:7.2.1.6:fig-62	fig	pf4a	7.2.1.6	text					fig-not-identity		figure numbers are chapter-global and were renumbered (LOG.md)
+all4a-pre.ps.gz:212	observed	475	v4a:7.2.1.6:ex-30	ex	pf4a	7.2.1.6	text	35	35	440	440	in-span	7.2.1.6:text:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:213	observed	475	v4a:7.2.1.6:ex-31	ex	pf4a	7.2.1.6	text	35	35	440	440	in-span	7.2.1.6:text:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:214	observed	479	v4a:7.2.1.6:ex-71	ex	pf4a	7.2.1.6	text	39	39	440	440	in-span	7.2.1.6:text:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:215	observed	480	v4a:7.2.1.6:ex-85	ex	pf4a	7.2.1.6	text	40	40	440	440	in-span	7.2.1.6:text:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:216	observed	482	v4a:7.2.1.6:ex-104	ex	pf4a	7.2.1.6	text	42	43	439	440	in-span	7.2.1.6:text:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:221	observed	500	v4a:7.2.1.7:eq-20	eq	pf4b	7.2.1.7	text	14	14	486	486	in-span	7.2.1.7:text:1	rendered draft: line-final '(n)' (nearest to neighbouring equations when repeated)
+all4a-pre.ps.gz:260	provisional	535	v4a:7.1.1:ans-7	ans	pf0b	7.1.1	answers	52	52	483	483	in-span	7.1.1:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:262	provisional	539	v4a:7.1.1:ans-30	ans	pf0b	7.1.1	answers	55	56	483	484	in-span	7.1.1:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:263	provisional	539	v4a:7.1.1:ans-31	ans	pf0b	7.1.1	answers	56	56	483	483	in-span	7.1.1:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:265	provisional	540	v4a:7.1.1:ans-33	ans	pf0b	7.1.1	answers	56	57	483	484	in-span	7.1.1:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:266	provisional	541	v4a:7.1.1:ans-34	ans	pf0b	7.1.1	answers	57	57	484	484	in-span	7.1.1:answers:2	draft sidecar page..next item's page
+all4a-pre.ps.gz:267	provisional	542	v4a:7.1.1:ans-39	ans	pf0b	7.1.1	answers	58	59	483	484	in-span	7.1.1:answers:2	draft sidecar page..next item's page
+all4a-pre.ps.gz:268	provisional	542	v4a:7.1.1:ans-41	ans	pf0b	7.1.1	answers	59	59	483	483	in-span	7.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:269	provisional	544	v4a:7.1.1:ans-54	ans	pf0b	7.1.1	answers	60	61	483	484	in-span	7.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:272	observed	546	v4a:7.1.1:ans-67	ans	pf0b	7.1.1	answers	63	63	483	483	in-span	7.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:274	provisional	548	v4a:7.1.1:ans-77	ans	pf0b	7.1.1	answers	64	65	483	484	in-span	7.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:275	provisional	551	v4a:7.1.1:ans-88	ans	pf0b	7.1.1	answers	67	67	484	484	in-span	7.1.1:answers:4	draft sidecar page..next item's page
+all4a-pre.ps.gz:276	provisional	552	v4a:7.1.1:ans-102	ans	pf0b	7.1.1	answers	68	69	483	484	in-span	7.1.1:answers:4	draft sidecar page..next item's page
+all4a-pre.ps.gz:277	provisional	554	v4a:7.1.1:ans-111	ans	pf0b	7.1.1	answers	71	71	483	483	in-span	7.1.1:answers:5	draft sidecar page..next item's page
+all4a-pre.ps.gz:278	provisional	555	v4a:7.1.1:ans-111	ans	pf0b	7.1.1	answers	71	71	484	484	in-span	7.1.1:answers:6	draft sidecar page..next item's page
+all4a-pre.ps.gz:279	provisional	555	v4a:7.1.1:ans-112	ans	pf0b	7.1.1	answers	71	72	483	484	in-span	7.1.1:answers:6	draft sidecar page..next item's page
+all4a-pre.ps.gz:281	provisional	559	v4a:7.1.1:ans-127	ans	pf0b	7.1.1	answers	75	76	483	484	in-span	7.1.1:answers:6	draft sidecar page..next item's page
+all4a-pre.ps.gz:282	provisional	560	v4a:7.1.1:ans-132	ans	pf0b	7.1.1	answers	76	77	483	484	in-span	7.1.1:answers:6	draft sidecar page..next item's page
+all4a-pre.ps.gz:283	provisional	561	v4a:7.1.1:ans-132	ans	pf0b	7.1.1	answers	76	77	484	485	in-span	7.1.1:answers:6	draft sidecar page..next item's page
+all4a-pre.ps.gz:284	observed	561	v4a:7.1.2:ans-4	ans	pf0c	7.1.2	answers	38	38	523	523	in-span	7.1.2:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:285	observed	562	v4a:7.1.2:ans-15	ans	pf0c	7.1.2	answers	39	39	523	523	in-span	7.1.2:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:288	provisional	564	v4a:7.1.2:ans-20	ans	pf0c	7.1.2	answers	40	41	523	524	in-span	7.1.2:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:289	provisional	564	v4a:7.1.2:ans-21	ans	pf0c	7.1.2	answers	41	41	523	523	in-span	7.1.2:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:290	provisional	565	v4a:7.1.2:ans-23	ans	pf0c	7.1.2	answers	41	41	524	524	in-span	7.1.2:answers:2	draft sidecar page..next item's page
+all4a-pre.ps.gz:291	provisional	565	v4a:7.1.2:ans-28	ans	pf0c	7.1.2	answers	41	42	523	524	in-span	7.1.2:answers:2	draft sidecar page..next item's page
+all4a-pre.ps.gz:292	provisional	565	v4a:7.1.2:ans-28	ans	pf0c	7.1.2	answers	41	42	523	524	in-span	7.1.2:answers:2	draft sidecar page..next item's page
+all4a-pre.ps.gz:293	provisional	565	v4a:7.1.2:ans-29	ans	pf0c	7.1.2	answers	42	42	523	523	in-span	7.1.2:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:294	provisional	565	v4a:7.1.2:ans-31	ans	pf0c	7.1.2	answers	42	42	523	523	in-span	7.1.2:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:295	provisional	568	v4a:7.1.2:ans-42	ans	pf0c	7.1.2	answers	45	46	522	523	in-span	7.1.2:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:296	provisional	572	v4a:7.1.2:ans-57	ans	pf0c	7.1.2	answers	48	48	524	524	in-span	7.1.2:answers:6	draft sidecar page..next item's page
+all4a-pre.ps.gz:297	provisional	573	v4a:7.1.2:ans-62	ans	pf0c	7.1.2	answers	49	49	524	524	in-span	7.1.2:answers:8	draft sidecar page..next item's page
+all4a-pre.ps.gz:298	provisional	574	v4a:7.1.2:ans-67	ans	pf0c	7.1.2	answers	51	51	523	523	in-span	7.1.2:answers:9	draft sidecar page..next item's page
+all4a-pre.ps.gz:299	provisional	574	v4a:7.1.2:ans-69	ans	pf0c	7.1.2	answers	51	51	523	523	in-span	7.1.2:answers:9	draft sidecar page..next item's page
+all4a-pre.ps.gz:300	observed	576	v4a:7.1.2:ans-76	ans	pf0c	7.1.2	answers	52	53	523	524	in-span	7.1.2:answers:9	draft sidecar page..next item's page
+all4a-pre.ps.gz:303	observed	577	v4a:7.1.2:ans-78	ans	pf0c	7.1.2	answers	53	53	524	524	in-span	7.1.2:answers:10	draft sidecar page..next item's page
+all4a-pre.ps.gz:304	observed	578	v4a:7.1.2:ans-80	ans	pf0c	7.1.2	answers	54	55	523	524	in-span	7.1.2:answers:10	draft sidecar page..next item's page
+all4a-pre.ps.gz:305	observed	578	v4a:7.1.2:ans-80	ans	pf0c	7.1.2	answers	54	55	523	524	in-span	7.1.2:answers:10	draft sidecar page..next item's page
+all4a-pre.ps.gz:306	observed	580	v4a:7.1.2:ans-86	ans	pf0c	7.1.2	answers	56	57	523	524	in-span	7.1.2:answers:10	draft sidecar page..next item's page
+all4a-pre.ps.gz:309	provisional	583	v4a:7.1.3:ans-10	ans	pf1a	7.1.3	answers	71	73	510	512	in-span	7.1.3:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:310	provisional	584	v4a:7.1.3:ans-13	ans	pf1a	7.1.3	answers	73	73	511	511	in-span	7.1.3:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:311	provisional	589	v4a:7.1.3:ans-34	ans	pf1a	7.1.3	answers	78	78	511	511	in-span	7.1.3:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:312	provisional	589	v4a:7.1.3:ans-38	ans	pf1a	7.1.3	answers	78	78	511	511	in-span	7.1.3:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:313	provisional	589	v4a:7.1.3:ans-41	ans	pf1a	7.1.3	answers	78	78	511	511	in-span	7.1.3:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:314	provisional	592	v4a:7.1.3:ans-58	ans	pf1a	7.1.3	answers	81	82	510	511	in-span	7.1.3:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:315	provisional	594	v4a:7.1.3:ans-71	ans	pf1a	7.1.3	answers	83	83	511	511	in-span	7.1.3:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:316	provisional	594	v4a:7.1.3:ans-72	ans	pf1a	7.1.3	answers	83	83	511	511	in-span	7.1.3:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:317	provisional	594	v4a:7.1.3:ans-72	ans	pf1a	7.1.3	answers	83	83	511	511	in-span	7.1.3:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:318	provisional	595	v4a:7.1.3:ans-75	ans	pf1a	7.1.3	answers	84	84	511	511	in-span	7.1.3:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:319	provisional	597	v4a:7.1.3:ans-87	ans	pf1a	7.1.3	answers	85	85	512	512	in-span	7.1.3:answers:4	draft sidecar page..next item's page
+all4a-pre.ps.gz:320	observed	598	v4a:7.1.3:ans-96	ans	pf1a	7.1.3	answers	86	86	512	512	in-span	7.1.3:answers:4	draft sidecar page..next item's page
+all4a-pre.ps.gz:321	provisional	598	v4a:7.1.3:ans-98	ans	pf1a	7.1.3	answers	86	87	511	512	in-span	7.1.3:answers:4	draft sidecar page..next item's page
+all4a-pre.ps.gz:322	provisional	598	v4a:7.1.3:ans-99	ans	pf1a	7.1.3	answers	87	87	511	511	in-span	7.1.3:answers:5	draft sidecar page..next item's page
+all4a-pre.ps.gz:323	provisional	602	v4a:7.1.3:ans-124	ans	pf1a	7.1.3	answers	90	91	511	512	in-span	7.1.3:answers:5	draft sidecar page..next item's page
+all4a-pre.ps.gz:324	provisional	605	v4a:7.1.3:ans-141	ans	pf1a	7.1.3	answers	93	94	511	512	in-span	7.1.3:answers:5	draft sidecar page..next item's page
+all4a-pre.ps.gz:325	provisional	607	v4a:7.1.3:ans-153	ans	pf1a	7.1.3	answers	95	96	511	512	in-span	7.1.3:answers:5	draft sidecar page..next item's page; opens at 86% down its draft page and the key names a later line, so the next page is admitted
+all4a-pre.ps.gz:327	provisional	608	v4a:7.1.3:ans-159	ans	pf1a	7.1.3	answers	96	96	512	512	in-span	7.1.3:answers:6	draft sidecar page..next item's page
+all4a-pre.ps.gz:328	provisional	608	v4a:7.1.3:ans-159	ans	pf1a	7.1.3	answers	96	96	512	512	in-span	7.1.3:answers:6	draft sidecar page..next item's page
+all4a-pre.ps.gz:329	provisional	608	v4a:7.1.3:ans-161	ans	pf1a	7.1.3	answers	97	97	511	511	in-span	7.1.3:answers:7	draft sidecar page..next item's page
+all4a-pre.ps.gz:330	provisional	610	v4a:7.1.3:ans-168	ans	pf1a	7.1.3	answers	98	98	512	512	in-span	7.1.3:answers:8	draft sidecar page..next item's page
+all4a-pre.ps.gz:331	provisional	610	v4a:7.1.3:ans-168	ans	pf1a	7.1.3	answers	98	98	512	512	in-span	7.1.3:answers:8	draft sidecar page..next item's page
+all4a-pre.ps.gz:332	provisional	611	v4a:7.1.3:ans-173	ans	pf1a	7.1.3	answers	99	99	512	512	in-span	7.1.3:answers:10	draft sidecar page..next item's page
+all4a-pre.ps.gz:333	provisional	611	v4a:7.1.3:ans-176	ans	pf1a	7.1.3	answers	99	100	511	512	in-span	7.1.3:answers:10	draft sidecar page..next item's page
+all4a-pre.ps.gz:336	provisional	613	v4a:7.1.3:ans-181	ans	pf1a	7.1.3	answers	101	101	512	512	in-span	7.1.3:answers:10	draft sidecar page..next item's page
+all4a-pre.ps.gz:337	provisional	614	v4a:7.1.3:ans-185	ans	pf1a	7.1.3	answers	102	102	512	512	in-span	7.1.3:answers:10	draft sidecar page..next item's page
+all4a-pre.ps.gz:339	provisional	617	v4a:7.1.3:ans-192	ans	pf1a	7.1.3	answers	105	106	511	512	in-span	7.1.3:answers:11	draft sidecar page..next item's page
+all4a-pre.ps.gz:341	observed	619	v4a:7.1.3:ans-203	ans	pf1a	7.1.3	answers	107	107	512	512	in-span	7.1.3:answers:12	draft sidecar page..next item's page
+all4a-pre.ps.gz:342	provisional	620	v4a:7.1.3:ans-214	ans	pf1a	7.1.3	answers	108	108	512	512	in-span	7.1.3:answers:12	draft sidecar page..next item's page
+all4a-pre.ps.gz:343	provisional	620	v4a:7.1.3:ans-218	ans	pf1a	7.1.3	answers					no-draft-item		draft pf1a 7.1.3 has no ans 218 (217 exercises)
+all4a-pre.ps.gz:345	observed	621	v4a:7.1.3:ans-219	ans	pf1a	7.1.3	answers					no-draft-item		draft pf1a 7.1.3 has no ans 219 (217 exercises)
+all4a-pre.ps.gz:346	provisional	621	v4a:7.1.4:ans-4	ans	pf1b	7.1.4	answers	79	79	542	542	in-span	7.1.4:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:347	observed	623	v4a:7.1.4:ans-15	ans	pf1b	7.1.4	answers	80	81	542	543	in-span	7.1.4:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:348	provisional	632	v4a:7.1.4:ans-77	ans	pf1b	7.1.4	answers	89	90	542	543	in-span	7.1.4:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:349	provisional	632	v4a:7.1.4:ans-77	ans	pf1b	7.1.4	answers	89	90	542	543	in-span	7.1.4:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:350	provisional	641	v4a:7.1.4:ans-125	ans	pf1b	7.1.4	answers	98	98	543	543	in-span	7.1.4:answers:2	draft sidecar page..next item's page
+all4a-pre.ps.gz:351	provisional	643	v4a:7.1.4:ans-133	ans	pf1b	7.1.4	answers	100	100	543	543	in-span	7.1.4:answers:2	draft sidecar page..next item's page
+all4a-pre.ps.gz:352	provisional	646	v4a:7.1.4:ans-138	ans	pf1b	7.1.4	answers	102	103	543	544	in-span	7.1.4:answers:2	draft sidecar page..next item's page
+all4a-pre.ps.gz:353	provisional	653	v4a:7.1.4:ans-169	ans	pf1b	7.1.4	answers	110	110	543	543	in-span	7.1.4:answers:4	draft sidecar page..next item's page
+all4a-pre.ps.gz:354	provisional	653	v4a:7.1.4:ans-171	ans	pf1b	7.1.4	answers	111	111	542	542	in-span	7.1.4:answers:5	draft sidecar page..next item's page
+all4a-pre.ps.gz:355	provisional	657	v4a:7.1.4:ans-183	ans	pf1b	7.1.4	answers	115	115	542	542	in-span	7.1.4:answers:5	draft sidecar page..next item's page
+all4a-pre.ps.gz:356	provisional	664	v4a:7.1.4:ans-215	ans	pf1b	7.1.4	answers	121	121	543	543	in-span	7.1.4:answers:6	draft sidecar page..next item's page
+all4a-pre.ps.gz:358	provisional	665	v4a:7.1.4:ans-218	ans	pf1b	7.1.4	answers	122	122	543	543	in-span	7.1.4:answers:6	draft sidecar page..next item's page
+all4a-pre.ps.gz:359	provisional	668	v4a:7.1.4:ans-232	ans	pf1b	7.1.4	answers	125	126	542	543	in-span	7.1.4:answers:6	draft sidecar page..next item's page
+all4a-pre.ps.gz:366	provisional	672	v4a:7.1.4:ans-241	ans	pf1b	7.1.4	answers	129	130	542	543	in-span	7.1.4:answers:6	draft sidecar page..next item's page
+all4a-pre.ps.gz:367	provisional	673	v4a:7.1.4:ans-241	ans	pf1b	7.1.4	answers	129	130	543	544	in-span	7.1.4:answers:6	draft sidecar page..next item's page
+all4a-pre.ps.gz:368	provisional	673	v4a:7.1.4:ans-242	ans	pf1b	7.1.4	answers	130	130	543	543	in-span	7.1.4:answers:6	draft sidecar page..next item's page
+all4a-pre.ps.gz:369	provisional	673	v4a:7.1.4:ans-242	ans	pf1b	7.1.4	answers	130	130	543	543	in-span	7.1.4:answers:6	draft sidecar page..next item's page
+all4a-pre.ps.gz:370	provisional	677	v4a:7.1.4:ans-262	ans	pf1b	7.1.4	answers	133	134	543	544	in-span	7.1.4:answers:6	draft sidecar page..next item's page
+all4a-pre.ps.gz:371	provisional	679	v4a:7.2.1.1:ans-8	ans	pf2a	7.2.1.1	answers	41	41	638	638	in-span	7.2.1.1:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:372	provisional	679	v4a:7.2.1.1:ans-10	ans	pf2a	7.2.1.1	answers	41	41	638	638	in-span	7.2.1.1:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:373	provisional	679	v4a:7.2.1.1:ans-10	ans	pf2a	7.2.1.1	answers	41	41	638	638	in-span	7.2.1.1:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:374	provisional	679	v4a:7.2.1.1:ans-10	ans	pf2a	7.2.1.1	answers	41	41	638	638	in-span	7.2.1.1:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:375	provisional	679	v4a:7.2.1.1:ans-12	ans	pf2a	7.2.1.1	answers	41	41	638	638	in-span	7.2.1.1:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:377	provisional	680	v4a:7.2.1.1:ans-13	ans	pf2a	7.2.1.1	answers	41	42	638	639	in-span	7.2.1.1:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:378	provisional	684	v4a:7.2.1.1:ans-33	ans	pf2a	7.2.1.1	answers	45	45	639	639	in-span	7.2.1.1:answers:2	draft sidecar page..next item's page
+all4a-pre.ps.gz:379	provisional	684	v4a:7.2.1.1:ans-33	ans	pf2a	7.2.1.1	answers	45	45	639	639	in-span	7.2.1.1:answers:2	draft sidecar page..next item's page
+all4a-pre.ps.gz:380	provisional	685	v4a:7.2.1.1:ans-39	ans	pf2a	7.2.1.1	answers	46	47	638	639	in-span	7.2.1.1:answers:2	draft sidecar page..next item's page
+all4a-pre.ps.gz:381	provisional	685	v4a:7.2.1.1:ans-39	ans	pf2a	7.2.1.1	answers	46	47	638	639	in-span	7.2.1.1:answers:2	draft sidecar page..next item's page
+all4a-pre.ps.gz:382	provisional	686	v4a:7.2.1.1:ans-43	ans	pf2a	7.2.1.1	answers	48	48	638	638	in-span	7.2.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:383	provisional	690	v4a:7.2.1.1:ans-68	ans	pf2a	7.2.1.1	answers	52	52	638	638	in-span	7.2.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:384	provisional	691	v4a:7.2.1.1:ans-73	ans	pf2a	7.2.1.1	answers	52	53	638	639	in-span	7.2.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:385	provisional	692	v4a:7.2.1.1:ans-74	ans	pf2a	7.2.1.1	answers	53	54	638	639	in-span	7.2.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:386	provisional	692	v4a:7.2.1.1:ans-74	ans	pf2a	7.2.1.1	answers	53	54	638	639	in-span	7.2.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:387	provisional	694	v4a:7.2.1.1:ans-84	ans	pf2a	7.2.1.1	answers	55	56	638	639	in-span	7.2.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:388	provisional	696	v4a:7.2.1.1:ans-91	ans	pf2a	7.2.1.1	answers	57	58	638	639	in-span	7.2.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:389	provisional	696	v4a:7.2.1.1:ans-91	ans	pf2a	7.2.1.1	answers	57	58	638	639	in-span	7.2.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:390	provisional	697	v4a:7.2.1.1:ans-95	ans	pf2a	7.2.1.1	answers	58	59	638	639	in-span	7.2.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:391	provisional	699	v4a:7.2.1.1:ans-99	ans	pf2a	7.2.1.1	answers	60	61	638	639	in-span	7.2.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:392	provisional	700	v4a:7.2.1.1:ans-105	ans	pf2a	7.2.1.1	answers	61	62	638	639	in-span	7.2.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:393	provisional	701	v4a:7.2.1.1:ans-108	ans	pf2a	7.2.1.1	answers	62	63	638	639	in-span	7.2.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:394	provisional	701	v4a:7.2.1.1:ans-108	ans	pf2a	7.2.1.1	answers	62	63	638	639	in-span	7.2.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:395	provisional	701	v4a:7.2.1.1:ans-109	ans	pf2a	7.2.1.1	answers	63	63	638	638	in-span	7.2.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:396	provisional	701	v4a:7.2.1.1:ans-110	ans	pf2a	7.2.1.1	answers	63	64	637	638	in-span	7.2.1.1:answers:3	draft sidecar page..next item's page
+all4a-pre.ps.gz:397	provisional	705	v4a:7.2.1.2:ans-17	ans	pf2b	7.2.1.2	answers	40	41	664	665	in-span	7.2.1.2:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:398	provisional	706	v4a:7.2.1.2:ans-20	ans	pf2b	7.2.1.2	answers	41	41	665	665	in-span	7.2.1.2:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:399	provisional	707	v4a:7.2.1.2:ans-30	ans	pf2b	7.2.1.2	answers	42	42	665	665	in-span	7.2.1.2:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:400	provisional	711	v4a:7.2.1.2:ans-55	ans	pf2b	7.2.1.2	answers	46	46	665	665	in-span	7.2.1.2:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:401	observed	714	v4a:7.2.1.2:ans-71	ans	pf2b	7.2.1.2	answers	49	49	665	665	in-span	7.2.1.2:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:402	provisional	715	v4a:7.2.1.2:ans-77	ans	pf2b	7.2.1.2	answers	50	51	664	665	in-span	7.2.1.2:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:405	provisional	719	v4a:7.2.1.2:ans-95	ans	pf2b	7.2.1.2	answers	54	54	665	665	in-span	7.2.1.2:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:406	provisional	719	v4a:7.2.1.2:ans-100	ans	pf2b	7.2.1.2	answers	54	54	665	665	in-span	7.2.1.2:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:409	provisional	720	v4a:7.2.1.2:ans-104	ans	pf2b	7.2.1.2	answers	55	55	665	665	in-span	7.2.1.2:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:410	provisional	720	v4a:7.2.1.2:ans-104	ans	pf2b	7.2.1.2	answers	55	55	665	665	in-span	7.2.1.2:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:411	provisional	720	v4a:7.2.1.2:ans-105	ans	pf2b	7.2.1.2	answers	55	56	664	665	in-span	7.2.1.2:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:412	provisional	722	v4a:7.2.1.2:ans-111	ans	pf2b	7.2.1.2	answers	57	57	665	665	in-span	7.2.1.2:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:413	provisional	728	v4a:7.2.1.3:ans-23	ans	pf3a	7.2.1.3	answers	40	40	688	688	in-span	7.2.1.3:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:414	provisional	734	v4a:7.2.1.3:ans-53	ans	pf3a	7.2.1.3	answers	46	46	688	688	in-span	7.2.1.3:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:415	provisional	734	v4a:7.2.1.3:ans-53	ans	pf3a	7.2.1.3	answers	46	46	688	688	in-span	7.2.1.3:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:416	observed	735	v4a:7.2.1.3:ans-56	ans	pf3a	7.2.1.3	answers	47	47	688	688	in-span	7.2.1.3:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:417	provisional	746	v4a:7.2.1.3:ans-109	ans	pf3a	7.2.1.3	answers	58	58	688	688	in-span	7.2.1.3:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:418	provisional	751	v4a:7.2.1.4:ans-25	ans	pf3b	7.2.1.4	answers	55	55	696	696	in-span	7.2.1.4:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:419	provisional	751	v4a:7.2.1.4:ans-27	ans	pf3b	7.2.1.4	answers	55	56	695	696	in-span	7.2.1.4:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:420	provisional	755	v4a:7.2.1.4:ans-54	ans	pf3b	7.2.1.4	answers	59	59	696	696	in-span	7.2.1.4:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:421	provisional	759	v4a:7.2.1.4:ans-64	ans	pf3b	7.2.1.4	answers	62	63	696	697	in-span	7.2.1.4:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:422	provisional	761	v4a:7.2.1.4:ans-73	ans	pf3b	7.2.1.4	answers					no-draft-item		draft pf3b 7.2.1.4 has no ans 73 (72 exercises)
+all4a-pre.ps.gz:423	provisional	765	v4a:7.2.1.5:ans-19	ans	pf3b	7.2.1.5	answers	69	69	696	696	in-span	7.2.1.5:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:424	provisional	768	v4a:7.2.1.5:ans-27	ans	pf3b	7.2.1.5	answers	71	72	696	697	in-span	7.2.1.5:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:425	provisional	770	v4a:7.2.1.5:ans-34	ans	pf3b	7.2.1.5	answers	74	75	695	696	in-span	7.2.1.5:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:426	provisional	770	v4a:7.2.1.5:ans-34	ans	pf3b	7.2.1.5	answers	74	75	695	696	in-span	7.2.1.5:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:427	provisional	772	v4a:7.2.1.5:ans-43	ans	pf3b	7.2.1.5	answers	76	76	696	696	in-span	7.2.1.5:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:428	provisional	775	v4a:7.2.1.5:ans-53	ans	pf3b	7.2.1.5	answers	79	79	696	696	in-span	7.2.1.5:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:429	provisional	777	v4a:7.2.1.5:ans-62	ans	pf3b	7.2.1.5	answers	81	81	696	696	in-span	7.2.1.5:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:430	provisional	777	v4a:7.2.1.5:ans-63	ans	pf3b	7.2.1.5	answers	81	81	696	696	in-span	7.2.1.5:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:431	provisional	778	v4a:7.2.1.5:ans-66	ans	pf3b	7.2.1.5	answers	82	82	696	696	in-span	7.2.1.5:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:432	provisional	778	v4a:7.2.1.5:ans-72	ans	pf3b	7.2.1.5	answers	82	83	695	696	in-span	7.2.1.5:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:433	provisional	780	v4a:7.2.1.5:ans-82	ans	pf3b	7.2.1.5	answers	84	84	696	696	in-span	7.2.1.5:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:434	provisional	783	v4a:7.2.1.6:ans-18	ans	pf4a	7.2.1.6	answers	48	48	735	735	in-span	7.2.1.6:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:435	provisional	785	v4a:7.2.1.6:ans-22	ans	pf4a	7.2.1.6	answers	49	50	735	736	in-span	7.2.1.6:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:436	observed	788	v4a:7.2.1.6:ans-30	ans	pf4a	7.2.1.6	answers	53	53	735	735	in-span	7.2.1.6:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:437	observed	788	v4a:7.2.1.6:ans-31	ans	pf4a	7.2.1.6	answers	53	53	735	735	in-span	7.2.1.6:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:438	provisional	790	v4a:7.2.1.6:ans-36	ans	pf4a	7.2.1.6	answers	55	55	735	735	in-span	7.2.1.6:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:439	observed	799	v4a:7.2.1.6:ans-71	ans	pf4a	7.2.1.6	answers	64	64	735	735	in-span	7.2.1.6:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:440	provisional	799	v4a:7.2.1.6:ans-72	ans	pf4a	7.2.1.6	answers	64	64	735	735	in-span	7.2.1.6:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:441	provisional	799	v4a:7.2.1.6:ans-74	ans	pf4a	7.2.1.6	answers	64	64	735	735	in-span	7.2.1.6:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:442	provisional	799	v4a:7.2.1.6:ans-75	ans	pf4a	7.2.1.6	answers	64	64	735	735	in-span	7.2.1.6:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:443	observed	801	v4a:7.2.1.6:ans-85	ans	pf4a	7.2.1.6	answers	66	66	735	735	in-span	7.2.1.6:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:444	provisional	802	v4a:7.2.1.6:ans-90	ans	pf4a	7.2.1.6	answers	67	67	735	735	in-span	7.2.1.6:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:445	provisional	802	v4a:7.2.1.6:ans-91	ans	pf4a	7.2.1.6	answers	67	67	735	735	in-span	7.2.1.6:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:446	provisional	812	v4a:7.2.1.7:ans-8	ans	pf4b	7.2.1.7	answers	29	29	783	783	in-span	7.2.1.7:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:447	provisional	813	v4a:7.2.1.7:ans-15	ans	pf4b	7.2.1.7	answers	30	30	783	783	in-span	7.2.1.7:answers:1	draft sidecar page..next item's page
+all4a-pre.ps.gz:448	provisional	816	v4a:7.2.1.7:ans-32	ans	pf4b	7.2.1.7	answers	33	33	783	783	in-span	7.2.1.7:answers:1	draft sidecar page..next item's page

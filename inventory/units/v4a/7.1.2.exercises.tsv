@@ -1,0 +1,89 @@
+item	n	page	answer_page	draft_item	fascicle_item	fascicle_page	standing	evidence
+v4a:7.1.2:ex-1	1	125	561	pf0c:7.1.2:ex-1			provisional	ex folio 29 +96 (7.1.2:text:1); ans folio 38 +523 (7.1.2:answers:1); data/items.tsv
+v4a:7.1.2:ex-2	2	125	561	pf0c:7.1.2:ex-2			provisional	ex folio 29 +96 (7.1.2:text:1); ans folio 38 +523 (7.1.2:answers:1); data/items.tsv
+v4a:7.1.2:ex-3	3	125	561	pf0c:7.1.2:ex-3			provisional	ex folio 29 +96 (7.1.2:text:1); ans folio 38 +523 (7.1.2:answers:1); data/items.tsv
+v4a:7.1.2:ex-4	4	125	561	pf0c:7.1.2:ex-4			observed	ex named: all4a-pre.ps.gz:93 (draft folio 29); ans named: all4a-pre.ps.gz:284 (draft folio 38); data/items.tsv
+v4a:7.1.2:ex-5	5	125	561	pf0c:7.1.2:ex-5			provisional	ex folio 29 +96 (7.1.2:text:1); ans folio 38 +523 (7.1.2:answers:1); data/items.tsv
+v4a:7.1.2:ex-6	6	125	561	pf0c:7.1.2:ex-6			provisional	ex folio 29 +96 (7.1.2:text:1); ans folio 38 +523 (7.1.2:answers:1); data/items.tsv
+v4a:7.1.2:ex-7	7	125	561	pf0c:7.1.2:ex-7			provisional	ex folio 29 +96 (7.1.2:text:1); ans folio 38 +523 (7.1.2:answers:1); data/items.tsv
+v4a:7.1.2:ex-8	8	125	561	pf0c:7.1.2:ex-8			provisional	ex folio 29 +96 (7.1.2:text:1); ans folio 38 +523 (7.1.2:answers:1); data/items.tsv
+v4a:7.1.2:ex-9	9	125	561	pf0c:7.1.2:ex-9			provisional	ex folio 29 +96 (7.1.2:text:1); ans folio 38 +523 (7.1.2:answers:1); data/items.tsv
+v4a:7.1.2:ex-10	10	125	561	pf0c:7.1.2:ex-10			provisional	ex folio 29 +96 (7.1.2:text:1); ans folio 38 +523 (7.1.2:answers:1); data/items.tsv
+v4a:7.1.2:ex-11	11	125	562	pf0c:7.1.2:ex-11			observed	ex named: err4a.textxt:20 (draft folio 29); ans named: err4a.textxt:57 (draft folio 38); data/items.tsv
+v4a:7.1.2:ex-12	12	125-126	562	pf0c:7.1.2:ex-12			provisional	ex folio 29 +96 (7.1.2:text:1); ans folio 39 +523 (7.1.2:answers:1); data/items.tsv
+v4a:7.1.2:ex-13	13	126	562	pf0c:7.1.2:ex-13			provisional	ex folio 30 +96 (7.1.2:text:1); ans folio 39 +523 (7.1.2:answers:1); data/items.tsv
+v4a:7.1.2:ex-14	14	126	562	pf0c:7.1.2:ex-14			provisional	ex folio 30 +96 (7.1.2:text:1); ans folio 39 +523 (7.1.2:answers:1); data/items.tsv
+v4a:7.1.2:ex-15	15	126	562	pf0c:7.1.2:ex-15			observed	ex named: all4a-pre.ps.gz:94 (draft folio 30); ans named: all4a-pre.ps.gz:285 (draft folio 39); data/items.tsv
+v4a:7.1.2:ex-16	16	126	562-563	pf0c:7.1.2:ex-16			provisional	ex folio 30 +96 (7.1.2:text:1); ans folio 39 +523 (7.1.2:answers:1); data/items.tsv
+v4a:7.1.2:ex-17	17	126	563	pf0c:7.1.2:ex-17			provisional	ex folio 30 +96 (7.1.2:text:1); ans folio 40 +523 (7.1.2:answers:1); data/items.tsv
+v4a:7.1.2:ex-18	18	126	563	pf0c:7.1.2:ex-18			provisional	ex folio 30 +96 (7.1.2:text:1); ans folio 40 +523 (7.1.2:answers:1); data/items.tsv
+v4a:7.1.2:ex-19	19	126	563	pf0c:7.1.2:ex-19			provisional	ex folio 30 +96 (7.1.2:text:1); ans folio 40 +523 (7.1.2:answers:1); data/items.tsv
+v4a:7.1.2:ex-20	20	126	564	pf0c:7.1.2:ex-20			provisional	ex folio 30 +96 (7.1.2:text:1); ans named: all4a-pre.ps.gz:288 (draft folio 40); data/items.tsv
+v4a:7.1.2:ex-21	21	126	564	pf0c:7.1.2:ex-21			provisional	ex folio 30 +96 (7.1.2:text:1); ans named: all4a-pre.ps.gz:289 (draft folio 41); data/items.tsv
+v4a:7.1.2:ex-22	22	126	564-565	pf0c:7.1.2:ex-22			provisional	ex folio 30 +96 (7.1.2:text:1); ans folio 41; draft folio split between segments 7.1.2:answers:1 and 7.1.2:answers:2; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-23	23	126	565	pf0c:7.1.2:ex-23			provisional	ex folio 30 +96 (7.1.2:text:1); ans named: all4a-pre.ps.gz:290 (draft folio 41); data/items.tsv
+v4a:7.1.2:ex-24	24	126	564-565	pf0c:7.1.2:ex-24			provisional	ex folio 30 +96 (7.1.2:text:1); ans folio 41; draft folio split between segments 7.1.2:answers:1 and 7.1.2:answers:2; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-25	25	126	564-565	pf0c:7.1.2:ex-25			provisional	ex folio 30 +96 (7.1.2:text:1); ans folio 41; draft folio split between segments 7.1.2:answers:1 and 7.1.2:answers:2; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-26	26	126	564-565	pf0c:7.1.2:ex-26			provisional	ex folio 30 +96 (7.1.2:text:1); ans folio 41; draft folio split between segments 7.1.2:answers:1 and 7.1.2:answers:2; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-27	27	126	564-565	pf0c:7.1.2:ex-27			provisional	ex folio 30 +96 (7.1.2:text:1); ans folio 41; draft folio split between segments 7.1.2:answers:1 and 7.1.2:answers:2; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-28	28	126	565	pf0c:7.1.2:ex-28			provisional	ex folio 30 +96 (7.1.2:text:1); ans named: all4a-pre.ps.gz:291, all4a-pre.ps.gz:292 (draft folio 41); data/items.tsv
+v4a:7.1.2:ex-29	29	126	565	pf0c:7.1.2:ex-29			provisional	ex folio 30 +96 (7.1.2:text:1); ans named: all4a-pre.ps.gz:293 (draft folio 42); data/items.tsv
+v4a:7.1.2:ex-30	30	126	565-566	pf0c:7.1.2:ex-30			provisional	ex folio 30 +96 (7.1.2:text:1); ans folio 42; draft folio split between segments 7.1.2:answers:2 and 7.1.2:answers:3; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-31	31	126	565	pf0c:7.1.2:ex-31			provisional	ex folio 30 +96 (7.1.2:text:1); ans named: all4a-pre.ps.gz:294 (draft folio 42); data/items.tsv
+v4a:7.1.2:ex-32	32	126	565-566	pf0c:7.1.2:ex-32			provisional	ex folio 30 +96 (7.1.2:text:1); ans folio 42; draft folio split between segments 7.1.2:answers:2 and 7.1.2:answers:3; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-33	33	126-127	565-566	pf0c:7.1.2:ex-33			provisional	ex folio 30 +96 (7.1.2:text:1); ans folio 42; draft folio split between segments 7.1.2:answers:2 and 7.1.2:answers:3; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-34	34	127	565-566	pf0c:7.1.2:ex-34			provisional	ex folio 31 +96 (7.1.2:text:1); ans folio 42; draft folio split between segments 7.1.2:answers:2 and 7.1.2:answers:3; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-35	35	127	565-566	pf0c:7.1.2:ex-35			provisional	ex folio 31 +96 (7.1.2:text:1); ans folio 42; draft folio split between segments 7.1.2:answers:2 and 7.1.2:answers:3; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-36	36	127	565-566	pf0c:7.1.2:ex-36			provisional	ex folio 31 +96 (7.1.2:text:1); ans folio 42; draft folio split between segments 7.1.2:answers:2 and 7.1.2:answers:3; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-37	37	127	566	pf0c:7.1.2:ex-37			provisional	ex folio 31 +96 (7.1.2:text:1); ans folio 43 +523 (7.1.2:answers:3); data/items.tsv
+v4a:7.1.2:ex-38	38	127	566-567	pf0c:7.1.2:ex-38			observed	ex named: err4a.textxt:21 (draft folio 31); ans folio 43 +523 (7.1.2:answers:3); data/items.tsv
+v4a:7.1.2:ex-39	39	127	567	pf0c:7.1.2:ex-39			provisional	ex folio 31 +96 (7.1.2:text:1); ans folio 44 +523 (7.1.2:answers:3); data/items.tsv
+v4a:7.1.2:ex-40	40	127	567	pf0c:7.1.2:ex-40			provisional	ex folio 31 +96 (7.1.2:text:1); ans folio 44 +523 (7.1.2:answers:3); data/items.tsv
+v4a:7.1.2:ex-41	41	127-128	567-568	pf0c:7.1.2:ex-41			provisional	ex folio 31 +96 (7.1.2:text:1); ans folio 44 +523 (7.1.2:answers:3); data/items.tsv
+v4a:7.1.2:ex-42	42	128	568	pf0c:7.1.2:ex-42			observed	ex named: all4a-pre.ps.gz:95 (draft folio 32); ans named: all4a-pre.ps.gz:295 (draft folio 45); data/items.tsv
+v4a:7.1.2:ex-43	43	128	569	pf0c:7.1.2:ex-43			provisional	ex folio 32 +96 (7.1.2:text:1); ans folio 46 +523 (7.1.2:answers:3); data/items.tsv
+v4a:7.1.2:ex-44	44	128	569	pf0c:7.1.2:ex-44			provisional	ex folio 32 +96 (7.1.2:text:1); ans folio 46 +523 (7.1.2:answers:3); data/items.tsv
+v4a:7.1.2:ex-45	45	128	569-571	pf0c:7.1.2:ex-45			provisional	ex folio 32 +96 (7.1.2:text:1); ans folio 46 +523 (7.1.2:answers:3); data/items.tsv
+v4a:7.1.2:ex-46	46	128	571	pf0c:7.1.2:ex-46			provisional	ex folio 32 +96 (7.1.2:text:1); ans folio 47 +524 (7.1.2:answers:4); data/items.tsv
+v4a:7.1.2:ex-47	47	128	571	pf0c:7.1.2:ex-47			provisional	ex folio 32 +96 (7.1.2:text:1); ans folio 47 +524 (7.1.2:answers:4); data/items.tsv
+v4a:7.1.2:ex-48	48	128-129	571	pf0c:7.1.2:ex-48			provisional	ex folio 32 +96 (7.1.2:text:1); ans folio 47 +524 (7.1.2:answers:4); data/items.tsv
+v4a:7.1.2:ex-49	49	129	571	pf0c:7.1.2:ex-49			provisional	ex folio 33 +96 (7.1.2:text:1); ans folio 47 +524 (7.1.2:answers:4); data/items.tsv
+v4a:7.1.2:ex-50	50	129	571	pf0c:7.1.2:ex-50			provisional	ex folio 33 +96 (7.1.2:text:1); ans folio 47 +524 (7.1.2:answers:4); data/items.tsv
+v4a:7.1.2:ex-51	51	129	571	pf0c:7.1.2:ex-51			provisional	ex folio 33 +96 (7.1.2:text:1); ans named: err4a.textxt:58 (draft folio 47); data/items.tsv
+v4a:7.1.2:ex-52	52	129	571	pf0c:7.1.2:ex-52			provisional	ex folio 33 +96 (7.1.2:text:1); ans folio 47 +524 (7.1.2:answers:4); data/items.tsv
+v4a:7.1.2:ex-53	53	129	571-572	pf0c:7.1.2:ex-53			provisional	ex folio 33 +96 (7.1.2:text:1); ans folio 47 +524 (7.1.2:answers:4); data/items.tsv
+v4a:7.1.2:ex-54	54	129	571	pf0c:7.1.2:ex-54			provisional	ex folio 33 +96 (7.1.2:text:1); ans named: err4a.textxt:59 (draft folio 48); data/items.tsv
+v4a:7.1.2:ex-55	55	129	571	pf0c:7.1.2:ex-55			provisional	ex folio 33 +96 (7.1.2:text:1); ans named: err4a.textxt:60 (draft folio 48); data/items.tsv
+v4a:7.1.2:ex-56	56	129	571-572	pf0c:7.1.2:ex-56			provisional	ex folio 33 +96 (7.1.2:text:1); ans folio 48; draft folio split between segments 7.1.2:answers:5 and 7.1.2:answers:6; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-57	57	129	572	pf0c:7.1.2:ex-57			provisional	ex folio 33 +96 (7.1.2:text:1); ans named: all4a-pre.ps.gz:296 (draft folio 48); data/items.tsv
+v4a:7.1.2:ex-58	58	129	571-573	pf0c:7.1.2:ex-58			observed	ex named: all4a-pre.ps.gz:96 (draft folio 33); ans folio 48; draft folio split between segments 7.1.2:answers:5 and 7.1.2:answers:6; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-59	59	129	572	pf0c:7.1.2:ex-59			provisional	ex folio 33 +96 (7.1.2:text:1); ans named: err4a.textxt:61 (draft folio 49); data/items.tsv
+v4a:7.1.2:ex-60	60	129	572-573	pf0c:7.1.2:ex-60			provisional	ex folio 33 +96 (7.1.2:text:1); ans folio 49; draft folio split between segments 7.1.2:answers:7 and 7.1.2:answers:8; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-61	61	129	572-573	pf0c:7.1.2:ex-61			provisional	ex folio 33 +96 (7.1.2:text:1); ans folio 49; draft folio split between segments 7.1.2:answers:7 and 7.1.2:answers:8; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-62	62	129	573	pf0c:7.1.2:ex-62			provisional	ex folio 33 +96 (7.1.2:text:1); ans named: all4a-pre.ps.gz:297 (draft folio 49); data/items.tsv
+v4a:7.1.2:ex-63	63	129	572-573	pf0c:7.1.2:ex-63			provisional	ex folio 33 +96 (7.1.2:text:1); ans folio 49; draft folio split between segments 7.1.2:answers:7 and 7.1.2:answers:8; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-64	64	129	572-573	pf0c:7.1.2:ex-64			provisional	ex folio 33 +96 (7.1.2:text:1); ans folio 49; draft folio split between segments 7.1.2:answers:7 and 7.1.2:answers:8; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-65	65	129	572-574	pf0c:7.1.2:ex-65			provisional	ex folio 33 +96 (7.1.2:text:1); ans folio 49; draft folio split between segments 7.1.2:answers:7 and 7.1.2:answers:8; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-66	66	129-130	573-574	pf0c:7.1.2:ex-66			provisional	ex folio 33 +96 (7.1.2:text:1); ans folio 50, between 7.1.2:answers:8 and 7.1.2:answers:9, bracketed; data/items.tsv
+v4a:7.1.2:ex-67	67	130	574	pf0c:7.1.2:ex-67			provisional	ex folio 34 +96 (7.1.2:text:1); ans named: all4a-pre.ps.gz:298 (draft folio 51); data/items.tsv
+v4a:7.1.2:ex-68	68	130	574	pf0c:7.1.2:ex-68			provisional	ex folio 34 +96 (7.1.2:text:1); ans folio 51 +523 (7.1.2:answers:9); data/items.tsv
+v4a:7.1.2:ex-69	69	130	574	pf0c:7.1.2:ex-69			provisional	ex folio 34 +96 (7.1.2:text:1); ans named: all4a-pre.ps.gz:299 (draft folio 51); data/items.tsv
+v4a:7.1.2:ex-70	70	130	574	pf0c:7.1.2:ex-70			provisional	ex folio 34 +96 (7.1.2:text:1); ans folio 51 +523 (7.1.2:answers:9); data/items.tsv
+v4a:7.1.2:ex-71	71	130-131	574	pf0c:7.1.2:ex-71			provisional	ex folio 34 +96 (7.1.2:text:1); ans folio 51 +523 (7.1.2:answers:9); data/items.tsv
+v4a:7.1.2:ex-72	72	131	574-575	pf0c:7.1.2:ex-72			provisional	ex folio 35 +96 (7.1.2:text:1); ans folio 51 +523 (7.1.2:answers:9); data/items.tsv
+v4a:7.1.2:ex-73	73	131	575	pf0c:7.1.2:ex-73			provisional	ex folio 35 +96 (7.1.2:text:1); ans folio 52 +523 (7.1.2:answers:9); data/items.tsv
+v4a:7.1.2:ex-74	74	131	575	pf0c:7.1.2:ex-74			provisional	ex folio 35 +96 (7.1.2:text:1); ans folio 52 +523 (7.1.2:answers:9); data/items.tsv
+v4a:7.1.2:ex-75	75	131	575	pf0c:7.1.2:ex-75			provisional	ex folio 35 +96 (7.1.2:text:1); ans folio 52 +523 (7.1.2:answers:9); data/items.tsv
+v4a:7.1.2:ex-76	76	131	576	pf0c:7.1.2:ex-76			observed	ex named: all4a-pre.ps.gz:97, all4a-pre.ps.gz:98, all4a-pre.ps.gz:99 (draft folio 35); ans named: all4a-pre.ps.gz:300 (draft folio 52); data/items.tsv
+v4a:7.1.2:ex-77	77	131	576-577	pf0c:7.1.2:ex-77			provisional	ex folio 35 +96 (7.1.2:text:1); ans folio 53; draft folio split between segments 7.1.2:answers:9 and 7.1.2:answers:10; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-78	78	131	577	pf0c:7.1.2:ex-78			observed	ex named: all4a-pre.ps.gz:100 (draft folio 35); ans named: all4a-pre.ps.gz:303 (draft folio 53); data/items.tsv
+v4a:7.1.2:ex-79	79	131-132	576-578	pf0c:7.1.2:ex-79			provisional	ex folio 35 +96 (7.1.2:text:1); ans folio 53; draft folio split between segments 7.1.2:answers:9 and 7.1.2:answers:10; exact page unknown; data/items.tsv
+v4a:7.1.2:ex-80	80	132	578	pf0c:7.1.2:ex-80			observed	ex named: all4a-pre.ps.gz:101 (draft folio 36); ans named: all4a-pre.ps.gz:304, all4a-pre.ps.gz:305 (draft folio 54); data/items.tsv
+v4a:7.1.2:ex-81	81	132	579	pf0c:7.1.2:ex-81			provisional	ex folio 36 +96 (7.1.2:text:1); ans folio 55 +524 (7.1.2:answers:10); data/items.tsv
+v4a:7.1.2:ex-82	82	132	579	pf0c:7.1.2:ex-82			provisional	ex folio 36 +96 (7.1.2:text:1); ans folio 55 +524 (7.1.2:answers:10); data/items.tsv
+v4a:7.1.2:ex-83	83	132	579	pf0c:7.1.2:ex-83			provisional	ex folio 36 +96 (7.1.2:text:1); ans folio 55 +524 (7.1.2:answers:10); data/items.tsv
+v4a:7.1.2:ex-84	84	132	579-580	pf0c:7.1.2:ex-84			provisional	ex folio 36 +96 (7.1.2:text:1); ans folio 55 +524 (7.1.2:answers:10); data/items.tsv
+v4a:7.1.2:ex-85	85	132-133	580	pf0c:7.1.2:ex-85			provisional	ex folio 36 +96 (7.1.2:text:1); ans folio 56 +524 (7.1.2:answers:10); data/items.tsv
+v4a:7.1.2:ex-86	86	133	580	pf0c:7.1.2:ex-86			observed	ex named: all4a-pre.ps.gz:102 (draft folio 37); ans named: all4a-pre.ps.gz:306 (draft folio 56); data/items.tsv
+v4a:7.1.2:ex-87	87	133	581	pf0c:7.1.2:ex-87			observed	ex named: all4a-pre.ps.gz:103 (draft folio 37); ans folio 57 +524 (7.1.2:answers:10); data/items.tsv
+v4a:7.1.2:ex-88	88	133	581	pf0c:7.1.2:ex-88			provisional	ex folio 37 +96 (7.1.2:text:1); ans folio 57 +524 (7.1.2:answers:10); data/items.tsv

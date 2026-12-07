@@ -1,0 +1,24 @@
+id = "v4a:7"
+work = "v4a"
+section = "7"
+title = "Combinatorial searching"
+parent = "v4a"
+pages = "1-46"  # publisher's contents (research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf): Chapter 7 p.1, 7.1 and 7.1.1 p.47
+editions = ["Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"]
+incorporated_into = "unknown"
+answer_pages = "514-534"  # provisional: first and last Chapter 7 answer rows of the errata lists (research/errata/all4a-pre-resolution/README.md)
+aligned_from = "pf0a:7"  # page-level only, pp.2-16 (data/section7-pages.tsv); pf0a has no unit record
+fascicle_predecessor = "v4f0:7"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = "unknown", ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4a.textxt", "sources/registry.tsv:all4a-pre.ps.gz", "research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf", "sources/registry.tsv:fasc0a.ps.gz", "research/inventory/v4a-printed-units/data/section7-pages.tsv"]
+notes = """Chapter 7's introduction. Printed pages 2-16 (the publisher's free sample) open and close on the same lines as pf0a folios 2-16: offset 0, observed page for page (research/inventory/v4a-printed-units/data/section7-pages.tsv, matched on normalised opening words; nothing transcribed); p.1 is the chapter opening (contents). Beyond p.16 the offset is not established, and pf0a has no unit record, so no item is aligned. Answers: the errata place Chapter 7's answers from p.514 (after the Notes' answers) to about p.534 (research/errata/all4a-pre-resolution/README.md). 89 errata rows locate here."""
