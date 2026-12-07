@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "8357f1c069ee0ae0d6b91746913ba35fd55da287",
+ "generated_from": "73f94107a964f64c421142b1c7e5fd39e7bc490a",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -218699,6 +218699,41 @@
     "research/verify/graceful-digraphs-err4f7/code/run_b1.sh"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/graceful-digraphs-err4f7/"
+  },
+  {
+   "path": "research/verify/oeis-named-sequences-second-reader/",
+   "programme": "reproduce-and-verify",
+   "title": "reproduce-and-verify--oeis-named-sequences-second-reader: second reading of the OEIS facets of #87",
+   "log": "research/verify/oeis-named-sequences-second-reader/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "subject": "classification-crosswalk--oeis-named-sequences",
+     "statement": "A blind second reading reproduces #87 in full: same 35 candidate records, the same sequence/example-data class for all 35, all 7 OEIS facets (terms, offsets, match strength) and all \"no entry found\" verdicts; no record needed a change",
+     "standing": "observed",
+     "evidence": "data/blind-verdicts.tsv; data/facet-recheck.tsv; data/oeis-pins.tsv"
+    },
+    {
+     "kind": "observation",
+     "subject": "minimum-memory-computation",
+     "statement": "The n = 4 minimum-memory class distribution 2, 2, 5, 20, 34, 70, 69, 20 (Cm = 0..7) is not in OEIS (not searched by #87)",
+     "standing": "observed",
+     "evidence": "data/oeis/cm4cls.json (empty result, 2026-12-07)"
+    },
+    {
+     "kind": "observation",
+     "subject": "oeis-json-api",
+     "statement": "OEIS /search?fmt=json returns the 4-byte body null for no results and HTTP 429 when throttling; id:A###### and a matching term search return byte-identical JSON",
+     "standing": "observed",
+     "evidence": "data/oeis-pins.tsv (sha256 74234e98...; krom.json = id-A109457.json)"
+    }
+   ],
+   "tools": [
+    "research/verify/oeis-named-sequences-second-reader/tools/candidates.py",
+    "research/verify/oeis-named-sequences-second-reader/tools/compare.py",
+    "research/verify/oeis-named-sequences-second-reader/tools/fetch.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/oeis-named-sequences-second-reader/"
   },
   {
    "path": "research/verify/v4b-printed-units-second-reader/",
