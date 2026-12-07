@@ -1,0 +1,14 @@
+id = "fascicle-inventory--v4f4-printed-units"
+holder = "claude-code"
+instance = "c9273c108cd8acbb"
+session = "c322d7411693"
+claimed_at = "2026-12-07T18:02:58+00:00"
+expires = "2026-12-08T02:02:58+00:00"
+owned_paths = ["research/inventory/v4f4-printed-units/", "inventory/units/v4f4/"]
+mechanisms = ["units:v4f4"]
+programmes = ["fascicle-inventory"]
+question = "Align printed Volume 4 Fascicle 4 (2006; 7.2.1.6-7.2.1.7) sections to the pf4a/pf4b draft unit records by the v4f2/v4f5 method: observed draft-to-print page offsets from err4f4 anchors, unit records with print/draft divergences and provisional locators marked."
+draws_on = ["research/inventory/v4f2-printed-units@d1324f5c927b0e5b37f701646d36af60c1bd6ad7"]
+checkpoint = "claude/project-thread-dnobid"
+base = "d1324f5c927b0e5b37f701646d36af60c1bd6ad7"
+released = false
