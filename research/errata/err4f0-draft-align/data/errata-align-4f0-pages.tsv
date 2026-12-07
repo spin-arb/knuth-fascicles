@@ -1,0 +1,37 @@
+id	printed_key	printed_page	locator	number	zone	draft	offset	draft_page	verdict
+err4f0.textxt:5	4f0.{\tenbsy1} back cover line 10 (09.04.07)	{\tenbsy1}	page		none				outside-zones
+err4f0.textxt:6	4f0.iii line 15 (08.12.22)	iii	page		none				outside-zones
+err4f0.textxt:7	4f0.iii line $-10$ (09.02.27)	iii	page		none				outside-zones
+err4f0.textxt:8	4f0.iv line 15 (08.10.28)	iv	page		none				outside-zones
+err4f0.textxt:9	4f0.iv lines 19 and 20 (08.10.28)	iv	page		none				outside-zones
+err4f0.textxt:10	4f0.ix line 9 (08.10.28)	ix	page		none				outside-zones
+err4f0.textxt:11	4f0.ix line 17 (08.10.31)	ix	page		none				outside-zones
+err4f0.textxt:12	4f0.x line 4 (08.10.31)	x	page		none				outside-zones
+err4f0.textxt:13	4f0.3 line $-13$ (08.02.13)	3	page		7-text	pf0a	0	3	page-only
+err4f0.textxt:14	4f0.8 line 20 (10.10.09)	8	page		7-text	pf0a	0	8	page-only
+err4f0.textxt:15	4f0.8 line 22 (09.07.19)	8	page		7-text	pf0a	0	8	page-only
+err4f0.textxt:16	4f0.13 replacement for lines $-8$ and $-7$ (09.12.03)	13	page		7-text	pf0a	0	13	page-only
+err4f0.textxt:17	4f0.24 lines 5 and 6 (09.09.24)	24	page		7-text	pf0a	0	24	page-only
+err4f0.textxt:18	4f0.28 in {\eq(51)} (09.03.25)	28	equation	51	7-text	pf0a	0	28 (item on p28)	exact
+err4f0.textxt:20	4f0.32 line 8 (10.04.06)	32	page		7-text	pf0a	0	32	page-only
+err4f0.textxt:21	4f0.33 new {\eq(60)} to match {\eq(57)} better (09.12.09)	33	equation	60	7-text	pf0a	0	33 (item on p33)	exact
+err4f0.textxt:31	4f0.49 in the heading line of Table 1 (08.06.12)	49	table	1	7.1-7.1.1-text-and-exercises	pf0b	46	3 (item on p3)	exact
+err4f0.textxt:32	4f0.49 in Table 1 (09.01.08)	49	table	1	7.1-7.1.1-text-and-exercises	pf0b	46	3 (item on p3)	exact
+err4f0.textxt:33	4f0.52 lines 16--17 (08.12.17)	52	page		7.1-7.1.1-text-and-exercises	pf0b	46	6	page-only
+err4f0.textxt:34	4f0.55 line 7 (08.10.07)	55	page		7.1-7.1.1-text-and-exercises	pf0b	46	9	page-only
+err4f0.textxt:35	4f0.55 line 8 (09.08.03)	55	page		7.1-7.1.1-text-and-exercises	pf0b	46	9	page-only
+err4f0.textxt:36	4f0.56 line 11 (08.04.21)	56	page		7.1-7.1.1-text-and-exercises	pf0b	46	10	page-only
+err4f0.textxt:37	4f0.60 line 22 and 23 (08.07.19)	60	page		7.1-7.1.1-text-and-exercises	pf0b	46	14	page-only
+err4f0.textxt:38	4f0.61 in {\eq(42)} (08.10.07)	61	equation	42	7.1-7.1.1-text-and-exercises	pf0b	46	15 (item on p15)	exact
+err4f0.textxt:39	4f0.62 line $-10$ (10.02.01)	62	page		7.1-7.1.1-text-and-exercises	pf0b	46	16	page-only
+err4f0.textxt:40	4f0.62 {(not an error)} (08.06.03)	62	page		7.1-7.1.1-text-and-exercises	pf0b	46	16	page-only
+err4f0.textxt:41	4f0.63 lines 16 and 17 (08.06.18)	63	page		7.1-7.1.1-text-and-exercises	pf0b	46	17	page-only
+err4f0.textxt:42	4f0.75 line 21 (09.03.02)	75	page		7.1-7.1.1-text-and-exercises	pf0b	46	29	page-only
+err4f0.textxt:46	4f0.92 line $-2$ (08.05.02)	92	page		7.1-7.1.1-text-and-exercises	pf0b	46	46	page-only
+err4f0.textxt:47	4f0.102 line $-17$ (09.02.14)	102	page		7.1.2-text-and-exercises	pf0c	96	6	page-only
+err4f0.textxt:48	4f0.104 replacement for lines 18--34 (10.08.09)	104	page		7.1.2-text-and-exercises	pf0c	96	8	page-only
+err4f0.textxt:49	4f0.113 replacement for {\eq(43)} and the preceding line (10.07.05)	113	equation	43	7.1.2-text-and-exercises	pf0c	96	17 (item on p17)	exact
+err4f0.textxt:67	4f0.174 line 2 (09.02.14)	174	page		7.1.1-answers	pf0b	103	71	page-only
+err4f0.textxt:74	4f0.182 line 1 (09.03.05)	182	page		7.1.2-answers	pf0c	143	39	page-only
+err4f0.textxt:98	4f0.199 line $-3$ (09.03.22)	199	page		7.1.2-answers	pf0c	143	56	page-only
+err4f0.textxt:99	4f0.201 and following (08.02.05)	201	page		none				outside-zones
