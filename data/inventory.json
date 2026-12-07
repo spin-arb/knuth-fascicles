@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "e7394b4a85abc0f6c2ed4378beb53c5de30c9991",
+ "generated_from": "77ad5ddd3a1270be73c32f490fca9ca4193f4c72",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -216623,6 +216623,50 @@
     "research/inventory/draft-errata-align-4f0-4a/tools/texnorm.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/draft-errata-align-4f0-4a/"
+  },
+  {
+   "path": "research/inventory/err4f0-draft-align/",
+   "programme": "fascicle-inventory",
+   "title": "err4f0-draft-align: investigation log (append-only)",
+   "log": "research/inventory/err4f0-draft-align/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "All 65 err4f0 heads that name an item align to the 2008 drafts: 62 on draft page + zone offset exactly (pf0a +0 text and exercises, +87 answers; pf0b +46, +103; pf0c +96 exercises, +143 answers), 2 on the next draft page where the answer continues over a page break, 1 (equation 43) at +96 in 7.1.2's text; no exercise, answer or equation number diverges.",
+     "evidence": "research/inventory/err4f0-draft-align/data/replication-align-4f0.tsv; sources/registry.tsv:fasc0a.ps.gz, fasc0b.ps.gz, fasc0c.ps.gz",
+     "assumptions": "printed pages come only from err4f0 heads; the printed fascicle was not read"
+    },
+    {
+     "kind": "observation",
+     "statement": "The Chapter 7 introduction of the printed Fascicle 0 has a freely available draft, pf0a: its 20 item-named err4f0 rows (eq. 51, 60, Algorithm H, 9 exercises, 8 answers) sit exactly on pf0a page + 0 or + 87, so the 26 Section 7 err4f0 rows recorded as located by exclusion can be located through pf0a.",
+     "evidence": "data/draft-item-pages.tsv; research/errata/err4f0/README.md (page map, 'no pre-fascicle')",
+     "assumptions": "item numbers equal between draft and print for the named items only"
+    },
+    {
+     "kind": "observation",
+     "statement": "Equation (43) of 7.1.2 is on pf0c p.17 and keyed to printed p.113, so printed = draft + 96 there, not the +97 text offset in research/errata/err4f0/README.md; no named item supports +97.",
+     "evidence": "err4f0.textxt:49; sources/registry.tsv:fasc0c.ps.gz p.17",
+     "assumptions": "the err4f0 head page is the page of the displayed equation"
+    },
+    {
+     "kind": "operation",
+     "statement": "draft_items.py reads display numbers, exercise and answer heads and Algorithm headings from pagetext.py output of the rendered drafts; per-draft page = page index minus a constant (pf0a 9, pf0b 3, pf0c 5), because pagetext.py reads pf0a's odd-page running head '7' as the page number.",
+     "evidence": "research/inventory/err4f0-draft-align/tools/draft_items.py",
+     "assumptions": "constant index offset verified as the mode over every numeric running head"
+    },
+    {
+     "kind": "observation",
+     "statement": "An independent derivation of the err4f0 alignment, made without reading research/errata/err4f0-draft-align (#85), agrees with it on all 65 item-named rows (draft and verdict; draft page wherever #85 tabulates one), so #85's table now has a second, independent derivation.",
+     "evidence": "research/inventory/err4f0-draft-align/tools/compare_85.py; data/replication-align-4f0.tsv; research/errata/err4f0-draft-align/data/",
+     "assumptions": "the two derivations used the same pinned drafts, record sidecars and published zone offsets, so they are independent in method and code, not in source"
+    }
+   ],
+   "tools": [
+    "research/inventory/err4f0-draft-align/tools/align_4f0.py",
+    "research/inventory/err4f0-draft-align/tools/compare_85.py",
+    "research/inventory/err4f0-draft-align/tools/draft_items.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/err4f0-draft-align/"
   },
   {
    "path": "research/inventory/exercise-content-7-2-2/",

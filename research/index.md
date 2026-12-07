@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 69 investigations: their recorded findings (372), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 70 investigations: their recorded findings (377), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 69
-- **Recorded findings**: 372
-- **Tool files**: 188
+- **Investigations**: 70
+- **Recorded findings**: 377
+- **Tool files**: 191
 - **Cited by concept records**: 27
 
 ## classification-crosswalk
@@ -59,6 +59,7 @@ The canonical records cite the investigations that established them. Each invest
 | [concepts-satisfiability](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-satisfiability/) | 3 observation, 1 operation | 3 | – |
 | [debruijn-operative-readback](https://spin-arb.github.io/knuth-fascicles/research/inventory/debruijn-operative-readback/) | 4 observation, 1 counterexample | 1 | 6 |
 | [draft-errata-align-4f0-4a](https://spin-arb.github.io/knuth-fascicles/research/inventory/draft-errata-align-4f0-4a/) | 4 observation | 3 | – |
+| [err4f0-draft-align](https://spin-arb.github.io/knuth-fascicles/research/inventory/err4f0-draft-align/) | 4 observation, 1 operation | 3 | – |
 | [exercise-content-7-2-2: what the 7.2.2 exercises establish](https://spin-arb.github.io/knuth-fascicles/research/inventory/exercise-content-7-2-2/) | 2 observation, 1 operation | – | – |
 | [initial-research-surface](https://spin-arb.github.io/knuth-fascicles/research/inventory/initial-research-surface/) | 23 observation, 5 operation, 4 oracle, 4 counterexample, 3 conjecture, 2 obstruction, 1 unknown | 5 | 6 |
 | [nim-field-operative](https://spin-arb.github.io/knuth-fascicles/research/inventory/nim-field-operative/) | 1 observation, 1 obstruction, 1 operation, 1 conjecture | 1 | 2 |
