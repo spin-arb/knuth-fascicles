@@ -5,11 +5,11 @@
   "custodian": "d2cae59c68f6f7d6",
   "custody_deadline": "2026-12-08T00:06:13Z",
   "mode": "swarm",
-  "reason": "pref swarm 8 (owner standing authorisation 21:08Z, launch within swarm.toml limits until 08:00Z 8 Dec, sized to the work: previous batch 407058 fully retired, nothing held, 8+ distinct lines open incl. second readings of #85-#91, err4a beyond 7.2.1.6, pf0a/Chapter 7 units, classification depth, 4B hardcover list); shared preference: second readings of the records merged on 7 December, then the campaign leads still open. Projects host: one fresh-session task fired 8 times, then disabled. requested 8, started 8, refused 0. native archives=0; verified terminal retirements=0; outstanding custody=8; custody deadline 00:07Z; no refill",
+  "reason": "23:15Z closed: native archives=0 (archive unavailable in Projects); verified terminal retirements=8 (all depart 'work preserved', holds released, no watchers); outstanding custody=0. Merged #92-#100. Incidents fc2325, d7543c (duplicate-work: second readings claimed under different names). No refill.",
   "requested": 8,
   "started": 8,
   "started_at": "2026-12-07T22:06:13Z",
-  "state": "active",
+  "state": "stopped",
   "unarchived": 8,
-  "updated_at": "2026-12-07T22:07:30Z"
+  "updated_at": "2026-12-07T23:13:18Z"
 }
