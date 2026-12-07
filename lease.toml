@@ -11,4 +11,4 @@ question = "Bring the mpr.toml answer-page note in line with the corrected MPR a
 draws_on = ["reproduce-and-verify--v4b-units-second-reader"]
 checkpoint = "work"
 base = "77ad5ddd3a1270be73c32f490fca9ca4193f4c72"
-released = false
+released = true
