@@ -1,0 +1,14 @@
+id = "errata-resolution--err4f4-pf4b-upgrade"
+holder = "claude-code"
+instance = "6ccb4a58dadd0ace"
+session = "f1395aed7727"
+claimed_at = "2026-12-07T23:16:28+00:00"
+expires = "2026-12-08T02:16:28+00:00"
+owned_paths = ["research/errata/err4f4-pf4b-upgrade/", "inventory/errata/err4f4.textxt/"]
+mechanisms = ["errata:err4f4.textxt:p1-111"]
+programmes = ["errata-resolution"]
+question = "Can the free pf4b and pf4a drafts settle the 29 provisional err4f4 rows (23 in 7.2.1.7, plus :8 and the rest), by independent second reading, raising location to observed, linking concepts, and re-filing :8 under v4f4:7?"
+draws_on = ["research/inventory/pf4b-history@03c305fad91742662fdea27bd8f484040db2eb2e", "research/inventory/v4f4-printed-units@03c305fad91742662fdea27bd8f484040db2eb2e"]
+checkpoint = "claude/project-thread-ahi5x2"
+base = "03c305fad91742662fdea27bd8f484040db2eb2e"
+released = false
