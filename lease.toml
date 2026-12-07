@@ -1,0 +1,14 @@
+id = "errata-resolution--err4b-locator-repair"
+holder = "claude-code"
+instance = "71678c009665dc06"
+session = "8cf7eb81e257"
+claimed_at = "2026-12-07T22:10:28+00:00"
+expires = "2026-12-08T00:10:28+00:00"
+owned_paths = ["research/errata/err4b-locator-repair/", "inventory/errata/err4b.textxt/"]
+mechanisms = ["errata:err4b.textxt:relative-locators"]
+programmes = ["errata-resolution"]
+question = "Repair the err4b rows whose item turns a locator relative to a table or footnote (rows 21, 24, 28) into an absolute page-line item the head does not establish, as found by the second reader."
+draws_on = ["reproduce-and-verify--err4b-second-reader@06cd87e92806792ef2652d5c133859885bd9e02e"]
+checkpoint = "claude/project-thread-12f0ex"
+base = "77ad5ddd3a1270be73c32f490fca9ca4193f4c72"
+released = false
