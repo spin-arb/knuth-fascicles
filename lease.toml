@@ -9,4 +9,4 @@ mechanisms = ["units:v4f2"]
 programmes = ["fascicle-inventory"]
 question = "Append a timestamp correction to this investigation record: LOG and README times were estimates; git and hold times are authoritative."
 base = "129b0df93655113b7eb994f5caf2b4ef216cc4db"
-released = false
+released = true
