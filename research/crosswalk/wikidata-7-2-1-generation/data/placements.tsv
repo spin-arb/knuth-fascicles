@@ -1,0 +1,45 @@
+concept	qid	match	basis	note
+algorithm-7-2-1-1m	Q6884002	relatedMatch	mirror	item of the record's en:Mixed_radix facet (relatedMatch)
+algorithm-7-2-1-2g	Q16907296	narrowMatch	mirror	item of the record's en:Heap's_algorithm facet (narrowMatch)
+algorithm-7-2-1-2v	Q753127	broadMatch	mirror	item of the record's en:Topological_sorting facet (broadMatch)
+balanced-gray-code	Q332772	broadMatch	new	the record's Wikipedia facet is a section of en:Gray_code; the item is the whole Gray code concept, of which a balanced Gray cycle is one kind
+gray-cycle	Q958394	relatedMatch	mirror	item of the record's en:Hypercube_graph facet (relatedMatch)
+gray-path	Q273037	broadMatch	mirror	item of the record's en:Hamiltonian_path facet (broadMatch)
+mixed-radix-gray-code	Q332772	broadMatch	mirror	item of the record's en:Gray_code facet (broadMatch)
+mixed-radix-gray-code	Q6884002	relatedMatch	mirror	item of the record's en:Mixed_radix facet (relatedMatch)
+monotonic-gray-code	Q332772	broadMatch	new	the record's Wikipedia facet is a section of en:Gray_code; the item is the whole Gray code concept
+sims-table	Q7432874	relatedMatch	mirror	item of the record's en:Schreier–Sims_algorithm facet (relatedMatch)
+sims-table	Q7624555	relatedMatch	mirror	item of the record's en:Strong_generating_set facet (relatedMatch)
+universal-cycle-of-permutations	Q17048413	relatedMatch	mirror	item of the record's en:Superpermutation facet (relatedMatch)
+multiset-combination	Q2985052	closeMatch	new	item 'repeated combination' (alias multicombination; frwiki 'Combinaison avec répétition'), no enwiki sitelink; close, not exact, because the record's multicombinations are of a given multiset (bounded multiplicities)
+algorithm-7-2-1-1a	Q6675889	broadMatch	new	the record's summary calls the generation loopless
+algorithm-7-2-1-1a	Q681101	relatedMatch	new	the record's summary names shift-register generation from a primitive trinomial (a linear recurrence mod 2)
+algorithm-7-2-1-1h	Q6675889	broadMatch	new	the record's label and summary call the generator loopless
+algorithm-7-2-1-1k	Q6675889	broadMatch	new	the record's label calls the generator loopless
+algorithm-7-2-1-1l	Q6675889	broadMatch	new	the record's label calls the generator loopless
+algorithm-7-2-1-1g	Q332772	relatedMatch	new	the record's summary: visits all binary n-tuples in the order of the Gray binary code
+algorithm-7-2-1-1l	Q332772	relatedMatch	new	the record's summary: visits the Gray binary code
+algorithm-7-2-1-1d	Q1953457	relatedMatch	new	the record's summary names m-ary de Bruijn cycles as its output
+algorithm-7-2-1-1r	Q1953457	relatedMatch	new	the record's summary names m-ary de Bruijn cycles as its output
+algorithm-7-2-1-1f	Q1878827	relatedMatch	new	the record's summary names prime strings (the prime-string record is exactMatch to this item)
+algorithm-7-2-1-2t	Q4925248	broadMatch	new	the record's summary: positions interchanged by plain changes; the plain-changes record is closeMatch to this item
+algorithm-7-2-1-2x	Q1332573	relatedMatch	new	the record's summary names alphametics as an application
+algorithm-7-2-1-4h	Q1082910	relatedMatch	new	the record's summary: visits all partitions of n into exactly m parts
+algorithm-7-2-1-4p	Q1082910	relatedMatch	new	the record's summary: visits all partitions of n
+algorithm-7-2-1-5h	Q381060	relatedMatch	new	the record's summary: visits all partitions of {1,...,n}
+algorithm-7-2-1-6f	Q831672	relatedMatch	new	the record's summary: a Gray code for all spanning trees of a series-parallel graph
+algorithm-7-2-1-6l	Q541347	relatedMatch	new	the record's summary: each tree obtained from its predecessor by one rotation
+algorithm-7-2-1-6s	Q831672	relatedMatch	new	the record's summary: visits all spanning trees of a connected multigraph
+christmas-tree-pattern	Q2226786	relatedMatch	new	the record's summary: the pattern proves Sperner's theorem
+conjugate-partition	Q20202373	relatedMatch	new	the record's summary: transposing the rows and columns of a Ferrers diagram
+focus-pointers	Q6675889	relatedMatch	new	the record's summary: the array by which a loopless Gray generator finds the next coordinate
+partition-into-m-parts	Q1082910	relatedMatch	new	the record's summary: the count of partitions of n with exactly m parts
+random-set-partition	Q381060	relatedMatch	new	the record's summary: partitions of an n-set
+raney-cycle-lemma	Q270513	relatedMatch	new	the record's summary: gives combinatorial proofs of Catalan formulas
+restricted-growth-string	Q381060	relatedMatch	new	the record's summary: encodes a set partition
+revolving-door-gray-code	Q332772	relatedMatch	new	the record's summary: the subsequence of Gray binary code with exactly t 1s is one
+set-partition-gray-code	Q381060	relatedMatch	new	the record's summary: listings of restricted growth strings (set partitions)
+shadow	Q3527102	relatedMatch	new	the record's text: minimal shadow sizes are given by Kruskal's function (the Kruskal-Katona theorem)
+theorem-7-2-1-3l	Q5150829	relatedMatch	new	the record's summary: the rank C(c_t,t)+...+C(c_1,1), the combinatorial number system's representation
+theorem-7-2-1-3m	Q3527102	relatedMatch	new	the record's summary: the multiset analogue of Theorem 7.2.1.3K
+theorem-7-2-1-4c	Q5527834	relatedMatch	new	the record's summary: counted by a q-binomial (Gaussian) coefficient

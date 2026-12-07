@@ -9,7 +9,9 @@ relations = [
   { rel = "variant-of", to = "algorithm-7-2-1-1m", standing = "provisional", evidence = "pf2a p.6 = v4f2 p.6 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): same tuples, Gray order instead of counting" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" },
+  { scheme = "wikidata", code = "Q332772", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'Gray code' (ordering of binary strings such that subsequent strings differ only in one bit), enwiki sitelink en:Gray_code, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); match strength is a classification judgement: the record's summary: visits all binary n-tuples in the order of the Gray binary code" },
+  { scheme = "wikipedia", code = "en:Gray_code", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q332772 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: visits all binary n-tuples in the order of the Gray binary code" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

@@ -36,6 +36,7 @@ facets = [
   { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "observed", evidence = "MSC2020 'Combinatorics in computer science'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement" },
   { scheme = "wikidata", code = "Q798554", match = "exactMatch", standing = "provisional", evidence = "Wikidata search API 2026-12-04: label 'backtracking', description 'class of algorithm' (research/inventory/concepts-backtracking/authorities.tsv); entity not pinned" },
   { scheme = "wikipedia", code = "en:Backtracking", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" },
+  { scheme = "oeis", code = "A272435", match = "relatedMatch", standing = "observed", evidence = "entry name 'Number of n-ominoes in n X n grid (i.e., rookwise connected sets of n cells in a square...'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/s-polyomino-grid.json (oeis.org JSON, sha256 4adb5abab284…, 2026-12-07): entry counts n-ominoes in the n x n grid (rookwise connected n-cell sets), n = 1..9 as in the record (pf5b p.34); match strength is a classification judgement" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
