@@ -1,0 +1,21 @@
+id = "v4f4:index"
+work = "v4f4"
+section = "index"
+title = "Index and Glossary"
+parent = "v4f4"
+pages = "112- (start from the err4f4 head 'and following'; end unknown)"
+editions = ["v4f4 printed fascicle 2006 (err4f4 page keys; errata to 2010)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f4.textxt"]
+notes = """err4f4.textxt head 4f4.112 and following; the last 7.2.1.7 answer page is draft folio 33 + 78 = 111. 1 err4f4 rows locate here. Unit exists so errata rows can locate in it."""
