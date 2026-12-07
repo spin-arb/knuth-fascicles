@@ -1,0 +1,14 @@
+id = "reproduce-and-verify--facetless-placements-second-reader"
+holder = "claude-code"
+instance = "e6ec5f310f54f0cf"
+session = "f00dbf163b74"
+claimed_at = "2026-12-07T22:09:34+00:00"
+expires = "2026-12-08T01:09:34+00:00"
+owned_paths = ["research/verify/facetless-placements-second-reader/"]
+mechanisms = ["verify:facetless-first-placements:second-reader"]
+programmes = ["reproduce-and-verify"]
+question = "Do the first facets given to the 22 facet-less concepts by classification-crosswalk--facetless-first-placements (merged 7 December, #88) hold up under an independent reading: does every cited authority code or item exist and denote what the facet says (freshly fetched or checked against the pinned scheme), and does each SKOS match strength and standing follow from the record's own text and that investigation's frozen rule?"
+draws_on = ["77ad5ddd3a1270be73c32f490fca9ca4193f4c72:research/crosswalk/facetless-first-placements"]
+checkpoint = "claude/project-thread-4iv6fs"
+base = "77ad5ddd3a1270be73c32f490fca9ca4193f4c72"
+released = false
