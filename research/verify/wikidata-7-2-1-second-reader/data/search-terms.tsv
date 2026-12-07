@@ -1,0 +1,35 @@
+concept	term
+algorithm-7-2-1-1s	shift register generation
+algorithm-7-2-1-2c	permutation generation cyclic shift
+algorithm-7-2-1-2e	star transposition
+algorithm-7-2-1-2h	dual permutation generator
+algorithm-7-2-1-2l	lexicographic permutation generation
+algorithm-7-2-1-3c	Chase's sequence
+algorithm-7-2-1-3l	lexicographic combinations
+algorithm-7-2-1-3r	revolving door algorithm
+algorithm-7-2-1-3t	lexicographic combination generation
+algorithm-7-2-1-5m	multipartition
+algorithm-7-2-1-6b	Skarbek's algorithm
+algorithm-7-2-1-6h	Hansel's algorithm
+algorithm-7-2-1-6k	Korsh binary trees
+algorithm-7-2-1-6m	prune and graft
+algorithm-7-2-1-6o	Beyer-Hedetniemi algorithm
+algorithm-7-2-1-6p	nested parentheses
+algorithm-7-2-1-6q	prepostorder
+algorithm-7-2-1-6r	Rémy's algorithm
+algorithm-7-2-1-6u	unranking
+algorithm-7-2-1-6w	Arnold-Sleep algorithm
+algorithm-7-2-1-6x	Christmas tree pattern
+algorithm-7-2-1-6z	index code nested parentheses
+chases-sequence	Chase sequence combinations
+decorated-binary-tree	decorated binary tree
+multiset-partition	multiset partition
+near-perfect-combination-scheme	genlex order
+partition-gray-code	Gray code for partitions
+stanley-lattice	Stanley lattice
+theorem-7-2-1-3n	Jenkyns-McCarthy theorem
+theorem-7-2-1-3p	perfect scheme combinations
+theorem-7-2-1-3w	Wang-Wang theorem
+theorem-7-2-1-4e	Erdős–Lehner theorem
+theorem-7-2-1-4h	Hindenburg algorithm
+theorem-7-2-1-4s	Savage Gray code partitions
