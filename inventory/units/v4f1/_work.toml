@@ -1,0 +1,13 @@
+id = "v4f1"
+work = "v4f1"
+title = "The Art of Computer Programming, Volume 4, Fascicle 1: Bitwise Tricks & Techniques; Binary Decision Diagrams"
+edition_recorded = "printed fascicle (2009) located only through err4f1.textxt page keys and the pf1a/pf1b drafts (22 December 2008); the printed text itself is not freely available and was not read"
+sections = ["v4f1:preface", "v4f1:7.1.3", "v4f1:7.1.4", "v4f1:index"]
+body_pages = "1-148 (provisional zones; research/inventory/v4f1-printed-units/data/page-zones.tsv)"
+answers_pages = "149-243 (provisional)"
+index_pages = "244- (errata list says 'and following'; end unknown)"
+errata_sources = ["sources/registry.tsv:err4f1.textxt"]
+incorporated_into = "v4a"  # provisional; Fascicle 1 became Sections 7.1.3-7.1.4 of Volume 4A (2011); err4f1's own note and section-number match
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f1.textxt", "research/inventory/v4f1-printed-units/data/errata-align-4f1.tsv", "research/inventory/v4f1-printed-units/data/page-zones.tsv"]
+notes = """Page zones from 70 err4f1 heads naming an exercise, answer, step, figure or equation: 63 fall on exactly the draft page plus a constant zone offset, 5 one page later (4 items continuing over a draft page break, answer 58 a +1 layout drift), 2 are exercises the errata add. Item-level records restate the drafts with provenance; nothing of the printed text itself was read."""

@@ -1,0 +1,7 @@
+zone	printed_v4f1_pages	region	draft	draft_pages	offset_print_minus_draft	anchors	standing
+z0	ii-vi	front matter and preface (imprint ii; preface iii-vi or beyond)	none	-	-	err4f1 heads on ii, iii, vi (rows 6-8); the span's ends are not established	provisional
+z1	1-70	7.1.3 text (1-51) and exercises (52-70)	pf1a (fasc1a.ps.gz)	1-70	0	22 exact err4f1 heads (exercises 9-190, eqs (53) (81) (97), Fig. 16); exercise 58 continues onto draft p.57, where part (f) is added; p.70 also starts 7.1.4	provisional
+z2	70-148	7.1.4 text (70-126) and exercises (127-148)	pf1b (fasc1b.ps.gz)	0-78	70	10 exact heads (exercises 37-259, eqs (12) (26) (99) (107)); text pages 4=74, 6=76, 10=80 (research/errata/err4f1/README.md); eq (67) on draft 29 = the p.99 rewrite	provisional
+z3	149-186	answers for 7.1.3	pf1a answers	71-108	78	20 exact answer heads (5-216); answer 58 ends on draft p.81 but its end is keyed to printed p.160 (+79 drift; the draft answer does not continue)	provisional
+z4	187-243	answers for 7.1.4	pf1b answers	79-135	108	22 exact answer heads (11-260) and step H2 of answer 124; answers 176 and 241 continue onto the next draft page; p.243 also carries displaced material (err4f1 row 119)	provisional
+z5	244-	index ('and following')	none	-	unknown	err4f1 p.244 head only (row 121)	unknown

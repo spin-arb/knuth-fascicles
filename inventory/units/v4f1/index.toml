@@ -1,0 +1,21 @@
+id = "v4f1:index"
+work = "v4f1"
+section = "index"
+title = "Index"
+parent = "v4f1"
+pages = "244-"
+editions = ["v4f1 printed fascicle 2009 (err4f1 page keys; errata to 2010-11)"]
+incorporated_into = "unknown"
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f1.textxt"]
+notes = """err4f1 p.244 'and following' (row 121) collects changes to the index; the span's end is unknown."""

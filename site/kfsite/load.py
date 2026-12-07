@@ -459,7 +459,14 @@ def load_alignments() -> list[dict]:
     for path in sorted((ROOT / "research").glob("*/*/data/errata-align-*.tsv")):
         cols, rows = read_tsv(path)
         m = re.search(r"errata-align-(\w+)\.tsv", path.name)
-        out.append({"path": str(path.relative_to(ROOT)), "printed": "v" + m.group(1), "kind": "draft-alignment", "columns": cols, "rows": rows})
+        al = {"path": str(path.relative_to(ROOT)), "printed": "v" + m.group(1), "kind": "draft-alignment", "columns": cols, "rows": rows}
+        # Two investigations can align the same printed work (an early candidate list, then a
+        # zone-by-zone table): keep one page per work, preferring the table with verdicts.
+        prev = next((o for o in out if o["printed"] == al["printed"]), None)
+        if prev is None:
+            out.append(al)
+        elif "verdict" in cols and "verdict" not in prev["columns"]:
+            out[out.index(prev)] = al
     for path in sorted((ROOT / "research").glob("*/*/data/errata-pagecheck.tsv")):
         cols, rows = read_tsv(path)
         work = path.parts[-3].split("-")[0]

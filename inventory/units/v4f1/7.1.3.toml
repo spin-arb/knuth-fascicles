@@ -1,0 +1,85 @@
+id = "v4f1:7.1.3"
+work = "v4f1"
+section = "7.1.3"
+title = "Bitwise tricks and techniques"
+parent = "v4f1"
+pages = "1-51"  # provisional: draft 1-51 + 0; research/inventory/v4f1-printed-units/data/page-zones.tsv
+exercise_pages = "52-70"
+answer_pages = "149-186"
+editions = ["v4f1 printed fascicle 2009 (err4f1 page keys; errata to 2010-11)"]
+incorporated_into = "v4a:7.1.3"  # provisional; section-number match and err4f1's note on Volume 4A
+subsections = [
+  { title = "Enriched arithmetic", page = "2", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.2 + zone offset 0" },
+  { title = "Packing and unpacking", page = "4", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.4 + zone offset 0" },
+  { title = "Big-endian and little-endian conventions", page = "6", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.6 + zone offset 0" },
+  { title = "Working with the rightmost bits", page = "8", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.8 + zone offset 0" },
+  { title = "Working with the leftmost bits", page = "10", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.10 + zone offset 0" },
+  { title = "Sideways addition", page = "11", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.11 + zone offset 0" },
+  { title = "Bit reversal", page = "12", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.12 + zone offset 0" },
+  { title = "Bit swapping", page = "12", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.12 + zone offset 0" },
+  { title = "*Bit permutation in general", page = "13", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.13 + zone offset 0" },
+  { title = "Working with fragmented fields", page = "18", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.18 + zone offset 0" },
+  { title = "Tweaking several bytes at once", page = "19", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.19 + zone offset 0" },
+  { title = "Broadword computing", page = "21", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.21 + zone offset 0" },
+  { title = "*Lower bounds", page = "23", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.23 + zone offset 0" },
+  { title = "An application to directed graphs", page = "27", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.27 + zone offset 0" },
+  { title = "Application to data representation", page = "28", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.28 + zone offset 0" },
+  { title = "Applications to data structures", page = "32", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.32 + zone offset 0" },
+  { title = "*Cells in the hyperbolic plane", page = "35", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.35 + zone offset 0" },
+  { title = "Bitmap graphics", page = "39", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.39 + zone offset 0" },
+  { title = "*Filling", page = "44", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.44 + zone offset 0" },
+  { title = "*Branchless computation", page = "48", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.48 + zone offset 0" },
+  { title = "*More applications of MOR and MXOR", page = "50", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.50 + zone offset 0" },
+  { title = "For further reading", page = "51", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.51 + zone offset 0" },
+  { title = "Exercises", page = "52", level = 1, draft = "pf1a:7.1.3", standing = "provisional", evidence = "sources/registry.tsv:fasc1a.ps.gz p.52 + zone offset 0" }
+]
+algorithms = [
+  { id = "v4f1:7.1.3:alg-B", label = "Algorithm B (Binary logarithm)", page = "22", steps = "B1, B2, B3, B4, B5, B6", draft = "pf1a:7.1.3:alg-B", standing = "provisional", evidence = "pf1a:7.1.3:alg-B sources/registry.tsv:fasc1a.ps.gz p.22 + zone offset 0" },
+  { id = "v4f1:7.1.3:alg-R", label = "Algorithm R (Reachability)", page = "27", steps = "R1, R2, R3", draft = "pf1a:7.1.3:alg-R", standing = "provisional", evidence = "pf1a:7.1.3:alg-R sources/registry.tsv:fasc1a.ps.gz p.27 + zone offset 0" },
+  { id = "v4f1:7.1.3:alg-V", label = "Algorithm V (Nearest common ancestors)", page = "34-35", steps = "V1, V2, V3, V4, V5", draft = "pf1a:7.1.3:alg-V", standing = "provisional", evidence = "pf1a:7.1.3:alg-V sources/registry.tsv:fasc1a.ps.gz p.34-35 + zone offset 0" },
+  { id = "v4f1:7.1.3:alg-T", label = "Algorithm T (Three-register algorithm for conics)", page = "46-47", steps = "T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11", draft = "pf1a:7.1.3:alg-T", standing = "provisional", evidence = "pf1a:7.1.3:alg-T sources/registry.tsv:fasc1a.ps.gz p.46-47 + zone offset 0" },
+  { id = "v4f1:7.1.3:alg-K", label = "Algorithm K", page = "166-167", region = "answers", steps = "K1, K2, K3, K4", answer = 110, draft = "pf1a:7.1.3:alg-K", standing = "provisional", evidence = "pf1a:7.1.3:alg-K sources/registry.tsv:fasc1a.ps.gz p.88-89 + zone offset 78" },
+  { id = "v4f1:7.1.3:alg-M", label = "Algorithm M", page = "169-170", region = "answers", steps = "M1, M2, M3, M4", answer = 132, draft = "pf1a:7.1.3:alg-M", standing = "provisional", evidence = "pf1a:7.1.3:alg-M sources/registry.tsv:fasc1a.ps.gz p.91-92 + zone offset 78" },
+  { id = "v4f1:7.1.3:alg-Q", label = "Algorithm Q", page = "170", region = "answers", steps = "Q1, Q2, Q3, Q4, Q5, Q6, Q7", answer = 132, draft = "pf1a:7.1.3:alg-Q", standing = "provisional", evidence = "pf1a:7.1.3:alg-Q sources/registry.tsv:fasc1a.ps.gz p.92 + zone offset 78" },
+  { id = "v4f1:7.1.3:alg-S", label = "Algorithm S", page = "172-173", region = "answers", steps = "S1, S2, S3, S4, S5, S6, S7, S8", answer = 149, draft = "pf1a:7.1.3:alg-S", standing = "provisional", evidence = "pf1a:7.1.3:alg-S sources/registry.tsv:fasc1a.ps.gz p.94-95 + zone offset 78" },
+  { id = "v4f1:7.1.3:alg-C", label = "Algorithm C", page = "176", region = "answers", steps = "C1, C2, C3, C4, C5", answer = 168, draft = "pf1a:7.1.3:alg-C", standing = "provisional", evidence = "pf1a:7.1.3:alg-C sources/registry.tsv:fasc1a.ps.gz p.98 + zone offset 78" },
+  { id = "v4f1:7.1.3:alg-I", label = "Algorithm I", page = "178-179", region = "answers", steps = "I1, I2, I3, I4, I5, I6, I7, I8, I9, I10, I11", answer = 179, draft = "pf1a:7.1.3:alg-I", standing = "provisional", evidence = "pf1a:7.1.3:alg-I sources/registry.tsv:fasc1a.ps.gz p.100-101 + zone offset 78" },
+  { id = "v4f1:7.1.3:alg-N", label = "Algorithm N", page = "184", region = "answers", steps = "N1, N2, N3, N4", answer = 195, draft = "pf1a:7.1.3:alg-N", standing = "provisional", evidence = "pf1a:7.1.3:alg-N sources/registry.tsv:fasc1a.ps.gz p.106 + zone offset 78" }
+]
+programs = [
+  { id = "v4f1:7.1.3:prog-R", label = "Program R (Reachability)", page = "28", language = "MMIX", draft = "pf1a:7.1.3:prog-R", standing = "provisional", evidence = "pf1a:7.1.3:prog-R sources/registry.tsv:fasc1a.ps.gz p.28 + zone offset 0" }
+]
+theorems = [
+  { id = "v4f1:7.1.3:lemma-A", label = "Lemma A", page = "24", draft = "pf1a:7.1.3:lemma-A", standing = "provisional", evidence = "pf1a:7.1.3:lemma-A sources/registry.tsv:fasc1a.ps.gz p.24 + zone offset 0" },
+  { id = "v4f1:7.1.3:cor-I", label = "Corollary I", page = "24", draft = "pf1a:7.1.3:cor-I", standing = "provisional", evidence = "pf1a:7.1.3:cor-I sources/registry.tsv:fasc1a.ps.gz p.24 + zone offset 0" },
+  { id = "v4f1:7.1.3:cor-W", label = "Corollary W", page = "24", draft = "pf1a:7.1.3:cor-W", standing = "provisional", evidence = "pf1a:7.1.3:cor-W sources/registry.tsv:fasc1a.ps.gz p.24 + zone offset 0" },
+  { id = "v4f1:7.1.3:lemma-B", label = "Lemma B", page = "25", draft = "pf1a:7.1.3:lemma-B", standing = "provisional", evidence = "pf1a:7.1.3:lemma-B sources/registry.tsv:fasc1a.ps.gz p.25 + zone offset 0" },
+  { id = "v4f1:7.1.3:thm-R", label = "Theorem R", page = "25", draft = "pf1a:7.1.3:thm-R", standing = "provisional", evidence = "pf1a:7.1.3:thm-R sources/registry.tsv:fasc1a.ps.gz p.25 + zone offset 0" },
+  { id = "v4f1:7.1.3:cor-L", label = "Corollary L", page = "25", draft = "pf1a:7.1.3:cor-L", standing = "provisional", evidence = "pf1a:7.1.3:cor-L sources/registry.tsv:fasc1a.ps.gz p.25 + zone offset 0" },
+  { id = "v4f1:7.1.3:thm-P", label = "Theorem P", page = "25", draft = "pf1a:7.1.3:thm-P", standing = "provisional", evidence = "pf1a:7.1.3:thm-P sources/registry.tsv:fasc1a.ps.gz p.25 + zone offset 0" },
+  { id = "v4f1:7.1.3:cor-M", label = "Corollary M", page = "26", draft = "pf1a:7.1.3:cor-M", standing = "provisional", evidence = "pf1a:7.1.3:cor-M sources/registry.tsv:fasc1a.ps.gz p.26 + zone offset 0" },
+  { id = "v4f1:7.1.3:thm-R-prime", label = "Theorem R′", page = "26", draft = "pf1a:7.1.3:thm-R-prime", standing = "provisional", evidence = "pf1a:7.1.3:thm-R-prime sources/registry.tsv:fasc1a.ps.gz p.26 + zone offset 0" },
+  { id = "v4f1:7.1.3:thm-P-prime", label = "Theorem P′", page = "27", draft = "pf1a:7.1.3:thm-P-prime", standing = "provisional", evidence = "pf1a:7.1.3:thm-P-prime sources/registry.tsv:fasc1a.ps.gz p.27 + zone offset 0" }
+]
+figures = [
+  { id = "v4f1:7.1.3:fig-11", page = "4", draft = "pf1a:7.1.3:fig-11", standing = "provisional", evidence = "pf1a:7.1.3:fig-11 sources/registry.tsv:fasc1a.ps.gz p.4 + zone offset 0" },
+  { id = "v4f1:7.1.3:fig-12", page = "15", draft = "pf1a:7.1.3:fig-12", standing = "provisional", evidence = "pf1a:7.1.3:fig-12 sources/registry.tsv:fasc1a.ps.gz p.15 + zone offset 0" },
+  { id = "v4f1:7.1.3:fig-13", page = "35", draft = "pf1a:7.1.3:fig-13", standing = "provisional", evidence = "pf1a:7.1.3:fig-13 sources/registry.tsv:fasc1a.ps.gz p.35 + zone offset 0" },
+  { id = "v4f1:7.1.3:fig-14", page = "37", draft = "pf1a:7.1.3:fig-14", standing = "provisional", evidence = "pf1a:7.1.3:fig-14 sources/registry.tsv:fasc1a.ps.gz p.37 + zone offset 0" },
+  { id = "v4f1:7.1.3:fig-15", page = "39", draft = "pf1a:7.1.3:fig-15", standing = "provisional", evidence = "pf1a:7.1.3:fig-15 sources/registry.tsv:fasc1a.ps.gz p.39 + zone offset 0" },
+  { id = "v4f1:7.1.3:fig-16", page = "41", draft = "pf1a:7.1.3:fig-16", standing = "provisional", evidence = "pf1a:7.1.3:fig-16 sources/registry.tsv:fasc1a.ps.gz p.41 + zone offset 0; err4f1.textxt:19 p.41" },
+  { id = "v4f1:7.1.3:fig-17", page = "42", draft = "pf1a:7.1.3:fig-17", standing = "provisional", evidence = "pf1a:7.1.3:fig-17 sources/registry.tsv:fasc1a.ps.gz p.42 + zone offset 0" },
+  { id = "v4f1:7.1.3:fig-18", page = "47", draft = "pf1a:7.1.3:fig-18", standing = "provisional", evidence = "pf1a:7.1.3:fig-18 sources/registry.tsv:fasc1a.ps.gz p.47 + zone offset 0" },
+  { id = "v4f1:7.1.3:fig-19", page = "48", draft = "pf1a:7.1.3:fig-19", standing = "provisional", evidence = "pf1a:7.1.3:fig-19 sources/registry.tsv:fasc1a.ps.gz p.48 + zone offset 0" }
+]
+tables = [
+  { id = "v4f1:7.1.3:table-1", page = "6", draft = "pf1a:7.1.3:table-1", standing = "provisional", evidence = "pf1a:7.1.3:table-1 sources/registry.tsv:fasc1a.ps.gz p.6 + zone offset 0" },
+  { id = "v4f1:7.1.3:table-2", page = "7", draft = "pf1a:7.1.3:table-2", standing = "provisional", evidence = "pf1a:7.1.3:table-2 sources/registry.tsv:fasc1a.ps.gz p.7 + zone offset 0" }
+]
+exercises = { count = 217, ranges = ["1-217"], added_by_errata = [218], sidecar = "inventory/units/v4f1/7.1.3.exercises.tsv" }
+defines = ["algorithm-7-1-3b", "algorithm-7-1-3r", "algorithm-7-1-3v", "algorithm-7-1-3t", "lemma-7-1-3a", "lemma-7-1-3b", "corollary-7-1-3i", "corollary-7-1-3w", "theorem-7-1-3r", "corollary-7-1-3l", "theorem-7-1-3p", "corollary-7-1-3m", "theorem-7-1-3r-prime", "theorem-7-1-3p-prime", "bitwise-boolean-operations", "two-adic-integers", "nim-sum", "packing-and-unpacking", "endianness", "rightmost-bit-operations", "ruler-function", "magic-masks", "binary-logarithm-function", "sideways-addition", "bit-reversal", "delta-swap", "bit-permutation-by-delta-swaps", "permutation-network", "perfect-shuffle", "bit-extraction-by-delta-shifts", "sheep-and-goats-operation", "bit-mapping-by-cyclic-delta-shifts", "submask-enumeration", "scattered-accumulator", "swar", "zero-byte-test", "broadword-computing", "fredman-willard-msb", "pattern-01r-detection", "broadword-chain", "basic-ram", "reachability-problem", "ternary-to-two-bit-encoding", "lukasiewicz-three-valued-logic", "sideways-heap", "nearest-common-ancestor-problem", "navigation-pile", "negafibonacci-number-system", "pentagrid", "pixel-algebra", "cellular-automaton-3x3", "guo-hall-thinning", "levialdi-shrinking", "surroundedness-tree", "edge-parity-filling", "squine", "branchless-computation", "mor-mxor-instructions", "cyclic-redundancy-check", "nim", "nim-multiplication", "minimal-excludant", "gospers-hack", "moody-hollis-maximal-cliques", "range-minimum-query"]
+uses = ["de-bruijn-cycle", "rookwise-connectivity"]
+cross_refs = ["pf1a:7.1.3"]
+standing = "provisional"
+evidence = ["sources/registry.tsv:err4f1.textxt", "sources/registry.tsv:fasc1a.ps.gz", "research/inventory/v4f1-printed-units/data/errata-align-4f1.tsv", "research/inventory/v4f1-printed-units/data/page-zones.tsv"]
+notes = """Printed counterpart of the draft pf1a:7.1.3. Every item is the draft item (field `draft`) at the draft page plus the zone offset; err4f1 heads name 30 of the draft items on exactly the predicted printed page (cited in their evidence). Divergences recorded by the errata: exercise 218 added on p.70 (err4f1.textxt:31); replacement text and exercises listed in inventory/errata/err4f1.textxt/. Exercise count is the draft's, matching every exercise and answer number the errata name; concepts are the draft's (defines/uses), not re-read in print. The printed text was not read."""
