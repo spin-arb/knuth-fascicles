@@ -86,7 +86,7 @@ Basis of the list: concept records: fascicle-inventory--concepts-combinations-pa
 | section 5.1.3 | not inventoried |
 | section 7.2.1.2 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/) |
 | section 7.2.1.4 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3b/7.2.1.4/) |
-| section 7.2.1.7 | not inventoried |
+| section 7.2.1.7 | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4b/7.2.1.7/) |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.
 
@@ -98,6 +98,10 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5a/mpr/) | section 7.2.1.5 |
 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3b/7.2.1.4/) | section 7.2.1.5 |
 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4a/7.2.1.6/) | exercise 7.2.1.5-12 |
+| pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4b/7.2.1.7/) | algorithm 7.2.1.5H |
+| pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4b/7.2.1.7/) | algorithm 7.2.1.5M |
+| pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4b/7.2.1.7/) | exercise 7.2.1.5-27 |
+| pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4b/7.2.1.7/) | exercise 7.2.1.5-35 |
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/) | algorithm 7.2.1.5M |
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/) | exercise 7.2.1.5-29 |
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/) | section 7.2.1.5 |

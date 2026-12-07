@@ -19,6 +19,7 @@ A t-element submultiset of a multiset (pf3a p.16, the 37 five-ball draws of (51)
 | How | Section |
 |---|---|
 | defined | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3a/7.2.1.3/) |
+| uses (unit record) | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4b/7.2.1.7/) |
 
 ## Neighbourhood
 

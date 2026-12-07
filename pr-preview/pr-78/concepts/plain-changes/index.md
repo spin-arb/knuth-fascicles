@@ -25,6 +25,7 @@ Running through all permutations so that each differs from its predecessor by on
 | occurs | `v4f2:7.2.1.2:ex-69` (no unit record yet) |
 | defines (unit record) | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2b/7.2.1.2/) |
 | uses (unit record) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4a/7.2.1.6/) |
+| uses (unit record) | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4b/7.2.1.7/) |
 
 ## Neighbourhood
 

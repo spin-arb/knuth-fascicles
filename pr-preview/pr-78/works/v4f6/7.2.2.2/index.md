@@ -212,8 +212,8 @@ Basis of the list: concepts named by Knuth's identifier of an algorithm printed 
 | section 7.2.1.4 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3b/7.2.1.4/) |
 | section 7.2.1.5 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3b/7.2.1.5/) |
 | section 7.2.1.6 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4a/7.2.1.6/) |
-| section 7.2.2 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5b/7.2.2/) |
-| section 7.2.2.1 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/) |
+| section 7.2.2 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5b/7.2.2/), v4f5 [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/7.2.2/) |
+| section 7.2.2.1 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/), v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/7.2.2.1/) |
 | section 7.2.3 | not inventoried |
 | section 7.4.1 | pf12a [§7.4.1 Components and traversal](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf12a/7.4.1/) |
 | section 7.4.2 | not inventoried |

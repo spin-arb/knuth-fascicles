@@ -29,7 +29,7 @@ An independent reference to Donald Knuth's volumes, fascicles and preliminary dr
 - [Volume 4, Fascicle 2: Generating all tuples and permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f2/) (v4f2, 2005; not yet inventoried)
 - [Volume 4, Fascicle 3: Generating all combinations and partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f3/) (v4f3, 2005; not yet inventoried)
 - [Volume 4, Fascicle 4: Generating all trees; history of combinatorial generation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f4/) (v4f4, 2006; not yet inventoried)
-- [Volume 4, Fascicle 5: Mathematical preliminaries redux; introduction to backtracking; dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/) (v4f5, 2019; not yet inventoried)
+- [Volume 4, Fascicle 5: Mathematical Preliminaries Redux; Introduction to Backtracking; Dancing Links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/) (v4f5, 2019; inventoried)
 - [Volume 4, Fascicle 6: Satisfiability](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/) (v4f6, 2015; inventoried)
 - [Volume 4, Fascicle 7: Constraint Satisfaction](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f7/) (v4f7, 2025; inventoried)
 
@@ -43,7 +43,7 @@ An independent reference to Donald Knuth's volumes, fascicles and preliminary dr
 - [Pre-fascicle 3a: Generating all combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3a/) (pf3a, 2005; inventoried)
 - [Pre-fascicle 3b: Generating all partitions and set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3b/) (pf3b, 2005; inventoried)
 - [Pre-fascicle 4a: Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4a/) (pf4a, 2005; inventoried)
-- [Pre-fascicle 4b: History of combinatorial generation (older pre-fascicle draft)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4b/) (pf4b; not yet inventoried)
+- [Pre-fascicle 4b: History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4b/) (pf4b, 2005; inventoried)
 - [Pre-fascicle 5a: Mathematical preliminaries redux](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5a/) (pf5a, 2019; inventoried)
 - [Pre-fascicle 5b: Introduction to backtracking](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5b/) (pf5b, 2019; inventoried)
 - [Pre-fascicle 5c: Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/) (pf5c, 2019; inventoried)

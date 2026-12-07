@@ -24,6 +24,8 @@ Stub created so that errata rows of err1.textxt have a unit to point at. Title f
 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3b/7.2.1.4/) | exercise 1.2.5-21 |
 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3b/7.2.1.5/) | exercise 1.2.5-20 |
 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3b/7.2.1.5/) | exercise 1.2.5-21 |
+| pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4b/7.2.1.7/) | exercise 1.2.5-21 |
+| pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4b/7.2.1.7/) | exercise 1.2.5-4 |
 
 ## Errata
 

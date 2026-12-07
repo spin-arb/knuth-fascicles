@@ -52,7 +52,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/) |
-| defined | `v4b:7.2.2.1` (no unit record yet); same section number recorded in [pf5c §7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/) |
+| defined | `v4b:7.2.2.1` (no unit record yet); same section number recorded in [pf5c §7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/), [v4f5 §7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/7.2.2.1/) |
 
 ## Neighbourhood
 
@@ -75,6 +75,9 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err4b.textxt:65`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4b-textxt-65) | [v4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4b/) | p. 176, in exercise 399 | exercise | Raises the rating of exercise 399 from 22 to 23 and refers it to Algorithm X instead of Algorithm C. | (observed) |
+| [`err4b.textxt:129`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4b-textxt-129) | [v4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4b/) | p. 444, replacement for answer 114 | answer | Replaces answer 114 with P. Weigel's improved encoding of sudoku symmetry under a permutation alpha, with permutation items and secondary items; with transposition Algorithm C finds 30,258,432 solutions (first counted by E. Russell in 2005). | (observed) |
+| [`err4b.textxt:144`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4b-textxt-144) | [v4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4b/) | p. 463, replacement for answer 171 | answer | Replaces answer 171 with an XCC formulation for labelling the Petersen graph's ten vertices with words, notes the 120-fold symmetry and how to break it, and reports two solutions in WORDS(834). | (observed) |
 | [`err4f5.textxt:119`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4f5-textxt-119) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/) | p. 226, append new paragraph to answer 12 | answer | Answer 12: new paragraph extending the printout to colours for Algorithm C. | (observed) |
 | [`err4f5.textxt:131`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4f5-textxt-131) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/) | p. 241, in the table for answer 80, to match page 87 | table | Table in answer 80: LEN(x) also names TOP(x), and COLOR entries for six spacer nodes should be zero, to match page 87. | (observed) |
 | [`err4f5.textxt:48`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4f5-textxt-48) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/) | p. 87, line 4 after {\eq(49)} | cross-ref | Line 4 after (49): a field is never examined except in printouts (pointing to answer 12). | (observed) |

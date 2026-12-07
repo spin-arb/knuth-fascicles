@@ -46,6 +46,12 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Lemma K](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v2/4.6.3/#lemma-K) | – | 474 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/sources/#src-2-appc-ps-gz) (Appendix C index) |
 | [Lemma P](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v2/4.6.3/#lemma-P) | – | 471 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/sources/#src-2-appc-ps-gz) (Appendix C index) |
 
+## Cited from
+
+| Section | Reference as printed |
+|---|---|
+| pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4b/7.2.1.7/) | algorithm 4.6.3A |
+
 ## Errata
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |

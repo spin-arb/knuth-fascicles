@@ -54,6 +54,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err4b.textxt:221`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4b-textxt-221) | [v4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4b/) | p. 632, in answer 410 | answer | Three corrections in answer 410: an index (x_2 for x_1), the subscripts s_i, and an added pair of unit clauses after which unit propagation and pure-literal removal shrink the encoding. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

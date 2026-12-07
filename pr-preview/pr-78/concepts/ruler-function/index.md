@@ -80,6 +80,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
 | [`all4a-pre.ps.gz:106`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#all4a-pre-ps-gz-106) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4a/) | p. 140, replacement for line -3 | math | Line -3 of page 140 is replaced by formula (44) defining the ruler function recursively on even and odd arguments. | (observed) |
+| [`err4b.textxt:6`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4b-textxt-6) | [v4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4b/) | p. x, line $-3$ | math | Changes the worked example of the nu, lambda and rho functions from the argument 10 to 18 (whose binary logarithm is 4 rather than 3); the old values were also correct, so this is an amelioration. | (observed) |
 
 ## Research
 

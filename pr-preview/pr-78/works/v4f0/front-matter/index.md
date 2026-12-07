@@ -15,7 +15,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 0
 
 Title, copyright and similar pages before the preface; err4f0 rows locate three entries here. Printed span unknown.
 
-Same section number in other works: v4f6 [§front-matter Front matter (title, copyright and contents pages)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/front-matter/), v4f7 [§front-matter Front matter (title, copyright, contents and the page after them)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f7/front-matter/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v4f5 [§front-matter Front matter (title, copyright and contents pages)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/front-matter/), v4f6 [§front-matter Front matter (title, copyright and contents pages)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/front-matter/), v4f7 [§front-matter Front matter (title, copyright, contents and the page after them)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f7/front-matter/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Errata
 

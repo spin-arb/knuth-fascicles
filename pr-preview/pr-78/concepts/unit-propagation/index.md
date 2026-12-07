@@ -64,6 +64,8 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err4b.textxt:75`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4b-textxt-75) | [v4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4b/) | p. 215, line $-7$ | wording | Glosses unit clauses as the clauses of size 1. | (observed) |
+| [`err4b.textxt:221`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4b-textxt-221) | [v4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4b/) | p. 632, in answer 410 | answer | Three corrections in answer 410: an index (x_2 for x_1), the subscripts s_i, and an added pair of unit clauses after which unit propagation and pure-literal removal shrink the encoding. | (observed) |
 | [`err4f6.textxt:169`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4f6-textxt-169) | [v4f6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/) | p. 261, line 1 of answer 385 | math | Line 1 of answer 385 adds the condition 'when l in C' to the unit-propagation derivation of the empty clause. | (observed) |
 
 ## Classifications

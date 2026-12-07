@@ -38,6 +38,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|
 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2a/7.2.1.1/) | exercise 4.5.3-28 |
 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf2a/7.2.1.1/) | exercise 4.5.3-32 |
+| pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4b/7.2.1.7/) | exercise 4.5.3-32 |
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/) | exercise 4.5.3-42 |
 
 ## Errata

@@ -15,7 +15,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 7
 
 taocp.html gives xiv roman pages, exactly the draft's i-xiv (title i, copyright ii, contents xii-xiii, a picture page xiv). err4f7.textxt:16 keys a new contents item on xiii. The preface (iii-xi) is its own unit.
 
-Same section number in other works: v4f0 [§front-matter Front matter](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f0/front-matter/), v4f6 [§front-matter Front matter (title, copyright and contents pages)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/front-matter/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v4f0 [§front-matter Front matter](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f0/front-matter/), v4f5 [§front-matter Front matter (title, copyright and contents pages)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/front-matter/), v4f6 [§front-matter Front matter (title, copyright and contents pages)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/front-matter/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Errata
 

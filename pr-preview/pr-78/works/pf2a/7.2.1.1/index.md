@@ -119,6 +119,8 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3a/7.2.1.3/) | section 7.2.1.1 |
 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4a/7.2.1.6/) | algorithm 7.2.1.1H |
 | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4a/7.2.1.6/) | exercise 7.2.1.1-17 |
+| pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4b/7.2.1.7/) | algorithm 7.2.1.1M |
+| pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4b/7.2.1.7/) | section 7.2.1.1 |
 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5b/7.2.2/) | algorithm 7.2.1.1F |
 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5b/7.2.2/) | section 7.2.1.1 |
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/) | exercise 7.2.1.1-109 |

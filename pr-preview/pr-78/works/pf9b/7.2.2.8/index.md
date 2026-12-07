@@ -11,7 +11,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 9b (dra
 - **Exercises**: pp. 22–28 (draft pagination)
 - **Answers**: pp. 29–42 (draft pagination)
 - **Edition**: pf9b draft of 05 November 2026
-- **Parent**: `pf9b:7.2.2` (no unit record yet); same section number recorded in [pf5b §7.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5b/7.2.2/)
+- **Parent**: `pf9b:7.2.2` (no unit record yet); same section number recorded in [pf5b §7.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5b/7.2.2/), [v4f5 §7.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/7.2.2/)
 - **Incorporated into**: unknown — a pre-fascicle precedes Volume 4C; not yet incorporated
 - **Standing**: (observed)
 - **Evidence**: [fasc9b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/sources/#src-fasc9b-ps-gz); sources/cache rendering checked by [`research/inventory/initial-research-surface/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/initial-research-surface/LOG.md)
@@ -71,13 +71,13 @@ Basis of the list: concept records whose defined_in cites this unit or its items
 | algorithm 7.2.1.3L | pf3a [Algorithm L](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3a/7.2.1.3/#alg-L) in §7.2.1.3 |
 | algorithm 7.2.1.3T | pf3a [Algorithm T](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3a/7.2.1.3/#alg-T) in §7.2.1.3 |
 | algorithm 7.2.2.2B | pf6a [Algorithm B](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf6a/7.2.2.2/#alg-B) in §7.2.2.2, v4f6 [Algorithm B](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/7.2.2.2/#alg-B) in §7.2.2.2 |
-| algorithm 7.2.2B | pf5b [Algorithm B](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5b/7.2.2/#alg-B) in §7.2.2 |
+| algorithm 7.2.2B | pf5b [Algorithm B](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5b/7.2.2/#alg-B) in §7.2.2, v4f5 [Algorithm B](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/7.2.2/#alg-B) in §7.2.2 |
 | exercise 1.3.3-21 | not inventoried |
 | exercise 1.3.3-38 | not inventoried |
 | exercise 3.1-6 | not inventoried |
 | exercise 7.1.3-100 | pf1a [Exercise 100](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1a/7.1.3/exercises/#ex-100) in §7.1.3, v4f1 [Exercise 100](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/7.1.3/exercises/#ex-100) in §7.1.3 |
-| exercise 7.2.2.1-33 | pf5c [Exercise 33](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/exercises/#ex-33) in §7.2.2.1 |
-| exercise 7.2.2.1-34 | pf5c [Exercise 34](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/exercises/#ex-34) in §7.2.2.1 |
+| exercise 7.2.2.1-33 | pf5c [Exercise 33](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/exercises/#ex-33) in §7.2.2.1, v4f5 [Exercise 33](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/7.2.2.1/exercises/#ex-33) in §7.2.2.1 |
+| exercise 7.2.2.1-34 | pf5c [Exercise 34](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/exercises/#ex-34) in §7.2.2.1, v4f5 [Exercise 34](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/7.2.2.1/exercises/#ex-34) in §7.2.2.1 |
 | exercise 7.2.2.2-125 | pf6a [Exercise 125](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf6a/7.2.2.2/exercises/#ex-125) in §7.2.2.2, v4f6 [Exercise 125](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/7.2.2.2/exercises/#ex-125) in §7.2.2.2 |
 | section 1.3.3 | v1 [§1.3.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v1/1.3.3/) |
 | section 7.1.3 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf1a/7.1.3/), v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f1/7.1.3/) |

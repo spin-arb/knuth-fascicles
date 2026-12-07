@@ -54,8 +54,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/) |
-| defined | `v4b:7.2.2.1` (no unit record yet); same section number recorded in [pf5c §7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/) |
-| defined | `v4f5:7.2.2.1` (no unit record yet); same section number recorded in [pf5c §7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/) |
+| defined | `v4b:7.2.2.1` (no unit record yet); same section number recorded in [pf5c §7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf5c/7.2.2.1/), [v4f5 §7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/7.2.2.1/) |
+| defined | v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/7.2.2.1/) |
 | occurs | pf9b [§7.2.2.8 A potpourri of puzzles](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf9b/7.2.2.8/) |
 | uses (unit record) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4a/7.2.1.6/) |
 
@@ -90,6 +90,10 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err4b.textxt:28`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4b-textxt-28) | [v4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4b/) | p. 68, line 2 after Table 1 | wording | After Table 1 of 7.2.2.1, the covering operation is described as covering the item whose number is i. | (observed) |
+| [`err4b.textxt:31`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4b-textxt-31) | [v4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4b/) | p. 90, near the top | cross-ref | Adds the equation numbers (12) and (13) to the references to cover(i) and hide(p) near the top of the page. | (observed) |
+| [`err4b.textxt:36`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4b-textxt-36) | [v4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4b/) | p. 109, in {\eq(103)} | algorithm | In equation (103) the argument of hide'' is p, not i. | (observed) |
+| [`err4b.textxt:37`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4b-textxt-37) | [v4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4b/) | p. 109, in {\eq(105)} | algorithm | In equation (105) the argument of unhide is p, not i. | (observed) |
 | [`err4f5.textxt:117`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4f5-textxt-117) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/) | p. 224, replacement for lines 1--6 of answer 2 | answer | Replaces lines 1-6 of answer 2 with X. Lou's proof that undeletion restores every LLINK and RLINK correctly. | (observed) |
 | [`err4f5.textxt:41`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4f5-textxt-41) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/) | p. 65, replacement for the third bullet point in {\eq(9)} | algorithm | Replaces the third bullet of the recursive exact-cover procedure (9): for each deleted option containing i, cover its other items and recursively extend solutions. | (provisional) |
 | [`err4f5.textxt:42`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4f5-textxt-42) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/) | p. 66, just before Table 1 | wording | Just before Table 1: unused fields 'can contain anything'. | (observed) |

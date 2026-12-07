@@ -19,6 +19,7 @@ The number of partitions of an n-set into exactly m blocks; pf3b pp.34-36 estima
 | How | Section |
 |---|---|
 | defined | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf3b/7.2.1.5/) |
+| uses (unit record) | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/pf4b/7.2.1.7/) |
 
 ## Neighbourhood
 
@@ -46,6 +47,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 |---|---|---|---|---|---|
 | [`err4a.textxt:46`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4a-textxt-46) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4a/) | p. 505, line 15 | notation | "Stirling subset numbers" becomes "Stirling partition numbers". | (observed) |
 | [`err4a.textxt:98`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4a-textxt-98) | [v4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4a/) | p. 824, line 16 | notation | "Stirling subset number" becomes "Stirling partition number" in the notation index. | (observed) |
+| [`err4b.textxt:232`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4b-textxt-232) | [v4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4b/) | p. 662, line 16 | wording | In the index to notations, 'Stirling subset number' becomes 'Stirling partition number'. | (observed) |
 | [`err4f5.textxt:70`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/errata/#err4f5-textxt-70) | [v4f5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/) | p. 136, in exercise 123 | math | Exercise 123: 'into m parts' becomes 'into parts', and a missing plus sign is restored in a sum of Stirling-number terms. | (observed) |
 
 ## Research

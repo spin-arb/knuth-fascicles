@@ -15,7 +15,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 1
 
 Front matter and preface as addressed by err4f1 rows 6-8 (pages ii, iii, vi). The unit exists so those rows have a location; its content was not read.
 
-Same section number in other works: v4f0 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f0/preface/), v4f6 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/preface/), v4f7 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f7/preface/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: v4f0 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f0/preface/), v4f5 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f5/preface/), v4f6 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f6/preface/), v4f7 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-78/works/v4f7/preface/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Errata
 
