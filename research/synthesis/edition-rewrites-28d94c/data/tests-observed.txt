@@ -1,0 +1,21 @@
+entries	115	v1:46 v2:34 v3:35
+H1	amend_old~growth	rho=0.434	p_pos=0.0001	p_neg=1.0000	v1=0.231	v2=0.734	v3=0.302
+H2	amend_old~bug_early	rho=0.050	p_pos=0.1009	p_neg=0.8992	v1=-0.015	v2=0.127	v3=0.217
+H2-partial	amend_old~bug_early|bug_old	rho=0.031	p_pos=0.1190	p_neg=0.8811	v1=-0.051	v2=0.070	v3=0.230
+H3	amend_old~rework_early	rho=0.223	p_pos=0.0036	p_neg=0.9965	v1=0.268	v2=0.295	v3=0.138
+H4-partial	amend_old~bug_late|bug_early	rho=0.175	p_pos=0.0180	p_neg=0.9821	v1=0.259	v2=-0.087	v3=0.318
+aux-growth-bug_early	growth~bug_early	rho=-0.056	p_pos=0.6059	p_neg=0.3942	v1=-0.237	v2=0.218	v3=0.005
+aux-growth-bug_early|bug_old	growth~bug_early|bug_old	rho=-0.077	p_pos=0.6711	p_neg=0.3290	v1=-0.242	v2=0.188	v3=-0.011
+aux-bug_old-bug_early	bug_old~bug_early	rho=0.159	p_pos=0.0016	p_neg=0.9985	v1=0.291	v2=0.387	v3=0.066
+standing	all1-pre	observed=102	provisional=0
+standing	all1-prepre	observed=351	provisional=0
+standing	all2-pre	observed=99	provisional=0
+standing	all2-prepre	observed=315	provisional=0
+standing	all3-pre	observed=75	provisional=0
+standing	all3-prepre	observed=291	provisional=0
+standing	err1	observed=106	provisional=0
+standing	err1-2e	observed=245	provisional=0
+standing	err2	observed=64	provisional=0
+standing	err2-2e	observed=449	provisional=0
+standing	err3	observed=29	provisional=0
+standing	err3-1e	observed=426	provisional=0

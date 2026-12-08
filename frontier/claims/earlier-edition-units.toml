@@ -1,0 +1,25 @@
+id = "earlier-edition-units"
+title = "Unit records for the earlier editions the errata are keyed to, and Volumes 2-3 front matter"
+kind = "probe"
+zone = "smooth"
+needs = ["long-context"]
+priority = 2
+status = "idea"
+expected_utility = 2
+owned_paths = []
+mechanisms = ["units:earlier-editions"]
+needs_louis = ""
+question = """
+1,963 errata rows (29%) name a unit with no record (edition-rewrites synthesis 8 December, E6; research/synthesis/edition-rewrites-28d94c/data/coverage-rerun-dangling.tsv). 1,937 are keyed to units of Volume 1's 2nd edition (v1e2), Volume 2's 2nd (v2e2) and Volume 3's 1st (v3e1), whose sections and start pages exist only as research tables read from pinned free contents scans (contents-v1e2.tsv, contents-v2e2.tsv, contents-v3e1.tsv). 26 front-matter rows of all2-pre, all2-prepre, all3-pre and all3-prepre are keyed to bare v2 or v3, because only Volume 1 has a front-matter unit. Create the works and unit records (title, parent, page span, evidence) from those tables, relate each to the same-numbered unit of the next edition by a stated relation (decide whether `incorporated_into` fits editions or a new field is needed, and record that decision), add v2 and v3 front-matter units, and rekey the 26 rows.
+"""
+why = """
+A row whose unit has no record cannot be reached from the section it corrects, and the old editions' 1,937 rows are the only record of how Volumes 1-3 changed between editions.
+"""
+stop_test = """
+Frozen before writing: rerun research/synthesis/coverage-feda89/tools/coverage.py; erratum.unit dangling is 0; every new unit's pages equal its contents table's span; every new relation names an existing unit; the validator passes. Budget: one session.
+"""
+done_when = """
+Unit records for v1e2, v2e2, v3e1 and v2/v3 front matter, the 26 rekeyed rows, and a delta.
+"""
+premises = ["research/synthesis/edition-rewrites-28d94c/data/coverage-rerun-dangling.tsv", "research/errata/err1-2e-answer-pairing/data/contents-v1e2.tsv", "research/errata/archival-edition-changes/data/contents-v2e2.tsv", "research/errata/v3e1-contents-units/data/contents-v3e1.tsv"]
+links = ["synthesise", "fascicle-inventory", "ontology-design", "errata-resolution"]

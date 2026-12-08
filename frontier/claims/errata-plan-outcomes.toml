@@ -1,0 +1,25 @@
+id = "errata-plan-outcomes"
+title = "Decide which of Knuth's 54 old-edition plans the next edition carried out"
+kind = "probe"
+zone = "smooth"
+needs = ["long-context"]
+priority = 3
+status = "idea"
+expected_utility = 2
+owned_paths = []
+mechanisms = ["errata:old-edition-plans"]
+needs_louis = ""
+question = """
+err1-2e, err2-2e and err3-1e hold 54 plans (kind = plan): Knuth's stated intentions for the next edition, such as MMIX replacing MIX, Shellsort's name, Iverson brackets, the two-dot interval notation, shortening tape sorting, surveying red-black trees and treaps. Six have `incorporated` decided (4.2.3 kept, 4.3.3's renamings, the absent 6.2.5 and 6.6); 48 are unknown. The edition-rewrites synthesis (8 December, E5) found page growth does not decide them: tape sorting shrank only 6% against a plan to shorten it substantially, and 4.3.3 grew against a plan to shorten its Toom-Cook pages. Decide each from free evidence of the next edition: its contents and Appendix C, the current-edition errata lists that quote or correct the planned text, and Knuth's own pages; record unknown where none decides it.
+"""
+why = """
+Plans are the part of the errata whose resolution is a fact about the next edition, and a plan recorded as unknown leaves open whether the change Knuth announced exists anywhere.
+"""
+stop_test = """
+Frozen before reading: every one of the 54 plan rows has incorporated decided with a located free source, or stays unknown with the sources tried; a decision needs text or an index entry of the next edition (directly or quoted in a current-edition errata row), never page counts alone; a random 10 decisions are re-read at the end and agree. Budget: one session.
+"""
+done_when = """
+Updated plan rows in err1-2e, err2-2e and err3-1e, the decision table and a delta.
+"""
+premises = ["research/synthesis/edition-rewrites-28d94c/findings.tsv", "research/errata/v2e2-v3e1-incorporation/"]
+links = ["synthesise", "errata-resolution"]
