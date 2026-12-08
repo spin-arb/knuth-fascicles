@@ -1,0 +1,19 @@
+id = "binary-partition"
+label = "Binary partition"
+aliases = ["partition into powers of 2"]
+type = "mathematical-object"
+summary = """A partition of n all of whose parts are powers of 2; exercise 64 asks for a loopless Gray path through them in which each step replaces 2^k + 2^k by 2^(k+1) or back, and answer 64 gives the recursive rule of Colthurst and Kleber."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "definition", text = "Exercise 64: partitions of n into powers of 2.", at = "pf3b:p24", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.24" },
+  { kind = "construction", text = "Answer 64: B(n) = B(n-1)^R 1, 2B(n/2) (2B the doubled parts, empty for odd n) is a Gray path from omega_(n-1) 1 to omega_n, where omega_n has q parts 2^k for n = 2^k q; B(8) runs 11111111, 2111111, ..., 44, 8.", at = "pf3b:p62", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.62" },
+  { kind = "history", text = "Construction due to T. Colthurst and M. Kleber; Euler considered the number of such partitions.", at = "pf3b:p63", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.63" }
+]
+relations = []
+facets = [
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers" },
+  { scheme = "msc2020", code = "11P81", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary partition theory" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

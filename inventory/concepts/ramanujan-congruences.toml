@@ -1,0 +1,20 @@
+id = "ramanujan-congruences"
+label = "Ramanujan's congruences for p(n)"
+aliases = ["p(5n+4) = 0 (mod 5)", "p(7n+5) = 0 (mod 7)"]
+type = "theorem"
+summary = """p(n) is a multiple of 5 when n mod 5 = 4 and of 7 when n mod 7 = 5 (Ramanujan 1919); the proof in exercise 24 uses Jacobi's cube identity and B(z)^p = B(z^p) mod p."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "theorem", text = "Exercise 24: with A(z) = prod (1 - z^k)^4, [z^n] A(z) and [z^n] A(z) B(z)^5 are multiples of 5 when n mod 5 = 4, hence so is p(n).", at = "pf3b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.20" },
+  { kind = "formula", text = "Answer 24: Ramanujan's formulas p(5n+4)/5 = [z^n] P(z)^6/P(z^5) and an analogous one for p(7n+5)/7.", at = "pf3b:p55", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.55" },
+  { kind = "history", text = "Proc. Cambridge Philos. Soc. 19 (1919); Atkin and Swinnerton-Dyer (1953) proved Dyson's rank conjecture.", at = "pf3b:p55", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.55" }
+]
+relations = [
+  { rel = "requires", to = "jacobi-cube-identity", standing = "observed", evidence = "pf3b:7.2.1.4 p.55 (sources/registry.tsv:fasc3b.ps.gz): used in part (a)" }
+]
+facets = [
+  { scheme = "msc2020", code = "11P83", match = "broadMatch", standing = "provisional", evidence = "code and label 'Partitions; congruences and congruential restrictions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partition congruences" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

@@ -23,7 +23,7 @@ figures = [{ id = "pf3b:7.2.1.5:fig-33", page = "30" }, { id = "pf3b:7.2.1.5:fig
 tables = [{ id = "pf3b:7.2.1.5:table-1", page = "41" }]
 exercises = { count = 82, ranges = ["1-82"], numbering_gaps = 0, recommended = 19, research_level = ["18 [M46]", "66 [M46]", "74 [M46]", "77 [HM46]"], dummies_not_counted = [], sidecar = "inventory/units/pf3b/7.2.1.5.exercises.tsv" }
 defines = ["algorithm-7-2-1-5h", "algorithm-7-2-1-5m", "bell-number", "multiset-partition", "random-set-partition", "restricted-growth-string", "set-partition", "set-partition-gray-code", "stirling-subset-number"]  # concept records: fascicle-inventory--concepts-combinations-partitions
-uses = ["integer-partition", "partition-function"]  # uses: integer partitions as block-size profiles (p.36) and as the multiset extreme case (p.38); p(n) in Kramp's method (p.29)
+uses = ["integer-partition", "partition-function", "gaussian-binomial-coefficient", "stirling-approximation"]  # uses: integer partitions as block-size profiles (p.36) and as the multiset extreme case (p.38); p(n) in Kramp's method (p.29)
 cross_refs = ["algorithm 4.7N", "algorithm 5.2.5R", "exercise 1.2.5-20", "exercise 1.2.5-21", "exercise 5.1.2-16", "exercise 5.1.3-25", "exercise 7.2.1.4-55", "section 2.3.3", "section 5.1.1", "section 5.1.3", "section 7.2.1.2", "section 7.2.1.4", "section 7.2.1.7"]
 standing = "observed"
 evidence = ["sources/registry.tsv:fasc3b.ps.gz", "research/inventory/prefascicles-3a-3b/LOG.md"]

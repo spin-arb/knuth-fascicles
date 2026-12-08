@@ -32,5 +32,5 @@ facets = [
   { scheme = "wikipedia", code = "en:Dancing_links", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink 'Dancing links' of Wikidata Q2393251 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: doubly-linked-list, person:h-hitotumatu, person:k-noshita
+# targets not (yet) recorded as concepts: person:h-hitotumatu, person:k-noshita
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

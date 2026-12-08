@@ -1,0 +1,16 @@
+id = "major-index"
+label = "Index (major index) of a permutation"
+aliases = ["major index", "ind"]
+type = "mathematical-object"
+summary = """The sum of the positions j at which a permutation has a descent x_j > x_(j+1); Knuth calls it the index (Section 5.1.1). It is the exponent in the generating function of P-partitions."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "definition", text = "Answer 66: t is the index of x1...xm (Section 5.1.1), the sum of the positions of its descents; for 314592687, t = 1 + 5 + 8 = 14.", at = "pf3b:p63", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.63" }
+]
+relations = []
+facets = [
+  { scheme = "msc2020", code = "05A05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a permutation statistic" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

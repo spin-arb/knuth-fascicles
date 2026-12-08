@@ -1,0 +1,21 @@
+id = "optimally-balanced-partition"
+label = "Optimally balanced partition"
+aliases = ["balanced partition"]
+type = "mathematical-object"
+summary = """The partition of n into m parts whose parts differ by at most 1, namely ceil(n/m) ... floor(n/m); it is unique, the smallest partition into m parts in the majorization order, and maximises the product of the parts."""
+defined_in = ["pf3b:7.2.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Exercise 3: a_1 + ... + a_m is optimally balanced if |a_i - a_j| <= 1 for all i, j; there is exactly one such partition for each n and m.", at = "pf3b:p17", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.17" },
+  { kind = "theorem", text = "Answer 68: the largest product of m parts summing to n is attained only by the optimally balanced partition.", at = "pf3b:p64", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.64" },
+  { kind = "example", text = "Exercise 56 uses ceil(n/m)...floor(n/m) as the bottom of a majorization interval.", at = "pf3b:p23", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.23" }
+]
+relations = [
+  { rel = "specialises", to = "partition-into-m-parts", standing = "observed", evidence = "pf3b:7.2.1.4 p.17 (sources/registry.tsv:fasc3b.ps.gz): one distinguished partition into m parts" },
+  { rel = "requires", to = "majorization", standing = "observed", evidence = "pf3b:7.2.1.4 p.23 (sources/registry.tsv:fasc3b.ps.gz): it is the minimum in the dominance order" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

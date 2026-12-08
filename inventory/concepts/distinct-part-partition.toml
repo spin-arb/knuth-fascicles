@@ -1,0 +1,21 @@
+id = "distinct-part-partition"
+label = "Partition into distinct parts"
+aliases = ["strict partition", "q(n)"]
+type = "mathematical-object"
+summary = """A partition of n whose parts are all different, a_1 > a_2 > ...; their number q(n) has generating function prod (1 + z^k), equal by Euler to the number of partitions into odd parts."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "formula", text = "Exercise 21: q(n), the number of partitions of n into distinct parts, can be computed from p(0), ..., p(n).", at = "pf3b:p19", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.19" },
+  { kind = "theorem", text = "Exercise 12 (Euler 1750): partitions of n into distinct parts are equinumerous with partitions into odd parts; 5 = 4+1 = 3+2 against 5 = 3+1+1 = 1+1+1+1+1.", at = "pf3b:p18", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.18" },
+  { kind = "formula", text = "Answer 40 (Cauchy): partitions into m distinct parts less than l are counted by z^(m(m+1)/2) (l choose m)_z.", at = "pf3b:p57", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.57" }
+]
+relations = [
+  { rel = "specialises", to = "integer-partition", standing = "provisional", evidence = "classification judgement: a partition with the extra condition that parts differ" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers" },
+  { scheme = "msc2020", code = "11P81", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary theory of partitions" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

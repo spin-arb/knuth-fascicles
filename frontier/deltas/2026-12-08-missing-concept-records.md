@@ -1,0 +1,12 @@
+claim: missing-concept-records
+by: claude-code
+outcome: done
+evidence: research/inventory/missing-concept-records/{LOG.md,findings.tsv,data/decisions.tsv,tools/}
+
+**What was asked:** take one, preferring missing-concept-records (an idea from the 8 December coverage synthesis, C8; swarm run 20261208T063331Z-24ff31). Admitted in #175, then taken with an ordinary claim. Range: the 8 dangling relation targets and the 48 `term:` links of the pf3b 7.2.1.4 exercise-semantics sidecar; frozen rule in the LOG.
+**What I found:** every target is a notion Knuth uses on a page I could locate in a pinned draft (pf2b, pf3a, pf3b, pf4a, pf1a, pf5c, pf7a, pf9b, all digest-checked). One was a duplicate: `bitwise-operations` is the existing `bitwise-boolean-operations`. Four names are ours, not Knuth's (branch and bound, quasi-polynomial, basic hypergeometric series, the 1psi1 summation), and the records say so. Six are defined in Volumes 1-3 sections the drafts cite (heap, doubly linked list, generating function, Euler's summation formula, Stirling's approximation, Mellin transform), so they have located uses but no `defined_in`.
+**What changed:** 55 new concept records, each with located content and an MSC2020 facet whose code and label were read in the pinned authority (provisional, one reader); 65 sidecar links and one relation rewritten; the Durfee square alias moved from ferrers-diagram to its own record; the nine units these records name gain 63 defines/uses entries through the unit-concept-backfill tool, so both directions stay mutual; codes.tsv regenerated (182 codes); 10 stale validator baseline rows removed. Coverage rerun: 0 dangling targets, 0 missing terms, 598 concepts. Validator: 0 problems.
+**What's next:** a second reader for the 55 MSC placements and first Wikidata/Wikipedia facets (classification-crosswalk).
+**Caveats:** content was read from pdfium text of the PostScript, whose minus signs and some symbols drop out; formulas were reconstructed from context and checked where they could be (the Hardy-Ramanujan-Rademacher constant, the triple product's pentagonal specialisation, Answer 66's index 14). `tools/grep_pages.py` reads folios from running heads for the 2019+ drafts.
+**Incidents:** none.
+**Utility:** 2 | closes every broken edge the synthesis found and gives the pf3b exercise layer real targets, but each record is modest and its placements await a second reader.

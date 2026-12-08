@@ -1,0 +1,18 @@
+id = "branch-and-bound"
+label = "Branch and bound"
+aliases = ["branch-and-bound"]
+type = "technique"
+summary = """Backtrack search for a least-cost solution that discards a partial solution as soon as a lower bound on the cost of every completion reaches the current cutoff. The name is a classification: Knuth's text in 7.2.2.1 describes the cutoff and lower bounds of Algorithm C$ without using it."""
+defined_in = []
+occurs_in = ["pf5c:7.2.2.1"]
+content = [
+  { kind = "method", text = "Algorithm C$ branches on an item as Algorithm C does, keeps a cutoff T (the K-th least cost so far), and abandons a branch when the cost so far plus a problem-specific lower bound on any completion is at least T (pp.53-54).", at = "pf5c:p54", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.54" }
+]
+relations = [
+  { rel = "requires", to = "backtracking", standing = "observed", evidence = "pf5c:7.2.2.1 p.54 (sources/registry.tsv:fasc5c.ps.gz): the cutoff is applied inside a backtrack search" }
+]
+facets = [
+  { scheme = "msc2020", code = "90C57", match = "broadMatch", standing = "provisional", evidence = "code and label 'Polyhedral combinatorics, branch-and-bound, branch-and-cut' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names branch-and-bound; basis pf5c pp.53-54" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

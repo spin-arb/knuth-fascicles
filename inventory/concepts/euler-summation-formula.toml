@@ -1,0 +1,18 @@
+id = "euler-summation-formula"
+label = "Euler's summation formula"
+aliases = ["Euler-Maclaurin summation formula"]
+type = "theorem"
+summary = """Approximates sum f(k) by the integral of f plus correction terms involving Bernoulli numbers and derivatives of f (Section 1.2.11.2); Knuth uses it, or Mellin transforms, to sharpen the estimate of ln P(e^-t)."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "formula", text = "Better estimates of ln P(e^-t) follow from Euler's summation formula (Section 1.2.11.2) or Mellin transforms (Section 5.2.2), exercise 25.", at = "pf3b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.6" },
+  { kind = "formula", text = "Answer 25(a): it gives Li2(e^-t)/t + (1/2) ln(1/(1 - e^-t)) + O(1) for the relevant sum.", at = "pf3b:p55", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.55" }
+]
+relations = []
+facets = [
+  { scheme = "msc2020", code = "65B15", match = "broadMatch", standing = "provisional", evidence = "code and label 'Euler-Maclaurin formula in numerical analysis' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names it" },
+  { scheme = "msc2020", code = "41A60", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: used for asymptotics" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

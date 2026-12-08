@@ -1,0 +1,21 @@
+id = "doubly-linked-list"
+label = "Doubly linked list"
+aliases = ["two-way linked list"]
+type = "data-structure"
+summary = """A list whose nodes each carry links to both predecessor and successor (LLINK and RLINK), so a node can be removed or reinserted in constant time given only its address; Knuth's 'old standby' from Section 2.2.5, the substrate of dancing links."""
+defined_in = []
+occurs_in = ["pf3a:7.2.1.3", "pf4a:7.2.1.6", "pf5c:7.2.2.1", "pf7a:7.2.2.3"]
+content = [
+  { kind = "definition", text = "Each node X has predecessor LLINK(X) and successor RLINK(X); deleting X sets RLINK(LLINK(X)) to RLINK(X) and LLINK(RLINK(X)) to LLINK(X), and the point of 7.2.2.1 is that X's own links can then restore it.", at = "pf5c:p1", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.1" },
+  { kind = "construction", text = "Arc lists of a graph made doubly linked so that arcs can be deleted and restored; arc number v-1 is the header node of vertex v's list.", at = "pf4a:p24", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.24" },
+  { kind = "construction", text = "Combinations represented indirectly in a doubly linked list with arrays l[0..n] and r[0..n] to speed up a generation step.", at = "pf3a:p27", standing = "observed", evidence = "sources/registry.tsv:fasc3a.ps.gz p.27" },
+  { kind = "construction", text = "For CSP domains it is one of three natural representations, with bit vectors and sparse sets; Knuth calls it 'our old standby from Section 2.2.5'.", at = "pf7a:p58", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.58" },
+  { kind = "limitation", text = "A sequentially accessed DOM array is more cache-friendly than a doubly linked list.", at = "pf7a:p60", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.60" },
+  { kind = "limitation", text = "Sparse-set arrays can do many of the jobs of doubly linked lists without more space, which motivates dancing cells.", at = "pf7a:p61", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.61" }
+]
+relations = []
+facets = [
+  { scheme = "msc2020", code = "68P05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a pointer data structure (pf5c p.1, pf7a p.58)" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

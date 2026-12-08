@@ -1,0 +1,19 @@
+id = "dyson-rank"
+label = "Dyson's rank of a partition"
+aliases = ["rank of a partition"]
+type = "mathematical-object"
+summary = """The largest part minus the number of parts; Dyson conjectured that it splits the partitions of 5n+4 (and 7n+5) into five (seven) equal classes, explaining Ramanujan's congruences combinatorially, as Atkin and Swinnerton-Dyer proved."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "theorem", text = "Answer 24: Atkin and Swinnerton-Dyer (1953) showed that the partitions of 5n+4 (7n+5) fall into equal classes by (largest part - number of parts) mod 5 (mod 7), as conjectured by F. Dyson; a slightly more complicated statistic gives p(n) mod 11 = 0 when n mod 11 = 6 (Garvan 1988).", at = "pf3b:p55", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.55" }
+]
+relations = [
+  { rel = "requires", to = "ramanujan-congruences", standing = "observed", evidence = "pf3b:7.2.1.4 p.55 (sources/registry.tsv:fasc3b.ps.gz): it explains them" }
+]
+facets = [
+  { scheme = "msc2020", code = "11P83", match = "broadMatch", standing = "provisional", evidence = "code and label 'Partitions; congruences and congruential restrictions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partition congruences" },
+  { scheme = "msc2020", code = "05A17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a statistic on partitions" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

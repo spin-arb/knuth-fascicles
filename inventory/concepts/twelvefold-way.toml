@@ -1,0 +1,21 @@
+id = "twelvefold-way"
+label = "The Twelvefold Way"
+aliases = ["12-fold way"]
+type = "problem"
+summary = """Stanley's 2 x 2 x 3 array of counting problems for placing n balls into m urns: balls labelled or not, urns labelled or not, and at most one, at least one or any number of balls per urn; Knuth opens 7.2.1.4 with it (Table 1) and notes that the five entries left after earlier sections all involve partitions."""
+defined_in = ["pf3b:7.2.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Table 1: the twelve cases, with entries such as n-tuples of m things, n-combinations, n-multicombinations, compositions of n into m parts, set partitions and integer partitions.", at = "pf3b:p0", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.0" },
+  { kind = "history", text = "From R. P. Stanley, Enumerative Combinatorics (1986).", at = "pf3b:p0", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.0" },
+  { kind = "example", text = "Exercise 1 asks for the total count in each of the twelve problems; n-tuples of m things number m^n.", at = "pf3b:p17", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.17" }
+]
+relations = [
+  { rel = "requires", to = "integer-partition", standing = "observed", evidence = "pf3b:7.2.1.4 p.1 (sources/registry.tsv:fasc3b.ps.gz): the five remaining entries all involve partitions" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A15", match = "broadMatch", standing = "provisional", evidence = "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: exact enumeration" },
+  { scheme = "msc2020", code = "05A10", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Factorials, binomial coefficients, combinatorial functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the closed forms are factorial and binomial expressions" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

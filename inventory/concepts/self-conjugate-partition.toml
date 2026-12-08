@@ -1,0 +1,20 @@
+id = "self-conjugate-partition"
+label = "Self-conjugate partition"
+aliases = ["symmetric partition"]
+type = "mathematical-object"
+summary = """A partition equal to its conjugate, alpha = alpha^T, so its Ferrers diagram is symmetric about the diagonal; those of trace k correspond to partitions into k distinct odd parts (hooks), giving the generating function (1+z)(1+z^3)(1+z^5)..."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "definition", text = "Exercise 15 (Sylvester): partitions with alpha = alpha^T.", at = "pf3b:p18", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.18" },
+  { kind = "formula", text = "Answer 15: generating function (1+z)(1+z^3)(1+z^5)... = 1 + z/(1-z^2) + z^4/((1-z^2)(1-z^4)) + z^9/((1-z^2)(1-z^4)(1-z^6)) + ...", at = "pf3b:p53", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.53" }
+]
+relations = [
+  { rel = "requires", to = "conjugate-partition", standing = "observed", evidence = "pf3b:7.2.1.4 p.18 (sources/registry.tsv:fasc3b.ps.gz): defined by conjugation" },
+  { rel = "requires", to = "hook", standing = "observed", evidence = "pf3b:7.2.1.4 p.53 (sources/registry.tsv:fasc3b.ps.gz): split into hooks" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

@@ -1,0 +1,21 @@
+id = "partition-bijection"
+label = "Bijective proof of a partition identity"
+aliases = ["partition bijection", "combinatorial proof of a partition identity"]
+type = "technique"
+summary = """Prove that two classes of partitions are equinumerous by an explicit one-to-one correspondence, usually drawn on Ferrers diagrams; exercises 13-18 give Franklin's, Sylvester's and Zeilberger's, and Knuth points to Pak's survey."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "example", text = "Exercise 13 (Franklin 1882): partitions with exactly k parts repeated more than once correspond to partitions with exactly k even parts; k = 0 is Euler's theorem.", at = "pf3b:p18", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.18" },
+  { kind = "construction", text = "Answer 13 maps c_1*1 + c_2*2 + ... using the binary digits of the multiplicities.", at = "pf3b:p52", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.52" },
+  { kind = "history", text = "Igor Pak, 'Partition bijections, a survey' (cited as to appear in The Ramanujan Journal).", at = "pf3b:p53", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.53" }
+]
+relations = [
+  { rel = "applied-to", to = "integer-partition", standing = "provisional", evidence = "classification judgement: bijections between partition classes" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A19", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial identities, bijective combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: bijective combinatorics" },
+  { scheme = "msc2020", code = "05A17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: applied to partitions" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

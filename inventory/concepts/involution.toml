@@ -1,0 +1,18 @@
+id = "involution"
+label = "Involution"
+aliases = ["permutation of order 2 (or the identity)", "self-inverse permutation"]
+type = "mathematical-object"
+summary = """A permutation equal to its own inverse, so it consists of fixed points and 2-cycles; a fixed-point-free one is Knuth's fullswap. Knuth refers to Sections 1.3.3 and 5.1.4 for it; in 7.2.2.8 Enigma's plugboard is one."""
+defined_in = []
+occurs_in = ["pf9b:7.2.2.8"]
+content = [
+  { kind = "definition", text = "A permutation of order 2; with no fixed points as well (a derangement) it is a fullswap, and fullswaps correspond to perfect matchings.", at = "pf9b:p1", standing = "observed", evidence = "sources/registry.tsv:fasc9b.ps.gz p.1" },
+  { kind = "example", text = "Enigma's plugboard permutation interchanged up to 13 pairs of letters and fixed the rest, so x maps to y exactly when y maps to x and one variable can stand for both in the satisfiability encoding.", at = "pf9b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc9b.ps.gz p.6" }
+]
+relations = []
+facets = [
+  { scheme = "msc2020", code = "05A05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a class of permutations (pf9b p.1)" },
+  { scheme = "msc2020", code = "20B30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Symmetric groups' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elements of order at most 2 in the symmetric group" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

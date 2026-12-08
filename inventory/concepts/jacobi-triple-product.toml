@@ -1,0 +1,21 @@
+id = "jacobi-triple-product"
+label = "Jacobi's triple product identity"
+aliases = ["triple product identity"]
+type = "theorem"
+summary = """prod_k (1 - u^k v^(k-1))(1 - u^(k-1) v^k)(1 - u^k v^k) = sum_n (-1)^n u^C(n,2) v^C(n+1,2) (equation (19)); setting u = z, v = z^2 gives Euler's pentagonal number theorem."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "formula", text = "Equation (19), summed over all integers n; with u = z and v = z^2 the left side becomes prod (1 - z^(3k-2))(1 - z^(3k-1))(1 - z^(3k)), see exercise 5.1.1-20.", at = "pf3b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.6" },
+  { kind = "history", text = "Jacobi's proof is in section 66 of Fundamenta Nova Theoriae Functionum Ellipticarum (1829).", at = "pf3b:p54", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.54" }
+]
+relations = [
+  { rel = "generalises", to = "pentagonal-number-theorem", standing = "observed", evidence = "pf3b:7.2.1.4 p.6 (sources/registry.tsv:fasc3b.ps.gz): Euler's identity is the case u = z, v = z^2" }
+]
+facets = [
+  { scheme = "msc2020", code = "11P84", match = "broadMatch", standing = "provisional", evidence = "code and label 'Partition identities; identities of Rogers-Ramanujan type' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a partition identity" },
+  { scheme = "msc2020", code = "11F27", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Theta series; Weil representation; theta correspondences' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: theta series" },
+  { scheme = "msc2020", code = "05A30", match = "relatedMatch", standing = "provisional", evidence = "code and label '\\(q\\)-calculus and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: q-calculus" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

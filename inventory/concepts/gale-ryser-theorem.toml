@@ -1,0 +1,22 @@
+id = "gale-ryser-theorem"
+label = "Gale-Ryser theorem"
+aliases = []
+type = "theorem"
+summary = """A 0-1 matrix with row sums r = r1 r2 ... and column sums c = c1 c2 ... exists if and only if r is majorized by the conjugate of c; exercise 57."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "theorem", text = "Exercise 57: row-sum partition rho and column-sum partition kappa of n are realisable by a 0-1 matrix iff rho is majorized by kappa^T.", at = "pf3b:p24", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.24" },
+  { kind = "proof", text = "Answer 57: necessity by counting 1s in the first k rows; sufficiency by moving a 1 from a row to one with fewer 1s along covering steps.", at = "pf3b:p61", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.61" },
+  { kind = "history", text = "D. Gale, Pacific J. Math. 7 (1957); H. J. Ryser, Canadian J. Math. 9 (1957).", at = "pf3b:p61", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.61" }
+]
+relations = [
+  { rel = "requires", to = "majorization", standing = "observed", evidence = "pf3b:7.2.1.4 p.24 (sources/registry.tsv:fasc3b.ps.gz): the condition" },
+  { rel = "requires", to = "conjugate-partition", standing = "observed", evidence = "pf3b:7.2.1.4 p.24 (sources/registry.tsv:fasc3b.ps.gz): kappa^T" }
+]
+facets = [
+  { scheme = "msc2020", code = "05B20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of matrices (incidence, Hadamard, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial aspects of matrices" },
+  { scheme = "msc2020", code = "05A17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a condition on partitions" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

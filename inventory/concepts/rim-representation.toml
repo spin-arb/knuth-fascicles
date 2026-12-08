@@ -1,0 +1,20 @@
+id = "rim-representation"
+label = "Rim representation of a partition"
+aliases = ["rim", "(p1...pt; q1...qt) form"]
+type = "notation"
+summary = """Represent a partition by the boundary path of its Ferrers diagram drawn as boxes, a bit string with n 0s and n 1s and exactly n inversions; grouping the runs gives the compact form (p1...pt; q1...qt) when the partition has t distinct parts."""
+defined_in = ["pf3b:7.2.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Replace the dots of the Ferrers diagram by boxes (a tableau shape as in 5.1.4) and walk the rim; down steps are 0s, right steps are 1s.", at = "pf3b:p4", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.4" },
+  { kind = "theorem", text = "The rim's bit string has exactly n inversions, and every permutation of {n*0, n*1} with n inversions arises from one partition of n.", at = "pf3b:p5", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.5" },
+  { kind = "formula", text = "Answer 8: conjugation reverses and complements the bit string, so it swaps and reverses the p's and q's.", at = "pf3b:p51", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.51" }
+]
+relations = [
+  { rel = "requires", to = "ferrers-diagram", standing = "observed", evidence = "pf3b:7.2.1.4 p.4 (sources/registry.tsv:fasc3b.ps.gz): the rim is the boundary of the diagram" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a representation of integer partitions" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

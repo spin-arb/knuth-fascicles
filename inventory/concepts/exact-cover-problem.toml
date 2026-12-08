@@ -32,5 +32,5 @@ facets = [
   { scheme = "wikipedia", code = "en:Exact_cover", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink 'Exact cover' of Wikidata Q388260 (research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json (query.wikidata.org, 2026-12-04))" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: perfect-matching-problem (bipartite-matching is on the sibling checkpoint inventory/concepts-graph-traversal-matching)
+# targets not (yet) recorded as concepts: none
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
