@@ -1,0 +1,17 @@
+id = "jensens-inequality"
+label = "Jensen's inequality"
+aliases = ["convex function", "concave function"]
+type = "theorem"
+summary = """f(E X) <= E f(X) for f convex on an interval containing the values of X; it reduces to the definition of convexity for a two-valued X."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "f is convex on I (and -f concave) if f(px + qy) <= p f(x) + q f(y) for x, y in I, p, q >= 0, p + q = 1; equivalent to f'' >= 0 on I when f'' exists. Examples: e^(ax) and x^(2n); for x > 0 also x^n for every integer n (including 1/x), ln(1/x) and x ln x.", at = "pf5a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.4" },
+  { kind = "theorem", text = "f(E X) <= E f(X) when f is convex on I and X takes values only in I (proof in exercise 42); hence 1/E X <= E(1/X), ln E X >= E ln X and (E X) ln E X <= E(X ln X) for positive X.", at = "pf5a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.4" },
+  { kind = "history", text = "J. L. W. V. Jensen, Acta Mathematica 30 (1906), 175-193; earlier in TAOCP only as a hint to exercise 6.2.2-36.", at = "pf5a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.4" },
+]
+relations = [
+  { rel = "attributed-to", to = "person:j-l-w-v-jensen", standing = "observed", evidence = "pf5a:mpr p.4 (sources/registry.tsv:fasc5a.ps.gz): Acta Mathematica 30 (1906)" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

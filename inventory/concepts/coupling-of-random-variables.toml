@@ -1,0 +1,19 @@
+id = "coupling-of-random-variables"
+label = "Coupling"
+aliases = ["coupling from the past"]
+type = "technique"
+summary = """Redefining random variables from different probability spaces on one common space without changing their individual distributions, so they can be compared directly; the product space always works, but cleverer couplings use fewer events, make X <= Y whenever X is stochastically smaller, or maximise Pr(X = Y)."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "X on Omega' and Y on Omega'' are coupled on Omega when Pr(X = x) = Pr'(X = x) and Pr(Y = y) = Pr''(Y = y) for all x, y; the product Omega' x Omega'' with product probabilities always works.", at = "pf5a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.22 (exercise 107)" },
+  { kind = "example", text = "Two two-event spaces with probabilities p and q can be coupled with three events when p differs from q, and with two when p = q; three-event distributions can always be coupled with five events, and some need five.", at = "pf5a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.22 (exercise 107)" },
+  { kind = "theorem", text = "If Pr'(X >= n) <= Pr''(Y >= n) for all integers n, X and Y can be coupled so that X <= Y always.", at = "pf5a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.22 (exercise 108)" },
+  { kind = "theorem", text = "With rk = min(pk, qk) and r = r1 + ... + rn, every coupling has Pr(X = Y) <= r, and some coupling achieves r.", at = "pf5a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.22 (exercise 110, part (a) on p.23)" },
+  { kind = "method", text = "'Coupling from the past' is named in answer 103 as the technique of its part (f), in a monotone Monte Carlo setting.", at = "pf5a:p42", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.42 (answer 103)" },
+]
+relations = [
+  { rel = "requires", to = "probability-space", standing = "observed", evidence = "pf5a:mpr p.22 (sources/registry.tsv:fasc5a.ps.gz): constructs a common probability space" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

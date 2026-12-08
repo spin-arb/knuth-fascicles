@@ -1,0 +1,17 @@
+id = "fair-sequence"
+label = "Fair sequence"
+aliases = ["martingale differences", "fair with respect to a sequence"]
+type = "mathematical-object"
+summary = """A sequence Yn with E(Y(n+1) | Y0, ..., Yn) = 0 (or with respect to auxiliary Xn); the unbiased increments of a martingale. Independent zero-mean variables are fair, and multiplying each term by any function of the past keeps it fair."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Yn is fair with respect to Xn if Yn is a function of X0..Xn and E(Y(n+1) | X0, ..., Xn) = 0; fair if E(Y(n+1) | Y0, ..., Yn) = 0. The text cites exercise 77 for the implications between these forms: an auxiliary sequence is sufficient but not necessary for defining fair sequences and martingales.", at = "pf5a:p7", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.7" },
+  { kind = "theorem", text = "Every sequence of independent mean-zero random variables is fair; if Yn is fair with respect to Xn, so is fn(X0, ..., X(n-1)) Yn for almost any functions fn (small enough for E to exist).", at = "pf5a:p7", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.7" },
+  { kind = "theorem", text = "Fairness and martingales are essentially equivalent: differences of a martingale are fair and partial sums of a fair sequence are a martingale.", at = "pf5a:p7", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.7" },
+]
+relations = [
+  { rel = "requires", to = "martingale", standing = "observed", evidence = "pf5a:mpr p.7 (sources/registry.tsv:fasc5a.ps.gz): defined alongside martingales as their increments" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

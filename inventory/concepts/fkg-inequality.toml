@@ -1,0 +1,24 @@
+id = "fkg-inequality"
+label = "FKG inequality"
+aliases = ["Fortuin-Kasteleyn-Ginibre inequality", "positive correlation of monotone set functions", "multivariate total positivity"]
+type = "theorem"
+summary = """For a distribution mu on subsets with mu(S) mu(T) <= mu(S union T) mu(S intersect T), any two set functions that both increase (or both decrease) under inclusion are nonnegatively correlated, and one increasing with one decreasing are nonpositively correlated. MPR names it the most significant expectation inequality for the book and proves it from the four functions theorem."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "If mu(S) >= 0, mu(S) mu(T) <= mu(S union T) mu(S intersect T) for all S, T, and the union of the supported sets is finite, then f and g both monotone increasing under inclusion imply E(fg) >= (E f)(E g); both decreasing gives the same; one increasing and one decreasing reverses it.", at = "pf5a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.17 (exercise 61(a),(b))" },
+  { kind = "theorem", text = "The lattice condition need only be checked on neighbouring sets R + s, R + t, provided the supported sets are closed under union and intersection and connected by single-element chains.", at = "pf5a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.17 (exercise 61(c), continuing on p.18)" },
+  { kind = "example", text = "The multivariate Bernoulli distribution (each element j included independently with probability pj) satisfies the condition, with equality.", at = "pf5a:p18", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.18 (exercise 61(d); answer p.36)" },
+  { kind = "proof", text = "Apply the four functions theorem with alpha = f mu, beta = g mu, gamma = f g mu, delta = mu for nonnegative f, g, then shift f and g by their values at the empty set.", at = "pf5a:p36", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.36 (answer 61(a))" },
+  { kind = "example", text = "Further distributions satisfying the condition: products of increasing weights, chains of initial segments (where the inequality becomes Chebyshev's monotonic inequality, exercise 1.2.3-31), products over subuniverses, and mu = c e^(-f) for submodular f.", at = "pf5a:p36", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.36 (answer 61(e))" },
+  { kind = "history", text = "Named for C. M. Fortuin, P. W. Kasteleyn and J. Ginibre; Commun. Math. Physics 22 (1971), 89-103.", at = "pf5a:p36", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.36 (name on p.17, citation in answer 61)" },
+  { kind = "example", text = "Used to show that certain events are correlated (exercise 62).", at = "pf5a:p5", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.5" },
+]
+relations = [
+  { rel = "requires", to = "four-functions-theorem", standing = "observed", evidence = "pf5a:mpr p.36 (sources/registry.tsv:fasc5a.ps.gz): answer 61 derives it from the four functions theorem" },
+  { rel = "attributed-to", to = "person:c-m-fortuin", standing = "observed", evidence = "pf5a:mpr p.17 (sources/registry.tsv:fasc5a.ps.gz): exercise 61(a)" },
+  { rel = "attributed-to", to = "person:p-w-kasteleyn", standing = "observed", evidence = "pf5a:mpr p.17 (sources/registry.tsv:fasc5a.ps.gz): exercise 61(a)" },
+  { rel = "attributed-to", to = "person:j-ginibre", standing = "observed", evidence = "pf5a:mpr p.17 (sources/registry.tsv:fasc5a.ps.gz): exercise 61(a)" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

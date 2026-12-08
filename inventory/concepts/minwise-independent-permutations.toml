@@ -1,0 +1,18 @@
+id = "minwise-independent-permutations"
+label = "Minwise independent permutations"
+aliases = ["minhash", "Jaccard index"]
+type = "mathematical-object"
+summary = """A family of permutations of {1..n} in which every element of every subset is equally likely to map to the subset's minimum; a random member gives set sketches that collide with probability equal to the Jaccard index, the basis of minhash similarity estimation."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "A family of N permutations of {1..n} is minwise independent if for every subset {a1, ..., ak} and every j, exactly N/k of the permutations make aj pi the minimum of a1 pi, ..., ak pi; a family of 60 permutations of {1..6} (cyclic shifts of ten listed ones) is an example.", at = "pf5a:p23", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.23 (exercise 111)" },
+  { kind = "theorem", text = "With sketch S_A = min of a pi over a in A for a random pi from such a family, Pr(S_A = S_B) = |A intersect B|/|A union B|, and for three sets |A intersect B intersect C|/|A union B union C|.", at = "pf5a:p23", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.23 (exercise 111(b),(c); answer p.43)" },
+  { kind = "theorem", text = "The family size is a multiple of every k < n, hence at least lcm(1, 2, ..., n), and minimum-size families can be built by lifting truncated families; a minwise family is also maxwise independent and more.", at = "pf5a:p23", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.23 (exercises 112-113)" },
+  { kind = "history", text = "The ratio |A intersect B|/|A union B| is Jaccard's index (Bulletin de la Societe Vaudoise des Sciences Naturelles 37 (1901), 249); minwise independence was introduced by A. Broder in 1997 for web-page similarity; see Broder, Charikar, Frieze and Mitzenmacher, JCSS 60 (2000), 630-659, and independent work of K. Mulmuley, Algorithmica 16 (1996), 450-463. Perfect families are impractical for huge n, but approximate minhash algorithms work well.", at = "pf5a:p44", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.44 (answer 111, pp.43-44)" },
+]
+relations = [
+  { rel = "attributed-to", to = "person:a-z-broder", standing = "observed", evidence = "pf5a:mpr p.44 (sources/registry.tsv:fasc5a.ps.gz): answer 111" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""
