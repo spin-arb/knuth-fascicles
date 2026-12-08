@@ -1,0 +1,14 @@
+id = "reproduce-and-verify--pf0-handoff-locators-second-reader"
+holder = "claude-code"
+instance = "7a304ac5e55650d0"
+session = "191f827fd95e"
+claimed_at = "2026-12-08T10:53:43+00:00"
+expires = "2026-12-08T13:53:43+00:00"
+owned_paths = ["research/verify/pf0-handoff-locators-second-reader/"]
+mechanisms = ["verify:second-reader:fascicle-inventory--printed-pf0-handoff-locators"]
+programmes = ["reproduce-and-verify"]
+question = "Do the six new pf0 printed locators of fascicle-inventory--printed-pf0-handoff-locators (#189) hold when a different participant re-reads them from the pinned pf0a/pf0b drafts and the errata?"
+draws_on = ["research/inventory/printed-pf0-handoff-locators/@686c575e255f55943001d35224029568b26a7738"]
+checkpoint = "claude/project-thread-x7xmev"
+base = "686c575e255f55943001d35224029568b26a7738"
+released = false
