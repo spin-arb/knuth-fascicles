@@ -19,8 +19,8 @@ In a bipartite graph every edge joins the two parts (equivalently, a binary rela
 | How | Section |
 |---|---|
 | defined | pf14a [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5.1/) |
-| uses (unit record) | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
-| uses (unit record) | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
+| occurs | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
+| occurs | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
 
 ## Neighbourhood
 
@@ -51,6 +51,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [concepts-graph-traversal-matching](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-graph-traversal-matching/) | `research/inventory/concepts-graph-traversal-matching/` | 2 observation, 1 oracle, 1 operation, 1 obstruction, 1 conjecture | 2 |
+| [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications
 

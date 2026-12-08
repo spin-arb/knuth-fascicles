@@ -55,7 +55,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|
 | defined | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
 | defined | v4b [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/) |
-| defines (unit record) | v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) |
+| defined | v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) |
 
 ## Neighbourhood
 
@@ -84,6 +84,7 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [facetless-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/facetless-first-placements/) | `research/crosswalk/facetless-first-placements/` | – | 1 |
 | [printed-facets-second-reader: second reading of the facets on printed-work concepts](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/printed-facets-second-reader/) | `research/crosswalk/printed-facets-second-reader/` | 3 observation, 1 counterexample, 1 obstruction | 2 |
+| [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications
 

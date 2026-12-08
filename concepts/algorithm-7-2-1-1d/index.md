@@ -57,6 +57,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | occurs | `v4f2:7.2.1.1:ex-96` (no unit record yet) |
 | occurs | `v4f2:7.2.1.1:ans-96` (no unit record yet) |
 | defines (unit record) | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/) |
+| defines (unit record) | v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |
 
 ## Neighbourhood
 

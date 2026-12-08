@@ -24,8 +24,8 @@ The listing of all 2^n binary n-tuples, Gamma_n, in which consecutive strings di
 | occurs | `pf2a:7.2.1.1:alg-G` (no unit record yet) |
 | occurs | `pf2a:7.2.1.1:alg-L` (no unit record yet) |
 | occurs | `v4f2:7.2.1.1:eq-12` (no unit record yet) |
-| uses (unit record) | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/) |
-| uses (unit record) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) |
+| occurs | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/) |
+| occurs | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) |
 
 ## Neighbourhood
 
@@ -79,6 +79,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [printed-facets-second-reader: second reading of the facets on printed-work concepts](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/printed-facets-second-reader/) | `research/crosswalk/printed-facets-second-reader/` | 3 observation, 1 counterexample, 1 obstruction | 2 |
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
 | [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-2a-2b/) | `research/inventory/prefascicles-2a-2b/` | 4 observation, 1 operation, 1 conjecture | 3 |
+| [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications
 

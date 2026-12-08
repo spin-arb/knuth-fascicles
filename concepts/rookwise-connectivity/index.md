@@ -19,8 +19,8 @@ Connectivity of a pixel set through edge-adjacent cells, as opposed to kingwise 
 | How | Section |
 |---|---|
 | occurs | pf9b [§7.2.2.8 A potpourri of puzzles](https://spin-arb.github.io/knuth-fascicles/works/pf9b/7.2.2.8/) |
-| uses (unit record) | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) |
-| uses (unit record) | v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/) |
+| occurs | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) |
+| occurs | v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/) |
 
 ## Neighbourhood
 
@@ -39,6 +39,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [facetless-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/facetless-first-placements/) | `research/crosswalk/facetless-first-placements/` | – | 1 |
+| [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications
 

@@ -24,6 +24,7 @@ Visits in lexicographic order only the permutations all of whose prefixes pass g
 | occurs | `v4f2:7.2.1.2:ans-31` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-45` (no unit record yet) |
 | defines (unit record) | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
+| defines (unit record) | v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |
 
 ## Neighbourhood
 

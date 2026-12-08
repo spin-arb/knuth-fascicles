@@ -99,9 +99,9 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 
 ## Concepts
 
-- **Concept records locating it here**: [Algorithm 7.2.2.1C$ (min-cost covers)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c-dollar/), [Algorithm 7.2.2.1C (exact covering with colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/), [Algorithm 7.2.2.1M (covering with multiplicities and colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1m/), [Algorithm 7.2.2.1X (exact cover via dancing links)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x/), [Algorithm 7.2.2.1Z (dancing with ZDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1z/), [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/), [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/)
+- **Defines**: [Algorithm 7.2.2.1C (exact covering with colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/), [Algorithm 7.2.2.1C$ (min-cost covers)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c-dollar/), [Algorithm 7.2.2.1M (covering with multiplicities and colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1m/), [Algorithm 7.2.2.1X (exact cover via dancing links)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x/), [Algorithm 7.2.2.1Z (dancing with ZDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1z/), [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/), [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/)
 
-Basis of the list: concepts are recorded against the draft unit pf5c:7.2.2.1; not restated here
+Basis of the list: derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 
 ## Cited from
 

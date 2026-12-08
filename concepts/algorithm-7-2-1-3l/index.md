@@ -21,6 +21,7 @@ Visits all t-combinations c_t...c_1 of {0,...,n-1} in lexicographic order, using
 | defined | v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/) |
 | defined | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/) |
 | defined | `v4a:7.2.1.3:alg-L` (no unit record yet) |
+| defines (unit record) | v4a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/) |
 
 ## Neighbourhood
 

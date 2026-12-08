@@ -49,7 +49,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | occurs | v1f1 [§1.4.1´ Subroutines](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.1-prime/) |
 | occurs | v1f1 [§1.4.2´ Coroutines](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.2-prime/) |
 | occurs | v1f1 [§1.4.3´ Interpretive Routines](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.3-prime/) |
-| uses (unit record) | v1f1 [§1.3.1´ Description of MMIX](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.1-prime/) |
+| occurs | v1f1 [§1.3.1´ Description of MMIX](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.1-prime/) |
 
 ## Neighbourhood
 
@@ -59,6 +59,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← required by | [Algorithm 1.3.2´P (Print table of 500 primes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2p/) | (observed) | v1f1:1.3.2´ pp.32-37 ([fasc1.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications
 

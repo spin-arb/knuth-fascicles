@@ -21,6 +21,7 @@ Precomputes the table t[1..N-1] of positions interchanged by plain changes of a 
 | defined | `pf2b:7.2.1.2:alg-T` (no unit record yet) |
 | defined | v4a [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/) |
 | defines (unit record) | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
+| defines (unit record) | v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |
 
 ## Neighbourhood
 

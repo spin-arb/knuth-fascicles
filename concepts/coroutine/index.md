@@ -63,6 +63,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 |---|---|---|---|---|---|
 | [`all1-prepre.ps.gz:199`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-199) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 195, in (3) | notation | The spaces between three-character groups in (3) should be wider. | (observed) |
 | [`all1-prepre.ps.gz:200`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-200) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 196, line -6 | wording | three-digit groups is corrected to three-character groups. | (observed) |
+| [`all1-prepre.ps.gz:258`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-258) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 293, line -14 | typo | Coroutine E is capitalized as a name. | (observed) |
 
 ## Research
 

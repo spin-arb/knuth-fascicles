@@ -47,6 +47,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | defined | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) |
 | defined | `v4f4:7.2.1.6:thm-S` (no unit record yet) |
 | defined | `v4a:7.2.1.6:thm-S` (no unit record yet) |
+| defines (unit record) | v4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.6/) |
+| defines (unit record) | v4f4 [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/) |
 
 ## Neighbourhood
 

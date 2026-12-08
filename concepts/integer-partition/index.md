@@ -22,8 +22,8 @@ A way to write n as a sum of positive integers without regard to order, formally
 | defined | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/) |
 | defined | v4a [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/) |
 | occurs | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/) |
-| uses (unit record) | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) |
-| uses (unit record) | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |
+| occurs | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) |
+| occurs | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |
 
 ## Neighbourhood
 
@@ -92,6 +92,7 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [concepts-combinations-partitions](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-combinations-partitions/) | `research/inventory/concepts-combinations-partitions/` | 3 observation, 1 oracle, 1 operation, 1 obstruction | 2 |
 | [printed-7-2-1-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-7-2-1-concept-locators/) | `research/inventory/printed-7-2-1-concept-locators/` | 5  | 4 |
+| [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications
 

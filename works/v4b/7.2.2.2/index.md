@@ -176,9 +176,9 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 
 ## Concepts
 
-- **Concept records locating it here**: [Algorithm 7.2.2.2A (Satisfiability by backtracking)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2a/), [Algorithm 7.2.2.2B (Satisfiability by watching)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2b/), [Algorithm 7.2.2.2C (Satisfiability by CDCL)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2c/), [Algorithm 7.2.2.2D (Satisfiability by cyclic DPLL)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2d/), [Algorithm 7.2.2.2L (Satisfiability by DPLL with lookahead)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2l/), [Algorithm 7.2.2.2S (Survey propagation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2s/), [Algorithm 7.2.2.2W (WalkSAT)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2w/), [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/satisfiability-problem/)
+- **Defines**: [Algorithm 7.2.2.2A (Satisfiability by backtracking)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2a/), [Algorithm 7.2.2.2B (Satisfiability by watching)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2b/), [Algorithm 7.2.2.2C (Satisfiability by CDCL)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2c/), [Algorithm 7.2.2.2D (Satisfiability by cyclic DPLL)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2d/), [Algorithm 7.2.2.2L (Satisfiability by DPLL with lookahead)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2l/), [Algorithm 7.2.2.2S (Survey propagation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2s/), [Algorithm 7.2.2.2W (WalkSAT)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2w/), [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/satisfiability-problem/)
 
-Basis of the list: concepts are recorded against the draft unit pf6a:7.2.2.2; not restated here
+Basis of the list: derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 
 ## Cited from
 

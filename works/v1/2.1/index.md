@@ -24,4 +24,11 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Algorithm C](https://spin-arb.github.io/knuth-fascicles/works/v1/2.1/#alg-C) | – | 535 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz) (Appendix C index) |
 | [Algorithm D](https://spin-arb.github.io/knuth-fascicles/works/v1/2.1/#alg-D) | – | 535 | – | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz) (Appendix C index) |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:222`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-222) Page 233 line 19 (28 Dec 1997) | bug | 1997-12-28 | v1:p233:l19 | typo | The programming-language name JAVA is set as Java. | (observed) |
+| [`all1-prepre.ps.gz:223`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-223) Page 234 replacement for (3) re the 10 of clubs (10 Aug 1997) | bug | 1997-08-10 | v1:2.1:eq-3 | figure | Display (3), the linked stack of three playing cards ending with the 10 of clubs, is replaced by a corrected drawing. | (observed) |
+
 ← [§2 Information Structures](@works/v1/2/) · [v1 contents](@works/v1/#contents) · [§2.2 Linear Lists](@works/v1/2.2/) →

@@ -33,7 +33,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) |
-| defines (unit record) | v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/) |
+| defined | v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/) |
 
 ## Neighbourhood
 
@@ -52,6 +52,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:274`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-274) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 311, near the bottom | new-text | After the ancestors of G are listed, new text defines inclusive ancestors (a node counted as its own ancestor and descendant, as in nearest common ancestors) and proper ancestors. | (observed) |
 | [`err4f1.textxt:16`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-16) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 33, line 5 | wording | Adds a remark that descendants of a node in the sideways-heap tree include the node itself. | (observed) |
 | [`err4f1.textxt:17`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-17) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 33, line $-13$ | wording | Makes the definition of 'ancestor' explicitly inclusive. | (observed) |
 | [`err4f1.textxt:18`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-18) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 33, line $-2$ | wording | States that ancestor means inclusive ancestor in the following sentence. | (observed) |
@@ -64,6 +65,7 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [pf1a-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf1a-facets-second-reader/) | `research/crosswalk/pf1a-facets-second-reader/` | 5 observation | 5 |
 | [pf1a-bitwise](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf1a-bitwise/) | `research/inventory/pf1a-bitwise/` | 6 observation, 3 next, 1 obstruction | 9 |
+| [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications
 

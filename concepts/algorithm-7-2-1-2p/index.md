@@ -25,6 +25,7 @@ Visits all permutations of n distinct elements by single adjacent interchanges, 
 | occurs | `v4f2:7.2.1.2:ans-15` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-17` (no unit record yet) |
 | defines (unit record) | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
+| defines (unit record) | v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |
 
 ## Neighbourhood
 

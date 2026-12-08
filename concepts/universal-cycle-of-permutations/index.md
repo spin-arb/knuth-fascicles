@@ -23,6 +23,7 @@ A permutation analog of a de Bruijn cycle (exercise 111): a cycle of n! symbols 
 | occurs | `v4f2:7.2.1.2:ex-112` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-112` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-113` (no unit record yet) |
+| defines (unit record) | v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |
 
 ## Neighbourhood
 

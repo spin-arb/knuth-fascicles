@@ -63,6 +63,17 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:315`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-315) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 372, lines 19--23 | new-text | The definition of oriented path is replaced by oriented walk (the final vertex of each arc is the initial vertex of the next), with simple walks, oriented cycles and oriented paths defined from it. | (observed) |
+| [`all1-prepre.ps.gz:318`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-318) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 374, and subsequent pages too | wording | Note: starting with the 25th printing walk is used formally instead of path, per the new definition on page 372; the list of affected lines runs through pages 374-381, 578, 580 and 584. | (observed) |
+| [`all1-prepre.ps.gz:319`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-319) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 374, lines -7 and -6 | wording | On two lines oriented path and simple oriented path become oriented walk and oriented path. | (observed) |
+| [`all1-prepre.ps.gz:324`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-324) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 377, line 2 of exercise 14 | wording | Exercise 14 speaks of all oriented walks rather than all paths. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

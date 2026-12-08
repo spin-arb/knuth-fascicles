@@ -21,6 +21,7 @@ Visits all partitions of a multiset {n_1*1,...,n_m*m} with a stack of (component
 | defined | v4f3 [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/) |
 | defined | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/) |
 | defined | `v4a:7.2.1.5:alg-M` (no unit record yet) |
+| defines (unit record) | v4a [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.5/) |
 
 ## Neighbourhood
 

@@ -21,7 +21,6 @@ Digraph on m-ary n-strings with a rotation arc and a rotate-and-increment arc fr
 | occurs | `pf8a:7.2.2.4:ex-224` (no unit record yet) |
 | occurs | `pf8a:7.2.2.4:ex-225` (no unit record yet) |
 | defines (unit record) | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/) |
-| uses (unit record) | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/) |
 
 ## Neighbourhood
 

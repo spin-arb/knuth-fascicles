@@ -21,5 +21,6 @@ Same section number in other works: v2 [§app-a Tables of Numerical Quantities](
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`all1-pre.ps.gz:182`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-182) Page 621 in Table 3 (the value of B ) (21 Mar 2021) | amendment | 2021-03-21 | v1:p621 | table | Table 3's value of B_1 becomes +1/2. | (observed) |
+| [`all1-prepre.ps.gz:605`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-605) Page 620 Table 2 (06 May 1999) | plan | 1999-05-06 | v1:p620 | table | Plan: the next edition is to give the constants of Table 2 to 36 hexadecimal places instead of 45 octal places. | (observed) |
 
 ← [§answers Answers to Exercises](@works/v1/answers/) · [v1 contents](@works/v1/#contents) · [§app-b Index to Notations](@works/v1/app-b/) →

@@ -21,6 +21,7 @@ A faster form of Algorithm 7.2.1.3L that predicts the index to change from the p
 | defined | v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/) |
 | defined | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/) |
 | defined | `v4a:7.2.1.3:alg-T` (no unit record yet) |
+| defines (unit record) | v4a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/) |
 
 ## Neighbourhood
 

@@ -23,6 +23,7 @@ The orthogonal +-1 step functions w_k(x) on [0,1), expressed by Eq. (17) as prod
 | defined | v4a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/) |
 | occurs | `v4f2:7.2.1.1:ans-36` (no unit record yet) |
 | occurs | `v4f2:7.2.1.1:ans-37` (no unit record yet) |
+| defines (unit record) | v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |
 
 ## Neighbourhood
 

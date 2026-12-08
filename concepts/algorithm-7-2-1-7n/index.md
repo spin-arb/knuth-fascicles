@@ -46,6 +46,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | defined | `v4f4:7.2.1.7:alg-N` (no unit record yet) |
 | defined | `v4a:7.2.1.7:alg-N` (no unit record yet) |
 | defines (unit record) | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) |
+| defines (unit record) | v4a [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.7/) |
+| defines (unit record) | v4f4 [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.7/) |
 
 ## Neighbourhood
 

@@ -22,6 +22,7 @@ Visits all mixed-radix n-tuples in reflected Gray order, changing one component 
 | defined | v4a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/) |
 | occurs | `v4f2:p20:l7` (no unit record yet) |
 | defines (unit record) | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/) |
+| defines (unit record) | v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |
 
 ## Neighbourhood
 

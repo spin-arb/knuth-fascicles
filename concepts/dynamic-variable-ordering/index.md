@@ -63,7 +63,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|
 | defined | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |
 | occurs | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) |
-| uses (unit record) | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
+| occurs | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
 
 ## Neighbourhood
 
@@ -89,6 +89,14 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f1.textxt:45`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-45) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 113, line 11 after {\eq(107)} | typo | Adds the missing 'has' in 'has been entirely computed'. | (observed) |
 | [`err4f7.textxt:43`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-43) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 68, at the left of {\eq(123)} | notation | Changes the equality sign at the left of (123) to an assignment arrow for the quantity FR(i). | (observed) |
 | [`err4f7.textxt:271`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-271) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 230, lines $-3$ and $-2$ of answer 331 | algorithm | Rewrites the end of answer 331 with explicit updates of TRY(i) and the failure rate FR(i) in steps C7+ and later, replacing a reference to step C8+. | (observed) |
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications
 

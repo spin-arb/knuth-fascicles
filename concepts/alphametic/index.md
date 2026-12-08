@@ -26,6 +26,7 @@ A puzzle in which letters stand for distinct digits making a word sum true (SEND
 | occurs | `v4f2:7.2.1.2:ans-27` (no unit record yet) |
 | occurs | `v4a:7.2.1.2:alg-T` (no unit record yet) |
 | occurs | `v4a:7.2.1.2:alg-X` (no unit record yet) |
+| uses (unit record) | v4a [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/) |
 
 ## Neighbourhood
 

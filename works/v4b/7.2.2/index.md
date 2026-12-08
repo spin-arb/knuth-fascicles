@@ -87,9 +87,9 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 
 ## Concepts
 
-- **Concept records locating it here**: [Algorithm 7.2.2B (Basic backtrack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/), [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/)
+- **Defines**: [Algorithm 7.2.2B (Basic backtrack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/), [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/)
 
-Basis of the list: concepts are recorded against the draft unit pf5b:7.2.2; not restated here
+Basis of the list: derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 
 ## Cited from
 

@@ -37,6 +37,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | defined | `pf7a:7.2.2.3:thm-F` (no unit record yet) |
 | defined | `v4f7:7.2.2.3:thm-F` (no unit record yet) |
 | defines (unit record) | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) |
+| defines (unit record) | v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) |
 
 ## Neighbourhood
 

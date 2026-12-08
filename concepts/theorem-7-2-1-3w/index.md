@@ -22,6 +22,7 @@ In the discrete torus T(m_1,...,m_n) ordered by cross order, the standard sets (
 | defined | v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/) |
 | defined | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/) |
 | defined | `v4a:7.2.1.3:thm-W` (no unit record yet) |
+| defines (unit record) | v4a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/) |
 
 ## Neighbourhood
 

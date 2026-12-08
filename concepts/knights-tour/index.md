@@ -21,7 +21,7 @@ A Hamiltonian path or cycle in the graph of knight moves on a board; 7.2.2.4 tre
 | occurs | `pf8a:7.2.2.4:ex-160` (no unit record yet) |
 | occurs | `pf8a:7.2.2.4:ex-161` (no unit record yet) |
 | occurs | `pf8a:7.2.2.4:ex-210` (no unit record yet) |
-| uses (unit record) | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
+| occurs | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
 
 ## Neighbourhood
 
@@ -54,6 +54,7 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [facetless-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/facetless-first-placements/) | `research/crosswalk/facetless-first-placements/` | – | 1 |
 | [prefascicle-corrections-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/prefascicle-corrections-second-reader/) | `research/crosswalk/prefascicle-corrections-second-reader/` | 5 observation, 1 negative | 2 |
+| [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications
 

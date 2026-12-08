@@ -21,6 +21,7 @@ Visits the Gray binary code with a bounded number of operations per tuple, repla
 | defined | `pf2a:7.2.1.1:alg-L` (no unit record yet) |
 | defined | v4a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/) |
 | defines (unit record) | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/) |
+| defines (unit record) | v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |
 
 ## Neighbourhood
 

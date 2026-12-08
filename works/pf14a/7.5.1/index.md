@@ -54,7 +54,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 ## Concepts
 
 - **Defines**: [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/), [Augmenting paths](https://spin-arb.github.io/knuth-fascicles/concepts/augmenting-path/), [Algorithm 7.5.1H (Maximum bipartite matching)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-5-1h/), [Theorem 7.5.1H (shortest augmenting paths are good augmenters)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-5-1h/), [Corollary 7.5.1K (running time of Algorithm H)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-5-1k/)
-- **Concept records locating it here**: [Marriage theorem (Hall)](https://spin-arb.github.io/knuth-fascicles/concepts/halls-marriage-theorem/)
+- **Uses**: [Marriage theorem (Hall)](https://spin-arb.github.io/knuth-fascicles/concepts/halls-marriage-theorem/)
 
 Basis of the list: concept records: research/inventory/concepts-graph-traversal-matching; the marriage theorem is announced in a placeholder paragraph (p.6), not yet stated as an item; see halls-marriage-theorem's occurs_in
 

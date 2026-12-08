@@ -23,6 +23,7 @@ Visits all permutations consistent with a given relation, that is all topologica
 | occurs | `v4f2:7.2.1.2:ex-89` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-89` (no unit record yet) |
 | defines (unit record) | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
+| defines (unit record) | v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |
 
 ## Neighbourhood
 

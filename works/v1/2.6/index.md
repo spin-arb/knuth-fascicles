@@ -19,6 +19,7 @@ Stub created so that errata rows of err1.textxt have a unit to point at. Title f
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:379`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-379) Page 457 line -7 (04 Dec 2000) | bug | 2000-12-04 | v1:p457:l-7 | typo | A plural is corrected: insertion and deletion. | (provisional) |
 | [`err1.textxt:111`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-111) 1.457 line 7 (23.03.29) | bug | 2023-03-29 | v1:p457 | bibliography | A publisher's city is corrected to Cambridge, Mass. | (provisional) |
 | [`err1.textxt:112`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-112) 1.458 line 7 (23.07.07) | bug | 2023-07-07 | v1:p458 | bibliography | A page range in a citation changes from 61-70 to 61-79. | (observed) |
 | [`err1.textxt:113`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-113) 1.460 line $-6$ (24.10.15) | amendment | 2024-10-15 | v1:p460 | wording | The abbreviation IPL-V is expanded to Information Processing Language V. | (observed) |

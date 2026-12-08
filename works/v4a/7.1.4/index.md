@@ -105,9 +105,9 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 
 ## Concepts
 
-- **Concept records locating it here**: [Binary decision diagram (BDD)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-decision-diagram/), [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/)
+- **Defines**: [Binary decision diagram (BDD)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-decision-diagram/), [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/)
 
-Basis of the list: concepts are recorded against the draft unit pf1b:7.1.4; not restated here
+Basis of the list: derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 
 ## Cited from
 

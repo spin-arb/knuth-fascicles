@@ -32,6 +32,9 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:339`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-339) Page 402 line -4 (11 Sep 1998) | bug | 1998-09-11 | v1:p402:l-4 | bibliography | A year is corrected from 1951 to 1952. | (observed) |
+| [`all1-prepre.ps.gz:340`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-340) Page 403 replacement for (10) (14 Sep 1997) | improvement | 1997-09-14 | v1:2.3.4.5:eq-10 | figure | Diagram (10), an internal node with two external leaves weighted w1 and w2, is redrawn. | (observed) |
+| [`all1-prepre.ps.gz:341`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-341) Page 404 line 4 and 5 (22 Oct 2008) | improvement | 2008-10-22 | v1:p404 | math | The statement about minimizing weighted path length is made precise: it concerns a tree for weights w_1, ..., w_m containing (10) as a subtree. | (observed) |
 | [`all1-prepre.ps.gz:580`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-580) Page 596 line 8 of answer 15 (21 Sep 1997) | bug | 1997-09-21 | v1:2.3.4.5:ans-15 | wording | Answer 15 adds "as in part (b)". | (provisional) |
 | [`all1-prepre.ps.gz:581`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-581) Page 596 line 2 of answer 16 (13 Jan 1999) | bug | 1999-01-13 | v1:2.3.4.5:ans-16 | notation | Indices in answer 16 are corrected (twice). | (provisional) |
 | [`all1-prepre.ps.gz:582`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-582) Page 596 line -2 (31 Oct 1997) | improvement | 1997-10-31 | v1:p596:l-2 | cross-ref | A cross-reference to exercises 5.2.3-20 and 21 is written out in full. | (provisional) |

@@ -86,6 +86,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | occurs | `v4a:7.2.1.4:ex-57` (no unit record yet) |
 | occurs | `v4a:7.2.1.4:ex-58` (no unit record yet) |
 | occurs | `v4a:7.2.1.4:ex-63` (no unit record yet) |
+| uses (unit record) | v4a [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/) |
 
 ## Neighbourhood
 

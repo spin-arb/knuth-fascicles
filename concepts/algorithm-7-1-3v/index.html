@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=eeae4808c055">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=7734786f21c4">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -1479,6 +1479,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -29627,6 +29631,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -30530,6 +30538,33 @@
     
   
   all1-prepre-chapter1: log
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../research/errata/all1-prepre-chapter2-appendices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  all1-prepre-chapter2-appendices: log
 
     
   </span>
@@ -32412,6 +32447,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../research/inventory/unit-concept-backfill/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../research/inventory/v1-v3-contents-spans/" class="md-nav__link">
         
   
@@ -34112,10 +34174,10 @@
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> Steps: V1 common height <i class="kf-v">h</i> = <i class="kf-v">λ</i>(<i class="kf-v">β</i> <i class="kf-v">y</i> &amp; -beta <i class="kf-v">x</i>) (or with <i class="kf-v">x</i>, <i class="kf-v">y</i> exchanged), by (138). V2 true height: <i class="kf-v">k</i> = <i class="kf-v">α</i> <i class="kf-v">x</i> &amp; <i class="kf-v">α</i> <i class="kf-v">y</i> &amp; -(1 &lt;&lt; <i class="kf-v">h</i>), <i class="kf-v">h</i> = <i class="kf-v">ρ</i> <i class="kf-v">k</i>. V3 <i class="kf-v">j</i> = ((<i class="kf-v">β</i> <i class="kf-v">x</i> &gt;&gt; <i class="kf-v">h</i>) | 1) &lt;&lt; <i class="kf-v">h</i>, which is <i class="kf-v">β</i> <i class="kf-v">z</i>. V4 find <i class="kf-v">x</i>^, <i class="kf-v">y</i>^, the lowest ancestors of <i class="kf-v">x</i> and <i class="kf-v">y</i> lying in heap node <i class="kf-v">j</i>, using <i class="kf-v">α</i> and <i class="kf-v">τ</i> (<i class="kf-v">x</i>^ = <i class="kf-v">x</i> if <i class="kf-v">β</i> <i class="kf-v">x</i> = <i class="kf-v">j</i>). V5 <i class="kf-v">z</i> = whichever of <i class="kf-v">x</i>^, <i class="kf-v">y</i>^ has the smaller preorder rank. Correctness in exercise 152; also answers range minimum queries via a Cartesian tree (exercise 150).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 33 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.33</span></p></div><div class="kf-stmt kf-stmt--construction" id="construction-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#construction-1" title="Link to this statement">construction</a> Preprocessed tables (p.33-34, exercise 149 / Algorithm S in answer 149, O(<i class="kf-v">n</i>) time): <i class="kf-v">π</i> <i class="kf-v">v</i> = preorder rank (1…<i class="kf-v">n</i>); <i class="kf-v">β</i> <i class="kf-v">v</i> = the sideways-heap node that is the nearest common ancestor in S of {<i class="kf-v">π</i> <i class="kf-v">u</i> : <i class="kf-v">u</i> a descendant of <i class="kf-v">v</i>}; <i class="kf-v">α</i> <i class="kf-v">v</i> = sum of <span class="arithmatex" data-src="2^(rho beta w)">\(2^{(\rho  \beta  w)}\)</span> over the ancestors <i class="kf-v">w</i> of <i class="kf-v">v</i> (eq. (140)); <i class="kf-v">τ</i> <i class="kf-v">j</i> = the vertex at the tail end of the forest path that maps into heap node <i class="kf-v">j</i>; <i class="kf-v">λ</i> <i class="kf-v">j</i> for <i class="kf-v">j</i> ≤ <i class="kf-v">n</i>. Key facts: <i class="kf-v">u</i> → <i class="kf-v">v</i> implies <i class="kf-v">β</i> <i class="kf-v">u</i> is a descendant of <i class="kf-v">β</i> <i class="kf-v">v</i> in S; vertices with equal <i class="kf-v">β</i> form a path.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 33 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.33-34</span></p></div></div>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span> <a href="../../works/pf1a/7.1.3/">§7.1.3 Bitwise tricks and techniques</a></td></tr><tr><td>defines (unit record)</td><td><span class="kf-wid kf-fam-v4">v4f1</span> <a href="../../works/v4f1/7.1.3/">§7.1.3 Bitwise tricks and techniques</a></td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span> <a href="../../works/pf1a/7.1.3/">§7.1.3 Bitwise tricks and techniques</a></td></tr><tr><td>defined</td><td><span class="kf-wid kf-fam-v4">v4f1</span> <a href="../../works/v4f1/7.1.3/">§7.1.3 Bitwise tricks and techniques</a></td></tr></tbody></table></div>
 
 <h2 id="neighbourhood">Neighbourhood<a class="headerlink" href="#neighbourhood" title="Permanent link">&para;</a></h2>
-<figure class="kf-atlas"><svg viewBox="0 0 760 360" role="img" aria-labelledby="atlas-t atlas-d" xmlns="http://www.w3.org/2000/svg"><title id="atlas-t">Local neighbourhood of Algorithm 7.1.3V (Nearest common ancestors, Schieber-Vishkin)</title><desc id="atlas-d">6 recorded relations and locations around Algorithm 7.1.3V (Nearest common ancestors, Schieber-Vishkin); the same relations are listed in the table below.</desc><defs><marker id="kf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="kf-atlas__arrow"/></marker></defs><line x1="380" y1="162" x2="380" y2="42" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="98" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../nearest-common-ancestor-problem/"><title>Nearest common ancestor problem (solves, observed)</title><rect x="316" y="15" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="32" text-anchor="middle" class="kf-atlas__label">Nearest common ancesto…</text></a><line x1="441" y1="171" x2="588" y2="111" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="514" y="137" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../sideways-heap/"><title>Sideways heap (implements, observed)</title><rect x="576" y="91" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="640" y="108" text-anchor="middle" class="kf-atlas__label">Sideways heap</text></a><line x1="441" y1="189" x2="588" y2="249" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="514" y="215" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../ruler-function/"><title>Ruler function rho x (implements, observed)</title><rect x="576" y="243" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="640" y="260" text-anchor="middle" class="kf-atlas__label">Ruler function rho x</text></a><line x1="380" y1="198" x2="380" y2="318" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="254" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../binary-logarithm-function/"><title>Binary logarithm lambda x = floor(lg x) (implements, observed)</title><rect x="316" y="319" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="336" text-anchor="middle" class="kf-atlas__label">Binary logarithm lambd…</text></a><line x1="319" y1="189" x2="172" y2="249" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="246" y="215" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../range-minimum-query/"><title>Range minimum query problem (solves, observed)</title><rect x="56" y="243" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="120" y="260" text-anchor="middle" class="kf-atlas__label">Range minimum query pr…</text></a><line x1="319" y1="171" x2="172" y2="111" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="246" y="137" class="kf-atlas__rel" text-anchor="middle">defined in</text><a href="../../works/pf1a/7.1.3/"><title>pf1a §7.1.3 (defined in, observed)</title><rect x="56" y="91" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="120" y="108" text-anchor="middle" class="kf-atlas__label">pf1a §7.1.3</text></a><rect x="300" y="162" width="160" height="36" rx="18" class="kf-atlas__centre"/><text x="380" y="185" text-anchor="middle" class="kf-atlas__clabel">Algorithm 7.1.3V (Nearest common…</text></svg><figcaption>Recorded relations only, labelled by type; arrows point from subject to object; dashed edges are provisional; square nodes are sections. Select a node to go to its record.</figcaption></figure>
+<figure class="kf-atlas"><svg viewBox="0 0 760 360" role="img" aria-labelledby="atlas-t atlas-d" xmlns="http://www.w3.org/2000/svg"><title id="atlas-t">Local neighbourhood of Algorithm 7.1.3V (Nearest common ancestors, Schieber-Vishkin)</title><desc id="atlas-d">7 recorded relations and locations around Algorithm 7.1.3V (Nearest common ancestors, Schieber-Vishkin); the same relations are listed in the table below.</desc><defs><marker id="kf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="kf-atlas__arrow"/></marker></defs><line x1="380" y1="162" x2="380" y2="42" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="380" y="98" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../nearest-common-ancestor-problem/"><title>Nearest common ancestor problem (solves, observed)</title><rect x="316" y="15" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="32" text-anchor="middle" class="kf-atlas__label">Nearest common ancesto…</text></a><line x1="435" y1="169" x2="568" y2="94" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="501" y="127" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../sideways-heap/"><title>Sideways heap (implements, observed)</title><rect x="551" y="72" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="615" y="89" text-anchor="middle" class="kf-atlas__label">Sideways heap</text></a><line x1="448" y1="184" x2="614" y2="211" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="531" y="193" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../ruler-function/"><title>Ruler function rho x (implements, observed)</title><rect x="608" y="201" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="672" y="218" text-anchor="middle" class="kf-atlas__label">Ruler function rho x</text></a><line x1="410" y1="196" x2="484" y2="304" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="447" y="246" class="kf-atlas__rel" text-anchor="middle">implements</text><a href="../binary-logarithm-function/"><title>Binary logarithm lambda x = floor(lg x) (implements, observed)</title><rect x="446" y="304" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="510" y="321" text-anchor="middle" class="kf-atlas__label">Binary logarithm lambd…</text></a><line x1="350" y1="196" x2="276" y2="304" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="313" y="246" class="kf-atlas__rel" text-anchor="middle">solves</text><a href="../range-minimum-query/"><title>Range minimum query problem (solves, observed)</title><rect x="186" y="304" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="250" y="321" text-anchor="middle" class="kf-atlas__label">Range minimum query pr…</text></a><line x1="312" y1="184" x2="146" y2="211" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="229" y="193" class="kf-atlas__rel" text-anchor="middle">defined in</text><a href="../../works/pf1a/7.1.3/"><title>pf1a §7.1.3 (defined in, observed)</title><rect x="24" y="201" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="88" y="218" text-anchor="middle" class="kf-atlas__label">pf1a §7.1.3</text></a><line x1="325" y1="169" x2="192" y2="94" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="259" y="127" class="kf-atlas__rel" text-anchor="middle">defined in</text><a href="../../works/v4f1/7.1.3/"><title>v4f1 §7.1.3 (defined in, observed)</title><rect x="81" y="72" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="145" y="89" text-anchor="middle" class="kf-atlas__label">v4f1 §7.1.3</text></a><rect x="300" y="162" width="160" height="36" rx="18" class="kf-atlas__centre"/><text x="380" y="185" text-anchor="middle" class="kf-atlas__clabel">Algorithm 7.1.3V (Nearest common…</text></svg><figcaption>Recorded relations only, labelled by type; arrows point from subject to object; dashed edges are provisional; square nodes are sections. Select a node to go to its record.</figcaption></figure>
 
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>→ solves</td><td><a href="../nearest-common-ancestor-problem/">Nearest common ancestor problem</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a p.34 (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr><tr><td>→ implements</td><td><a href="../sideways-heap/">Sideways heap</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a p.33-35 (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr><tr><td>→ implements</td><td><a href="../ruler-function/">Ruler function rho x</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a p.35 step V2 (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr><tr><td>→ implements</td><td><a href="../binary-logarithm-function/">Binary logarithm lambda x = floor(lg x)</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a p.35 step V1 (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr><tr><td>→ solves</td><td><a href="../range-minimum-query/">Range minimum query problem</a></td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> pf1a exercise 150 p.64; answer 150 (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>)</td></tr></tbody></table></div>
 
@@ -34124,7 +34186,7 @@
 <h2 id="research">Research<a class="headerlink" href="#research" title="Permanent link">&para;</a></h2>
 <p class="kf-aside">Investigations whose working records this concept&#x27;s record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth&#x27;s text and from the canonical records.</p>
 
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">Investigation</th><th scope="col">Record</th><th scope="col">Findings</th><th scope="col">Tools</th></tr></thead><tbody><tr><td><a href="../../research/crosswalk/pf1a-facets-second-reader/">pf1a-facets-second-reader: log</a></td><td><code>research/crosswalk/pf1a-facets-second-reader/</code></td><td>5 observation</td><td>5</td></tr><tr><td><a href="../../research/inventory/pf1a-bitwise/">pf1a-bitwise</a></td><td><code>research/inventory/pf1a-bitwise/</code></td><td>6 observation, 3 next, 1 obstruction</td><td>9</td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">Investigation</th><th scope="col">Record</th><th scope="col">Findings</th><th scope="col">Tools</th></tr></thead><tbody><tr><td><a href="../../research/crosswalk/pf1a-facets-second-reader/">pf1a-facets-second-reader: log</a></td><td><code>research/crosswalk/pf1a-facets-second-reader/</code></td><td>5 observation</td><td>5</td></tr><tr><td><a href="../../research/inventory/pf1a-bitwise/">pf1a-bitwise</a></td><td><code>research/inventory/pf1a-bitwise/</code></td><td>6 observation, 3 next, 1 obstruction</td><td>9</td></tr><tr><td><a href="../../research/inventory/unit-concept-backfill/">unit-concept-backfill: units&#x27; defines/uses and concepts&#x27; defined_in/occurs_in, made mutual</a></td><td><code>research/inventory/unit-concept-backfill/</code></td><td>–</td><td>1</td></tr></tbody></table></div>
 
 <h2 id="classifications">Classifications<a class="headerlink" href="#classifications" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-facets"><thead><tr><th scope="col" class="kf-id">Scheme</th><th scope="col" class="kf-id">Code</th><th scope="col">Match</th><th scope="col">Standing</th></tr></thead><tbody><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A05C85" rel="noopener"><code>05C85</code></a> Graph algorithms (graph-theoretic aspects)</td><td>related</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> code and label &#x27;Graph algorithms (graph-theoretic aspects)&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>, sha256 9c86bfde…) p.34: Algorithm V computes the nearest common ancestor of two vertices of an oriented forest from precomputed tables, a constant-time query on a preprocessed tree structure; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader" rel="noopener"><code>research/crosswalk/pf1a-facets-second-reader</code></a>); first reading: code and label &#x27;Graph algorithms (graph-theoretic aspects)&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/acm-ccs-2012/">ACM CCS 2012</a></td><td class="kf-id"><code>10003752.10003809.10010031</code></td><td>related</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> concept &#x27;Theory of computation → Design and analysis of algorithms → Data structures design and analysis&#x27; read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf1a (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>, sha256 9c86bfde…) p.34: Algorithm V computes the nearest common ancestor of two vertices of an oriented forest from precomputed tables, a constant-time query on a preprocessed tree structure; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader" rel="noopener"><code>research/crosswalk/pf1a-facets-second-reader</code></a>); first reading: concept &#x27;Theory of computation → Design and analysis of algorithms → Data structures design and analysis&#x27; read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/wikidata/">Wikidata</a></td><td class="kf-id"><a href="https://www.wikidata.org/wiki/Q4312352" rel="noopener"><code>Q4312352</code></a></td><td>broader external class</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> item Q4312352 &#x27;lowest common ancestor&#x27;, enwiki sitelink &#x27;Lowest common ancestor&#x27;, read in the Wikidata wbgetentities answer of 2026-12-08 (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader/data/wd-0.json" rel="noopener"><code>research/crosswalk/pf1a-facets-second-reader/data/wd-0.json</code></a>); basis read on pf1a (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>, sha256 9c86bfde…) p.34: the item is the nearest (lowest) common ancestor concept, whose article covers the problem and its algorithms including Schieber-Vishkin; broader than Algorithm V; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader" rel="noopener"><code>research/crosswalk/pf1a-facets-second-reader</code></a>); first reading: Wikidata Query Service 2026-12-04: the English Wikipedia article &#x27;Lowest common ancestor&#x27; is about Q4312352 (&#x27;lowest common ancestor&#x27;) (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json" rel="noopener"><code>research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json</code></a>); match strength is a judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/wikipedia/">Wikipedia</a></td><td class="kf-id"><a href="https://en.wikipedia.org/wiki/Lowest_common_ancestor" rel="noopener"><code>en:Lowest_common_ancestor</code></a></td><td>broader external class</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> &#x27;Lowest common ancestor&#x27; is the enwiki sitelink of Q4312352 in the Wikidata wbgetentities answer of 2026-12-08 (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader/data/wd-0.json" rel="noopener"><code>research/crosswalk/pf1a-facets-second-reader/data/wd-0.json</code></a>) (the Wikipedia API refused this run); basis read on pf1a (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>, sha256 9c86bfde…) p.34: article on the nearest (lowest) common ancestor problem and its algorithms; broader than Algorithm V; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader" rel="noopener"><code>research/crosswalk/pf1a-facets-second-reader</code></a>); first reading: article title confirmed to exist by the same query (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json" rel="noopener"><code>research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json</code></a>); match strength is a judgement</td></tr></tbody></table></div>
@@ -34256,13 +34318,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=eeae4808c055"></script>
+        <script src="../../assets/javascripts/find-core.js?v=7734786f21c4"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=eeae4808c055"></script>
+        <script src="../../assets/javascripts/kf.js?v=7734786f21c4"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=eeae4808c055"></script>
+        <script src="../../assets/javascripts/katex.js?v=7734786f21c4"></script>
       
     
   </body>

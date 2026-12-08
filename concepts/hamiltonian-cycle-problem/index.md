@@ -34,7 +34,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|
 | defined | pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) |
 | defined | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/) |
-| uses (unit record) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) |
+| occurs | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) |
 
 ## Neighbourhood
 
@@ -65,6 +65,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:317`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-317) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 374, and the next few pages too | wording | Note: starting with the 17th printing, Eulerian circuit became Eulerian trail and Hamiltonian circuit became Hamiltonian cycle, about thirty changes on pages 374-380, 581 and 584. | (observed) |
 | [`all4a-pre.ps.gz:26`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-26) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 15, lines -19 and -18 | notation | The terms spanning path and spanning cycle are given their symbols P_n and C_n. | (observed) |
 | [`all4a-pre.ps.gz:28`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-28) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 15, line -11 | wording | A phrase calling something the combinatorial problem of all is changed to call it a problem of graph theory. | (observed) |
 | [`all4a-pre.ps.gz:29`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-29) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 15, line -10 | cross-ref | A forward reference to Section 7.3.3 is retargeted to Section 7.2.2.4 (Hamiltonian paths and cycles). | (observed) |
@@ -76,6 +77,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [facetless-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/facetless-first-placements/) | `research/crosswalk/facetless-first-placements/` | – | 1 |
+| [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications
 

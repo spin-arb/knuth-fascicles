@@ -48,7 +48,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | defined | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) |
 | defined | v4f4 [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/) |
 | defined | v4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.6/) |
-| uses (unit record) | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) |
+| occurs | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) |
 
 ## Neighbourhood
 
@@ -72,6 +72,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
 | [`all1-pre.ps.gz:117`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-117) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 407, lines 12--17 | history | The paragraph on the many occurrences of Catalan numbers now cites Stanley's book Catalan Numbers (2015, 214 interpretations) with Igor Pak's historical appendix. | (observed) |
+| [`all1-prepre.ps.gz:344`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-344) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 407, lines 2--4 | history | The history of the counting problem is reattributed: L. Euler stated the results in a letter to C. Goldbach of 4 September 1751, with a citation of the von Segner and Euler papers in Novi Commentarii Petropolitanae 7 (1758-1759). | (observed) |
 | [`all4a-pre.ps.gz:438`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-438) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 790, new paragraph appended to answer 36 | history | Answer 36 adds that the Fuss-Catalan numbers were first studied by N. Fuss (1791). | (observed) |
 | [`err4f4.textxt:11`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-11) | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | p. 12, line 8 | bibliography | Corrects the end page of Catalan's 1838 Journal de math. article (draft page 9 gives 508-515). | (observed) |
 | [`err4f7.textxt:337`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-337) | [v4f7](https://spin-arb.github.io/knuth-fascicles/works/v4f7/) | p. 287, 288, and 289, more for that new section | answer | Adds a supplementary answer for exercise 306 (pages 287-289): generating-function analysis based on Catalan numbers. | (provisional) |
@@ -86,6 +87,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [prefascicle-facets-second-reader: second reading of the remaining pre-fascicle facets](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/prefascicle-facets-second-reader/) | `research/crosswalk/prefascicle-facets-second-reader/` | 3 observation, 1 obstruction | 4 |
 | [pf4a-trees](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf4a-trees/) | `research/inventory/pf4a-trees/` | 9 observation, 4 next, 2 gap | 6 |
 | [printed-v4f4-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-v4f4-concept-locators/) | `research/inventory/printed-v4f4-concept-locators/` | 3  | 2 |
+| [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications
 

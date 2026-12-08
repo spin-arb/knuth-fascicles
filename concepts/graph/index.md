@@ -58,7 +58,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | defined | pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) |
 | occurs | `pf0a:7:fig-2` (no unit record yet) |
 | occurs | pf12a [§7.4 Graph algorithms](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4/) |
-| uses (unit record) | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
+| occurs | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
 
 ## Neighbourhood
 
@@ -77,6 +77,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:305`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-305) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 363, updated terminology for lines 5--9 of x2.3.4.1 | new-text | The definitions at the start of Section 2.3.4.1 are rewritten with current terminology: a walk of length n (consecutive vertices adjacent), a path (distinct vertices), a cycle (distinct but closing, length at least 3), simple path, and a connected graph. | (observed) |
+| [`all1-prepre.ps.gz:306`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-306) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 368, lines -21, -7, -2 | wording | On three lines path becomes walk, following the new definitions. | (observed) |
+| [`all1-prepre.ps.gz:307`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-307) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 369, lines 9, -14, -12 | wording | On three more lines path becomes walk, following the new definitions. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
@@ -84,6 +94,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [pf0a-concepts](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0a-concepts/) | `research/inventory/pf0a-concepts/` | 5 observation, 1 handoff | 3 |
+| [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications
 

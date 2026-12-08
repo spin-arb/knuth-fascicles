@@ -33,7 +33,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) |
-| defines (unit record) | v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/) |
+| defined | v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/) |
 
 ## Neighbourhood
 
@@ -51,6 +51,14 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 |---|---|---|---|---|---|
 | [`err4a.textxt:64`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-64) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 610, replacement for the illustration in answer 172 | figure | The illustration in answer 172 is replaced by a redrawn figure. | (observed) |
 | [`err4a.textxt:65`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-65) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 610, line 3 of answer 172 | wording | Line 3 of answer 172 gains a note that the light-coloured pixels were originally black. | (observed) |
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications
 

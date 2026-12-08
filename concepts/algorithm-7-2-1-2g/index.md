@@ -23,6 +23,7 @@ Given a Sims table for a permutation group, visits every group element by a mixe
 | occurs | `v4f2:p52:l6` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-37` (no unit record yet) |
 | defines (unit record) | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
+| defines (unit record) | v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |
 
 ## Neighbourhood
 

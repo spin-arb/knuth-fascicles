@@ -49,6 +49,14 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:346`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-346) Page 411 line -6 (28 Aug 1997) | bug | 1997-08-28 | v1:p411:l-6 | typo | A verb is corrected to contains a TYPE field. | (observed) |
+| [`all1-prepre.ps.gz:347`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-347) Page 415 line 3 of step A2 (17 Sep 1997) | bug | 1997-09-17 | v1:2.3.5:alg-A | algorithm | Step A2 of Algorithm A says not an atom rather than not at atom. | (observed) |
+| [`all1-prepre.ps.gz:348`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-348) Page 415 line 5 of step A2 (17 Sep 1997) | bug | 1997-09-17 | v1:2.3.5:alg-A | algorithm | In step A2 of Algorithm A the assignment target is corrected from K to K1 in K1 <- min(K1, BLINK(K)). | (observed) |
+| [`all1-prepre.ps.gz:349`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-349) Page 415 line 22 (03 May 2004) | improvement | 2004-05-03 | v1:p415:l22 | typo | NODE(Lambda) in quotation marks is reset from italic to typewriter type. | (observed) |
+| [`all1-prepre.ps.gz:350`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-350) Page 418 line 3 of step E4 (17 Sep 1997) | improvement | 1997-09-17 | v1:2.3.5:alg-E | notation | Step E4 of Algorithm E capitalizes List (the technical sense). | (observed) |
+| [`all1-prepre.ps.gz:351`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-351) Page 421 line 11 (17 Sep 1997) | bug | 1997-09-17 | v1:p421:l11 | wording | The text speaks of total memory rather than garbage. | (observed) |
+| [`all1-prepre.ps.gz:352`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-352) Page 421 line -15 (01 Jan 2002) | bug | 2002-01-01 | v1:p421:l-15 | bibliography | A page range is corrected from 499-506 to 499-507. | (observed) |
+| [`all1-prepre.ps.gz:353`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-353) Page 423 line -4 of exercise 11 (08 Sep 1997) | bug | 1997-09-08 | v1:2.3.5:ex-11 | typo | An extra closing parenthesis is removed from the list (a: (b: D), b, a: E) in exercise 11. | (observed) |
 | [`all1-prepre.ps.gz:592`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-592) Page 603 changes for consistency (29 Oct 1997) | improvement | 1997-10-29 | v1:p603 | wording | "Solution 1:" and "Solution 2:" on p.603 are typeset consistently. | (observed) |
 | [`err1.textxt:108`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-108) 1.421 line $-16$ (23.07.07) | bug | 2023-07-07 | v1:p421 | bibliography | A page range cited changes from 338-343 to 338-346. | (observed) |
 
