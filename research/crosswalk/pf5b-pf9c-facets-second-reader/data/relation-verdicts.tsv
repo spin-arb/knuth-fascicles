@@ -1,0 +1,3 @@
+concept	rel	to	verdict	page	note
+algorithm-7-2-2c	implements	sparse-set	agree	pf5b p.13	a list holding a full permutation with its inverse list, deletion by swapping with the TAIL element and reactivation by TAIL <- TAIL + 1 (pp.12-13), the paired permutation and inverse arrays of the sparse-set record; Algorithm C's MEM lists and FREE/IFREE arrays use it (pp.13, 17-18); Knuth's heading is 'Sequential allocation redux', so the name stays ours
+theorem-7-2-2-9v	generalises	algorithm-7-2-2-9p	agree	pf9c p.12	Theorem V is introduced as 'a sweeping generalization' of the exact variance formula for Algorithm P (p.5), and with depth as stratum Chen's method reduces to Algorithm P (p.6); the target is the algorithm because its variance formula has no record of its own

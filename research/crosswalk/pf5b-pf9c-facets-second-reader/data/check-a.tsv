@@ -1,0 +1,39 @@
+concept	scheme	code	match	found	authority_reads
+algorithm-7-2-2-9c	msc2020	65C05	broadMatch	yes	Monte Carlo methods
+algorithm-7-2-2-9c	msc2020	68W20	broadMatch	yes	Randomized algorithms
+algorithm-7-2-2-9c	msc2020	68T20	relatedMatch	yes	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+algorithm-7-2-2-9c	wikidata	Q1517706	relatedMatch	yes	stratified sampling: type of sampling (enwiki 'Stratified sampling', rev 2530569639)
+algorithm-7-2-2-9c	wikipedia	en:Stratified_sampling	relatedMatch	yes	enwiki sitelink of Q1517706
+algorithm-7-2-2-9p	msc2020	65C05	broadMatch	yes	Monte Carlo methods
+algorithm-7-2-2-9p	msc2020	68W20	broadMatch	yes	Randomized algorithms
+algorithm-7-2-2b	wikidata	Q798554	broadMatch	yes	backtracking: class of algorithm (enwiki 'Backtracking', rev 2530029124)
+algorithm-7-2-2b	wikipedia	en:Backtracking	broadMatch	yes	enwiki sitelink of Q798554
+algorithm-7-2-2c	wikidata	Q798554	broadMatch	yes	backtracking: class of algorithm (enwiki 'Backtracking', rev 2530029124)
+algorithm-7-2-2c	wikipedia	en:Backtracking	broadMatch	yes	enwiki sitelink of Q798554
+algorithm-7-2-2c	wikidata	Q16769588	relatedMatch	yes	comma-free code: block code in which no concatenation of two codewords contains a valid codeword that overlaps both (enwiki 'Comma-free code', rev 2393742624)
+algorithm-7-2-2c	wikipedia	en:Comma-free_code	relatedMatch	yes	enwiki sitelink of Q16769588
+algorithm-7-2-2l	wikidata	Q798554	broadMatch	yes	backtracking: class of algorithm (enwiki 'Backtracking', rev 2530029124)
+algorithm-7-2-2l	wikipedia	en:Backtracking	broadMatch	yes	enwiki sitelink of Q798554
+algorithm-7-2-2l	wikidata	Q3503249	relatedMatch	yes	Langford pairing: Sequence of integers (enwiki 'Langford pairing', rev 2336042988)
+algorithm-7-2-2l	wikipedia	en:Langford_pairing	relatedMatch	yes	enwiki sitelink of Q3503249
+algorithm-7-2-2w	wikidata	Q798554	broadMatch	yes	backtracking: class of algorithm (enwiki 'Backtracking', rev 2530029124)
+algorithm-7-2-2w	wikipedia	en:Backtracking	broadMatch	yes	enwiki sitelink of Q798554
+backtrack-cost-estimation	wikidata	Q1539564	broadMatch	yes	importance sampling: distribution estimation technique (enwiki 'Importance sampling', rev 2572547608)
+backtrack-tree	wikidata	Q798554	relatedMatch	yes	backtracking: class of algorithm (enwiki 'Backtracking', rev 2530029124)
+backtrack-tree	wikipedia	en:Backtracking	relatedMatch	yes	enwiki sitelink of Q798554
+commafree-code	wikidata	Q16769588	exactMatch	yes	comma-free code: block code in which no concatenation of two codewords contains a valid codeword that overlaps both (enwiki 'Comma-free code', rev 2393742624)
+commafree-code	wikipedia	en:Comma-free_code	exactMatch	yes	enwiki sitelink of Q16769588
+corollary-7-2-2-9v	msc2020	68W40	broadMatch	yes	Analysis of algorithms
+dynamic-variable-ordering	msc2020	68T20	broadMatch	yes	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+dynamic-variable-ordering	acm-ccs-2012	10010147.10010178.10010205.10010206	broadMatch	yes	Computing methodologies > Artificial intelligence > Search methodologies > Heuristic function construction
+n-queens-problem	wikipedia	en:Eight_queens_puzzle	closeMatch	yes	enwiki sitelink of Q623317
+n-queens-problem	wikidata	Q623317	closeMatch	yes	Eight queens puzzle: mathematical chess problem of placing eight chess queens on an 8×8 chessboard so that no two queens threaten each other (enwiki 'Eight queens puzzle', rev 2559598561)
+reversible-memory-stack	wikidata	Q798554	relatedMatch	yes	backtracking: class of algorithm (enwiki 'Backtracking', rev 2530029124)
+reversible-memory-stack	wikipedia	en:Backtracking	relatedMatch	yes	enwiki sitelink of Q798554
+stratified-tree	msc2020	05C05	broadMatch	yes	Trees
+stratified-tree	msc2020	68W20	relatedMatch	yes	Randomized algorithms
+theorem-7-2-2-9v	msc2020	68W40	broadMatch	yes	Analysis of algorithms
+theorem-7-2-2-9v	msc2020	68Q87	relatedMatch	yes	Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)
+theorem-7-2-2e	wikidata	Q1539564	broadMatch	yes	importance sampling: distribution estimation technique (enwiki 'Importance sampling', rev 2572547608)
+word-rectangle	wikipedia	en:Word_square	broadMatch	yes	enwiki sitelink of Q2940408
+word-rectangle	wikidata	Q2940408	broadMatch	yes	word square: reads both horizonally and vertically (enwiki 'Word square', rev 2498781225)

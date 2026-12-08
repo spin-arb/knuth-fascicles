@@ -37,3 +37,27 @@ before it):
 - No new facets; nothing guessed; what cannot be checked stays as it is and is listed.
 
 **Budget.** This session, at most about two hours of reading; one fresh Wikidata call.
+
+## 2026-12-08 02:15 reading and verdicts
+
+- Fetched `fasc5b.ps.gz` (0e8695be…), `fasc9c.ps.gz` (db40a834…), `MSC_2020.csv` (f7c88935…) and
+  the ACM CCS 2012 SKOS file (49f79117…); every digest equals its pin. ghostscript was installed
+  in the container to render the drafts. Offsets: printed page n is form-feed page n+4 in fasc5b,
+  n+3 in fasc9c.
+- One fresh Special:EntityData call for Q1539564 (importance sampling), saved trimmed with the raw
+  response's digest as `data/items-Q1539564.json`.
+- Check (a), `tools/check.py`: 38/38 provisional facet codes found with labels, CCS paths and
+  sitelinks quoted (`data/check-a.tsv`).
+- Check (b), reading pf5b pp.2-3, 5, 7-13, 15-18, 20, 26, 28, 40 and pf9c pp.1-2, 5-12: every
+  placement's basis is on the page cited in `data/facet-verdicts.tsv`. Check (c): this reader
+  agrees with 32 and disagrees with 6 (word rectangle x2, n queens x2, Theorem 7.2.2E, dynamic
+  ordering CCS; reasons in README.md and the verdicts file).
+- Relations: 2 of 3 read on their pages (pf5b pp.12-13, 17-18; pf9c pp.6, 12). Stratified tree
+  generalises backtrack tree not read on any page and left provisional (`UNREAD` in
+  `tools/apply.py`).
+- `tools/apply.py`: 17 records edited, 32 facets observed, 6 corrected and kept provisional, 2
+  relations observed; every edit re-parsed and compared field by field. A first run stopped on
+  the unread relation after writing some records; those writes were discarded with
+  `git checkout -- inventory/` and the tool rerun from clean master records.
+- `tools/probe.py` after writing: 31/31 phrases found on their cited pages (`data/probe.txt`).
+- software/validate/validate.py: 0 problems, 11 accepted by the baseline.

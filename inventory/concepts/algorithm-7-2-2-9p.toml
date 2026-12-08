@@ -23,7 +23,7 @@ relations = [
   { rel = "requires", to = "backtrack-tree", standing = "observed", evidence = "pf9c:7.2.2.9 pp.1-2 (sources/registry.tsv:fasc9c.ps.gz)" },
 ]
 facets = [
-  { scheme = "msc2020", code = "65C05", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Monte Carlo methods'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement" },
-  { scheme = "msc2020", code = "68W20", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Randomized algorithms'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement" },
+  { scheme = "msc2020", code = "65C05", match = "broadMatch", standing = "observed", evidence = "code and label 'Monte Carlo methods' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.2: Algorithm P is introduced as 'this Monte Carlo algorithm' computing an unbiased estimate of cost(T); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)" },
+  { scheme = "msc2020", code = "68W20", match = "broadMatch", standing = "observed", evidence = "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.2: step P4 chooses a uniformly random child index J, the choices independent of each other; a randomized algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)" },
 ]
 merged_into = ""
