@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 145 investigations: their recorded findings (655), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 147 investigations: their recorded findings (665), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 145
-- **Recorded findings**: 655
-- **Tool files**: 405
+- **Investigations**: 147
+- **Recorded findings**: 665
+- **Tool files**: 408
 - **Cited by concept records**: 56
 
 ## classification-crosswalk
@@ -51,6 +51,7 @@ The canonical records cite the investigations that established them. Each invest
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
 | [all1-pre-resolution: log](https://spin-arb.github.io/knuth-fascicles/research/errata/all1-pre-resolution/) | 2 observation, 1 oracle, 1 operation, 1 unknown | 5 | – |
+| [all1-prepre-chapter1: log](https://spin-arb.github.io/knuth-fascicles/research/errata/all1-prepre-chapter1/) | 1 observation, 1 operation | 1 | – |
 | [all1-prepre-resolution: log](https://spin-arb.github.io/knuth-fascicles/research/errata/all1-prepre-resolution/) | 2 observation, 1 operation, 1 unknown | 6 | – |
 | [all4a-pre-draft-upgrade](https://spin-arb.github.io/knuth-fascicles/research/errata/all4a-pre-draft-upgrade/) | 5 observation | 6 | – |
 | [all4a-pre-resolution: Knuth's earliest Volume 4A errata (2011 to Feb 2022), resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/all4a-pre-resolution/) | – | 2 | – |
@@ -189,4 +190,5 @@ The canonical records cite the investigations that established them. Each invest
 
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
+| [Coverage synthesis: what the inventory still leaves unlocated or unplaced (8 December 2026)](https://spin-arb.github.io/knuth-fascicles/research/synthesis/coverage-feda89/) | 8 observation | 2 | – |
 | [Synthesis: what the inventory now shows (8 December 2026)](https://spin-arb.github.io/knuth-fascicles/research/synthesis/inventory-relations-723c43/) | 9 observation, 1 conjecture | 2 | – |

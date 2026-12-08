@@ -15,4 +15,10 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §1.4.3.2,
 
 Title, parent and printed span from the Volume 1 contents pages (scan pinned as v1-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:211`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-211) Page 213 line 28 of the program (24 Dec 2001) | bug | 2001-12-24 | v1:p213 | program | In line 28 of the trace program JXL is corrected to JXNP. | (observed) |
+
 ← [§1.4.3.1 A MIX simulator](@works/v1/1.4.3.1/) · [v1 contents](@works/v1/#contents) · [§1.4.4 Input and Output](@works/v1/1.4.4/) →

@@ -25,6 +25,8 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:129`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-129) Page 121 line 5 (08 Feb 2000) | bug | 2000-02-08 | v1:p121:l5 | math | A numeric coefficient over 8505 is corrected (its numerator from 1 to 16). | (observed) |
+| [`all1-prepre.ps.gz:130`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-130) Page 123 the displayed equation of exercise 17 (27 Mar 1998) | improvement | 1998-03-27 | v1:1.2.11.3:ex-17 | notation | The summation range in the display of exercise 17 is corrected to k >= 0. | (observed) |
 | [`all1-prepre.ps.gz:460`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-460) Page 505 second display in answer 9 (17 Oct 2007) | bug | 2007-10-17 | v1:1.2.11.3:ans-9 | math | A variable in the second display of an answer 9 on p.505 is corrected from z to x. | (provisional) |
 | [`all1-prepre.ps.gz:461`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-461) Page 506 lines 3 and 4 (10 Aug 2008) | bug | 2008-08-10 | v1:p506 | math | The range of a double sum on p.506 lines 3-4 is corrected (twice). | (provisional) |
 | [`all1-prepre.ps.gz:462`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-462) Page 506 line -1 of answer 11 (10 Aug 2008) | improvement | 2008-08-10 | v1:1.2.11.3:ans-11 | notation | A fraction in answer 11 is parenthesized as n!/(e^n n^n). | (provisional) |

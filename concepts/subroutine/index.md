@@ -63,6 +63,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:195`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-195) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 186, line 14 | wording | A phrase about the space saved by subroutines is reworded (by occupying less space). | (provisional) |
+| [`all1-prepre.ps.gz:196`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-196) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 190, in (10) | program | In the program fragment (10) the label EXIT C becomes EXITC. | (observed) |
+| [`all1-prepre.ps.gz:197`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-197) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 193, lines 4 and 5 of exercise 6 | exercise | Exercise 6 is reworded: a subroutine naturally consumes more time and space than a hardware instruction would. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

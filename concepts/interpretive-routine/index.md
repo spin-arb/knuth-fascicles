@@ -53,6 +53,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:203`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-203) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 202, line 22 | typo | The name TeX is typeset with its logo. | (provisional) |
+| [`all1-prepre.ps.gz:204`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-204) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 202, line 25 | typo | A registered mark on PostScript is set properly. | (provisional) |
+| [`all1-prepre.ps.gz:205`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-205) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 202, line -3 | typo | The closing parenthesis after the italic word emulator is set upright. | (provisional) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

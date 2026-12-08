@@ -55,6 +55,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:199`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-199) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 195, in (3) | notation | The spaces between three-character groups in (3) should be wider. | (observed) |
+| [`all1-prepre.ps.gz:200`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-200) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 196, line -6 | wording | three-digit groups is corrected to three-character groups. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
