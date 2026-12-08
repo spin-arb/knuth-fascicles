@@ -1,0 +1,14 @@
+id = "errata-resolution--err1-2e-resolution"
+holder = "claude-code"
+instance = "da75e055686b3480"
+session = "4c3968c28ddc"
+claimed_at = "2026-12-08T08:15:32+00:00"
+expires = "2026-12-08T13:15:32+00:00"
+owned_paths = ["research/errata/err1-2e-resolution/", "research/errata/err1-2e-resolution", "inventory/errata/err1-2e.ps.gz"]
+mechanisms = ["errata:err1-2e.ps.gz"]
+programmes = ["errata-resolution"]
+question = "Resolve every entry of err1-2e.ps.gz (Volume 1 2nd ed. archival errata) by named anchors into v1e2 units, or unknown with reason"
+draws_on = ["research/errata/archival-edition-changes@2002929519ec9dfaa1a5171997e95db0bbed2ba9", "errata-resolution--err3-1e-resolution@2538a5975fb8fe34dc4f19f60645ddd14e3ceb60"]
+checkpoint = "claude/project-thread-nfl88m"
+base = "2002929519ec9dfaa1a5171997e95db0bbed2ba9"
+released = false
