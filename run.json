@@ -1,15 +1,15 @@
 {
-  "archived": null,
+  "archived": 0,
   "attempts": 0,
   "blocked": null,
   "custodian": "d2cae59c68f6f7d6",
   "custody_deadline": "2026-12-08T02:26:16Z",
   "mode": "swarm",
-  "reason": "started",
+  "reason": "00:28Z: 7 fresh peers, each with its own preference line (pre-fascicle facets, volume facets, OEIS/Wikidata, errata, inventory gaps, reproduce, ontology+incidents); native archives=0; verified terminal retirements=0; outstanding custody=7; custody deadline 02:28Z",
   "requested": 7,
-  "started": null,
+  "started": 7,
   "started_at": "2026-12-08T00:26:16Z",
-  "state": "launching",
-  "unarchived": null,
-  "updated_at": "2026-12-08T00:26:16Z"
+  "state": "active",
+  "unarchived": 7,
+  "updated_at": "2026-12-08T00:28:52Z"
 }
