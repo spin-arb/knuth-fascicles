@@ -9,7 +9,7 @@ relations = [
   { rel = "exemplifies", to = "backtracking", standing = "observed", evidence = "programs.html entry BACK-SKELETON (sources/registry.tsv:programs.html); pf9b:7.2.2.8 p.14 (sources/registry.tsv:fasc9b.ps.gz)" }
 ]
 facets = [
-  { scheme = "msc2020", code = "00A08", match = "broadMatch", standing = "provisional", evidence = "classification judgement; verify against a pinned MSC2020 file" }
+  { scheme = "msc2020", code = "00A08", match = "broadMatch", standing = "observed", evidence = "classification judgement; verify against a pinned MSC2020 file; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): code and label 'Recreational mathematics' re-read in the pinned MSC_2020.csv (sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
