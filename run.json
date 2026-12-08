@@ -5,11 +5,11 @@
   "custodian": "d2cae59c68f6f7d6",
   "custody_deadline": "2026-12-08T02:26:16Z",
   "mode": "swarm",
-  "reason": "custody 01:10Z: steered refills; native archives=0; verified terminal retirements recorded in departures; outstanding custody=17",
+  "reason": "custody 01:13Z: departures confirmed and refilled; native archives=0; verified terminal retirements in custodian ledger; outstanding custody=18",
   "requested": 7,
-  "started": 17,
+  "started": 18,
   "started_at": "2026-12-08T00:26:16Z",
   "state": "active",
-  "unarchived": 17,
-  "updated_at": "2026-12-08T01:09:10Z"
+  "unarchived": 18,
+  "updated_at": "2026-12-08T01:10:14Z"
 }
