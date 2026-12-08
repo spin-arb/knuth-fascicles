@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "09d56632f9b5bf09353c415d91fe7aa8806f051e",
+ "generated_from": "fe398aa2b7d9b1ef6c67d9691fded8a3999920e3",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -197055,7 +197055,7 @@
    "nature": "index",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A collected list of changed and new entries for the fascicle's index (many new names such as rC, rF, Ruckert, Quettabyte).",
    "_file": "inventory/errata/err1f1.textxt/p127-134.tsv"
   },
@@ -197106,7 +197106,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In the operand pattern '$,n' the n is set as a variable (italic) instead of as literal text.",
    "_file": "inventory/errata/err1f1.textxt/p52-93.tsv"
   },
@@ -197344,7 +197344,7 @@
    "nature": "notation",
    "concepts": "bitwise-boolean-operations",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A flag test uses the new bitwise AND symbol.",
    "_file": "inventory/errata/err1f1.textxt/p52-93.tsv"
   },
@@ -197565,7 +197565,7 @@
    "nature": "program",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The constant #90 becomes #f0 in the text.",
    "_file": "inventory/errata/err1f1.textxt/p52-93.tsv"
   },
@@ -197939,7 +197939,7 @@
    "nature": "program",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The third-last line of the replacement program uses register delta, not delay.",
    "_file": "inventory/errata/err1f1.textxt/p94-126.tsv"
   },
@@ -198160,7 +198160,7 @@
    "nature": "new-text",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A news note is inserted before the preface quotation reporting that the first phase of the MMIX masters project (converting MIX code in Volumes 1-3) was completed in 2012, and pointing to Ruckert's MMIX Supplement.",
    "_file": "inventory/errata/err1f1.textxt/pii-51.tsv"
   },
@@ -198483,7 +198483,7 @@
    "nature": "notation",
    "concepts": "bitwise-boolean-operations",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Eight occurrences of the bitwise AND and OR symbols are changed to the new symbols.",
    "_file": "inventory/errata/err1f1.textxt/pii-51.tsv"
   },
@@ -198653,7 +198653,7 @@
    "nature": "new-text",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A two-line bracketed note is added at the bottom explaining why programs start at location #100 (lower locations are used for trip handlers and other special purposes).",
    "_file": "inventory/errata/err1f1.textxt/pii-51.tsv"
   },
@@ -231877,6 +231877,43 @@
     "research/errata/err1f1/tools/entries.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/err1f1/"
+  },
+  {
+   "path": "research/errata/err1f1-draft-images/",
+   "programme": "errata-resolution",
+   "title": "errata-resolution--err1f1-draft-images: log",
+   "log": "research/errata/err1f1-draft-images/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Eight of the 11 err1f1 rows that errata-resolution--err1f1 left provisional find their replaced reading, named item or exact anchor on the same-numbered folio of the free 2004 MMIX draft read from page images; err1f1 now has 107 of 110 rows observed.",
+     "evidence": "research/errata/err1f1-draft-images/data/verdicts.tsv; sources/registry.tsv:fasc1.ps.gz",
+     "assumptions": "printed v1f1 page = draft folio (research/inventory/v1f1-mmix-draft)"
+    },
+    {
+     "kind": "observation",
+     "statement": "The page-line correspondence between the 2005 printing and the 2004 draft holds at line level for the four page-line rows checked here (folios 14, 54, 82, 91), extending the earlier page-level agreement.",
+     "evidence": "research/errata/err1f1-draft-images/data/verdicts.tsv",
+     "assumptions": "line counts by eye on page images"
+    },
+    {
+     "kind": "observation",
+     "statement": "err1f1 row :106 corrects Knuth's own replacement answer 34 (err1f1 entry 1f1.111, 11.06.04), not the printed or draft text: its replaced reading 'delay' occurs only in the vendored errata file.",
+     "evidence": "sources/knuth/errata/err1f1.textxt (entries 1f1.111 and 1f1.113)",
+     "assumptions": ""
+    },
+    {
+     "kind": "obstruction",
+     "statement": "Three err1f1 rows cannot be observed from any free source: a line added to the 2005 copyright page (the draft has its own 1999-dated copyright page) and two layout faults of the 2017 printing.",
+     "evidence": "research/errata/err1f1-draft-images/data/verdicts.tsv (:5, :11, :73)",
+     "assumptions": "no free copy of the printed fascicle is known"
+    }
+   ],
+   "tools": [
+    "research/errata/err1f1-draft-images/tools/apply.py",
+    "research/errata/err1f1-draft-images/tools/check.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/err1f1-draft-images/"
   },
   {
    "path": "research/errata/err2/",
