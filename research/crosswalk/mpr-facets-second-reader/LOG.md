@@ -81,3 +81,8 @@ plus at most one follow-up.
 - After writing: `tools/check.py` on the written records gives the same 195/195 codes
   (`data/recheck-after-write.tsv`); 53/53 scripted page probes found (`data/probe.txt`);
   validate.py 0 problems; frontier.py check 0 errors.
+
+## 2026-12-08 05:12 timestamp correction
+
+- The two headings above carry wrong times: the frozen rule was written at about 05:06 and the
+  reading entry at about 05:10 UTC (clock read after writing). Their content is unchanged.
