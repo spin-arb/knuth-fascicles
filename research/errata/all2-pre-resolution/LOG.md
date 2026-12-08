@@ -51,3 +51,11 @@ second extraction; a seeded sample of 20 entries (seed 20261208) re-read on page
 kind and location in at least 18; validator 0 problems.
 
 **Budget.** One session (about six hours), no paid sources; stop with an exact handoff if not done.
+
+## 2026-12-08 10:26Z, after reading the entries and building rows
+
+All 165 entry bodies read once from a `pdftotext -layout` dump (scratch). Anchors: 54 for 17
+sections, T1 holds (0 violations). The frozen rule needed no amendment; the build script marks
+the p.537 rows `provisional` through the `?` suffix as the rule says. 165 rows, 128 observed, 37
+provisional. Checks: 169/169 heads agree with the poppler extraction; 20/20 seeded entries agree
+on page images.
