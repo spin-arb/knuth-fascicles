@@ -1,0 +1,491 @@
+5|@p|bibliography|none|The Library of Congress data on the copyright page gives the book's length as xiv+782 pages instead of xiv+780.
+6|@p|wording|none|The preface's offer of $2.56 for each error found says the author will award the sum rather than pay it.
+7|@p|wording|none|A sentence in the notes on the exercises is reworded to say a motley mixture of problems is often unfortunate.
+8|@p|wording|none|A sentence in the notes on the exercises is clarified to refer to "this distinction".
+9|@p|wording|none|"Later editions" becomes "Later printings" in the notes on the exercises.
+10|@p|cross-ref|none|The contents page's last line is replaced by two lines: Appendix C (Index to Algorithms and Theorems) on p.757 and the Index and Glossary on p.759.
+11|p|history|none|The date of Machiavelli's The Prince in the chapter-opening quotation is corrected from 1951 to 1513.
+12|ex-3|typo|none|A typographic fix to the reference to conditions (1) and (2) in exercise 3.
+13|ex-9|exercise|none|Exercise 9's opening condition refers to N rather than n.
+14|p|wording|none|The count of sorting-related items is stated as less than a dozen rather than at most ten.
+15|p|typo|none|The German number word in a historical remark is written as one word, Achtzehnhundertzwoelf.
+16|p|history|none|The end of a quoted German sentence is corrected (the words "langen Tag" replace a wrong ending).
+17|p|wording|none|"upper case letter" becomes "uppercase letter".
+18|p|wording|none|Near the top of p.12, a mention of Marshall Hall and a parenthetical citation are removed from a sentence about inversions, which now says "the simple".
+19|p|history|none|The initials of the combinatorialist Hindenburg are corrected from K. F. to C. F.
+20|p|history|none|The name Rodriguez is corrected to Rodrigues just after (7).
+21|p|notation|none|Commas are added between the elements of a sequence in a displayed pair of permutations.
+22|p|notation|none|The argument of ind() is written without commas, as a word.
+23|p|wording|none|The Josephus example's permutation 54613872 is explained (man 1 is the 5th out, and so on).
+24|ex-19|math|none|Exercise 19's expression reads ((n-1)m mod n) instead of ((n-1)m mod m).
+25|5.1.1:ex-28!|bibliography|none|The attribution to R. W. Floyd, 1983, is removed from the start of exercise 28 (exercises close 5.1.1).
+26|p|history|none|The Sanskrit title is respelled Anuyogadvarasutra (with long vowels) at two places.
+27|p|history|none|The name and work of Bhaskara (Lilavati) are given corrected transliterations near the bottom of p.23.
+28|p|history|multiset-permutation|A history paragraph is rewritten: Mersenne stated the rule for counting permutations of a multiset (Harmonie Universelle, 1636) with a melody example, and Prestet's 1675 Elemens gave the general rule.
+29|p|bibliography|none|A citation's volume and place are reordered as 258 (Paris, 1964).
+30|ex-10|wording|none|"insure" becomes "ensure" in exercise 10.
+31|p|wording|none|The text names the notion as "topological sorting" explicitly.
+32|ex-15|math|none|Exercise 15's conditions are corrected: x_1 < ... < x_m, and the multiplicities sum to n.
+33|ex-19|notation|none|Exercise 19 renames the subscripts of the permutation's letters from j to i.
+34|5.1.2:p|math|none|A phrase about the largest x_j becomes the largest j.
+35|5.1.2:p|math|none|The description of the intercalation-type product is corrected: it sorts the combined letters but juxtaposes the two words.
+36|5.1.2:p|math|none|A displayed factorization of a permutation as nested products is replaced.
+37|5.1.2:p|wording|none|The text now says the two-line array (11) corresponds to, rather than stands for, the object.
+38|p|bibliography|none|A magazine volume is corrected from 33 to 32.
+39|p|math|none|Two sums in a display have the upper limit k-1 instead of k.
+40|p|math|none|The bottom line's formula for R_m(z) is replaced, adding terms for the conjugate poles.
+41|p|math|none|Line 5 of p.42 is replaced by a corrected expansion with the paired pole terms.
+42|p|math|none|The limit of R_m(z) is stated as cz for some constant c rather than -z.
+43|p|cross-ref|none|A cross-reference to the new exercise 28 is added after (31).
+44|fig-3|figure|none|In Figure 3 the x axis (the line y = 0) should be drawn thicker.
+45|p|math|none|Line 3 of p.45 is replaced by a corrected identity relating Eulerian numbers to Stirling subset numbers.
+46|p|wording|none|"alternatively" becomes "alternately".
+47|ex-16|notation|none|Exercise 16 changes the bracket notation for its numbers, because the former notation is now used for partition numbers in Volume 4.
+48|ex-19|bibliography|none|Exercise 19's attribution becomes I. Kaplansky and J. Riordan, 1946.
+49|5.1.3:ex-27!|wording|oriented-forest|Exercise 27 says an oriented forest rather than a forest (exercises close 5.1.3).
+50|5.1.3:ex-28!|new-exercise|none|New exercise 28 [HM35] asks for the asymptotic value of the numbers z_m of Fig. 3 and a sum over them.
+51|5.1.3:ex-29!|new-exercise|none|New exercise 29 [M30] on peaks of permutations: counts with k peaks expressed through the exercise-16 numbers, and a generating identity.
+52|p|typo|none|"poof" becomes "proof".
+53|p|new-text|none|The text adds that the columns of array (16) are essentially independent and can be rearranged.
+54|p|wording|none|"Corollary." becomes "Corollary B.".
+55|p|wording|none|"in much" becomes "in a much".
+56|p|math|none|A binomial coefficient's upper index changes from n+m-1 to n+m-2.
+57|p|math|none|An inequality chain's subscripts are corrected (a_i > a_k > a_j for i < j < k).
+58|eq-46|math|none|The first line of (46) has n ln n instead of ln n.
+59|eq-49|math|none|A coefficient in line 2 of (49) is corrected.
+60|p|math|none|An error term two lines above (52) has a doubled exponent, O(exp(-2n^(2 epsilon))).
+61|p|bibliography|none|A citation's place and year are reordered as (Paris, 1782).
+62|p|notation|none|The hook-length example 17!/(12 11 8 ...) gets parentheses around its denominator, and exercise 20's denominator likewise.
+63|ex-23|notation|none|Exercise 23 writes E_n for A_n (twice).
+64|ex-32|wording|involution|Exercise 32 names t_n as the involution number.
+65|p|wording|none|"outdegree" becomes "out-degree".
+66|p|typo|none|"columns sets" becomes "column sets".
+67|p|typo|none|A hyphenation "rear-ranged" is changed to "re-arranged".
+68|p|wording|none|"of other" becomes "of the other".
+69|p|cross-ref|none|A reference at the top of p.77 is to Table 1, not Table 2.
+70|p|notation|none|The keys K_1 ... K_N are written without commas.
+71|p|math|none|Line 11 of p.82 is replaced: the statistics of B (min 0, average (N^2-N)/4, max (N^2-N)/2, and the standard deviation) are corrected.
+72|p|typo|none|"that w sort" becomes "that we sort".
+73|p|wording|none|"Corollary." becomes "Corollary H.".
+74|p|math|none|The increments in a statement run h_(t-1), ..., h_0 instead of h_t, ..., h_1.
+75|eq-9|math|none|In (9) of the Shellsort analysis the upper inequality becomes strict.
+76|thm-I|math|none|Theorem I's bound has exp(c sqrt(ln N)) with N instead of n.
+77|table-6|table|none|Table 6 of Shellsort timings gets a new row before line -3 (increments 190 84 37 16 7 3 1 and their measured values).
+78|p|math|none|Near the bottom of p.94 a term becomes 10(NT - S), and a remark is added that the first pass is quick when h_(t-1) is near N.
+79|p|new-text|none|Pratt's order-N^(3/4) remark is replaced by Marcin Ciura's tests indicating that Sedgewick's sequence (11) gives O(N (log N)^2) or better, with a standard deviation that explodes past N = 10^7.
+80|p|new-text|none|The stopping condition in (12) becomes h_(t+1) > N, and a closing recommendation now cites Tokuda's improved increments (floor of 2.25 h_s) in Information Processing 92.
+81|p|cross-ref|none|"discussed below in" becomes "discussed in".
+82|p|program|none|An instruction in a program on p.100 loads LD4 rather than LD3 from INPUT.
+83|ex-7|math|none|Exercise 7 has |a_2 - 2| instead of |a_2 - 1|.
+84|ex-17|math|none|Exercise 17's set is {1, ..., N}, not {1, ..., n}.
+85|5.2.1:p|wording|none|The text says the average running time rather than the running time (p.105, shared with 5.2.2's start).
+86|5.2.1:ex-40!|typo|none|A typographic fix to the reference (15) in exercise 40 (exercises close 5.2.1).
+87|5.2.1:ex-42!|math|none|Exercise 42 has N^(3/2)/g instead of N/g.
+88|fig-16|figure|none|The caption of Figure 16 ("cocktail-shaker short [sic]") is declared not an error, with a joke about alcoholic shorting.
+89|alg-M|algorithm|none|Step M3 of Algorithm M writes the bitwise and as & instead of the wedge (six changes).
+90|alg-Q|typo|none|A missing closing parenthesis is added in step Q7.
+91|prog-Q|program|none|A period is added after j - N in a comment of line 53 of the program on p.118.
+92|p|wording|none|The text specifies the first s keys {K_1, ..., K_s}.
+93|eq-25|math|none|Line 2 of (25), the comparison count B_N of quicksort with median-of-three style cutoff, is replaced by a corrected formula.
+94|p|cross-ref|none|A reference is to exercise 42, not exercise 58.
+95|alg-R|math|none|Step R2 lists R_l ... R_r rather than an ordered chain.
+96|p|program|none|A register comment is corrected to rI4 = j - l.
+97|p|program|none|Two comments in lines 30-31 of a program are fixed: spacing in "rI4 unknown" and b <- b + 1 instead of b - 1.
+98|p|math|none|A coefficient (alpha/4 + 1)N is corrected to N/2.
+99|p|notation|none|The inverse function is written f^(-1)(x).
+100|ex-28|exercise|none|Exercise 28 adds that the comparisons made in computing the median value s are to be ignored.
+101|ex-41|math|none|Exercise 41's range starts at l rather than 1 (l <= k < i).
+102|5.2.2:ex-55!|exercise|none|Exercise 55 adds the assumption M > 1 (exercises close 5.2.2).
+103|p|math|none|A set of keys in an example is {170, 275}, not {170, 175}.
+104|p|math|none|A logarithm is lg N, not ln N.
+105|p|typo|none|A parenthesis is moved after "heaps." on p.151.
+106|p|bibliography|heap|A CACM volume number in the heap history is corrected from 12 to 21.
+107|p|bibliography|heap|A citation of M. L. Fredman, JACM 46 (1999), is added to the heap discussion.
+108|p|bibliography|none|A SODA 1997 citation is replaced by its journal version, SICOMP 28 (1999).
+109|p|bibliography|none|A report or ISBN number is corrected from 04805- to 04806-.
+110|p|math|none|A statement is qualified to cover the trivial case N = 1.
+111|p|math|none|A running-time estimate after a program becomes about (8N lg N)u instead of 9N lg N.
+112|p|typo|none|A bracket and period are reordered after 111.
+113|p|typo|none|"arrangement" becomes "arrangements".
+114|p|notation|none|A missing < is added in the chain K'_1 < ... < K'_N.
+115|p|wording|none|"key appears" becomes "keys appear".
+116|5.2.4:ex-18!|wording|none|Exercise 18 says "of N records" (exercises close 5.2.4).
+117|p|program|none|A period is added to a comment in line 07 of the program on p.174.
+118|p|typo|none|"sort if" becomes "sort it".
+119|p|wording|none|"signed-magnitude" is written without the hyphen.
+120|p|math|none|The information-theoretic bound is ceiling(lg n!), not ceiling(ln n!).
+121|p|wording|none|A description of how a sorting method begins is simplified (no comparison with merging four elements).
+122|p|math|none|"two more" becomes "one or two more" comparisons.
+123|eq-24|table|none|An entry of matrix (24) in row b, column e changes from 9 to 7.
+124|eq-26|math|none|Eq. (26) has its primes on the factorials and graphs corrected.
+125|p|new-text|none|The open question about S(13) is replaced by Peczarski's results (S(13)=34, S(14)=38, S(15)=42, S(22)=71), so merge insertion is optimal there too, with a remark about S(16).
+126|p|history|none|The attribution is made precise: the result was first obtained by A. Gleason in an internal IBM memorandum (1956).
+127|p|new-text|none|A paragraph is headed "(Weak orderings.)".
+128|5.3.1:ex-35!|exercise|none|Exercise 35 asks about S(14) rather than S(13) (exercises close 5.3.1).
+129|alg-H|algorithm|none|Steps H1-H5 are to be summarized, as in the usual format for algorithms.
+130|p|notation|none|A merging-cost function in line 2 of p.204 is H(m, n-2^t), not M(m, n-2^t).
+131|p|typo|none|"acieves" becomes "achieves".
+132|p|cross-ref|none|A reference is to exercise 27, not exercise 26.
+133|p|math|none|A sequence before (3) runs y_1, ..., y_n rather than to y_m.
+134|p|typo|none|"needed in an" becomes "needed in a".
+135|p|wording|none|A problem described as still unknown is now said to be known only in a very weak sense.
+136|p|history|none|The initials of O'Connor (sorting-network patent history) are corrected to D. G.
+137|p|history|none|The name Hughes is corrected to Hugues.
+138|fig-49|figure|none|The bottom part of Fig. 49 is replaced by a 16-element sorting network with 60 modules and delay 10.
+139|fig-51|figure|none|Fig. 51 gets new sorting networks for n = 9 (25 modules, delay 7) and n = 11 (35 modules, delay 8).
+140|p|wording|none|The list of sizes now reads n = 6, n = 9 and n = 11.
+141|p|history|none|The bottom lines of p.229 now credit Shapiro (n = 6, 12) and Van Voorhis (n = 10, 16) in 1969-1971, and Loren Schwiebert's genetic search in 2001 (n = 9, 11).
+142|p|notation|none|Sets of variables z are written with braces instead of angle brackets.
+143|p|wording|none|"(m,n) merging" is hyphenated as "(m,n)-merging".
+144|p|wording|none|"(1,n) merging" is hyphenated as "(1,n)-merging".
+145|p|notation|none|Four lines before exercise 1 the componentwise order is written with a subset-style sign (twice).
+146|ex-20|exercise|none|Exercise 20 is replaced: prove V-hat_3(5) = 7 and U-hat_4(n) <= 3n - 10 for n >= 6, rated [28].
+147|ex-22|notation|none|Exercise 22 uses the new order sign in its implication.
+148|p|math|none|A bound on r becomes 4n^2 + O(n^(3/2) log n).
+149|ex-43|wording|none|Exercise 43 hyphenates "(m,n)-merging".
+150|fig-59|wording|none|Two lines above Fig. 59, the construction replaces each comparison by a merge network with M-hat(m,m) modules.
+151|p|cross-ref|none|Three references on p.242 are to Fig. 60, not Fig. 61.
+152|ex-66|cross-ref|none|Exercise 66 refers to exercise 64, not 63.
+153|p|cross-ref|none|Two references on p.246 are to Fig. 61, not Fig. 60.
+154|p|math|none|A range becomes 1 < i <= N.
+155|p|typo|none|The number 15,000000 is printed 15000000.
+156|fig-66|figure|none|The label T=leaf is deleted from Fig. 66.
+157|p|algorithm|none|In the replacement-selection description, the record is the one stored in this external node, not the one pointed to by LOSER.
+158|p|algorithm|none|The initialization at the bottom of p.257 no longer sets RQ <- 0.
+159|alg-R|algorithm|none|Steps R2-R6 of Algorithm R (replacement selection) are rewritten: end-of-run test, output of the champion, input with run numbering, and setting the new loser.
+160|p|bibliography|none|A page range is corrected to 685-688.
+161|ex-11|exercise|none|Exercise 11 is rerated M20 from M25.
+162|ex-12|exercise|none|Exercise 12 asks how often step R6 sets LOSER <- Q, rather than how often interchanges are made.
+163|ex-23|wording|none|"the same order that" becomes "the same order as".
+164|p|table|none|In a polyphase table, the entry 2,2,2 on T3 in Phase 3 should be right-justified.
+165|p|history|none|The Fibonacci generalization is named Tribonacci for p = 3, and its first study is credited to Narayana Pandita in 1356 (citing P. Singh, Historia Mathematica 1985).
+166|alg-D|algorithm|none|Step D1 of Algorithm D sets D[j] <- 1 and TAPE[j] <- j.
+167|eq-12|typo|none|The equation number (12) is set in the wrong font.
+168|p|math|none|An expression v_1 + u_0 + v_0 reduces to v_1.
+169|p|table|none|Lines -17 to -13 of p.283 are replaced by a corrected tableau of run counts and merge costs.
+170|ex-14|notation|none|Exercise 14's subscript is written (n(k)+1)k without the comma.
+171|p|typo|none|The running headline of p.287 is POLYPHASE, not CASCADE.
+172|p|bibliography|none|"National Conf." becomes "Nat. Meeting" in a citation (p.288, shared with 5.4.3's start).
+173|p|table|none|The table in lines 8-17 of p.289 can be compressed horizontally to stay out of the margin.
+174|p|math|none|Line 18 of p.291 is replaced by the corrected conditions on D1, D2, D3.
+175|eq-4|math|none|Line 7 of (4) has d_n = c_n - c_(n-1).
+176|p|wording|none|"Eqs. (8)" becomes "The equations in (8)".
+177|p|typo|none|"Programmer" becomes "Programmers" (p.299, shared with 5.4.4's start).
+178|p|history|none|The patent remark is made historical: between 1968 and 1988 no one in the U.S.A. could legally use the method.
+179|p|table|none|The T3 entry for Phase 5 is written A1: rather than :A1.
+180|ex-2|exercise|none|Exercise 2 has 10 dummy runs, not 11.
+181|p|cross-ref|none|A reference is to example 5, not example 6.
+182|p|table|none|A row of run labels on p.329 is corrected.
+183|p|notation|none|A product begins NC rather than nC.
+184|p|figure|none|Chart A, the foldout of tape activity in six-tape merging, is corrected in three places in rows 9 and 5 (tape textures for reading backward, blank, and rewinding).
+185|p|math|none|A generating function's denominator has p_(>=1) z instead of p_1 z.
+186|p|new-text|none|An explanation is added: imagine a merge sort run backwards, unmerging the output into subfiles until at time zero it is S runs.
+187|5.4.7:ex-1!|wording|mixed-radix-number-system|Exercise 1 says "mixed-radix number system" (exercises close 5.4.7).
+188|p|typo|none|"preform" becomes "perform" (p.348, shared with 5.4.8's start).
+189|p|math|none|A square-root expression on p.349 is corrected.
+190|p|wording|none|"Tape 0" is lowercase in the specification of SORT10.
+191|p|math|none|"floor i + 1" becomes "floor i +- 1".
+192|5.4.8:ex-6!|cross-ref|none|Exercise 6 refers to Fig. 88, not Fig. 87 (exercises close 5.4.8).
+193|p|wording|none|"would take" becomes "might take".
+194|p|cross-ref|none|The minimum value is in (5), not (4).
+195|p|new-text|none|The final three paragraphs of p.369 are replaced by a description of SyncSort's forecasting with a memory pool and a circle of three buffers, and possible extensions.
+196|p|wording|none|"D reads or writes" becomes "D reads or D writes".
+197|p|wording|none|"D times faster" becomes "up to D times faster".
+198|p|notation|none|A subscripted b_1 becomes h_1.
+199|ex-7|math|none|Exercise 7's weighted sum has 7w_6 instead of a repeated 7w_3.
+200|p|wording|none|"at the beginning of each decade" becomes "every ten years".
+201|p|history|none|A date in the history of sorting machines becomes 1929-1930.
+202|p|history|none|A date in the punched-card collator history is corrected from 1938 to 1936.
+203|p|history|none|The patent credited for a collating method changes from James W. Bryce's U.S. Patent 2189024 (1940) to Ralph E. Page's U.S. Patent 2359670 (1944).
+204|p|wording|none|"stored program computer" is hyphenated.
+205|p|history|none|Near the bottom of p.386 the programmer of the early sort generator is named by her maiden name Snyder instead of Holberton (twice).
+206|p|history|none|The name F. E. Holberton becomes Frances E. [Snyder] Holberton.
+207|p|bibliography|none|A SODA 1997 citation is replaced by J. Algorithms 31 (1999).
+208|ex-3|exercise|none|Exercise 3 explains merging in the sense of sorting when there are at most two runs.
+209|eq-12|notation|none|In (12) the constant is written c with a different accent rather than c_1.
+210|eq-12|math|none|In (12) the value 0.1386 is approximate, not exact.
+211|p|typo|none|"a interesting" becomes "an interesting".
+212|p|notation|none|A subscript P_(N-1, m-1) is written P_((N-1)(m-1)).
+213|ex-17|history|none|Exercise 17's attribution changes from W. E. Smith to J. R. Jackson.
+214|p|notation|none|The records are listed R_1, R_2, ..., R_N with commas.
+215|eq-1|typo|none|The equation number (1) is set in the wrong font.
+216|p|typo|none|A font fix in "number of".
+217|p|typo|none|A font fix in a remark that C1 is weighted more heavily than C2 after the program.
+218|p|notation|none|The records are listed R_1, R_2, ..., R_N with commas.
+219|ex-20|wording|none|Exercise 20 says "Fibonaccian search".
+220|p|typo|none|A font fix in the assignment S <- LLINK(R).
+221|p|math|none|A quantity is about N^2, not n^2.
+222|p|math|none|A numerical value at the bottom of p.440 changes from 4.55 to 4.72.
+223|p|typo|none|Equation numbers (20) and (21) are in the wrong font.
+224|p|math|none|An inequality becomes C <= H + 2 - P.
+225|p|typo|none|"in a several" becomes "in several".
+226|eq-27|math|none|The line after (27) adds that C = H + 2 - P is impossible unless P = 1.
+227|p|math|none|Near the top of p.447 an argument about optimum trees uses weight w instead of cost c and concludes that an optimum tree with l_k = l_(k+1) has been found.
+228|lemma-X|math|none|At the end of the proof of Lemma X several indices change from +1 to -1 (j, i, k).
+229|p|math|none|Lines 22-28 of p.447 are replaced by a corrected exchange argument showing l_j >= l_k - 1.
+230|p|math|none|A reference to case (b) becomes (a) or (b).
+231|eq-29|math|none|Line -5 of p.447 is replaced by a corrected inequality (29) for the cost after combining two weights.
+232|eq-30|math|none|The last line of p.447 is replaced by the corrected ordering (30) of the external nodes.
+233|p|math|none|Near the top of p.449 two index ranges are corrected (s-1 and j < i < s).
+234|fig-19|figure|none|In Fig. 19 the level numbers on the path to external node G should be 0, 1, 2, 3, 4, 5.
+235|alg-G|algorithm|none|Steps G1-G3 of the Garsia-Wachs algorithm are replaced, introducing the "2-descending" condition (31) on the working array.
+236|alg-G|algorithm|none|Subroutine C (combination), the recursive heart of the Garsia-Wachs algorithm, is replaced by steps C1-C6.
+237|p|typo|none|"It it is smaller" becomes "If it is smaller".
+238|p|bibliography|none|Before the exercises, a citation of Karpinski, Larmore and Rytter (Theoretical Comp. Sci. 1997) on further properties is added.
+239|ex-11|exercise|none|The words "empirical data" are removed from exercise 11.
+240|ex-28|typo|none|"a optimum binary search" becomes "an optimum binary search" in exercise 28.
+241|p|bibliography|none|The Russian journal title is transliterated Doklady Akademii Nauk.
+242|p|bibliography|none|A citation becomes Soviet Math. Doklady 3 (1962).
+243|thm-A|math|none|The constant in Theorem A (height of AVL trees) is 1.4405, not 1.4404.
+244|p|typo|none|A font fix to a K on p.465.
+245|p|typo|none|A serial comma is added in "-a, 0, or 0".
+246|p|typo|none|A serial comma is added in "-a, 0, or 0".
+247|p|math|none|A sum of probabilities is corrected to .143 + .152 + .143 + .143 = .581.
+248|p|math|none|A value 3.3 becomes 3.
+249|p|cross-ref|none|A reference is to Section 6.2.2, not 5.2.2.
+250|p|notation|none|"Set P = R" becomes the assignment P <- R.
+251|p|typo|none|Parentheses after the caption are replaced by a comma.
+252|p|wording|none|"many rebalancings" becomes "several rebalancings".
+253|p|bibliography|none|A year is corrected from 1989 to 1990.
+254|p|bibliography|none|A Lecture Notes citation is replaced by JACM 45 (1998).
+255|ex-7|bibliography|none|Exercise 7's attribution lists A. V. Aho before N. J. A. Sloane.
+256|p|math|none|The average is identified explicitly as (p-l)/N.
+257|p|typo|none|"contain m keys" becomes "contains m keys".
+258|p|bibliography|none|A page range is corrected to 121-137.
+259|p|bibliography|none|A page range is corrected to 490-499 (p.492, shared with 6.3's start).
+260|p|table|none|Two symbols at the left of the table on p.493 are corrected.
+261|p|new-text|none|A paragraph is added on S. Y. Berkovich's 1972 method for storing large growing tries in external memory.
+262|p|typo|none|"See n" becomes "Set n".
+263|p|typo|none|"node.)" becomes "node).".
+264|ex-41|typo|none|"that can written" becomes "that can be written" in exercise 41.
+265|ex-45|new-exercise|none|New exercise 45 [M25]: the probability that inserting the seven keys of Fig. 33 in random order by exercise 15's algorithm yields the tree shown.
+266|p|history|none|A Turkish title word is corrected to Mecmuasi with a dotless i (p.513, shared with 6.4's start).
+267|p|table|none|Two entries in column HER on p.514 change from -1 to 1.
+268|p|notation|none|K(3,3) is written K(3:3).
+269|p|typo|none|"good good spread" becomes "good spread".
+270|p|typo|none|In the 13th and 14th printings only, a line about h(2) and a suggested experiment was missing from the bottom of p.517 and is restored.
+271|p|history|none|The phyllotaxis remark is rewritten: the botanists Louis and Auguste Bravais observed it in 1837, with an illustration like Fig. 37 related to Fibonacci numbers; Swierczkowski (1958) is also cited.
+272|p|new-text|none|A remark on hashing arrays is completed: they make multiplication unnecessary, and when M is a power of 2 exclusive-or can replace addition in (9) to avoid the division.
+273|p|wording|none|The text says unsuccessful searches, which must precede insertions, go faster.
+274|eq-13|program|none|The register assumptions after (13) add rI2 = LINK[i] and/or R.
+275|eq-19|math|none|Line 14 of p.525 is replaced by the corrected formula (19) for C_N, the successful-search cost.
+276|p|wording|none|"actually needed for" becomes "that is occupied by".
+277|p|wording|none|"open position" becomes "empty position".
+278|p|typo|none|"non-negative" becomes "nonnegative".
+279|eq-24|program|none|Line 3 of (24) writes the bitwise or as | instead of a wedge.
+280|eq-28|math|none|In (28) M+1-n becomes M+1-N.
+281|p|program|none|A table index at the bottom of p.532 uses p_1, not p_0.
+282|p|algorithm|none|A step jumps to R1, not R2.
+283|p|wording|none|The statement about r probes is made precise: any permutation of table locations needs exactly r probes.
+284|p|cross-ref|none|An equation reference is written Eq. 1.2.6-(39).
+285|p|notation|none|A subscript C'_3 becomes C'_2.
+286|p|math|none|A binomial coefficient (M choose N) is corrected to have lowercase n.
+287|p|history|none|The name Boehme is corrected to Boehm.
+288|p|bibliography|none|A citation of Derr and Luke, JACM 3 (1956), is added after "probing".
+289|p|history|none|Witold Lipski is corrected to Witold Litwin.
+290|p|bibliography|none|A remark is added that related ideas were explored by G. D. Knott (1971 ACM-SIGFIDET workshop).
+291|p|typo|none|"construct polynomial" becomes "construct a polynomial".
+292|p|notation|none|The coefficients are p_i, not p_j.
+293|ex-8|math|none|Exercise 8 has (-1)^(k+1) instead of (-1)^k.
+294|ex-8|math|none|A superscript plus is added to a term in exercise 8.
+295|ex-55|cross-ref|none|Exercise 55 refers to Eq. 2.3.4.4-(21), not (9).
+296|ex-72|typo|none|"than the expected" becomes "then the expected" in exercise 72.
+297|ex-78|new-exercise|none|New exercise 78 [M26] (P. Woelfel): show that the multiply-shift functions h_(a,b) with a odd form a universal family of hash functions from n-bit to (n-k)-bit keys.
+298|p|typo|none|"for examples" becomes "for example".
+299|p|math|none|An expression becomes (l mod k) + 1.
+300|p|typo|none|Quotation marks are removed from "(CLASS, MAJOR) attribute".
+301|eq-11|typo|none|Semicolons are missing after the numeric values in the first two lines of (11).
+302|p|notation|none|Bit strings are combined with | instead of a wedge.
+303|p|typo|none|A slash after IEEE is removed.
+304|p|math|none|A list of positions becomes 0, 1, 4, 6 and 7.
+305|p|bibliography|none|A. E. Brouwer's result is cited as SICOMP 28 (1999).
+306|p|wording|none|"stored three places" becomes "stored thrice".
+307|p|math|none|Near the top of p.576 counts change to 16 that use it and a 16-16 split.
+308|p|typo|none|A comma after "triples" becomes a period.
+309|p|typo|none|A space is added in "Proc. ACM".
+310|p|bibliography|none|A journal volume is corrected to J. Algorithms 2.
+311|ex-8|wording|none|Exercise 8 says "each of the queries in".
+312|answers:p|history|none|The Lewis Carroll quotation opening the answers is declared not erroneous: its extra quotation marks and "down-stairs" follow his handwritten manuscript (facsimile of 1888).
+313|5:p|history|none|A date on the first answer page is corrected from 1862 to 1864.
+314|5:p|bibliography|none|A citation becomes Annals of Mathematics (2).
+315|5:p|math|none|The two sequences run to p(N) and q(N), not n.
+316|5:p|math|none|An expression R_p(n) becomes R_p(1).
+317|5:ans-12|math|none|The last line of answer 12 has ceiling(lg n) + 1.
+318|5:p|wording|none|"cross-reference" becomes "cross-reference card".
+319|5:p|typo|none|The German word in an answer's sort key is written ACHTZEHNHUNDERTZWOLF.
+320|5:p|history|none|The German words in an answer's example are corrected to LANGEN TAG (matching the p.7 text change).
+321|5:ans-19|math|none|Answer 19 writes unordered pairs with braces and refers to the method of exercise 18.
+322|5:ans-19|history|none|Answer 19 credits Jiang Ling with the alternative approach of sorting on a folded key.
+323|5:ans-20|notation|none|Answer 20 writes bitwise and as & (three changes).
+324|5:ans-21|typo|none|A hyphen is added to "-ERS," in answer 21.
+325|5:p|bibliography|none|A citation of Dudeney in Strand 65 (1923) is added at the bottom of p.589.
+326|5:p|math|none|In the anagram answer, the word size m is taken as about 2^(2 lg N) and two passes of Algorithm 5.2.5R are named.
+327|5:ans-22|typo|none|A bracket and period are reordered at the end of answer 22.
+328|5.1.1:ans-7|history|none|Rodriguez is corrected to Rodrigues in answer 7.
+329|5.1.1:ans-7|history|none|Answer 7 adds that the C inversion table was used by Rothe in 1800.
+330|5.1.1:ans-13|math|none|Answer 13's subscripts become b_(n-m), b_(n-m+2) and b_(n-m+1).
+331|5.1.1:p|bibliography|none|A Comptes Rendus (1881) citation is added at the top of p.594.
+332|5.1.1:ans-20|bibliography|none|Answer 20 adds a citation of J. J. Sylvester, Amer. J. Math. 5-6 (1882-1883).
+333|5.1.1:ans-20|history|none|Zolnowski is corrected to Zolnowsky in answer 20.
+334|5.1.1:p|math|none|A generating-function factor on line 3 of p.595 has its exponents corrected.
+335|5.1.1:ans-23|math|none|Answer 23's last factor has exponent h_1 + k_n.
+336|5.1.1:ans-27|math|none|Answer 27's formula is corrected to a sum over n.
+337|5.1.1:ans-28!|answer|none|The last paragraph of answer 28 is replaced: the average total displacement of a random permutation is (n^2-1)/3, with references to Spearman (1906) and Diaconis-Graham (1977) (paired with exercise 28 on p.22, same day).
+338|5.1.2:ans-11|math|none|Answer 11's condition is restated with the product of sigmas and the order of the p(i).
+339|5.1.2:ans-14|notation|none|Answer 14 writes two multisets with braces instead of parentheses.
+340|5.1.2:ans-15|cross-ref|none|Answer 15 cites Theorem 2.3.4.2D and Lemma 2.3.4.2E.
+341|5.1.3:ans-2|math|none|The last line of answer 2 becomes q = n - m and q = n - m + 1.
+342|5.1.3:ans-11|math|none|The sum in line 1 of answer 11 ranges over t_1, ..., t_(k-1) >= 1.
+343|5.1.3:ans-11|math|none|Lines 6, 7 and 9 of answer 11 are replaced by corrected formulas for E_k(n) and their generating function E(z,x).
+344|5.1.3:ans-16!|notation|none|Answer 16 makes the same bracket-notation change as exercise 16 (paired, same day).
+345|5.1.3:p|notation|none|The double-angle bracket notation on line 9 of p.605 is changed to the new one.
+346|5.1.3:p|bibliography|none|Near the top of p.605 three citations are reordered as volume (Paris, year).
+347|5.1.3:ans-16|notation|none|In answer 16, g_n(-1) = 0 becomes G_n(-1) = 0.
+348|5.1.3:ans-19|bibliography|none|Lines 4-5 of answer 19 cite Duke Math. J. 13 (1946) and Stanley's Enumerative Combinatorics 1 on rook placement.
+349|5.1.3:ans-23|math|none|A sign in answer 23 becomes - |u - x|^m.
+350|5.1.3:ans-25|bibliography|none|Answer 25 adds a citation of W. Meyer and R. von Randow, Math. Annalen 193 (1971).
+351|5.1.3:ans-28!|answer|none|New answer 28: the poles z_m are values of the tree function T(1/e), with an explicit series and asymptotic (Corless et al. 1996); the sum is derived (due to Svante Janson) (paired with new exercise 28).
+352|5.1.3:ans-29!|answer|none|New answer 29 on peaks and alternating runs, citing Shapiro, Woan and Getu (1983) (paired with new exercise 29).
+353|5.1.4:p|notation|none|Lines 13-14 of p.609 change the notation a_m to the more modern e_m.
+354|5.1.4:ans-23|math|none|Answer 23 says "row k from the bottom" and a sum starts at n >= 0.
+355|5.1.4:ans-23!|answer|none|Answer 23 is rewritten around Euler numbers E_n, with tangent numbers as the odd-index case, a formula via Bernoulli numbers and the initial values (paired with exercise 23's A_n to E_n change, same day).
+356|5.1.4:ans-23|bibliography|none|The final citation of answer 23 is replaced by L. Seidel (Munich, 1877).
+357|5.1.4:ans-28|answer|none|Answer 28 replaces Talagrand's bound by Baik, Deift and Johansson (1999): the standard deviation of the longest increasing subsequence is of order n^(1/6), with the Tracy-Widom limit via the Painleve equation and the Airy function.
+358|5.1.4:ans-29|typo|none|A closing parenthesis is added in answer 29.
+359|5.1.4:ans-33|math|none|Line -2 of answer 33 is replaced, adding the value of the Vandermonde-type product as k!...2!1!.
+360|5.1.4:ans-34|math|none|Line 5 of answer 34 is replaced with a corrected hook argument.
+361|5.1.4:ans-35|algorithm|none|In answer 35's algorithm a new step H4 increases p_(lk) and the old H4 becomes H5.
+362|5.1.4:ans-37|bibliography|none|A reference number 211 becomes A211.
+363|5.1.4:ans-39|typo|none|"original permutations" becomes "original permutation".
+364|5.1.4:ans-41|math|none|A sign in answer 41 changes to n - (length.
+365|5.1.4:p|bibliography|none|A Lecture Notes citation on p.614 is replaced by Algorithmica 13 (1995).
+366|5.2:p|bibliography|none|Lines 2-4 of p.615 credit sorting by reversals to Hannenhalli and Pevzner (JACM 1999) and later improvements by Kaplan-Verbin and Tannier-Bergeron-Sagot.
+367|5.2.1:ans-7|answer|none|A sentence giving the variance of the stated sum is added at the end of answer 7.
+368|5.2.1:ans-10|program|none|Local symbols throughout answer 10's program are renamed.
+369|5.2.1:p|typo|none|A spacing fix in NT - S - C.
+370|5.2.1:ans-15|notation|none|g_(n-1) becomes g_(n-1)(z) in answer 15.
+371|5.2.1:ans-29|answer|none|Lines 7-8 of answer 29 are replaced by Ciura's experiments: increments 229 96 41 19 10 4 1 minimize the 7-pass B_ave and 737 176 69 27 10 4 1 the total time.
+372|5.2.1:ans-31|typo|none|The T in the frequency column of answer 31 should be centered.
+373|5.2.1:ans-31|typo|none|"is the" becomes "is" in answer 31.
+374|5.2.1:ans-33|typo|none|A spacing fix in N - 1 in answer 33.
+375|5.2.1:p|typo|none|A font fix to M at the bottom of p.625.
+376|5.2.1:ans-36|typo|none|A parenthesis is removed at the end of answer 36.
+377|5.2.1:ans-37|math|none|Line 13 of answer 37 is replaced by a corrected formula for g''(1), with a related fix on line 11.
+378|5.2.1:ans-38|wording|none|"converges to" becomes "is asymptotic to" in answer 38.
+379|5.2.1:ans-41|math|none|Answer 41 gets a part label (a) and three corrected formulas.
+380|5.2.1:ans-42!|math|none|Answer 42's count becomes N/gh + 1 (paired with exercise 42's change on p.105, same day).
+381|5.2.1:p|new-text|none|A remark is added at the bottom of p.627 that with decent increments the inner loop runs too rarely for the change to be worthwhile.
+382|5.2.2:ans-2|bibliography|none|A citation becomes Philosophical Mag. (3) 34.
+383|5.2.2:ans-12|program|none|A value 05 becomes 06 in answer 12.
+384|5.2.2:p|typo|none|A font fix in "p != 0".
+385|5.2.2:ans-23|cross-ref|none|Answer 23 refers to the form (19), not (20).
+386|5.2.2:ans-32|math|none|A sum of harmonic numbers becomes H_k + H_(n+1-j).
+387|5.2.2:ans-38|math|none|Answer 38's final value is X_N = A_N/2.
+388|5.2.2:ans-41|cross-ref|none|Answer 41 refers to Chapter 14, not Chapter 11.
+389|5.2.2:ans-44|typo|none|A little space is inserted between lines 7 and 8 of answer 44.
+390|5.2.2:ans-48|math|none|Answer 48 adds an error term O(n^(-100)).
+391|5.2.2:ans-49|answer|none|Answer 49 is replaced by an improved estimate for the right side of (40), with the resulting change to (50).
+392|5.2.2:p|table|none|A list of numerical values at the top of p.637 is corrected and extended.
+393|5.2.2:ans-53|math|none|Answer 53 has x_k instead of x_n.
+394|5.2.2:ans-54|bibliography|none|"Uber" is lowercase in a German title in answer 54.
+395|5.2.2:ans-55|notation|none|R_(i+1) becomes R_(l+1) in answer 55.
+396|5.2.2:ans-55!|answer|none|The end of answer 55 says the method does not look at K_(N+1) but might examine K_0 in step Q9 (paired with exercise 55's added assumption, same day).
+397|5.2.3:ans-15|algorithm|none|Answer 15's algorithm step is labeled P1 [Initialize.].
+398|5.2.3:p|math|none|"the smallest prime divisor" becomes "a prime divisor".
+399|5.2.3:p|wording|none|"the queue element" becomes "a queue element".
+400|5.2.3:ans-15|algorithm|none|The opening lines of p.642 label the steps of answer 15's algorithm P2-P5 with bracketed names.
+401|5.2.3:ans-15|algorithm|none|A step returns to P2 rather than to (b).
+402|5.2.3:p|math|none|A running time becomes O(N log N log log N).
+403|5.2.3:ans-15|cross-ref|none|The last line of answer 15 refers to Section 7.1.3, not 7.1.
+404|5.2.3:ans-16|algorithm|heap|Answer 16's algorithm steps are labeled I1-I4 with bracketed names (make a new leaf, find parent, done?, sift up).
+405|5.2.3:p|math|none|A running time is written (13N lg N + O(N))u.
+406|5.2.3:ans-21|math|none|A sum's range in answer 21 includes q = k.
+407|5.2.3:ans-23|math|none|floor(N/2) becomes ceiling(N/2) - 1 in answer 23.
+408|5.2.3:ans-25|math|none|The last line of answer 25 has (2n-1) instead of (2n-3).
+409|5.2.3:p|math|heap|A sum's upper limit changes from t-1 to t-2 (t-ary heaps).
+410|5.2.3:p|notation|none|h_n^(-1) becomes h_N^(-1).
+411|5.2.4:ans-15|math|none|"twelve" becomes "eighteen" in answer 15.
+412|5.2.4:ans-15|notation|none|A triple (p,q,r) becomes (p,q,s) in answer 15.
+413|5.2.4:ans-15|math|none|Answer 15's running time is written (8N lg N + O(N))u.
+414|5.2.5:ans-5|typo|none|A font or spacing fix to an instruction DEC1 1 in answer 5.
+415|5.2.5:ans-18|math|none|Line 4 of answer 18 is replaced by a corrected bound on a sum of binomial probabilities.
+416|5.3.1:ans-3|typo|none|A parenthesis is removed after Eq. 1.2.9-(10) in answer 3.
+417|5.3.1:ans-3|bibliography|none|A citation in answer 3 becomes Phil. Mag. (4) 18.
+418|5.3.1:ans-7|math|none|A 6 is written as 2 times 3 in answer 7.
+419|5.3.1:p|typo|none|A comma after "noninteger" becomes a period.
+420|5.3.1:ans-35!|answer|none|Answer 35 is to be deleted, since exercise 35 has changed (paired with exercise 35's change on p.197, same day).
+421|5.3.2:ans-1|math|none|Answer 1 has S(m) + S(n), not S(n) + S(n).
+422|5.3.3:ans-23|answer|none|Answer 23 credits D. Dor and U. Zwick with showing the lower limit exceeds 2 and the upper is below 2.942 (SICOMP 1999; SIAM J. Disc. Math. 2001).
+423|5.3.4:ans-7|answer|none|A sentence is added to answer 7 noting that the modified network has delay 8.
+424|5.3.4:ans-20!|answer|none|New answer 20: V-hat_3(n) >= V-hat_3(n-1) + 2 and V-hat_3(5) <= 7; M. W. Green's construction for part (b) (paired with the replaced exercise 20).
+425|5.3.4:ans-31|answer|monotone-boolean-function|Answer 31's ending is replaced by the asymptotic formula of Korshunov and Sapozhenko for the number of monotone Boolean functions (Russian Math. Surveys 2003).
+426|5.3.4:ans-32|notation|none|Answer 32 uses the new subset-style order sign.
+427|5.3.4:ans-32|notation|none|GT becomes G_t in answer 32.
+428|5.3.4:ans-32|notation|none|A subscripted z in the last line of answer 32 is reformatted.
+429|5.3.4:ans-35|math|none|Answer 35 fixes spacing in "and [n-1:n]" and has (k-1)D_(k+1).
+430|5.3.4:ans-37|bibliography|none|Answer 37 adds a citation of Dudeney in Strand 46 (1913).
+431|5.3.4:p|bibliography|none|A citation is reordered as (I) 295 (Paris, 1982).
+432|5.3.4:ans-40|math|none|Answer 40 has t = 4n^2 + n ln n.
+433|5.3.4:ans-40|answer|none|Lines 4-7 of answer 40 are replaced: expected time to reach any primitive sorting network is about 2n^2, and Stanley and Fomin's nonuniform choice gives exactly (n choose 2) H_(n choose 2).
+434|5.3.4:ans-45|math|none|Answer 45 has at most 2^l, with a period.
+435|5.3.4:ans-46|math|none|Lines 7-8 of answer 46 restate the two cases with conditions k <= l and k >= l + m.
+436|5.3.4:ans-49|typo|none|A stray parenthesis is removed in answer 49.
+437|5.3.4:p|typo|none|"consists of two" becomes "consist of two".
+438|5.3.4:ans-66|answer|none|Answer 66 now says every pair sequence beginning (1,2)(2,3)(3,4)(4,5)(1,5) avoids at least one later comparison.
+439|5.3.4:ans-67|answer|none|Answer 67 is replaced: the restricted case reduces to minimizing a weighted sum, and Gil Kalai showed the achievable vectors are lexicographically at least (N-1, ..., 2, 1).
+440|5.4.1:ans-8|algorithm|none|Answer 8 renames RQ to RC and notes that answer 10 allows further optimization.
+441|5.4.1:ans-9|algorithm|none|Answer 9's test becomes RN(L) = RN(Q).
+442|5.4.1:ans-9|algorithm|none|Answer 9 compares KEY(L) with KEY(Q).
+443|5.4.1:ans-10|answer|none|Answer 10 is replaced by an invariant argument for Algorithm R's initialization, with David P. Kanter's shortcut from R6 to R4.
+444|5.4.1:ans-15|answer|none|Answer 15 states when all records in memory belong to the same run as the input is exhausted (e.g. a one-pass sort).
+445|5.4.2:ans-6|math|none|A formula in answer 6 has its parenthesization and exponents corrected.
+446|5.4.2:p|history|none|A remark is added that this number system was implicitly known in 14th-century India (see Section 7.2.1.7).
+447|answers:ans-5|wording|none|"k pass" becomes "kth pass" in answer 5 on p.685; the section is not decided.
+448|answers:p|math|none|A term cn becomes en on p.688; the section is not decided.
+449|answers:ans-23|notation|none|A list in answer 23 on p.690 runs to u^(q-1); the section is not decided.
+450|5.4.6:p|typo|none|Font fixes to D[p] and D[q] near the top of p.692.
+451|5.4.6:ans-5|typo|none|Font fixes to C[i] and C[j] in answer 5.4.6-5, which the head names.
+452|5.4.6:ans-7|table|none|Answer 7's tape-pattern strings are corrected.
+453|answers:ans-2|math|none|Answer 2 on p.696 has k+1 = a_i(q+1); the section is not decided.
+454|answers:ans-9|notation|none|Answer 9 on p.697 writes D(T) = dE(T); the section is not decided.
+455|6.1:ans-11|history|none|Answer 11 adds that M. L. Tsetlin had obtained the distribution in his 1964 thesis and his 1969 book.
+456|6.1:ans-17|bibliography|none|Answer 17 cites Management Science Research Report 43, UCLA (1955).
+457|6.1:ans-18|math|none|Answer 18 has q_j < r_j and a bracket fix.
+458|6.1:ans-19|math|none|Line 2 of answer 19 is replaced by a symmetrized sum giving (1 - p_1^2 - ... - p_N^2)c/2.
+459|6.2.2:ans-2|algorithm|none|A test in answer 2 becomes RTAG(P) = 0.
+460|6.2.2:ans-32|notation|none|A max over k in answer 32 is typeset with limits.
+461|6.2.2:ans-40|math|none|Answer 40 has q_(k-2)(l_(k-4) - l_(k-2)).
+462|6.2.2:ans-42|answer|none|Answer 42 is replaced: with q_j = WT(P_j), steps C1-C4 can spoil (31) only at i = j - 1.
+463|6.2.2:ans-44|algorithm|none|Answer 44 links to X_t rather than t.
+464|6.2.2:ans-49|answer|random-binary-tree|Answer 49 credits Bruce Reed and Michael Drmota (JACM 2003) with the average height alpha ln n - (3 alpha ln ln n)/(2 alpha - 2) + O(1) and O(1) variance.
+465|6.2.3:ans-9|notation|none|A logarithm base in answer 9 is typeset correctly.
+466|6.2.3:ans-11|typo|none|A closing bracket is added at the end of answer 11.
+467|6.2.3:p|bibliography|none|A citation of N. Blum and K. Mehlhorn (1980) is added on p.718.
+468|6.3:p|bibliography|none|A year is corrected from 1991 to 1992.
+469|6.3:p|typo|none|A font fix at the bottom of p.722.
+470|6.3:ans-27|answer|none|Answer 27 adds that the constant alpha equals one defined differently in 5.2.3-(19) (Dilcher 1995).
+471|6.3:ans-31|history|none|W. Prodinger is corrected to H. Prodinger in answer 31.
+472|6.3:ans-31|wording|none|"Patricia" becomes "Patrician" in answer 31.
+473|6.3:ans-34|typo|none|Missing parentheses are added (twice) in answer 34.
+474|6.3:ans-45!|answer|none|New answer 45 computes the probability 1/56 of the tree of Fig. 33 (paired with new exercise 45).
+475|6.4:ans-29|bibliography|none|Answer 29 adds a citation of R. Pyke (1959), Lemma 1.
+476|6.4:p|typo|none|"Conversely, The" becomes "Conversely, the".
+477|6.4:ans-32|answer|none|Lines 1-5 of answer 32 are replaced by Svante Janson's formula c_j = max over k >= j of (s_k - s_j).
+478|6.4:ans-40|answer|none|Answer 40's variance bound becomes about 2.65 (standard deviation below 1.63), citing Janson (2008) on all moments.
+479|6.4:ans-56|bibliography|none|A citation "to appear" gets its pages 37-71.
+480|6.4:ans-68|bibliography|none|Answer 68's citations become Flajolet, Poblete and Viola (Algorithmica 1998) and Knuth (Algorithmica 1998).
+481|6.4:ans-73|history|none|Answer 73 adds that the method was invented by Alfred L. Zobrist in 1970.
+482|6.4:ans-78!|answer|none|New answer 78 proves the multiply-shift family is universal (Woelfel, LNCS 1672) (paired with new exercise 78).
+483|6.5:ans-1|wording|sperners-theorem|"Sperner's Lemma" becomes "Sperner's Theorem" in answer 1.
+484|6.5:ans-4|typo|none|"And If" becomes "And if" in answer 4.
+485|6.5:ans-10|history|none|Answer 10 adds that Kirkman wrote in response to Woolhouse's more general problem in the Lady's and Gentleman's Diary (1844-1847), still unsolved.
+486|6.5:ans-18|math|none|Answer 18(e) has 32 x 16 = 512.
+487|6.5:ans-18|typo|none|"yields on" becomes "yields an" in answer 18.
+488|p|table|none|A plan to give Table 2's constants to 36 hexadecimal places instead of 45 octal places.
+489|p|cross-ref|none|A list of exercise references on p.750 ends at 6.3-26.
+490|p|index|none|The Kronecker delta's entry in the index to notations refers to 1.2.3, not 1.2.6.
+491|p|index|none|The entry for exp x in the index to notations refers to 1.2.9, not 1.2.2.
+492|p|index|none|The entry for imaginary part says "imaginary part of z".
+493|p|new-text|none|From the 27th printing Volume 3 has an Appendix C indexing algorithms and theorems by page, and the main index now begins on p.759.
+494|p|new-text|none|A Knuth quotation on 500 deep theorems and 500 deep algorithms is set at the bottom of p.758 (Appendix C's last page).
+495|index:p|index|none|Changes to the index of the earlier printings, beginning on p.757: corrected and new entries for the material this list adds.

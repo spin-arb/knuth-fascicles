@@ -60,3 +60,35 @@ every disagreement decided on a page image; a seeded sample of 20 entries (seed 
 on page images agrees on kind and location in at least 18; validator 0 problems.
 
 **Budget.** One session (about six hours), no paid sources; stop with an exact handoff if not done.
+
+## 2026-12-08 11:03Z, after reading every entry, before building rows
+
+All 491 entry bodies read once from a scratch pdfminer text dump of the same rendering (not
+committed), with page images consulted where the text dump lost mathematics. Head check on images
+(pdf pages 8, 16, 24, 27, 28, 29, 31, 33, 37): the 3 heads poppler splits (ords 75, 76, 189) and the
+10 bug-mark disagreements (ords 286, 334, 342, 358, 388, 406, 415, 458, 460, 461; one more than the
+nine named at freezing, found by the checker) are all bug heads at the page and date pdfminer
+reports; no head kind was corrected. `tools/check_heads.py` lists them as image-decided.
+
+Two amendments, recorded before any row was built, with reasons:
+1. A head that itself names the section of its answer (ord 451, "answer 5.4.6-5") is `observed` in
+   that section: the list's own printed locator is direct evidence, stronger than an anchor.
+2. Ord 495 (p.757 "and following", 16 Feb 1998) is the index of the earlier printings, not
+   Appendix C: the list's own p.xiii and p.757 entries (ords 10 and 493, January 2011) say Appendix
+   C was inserted at p.757 in the 27th printing and the index moved to p.759. It is placed in
+   `v3:index`, observed, with that basis. Ords 493-494 (the 2011 entries) stay in Appendix C by the
+   pinned contents.
+
+Answer-page entries with no arguable section (pp.685, 688, 690, 696, 697: between the 5.4.2 and 5.4.6
+answers, where neither numbering nor topic decides among 5.4.3-5.4.5 or 5.4.8-5.4.9) are in
+`v3:answers`, zone only.
+
+## 2026-12-08 11:05Z, rows built
+
+Base commit for A3 anchors: 686c575e255f55943001d35224029568b26a7738. Anchors: 52 for 16 sections
+(37 A1, 11 A2 pairs, 4 A3; see data/answer-anchors.tsv); T1 holds (0 violations).
+491 rows: 386 observed, 105 provisional. Checks: heads 495/495 (492 aligned by poppler, 3 split
+heads and 10 mark disagreements decided on images, 0 open); seeded sample of 20 (seed 20261208:
+ords 21, 65, 90, 124, 167, 191, 234, 266, 270, 275, 279, 311, 312, 320, 335, 340, 349, 350, 433,
+446) agrees on kind, page and location in 20 of 20; the image reading also corrected two summaries
+(ord 268: K(3:3); ord 294: a superscript plus is added, not removed). Validator 0 problems.

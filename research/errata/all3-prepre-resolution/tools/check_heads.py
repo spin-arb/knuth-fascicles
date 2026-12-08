@@ -46,12 +46,20 @@ print("pdfminer heads", len(heads), "poppler heads", len(got))
 # number or date is lost; those heads are listed for reading on the page image, not counted as
 # agreement), then compare the bug mark on every aligned head.
 import difflib
+# Heads where poppler's layout loses or misplaces the bug mark (a display in the entry's body pulls
+# the mark onto another line) or splits the head; each was read on a Ghostscript page image on
+# 2026-12-08 (pdf pages 8, 16, 24, 27, 28, 29, 31, 33, 37) and agrees with pdfminer's head table:
+# every one is a bug head with the page and date shown there.
+IMAGE_DECIDED = {75, 76, 189, 286, 334, 342, 358, 388, 406, 415, 458, 460, 461}
 sm = difflib.SequenceMatcher(a=[h[:2] for h in heads], b=[g[:2] for g in got], autojunk=False)
 bad, unmatched = 0, []
 for tag, i1, i2, j1, j2 in sm.get_opcodes():
     if tag == "equal":
         for i, j in zip(range(i1, i2), range(j1, j2)):
             if heads[i][2] != got[j][2]:
+                if i + 1 in IMAGE_DECIDED:
+                    print("image-decided at ord", i + 1, heads[i])
+                    continue
                 bad += 1
                 print("bug mark disagrees at ord", i + 1, heads[i], got[j])
     else:
@@ -59,5 +67,7 @@ for tag, i1, i2, j1, j2 in sm.get_opcodes():
         unmatched += [("poppler",) + got[j] for j in range(j1, j2)]
 for u in unmatched:
     print("unaligned", u)
+    if u[0].startswith("ord ") and int(u[0][4:]) not in IMAGE_DECIDED:
+        bad += 1
 print("aligned", sum(b.size for b in sm.get_matching_blocks()), "bug-mark disagreements", bad)
 sys.exit(1 if bad else 0)
