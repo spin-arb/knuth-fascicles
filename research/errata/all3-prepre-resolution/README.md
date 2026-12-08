@@ -86,6 +86,8 @@ the Bravais brothers (1837), Zobrist (1970) and Tsetlin (1964), and Frances Holb
   279, 311, 312, 320, 335, 340, 349, 350, 433, 446) checked on page images: kind (mark, upright or
   slanted head), page and location agree for all 20. Reading the images corrected two summaries
   before integration (ords 268, 294).
+- Cross-check with all3-pre (merged meanwhile as #194, resolved independently by a peer): the 91
+  observed answer-page rows of the two lists together are monotone in contents order (0 violations).
 - `python3 software/validate/validate.py`: 0 problems. Author check only; no second reader.
 
 ## Findings for others
