@@ -1,0 +1,165 @@
+222|p|typo|none|The programming-language name JAVA is set as Java.
+223|eq-3|figure|none|Display (3), the linked stack of three playing cards ending with the 10 of clubs, is replaced by a corrected drawing.
+224|ex-2|wording|none|Exercise 2 (the railway switching problem) speaks of the cars rather than cards that require permuting.
+225|ex-3|exercise|none|The cases of exercise 3 are relabelled from (a)-(h) to (i)-(viii); in the first and second printings exercise 2 takes the same relabelling.
+226|p|typo|none|A space is supplied between (6) and the word and.
+227|p|wording|none|The text says data are to be treated rather than manipulated.
+228|p|math|none|An inequality on TOP[i] is made strict (less than rather than less than or equal).
+229|p|notation|none|NODE(TOP[i]) is corrected to CONTENTS(TOP[i]).
+230|p|math|none|A comparison of NEWBASE[j] with itself is corrected to compare NEWBASE[j] with BASE[j].
+231|ex-5|cross-ref|none|The last line of exercise 5 refers to exercise 4(c) rather than 4(iii).
+232|ex-12|typo|none|In two lines of exercise 12 the spacing in max(k1, k2) is corrected (no space before the parenthesis).
+233|eq-3|figure|none|Line 26, display (3) showing an INFO and LINK node, is replaced with a redrawn node diagram.
+234|p|wording|none|A timing comparison is stated in units of time rather than cycles (17 units compared with 12).
+235|p|wording|none|A replacement line states how an empty queue is represented in the linked representation: F is null and R equals LOC(F).
+236|p|wording|none|A missing to is supplied: to handle empty lists.
+237|p|wording|none|In the topological sorting discussion, pairs becomes relations on four lines.
+238|p|wording|none|The topological sorting input is described as a sequence of relations rather than pairs of relations.
+239|p|wording|none|An article is supplied: in a linear order.
+240|p|wording|none|The program is said to correspond directly to Algorithm T but with slight changes for efficiency.
+241|p|program|none|An index in a COUNT reference is corrected from j to k.
+242|p|typo|none|A semicolon is supplied after UNDERFLOW.
+243|ex-12|typo|none|Exercise 12 begins Give two rather than Given two.
+244|ex-15|wording|none|Exercise 15 speaks of irredundant relations rather than irredundant pairs of relations.
+245|2.2.3:ex-28!|typo|none|The accent is restored on the given name of E. Lucas (Edouard) in exercise 28.
+246|2.2.3:ex-28!|bibliography|none|The citation in exercise 28 is updated from Winning Ways volume 2 (Academic Press, 1982) to volume 3 (A. K. Peters, 2003).
+247|p|typo|none|A closing quotation mark after the assignment INFO(P) <- Y is corrected.
+248|p|wording|none|The second line after (4) says there is no node rather than we don't have a node.
+249|alg-M|algorithm|none|In step M2 of Algorithm M the quoted conditional expression on ABC(P) and ABC(M) is enclosed in parentheses.
+250|ex-12|cross-ref|none|Exercise 12 refers to Program A rather than Algorithm A.
+251|p|typo|none|NODE(X) and X on two lines are reset from italic to typewriter type.
+252|p|wording|none|The comment of step E3 in the elevator simulation reads Open doors (plural).
+253|p|wording|none|The comment of step E5 reads Close doors (plural).
+254|p|wording|none|The comment of step D2 asks whether the doors (plural) should open.
+255|p|program|none|Comments on program lines 047 and 049 say doors open (plural).
+256|p|program|none|The comment of program line 098 says it sets INFLOOR and OUTFLOOR rather than computes IN and OUT.
+257|p|program|none|On program lines 103 and 105 the field specification of POOLMAX becomes POOLMAX(0:2).
+258|p|typo|coroutine|Coroutine E is capitalized as a name.
+259|p|program|none|The comment on program line 201 reads E3. Open doors.
+260|p|program|none|The comment on program line 237 reads E5. Close doors.
+261|p|program|none|An instruction CON is corrected to NOP.
+262|p|typo|none|A misprint is corrected: be performed rather than by performed.
+263|p|typo|none|The hyphen is dropped from quasiparallel.
+264|p|cross-ref|none|A page range reference is shifted by one, from 216-218 to 217-219.
+265|2.2.5:ex-11!|wording|none|The last line of exercise 11 says in the same step rather than on the same step.
+266|p|cross-ref|none|An array is specified as one like (1).
+267|fig-13|figure|none|Fig. 13, the six PERSON records threaded by sex, age, eye-colour and hair-colour lists, is redrawn.
+268|p|cross-ref|none|The last line before the exercises adds a pointer to an example in Chapter 7 (Algorithm 7B).
+269|ex-2|cross-ref|none|Exercise 2 refers to Formulas (5) and (6) rather than Formula (6) alone.
+270|ex-2|notation|none|In exercise 2 the index bound I in l_r <= I <= u_r gains the subscript r (I_r).
+271|p|typo|none|In the family tree of the sons of Japheth the name Meschech is corrected to Meshech.
+272|p|wording|none|A word is inserted: was first being.
+273|p|wording|none|The explanation of what a node of a family-tree-like structure represents is clarified: a person in the role of mother or father of someone, not simply a person as an individual.
+274|p|new-text|nearest-common-ancestor-problem|After the ancestors of G are listed, new text defines inclusive ancestors (a node counted as its own ancestor and descendant, as in nearest common ancestors) and proper ancestors.
+275|p|wording|none|A missing word is supplied after Fig. 21: looks very much like the.
+276|p|notation|none|A functional notation parent(F[a,b,c,d]) is replaced by the words the parent of F[a,b,c,d].
+277|p|typo|none|The font of the phrase list structure is corrected.
+278|p|typo|none|lower case is written as one word, lowercase.
+279|ex-17|notation|none|Exercise 17 uses the letter Z rather than F for the list in question (Z[1,2,2]).
+280|ex-19|notation|none|In exercise 19 the word List is capitalized (the technical sense).
+281|2.3:ex-22!|exercise|none|Exercise 22 is completed: the sequence of paper sizes is written A2, ..., An, ..., and their areas are stated as 2^-n square meters.
+282|eq-7|figure|none|Diagram (7), a threaded binary tree, is replaced by one with the arrow from E to G drawn correctly.
+283|p|notation|none|The last term of a list u'_1, u'_2, ... is corrected to u'_{n'}.
+284|p|wording|none|The text speaks of complements rather than contents.
+285|eq-15|math|none|A subscript in Eq. (15) is corrected: f(u_{l+1}) becomes f(u_{n_l+1}).
+286|ex-7|exercise|none|Exercises 7 and 8 are reworded: 7 asks whether preorder with inorder (and the other pairs of the three orders) determine a binary tree with distinct nodes; 8 asks for all binary trees with the same sequence in two of the orders.
+287|ex-31|typo|none|A plural is restored in exercise 31: the tree nodes.
+288|p|wording|forest-binary-tree-correspondence|The rotation turning the forest diagram into the binary tree diagram is specified as 45 degrees clockwise.
+289|p|wording|none|A statement is extended to cover a tree or forest.
+290|p|program|none|A register equivalence rI1 = P is corrected to rI2 = P.
+291|p|program|none|On line 180 of the program the symbol COPY2 is corrected to COPYP2.
+292|ex-7|wording|none|A missing phrase is supplied in exercise 7: as a partial ordering.
+293|2.3.2:ex-20!|wording|none|Exercise 20 speaks of a proper ancestor rather than an ancestor.
+294|p?|wording|none|Stray words (LLINK in tree) are deleted before There are.
+295|eq-1|math|none|Expression (1), the nested-parentheses form of a forest, is corrected to (A(B, C(K)), D(E(H), F(J), G)).
+296|p|algorithm|none|An increment P <- P + 1 is replaced by P <- P + c.
+297|p|math|none|Two figures in a storage comparison are corrected: the saving is from 5 bytes (not 6) to 3, and the latter count is 50 (not 60).
+298|fig-26|figure|none|The main part of Fig. 26, a linked representation of the forest with nodes A-K, is redrawn.
+299|p|wording|none|The text speaks of pairs of equivalent elements rather than pairs of equivalences.
+300|p|wording|none|A preposition is corrected: the roots of two trees.
+301|ex-8|wording|none|Exercise 8 speaks of equivalent elements rather than equivalences.
+302|ex-9|wording|none|Exercise 9 speaks of equivalences rather than pairs of equivalences.
+303|ex-11|wording|none|Exercise 11 speaks of a set of relations rather than pairs of relations.
+304|ex-11|typo|none|A doubled bracket is removed from ARRAY X[0:10] in exercise 11.
+305|2.3.4.1:p!|new-text|graph|The definitions at the start of Section 2.3.4.1 are rewritten with current terminology: a walk of length n (consecutive vertices adjacent), a path (distinct vertices), a cycle (distinct but closing, length at least 3), simple path, and a connected graph.
+306|p|wording|graph|On three lines path becomes walk, following the new definitions.
+307|p|wording|graph|On three more lines path becomes walk, following the new definitions.
+308|p|notation|none|An edge is written V_{k-1} -- V_k with a connecting dash.
+309|p|wording|none|An argument is reworded to say the claim follows because some vertex can be found, rather than taking an arbitrary one.
+310|p|wording|none|On two lines a tree is specified as a free tree.
+311|p|wording|none|The line below the caption to Fig. 32 speaks of a free subtree.
+312|p|notation|none|A lower-case e_j is corrected to E_j.
+313|p|figure|none|A line is replaced by a small diagram: Start linked by arcs s and t to a box A, B, D, Stop with loops a and d, linked by arcs b and c to box C.
+314|ex-10|typo|none|A misprint in exercise 10 is corrected: so that there.
+315|2.3.4.2:p!|new-text|directed-graph|The definition of oriented path is replaced by oriented walk (the final vertex of each arc is the initial vertex of the next), with simple walks, oriented cycles and oriented paths defined from it.
+316|p|math|none|The proof that an oriented tree has no cycles is rewritten: an undirected cycle (V_0, ..., V_n) is turned into the cycle (V_1, V_0, V_{n-1}, ..., V_1), using V_n = V_0.
+317|p|wording|hamiltonian-cycle-problem|Note: starting with the 17th printing, Eulerian circuit became Eulerian trail and Hamiltonian circuit became Hamiltonian cycle, about thirty changes on pages 374-380, 581 and 584.
+318|p|wording|directed-graph|Note: starting with the 25th printing walk is used formally instead of path, per the new definition on page 372; the list of affected lines runs through pages 374-381, 578, 580 and 584.
+319|p|wording|directed-graph|On two lines oriented path and simple oriented path become oriented walk and oriented path.
+320|fig-36|figure|none|Fig. 36, a digraph on V0, V1, V2 with arcs e00 to e22 and e'01, e'12, is replaced by a redrawn version.
+321|p|typo|none|The operators init (three times) and fin (once) are set in roman rather than italic type.
+322|ex-4|wording|none|Exercise 4 speaks of all arcs e rather than all edges e.
+323|ex-10|notation|none|Exercise 10 refers to the P table rather than the F table.
+324|ex-14|wording|directed-graph|Exercise 14 speaks of all oriented walks rather than all paths.
+325|ex-21|exercise|none|Exercise 21 is recast with n vertices V_0 ... V_{n-1}: mn arcs and mn vertices replace (n+1)m, and the count m^((n+1)(m-1)) becomes m^((m-1)n).
+326|ex-21|wording|none|Exercise 21 speaks of the digraph rather than the graph.
+327|p|math|none|The bottom line is replaced by a displayed system: x_j is the sum of p(e) x_i over arcs e from V_i to V_j, for 1 <= j <= n.
+328|p|math|none|The centroid argument is rewritten: any node Y in the Y_1 subtree has weight at least n - s_1 = 1 + s_2 + ... + s_k, since there are at least that many vertices in its subtree containing X when Y is the root.
+329|p|typo|none|The spacing of weight (X) is corrected.
+330|p|wording|none|The text refers to the function's history and some of its properties rather than some of its properties alone.
+331|p|bibliography|none|A year is corrected from 1997 to 1998.
+332|ex-1|typo|none|A fraction 1/2 before A(z^2) in exercise 1 is set in the smaller text style.
+333|ex-4|typo|none|A fraction 1/2 before A(z^2) in exercise 4 is set in the smaller text style.
+334|p|wording|none|A missing that is supplied: prove that there.
+335|ex-25|math|none|Exercise 25 states r(n, n-1) = n^(n-2) rather than n^(n-1).
+336|2.3.4.4:p?|math|none|A typesetting error in the exponent of (x + e_1 z_1 + ... + e_n z_n) is corrected; the exponent reads e_1 + ... + e_n - 1.
+337|2.3.4.4:ex-32!|bibliography|none|A year in exercise 32 is corrected from 1940 to 1941.
+338|2.3.4.4:ex-32!|typo|none|Punctuation in exercise 32 is corrected: the period moves inside the closing parenthesis after 7-12.
+339|p|bibliography|none|A year is corrected from 1951 to 1952.
+340|eq-10|figure|none|Diagram (10), an internal node with two external leaves weighted w1 and w2, is redrawn.
+341|p|math|none|The statement about minimizing weighted path length is made precise: it concerns a tree for weights w_1, ..., w_m containing (10) as a subtree.
+342|p?|bibliography|none|A citation's year in the Messenger of Mathematics volume 58 is corrected from 1939 to 1929.
+343|p?|typo|none|The name Konig is spelled with the German umlaut rather than the Hungarian double acute, to agree with the works cited.
+344|p|history|catalan-number|The history of the counting problem is reattributed: L. Euler stated the results in a letter to C. Goldbach of 4 September 1751, with a citation of the von Segner and Euler papers in Novi Commentarii Petropolitanae 7 (1758-1759).
+345|p|bibliography|none|A reference listed as to appear is dated 1999.
+346|p|typo|none|A verb is corrected to contains a TYPE field.
+347|alg-A|algorithm|none|Step A2 of Algorithm A says not an atom rather than not at atom.
+348|alg-A|algorithm|none|In step A2 of Algorithm A the assignment target is corrected from K to K1 in K1 <- min(K1, BLINK(K)).
+349|p|typo|none|NODE(Lambda) in quotation marks is reset from italic to typewriter type.
+350|alg-E|notation|none|Step E4 of Algorithm E capitalizes List (the technical sense).
+351|p|wording|none|The text speaks of total memory rather than garbage.
+352|p|bibliography|none|A page range is corrected from 499-506 to 499-507.
+353|ex-11|typo|none|An extra closing parenthesis is removed from the list (a: (b: D), b, a: E) in exercise 11.
+354|p|typo|none|A serial comma is added: MONTH, DAY, and YEAR.
+355|p|wording|none|A field list is reordered and punctuated as MONTH, DAY, and YEAR.
+356|p|wording|none|The text says memory allocation rather than memory location.
+357|p|notation|none|An assignment is written with an arrow: set P <- PREV(P).
+358|p|math|none|A range condition becomes 0 <= j < n - 1 and adds that alpha and beta are parents of A_{n-1}.
+359|p|wording|none|The text speaks of complete qualifications.
+360|p|typo|none|Two quoted conditions are punctuated separately and joined by and.
+361|p|notation|none|A subscript A_{i+1} is corrected to A_{j+1}.
+362|p?|typo|none|for a while is written for awhile.
+363|fig-42|figure|none|A subtle change is made in Fig. 42 (the memory map of the reserved and free areas) at location 27198.
+364|p|new-text|none|A description of the control fields present in all blocks adds that they must not be tampered with by the users who reserve blocks.
+365|alg-R|algorithm|none|Step R2 of Algorithm R uses AVAILB and LINKB in place of AVAILF and LINKF, and sets LINKF(P) rather than LINKB(P).
+366|p|wording|none|The italic word deleted becomes freed.
+367|p|typo|none|K is reset from italic to typewriter type.
+368|p|math|none|The bottom line's expression 1 - p is corrected to -1 + p.
+369|p|bibliography|none|The volume number of BIT 20 is set in bold.
+370|p|algorithm|none|Steps P1-P4 are reformatted to look like the steps of a normal algorithm.
+371|p|wording|none|The simulation's time distribution is stated precisely: times distributed uniformly in {1, ..., 100}.
+372|p|math|none|An estimate is corrected from about four thirds to more than four thirds.
+373|fig-44|figure|none|Fig. 44, the buddy-system tree of block sizes from 2^17 down to 2^8, is replaced by a redrawn version.
+374|p|typo|none|A comma after the bold 38 is removed.
+375|p|typo|none|The quoted name is hyphenated as the distributed-fit method.
+376|ex-32|exercise|none|Exercise 32 is refined: rating HM47 becomes HM46, a range 1 <= k < n becomes 0 <= k < n, and f(t_1 - (n - 1)) becomes f(t_0 - n).
+377|ex-39|math|none|The limit in exercise 39 is taken as n rather than m tends to infinity.
+378|ex-40|math|none|The limit in exercise 40 is taken as m rather than n tends to infinity.
+379|p?|typo|none|A plural is corrected: insertion and deletion.
+605|p|table|none|Plan: the next edition is to give the constants of Table 2 to 36 hexadecimal places instead of 45 octal places.
+606|p|cross-ref|none|The Index to Notations entry for the Kronecker delta points to Section 1.2.3 rather than 1.2.6.
+607|p|notation|none|A new Index to Notations entry, placed just above [a..b], records the n-fold sum a_1 + a_2 + ... + a_n with its sigma form, defined in Section 1.2.3.
+608|p|cross-ref|none|The Index to Notations entry for exp x points to Section 1.2.9 rather than 1.2.2.
+609|p|new-text|none|Beginning with the 27th printing Volume 1 has a two-page Appendix C, Index to Algorithms and Theorems, like Volume 4A's, listing pages of named algorithms, theorems, programs and definitions; the main index now begins on page 630.
+610|p|new-text|none|A quotation from Stephane Mallat's A Wavelet Tour of Signal Processing (1998), on the need for numerical experiments, is added at the bottom of the page.
+611|index:p!|index|none|Note: miscellaneous changes to the existing index (old and new entries) are collected here, so the changed index lines also index this document; deletions are usually not shown.
