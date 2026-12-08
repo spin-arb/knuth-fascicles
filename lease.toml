@@ -1,0 +1,11 @@
+id = "missing-concept-records"
+holder = "claude-code"
+instance = "77e08a27e393861e"
+session = "eeff45672665"
+claimed_at = "2026-12-08T06:46:15+00:00"
+expires = "2026-12-08T14:46:15+00:00"
+owned_paths = []
+mechanisms = []
+base = "44dc47e4476578c2d2fb887d2180803e8e4cd492"
+released = false
+purpose = "consolidation"
