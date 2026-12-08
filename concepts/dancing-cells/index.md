@@ -44,6 +44,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) |
+| defined | v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) |
 
 ## Neighbourhood
 
@@ -73,6 +74,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [facetless-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/facetless-first-placements/) | `research/crosswalk/facetless-first-placements/` | – | 1 |
+| [printed-pf7a-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf7a-concept-locators/) | `research/inventory/printed-pf7a-concept-locators/` | 3  | 2 |
 | [facetless-placements-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/verify/facetless-placements-second-reader/) | `research/verify/facetless-placements-second-reader/` | 3 observation | 4 |
 
 ## Classifications

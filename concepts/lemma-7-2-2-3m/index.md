@@ -38,6 +38,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | `pf7a:7.2.2.3:lemma-M` (no unit record yet) |
+| defined | `v4f7:7.2.2.3:lemma-M` (no unit record yet) |
 | defines (unit record) | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) |
 
 ## Neighbourhood
@@ -56,6 +57,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [pf7a-tractable-csp](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf7a-tractable-csp/) | `research/inventory/pf7a-tractable-csp/` | 4 observation, 1 operation, 1 counterexample | 4 |
+| [printed-pf7a-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf7a-concept-locators/) | `research/inventory/printed-pf7a-concept-locators/` | 3  | 2 |
 
 ## Classifications
 

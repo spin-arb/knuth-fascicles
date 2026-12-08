@@ -38,6 +38,47 @@ xiv+281 pp. (taocp.html); the start of the future Volume 4C. Breaking News (283-
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
 
+## Concepts recorded here
+
+- [Algorithm C (Exact covering with colors, dancing cells)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3c/)
+- [Algorithm D (Domain filtering)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3d/)
+- [Algorithm 7.2.2.3N (near unanimity CSP solver)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3n/)
+- [Algorithm S (XCC with supports)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3s/)
+- [Algorithm 7.2.2.3V (visiting every solution to a CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3v/)
+- [Clone of operations (and relational clone)](https://spin-arb.github.io/knuth-fascicles/concepts/clone-of-operations/)
+- [Connected row convex (CRC) constraint](https://spin-arb.github.io/knuth-fascicles/concepts/connected-row-convex-constraint/)
+- [Constraint satisfaction problem (CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/constraint-satisfaction-problem/)
+- [Direct encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-direct-encoding/)
+- [Indicator problem I_k(Gamma)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-indicator-problem/)
+- [Log encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-log-encoding/)
+- [Order encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-order-encoding/)
+- [Polymorphism of a relation (or of a CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-polymorphism/)
+- [Translating CSP to SAT (domain encodings)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-sat-translation/)
+- [Support encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-support-encoding/)
+- [Dancing cells](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-cells/)
+- [Definition V (viable and weakly viable bindings; forward and domain consistency)](https://spin-arb.github.io/knuth-fascicles/concepts/definition-7-2-2-3v/)
+- [WTD (weighted) variable ordering, dom/wdeg](https://spin-arb.github.io/knuth-fascicles/concepts/dom-wdeg-heuristic/)
+- [Domain filtering (constraint propagation)](https://spin-arb.github.io/knuth-fascicles/concepts/domain-filtering/)
+- [Polarity and Galois connection](https://spin-arb.github.io/knuth-fascicles/concepts/galois-connection/)
+- [Domain consistency (DC)](https://spin-arb.github.io/knuth-fascicles/concepts/generalized-arc-consistency/)
+- [Implicational (0/1/all) constraint](https://spin-arb.github.io/knuth-fascicles/concepts/implicational-constraint/)
+- [Lemma 7.2.2.3M (Maltsev seeds: equal forkings suffice)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-3m/)
+- [Lemma 7.2.2.3N (NU seeds: equal (k-1)-wise projections suffice)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-3n/)
+- [Lemma 7.2.2.3R (row convex path consistent binary CSPs extend greedily)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-3r/)
+- [Maltsev operation (and Maltsev stubs)](https://spin-arb.github.io/knuth-fascicles/concepts/maltsev-operation/)
+- [Max-closed constraint](https://spin-arb.github.io/knuth-fascicles/concepts/max-closed-constraint/)
+- [Sparse-set MCC solving (Algorithm F)](https://spin-arb.github.io/knuth-fascicles/concepts/mcc-sparse-set-method/)
+- [Near-unanimity (NU) operation and its weakenings](https://spin-arb.github.io/knuth-fascicles/concepts/near-unanimity-operation/)
+- [Path consistency](https://spin-arb.github.io/knuth-fascicles/concepts/path-consistency/)
+- [Potent set of relations](https://spin-arb.github.io/knuth-fascicles/concepts/potent-relation-set/)
+- [Sparse-set data structures](https://spin-arb.github.io/knuth-fascicles/concepts/sparse-set/)
+- [Theorem 7.2.2.3D (the CSP dichotomy theorem)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3d/)
+- [Theorem 7.2.2.3F (one indicator problem decides potency)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3f/)
+- [Theorem 7.2.2.3I (implicational CSPs are solvable in linear time)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3i/)
+- [Theorem 7.2.2.3P (closed sets of a polarity correspond)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3p/)
+- [Theorem 7.2.2.3R (path consistency makes CRC CSPs backtrack-free)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3r/)
+- [Support matrix and trigger stacks for XCC](https://spin-arb.github.io/knuth-fascicles/concepts/xcc-supports/)
+
 ## Errata
 
 | Source | Title | Entries (heads counted) |

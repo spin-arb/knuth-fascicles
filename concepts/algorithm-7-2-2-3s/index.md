@@ -47,6 +47,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) |
+| defined | `v4f7:7.2.2.3:alg-S` (no unit record yet) |
 
 ## Neighbourhood
 
@@ -58,6 +59,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → variant-of | [Algorithm C (Exact covering with colors, dancing cells)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3c/) | (observed) | pf7a p.72 (same problems, adds domain consistency) ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [printed-pf7a-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf7a-concept-locators/) | `research/inventory/printed-pf7a-concept-locators/` | 3  | 2 |
 
 ## Classifications
 
