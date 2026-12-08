@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "f95f7b82dfee3d0a0642febdf4423677da58a7f9",
+ "generated_from": "39b43555173faf5fb6655a928e6b26fb11385080",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -228871,6 +228871,55 @@
     "research/ontology/exercise-semantics/tools/rows_pf3b_7214.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/ontology/exercise-semantics/"
+  },
+  {
+   "path": "research/open-questions/pf9b-ex40-pdi-counts/",
+   "programme": "open-questions",
+   "title": "open-questions--pf9b-ex40-pdi-counts",
+   "log": "research/open-questions/pf9b-ex40-pdi-counts/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "pf9b exercise 40 [HM46] (p.24; answer p.35) asks whether infinitely many orders m have exactly two, or more than two, radix-10 perfect digital invariants; answer 40 cites empirical results to m <= 180 (and Schwartz 1970). The free record now reaches further: Knuth's own table lists every solution for m <= 172 (2015), and OEIS A262094 lists the trivial-only orders to m = 270 (20 terms 174..270 added by Zhao Hui Du, 13 Apr 2026)",
+     "evidence": "LOG.md (literature table, sha256 pins); fasc9b.ps.gz pp.24, 35",
+     "assumptions": "A262094's search range beyond 172 is not stated in the entry; read from its history thread: provisional"
+    },
+    {
+     "kind": "observation",
+     "statement": "OEIS A262094's first term a(1) = 1 contradicts its definition (orders whose only perfect digital invariants are 0 and 1): order 1 has the ten solutions 0..9 (A255668(1) = 10; A003321(1) = 2; Knuth's table). Its terms a(2)..a(34) equal exactly the 33 trivial-only orders of Knuth's table for 1 <= m <= 172",
+     "evidence": "LOG.md; recounted from perfect_digital_invariants.txt (sha256 858ec910...)",
+     "assumptions": "no unstated convention admitting m = 1 was found; any OEIS correction is an outward action"
+    },
+    {
+     "kind": "operation",
+     "statement": "Radix-10 perfect digital invariants of order m by an independent multiset search: choose multiplicities n9..n0 of the m+1 digits; with digits > d fixed (power sum S) and r slots left, x lies in [S, S + r*d^m]; digits on which both ends agree are forced, give lower and upper bounds on n_d, and are added to the lower bound until stable. Base-1e9 limbs, no bignum library. m = 120 takes about 4 minutes on one core; time grows about as m^7.6",
+     "evidence": "tools/pdi.c (sha256 6704265...); data/phase-a-times.tsv",
+     "assumptions": "single-core timings on this host; top-level split by n9 mod k for parallel slices"
+    },
+    {
+     "kind": "oracle",
+     "statement": "Knuth's perfect_digital_invariants.txt (sha256 858ec910...) is reproduced exactly, solution by solution, for every order 1 <= m <= 120 by the independent search",
+     "evidence": "data/phase-a-comparison.tsv (120 of 120 agree); data/phase-a-solutions.txt",
+     "assumptions": "Knuth's program was not run; agreement is between two independent methods"
+    },
+    {
+     "kind": "observation",
+     "statement": "Order m = 173 has exactly six radix-10 perfect digital invariants: 0, 1 and four nontrivial 167-digit numbers beginning 14559128..., 18198910..., 21838692..., 24265214...; order m = 174 has only 0 and 1 (agreeing with OEIS A262094). Both are beyond Knuth's published table (m <= 172)",
+     "evidence": "data/phase-b-173.txt (sha256 117c5642...); data/phase-b-174.txt (sha256 ae69a289...); every solution re-checked by direct big-integer evaluation",
+     "assumptions": "complete search by tools/pdi.c (one implementation; a second independent program has not re-run these two orders)"
+    },
+    {
+     "kind": "observation",
+     "statement": "Trivial-only orders (A262094, with a(1) excluded) per 45-order block from 1 to 270: 10, 7, 5, 12, 12, 7. The free data show no thinning of orders with exactly two solutions, which is the computational side of answer 40's 'mild support' for exercise 40(a)",
+     "evidence": "OEIS A262094 rev #25; Knuth's table for m <= 172; LOG.md",
+     "assumptions": "counts, not a proof or a density estimate; A262094's range past 172 provisional"
+    }
+   ],
+   "tools": [
+    "research/open-questions/pf9b-ex40-pdi-counts/tools/compare.py",
+    "research/open-questions/pf9b-ex40-pdi-counts/tools/pdi.c"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/open-questions/pf9b-ex40-pdi-counts/"
   },
   {
    "path": "research/verify/err1-second-reader/",
