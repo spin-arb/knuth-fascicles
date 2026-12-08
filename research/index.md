@@ -1,15 +1,15 @@
 # Research
 
-> The inventory's 117 investigations: their recorded findings (544), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 119 investigations: their recorded findings (552), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 117
-- **Recorded findings**: 544
-- **Tool files**: 312
-- **Cited by concept records**: 44
+- **Investigations**: 119
+- **Recorded findings**: 552
+- **Tool files**: 316
+- **Cited by concept records**: 45
 
 ## classification-crosswalk
 
@@ -130,6 +130,7 @@ The canonical records cite the investigations that established them. Each invest
 
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
+| [exercise-preface-lists](https://spin-arb.github.io/knuth-fascicles/research/ontology/exercise-preface-lists/) | 4 observation, 1 schema | 3 | – |
 | [exercise-semantics](https://spin-arb.github.io/knuth-fascicles/research/ontology/exercise-semantics/) | 2 observation, 1 schema, 1 operation | 2 | – |
 
 ## open-questions
@@ -153,6 +154,7 @@ The canonical records cite the investigations that established them. Each invest
 | [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | 3 observation | 5 | 15 |
 | [pf1a-broadword-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf1a-broadword-second-reader/) | 4 observation | 3 | 12 |
 | [v2-lagged-generators-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/v2-lagged-generators-second-reader/) | 2 observation | 4 | 3 |
+| [v2-stable-statistics-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/v2-stable-statistics-second-reader/) | 3 observation | 1 | 2 |
 | [v4a-printed-units-second-reader: second reading of the Volume 4A printed unit records](https://spin-arb.github.io/knuth-fascicles/research/verify/v4a-printed-units-second-reader/) | 3 observation, 1 correction | 3 | – |
 | [v4b-printed-units-second-reader: second reading of the printed Volume 4B alignment](https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-printed-units-second-reader/) | 3 observation | 3 | – |
 | [v4b-units-second-reader: second reading of the printed Volume 4B unit records](https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-units-second-reader/) | 3 observation | 4 | – |

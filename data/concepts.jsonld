@@ -25875,7 +25875,7 @@
      "kf:text": "Use integer radix b>=2 and precision p>=1. A positive normalized p-digit value has the form m*b^(e-p+1), with integers e and b^(p-1)<=m<b^p. Include negatives and zero. Within the binade [b^e,b^(e+1)), spacing is b^(e-p+1); epsilon0=b^(1-p) is a relative precision parameter, not the same absolute spacing at every exponent.",
      "kf:at": "v2:p234",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §5; model making the correction locally explicit"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §5; model making the correction locally explicit; second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: F1 (11 small models: each binade has (b-1)b^(p-1) values spaced b^(e-p+1)); err2 2.234 read; note the source calls epsilon_0 = b^(1-p) 'one ulp', which is the spacing in the binade [1,b) in this model and the largest relative spacing, consistent with the item (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/#assumption-1",
@@ -25884,7 +25884,7 @@
      "kf:text": "For the bound below, round(x) is a nearest representable value; ties may choose either neighbour. Use the normalized model away from overflow and underflow, or an unbounded exponent model. Subnormal underflow is not covered by the relative bound.",
      "kf:at": "v2:p234",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §5; explicit sufficient hypotheses for sources/registry.tsv:err2.textxt; bug 2.234 (2026-05-15), replacement following equation (37)"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §5; explicit sufficient hypotheses for sources/registry.tsv:err2.textxt; bug 2.234 (2026-05-15), replacement following equation (37); second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: F3 (bound holds with either tie choice); F10 (binary64 subnormal 1.5*2^-1074 has relative error 1/3, so subnormals are outside the bound); F11 (overflow outside the model) (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/#formula-1",
@@ -25902,7 +25902,7 @@
      "kf:text": "For adjacent positive representable values a<c, their gap is at most epsilon0*a. The worst error relative to the smaller of x and its chosen rounded neighbour occurs at their midpoint, where the error is (c-a)/2<=epsilon0*a/2. Reflection handles negative x; zero is exact. This also covers exponent-boundary neighbours.",
      "kf:at": "v2:p234",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §5; derivation, not a transcription of Knuth’s proof"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §5; derivation, not a transcription of Knuth’s proof; second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: F2 (every adjacent pair, exponent boundaries included, has gap <= eps0*a); F3 (458556 points); F5 (midpoint at a binade bottom attains the bound) (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/#theorem-1",
@@ -25911,7 +25911,7 @@
      "kf:text": "Put u=epsilon0/2. For x!=0 in this model, round(x)=x*(1+delta) with |delta|<=u. For a nonzero rounded result r, the inverse representation x=r*(1+eta) also satisfies |eta|<=u. Both follow from the minimum in the corrected bound.",
      "kf:at": "v2:p234",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §6, derived from sources/registry.tsv:err2.textxt; bug 2.234 (2026-05-15), replacement following equation (37)"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §6, derived from sources/registry.tsv:err2.textxt; bug 2.234 (2026-05-15), replacement following equation (37); second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: F4 (|delta|, |eta| <= u at every point of F3) (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/#formula-2",
@@ -25920,7 +25920,7 @@
      "kf:text": "If each exact intermediate result stays in the rounding model, a sequence of n multiplications or divisions introduces a factor product(i=1..n)(1+delta_i) or its reciprocals. For a product of factors alone, |product(1+delta_i)-1| <= (1+u)^n-1 <= n*u/(1-n*u) when n*u<1; the last expression is a sufficient bound, not an exact error.",
      "kf:at": "v2:p234",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §6; elementary consequence; reciprocal factors require their own accounting"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §6; elementary consequence; reciprocal factors require their own accounting; second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: F6 (exact grid: (1+u)^n-1 <= nu/(1-nu), lower deviation dominated, random products within bound; one reciprocal factor 1/(1-u)-1 exceeds u); F7 (binary64 chains of 19 products within (1+u)^19-1) (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/#limitation-1",
@@ -25929,7 +25929,7 @@
      "kf:text": "A small error bound for each final rounding does not protect an ill-conditioned expression from earlier errors. In a-b, perturbations of size at most u*|a| and u*|b| can already contribute u*(|a|+|b|) absolute error before the subtraction is rounded, giving a large relative effect when |a-b| is small.",
      "kf:at": "v2:p234",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §7; independently derived error propagation"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §7; independently derived error propagation; second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: F8 (operand-rounding contribution <= u(|a|+|b|) in 5000 near-equal pairs; the rounded subtraction itself exact by Sterbenz; relative error up to 1.1e-4 against u = 1.1e-16) (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/#example-1",
@@ -25938,7 +25938,7 @@
      "kf:text": "With binary radix and precision p=53, epsilon0=2^-52 and u=2^-53. This supplies the normal-range nearest-rounding model used in the binary64 variance experiment; it does not extend that relative model to every subnormal result.",
      "kf:at": "v2:p234",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §5; substitution in sources/registry.tsv:err2.textxt; bug 2.234 (2026-05-15), replacement following equation (37)"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §5; substitution in sources/registry.tsv:err2.textxt; bug 2.234 (2026-05-15), replacement following equation (37); second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: F9 (radix 2, 53 digits, epsilon 2^-52; normal-range worst relative error 1.097e-16 <= 2^-53 over 20000 rationals); F10 (subnormal exception) (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     }
    ]
   },
@@ -37162,7 +37162,7 @@
      "kf:text": "For real samples x1,...,xk, let Mk=(x1+...+xk)/k and Sk=sum(i=1..k)(xi-Mk)^2. S is the unnormalised centered sum of squares, not the variance itself. Initialise M0=S0=0; the mean of the empty sample is not thereby defined.",
      "kf:at": "v2:p232",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §1; interpretation of sources/registry.tsv:err2.textxt; amendment 2.232 (2024-09-23), equations (15)-(16)"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §1; interpretation of sources/registry.tsv:err2.textxt; amendment 2.232 (2024-09-23), equations (15)-(16); second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: O1 (S_k = sum (x_i-M_k)^2 on every prefix, exact); err2 2.232 (15)-(16) read: M_0=S_0=0 initialisation; centred-sum reading is a derivation (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/#contract-1",
@@ -37171,7 +37171,7 @@
      "kf:text": "For a nonempty stream, maintain count k, mean Mk and Sk. Population variance is Sk/k for k>=1; sample variance is Sk/(k-1) for k>=2. The latter is unbiased for independent identically distributed samples with finite variance; no independence assumption is needed merely to compute the descriptive statistics.",
      "kf:at": "v2:p232",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §1; n-1 denominator in sources/registry.tsv:err2.textxt; amendment 2.232 (2024-09-23), equations (15)-(16)"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §1; n-1 denominator in sources/registry.tsv:err2.textxt; amendment 2.232 (2024-09-23), equations (15)-(16); second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: O12 (E[S_n/(n-1)] = Var exactly over 12 enumerated iid cases, n=2..5; S_n/n biased); O13 (S_1=0); err2 2.232 sigma = sqrt(S_n/(n-1)) read (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/#method-1",
@@ -37189,7 +37189,7 @@
      "kf:text": "In exact arithmetic, with delta=xk-M(k-1), Mk=M(k-1)+delta/k and Sk=S(k-1)+(k-1)*delta^2/k. Thus the corrected product of two deviations equals delta*(xk-Mk); this equivalence need not survive different floating-point evaluation orders.",
      "kf:at": "v2:p232",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §1, derived from sources/registry.tsv:err2.textxt; amendment 2.232 (2024-09-23), equations (15)-(16)"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §1, derived from sources/registry.tsv:err2.textxt; amendment 2.232 (2024-09-23), equations (15)-(16); second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: O2 (delta(x_k-M_k) = (k-1)delta^2/k and M_k-M_(k-1) = delta/k exact, 5000 cases); O3 (binary64: the two evaluation orders differ in 10256 of 20000 trials) (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/#invariant-1",
@@ -37198,7 +37198,7 @@
      "kf:text": "After k>=1 exact updates, k*Mk=sum(i=1..k)xi and Sk=sum(i=1..k)(xi-Mk)^2>=0. The first update yields M1=x1 and S1=0. A division by zero occurs only if an implementation tries to form sample variance before k=2.",
      "kf:at": "v2:p232",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §1; check_math.py prefix checks"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §1; check_math.py prefix checks; second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: O1 (k M_k = sum, S_k >= 0, M_1 = x_1, S_1 = 0); O13 (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/#proof-1",
@@ -37207,7 +37207,7 @@
      "kf:text": "Shift the first k-1 residuals from their old mean by -delta/k. Their sum was zero, so the cross term vanishes and their squared norm increases by (k-1)*delta^2/k^2. The new residual is (k-1)*delta/k; adding its square gives the increment (k-1)*delta^2/k.",
      "kf:at": "v2:p232",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §1"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §1; second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: O4 (each proof step checked exactly on 400 streams) (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/#formula-2",
@@ -37216,7 +37216,7 @@
      "kf:text": "For two nonempty disjoint blocks with counts n,m, means A,B and centered sums SA,SB, put delta=B-A. Their union has mean A+m*delta/(n+m) and centered sum SA+SB+n*m*delta^2/(n+m). This is an exact merge identity; processing one singleton block recovers the sequential recurrence.",
      "kf:at": "v2:p232",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §2; independently derived extension, not asserted to occur on p.232"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §2; independently derived extension, not asserted to occur on p.232; second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: O5 (merge mean and centred sum exact on 1000 block pairs; singleton block = sequential update) (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/#proof-2",
@@ -37225,7 +37225,7 @@
      "kf:text": "Each block has zero sum of centered residuals. Shifting its center to the union mean therefore adds only its count times the squared center shift. The two additions simplify to n*m*(B-A)^2/(n+m).",
      "kf:at": "v2:p232",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §2"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §2; second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: O6 (each block adds count*shift^2; sum nm delta^2/(n+m)) (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/#formula-3",
@@ -37234,7 +37234,7 @@
      "kf:text": "For any fixed shift c, set yi=xi-c. Then Mn=c+sum(yi)/n and Sn=sum(yi^2)-(sum(yi))^2/n. Choosing c near the data can reduce the scale of the terms, but this identity alone is not a rounding-error guarantee.",
      "kf:at": "v2:p232",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §3; alternative representation derived from the invariant"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §3; alternative representation derived from the invariant; second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: O7 (identity exact for 600 streams and shifts); O8 (binary64, item #9 data: c=1e12 gives 5.0, c=-1e12 gives -2147483648.0, so the identity is no rounding guarantee) (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/#example-1",
@@ -37243,7 +37243,7 @@
      "kf:text": "For binary64 inputs 10^12+1, 10^12+2, 10^12+3, 10^12+4, the exact centered sum of squares is 5 and the corrected update returns 5.0 in the recorded Python run. Direct subtraction sum(xi^2)-(sum(xi))^2/4 returns 0.0; subtracting nearly equal large moments has erased the variation.",
      "kf:at": "v2:p232",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §3; check-results.json, independently computed example"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §3; check-results.json, independently computed example; second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: O9 (inputs exact in binary64; exact S=5; corrected update 5.0; direct raw-moment subtraction 0.0, also with explicit left-to-right order) (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/#cost-1",
@@ -37252,7 +37252,7 @@
      "kf:text": "A sequential implementation stores a count and two accumulated values and uses a constant number of arithmetic operations per sample: O(n) operations and O(1) auxiliary storage under unit-cost scalar arithmetic. It does not require storing the sample stream.",
      "kf:at": "v2:p232",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §4; operation-count deduction from sources/registry.tsv:err2.textxt; amendment 2.232 (2024-09-23), equations (15)-(16)"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §4; operation-count deduction from sources/registry.tsv:err2.textxt; amendment 2.232 (2024-09-23), equations (15)-(16); second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: O14 reading of err2 2.232 (15)-(16): 7 rounded operations per sample (6 if x_k ominus M_(k-1) is shared), state k, M, S (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/#limitation-1",
@@ -37261,7 +37261,7 @@
      "kf:text": "Exact nonnegativity and the algebraic merge law do not imply exact floating-point results or order independence. The update can overflow in xk-M(k-1) even when both operands are finite, and no formula can recover distinctions already rounded out of the input. No uniform forward-error bound for this recurrence is established by the cited correction.",
      "kf:at": "v2:p232",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §4; scope of sources/registry.tsv:err2.textxt; amendment 2.232 (2024-09-23), equations (15)-(16)"
+     "kf:evidence": "research/inventory/v2-stable-statistics/derivations.md §4; scope of sources/registry.tsv:err2.textxt; amendment 2.232 (2024-09-23), equations (15)-(16); second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: O10 (finite -1.5e308, 1.5e308: x_2 - M_1 overflows to inf); O11 (forward vs reversed order differ in 2000 of 2000 random streams); err2 2.232 read: no forward-error bound stated (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/#history-1",
@@ -37281,7 +37281,7 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/floating-point-rounding/"
      },
      "kf:standing": "provisional",
-     "kf:evidence": "Interpretive dependency: the rounded operations in sources/registry.tsv:err2.textxt; amendment 2.232 (2024-09-23), equations (15)-(16)"
+     "kf:evidence": "Interpretive dependency: the rounded operations in sources/registry.tsv:err2.textxt; amendment 2.232 (2024-09-23), equations (15)-(16); second reading 2026-12-08 (reproduce-and-verify--v2-stable-statistics-second-reader, independent exact-rational, small-model and binary64 code sharing nothing with the first reading; err2.textxt fetched afresh, sha256 checked): agrees: err2 2.232 read: (15)-(16) are written with the rounded operators oplus, ominus, otimes, oslash; interpretive dependency (research/verify/v2-stable-statistics-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     }
    ]
   },
