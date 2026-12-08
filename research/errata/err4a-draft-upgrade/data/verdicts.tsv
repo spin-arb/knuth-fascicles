@@ -1,0 +1,37 @@
+id	rule	draft	draft_pdf_page	read	standing	changed
+err4a.textxt:49	subject	v4A_pages_i-16.pdf	13	publisher sample: exercise 3 of the Notes on the Exercises [HM45] is the 3-sphere (Poincare) statement; the head's 'first answer 3' is its answer, which precedes Section 7's answers on p.514; pf0a answer 3 is an unrelated cycle answer; all4a-pre.ps.gz:228 already places the Perelman references there	observed	unit=v4a:notes-on-exercises;item=v4a:notes-on-exercises:ans-3
+err4a.textxt:50	reading	pf0a	58	answer 9 ends with the dancing-links remark: exact cover problem 'with 132 rows'	observed	standing
+err4a.textxt:51	reading	pf0a	59	answer 13 ends with the Mann citation, Bull. AMS '(2) 50 (1944)', the stray series number the entry removes	observed	standing
+err4a.textxt:52	reading	pf0a	61	answer 23 (b,c) ends with the bracketed Golomb-Posner reference and its coding-theory remark, the text the entry replaces	observed	standing
+err4a.textxt:53	subject	pf0a	62	answer 26 is a sentence of five-letter words credited to Leighton (GAMES 1992); the entry replaces it with another five-letter-word text, so the same answer	observed	standing
+err4a.textxt:54	none	pf0a	64	draft answer 47 is the K3,3 nonplanarity answer; no 'Geometrie der Gewebe' citation anywhere in pf0a, so 4A's answer numbering here differs from the draft's	provisional	none
+err4a.textxt:55	none	pf0a	65	draft answer 54 is the state-abbreviation digraph answer; no Word Ways/Eckler citation anywhere in pf0a, so 4A's numbering differs here	provisional	none
+err4a.textxt:56	reading	pf0a	65	answer 59 part (c) opens 'Yes.' (tournament insertion), the reading the entry extends	observed	standing
+err4a.textxt:58	subject	pf0c	53	answer 51 is the same three-clause formula for f in the old notation, with the same index sets {1,3,4,7,9,10,13,15} and {1,2,4,5,7,10,11,14}; the entry rewrites its notation	observed	standing
+err4a.textxt:59	reading	pf0c	54	answer 54 opens 'The greedy-footprint heuristic gives a chain'; the draft's following paragraph names the 'minterm-first method' where the entry's elision reads 'minimum-first'	observed	standing
+err4a.textxt:60	subject	pf0c	54	answer 55 line 2 gives the cost of formula (37) as 30 where the entry's old reading is 29; same answer (refers to answer 50 and exercises 51, 54 as in 4A), different number in the draft	observed	standing
+err4a.textxt:61	anchor	pf0c	55	answer 59 opens 'The greedy-footprint heuristic produces the following 17-step chain', the first lines the entry replaces	observed	standing
+err4a.textxt:62	reading	pf1a	81	answer 22 line 2 has 'ADDU k,k,2; SRU t,t,k'	observed	standing
+err4a.textxt:63	subject	pf1a	81	answer 23 (a),(b) gives closed forms for alternating-bit patterns and a 2-adic-constant solution, the answer the entry replaces	observed	standing
+err4a.textxt:64	anchor	pf1a	104	answer 172 opens with the illustration of examples ('consider the following examples:'), the one the entry replaces	observed	standing
+err4a.textxt:65	reading	pf1a	104	answer 172 line after the illustration begins 'The `I' and `H''	observed	standing
+err4a.textxt:66	reading	pf1a	110	answer 191(b) has 'F_j(y), mod x^N+1'	observed	standing
+err4a.textxt:68	reading	pf1b	94	answer 55 lines 2-3: 'no vertex except 1 appears before all of its neighbors'	observed	standing
+err4a.textxt:69	reading	pf1b	116	answer 160(b): 'the most symmetric solution is shown as (A0) below'	observed	standing
+err4a.textxt:70	anchor	pf1b	116	answer 160 prints display (A0), the one the entry replaces	observed	standing
+err4a.textxt:71	reading	pf1b	123	answer 185: 'the function S_n of answer 44'	observed	standing
+err4a.textxt:72	reading	pf1b	124	answer 198 refers to 'answer 200' (the entry's old cross-reference)	observed	standing
+err4a.textxt:74	reading	pf1b	135	answer 237: 'the worst-case running times of these routines are unknown'	observed	standing
+err4a.textxt:75	reading	pf1b	137	answer 241(d) has 'Once again, Dudeney was first'	observed	standing
+err4a.textxt:76	none	pf2a	45	answer 10 is the Chinese-ring history (Arima, Cardano, Wallis) but carries no De Viribus Quantitatis citation; pf2a never names it	provisional	none
+err4a.textxt:78	anchor	pf2b	56	answer 89 has parts (a)-(e), with (b) defining M and (d) the reversed topological-sort procedure immediately before (e), where the new paragraph attaches	observed	standing
+err4a.textxt:79	reading	pf3a	40	answer 1 lines 1-2: 'by listing the distinct elements first'	observed	standing
+err4a.textxt:80	none	pf3a	50	draft answer 55 (Williams's loopless Algorithm W) has no part (b); 't > 0' occurs only as its precondition, not in a part (b)	provisional	none
+err4a.textxt:81	anchor	pf3a	51	answer 56 (middle levels conjecture) ends with the Shields-Savage reference, the final reference the entry replaces	observed	standing
+err4a.textxt:83	reading	pf3a	54	answer 74 line 2: '10 P_N5'	observed	standing
+err4a.textxt:84	reading	pf3a	54	answer 77(a): 'find M + N such that'	observed	standing
+err4a.textxt:87	reading	pf3b	60	7.2.1.4 answer 24: citation Proc. London Math. Soc. (3) 4 (1953)	observed	standing
+err4a.textxt:88	reading	pf3b	71	7.2.1.5 answer 8 ends 'exactly k cycles'	observed	standing
+err4a.textxt:89	reading	pf3b	78	7.2.1.5 answer 30 ends a part with 'when z = 0.'	observed	standing
+err4a.textxt:90	subject	pf4a	59	answers 30(d) and 31(d) both combine footprints f1...fn and f'1...f'n by AND and OR; the draft indexes to n where the entry has n-1	observed	standing
+err4a.textxt:94	subject	pf4b	38	answer 32 (Boscovich: partitions of n into parts 10, 7 and 1) is the last draft answer; the appended note on denumerants concerns exactly this	observed	standing
