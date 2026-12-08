@@ -524,7 +524,7 @@
      "kf:text": "Readback: implemented literally from steps C1-C6; on the grammar clauses (35) it reproduces answer 46's 88 adjacency pairs and the text's -E true, ++ and *- false.",
      "kf:at": "pf0b:p14",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)"
+     "kf:evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: (35) re-encoded and Algorithm C re-implemented from C1-C6; 88 pairs equal answer 46 as read on p.59, -E true, ++ and *- false (research/verify/pf0b-readbacks-second-reader/data/horn-grammar-N7.txt)"
     }
    ],
    "kf:relation": [
@@ -749,7 +749,7 @@
      "kf:text": "Readback: implemented step by step as printed (including I8's second-early-neighbour rule); on the tree (63), the tree plus g-h, the 4x4x4 cube, a 3x5 grid, Table 2's graph and 60 random reduced median sets from random 2CNFs, its labels equal the projection labels up to column order and label weight equals distance in every case; on Table 2's graph it reproduces the printed labels up to column order.",
      "kf:at": "pf0b:p24",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)"
+     "kf:evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: own literal implementation agrees with distance-projection labels on the same graph families and 200 random reduced 2CNF median sets, and gives Table 2's labels up to column order (research/verify/pf0b-readbacks-second-reader/data/median-output.txt)"
     }
    ],
    "kf:relation": [
@@ -21769,7 +21769,7 @@
      "kf:text": "Checked: the label pattern and the closure under shortest paths both give {c, d, e, g, h}.",
      "kf:at": "pf0b:p23",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)"
+     "kf:evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: pattern 10**0** and geodesic closure both give {c, d, e, g, h}, read on p.23 (research/verify/pf0b-readbacks-second-reader/data/median-output.txt)"
     }
    ],
    "kf:relation": [
@@ -30228,7 +30228,7 @@
      "kf:text": "Executed: Algorithm C on the 640 clauses yields a core of 148 of the 275 propositions, 88 of them adjacency pairs, and these pairs (and the start/end propositions) coincide with those seen in 20,000 random derivations from each nonterminal of (34); a++b and a*-b are rejected by a parser of (34).",
      "kf:at": "pf0b:p13",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)"
+     "kf:evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: core 148 of 275 and 88 pairs reproduced; the core equals the propositions realised by all 664840 expressions of length <= 7 (research/verify/pf0b-readbacks-second-reader/data/horn-grammar-N7.txt)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/horn-function/#cost-1",
@@ -35574,7 +35574,7 @@
      "kf:text": "Recomputed: the labels of (63), the hull and median examples, Fig. 7's median and the interval/shortest-path equivalence on the 4x4x4 cube.",
      "kf:at": "pf0b:p20",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)"
+     "kf:evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: (63), <bgh>, the hull example and Fig. 7 reproduced from renders of pp.20-23; Theorem G checked on all 4096 cube pairs (research/verify/pf0b-readbacks-second-reader/data/median-output.txt)"
     }
    ],
    "kf:relation": [
@@ -52058,7 +52058,7 @@
      "kf:text": "Readback: from Table 2's 12 labels the construction yields 36 literal relations (pairs as in (71)), accepts (72) as an antisymmetric topological sort, emits 18 comparator clusters beginning as printed, and the network maps all 128 inputs onto exactly the 12 labels, fixing each; (69) reproduces all 16 values of (70).",
      "kf:at": "pf0b:p28",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)"
+     "kf:evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: 36 relations equal (71), (72) checked, and all 18 constructed clusters equal (74) as read on p.28; 128 inputs onto the 12 labels, each fixed; (70) from (69) (research/verify/pf0b-readbacks-second-reader/data/theorem-f-output.txt)"
     }
    ],
    "kf:relation": [
@@ -58257,7 +58257,7 @@
      "kf:text": "Executed: (81)-(82) on 300 random positive cases; b = 2^20 - 2t = 225028 for the 20-bit example; (89) equals the lexicographic test on all 2^20 inputs (x20 has weight 0, a median of 2173 values); (88) on 64 inputs; 20 and 150 positive threshold functions of 3 and 4 variables by LP.",
      "kf:at": "pf0b:p30",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)"
+     "kf:evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: (81)-(82) on 2000 random cases, b = 225028, (89) on all 2^20 inputs, (88) on 64, and 20 and 150 by weight enumeration reproduced (research/verify/pf0b-readbacks-second-reader/data/threshold-output.txt)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/threshold-function/#data-2",

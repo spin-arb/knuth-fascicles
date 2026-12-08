@@ -40,7 +40,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 27 (draft pagination); observed): Table 2's labels give the relations (71) (none between columns 3 and 5) and the sort (72); the first clusters enforce 1 -\> 7, 1 -\> NOT 4, 1 -\> NOT 2 and 4 -\> 7, giving network (74).
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.27-28
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 28 (draft pagination); provisional): Readback: from Table 2's 12 labels the construction yields 36 literal relations (pairs as in (71)), accepts (72) as an antisymmetric topological sort, emits 18 comparator clusters beginning as printed, and the network maps all 128 inputs onto exactly the 12 labels, fixing each; (69) reproduces all 16 values of (70).
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py)
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py); second reading 2026-12-08: 36 relations equal (71), (72) checked, and all 18 constructed clusters equal (74) as read on p.28; 128 inputs onto the 12 labels, each fixed; (70) from (69) ([`research/verify/pf0b-readbacks-second-reader/data/theorem-f-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/data/theorem-f-output.txt))
 
 ## Where it is treated
 
@@ -74,6 +74,7 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [prefascicle-facets-second-reader: second reading of the remaining pre-fascicle facets](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/prefascicle-facets-second-reader/) | `research/crosswalk/prefascicle-facets-second-reader/` | 3 observation, 1 obstruction | 4 |
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+| [pf0b-readbacks-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-readbacks-second-reader/) | `research/verify/pf0b-readbacks-second-reader/` | 4 observation | 5 |
 
 ## Classifications
 

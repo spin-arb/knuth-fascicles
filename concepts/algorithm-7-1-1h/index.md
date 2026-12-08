@@ -40,7 +40,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 24 (draft pagination); observed): Table 2: run from a = w on the 12 monotone self-dual functions of w, x, y, z, it lists 11 edges and 7-bit labels; the labels are bits 2-8 of each function's truth table, and the degree of a vertex is its number of prime implicants (exercises 70, 84).
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.24-25
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 24 (draft pagination); provisional): Readback: implemented step by step as printed (including I8's second-early-neighbour rule); on the tree (63), the tree plus g-h, the 4x4x4 cube, a 3x5 grid, Table 2's graph and 60 random reduced median sets from random 2CNFs, its labels equal the projection labels up to column order and label weight equals distance in every case; on Table 2's graph it reproduces the printed labels up to column order.
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py)
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py); second reading 2026-12-08: own literal implementation agrees with distance-projection labels on the same graph families and 200 random reduced 2CNF median sets, and gives Table 2's labels up to column order ([`research/verify/pf0b-readbacks-second-reader/data/median-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/data/median-output.txt))
 
 ### History
 
@@ -70,6 +70,7 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [prefascicle-facets-second-reader: second reading of the remaining pre-fascicle facets](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/prefascicle-facets-second-reader/) | `research/crosswalk/prefascicle-facets-second-reader/` | 3 observation, 1 obstruction | 4 |
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+| [pf0b-readbacks-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-readbacks-second-reader/) | `research/verify/pf0b-readbacks-second-reader/` | 4 observation | 5 |
 
 ## Classifications
 

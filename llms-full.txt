@@ -39775,7 +39775,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 ### Examples
 
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 14 (draft pagination); provisional): Readback: implemented literally from steps C1-C6; on the grammar clauses (35) it reproduces answer 46's 88 adjacency pairs and the text's -E true, ++ and \*- false.
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py)
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py); second reading 2026-12-08: (35) re-encoded and Algorithm C re-implemented from C1-C6; 88 pairs equal answer 46 as read on p.59, -E true, ++ and *- false ([`research/verify/pf0b-readbacks-second-reader/data/horn-grammar-N7.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/data/horn-grammar-N7.txt))
 
 ### History
 
@@ -39817,6 +39817,7 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [prefascicle-facets-second-reader: second reading of the remaining pre-fascicle facets](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/prefascicle-facets-second-reader/) | `research/crosswalk/prefascicle-facets-second-reader/` | 3 observation, 1 obstruction | 4 |
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+| [pf0b-readbacks-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-readbacks-second-reader/) | `research/verify/pf0b-readbacks-second-reader/` | 4 observation | 5 |
 
 ## Classifications
 
@@ -40161,7 +40162,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 24 (draft pagination); observed): Table 2: run from a = w on the 12 monotone self-dual functions of w, x, y, z, it lists 11 edges and 7-bit labels; the labels are bits 2-8 of each function's truth table, and the degree of a vertex is its number of prime implicants (exercises 70, 84).
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.24-25
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 24 (draft pagination); provisional): Readback: implemented step by step as printed (including I8's second-early-neighbour rule); on the tree (63), the tree plus g-h, the 4x4x4 cube, a 3x5 grid, Table 2's graph and 60 random reduced median sets from random 2CNFs, its labels equal the projection labels up to column order and label weight equals distance in every case; on Table 2's graph it reproduces the printed labels up to column order.
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py)
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py); second reading 2026-12-08: own literal implementation agrees with distance-projection labels on the same graph families and 200 random reduced 2CNF median sets, and gives Table 2's labels up to column order ([`research/verify/pf0b-readbacks-second-reader/data/median-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/data/median-output.txt))
 
 ### History
 
@@ -40191,6 +40192,7 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [prefascicle-facets-second-reader: second reading of the remaining pre-fascicle facets](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/prefascicle-facets-second-reader/) | `research/crosswalk/prefascicle-facets-second-reader/` | 3 observation, 1 obstruction | 4 |
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+| [pf0b-readbacks-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-readbacks-second-reader/) | `research/verify/pf0b-readbacks-second-reader/` | 4 observation | 5 |
 
 ## Classifications
 
@@ -45562,7 +45564,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 23 (draft pagination); observed): In the tree of (63) the hull of {c, g, h} is {c, d, e, g, h}, the vertices matching the label pattern of the coordinates on which c, g, h agree.
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.23
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 23 (draft pagination); provisional): Checked: the label pattern and the closure under shortest paths both give {c, d, e, g, h}.
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py)
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py); second reading 2026-12-08: pattern 10**0** and geodesic closure both give {c, d, e, g, h}, read on p.23 ([`research/verify/pf0b-readbacks-second-reader/data/median-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/data/median-output.txt))
 
 ## Where it is treated
 
@@ -45586,6 +45588,7 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [prefascicle-facets-second-reader: second reading of the remaining pre-fascicle facets](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/prefascicle-facets-second-reader/) | `research/crosswalk/prefascicle-facets-second-reader/` | 3 observation, 1 obstruction | 4 |
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+| [pf0b-readbacks-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-readbacks-second-reader/) | `research/verify/pf0b-readbacks-second-reader/` | 4 observation | 5 |
 
 ## Classifications
 
@@ -50633,7 +50636,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 - **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1, answers](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/exercises/), p. 59 (draft pagination); observed): Answer 46: Algorithm C puts 88 pairs xy in the core for this grammar.
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.59
 - **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 13 (draft pagination); provisional): Executed: Algorithm C on the 640 clauses yields a core of 148 of the 275 propositions, 88 of them adjacency pairs, and these pairs (and the start/end propositions) coincide with those seen in 20,000 random derivations from each nonterminal of (34); a++b and a\*-b are rejected by a parser of (34).
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py)
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py); second reading 2026-12-08: core 148 of 275 and 88 pairs reproduced; the core equals the propositions realised by all 664840 expressions of length <= 7 ([`research/verify/pf0b-readbacks-second-reader/data/horn-grammar-N7.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/data/horn-grammar-N7.txt))
 - **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 33 (draft pagination); observed): Table 3 counts Horn functions: 2, 4, 14, 122, 4960, 2771104, 151947502948 for n = 0..6; Table 4 counts them up to permutation: 2, 4, 10, 38, 368, 29328, 216591692.
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.33
 
@@ -50682,6 +50685,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [prefascicle-facets-second-reader: second reading of the remaining pre-fascicle facets](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/prefascicle-facets-second-reader/) | `research/crosswalk/prefascicle-facets-second-reader/` | 3 observation, 1 obstruction | 4 |
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
 | [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | `research/verify/pf0b-content-second-reader/` | 3 observation | 5 |
+| [pf0b-readbacks-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-readbacks-second-reader/) | `research/verify/pf0b-readbacks-second-reader/` | 4 observation | 5 |
 
 ## Classifications
 
@@ -54339,7 +54343,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 20 (draft pagination); observed): Free trees, n1 x ... x nm hyperrectangles and Cartesian products of median graphs are median graphs; Fig. 7 shows three intervals in the 4x4x4 cube with x = (0,2,1), y = (3,3,3), z = (2,0,0) meeting only in \<xyz\> = (2,2,1).
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.20-21
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 20 (draft pagination); provisional): Recomputed: the labels of (63), the hull and median examples, Fig. 7's median and the interval/shortest-path equivalence on the 4x4x4 cube.
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py)
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py); second reading 2026-12-08: (63), <bgh>, the hull example and Fig. 7 reproduced from renders of pp.20-23; Theorem G checked on all 4096 cube pairs ([`research/verify/pf0b-readbacks-second-reader/data/median-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/data/median-output.txt))
 
 ## Where it is treated
 
@@ -54381,6 +54385,7 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [prefascicle-facets-second-reader: second reading of the remaining pre-fascicle facets](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/prefascicle-facets-second-reader/) | `research/crosswalk/prefascicle-facets-second-reader/` | 3 observation, 1 obstruction | 4 |
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+| [pf0b-readbacks-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-readbacks-second-reader/) | `research/verify/pf0b-readbacks-second-reader/` | 4 observation | 5 |
 
 ## Classifications
 
@@ -68484,7 +68489,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 27 (draft pagination); observed): Table 2's labels give the relations (71) (none between columns 3 and 5) and the sort (72); the first clusters enforce 1 -\> 7, 1 -\> NOT 4, 1 -\> NOT 2 and 4 -\> 7, giving network (74).
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.27-28
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 28 (draft pagination); provisional): Readback: from Table 2's 12 labels the construction yields 36 literal relations (pairs as in (71)), accepts (72) as an antisymmetric topological sort, emits 18 comparator clusters beginning as printed, and the network maps all 128 inputs onto exactly the 12 labels, fixing each; (69) reproduces all 16 values of (70).
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py)
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py); second reading 2026-12-08: 36 relations equal (71), (72) checked, and all 18 constructed clusters equal (74) as read on p.28; 128 inputs onto the 12 labels, each fixed; (70) from (69) ([`research/verify/pf0b-readbacks-second-reader/data/theorem-f-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/data/theorem-f-output.txt))
 
 ## Where it is treated
 
@@ -68518,6 +68523,7 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [prefascicle-facets-second-reader: second reading of the remaining pre-fascicle facets](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/prefascicle-facets-second-reader/) | `research/crosswalk/prefascicle-facets-second-reader/` | 3 observation, 1 obstruction | 4 |
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+| [pf0b-readbacks-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-readbacks-second-reader/) | `research/verify/pf0b-readbacks-second-reader/` | 4 observation | 5 |
 
 ## Classifications
 
@@ -69784,7 +69790,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 ### Cost and measurements
 
 - **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 30 (draft pagination); provisional): Executed: (81)-(82) on 300 random positive cases; b = 2^20 - 2t = 225028 for the 20-bit example; (89) equals the lexicographic test on all 2^20 inputs (x20 has weight 0, a median of 2173 values); (88) on 64 inputs; 20 and 150 positive threshold functions of 3 and 4 variables by LP.
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py)
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py); second reading 2026-12-08: (81)-(82) on 2000 random cases, b = 225028, (89) on all 2^20 inputs, (88) on 64, and 20 and 150 by weight enumeration reproduced ([`research/verify/pf0b-readbacks-second-reader/data/threshold-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/data/threshold-output.txt))
 - **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 33 (draft pagination); observed): Table 3: 2, 4, 14, 104, 1882, 94572, 15028134 threshold functions for n = 0..6; Table 4 (permutation classes) 2, 4, 10, 34, 178, 1720, 590440; Table 5 (complementation/permutation classes) 1, 2, 3, 6, 15, 63, 567.
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.33
 - **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 33 (draft pagination); provisional): Recomputed for n \<= 5: every threshold function is unate, so complementing its decreasing variables makes it positive; 3287 of the 7581 monotone 5-variable functions pass an LP feasibility test with margin 1 and their variable complementations give 94572 functions in 1720 and 63 classes, as printed; enumerating integer weights |wj| \<= 5 reaches the same set while |wj| \<= 4 reaches only 62572.
@@ -69836,6 +69842,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [prefascicle-facets-second-reader: second reading of the remaining pre-fascicle facets](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/prefascicle-facets-second-reader/) | `research/crosswalk/prefascicle-facets-second-reader/` | 3 observation, 1 obstruction | 4 |
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
 | [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | `research/verify/pf0b-content-second-reader/` | 3 observation | 5 |
+| [pf0b-readbacks-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-readbacks-second-reader/) | `research/verify/pf0b-readbacks-second-reader/` | 4 observation | 5 |
 
 ## Classifications
 
@@ -80940,16 +80947,16 @@ Each row locates one of Knuth's errata heads in a section and item, classifies i
 
 # Research
 
-> The inventory's 129 investigations: their recorded findings (590), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 130 investigations: their recorded findings (594), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 129
-- **Recorded findings**: 590
-- **Tool files**: 350
-- **Cited by concept records**: 48
+- **Investigations**: 130
+- **Recorded findings**: 594
+- **Tool files**: 355
+- **Cited by concept records**: 49
 
 ## classification-crosswalk
 
@@ -81101,6 +81108,7 @@ The canonical records cite the investigations that established them. Each invest
 | [oeis-named-sequences-second-reader: second reading of the OEIS facets of #87](https://spin-arb.github.io/knuth-fascicles/research/verify/oeis-named-sequences-second-reader/) | 3 observation | 3 | – |
 | [optimum-bst-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/optimum-bst-second-reader/) | 2 observation | 1 | 3 |
 | [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | 3 observation | 5 | 15 |
+| [pf0b-readbacks-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-readbacks-second-reader/) | 4 observation | 5 | 7 |
 | [pf1a-broadword-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf1a-broadword-second-reader/) | 4 observation | 3 | 12 |
 | [v2-arithmetic-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/v2-arithmetic-second-reader/) | 4 observation | 5 | – |
 | [v2-lagged-generators-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/v2-lagged-generators-second-reader/) | 2 observation | 4 | 3 |
@@ -85896,6 +85904,51 @@ Executable checks and constructions kept with the investigation; each runs from 
 - [`tools/orb6.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-content-second-reader/tools/orb6.c)
 - [`tools/readback2.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-content-second-reader/tools/readback2.py)
 - [`tools/tables.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-content-second-reader/tools/tables.c)
+
+
+---
+
+# pf0b-readbacks-second-reader
+
+> Investigation research/verify/pf0b-readbacks-second-reader/ of the knuth-fascicles inventory: 4 recorded findings, 5 tool files, and the records that cite it. Independent research, not a canonical record.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-readbacks-second-reader/
+
+Investigation `research/verify/pf0b-readbacks-second-reader/`.
+
+# pf0b-readbacks-second-reader
+
+- **Record**: [`research/verify/pf0b-readbacks-second-reader/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/verify/pf0b-readbacks-second-reader/)
+- **Programme**: `reproduce-and-verify`
+- **Log**: [`research/verify/pf0b-readbacks-second-reader/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/README.md)
+- **Data files**: 7
+
+An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.
+
+## Records that cite it
+
+Concepts: [Algorithm C (Core computation for definite Horn clauses)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-1c/), [Algorithm H (Median labels)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-1h/), [Corollary C (convex hulls from labels)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-1c/), [Horn clauses and Horn functions](https://spin-arb.github.io/knuth-fascicles/concepts/horn-function/), [Median graphs](https://spin-arb.github.io/knuth-fascicles/concepts/median-graph/), [Theorem F (median labels are retracts by comparator-inverter networks)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1f/), [Threshold functions](https://spin-arb.github.io/knuth-fascicles/concepts/threshold-function/).
+
+## Findings
+
+An investigation's own kinds: observation, operation (an executed check), counterexample, obstruction, conjecture, oracle, theorem, derivation, gap, next (a stated next step) and others as written. From [`research/verify/pf0b-readbacks-second-reader/findings.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/findings.tsv); each row has a permalink (`#finding-1`).
+
+| No. | Kind | Finding | Evidence |
+|---|---|---|---|
+| [1](#finding-1) | observation | All seven pf0b readback items left unattempted by the content second reading (Algorithm C on the grammar clauses, the Horn core, Algorithm H, Corollary C, median-graph examples, Theorem F's construction on Table 2, threshold (81)-(89)) agree with an independent second reading from page renders and own code; they stay provisional because they record executions. | [`research/verify/pf0b-readbacks-second-reader/{README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/{README.md),data/verdicts.tsv} — Assumes: the PostScript text layer is empty here; all values read on renders |
+| [2](#finding-2) | observation | The Horn-clause core of (35) equals exactly the set of start, end and adjacency propositions realised by the 664840 expressions of length at most 7 generated by (34): the core's 148 propositions are all witnessed by short expressions. | [`research/verify/pf0b-readbacks-second-reader/data/horn-grammar-N7.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/data/horn-grammar-N7.txt) — Assumes: exhaustive to length 7 only |
+| [3](#finding-3) | observation | Theorem F's construction (73) applied to Table 2's labels with the sequence (72) reproduces the whole printed network (74), all 18 clusters with their inverter placement in printed order, not only the first four the text names. | [`research/verify/pf0b-readbacks-second-reader/data/theorem-f-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/data/theorem-f-output.txt) — Assumes: (74) read cluster by cluster on a 300 dpi render of p.28 |
+| [4](#finding-4) | observation | Algorithm H transcribed literally (I4's unique early neighbour asserted) gave labels equal to distance-projection labels on 200 random reduced 2CNF median sets of up to 288 points; I4's uniqueness never failed. | [`research/verify/pf0b-readbacks-second-reader/data/median-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/data/median-output.txt) — Assumes: random instances only (seed 20261208) |
+
+## Tools
+
+Executable checks and constructions kept with the investigation; each runs from the repository as its log describes.
+
+- [`tools/annotate.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/tools/annotate.py)
+- [`tools/horn_grammar.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/tools/horn_grammar.py)
+- [`tools/median.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/tools/median.py)
+- [`tools/theorem_f.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/tools/theorem_f.py)
+- [`tools/threshold.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-readbacks-second-reader/tools/threshold.py)
 
 
 ---
