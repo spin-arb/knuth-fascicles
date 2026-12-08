@@ -3,7 +3,7 @@ label = "Boscovich's partition generation"
 aliases = ["Boscovich's algorithm (1747)", "partitions with parts in a set S"]
 type = "algorithm"
 summary = """R. J. Boscovich's 1747 method, the first published direct (successor-step) algorithm for integer partitions, visiting them in exactly the reverse of Algorithm 7.2.1.4P's order; his 1748 sequels restricted parts to a set S and generated partitions into m parts."""
-defined_in = ["pf4b:7.2.1.7"]
+defined_in = ["pf4b:7.2.1.7", "v4f4:7.2.1.7", "v4a:7.2.1.7"]
 occurs_in = []
 content = [
   { kind = "history", text = "Giornale de' Letterati (Rome, 1747): for n = 6 the outputs (32) run 111111, 11112, 1122, 222, 1113, 123, 33, 114, 24, 15, 6, precisely the reverse of Algorithm 7.2.1.4P's order, which Knuth preferred as slightly easier and faster.", at = "pf4b:p21", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.21 (display (32)); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: (32) is the reverse of decreasing lexicographic order" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "msc2020", code = "01A50", match = "relatedMatch", standing = "provisional", evidence = "code and label 'History of mathematics in the 18th century' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.21: 1747-1748; match strength is a classification judgement, not yet second-read" },
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

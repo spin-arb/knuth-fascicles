@@ -3,7 +3,7 @@ label = "Algorithm 7.2.1.7N (compositions with parts at most q)"
 aliases = ["Algorithm N (answer 7.2.1.7-16)", "Narayana's composition generator"]
 type = "algorithm"
 summary = """Answer 16's five-step algorithm that visits all compositions of n with every part at most q, in decreasing lexicographic order; Narayana Pandita (1356) gave essentially this procedure with the strings reversed. It makes F^(q)(n+q-1) visits."""
-defined_in = ["pf4b:7.2.1.7:alg-N"]
+defined_in = ["pf4b:7.2.1.7:alg-N", "v4f4:7.2.1.7:alg-N", "v4a:7.2.1.7:alg-N"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Input n >= 1 and q >= 1. Visits every composition a1 ... at of n with 1 <= aj <= q exactly once, in decreasing lexicographic order; for n = 7, q = 3 there are 44, from 331 to 1111111.", at = "pf4b:p30", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.30 (answer 16, steps N1-N5); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: the 44 compositions for n = 7, q = 3 equal the printed list; for q <= 5, n <= 15 every composition is visited once, in decreasing lexicographic order" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "msc2020", code = "05A17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.26: compositions (ordered partitions) of n with bounded parts; match strength is a classification judgement, not yet second-read" },
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

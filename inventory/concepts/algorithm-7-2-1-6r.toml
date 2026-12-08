@@ -3,7 +3,7 @@ label = "Algorithm 7.2.1.6R (Growing a random binary tree)"
 aliases = ["Algorithm R (7.2.1.6)", "Remy's algorithm"]
 type = "algorithm"
 summary = """Builds a uniformly random N-node binary tree in linked form by N applications of Remy's insertion step, each one random integer in [0, 4n+1] and three link updates in a table where leaves are even and branch nodes odd."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6:alg-R", "v4a:7.2.1.6:alg-R"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Output: links L0 L1 ... L2N of a uniformly random binary tree with N internal nodes; L0 is the root, branch node 2k-1 has children L_{2k-1}, L_{2k}; even numbers are leaves.", at = "pf4a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.17; R: every choice sequence for N <= 4 gives a distinct decorated tree" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10003752.10010061.10010064", match = "broadMatch", standing = "observed", evidence = "concept 'Theory of computation → Randomness, geometry and discrete structures → Generating random combinatorial structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Prepostorder and postpreorder traversal"
 aliases = ["prepostorder", "postpreorder"]
 type = "technique"
 summary = """Hybrid forest traversals that visit roots first on even levels and last on odd levels (or vice versa); consecutive nodes are always within distance 3, which gives Theorem S, a loopless successor routine (Algorithm Q) and the lucky/unlucky node theory."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6", "v4a:7.2.1.6"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Prepostorder: visit the first tree's root, traverse its subtrees in postpreorder, then the remaining trees in prepostorder; postpreorder: traverse the first tree's subtrees in prepostorder, visit its root, then the remaining trees in postpreorder. Roots come first on even-numbered levels and last on odd-numbered ones.", at = "pf4a:p29", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.29; eq. (58)" },
@@ -23,3 +23,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Tree traversal", match = "broadMatch", standing = "observed", evidence = "article title confirmed as a sitelink of Q1210082 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Tree traversal' is an article, not a redirect, with wikibase_item=Q1210082 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-1.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

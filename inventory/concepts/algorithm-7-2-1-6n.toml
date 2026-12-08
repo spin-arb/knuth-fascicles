@@ -3,7 +3,7 @@ label = "Algorithm 7.2.1.6N (Near-perfect nested parentheses)"
 aliases = ["Algorithm N (7.2.1.6)"]
 type = "algorithm"
 summary = """A near-perfect Gray code for nested parentheses: each step changes one index z_j of a left parenthesis by 1 or 2, i.e. swaps () <-> )( or ()) <-> ))( locally, controlled by goal bits g_j."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6:alg-N", "v4a:7.2.1.6:alg-N"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Visits all n-combinations z1...zn of {1..2n} satisfying z_{k-1} < z_k < 2k, changing exactly one z_j by 1 or 2 per step.", at = "pf4a:p6", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.6; R: n <= 8" },
@@ -25,3 +25,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Gray code", match = "broadMatch", standing = "observed", evidence = "article title confirmed as a sitelink of Q332772 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Gray code' is an article, not a redirect, with wikibase_item=Q332772 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree with a note: the article covers combinatorial generalisations beyond binary strings; broadMatch holds (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

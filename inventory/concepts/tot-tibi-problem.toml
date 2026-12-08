@@ -3,7 +3,7 @@ label = "The tot-tibi problem (Proteus verse enumeration)"
 aliases = ["Bauhuis's verse", "Proteus verses", "permutable poetry", "scannable permutations of 'Tot tibi sunt dotes'"]
 type = "puzzle"
 summary = """How many of the 8! orderings of the words of Bauhuis's Latin hexameter 'Tot tibi sunt dotes, Virgo, quot sidera caelo' still scan as a hexameter? Prestet, Wallis, Leibniz, Whitworth and Hartley gave 2196, 3276, 3096, 2580 and 2880; James Bernoulli's 3312, found by what is now the backtrack method, is correct."""
-defined_in = ["pf4b:7.2.1.7"]
+defined_in = ["pf4b:7.2.1.7", "v4f4:7.2.1.7", "v4a:7.2.1.7"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Words and quantities (23): tot, sunt, quot long; dotes, caelo long-long; sidera long-short-short; tibi short-short or short-long; Virgo long-long or long-short. A hexameter (22) is four feet each dactyl (long-short-short) or spondee (long-long), a dactyl, then a spondee or trochee: 32 patterns.", at = "pf4b:p15", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.15 (displays (22)-(23))" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "msc2020", code = "01A45", match = "relatedMatch", standing = "provisional", evidence = "code and label 'History of mathematics in the 17th century' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.14-17: 1617-1713 attempts; match strength is a classification judgement, not yet second-read" },
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

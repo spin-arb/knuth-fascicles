@@ -3,7 +3,7 @@ label = "Algorithm 7.2.1.6Z (Index codes of nested parentheses, answer 2)"
 aliases = ["Algorithm Z (7.2.1.6, answer 2)"]
 type = "algorithm"
 summary = """Answer to exercise 2 (after S. Zaks 1980): Algorithm P rewritten to produce the left-parenthesis indices z1...zn directly in the same order, with an easy case decrementing z_n."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6:alg-Z", "v4a:7.2.1.6:alg-Z"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Visits all z1...zn with z_{k-1} < z_k < 2k (n >= 2) in the order corresponding to Algorithm P.", at = "pf4a:p46", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.46; answer 2 p.46" },
@@ -18,3 +18,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003628", match = "broadMatch", standing = "observed", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

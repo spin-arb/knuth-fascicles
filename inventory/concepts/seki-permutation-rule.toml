@@ -3,7 +3,7 @@ label = "Seki's rule for live and dead permutations"
 aliases = ["Seki Takakazu's determinant expansion rule", "alive and dead permutations"]
 type = "historical-note"
 summary = """Seki's 1683 recursive scheme for listing the n! permutations split into 'alive' (even) and 'dead' (odd) ones, to write out determinants: basic permutations from the live ones of size n-1, then rotations and reflections. It works for n <= 4 and fails from n = 5; answer 8 gives a repair."""
-defined_in = ["pf4b:7.2.1.7"]
+defined_in = ["pf4b:7.2.1.7", "v4f4:7.2.1.7", "v4a:7.2.1.7"]
 occurs_in = []
 content = [
   { kind = "method", text = "Start with 12 alive, 21 dead. For n > 2: prefix 1 to every live permutation of n-1 with entries increased by 1, giving (n-1)!/2 basic permutations; from each form its n rotations (8) and the n rotations of its reversal (9). For odd n the rotations are alive and the reversals dead; for even n each row alternates alive, dead.", at = "pf4b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.6 (rules (8), (9))" },
@@ -19,3 +19,4 @@ facets = [
   { scheme = "msc2020", code = "05A05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.6: generation of even and odd permutations; match strength is a classification judgement, not yet second-read" },
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

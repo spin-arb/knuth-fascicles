@@ -3,7 +3,7 @@ label = "Strings of nested parentheses and their encodings"
 aliases = ["properly nested parentheses", "Dyck words", "balanced parentheses", "Catalan objects"]
 type = "mathematical-object"
 summary = """A string a1...a2n with n left and n right parentheses in which the kth '(' precedes the kth ')'; 7.2.1.6 uses it as the master encoding of forests and binary trees and gives five equivalent integer encodings (d, z, p, c and matchings) that all run through C_n values."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6", "v4a:7.2.1.6"]
 occurs_in = []
 content = [
   { kind = "definition", text = "a1...a2n is properly nested iff it has n of each parenthesis and the kth '(' precedes the kth ')' for 1 <= k <= n; with ')' < '(' the lexicographic listing is Algorithm P's order.", at = "pf4a:p2", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.2" },
@@ -27,3 +27,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Dyck language", match = "closeMatch", standing = "observed", evidence = "article title confirmed as a sitelink of Q1268618 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Dyck language' is an article, not a redirect, with wikibase_item=Q1268618 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Spanning trees of a graph"
 aliases = ["spanning tree enumeration"]
 type = "mathematical-object"
 summary = """Sets of n-1 acyclic edges connecting all n vertices of a (multi)graph; their set obeys the contraction/deletion recursion S(G) = e S(G/e) U S(G\\e), which Feussner (1902) and Smith's revolving-door Algorithm S turn into generators, and their number is given by Laplacian eigenvalues."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6", "v4a:7.2.1.6"]
 occurs_in = []
 content = [
   { kind = "definition", text = "For connected G on n vertices (parallel edges allowed, self-loops excluded), a spanning tree is a set of n-1 edges containing no cycle, equivalently a free tree touching every vertex; a near tree is a cycle-free set of n-2 edges.", at = "pf4a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.22; p.23" },
@@ -31,3 +31,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Deletion–contraction formula", match = "relatedMatch", standing = "observed", evidence = "article title confirmed as a sitelink of Q65067058 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Deletion–contraction formula' is an article, not a redirect, with wikibase_item=Q65067058 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Algorithm 7.2.1.6B (Binary trees)"
 aliases = ["Algorithm B (7.2.1.6)", "Skarbek's algorithm"]
 type = "algorithm"
 summary = """Generates all n-node binary trees directly as preorder link tables l1..ln, r1..rn (root always node 1), with fewer than 9 memory references per tree on average (W. Skarbek 1988; step B3 from J. Korsh)."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6:alg-B", "v4a:7.2.1.6:alg-B"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Input n >= 1; visits all C_n binary trees with nodes labelled in preorder, as left links l_k (either k+1 or 0) and right links r_k.", at = "pf4a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.4; R: n <= 8" },
@@ -23,3 +23,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003628", match = "broadMatch", standing = "observed", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Algorithm 7.2.1.6M (Pruning and grafting, answer 25)"
 aliases = ["Algorithm M (7.2.1.6, answer 25)", "prune-and-graft Gray code"]
 type = "algorithm"
 summary = """Answer to exercise 25: the third 'very nice' Gray code for trees: all preorder link tables with exactly two links changing per step (one becomes zero, another nonzero), making node n a child of n-1 at both ends of each sublist; about 40% slower than Algorithm L in control overhead."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6:alg-M", "v4a:7.2.1.6:alg-M"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Visits all n-node binary trees in Algorithm B's preorder representation, consecutive ones differing in exactly two links (one link set to zero, one set nonzero).", at = "pf4a:p9", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.9; pp.8-9; exercise 25 p.33" },
@@ -19,3 +19,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003628", match = "broadMatch", standing = "observed", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

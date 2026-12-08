@@ -3,7 +3,7 @@ label = "Uniformly random binary trees and forests: shape"
 aliases = ["random Catalan tree", "shape of a random binary tree"]
 type = "mathematical-object"
 summary = """Uniform distribution on the C_n n-node binary trees (or forests); 7.2.1.6 measures the average depth of each node by position and concludes that a random binary tree is on average the lower half of an ellipse n wide and 4 sqrt(n/pi) deep."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6"]
 occurs_in = []
 content = [
   { kind = "data", text = "Figs. 37 and 38 superimpose all 50-node binary trees drawn with internal node m (symmetric order) at x = m and external node m at x = m + 0.5; the root is most likely to be node 1 or n and least likely to be floor((n+1)/2) or ceil((n+1)/2).", at = "pf4a:p15", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.15; Figs. 37-38 (pp.14-15)" },
@@ -23,3 +23,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Random binary tree", match = "closeMatch", standing = "observed", evidence = "article title confirmed as a sitelink of Q751292 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Random binary tree' is an article, not a redirect, with wikibase_item=Q751292 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

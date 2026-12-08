@@ -3,7 +3,7 @@ label = "Algorithm 7.2.1.6L (Linked binary trees by rotations)"
 aliases = ["Algorithm L (7.2.1.6)", "Lucas-Roelants van Baronaigien-Ruskey rotation Gray code"]
 type = "algorithm"
 summary = """Generates all n-node binary trees (equivalently forests) so that each is obtained from its predecessor by one rotation, changing three links, at about 9 memory references per tree; node n roams back and forth over each (n-1)-node listing."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6:alg-L", "v4a:7.2.1.6:alg-L"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Visits all link tables l0 l1...ln, r1...rn of n-node binary trees in symmetric-order labelling (l0 = root), equivalently left-child/right-sibling links of forests in postorder; consecutive outputs differ by one rotation.", at = "pf4a:p8", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.8; R: n <= 8, at most three links change" },
@@ -27,3 +27,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Tree_rotation", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q541347 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: each tree obtained from its predecessor by one rotation; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Tree rotation' is an article, not a redirect, with wikibase_item=Q541347 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-1.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

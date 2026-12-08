@@ -3,7 +3,7 @@ label = "Stanley lattice of forests"
 aliases = ["depth-coordinate order"]
 type = "mathematical-object"
 summary = """Order n-node forests by componentwise comparison of depth codes c1...cn; meet and join are componentwise min and max, the lattice is distributive, and its maximal chains are counted by standard Young tableaux of staircase shape."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6", "v4a:7.2.1.6"]
 occurs_in = []
 content = [
   { kind = "definition", text = "F <= F' iff c_j <= c'_j for all j (c the preorder depth code); valid codes are exactly c1 = 0 and c_j <= c_{j-1} + 1.", at = "pf4a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.34; exercise 28 p.34; answer 28; Fig. 41" },
@@ -18,3 +18,4 @@ facets = [
   { scheme = "msc2020", code = "06A07", match = "relatedMatch", standing = "observed", evidence = "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: code and label re-read in the pinned file (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

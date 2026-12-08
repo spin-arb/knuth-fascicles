@@ -3,7 +3,7 @@ label = "Decorated binary trees (Remy's construction)"
 aliases = ["leaf-labelled extended binary tree"]
 type = "mathematical-object"
 summary = """An extended binary tree whose n+1 external nodes carry the labels 0..n; there are (2n)!/n! of them, each obtained in exactly one way by Remy's insertion step, which is why Algorithm R yields uniform random binary trees."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6"]
 occurs_in = []
 content = [
   { kind = "formula", text = "D_n = (n+1)! C_n = (2n)!/n! = (4n-2) D_{n-1}.", at = "pf4a:p16", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.16; eq. (32); R: n <= 4" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "oeis", code = "A001813", match = "exactMatch", standing = "observed", evidence = "entry name 'Quadruple factorial numbers: a(n) = (2n)!/n!.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree-with-note (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv
