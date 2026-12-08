@@ -40,3 +40,35 @@ and OEIS.)
 
 **Budget.** About 80 minutes of reading (finish by 07:35Z); one wbgetentities batch (≤ 50 ids per
 request, so ≤ 2 requests) plus ≤ 5 OEIS requests; four draft downloads.
+
+## 2026-12-08 06:00 reading and verdicts
+
+- Fetched the four drafts; all four digests equal their registry pins. Rendered as frozen; the
+  rendering drops the letter c and the ligatures fi/fl/ff, so tools/probe.py folds text and
+  patterns alike. Printed page n is form-feed page n+3 (0b), n+5 (0c), n+4 (1a), n+7 (1b).
+- Wikidata: the wbgetentities API refused twice with HTTP 429 (rate limit, as recorded by earlier
+  investigations); deviation from the frozen route: one Query Service request instead
+  (`data/wikidata-items.rq`, answer `data/wikidata-items-2026-12-08.json`), still a route
+  different from the first reader's Special:EntityData. 42/42 QIDs resolve with an English label;
+  every Wikipedia facet's title equals the enwiki sitelink of its paired item.
+- OEIS: five JSON fetches (`data/oeis/`); terms compared by `tools/check.py` and, independently,
+  against pf0b p.33 Tables 3-5 as printed (probes in `data/probe.txt`): Horn row of Table 3 =
+  A102897(0..6); Horn row of Table 4 = A193675(0..6); 'both' (monotone self-dual) row of Table 3 =
+  A001206(0..6); self-dual row of Table 3, n = 1..6, = A001146(0..5); threshold row of Table 5 =
+  A001529(0..6).
+- Check (a), `tools/check.py`: 165/165 (`data/check-a.tsv`). Page probes: 91/91.
+- Checks (b) and (c) (`tools/verdicts.py`, `data/facet-verdicts.tsv`): 149 agree; 12 corrected
+  (6 facet pairs); 4 held (2 pairs).
+  - Corrected relatedMatch -> broadMatch: median-graph -> partial cube Q7140363 (pf0b ex. 76 p.44
+    and answer 80(b) p.65: C2m is a partial cube with no medians); truth-table-bead -> truth table
+    Q219079 (a bead is a truth table that is not a square, pf1b p.2).
+  - Corrected relatedMatch -> narrowMatch: boolean-normal-forms -> DNF Q903789, CNF Q846564,
+    canonical normal form Q2719417, Blake canonical form Q16843005 (each a part of the record's
+    subject; the first reader's own notes call the first two narrower).
+  - Held: permutation-network (broadMatch) and bit-permutation-by-delta-swaps (relatedMatch) ->
+    Clos network Q4418086: neither record nor pf1a names Clos; the basis is the enwiki redirect.
+- Not a facet, recorded as a finding only: median-graph lists 'partial cube' among its aliases,
+  but pf0b answer 80(b) p.65 shows a partial cube that is not a median graph.
+- `tools/apply.py` wrote all 165 verdicts (re-parsed, compared field by field; first reader's
+  evidence kept in front). Recheck after writing: 165/165 (`data/recheck-after-write.tsv`).
+  software/validate: 0 problems (10 baseline accepted). frontier check: 0 errors, 0 warnings.

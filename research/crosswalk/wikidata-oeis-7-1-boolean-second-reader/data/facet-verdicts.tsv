@@ -1,0 +1,166 @@
+concept	scheme	code	match	verdict	new_match	pages	note
+algorithm-7-1-1c	wikidata	Q1239194	relatedMatch	agree		pf0b p.13, pf0b p.14	agree
+algorithm-7-1-1c	wikipedia	en:Horn-satisfiability	relatedMatch	agree		pf0b p.13, pf0b p.14	agree
+algorithm-7-1-1e	wikidata	Q948116	relatedMatch	agree		pf0b p.37	agree
+algorithm-7-1-1e	wikipedia	en:Consensus_theorem	relatedMatch	agree		pf0b p.37	agree
+algorithm-7-1-1h	wikidata	Q3115592	relatedMatch	agree		pf0b p.22	agree
+algorithm-7-1-1h	wikipedia	en:Median_graph	relatedMatch	agree		pf0b p.22	agree
+algorithm-7-1-3b	wikidata	Q581168	relatedMatch	agree		pf1a p.22	agree
+algorithm-7-1-3b	wikipedia	en:Binary_logarithm	relatedMatch	agree		pf1a p.22	agree
+algorithm-7-1-3r	wikidata	Q1361526	relatedMatch	agree		pf1a p.27	agree
+algorithm-7-1-3r	wikipedia	en:Reachability	relatedMatch	agree		pf1a p.27	agree
+algorithm-7-1-3t	wikidata	Q124255	relatedMatch	agree		pf1a p.45	agree
+algorithm-7-1-3t	wikipedia	en:Conic_section	relatedMatch	agree		pf1a p.45	agree
+algorithm-7-1-4b	wikidata	Q864155	relatedMatch	agree		pf1b p.7	agree
+algorithm-7-1-4b	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.7	agree
+algorithm-7-1-4c	wikidata	Q7490283	relatedMatch	agree		pf1b p.5	agree
+algorithm-7-1-4c	wikipedia	en:♯SAT	relatedMatch	agree		pf1b p.5	agree
+algorithm-7-1-4j	wikidata	Q864155	relatedMatch	agree		pf1b p.41	agree
+algorithm-7-1-4j	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.41	agree
+algorithm-7-1-4r	wikidata	Q864155	relatedMatch	agree		pf1b p.14	agree
+algorithm-7-1-4r	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.14	agree
+algorithm-7-1-4s	wikidata	Q864155	relatedMatch	agree		pf1b p.18	agree
+algorithm-7-1-4s	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.18	agree
+algorithm-7-1-4u	wikidata	Q864155	relatedMatch	agree		pf1b p.24	agree
+algorithm-7-1-4u	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.24	agree
+bdd-base	wikidata	Q864155	broadMatch	agree		pf1b p.13	agree
+bdd-base	wikipedia	en:Binary_decision_diagram	broadMatch	agree		pf1b p.13	agree
+bdd-level-swap	wikidata	Q864155	relatedMatch	agree		pf1b p.41	agree
+bdd-level-swap	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.41	agree
+bdd-melding	wikidata	Q864155	relatedMatch	agree		pf1b p.16	agree
+bdd-melding	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.16	agree
+bdd-profile	wikidata	Q864155	relatedMatch	agree		pf1b p.32	agree
+bdd-profile	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.32	agree
+bdd-synthesis-recursion	wikidata	Q864155	relatedMatch	agree		pf1b p.23	agree
+bdd-synthesis-recursion	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.23	agree
+quasi-bdd	wikidata	Q864155	relatedMatch	agree		pf1b p.32	agree
+quasi-bdd	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.32	agree
+master-profile-chart	wikidata	Q864155	relatedMatch	agree		pf1b p.37	agree
+master-profile-chart	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.37	agree
+bit-permutation-by-delta-swaps	wikidata	Q4418086	relatedMatch	held		pf1a p.13	held: the record and pf1a p.13 name the Benes network, not the Clos network; the association rests on the enwiki redirect 'Benes network' -> 'Clos network' alone; a further reader with a Clos-network source should settle it
+bit-permutation-by-delta-swaps	wikipedia	en:Clos_network	relatedMatch	held		pf1a p.13	held: the record and pf1a p.13 name the Benes network, not the Clos network; the association rests on the enwiki redirect 'Benes network' -> 'Clos network' alone; a further reader with a Clos-network source should settle it
+permutation-network	wikidata	Q4418086	broadMatch	held		pf1a p.109, pf1a p.13	held: a Benes network is a recursively built rearrangeable Clos network in the literature, so broadMatch is plausible, but neither the record nor pf1a (p.13 names Duguid, Le Corre, Slepian and Benes; no 'Clos') names the Clos network; the placement rests on the enwiki redirect alone, outside the first reader's frozen broadMatch licence; a further reader with a Clos-network source should settle it
+permutation-network	wikipedia	en:Clos_network	broadMatch	held		pf1a p.109, pf1a p.13	held: a Benes network is a recursively built rearrangeable Clos network in the literature, so broadMatch is plausible, but neither the record nor pf1a (p.13 names Duguid, Le Corre, Slepian and Benes; no 'Clos') names the Clos network; the placement rests on the enwiki redirect alone, outside the first reader's frozen broadMatch licence; a further reader with a Clos-network source should settle it
+boolean-complexity-lower-bounds	wikidata	Q1055112	broadMatch	agree		pf0c p.26	agree
+boolean-complexity-lower-bounds	wikipedia	en:Circuit_complexity	broadMatch	agree		pf0c p.26	agree
+boolean-function-classification	wikidata	Q942353	relatedMatch	agree		pf0b p.33	agree
+boolean-function-classification	wikipedia	en:Boolean_function	relatedMatch	agree		pf0b p.33	agree
+boolean-normal-forms	wikidata	Q903789	relatedMatch	correct	narrowMatch	pf0b p.7, pf0b p.78, pf0b p.8	the record covers DNF and CNF (pf0b pp.7-9); the item is the DNF half, which the first reader's own note calls narrower than the record; SKOS narrowMatch states that, relatedMatch does not
+boolean-normal-forms	wikipedia	en:Disjunctive_normal_form	relatedMatch	correct	narrowMatch	pf0b p.7, pf0b p.78, pf0b p.8	the record covers DNF and CNF (pf0b pp.7-9); the item is the DNF half, which the first reader's own note calls narrower than the record; SKOS narrowMatch states that, relatedMatch does not
+boolean-normal-forms	wikidata	Q846564	relatedMatch	correct	narrowMatch	pf0b p.7, pf0b p.78, pf0b p.8	the record covers DNF and CNF (pf0b pp.7-9); the item is the CNF half, which the first reader's own note calls narrower than the record; SKOS narrowMatch states that
+boolean-normal-forms	wikipedia	en:Conjunctive_normal_form	relatedMatch	correct	narrowMatch	pf0b p.7, pf0b p.78, pf0b p.8	the record covers DNF and CNF (pf0b pp.7-9); the item is the CNF half, which the first reader's own note calls narrower than the record; SKOS narrowMatch states that
+boolean-normal-forms	wikidata	Q2719417	relatedMatch	correct	narrowMatch	pf0b p.7, pf0b p.78, pf0b p.8	the item's canonical forms are the full DNF of minterms and full CNF of maxterms, which the record contains as special cases (pf0b pp.7-8); narrowMatch
+boolean-normal-forms	wikipedia	en:Canonical_normal_form	relatedMatch	correct	narrowMatch	pf0b p.7, pf0b p.78, pf0b p.8	the item's canonical forms are the full DNF of minterms and full CNF of maxterms, which the record contains as special cases (pf0b pp.7-8); narrowMatch
+boolean-normal-forms	wikidata	Q16843005	relatedMatch	correct	narrowMatch	pf0b p.7, pf0b p.78, pf0b p.8	the item is the disjunctive prime form (OR of all prime implicants), one form the record contains (pf0b p.8; Blake named p.78); narrowMatch
+boolean-normal-forms	wikipedia	en:Blake_canonical_form	relatedMatch	correct	narrowMatch	pf0b p.7, pf0b p.78, pf0b p.8	the item is the disjunctive prime form (OR of all prime implicants), one form the record contains (pf0b p.8; Blake named p.78); narrowMatch
+boolean-programming-problem	wikidata	Q6042592	relatedMatch	agree		pf1b p.4	agree; note: linear Boolean programming (pf1b p.4) allows an arbitrary Boolean constraint f rather than linear inequalities, so integer programming is associated rather than a stated superclass
+boolean-programming-problem	wikipedia	en:Integer_programming	relatedMatch	agree		pf1b p.4	agree; note: linear Boolean programming (pf1b p.4) allows an arbitrary Boolean constraint f rather than linear inequalities, so integer programming is associated rather than a stated superclass
+branchless-computation	wikidata	Q4956394	relatedMatch	agree		pf1a p.48	agree
+branchless-computation	wikipedia	en:Predication_(computer_architecture)	relatedMatch	agree		pf1a p.48	agree
+fredman-willard-msb	wikidata	Q5510283	relatedMatch	agree		pf1a p.22	agree
+fredman-willard-msb	wikipedia	en:Fusion_tree	relatedMatch	agree		pf1a p.22	agree
+gospers-hack	wikidata	Q5628905	relatedMatch	agree		pf1a p.26, pf1a p.4	agree
+gospers-hack	wikipedia	en:HAKMEM	relatedMatch	agree		pf1a p.26, pf1a p.4	agree
+horn-function	wikidata	Q933932	closeMatch	agree		pf0b p.13, pf0b p.33	agree; the record's label names Horn clauses with Horn functions, so closeMatch rather than exactMatch
+horn-function	wikipedia	en:Horn_clause	closeMatch	agree		pf0b p.13, pf0b p.33	agree; the record's label names Horn clauses with Horn functions, so closeMatch rather than exactMatch
+krom-function	wikidata	Q4596967	relatedMatch	agree		pf0b p.14	agree
+krom-function	wikipedia	en:2-satisfiability	relatedMatch	agree		pf0b p.14	agree
+theorem-7-1-1k	wikidata	Q4596967	relatedMatch	agree		pf0b p.16	agree
+theorem-7-1-1k	wikipedia	en:2-satisfiability	relatedMatch	agree		pf0b p.16	agree
+theorem-7-1-1h	wikidata	Q933932	relatedMatch	agree		pf0b p.13	agree
+theorem-7-1-1h	wikipedia	en:Horn_clause	relatedMatch	agree		pf0b p.13	agree
+theorem-7-1-1s	wikidata	Q7430892	relatedMatch	agree		pf0b p.26, pf0b p.83	agree
+theorem-7-1-1s	wikipedia	en:Schaefer's_dichotomy_theorem	relatedMatch	agree		pf0b p.26, pf0b p.83	agree
+median-algebra	wikidata	Q6806108	exactMatch	agree		pf0b p.17, pf0b p.19	agree
+median-algebra	wikipedia	en:Median_algebra	exactMatch	agree		pf0b p.17, pf0b p.19	agree
+median-algebra	wikidata	Q1053304	relatedMatch	agree		pf0b p.17, pf0b p.19	agree
+median-algebra	wikipedia	en:Majority_function	relatedMatch	agree		pf0b p.17, pf0b p.19	agree
+median-graph	wikidata	Q3115592	exactMatch	agree		pf0b p.44, pf0b p.65	agree
+median-graph	wikipedia	en:Median_graph	exactMatch	agree		pf0b p.44, pf0b p.65	agree
+median-graph	wikidata	Q7140363	relatedMatch	correct	broadMatch	pf0b p.44, pf0b p.65	every median graph is a partial cube but not conversely: pf0b exercise 76 (p.44) treats median graphs as partial cubes (margin 'partial cube'), and answer 80(b) (p.65) shows the cycle C2m is a partial cube whose vertices lack a median for m > 2; so the item is a superclass the record names, and broadMatch holds where relatedMatch was written
+median-graph	wikipedia	en:Partial_cube	relatedMatch	correct	broadMatch	pf0b p.44, pf0b p.65	every median graph is a partial cube but not conversely: pf0b exercise 76 (p.44) treats median graphs as partial cubes (margin 'partial cube'), and answer 80(b) (p.65) shows the cycle C2m is a partial cube whose vertices lack a median for m > 2; so the item is a superclass the record names, and broadMatch holds where relatedMatch was written
+lemma-7-1-1m	wikidata	Q6806108	relatedMatch	agree		pf0b p.19	agree
+lemma-7-1-1m	wikipedia	en:Median_algebra	relatedMatch	agree		pf0b p.19	agree
+theorem-7-1-1g	wikidata	Q3115592	relatedMatch	agree		pf0b p.21	agree
+theorem-7-1-1g	wikipedia	en:Median_graph	relatedMatch	agree		pf0b p.21	agree
+theorem-7-1-1c	wikidata	Q3115592	relatedMatch	agree		pf0b p.23	agree
+theorem-7-1-1c	wikipedia	en:Median_graph	relatedMatch	agree		pf0b p.23	agree
+mmix-computer	wikidata	Q1322057	exactMatch	agree		pf1a p.28	agree
+mmix-computer	wikipedia	en:MMIX	exactMatch	agree		pf1a p.28	agree
+mor-mxor-instructions	wikidata	Q1322057	relatedMatch	agree		pf1a p.50	agree
+mor-mxor-instructions	wikipedia	en:MMIX	relatedMatch	agree		pf1a p.50	agree
+mor-mxor-instructions	wikidata	Q1994977	relatedMatch	agree		pf1a p.50	agree
+mor-mxor-instructions	wikipedia	en:Logical_matrix	relatedMatch	agree		pf1a p.50	agree
+multilinear-representation	wikidata	Q4370006	exactMatch	agree		pf0b p.5	agree
+multilinear-representation	wikipedia	en:Zhegalkin_polynomial	exactMatch	agree		pf0b p.5	agree
+multilinear-representation	wikidata	Q2154043	closeMatch	agree		pf0b p.5	agree
+multilinear-representation	wikipedia	en:Algebraic_normal_form	closeMatch	agree		pf0b p.5	agree
+multilinear-representation	wikidata	Q7306612	relatedMatch	agree		pf0b p.5	agree
+multilinear-representation	wikipedia	en:Reed–Muller_expansion	relatedMatch	agree		pf0b p.5	agree
+self-dual-boolean-function	wikidata	Q942353	broadMatch	agree		pf0b p.33	agree
+self-dual-boolean-function	wikipedia	en:Boolean_function	broadMatch	agree		pf0b p.33	agree
+sweet-boolean-function	wikidata	Q942353	broadMatch	agree		pf1b p.54	agree
+sweet-boolean-function	wikipedia	en:Boolean_function	broadMatch	agree		pf1b p.54	agree
+symmetric-boolean-function	wikidata	Q2343145	exactMatch	agree		pf0b p.31	agree
+symmetric-boolean-function	wikipedia	en:Symmetric_Boolean_function	exactMatch	agree		pf0b p.31	agree
+threshold-function	wikidata	Q1064600	relatedMatch	agree		pf0b p.29, pf0b p.33	agree
+threshold-function	wikipedia	en:Linear_separability	relatedMatch	agree		pf0b p.29, pf0b p.33	agree
+truth-table-bead	wikidata	Q219079	relatedMatch	correct	broadMatch	pf1b p.2	the record defines a bead as a truth table of order n that is not a square (pf1b p.2), so truth tables are a superclass the record names; broadMatch holds where relatedMatch was written
+truth-table-bead	wikipedia	en:Truth_table	relatedMatch	correct	broadMatch	pf1b p.2	the record defines a bead as a truth table of order n that is not a square (pf1b p.2), so truth tables are a superclass the record names; broadMatch holds where relatedMatch was written
+subcube	wikidata	Q1291626	relatedMatch	agree		pf0b p.38, pf0b p.8	agree
+subcube	wikipedia	en:Implicant	relatedMatch	agree		pf0b p.38, pf0b p.8	agree
+subcube	wikidata	Q958394	relatedMatch	agree		pf0b p.38, pf0b p.8	agree
+subcube	wikipedia	en:Hypercube_graph	relatedMatch	agree		pf0b p.38, pf0b p.8	agree
+sideways-heap	wikidata	Q16707838	relatedMatch	agree		pf1a p.32, pf1a p.33	agree; note: the record's 'implicit binary tree' (pf1a pp.32-33) could license broadMatch to implicit data structures, but the sideways heap is a numbering of an infinite tree rather than stored data, so relatedMatch stands
+sideways-heap	wikipedia	en:Implicit_data_structure	relatedMatch	agree		pf1a p.32, pf1a p.33	agree; note: the record's 'implicit binary tree' (pf1a pp.32-33) could license broadMatch to implicit data structures, but the sideways heap is a numbering of an infinite tree rather than stored data, so relatedMatch stands
+zead	wikidata	Q8069463	relatedMatch	agree		pf1b p.48	agree
+zead	wikipedia	en:Zero-suppressed_decision_diagram	relatedMatch	agree		pf1b p.48	agree
+family-algebra	wikidata	Q8069463	relatedMatch	agree		pf1b p.49, pf1b p.51	agree
+family-algebra	wikipedia	en:Zero-suppressed_decision_diagram	relatedMatch	agree		pf1b p.49, pf1b p.51	agree
+family-algebra	wikidata	Q739925	relatedMatch	agree		pf1b p.49, pf1b p.51	agree
+family-algebra	wikipedia	en:Family_of_sets	relatedMatch	agree		pf1b p.49, pf1b p.51	agree
+pixel-algebra	wikidata	Q1992074	relatedMatch	agree		pf1a p.39, pf1a p.40	agree
+pixel-algebra	wikipedia	en:Bit_array	relatedMatch	agree		pf1a p.39, pf1a p.40	agree
+corollary-7-1-3l	wikidata	Q581168	relatedMatch	agree		pf1a p.22	agree
+corollary-7-1-3l	wikipedia	en:Binary_logarithm	relatedMatch	agree		pf1a p.22	agree
+theorem-7-1-3r	wikidata	Q111940079	relatedMatch	agree		pf1a p.25	agree
+theorem-7-1-3r	wikipedia	en:Ruler_function	relatedMatch	agree		pf1a p.25	agree
+theorem-7-1-3r-prime	wikidata	Q111940079	relatedMatch	agree		pf1a p.26	agree
+theorem-7-1-3r-prime	wikipedia	en:Ruler_function	relatedMatch	agree		pf1a p.26	agree
+theorem-7-1-3p	wikidata	Q4918660	relatedMatch	agree		pf1a p.12	agree
+theorem-7-1-3p	wikipedia	en:Bit-reversal_permutation	relatedMatch	agree		pf1a p.12	agree
+theorem-7-1-3p-prime	wikidata	Q4918660	relatedMatch	agree		pf1a p.27	agree
+theorem-7-1-3p-prime	wikipedia	en:Bit-reversal_permutation	relatedMatch	agree		pf1a p.27	agree
+theorem-7-1-1q	wikidata	Q16843005	relatedMatch	agree		pf0b p.9	agree
+theorem-7-1-1q	wikipedia	en:Blake_canonical_form	relatedMatch	agree		pf0b p.9	agree
+corollary-7-1-1q	wikidata	Q16843005	relatedMatch	agree		pf0b p.9	agree
+corollary-7-1-1q	wikipedia	en:Blake_canonical_form	relatedMatch	agree		pf0b p.9	agree
+theorem-7-1-4b	wikidata	Q864155	relatedMatch	agree		pf1b p.33	agree
+theorem-7-1-4b	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.33	agree
+theorem-7-1-4j-minus	wikidata	Q864155	relatedMatch	agree		pf1b p.40	agree
+theorem-7-1-4j-minus	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.40	agree
+theorem-7-1-4j-plus	wikidata	Q864155	relatedMatch	agree		pf1b p.40	agree
+theorem-7-1-4j-plus	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.40	agree
+theorem-7-1-4k	wikidata	Q864155	relatedMatch	agree		pf1b p.36	agree
+theorem-7-1-4k	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.36	agree
+theorem-7-1-4m	wikidata	Q864155	relatedMatch	agree		pf1b p.12	agree
+theorem-7-1-4m	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.12	agree
+theorem-7-1-4s	wikidata	Q864155	relatedMatch	agree		pf1b p.54	agree
+theorem-7-1-4s	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.54	agree
+theorem-7-1-4u	wikidata	Q864155	relatedMatch	agree		pf1b p.32	agree
+theorem-7-1-4u	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.32	agree
+theorem-7-1-4w	wikidata	Q25305410	relatedMatch	agree		pf1b p.44	agree
+theorem-7-1-4w	wikipedia	en:Read-once_function	relatedMatch	agree		pf1b p.44	agree
+theorem-7-1-4x	wikidata	Q864155	relatedMatch	agree		pf1b p.45	agree
+theorem-7-1-4x	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.45	agree
+theorem-7-1-4y	wikidata	Q864155	relatedMatch	agree		pf1b p.46	agree
+theorem-7-1-4y	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.46	agree
+corollary-7-1-4s	wikidata	Q864155	relatedMatch	agree		pf1b p.54	agree
+corollary-7-1-4s	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.54	agree
+corollary-7-1-4y	wikidata	Q864155	relatedMatch	agree		pf1b p.47	agree
+corollary-7-1-4y	wikipedia	en:Binary_decision_diagram	relatedMatch	agree		pf1b p.47	agree
+horn-function	oeis	A102897	relatedMatch	agree		pf0b p.33	agree: this reader's fetch and own comparison match the terms printed in pf0b p.33 (Tables 3-5)
+horn-function	oeis	A193675	relatedMatch	agree		pf0b p.33	agree: this reader's fetch and own comparison match the terms printed in pf0b p.33 (Tables 3-5)
+self-dual-boolean-function	oeis	A001206	relatedMatch	agree		pf0b p.33	agree: this reader's fetch and own comparison match the terms printed in pf0b p.33 (Tables 3-5)
+self-dual-boolean-function	oeis	A001146	relatedMatch	agree		pf0b p.33	agree: this reader's fetch and own comparison match the terms printed in pf0b p.33 (Tables 3-5)
+threshold-function	oeis	A001529	relatedMatch	agree		pf0b p.33	agree: this reader's fetch and own comparison match the terms printed in pf0b p.33 (Tables 3-5)

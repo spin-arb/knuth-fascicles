@@ -1,0 +1,9 @@
+SELECT ?item ?label ?desc ?article (GROUP_CONCAT(DISTINCT ?alias; separator="|") AS ?aliases) (GROUP_CONCAT(DISTINCT ?inst; separator="|") AS ?p31) (GROUP_CONCAT(DISTINCT ?sup; separator="|") AS ?p279) WHERE {
+  VALUES ?item { wd:Q1053304 wd:Q1055112 wd:Q1064600 wd:Q111940079 wd:Q1239194 wd:Q124255 wd:Q1291626 wd:Q1322057 wd:Q1361526 wd:Q16707838 wd:Q16843005 wd:Q1992074 wd:Q1994977 wd:Q2154043 wd:Q219079 wd:Q2343145 wd:Q25305410 wd:Q2719417 wd:Q3115592 wd:Q4370006 wd:Q4418086 wd:Q4596967 wd:Q4918660 wd:Q4956394 wd:Q5510283 wd:Q5628905 wd:Q581168 wd:Q6042592 wd:Q6806108 wd:Q7140363 wd:Q7306612 wd:Q739925 wd:Q7430892 wd:Q7490283 wd:Q8069463 wd:Q846564 wd:Q864155 wd:Q903789 wd:Q933932 wd:Q942353 wd:Q948116 wd:Q958394  }
+  OPTIONAL { ?item rdfs:label ?label FILTER(LANG(?label)="en") }
+  OPTIONAL { ?item schema:description ?desc FILTER(LANG(?desc)="en") }
+  OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> }
+  OPTIONAL { ?item skos:altLabel ?alias FILTER(LANG(?alias)="en") }
+  OPTIONAL { ?item wdt:P31 ?inst }
+  OPTIONAL { ?item wdt:P279 ?sup }
+} GROUP BY ?item ?label ?desc ?article
