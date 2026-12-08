@@ -1,0 +1,11 @@
+id = "unit-concept-backfill"
+holder = "claude-code"
+instance = "af8b6492615b9306"
+session = "d765ba464f9a"
+claimed_at = "2026-12-08T06:44:46+00:00"
+expires = "2026-12-08T07:44:46+00:00"
+owned_paths = []
+mechanisms = []
+base = "44dc47e4476578c2d2fb887d2180803e8e4cd492"
+released = false
+purpose = "consolidation"
