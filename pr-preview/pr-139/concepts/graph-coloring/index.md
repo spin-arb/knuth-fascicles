@@ -1,0 +1,60 @@
+# Graph coloring
+
+> Assigning one of k colours to each vertex so that adjacent vertices differ; a graph is k-colorable (k-partite) if possible. The least such k is the chromatic number, equal to the least number of independent sets covering the vertices. Section 7 states the Four Color Theorem and defines edge colourin
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/concepts/graph-coloring/
+
+Concept `graph-coloring`, type problem.
+
+# Graph coloring
+
+Assigning one of k colours to each vertex so that adjacent vertices differ; a graph is k-colorable (k-partite) if possible. The least such k is the chromatic number, equal to the least number of independent sets covering the vertices. Section 7 states the Four Color Theorem and defines edge colouring through the line graph.
+
+- **Record**: `graph-coloring` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/graph-coloring.toml))
+- **Type**: problem
+- **Aliases**: k-colorable, k-partite, chromatic number chi(G), Four Color Theorem, k-edge-colorable
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf0a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/works/pf0a/) [§7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/works/pf0a/7/), p. 17 (draft pagination); observed): k-partite or k-colorable: the vertices split into at most k parts with every edge between different parts; equivalently a k-colouring with adjacent vertices coloured differently.
+  Evidence: [fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/sources/#src-fasc0a-ps-gz) p.17
+- **definition** ([pf0a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/works/pf0a/) [§7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/works/pf0a/7/), p. 26 (draft pagination); observed): k-edge-colorable: the line graph L(G) is k-colorable.
+  Evidence: [fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/sources/#src-fasc0a-ps-gz) p.26
+- **definition** ([pf0a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/works/pf0a/) [§7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/works/pf0a/7/), p. 35 (draft pagination); observed): Chromatic number chi(H) = min{k : H is k-colorable} (64), for graphs and hypergraphs; chi equals the minimum number of independent sets covering the vertices; the chromatic number of the complement of G is the minimum number of cliques in a clique cover of G.
+  Evidence: [fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/sources/#src-fasc0a-ps-gz) p.35
+- **definition** ([pf0a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/works/pf0a/) [§7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/works/pf0a/7/), p. 32 (draft pagination); observed): For a hypergraph, a k-colouring leaves no edge monochromatic.
+  Evidence: [fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/sources/#src-fasc0a-ps-gz) p.32
+
+### History
+
+- **history** ([pf0a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/works/pf0a/) [§7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/works/pf0a/7/), p. 17 (draft pagination); observed): Four Color Theorem: every planar graph is 4-colorable (Guthrie 1852; Appel, Haken and Koch 1977, computer-aided); a quadratic-time 4-colouring (Robertson, Sanders, Seymour, Thomas 1996).
+  Evidence: [fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/sources/#src-fasc0a-ps-gz) p.17
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/works/pf0a/7/) |
+| uses (unit record) | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/works/pf7a/7.2.2.3/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → generalises | [Bipartite graph](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/concepts/bipartite-graph/) | (observed) | pf0a:7 p.17: bipartite = 2-colorable ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/sources/#src-fasc0a-ps-gz)) |
+| → requires | [Independent sets, vertex covers and cliques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/concepts/independent-set/) | (observed) | pf0a:7 p.35 ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/sources/#src-fasc0a-ps-gz)) |
+| ← specialised by | [Bipartite graph](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/concepts/bipartite-graph/) | (observed) | pf0a:7 p.17 ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/sources/#src-fasc0a-ps-gz)) |
+| ← required by | [Independent sets, vertex covers and cliques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/concepts/independent-set/) | (observed) | pf0a:7 p.35 ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/sources/#src-fasc0a-ps-gz)) |
+| ← approached by | [Potent set of relations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/concepts/potent-relation-set/) | (observed) | pf7a p.91: 3-colouring via a gadget for x != y ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/sources/#src-fasc7a-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/classifications/msc2020/) | [`05C15`](https://zbmath.org/classification/?q=cc%3A05C15) | broader external class | (observed) | code and label 'Coloring of graphs and hypergraphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-139/sources/#src-fasc0a-ps-gz), sha256 3fc8eac4…) p.17, p.35: k-colourable (k-partite) graphs defined on p.17; chromatic number defined on p.35 for hypergraphs and graphs; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf0a-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf0a-facets-second-reader)) |
