@@ -13,5 +13,11 @@ relations = [
   { rel = "requires", to = "stopping-rule", standing = "observed", evidence = "pf5a:mpr p.20 (sources/registry.tsv:fasc5a.ps.gz): stated for an arbitrary stopping rule" },
   { rel = "attributed-to", to = "person:a-wald", standing = "observed", evidence = "pf5a:mpr p.39 (sources/registry.tsv:fasc5a.ps.gz): answer 83" },
 ]
-facets = []  # not yet placed; classification-crosswalk work
+facets = [
+  { scheme = "msc2020", code = "60G50", match = "broadMatch", standing = "provisional", evidence = "code and label 'Sums of independent random variables; random walks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: sums of independent random variables" },
+  { scheme = "msc2020", code = "60G40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Stopping times; optimal stopping problems; gambling theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: concerns sums stopped by a stopping rule" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003648.10003700", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Probability and statistics → Stochastic processes' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a theorem about stochastic processes" },
+  { scheme = "wikidata", code = "Q937458", match = "exactMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Wald's equation' is about Q937458 ('Wald's equation') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: E S_N = (E N)(E X1)" },
+  { scheme = "wikipedia", code = "en:Wald's equation", match = "exactMatch", standing = "provisional", evidence = "article title confirmed as the enwiki sitelink of Q937458 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet" }
+]
 merged_into = ""

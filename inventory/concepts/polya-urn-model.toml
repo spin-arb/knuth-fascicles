@@ -18,5 +18,12 @@ relations = [
   { rel = "attributed-to", to = "person:g-polya", standing = "observed", evidence = "pf5a:mpr p.6 (sources/registry.tsv:fasc5a.ps.gz): Eggenberger and Pólya 1923" },
   { rel = "attributed-to", to = "person:f-eggenberger", standing = "observed", evidence = "pf5a:mpr p.6 (sources/registry.tsv:fasc5a.ps.gz): Eggenberger and Pólya 1923" },
 ]
-facets = []  # not yet placed; classification-crosswalk work
+facets = [
+  { scheme = "msc2020", code = "60G42", match = "broadMatch", standing = "provisional", evidence = "code and label 'Martingales with discrete parameter' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: the red fraction is MPR's example martingale" },
+  { scheme = "msc2020", code = "60C05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: an urn model of combinatorial probability" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003648.10003700", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Probability and statistics → Stochastic processes' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a stochastic process" },
+  { scheme = "wikidata", code = "Q2120628", match = "exactMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Pólya urn model' is about Q2120628 ('Pólya urn model') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the same urn model" },
+  { scheme = "wikipedia", code = "en:Pólya urn model", match = "exactMatch", standing = "provisional", evidence = "article title confirmed as the enwiki sitelink of Q2120628 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet" },
+  { scheme = "wikidata", code = "Q36938", match = "broadMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Urn problem' is about Q36938 ('urn problem') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: urn problems in general" }
+]
 merged_into = ""

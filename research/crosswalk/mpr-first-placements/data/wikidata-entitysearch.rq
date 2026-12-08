@@ -1,0 +1,9 @@
+SELECT ?search ?item ?itemLabel ?itemDescription ?enwiki WHERE {
+  VALUES ?search { "Combinatorial Nullstellensatz" "Intransitive dice" "Nontransitive dice" "first moment method" "Ace Now" "Say Red" "fair sequence" "maximal inequality" "four functions theorem" }
+  SERVICE wikibase:mwapi {
+    bd:serviceParam wikibase:endpoint "www.wikidata.org"; wikibase:api "EntitySearch"; mwapi:search ?search; mwapi:language "en"; mwapi:limit "3".
+    ?item wikibase:apiOutputItem mwapi:item.
+  }
+  OPTIONAL { ?enwiki schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

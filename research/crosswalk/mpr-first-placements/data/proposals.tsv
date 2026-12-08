@@ -1,0 +1,196 @@
+concept	scheme	code	match	basis
+probability-space	msc2020	60A05	broadMatch	MPR's discrete axiomatic foundation; 60A05 covers axioms and general questions of probability
+probability-space	acm-ccs-2012	10002950.10003648	broadMatch	the foundation of the CCS probability subtree
+probability-space	wikidata	Q623472	closeMatch	same notion; MPR restricts it to finite or countable atomic events, the article is measure-theoretic
+probability-space	wikipedia	en:Probability space	closeMatch	as for the Wikidata facet
+random-variable	msc2020	60A05	broadMatch	a basic notion of probability's foundations
+random-variable	acm-ccs-2012	10002950.10003648	broadMatch	basic notion in the CCS probability subtree
+random-variable	wikidata	Q176623	closeMatch	same notion; MPR's is a function on a discrete space
+random-variable	wikipedia	en:Random variable	closeMatch	as for the Wikidata facet
+conditional-probability	msc2020	60A05	broadMatch	a foundational definition of probability theory
+conditional-probability	acm-ccs-2012	10002950.10003648	broadMatch	basic notion in the CCS probability subtree
+conditional-probability	wikidata	Q327069	exactMatch	the same definition Pr(A|B) = Pr(A and B)/Pr(B)
+conditional-probability	wikipedia	en:Conditional probability	exactMatch	as for the Wikidata facet
+conditional-expectation	msc2020	60A05	broadMatch	a foundational construction; MPR defines it on discrete spaces
+conditional-expectation	msc2020	60G42	relatedMatch	MPR introduces E(X|Y) chiefly to define martingales
+conditional-expectation	acm-ccs-2012	10002950.10003648	broadMatch	basic notion in the CCS probability subtree
+conditional-expectation	wikidata	Q772232	closeMatch	same notion; MPR's is the discrete case
+conditional-expectation	wikipedia	en:Conditional expectation	closeMatch	as for the Wikidata facet
+k-wise-independence	msc2020	60A05	broadMatch	independence is a foundational notion of probability
+k-wise-independence	msc2020	68W20	relatedMatch	k-wise independence is used to derandomise or cheapen randomized algorithms
+k-wise-independence	acm-ccs-2012	10003752.10010061.10010062	relatedMatch	limited independence is a standard derandomisation tool
+k-wise-independence	wikidata	Q625303	broadMatch	the article treats independence in general; the record adds k-wise independence
+k-wise-independence	wikipedia	en:Independence (probability theory)	broadMatch	as for the Wikidata facet
+k-wise-independence	wikidata	Q17104952	narrowMatch	pairwise independence is the record's k = 2 case (an alias of the record)
+k-wise-independence	wikipedia	en:Pairwise independence	narrowMatch	as for the Wikidata facet
+markovs-inequality	msc2020	60E15	broadMatch	a probability inequality; 60E15's scope is inequalities in probability
+markovs-inequality	acm-ccs-2012	10002950.10003648	broadMatch	a probability inequality; CCS has no finer class for inequalities
+markovs-inequality	wikidata	Q842436	exactMatch	the article's subject is the same inequality
+markovs-inequality	wikipedia	en:Markov's inequality	exactMatch	the article's subject is the same inequality
+chebyshevs-inequality	msc2020	60E15	broadMatch	a probability inequality; 60E15's scope is inequalities in probability
+chebyshevs-inequality	acm-ccs-2012	10002950.10003648	broadMatch	a probability inequality; CCS has no finer class for inequalities
+chebyshevs-inequality	wikidata	Q249514	exactMatch	the article's subject is the same inequality
+chebyshevs-inequality	wikipedia	en:Chebyshev's inequality	exactMatch	the article's subject is the same inequality
+cantelli-inequality	msc2020	60E15	broadMatch	a probability inequality; 60E15's scope is inequalities in probability
+cantelli-inequality	acm-ccs-2012	10002950.10003648	broadMatch	a probability inequality; CCS has no finer class for inequalities
+cantelli-inequality	wikidata	Q3711841	exactMatch	the article's subject is the same inequality
+cantelli-inequality	wikipedia	en:Cantelli's inequality	exactMatch	the article's subject is the same inequality
+paley-zygmund-inequality	msc2020	60E15	broadMatch	a probability inequality; 60E15's scope is inequalities in probability
+paley-zygmund-inequality	acm-ccs-2012	10002950.10003648	broadMatch	a probability inequality; CCS has no finer class for inequalities
+paley-zygmund-inequality	wikidata	Q2718608	exactMatch	the article's subject is the same inequality
+paley-zygmund-inequality	wikipedia	en:Paley–Zygmund inequality	exactMatch	the article's subject is the same inequality
+jensens-inequality	msc2020	60E15	broadMatch	a probability inequality; 60E15's scope is inequalities in probability
+jensens-inequality	acm-ccs-2012	10002950.10003648	broadMatch	a probability inequality; CCS has no finer class for inequalities
+jensens-inequality	wikidata	Q518131	exactMatch	the article's subject is the same inequality
+jensens-inequality	wikipedia	en:Jensen's inequality	exactMatch	the article's subject is the same inequality
+kolmogorovs-inequality	msc2020	60E15	broadMatch	a probability inequality; 60E15's scope is inequalities in probability
+kolmogorovs-inequality	acm-ccs-2012	10002950.10003648	broadMatch	a probability inequality; CCS has no finer class for inequalities
+kolmogorovs-inequality	wikidata	Q1747439	exactMatch	the article's subject is the same inequality
+kolmogorovs-inequality	wikipedia	en:Kolmogorov's inequality	exactMatch	the article's subject is the same inequality
+union-inequality	msc2020	60E15	broadMatch	a probability inequality; 60E15's scope is inequalities in probability
+union-inequality	acm-ccs-2012	10002950.10003648	broadMatch	a probability inequality; CCS has no finer class for inequalities
+union-inequality	wikidata	Q517378	exactMatch	the union bound Pr(A1 or ... or An) <= sum Pr(Aj), which the article names Boole's inequality
+union-inequality	wikipedia	en:Boole's inequality	exactMatch	the union bound Pr(A1 or ... or An) <= sum Pr(Aj), which the article names Boole's inequality
+hoeffding-azuma-inequality	msc2020	60E15	broadMatch	a probability inequality; 60E15's scope is inequalities in probability
+hoeffding-azuma-inequality	acm-ccs-2012	10002950.10003648	broadMatch	a probability inequality; CCS has no finer class for inequalities
+hoeffding-azuma-inequality	wikidata	Q2410467	closeMatch	MPR's form for fair sequences bounded in intervals [an,bn] is the Hoeffding refinement the article also states; name differs
+hoeffding-azuma-inequality	wikipedia	en:Azuma's inequality	closeMatch	MPR's form for fair sequences bounded in intervals [an,bn] is the Hoeffding refinement the article also states; name differs
+jensens-inequality	msc2020	26A51	relatedMatch	the inequality is a property of convex functions, which the record's aliases name
+kolmogorovs-inequality	msc2020	60G50	relatedMatch	a bound on partial sums of independent random variables
+hoeffding-azuma-inequality	msc2020	60G42	relatedMatch	a tail bound for martingales with bounded differences
+hoeffding-azuma-inequality	wikidata	Q1622794	relatedMatch	Hoeffding's inequality is the independent-summand case
+hoeffding-azuma-inequality	wikipedia	en:Hoeffding's inequality	relatedMatch	as for the Wikidata facet
+hoeffding-azuma-inequality	wikidata	Q5158328	broadMatch	concentration inequalities in general
+union-inequality	msc2020	60A05	relatedMatch	follows from the axioms (MPR exercise 22)
+maximal-inequality	msc2020	60G42	broadMatch	Doob's maximal inequality for discrete-parameter submartingales
+maximal-inequality	msc2020	60E15	relatedMatch	a probability inequality; 60E15's scope is inequalities in probability
+maximal-inequality	acm-ccs-2012	10002950.10003648.10003700	broadMatch	an inequality about a stochastic process
+maximal-inequality	wikidata	Q1242402	closeMatch	the article's first inequality is this one for nonnegative submartingales; it states continuous-time forms too
+maximal-inequality	wikipedia	en:Doob's martingale inequality	closeMatch	as for the Wikidata facet
+first-moment-principle	msc2020	05D40	broadMatch	the first moment method of the probabilistic method
+first-moment-principle	msc2020	60E15	relatedMatch	it is Markov's inequality at s = 1 for integer-valued X
+first-moment-principle	acm-ccs-2012	10002950.10003624.10003625	relatedMatch	used to bound combinatorial counts
+first-moment-principle	wikidata	Q3333679	broadMatch	the probabilistic method, of which the first moment method is a basic tool; no item for the first moment method was found by title
+first-moment-principle	wikipedia	en:Probabilistic method	broadMatch	as for the Wikidata facet
+second-moment-principle	msc2020	05D40	broadMatch	the second moment method of the probabilistic method
+second-moment-principle	msc2020	60E15	relatedMatch	a probability inequality; 60E15's scope is inequalities in probability
+second-moment-principle	acm-ccs-2012	10002950.10003624.10003625	relatedMatch	used to bound combinatorial counts
+second-moment-principle	wikidata	Q7443739	closeMatch	the article's method rests on the same bound Pr(X>0) >= (E X)^2/E X^2
+second-moment-principle	wikipedia	en:Second moment method	closeMatch	as for the Wikidata facet
+conditional-expectation-inequality	msc2020	60E15	broadMatch	a probability inequality; 60E15's scope is inequalities in probability
+conditional-expectation-inequality	msc2020	05D40	relatedMatch	a lower bound on Pr(X > 0) for counts, used like the second moment method
+conditional-expectation-inequality	acm-ccs-2012	10002950.10003648	broadMatch	a probability inequality
+conditional-expectation-inequality	wikidata	Q7443739	relatedMatch	no item by title for Ross's inequality; the record says it always at least matches the second moment bound
+fkg-inequality	msc2020	60E15	broadMatch	a correlation inequality
+fkg-inequality	msc2020	06D99	relatedMatch	stated on the distributive lattice of subsets
+fkg-inequality	msc2020	05D40	relatedMatch	a standard tool of the probabilistic method
+fkg-inequality	acm-ccs-2012	10002950.10003624.10003625	relatedMatch	a combinatorial correlation inequality
+fkg-inequality	wikidata	Q1784730	exactMatch	the same inequality
+fkg-inequality	wikipedia	en:FKG inequality	exactMatch	as for the Wikidata facet
+four-functions-theorem	msc2020	05A20	broadMatch	a combinatorial inequality on the subset lattice
+four-functions-theorem	msc2020	06D99	relatedMatch	stated on the distributive lattice of subsets (bitwise and/or of indices)
+four-functions-theorem	msc2020	60E15	relatedMatch	yields the FKG correlation inequality
+four-functions-theorem	acm-ccs-2012	10002950.10003624.10003625	broadMatch	a combinatorial inequality
+four-functions-theorem	wikidata	Q4695203	exactMatch	the Ahlswede–Daykin inequality is the four functions theorem
+four-functions-theorem	wikipedia	en:Ahlswede–Daykin inequality	exactMatch	as for the Wikidata facet
+martingale	msc2020	60G42	broadMatch	martingales with discrete parameter, MPR's only kind
+martingale	acm-ccs-2012	10002950.10003648.10003700	broadMatch	a class of stochastic processes
+submartingale	msc2020	60G42	broadMatch	martingales with discrete parameter, MPR's only kind
+submartingale	acm-ccs-2012	10002950.10003648.10003700	broadMatch	a class of stochastic processes
+fair-sequence	msc2020	60G42	broadMatch	martingales with discrete parameter, MPR's only kind
+fair-sequence	acm-ccs-2012	10002950.10003648.10003700	broadMatch	a class of stochastic processes
+doob-martingale	msc2020	60G42	broadMatch	martingales with discrete parameter, MPR's only kind
+doob-martingale	acm-ccs-2012	10002950.10003648.10003700	broadMatch	a class of stochastic processes
+submartingale	msc2020	60G48	relatedMatch	sub- and supermartingales generalise martingales
+martingale	wikidata	Q534112	closeMatch	the article treats continuous time too; MPR's are discrete
+martingale	wikipedia	en:Martingale (probability theory)	closeMatch	as for the Wikidata facet
+submartingale	wikidata	Q534112	broadMatch	the article on martingales defines sub- and supermartingales
+submartingale	wikipedia	en:Martingale (probability theory)	broadMatch	as for the Wikidata facet
+fair-sequence	wikidata	Q3707378	exactMatch	fair sequences are martingale differences (the record's alias)
+fair-sequence	wikipedia	en:Martingale difference sequence	exactMatch	as for the Wikidata facet
+doob-martingale	wikidata	Q1972209	exactMatch	Zn = E(Q | X0..Xn), the same construction
+doob-martingale	wikipedia	en:Doob martingale	exactMatch	as for the Wikidata facet
+method-of-bounded-differences	msc2020	60E15	broadMatch	a concentration inequality
+method-of-bounded-differences	msc2020	60G42	relatedMatch	proved through the Doob martingale
+method-of-bounded-differences	msc2020	68W40	relatedMatch	used to analyse algorithms' costs
+method-of-bounded-differences	acm-ccs-2012	10002950.10003648	broadMatch	a probabilistic technique
+method-of-bounded-differences	wikidata	Q113127691	closeMatch	McDiarmid's inequality is the bounded-differences inequality the method yields
+method-of-bounded-differences	wikipedia	en:McDiarmid's inequality	closeMatch	as for the Wikidata facet
+stopping-rule	msc2020	60G40	broadMatch	stopping times
+stopping-rule	acm-ccs-2012	10002950.10003648.10003700	broadMatch	a notion about stochastic processes
+stopping-rule	wikidata	Q1288707	closeMatch	MPR's 0-1 functions Nn define a stopping time
+stopping-rule	wikipedia	en:Stopping time	closeMatch	as for the Wikidata facet
+optional-stopping-principle	msc2020	60G40	broadMatch	stopping times and martingales
+optional-stopping-principle	msc2020	60G42	relatedMatch	a theorem about discrete martingales
+optional-stopping-principle	acm-ccs-2012	10002950.10003648.10003700	broadMatch	a theorem about stochastic processes
+optional-stopping-principle	wikidata	Q2027347	closeMatch	MPR states the bounded-stopping case of the theorem
+optional-stopping-principle	wikipedia	en:Optional stopping theorem	closeMatch	as for the Wikidata facet
+wald-equation	msc2020	60G50	broadMatch	sums of independent random variables
+wald-equation	msc2020	60G40	relatedMatch	concerns sums stopped by a stopping rule
+wald-equation	acm-ccs-2012	10002950.10003648.10003700	broadMatch	a theorem about stochastic processes
+wald-equation	wikidata	Q937458	exactMatch	E S_N = (E N)(E X1)
+wald-equation	wikipedia	en:Wald's equation	exactMatch	as for the Wikidata facet
+ace-now	msc2020	60G40	broadMatch	an optimal stopping problem; 60G40 includes gambling theory
+ace-now	msc2020	91A60	relatedMatch	a gambling game
+ace-now	msc2020	00A08	relatedMatch	a card game
+ace-now	acm-ccs-2012	10002950.10003648.10003700	broadMatch	illustrates martingales and stopping
+ace-now	wikidata	Q7098950	relatedMatch	the problem class; no item for the game was found by entity search
+ace-now	wikipedia	en:Optimal stopping	relatedMatch	as for the Wikidata facet
+polya-urn-model	msc2020	60G42	broadMatch	the red fraction is MPR's example martingale
+polya-urn-model	msc2020	60C05	relatedMatch	an urn model of combinatorial probability
+polya-urn-model	acm-ccs-2012	10002950.10003648.10003700	broadMatch	a stochastic process
+polya-urn-model	wikidata	Q2120628	exactMatch	the same urn model
+polya-urn-model	wikipedia	en:Pólya urn model	exactMatch	as for the Wikidata facet
+polya-urn-model	wikidata	Q36938	broadMatch	urn problems in general
+almost-surely	msc2020	05D40	relatedMatch	MPR's a.s. is the asymptotic 'with probability tending to 1' of probabilistic combinatorics
+almost-surely	msc2020	60A05	broadMatch	a general convention of probability
+almost-surely	acm-ccs-2012	10002950.10003648	broadMatch	a probabilistic convention
+almost-surely	wikidata	Q19600404	closeMatch	MPR's a.s. (Pr(An) -> 1 as n -> infinity) is what the article calls 'with high probability' in the weak sense
+almost-surely	wikipedia	en:With high probability	closeMatch	as for the Wikidata facet
+almost-surely	wikidata	Q1434353	relatedMatch	measure-theoretic almost surely (probability 1), a different notion with the same name; the article notes the asymptotic usage
+almost-surely	wikipedia	en:Almost surely	relatedMatch	as for the Wikidata facet
+quite-surely	msc2020	05D40	relatedMatch	an asymptotic convention for probabilistic combinatorics
+quite-surely	msc2020	60A05	broadMatch	a general convention of probability
+quite-surely	acm-ccs-2012	10002950.10003648	broadMatch	a probabilistic convention
+quite-surely	wikidata	Q19600404	relatedMatch	superpolynomially small failure is one of the strong forms of 'with high probability'; Knuth's term is his own
+quite-surely	wikipedia	en:With high probability	relatedMatch	as for the Wikidata facet
+coupling-of-random-variables	msc2020	60E15	relatedMatch	couplings prove stochastic orderings
+coupling-of-random-variables	msc2020	60J10	relatedMatch	coupling from the past (an alias) samples Markov chains
+coupling-of-random-variables	msc2020	60A05	broadMatch	a general construction on probability spaces
+coupling-of-random-variables	acm-ccs-2012	10002950.10003648	broadMatch	a probabilistic technique
+coupling-of-random-variables	acm-ccs-2012	10002950.10003648.10003670.10003677	relatedMatch	coupling from the past is an exact MCMC sampler
+coupling-of-random-variables	wikidata	Q1784133	exactMatch	same notion
+coupling-of-random-variables	wikipedia	en:Coupling (probability)	exactMatch	as for the Wikidata facet
+coupling-of-random-variables	wikidata	Q5178037	narrowMatch	coupling from the past, the record's alias
+coupling-of-random-variables	wikipedia	en:Coupling from the past	narrowMatch	as for the Wikidata facet
+importance-sampling	msc2020	65C05	broadMatch	a Monte Carlo variance-reduction method
+importance-sampling	msc2020	62D05	relatedMatch	sampling theory
+importance-sampling	msc2020	94A17	relatedMatch	MPR measures its cost in relative entropy, about 2^D(y||x) samples
+importance-sampling	acm-ccs-2012	10002950.10003648.10003671	broadMatch	a probabilistic algorithm
+importance-sampling	wikidata	Q1539564	exactMatch	same method
+importance-sampling	wikipedia	en:Importance sampling	exactMatch	as for the Wikidata facet
+relative-entropy	msc2020	94A17	broadMatch	measures of information, entropy
+relative-entropy	msc2020	62B10	relatedMatch	statistical information-theoretic topics
+relative-entropy	acm-ccs-2012	10002950.10003712	broadMatch	an information-theoretic quantity
+relative-entropy	wikidata	Q255166	exactMatch	D(y||x) is the Kullback–Leibler divergence (the record's alias)
+relative-entropy	wikipedia	en:Kullback–Leibler divergence	exactMatch	as for the Wikidata facet
+relative-entropy	wikidata	Q1425564	relatedMatch	Gibbs' inequality is the nonnegativity of D(y||x)
+minwise-independent-permutations	msc2020	68W20	broadMatch	a randomized technique for set sketches
+minwise-independent-permutations	msc2020	68P20	relatedMatch	used for similarity of documents in retrieval
+minwise-independent-permutations	msc2020	05A05	relatedMatch	a family of permutations
+minwise-independent-permutations	acm-ccs-2012	10003752.10003809.10010055.10010057	broadMatch	a sketching technique
+minwise-independent-permutations	acm-ccs-2012	10002951.10003317.10003338.10003342	relatedMatch	estimates the Jaccard similarity
+minwise-independent-permutations	wikidata	Q11091745	closeMatch	MinHash rests on min-wise independent permutation families; the record's alias
+minwise-independent-permutations	wikipedia	en:MinHash	closeMatch	as for the Wikidata facet
+minwise-independent-permutations	wikidata	Q865360	relatedMatch	the Jaccard index is what the sketches estimate (record alias)
+minwise-independent-permutations	wikipedia	en:Jaccard index	relatedMatch	as for the Wikidata facet
+nontransitive-dice	msc2020	60C05	broadMatch	combinatorial probability of dice
+nontransitive-dice	msc2020	00A08	relatedMatch	a recreational subject
+nontransitive-dice	msc2020	91A60	relatedMatch	probabilistic games
+nontransitive-dice	acm-ccs-2012	10002950.10003648	broadMatch	a probability example
+nontransitive-dice	wikidata	Q591254	exactMatch	intransitive dice, the same phenomenon; found by entity search for 'Nontransitive dice'
+nontransitive-dice	wikipedia	en:Intransitive dice	exactMatch	as for the Wikidata facet
+combinatorial-nullstellensatz	msc2020	05D40	broadMatch	MSC2020's own label names the combinatorial Nullstellensatz
+combinatorial-nullstellensatz	msc2020	05E40	relatedMatch	combinatorial aspects of commutative algebra
+combinatorial-nullstellensatz	msc2020	11C08	relatedMatch	polynomials in number theory, where it proves Cauchy–Davenport-type results
+combinatorial-nullstellensatz	acm-ccs-2012	10002950.10003624.10003625	broadMatch	a combinatorial theorem
