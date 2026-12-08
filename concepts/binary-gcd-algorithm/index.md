@@ -84,7 +84,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err2-2e.ps.gz:280`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-280) | v2e2 | p. 323, new material to precede line -10 | history | The binary gcd algorithm may have been known in ancient China: the Nine Chapters on Arithmetic describes a related procedure. | (observed) |
 | [`err2-2e.ps.gz:288`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-288) | v2e2 | p. 339, new exercise | new-exercise | New exercise 37 (Brent and Kung): a binary gcd variant suited to hardware, avoiding the sign test of u - v. | (observed) |
 | [`err2-2e.ps.gz:590`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-590) | v2e2 | p. 598, replacement for answer 28 | answer | Answer 28 is replaced by J. O. Shallit's solution on the number of subtraction steps of Algorithm B. | (observed) |
-| [`err2-2e.ps.gz:592`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-592) | v2e2 | p. 599, new paragraph for end of answer 34 | answer | A possibly faster binary gcd algorithm is cited (Sorenson 1994; Shallit and Sorenson 1994). | (observed) |
+| [`err2-2e.ps.gz:592`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-592) | v2e2 | p. 599, new paragraph for end of answer 34 | answer | A possibly faster binary gcd algorithm is cited (Sorenson 1994; Shallit and Sorenson 1994). | (provisional) |
 | [`err2-2e.ps.gz:595`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-595) | v2e2 | p. 599, new answer | answer | New answer 37: bounds on the Brent-Kung binary gcd variant's iterations. | (observed) |
 
 ## Research
