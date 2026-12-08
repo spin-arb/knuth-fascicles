@@ -11,4 +11,4 @@ question = "Do the 20 sampled printed Fascicle 5/6 and Volume 4B locators of fas
 draws_on = ["research/inventory/printed-pf5-pf6-concept-locators/data/second-reader-sample.tsv@7f71387ec082937646113b2aa517ee382554ce84"]
 checkpoint = "claude/project-thread-5afu5v"
 base = "7f71387ec082937646113b2aa517ee382554ce84"
-released = false
+released = true
