@@ -1,0 +1,16 @@
+id = "probability-space"
+label = "Probability space (discrete)"
+aliases = ["discrete probability space", "atomic events"]
+type = "mathematical-object"
+summary = """A finite or countably infinite set of atomic events together with a probability for each, nonnegative and summing to 1; events are subsets and their probability is the sum over their atomic events. MPR's foundation for every probabilistic argument in Volume 4B."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "A set Omega of atomic events w with 0 <= Pr(w) <= 1 and sum Pr(w) = 1; an event A is a subset of Omega, with Pr(A) = sum over w in A of Pr(w) = sum over Omega of Pr(w)[w in A].", at = "pf5a:p1", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.1" },
+  { kind = "example", text = "All shuffles of a 52-card pack, each with probability 1/52!; the event 'the top card is an ace' has probability 1/13.", at = "pf5a:p1", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.1" },
+  { kind = "construction", text = "Conditioning on an event B with 0 < Pr(B) < 1 splits Omega into two new probability spaces, one where B always holds and one where it never does, with probabilities rescaled by Pr(B) and 1 - Pr(B); likened to the two branches of a tree.", at = "pf5a:p2", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.2" },
+]
+relations = [
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

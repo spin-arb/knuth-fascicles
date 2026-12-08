@@ -1,0 +1,17 @@
+id = "first-moment-principle"
+label = "First moment principle"
+aliases = ["Pr(X > 0) <= E X"]
+type = "theorem"
+summary = """For a random variable with nonnegative integer values, Pr(X > 0) <= E X: an expected count below 1 bounds the chance that anything is counted at all."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Pr(X > 0) <= E X when X takes only nonnegative integer values.", at = "pf5a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.4" },
+  { kind = "proof", text = "With pk = Pr(X = k), the left side is p1 + p2 + p3 + ... and the right side p1 + 2p2 + 3p3 + ....", at = "pf5a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.4" },
+  { kind = "example", text = "Exercise 54 applies the first and second moment principles to random graphs.", at = "pf5a:p5", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.5" },
+]
+relations = [
+  { rel = "specialises", to = "markovs-inequality", standing = "observed", evidence = "pf5a:mpr p.4 (sources/registry.tsv:fasc5a.ps.gz): the integer-valued case of the general tail bound" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

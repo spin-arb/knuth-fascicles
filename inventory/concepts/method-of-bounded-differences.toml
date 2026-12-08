@@ -1,0 +1,20 @@
+id = "method-of-bounded-differences"
+label = "Method of bounded differences"
+aliases = ["Lipschitz condition in a coordinate"]
+type = "technique"
+summary = """If changing any one independent input of a function Q changes Q by at most cn, the Doob martingale of Q has bounded increments, so Hoeffding-Azuma gives Pr(Q - E Q >= x) <= exp(-2x^2/sum cn^2). It proves concentration even when E Q is unknown, as for bin packing."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "If Q(x1, ..., xt) satisfies a Lipschitz condition in each coordinate n, |change in Q when xn alone changes| <= cn, and the Xn are independent, then for the Doob martingale Pr(Y1 + ... + Yt >= x) <= exp(-2x^2/(c1^2 + ... + ct^2)).", at = "pf5a:p10", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.10" },
+  { kind = "example", text = "Empty lists after hashing t objects into m lists change by at most 1 per object, so the number of empty lists exceeds (m - 1)^t/m^(t-1) + sqrt(t ln f(t)) with probability at most 1/f(t)^2, and likewise below.", at = "pf5a:p10", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.10" },
+  { kind = "example", text = "Bin packing (NP-complete to evaluate; Garey and Johnson, SICOMP 4 (1975)) of t independent sizes into bins of capacity m satisfies the condition with cn = 1, so the optimum is tightly concentrated around its unknown mean; for identically distributed sizes the means are subadditive, so beta_t/t tends to a limit (answer 2.5-39).", at = "pf5a:p11", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.11 (the example begins p.10)" },
+  { kind = "history", text = "The bin-packing example is due to C. McDiarmid, London Math. Soc. Lecture Notes 141 (1989), 148-188, section 8(a); the Lipschitz name echoes R. Lipschitz, Crelle 63 (1864), 296-308.", at = "pf5a:p10", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.10" },
+]
+relations = [
+  { rel = "requires", to = "hoeffding-azuma-inequality", standing = "observed", evidence = "pf5a:mpr p.10 (sources/registry.tsv:fasc5a.ps.gz): the bound is Hoeffding-Azuma applied to the Doob martingale" },
+  { rel = "requires", to = "doob-martingale", standing = "observed", evidence = "pf5a:mpr p.10 (sources/registry.tsv:fasc5a.ps.gz): uses the Doob martingale of Q" },
+  { rel = "attributed-to", to = "person:c-mcdiarmid", standing = "observed", evidence = "pf5a:mpr p.10 (sources/registry.tsv:fasc5a.ps.gz): McDiarmid 1989" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

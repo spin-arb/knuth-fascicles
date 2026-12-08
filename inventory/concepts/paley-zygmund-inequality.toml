@@ -1,0 +1,19 @@
+id = "paley-zygmund-inequality"
+label = "Paley-Zygmund inequality"
+aliases = []
+type = "theorem"
+summary = """Pr(X >= x) >= (E X - x)^2/E X^2 for 0 <= x <= E X, a consequence of the second moment principle; answer 118 sharpens it and doubts the attribution."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Pr(X >= x) >= (E X - x)^2/E(X^2) when 0 <= x <= E X.", at = "pf5a:p24", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.24 (exercise 118 [M20])" },
+  { kind = "proof", text = "Apply the second moment principle to Y = X - x, with exercise 47, obtaining the stronger bound (E X - x)^2/(E X^2 - x(2 E X - x)).", at = "pf5a:p46", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.46 (answer 118)" },
+  { kind = "history", text = "The answer calls the attribution to Paley and Zygmund somewhat dubious.", at = "pf5a:p46", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.46 (answer 118)" },
+]
+relations = [
+  { rel = "requires", to = "second-moment-principle", standing = "observed", evidence = "pf5a:mpr p.24 (sources/registry.tsv:fasc5a.ps.gz): exercise 118 asks for a proof from it" },
+  { rel = "attributed-to", to = "person:r-e-a-c-paley", standing = "observed", evidence = "pf5a:mpr p.24 (sources/registry.tsv:fasc5a.ps.gz): named in exercise 118" },
+  { rel = "attributed-to", to = "person:a-zygmund", standing = "observed", evidence = "pf5a:mpr p.24 (sources/registry.tsv:fasc5a.ps.gz): named in exercise 118" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

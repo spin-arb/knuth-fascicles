@@ -1,0 +1,18 @@
+id = "optional-stopping-principle"
+label = "Optional stopping principle"
+aliases = ["no stopping rule changes a martingale's expected outcome"]
+type = "theorem"
+summary = """If a stopping rule always stops within m steps, the stopped martingale has E Z_N = E Z_0; for submartingales no bounded stopping rule increases the expected outcome. MPR's route to the maximal inequality."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "If Nm is identically zero (stop within m steps), Z'm = Z'N and so E Z'N = E Z'm = E Z'0 = E Z0.", at = "pf5a:p8", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.8" },
+  { kind = "theorem", text = "A stopped submartingale is a submartingale, and with stopping guaranteed within m steps E Zm >= E Z_N: no bounded stopping rule increases a submartingale's expected outcome.", at = "pf5a:p8", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.8" },
+  { kind = "example", text = "Illustrated by the game Ace Now (exercise 82).", at = "pf5a:p8", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.8" },
+]
+relations = [
+  { rel = "requires", to = "stopping-rule", standing = "observed", evidence = "pf5a:mpr p.8 (sources/registry.tsv:fasc5a.ps.gz): stated for stopping rules" },
+  { rel = "requires", to = "martingale", standing = "observed", evidence = "pf5a:mpr p.8 (sources/registry.tsv:fasc5a.ps.gz): a property of martingales" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

@@ -1,0 +1,17 @@
+id = "relative-entropy"
+label = "Relative entropy (Kullback-Leibler divergence)"
+aliases = ["Kullback-Leibler divergence", "D(y||x)", "mutual information", "joint entropy"]
+type = "mathematical-object"
+summary = """For distributions x and y with density rho = y/x, D(y||x) = sum y(t) lg(y(t)/x(t)): the bits of information lost when X is used to approximate Y. Nonnegative; mutual information and conditional entropy are built from it, and it sets the sample size of importance sampling."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "With Pr(X = t) = x(t), Pr(Y = t) = y(t) and rho(t) = y(t)/x(t), D(y||x) = E(rho(X) lg rho(X)) = E lg rho(Y) = sum_t y(t) lg(y(t)/x(t)), with 0 lg 0 and 0 lg(0/0) taken as 0.", at = "pf5a:p24", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.24 (exercise 121)" },
+  { kind = "theorem", text = "D(y||x) >= 0 (part b); for x uniform on an m-set it is expressed through the entropy of Y (part d); mutual information I(X,Y) = D(z||w) for the joint z and the independent product w satisfies I = H_W - H_Z, so H(X,Y) <= H(X) + H(Y); conditioning on more variables does not increase conditional entropy (part f).", at = "pf5a:p24", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.24 (exercise 121, continuing on p.25)" },
+  { kind = "example", text = "A loaded die compared with a fair die (exercise 121(a)); D(y||x) as the expected information gained by Bayesian updating between two hypotheses (exercise 123, p.25).", at = "pf5a:p24", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.24 (exercises 121(a), 123)" },
+]
+relations = [
+  { rel = "requires", to = "random-variable", standing = "observed", evidence = "pf5a:mpr p.24 (sources/registry.tsv:fasc5a.ps.gz): defined for pairs of distributions" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

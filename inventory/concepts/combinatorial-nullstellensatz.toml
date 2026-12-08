@@ -1,0 +1,15 @@
+id = "combinatorial-nullstellensatz"
+label = "Combinatorial nullstellensatz"
+aliases = ["Nullstellensatz, combinatorial"]
+type = "theorem"
+summary = """If a polynomial has a nonzero coefficient on a monomial x1^d1...xn^dn of top total degree, and each variable ranges over a set larger than its exponent, then the polynomial is nonzero at some point of the grid; MPR states it as a lower bound on the probability that a random grid point is a non-root."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "If the coefficient of x1^d1 ... xn^dn in f is nonzero, every term has degree <= d1 + ... + dn, and |Sj| > dj, then for independent uniform Xj in Sj, Pr(f(X1, ..., Xn) != 0) >= (|S1| + ... + |Sn| - (d1 + ... + dn + n) + 1)/(|S1| ... |Sn|).", at = "pf5a:p23", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.23 (exercise 114 [M28], hint exercise 4.6.1-16)" },
+  { kind = "example", text = "Applied to covering an m x n grid by horizontal, vertical and diagonal lines (exercise 115), and, on p.24, to show that for prime p a multigraph on n vertices with more than (p - 1)n edges has a nonempty subgraph with every degree a multiple of p (exercise 116).", at = "pf5a:p23", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.23 (exercises 115-116)" },
+]
+relations = [
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

@@ -1,0 +1,16 @@
+id = "union-inequality"
+label = "Union inequality"
+aliases = []
+type = "theorem"
+summary = """Pr(A1 union ... union An) <= Pr(A1) + ... + Pr(An); exercise 22 derives it from the basic identities, and the main text uses it to combine almost-sure events."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Pr(A1 union ... union An) <= Pr(A1) + ... + Pr(An).", at = "pf5a:p14", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.14 (exercise 22 [M20])" },
+  { kind = "example", text = "Used in the main text to show that the intersection of two a.s. events is a.s.", at = "pf5a:p11", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.11" },
+]
+relations = [
+  { rel = "requires", to = "probability-space", standing = "observed", evidence = "pf5a:mpr p.14 (sources/registry.tsv:fasc5a.ps.gz): a property of probabilities of events" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

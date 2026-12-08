@@ -1,0 +1,17 @@
+id = "maximal-inequality"
+label = "Maximal inequality"
+aliases = []
+type = "theorem"
+summary = """For a nonnegative submartingale, Pr(max(Z0, ..., Zn) >= x) <= E Zn/x; it bounds the whole path by its endpoint. Kolmogorov's inequality is a special case."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "If Zn is a nonnegative submartingale, Pr(max(Z0, Z1, ..., Zn) >= x) <= E Zn/x for all x > 0; proved in exercise 86 with a suitable stopping rule.", at = "pf5a:p8", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.8 (statement continues on p.9)" },
+  { kind = "theorem", text = "Special cases for a martingale: Pr(max |Zk| >= x) <= E|Zn|/x and Pr(max Zk^2 >= x) <= E Zn^2/x.", at = "pf5a:p9", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.9" },
+]
+relations = [
+  { rel = "requires", to = "submartingale", standing = "observed", evidence = "pf5a:mpr p.8 (sources/registry.tsv:fasc5a.ps.gz): stated for nonnegative submartingales" },
+  { rel = "requires", to = "optional-stopping-principle", standing = "observed", evidence = "pf5a:mpr p.8 (sources/registry.tsv:fasc5a.ps.gz): proved by a stopping rule (exercise 86)" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

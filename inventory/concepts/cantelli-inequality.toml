@@ -1,0 +1,19 @@
+id = "cantelli-inequality"
+label = "Cantelli's inequality"
+aliases = ["one-sided estimate"]
+type = "theorem"
+summary = """Pr(X >= E X + a) <= var(X)/(var(X) + a^2) for a >= 0: the one-sided sharpening of Chebyshev's bound, obtained from the second moment principle and known to Chebyshev in the sum form."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Pr(X >= E X + a) <= var(X)/(var(X) + a^2) for a >= 0; the single-variable case of the one-sided estimate of exercise 48.", at = "pf5a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.34 (answer 48)" },
+  { kind = "proof", text = "Apply the extended second moment principle (exercise 47) to a - X1 - ... - Xn.", at = "pf5a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.34 (answer 48)" },
+  { kind = "history", text = "Cantelli, Atti del Congresso Internazionale dei Matematici 6 (Bologna, 1928), 47-59, sections 6-7; the sum form was already known to Chebyshev, J. Math. Pures et Appl. (2) 19 (1874), 157-160.", at = "pf5a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.34 (answer 48)" },
+]
+relations = [
+  { rel = "requires", to = "second-moment-principle", standing = "observed", evidence = "pf5a:mpr p.34 (sources/registry.tsv:fasc5a.ps.gz): answer 48 derives it from exercise 47" },
+  { rel = "generalises", to = "chebyshevs-inequality", standing = "observed", evidence = "pf5a:mpr p.16 (sources/registry.tsv:fasc5a.ps.gz): exercise 48 calls it a better one-sided estimate than Chebyshev's" },
+  { rel = "attributed-to", to = "person:f-p-cantelli", standing = "observed", evidence = "pf5a:mpr p.34 (sources/registry.tsv:fasc5a.ps.gz): answer 48" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

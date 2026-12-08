@@ -1,0 +1,17 @@
+id = "wald-equation"
+label = "Wald's equation"
+aliases = []
+type = "theorem"
+summary = """For independent nonnegative random variables with a common mean and any stopping rule, the expected stopped sum equals the expected number of terms times the mean: E S_N = (E N)(E X1)."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "For independent nonnegative Xn, Sn = X1 + ... + Xn and a stopping rule with stopping time N, E S_N = E of the sum of E Xk for k <= N; when every E Xn = E X1 this is Wald's equation E S_N = (E N)(E X1).", at = "pf5a:p20", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.20 (exercise 83 [HM22])" },
+  { kind = "history", text = "A. Wald, Annals of Mathematical Statistics 15 (1944), 283-296.", at = "pf5a:p39", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.39 (answer 83)" },
+]
+relations = [
+  { rel = "requires", to = "stopping-rule", standing = "observed", evidence = "pf5a:mpr p.20 (sources/registry.tsv:fasc5a.ps.gz): stated for an arbitrary stopping rule" },
+  { rel = "attributed-to", to = "person:a-wald", standing = "observed", evidence = "pf5a:mpr p.39 (sources/registry.tsv:fasc5a.ps.gz): answer 83" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

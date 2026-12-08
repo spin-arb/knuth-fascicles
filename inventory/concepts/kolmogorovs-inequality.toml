@@ -1,0 +1,18 @@
+id = "kolmogorovs-inequality"
+label = "Kolmogorov's inequality"
+aliases = []
+type = "theorem"
+summary = """For sums of independent zero-mean variables with total variance sigma^2, all partial sums stay below t sigma in absolute value with probability at least 1 - 1/t^2; the maximal inequality applied to the squared partial-sum martingale, strengthening Chebyshev."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "If Zn = X1 + ... + Xn with independent Xk, E Xk = 0, var Xk = sigma_k^2 and sigma^2 = sigma_1^2 + ... + sigma_n^2, then Pr(|X1| < t sigma, |X1 + X2| < t sigma, ..., |X1 + ... + Xn| < t sigma) >= 1 - 1/t^2.", at = "pf5a:p9", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.9" },
+  { kind = "history", text = "A. N. Kolmogorov, Math. Annalen 99 (1928), 309-311.", at = "pf5a:p9", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.9" },
+]
+relations = [
+  { rel = "specialises", to = "maximal-inequality", standing = "observed", evidence = "pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): the squared-martingale case of the maximal inequality" },
+  { rel = "generalises", to = "chebyshevs-inequality", standing = "observed", evidence = "pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): bounds every partial sum, not just the last" },
+  { rel = "attributed-to", to = "person:a-n-kolmogorov", standing = "observed", evidence = "pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): Kolmogorov 1928" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""
