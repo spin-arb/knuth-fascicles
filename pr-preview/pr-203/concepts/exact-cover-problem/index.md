@@ -35,6 +35,8 @@ Statements in the inventory's own words and notation, each located on a page of 
   Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc5c-ps-gz) p.38
 - **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/pf5c/7.2.2.1/), p. 37 (draft pagination); observed): When the options are all 2^n - 1 nonempty subsets of n items (the 'extreme' problem), the solutions are the set partitions, counted by the Bell numbers.
   Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc5c-ps-gz) p.37
+- **construction** ([pf6a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/pf6a/7.2.2.2/), p. 5 (draft pagination); observed): As SAT: one variable per option and, for each item, the constraint S1 on the options containing it (eq. (12), Langford pairs).
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc6a-ps-gz) p.5
 
 ### Results
 
@@ -65,6 +67,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | occurs | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/pf5b/7.2.2/) |
 | occurs | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/pf6a/7.2.2.2/) |
 | occurs | v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/v4f1/7.1.4/) |
+| occurs | v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/v4f6/7.2.2.2/) |
 
 ## Neighbourhood
 
@@ -81,6 +84,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← approached by | [Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/dancing-links/) | (observed) | pf5c:7.2.2.1 pp.2-5 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc5c-ps-gz)); also programs.html entry DLX1 ([programs.html](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-programs-html)) |
 | ← reduced from | [Enigma machine](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/enigma-machine/) | (provisional) | pf9b p.9 margin index hints: exact cover problem; XC problem; SAT solver |
 | ← approached by | [Factoring an exact cover problem](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/factoring-an-exact-cover-problem/) | (observed) | pf5c:7.2.2.1 pp.19-22 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc5c-ps-gz)) |
+| ← required by | [Langford clauses langford(n) and langford'(n)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/langford-clauses/) | (observed) | pf6a p.5 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc6a-ps-gz)) |
 | ← approached by | [Exploiting local equivalence (bipairs)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/local-equivalence/) | (observed) | pf5c:7.2.2.1 pp.42-44 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc5c-ps-gz)) |
 | ← generalised by | [Minimum-cost exact cover (and min-cost XCC)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/min-cost-exact-cover/) | (observed) | pf5c:7.2.2.1 p.47 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc5c-ps-gz)): costs added to options |
 | ← approached by | [MRV heuristic (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/mrv-heuristic/) | (observed) | pf5c:7.2.2.1 p.5 step X3 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc5c-ps-gz)) |
@@ -132,6 +136,7 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [printed-facets-second-reader: second reading of the facets on printed-work concepts](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/crosswalk/printed-facets-second-reader/) | `research/crosswalk/printed-facets-second-reader/` | 3 observation, 1 counterexample, 1 obstruction | 2 |
 | [concepts-dancing-links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/inventory/concepts-dancing-links/) | `research/inventory/concepts-dancing-links/` | 4 observation, 1 operation, 1 obstruction, 1 conjecture, 1 unknown | – |
+| [pf6a-sat-applications](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/inventory/pf6a-sat-applications/) | `research/inventory/pf6a-sat-applications/` | 5  | 3 |
 | [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications

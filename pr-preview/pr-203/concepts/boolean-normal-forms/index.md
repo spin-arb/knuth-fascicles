@@ -46,6 +46,8 @@ Statements in the inventory's own words and notation, each located on a page of 
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc0b-ps-gz) p.6-9
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/pf0b/7.1.1/), p. 8 (draft pagination); provisional): Recomputed: the maximal subcubes of (28) are \*100, \*111, 0\*00, 000\*, 11\*\* (position order wxyz) and no 3 of them cover the 8 points, so the minimum DNF has exactly 4 terms.
   Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py); second reading 2026-12-08: (29) re-read on a render of p.8 and the five maximal subcubes and the least cover of 4 reproduced ([`research/verify/pf0b-content-second-reader/data/readback2-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-content-second-reader/data/readback2-output.txt)); minimality is not printed
+- **example** ([pf6a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/pf6a/7.2.2.2/), p. 14 (draft pagination); observed): Learning a hidden function as a DNF with at most M terms by SAT (pf6a eqs. (28)-(31)); by De Morgan's laws the complement of a CNF is a DNF, so SAT and tautology checking coincide (p.3).
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc6a-ps-gz) p.14
 
 ### Limitations
 
@@ -59,6 +61,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | defined | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/pf0b/7.1.1/) |
 | defined | v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/v4f0/7.1.1/) |
 | defined | v4a [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/v4a/7.1.1/) |
+| occurs | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/pf6a/7.2.2.2/) |
+| occurs | v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/v4f6/7.2.2.2/) |
 
 ## Neighbourhood
 
@@ -66,10 +70,12 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|---|---|
 | → requires | [Subcubes of the n-cube (wildcard strings)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/subcube/) | (observed) | pf0b p.8 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc0b-ps-gz)) |
 | → requires | [Prime implicants as a ZDD family](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/prime-implicant/) | (observed) | pf0b p.8 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc0b-ps-gz)) |
+| ← required by | [Learning a short DNF from examples by SAT](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/dnf-learning-clauses/) | (observed) | pf6a p.14: DNF ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc6a-ps-gz)) |
 | ← required by | [Horn clauses and Horn functions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/horn-function/) | (observed) | pf0b p.11 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc0b-ps-gz)) |
 | ← specialised by | [Krom clauses and Krom functions (2CNF)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/krom-function/) | (observed) | pf0b p.11 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc0b-ps-gz)) |
 | ← required by | [Subcubes of the n-cube (wildcard strings)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/subcube/) | (observed) | pf0b p.8 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc0b-ps-gz)) |
 | ← required by | [Theorem Q (shortest DNF of a monotone function)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/theorem-7-1-1q/) | (observed) | pf0b p.9 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/sources/#src-fasc0b-ps-gz)) |
+| ← required by | [Tseytin encoding of a Boolean chain](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/tseytin-encoding/) | (provisional) | judgement: the output is a conjunctive normal form (pf6a p.9 epigraph and text) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
@@ -95,6 +101,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [wikidata-oeis-7-1-boolean](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/crosswalk/wikidata-oeis-7-1-boolean/) | `research/crosswalk/wikidata-oeis-7-1-boolean/` | 4 observation | 10 |
 | [wikidata-oeis-7-1-boolean-second-reader: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/) | `research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/` | 6 observation, 1 obstruction | 4 |
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+| [pf6a-sat-applications](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/inventory/pf6a-sat-applications/) | `research/inventory/pf6a-sat-applications/` | 5  | 3 |
 | [printed-pf0-pf1-concept-locators](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/inventory/printed-pf0-pf1-concept-locators/) | `research/inventory/printed-pf0-pf1-concept-locators/` | 4  | 2 |
 | [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/verify/pf0b-content-second-reader/) | `research/verify/pf0b-content-second-reader/` | 3 observation | 5 |
 

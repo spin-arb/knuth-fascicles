@@ -502,6 +502,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/boscovich-partition-algorithm/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/bounded-model-checking/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/branch-and-bound/</loc>
       </url>
       <url>
@@ -521,6 +524,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/cantelli-inequality/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/cardinality-constraint-clauses/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/catalan-number/</loc>
@@ -694,6 +700,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/depth-first-search/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/digital-tomography/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/dilogarithm/</loc>
       </url>
       <url>
@@ -704,6 +713,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/distinct-part-partition/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/dnf-learning-clauses/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/dom-wdeg-heuristic/</loc>
@@ -752,6 +764,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/factoring-an-exact-cover-problem/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/factoring-clauses/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/fair-sequence/</loc>
@@ -808,6 +823,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/galois-connection/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/game-of-life/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/gaussian-binomial-coefficient/</loc>
       </url>
       <url>
@@ -824,6 +842,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/graph-algebra/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/graph-coloring-clauses/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/graph-coloring/</loc>
@@ -952,6 +973,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/landau-tournament-theorem/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/langford-clauses/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/langford-pairs/</loc>
       </url>
       <url>
@@ -1057,6 +1081,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/mcc-sparse-set-method/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/mcgregor-graph/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/median-algebra/</loc>
       </url>
       <url>
@@ -1151,6 +1178,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/multiset-permutation/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/mutual-exclusion-protocol/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/n-queens-problem/</loc>
@@ -1393,6 +1423,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/rim-representation/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/rivest-clauses/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/rookwise-connectivity/</loc>
       </url>
       <url>
@@ -1499,6 +1532,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/strong-component/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/stuck-at-fault-testing/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/subcube/</loc>
@@ -1759,6 +1795,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/truth-table-bead/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/tseytin-encoding/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/twelvefold-way/</loc>
       </url>
       <url>
@@ -1784,6 +1823,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/universal-cycle-of-permutations/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/van-der-waerden-number/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/concepts/wald-equation/</loc>
@@ -1963,6 +2005,12 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/crosswalk/wikidata-oeis-7-2-2-backtracking/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/crosswalk/wikidata-oeis-pf3b-occurrences/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/errata/all1-pre-resolution/</loc>
       </url>
       <url>
@@ -2089,6 +2137,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/errata/locator-repairs/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/errata/v1-v3-answer-numbering/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/errata/v1-v3-contents-units/</loc>
       </url>
       <url>
@@ -2189,6 +2240,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/inventory/pf5a-mpr-concepts/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/inventory/pf6a-sat-applications/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/inventory/pf7a-tractable-csp/</loc>
@@ -2327,6 +2381,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/synthesis/coverage-feda89/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/synthesis/edition-rewrites-28d94c/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/research/synthesis/errata-convergence-feda89/</loc>

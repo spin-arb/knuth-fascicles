@@ -54,7 +54,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`all3-prepre.ps.gz:483`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/errata/#all3-prepre-ps-gz-483) | [v3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/v3/) | p. 744, in the third paragraph of answer 1 | wording | "Sperner's Lemma" becomes "Sperner's Theorem" in answer 1. | (provisional) |
+| [`all3-prepre.ps.gz:483`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/errata/#all3-prepre-ps-gz-483) | [v3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-203/works/v3/) | p. 744, in the third paragraph of answer 1 | wording | "Sperner's Lemma" becomes "Sperner's Theorem" in answer 1. | (observed) |
 
 ## Research
 
