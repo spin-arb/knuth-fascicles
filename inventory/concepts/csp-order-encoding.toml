@@ -3,7 +3,7 @@ label = "Order encoding (CSP to SAT)"
 aliases = ["order encoding", "unary encoding"]
 type = "technique"
 summary = """Encode a d-valued variable v by Booleans v_j = [v >= j], a monotone (unary) representation that makes order constraints short 2SAT clauses."""
-defined_in = ["pf7a:7.2.2.3"]
+defined_in = ["pf7a:7.2.2.3", "v4f7:7.2.2.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Also called the unary encoding: v_j = [v >= j] (as in Eq. 7.2.2.2-(163)). For d = 3 it is not really new: v1v2 = 00, 10, 11 correspond to log-encoded v2v1 = 10, 00, 01 under a renaming of the two variables (with one complemented).", at = "pf7a:p41", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.41" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "broadMatch", standing = "observed", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.46: an input form for SAT solvers; CCS's only SAT-solving concept, under Hardware validation; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv

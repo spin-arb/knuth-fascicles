@@ -3,7 +3,7 @@ label = "Constraint satisfaction problem (CSP)"
 aliases = ["CSP", "Constraint satisfaction"]
 type = "problem"
 summary = """Find values for variables, each drawn from its own finite domain, so that every constraint (a relation on a subset of the variables, its scope) is satisfied; the subject of Section 7.2.2.3."""
-defined_in = ["pf7a:7.2.2.3"]
+defined_in = ["pf7a:7.2.2.3", "v4f7:7.2.2.3"]
 occurs_in = []
 content = [
   { kind = "method", text = "Knuth's four general routes to a new CSP: (1) a tailored standalone backtrack program (Algorithm 7.2.2B remains the method of choice for simple or unstructured tasks; refinements such as backmarking, exercise 306); (2) formulate it as an XCC problem and use Section 7.2.2.1's solvers (exercises 4, 44, 69; car sequencing as MCC, exercise 20); (3) formulate it as SAT and use Section 7.2.2.2's solvers, often best when one solution suffices; (4) use a purpose-built CSP solver.", at = "pf7a:p38", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.38" },
@@ -31,3 +31,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10010147.10010178.10010205.10010207", match = "relatedMatch", standing = "observed", evidence = "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Discrete space search' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.50: solving a CSP is viewed as a search tree over finite current domains; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv

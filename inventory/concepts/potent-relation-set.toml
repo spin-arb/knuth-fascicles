@@ -3,7 +3,7 @@ label = "Potent set of relations"
 aliases = ["potent relation", "potency", "universal gadget", "essential arity", "ternary shortcut"]
 type = "mathematical-object"
 summary = """Knuth's term for a set of relations on D whose only polymorphisms are projections; its indicator problems give a universal gadget expressing every relation on D, so CSPs over it are NP-complete."""
-defined_in = ["pf7a:7.2.2.3"]
+defined_in = ["pf7a:7.2.2.3", "v4f7:7.2.2.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Gamma is potent for D if its only polymorphisms are the projections; then any m-ary relation with k tuples on D is expressible from m columns of I_k(Gamma), read off a k x m matrix listing its tuples.", at = "pf7a:p90", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.90" },
@@ -23,3 +23,4 @@ facets = [
   { scheme = "msc2020", code = "08A70", match = "relatedMatch", standing = "observed", evidence = "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.90: universal-algebraic criterion for hardness; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.90: defined through polymorphisms and indicator problems: a universal-algebraic criterion for hardness; match judged agree (match strength remains a classification judgement)" },
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv

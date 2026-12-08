@@ -3,7 +3,7 @@ label = "Algorithm C (Exact covering with colors, dancing cells)"
 aliases = ["Algorithm 7.2.2.3C", "Exact covering with colors (dancing cells)", "Algorithm C+"]
 type = "algorithm"
 summary = """Knuth's Algorithm 7.2.2.3C: visits all solutions of an XCC problem with the conventions of Algorithm 7.2.2.1C but on sparse-set ('dancing cells') structures, trailing list sizes instead of relinking."""
-defined_in = ["pf7a:7.2.2.3"]
+defined_in = ["pf7a:7.2.2.3", "v4f7:7.2.2.3:alg-C"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Input: an XCC problem (primary and secondary items, options with colours) as in Algorithm 7.2.2.1C. Output: every solution, as the nodes x0...x_{l-1} of the chosen options. Uses backtrack lists x and y and a trail of (item, size) pairs.", at = "pf7a:p63", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.63" },
@@ -26,3 +26,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003628", match = "relatedMatch", standing = "observed", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.63: a combinatorial search algorithm visiting all solutions of a covering problem; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv
