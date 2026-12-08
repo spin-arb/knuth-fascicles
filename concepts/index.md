@@ -260,7 +260,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Kolmogorov's inequality](https://spin-arb.github.io/knuth-fascicles/concepts/kolmogorovs-inequality/) | theorem | pf5a | 3 | – |
 | [Kreweras lattice of forests (noncrossing partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/kreweras-lattice/) | mathematical-object | pf4a | 2 | MSC2020, Wikidata, Wikipedia |
 | [Krom clauses and Krom functions (2CNF)](https://spin-arb.github.io/knuth-fascicles/concepts/krom-function/) | mathematical-object | pf0b | 5 | MSC2020, OEIS |
-| [Langford pairs](https://spin-arb.github.io/knuth-fascicles/concepts/langford-pairs/) | problem | pf0a pf5b | 4 | MSC2020, OEIS, Wikidata |
+| [Langford pairs](https://spin-arb.github.io/knuth-fascicles/concepts/langford-pairs/) | problem | pf0a pf5b | 4 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/) | technique | v2 | 5 | MSC2020 |
 | [Lemma 7.1.3A (bit dependence through shifts)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-3a/) | theorem | pf1a | 5 | MSC2020 |
 | [Lemma 7.1.3B (few output patterns when input windows are zero)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-3b/) | theorem | pf1a | 5 | ACM CCS 2012, MSC2020 |

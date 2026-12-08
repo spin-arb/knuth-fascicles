@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "39b43555173faf5fb6655a928e6b26fb11385080",
+ "generated_from": "be1db57134a10fd6cb54561ca7aa149749572480",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -148546,15 +148546,15 @@
      "scheme": "msc2020",
      "code": "05C85",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Graph algorithms (graph-theoretic aspects)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.22, p.23: a step-by-step graph procedure (steps B1-B8) that 2-colours a graph or reports that none exists, in O(m + n) time; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68R10",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Graph theory (including graph drawing) in computer science'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.22, p.23: works on the SGB computer representation of a graph (ARCS, TIP, NEXT, utility fields COLOR and LINK); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -148626,15 +148626,15 @@
      "scheme": "msc2020",
      "code": "05C07",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Vertex degrees'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Vertex degrees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.29, p.30: builds a graph with a prescribed degree sequence or reports that the sequence is not graphical (Havel's method); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05C85",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Graph algorithms (graph-theoretic aspects)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.30, p.31: a graph-generating algorithm (steps H1-H4) whose running time is about proportional to the number of edges generated; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -151199,15 +151199,15 @@
      "scheme": "msc2020",
      "code": "05C15",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Coloring of graphs and hypergraphs'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Coloring of graphs and hypergraphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.17: a bipartite graph ('bigraph') is defined as a 2-partite, that is 2-colourable, graph; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05C38",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Paths and cycles'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Paths and cycles' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.17: characterised by Theorem B as having no cycle of odd length; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -155125,8 +155125,8 @@
      "scheme": "msc2020",
      "code": "05C07",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Vertex degrees'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Vertex degrees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.30, p.31: states that Algorithm H succeeds on every graphical degree sequence, proved by majorization of reduced sequences; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -156812,15 +156812,15 @@
      "scheme": "msc2020",
      "code": "05C20",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Directed graphs (digraphs), tournaments'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.18: digraphs defined with arcs, multisets of ordered pairs, in- and out-degrees, sources and sinks, transitive tournaments; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05C50",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Graphs and linear algebra (matrices, eigenvalues, etc.)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Graphs and linear algebra (matrices, eigenvalues, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.19, p.20: represented by adjacency matrices whose powers count walks of each length; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -159169,8 +159169,8 @@
      "scheme": "msc2020",
      "code": "05C76",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Graph operations (line graphs, products, etc.)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Graph operations (line graphs, products, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.26, p.27, p.28: complement, line graph, union, direct sum, join and five graph products, each with its adjacency-matrix counterpart; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -159248,8 +159248,8 @@
      "scheme": "msc2020",
      "code": "05C15",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Coloring of graphs and hypergraphs'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Coloring of graphs and hypergraphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.17, p.35: k-colourable (k-partite) graphs defined on p.17; chromatic number defined on p.35 for hypergraphs and graphs; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -159424,22 +159424,22 @@
      "scheme": "msc2020",
      "code": "05C12",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Distance in graphs'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Distance in graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.16: distance, triangle inequality and diameter defined for graphs; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05C40",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Connectivity'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.16: connected graphs and connected components defined through finite distance; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68R10",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Graph theory (including graph drawing) in computer science'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.13, p.20: the graph vocabulary fixed for a book of combinatorial algorithms, with computer representations discussed from p.20; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -159514,8 +159514,8 @@
      "scheme": "msc2020",
      "code": "05C07",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Vertex degrees'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Vertex degrees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.29: a sequence is graphical when some graph on 1..n has those vertex degrees; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -160029,8 +160029,8 @@
      "scheme": "wikidata",
      "code": "Q987652",
      "match": "closeMatch",
-     "standing": "provisional",
-     "evidence": "item Q987652 labelled Hamiltonian path problem (enwiki 'Hamiltonian path problem'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json) in the saved Wikidata Query Service answer; added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): the item is the decision problem; the record also covers listing and counting (pf8a pp.1, 8)"
+     "standing": "observed",
+     "evidence": "item Q987652 labelled 'Hamiltonian path problem' with sitelink enwiki 'Hamiltonian path problem' in the saved Wikidata Query Service answer (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.15: the task of finding a spanning path or cycle (Hamiltonian path, Hamiltonian cycle); the item is the decision problem while the record also covers listing and counting (pf8a), so close rather than exact; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader); first placed by second reading 2026-12-07, research/crosswalk/pf8a-second-reader (pf8a pp.1, 8)"
     }
    ],
    "merged_into": "",
@@ -160405,8 +160405,8 @@
      "scheme": "msc2020",
      "code": "05C65",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Hypergraphs'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Hypergraphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.32, p.33: hypergraphs defined as vertex sets with arbitrary subsets as edges, with incidence matrices, bipartite incidence graphs and duals; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -160636,8 +160636,8 @@
      "scheme": "msc2020",
      "code": "05C69",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.34, p.35: covering and independent sets in graphs and hypergraphs, independence number and clique number; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -161386,8 +161386,8 @@
      "scheme": "wikidata",
      "code": "Q3503249",
      "match": "exactMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata search API 2026-12-04: label 'Langford pairing' (research/inventory/concepts-backtracking/authorities.tsv); entity not pinned"
+     "standing": "observed",
+     "evidence": "item Q3503249 labelled 'Langford pairing' with sitelink enwiki 'Langford pairing' in the saved Special:EntityData answer (research/crosswalk/pf0a-facets-second-reader/data/items-Q3503249.json); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.1, p.2: arrangements of two copies of each of 1..n with k numbers between the two k's; the pinned item is 'Langford pairing' with enwiki 'Langford pairing', the same arrangement; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
@@ -161402,6 +161402,13 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "MSC2020 'Recreational mathematics'; code and label verified in authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Langford_pairing",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "article title is the enwiki sitelink of Q3503249 in the saved Special:EntityData answer (research/crosswalk/pf0a-facets-second-reader/data/items-Q3503249.json); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) pp.1-2: the Langford pairs arrangement; added by second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader; placement is a classification judgement (one reader), article body not read"
     }
    ],
    "merged_into": "",
@@ -161996,8 +162003,8 @@
      "scheme": "msc2020",
      "code": "05C07",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Vertex degrees'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Vertex degrees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.30: a lemma that graphical degree sequences stay graphical under majorization; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -166723,15 +166730,15 @@
      "scheme": "msc2020",
      "code": "05B15",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Orthogonal arrays, Latin squares, Room squares'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Orthogonal arrays, Latin squares, Room squares' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.4: latin squares and their orthogonality (Graeco-Latin squares) defined in Euler's terms; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "00A08",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Recreational mathematics'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.3: introduced through Ozanam's card puzzle and Euler's 36-officers puzzle; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -171808,15 +171815,15 @@
      "scheme": "msc2020",
      "code": "68R10",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Graph theory (including graph drawing) in computer science'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.11, p.12, p.16: graphs words(n,l,t,s) on SGB five-letter words, adjacent at Hamming distance 1, used for distance and connectivity examples; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "00A08",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Recreational mathematics'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.11, p.12: descends from Lewis Carroll's Doublets word game, whose shortest transformations are shortest paths in this graph; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -172803,15 +172810,15 @@
      "scheme": "msc2020",
      "code": "68P05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Data structures'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.21, p.22: the SGB linked representation of digraphs: sequential vertex nodes, linked arc nodes, standard and utility fields, implicit mates; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68R10",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Graph theory (including graph drawing) in computer science'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.9, p.23: a library of graph data and generators prepared for experiments with combinatorial (graph) algorithms; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -177743,15 +177750,15 @@
      "scheme": "msc2020",
      "code": "05C15",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Coloring of graphs and hypergraphs'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Coloring of graphs and hypergraphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.17: Theorem B: a graph is bipartite (2-colourable) if and only if it has no odd cycle; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05C38",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Paths and cycles'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Paths and cycles' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.17: the characterisation is in terms of odd-length cycles; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -224868,6 +224875,32 @@
     "research/crosswalk/oeis-named-sequences/tools/verify.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-named-sequences/"
+  },
+  {
+   "path": "research/crosswalk/pf0a-facets-second-reader/",
+   "programme": "classification-crosswalk",
+   "title": "classification-crosswalk--pf0a-facets-second-reader: log",
+   "log": "research/crosswalk/pf0a-facets-second-reader/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "finding": "All 28 provisional facets on the concept records defined in pre-fascicle 0a (Section 7) verify against the pinned MSC2020 file and saved Wikidata answers, and all 28 match strengths agree on reading the cited pf0a pages (pp.1-4, 9-23, 26-35); they are now observed.",
+     "evidence": "data/check-a.tsv; data/facet-verdicts.tsv; data/probe.txt",
+     "assumes": "observed facet = code checked in the authority's own file plus the placement agreed by a second reader who read the cited page; the match strength stays a classification judgement and the evidence says so"
+    },
+    {
+     "kind": "observation",
+     "finding": "Wikidata Q3503249 is labelled 'Langford pairing' with enwiki sitelink 'Langford pairing' (Special:EntityData, revision 2336042988), pinning the langford-pairs facet whose earlier evidence was an unpinned search hit.",
+     "evidence": "data/items-Q3503249.json",
+     "assumes": "none"
+    }
+   ],
+   "tools": [
+    "research/crosswalk/pf0a-facets-second-reader/tools/apply.py",
+    "research/crosswalk/pf0a-facets-second-reader/tools/check.py",
+    "research/crosswalk/pf0a-facets-second-reader/tools/probe.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf0a-facets-second-reader/"
   },
   {
    "path": "research/crosswalk/pf0b-pf9b-facets-second-reader/",

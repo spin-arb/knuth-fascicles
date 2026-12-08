@@ -1,15 +1,15 @@
 # Research
 
-> The inventory's 112 investigations: their recorded findings (523), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 113 investigations: their recorded findings (525), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 112
-- **Recorded findings**: 523
-- **Tool files**: 295
-- **Cited by concept records**: 40
+- **Investigations**: 113
+- **Recorded findings**: 525
+- **Tool files**: 298
+- **Cited by concept records**: 41
 
 ## classification-crosswalk
 
@@ -20,6 +20,7 @@ The canonical records cite the investigations that established them. Each invest
 | [Regenerated MSC2020 codes extract](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/msc-codes-extract-facetless/) | – | – | – |
 | [oeis-facets-second-reader](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-facets-second-reader/) | 3 observation, 1 operation | 3 | 5 |
 | [oeis-named-sequences](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-named-sequences/) | 5 gap, 1 observation, 1 lead | 4 | 6 |
+| [pf0a-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf0a-facets-second-reader/) | 2 observation | 3 | 1 |
 | [pf0b-pf9b-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf0b-pf9b-facets-second-reader/) | 3 observation | 3 | – |
 | [pf0c-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf0c-facets-second-reader/) | 3 observation | 3 | – |
 | [pf12a-pf14a-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf12a-pf14a-facets-second-reader/) | 3 observation | 3 | – |
