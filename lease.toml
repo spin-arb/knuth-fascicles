@@ -1,0 +1,14 @@
+id = "fascicle-inventory--printed-pf0-handoff-locators"
+holder = "claude-code"
+instance = "d1691a2cb236b804"
+session = "c23f726f2007"
+claimed_at = "2026-12-08T10:27:34+00:00"
+expires = "2026-12-08T14:27:34+00:00"
+owned_paths = ["research/inventory/printed-pf0-handoff-locators/", "inventory/concepts/two-sat.toml", "inventory/concepts/langford-pairs.toml", "inventory/concepts/implication-digraph.toml", "inventory/units/v4f0/7.toml", "inventory/units/v4f0/7.1.1.toml", "inventory/units/v4a/7.toml", "inventory/units/v4a/7.1.1.toml"]
+mechanisms = ["concept-locators:pf0-pf1-printed:handoff-two-sat-langford-implication"]
+programmes = ["fascicle-inventory"]
+question = "Carry the pf0a/pf0b locators of two-sat, langford-pairs and implication-digraph (excluded from the pf0-pf1 range by the then-live pf5-pf6 hold) to v4f0 and v4a under the frozen pf0-pf1 rule, unchanged."
+draws_on = ["research/inventory/printed-pf0-pf1-concept-locators@3aa6db6ada7b328050efb1e2f779c8b125db8ba7"]
+checkpoint = "claude/project-thread-rbsmjg"
+base = "3aa6db6ada7b328050efb1e2f779c8b125db8ba7"
+released = false
