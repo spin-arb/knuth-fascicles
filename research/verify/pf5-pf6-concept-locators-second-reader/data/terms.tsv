@@ -1,0 +1,20 @@
+concept	kind	terms
+pentomino	subject	pentomino
+combinatorial-nullstellensatz	subject	Nullstellensatz
+stopping-rule	subject	stopping rule
+algorithm-7-2-2-2i	item	Algorithm I
+primary-and-secondary-items	subject	primary item|secondary item|required and elective
+union-inequality	subject	union inequality
+lemma-7-2-2-2l	item	Lemma L
+jensens-inequality	subject	Jensen|convex function|concave function
+backtrack-cost-estimation	subject	Monte Carlo|estimating the size|estimating the number|estimate
+resolution-refutation	subject	refutation|resolution proof|extended resolution
+minwise-independent-permutations	subject	minwise|Jaccard|minhash
+doob-martingale	subject	Doob
+relative-entropy	subject	relative entropy|Kullback|mutual information|joint entropy
+polya-urn-model	subject	urn
+polyomino	subject	omino
+watched-literals	subject	watch
+sat-restarts	subject	restart|flushing|agility
+sat-threshold	subject	threshold|phase transition|crossover
+fair-sequence	subject	fair
