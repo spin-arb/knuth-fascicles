@@ -7,4 +7,4 @@ expires = "2026-12-08T07:42:13+00:00"
 owned_paths = []
 mechanisms = ["analysis:errata-convergence"]
 base = "adbd3b7f92dae55051228bb1b677b16b785d3b6c"
-released = false
+released = true
