@@ -4,7 +4,7 @@ aliases = ["hooks"]
 type = "mathematical-object"
 summary = """An L-shaped set of cells consisting of a diagonal cell with the cells to its right and below it; a self-conjugate diagram splits into disjoint hooks of distinct odd sizes, and Sylvester's correspondence centres the dots of odd parts into hooks."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "construction", text = "Answer 15: a self-conjugate partition of trace k splits into k hooks, giving a partition of n into k distinct odd parts.", at = "pf3b:p53", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.53" },
   { kind = "construction", text = "Answer 14: Sylvester's correspondence centres the dots of a partition into odd parts and divides them into disjoint hooks to read off a partition into distinct parts.", at = "pf3b:p52", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.52" }
@@ -17,3 +17,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

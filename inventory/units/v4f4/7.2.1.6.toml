@@ -66,7 +66,7 @@ tables = [
 ]
 exercises = { count = "unknown", ranges = ["1-124"], sidecar = "inventory/units/v4f4/7.2.1.6.exercises.tsv", note = "draft has 124; err4f4 names exercises up to 121 and answers up to 123, each matched at the page the draft numbering predicts, so the printed numbering agrees with the draft over that range; the printed total is not read" }  # ranges: draft numbering, provisional
 defines = ["abelian-sandpile", "algorithm-7-2-1-6b", "algorithm-7-2-1-6f", "algorithm-7-2-1-6h", "algorithm-7-2-1-6k", "algorithm-7-2-1-6l", "algorithm-7-2-1-6m", "algorithm-7-2-1-6n", "algorithm-7-2-1-6o", "algorithm-7-2-1-6p", "algorithm-7-2-1-6q", "algorithm-7-2-1-6r", "algorithm-7-2-1-6s", "algorithm-7-2-1-6t", "algorithm-7-2-1-6u", "algorithm-7-2-1-6w", "algorithm-7-2-1-6x", "algorithm-7-2-1-6z", "ballot-number", "catalan-number", "christmas-tree-pattern", "decorated-binary-tree", "forest-binary-tree-correspondence", "kreweras-lattice", "matrix-tree-theorem", "monotone-boolean-function", "nested-parentheses", "oriented-forest", "prepostorder", "random-binary-tree", "raney-cycle-lemma", "schroder-tree", "series-parallel-graph", "spanning-tree", "sperners-theorem", "stanley-lattice", "tamari-lattice", "theorem-7-2-1-6s", "tree-rotation", "worm-walk"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
-uses = []
+uses = ["doubly-linked-list"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 cross_refs = []
 standing = "provisional"
 evidence = ["sources/registry.tsv:err4f4.textxt", "sources/registry.tsv:fasc4a.ps.gz", "research/inventory/v4f4-printed-units/data/page-zones.tsv", "research/inventory/v4f4-printed-units/data/item-alignment.tsv"]

@@ -4,7 +4,7 @@ aliases = ["rank of a partition"]
 type = "mathematical-object"
 summary = """The largest part minus the number of parts; Dyson conjectured that it splits the partitions of 5n+4 (and 7n+5) into five (seven) equal classes, explaining Ramanujan's congruences combinatorially, as Atkin and Swinnerton-Dyer proved."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "theorem", text = "Answer 24: Atkin and Swinnerton-Dyer (1953) showed that the partitions of 5n+4 (7n+5) fall into equal classes by (largest part - number of parts) mod 5 (mod 7), as conjectured by F. Dyson; a slightly more complicated statistic gives p(n) mod 11 = 0 when n mod 11 = 6 (Garvan 1988).", at = "pf3b:p55", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.55" }
 ]
@@ -17,3 +17,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

@@ -4,7 +4,7 @@ aliases = ["commutative group"]
 type = "mathematical-object"
 summary = """Every commutative group of order m is a discrete torus T(m1,...,mn) with m = m1...mn and each m_j a multiple of m_(j+1); the groups of order m are therefore counted by p(e1)...p(er) for m = p1^e1...pr^er, and exercise 65 generates them with Gray codes for partitions."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "theorem", text = "Exercise 65: representation as a discrete torus with the addition of 7.2.1.3-(66); for m = 360 there are six such groups.", at = "pf3b:p24", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.24" },
   { kind = "formula", text = "Answer 65: with m = p1^e1...pr^er the number of factorizations is p(e1)...p(er), and a reflected Gray code for r-tuples combined with partition Gray codes visits them.", at = "pf3b:p63", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.63" }
@@ -17,3 +17,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

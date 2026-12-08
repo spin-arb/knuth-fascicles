@@ -64,7 +64,7 @@ tables = [
 ]
 exercises = { count = "unknown", ranges = ["1-450"], sidecar = "inventory/units/v4f5/7.2.2.1.exercises.tsv", note = "draft has 450; err4f5 names exercises up to 433 and answers up to 449, every one at the page the draft numbering predicts, so the printed numbering agrees with the draft over that range; the printed total is not read" }  # ranges: draft numbering, provisional
 defines = ["dancing-links", "algorithm-7-2-2-1n", "algorithm-7-2-2-1p", "algorithm-7-2-2-1x-dollar", "factoring-an-exact-cover-problem", "lemma-7-2-2-1d", "local-equivalence", "mcc-problem", "min-cost-exact-cover", "mrv-heuristic", "option-preprocessing", "pentomino", "polycube", "polyomino", "primary-and-secondary-items", "progress-report", "sudoku", "theorem-7-2-2-1e", "theorem-7-2-2-1s", "xcc-problem"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
-uses = ["dynamic-variable-ordering", "n-queens-problem", "word-rectangle"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
+uses = ["dynamic-variable-ordering", "n-queens-problem", "word-rectangle", "bipartite-matching", "branch-and-bound", "doubly-linked-list", "heap", "perfect-matching-problem", "set-cover-problem"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 cross_refs = []
 standing = "provisional"
 evidence = ["sources/registry.tsv:err4f5.textxt", "sources/registry.tsv:fasc5c.ps.gz", "research/inventory/v4f5-printed-units/data/page-zones.tsv", "research/inventory/v4f5-printed-units/data/item-alignment.tsv"]

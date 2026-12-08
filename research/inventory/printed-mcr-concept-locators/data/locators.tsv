@@ -1,0 +1,149 @@
+concept	list	draft_locator	work	printed_locator	printed_page	standing	basis
+basic-hypergeometric-series	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	55	provisional	content pf3b:p19 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+basic-hypergeometric-series	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	409	provisional	content pf3b:p19 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+binary-partition	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	60	provisional	content pf3b:p24 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+binary-partition	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	414	provisional	content pf3b:p24 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+binary-tree-traversal	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	54	provisional	content pf3b:p18 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+binary-tree-traversal	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	408	provisional	content pf3b:p18 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+bipartite-matching	defined_in	pf14a:7.5.1	v4f7			unknown	no carrier for (v4f7, pf14a, 7.5.1)
+bipartite-matching	occurs_in	pf5c:7.2.2.1	v4f5	v4f5:7.2.2.1	101	provisional	term-pages pf5c:p39 inside observed zone 7.2.2.1:text (v4f5-printed-units/data/page-zones.tsv), offset +62
+bipartite-matching	occurs_in	pf5c:7.2.2.1	v4b	v4b:7.2.2.1	103	provisional	term-pages pf5c:p39 inside observed segment 7.2.2.1:text:1 (v4b-printed-units/data/segments.tsv), offset +64
+bipartite-matching	occurs_in	pf6a:7.2.2.2	v4f6	v4f6:7.2.2.2	150	provisional	term-pages pf6a:p150 inside observed page identity pf6a = v4f6 (v4f6-v4f7-printed-units/data/anchors-v4f6.tsv), offset +0
+bipartite-matching	occurs_in	pf6a:7.2.2.2	v4b	v4b:7.2.2.2	334	provisional	term-pages pf6a:p150 inside observed segment 7.2.2.2:text:1 (v4b-printed-units/data/segments.tsv), offset +184
+bonferroni-inequalities	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	116	provisional	content pf3b:p57 inside observed zone 7.2.1.4:answers (v4f3-printed-units/data/page-zones.tsv), offset +59
+bonferroni-inequalities	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	753	provisional	content pf3b:p57 inside observed segment 7.2.1.4:answers:1 (v4a-printed-units/data/segments.tsv), offset +696
+branch-and-bound	occurs_in	pf5c:7.2.2.1	v4f5	v4f5:7.2.2.1	116	provisional	content pf5c:p54 inside observed zone 7.2.2.1:text (v4f5-printed-units/data/page-zones.tsv), offset +62
+branch-and-bound	occurs_in	pf5c:7.2.2.1	v4b	v4b:7.2.2.1	118	provisional	content pf5c:p54 inside observed segment 7.2.2.1:text:1 (v4b-printed-units/data/segments.tsv), offset +64
+bulgarian-solitaire	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	61	provisional	content pf3b:p25 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+bulgarian-solitaire	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	415	provisional	content pf3b:p25 holds pf3b:7.2.1.4 item aligned to v4a:7.2.1.4:ex-67 (p.415) in v4a-printed-units/data/items.tsv
+depth-first-search	defined_in	pf12a:7.4.1.2	v4f7			unknown	no carrier for (v4f7, pf12a, 7.4.1.2)
+depth-first-search	occurs_in	pf0a:7	v4f0	v4f0:7	23	provisional	term-pages pf0a:p23 inside provisional zone v4f0:z1 (v4f0-published-unit-records/data/page-zones.tsv), offset +0
+depth-first-search	occurs_in	pf0a:7	v4f2			unknown	no carrier for (v4f2, pf0a, 7)
+depth-first-search	occurs_in	pf0a:7	v4f3			unknown	no carrier for (v4f3, pf0a, 7)
+depth-first-search	occurs_in	pf0a:7	v4f4			unknown	no carrier for (v4f4, pf0a, 7)
+depth-first-search	occurs_in	pf0a:7	v4a			unknown	no carrier for (v4a, pf0a, 7)
+depth-first-search	occurs_in	pf5b:7.2.2	v4f5	v4f5:7.2.2	51	provisional	term-pages pf5b:p25 inside observed zone 7.2.2:text (v4f5-printed-units/data/page-zones.tsv), offset +26
+depth-first-search	occurs_in	pf5b:7.2.2	v4b	v4b:7.2.2	53	provisional	term-pages pf5b:p25 inside observed segment 7.2.2:text:1 (v4b-printed-units/data/segments.tsv), offset +28
+dilogarithm	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	56	provisional	content pf3b:p20 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+dilogarithm	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	410	provisional	content pf3b:p20 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+distinct-part-partition	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	54	provisional	content pf3b:p18 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+distinct-part-partition	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	408	provisional	content pf3b:p18 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+doubly-linked-list	occurs_in	pf3a:7.2.1.3	v4f3	v4f3:7.2.1.3	27	provisional	content pf3a:p27 inside observed zone 7.2.1.3:text (v4f3-printed-units/data/page-zones.tsv), offset +0
+doubly-linked-list	occurs_in	pf3a:7.2.1.3	v4a	v4a:7.2.1.3	381	provisional	content pf3a:p27 inside observed segment 7.2.1.3:text:1 (v4a-printed-units/data/segments.tsv), offset +354
+doubly-linked-list	occurs_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	26	provisional	content pf4a:p24 inside observed zone 7.2.1.6:text (v4f4-printed-units/data/page-zones.tsv), offset +2
+doubly-linked-list	occurs_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	464	provisional	content pf4a:p24 inside observed segment 7.2.1.6:text:3 (v4a-printed-units/data/segments.tsv), offset +440
+doubly-linked-list	occurs_in	pf5c:7.2.2.1	v4f5	v4f5:7.2.2.1	63	provisional	content pf5c:p1 inside observed zone 7.2.2.1:text (v4f5-printed-units/data/page-zones.tsv), offset +62
+doubly-linked-list	occurs_in	pf5c:7.2.2.1	v4b	v4b:7.2.2.1	65	provisional	content pf5c:p1 inside observed segment 7.2.2.1:text:1 (v4b-printed-units/data/segments.tsv), offset +64
+doubly-linked-list	occurs_in	pf7a:7.2.2.3	v4f7	v4f7:7.2.2.3	58	provisional	content pf7a:p58 inside observed page identity pf7a = v4f7 (v4f6-v4f7-printed-units/data/anchors-v4f7.tsv), offset +0
+durfee-rectangle	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	111	provisional	content pf3b:p52 inside observed zone 7.2.1.4:answers (v4f3-printed-units/data/page-zones.tsv), offset +59
+durfee-rectangle	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	748	provisional	content pf3b:p52 holds pf3b:7.2.1.4 item aligned to v4a:7.2.1.4:ans-9 (p.748) in v4a-printed-units/data/items.tsv
+durfee-square	defined_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	39	provisional	content pf3b:p3 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+durfee-square	defined_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	393	provisional	content pf3b:p3 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+dyson-rank	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	114	provisional	content pf3b:p55 inside observed zone 7.2.1.4:answers (v4f3-printed-units/data/page-zones.tsv), offset +59
+dyson-rank	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	751	provisional	content pf3b:p55 inside observed segment 7.2.1.4:answers:1 (v4a-printed-units/data/segments.tsv), offset +696
+euler-distinct-odd-partition-theorem	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	54	provisional	content pf3b:p18 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+euler-distinct-odd-partition-theorem	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	408	provisional	content pf3b:p18 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+euler-summation-formula	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	42	provisional	content pf3b:p6 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+euler-summation-formula	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	396	provisional	content pf3b:p6 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+finite-abelian-group	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	60	provisional	content pf3b:p24 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+finite-abelian-group	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	414	provisional	content pf3b:p24 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+fisher-tippett-distribution	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	116	provisional	content pf3b:p57 inside observed zone 7.2.1.4:answers (v4f3-printed-units/data/page-zones.tsv), offset +59
+fisher-tippett-distribution	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	753	provisional	content pf3b:p57 inside observed segment 7.2.1.4:answers:1 (v4a-printed-units/data/segments.tsv), offset +696
+gale-ryser-theorem	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	60	provisional	content pf3b:p24 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+gale-ryser-theorem	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	414	provisional	content pf3b:p24 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+gaussian-binomial-coefficient	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	116	provisional	content pf3b:p57 inside observed zone 7.2.1.4:answers (v4f3-printed-units/data/page-zones.tsv), offset +59
+gaussian-binomial-coefficient	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	753	provisional	content pf3b:p57 inside observed segment 7.2.1.4:answers:1 (v4a-printed-units/data/segments.tsv), offset +696
+gaussian-binomial-coefficient	occurs_in	pf3b:7.2.1.5	v4f3	v4f3:7.2.1.5	132	provisional	content pf3b:p73 inside observed zone 7.2.1.5:answers (v4f3-printed-units/data/page-zones.tsv), offset +59
+gaussian-binomial-coefficient	occurs_in	pf3b:7.2.1.5	v4a	v4a:7.2.1.5	769	provisional	content pf3b:p73 inside observed segment 7.2.1.5:answers:1 (v4a-printed-units/data/segments.tsv), offset +696
+generating-function	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	41	provisional	content pf3b:p5 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+generating-function	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	395	provisional	content pf3b:p5 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+hardy-ramanujan-rademacher-formula	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	44	provisional	content pf3b:p8 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+hardy-ramanujan-rademacher-formula	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	398	provisional	content pf3b:p8 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+heap	occurs_in	pf1a:7.1.3	v4f1	v4f1:7.1.3	32	provisional	content pf1a:p32 inside provisional zone v4f1:z1 (v4f1-printed-units/data/page-zones.tsv), offset +0
+heap	occurs_in	pf1a:7.1.3	v4a	v4a:7.1.3	164	provisional	content pf1a:p32 inside observed segment 7.1.3:text:1 (v4a-printed-units/data/segments.tsv), offset +132
+heap	occurs_in	pf5c:7.2.2.1	v4f5	v4f5:7.2.2.1	115	provisional	content pf5c:p53 inside observed zone 7.2.2.1:text (v4f5-printed-units/data/page-zones.tsv), offset +62
+heap	occurs_in	pf5c:7.2.2.1	v4b	v4b:7.2.2.1	117	provisional	content pf5c:p53 inside observed segment 7.2.2.1:text:1 (v4b-printed-units/data/segments.tsv), offset +64
+hook	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	111	provisional	content pf3b:p52 inside observed zone 7.2.1.4:answers (v4f3-printed-units/data/page-zones.tsv), offset +59
+hook	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	748	provisional	content pf3b:p52 holds pf3b:7.2.1.4 item aligned to v4a:7.2.1.4:ans-9 (p.748) in v4a-printed-units/data/items.tsv
+integer-composition	defined_in	pf3a:7.2.1.3	v4f3	v4f3:7.2.1.3	2	provisional	content pf3a:p2 inside observed zone 7.2.1.3:text (v4f3-printed-units/data/page-zones.tsv), offset +0
+integer-composition	defined_in	pf3a:7.2.1.3	v4a	v4a:7.2.1.3	356	provisional	content pf3a:p2 inside observed segment 7.2.1.3:text:1 (v4a-printed-units/data/segments.tsv), offset +354
+integer-composition	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	56	provisional	content pf3b:p20 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+integer-composition	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	410	provisional	content pf3b:p20 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+jacobi-cube-identity	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	56	provisional	content pf3b:p20 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+jacobi-cube-identity	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	410	provisional	content pf3b:p20 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+jacobi-symbol	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	115	provisional	content pf3b:p56 inside observed zone 7.2.1.4:answers (v4f3-printed-units/data/page-zones.tsv), offset +59
+jacobi-symbol	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	752	provisional	content pf3b:p56 inside observed segment 7.2.1.4:answers:1 (v4a-printed-units/data/segments.tsv), offset +696
+jacobi-triple-product	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	42	provisional	content pf3b:p6 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+jacobi-triple-product	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	396	provisional	content pf3b:p6 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+joint-partition	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	55	provisional	content pf3b:p19 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+joint-partition	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	409	provisional	content pf3b:p19 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+knights-tour	occurs_in	pf2b:7.2.1.2	v4f2	v4f2:7.2.1.2	72	provisional	term-pages pf2b:p34 inside observed zone 7.2.1.2:text (v4f2-printed-units/data/page-zones.tsv), offset +38
+knights-tour	occurs_in	pf2b:7.2.1.2	v4a	v4a:7.2.1.2	352	provisional	term-pages pf2b:p34 inside observed segment 7.2.1.2:text:1 (v4a-printed-units/data/segments.tsv), offset +318
+landau-tournament-theorem	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	59	provisional	content pf3b:p23 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+landau-tournament-theorem	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	413	provisional	content pf3b:p23 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+limit-shape	defined_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	48	provisional	content pf3b:p12 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+limit-shape	defined_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	402	provisional	content pf3b:p12 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+major-index	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	122	provisional	content pf3b:p63 inside observed zone 7.2.1.4:answers (v4f3-printed-units/data/page-zones.tsv), offset +59
+major-index	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	759	provisional	content pf3b:p63 inside observed segment 7.2.1.4:answers:1 (v4a-printed-units/data/segments.tsv), offset +696
+mellin-transform	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	42	provisional	content pf3b:p6 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+mellin-transform	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	396	provisional	content pf3b:p6 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+mixed-radix-number-system	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	123	provisional	content pf3b:p64 inside observed zone 7.2.1.4:answers (v4f3-printed-units/data/page-zones.tsv), offset +59
+mixed-radix-number-system	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	760	provisional	content pf3b:p64 holds pf3b:7.2.1.4 item aligned to v4a:7.2.1.4:ans-67 (p.760) in v4a-printed-units/data/items.tsv
+muirhead-inequality	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	60	provisional	content pf3b:p24 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+muirhead-inequality	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	414	provisional	content pf3b:p24 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+multiset-permutation	defined_in	pf2b:7.2.1.2	v4f2	v4f2:7.2.1.2	39	provisional	content pf2b:p1 inside observed zone 7.2.1.2:text (v4f2-printed-units/data/page-zones.tsv), offset +38
+multiset-permutation	defined_in	pf2b:7.2.1.2	v4a	v4a:7.2.1.2	319	provisional	content pf2b:p1 inside observed segment 7.2.1.2:text:1 (v4a-printed-units/data/segments.tsv), offset +318
+multiset-permutation	occurs_in	pf3a:7.2.1.3	v4f3	v4f3:7.2.1.3	4	provisional	content pf3a:p4 inside observed zone 7.2.1.3:text (v4f3-printed-units/data/page-zones.tsv), offset +0
+multiset-permutation	occurs_in	pf3a:7.2.1.3	v4a	v4a:7.2.1.3	358	provisional	content pf3a:p4 inside observed segment 7.2.1.3:text:1 (v4a-printed-units/data/segments.tsv), offset +354
+multiset-permutation	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	41	provisional	content pf3b:p5 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+multiset-permutation	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	395	provisional	content pf3b:p5 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+optimally-balanced-partition	defined_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	53	provisional	content pf3b:p17 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+optimally-balanced-partition	defined_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	407	provisional	content pf3b:p17 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+p-partition	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	60	provisional	content pf3b:p24 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+p-partition	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	414	provisional	content pf3b:p24 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+partition-bijection	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	54	provisional	content pf3b:p18 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+partition-bijection	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	408	provisional	content pf3b:p18 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+perfect-matching-problem	occurs_in	pf5c:7.2.2.1	v4f5	v4f5:7.2.2.1	100	provisional	content pf5c:p38 inside observed zone 7.2.2.1:text (v4f5-printed-units/data/page-zones.tsv), offset +62
+perfect-matching-problem	occurs_in	pf5c:7.2.2.1	v4b	v4b:7.2.2.1	102	provisional	content pf5c:p38 inside observed segment 7.2.2.1:text:1 (v4b-printed-units/data/segments.tsv), offset +64
+perfect-partition	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	61	provisional	content pf3b:p25 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+perfect-partition	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	415	provisional	content pf3b:p25 holds pf3b:7.2.1.4 item aligned to v4a:7.2.1.4:ex-67 (p.415) in v4a-printed-units/data/items.tsv
+poisson-summation-formula	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	43	provisional	content pf3b:p7 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+poisson-summation-formula	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	397	provisional	content pf3b:p7 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+quasi-polynomial	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	56	provisional	content pf3b:p20 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+quasi-polynomial	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	410	provisional	content pf3b:p20 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+ramanujan-1psi1-summation	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	113	provisional	content pf3b:p54 inside observed zone 7.2.1.4:answers (v4f3-printed-units/data/page-zones.tsv), offset +59
+ramanujan-1psi1-summation	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	750	provisional	content pf3b:p54 holds pf3b:7.2.1.4 item aligned to v4a:7.2.1.4:ans-19 (p.750) in v4a-printed-units/data/items.tsv
+ramanujan-congruences	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	56	provisional	content pf3b:p20 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+ramanujan-congruences	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	410	provisional	content pf3b:p20 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+random-generation	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	57	provisional	content pf3b:p21 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+random-generation	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	411	provisional	content pf3b:p21 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+ranking-and-unranking	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	58	provisional	content pf3b:p22 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+ranking-and-unranking	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	412	provisional	content pf3b:p22 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+restricted-partition	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	111	provisional	content pf3b:p52 inside observed zone 7.2.1.4:answers (v4f3-printed-units/data/page-zones.tsv), offset +59
+restricted-partition	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	748	provisional	content pf3b:p52 holds pf3b:7.2.1.4 item aligned to v4a:7.2.1.4:ans-9 (p.748) in v4a-printed-units/data/items.tsv
+rim-representation	defined_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	40	provisional	content pf3b:p4 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+rim-representation	defined_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	394	provisional	content pf3b:p4 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+self-conjugate-partition	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	54	provisional	content pf3b:p18 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+self-conjugate-partition	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	408	provisional	content pf3b:p18 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+set-cover-problem	occurs_in	pf5c:7.2.2.1	v4f5	v4f5:7.2.2.1	91	provisional	content pf5c:p29 inside observed zone 7.2.2.1:text (v4f5-printed-units/data/page-zones.tsv), offset +62
+set-cover-problem	occurs_in	pf5c:7.2.2.1	v4b	v4b:7.2.2.1	93	provisional	content pf5c:p29 inside observed segment 7.2.2.1:text:1 (v4b-printed-units/data/segments.tsv), offset +64
+stirling-approximation	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	115	provisional	content pf3b:p56 inside observed zone 7.2.1.4:answers (v4f3-printed-units/data/page-zones.tsv), offset +59
+stirling-approximation	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	752	provisional	content pf3b:p56 inside observed segment 7.2.1.4:answers:1 (v4a-printed-units/data/segments.tsv), offset +696
+stirling-approximation	occurs_in	pf3b:7.2.1.5	v4f3	v4f3:7.2.1.5	67	provisional	content pf3b:p31 inside observed zone 7.2.1.5:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+stirling-approximation	occurs_in	pf3b:7.2.1.5	v4a	v4a:7.2.1.5	421	provisional	content pf3b:p31 inside observed segment 7.2.1.5:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+strong-component	defined_in	pf12a:7.4.1.2	v4f7			unknown	no carrier for (v4f7, pf12a, 7.4.1.2)
+strong-component	occurs_in	pf0b:7.1.1	v4f0	v4f0:7.1.1	62	provisional	term-pages pf0b:p16 inside provisional zone v4f0:z3 (v4f0-published-unit-records/data/page-zones.tsv), offset +46
+strong-component	occurs_in	pf0b:7.1.1	v4a	v4a:7.1.1	62	provisional	term-pages pf0b:p16 inside observed segment 7.1.1:text:1 (v4a-printed-units/data/segments.tsv), offset +46
+strong-component	occurs_in	pf6a:7.2.2.2	v4f6	v4f6:7.2.2.2	42	provisional	term-pages pf6a:p42 inside observed page identity pf6a = v4f6 (v4f6-v4f7-printed-units/data/anchors-v4f6.tsv), offset +0
+strong-component	occurs_in	pf6a:7.2.2.2	v4b	v4b:7.2.2.2	226	provisional	term-pages pf6a:p42 inside observed segment 7.2.2.2:text:1 (v4b-printed-units/data/segments.tsv), offset +184
+strong-component	occurs_in	pf7a:7.2.2.3	v4f7	v4f7:7.2.2.3	81	provisional	term-pages pf7a:p81 inside observed page identity pf7a = v4f7 (v4f6-v4f7-printed-units/data/anchors-v4f7.tsv), offset +0
+sum-of-divisors-function	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	55	provisional	content pf3b:p19 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+sum-of-divisors-function	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	409	provisional	content pf3b:p19 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+sum-product-equation	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	61	provisional	content pf3b:p25 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+sum-product-equation	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	415	provisional	content pf3b:p25 holds pf3b:7.2.1.4 item aligned to v4a:7.2.1.4:ex-67 (p.415) in v4a-printed-units/data/items.tsv
+twelvefold-way	defined_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	36	provisional	content pf3b:p0 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+twelvefold-way	defined_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	390	provisional	content pf3b:p0 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+union-find	occurs_in	pf0b:7.1.1	v4f0	v4f0:7.1.1	69	provisional	term-pages pf0b:p23 inside provisional zone v4f0:z3 (v4f0-published-unit-records/data/page-zones.tsv), offset +46
+union-find	occurs_in	pf0b:7.1.1	v4a	v4a:7.1.1	69	provisional	term-pages pf0b:p23 inside observed segment 7.1.1:text:1 (v4a-printed-units/data/segments.tsv), offset +46
+z-nomial-theorem	occurs_in	pf3b:7.2.1.4	v4f3	v4f3:7.2.1.4	112	provisional	content pf3b:p53 inside observed zone 7.2.1.4:answers (v4f3-printed-units/data/page-zones.tsv), offset +59
+z-nomial-theorem	occurs_in	pf3b:7.2.1.4	v4a	v4a:7.2.1.4	749	provisional	content pf3b:p53 holds pf3b:7.2.1.4 item aligned to v4a:7.2.1.4:ans-15 (p.749) in v4a-printed-units/data/items.tsv

@@ -4,7 +4,7 @@ aliases = ["strongly connected component", "SCC", "strong equivalence class"]
 type = "mathematical-object"
 summary = """Vertices u and v of a digraph are in the same strong component when each is reachable from the other; a digraph with one strong component is strongly connected. Loops and forward arcs do not affect them. Shrinking oriented cycles to points until none remain leaves the strong components as the vertices of an acyclic digraph, which always has a sink component with no arcs leaving it; removing a sink component and recursing gives the components, and Tarjan's method (Algorithm 7.4.1.2T) recognizes sink components on the fly during depth-first search. Strong components are partially ordered by reachability; weak components are the coarser, totally ordered counterpart. Term 'strongly connected' from Harary (1955), after Robbins (1939) and Luce (1952)."""
 defined_in = ["pf12a:7.4.1.2"]
-occurs_in = ["pf0b:7.1.1", "pf6a:7.2.2.2", "pf7a:7.2.2.3"]
+occurs_in = ["pf0b:7.1.1", "pf6a:7.2.2.2", "pf7a:7.2.2.3", "v4f0:7.1.1", "v4a:7.1.1", "v4f6:7.2.2.2", "v4b:7.2.2.2", "v4f7:7.2.2.3"]
 relations = [
   { rel = "generalises", to = "connected-component", standing = "provisional", evidence = "pf12a:7.4.1.2 p.3 (sources/registry.tsv:fasc12a.ps.gz) treats an undirected graph as a digraph with each edge as two opposite arcs, so mutual reachability there is reachability; the relation is our reading; second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader, pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.3, p.6: kept provisional: the pages state that an undirected graph is a digraph with two opposite arcs per edge (p.3) and define strong components (p.6), from which the identity follows, but no page says strong components generalise connected components" },
   { rel = "attributed-to", to = "person:frank-harary", standing = "observed", evidence = "pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): the term 'strongly connected' introduced by Harary (1955)" }
@@ -20,3 +20,4 @@ facets = [
 merged_into = ""
 # targets not (yet) recorded as concepts: person:frank-harary
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

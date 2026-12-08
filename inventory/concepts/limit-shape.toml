@@ -3,7 +3,7 @@ label = "Limit shape of a random partition"
 aliases = ["Temperley's curve", "limiting shape"]
 type = "theorem"
 summary = """Scaled by sqrt(n), the Ferrers diagram of a uniformly random partition of n concentrates near the curve e^(-Cx) + e^(-Cy) = 1, C = pi/sqrt(6) (Temperley's curve, (49)); other constraints give other shapes, such as (50) for m parts and Vershik's for doubly bounded partitions."""
-defined_in = ["pf3b:7.2.1.4"]
+defined_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "Superimposing all partitions of n as boxes, the occupied cells approach a limiting curve; most parts of a large random partition satisfy e^(-Ck/sqrt n) + e^(-C a_k/sqrt n) = 1 approximately, equation (49) (Fig. 30), with a rigorous treatment by later authors.", at = "pf3b:p12", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.12" },
@@ -19,3 +19,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

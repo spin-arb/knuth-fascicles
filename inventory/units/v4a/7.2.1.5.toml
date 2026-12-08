@@ -35,7 +35,7 @@ tables = [
 ]
 exercises = { count = "unknown", ranges = ["1-82"], sidecar = "inventory/units/v4a/7.2.1.5.exercises.tsv", note = "draft pf3b has 82; the errata name exercises/answers up to 82; every named one with a draft counterpart lies in its section's page span and in draft order (data/anchors.tsv), so the printed numbering agrees with the draft's over the named range; the printed total is not read" }  # range: draft numbering extended by errata-named numbers; provisional
 defines = ["algorithm-7-2-1-5h", "algorithm-7-2-1-5m", "bell-number", "multiset-partition", "random-set-partition", "restricted-growth-string", "set-partition", "set-partition-gray-code", "stirling-subset-number"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
-uses = []
+uses = ["gaussian-binomial-coefficient", "stirling-approximation"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 cross_refs = []
 standing = "provisional"
 evidence = ["sources/registry.tsv:err4a.textxt", "sources/registry.tsv:all4a-pre.ps.gz", "sources/registry.tsv:fasc3b.ps.gz", "research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf", "research/inventory/v4a-printed-units/data/segments.tsv", "research/inventory/v4a-printed-units/data/items.tsv"]

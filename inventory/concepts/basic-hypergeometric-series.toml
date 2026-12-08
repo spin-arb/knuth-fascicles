@@ -4,7 +4,7 @@ aliases = ["q-hypergeometric series", "Heine's four-parameter identity"]
 type = "mathematical-object"
 summary = """Series whose term ratio is a rational function of z^k; in 7.2.1.4 Knuth meets one through Heine's four-parameter identity (1847), exercise 19, which contains the Durfee-square identity of answer 16 as the case x = y = 0. Knuth does not use the series' name; it is our classification."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "formula", text = "Exercise 19 (Heine 1847): prod_m (1 - wxz^m)(1 - wyz^m)/((1 - wz^m)(1 - wxyz^m)) = sum_k w^k (x-1)(x-z)...(x-z^(k-1)) (y-1)(y-z)...(y-z^(k-1)) z^k / ((1-z)...(1-z^k)(1-wz)...(1-wz^k)).", at = "pf3b:p19", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.19" },
   { kind = "proof", text = "Answer 19: sum a two-index series once over k with exercise 17(c) and once over l, then specialise the parameters (Crelle 34, 1847).", at = "pf3b:p54", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.54" }
@@ -15,3 +15,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv
