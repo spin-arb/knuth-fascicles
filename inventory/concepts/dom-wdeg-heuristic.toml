@@ -3,7 +3,7 @@ label = "WTD (weighted) variable ordering, dom/wdeg"
 aliases = ["WTD", "dom/wdeg", "conflict-directed heuristic", "weighted degree heuristic"]
 type = "technique"
 summary = """Conflict-directed branching: give each item (constraint) a weight that grows whenever it causes a backtrack, and prefer items whose domain size is small relative to that weight."""
-defined_in = ["pf7a:7.2.2.3"]
+defined_in = ["pf7a:7.2.2.3", "v4f7:7.2.2.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "In XCC terms, each primary item i has WT(i), initially 1, incremented whenever the search must backtrack because i lost its last option; the heuristic (122) favours small SIZE(i) relative to WT(i). Knuth calls it WTD ('weighted').", at = "pf7a:p67", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.67" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10010147.10010178.10010205.10010206", match = "broadMatch", standing = "observed", evidence = "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.67: WTD is the heuristic function h(i) = SIZE(i)/WT(i), (122); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv

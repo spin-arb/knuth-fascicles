@@ -1,0 +1,4 @@
+finding	evidence	standing
+All 38 concept records keyed only to pf7a:7.2.2.3 (sparse-set also to pf8a:7.2.2.4) now name the printed Fascicle 7 section, 14 at item level (Algorithms C D N S V, Definition V, Lemmas M N R, Theorems D F I P R); none is absent from print.	data/locators.tsv; tools/locate.py; inventory/units/v4f7/7.2.2.3.toml; research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv	provisional (Lemma M and Theorem R observed through err4f7 keys)
+The err4f7 index amendments confirm the pf7a = v4f7 page identity at pages located by eight concept records (pp.40-45, 51-56, 68, 74, 93, 94, 102-104, 107); no index page contradicts a carried position.	data/checks.tsv rows b; sources/knuth/errata/err4f7.textxt index rows	observed
+No err4f7 key on the 64 carried key-pages deletes a located concept's material; the one deletion-worded key (err4f7.textxt:481) amends the paragraph after Theorem R on printed p.85.	data/checks.tsv rows c	observed

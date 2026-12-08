@@ -3,7 +3,7 @@ label = "Lemma 7.2.2.3N (NU seeds: equal (k-1)-wise projections suffice)"
 aliases = ["Lemma N (Section 7.2.2.3)", "stub", "minimal stub", "compact stub"]
 type = "theorem"
 summary = """If R has a k-ary near-unanimity polymorphism f, any subset with the same (k-1)-wise projections as R generates R under f; such subsets (stubs) need at most C(m,k-1) d^(k-1) tuples."""
-defined_in = ["pf7a:7.2.2.3:lemma-N"]
+defined_in = ["pf7a:7.2.2.3:lemma-N", "v4f7:7.2.2.3:lemma-N"]
 occurs_in = []
 content = [
   { kind = "definition", text = "<R>_f is the least f-closed relation containing R; R' is a seed of R if <R'>_f = R; the k-wise projections of an m-ary R are its projections onto k increasing coordinates.", at = "pf7a:p99", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.99" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "msc2020", code = "08A70", match = "broadMatch", standing = "observed", evidence = "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.99-101: generating relations from small seeds under a polymorphism; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.99-101: if R has a k-ary NU polymorphism, any subset with the same (k-1)-wise projections is a seed (p.99); basis of stubs and Algorithm N (pp.100-102); match judged agree (match strength remains a classification judgement)" },
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv

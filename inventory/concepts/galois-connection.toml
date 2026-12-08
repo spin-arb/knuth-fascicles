@@ -3,7 +3,7 @@ label = "Polarity and Galois connection"
 aliases = ["polarity", "Galois correspondence", "closure under a polarity", "Pol-Inv Galois connection"]
 type = "mathematical-object"
 summary = """A binary relation between sets A and B induces order-reversing maps between their subsets (X to the elements related to all of X, and back); the closed subsets on the two sides correspond one to one, reversing inclusion. Applied to 'relation preserved by operation' it pairs relational clones with clones."""
-defined_in = ["pf7a:7.2.2.3"]
+defined_in = ["pf7a:7.2.2.3", "v4f7:7.2.2.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "For R between A and B: X up = {y in B : x R y for all x in X}, Y down = {x in A : x R y for all y in Y} (after Birkhoff's Lattice Theory, 1940, section 32). Then X is contained in X up-down, both maps reverse inclusion, X up = X up-down-up, and the closure X up-down is idempotent; closed subsets of A are exactly the sets Y down.", at = "pf7a:p92", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.92; the ground set in the definition was corrected in Volume 4 Fascicle 7 (err4f7.textxt:59)" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "msc2020", code = "08A70", match = "relatedMatch", standing = "observed", evidence = "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.95: the Pol-Inv correspondence used for CSP complexity; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.95: the Pol-Inv polarity ('relation x is preserved by operation y') pairs closed sets of relations with clones in the CSP theory; match judged agree (match strength remains a classification judgement)" },
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv

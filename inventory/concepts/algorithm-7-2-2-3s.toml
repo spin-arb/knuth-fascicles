@@ -3,7 +3,7 @@ label = "Algorithm S (XCC with supports)"
 aliases = ["Algorithm 7.2.2.3S", "XCC with supports"]
 type = "algorithm"
 summary = """Knuth's Algorithm 7.2.2.3S: solves XCC problems like Algorithm C while maintaining full domain consistency, purging options that have lost all support."""
-defined_in = ["pf7a:7.2.2.3"]
+defined_in = ["pf7a:7.2.2.3", "v4f7:7.2.2.3:alg-S"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Same problems as Algorithm 7.2.2.3C; looks ahead by purging unsupported options. Requires the first item of every option to be primary.", at = "pf7a:p72", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.72" },
@@ -26,3 +26,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10003752.10003790.10003795", match = "relatedMatch", standing = "observed", evidence = "concept 'Theory of computation → Logic → Constraint and logic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.69-70: maintains domain consistency, a constraint-processing technique, on XCC problems; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv

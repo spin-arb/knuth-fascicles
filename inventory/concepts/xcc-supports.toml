@@ -3,7 +3,7 @@ label = "Support matrix and trigger stacks for XCC"
 aliases = ["XCC supports", "support matrix", "trigger stack", "fixit stack"]
 type = "technique"
 summary = """Maintain domain consistency in an exact-cover-with-colours search by recording, for each active option and active primary item, a compatible option containing that item; losing a support triggers repair or purging."""
-defined_in = ["pf7a:7.2.2.3"]
+defined_in = ["pf7a:7.2.2.3", "v4f7:7.2.2.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Support matrix S[o, i] over active options o and active primary items i: '#' when i is in o, otherwise an option o' compatible with o (eq. (92)) that contains i, a witness that choosing o does not wipe out i's domain. A set of options is domain consistent iff a complete support matrix exists.", at = "pf7a:p70", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.70" },
@@ -24,3 +24,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10003752.10003809.10010031", match = "relatedMatch", standing = "observed", evidence = "concept 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.72: trigger stacks sorted by age, 'a rather elaborate mechanism' (Algorithm O+); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv

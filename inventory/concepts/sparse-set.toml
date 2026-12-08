@@ -4,7 +4,7 @@ aliases = ["sparse set", "reversible sparse bitset"]
 type = "data-structure"
 summary = """Paired permutation and inverse arrays that support constant-time deletion and exact undoing during backtracking."""
 defined_in = []
-occurs_in = ["pf8a:7.2.2.4", "pf7a:7.2.2.3"]
+occurs_in = ["pf8a:7.2.2.4", "pf7a:7.2.2.3", "v4f7:7.2.2.3"]
 content = [
   { kind = "definition", text = "Domain of v as two mutually inverse permutations DOM_v and IDOM_v of {0,...,d-1} plus SIZE(v): D_v is the first SIZE(v) entries of DOM_v, in any order, and a is in D_v iff IDOM_v[a] < SIZE(v) (eqs. (106)-(109)).", at = "pf7a:p59", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.59" },
   { kind = "method", text = "Deletion swaps a with the last element of the live prefix and decrements SIZE(v); undeletion is free (increment SIZE), so a whole round of deletions is undone by restoring the old SIZE(v), the only value that needs trailing.", at = "pf7a:p59", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.59" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10003752.10003809.10010031", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement" }
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Algorithm D (Domain filtering)"
 aliases = ["Algorithm 7.2.2.3D", "Domain filtering"]
 type = "algorithm"
 summary = """Knuth's Algorithm 7.2.2.3D: a queue-driven domain-filtering loop with time stamps that reduces the domains of a CSP to domain consistency, or reports a wipeout."""
-defined_in = ["pf7a:7.2.2.3"]
+defined_in = ["pf7a:7.2.2.3", "v4f7:7.2.2.3:alg-D"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Input: a CSP, possibly with some variables already assigned (all constraints without active variables assumed satisfied). Output: wipeout if some domain becomes empty; otherwise domains reduced to domain consistency with the set of solutions unchanged.", at = "pf7a:p52", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.52" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10003752.10003790.10003795", match = "broadMatch", standing = "observed", evidence = "concept 'Theory of computation → Logic → Constraint and logic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.52: reduces CSP domains by revising constraints over their scopes, a constraint-processing algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv
