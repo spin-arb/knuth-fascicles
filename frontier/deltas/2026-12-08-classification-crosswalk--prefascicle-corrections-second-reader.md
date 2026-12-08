@@ -1,0 +1,13 @@
+claim: classification-crosswalk--prefascicle-corrections-second-reader
+by: claude-code
+outcome: done
+evidence: research/crosswalk/prefascicle-corrections-second-reader/{README.md,LOG.md,findings.tsv,data/,tools/}; inventory/concepts/ (26 records, facet lines only)
+
+**What was asked:** take one, preferring to second-read provisional classification facets in pre-fascicles not yet second-read. Every pre-fascicle facet already had a second reading, so I took the 36 that stayed provisional with one reader behind them: corrections, facets added by a second reader, disputes without a replacement, and Wikipedia section anchors nobody had checked.
+**What I found:** 26 hold and are now observed, including the earlier S-box, prime-implicant, word-rectangle, Theorem 7.2.2E and delta-tree corrections. Seven are corrected again: the n queens Wikidata and Wikipedia facets go back to closeMatch (the item has 'N queens problem' as an alias, and the article covers general n); the monotonic Gray code anchor was broken (the heading is plural); en:Hamiltonian cycle is a redirect page, so Algorithm 7.2.2.4E's facet now names en:Hamiltonian_path; and three relatedMatch placements become broadMatch (Algorithm E's 05C45 and CCS graph enumeration, the knight's tour's 05C45). Three disputed MSC facets (family algebra 05A18, 2-adic integers 11E95 and 11D88) are again not confirmed. relatedMatch is already the weakest match, so they need replacing or removing, not a match change.
+**What changed:** 26 facets observed and 7 corrected but kept provisional, with evidence appended so each earlier correction stays visible. The 3 unconfirmed facets keep their match, with this reading appended.
+**What's next:** pre-fascicle relations: about 22 provisional relations (pf2a, pf2b, pf3a, pf6a, pf8a, pf9b, pf9c, pf0b) have never had a second reading. The 3 unconfirmed MSC facets need a reader who can propose replacement codes (12J25 for 2-adic integers is one candidate). algorithm-7-2-2-4b and -4h carry an observed en:Hamiltonian cycle facet that is the same redirect page. The README lists candidate section facets.
+**Caveats:** Wikipedia's parse and REST APIs rate-limited this client, so I read the raw wikitext instead, and two revision ids are missing (their text digests are recorded). Two apply runs stopped partway; their writes were discarded before the clean run. ghostscript was installed in the container.
+**Incidents:** none
+**Utility:** 2 | Moves 26 pre-fascicle placements to two readers and fixes 7 placements, among them a broken anchor and a redirect that the earlier readers could not detect.
+Accuracy: 31/31 scripted page probes after writing; 36/36 codes checked in their authority. Inventory: 0 problems, 10 baseline accepted.
