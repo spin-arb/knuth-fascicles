@@ -1,0 +1,25 @@
+key	verdict	standing_after	evidence
+binary-logarithm-function#6	agrees	provisional	data/check_a-output.txt
+bit-permutation-by-delta-swaps#2	agrees	provisional	data/check_a-output.txt
+bytewise-comparison#8	agrees-in-part (one wording corrected)	provisional	data/check_b-output.txt
+bytewise-comparison#9	agrees	provisional	data/check_b-output.txt
+bytewise-comparison#10	agrees	provisional	data/check_b-output.txt
+bytewise-comparison#11	agrees-in-part	provisional	data/check_b-output.txt
+fredman-willard-msb#3	agrees	provisional	data/check_a-output.txt
+nim-multiplication#3	agrees	provisional	data/check_c-output.txt
+nim-multiplication#6	agrees	provisional	data/check_c-output.txt
+nim-multiplication#8	agrees	provisional	data/check_c-output.txt
+nim-multiplication#11	agrees	provisional	data/check_c-output.txt
+nim#5	agrees	provisional	data/check_c-output.txt
+nim#6	agrees	provisional	data/check_c-output.txt
+permutation-network#4	agrees	provisional	data/check_a-output.txt
+permutation-network#7	agrees	provisional	data/check_a-output.txt
+ruler-function#5	agrees	provisional	data/check_a-output.txt
+ruler-function#6	agrees	provisional	data/check_a-output.txt
+scattered-accumulator#2	agrees	provisional	data/check_a-output.txt
+sideways-addition#4	agrees	provisional	data/check_a-output.txt
+sideways-addition#5	agrees	provisional	text-layer search
+swar#6	agrees	provisional	data/check_b-output.txt
+zero-byte-test#2	agrees	provisional	data/check_b-output.txt
+zero-byte-test#3	agrees	provisional	data/check_b-output.txt
+zero-byte-test#4	agrees	provisional	data/check_b-output.txt
