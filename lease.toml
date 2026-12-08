@@ -10,4 +10,4 @@ programmes = ["classification-crosswalk"]
 question = "First authority placements (MSC2020, ACM CCS, Wikidata, Wikipedia, OEIS) for the 37 facet-less concept records defined in pf5a Mathematical Preliminaries Redux"
 checkpoint = "claude/project-thread-lvk9xp"
 base = "fe398aa2b7d9b1ef6c67d9691fded8a3999920e3"
-released = false
+released = true
