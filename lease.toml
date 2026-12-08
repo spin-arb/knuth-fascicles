@@ -1,0 +1,14 @@
+id = "errata-resolution--v2e2-v3e1-incorporation"
+holder = "claude-code"
+instance = "1a2b40acac0c7930"
+session = "c1017b922db5"
+claimed_at = "2026-12-08T10:27:46+00:00"
+expires = "2026-12-08T14:27:46+00:00"
+owned_paths = ["research/errata/v2e2-v3e1-incorporation/", "inventory/errata/err2-2e.ps.gz/", "inventory/errata/err3-1e.ps.gz/"]
+mechanisms = ["errata:err2-2e.ps.gz:incorporation", "errata:err3-1e.ps.gz:incorporation"]
+programmes = ["errata-resolution"]
+question = "Which of the 719 undecided Volume 2 2nd-edition errata (err2-2e) and 702 Volume 3 1st-edition errata (err3-1e) reached the next edition, on the evidence of Knuth's catalogue note in taocp.html, tested against the free 3rd/2nd-edition Appendix C indexes and contents?"
+draws_on = ["research/errata/err2-2e-answer-pairing@3aa6db6ada7b328050efb1e2f779c8b125db8ba7", "research/errata/err1-2e-resolution@3aa6db6ada7b328050efb1e2f779c8b125db8ba7"]
+checkpoint = "claude/project-thread-ap6q7t"
+base = "3aa6db6ada7b328050efb1e2f779c8b125db8ba7"
+released = false
