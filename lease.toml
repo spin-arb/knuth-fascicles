@@ -11,4 +11,4 @@ question = "Regenerate the attributed MSC2020 codes extract after the MPR first 
 draws_on = ["classification-crosswalk--mpr-first-placements"]
 checkpoint = "claude/project-thread-lvk9xp"
 base = "fe398aa2b7d9b1ef6c67d9691fded8a3999920e3"
-released = false
+released = true
