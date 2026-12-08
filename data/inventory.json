@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "6ec0edce69fdd4a7edeade801bbd37a8c2aa63eb",
+ "generated_from": "a94e6bba7268d9d04f64a887fe8d8f549c917257",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -294900,6 +294900,36 @@
     "research/verify/optimum-bst-second-reader/tools/check.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/optimum-bst-second-reader/"
+  },
+  {
+   "path": "research/verify/pf0-handoff-locators-second-reader/",
+   "programme": "reproduce-and-verify",
+   "title": "reproduce-and-verify--pf0-handoff-locators-second-reader",
+   "log": "research/verify/pf0-handoff-locators-second-reader/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "A second reader agrees with all 6 new printed Fascicle 0 and Volume 4A locators of fascicle-inventory--printed-pf0-handoff-locators (two-sat and implication-digraph at v4f0:7.1.1 and v4a:7.1.1; langford-pairs at v4f0:7 and v4a:7): each subject stands on a listed draft page, and the 4 informative errata keys within one printed page agree with the claimed offsets (+46 for pf0b, +0 for pf0a), meeting the stop test (6 of 6).",
+     "evidence": "research/verify/pf0-handoff-locators-second-reader/data/verdicts.tsv; data/results.tsv; data/by-eye.tsv; tools/check.py",
+     "assumptions": "drafts fasc0a/0b.ps.gz (registry digests) read through a ghostscript/pdftotext rendering; printed text not read"
+    },
+    {
+     "kind": "observation",
+     "statement": "One err4a key confirms the pf0b->v4a offset +46 for section 7.1.1, which the pf0-pf1 second reading could not test locally; pf0b->v4f0 +46 has 8 agreeing keys and 0 contradicting within 10 pages.",
+     "evidence": "research/verify/pf0-handoff-locators-second-reader/data/offsets.tsv",
+     "assumptions": "err4a and err4f0 TeX forms (vendored)"
+    },
+    {
+     "kind": "observation",
+     "statement": "In fasc0b the comedians digraph is drawn and named on p.15 (Fig. 6, \"The digraph corresponding to all implications of (40) and (41)\"); p.16 has the general construction for m Krom clauses and Theorem K. The author's note that the digraph is named only from p.16 is therefore too strong; implication-digraph's at = pf0b:p15 is correct as it stands.",
+     "evidence": "research/verify/pf0-handoff-locators-second-reader/data/by-eye.tsv (E)",
+     "assumptions": "fasc0b.ps.gz rendering"
+    }
+   ],
+   "tools": [
+    "research/verify/pf0-handoff-locators-second-reader/tools/check.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/pf0-handoff-locators-second-reader/"
   },
   {
    "path": "research/verify/pf0-pf1-concept-locators-second-reader/",
