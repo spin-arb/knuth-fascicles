@@ -11,4 +11,4 @@ question = "Which printed Volume 4A sections and items hold each concept recorde
 draws_on = ["research/inventory/printed-v4f4-concept-locators@d2f746dcf23423cd70998537467d6ff57df191f0", "research/inventory/v4a-printed-units@d2f746dcf23423cd70998537467d6ff57df191f0", "research/inventory/v4f3-concepts-printed@d2f746dcf23423cd70998537467d6ff57df191f0", "research/inventory/v4f2-printed-units@d2f746dcf23423cd70998537467d6ff57df191f0", "research/inventory/v4f3-printed-units@d2f746dcf23423cd70998537467d6ff57df191f0"]
 checkpoint = "claude/project-thread-ru341w"
 base = "d2f746dcf23423cd70998537467d6ff57df191f0"
-released = false
+released = true
