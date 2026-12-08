@@ -1,0 +1,13 @@
+id = "reproduce-and-verify--optimum-bst-second-reader"
+holder = "claude-code"
+instance = "5a7f95adb5a44c0c"
+session = "56c4ca563329"
+claimed_at = "2026-12-08T01:55:56+00:00"
+expires = "2026-12-08T09:55:56+00:00"
+owned_paths = ["research/verify/optimum-bst-second-reader/"]
+mechanisms = ["verify:v3:optimum-bst-provisional-content"]
+programmes = ["reproduce-and-verify"]
+question = "Do the 23 provisional content items and 4 provisional relations of the three optimum-BST concept records (optimum-binary-search-tree, optimum-bst-dynamic-programming, optimum-bst-monotone-roots) reproduce under an independent computation and a fresh reading of their pinned secondary sources (Erickson 3.9, cp-algorithms Knuth optimization, err3 p.711)?"
+checkpoint = "claude/project-thread-yxehkz"
+base = "39b43555173faf5fb6655a928e6b26fb11385080"
+released = false
