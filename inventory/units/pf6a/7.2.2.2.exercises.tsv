@@ -3,7 +3,7 @@ pf6a:7.2.2.2:ex-1	1	133	10	10	false	185	false			observed	sources/registry.tsv:fa
 pf6a:7.2.2.2:ex-2	2	133	20	20	false	185	false			observed	sources/registry.tsv:fasc6a.ps.gz p.133; answer p.185
 pf6a:7.2.2.2:ex-3	3	133	M21	21	false	185	false			observed	sources/registry.tsv:fasc6a.ps.gz p.133; answer p.185
 pf6a:7.2.2.2:ex-4	4	133	22	22	false	185	false			observed	sources/registry.tsv:fasc6a.ps.gz p.133; answer p.185
-pf6a:7.2.2.2:ex-5	5	133	M46	46	false	185	true	preface:research-problem		observed	sources/registry.tsv:fasc6a.ps.gz p.133; answer p.185
+pf6a:7.2.2.2:ex-5	5	133	M46	46	false	185	true	research-problem		observed	sources/registry.tsv:fasc6a.ps.gz p.133; answer p.185
 pf6a:7.2.2.2:ex-6	6	133	HM37	37	true	185	false			observed	sources/registry.tsv:fasc6a.ps.gz p.133; answer p.185
 pf6a:7.2.2.2:ex-7	7	133	21	21	false	185	false			observed	sources/registry.tsv:fasc6a.ps.gz p.133; answer p.185
 pf6a:7.2.2.2:ex-8	8	133	20	20	true	185	false			observed	sources/registry.tsv:fasc6a.ps.gz p.133; answer p.185
@@ -16,18 +16,18 @@ pf6a:7.2.2.2:ex-14	14	134	22	22	false	186	false			observed	sources/registry.tsv:
 pf6a:7.2.2.2:ex-15	15	134	24	24	false	186	false			observed	sources/registry.tsv:fasc6a.ps.gz p.134; answer p.186
 pf6a:7.2.2.2:ex-16	16	134	21	21	false	186	false			observed	sources/registry.tsv:fasc6a.ps.gz p.134; answer p.186
 pf6a:7.2.2.2:ex-17	17	134	26	26	false	187	false			observed	sources/registry.tsv:fasc6a.ps.gz p.134; answer p.187
-pf6a:7.2.2.2:ex-18	18	134	28	28	true	187	false	preface:unsolved-question-in-answer;preface:attribution-wanted	conjecture	observed	sources/registry.tsv:fasc6a.ps.gz p.134; answer p.187
-pf6a:7.2.2.2:ex-19	19	134	29	29	true	188	false	preface:unsolved-question-in-answer;preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.134; answer p.188
-pf6a:7.2.2.2:ex-20	20	134	40	40	false	188	project	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.134; answer p.188
-pf6a:7.2.2.2:ex-21	21	134	22	22	false	188	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.134; answer p.188
-pf6a:7.2.2.2:ex-22	22	134	20	20	false	188	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.134; answer p.188
+pf6a:7.2.2.2:ex-18	18	134	28	28	true	187	false	unsolved-in-answer;attribution-wanted	conjecture	observed	sources/registry.tsv:fasc6a.ps.gz p.134; answer p.187
+pf6a:7.2.2.2:ex-19	19	134	29	29	true	188	false	unsolved-in-answer;attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.134; answer p.188
+pf6a:7.2.2.2:ex-20	20	134	40	40	false	188	project	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.134; answer p.188
+pf6a:7.2.2.2:ex-21	21	134	22	22	false	188	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.134; answer p.188
+pf6a:7.2.2.2:ex-22	22	134	20	20	false	188	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.134; answer p.188
 pf6a:7.2.2.2:ex-23	23	134	20	20	false	188	false			observed	sources/registry.tsv:fasc6a.ps.gz p.134; answer p.188
-pf6a:7.2.2.2:ex-24	24	135	M32	32	true	189	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.135; answer p.189
+pf6a:7.2.2.2:ex-24	24	135	M32	32	true	189	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.135; answer p.189
 pf6a:7.2.2.2:ex-25	25	135	21	21	false	189	false			observed	sources/registry.tsv:fasc6a.ps.gz p.135; answer p.189
 pf6a:7.2.2.2:ex-26	26	135	22	22	false	189	false			observed	sources/registry.tsv:fasc6a.ps.gz p.135; answer p.189
 pf6a:7.2.2.2:ex-27	27	135	20	20	false	189	false			observed	sources/registry.tsv:fasc6a.ps.gz p.135; answer p.189
 pf6a:7.2.2.2:ex-28	28	135	20	20	true	189	false			observed	sources/registry.tsv:fasc6a.ps.gz p.135; answer p.189
-pf6a:7.2.2.2:ex-29	29	135	20	20	true	189	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.135; answer p.189
+pf6a:7.2.2.2:ex-29	29	135	20	20	true	189	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.135; answer p.189
 pf6a:7.2.2.2:ex-30	30	135	22	22	true	189	false			observed	sources/registry.tsv:fasc6a.ps.gz p.135; answer p.189
 pf6a:7.2.2.2:ex-31	31	135	28	28	true	190	false			observed	sources/registry.tsv:fasc6a.ps.gz p.135; answer p.190
 pf6a:7.2.2.2:ex-32	32	135	15	15	false	190	false			observed	sources/registry.tsv:fasc6a.ps.gz p.135; answer p.190
@@ -36,8 +36,8 @@ pf6a:7.2.2.2:ex-34	34	135	HM26	26	false	190	false			observed	sources/registry.ts
 pf6a:7.2.2.2:ex-35	35	136	22	22	false	191	false			observed	sources/registry.tsv:fasc6a.ps.gz p.136; answer p.191
 pf6a:7.2.2.2:ex-36	36	136	22	22	true	191	false			observed	sources/registry.tsv:fasc6a.ps.gz p.136; answer p.191
 pf6a:7.2.2.2:ex-37	37	136	20	20	false	191	false			observed	sources/registry.tsv:fasc6a.ps.gz p.136; answer p.191
-pf6a:7.2.2.2:ex-38	38	136	M25	25	false	191	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.136; answer p.191
-pf6a:7.2.2.2:ex-39	39	136	M46	46	false	191	true	preface:research-problem		observed	sources/registry.tsv:fasc6a.ps.gz p.136; answer p.191
+pf6a:7.2.2.2:ex-38	38	136	M25	25	false	191	false	attribution-wanted(b)		observed	sources/registry.tsv:fasc6a.ps.gz p.136; answer p.191
+pf6a:7.2.2.2:ex-39	39	136	M46	46	false	191	true	research-problem		observed	sources/registry.tsv:fasc6a.ps.gz p.136; answer p.191
 pf6a:7.2.2.2:ex-40	40	136	01	1	false	192	false			observed	sources/registry.tsv:fasc6a.ps.gz p.136; answer p.192
 pf6a:7.2.2.2:ex-41	41	136	M21	21	false	192	false			observed	sources/registry.tsv:fasc6a.ps.gz p.136; answer p.192
 pf6a:7.2.2.2:ex-42	42	136	21	21	false	192	false			observed	sources/registry.tsv:fasc6a.ps.gz p.136; answer p.192
@@ -60,19 +60,19 @@ pf6a:7.2.2.2:ex-58	58	137	20	20	true	194	false			observed	sources/registry.tsv:f
 pf6a:7.2.2.2:ex-59	59	137	M20	20	false	195	false			observed	sources/registry.tsv:fasc6a.ps.gz p.137; answer p.195
 pf6a:7.2.2.2:ex-60	60	137	24	24	false	195	false		conjectured	observed	sources/registry.tsv:fasc6a.ps.gz p.137; answer p.195
 pf6a:7.2.2.2:ex-61	61	137	20	20	false	195	false			observed	sources/registry.tsv:fasc6a.ps.gz p.137; answer p.195
-pf6a:7.2.2.2:ex-62	62	137	23	23	false	195	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.137; answer p.195
-pf6a:7.2.2.2:ex-63	63	137	20	20	true	195	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.137; answer p.195
+pf6a:7.2.2.2:ex-62	62	137	23	23	false	195	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.137; answer p.195
+pf6a:7.2.2.2:ex-63	63	137	20	20	true	195	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.137; answer p.195
 pf6a:7.2.2.2:ex-64	64	137	26	26	false	195	false		unsolved	observed	sources/registry.tsv:fasc6a.ps.gz p.137; answer p.195
-pf6a:7.2.2.2:ex-65	65	137	28	28	true	196	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.137; answer p.196
+pf6a:7.2.2.2:ex-65	65	137	28	28	true	196	false	attribution-wanted(b)		observed	sources/registry.tsv:fasc6a.ps.gz p.137; answer p.196
 pf6a:7.2.2.2:ex-66	66	137	24	24	false	197	false			observed	sources/registry.tsv:fasc6a.ps.gz p.137; answer p.197
 pf6a:7.2.2.2:ex-67	67	138	24	24	false	197	false			observed	sources/registry.tsv:fasc6a.ps.gz p.138; answer p.197
-pf6a:7.2.2.2:ex-68	68	138	39	39	false	197	false	preface:unsolved-question-in-answer	conjecture	observed	sources/registry.tsv:fasc6a.ps.gz p.138; answer p.197
+pf6a:7.2.2.2:ex-68	68	138	39	39	false	197	false	unsolved-in-answer	conjecture	observed	sources/registry.tsv:fasc6a.ps.gz p.138; answer p.197
 pf6a:7.2.2.2:ex-69	69	138	23	23	false	197	false			observed	sources/registry.tsv:fasc6a.ps.gz p.138; answer p.197
 pf6a:7.2.2.2:ex-70	70	138	21	21	false	197	false			observed	sources/registry.tsv:fasc6a.ps.gz p.138; answer p.197
 pf6a:7.2.2.2:ex-71	71	138	22	22	true	197	false			observed	sources/registry.tsv:fasc6a.ps.gz p.138; answer p.197
 pf6a:7.2.2.2:ex-72	72	138	28	28	false	198	false			observed	sources/registry.tsv:fasc6a.ps.gz p.138; answer p.198
 pf6a:7.2.2.2:ex-73	73	138	21	21	true	198	false			observed	sources/registry.tsv:fasc6a.ps.gz p.138; answer p.198
-pf6a:7.2.2.2:ex-74	74	138	M28	28	false	199	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.138; answer p.199
+pf6a:7.2.2.2:ex-74	74	138	M28	28	false	199	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.138; answer p.199
 pf6a:7.2.2.2:ex-75	75	138	M22	22	false	200	false			observed	sources/registry.tsv:fasc6a.ps.gz p.138; answer p.200
 pf6a:7.2.2.2:ex-76	76	139	41	41	false	200	project			observed	sources/registry.tsv:fasc6a.ps.gz p.139; answer p.200
 pf6a:7.2.2.2:ex-77	77	139	20	20	false	200	false			observed	sources/registry.tsv:fasc6a.ps.gz p.139; answer p.200
@@ -82,7 +82,7 @@ pf6a:7.2.2.2:ex-80	80	139	21	21	false	200	false			observed	sources/registry.tsv:
 pf6a:7.2.2.2:ex-81	81	139	21	21	false	200	false			observed	sources/registry.tsv:fasc6a.ps.gz p.139; answer p.200
 pf6a:7.2.2.2:ex-82	82	139	22	22	true	200	false			observed	sources/registry.tsv:fasc6a.ps.gz p.139; answer p.200
 pf6a:7.2.2.2:ex-83	83	139	21	21	false	201	false			observed	sources/registry.tsv:fasc6a.ps.gz p.139; answer p.201
-pf6a:7.2.2.2:ex-84	84	139	33	33	false	201	false	preface:unsolved-question-in-answer;preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.139; answer p.201
+pf6a:7.2.2.2:ex-84	84	139	33	33	false	201	false	unsolved-in-answer;attribution-wanted(c,d,e)		observed	sources/registry.tsv:fasc6a.ps.gz p.139; answer p.201
 pf6a:7.2.2.2:ex-85	85	139	39	39	true	201	false			observed	sources/registry.tsv:fasc6a.ps.gz p.139; answer p.201
 pf6a:7.2.2.2:ex-86	86	139	M23	23	false	202	false			observed	sources/registry.tsv:fasc6a.ps.gz p.139; answer p.202
 pf6a:7.2.2.2:ex-87	87	139	21	21	false	202	false			observed	sources/registry.tsv:fasc6a.ps.gz p.139; answer p.202
@@ -99,18 +99,18 @@ pf6a:7.2.2.2:ex-97	97	140	20	20	false	203	false			observed	sources/registry.tsv:
 pf6a:7.2.2.2:ex-98	98	140	M23	23	true	203	false			observed	sources/registry.tsv:fasc6a.ps.gz p.140; answer p.203
 pf6a:7.2.2.2:ex-99	99	140	25	25	false	203	false			observed	sources/registry.tsv:fasc6a.ps.gz p.140; answer p.203
 pf6a:7.2.2.2:ex-100	100	141	22	22	false	204	false			observed	sources/registry.tsv:fasc6a.ps.gz p.141; answer p.204
-pf6a:7.2.2.2:ex-101	101	141	31	31	true	204	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.141; answer p.204
+pf6a:7.2.2.2:ex-101	101	141	31	31	true	204	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.141; answer p.204
 pf6a:7.2.2.2:ex-102	102	141	22	22	false	204	false			observed	sources/registry.tsv:fasc6a.ps.gz p.141; answer p.204
 pf6a:7.2.2.2:ex-103	103	141	18	18	false	204	false			observed	sources/registry.tsv:fasc6a.ps.gz p.141; answer p.204
 pf6a:7.2.2.2:ex-104	104	141	M21	21	false	204	false			observed	sources/registry.tsv:fasc6a.ps.gz p.141; answer p.204
-pf6a:7.2.2.2:ex-105	105	141	M28	28	true	204	false	preface:unsolved-question-in-answer	unknown	observed	sources/registry.tsv:fasc6a.ps.gz p.141; answer p.204
+pf6a:7.2.2.2:ex-105	105	141	M28	28	true	204	false	unsolved-in-answer(c,e)	unknown	observed	sources/registry.tsv:fasc6a.ps.gz p.141; answer p.204
 pf6a:7.2.2.2:ex-106	106	141	M20	20	false	205	false			observed	sources/registry.tsv:fasc6a.ps.gz p.141; answer p.205
 pf6a:7.2.2.2:ex-107	107	141	22	22	true	205	false			observed	sources/registry.tsv:fasc6a.ps.gz p.141; answer p.205
-pf6a:7.2.2.2:ex-108	108	142	23	23	false	205	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.142; answer p.205
+pf6a:7.2.2.2:ex-108	108	142	23	23	false	205	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.142; answer p.205
 pf6a:7.2.2.2:ex-109	109	142	20	20	true	205	false			observed	sources/registry.tsv:fasc6a.ps.gz p.142; answer p.205
 pf6a:7.2.2.2:ex-110	110	142	19	19	false	206	false			observed	sources/registry.tsv:fasc6a.ps.gz p.142; answer p.206
-pf6a:7.2.2.2:ex-111	111	142	40	40	false	206	project	preface:unsolved-question-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.142; answer p.206
-pf6a:7.2.2.2:ex-112	112	142	46	46	false	206	true	preface:research-problem		observed	sources/registry.tsv:fasc6a.ps.gz p.142; answer p.206
+pf6a:7.2.2.2:ex-111	111	142	40	40	false	206	project	unsolved-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.142; answer p.206
+pf6a:7.2.2.2:ex-112	112	142	46	46	false	206	true	research-problem		observed	sources/registry.tsv:fasc6a.ps.gz p.142; answer p.206
 pf6a:7.2.2.2:ex-113	113	142	30	30	true	206	false			observed	sources/registry.tsv:fasc6a.ps.gz p.142; answer p.206
 pf6a:7.2.2.2:ex-114	114	142	27	27	false	207	false			observed	sources/registry.tsv:fasc6a.ps.gz p.142; answer p.207
 pf6a:7.2.2.2:ex-115	115	143	25	25	false	207	false			observed	sources/registry.tsv:fasc6a.ps.gz p.143; answer p.207
@@ -130,8 +130,8 @@ pf6a:7.2.2.2:ex-128	128	144	19	19	false	209	false			observed	sources/registry.ts
 pf6a:7.2.2.2:ex-129	129	144	20	20	false	210	false			observed	sources/registry.tsv:fasc6a.ps.gz p.144; answer p.210
 pf6a:7.2.2.2:ex-130	130	144	22	22	false	210	false			observed	sources/registry.tsv:fasc6a.ps.gz p.144; answer p.210
 pf6a:7.2.2.2:ex-131	131	144	30	30	true	210	false			observed	sources/registry.tsv:fasc6a.ps.gz p.144; answer p.210
-pf6a:7.2.2.2:ex-132	132	144	22	22	true	210	false	preface:unsolved-question-in-answer;preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.144; answer p.210
-pf6a:7.2.2.2:ex-133	133	144	25	25	true	210	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.144; answer p.210
+pf6a:7.2.2.2:ex-132	132	144	22	22	true	210	false	unsolved-in-answer;attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.144; answer p.210
+pf6a:7.2.2.2:ex-133	133	144	25	25	true	210	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.144; answer p.210
 pf6a:7.2.2.2:ex-134	134	144	22	22	false	210	false			observed	sources/registry.tsv:fasc6a.ps.gz p.144; answer p.210
 pf6a:7.2.2.2:ex-135	135	144	16	16	true	210	false			observed	sources/registry.tsv:fasc6a.ps.gz p.144; answer p.210
 pf6a:7.2.2.2:ex-136	136	144	15	15	false	211	false			observed	sources/registry.tsv:fasc6a.ps.gz p.144; answer p.211
@@ -147,9 +147,9 @@ pf6a:7.2.2.2:ex-145	145	145	23	23	false	212	false			observed	sources/registry.ts
 pf6a:7.2.2.2:ex-146	146	145	25	25	false	213	false			observed	sources/registry.tsv:fasc6a.ps.gz p.145; answer p.213
 pf6a:7.2.2.2:ex-147	147	145	05	5	false	213	false			observed	sources/registry.tsv:fasc6a.ps.gz p.145; answer p.213
 pf6a:7.2.2.2:ex-148	148	145	21	21	false	213	false			observed	sources/registry.tsv:fasc6a.ps.gz p.145; answer p.213
-pf6a:7.2.2.2:ex-149	149	145	26	26	true	213	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.145; answer p.213
+pf6a:7.2.2.2:ex-149	149	145	26	26	true	213	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.145; answer p.213
 pf6a:7.2.2.2:ex-150	150	145	21	21	false	213	false			observed	sources/registry.tsv:fasc6a.ps.gz p.145; answer p.213
-pf6a:7.2.2.2:ex-151	151	145	26	26	true	213	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.145; answer p.213
+pf6a:7.2.2.2:ex-151	151	145	26	26	true	213	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.145; answer p.213
 pf6a:7.2.2.2:ex-152	152	145	22	22	false	214	false			observed	sources/registry.tsv:fasc6a.ps.gz p.145; answer p.214
 pf6a:7.2.2.2:ex-153	153	145	17	17	false	214	false			observed	sources/registry.tsv:fasc6a.ps.gz p.145; answer p.214
 pf6a:7.2.2.2:ex-154	154	145	20	20	false	214	false			observed	sources/registry.tsv:fasc6a.ps.gz p.145; answer p.214
@@ -159,8 +159,8 @@ pf6a:7.2.2.2:ex-157	157	146	10	10	false	214	false			observed	sources/registry.ts
 pf6a:7.2.2.2:ex-158	158	146	15	15	false	214	false			observed	sources/registry.tsv:fasc6a.ps.gz p.146; answer p.214
 pf6a:7.2.2.2:ex-159	159	146	M17	17	false	214	false			observed	sources/registry.tsv:fasc6a.ps.gz p.146; answer p.214
 pf6a:7.2.2.2:ex-160	160	146	18	18	false	214	false			observed	sources/registry.tsv:fasc6a.ps.gz p.146; answer p.214
-pf6a:7.2.2.2:ex-161	161	146	21	21	true	215	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.146; answer p.215
-pf6a:7.2.2.2:ex-162	162	146	21	21	false	215	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.146; answer p.215
+pf6a:7.2.2.2:ex-161	161	146	21	21	true	215	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.146; answer p.215
+pf6a:7.2.2.2:ex-162	162	146	21	21	false	215	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.146; answer p.215
 pf6a:7.2.2.2:ex-163	163	146	M25	25	true	215	false			observed	sources/registry.tsv:fasc6a.ps.gz p.146; answer p.215
 pf6a:7.2.2.2:ex-164	164	146	M30	30	false	215	false			observed	sources/registry.tsv:fasc6a.ps.gz p.146; answer p.215
 pf6a:7.2.2.2:ex-165	165	146	26	26	true	216	false			observed	sources/registry.tsv:fasc6a.ps.gz p.146; answer p.216
@@ -168,31 +168,31 @@ pf6a:7.2.2.2:ex-166	166	146	30	30	false	216	false			observed	sources/registry.ts
 pf6a:7.2.2.2:ex-167	167	146	21	21	true	216	false			observed	sources/registry.tsv:fasc6a.ps.gz p.146; answer p.216
 pf6a:7.2.2.2:ex-168	168	146	26	26	false	216	false			observed	sources/registry.tsv:fasc6a.ps.gz p.146; answer p.216
 pf6a:7.2.2.2:ex-169	169	147	HM30	30	true	216	false			observed	sources/registry.tsv:fasc6a.ps.gz p.147; answer p.216
-pf6a:7.2.2.2:ex-170	170	147	25	25	false	217	false	preface:credited-unpublished:Heule		observed	sources/registry.tsv:fasc6a.ps.gz p.147; answer p.217
+pf6a:7.2.2.2:ex-170	170	147	25	25	false	217	false	credited-unpublished:Heule		observed	sources/registry.tsv:fasc6a.ps.gz p.147; answer p.217
 pf6a:7.2.2.2:ex-171	171	147	20	20	false	217	false			observed	sources/registry.tsv:fasc6a.ps.gz p.147; answer p.217
 pf6a:7.2.2.2:ex-172	172	147	21	21	false	217	false			observed	sources/registry.tsv:fasc6a.ps.gz p.147; answer p.217
 pf6a:7.2.2.2:ex-173	173	147	40	40	false	217	project			observed	sources/registry.tsv:fasc6a.ps.gz p.147; answer p.217
 pf6a:7.2.2.2:ex-174	174	147	15	15	false	217	false			observed	sources/registry.tsv:fasc6a.ps.gz p.147; answer p.217
 pf6a:7.2.2.2:ex-175	175	147	32	32	false	217	false			observed	sources/registry.tsv:fasc6a.ps.gz p.147; answer p.217
 pf6a:7.2.2.2:ex-176	176	147	M25	25	false	218	false			observed	sources/registry.tsv:fasc6a.ps.gz p.147; answer p.218
-pf6a:7.2.2.2:ex-177	177	147	HM26	26	false	218	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.147; answer p.218
+pf6a:7.2.2.2:ex-177	177	147	HM26	26	false	218	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.147; answer p.218
 pf6a:7.2.2.2:ex-178	178	147	M23	23	true	218	false			observed	sources/registry.tsv:fasc6a.ps.gz p.147; answer p.218
 pf6a:7.2.2.2:ex-179	179	148	25	25	false	219	false			observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.219
-pf6a:7.2.2.2:ex-180	180	148	25	25	true	219	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.219
-pf6a:7.2.2.2:ex-181	181	148	25	25	true	219	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.219
+pf6a:7.2.2.2:ex-180	180	148	25	25	true	219	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.219
+pf6a:7.2.2.2:ex-181	181	148	25	25	true	219	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.219
 pf6a:7.2.2.2:ex-182	182	148	M16	16	false	219	false			observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.219
-pf6a:7.2.2.2:ex-183	183	148	M30	30	false	219	false	preface:unsolved-question-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.219
+pf6a:7.2.2.2:ex-183	183	148	M30	30	false	219	false	unsolved-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.219
 pf6a:7.2.2.2:ex-184	184	148	M20	20	false	220	false			observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.220
 pf6a:7.2.2.2:ex-185	185	148	M20	20	false	220	false			observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.220
 pf6a:7.2.2.2:ex-186	186	148	M21	21	false	220	false			observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.220
 pf6a:7.2.2.2:ex-187	187	148	M20	20	false	220	false			observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.220
-pf6a:7.2.2.2:ex-188	188	148	HM25	25	true	220	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.220
+pf6a:7.2.2.2:ex-188	188	148	HM25	25	true	220	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.220
 pf6a:7.2.2.2:ex-189	189	148	27	27	false	220	false			observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.220
 pf6a:7.2.2.2:ex-190	190	148	M20	20	false	220	false			observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.220
-pf6a:7.2.2.2:ex-191	191	148	M25	25	false	220	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.220
+pf6a:7.2.2.2:ex-191	191	148	M25	25	false	220	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.220
 pf6a:7.2.2.2:ex-192	192	148	HM21	21	true	220	false			observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.220
-pf6a:7.2.2.2:ex-193	193	148	HM48	48	false	none found	true	preface:research-problem		observed	sources/registry.tsv:fasc6a.ps.gz p.148
-pf6a:7.2.2.2:ex-194	194	148	HM49	49	false	221	true	preface:research-problem;preface:unsolved-question-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.221
+pf6a:7.2.2.2:ex-193	193	148	HM48	48	false	none found	true	research-problem		observed	sources/registry.tsv:fasc6a.ps.gz p.148
+pf6a:7.2.2.2:ex-194	194	148	HM49	49	false	221	true	research-problem;unsolved-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.221
 pf6a:7.2.2.2:ex-195	195	148	HM21	21	false	221	false			observed	sources/registry.tsv:fasc6a.ps.gz p.148; answer p.221
 pf6a:7.2.2.2:ex-196	196	149	HM25	25	true	221	false			observed	sources/registry.tsv:fasc6a.ps.gz p.149; answer p.221
 pf6a:7.2.2.2:ex-197	197	149	HM21	21	false	221	false			observed	sources/registry.tsv:fasc6a.ps.gz p.149; answer p.221
@@ -202,11 +202,11 @@ pf6a:7.2.2.2:ex-200	200	149	M21	21	true	222	false			observed	sources/registry.ts
 pf6a:7.2.2.2:ex-201	201	149	HM29	29	false	222	false			observed	sources/registry.tsv:fasc6a.ps.gz p.149; answer p.222
 pf6a:7.2.2.2:ex-202	202	149	HM21	21	false	222	false			observed	sources/registry.tsv:fasc6a.ps.gz p.149; answer p.222
 pf6a:7.2.2.2:ex-203	203	149	HM33	33	true	222	false			observed	sources/registry.tsv:fasc6a.ps.gz p.149; answer p.222
-pf6a:7.2.2.2:ex-204	204	150	28	28	true	223	false	preface:unsolved-question-in-answer;preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.150; answer p.223
-pf6a:7.2.2.2:ex-205	205	150	26	26	false	223	false	preface:unsolved-question-in-answer	not known	observed	sources/registry.tsv:fasc6a.ps.gz p.150; answer p.223
-pf6a:7.2.2.2:ex-206	206	150	M22	22	false	224	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.150; answer p.224
-pf6a:7.2.2.2:ex-207	207	150	25	25	false	224	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.150; answer p.224
-pf6a:7.2.2.2:ex-208	208	150	25	25	false	224	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.150; answer p.224
+pf6a:7.2.2.2:ex-204	204	150	28	28	true	223	false	unsolved-in-answer;attribution-wanted(b,c,d)		observed	sources/registry.tsv:fasc6a.ps.gz p.150; answer p.223
+pf6a:7.2.2.2:ex-205	205	150	26	26	false	223	false	unsolved-in-answer	not known	observed	sources/registry.tsv:fasc6a.ps.gz p.150; answer p.223
+pf6a:7.2.2.2:ex-206	206	150	M22	22	false	224	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.150; answer p.224
+pf6a:7.2.2.2:ex-207	207	150	25	25	false	224	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.150; answer p.224
+pf6a:7.2.2.2:ex-208	208	150	25	25	false	224	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.150; answer p.224
 pf6a:7.2.2.2:ex-209	209	150	25	25	false	224	false			observed	sources/registry.tsv:fasc6a.ps.gz p.150; answer p.224
 pf6a:7.2.2.2:ex-210	210	151	M36	36	false	224	false			observed	sources/registry.tsv:fasc6a.ps.gz p.151; answer p.224
 pf6a:7.2.2.2:ex-211	211	151	30	30	false	225	false			observed	sources/registry.tsv:fasc6a.ps.gz p.151; answer p.225
@@ -218,29 +218,29 @@ pf6a:7.2.2.2:ex-216	216	151	HM38	38	false	226	false			observed	sources/registry.
 pf6a:7.2.2.2:ex-217	217	152	20	20	false	226	false			observed	sources/registry.tsv:fasc6a.ps.gz p.152; answer p.226
 pf6a:7.2.2.2:ex-218	218	152	20	20	false	226	false			observed	sources/registry.tsv:fasc6a.ps.gz p.152; answer p.226
 pf6a:7.2.2.2:ex-219	219	152	M20	20	true	227	false			observed	sources/registry.tsv:fasc6a.ps.gz p.152; answer p.227
-pf6a:7.2.2.2:ex-220	220	152	M24	24	false	227	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.152; answer p.227
+pf6a:7.2.2.2:ex-220	220	152	M24	24	false	227	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.152; answer p.227
 pf6a:7.2.2.2:ex-221	221	152	16	16	false	227	false			observed	sources/registry.tsv:fasc6a.ps.gz p.152; answer p.227
 pf6a:7.2.2.2:ex-222	222	152	M30	30	false	227	false			observed	sources/registry.tsv:fasc6a.ps.gz p.152; answer p.227
-pf6a:7.2.2.2:ex-223	223	152	HM40	40	false	227	project	preface:unsolved-not-research-rated		observed	sources/registry.tsv:fasc6a.ps.gz p.152; answer p.227
+pf6a:7.2.2.2:ex-223	223	152	HM40	40	false	227	project	unsolved-unrated		observed	sources/registry.tsv:fasc6a.ps.gz p.152; answer p.227
 pf6a:7.2.2.2:ex-224	224	152	M20	20	false	227	false			observed	sources/registry.tsv:fasc6a.ps.gz p.152; answer p.227
 pf6a:7.2.2.2:ex-225	225	152	M31	31	true	227	false			observed	sources/registry.tsv:fasc6a.ps.gz p.152; answer p.227
 pf6a:7.2.2.2:ex-226	226	152	M20	20	false	228	false			observed	sources/registry.tsv:fasc6a.ps.gz p.152; answer p.228
 pf6a:7.2.2.2:ex-227	227	152	M27	27	false	228	false			observed	sources/registry.tsv:fasc6a.ps.gz p.152; answer p.228
-pf6a:7.2.2.2:ex-228	228	153	M21	21	true	228	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.228
-pf6a:7.2.2.2:ex-229	229	153	M21	21	true	228	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.228
+pf6a:7.2.2.2:ex-228	228	153	M21	21	true	228	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.228
+pf6a:7.2.2.2:ex-229	229	153	M21	21	true	228	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.228
 pf6a:7.2.2.2:ex-230	230	153	M22	22	false	228	false			observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.228
 pf6a:7.2.2.2:ex-231	231	153	M30	30	false	228	false			observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.228
-pf6a:7.2.2.2:ex-232	232	153	M28	28	true	229	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.229
+pf6a:7.2.2.2:ex-232	232	153	M28	28	true	229	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.229
 pf6a:7.2.2.2:ex-233	233	153	16	16	false	229	false			observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.229
 pf6a:7.2.2.2:ex-234	234	153	20	20	false	229	false			observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.229
 pf6a:7.2.2.2:ex-235	235	153	30	30	true	229	false			observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.229
-pf6a:7.2.2.2:ex-236	236	153	48	48	false	229	true	preface:research-problem	conjectured	observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.229
+pf6a:7.2.2.2:ex-236	236	153	48	48	false	229	true	research-problem	conjectured	observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.229
 pf6a:7.2.2.2:ex-237	237	153	28	28	true	229	false			observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.229
 pf6a:7.2.2.2:ex-238	238	153	HM21	21	false	229	false			observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.229
-pf6a:7.2.2.2:ex-239	239	153	M21	21	true	230	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.230
+pf6a:7.2.2.2:ex-239	239	153	M21	21	true	230	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.230
 pf6a:7.2.2.2:ex-240	240	153	HM23	23	true	230	false			observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.230
 pf6a:7.2.2.2:ex-241	241	153	20	20	false	230	false			observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.230
-pf6a:7.2.2.2:ex-242	242	153	M20	20	false	230	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.230
+pf6a:7.2.2.2:ex-242	242	153	M20	20	false	230	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.230
 pf6a:7.2.2.2:ex-243	243	153	HM31	31	false	230	false			observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.230
 pf6a:7.2.2.2:ex-244	244	153	M20	20	false	230	false			observed	sources/registry.tsv:fasc6a.ps.gz p.153; answer p.230
 pf6a:7.2.2.2:ex-245	245	154	M27	27	true	231	false			observed	sources/registry.tsv:fasc6a.ps.gz p.154; answer p.231
@@ -250,14 +250,14 @@ pf6a:7.2.2.2:ex-248	248	154	M20	20	false	232	false			observed	sources/registry.t
 pf6a:7.2.2.2:ex-249	249	154	18	18	false	232	false			observed	sources/registry.tsv:fasc6a.ps.gz p.154; answer p.232
 pf6a:7.2.2.2:ex-250	250	154	25	25	false	232	false			observed	sources/registry.tsv:fasc6a.ps.gz p.154; answer p.232
 pf6a:7.2.2.2:ex-251	251	155	30	30	true	232	false			observed	sources/registry.tsv:fasc6a.ps.gz p.155; answer p.232
-pf6a:7.2.2.2:ex-252	252	155	M26	26	false	232	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.155; answer p.232
+pf6a:7.2.2.2:ex-252	252	155	M26	26	false	232	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.155; answer p.232
 pf6a:7.2.2.2:ex-253	253	155	18	18	true	232	false			observed	sources/registry.tsv:fasc6a.ps.gz p.155; answer p.232
 pf6a:7.2.2.2:ex-254	254	155	16	16	false	233	false			observed	sources/registry.tsv:fasc6a.ps.gz p.155; answer p.233
 pf6a:7.2.2.2:ex-255	255	155	20	20	true	233	false			observed	sources/registry.tsv:fasc6a.ps.gz p.155; answer p.233
 pf6a:7.2.2.2:ex-256	256	155	20	20	false	233	false			observed	sources/registry.tsv:fasc6a.ps.gz p.155; answer p.233
 pf6a:7.2.2.2:ex-257	257	155	30	30	true	233	false			observed	sources/registry.tsv:fasc6a.ps.gz p.155; answer p.233
 pf6a:7.2.2.2:ex-258	258	155	21	21	false	233	false			observed	sources/registry.tsv:fasc6a.ps.gz p.155; answer p.233
-pf6a:7.2.2.2:ex-259	259	155	M20	20	false	233	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.155; answer p.233
+pf6a:7.2.2.2:ex-259	259	155	M20	20	false	233	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.155; answer p.233
 pf6a:7.2.2.2:ex-260	260	155	18	18	false	233	false			observed	sources/registry.tsv:fasc6a.ps.gz p.155; answer p.233
 pf6a:7.2.2.2:ex-261	261	155	21	21	false	234	false			observed	sources/registry.tsv:fasc6a.ps.gz p.155; answer p.234
 pf6a:7.2.2.2:ex-262	262	155	20	20	false	234	false			observed	sources/registry.tsv:fasc6a.ps.gz p.155; answer p.234
@@ -268,20 +268,20 @@ pf6a:7.2.2.2:ex-266	266	155	20	20	false	235	false			observed	sources/registry.ts
 pf6a:7.2.2.2:ex-267	267	155	25	25	true	235	false			observed	sources/registry.tsv:fasc6a.ps.gz p.155; answer p.235
 pf6a:7.2.2.2:ex-268	268	156	21	21	false	235	false			observed	sources/registry.tsv:fasc6a.ps.gz p.156; answer p.235
 pf6a:7.2.2.2:ex-269	269	156	23	23	false	235	false			observed	sources/registry.tsv:fasc6a.ps.gz p.156; answer p.235
-pf6a:7.2.2.2:ex-270	270	156	25	25	false	236	false	preface:attribution-wanted	unresolved	observed	sources/registry.tsv:fasc6a.ps.gz p.156; answer p.236
+pf6a:7.2.2.2:ex-270	270	156	25	25	false	236	false	attribution-wanted	unresolved	observed	sources/registry.tsv:fasc6a.ps.gz p.156; answer p.236
 pf6a:7.2.2.2:ex-271	271	156	25	25	true	236	false			observed	sources/registry.tsv:fasc6a.ps.gz p.156; answer p.236
-pf6a:7.2.2.2:ex-272	272	156	30	30	false	236	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.156; answer p.236
-pf6a:7.2.2.2:ex-273	273	156	27	27	false	237	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.156; answer p.237
+pf6a:7.2.2.2:ex-272	272	156	30	30	false	236	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.156; answer p.236
+pf6a:7.2.2.2:ex-273	273	156	27	27	false	237	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.156; answer p.237
 pf6a:7.2.2.2:ex-274	274	157	35	35	false	237	false			observed	sources/registry.tsv:fasc6a.ps.gz p.157; answer p.237
 pf6a:7.2.2.2:ex-275	275	157	22	22	true	237	false			observed	sources/registry.tsv:fasc6a.ps.gz p.157; answer p.237
 pf6a:7.2.2.2:ex-276	276	157	M15	15	false	237	false			observed	sources/registry.tsv:fasc6a.ps.gz p.157; answer p.237
 pf6a:7.2.2.2:ex-277	277	157	M18	18	false	237	false			observed	sources/registry.tsv:fasc6a.ps.gz p.157; answer p.237
 pf6a:7.2.2.2:ex-278	278	157	22	22	false	237	false			observed	sources/registry.tsv:fasc6a.ps.gz p.157; answer p.237
-pf6a:7.2.2.2:ex-279	279	157	M20	20	false	237	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.157; answer p.237
-pf6a:7.2.2.2:ex-280	280	157	M26	26	true	237	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.157; answer p.237
+pf6a:7.2.2.2:ex-279	279	157	M20	20	false	237	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.157; answer p.237
+pf6a:7.2.2.2:ex-280	280	157	M26	26	true	237	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.157; answer p.237
 pf6a:7.2.2.2:ex-281	281	157	21	21	false	238	false			observed	sources/registry.tsv:fasc6a.ps.gz p.157; answer p.238
-pf6a:7.2.2.2:ex-282	282	157	M33	33	true	238	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.157; answer p.238
-pf6a:7.2.2.2:ex-283	283	157	HM46	46	false	238	true	preface:research-problem		observed	sources/registry.tsv:fasc6a.ps.gz p.157; answer p.238
+pf6a:7.2.2.2:ex-282	282	157	M33	33	true	238	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.157; answer p.238
+pf6a:7.2.2.2:ex-283	283	157	HM46	46	false	238	true	research-problem		observed	sources/registry.tsv:fasc6a.ps.gz p.157; answer p.238
 pf6a:7.2.2.2:ex-284	284	157	23	23	false	238	false			observed	sources/registry.tsv:fasc6a.ps.gz p.157; answer p.238
 pf6a:7.2.2.2:ex-285	285	158	19	19	false	239	false			observed	sources/registry.tsv:fasc6a.ps.gz p.158; answer p.239
 pf6a:7.2.2.2:ex-286	286	158	M24	24	false	239	false			observed	sources/registry.tsv:fasc6a.ps.gz p.158; answer p.239
@@ -298,23 +298,23 @@ pf6a:7.2.2.2:ex-296	296	158	HM20	20	false	240	false			observed	sources/registry.
 pf6a:7.2.2.2:ex-297	297	158	HM26	26	true	240	false			observed	sources/registry.tsv:fasc6a.ps.gz p.158; answer p.240
 pf6a:7.2.2.2:ex-298	298	158	HM22	22	false	241	false			observed	sources/registry.tsv:fasc6a.ps.gz p.158; answer p.241
 pf6a:7.2.2.2:ex-299	299	158	HM23	23	false	241	false			observed	sources/registry.tsv:fasc6a.ps.gz p.158; answer p.241
-pf6a:7.2.2.2:ex-300	300	158	25	25	true	241	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.158; answer p.241
+pf6a:7.2.2.2:ex-300	300	158	25	25	true	241	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.158; answer p.241
 pf6a:7.2.2.2:ex-301	301	158	25	25	true	241	false			observed	sources/registry.tsv:fasc6a.ps.gz p.158; answer p.241
 pf6a:7.2.2.2:ex-302	302	159	26	26	false	242	false			observed	sources/registry.tsv:fasc6a.ps.gz p.159; answer p.242
 pf6a:7.2.2.2:ex-303	303	159	HM20	20	false	243	false			observed	sources/registry.tsv:fasc6a.ps.gz p.159; answer p.243
 pf6a:7.2.2.2:ex-304	304	159	HM34	34	false	243	false			observed	sources/registry.tsv:fasc6a.ps.gz p.159; answer p.243
-pf6a:7.2.2.2:ex-305	305	159	M25	25	true	243	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.159; answer p.243
+pf6a:7.2.2.2:ex-305	305	159	M25	25	true	243	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.159; answer p.243
 pf6a:7.2.2.2:ex-306	306	159	HM32	32	true	244	false			observed	sources/registry.tsv:fasc6a.ps.gz p.159; answer p.244
 pf6a:7.2.2.2:ex-307	307	159	HM28	28	false	245	false			observed	sources/registry.tsv:fasc6a.ps.gz p.159; answer p.245
 pf6a:7.2.2.2:ex-308	308	159	M29	29	false	245	false			observed	sources/registry.tsv:fasc6a.ps.gz p.159; answer p.245
 pf6a:7.2.2.2:ex-309	309	160	20	20	false	246	false			observed	sources/registry.tsv:fasc6a.ps.gz p.160; answer p.246
-pf6a:7.2.2.2:ex-310	310	160	M25	25	false	246	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.160; answer p.246
-pf6a:7.2.2.2:ex-311	311	160	21	21	false	246	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.160; answer p.246
-pf6a:7.2.2.2:ex-312	312	160	HM24	24	false	246	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.160; answer p.246
+pf6a:7.2.2.2:ex-310	310	160	M25	25	false	246	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.160; answer p.246
+pf6a:7.2.2.2:ex-311	311	160	21	21	false	246	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.160; answer p.246
+pf6a:7.2.2.2:ex-312	312	160	HM24	24	false	246	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.160; answer p.246
 pf6a:7.2.2.2:ex-313	313	160	22	22	true	246	false			observed	sources/registry.tsv:fasc6a.ps.gz p.160; answer p.246
 pf6a:7.2.2.2:ex-314	314	160	36	36	true	246	false			observed	sources/registry.tsv:fasc6a.ps.gz p.160; answer p.246
 pf6a:7.2.2.2:ex-315	315	160	M18	18	false	246	false			observed	sources/registry.tsv:fasc6a.ps.gz p.160; answer p.246
-pf6a:7.2.2.2:ex-316	316	160	HM20	20	false	246	false	preface:unsolved-question-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.160; answer p.246
+pf6a:7.2.2.2:ex-316	316	160	HM20	20	false	246	false	unsolved-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.160; answer p.246
 pf6a:7.2.2.2:ex-317	317	160	M26	26	true	246	false			observed	sources/registry.tsv:fasc6a.ps.gz p.160; answer p.246
 pf6a:7.2.2.2:ex-318	318	160	HM27	27	false	247	false			observed	sources/registry.tsv:fasc6a.ps.gz p.160; answer p.247
 pf6a:7.2.2.2:ex-319	319	160	HM20	20	false	247	false			observed	sources/registry.tsv:fasc6a.ps.gz p.160; answer p.247
@@ -325,52 +325,52 @@ pf6a:7.2.2.2:ex-323	323	161	10	10	false	248	false			observed	sources/registry.ts
 pf6a:7.2.2.2:ex-324	324	161	22	22	true	248	false			observed	sources/registry.tsv:fasc6a.ps.gz p.161; answer p.248
 pf6a:7.2.2.2:ex-325	325	161	20	20	true	248	false			observed	sources/registry.tsv:fasc6a.ps.gz p.161; answer p.248
 pf6a:7.2.2.2:ex-326	326	161	20	20	false	248	false			observed	sources/registry.tsv:fasc6a.ps.gz p.161; answer p.248
-pf6a:7.2.2.2:ex-327	327	161	22	22	true	248	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.161; answer p.248
-pf6a:7.2.2.2:ex-328	328	161	20	20	false	249	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.161; answer p.249
-pf6a:7.2.2.2:ex-329	329	161	21	21	false	249	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.161; answer p.249
+pf6a:7.2.2.2:ex-327	327	161	22	22	true	248	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.161; answer p.248
+pf6a:7.2.2.2:ex-328	328	161	20	20	false	249	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.161; answer p.249
+pf6a:7.2.2.2:ex-329	329	161	21	21	false	249	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.161; answer p.249
 pf6a:7.2.2.2:ex-330	330	161	21	21	true	249	false			observed	sources/registry.tsv:fasc6a.ps.gz p.161; answer p.249
 pf6a:7.2.2.2:ex-331	331	161	M20	20	false	249	false			observed	sources/registry.tsv:fasc6a.ps.gz p.161; answer p.249
 pf6a:7.2.2.2:ex-332	332	161	20	20	false	249	false			observed	sources/registry.tsv:fasc6a.ps.gz p.161; answer p.249
 pf6a:7.2.2.2:ex-333	333	162	M20	20	true	249	false			observed	sources/registry.tsv:fasc6a.ps.gz p.162; answer p.249
-pf6a:7.2.2.2:ex-334	334	162	25	25	true	249	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.162; answer p.249
-pf6a:7.2.2.2:ex-335	335	162	HM26	26	false	250	false	preface:unsolved-question-in-answer;preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.162; answer p.250
-pf6a:7.2.2.2:ex-336	336	162	M20	20	true	250	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.162; answer p.250
-pf6a:7.2.2.2:ex-337	337	162	M20	20	false	250	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.162; answer p.250
+pf6a:7.2.2.2:ex-334	334	162	25	25	true	249	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.162; answer p.249
+pf6a:7.2.2.2:ex-335	335	162	HM26	26	false	250	false	unsolved-in-answer;attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.162; answer p.250
+pf6a:7.2.2.2:ex-336	336	162	M20	20	true	250	false	attribution-wanted(b)		observed	sources/registry.tsv:fasc6a.ps.gz p.162; answer p.250
+pf6a:7.2.2.2:ex-337	337	162	M20	20	false	250	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.162; answer p.250
 pf6a:7.2.2.2:ex-338	338	162	M21	21	false	250	false			observed	sources/registry.tsv:fasc6a.ps.gz p.162; answer p.250
 pf6a:7.2.2.2:ex-339	339	162	HM26	26	true	250	false			observed	sources/registry.tsv:fasc6a.ps.gz p.162; answer p.250
 pf6a:7.2.2.2:ex-340	340	163	M20	20	true	251	false			observed	sources/registry.tsv:fasc6a.ps.gz p.163; answer p.251
 pf6a:7.2.2.2:ex-341	341	163	M25	25	false	251	false			observed	sources/registry.tsv:fasc6a.ps.gz p.163; answer p.251
 pf6a:7.2.2.2:ex-342	342	163	HM25	25	false	251	false			observed	sources/registry.tsv:fasc6a.ps.gz p.163; answer p.251
-pf6a:7.2.2.2:ex-343	343	163	M25	25	true	251	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.163; answer p.251
+pf6a:7.2.2.2:ex-343	343	163	M25	25	true	251	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.163; answer p.251
 pf6a:7.2.2.2:ex-344	344	163	M33	33	false	251	false			observed	sources/registry.tsv:fasc6a.ps.gz p.163; answer p.251
 pf6a:7.2.2.2:ex-345	345	163	M30	30	false	251	false			observed	sources/registry.tsv:fasc6a.ps.gz p.163; answer p.251
 pf6a:7.2.2.2:ex-346	346	163	HM28	28	true	252	false			observed	sources/registry.tsv:fasc6a.ps.gz p.163; answer p.252
 pf6a:7.2.2.2:ex-347	347	163	M28	28	true	253	false			observed	sources/registry.tsv:fasc6a.ps.gz p.163; answer p.253
 pf6a:7.2.2.2:ex-348	348	164	HM26	26	false	253	false			observed	sources/registry.tsv:fasc6a.ps.gz p.164; answer p.253
-pf6a:7.2.2.2:ex-349	349	164	M24	24	true	253	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.164; answer p.253
+pf6a:7.2.2.2:ex-349	349	164	M24	24	true	253	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.164; answer p.253
 pf6a:7.2.2.2:ex-350	350	164	HM26	26	true	253	false			observed	sources/registry.tsv:fasc6a.ps.gz p.164; answer p.253
-pf6a:7.2.2.2:ex-351	351	164	25	25	true	254	false	preface:unsolved-question-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.164; answer p.254
+pf6a:7.2.2.2:ex-351	351	164	25	25	true	254	false	unsolved-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.164; answer p.254
 pf6a:7.2.2.2:ex-352	352	164	M21	21	false	254	false			observed	sources/registry.tsv:fasc6a.ps.gz p.164; answer p.254
 pf6a:7.2.2.2:ex-353	353	164	M21	21	false	254	false			observed	sources/registry.tsv:fasc6a.ps.gz p.164; answer p.254
 pf6a:7.2.2.2:ex-354	354	165	HM20	20	false	254	false			observed	sources/registry.tsv:fasc6a.ps.gz p.165; answer p.254
 pf6a:7.2.2.2:ex-355	355	165	HM21	21	false	254	false			observed	sources/registry.tsv:fasc6a.ps.gz p.165; answer p.254
 pf6a:7.2.2.2:ex-356	356	165	M33	33	true	254	false			observed	sources/registry.tsv:fasc6a.ps.gz p.165; answer p.254
-pf6a:7.2.2.2:ex-357	357	165	M20	20	true	255	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.165; answer p.255
-pf6a:7.2.2.2:ex-358	358	165	M20	20	false	255	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.165; answer p.255
+pf6a:7.2.2.2:ex-357	357	165	M20	20	true	255	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.165; answer p.255
+pf6a:7.2.2.2:ex-358	358	165	M20	20	false	255	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.165; answer p.255
 pf6a:7.2.2.2:ex-359	359	165	20	20	false	255	false			observed	sources/registry.tsv:fasc6a.ps.gz p.165; answer p.255
-pf6a:7.2.2.2:ex-360	360	165	M23	23	false	255	false	preface:unsolved-question-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.165; answer p.255
-pf6a:7.2.2.2:ex-361	361	165	M22	22	true	255	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.165; answer p.255
+pf6a:7.2.2.2:ex-360	360	165	M23	23	false	255	false	unsolved-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.165; answer p.255
+pf6a:7.2.2.2:ex-361	361	165	M22	22	true	255	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.165; answer p.255
 pf6a:7.2.2.2:ex-362	362	165	20	20	false	255	false			observed	sources/registry.tsv:fasc6a.ps.gz p.165; answer p.255
 pf6a:7.2.2.2:ex-363	363	165	M30	30	true	255	false			observed	sources/registry.tsv:fasc6a.ps.gz p.165; answer p.255
 pf6a:7.2.2.2:ex-364	364	166	M21	21	true	256	false			observed	sources/registry.tsv:fasc6a.ps.gz p.166; answer p.256
-pf6a:7.2.2.2:ex-365	365	166	M27	27	false	256	false	preface:unsolved-question-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.166; answer p.256
+pf6a:7.2.2.2:ex-365	365	166	M27	27	false	256	false	unsolved-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.166; answer p.256
 pf6a:7.2.2.2:ex-366	366	166	18	18	true	256	false			observed	sources/registry.tsv:fasc6a.ps.gz p.166; answer p.256
 pf6a:7.2.2.2:ex-367	367	166	20	20	true	256	false			observed	sources/registry.tsv:fasc6a.ps.gz p.166; answer p.256
 pf6a:7.2.2.2:ex-368	368	166	16	16	false	257	false			observed	sources/registry.tsv:fasc6a.ps.gz p.166; answer p.257
 pf6a:7.2.2.2:ex-369	369	166	21	21	true	257	false			observed	sources/registry.tsv:fasc6a.ps.gz p.166; answer p.257
 pf6a:7.2.2.2:ex-370	370	167	20	20	false	257	false			observed	sources/registry.tsv:fasc6a.ps.gz p.167; answer p.257
 pf6a:7.2.2.2:ex-371	371	167	24	24	false	257	false			observed	sources/registry.tsv:fasc6a.ps.gz p.167; answer p.257
-pf6a:7.2.2.2:ex-372	372	167	25	25	false	257	false	preface:unsolved-question-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.167; answer p.257
+pf6a:7.2.2.2:ex-372	372	167	25	25	false	257	false	unsolved-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.167; answer p.257
 pf6a:7.2.2.2:ex-373	373	167	25	25	false	257	false			observed	sources/registry.tsv:fasc6a.ps.gz p.167; answer p.257
 pf6a:7.2.2.2:ex-374	374	167	32	32	true	257	false			observed	sources/registry.tsv:fasc6a.ps.gz p.167; answer p.257
 pf6a:7.2.2.2:ex-375	375	167	21	21	false	258	false			observed	sources/registry.tsv:fasc6a.ps.gz p.167; answer p.258
@@ -388,56 +388,56 @@ pf6a:7.2.2.2:ex-386	386	169	M25	25	true	261	false			observed	sources/registry.ts
 pf6a:7.2.2.2:ex-387	387	169	21	21	true	262	false			observed	sources/registry.tsv:fasc6a.ps.gz p.169; answer p.262
 pf6a:7.2.2.2:ex-388	388	169	20	20	false	262	false			observed	sources/registry.tsv:fasc6a.ps.gz p.169; answer p.262
 pf6a:7.2.2.2:ex-389	389	169	22	22	true	262	false			observed	sources/registry.tsv:fasc6a.ps.gz p.169; answer p.262
-pf6a:7.2.2.2:ex-390	390	169	23	23	true	262	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.169; answer p.262
+pf6a:7.2.2.2:ex-390	390	169	23	23	true	262	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.169; answer p.262
 pf6a:7.2.2.2:ex-391	391	170	M25	25	false	263	false			observed	sources/registry.tsv:fasc6a.ps.gz p.170; answer p.263
 pf6a:7.2.2.2:ex-392	392	170	22	22	false	263	false			observed	sources/registry.tsv:fasc6a.ps.gz p.170; answer p.263
 pf6a:7.2.2.2:ex-393	393	170	25	25	false	264	false			observed	sources/registry.tsv:fasc6a.ps.gz p.170; answer p.264
 pf6a:7.2.2.2:ex-394	394	170	25	25	false	264	false			observed	sources/registry.tsv:fasc6a.ps.gz p.170; answer p.264
 pf6a:7.2.2.2:ex-395	395	170	20	20	false	264	false			observed	sources/registry.tsv:fasc6a.ps.gz p.170; answer p.264
-pf6a:7.2.2.2:ex-396	396	171	23	23	true	264	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.171; answer p.264
-pf6a:7.2.2.2:ex-397	397	171	22	22	true	265	false	preface:unsolved-question-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.171; answer p.265
+pf6a:7.2.2.2:ex-396	396	171	23	23	true	264	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.171; answer p.264
+pf6a:7.2.2.2:ex-397	397	171	22	22	true	265	false	unsolved-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.171; answer p.265
 pf6a:7.2.2.2:ex-398	398	171	18	18	false	265	false			observed	sources/registry.tsv:fasc6a.ps.gz p.171; answer p.265
-pf6a:7.2.2.2:ex-399	399	171	23	23	true	265	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.171; answer p.265
+pf6a:7.2.2.2:ex-399	399	171	23	23	true	265	false	attribution-wanted(c)		observed	sources/registry.tsv:fasc6a.ps.gz p.171; answer p.265
 pf6a:7.2.2.2:ex-400	400	171	25	25	false	265	false			observed	sources/registry.tsv:fasc6a.ps.gz p.171; answer p.265
 pf6a:7.2.2.2:ex-401	401	171	16	16	false	266	false			observed	sources/registry.tsv:fasc6a.ps.gz p.171; answer p.266
 pf6a:7.2.2.2:ex-402	402	172	18	18	false	266	false			observed	sources/registry.tsv:fasc6a.ps.gz p.172; answer p.266
 pf6a:7.2.2.2:ex-403	403	172	20	20	false	266	false			observed	sources/registry.tsv:fasc6a.ps.gz p.172; answer p.266
-pf6a:7.2.2.2:ex-404	404	172	21	21	true	266	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.172; answer p.266
+pf6a:7.2.2.2:ex-404	404	172	21	21	true	266	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.172; answer p.266
 pf6a:7.2.2.2:ex-405	405	172	M23	23	true	266	false			observed	sources/registry.tsv:fasc6a.ps.gz p.172; answer p.266
-pf6a:7.2.2.2:ex-406	406	172	M24	24	false	266	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.172; answer p.266
+pf6a:7.2.2.2:ex-406	406	172	M24	24	false	266	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.172; answer p.266
 pf6a:7.2.2.2:ex-407	407	172	M22	22	true	266	false			observed	sources/registry.tsv:fasc6a.ps.gz p.172; answer p.266
 pf6a:7.2.2.2:ex-408	408	172	25	25	true	267	false			observed	sources/registry.tsv:fasc6a.ps.gz p.172; answer p.267
-pf6a:7.2.2.2:ex-409	409	173	M26	26	true	268	false	preface:unsolved-question-in-answer	open problem	observed	sources/registry.tsv:fasc6a.ps.gz p.173; answer p.268
-pf6a:7.2.2.2:ex-410	410	173	24	24	false	268	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.173; answer p.268
-pf6a:7.2.2.2:ex-411	411	173	25	25	true	268	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.173; answer p.268
+pf6a:7.2.2.2:ex-409	409	173	M26	26	true	268	false	unsolved-in-answer(c)	open problem	observed	sources/registry.tsv:fasc6a.ps.gz p.173; answer p.268
+pf6a:7.2.2.2:ex-410	410	173	24	24	false	268	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.173; answer p.268
+pf6a:7.2.2.2:ex-411	411	173	25	25	true	268	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.173; answer p.268
 pf6a:7.2.2.2:ex-412	412	173	40	40	false	268	project			observed	sources/registry.tsv:fasc6a.ps.gz p.173; answer p.268
 pf6a:7.2.2.2:ex-413	413	173	M20	20	false	268	false			observed	sources/registry.tsv:fasc6a.ps.gz p.173; answer p.268
-pf6a:7.2.2.2:ex-414	414	173	M22	22	true	269	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.173; answer p.269
+pf6a:7.2.2.2:ex-414	414	173	M22	22	true	269	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.173; answer p.269
 pf6a:7.2.2.2:ex-415	415	173	M22	22	false	269	false			observed	sources/registry.tsv:fasc6a.ps.gz p.173; answer p.269
 pf6a:7.2.2.2:ex-416	416	173	20	20	false	269	false			observed	sources/registry.tsv:fasc6a.ps.gz p.173; answer p.269
 pf6a:7.2.2.2:ex-417	417	173	21	21	false	269	false			observed	sources/registry.tsv:fasc6a.ps.gz p.173; answer p.269
 pf6a:7.2.2.2:ex-418	418	173	23	23	false	269	false			observed	sources/registry.tsv:fasc6a.ps.gz p.173; answer p.269
-pf6a:7.2.2.2:ex-419	419	173	M21	21	false	269	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.173; answer p.269
+pf6a:7.2.2.2:ex-419	419	173	M21	21	false	269	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.173; answer p.269
 pf6a:7.2.2.2:ex-420	420	173	18	18	false	269	false			observed	sources/registry.tsv:fasc6a.ps.gz p.173; answer p.269
 pf6a:7.2.2.2:ex-421	421	174	18	18	false	269	false			observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.269
 pf6a:7.2.2.2:ex-422	422	174	11	11	false	269	false			observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.269
-pf6a:7.2.2.2:ex-423	423	174	22	22	false	269	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.269
+pf6a:7.2.2.2:ex-423	423	174	22	22	false	269	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.269
 pf6a:7.2.2.2:ex-424	424	174	20	20	true	269	false			observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.269
 pf6a:7.2.2.2:ex-425	425	174	18	18	false	270	false			observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.270
 pf6a:7.2.2.2:ex-426	426	174	M20	20	true	270	false			observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.270
-pf6a:7.2.2.2:ex-427	427	174	M30	30	false	270	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.270
+pf6a:7.2.2.2:ex-427	427	174	M30	30	false	270	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.270
 pf6a:7.2.2.2:ex-428	428	174	M27	27	false	270	false			observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.270
 pf6a:7.2.2.2:ex-429	429	174	22	22	false	270	false			observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.270
 pf6a:7.2.2.2:ex-430	430	174	25	25	false	270	false			observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.270
 pf6a:7.2.2.2:ex-431	431	174	20	20	true	270	false			observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.270
-pf6a:7.2.2.2:ex-432	432	174	24	24	false	270	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.270
-pf6a:7.2.2.2:ex-433	433	174	25	25	false	270	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.270
+pf6a:7.2.2.2:ex-432	432	174	24	24	false	270	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.270
+pf6a:7.2.2.2:ex-433	433	174	25	25	false	270	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.270
 pf6a:7.2.2.2:ex-434	434	174	21	21	false	271	false			observed	sources/registry.tsv:fasc6a.ps.gz p.174; answer p.271
-pf6a:7.2.2.2:ex-435	435	175	28	28	true	271	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.175; answer p.271
+pf6a:7.2.2.2:ex-435	435	175	28	28	true	271	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.175; answer p.271
 pf6a:7.2.2.2:ex-436	436	175	M32	32	false	271	false			observed	sources/registry.tsv:fasc6a.ps.gz p.175; answer p.271
 pf6a:7.2.2.2:ex-437	437	175	M21	21	false	272	false			observed	sources/registry.tsv:fasc6a.ps.gz p.175; answer p.272
 pf6a:7.2.2.2:ex-438	438	175	21	21	false	272	false			observed	sources/registry.tsv:fasc6a.ps.gz p.175; answer p.272
-pf6a:7.2.2.2:ex-439	439	175	30	30	true	272	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.175; answer p.272
+pf6a:7.2.2.2:ex-439	439	175	30	30	true	272	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.175; answer p.272
 pf6a:7.2.2.2:ex-440	440	175	M33	33	false	272	false			observed	sources/registry.tsv:fasc6a.ps.gz p.175; answer p.272
 pf6a:7.2.2.2:ex-441	441	175	M35	35	false	272	false			observed	sources/registry.tsv:fasc6a.ps.gz p.175; answer p.272
 pf6a:7.2.2.2:ex-442	442	175	M27	27	true	272	false			observed	sources/registry.tsv:fasc6a.ps.gz p.175; answer p.272
@@ -460,46 +460,46 @@ pf6a:7.2.2.2:ex-458	458	177	20	20	false	275	false			observed	sources/registry.ts
 pf6a:7.2.2.2:ex-459	459	177	20	20	true	275	false			observed	sources/registry.tsv:fasc6a.ps.gz p.177; answer p.275
 pf6a:7.2.2.2:ex-460	460	177	21	21	false	276	false			observed	sources/registry.tsv:fasc6a.ps.gz p.177; answer p.276
 pf6a:7.2.2.2:ex-461	461	177	20	20	false	276	false			observed	sources/registry.tsv:fasc6a.ps.gz p.177; answer p.276
-pf6a:7.2.2.2:ex-462	462	177	M22	22	false	276	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.177; answer p.276
-pf6a:7.2.2.2:ex-463	463	177	M21	21	true	276	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.177; answer p.276
-pf6a:7.2.2.2:ex-464	464	177	M25	25	true	276	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.177; answer p.276
-pf6a:7.2.2.2:ex-465	465	177	M21	21	false	276	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.177; answer p.276
+pf6a:7.2.2.2:ex-462	462	177	M22	22	false	276	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.177; answer p.276
+pf6a:7.2.2.2:ex-463	463	177	M21	21	true	276	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.177; answer p.276
+pf6a:7.2.2.2:ex-464	464	177	M25	25	true	276	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.177; answer p.276
+pf6a:7.2.2.2:ex-465	465	177	M21	21	false	276	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.177; answer p.276
 pf6a:7.2.2.2:ex-466	466	177	M23	23	false	276	false			observed	sources/registry.tsv:fasc6a.ps.gz p.177; answer p.276
 pf6a:7.2.2.2:ex-467	467	177	20	20	false	276	false			observed	sources/registry.tsv:fasc6a.ps.gz p.177; answer p.276
 pf6a:7.2.2.2:ex-468	468	178	20	20	false	277	false			observed	sources/registry.tsv:fasc6a.ps.gz p.178; answer p.277
 pf6a:7.2.2.2:ex-469	469	178	M25	25	true	277	false			observed	sources/registry.tsv:fasc6a.ps.gz p.178; answer p.277
-pf6a:7.2.2.2:ex-470	470	178	M22	22	true	277	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.178; answer p.277
+pf6a:7.2.2.2:ex-470	470	178	M22	22	true	277	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.178; answer p.277
 pf6a:7.2.2.2:ex-471	471	178	16	16	false	277	false			observed	sources/registry.tsv:fasc6a.ps.gz p.178; answer p.277
-pf6a:7.2.2.2:ex-472	472	178	M25	25	false	277	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.178; answer p.277
-pf6a:7.2.2.2:ex-473	473	178	M23	23	true	277	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.178; answer p.277
+pf6a:7.2.2.2:ex-472	472	178	M25	25	false	277	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.178; answer p.277
+pf6a:7.2.2.2:ex-473	473	178	M23	23	true	277	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.178; answer p.277
 pf6a:7.2.2.2:ex-474	474	178	M20	20	false	277	false			observed	sources/registry.tsv:fasc6a.ps.gz p.178; answer p.277
-pf6a:7.2.2.2:ex-475	475	178	M22	22	false	277	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.178; answer p.277
-pf6a:7.2.2.2:ex-476	476	178	M23	23	false	277	false	preface:unsolved-question-in-answer;preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.178; answer p.277
+pf6a:7.2.2.2:ex-475	475	178	M22	22	false	277	false	attribution-wanted(d,e,f,g)		observed	sources/registry.tsv:fasc6a.ps.gz p.178; answer p.277
+pf6a:7.2.2.2:ex-476	476	178	M23	23	false	277	false	unsolved-in-answer;attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.178; answer p.277
 pf6a:7.2.2.2:ex-477	477	178	23	23	true	278	false			observed	sources/registry.tsv:fasc6a.ps.gz p.178; answer p.278
 pf6a:7.2.2.2:ex-478	478	179	23	23	true	278	false			observed	sources/registry.tsv:fasc6a.ps.gz p.179; answer p.278
-pf6a:7.2.2.2:ex-479	479	179	25	25	true	279	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.179; answer p.279
-pf6a:7.2.2.2:ex-480	480	179	25	25	false	280	false	preface:unsolved-question-in-answer	conjecture;unknown	observed	sources/registry.tsv:fasc6a.ps.gz p.179; answer p.280
+pf6a:7.2.2.2:ex-479	479	179	25	25	true	279	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.179; answer p.279
+pf6a:7.2.2.2:ex-480	480	179	25	25	false	280	false	unsolved-in-answer	conjecture;unknown	observed	sources/registry.tsv:fasc6a.ps.gz p.179; answer p.280
 pf6a:7.2.2.2:ex-481	481	179	28	28	true	280	false			observed	sources/registry.tsv:fasc6a.ps.gz p.179; answer p.280
 pf6a:7.2.2.2:ex-482	482	179	26	26	true	280	false		conjecture	observed	sources/registry.tsv:fasc6a.ps.gz p.179; answer p.280
 pf6a:7.2.2.2:ex-483	483	179	21	21	false	281	false			observed	sources/registry.tsv:fasc6a.ps.gz p.179; answer p.281
 pf6a:7.2.2.2:ex-484	484	179	22	22	false	281	false			observed	sources/registry.tsv:fasc6a.ps.gz p.179; answer p.281
 pf6a:7.2.2.2:ex-485	485	180	23	23	true	281	false			observed	sources/registry.tsv:fasc6a.ps.gz p.180; answer p.281
-pf6a:7.2.2.2:ex-486	486	180	21	21	false	281	false	preface:unsolved-question-in-answer	unsolved	observed	sources/registry.tsv:fasc6a.ps.gz p.180; answer p.281
-pf6a:7.2.2.2:ex-487	487	180	27	27	true	282	false	preface:unsolved-question-in-answer	conjectured;not yet known	observed	sources/registry.tsv:fasc6a.ps.gz p.180; answer p.282
-pf6a:7.2.2.2:ex-488	488	180	24	24	true	282	false	preface:unsolved-question-in-answer	conjecture	observed	sources/registry.tsv:fasc6a.ps.gz p.180; answer p.282
+pf6a:7.2.2.2:ex-486	486	180	21	21	false	281	false	unsolved-in-answer	unsolved	observed	sources/registry.tsv:fasc6a.ps.gz p.180; answer p.281
+pf6a:7.2.2.2:ex-487	487	180	27	27	true	282	false	unsolved-in-answer	conjectured;not yet known	observed	sources/registry.tsv:fasc6a.ps.gz p.180; answer p.282
+pf6a:7.2.2.2:ex-488	488	180	24	24	true	282	false	unsolved-in-answer	conjecture	observed	sources/registry.tsv:fasc6a.ps.gz p.180; answer p.282
 pf6a:7.2.2.2:ex-489	489	180	M21	21	false	283	false			observed	sources/registry.tsv:fasc6a.ps.gz p.180; answer p.283
 pf6a:7.2.2.2:ex-490	490	180	15	15	true	283	false			observed	sources/registry.tsv:fasc6a.ps.gz p.180; answer p.283
 pf6a:7.2.2.2:ex-491	491	180	22	22	true	283	false			observed	sources/registry.tsv:fasc6a.ps.gz p.180; answer p.283
 pf6a:7.2.2.2:ex-492	492	180	M20	20	false	283	false			observed	sources/registry.tsv:fasc6a.ps.gz p.180; answer p.283
 pf6a:7.2.2.2:ex-493	493	181	20	20	false	284	false			observed	sources/registry.tsv:fasc6a.ps.gz p.181; answer p.284
 pf6a:7.2.2.2:ex-494	494	181	21	21	false	284	false			observed	sources/registry.tsv:fasc6a.ps.gz p.181; answer p.284
-pf6a:7.2.2.2:ex-495	495	181	M22	22	false	284	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.181; answer p.284
+pf6a:7.2.2.2:ex-495	495	181	M22	22	false	284	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.181; answer p.284
 pf6a:7.2.2.2:ex-496	496	181	M20	20	true	284	false			observed	sources/registry.tsv:fasc6a.ps.gz p.181; answer p.284
 pf6a:7.2.2.2:ex-497	497	181	22	22	false	284	false			observed	sources/registry.tsv:fasc6a.ps.gz p.181; answer p.284
-pf6a:7.2.2.2:ex-498	498	181	22	22	false	284	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.181; answer p.284
+pf6a:7.2.2.2:ex-498	498	181	22	22	false	284	false	attribution-wanted		observed	sources/registry.tsv:fasc6a.ps.gz p.181; answer p.284
 pf6a:7.2.2.2:ex-499	499	181	21	21	false	284	false			observed	sources/registry.tsv:fasc6a.ps.gz p.181; answer p.284
 pf6a:7.2.2.2:ex-500	500	181	16	16	false	284	false			observed	sources/registry.tsv:fasc6a.ps.gz p.181; answer p.284
-pf6a:7.2.2.2:ex-501	501	181	22	22	false	284	false	preface:unsolved-question-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.181; answer p.284
+pf6a:7.2.2.2:ex-501	501	181	22	22	false	284	false	unsolved-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.181; answer p.284
 pf6a:7.2.2.2:ex-502	502	181	16	16	false	285	false			observed	sources/registry.tsv:fasc6a.ps.gz p.181; answer p.285
 pf6a:7.2.2.2:ex-503	503	181	M20	20	false	285	false			observed	sources/registry.tsv:fasc6a.ps.gz p.181; answer p.285
 pf6a:7.2.2.2:ex-504	504	181	M21	21	true	285	false			observed	sources/registry.tsv:fasc6a.ps.gz p.181; answer p.285
@@ -509,12 +509,12 @@ pf6a:7.2.2.2:ex-507	507	182	21	21	true	286	false			observed	sources/registry.tsv
 pf6a:7.2.2.2:ex-508	508	182	M20	20	false	286	false			observed	sources/registry.tsv:fasc6a.ps.gz p.182; answer p.286
 pf6a:7.2.2.2:ex-509	509	182	20	20	false	286	false			observed	sources/registry.tsv:fasc6a.ps.gz p.182; answer p.286
 pf6a:7.2.2.2:ex-510	510	182	18	18	false	286	false			observed	sources/registry.tsv:fasc6a.ps.gz p.182; answer p.286
-pf6a:7.2.2.2:ex-511	511	182	22	22	false	286	false	preface:unsolved-question-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.182; answer p.286
+pf6a:7.2.2.2:ex-511	511	182	22	22	false	286	false	unsolved-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.182; answer p.286
 pf6a:7.2.2.2:ex-512	512	182	29	29	false	286	false			observed	sources/registry.tsv:fasc6a.ps.gz p.182; answer p.286
 pf6a:7.2.2.2:ex-513	513	182	24	24	false	286	false			observed	sources/registry.tsv:fasc6a.ps.gz p.182; answer p.286
 pf6a:7.2.2.2:ex-514	514	182	24	24	false	287	false			observed	sources/registry.tsv:fasc6a.ps.gz p.182; answer p.287
-pf6a:7.2.2.2:ex-515	515	183	23	23	true	287	false	preface:unsolved-question-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.183; answer p.287
-pf6a:7.2.2.2:ex-516	516	183	M49	49	false	288	true	preface:research-problem	conjecture;conjectured	observed	sources/registry.tsv:fasc6a.ps.gz p.183; answer p.288
+pf6a:7.2.2.2:ex-515	515	183	23	23	true	287	false	unsolved-in-answer		observed	sources/registry.tsv:fasc6a.ps.gz p.183; answer p.287
+pf6a:7.2.2.2:ex-516	516	183	M49	49	false	288	true	research-problem	conjecture;conjectured	observed	sources/registry.tsv:fasc6a.ps.gz p.183; answer p.288
 pf6a:7.2.2.2:ex-517	517	183	25	25	false	288	false			observed	sources/registry.tsv:fasc6a.ps.gz p.183; answer p.288
 pf6a:7.2.2.2:ex-518	518	183	M32	32	false	289	false			observed	sources/registry.tsv:fasc6a.ps.gz p.183; answer p.289
 pf6a:7.2.2.2:ex-519	519	184	20	20	false	289	false			observed	sources/registry.tsv:fasc6a.ps.gz p.184; answer p.289

@@ -5,15 +5,15 @@ pf5b:7.2.2:ex-3	3	27	20	20	false	36	false			observed	sources/registry.tsv:fasc5b
 pf5b:7.2.2:ex-4	4	27	16	16	false	36	false			observed	sources/registry.tsv:fasc5b.ps.gz p.27; answer p.36
 pf5b:7.2.2:ex-5	5	27	20	20	true	36	false			observed	sources/registry.tsv:fasc5b.ps.gz p.27; answer p.36
 pf5b:7.2.2:ex-6	6	27	20	20	false	36	false			observed	sources/registry.tsv:fasc5b.ps.gz p.27; answer p.36
-pf5b:7.2.2:ex-7	7	27	20	20	false	36	false	preface:unsolved-question-in-answer		observed	sources/registry.tsv:fasc5b.ps.gz p.27; answer p.36
+pf5b:7.2.2:ex-7	7	27	20	20	false	36	false	unsolved-in-answer		observed	sources/registry.tsv:fasc5b.ps.gz p.27; answer p.36
 pf5b:7.2.2:ex-8	8	27	20	20	false	36	false			observed	sources/registry.tsv:fasc5b.ps.gz p.27; answer p.36
-pf5b:7.2.2:ex-9	9	27	21	21	false	36	false	preface:unsolved-question-in-answer		observed	sources/registry.tsv:fasc5b.ps.gz p.27; answer p.36
+pf5b:7.2.2:ex-9	9	27	21	21	false	36	false	unsolved-in-answer		observed	sources/registry.tsv:fasc5b.ps.gz p.27; answer p.36
 pf5b:7.2.2:ex-10	10	27	22	22	true	36	false			observed	sources/registry.tsv:fasc5b.ps.gz p.27; answer p.36
 pf5b:7.2.2:ex-11	11	27	M25	25	false	36	false			observed	sources/registry.tsv:fasc5b.ps.gz p.27; answer p.36
 pf5b:7.2.2:ex-12	12	27	M28	28	false	37	false			observed	sources/registry.tsv:fasc5b.ps.gz p.27; answer p.37
 pf5b:7.2.2:ex-13	13	27	M30	30	false	37	false			observed	sources/registry.tsv:fasc5b.ps.gz p.27; answer p.37
 pf5b:7.2.2:ex-14	14	27	M25	25	false	37	false			observed	sources/registry.tsv:fasc5b.ps.gz p.27; answer p.37
-pf5b:7.2.2:ex-15	15	27	HM47	47	false	37	true	preface:research-problem		observed	sources/registry.tsv:fasc5b.ps.gz p.27; answer p.37
+pf5b:7.2.2:ex-15	15	27	HM47	47	false	37	true	research-problem		observed	sources/registry.tsv:fasc5b.ps.gz p.27; answer p.37
 pf5b:7.2.2:ex-16	16	27	21	21	false	37	false			observed	sources/registry.tsv:fasc5b.ps.gz p.27; answer p.37
 pf5b:7.2.2:ex-17	17	27	15	15	false	37	false			observed	sources/registry.tsv:fasc5b.ps.gz p.27; answer p.37
 pf5b:7.2.2:ex-18	18	28	17	17	false	37	false			observed	sources/registry.tsv:fasc5b.ps.gz p.28; answer p.37
@@ -27,16 +27,16 @@ pf5b:7.2.2:ex-25	25	28	25	25	true	38	false			observed	sources/registry.tsv:fasc5
 pf5b:7.2.2:ex-26	26	28	21	21	false	39	false			observed	sources/registry.tsv:fasc5b.ps.gz p.28; answer p.39
 pf5b:7.2.2:ex-27	27	28	22	22	false	39	false			observed	sources/registry.tsv:fasc5b.ps.gz p.28; answer p.39
 pf5b:7.2.2:ex-28	28	28	23	23	true	39	false			observed	sources/registry.tsv:fasc5b.ps.gz p.28; answer p.39
-pf5b:7.2.2:ex-29	29	28	20	20	false	39	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.28; answer p.39
+pf5b:7.2.2:ex-29	29	28	20	20	false	39	false	attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.28; answer p.39
 pf5b:7.2.2:ex-30	30	28	22	22	false	39	false			observed	sources/registry.tsv:fasc5b.ps.gz p.28; answer p.39
 pf5b:7.2.2:ex-31	31	28	20	20	false	39	false			observed	sources/registry.tsv:fasc5b.ps.gz p.28; answer p.39
-pf5b:7.2.2:ex-32	32	28	22	22	false	40	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.28; answer p.40
+pf5b:7.2.2:ex-32	32	28	22	22	false	40	false	attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.28; answer p.40
 pf5b:7.2.2:ex-33	33	28	21	21	false	40	false			observed	sources/registry.tsv:fasc5b.ps.gz p.28; answer p.40
 pf5b:7.2.2:ex-34	34	29	15	15	false	41	false			observed	sources/registry.tsv:fasc5b.ps.gz p.29; answer p.41
 pf5b:7.2.2:ex-35	35	29	22	22	true	41	false			observed	sources/registry.tsv:fasc5b.ps.gz p.29; answer p.41
-pf5b:7.2.2:ex-36	36	29	M22	22	false	41	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.29; answer p.41
+pf5b:7.2.2:ex-36	36	29	M22	22	false	41	false	attribution-wanted(b)		observed	sources/registry.tsv:fasc5b.ps.gz p.29; answer p.41
 pf5b:7.2.2:ex-37	37	29	M30	30	true	41	false			observed	sources/registry.tsv:fasc5b.ps.gz p.29; answer p.41
-pf5b:7.2.2:ex-38	38	30	HM28	28	false	42	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.42
+pf5b:7.2.2:ex-38	38	30	HM28	28	false	42	false	attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.42
 pf5b:7.2.2:ex-39	39	30	18	18	false	42	false			observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.42
 pf5b:7.2.2:ex-40	40	30	15	15	true	42	false			observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.42
 pf5b:7.2.2:ex-41	41	30	17	17	false	42	false			observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.42
@@ -44,14 +44,14 @@ pf5b:7.2.2:ex-42	42	30	18	18	false	42	false			observed	sources/registry.tsv:fasc
 pf5b:7.2.2:ex-43	43	30	20	20	false	42	false			observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.42
 pf5b:7.2.2:ex-44	44	30	25	25	true	42	false			observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.42
 pf5b:7.2.2:ex-45	45	30	28	28	true	42	false			observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.42
-pf5b:7.2.2:ex-46	46	30	M30	30	false	43	false	preface:unsolved-question-in-answer	unknown	observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.43
-pf5b:7.2.2:ex-47	47	30	HM29	29	false	43	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.43
-pf5b:7.2.2:ex-48	48	30	M42	42	false	44	project	preface:unsolved-question-in-answer	unknown;unsolved	observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.44
+pf5b:7.2.2:ex-46	46	30	M30	30	false	43	false	unsolved-in-answer	unknown	observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.43
+pf5b:7.2.2:ex-47	47	30	HM29	29	false	43	false	attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.43
+pf5b:7.2.2:ex-48	48	30	M42	42	false	44	project	unsolved-in-answer	unknown;unsolved	observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.44
 pf5b:7.2.2:ex-49	49	30	20	20	false	44	false			observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.44
 pf5b:7.2.2:ex-50	50	30	M15	15	false	44	false			observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.44
 pf5b:7.2.2:ex-51	51	30	M22	22	false	44	false			observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.44
-pf5b:7.2.2:ex-52	52	30	HM25	25	true	44	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.44
-pf5b:7.2.2:ex-53	53	30	M30	30	true	44	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.44
+pf5b:7.2.2:ex-52	52	30	HM25	25	true	44	false	attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.44
+pf5b:7.2.2:ex-53	53	30	M30	30	true	44	false	attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.30; answer p.44
 pf5b:7.2.2:ex-54	54	31	M21	21	false	45	false			observed	sources/registry.tsv:fasc5b.ps.gz p.31; answer p.45
 pf5b:7.2.2:ex-55	55	31	M20	20	false	45	false			observed	sources/registry.tsv:fasc5b.ps.gz p.31; answer p.45
 pf5b:7.2.2:ex-56	56	31	M25	25	true	45	false			observed	sources/registry.tsv:fasc5b.ps.gz p.31; answer p.45
@@ -59,13 +59,13 @@ pf5b:7.2.2:ex-57	57	31	HM21	21	false	45	false			observed	sources/registry.tsv:fa
 pf5b:7.2.2:ex-58	58	31	27	27	false	45	false			observed	sources/registry.tsv:fasc5b.ps.gz p.31; answer p.45
 pf5b:7.2.2:ex-59	59	31	26	26	false	46	false			observed	sources/registry.tsv:fasc5b.ps.gz p.31; answer p.46
 pf5b:7.2.2:ex-60	60	31	20	20	true	46	false			observed	sources/registry.tsv:fasc5b.ps.gz p.31; answer p.46
-pf5b:7.2.2:ex-61	61	31	HM26	26	false	46	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.31; answer p.46
-pf5b:7.2.2:ex-62	62	31	22	22	true	47	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.31; answer p.47
-pf5b:7.2.2:ex-63	63	31	20	20	false	47	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.31; answer p.47
+pf5b:7.2.2:ex-61	61	31	HM26	26	false	46	false	attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.31; answer p.46
+pf5b:7.2.2:ex-62	62	31	22	22	true	47	false	attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.31; answer p.47
+pf5b:7.2.2:ex-63	63	31	20	20	false	47	false	attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.31; answer p.47
 pf5b:7.2.2:ex-64	64	31	24	24	false	47	false			observed	sources/registry.tsv:fasc5b.ps.gz p.31; answer p.47
 pf5b:7.2.2:ex-65	65	32	25	25	false	47	false			observed	sources/registry.tsv:fasc5b.ps.gz p.32; answer p.47
 pf5b:7.2.2:ex-66	66	32	23	23	true	47	false			observed	sources/registry.tsv:fasc5b.ps.gz p.32; answer p.47
-pf5b:7.2.2:ex-67	67	32	26	26	true	48	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.32; answer p.48
+pf5b:7.2.2:ex-67	67	32	26	26	true	48	false	attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.32; answer p.48
 pf5b:7.2.2:ex-68	68	32	28	28	true	48	false			observed	sources/registry.tsv:fasc5b.ps.gz p.32; answer p.48
 pf5b:7.2.2:ex-69	69	32	40	40	false	49	project			observed	sources/registry.tsv:fasc5b.ps.gz p.32; answer p.49
 pf5b:7.2.2:ex-70	70	32	HM40	40	false	49	project			observed	sources/registry.tsv:fasc5b.ps.gz p.32; answer p.49
@@ -73,8 +73,8 @@ pf5b:7.2.2:ex-71	71	33	M29	29	true	49	false			observed	sources/registry.tsv:fasc
 pf5b:7.2.2:ex-72	72	33	HM28	28	false	50	false			observed	sources/registry.tsv:fasc5b.ps.gz p.33; answer p.50
 pf5b:7.2.2:ex-73	73	34	30	30	true	51	false		unknown	observed	sources/registry.tsv:fasc5b.ps.gz p.34; answer p.51
 pf5b:7.2.2:ex-74	74	34	21	21	false	51	false			observed	sources/registry.tsv:fasc5b.ps.gz p.34; answer p.51
-pf5b:7.2.2:ex-75	75	34	30	30	true	51	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.34; answer p.51
-pf5b:7.2.2:ex-76	76	34	23	23	false	52	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.34; answer p.52
-pf5b:7.2.2:ex-77	77	34	M22	22	false	52	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.34; answer p.52
-pf5b:7.2.2:ex-78	78	35	22	22	false	52	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.35; answer p.52
+pf5b:7.2.2:ex-75	75	34	30	30	true	51	false	attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.34; answer p.51
+pf5b:7.2.2:ex-76	76	34	23	23	false	52	false	attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.34; answer p.52
+pf5b:7.2.2:ex-77	77	34	M22	22	false	52	false	attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.34; answer p.52
+pf5b:7.2.2:ex-78	78	35	22	22	false	52	false	attribution-wanted		observed	sources/registry.tsv:fasc5b.ps.gz p.35; answer p.52
 pf5b:7.2.2:ex-79	79	35	M30	30	true	52	false			observed	sources/registry.tsv:fasc5b.ps.gz p.35; answer p.52
