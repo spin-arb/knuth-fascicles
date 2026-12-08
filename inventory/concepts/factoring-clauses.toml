@@ -1,0 +1,26 @@
+id = "factoring-clauses"
+label = "Factoring as SAT (factor_fifo, factor_lifo, factor_rand)"
+aliases = ["factor_fifo(m,n,z)", "factor_lifo(m,n,z)", "factor_rand(m,n,z,s)"]
+type = "problem"
+summary = """Clauses asking whether a given (m+n)-bit z is a product of an m-bit and an n-bit number, built from a Dadda-style multiplier chain via Tseytin encoding; Knuth's benchmark families differ only in which bits are added first."""
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Given z = (z_{m+n}...z1)_2, decide whether z = x*y with x of m bits and y of n bits; for m = 2, n = 3 the long-multiplication relations (22) are satisfiable for z = 21 and unsatisfiable for z = 19.", at = "pf6a:p8", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.8" },
+  { kind = "construction", text = "Napier-Dadda scheme: put each product bit x_i AND y_j into bin[i+j] (bin sizes 0, 1, 2, ..., m, ..., m, ..., 2, 1 with n-m+1 copies of m when m <= n); process bins upward, outputting a single bit, half-adding two, or full-adding any three (sum back in bin[k], carry to bin[k+1]) until one bit remains (exercise 41 counts the work).", at = "pf6a:p9", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.9" },
+  { kind = "definition", text = "factor_fifo(m,n,z), factor_lifo(m,n,z) and factor_rand(m,n,z,s) take the three bits of each full adder first-in-first-out (bin as a queue), last-in-first-out (as a stack), or at random with seed s.", at = "pf6a:p10", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.10" },
+  { kind = "limitation", text = "Factoring by SAT uses no number theory (no gcds, no Fermat), so it cannot compete with Section 4.5.4's methods; its value is that the clauses combine freely with other constraints.", at = "pf6a:p10", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.10" },
+  { kind = "history", text = "The bin scheme goes back to John Napier's Rabdologiae (Edinburgh, 1617), pp.137-143, as modernised by Luigi Dadda, Alta Frequenza 34 (1964), 349-356.", at = "pf6a:p9", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.9" }
+]
+relations = [
+  { rel = "reduces-to", to = "satisfiability-problem", standing = "observed", evidence = "pf6a pp.8-10 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "tseytin-encoding", standing = "observed", evidence = "pf6a p.9 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "boolean-chain", standing = "observed", evidence = "pf6a p.9 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "11Y05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Factorization' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68R07", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q5207932", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'Dadda multiplier' (enwiki sitelink by title) read through the Wikidata Query Service 2026-12-08 (research/inventory/pf6a-sat-applications/data/wqs-20261208.json); match strength is a classification judgement; related: the record's bin scheme is Dadda's multiplier" }
+]
+merged_into = ""
+# written 2026-12-08 by fascicle-inventory--pf6a-sat-applications from pf6a pp.1-26; the v4f6 locator is by page identity (provisional, printed text not read); v4b handoff: research/inventory/pf6a-sat-applications/data/locators.tsv

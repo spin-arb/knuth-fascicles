@@ -4,7 +4,7 @@ aliases = ["eight queens problem", "8 queens puzzle", "Q(n)"]
 type = "problem"
 summary = """Place n queens on an n x n board with no two in the same row, column or diagonal; count or list the placements. Section 7.2.2's running example for backtracking, data structures, Walker's bitwise method and Monte Carlo tree-size estimation."""
 defined_in = ["pf5b:7.2.2", "v4f5:7.2.2", "v4b:7.2.2"]
-occurs_in = ["pf5c:7.2.2.1", "pf9c:7.2.2.9", "v4f5:7.2.2.1", "v4b:7.2.2.1"]
+occurs_in = ["pf5c:7.2.2.1", "pf9c:7.2.2.9", "v4f5:7.2.2.1", "v4b:7.2.2.1", "pf6a:7.2.2.2", "v4f6:7.2.2.2"]
 content = [
   { kind = "formula", text = "Encoding: one queen per row, xk = column of the queen in row k, Dk = {1..n}; Pn(x1..xn) holds iff xj != xk and |xk - xj| != k - j for all 1 <= j < k <= n. Pl is the same restricted to k <= l, so testing Pl given Pl-1 needs only k = l. Equivalently the numbers xk, xk + k and xk - k are each distinct.", at = "pf5b:p3", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.3-4" },
   { kind = "data", text = "Q(n) for n = 0..16: 1, 1, 0, 0, 2, 10, 4, 40, 92, 352, 724, 2680, 14200, 73712, 365596, 2279184, 14772512. Q(27) = 234,907,967,154,122,528 (Preusser and Engelhardt, 2016).", at = "pf5b:p5", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.5-6; agrees with OEIS A000170 terms 0-16 (research/inventory/concepts-backtracking/authorities.tsv)" },
@@ -21,6 +21,7 @@ content = [
   { kind = "limitation", text = "Whether (ln Q(n))/(n ln n) tends to a positive constant is posed as a research problem (rated HM47); Rivin, Vardi and Zimmermann observed the ratio appears to increase.", at = "pf5b:p27", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz exercise 15 p.27; answer p.37" },
   { kind = "construction", text = "As exact cover: one option 'ri cj a(i+j) b(i-j)' per cell, row and column items primary and the diagonals at most once, first by slack options ('as', 'bd', 4n - 2 of them) and then by making the diagonal items secondary.", at = "pf5c:p6", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz pp.6-7" },
   { kind = "data", text = "16 queens by Algorithm X: 14,772,512 solutions in 76 G mems (natural item order), 40 G mems (organ-pipe order), against 9 G mems for Algorithm 7.2.2W; making the 2 + 4l longest diagonals primary leaves 18,048 solutions for n = 16, l = 4 (2.7 G mems).", at = "pf5c:p8", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.8" },
+  { kind = "example", text = "The 8 queens problem is an 8x8 digital tomography instance: row and column sums 1, diagonal sums at most 1.", at = "pf6a:p25", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.25" }
 ]
 relations = [
   { rel = "exemplifies", to = "backtracking", standing = "observed", evidence = "pf5b:7.2.2 pp.3-6 (sources/registry.tsv:fasc5b.ps.gz)" },
@@ -41,3 +42,4 @@ merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
 # printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv
 # draft content in pf5b/pf5c/pf6a read 2026-12-08 and carried to v4f5/v4f6/v4b by the #178 rule; readings and per-locator standing: research/inventory/printed-pf5-pf6-draft-unknowns/data/readings.tsv, research/inventory/printed-pf5-pf6-draft-unknowns/data/locators.tsv
+# pf6a pp.1-26 content and locators added 2026-12-08 by fascicle-inventory--pf6a-sat-applications (research/inventory/pf6a-sat-applications/LOG.md)

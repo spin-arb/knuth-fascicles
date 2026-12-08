@@ -1,0 +1,6 @@
+id	finding	standing	evidence
+1	pf6a pp.1-26 printed numbers that its own data determine: 51 of 51 recomputed values agree (no discrepancy found)	observed	research/inventory/pf6a-sat-applications/data/recompute.tsv
+2	W(2,k) = 2k - [k even]: the Poppler text layer drops the minus sign; read from the page image	observed	pf6a p.5 page image
+3	OEIS A171081 (W(3,k), offset 3) matches the 17 printed values k = 3..19 and cites Fascicle 6 p.5	observed	research/inventory/pf6a-sat-applications/data/oeis-search-w3k-20261208.json
+4	The 100-point learning instance (344 variables, 3942 clauses) implies exactly 46 positive training points under (29)-(31)	observed	recompute.tsv (derived, not printed)
+5	v4b locators for the 14 new records are handed off: inventory/units/v4b/7.2.2.2.toml is held by ontology-design--unit-lineage	observed	research/inventory/pf6a-sat-applications/data/locators.tsv

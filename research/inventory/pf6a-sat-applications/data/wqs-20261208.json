@@ -1,0 +1,303 @@
+{
+  "head" : {
+    "vars" : [ "t", "item", "itemLabel", "itemDescription" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "t" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mutual exclusion"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1047554"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mutual exclusion"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "property of concurrency control, which is instituted for the purpose of preventing race conditions"
+      }
+    }, {
+      "t" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dekker's algorithm"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1183654"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dekker's algorithm"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "the first known correct solution to the mutual exclusion problem in concurrent programming"
+      }
+    }, {
+      "t" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Model checking"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1569697"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "model checking"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "verifying whether a finite-state model meets a given specification"
+      }
+    }, {
+      "t" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Four color theorem"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q184410"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "four color theorem"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "statement in mathematics"
+      }
+    }, {
+      "t" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tseytin transformation"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2315059"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tseytin transformation"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "operation in Boolean circuit theory"
+      }
+    }, {
+      "t" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Glider (Conway's Game of Life)"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2396202"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "glider"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "moving pattern of five live cells in Conway's Game of Life"
+      }
+    }, {
+      "t" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Conway's Game of Life"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q244615"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Conway's Game of Life"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "two-dimensional cellular automaton devised by J. H. Conway in 1970"
+      }
+    }, {
+      "t" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Langford pairing"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3503249"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Langford pairing"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sequence of integers"
+      }
+    }, {
+      "t" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sequential consistency"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4373882"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sequential consistency"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Consistency model used in concurrent computing"
+      }
+    }, {
+      "t" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dadda multiplier"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5207932"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dadda multiplier"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "hardware multiplier design"
+      }
+    }, {
+      "t" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Discrete tomography"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5282064"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "discrete tomography"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "reconstruction of binary images from a small number of their projections"
+      }
+    }, {
+      "t" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Stuck-at fault"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7627418"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Stuck-at fault"
+      }
+    }, {
+      "t" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Van der Waerden number"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7913892"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Van der Waerden number"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Integer in Ramsey theory"
+      }
+    }, {
+      "t" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Automatic test pattern generation"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q837455"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Automatic test pattern generation"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "electronic design automation method/technology used to find a test sequence"
+      }
+    }, {
+      "t" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Peterson's algorithm"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q903721"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Peterson's algorithm"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "concurrent programming algorithm for mutual exclusion"
+      }
+    } ]
+  }
+}

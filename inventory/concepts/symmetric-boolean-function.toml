@@ -4,12 +4,13 @@ aliases = ["S_{k1,...,kr}", "sideways-sum functions", "Sasaki's parity formula"]
 type = "mathematical-object"
 summary = """Functions of the sideways sum nu x alone, written S_{k1,...,kr}; they are threshold functions of threshold functions, with two-level majority formulas (Minnick) and Sasaki's median formula for parity."""
 defined_in = ["pf0b:7.1.1", "v4f0:7.1.1", "v4a:7.1.1"]
-occurs_in = []
+occurs_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2"]
 content = [
   { kind = "definition", text = "f is symmetric iff invariant under all permutations of its arguments, i.e. a function of nu x = x1 + ... + xn; S_{k1,...,kr} is true iff nu x is one of the kj; e.g. S_{1,3,5}(v..z) is parity, S_{3,4,5}(v..z) = <vwxyz>, S_{4,5} = <00vwxyz>; S_k = S_{>=k} AND NOT S_{>=k+1}, and S_{>=k} = [x1 + ... + xn >= k] is a threshold function. There are 2^(n+1) symmetric functions (Table 3: 2, 4, 8, ..., 128).", at = "pf0b:p31", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.31-33" },
   { kind = "formula", text = "Two levels of thresholds: S_{2,3,6,8,9}(x1..x12) = [nu x >= 2 + 4[nu x >= 4] + 2[nu x >= 7] + 5[nu x >= 10]] = a majority of 25 inputs (91), whose count of 1s for nu x = 0..12 is 11, 12, 13, 14, 11, 12, 13, 12, 13, 14, 10, 11, 12; the scheme is general (Minnick 1961) and more levels need fewer thresholds (exercise 113).", at = "pf0b:p31", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.31" },
   { kind = "formula", text = "Sasaki (via Muroga): x0 XOR x1 XOR ... XOR x2m = <NOT x0 s1 s2 ... s2m> with sj = <x0 xj ... x(j+m-1) NOT x(j+m) ... NOT x(j+2m-1)>, indices of x beyond 2m wrapping to 1 (92); (93) and (94) are m = 1, 2.", at = "pf0b:p31", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.31-32" },
-  { kind = "data", text = "Executed: (91) for all 13 weights with the printed counts; (92) for m = 1..4 on all inputs.", at = "pf0b:p31", standing = "observed", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: (91) and (92) read on 300 dpi renders of pp.31-32; (91) on all 4096 inputs with the printed 13 counts, (92) for m = 1..4 (research/verify/pf0b-content-second-reader/data/readback2-output.txt)" }
+  { kind = "data", text = "Executed: (91) for all 13 weights with the printed counts; (92) for m = 1..4 on all inputs.", at = "pf0b:p31", standing = "observed", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: (91) and (92) read on 300 dpi renders of pp.31-32; (91) on all 4096 inputs with the printed 13 counts, (92) for m = 1..4 (research/verify/pf0b-content-second-reader/data/readback2-output.txt)" },
+  { kind = "formula", text = "S1(y1..yp) = [y1+...+yp = 1] as 1 + C(p,2) clauses (eq. (13)), or 3p - 5 clauses with floor((p-3)/2) auxiliary variables (exercise 12).", at = "pf6a:p6", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.6" }
 ]
 relations = [
   { rel = "requires", to = "threshold-function", standing = "observed", evidence = "pf0b p.31 (sources/registry.tsv:fasc0b.ps.gz)" },
@@ -23,3 +24,4 @@ facets = [
 ]
 merged_into = ""
 # printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv
+# pf6a pp.1-26 content and locators added 2026-12-08 by fascicle-inventory--pf6a-sat-applications (research/inventory/pf6a-sat-applications/LOG.md)

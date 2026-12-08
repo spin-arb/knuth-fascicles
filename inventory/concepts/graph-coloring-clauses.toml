@@ -1,0 +1,24 @@
+id = "graph-coloring-clauses"
+label = "Graph colouring as SAT"
+aliases = ["coloring clauses"]
+type = "technique"
+summary = """Encode d-colourability of a graph with nd variables v_j ('vertex v has colour j'): a clause per vertex requiring some colour and a binary clause per edge and colour forbidding equal colours; at-most-one-colour clauses are optional."""
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "construction", text = "Variables v_j for v in V and 1 <= j <= d; clauses (15) v_1 v ... v v_d for every vertex and (16) ~u_j v ~v_j for every edge u - v and every colour j.", at = "pf6a:p6", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.6" },
+  { kind = "formula", text = "The n C(d,2) exclusion clauses (17) ~v_i v ~v_j are optional: a solution giving v several colours yields several legal colourings (exercise 14).", at = "pf6a:p6", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.6" },
+  { kind = "data", text = "McGregor's graph of order 10 (110 vertices, 324 edges) with d = 4 gives 110 + 4*324 = 1406 clauses on 440 variables, quickly solved by a modern SAT solver.", at = "pf6a:p7", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.7" },
+  { kind = "example", text = "Extra constraints extend the encoding, e.g. bounding how many regions receive one colour (Bryant 2010; exercise 17), using cardinality-constraint clauses.", at = "pf6a:p7", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.7" }
+]
+relations = [
+  { rel = "applied-to", to = "graph-coloring", standing = "observed", evidence = "pf6a p.6 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "reduces-to", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.6 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05C15", match = "broadMatch", standing = "provisional", evidence = "code and label 'Coloring of graphs and hypergraphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68R07", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10003639", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph coloring' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched 2026-12-08, digest checked); match strength is a classification judgement" }
+]
+merged_into = ""
+# written 2026-12-08 by fascicle-inventory--pf6a-sat-applications from pf6a pp.1-26; the v4f6 locator is by page identity (provisional, printed text not read); v4b handoff: research/inventory/pf6a-sat-applications/data/locators.tsv

@@ -1,0 +1,52 @@
+F of (1) solutions	{001}	{001}	agree
+G of (2) unsatisfiable	0	0	agree
+R of (6) unsatisfiable	0	0	agree
+R' of (7) solutions	x1=0,x2=1,x4=1, x3 free (2)	x1=0,x2=1,x4=1, x3 free (2)	agree
+R invariant under the cyclic literal permutation	True	True	agree
+waerden(3,3,8) solutions (8)	00110011,01011010,01100110,10011001,10100101,11001100	00110011,01011010,01100110,10011001,10100101,11001100	agree
+waerden(3,3,9) clause count (9)	32	32	agree
+waerden(3,3,9) unsatisfiable	0	0	agree
+W(3,4)	18	18	agree
+W(1,5) = k	5	5	agree
+W(2,5) = 2k-[k even]	10	10	agree
+W(2,4) = 2k-[k even]	7	7	agree
+langford(3) clause count (14)	32	32	agree
+langford(3) distinct clauses	30	30	agree
+langford(3) solution	312132 (rows 2,7,8)	312132 (rows 2,7,8)	agree
+S1 printed 5-variable form clause count = 3p-5	10	10	agree
+printed S1(y1..y5) with t encodes S1	True	True	agree
+McGregor coloring clauses	1406	1406	agree
+McGregor coloring variables	440	440	agree
+C(110,8)	409705619895	409705619895	agree
+Sinz n=110 r=7 (vars, clauses)	(721, 1538)	(721, 1538)	agree
+Sinz (18)-(19) encodes x1+..+xn <= r (n=6, r=2)	True	True	agree
+Bailleux-Boufkhad n=110 r=7 (vars, clauses)	(399, 1216)	(399, 1216)	agree
+chain (23) clause count by (24)	49	49	agree
+z=21 has a 2-bit x 3-bit factorization	True	True	agree
+z=19 has no 2-bit x 3-bit factorization	True	True	agree
+Dadda bin sizes m=3 n=5	[0, 1, 2, 3, 3, 3, 2, 1]	[0, 1, 2, 3, 3, 3, 2, 1]	agree
+Fig.34 fanout gates	15	15	agree
+Fig.34 wires	50	50	agree
+prod(32,32) fanout gates	7008	7008	agree
+prod(32,32) wires	21088	21088	agree
+prod(32,32) single-stuck-at faults	42176	42176	agree
+faults left after random patterns	42036	42036	agree
+detectable faults	42150	42150	agree
+Table 1: 3*6	18	18	agree
+#87FBC059 * #F0F87817	9223372036854775807	9223372036854775807	agree
+Aurifeuillian (2^31-2^16+1)(2^31+2^16+1)	4611686018427387905	4611686018427387905	agree
+Table 2 learning: (vars, clauses, total length)	(224, 1360, 3904)	(224, 1360, 3904)	agree
+100 training points: (344 vars, 3942 clauses) fit exactly one positive count	1	1	agree
+(35) equals 'birth on 3, survive on 2 or 3'	True	True	agree
+Fig.35 variables per state	105	105	agree
+Fig.35 unknown variables	315	315	agree
+(42): per-step clauses (30 transition + 20 exclusion)	50	50	agree
+(41)+(A3r,B3r) unit clauses	13	13	agree
+(49) state count	392	392	agree
+(40): shortest double-critical scenario (steps)	6	6	agree
+(49) Peterson: A5 and B5 never concurrent	None	None	agree
+(45): mutual exclusion holds	None	None	agree
+(45): deadlock state A2,B2 reachable	True	True	agree
+Fig.36 equations	163	163	agree
+Fig.36 pixels	750	750	agree
+agree 51 of 51

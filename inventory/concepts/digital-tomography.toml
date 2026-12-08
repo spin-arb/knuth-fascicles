@@ -1,0 +1,31 @@
+id = "digital-tomography"
+label = "Digital tomography (binary image reconstruction from projections)"
+aliases = ["discrete tomography"]
+type = "problem"
+summary = """Reconstruct an m x n black-and-white image from its row, column and two diagonal sums (optionally run counts); entirely cardinality constraints, it is at heart integer programming, and 7.2.2.2 compares SAT and IP solvers on it."""
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Image x_ij (m rows, n columns); given row sums r_i, column sums c_j and the two families of 45-degree diagonal sums a_d and b_d for 0 < d < m + n (eq. (53)); find all consistent images.", at = "pf6a:p24", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.24" },
+  { kind = "example", text = "The 8 queens problem is the 8x8 instance with r_i = c_j = 1 and a_d, b_d <= 1.", at = "pf6a:p25", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.25" },
+  { kind = "data", text = "Fig. 36 (the 25 x 30 Cheshire cat image): roughly 750 bits of sums for 750 pixels, yet many billions of solutions (Fig. 37; exercise 106 explains why).", at = "pf6a:p25", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.25" },
+  { kind = "construction", text = "Every requirement is a cardinality constraint: 25 + 30 + 54 + 54 = 163 linear equations in 750 0-1 variables, an integer program. Bailleux-Boufkhad clauses (20)-(21) give about 40,000 clauses in 9,000 variables with about 100,000 literals.", at = "pf6a:p26", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.26" },
+  { kind = "data", text = "Fig. 37(b), the solution sharing fewest black pixels with Fig. 36: the LP relaxation gives a minimum of about 31.38, so every solution shares at least 32; an IP solver (CPLEX) attains 32 in seconds, while 2013 SAT solvers struggled even when told it was possible.", at = "pf6a:p26", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.26" },
+  { kind = "limitation", text = "Lexicographically first and last solutions (Fig. 37(a), (c)) need hundreds of SAT instances, some taking hours, and other orders remain beyond SAT methods, while IP solvers handle them easily (exercises 109, 111).", at = "pf6a:p26", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.26" },
+  { kind = "theorem", text = "Adding the numbers of runs of 1s in every row, column and diagonal makes Fig. 36 the unique solution (the clauses for another solution are unsatisfiable; exercise 117 adapts (20)-(21) to run counts); run-length lists are encodable too (exercise 438).", at = "pf6a:p26", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.26" }
+]
+relations = [
+  { rel = "reduces-to", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.26 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "cardinality-constraint-clauses", standing = "observed", evidence = "pf6a p.26 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "generalises", to = "n-queens-problem", standing = "provisional", evidence = "judgement from pf6a p.25: 8 queens is an 8x8 tomography instance with r = c = 1, a, b <= 1" }
+]
+facets = [
+  { scheme = "msc2020", code = "68U10", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computing methodologies for image processing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "94A08", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Image processing (compression, reconstruction, etc.) in information and communication theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "90C10", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Integer programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05B20", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of matrices (incidence, Hadamard, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010147.10010371.10010382.10010383", match = "relatedMatch", standing = "provisional", evidence = "concept 'Computing methodologies → Computer graphics → Image manipulation → Image processing' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q5282064", match = "exactMatch", standing = "provisional", evidence = "Wikidata item 'discrete tomography' (enwiki sitelink by title) read through the Wikidata Query Service 2026-12-08 (research/inventory/pf6a-sat-applications/data/wqs-20261208.json); match strength is a classification judgement" }
+]
+merged_into = ""
+# written 2026-12-08 by fascicle-inventory--pf6a-sat-applications from pf6a pp.1-26; the v4f6 locator is by page identity (provisional, printed text not read); v4b handoff: research/inventory/pf6a-sat-applications/data/locators.tsv

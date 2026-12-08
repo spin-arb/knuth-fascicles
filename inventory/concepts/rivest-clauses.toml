@@ -1,0 +1,22 @@
+id = "rivest-clauses"
+label = "Rivest's clauses R and R' (SAT test cases)"
+aliases = ["R", "R'"]
+type = "mathematical-object"
+summary = """Eight ternary clauses on four variables, one per block of Rivest's associative block design, that are jointly unsatisfiable; dropping any one leaves seven clauses with an essentially unique solution. Section 7.2.2.2's running small test case."""
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "R consists of the eight clauses 12~3, 23~4, 341, 4~12, ~1~23, ~2~34, ~3~4~1, ~41~2 on variables 1-4 (eq. (6)); R' is its first seven clauses (eq. (7)).", at = "pf6a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.4" },
+  { kind = "theorem", text = "R is unsatisfiable. R' is satisfied exactly when x4 = 1, x1 = 0, x2 = 1 (the complements of the omitted clause ~41~2), with x3 free.", at = "pf6a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.4" },
+  { kind = "theorem", text = "R is invariant under the cyclic literal permutation 1 -> 2 -> 3 -> 4 -> ~1 -> ~2 -> ~3 -> ~4 -> 1, so omitting any one clause gives a problem equivalent to R'.", at = "pf6a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.4" },
+  { kind = "history", text = "Named for R. L. Rivest: the clauses come from his associative block design, eq. 6.5-(13).", at = "pf6a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.4" }
+]
+relations = [
+  { rel = "exemplifies", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.4 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05B05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of block designs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" }
+]
+merged_into = ""
+# written 2026-12-08 by fascicle-inventory--pf6a-sat-applications from pf6a pp.1-26; the v4f6 locator is by page identity (provisional, printed text not read); v4b handoff: research/inventory/pf6a-sat-applications/data/locators.tsv

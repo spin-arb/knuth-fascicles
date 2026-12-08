@@ -4,7 +4,7 @@ aliases = ["DNF", "CNF", "full disjunctive normal form", "disjunctive prime form
 type = "mathematical-object"
 summary = """ORs of ANDs of literals (DNF) and ANDs of ORs (CNF); every function has a unique full DNF of minterms and full CNF of minclauses, and a unique disjunctive prime form (all prime implicants), while a shortest DNF may use fewer prime implicants and is NP-hard to find in general."""
 defined_in = ["pf0b:7.1.1", "v4f0:7.1.1", "v4a:7.1.1"]
-occurs_in = []
+occurs_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2"]
 content = [
   { kind = "formula", text = "Boole's law of development (20): f(x1..xn) = (g AND NOT xn) OR (h AND xn) with g = f(..., 0), h = f(..., 1); iterating it with the distributive law yields the disjunction of minterms (conjunctions in which every variable or its complement occurs), one per 1 in the truth table.", at = "pf0b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.6" },
   { kind = "definition", text = "Full disjunctive normal form: an OR of minterms, unique up to order; full conjunctive normal form (Peirce 1880): an AND of minclauses, one per 0 of the truth table; 0 is the empty disjunction and 1 the empty conjunction. DNF and CNF in general (names after Bernays 1918) are (24) and (25), with literals x or NOT x.", at = "pf0b:p7", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.7" },
@@ -13,7 +13,8 @@ content = [
   { kind = "example", text = "Recomputed: the maximal subcubes of (28) are *100, *111, 0*00, 000*, 11** (position order wxyz) and no 3 of them cover the 8 points, so the minimum DNF has exactly 4 terms.", at = "pf0b:p8", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: (29) re-read on a render of p.8 and the five maximal subcubes and the least cover of 4 reproduced (research/verify/pf0b-content-second-reader/data/readback2-output.txt); minimality is not printed" },
   { kind = "limitation", text = "Finding a best DNF is NP-complete (Section 7.9); for small problems see McCluskey (1965) and Fiser and Hlavicka (2003).", at = "pf0b:p9", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.9" },
   { kind = "construction", text = "3CNF: every clause has three literals; 3SAT is not really easier than SAT (exercise 39). A 3CNF whose clauses each involve three distinct variables is satisfiable if it has at most 7 clauses (each clause kills 1/8 of the points), so interesting instances have at least 8 clauses; Rivest's 8-clause formula (32), from the associative block design of 6.5-(13), is unsatisfiable while any 7 of its clauses have exactly 2 solutions.", at = "pf0b:p10", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.10" },
-  { kind = "data", text = "Executed: (32) is unsatisfiable, each 7-subset has exactly 2 solutions, and the first seven force x1x2x3 = 001.", at = "pf0b:p10", standing = "observed", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: (32) read on a 300 dpi render of p.10; unsatisfiability, two solutions for each 7-subset and the forced 001 reproduced (research/verify/pf0b-content-second-reader/data/readback2-output.txt)" }
+  { kind = "data", text = "Executed: (32) is unsatisfiable, each 7-subset has exactly 2 solutions, and the first seven force x1x2x3 = 001.", at = "pf0b:p10", standing = "observed", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: (32) read on a 300 dpi render of p.10; unsatisfiability, two solutions for each 7-subset and the forced 001 reproduced (research/verify/pf0b-content-second-reader/data/readback2-output.txt)" },
+  { kind = "example", text = "Learning a hidden function as a DNF with at most M terms by SAT (pf6a eqs. (28)-(31)); by De Morgan's laws the complement of a CNF is a DNF, so SAT and tautology checking coincide (p.3).", at = "pf6a:p14", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.14" }
 ]
 relations = [
   { rel = "requires", to = "subcube", standing = "observed", evidence = "pf0b p.8 (sources/registry.tsv:fasc0b.ps.gz)" },
@@ -34,3 +35,4 @@ facets = [
 ]
 merged_into = ""
 # printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv
+# pf6a pp.1-26 content and locators added 2026-12-08 by fascicle-inventory--pf6a-sat-applications (research/inventory/pf6a-sat-applications/LOG.md)

@@ -4,10 +4,11 @@ aliases = ["3x3 cellular automaton", "game of Life (as an instance)"]
 type = "mathematical-object"
 summary = """A bitmap whose pixels all update by one Boolean function of their 3x3 neighbourhood, evaluated with pixel algebra; Life, thinning and shrinking are instances."""
 defined_in = ["pf1a:7.1.3", "v4f1:7.1.3", "v4a:7.1.3"]
-occurs_in = []
+occurs_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2"]
 content = [
   { kind = "definition", text = "A bitmap evolving by simultaneous local rules: X^(t+1) = f(X^(t)_NW, X^(t)_N, X^(t)_NE, X^(t)_W, X^(t), X^(t)_E, X^(t)_SW, X^(t)_S, X^(t)_SE) for a Boolean function f of nine variables, evaluated bitwise over whole rows (pf1a p.40, eq. (158)). There are 2^512 such automata; Conway's game of Life (Gardner 1970) is one (exercise 167). Useful practical cases: thinning (Guo-Hall) and shrinking (Levialdi).", at = "pf1a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.40" },
-  { kind = "method", text = "Simulation on an M x N torus with few memory references: Algorithm C (answer 168) needs about two reads and two writes per raster word.", at = "pf1a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.40" }
+  { kind = "method", text = "Simulation on an M x N torus with few memory references: Algorithm C (answer 168) needs about two reads and two writes per raster word.", at = "pf1a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.40" },
+  { kind = "example", text = "Conway's Life (eq. (35)) as the transition relation for bounded model checking in Section 7.2.2.2.", at = "pf6a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.17" }
 ]
 relations = [
   { rel = "requires", to = "pixel-algebra", standing = "observed", evidence = "pf1a p.40 (sources/registry.tsv:fasc1a.ps.gz)" }
@@ -23,3 +24,4 @@ facets = [
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
 # printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv
+# pf6a pp.1-26 content and locators added 2026-12-08 by fascicle-inventory--pf6a-sat-applications (research/inventory/pf6a-sat-applications/LOG.md)
