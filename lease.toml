@@ -10,4 +10,4 @@ programmes = ["errata-resolution"]
 question = "Which of all4a-pre.ps.gz provisional rows (mostly answers whose section was inferred from numbering) find their replaced reading, anchor or subject on the same-numbered answer in the free pre-fascicle drafts pf0a-pf4b, and can be raised to observed?"
 checkpoint = "claude/project-thread-jc80cw"
 base = "1d367d0d1f0fcfca81d2dc9148fab5ce756d6fc2"
-released = false
+released = true
