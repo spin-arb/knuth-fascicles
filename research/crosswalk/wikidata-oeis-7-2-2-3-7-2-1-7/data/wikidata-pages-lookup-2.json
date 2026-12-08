@@ -1,0 +1,118 @@
+{
+ "by_title": {
+  "Arc consistency": "Q3407510",
+  "Ars Magna (Ramon Llull)": "Q193660",
+  "Carl Friedrich Hindenburg": "Q65720",
+  "Chandas": "Q15904388",
+  "Chandaḥśāstra": "Q527384",
+  "Constraint propagation": "Q3407510",
+  "Feder–Vardi conjecture": null,
+  "Genji-ko": null,
+  "Genji-kō": null,
+  "Genji-mon": null,
+  "John Wallis": "Q208359",
+  "Ludus clericalis": null,
+  "Maltsev operation": "Q5691503",
+  "Near-unanimity function": null,
+  "Path consistency": "Q3407510",
+  "Polymorphism (algebra)": null,
+  "Polymorphism (mathematics)": null,
+  "Proteus verse": null,
+  "Ramon Llull": "Q193660",
+  "Yamatarajabhanasalagam": null
+ },
+ "endpoints": [
+  "https://www.wikidata.org/wiki/Special:ItemByTitle/enwiki/",
+  "https://www.wikidata.org/wiki/Special:EntityData/"
+ ],
+ "fetched": "2026-12-08T11:59:25Z",
+ "items": {
+  "Q15904388": {
+   "aliases": [
+    "samskrutham",
+    "chandas",
+    "chhandas",
+    "chanda"
+   ],
+   "description": "Vedic-era study of poetic metre and verse, one of six Vedangas",
+   "enwiki": "Sanskrit prosody",
+   "id": "Q15904388",
+   "label": "Sanskrit prosody",
+   "lastrevid": 2517487104,
+   "modified": "2026-07-14T18:42:09Z"
+  },
+  "Q193660": {
+   "aliases": [
+    "Illuminated Doctor",
+    "Raymondus Lullus",
+    "Raymond Lull",
+    "Ramón Llull",
+    "Raimundus Lullus",
+    "Raimundo Lulio",
+    "Raymond Lulle",
+    "Raymundus Lullius",
+    "Raimondo Lullo",
+    "Raymond Lully"
+   ],
+   "description": "Majorcan writer and philosopher (c.1232–1315/6)",
+   "enwiki": "Ramon Llull",
+   "id": "Q193660",
+   "label": "Ramon Llull",
+   "lastrevid": 2574782772,
+   "modified": "2026-11-25T09:57:41Z"
+  },
+  "Q208359": {
+   "aliases": [
+    "Dr. John Wallis"
+   ],
+   "description": "English mathematician (*1616 – †1703)",
+   "enwiki": "John Wallis",
+   "id": "Q208359",
+   "label": "John Wallis",
+   "lastrevid": 2571842478,
+   "modified": "2026-11-19T05:10:31Z"
+  },
+  "Q3407510": {
+   "aliases": [],
+   "description": "",
+   "enwiki": "Local consistency",
+   "id": "Q3407510",
+   "label": "local consistency",
+   "lastrevid": 2577669908,
+   "modified": "2026-12-04T09:46:13Z"
+  },
+  "Q527384": {
+   "aliases": [
+    "Combinatorics, Binary Numeral System"
+   ],
+   "description": "Ancient inventor of binary numbers, combinatorics, and matrix rules.",
+   "enwiki": "Pingala",
+   "id": "Q527384",
+   "label": "Acharya Pingala",
+   "lastrevid": 2563962770,
+   "modified": "2026-11-02T17:28:27Z"
+  },
+  "Q5691503": {
+   "aliases": [
+    "groud"
+   ],
+   "description": "algebraic structure with a ternary operation",
+   "enwiki": "Heap (mathematics)",
+   "id": "Q5691503",
+   "label": "heap",
+   "lastrevid": 2542256375,
+   "modified": "2026-09-08T12:59:00Z"
+  },
+  "Q65720": {
+   "aliases": [
+    "Carl Friedrich Hindenburg"
+   ],
+   "description": "German mathematician (1741-1808)",
+   "enwiki": "Carl Hindenburg",
+   "id": "Q65720",
+   "label": "Carl Hindenburg",
+   "lastrevid": 2574928580,
+   "modified": "2026-11-25T20:34:21Z"
+  }
+ }
+}

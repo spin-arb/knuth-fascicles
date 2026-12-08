@@ -1,0 +1,58 @@
+concept	qid	match	basis	cue	note
+constraint-satisfaction-problem	Q1128326	exactMatch	new	Constraint satisfaction problem	the item is the record's concept (label and enwiki title equal the record's label)
+algorithm-7-2-2-3d	Q1128326	relatedMatch	new	solves:constraint-satisfaction-problem	the algorithm solves (filters) CSPs; the item is the problem
+algorithm-7-2-2-3d	Q3407510	relatedMatch	new	domain consistency	the algorithm establishes domain consistency, one of the local consistency conditions of the item's article (enwiki 'Arc consistency' redirects there)
+algorithm-7-2-2-3n	Q1128326	relatedMatch	new	solves:constraint-satisfaction-problem	the algorithm solves NU-closed CSPs; the item is the problem
+algorithm-7-2-2-3v	Q1128326	relatedMatch	new	solves:constraint-satisfaction-problem	the algorithm visits CSP solutions; the item is the problem
+algorithm-7-2-2-3c	Q388260	relatedMatch	new	Exact cover	the algorithm solves exact covering with colours, a generalisation of the item's problem
+algorithm-7-2-2-3s	Q388260	relatedMatch	new	solves:xcc-problem	the algorithm solves XCC, a generalisation of the item's problem
+xcc-supports	Q388260	relatedMatch	new	applied-to:xcc-problem	a data structure for XCC search, which generalises the item's problem
+xcc-supports	Q3407510	relatedMatch	new	domain consistency	the structure maintains domain consistency, one of the item's local consistency conditions
+clone-of-operations	Q838048	exactMatch	new	clone	the item (enwiki 'Clone (algebra)') is the record's concept: operations closed under projections and composition
+clone-of-operations	Q11837622	relatedMatch	new	Post's lattice	Post's lattice is the lattice of clones on {0,1}, named in the record's aliases and content (Post 1920); narrower than the record
+galois-connection	Q1491747	closeMatch	new	Galois connection	the record's polarity is the antitone Galois connection induced by a relation; the item's article covers both monotone and antitone forms
+theorem-7-2-2-3p	Q1491747	relatedMatch	new	applied-to:galois-connection	the theorem is the closed-set correspondence of a polarity (Galois connection)
+csp-indicator-problem	Q1128326	broadMatch	new	specialises:constraint-satisfaction-problem	the indicator problem is itself a CSP
+connected-row-convex-constraint	Q1128326	relatedMatch	new	specialises:constraint-satisfaction-problem	a constraint class whose CSPs are a tractable special case of the item
+connected-row-convex-constraint	Q6806108	relatedMatch	new	requires:median-algebra	CRC constraints are exactly the binary relations closed under the median (exercise 381)
+implicational-constraint	Q1128326	relatedMatch	new	specialises:constraint-satisfaction-problem	a constraint class whose CSPs are a tractable special case of the item
+max-closed-constraint	Q1128326	relatedMatch	new	specialises:constraint-satisfaction-problem	a constraint class whose CSPs are a tractable special case of the item
+csp-sat-translation	Q875276	relatedMatch	new	requires:satisfiability-problem	the translation targets SAT
+csp-sat-translation	Q1128326	relatedMatch	new	applied-to:constraint-satisfaction-problem	the translation's source problem
+csp-sat-translation	Q504843	relatedMatch	new	graph-colouring	the record names graph colouring as the benchmark CSP family
+csp-direct-encoding	Q1128326	relatedMatch	new	applied-to:constraint-satisfaction-problem	an encoding of CSPs into SAT
+csp-log-encoding	Q1128326	relatedMatch	new	applied-to:constraint-satisfaction-problem	an encoding of CSPs into SAT
+csp-order-encoding	Q1128326	relatedMatch	new	applied-to:constraint-satisfaction-problem	an encoding of CSPs into SAT
+csp-order-encoding	Q2606	relatedMatch	new	unary encoding	the record's alias; the item is unary representation of numbers as a code, the representation the order encoding uses
+csp-support-encoding	Q1128326	relatedMatch	new	applied-to:constraint-satisfaction-problem	an encoding of CSPs into SAT
+definition-7-2-2-3v	Q3407510	relatedMatch	new	domain consistency	forward and domain consistency are local consistency conditions; the record does not name the general notion, so not broadMatch
+definition-7-2-2-3v	Q1128326	relatedMatch	new	requires:constraint-satisfaction-problem	a definition about CSP search
+generalized-arc-consistency	Q3407510	relatedMatch	new	generalised arc consistency	the item's article (target of enwiki 'Arc consistency') defines generalised arc consistency as one local consistency; the record does not name the general notion, so not broadMatch
+path-consistency	Q3407510	relatedMatch	new	Path consistency	enwiki 'Path consistency' redirects to the item's article, which treats it as one local consistency; the redirect is not used as an exact match
+domain-filtering	Q3407510	relatedMatch	new	constraint propagation	the record's alias; enwiki 'Constraint propagation' redirects to the item's article
+domain-filtering	Q1128326	relatedMatch	new	applied-to:constraint-satisfaction-problem	a CSP technique
+dom-wdeg-heuristic	Q1128326	relatedMatch	new	applied-to:constraint-satisfaction-problem	a CSP branching heuristic
+near-unanimity-operation	Q1053304	relatedMatch	new	majority operation	the record's alias; the ternary NU operation generalises the Boolean majority function
+near-unanimity-operation	Q6806108	relatedMatch	new	generalises:median-algebra	the median is the ternary NU (majority) operation of a median algebra
+lemma-7-2-2-3r	Q3407510	relatedMatch	new	path consistent	the lemma's hypothesis is path consistency, one of the item's local consistency conditions
+theorem-7-2-2-3r	Q3407510	relatedMatch	new	path consistency	the theorem enforces path consistency, one of the item's local consistency conditions
+theorem-7-2-2-3d	Q5156628	relatedMatch	new	CSP dichotomy theorem	the item's article (complexity of constraint satisfaction) treats the dichotomy theorem; the item is the topic, not the theorem
+theorem-7-2-2-3d	Q7430892	relatedMatch	new	Schaefer	Schaefer's dichotomy theorem is the record's {0,1} case (Schaefer 1978), a special case (narrowMatch is not admitted for new placements by the frozen rule)
+theorem-7-2-2-3i	Q4596967	relatedMatch	new	generalises:two-sat	the theorem generalises the linear-time 2SAT algorithm
+potent-relation-set	Q875276	relatedMatch	new	reduces-to:satisfiability-problem	CSPs over a potent set are NP-complete through 3SAT gadgets
+algorithm-7-2-1-7n	Q3302331	relatedMatch	new	compositions	the algorithm visits compositions with bounded parts; the item is compositions in general
+morse-code-sequence	Q47577	relatedMatch	new	Fibonacci numbers	there are F(m+1) Morse code sequences of m beats
+morse-code-sequence	Q15904388	relatedMatch	new	Indian prosodists	the meters were studied in Sanskrit prosody
+boscovich-partition-algorithm	Q1082910	relatedMatch	new	solves:integer-partition	the algorithm generates integer partitions
+genji-ko	Q1797580	relatedMatch	new	incense game	genji-ko is a game of kodo, the item's art of Japanese incense; the record does not name kodo, so not broadMatch
+indecomposable-set-partition	Q3264652	relatedMatch	new	rhyme scheme	the record's alias and Knuth's interpretation of set partitions
+indian-prosody-ranking	Q15904388	relatedMatch	new	prosodists	the procedures are those of the Sanskrit prosodists (Pingala, Kedara)
+king-wen-ordering	Q3511080	exactMatch	new	King Wen sequence	the item is the record's concept (alias and enwiki title equal)
+king-wen-ordering	Q1572403	relatedMatch	new	hexagram	the ordering is of the 64 I Ching hexagrams
+ludus-clericalis	Q1148012	relatedMatch	new	coupon-collector problem	Knuth's exercise 10 on the game is a coupon-collector problem with unequal probabilities
+seki-permutation-rule	Q178546	relatedMatch	new	determinants	Seki's rule lists permutations to write out determinants
+seki-permutation-rule	Q1064405	relatedMatch	new	even permutations	the rule's 'alive' and 'dead' permutations are the even and odd ones
+tot-tibi-problem	Q798554	relatedMatch	new	exemplifies:backtracking	Bernoulli's count was found by the backtrack method
+wallis-factorization-algorithm	Q6935002	relatedMatch	new	factorizations	the algorithm lists all factorizations (multiplicative partitions) of an integer; the item is the notion, not the listing method
+yamatarajabhanasalagam	Q1953457	broadMatch	new	binary de Bruijn sequence	the mnemonic's quantities form a binary de Bruijn cycle of order 3, so the item is a superclass the record names
+yamatarajabhanasalagam	Q15904388	relatedMatch	new	Sanskrit	a mnemonic of Sanskrit prosody

@@ -1,0 +1,1353 @@
+{
+ "fetched": "2026-12-08T11:56:37Z",
+ "endpoint": "https://query.wikidata.org/sparql",
+ "by_title": {
+  "head": {
+   "vars": [
+    "title",
+    "item",
+    "itemLabel",
+    "desc",
+    "redirectNote"
+   ]
+  },
+  "results": {
+   "bindings": [
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q181937"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "ancient Chinese text used for divination"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "I Ching"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "I Ching"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q388260"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "disjoint family of sets, drawn from a larger collection, with the same union as the whole collection"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Exact cover"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "exact cover"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q470531"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Japanese mathematician"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Seki Takakazu"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Takakazu Seki"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q504843"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "assignment of colors to elements of a graph subject to certain constraints"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Graph coloring"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "graph coloring"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q5156628"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "the computational complexity class of a given constraint satisfaction"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Complexity of constraint satisfaction"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "complexity of constraint satisfaction"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q6806108"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "algebraic triple product generalising the algebraic properties of the majority function"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Median algebra"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "median algebra"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q6935002"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "way to write a number as a product of other numbers"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Multiplicative partition"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "multiplicative partition"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7430892"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "theorem about the theory of NP-completeness by Thomas J. Schaefer"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Schaefer's dichotomy theorem"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Schaefer's dichotomy theorem"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q11837622"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "lattice of all clones (sets of logical connectives closed under composition and containing all projections) on a two-element set {0, 1}, ordered by inclusion"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Post's lattice"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Post's lattice"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q15904388"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Vedic-era study of poetic metre and verse, one of six Vedangas"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Sanskrit prosody"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Sanskrit prosody"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21055608"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "computer program for the Boolean satisfiability problem"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "SAT solver"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "SAT solver"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23835349"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "entire infinite integer series where the next number is the sum of the two preceding it (0,1,1,2,3,5,8,13,21,...)"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Fibonacci sequence"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Fibonacci sequence"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q30158686"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "process of finding a solution to a set of constraints that impose conditions that the variables must satisfy"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Constraint satisfaction"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "constraint satisfaction"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q527384"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ancient inventor of binary numbers, combinatorics, and matrix rules."
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Pingala"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Acharya Pingala"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q528588"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "programming paradigm wherein relations between variables are stated in the form of constraints"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Constraint programming"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "constraint programming"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q798554"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "class of algorithm"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Backtracking"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "backtracking"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q838048"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "term in algebra"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Clone (algebra)"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "clone"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q875276"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "problem of determining if a Boolean formula could be made true"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Boolean satisfiability problem"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "boolean satisfiability problem"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1053304"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "boolean function"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Majority function"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "majority function"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1064405"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "group homomorphism from the symmetric group over a finite set to the two-element group {±1}"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Parity of a permutation"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "parity of a permutation"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1082910"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "decomposition of an integer as a sum of positive integers"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Integer partition"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "integer partition"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1128326"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Constraint satisfaction problem"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "constraint satisfaction problem"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1148012"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "probability Theory"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Coupon collector's problem"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "coupon collector's problem"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1491747"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "pair of adjoint functors between two preordered sets seen as categories"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Galois connection"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Galois connection"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1572403"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "figure composed of six stacked horizontal broken or unbroken lines, used in Chinese divination"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Hexagram (I Ching)"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "I Ching hexagram"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q79897"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "communication code with signals representing letters, punctuation marks and numbers"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Morse code"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Morse code"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q178546"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "sum of signed terms of n factors from n×n matrix with no two factors sharing row or column"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Determinant"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "determinant"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q2606"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "entropy encoding"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Unary coding"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "unary coding"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q47577"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "integer in the infinite Fibonacci sequence"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Fibonacci number"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Fibonacci number"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1797580"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "art of appreciating Japanese incense"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kōdō"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "kōdō"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1953457"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "circular sequence of symbols that contains each possible length-k contiguous subsequence exactly once"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "De Bruijn sequence"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "De Bruijn sequence"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3264652"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "pattern of rhymes at the end of each line of a poem or song"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Rhyme scheme"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "rhyme scheme"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3302331"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "mathematical concept"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Composition (combinatorics)"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "composition"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3511080"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "an arrangement of the 64 hexagrams in I Ching"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "King Wen sequence"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "King Wen sequence"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q4596967"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "theoretical computer science problem"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "2-satisfiability"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "2-satisfiability"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q4796322"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Wikimedia disambiguation page"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ars combinatoria"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ars combinatoria"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3407510"
+     },
+     "title": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Local consistency"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "local consistency"
+     }
+    }
+   ]
+  }
+ },
+ "by_label": {
+  "head": {
+   "vars": [
+    "s",
+    "item",
+    "itemLabel",
+    "desc",
+    "enwiki"
+   ]
+  },
+  "results": {
+   "bindings": [
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q485680"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Polymorphism_(biology)"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "in biology, occurrence of two or more clearly different morphs or forms in the population of a species"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "polymorphism"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "polymorphism"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q704047"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ars_Magna"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Wikimedia disambiguation page"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ars Magna"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ars Magna"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q838048"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Clone_(algebra)"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "term in algebra"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "clone"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "clone"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q907364"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Crystal_polymorphism"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "ability of a solid material to exist in more than one form or crystal structure"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "polymorphism"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "crystal polymorphism"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1128326"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Constraint_satisfaction_problem"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "constraint satisfaction problem"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "constraint satisfaction problem"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1231083"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ars_Magna_(Cardano_book)"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "book"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ars Magna"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ars Magna"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1491747"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Galois_connection"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "pair of adjoint functors between two preordered sets seen as categories"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Galois connection"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Galois connection"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1967650"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Clone_(computing)"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "hardware/software system designed to function identically to another system"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "clone"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "clone"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q2765105"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Polymorphism"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Wikimedia disambiguation page"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "polymorphism"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "polymorphism"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3126941"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Clone_(Linux_system_call)"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Linux command"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "clone"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "clone"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3240252"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Polymorphism_(computer_science)"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "in programming languages and type theory, accessing different types using a common interface"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "polymorphism"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "polymorphism"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3264652"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Rhyme_scheme"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "pattern of rhymes at the end of each line of a poem or song"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "rhyme scheme"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "rhyme scheme"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3308178"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Clone_(cell_biology)"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "group of identical cells that share a common ancestry"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "clone"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "clone"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3511080"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/King_Wen_sequence"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "an arrangement of the 64 hexagrams in I Ching"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "King Wen sequence"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "King Wen sequence"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q5134986"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Clone_(Java_method)"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Java method"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "clone"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "clone"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q6935002"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Multiplicative_partition"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "way to write a number as a product of other numbers"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "multiplicative partition"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "multiplicative partition"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q11564193"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Wikimedia disambiguation page"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Genji-kō"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Genjikō"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20038567"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "dance cosplay group from Japan"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ars Magna"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "ArsMagna"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87523800"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "centre line symbol (U+2104), CL ligature; clone"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "clone"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "℄"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q114023761"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "existence of several forms of something"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "polymorphism"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "polymorphism"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q116950723"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "JavaScript library"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "clone"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "clone"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131727693"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "being created solely from one other being"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "clone"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "clone"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q141594089"
+     },
+     "desc": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "a perfume that is inspired by or attempts to duplicate or replicate another perfume"
+     },
+     "s": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "clone"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "dupe perfume"
+     }
+    }
+   ]
+  }
+ }
+}
