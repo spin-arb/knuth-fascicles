@@ -1,0 +1,351 @@
+{
+ "endpoints": [
+  "https://www.wikidata.org/wiki/Special:ItemByTitle/enwiki/",
+  "https://www.wikidata.org/wiki/Special:EntityData/"
+ ],
+ "fetched": "2026-12-08T00:39:59Z",
+ "fetched_second_round": "2026-12-08T00:46:06Z",
+ "items": {
+  "Q1051925": {
+   "aliases": [
+    "resolution principle"
+   ],
+   "description": "in logic, rule of inference",
+   "enwiki": "Resolution (logic)",
+   "id": "Q1051925",
+   "label": "resolution",
+   "lastrevid": 2463938210,
+   "modified": "2026-02-16T11:50:45Z"
+  },
+  "Q1192100": {
+   "aliases": [
+    "set covering"
+   ],
+   "description": "classical problem in combinatorics",
+   "enwiki": "Set cover problem",
+   "id": "Q1192100",
+   "label": "set cover problem",
+   "lastrevid": 2361565883,
+   "modified": "2025-06-15T19:56:32Z"
+  },
+  "Q127513779": {
+   "aliases": [],
+   "description": "technique for symbolic model checking and logic calculi",
+   "enwiki": "Counterexample-guided abstraction refinement",
+   "id": "Q127513779",
+   "label": "counterexample-guided abstraction refinement",
+   "lastrevid": 2565323503,
+   "modified": "2026-11-06T10:07:04Z"
+  },
+  "Q1307834": {
+   "aliases": [
+    "UP",
+    "Boolean Constraint propagation",
+    "BCP",
+    "one-literal rule",
+    "OLR"
+   ],
+   "description": "procedure of automated theorem proving",
+   "enwiki": "Unit propagation",
+   "id": "Q1307834",
+   "label": "Unit propagation",
+   "lastrevid": 1752527097,
+   "modified": "2022-10-16T20:49:31Z"
+  },
+  "Q14235582": {
+   "aliases": [],
+   "description": "in logic, atomic formula (atom) or its negation",
+   "enwiki": "Literal (mathematical logic)",
+   "id": "Q14235582",
+   "label": "literal",
+   "lastrevid": 2526610921,
+   "modified": "2026-08-03T03:43:50Z"
+  },
+  "Q150758": {
+   "aliases": [
+    "Enigma machine"
+   ],
+   "description": "German cipher machine",
+   "enwiki": "Enigma machine",
+   "id": "Q150758",
+   "label": "Enigma",
+   "lastrevid": 2546751082,
+   "modified": "2026-09-16T18:13:40Z"
+  },
+  "Q1517706": {
+   "aliases": [],
+   "description": "type of sampling",
+   "enwiki": "Stratified sampling",
+   "id": "Q1517706",
+   "label": "stratified sampling",
+   "lastrevid": 2530569639,
+   "modified": "2026-08-12T20:37:00Z"
+  },
+  "Q16769588": {
+   "aliases": [],
+   "description": "block code in which no concatenation of two codewords contains a valid codeword that overlaps both",
+   "enwiki": "Comma-free code",
+   "id": "Q16769588",
+   "label": "comma-free code",
+   "lastrevid": 2393742624,
+   "modified": "2025-08-18T10:45:41Z"
+  },
+  "Q17008878": {
+   "aliases": [],
+   "description": "SAT solving algorithm",
+   "enwiki": "Conflict-driven clause learning",
+   "id": "Q17008878",
+   "label": "Conflict Driven Clause Learning",
+   "lastrevid": 2565970888,
+   "modified": "2026-11-07T16:32:04Z"
+  },
+  "Q17098063": {
+   "aliases": [],
+   "description": "directed graph representing a Boolean expression",
+   "enwiki": "Implication graph",
+   "id": "Q17098063",
+   "label": "implication graph",
+   "lastrevid": 2393738924,
+   "modified": "2025-08-18T10:28:15Z"
+  },
+  "Q188276": {
+   "aliases": [
+    "Dirichlet's box principle",
+    "Dirichlet’s principle"
+   ],
+   "description": "mathematical lemma that, if 𝑛 items are put into 𝑚 containers, with 𝑛>𝑚, then at least one container must contain more than one item",
+   "enwiki": "Pigeonhole principle",
+   "id": "Q188276",
+   "label": "pigeonhole principle",
+   "lastrevid": 2555854446,
+   "modified": "2026-10-11T10:54:40Z"
+  },
+  "Q2030088": {
+   "aliases": [
+    "Davis-Putnam-Logemann-Loveland algorithm"
+   ],
+   "description": "algorithm for solving the CNF-SAT problem",
+   "enwiki": "DPLL algorithm",
+   "id": "Q2030088",
+   "label": "DPLL algorithm",
+   "lastrevid": 2553235178,
+   "modified": "2026-10-04T23:54:40Z"
+  },
+  "Q2393251": {
+   "aliases": [],
+   "description": "a technique for reverting a deleted node from a circular doubly linked list",
+   "enwiki": "Dancing links",
+   "id": "Q2393251",
+   "label": "Dancing Links",
+   "lastrevid": 2572548392,
+   "modified": "2026-11-20T10:03:55Z"
+  },
+  "Q2940408": {
+   "aliases": [],
+   "description": "reads both horizonally and vertically",
+   "enwiki": "Word square",
+   "id": "Q2940408",
+   "label": "word square",
+   "lastrevid": 2498781225,
+   "modified": "2026-05-28T15:40:04Z"
+  },
+  "Q3503249": {
+   "aliases": [],
+   "description": "Sequence of integers",
+   "enwiki": "Langford pairing",
+   "id": "Q3503249",
+   "label": "Langford pairing",
+   "lastrevid": 2336042988,
+   "modified": "2025-04-08T22:08:54Z"
+  },
+  "Q380679": {
+   "aliases": [
+    "dynamic optimization",
+    "DP"
+   ],
+   "description": "problem optimization method that simplifies a complicated problem by decomposing it into simpler subproblems recursively",
+   "enwiki": "Dynamic programming",
+   "id": "Q380679",
+   "label": "dynamic programming",
+   "lastrevid": 2567766024,
+   "modified": "2026-11-11T00:19:22Z"
+  },
+  "Q388260": {
+   "aliases": [],
+   "description": "disjoint family of sets, drawn from a larger collection, with the same union as the whole collection",
+   "enwiki": "Exact cover",
+   "id": "Q388260",
+   "label": "exact cover",
+   "lastrevid": 1941414171,
+   "modified": "2023-07-27T14:20:32Z"
+  },
+  "Q4596967": {
+   "aliases": [],
+   "description": "theoretical computer science problem",
+   "enwiki": "2-satisfiability",
+   "id": "Q4596967",
+   "label": "2-satisfiability",
+   "lastrevid": 2565954515,
+   "modified": "2026-11-07T15:41:42Z"
+  },
+  "Q480476": {
+   "aliases": [],
+   "description": "codebreaking device created at Bletchley Park (United Kingdom)",
+   "enwiki": "Bombe",
+   "id": "Q480476",
+   "label": "Bombe",
+   "lastrevid": 2514298469,
+   "modified": "2026-07-06T01:38:43Z"
+  },
+  "Q4839679": {
+   "aliases": [],
+   "description": "in backtracking algorithms, technique that reduces search space",
+   "enwiki": "Backjumping",
+   "id": "Q4839679",
+   "label": "backjumping",
+   "lastrevid": 2565083233,
+   "modified": "2026-11-05T17:08:17Z"
+  },
+  "Q4904180": {
+   "aliases": [],
+   "description": "graph whose edges are given independent directions at both ends",
+   "enwiki": "Bidirected graph",
+   "id": "Q4904180",
+   "label": "bidirected graph",
+   "lastrevid": 2251503577,
+   "modified": "2024-09-22T09:04:41Z"
+  },
+  "Q5148529": {
+   "aliases": [],
+   "description": "computer science and graph theory method",
+   "enwiki": "Color-coding",
+   "id": "Q5148529",
+   "label": "Color-coding",
+   "lastrevid": 2183634585,
+   "modified": "2024-06-19T11:16:58Z"
+  },
+  "Q5282744": {
+   "aliases": [
+    "transformation puzzle",
+    "Richter Puzzle"
+   ],
+   "description": "tiling puzzle where a set of pieces can be assembled in different ways to produce two or more distinct geometric shapes",
+   "enwiki": "Dissection puzzle",
+   "id": "Q5282744",
+   "label": "dissection puzzle",
+   "lastrevid": 2537694473,
+   "modified": "2026-08-29T09:32:14Z"
+  },
+  "Q623317": {
+   "aliases": [
+    "Eight queens problem",
+    "8 queens problem",
+    "8 queens puzzle",
+    "N queens puzzle",
+    "N queens problem"
+   ],
+   "description": "mathematical chess problem of placing eight chess queens on an 8×8 chessboard so that no two queens threaten each other",
+   "enwiki": "Eight queens puzzle",
+   "id": "Q623317",
+   "label": "Eight queens puzzle",
+   "lastrevid": 2559598561,
+   "modified": "2026-10-21T22:41:30Z"
+  },
+  "Q6424025": {
+   "aliases": [],
+   "description": "Algorithm for exact cover problem",
+   "enwiki": "Knuth's Algorithm X",
+   "id": "Q6424025",
+   "label": "Knuth's Algorithm X",
+   "lastrevid": 2570665542,
+   "modified": "2026-11-17T02:20:18Z"
+  },
+  "Q6674930": {
+   "aliases": [],
+   "description": "subprocedure that attempts to predict the effects of choosing a branching variable to evaluate or one of its values",
+   "enwiki": "Look-ahead (backtracking)",
+   "id": "Q6674930",
+   "label": "Look-ahead",
+   "lastrevid": 2257021446,
+   "modified": "2024-10-06T12:00:42Z"
+  },
+  "Q776602": {
+   "aliases": [],
+   "description": "sparse graph used in the combinatorics branch of mathematics",
+   "enwiki": "Expander graph",
+   "id": "Q776602",
+   "label": "expander graph",
+   "lastrevid": 2455979121,
+   "modified": "2026-01-19T01:01:17Z"
+  },
+  "Q777616": {
+   "aliases": [
+    "Armstrong number",
+    "pluperfect digital invariant",
+    "plus perfect number",
+    "PPDI"
+   ],
+   "description": "integer expressible as the sum of the (number of digits)th power of each of its digits",
+   "enwiki": "Narcissistic number",
+   "id": "Q777616",
+   "label": "narcissistic number",
+   "lastrevid": 2481126510,
+   "modified": "2026-04-13T19:54:06Z"
+  },
+  "Q7961996": {
+   "aliases": [],
+   "description": "local search algorithm solving boolean satisfiability",
+   "enwiki": "WalkSAT",
+   "id": "Q7961996",
+   "label": "WalkSAT",
+   "lastrevid": 1622963979,
+   "modified": "2022-04-21T18:20:24Z"
+  },
+  "Q798554": {
+   "aliases": [
+    "Backtracking Algorithm",
+    "Backtracking Algorithms"
+   ],
+   "description": "class of algorithm",
+   "enwiki": "Backtracking",
+   "id": "Q798554",
+   "label": "backtracking",
+   "lastrevid": 2530029124,
+   "modified": "2026-08-11T14:11:07Z"
+  },
+  "Q8069463": {
+   "aliases": [],
+   "description": "kind of binary decision diagram",
+   "enwiki": "Zero-suppressed decision diagram",
+   "id": "Q8069463",
+   "label": "Zero-suppressed decision diagram",
+   "lastrevid": 2568977732,
+   "modified": "2026-11-14T01:58:45Z"
+  },
+  "Q85792806": {
+   "aliases": [
+    "PDI"
+   ],
+   "description": "number in a given number base that is the sum of its own digits each raised to a given power",
+   "enwiki": "Perfect digital invariant",
+   "id": "Q85792806",
+   "label": "perfect digital invariant",
+   "lastrevid": 2381254910,
+   "modified": "2025-07-18T12:06:52Z"
+  },
+  "Q875276": {
+   "aliases": [
+    "propositional satisfiability problem",
+    "SATISFIABILITY",
+    "SAT"
+   ],
+   "description": "problem of determining if a Boolean formula could be made true",
+   "enwiki": "Boolean satisfiability problem",
+   "id": "Q875276",
+   "label": "boolean satisfiability problem",
+   "lastrevid": 2572851062,
+   "modified": "2026-11-20T21:13:56Z"
+  }
+ },
+ "source": "merged from data/wikidata-pages-lookup.json and data/wikidata-pages-lookup-2.json (tools/lookup_pages.py)"
+}

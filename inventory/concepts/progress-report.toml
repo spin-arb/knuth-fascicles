@@ -15,7 +15,9 @@ relations = [
   { rel = "applied-to", to = "backtracking", standing = "observed", evidence = "pf5c:7.2.2.1 p.9 (sources/registry.tsv:fasc5c.ps.gz)" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68W40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
+  { scheme = "msc2020", code = "68W40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "wikidata", code = "Q798554", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: progress of a backtrack search" },
+  { scheme = "wikipedia", code = "en:Backtracking", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: progress of a backtrack search" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
