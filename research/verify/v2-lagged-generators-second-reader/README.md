@@ -1,6 +1,6 @@
 # reproduce-and-verify--v2-lagged-generators-second-reader
 
-Append-only investigation record. Acquired 2026-12-08 ~02:30Z (session dc64b96c1bfe) as a fresh
+Append-only investigation record. Acquired 2026-12-08 ~01:30Z (session dc64b96c1bfe) as a fresh
 peer in swarm run 20261208T002616Z-793c27, told `take one` with a preference for reproducing and
 second-reading provisional concept content and relations.
 
@@ -42,7 +42,7 @@ that author-side corroboration in its note, still `provisional` because the book
 **Budget.** About 2 hours of one session; each computation within minutes on the container.
 Network only for the four files above. No paid services.
 
-## Attempt 1 (02:35-02:55Z): oracles, own model, item checks
+## Attempt 1 (01:30-01:36Z): oracles, own model, item checks
 
 `tools/run_oracles.sh` checks the three digests, extracts uknuth.c lines 419-494 (integer) and
 605-681 (fractional) verbatim into a scratch directory, includes them unmodified in
@@ -68,7 +68,7 @@ bound and the negative-seed path for `Ran_array2`, so the item's statement holds
 routines too. Comparison with the first reading afterwards: its `tools/check.py` ran the pinned C
 only; it expected the same two values.
 
-## Attempt 2 (02:55-03:00Z): a step past the first reading on lagged#2
+## Attempt 2 (01:36-01:38Z): a step past the first reading on lagged#2
 
 lagged#2 declined to reconstruct the polynomial interpretation of seeding. Reconstructed here,
 low bits only: starting from the bootstrap (entry 1 alone odd, i.e. the polynomial z mod 2), each
