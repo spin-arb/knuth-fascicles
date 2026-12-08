@@ -11,4 +11,4 @@ question = "Resolve every entry of Knuth's 2011-2021 Volume 2 (3rd ed.) change l
 draws_on = ["frontier/claims/errata-v2-v3-earlier-changes.toml@3aa6db6ada7b328050efb1e2f779c8b125db8ba7"]
 checkpoint = "claude/project-thread-ttmffv"
 base = "3aa6db6ada7b328050efb1e2f779c8b125db8ba7"
-released = false
+released = true
