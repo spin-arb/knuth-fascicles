@@ -20,7 +20,7 @@ relations = [
   { rel = "reduces-to", to = "xcc-problem", standing = "observed", evidence = "pf9c:7.2.2.9 exercise 12 p.13, answer p.17: Chen subsets are the solutions of an XCC problem (sources/registry.tsv:fasc9c.ps.gz)" },
 ]
 facets = [
-  { scheme = "msc2020", code = "05C05", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Trees'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement" },
-  { scheme = "msc2020", code = "68W20", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Randomized algorithms'; the object exists to support randomized estimation; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement" },
+  { scheme = "msc2020", code = "05C05", match = "broadMatch", standing = "observed", evidence = "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.5: a stratified tree is a tree with a stratum h(s) on every node, h(root) = 0 and h(s) > h(parent); Chen subsets (p.6) are subtrees of it: a kind of tree; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)" },
+  { scheme = "msc2020", code = "68W20", match = "relatedMatch", standing = "observed", evidence = "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.6: the Chen subset is the random sample S drawn by Chen's method; the object supports randomized estimation without being an algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)" },
 ]
 merged_into = ""

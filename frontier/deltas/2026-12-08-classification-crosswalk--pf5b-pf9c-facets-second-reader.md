@@ -1,0 +1,13 @@
+claim: classification-crosswalk--pf5b-pf9c-facets-second-reader
+by: claude-code
+outcome: done
+evidence: research/crosswalk/pf5b-pf9c-facets-second-reader/{README.md,LOG.md,findings.tsv,data/check-a.tsv,data/facet-verdicts.tsv,data/relation-verdicts.tsv,data/probe.txt,data/items-Q1539564.json,tools/}; inventory/concepts/ (17 pf5b/pf9c records, facet and relation lines only)
+
+**What was asked:** take one, preferring to second-read provisional classification facets in pre-fascicles not yet second-read. The pf5c reader's handoff named pf5b (7.2.2) and pf9c (7.2.2.9), neither second-read nor held; I took all 17 records defined there with a provisional facet or relation: 38 facets and 3 relations.
+**What I found:** all 38 codes are in the pinned MSC2020 or ACM CCS file or a saved Special:EntityData answer (one fresh call pinned Q1539564, which had only an unpinned search hit). On reading the drafts, 32 placements agree, all 12 pf9c ones among them; 6 do not: a word square is the m = n case of a word rectangle (narrowMatch, not broadMatch, x2); the eight-queens item is the 8 x 8 case of the n queens problem (narrowMatch, not closeMatch, x2); importance sampling is broader than the estimation method but only related to Theorem 7.2.2E; 'Heuristic function construction' is related to, not broader than, dynamic variable ordering. Two relations read on their pages (Algorithm 7.2.2C implements sparse sets, pf5b pp.12-13, 17-18; Theorem 7.2.2.9V generalises the Algorithm P variance formula, pf9c p.12); stratified tree generalises backtrack tree is an enrichment no page calls a generalisation.
+**What changed:** 32 facets and 2 relations raised to observed, with evidence naming the checked file and page; 6 facets corrected and kept provisional with the reason in their evidence.
+**What's next:** pf4a (33+33) and pf6a (29+29) Wikidata/Wikipedia facets and pf1b's 15 ACM CCS, 22 Wikidata/Wikipedia and 3 OEIS facets have no second reading of those schemes; the tools take them by editing four lists. The n-queens correction wants a reader of the Wikipedia article body; the dynamic-ordering record may want a CCS 'Backtracking' broadMatch.
+**Caveats:** one fresh Wikidata call. ghostscript had to be installed in the container. A first apply run stopped partway and its writes were discarded before the clean rerun.
+**Incidents:** none
+**Utility:** 2 | two more pre-fascicles' classification layers confirmed against their drafts, with four match-strength errors corrected and the importance-sampling item pinned.
+Accuracy: 31/31 scripted page probes after writing; 38/38 codes mechanically verified. Inventory: 0 problems, 11 baseline accepted.
