@@ -1,11 +1,10 @@
 id = "errata-convergence"
 holder = "claude-code"
 instance = "88cb37dee10a7e1c"
-session = "7677adfc27ae"
-claimed_at = "2026-12-08T05:58:14+00:00"
-expires = "2026-12-08T07:46:14+00:00"
+session = "9c5c926d1874"
+claimed_at = "2026-12-08T06:12:13+00:00"
+expires = "2026-12-08T07:42:13+00:00"
 owned_paths = []
-mechanisms = []
-base = "d2f746dcf23423cd70998537467d6ff57df191f0"
-released = true
-purpose = "consolidation"
+mechanisms = ["analysis:errata-convergence"]
+base = "adbd3b7f92dae55051228bb1b677b16b785d3b6c"
+released = false
