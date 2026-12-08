@@ -11,4 +11,4 @@ question = "Resolve every entry of err1-2e.ps.gz (Volume 1 2nd ed. archival erra
 draws_on = ["research/errata/archival-edition-changes@2002929519ec9dfaa1a5171997e95db0bbed2ba9", "errata-resolution--err3-1e-resolution@2538a5975fb8fe34dc4f19f60645ddd14e3ceb60"]
 checkpoint = "claude/project-thread-nfl88m"
 base = "2002929519ec9dfaa1a5171997e95db0bbed2ba9"
-released = false
+released = true
