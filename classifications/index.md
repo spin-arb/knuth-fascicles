@@ -8,11 +8,11 @@ External vocabularies give overlapping views of the same concepts. They are not 
 
 | Scheme | What it is | Mappings | Codes | Standing |
 |---|---|---|---|---|
-| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | Mathematics Subject Classification 2020, the subject classification of zbMATH Open and MathSciNet: a hierarchy of research subjects. | 705 | 120 | 398 observed, 307 provisional |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | Mathematics Subject Classification 2020, the subject classification of zbMATH Open and MathSciNet: a hierarchy of research subjects. | 705 | 120 | 425 observed, 280 provisional |
 | [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/) | ACM Computing Classification System (2012): a poly-hierarchical SKOS thesaurus of computing topics. | 185 | 48 | 50 provisional, 135 observed |
 | [OEIS](https://spin-arb.github.io/knuth-fascicles/classifications/oeis/) | On-Line Encyclopedia of Integer Sequences: an index of integer sequences, not of subjects. | 80 | 70 | 58 observed, 22 provisional |
-| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | Wikidata: an entity graph; an item is a thing, not a category. | 221 | 166 | 114 provisional, 107 observed |
-| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | Wikipedia: an encyclopedia article that treats the concept. | 217 | 182 | 122 provisional, 95 observed |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | Wikidata: an entity graph; an item is a thing, not a category. | 221 | 166 | 107 provisional, 114 observed |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | Wikipedia: an encyclopedia article that treats the concept. | 217 | 182 | 115 provisional, 102 observed |
 | nLab | nLab: a wiki for category-theoretic mathematics. | 0 | 0 | – |
 | [MathWorld](https://spin-arb.github.io/knuth-fascicles/classifications/mathworld/) | Wolfram MathWorld: an encyclopedia of mathematics. | 6 | 6 | 1 provisional, 5 observed |
 | zbMATH | zbMATH Open: a bibliographic database of mathematics. | 0 | 0 | – |

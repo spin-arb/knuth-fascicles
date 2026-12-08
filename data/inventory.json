@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "346d0f6a7aae00cbc883e674afff6720327bb8f9",
+ "generated_from": "cae7557b12e1c7eb10aeff1c073fd054ec48167e",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -139915,15 +139915,15 @@
      "scheme": "msc2020",
      "code": "68W01",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.4: Algorithm L is an exhaustive algorithm computing L(f) for every normal truth table by building lists of functions of each length; a general-algorithms class is broader; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.4: its objects are normal Boolean functions of n variables represented by truth tables; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -150138,22 +150138,22 @@
      "scheme": "msc2020",
      "code": "94C11",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.13: 'electrical engineers call this function an n-to-2^n binary decoder', built from 2^n AND gates by divide and conquer; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q745243",
      "match": "closeMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata Query Service 2026-12-06: the English Wikipedia article 'Binary decoder' is about Q745243 ('decoder') (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement"
+     "standing": "observed",
+     "evidence": "item Q745243 labelled decoder (enwiki 'Binary decoder'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json) in the saved Wikidata Query Service answer; basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.13: the n-to-2^n binary decoder converting n bits into 2^n bits of which exactly one is 1; the record adds its cost t(n) and the multiplexer use; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Binary_decoder",
      "match": "closeMatch",
-     "standing": "provisional",
-     "evidence": "article title confirmed to exist by the same query (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q745243 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.13: the n-to-2^n binary decoder converting n bits into 2^n bits of which exactly one is 1; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -151098,50 +151098,50 @@
      "scheme": "msc2020",
      "code": "68Q06",
      "match": "closeMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.0, p.1: a Boolean chain is a straight-line computation that 'corresponds naturally to electronic circuits', gates of fan-in 2 and unlimited fan-out; C(f) is its combinational complexity; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.0, p.4: chains evaluate Boolean functions of n variables, normalised via f(0,...,0); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "94C11",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.1: electrical engineers draw the chains as circuit diagrams of gates; the book sets hardware constraints aside; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q837479",
      "match": "closeMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata Query Service 2026-12-06: the English Wikipedia article 'Boolean circuit' is about Q837479 ('Boolean circuit') (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement"
+     "standing": "observed",
+     "evidence": "item Q837479 labelled Boolean circuit (enwiki 'Boolean circuit'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json) in the saved Wikidata Query Service answer; basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.1: 'our Boolean chains boil down to circuits in which all gates have fan-in 2 and unlimited fan-out'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Boolean_circuit",
      "match": "closeMatch",
-     "standing": "provisional",
-     "evidence": "article title confirmed to exist by the same query (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q837479 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.1: 'our Boolean chains boil down to circuits in which all gates have fan-in 2 and unlimited fan-out'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q1055112",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata Query Service 2026-12-06: the English Wikipedia article 'Circuit complexity' is about Q1055112 ('circuit complexity') (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement"
+     "standing": "observed",
+     "evidence": "item Q1055112 labelled circuit complexity (enwiki 'Circuit complexity'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json) in the saved Wikidata Query Service answer; basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.1, p.5: the cost C(f) is called combinational complexity; Table 1 tabulates it for n = 4; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Circuit_complexity",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "article title confirmed to exist by the same query (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q1055112 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.1, p.5: the cost C(f) is called combinational complexity; Table 1 tabulates it for n = 4; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -151203,16 +151203,16 @@
     {
      "scheme": "msc2020",
      "code": "68Q17",
-     "match": "closeMatch",
+     "match": "broadMatch",
      "standing": "provisional",
-     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader: code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.26, p.28, p.29: match corrected from closeMatch to broadMatch: the concept is lower bounds on the cost of Boolean chains (Blum's 3n, Red'kin, Stockmeyer-Meyer, Razborov's monotone bound); 68Q17 covers lower bounds in every model plus completeness and approximation hardness, so it is broader, not close; kept provisional (one reader for the corrected match)"
     },
     {
      "scheme": "msc2020",
      "code": "68Q06",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.26, p.29: the bounds are on combinational complexity, the circuit-complexity measure of chains; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -154010,29 +154010,29 @@
      "scheme": "msc2020",
      "code": "94A60",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Cryptography' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Cryptography' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.33: exercise 58: 4x4-bit S-boxes 'are used as components of well-known cryptographic systems such as the Russian standard GOST 28147 (1989)'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.33: each S-box is a sequence of four Boolean functions f1..f4 of x1..x4, here all of cost 7; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q748364",
-     "match": "narrowMatch",
+     "match": "broadMatch",
      "standing": "provisional",
-     "evidence": "Wikidata Query Service 2026-12-06: the English Wikipedia article 'S-box' is about Q748364 ('substitution box') (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement"
+     "evidence": "Wikidata Query Service 2026-12-06: the English Wikipedia article 'S-box' is about Q748364 ('substitution box') (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement; second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader: item Q748364 labelled substitution box (enwiki 'S-box'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json) in the saved Wikidata Query Service answer; read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.33: match corrected from narrowMatch to broadMatch: the concept is the S-boxes of exercise 58 whose four coordinates all cost 7, a special class of 4x4-bit S-boxes; the substitution-box item is the general notion, broader than the concept, so the SKOS direction is broadMatch (inventory/README.md: broadMatch says the external entry is broader); kept provisional (one reader for the corrected match)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:S-box",
-     "match": "narrowMatch",
+     "match": "broadMatch",
      "standing": "provisional",
-     "evidence": "article title confirmed to exist by the same query (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement"
+     "evidence": "article title confirmed to exist by the same query (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement; second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader: article title is the enwiki sitelink of Q748364 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.33: match corrected from narrowMatch to broadMatch: as for the Wikidata item: the S-box article is the general notion, broader than the cost-7 class of exercise 58; kept provisional (one reader for the corrected match)"
     }
    ],
    "merged_into": "",
@@ -156791,15 +156791,15 @@
      "scheme": "msc2020",
      "code": "68W01",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.5, p.17: the footprint heuristic extends Algorithm L with upper bounds U(f) and footprints; greedy footprints synthesise chains; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "94C11",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.16, p.17: applied to the seven-segment display logic, one 22-step chain for segments a..g; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -157056,29 +157056,29 @@
      "scheme": "msc2020",
      "code": "94C11",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.11: 'electrical engineers traditionally call a circuit for (21) a full adder'; half adder likewise; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68Q06",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.11, p.12: multiple-output cost C(z1z0) = 5 and the 5n-3 cost of n-bit addition, with O(log n)-depth circuits; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q376953",
      "match": "closeMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata Query Service 2026-12-06: the English Wikipedia article 'Adder (electronics)' is about Q376953 ('binary adder') (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement"
+     "standing": "observed",
+     "evidence": "item Q376953 labelled binary adder (enwiki 'Adder (electronics)'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json) in the saved Wikidata Query Service answer; basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.11, p.12: full and half adders and their chaining into n-bit binary addition; the record also carries sideways addition built from them; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Adder_(electronics)",
      "match": "closeMatch",
-     "standing": "provisional",
-     "evidence": "article title confirmed to exist by the same query (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q376953 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.11, p.12: full and half adders and their chaining into n-bit binary addition; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -157205,29 +157205,29 @@
      "scheme": "msc2020",
      "code": "94C11",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.21, p.22: Ashenhurst's disjoint decomposition f = g(y, h(z)) and the Shen-McKellar-Weiner test (IEEE Transactions C-20), switching-circuit design; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.21, p.22: decomposition of a Boolean function tested on its 2^k x 2^(n-k) truth-table array; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q5215396",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata Query Service 2026-12-06: the English Wikipedia article 'Functional decomposition' is about Q5215396 ('functional decomposition') (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement"
+     "standing": "observed",
+     "evidence": "item Q5215396 labelled functional decomposition (enwiki 'Functional decomposition'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json) in the saved Wikidata Query Service answer; basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.21, p.22: the general notion of expressing a function through simpler functions; the record is its Boolean disjoint (Ashenhurst) form; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Functional_decomposition",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "article title confirmed to exist by the same query (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q5215396 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.21, p.22: the general notion of expressing a function through simpler functions; the record is its Boolean disjoint (Ashenhurst) form; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -160986,15 +160986,15 @@
      "scheme": "msc2020",
      "code": "68Q06",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.5, p.6: evaluation in n registers by steps x_j <- x_j op x_k; Cm(f) versus the chain cost C(f); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.6: backward computation on truth tables of Boolean functions; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -163671,29 +163671,29 @@
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.18: truth tables with asterisks for inputs that never arise; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "94C11",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.18: 'a quaint term that could only have been invented by an electrical engineer'; seven-segment logic with don't-cares; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q849185",
      "match": "closeMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata Query Service 2026-12-06: the English Wikipedia article 'Don't-care term' is about Q849185 ('don't-care term') (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement"
+     "standing": "observed",
+     "evidence": "item Q849185 labelled don't-care term (enwiki 'Don't-care term'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json) in the saved Wikidata Query Service answer; basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.18: 'Asterisks in truth tables are generally known as don't-cares'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Don't-care_term",
      "match": "closeMatch",
-     "standing": "provisional",
-     "evidence": "article title confirmed to exist by the same query (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q849185 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.18: 'Asterisks in truth tables are generally known as don't-cares'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -170878,15 +170878,15 @@
      "scheme": "msc2020",
      "code": "68Q06",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.15: Theorem L: the cost C(n) of the most expensive n-variable functions is asymptotically 2^n/n (Shannon-Lupanov), a circuit-complexity result; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68Q17",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.15, p.16: the lower half (39) is a lower bound, proved from Theorem S; the upper half is a construction; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -170955,15 +170955,15 @@
      "scheme": "msc2020",
      "code": "68Q17",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.13, p.14: Theorem S: almost every Boolean function costs more than 2^n/n, a counting lower bound; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68Q06",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.13, p.14: the bound is on Boolean chain cost, counted via permuted normal chains; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -173743,29 +173743,29 @@
      "scheme": "msc2020",
      "code": "91A46",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorial games' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorial games' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.19, p.21: a Boolean machine playing tic-tac-toe optimally from x1..x9, o1..o9; the game is combinatorial, the record is a chain design; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "94C11",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.19, p.21: variables govern lamps; a 396-gate design, 445 gates when corrected (exercise 65); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q210339",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata Query Service 2026-12-06: the English Wikipedia article 'Tic-tac-toe' is about Q210339 ('tic-tac-toe') (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement"
+     "standing": "observed",
+     "evidence": "item Q210339 labelled tic-tac-toe (enwiki 'Tic-tac-toe'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json) in the saved Wikidata Query Service answer; basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.19: the game itself, which the chain plays; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Tic-tac-toe",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "article title confirmed to exist by the same query (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q210339 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.19: the game itself, which the chain plays; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -173840,15 +173840,15 @@
      "scheme": "msc2020",
      "code": "68Q06",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.7: exact C(f) from top-down, bottom-up and special chains; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68R05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.7: exhaustive listing of special chains (25 for n = 4, r = 6) and 5^r operator assignments, a combinatorial search; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -220507,6 +220507,38 @@
     "research/crosswalk/oeis-named-sequences/tools/verify.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-named-sequences/"
+  },
+  {
+   "path": "research/crosswalk/pf0c-facets-second-reader/",
+   "programme": "classification-crosswalk",
+   "title": "classification-crosswalk--pf0c-facets-second-reader: log",
+   "log": "research/crosswalk/pf0c-facets-second-reader/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "finding": "41 of the 44 facets on the 14 concept records defined in pre-fascicle 0c (Section 7.1.2) verify against the pinned MSC2020 file and the saved Wikidata answer and agree on reading the cited pf0c pages (pp.0-33); they are now observed.",
+     "evidence": "data/check-a.tsv; data/facet-verdicts.tsv; data/probe.txt",
+     "assumes": "observed facet = code checked in the authority's own file plus the placement agreed by a second reader who read the cited page; the match strength stays a classification judgement"
+    },
+    {
+     "kind": "observation",
+     "finding": "The S-box facets of cost-seven-s-box (Wikidata Q748364, en:S-box) had the SKOS direction reversed: the general substitution box is broader than the cost-7 class of exercise 58 (pf0c p.33); corrected to broadMatch and kept provisional.",
+     "evidence": "data/facet-verdicts.tsv; pf0c p.33",
+     "assumes": "broadMatch = the external entry is broader than the concept (inventory/README.md)"
+    },
+    {
+     "kind": "observation",
+     "finding": "MSC 68Q17 is broader than, not close to, lower bounds on Boolean chain cost (pf0c pp.26-29); corrected to broadMatch and kept provisional.",
+     "evidence": "data/facet-verdicts.tsv; pf0c pp.26-29",
+     "assumes": "68Q17 covers lower bounds in every model with completeness and approximation hardness"
+    }
+   ],
+   "tools": [
+    "research/crosswalk/pf0c-facets-second-reader/tools/apply.py",
+    "research/crosswalk/pf0c-facets-second-reader/tools/check.py",
+    "research/crosswalk/pf0c-facets-second-reader/tools/probe.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf0c-facets-second-reader/"
   },
   {
    "path": "research/crosswalk/pf1b-msc-second-reader/",

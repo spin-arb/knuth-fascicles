@@ -18,7 +18,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Adder_(electronics)](https://en.
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Full adder, half adder and sideways addition chains](https://spin-arb.github.io/knuth-fascicles/concepts/full-adder/) | mathematical-object | close match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+| [Full adder, half adder and sideways addition chains](https://spin-arb.github.io/knuth-fascicles/concepts/full-adder/) | mathematical-object | close match | (observed) | article title is the enwiki sitelink of Q376953 ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); basis read on pf0c ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz), sha256 413e1f3b…) p.11, p.12: full and half adders and their chaining into n-bit binary addition; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf0c-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf0c-facets-second-reader)) |
 
 ## en:Algorithms for calculating variance
 
@@ -108,7 +108,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Binary_decoder](https://en.wikip
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [n-to-2^n binary decoder (all minterms)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-decoder/) | mathematical-object | close match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+| [n-to-2^n binary decoder (all minterms)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-decoder/) | mathematical-object | close match | (observed) | article title is the enwiki sitelink of Q745243 ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); basis read on pf0c ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz), sha256 413e1f3b…) p.13: the n-to-2^n binary decoder converting n bits into 2^n bits of which exactly one is 1; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf0c-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf0c-facets-second-reader)) |
 
 ## en:Binary_logarithm
 
@@ -186,7 +186,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Boolean_circuit](https://en.wiki
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Boolean chain (straight-line Boolean computation)](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-chain/) | mathematical-object | close match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+| [Boolean chain (straight-line Boolean computation)](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-chain/) | mathematical-object | close match | (observed) | article title is the enwiki sitelink of Q837479 ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); basis read on pf0c ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz), sha256 413e1f3b…) p.1: 'our Boolean chains boil down to circuits in which all gates have fan-in 2 and unlimited fan-out'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf0c-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf0c-facets-second-reader)) |
 
 ## en:Boolean_differential_calculus
 
@@ -276,7 +276,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Circuit_complexity](https://en.w
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Boolean chain (straight-line Boolean computation)](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-chain/) | mathematical-object | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+| [Boolean chain (straight-line Boolean computation)](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-chain/) | mathematical-object | related | (observed) | article title is the enwiki sitelink of Q1055112 ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); basis read on pf0c ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz), sha256 413e1f3b…) p.1, p.5: the cost C(f) is called combinational complexity; Table 1 tabulates it for n = 4; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf0c-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf0c-facets-second-reader)) |
 
 ## en:Clique_problem
 
@@ -461,7 +461,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Don't-care_term](https://en.wiki
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Partial Boolean function (don't-cares)](https://spin-arb.github.io/knuth-fascicles/concepts/partial-boolean-function/) | mathematical-object | close match | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+| [Partial Boolean function (don't-cares)](https://spin-arb.github.io/knuth-fascicles/concepts/partial-boolean-function/) | mathematical-object | close match | (observed) | article title is the enwiki sitelink of Q849185 ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); basis read on pf0c ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz), sha256 413e1f3b…) p.18: 'Asterisks in truth tables are generally known as don't-cares'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf0c-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf0c-facets-second-reader)) |
 
 ## en:Dyck language
 
@@ -552,7 +552,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Functional_decomposition](https:
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Functional (Ashenhurst-Curtis) decomposition](https://spin-arb.github.io/knuth-fascicles/concepts/functional-decomposition/) | technique | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+| [Functional (Ashenhurst-Curtis) decomposition](https://spin-arb.github.io/knuth-fascicles/concepts/functional-decomposition/) | technique | related | (observed) | article title is the enwiki sitelink of Q5215396 ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); basis read on pf0c ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz), sha256 413e1f3b…) p.21, p.22: the general notion of expressing a function through simpler functions; the record is its Boolean disjoint (Ashenhurst) form; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf0c-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf0c-facets-second-reader)) |
 
 ## en:Gaussian_binomial_coefficient
 
@@ -1093,7 +1093,7 @@ Authority entry: [https://en.wikipedia.org/wiki/S-box](https://en.wikipedia.org/
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [4 x 4-bit S-boxes whose coordinates all have cost 7](https://spin-arb.github.io/knuth-fascicles/concepts/cost-seven-s-box/) | mathematical-object | narrower external class | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+| [4 x 4-bit S-boxes whose coordinates all have cost 7](https://spin-arb.github.io/knuth-fascicles/concepts/cost-seven-s-box/) | mathematical-object | broader external class | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement; second reading 2026-12-08, [`research/crosswalk/pf0c-facets-second-reader:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf0c-facets-second-reader:) article title is the enwiki sitelink of Q748364 ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); read on pf0c ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz), sha256 413e1f3b…) p.33: match corrected from narrowMatch to broadMatch: as for the Wikidata item: the S-box article is the general notion, broader than the cost-7 class of exercise 58; kept provisional (one reader for the corrected match) |
 
 ## en:SWAR
 
@@ -1262,7 +1262,7 @@ Authority entry: [https://en.wikipedia.org/wiki/Tic-tac-toe](https://en.wikipedi
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
-| [Tic-tac-toe as a Boolean chain](https://spin-arb.github.io/knuth-fascicles/concepts/tic-tac-toe-boolean-player/) | puzzle | related | (provisional) | article title confirmed to exist by the same query ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); match strength is a judgement |
+| [Tic-tac-toe as a Boolean chain](https://spin-arb.github.io/knuth-fascicles/concepts/tic-tac-toe-boolean-player/) | puzzle | related | (observed) | article title is the enwiki sitelink of Q210339 ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); basis read on pf0c ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz), sha256 413e1f3b…) p.19: the game itself, which the chain plays; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf0c-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf0c-facets-second-reader)) |
 
 ## en:Topological_skeleton
 

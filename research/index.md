@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 95 investigations: their recorded findings (453), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 96 investigations: their recorded findings (456), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 95
-- **Recorded findings**: 453
-- **Tool files**: 241
+- **Investigations**: 96
+- **Recorded findings**: 456
+- **Tool files**: 244
 - **Cited by concept records**: 33
 
 ## classification-crosswalk
@@ -20,6 +20,7 @@ The canonical records cite the investigations that established them. Each invest
 | [Regenerated MSC2020 codes extract](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/msc-codes-extract-facetless/) | – | – | – |
 | [oeis-facets-second-reader](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-facets-second-reader/) | 3 observation, 1 operation | 3 | 5 |
 | [oeis-named-sequences](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-named-sequences/) | 5 gap, 1 observation, 1 lead | 4 | 6 |
+| [pf0c-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf0c-facets-second-reader/) | 3 observation | 3 | – |
 | [pf1b-msc-second-reader](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf1b-msc-second-reader/) | 4 observation, 1 next | 1 | – |
 | [pf4a-facets-confirm: second reading of the pf4a (7.2.1.6) facets](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf4a-facets-confirm/) | 3 observation, 1 obstruction | 1 | 39 |
 | [LOG: pf6a MSC2020 / ACM CCS 2012 second reading](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf6a-msc-ccs-second-reading/) | 3 observation, 3 correction | 3 | – |
