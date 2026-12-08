@@ -1,0 +1,14 @@
+id = "errata-resolution--all1-prepre-chapter1"
+holder = "claude-code"
+instance = "36d875b31887f096"
+session = "60bcc682c950"
+claimed_at = "2026-12-08T05:51:31+00:00"
+expires = "2026-12-08T07:51:31+00:00"
+owned_paths = ["research/errata/all1-prepre-chapter1/", "inventory/errata/all1-prepre.ps.gz/p1-231.tsv", "inventory/errata/all1-prepre.ps.gz/front.tsv"]
+mechanisms = ["all1-prepre-text-pages"]
+programmes = ["errata-resolution"]
+question = "Resolve the front-matter (roman-page) and Chapter 1 text-page entries (pp.1-231) of all1-prepre.ps.gz into inventory rows, with units from the printed contents spans"
+draws_on = ["research/errata/all1-prepre-resolution@d2f746dcf23423cd70998537467d6ff57df191f0"]
+checkpoint = "claude/project-thread-q6f4lu"
+base = "d2f746dcf23423cd70998537467d6ff57df191f0"
+released = false
