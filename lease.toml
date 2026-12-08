@@ -1,0 +1,14 @@
+id = "errata-resolution--err4f5-pf5-upgrade"
+holder = "claude-code"
+instance = "a667f885f9708c69"
+session = "077d5bae3526"
+claimed_at = "2026-12-08T00:28:19+00:00"
+expires = "2026-12-08T03:28:19+00:00"
+owned_paths = ["research/errata/err4f5-pf5-upgrade/", "inventory/errata/err4f5.textxt/"]
+mechanisms = ["errata:err4f5.textxt:provisional"]
+programmes = ["errata-resolution"]
+question = "Which of the 44 provisional err4f5 rows can be raised to observed by reading the pinned pf5a/pf5b/pf5c drafts through the observed v4f5 offsets, under a frozen rule?"
+draws_on = ["research/errata/err4f5-resolution@66f125d9c8b2d87a53834d18f93166787b581a3d", "research/inventory/v4f5-printed-units@66f125d9c8b2d87a53834d18f93166787b581a3d"]
+checkpoint = "claude/project-thread-xtrnit"
+base = "66f125d9c8b2d87a53834d18f93166787b581a3d"
+released = false
