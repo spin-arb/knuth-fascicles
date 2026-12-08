@@ -72,3 +72,5 @@ page (the same answer number of the same section, or the same algorithm) is in t
 section. Two rows qualify: all1-pre p.486 last line of answer 30 (err1:137 observes 1.2.6's answer
 30 on p.486) and all1-pre p.607 lines 1-9 (the primed step names of Algorithm 2.4C', which
 Appendix C places on pp.606-607). No err1 row is upgraded by this amendment alone.
+
+Note, 05:40Z: the p.503 answer-1 pair (all1-pre:150 with the p.113 text rows that send the reader to exercise 1) was added to data/pairs.tsv just after the 05:05Z entry, so the final table has 109 anchors (87 Appendix C, 16 pairs, 6 err1 rows); T1 still holds with 0 violations and no rule-S decision changed.

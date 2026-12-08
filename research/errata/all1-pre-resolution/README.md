@@ -30,13 +30,13 @@ Five bare-line rows on shared pages stay `provisional` (pp.11, 27, 144, 229 twic
 rows (pp.v-xvi and the dust jacket's "page 0") have the work-level unit `v1` with a page item,
 because Volume 1 has no front-matter unit records.
 
-**Answer pages.** `tools/answer_sections.py` builds 108 anchors (page, section) for 29 of the
+**Answer pages.** `tools/answer_sections.py` builds 109 anchors (page, section) for 29 of the
 answer sections: Appendix C items stated on answer pages (Knuth's free `1-appc.ps.gz`, as
 tabulated earlier, plus the five corrected or added entries this list makes on pp.628-629); 16
 matched pairs (`data/pairs.tsv`: an answer changed with the text-page exercise of the same number,
 the same day or in the same evident way, 12 in this list and 4 in err1); and err1's 6 rows
 already observed in a section. Test T1, that section order never decreases as the page grows,
-holds for all 108 (0 violations), which also corroborates the reading of Appendix C labels as the
+holds for all 109 (0 violations), which also corroborates the reading of Appendix C labels as the
 answer's section. Rule S then places a row in section S when S is anchored on pages strictly
 before and after it. `data/answer-anchors.tsv` lists every anchor with its evidence.
 
